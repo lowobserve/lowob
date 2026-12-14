@@ -1,11 +1,20 @@
 # A Television Commercial Without a Television Budget
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 24 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/a-television-commercial-without-a-television-budget/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-24
+Function: Distribution
 
+> Summary: A small CTV budget can work in one market. Price the full flight, check reach and frequency and watch the ad on a TV before buying.
+
+<section id="answer">
+
+**In short:** A first connected-TV buy can start with one market you serve and one video. But price the whole campaign, and check what reach, frequency and inventory (the ad space being sold) the seller can report.
+
+</section>
 
 A first TV buy starts with a video and a place where you can serve the people who see it. The proposal gets interesting when you turn the media money into households you can reach.
-
-**IN SHORT:** A first connected-TV buy can start with one market you serve and one video. But price the whole campaign, and check what reach, frequency and inventory (the ad space being sold) the seller can report.
 
 **If you already know this:** same invoice, same impressions, half the households. If frequency doubles because delivery bunched up, reach halves. Agree the geography and household definition before the report arrives.
 
@@ -23,7 +32,7 @@ Pick an audience you can serve and placements that suit video. Ask where the inv
 | Average impressions per reached household | 4 |
 | Implied reached households at consistent scope | 100,000 |
 
-![At $30 CPM, $12,000 in media models 400,000 impressions and about 100,000 reached households if same-scope frequency is four.](/assets/research/dec26/a-television-commercial-without-a-television-budget-1.svg)
+![At $30 CPM, $12,000 in media models 400,000 impressions and about 100,000 reached households if same-scope frequency is four.](https://lowob.com/assets/research/dec26/a-television-commercial-without-a-television-budget-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -41,9 +50,9 @@ At 400,000 impressions and a frequency of four, the example implies 100,000 hous
 
 Test the creative where you bought it. Put it on a TV at normal viewing distance and ask someone to recall the offer and the next step after one play. A tiny code that looks fine in the editing suite can be unreadable across a room. A first campaign buys evidence about whether inventory, creative and response tracking work together. If you later want a sales-lift test, design it separately, because this first decision doesn't need proof of cause.
 
-## What we'd do
+## What **lowob** would do
 
-We'd start with one market and one video, and price the full flight before believing the reach numbers.
+Start with one market and one video, and price the full flight before believing the reach numbers.
 
 1. **Ask where the ads will run** and what you can exclude.
 2. **Separate total budget from media cost** when comparing offers.
@@ -64,9 +73,18 @@ Separate total budget from media cost, and compare reach and frequency for the s
 
 One thing you name before delivery starts, such as reaching households in a market you serve or lifting a business outcome past a threshold. Pick the measure and the threshold in advance.
 
+## Sources and notes
+
+- [IAB Tech Lab connected TV Programmatic Guide](https://iabtechlab.com/standards/advanced-tv/ctv-programmatic-guide/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 24, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [The CTV Test a Midmarket Brand Can Evaluate](https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/)
 - [Why the Cheapest Impressions Can Be the Most Expensive](https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/)
 - [Where Your Advertising Dollar Goes After You Press Buy](https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/)
@@ -77,34 +95,4 @@ Watch your ad on a television at normal distance before placing the first flight
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-062)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [IAB Tech Lab connected TV Programmatic Guide](https://iabtechlab.com/standards/advanced-tv/ctv-programmatic-guide/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). A Television Commercial Without a Television Budget. **lowob** RESEARCH. Published 24 November 2026. https://lowob.com/research/a-television-commercial-without-a-television-budget/
-
-```bibtex
-@online{lowob2026atelevisioncommercialwithoutatelevisionb,
-  author  = {Wells, Chris},
-  title   = {A Television Commercial Without a Television Budget},
-  organization = {lowob},
-  date    = {2026-11-24},
-  urldate = {2026-11-24},
-  url     = {https://lowob.com/research/a-television-commercial-without-a-television-budget/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/a-television-commercial-without-a-television-budget/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 24 November 2026: First published.

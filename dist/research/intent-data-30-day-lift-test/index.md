@@ -4,10 +4,9 @@ Source: https://lowob.com/research/intent-data-30-day-lift-test/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: The lowob 30-day intent data lift test is a free CSV built from the lowob top 5 intent data providers review. It runs a backtest on closed-won accounts, then a forward test that splits surging accounts into treated and holdout halves, and calculates predictive lift (opportunity rate of surging accounts over non-surging), coverage (won deals with intent first over all won deals) and action lift (treated over holdout). The buy rule is predictive lift above about 2 and action lift above 1.
+> Summary: Test an intent data provider in 30 days: a backtest on won deals, a holdout split and a sheet that works out predictive lift, coverage and action lift. Free.
 
 <section id="answer">
 

@@ -1,16 +1,21 @@
 # Channel Conflict, and How to Manage It
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/channel-conflict-and-how-to-manage-it/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-21 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-21
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: Most B2B technology still reaches customers through partners, so a direct team and a partner channel will meet in the same accounts. Research suggests the frequency of conflict damages a channel more than its intensity. The fix is a short set of written rules, a fast way to settle disputes, and a record of every ruling so the rules improve.
+> Summary: Channel conflict is a rules problem before it is a people problem. Where it comes from, what the evidence says it costs, and the rules that keep it small.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Channel conflict happens when two routes to the same customer compete for the same deal: a direct seller and a reseller, two partners, or a marketplace listing and a partner quote. It cannot be removed, because most B2B technology still reaches buyers through partners and the direct team will always meet them in the same accounts. It can be kept small. The evidence suggests that how often conflict happens matters more than how bad any one dispute gets, so the aim is fewer disputes, settled fast, under rules written down before the first one arrives. Every ruling should be recorded with its reason, because the rulings are what improve the rules.
 
+</section>
 
 Part 14 of this series covered how to design a partner channel and Part 18 covered co-selling with the large platforms. Both end in the same place. Once a firm sells through more than one route, two of its routes will eventually want the same customer. A partner registers an opportunity the direct team has been working for a month. A reseller discovers the vendor quoted the same buyer a lower price. A marketplace listing undercuts a partner who did the discovery work.
 
@@ -21,7 +26,7 @@ None of this is a failure of goodwill. It is what happens when the rules are unw
 Channel conflict takes three common forms. Each has a different trigger and needs a different first rule.
 
 | Type | Typical trigger | Who usually loses | First rule to write |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Vertical: vendor direct team against a partner | Both work the same account; the direct team is paid only on direct deals | The partner, then the vendor's reputation in the channel | Account ownership and compensation on partner-sourced deals |
 | Horizontal: partner against partner | Two partners register the same opportunity, or one discounts into another's territory | The partner with the weaker relationship to the vendor | Deal registration: first valid registration wins, with a stated expiry |
 | Multichannel: marketplace or online against partner | The customer finds a lower price on a listing or website than in the partner's quote | The partner who did the pre-sale work | Price floors per route, and a rule for crediting partner influence |
@@ -45,7 +50,7 @@ There is also an opportunity cost. The Ebsta and Pavilion 2024 benchmark, a vend
 The mechanism is simple to describe. Write the rules before the dispute, make the most common rulings automatic, and give one named person the authority to rule on the rest within a stated time. The five questions below cover most disputes in a mid-size firm.
 
 | Rule | What it settles | What to record each time it is used |
-| --- | --- | --- |
+|---|---|---|
 | Deal registration | Which partner has the claim on a new opportunity, for how long, and what counts as a valid registration | Registration date, partner, expiry, whether it was accepted and why |
 | Account ownership | Which accounts the direct team keeps, which belong to partners, and how an account changes hands | Owner, reason for any change, who approved it |
 | Compensation on partner deals | Whether direct sellers are paid when a partner closes in their territory, so they have no reason to compete | The rule applied, and any exception granted |
@@ -60,7 +65,7 @@ The dispute rule matters because speed is part of fairness. A ruling that takes 
 
 ## What the law allows
 
-Some conflict-management tools cross into competition law, and a firm should take advice before using them. In the EU, Commission Regulation (EU) 2022/720, the Vertical Block Exemption Regulation, entered into force on 1 June 2022 and replaced the 2010 rules. Its accompanying Vertical Guidelines govern much of what a supplier may agree with its distributors.
+Some conflict-management tools cross into competition law, and a firm should take advice before using them. In the EU, Commission Regulation (EU) 2022/720, the Vertical Block Exemption Regulation, entered into force on June 1, 2022 and replaced the 2010 rules. Its accompanying Vertical Guidelines govern much of what a supplier may agree with its distributors.
 
 Three points matter for channel conflict. First, dual distribution, where a supplier sells directly while also selling through resellers, remains covered, and the exemption now extends to importers and wholesalers as well as manufacturers. Information exchanged between supplier and reseller in that setting is exempt only where it is directly related to implementing the agreement or needed to improve production or distribution. A supplier that asks partners for their pipeline and margin data to settle disputes needs to stay inside that line. Second, under the Guidelines, dual pricing (charging a reseller different prices for online and offline sales) is no longer treated as a hardcore restriction and is assessed case by case. Third, restrictions on selling through online marketplaces can benefit from the exemption if the reseller can still sell through its own website, but a complete ban on price comparison sites or search advertising would not.
 
@@ -70,22 +75,13 @@ The practical point is narrow. Price floors and route rules are legitimate tools
 
 The final step is the one that makes the rules improve. Each dispute ruling is a commercial decision with a reason, an owner, a status and an expected effect, which is the shape of the decision record set out in Part 9 of The Build Order. Recorded that way, a quarter of rulings shows patterns that no single dispute reveals.
 
-Three measures are worth tracking monthly. The number of disputes per hundred registered opportunities tells you whether the rules are preventing conflict; the Webb and Hogan finding says this is the number that matters most. The median days to a ruling tells you whether the process is fast enough to be fair. The share of rulings appealed, or reversed on appeal, tells you whether the rules are clear. A rising appeal rate usually means a rule is ambiguous, and the fix is to rewrite the rule, not to rule harder.
+Three measures are worth tracking monthly. The number of disputes per hundred registered opportunities tells you whether the rules are preventing conflict; the Webb and Hogan finding says this is the number that matters most. The median days to a ruling tells you whether the process is fast enough to be fair. The share of rulings appealed, or reversed on appeal, tells you whether the rules are clear. A rising appeal rate usually means a rule is ambiguous, and the fix is to rewrite the rule. Ruling harder won't help.
 
 Illustrative example: a registration dispute settled once
 
-Decision
-:   A partner's registration on a mid-size account was upheld against the direct team, which had been in early conversations without logging them.
-
-Reason and owner
-:   The partner's registration was valid, complete and inside its 90-day window; the direct team's activity was not in the CRM. Ruled by the head of partnerships within three working days.
-
-What changed
-:   The direct seller was paid the agreed overlay on the partner deal, and the rules were amended so that direct activity counts against a registration only if it is logged before the registration date.
-
 Illustrative: a composite of a software firm selling through regional resellers, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Prevent rather than arbitrate.** Conflict frequency damages a channel more than conflict intensity, so rules that stop disputes are worth more than a good referee.
 - **Pay the direct team on partner deals.** Without it, the other rules will be tested every week.
@@ -131,6 +127,10 @@ In most jurisdictions a supplier cannot fix the resale price an independent rese
 - [European Commission, Vertical block exemptions](https://competition-policy.ec.europa.eu/antitrust-and-cartels/legislation/vertical-block-exemptions_hr). Regulator page on Regulation 2022/720 and the Vertical Guidelines.
 - [Morrison Foerster, There is a New Vertical Exemption on the Block](https://www.mofo.com/resources/insights/220513-vertical-block-exemption-regulation), May 2022. Law firm summary of the regulation and Guidelines; not legal advice.
 
+## Changelog
+
+- Sep 21, 2026: First published.
+
 ## Related research
 
 - [Integrators, OEMs and Channel Partners](https://lowob.com/research/integrators-oems-and-channel-partners/)
@@ -143,4 +143,6 @@ In most jurisdictions a supplier cannot fix the resale price an independent rese
 
 Pull every channel dispute from the last two quarters into one list, with how each was settled and how long it took. If two similar disputes were settled differently, the rule behind them is the first one to write down.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

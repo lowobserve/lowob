@@ -1,11 +1,20 @@
 # The First $10,000 of Paid Media
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 20 November 2026 · 9-minute read · Growth*
+Source: https://lowob.com/research/the-first-10-000-of-paid-media/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-20
+Function: Growth
 
+> Summary: Spend your first $10,000 on ads on one test. Know how much reaches the ads, agree the result that earns more budget and hold a reserve. Worked example.
+
+<section id="answer">
+
+**In short:** Use your first $10,000 of paid media to answer one question the business can afford to test. Separate the money that buys ads, and any reserve, from the full program cost. Then agree, before launch, the result that would release the next payment.
+
+</section>
 
 The founder approves $10,000 on Friday. By Monday the buyer has penciled in five channels, finance is waiting for the first invoice and sales still hasn't agreed what counts as a qualified demo. The budget got approved before anyone decided what it was supposed to prove. That's the most common way a first paid-media test fails, and it has nothing to do with the ads.
-
-**IN SHORT:** Use your first $10,000 of paid media to answer one question the business can afford to test. Separate the money that buys ads, and any reserve, from the full program cost. Then agree, before launch, the result that would release the next payment.
 
 **If you already know this:** the benchmark that matters is your own ceiling, worked out from contribution (revenue left after the direct costs of each sale) and close rate. An industry average can't tell you that. Industry figures tell you whether your plan is plausible. They can't tell you whether a qualified demo is worth $750 to you.
 
@@ -31,7 +40,7 @@ Less than you'd think. Setup, management and a reserve all come out first.
 | Held reserve | $1,000 |
 | Total | $10,000 |
 
-![A $10,000 authorization leaves $5,500 in initial working media and $1,000 held in reserve.](/assets/research/dec26/the-first-10-000-of-paid-media-1.svg)
+![A $10,000 authorization leaves $5,500 in initial working media and $1,000 held in reserve.](https://lowob.com/assets/research/dec26/the-first-10-000-of-paid-media-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -75,7 +84,7 @@ Here's how the plan above plays out when it's run with discipline. The numbers a
 
 Two habits make this work. Nobody reads the result before the maturity date, so early noise doesn't trigger a panic change. And every operational problem goes into the log with dates, so the readout can separate "the market didn't respond" from "the form was broken."
 
-## The mistakes we see most often
+## The most common mistakes
 
 **Spreading too thin.** Five channels at $1,100 each produce five anecdotes. One channel at $5,500 produces a result.
 
@@ -102,9 +111,9 @@ Two habits make this work. Nobody reads the result before the maturity date, so 
 
 **One question this test answers:** ______ **Decision if we hit the line:** ______ **Decision if we miss:** ______
 
-## What we'd do
+## What **lowob** would do
 
-We'd spend the first $10,000 to answer one question, because a test that tries to prove five things proves none of them.
+**lowob** would spend the first $10,000 to answer one question, because a test that tries to prove five things proves none of them.
 
 1. **Split the budget on paper first:** setup, management, working media (the part of the budget that buys ads) and a held reserve.
 2. **Work out your qualified-demo ceiling** from contribution and close rate. Leave benchmarks out of it.
@@ -113,6 +122,8 @@ We'd spend the first $10,000 to answer one question, because a test that tries t
 5. **Place a test inquiry** and follow it into the CRM before launch.
 6. **Keep sources separate** so a referral spike can't pass for paid performance.
 7. **Hold the reserve** until the result has matured and the owner signs off.
+
+Before you set a bid, run your margins through the [ad budget planner](https://lowob.com/reach/planner/). [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -136,21 +147,11 @@ That's a useful result. Check whether the ad's promise, the page and the qualifi
 
 It can, if the management fee leaves enough working media to read the result and the agency agrees your qualification rule. If fees would eat most of the budget, run it yourself and buy help for a specific gap.
 
-## Related research
+## Learn it step by step
 
-- [The Campaign Works. Fix the Landing Page.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)
-- [The Monday Morning Ad Spend Meeting](https://lowob.com/research/the-monday-morning-ad-spend-meeting/)
-- [The Marketing Report That Gets the CEO to Make a Decision](https://lowob.com/research/the-marketing-report-that-gets-the-ceo-to-make-a-decision/)
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
 
-## Next move
-
-Fill in the worksheet with your own numbers and keep the reserve with the budget owner until the test earns the next release.
-
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-051)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
 
 ## Sources and notes
 
@@ -159,25 +160,24 @@ Starts with a free one-hour consultation.
 - [Google Ads Help: spending limits](https://support.google.com/google-ads/answer/10486637)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The First $10,000 of Paid Media. **lowob** RESEARCH. Published 20 November 2026. https://lowob.com/research/the-first-10-000-of-paid-media/
-
-```bibtex
-@online{lowob2026thefirst10000ofpaidmedia,
-  author  = {Wells, Chris},
-  title   = {The First $10,000 of Paid Media},
-  organization = {lowob},
-  date    = {2026-11-20},
-  urldate = {2026-11-20},
-  url     = {https://lowob.com/research/the-first-10-000-of-paid-media/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-first-10-000-of-paid-media/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 20 November 2026: First published.
+- Nov 20, 2026: First published.
+
+## Related research
+
+- [The Campaign Works. Fix the Landing Page.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)
+- [The Monday Morning Ad Spend Meeting](https://lowob.com/research/the-monday-morning-ad-spend-meeting/)
+- [The Marketing Report That Gets the CEO to Make a Decision](https://lowob.com/research/the-marketing-report-that-gets-the-ceo-to-make-a-decision/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
+- [What a $1,000 Media Test Can Actually Tell a Small Brand](https://lowob.com/research/1000-dollar-media-test/)
+- [How Feed Diagnostics Should Change Your Shopping Media Plan](https://lowob.com/research/feed-diagnostics-media-plan/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
+
+## Next move
+
+Fill in the worksheet with your own numbers and keep the reserve with the budget owner until the test earns the next release.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-051)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

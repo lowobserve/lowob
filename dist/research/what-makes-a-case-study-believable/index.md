@@ -4,10 +4,10 @@ Source: https://lowob.com/research/what-makes-a-case-study-believable/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-21
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: A believable B2B case study shows the baseline, dated numbers, the setbacks and the customer's voice. Checklist, template and a before/after example.
+> Summary: Show the baseline, dated results, one setback and the customer's own words. A checklist, a template and a before-and-after B2B case study example.
 
 <section id="answer">
 
@@ -20,14 +20,18 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What a case study is for | Showing a buyer that the result can happen for a company like theirs |
 | The four parts that create belief | Recognizable situation, real sequence, dated numbers with a baseline, customer voice |
 | US rules that apply | FTC Endorsement Guides, revised and effective July 26, 2023 |
 | FTC reviews and testimonials rule | Announced August 14, 2024; effective October 21, 2024 |
 | Maximum civil penalty per violation | $53,088 (2025 adjustment, effective January 17, 2025; FTC kept 2025 amounts for 2026) |
 | Ratings research | Purchase likelihood peaks at average ratings of 4.2 to 4.5 stars, across 40+ categories (Spiegel Research Center, 2021) |
-| Typical length | 600 to 1,200 words, plus a one-page sales version (our guideline) |
+| Typical length | 600 to 1,200 words, plus a one-page sales version (a **lowob** guideline) |
+
+![Key numbers: $53,088 $53,088 (2025 adjustment, effective January 17, 2025; FTC kept 2025 amounts for 2026); 1,200 600 to 1,200 words, plus a one-page sales version (our guideline)](https://lowob.com/assets/research/visuals/what-makes-a-case-study-believable-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## What is a B2B case study?
 
@@ -40,24 +44,29 @@ It isn't a testimonial page or a press release. A testimonial is one sentence of
 Use this before anything goes live. Every "no" is a reason a buyer will discount the story.
 
 **Situation**
+
 - [ ] The opening describes a situation the target reader would recognize: sector, size, the problem in their words
-- [ ] The problem is specific ("onboarding took 19 days"), not generic ("they wanted to grow")
+- [ ] The problem is specific ("onboarding took 19 days"), with nothing generic like "they wanted to grow"
 
 **Numbers**
+
 - [ ] Every result has a starting value, an end value and a time period
 - [ ] You say how it was measured and by whom (their system, your system, a survey)
 - [ ] Results are rounded honestly and not cherry-picked from the best week
 - [ ] Anything illustrative or estimated is labeled as such
 
 **Sequence**
+
 - [ ] The story includes at least one thing that didn't go to plan, and what was done about it
-- [ ] It says what the customer's team did, not only what you did
+- [ ] It says what the customer's team did as well as what you did
 
 **Voice**
+
 - [ ] Quotes are the customer's words, approved in writing, with a name and role or an agreed description
 - [ ] No quote claims more than the numbers show
 
 **Permission and compliance**
+
 - [ ] Written approval covers every detail, number and quote you publish
 - [ ] Any material connection (discount, free work, referral fee) is disclosed
 - [ ] If the result isn't typical, you say what customers can generally expect
@@ -72,12 +81,12 @@ Here's one case study told two ways. The company and figures are **illustrative*
 
 **After (the version buyers believe):**
 
-> A 30-person payments startup selling to online retailers was getting about 10 qualified demo requests a month, mostly from founder referrals. We rebuilt the pricing page and two comparison pages, and started a weekly email to past trial users. The first comparison page underperformed: it ranked, but visitors left within seconds because it led with features, not fees. We rewrote it around a fee table in week four. Over eight weeks, qualified demo requests rose from 10 to 14 a month, measured in the client's CRM using their existing definition of "qualified." "The fee table did more than anything else we tried," said the head of growth.
+> A 30-person payments startup selling to online retailers was getting about 10 qualified demo requests a month, mostly from founder referrals. We rebuilt the pricing page and two comparison pages, and started a weekly email to past trial users. The first comparison page underperformed: it ranked, but visitors left within seconds because it led with features. They wanted fees first. We rewrote it around a fee table in week four. Over eight weeks, qualified demo requests rose from 10 to 14 a month, measured in the client's CRM using their existing definition of "qualified." "The fee table did more than anything else we tried," said the head of growth.
 
 What changed, line by line:
 
 | Element | Before | After |
-| --- | --- | --- |
+|---|---|---|
 | Situation | "A leading fintech" | Size, sector, buyer, starting channel |
 | Result | "40% uplift" with no baseline | 10 to 14 a month, over eight weeks |
 | Measurement | Not stated | Client's CRM, client's definition |
@@ -111,7 +120,7 @@ Separately, the FTC's rule on consumer reviews and testimonials, announced Augus
 
 ## What if the client can't be named?
 
-You can still publish, but the bar for permission goes up, not down.
+You can still publish, but the bar for permission goes up.
 
 - Get explicit written approval for everything you publish, including the anonymized description.
 - Describe the client by sector, size band and region ("a 200-person logistics software company in the US Midwest").
@@ -129,7 +138,7 @@ Don't invent one, and don't let a composite pass as a real client. Instead:
 ## A simple B2B case study template
 
 | Section | What goes in it | Length |
-| --- | --- | --- |
+|---|---|---|
 | Summary | Who, the problem, the result with baseline and period | 50 to 80 words |
 | The starting point | The situation in the customer's terms, with the baseline number | 100 to 200 words |
 | What we did | The work in sequence, including the customer's role | 200 to 400 words |
@@ -138,7 +147,7 @@ Don't invent one, and don't let a composite pass as a real client. Instead:
 | In their words | One or two approved quotes | 40 to 80 words |
 | What it would take for you | Timeline and inputs for a similar company | 60 to 120 words |
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick your three most recent wins and run each through the checklist above. Note every missing baseline or date.
 2. Email one client this week asking for permission to publish, and send them the draft numbers to confirm.
@@ -148,39 +157,45 @@ Don't invent one, and don't let a composite pass as a real client. Instead:
 
 ## Common questions
 
-**What is a B2B case study?**
-A short, factual account of how one business customer solved a specific problem with your product or service: where they started, what was done, what changed and how it was measured. It's evidence for buyers, not an ad.
+### What is a B2B case study?
 
-**What makes a good B2B case study?**
+A short, factual account of how one business customer solved a specific problem with your product or service: where they started, what was done, what changed and how it was measured. It's evidence for buyers. Ads read differently.
+
+### What makes a good B2B case study?
+
 A situation the reader recognizes, numbers with a baseline and a date, the real sequence including what went wrong, and the customer's own words. If a skeptical buyer could check it, it's good.
 
-**How long should a B2B case study be?**
+### How long should a B2B case study be?
+
 Long enough to show the baseline, the work and the result, usually 600 to 1,200 words, plus a one-paragraph summary at the top. Sales teams also need a one-page version they can send in an email.
 
-**Can you publish a case study without naming the client?**
+### Can you publish a case study without naming the client?
+
 Yes, with explicit written approval for everything you publish. Describe the client by sector and size, and check that the combination of details doesn't identify them anyway.
 
-**Do testimonials need to be substantiated?**
+### Do testimonials need to be substantiated?
+
 In the US, yes. The FTC's Endorsement Guides say an advertiser needs the same support for a claim made through an endorsement as for one it makes directly, and that a customer's result implies it's typical unless you show what's generally expected.
 
-**Should a case study include what went wrong?**
+### Should a case study include what went wrong?
+
 Yes, briefly. Research on two-sided messages finds some negative information makes a message more persuasive, up to a point. A setback that was fixed also shows the buyer how you behave under pressure.
 
-**What metrics belong in a B2B case study?**
+### What metrics belong in a B2B case study?
+
 One or two that the buyer's boss cares about, each with a starting value, an end value, the time period and how it was measured. A percentage without a baseline can't be checked.
 
-**What if you don't have a case study yet?**
+### What if you don't have a case study yet?
+
 Don't invent one. Show your method and a worked example labeled as illustrative, and agree measurement and permission with your first clients at the start of the work.
 
 ## Next move
 
 Rewrite one existing case study with the before/after pattern this week and send it to the client for approval. Then give sales a way to use it: see [thought leadership that sales can use](https://lowob.com/research/thought-leadership-that-sales-can-use/) and [the people who vouch for you](https://lowob.com/research/the-people-who-vouch-for-you/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: rechecked the FTC Guides, the reviews rule dates, the $53,088 penalty and the 2026 no-change notice (dated September 15, 2026) against sources; attributed the 82% negative-reviews figure to the PowerReviews research Spiegel cites; rewrote the answer block so its first sentence defines a B2B case study; added visual direction.
-- 2026-11-28: Retitled for "B2B case study"; new answer block and description; added a pre-publish checklist, a before/after rewrite with a comparison table, a section template and an expanded FAQ; updated the FTC maximum civil penalty to the 2025 figure ($53,088), unchanged for 2026. This is the canonical URL; the www copy should redirect here.
-- 2026-11-17: Updated.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -192,3 +207,9 @@ Rewrite one existing case study with the before/after pattern this week and send
 - [Eisend: Two-sided advertising, a meta-analysis (2006)](https://data.zhenzhi.com/details/1/862192765)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Edited and fact-checked before launch: rechecked the FTC Guides, the reviews rule dates, the $53,088 penalty and the 2026 no-change notice (dated September 15, 2026) against sources; attributed the 82% negative-reviews figure to the PowerReviews research Spiegel cites; rewrote the answer block so its first sentence defines a B2B case study; added visual direction.
+- Nov 28, 2026: Retitled for "B2B case study"; new answer block and description; added a pre-publish checklist, a before/after rewrite with a comparison table, a section template and an expanded FAQ; updated the FTC maximum civil penalty to the 2025 figure ($53,088), unchanged for 2026. This is the canonical URL; the www copy should redirect here.
+- Nov 17, 2026: Updated.

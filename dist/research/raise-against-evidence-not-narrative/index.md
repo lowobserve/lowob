@@ -1,15 +1,29 @@
-# Raise Against Evidence, Not Narrative
+# Raise on Evidence
 
 Source: https://lowob.com/research/raise-against-evidence-not-narrative/
-Publisher: lowob (https://lowob.com)
-Published: 2026-02-12 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-02-12
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Investors price risk. Narrative asks them to imagine the risk away, while evidence removes some of it, and in a 2026 market where capital is concentrating in fewer companies, even a small amount of real evidence changes which investors take the call. Keep a dated evidence log, strip out paid-for activity, and put the best evidence on slide 2 or 3.
+> Summary: Investors price risk. Narrative asks them to imagine the risk away; evidence removes some of it.
+
+Investors price risk. A story asks them to imagine it away. Evidence removes some of it.
+
+<section id="answer">
 
 Investors price risk. Narrative asks them to imagine the risk away; evidence removes some of it. Even a small amount of real evidence changes which investors take the call, how fast they move and what they ask for. That matters more in 2026 than it did two years ago, because venture money is concentrating: rounds of $100 million or more took 87.5% of US venture dollars in the first half of the year, and seed capital on Carta's platform fell by almost half.
 
+</section>
+
+![Steps: Evidence removes risk; narrative asks investors to ignore it.; Strip out paid-for activity before an investor does. Points, airdrops and free tiers are acquisition cost.; Build the log to last two years. The median seed-to-Series A gap is two years, so date and source every entry.; Put the best evidence on slide 2 or 3. Investors spend minutes on a deck.](https://lowob.com/assets/research/visuals/raise-against-evidence-not-narrative-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+
 *Not investment or legal advice. **lowob** advises on narrative and readiness; it doesn't arrange, value or negotiate rounds.*
+
+For the evidence agent companies need, see [the metrics that replace seat ARR](https://lowob.com/research/agentic-company-metrics-investors/).
 
 ## Why evidence carries more weight in 2026
 
@@ -22,12 +36,12 @@ Datasets differ. PitchBook expected a record number of US first financings in 20
 ## What counts as evidence at each stage
 
 | Stage | Evidence investors weight most | Usually not enough on its own |
-| --- | --- | --- |
+|---|---|---|
 | Pre-seed | Founder-market fit, a sharp problem, 5 to 10 named people who'd use it | Follower counts, a waitlist nobody has been asked to act on |
 | Seed | Design partners or pilots with usage, early retention, a few paying users | Testnet activity driven by points or airdrops |
 | Series A | Repeatable acquisition, revenue or fees that recur, a channel that scales | One big logo with no expansion |
 
-In web3, the trap is activity that was paid for. Points programs and incentive campaigns produce numbers that look like adoption until the incentive stops. Sophisticated investors now strip them out, so you should strip them out first and show what's left. Our piece on [airdrops, points and community incentives](https://lowob.com/research/airdrops-points-community-incentives/) covers how to separate the two.
+In web3, the trap is activity that was paid for. Points programs and incentive campaigns produce numbers that look like adoption until the incentive stops. Sophisticated investors now strip them out, so you should strip them out first and show what's left. The piece on [airdrops, points and community incentives](https://lowob.com/research/airdrops-points-community-incentives/) covers how to separate the two.
 
 In AI, the trap is the demo. A good demo proves the model can do something once. Investors want to see that a customer let it do the job every day.
 
@@ -60,7 +74,7 @@ Attention is short. DocSend's pitch deck index recorded investors spending an av
 The vision slide gets shorter. Evidence does the work vision was doing.
 
 | Deck position | Narrative-led deck | Evidence-led deck |
-| --- | --- | --- |
+|---|---|---|
 | Slide 2 | The vision | What a named user did with the product, with dates |
 | Slide 3 | Market size | The pattern across users: retention, payment, referral |
 | Market slide | Top-down total | How many more buyers look like the ones in slide 2 |
@@ -68,16 +82,16 @@ The vision slide gets shorter. Evidence does the work vision was doing.
 
 ## When you don't have any yet
 
-Then the honest move is to raise less, from people who back founders at the idea stage, or to spend four to six weeks getting the first evidence before you go out. One design partner using the product weekly is worth more than another month of deck revisions. Our piece on [making your first ten customers design partners](https://lowob.com/research/your-first-ten-customers-are-design-partners/) sets out how to recruit them.
+Then the honest move is to raise less, from people who back founders at the idea stage, or to spend four to six weeks getting the first evidence before you go out. One design partner using the product weekly is worth more than another month of deck revisions. The piece on [making your first ten customers design partners](https://lowob.com/research/your-first-ten-customers-are-design-partners/) sets out how to recruit them.
 
 Market conditions reinforce the point. PitchBook found AI companies posted a median valuation step-up of 2.2x in 2026 against 1.6x for non-AI companies. The gap rewards companies whose evidence is already strong and penalizes those still selling a story, in either category.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Evidence removes risk; narrative asks investors to ignore it.** In a concentrated market, investors choose the company that has already removed some.
-- **Strip out paid-for activity before an investor does.** Points, airdrops and free tiers are acquisition cost, not demand.
+- **Strip out paid-for activity before an investor does.** Points, airdrops and free tiers are acquisition cost. They don't show demand.
 - **Build the log to last two years.** The median seed-to-Series A gap is two years, so date and source every entry.
-- **Put the best evidence on slide 2 or 3.** Investors spend minutes, not hours, on a deck.
+- **Put the best evidence on slide 2 or 3.** Investors spend minutes on a deck.
 
 ## Common questions
 
@@ -100,13 +114,17 @@ For most companies, yes. Venture totals are at records, but megadeals took 87.5%
 ## Sources and notes
 
 - [PitchBook-NVCA Venture Monitor, Q3 2026](https://nvca.org/pitchbook-nvca-venture-monitor/), October 2026. US data through September 2026; figures taken from the NVCA summary page.
-- [PitchBook-NVCA Venture Monitor, Q2 2026](https://pitchbook.brightspotcdn.com/0d/6f/a177ca2443a1a687153e0346a4f5/q2-2026-pitchbook-nvca-venture-monitor.pdf), data as of 30 June 2026. US only; recent quarters are revised upward as deals are reported.
-- [The Next Web, Megadeals took 87.5% of US venture dollars](https://thenextweb.com/news/pitchbook-q2-2026-megadeals-87-percent-us-venture-vintage-discount), 12 August 2026. News report on PitchBook valuation data; used for the AI and non-AI step-up figures.
-- [Carta, State of Private Markets Q1 2026](https://carta.com/data/state-of-private-markets-q1-2026-full-report/), 29 May 2026. Rounds raised by companies on Carta's platform, mostly US.
-- [Carta, The venture market shifted in the first half of the year](https://carta.com/data/newsletter-venture-market-shifted-first-half/), 8 July 2026. Carta platform data; first half 2026 against first half 2025.
-- [Crunchbase News, Global startup investment hit record $510B in H1 2026](https://news.crunchbase.com/venture/global-startup-exits-ipo-ma-soar-ai-q2-h1-2026/), 2 July 2026. Global data; totals include very large AI lab rounds.
+- [PitchBook-NVCA Venture Monitor, Q2 2026](https://pitchbook.brightspotcdn.com/0d/6f/a177ca2443a1a687153e0346a4f5/q2-2026-pitchbook-nvca-venture-monitor.pdf), data as of June 30, 2026. US only; recent quarters are revised upward as deals are reported.
+- [The Next Web, Megadeals took 87.5% of US venture dollars](https://thenextweb.com/news/pitchbook-q2-2026-megadeals-87-percent-us-venture-vintage-discount), August 12, 2026. News report on PitchBook valuation data; used for the AI and non-AI step-up figures.
+- [Carta, State of Private Markets Q1 2026](https://carta.com/data/state-of-private-markets-q1-2026-full-report/), May 29, 2026. Rounds raised by companies on Carta's platform, mostly US.
+- [Carta, The venture market shifted in the first half of the year](https://carta.com/data/newsletter-venture-market-shifted-first-half/), July 8, 2026. Carta platform data; first half 2026 against first half 2025.
+- [Crunchbase News, Global startup investment hit record $510B in H1 2026](https://news.crunchbase.com/venture/global-startup-exits-ipo-ma-soar-ai-q2-h1-2026/), July 2, 2026. Global data; totals include very large AI lab rounds.
 - [DocSend, Pitch deck interest index](https://www.docsend.com/index/), accessed November 2026. Vendor platform data; the time-per-deck figures date from 2023 and 2024.
 - The stage table, evidence log and deck table are **lowob**'s framework.
+
+## Changelog
+
+- Feb 12, 2026: First published.
 
 ## Related research
 
@@ -120,4 +138,6 @@ For most companies, yes. Venture totals are at records, but megadeals took 87.5%
 
 Open a dated evidence log this week. Write down three things a non-founder has done with the product, mark which were paid for, and move the strongest one to slide 2.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

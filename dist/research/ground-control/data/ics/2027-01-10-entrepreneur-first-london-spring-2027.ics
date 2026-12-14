@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-entrepreneur-first-london-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Entrepreneur First London Spring 2027
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-entrepreneur-first-london-spring-2027
+DESCRIPTION:Apply by January 10\, 2027. The program starts in April 2027 in London and spends its last three months in San Francisco.
+END:VEVENT
+END:VCALENDAR

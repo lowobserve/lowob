@@ -4,10 +4,9 @@ Source: https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
 Function: Strategy
 
-> Summary: In December 2026 Claude, ChatGPT, Grok and Muse all sell a free tier, a plan at $20 or $30 a month and a $100 plan; Claude, ChatGPT and Grok also sell a $200 plan and ChatGPT a $500 one. Claude, ChatGPT and Grok sell team seats and enterprise contracts; no team or enterprise Muse plan was found. Anthropic and xAI state bigger plans as multiples of a base plan, OpenAI prints no multiple for its Pro tiers, and only Meta prints a weekly quantity for its base. A practical approach is to start on the roughly $20 plan, read the usage meter for a week, and move up one step only when the meter shows the need.
+> Summary: Every Claude, ChatGPT, Grok and Muse plan in one table: price, usage as the vendor states it, and who it fits. Checked December 12, 2026.
 
 <section id="answer">
 
@@ -68,8 +67,9 @@ The usage column repeats each vendor's own wording. "Not published" means the pa
 
 Sources, checked December 12, 2026: [Claude pricing](https://claude.com/pricing) and [Team article](https://support.claude.com/en/articles/9266767-what-is-the-team-plan); OpenAI's [Codex pricing doc](https://learn.chatgpt.com/docs/pricing), [Pro tiers article](https://help.openai.com/articles/9793128) and [Business limits article](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits); [Grok pricing](https://grok.com/pricing) and [docs](https://docs.grok.com/x-subscription/pricing); Meta's [Muse help page](https://www.meta.com/help/subscriptions/1021145227643680/) and [Muse Code page](https://dev.meta.ai/products/muse-code). Dollar prices did not load on chatgpt.com/pricing, so ChatGPT prices come from OpenAI's other pages. Grok's annual prices appear only in its docs.
 
-![Dot chart of monthly prices for individual plans in December 2026: Claude $0, $20, $100, $200; ChatGPT $0, $8, $20, $100, $200, $500; Grok $0, $8, $30, $100, $200; Muse $0, $20, $100; Muse Code $5, $15, $50, $200](/assets/research/batch-a/claude-vs-chatgpt-vs-grok-vs-muse-plans-1.svg)
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages and docs (Dec 12, 2026)*
+![Dot chart of monthly prices for individual plans in December 2026: Claude $0, $20, $100, $200; ChatGPT $0, $8, $20, $100, $200, $500; Grok $0, $8, $30, $100, $200; Muse $0, $20, $100; Muse Code $5, $15, $50, $200](https://lowob.com/assets/research/batch-a/claude-vs-chatgpt-vs-grok-vs-muse-plans-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: vendor pricing pages and docs (Dec 12, 2026)* [Link to this chart](#figure-1)
 
 ## What are the Claude plans, and who do they fit?
 
@@ -89,7 +89,7 @@ ChatGPT's individual ladder has six steps: Free, Go at $8, Plus at $20, then Pro
 
 Each plan runs several meters at once. Everyday "Instant" chat is described as unlimited on Free and Pro, within abuse guardrails. Reasoning and Pro-model messages have their own caps. Work (the agent product) and Codex (the coding agent) share one allowance, with a five-hour limit and a weekly limit on Plus and a weekly allowance only on Pro. For Plus, OpenAI publishes ranges of "local messages" per five hours by model, for example 18 to 150 on GPT-6.3 Astra. No weekly size is published for any plan, and OpenAI's current pages print no multiple of Plus for any Pro tier.
 
-Go launched in January 2026, and ad testing on Free and Go began February 9 in the US ([OpenAI help](https://help-lb.openai.com/en/articles/20001047)). [TechCrunch](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/) reported the $100 Pro tier in April at 5x Plus's Codex usage, with the $200 tier at 20x. [The New Stack](https://thenewstack.io/openai-halves-200-plan/) reported Pro 500 on September 29 at 25x Plus, alongside a planned halving of Pro 200. On October 29 OpenAI cancelled that cut and doubled the Work and Codex allowance on Pro 100 and Pro 500, which its help page confirms. The starting multiples were only ever in the press, so today's ratios can't be stated as vendor figures. [The New Stack](https://thenewstack.io/openai-chatgpt-codex-shared-limits/) (November 2) and [TechRepublic](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/) (November 27) report that OpenAI told users Plus, Pro and Business move to one token-measured allowance shared by ChatGPT and Codex starting in December; no vendor page confirms it yet.
+Go launched in January 2026, and ad testing on Free and Go began February 9 in the US ([OpenAI help](https://help-lb.openai.com/en/articles/20001047)). [TechCrunch](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/) reported the $100 Pro tier in April at 5x Plus's Codex usage, with the $200 tier at 20x. [The New Stack](https://thenewstack.io/openai-halves-200-plan/) reported Pro 500 on September 29 at 25x Plus, alongside a planned halving of Pro 200. On October 29 OpenAI canceled that cut and doubled the Work and Codex allowance on Pro 100 and Pro 500, which its help page confirms. The starting multiples were only ever in the press, so today's ratios can't be stated as vendor figures. [The New Stack](https://thenewstack.io/openai-chatgpt-codex-shared-limits/) (November 2) and [TechRepublic](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/) (November 27) report that OpenAI told users Plus, Pro and Business move to one token-measured allowance shared by ChatGPT and Codex starting in December; no vendor page confirms it yet.
 
 Plus is ad-free and includes Work, Codex, expanded deep research, memory, projects and scheduled tasks. Pro adds the Pro models, unlimited voice and a monthly API credit equal to the plan price, which doesn't cover Codex through an API key and doesn't raise ChatGPT limits ([API credits article](https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)). Free and Go may show ads. Consumer plans train on your chats unless you opt out; Business and Enterprise are excluded by default ([OpenAI business data page](https://openai.com/business-data/)). Business has SAML SSO; SCIM and role-based access need Enterprise.
 
@@ -172,14 +172,15 @@ The base plan is one glass of water, and the bigger plans are more glasses. Clau
 
 One test does compare across vendors. Divide the monthly fee by the vendor's own pay-as-you-go price for top-model output, and count the result in 90,000-word books at 750 words per 1,000 tokens. At about $20, the fee buys about 4 books from Claude or ChatGPT, about 8 from Muse and about 42 from Grok's $30 Premium. At $100 it buys about 21 from Claude or ChatGPT, 42 from Muse and 139 from Grok.
 
-![Eight plans drawn as glasses on one scale: the monthly fee divided by the vendor's own API price for top-model output, in 90,000-word books. About $20 a month: Claude Pro about 4 books, ChatGPT Plus about 4, Grok Premium at $30 about 42, Muse Power about 8. At $100 a month: Claude Max about 21, ChatGPT Pro 100 about 21, Grok Super about 139, Muse Maximum about 42.](/assets/research/batch-a/claude-vs-chatgpt-vs-grok-vs-muse-plans-2.svg)
-*Chart: **lowob** RESEARCH. Source: [Anthropic](https://claude.com/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [xAI](https://docs.grok.com/developers/pricing.md) and [Meta](https://dev.meta.ai/docs/pricing-rate-limits) plan and API price pages, checked Dec 12, 2026; **lowob** arithmetic (illustrative)*
+![Eight plans drawn as glasses on one scale: the monthly fee divided by the vendor's own API price for top-model output, in 90,000-word books. About $20 a month: Claude Pro about 4 books, ChatGPT Plus about 4, Grok Premium at $30 about 42, Muse Power about 8. At $100 a month: Claude Max about 21, ChatGPT Pro 100 about 21, Grok Super about 139, Muse Maximum about 42.](https://lowob.com/assets/research/batch-a/claude-vs-chatgpt-vs-grok-vs-muse-plans-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: [Anthropic](https://claude.com/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [xAI](https://docs.grok.com/developers/pricing.md) and [Meta](https://dev.meta.ai/docs/pricing-rate-limits) plan and API price pages, checked Dec 12, 2026; **lowob** arithmetic (illustrative)* [Link to this chart](#figure-2)
 
 Each glass is a break-even floor for its plan: one that gives you less costs more than paying as you go. The test compares cost only. grok-4.7 is the cheapest top model per token ($6 per million output tokens, against $20 for Muse Wonder and $40 for Fable 5.2 and GPT-6.3 Astra), which says nothing about quality or about the size of any allowance.
 
 Meta alone prints a volume on the side, in a unit it doesn't define. As an illustration only: if a Muse token behaved like an ordinary model token, which Meta doesn't say, 500 million tokens × 750 words per 1,000 tokens would be 375 million words a week. That is no count of written words: Meta's help text, as relayed by the third-party sites SmartScope and ToolColumn, says consumption varies with the request, model, tools, context length and output. In Gizmodo's launch-day test, two small games, a website, 50 music variations and 50 animations, among other things, moved Muse's own meter to about 6% of the free weekly allowance.
 
-OpenAI's Pro allowances can't be sized at all, because its current pages print no multiple. [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/) takes the picture further, with the price per glass, Muse's allowance counted in books, and the third-party measurements.
+OpenAI's Pro allowances can't be sized at all, because its current pages print no multiple. [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/) takes the picture further, with the price per glass, Muse's allowance counted in books, and the third-party measurements.
 
 ## What **lowob** would do
 
@@ -193,45 +194,52 @@ OpenAI's Pro allowances can't be sized at all, because its current pages print n
 ## Common questions
 
 ### Claude Pro or ChatGPT Plus: what differs at $20?
+
 They cost the same and both include a coding agent and an agent product. Claude Pro lists a larger context window and bills its top model, Fable, separately. ChatGPT Plus includes GPT-6.3 Astra within its limits and keeps the Pro models for the Pro tiers. Neither vendor publishes the size of the allowance.
 
 ### Is the free version enough?
+
 For occasional chat it is the place to start at all four, though Anthropic, xAI and Meta give no number for the free allowance on the pages read. You give up Claude Code and Research at Claude, Grok Bot at Grok, and ad-free use at ChatGPT unless you accept its lower-limit ads-free mode.
 
 ### What happened to SuperGrok?
+
 xAI stopped selling the SuperGrok names on October 12, 2026 and replaced them with The X Subscription: Plus, Premium, Super and Ultra. Existing SuperGrok plans keep running unless the subscriber switches.
 
 ### What is Claude Ultra? Is it the old Max 20x?
+
 Yes. Ultra is the former Max 20x plan at the same $200, renamed on October 30, 2026 and now described as 10x Pro per week with no five-hour limit for verified accounts.
 
 ### What is the difference between ChatGPT Pro 100, Pro 200 and Pro 500?
+
 Mainly the size of the Work and Codex allowance, which OpenAI doesn't publish. None has a five-hour limit. Ultrafast speed is absent on Pro 100, limited to GPT-6.2 Sol in Codex on Pro 200, and available for GPT-6 Astra and GPT-6.1 Sol on Pro 500.
 
 ### Does Meta One include Muse?
+
 Nothing on Meta's pages says so. Meta One Core ($7.99) and Premium ($19.99) raise AI allowances inside Meta's social apps. Muse Power ($20) is a separate subscription.
 
 ### Which plans include a coding agent?
+
 Claude Code comes with Claude Pro and up. Codex is included from ChatGPT Plus, with limited access on Free and Go. Grok Build is on every Grok plan, limited on Free. Muse Code is a separate subscription from $5 a month.
 
 ### Do these plans train on my chats?
+
 On consumer ChatGPT plans, yes, unless you opt out. Anthropic says consumer chats may be used if the user allows it and doesn't state the default; Claude Team's plan card says no training on your content by default. Meta's help page says Muse training is on at first use, with an opt-out in settings. Grok's consumer FAQ offers an "Improve the model" setting and doesn't state its default. ChatGPT Business and Enterprise aren't used for training by default.
 
 ### Which plans show ads?
+
 ChatGPT Free and Go may show ads; Plus and above don't. Grok's plans reduce ads on X by tier, with Ultra ad-free on most surfaces. No ads are mentioned on any Claude or Muse plan in the pages read. That's an absence of mention on those pages and no promise.
 
 ## Next move
 
 Write down the three things you'd use every week (a coding agent, an agent that runs errands, image and video, a team console) and find them in the tables above before you look at a price.
 
-[Book **lowob** READ](/contact/?offer=read&source=batcha-ba-n13) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n13) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batcha-ba-n13)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n13).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n13)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batcha-ba-n13) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n13) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/)
-- [AI credits explained](/research/ai-credits-explained/)
-- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n13).
 
 ## Sources
 
@@ -263,8 +271,14 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Meta help: About Meta One Premium plans](https://www.meta.com/help/artificial-intelligence/1864308977565149/)
 - Press and third parties, attributed in the text: [TechCrunch on the $100 Pro tier](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/), [The New Stack on Pro 500](https://thenewstack.io/openai-halves-200-plan/), [The New Stack on shared ChatGPT and Codex limits](https://thenewstack.io/openai-chatgpt-codex-shared-limits/), [TechRepublic on shared usage limits](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/), [The New Stack on The X Subscription](https://thenewstack.io/x-subscription-cursor-pricing/), [The New Stack on Muse Code](https://thenewstack.io/muse-code-sdk-pricing/), [Roborhythms on Grok weekly limits](https://www.roborhythms.com/grok-weekly-usage-limits/) and [on legacy SuperGrok prices](https://www.roborhythms.com/is-supergrok-worth-it/), SmartScope and ToolColumn (relaying Meta help text), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)
 
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 12, 2026: First published. All prices and limits checked December 12, 2026.
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/)
+- [AI credits explained](https://lowob.com/research/ai-credits-explained/)
+- [Seat vs consumption pricing and budget predictability](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)

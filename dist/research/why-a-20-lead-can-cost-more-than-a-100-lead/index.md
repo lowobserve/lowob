@@ -1,11 +1,20 @@
 # Why a $20 Lead Can Cost More Than a $100 Lead
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 21 November 2026 · 5-minute read · Revenue*
+Source: https://lowob.com/research/why-a-20-lead-can-cost-more-than-a-100-lead/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-21
+Function: Revenue
 
+> Summary: A $20 lead can cost more than a $100 lead once you count qualified leads and customers. Compare campaigns on the same rule, window and costs.
+
+<section id="answer">
+
+**In short:** A lead costs whatever the campaign spends to reach an accepted outcome. Compare sources using the same qualification rule, the same time to close and the same costs.
+
+</section>
 
 The $20 leads make the spreadsheet look good. Meanwhile sales spends the afternoon explaining why so many of them can't be served. Follow both campaigns all the way to paid invoices before you decide which one is cheaper.
-
-**IN SHORT:** A lead costs whatever the campaign spends to reach an accepted outcome. Compare sources using the same qualification rule, the same time to close and the same costs.
 
 **If you already know this:** cost per customer can still mislead you. Weight each closed deal by what it contributes. A campaign with pricier customers can leave more money behind.
 
@@ -21,7 +30,7 @@ Sales spends Friday afternoon closing out leads the company can't serve. On the 
 | Cost per qualified lead | $200 | $200 |
 | Media cost per closed customer | $1,000 | $500 |
 
-![Two $2,000 campaigns produce two and four customers, or $1,000 and $500 in media cost per closed customer.](/assets/research/dec26/why-a-20-lead-can-cost-more-than-a-100-lead-1.svg)
+![Two $2,000 campaigns produce two and four customers, or $1,000 and $500 in media cost per closed customer.](https://lowob.com/assets/research/dec26/why-a-20-lead-can-cost-more-than-a-100-lead-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -47,9 +56,9 @@ Pull the rejected inquiries before you change bids. An address outside your cove
 
 Then put a financial weight on the closed deals. Say A's two customers each contribute $1,400 before media and B's four contribute $650 each. A leaves $800 after its $2,000 of media. B leaves $600. The cheaper customer is still real, but the more valuable one changes where the money should go. Keep the cost basis, contribution period and observation window aligned. Use the result to plan a narrower comparison. Swapping one headline rate for another settles nothing.
 
-## What we'd do
+## What **lowob** would do
 
-We'd follow both campaigns until the invoices are paid, because the cheap lead only matters if it turns into a customer.
+**lowob** would follow both campaigns until the invoices are paid, because the cheap lead only matters if it turns into a customer.
 
 1. **Write one qualification rule** both sales and marketing can see.
 2. **Give every lead the same time to close** before comparing.
@@ -70,12 +79,28 @@ Give every lead the same time to close, based on your normal sales cycle. Compar
 
 One rule, written down where sales and marketing can both see it, and applied the same way to every source. Keep fraud, duplicates and ineligible leads out of the count.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- [Google Ads enhanced conversions for leads](https://support.google.com/google-ads/answer/15713840)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 21, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [The Campaign Works. Fix the Landing Page.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
 - [A Marketing Package That Reaches Past the Ad Account](https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
 
 ## Next move
 
@@ -83,34 +108,4 @@ Look at the two customers the cheap campaign won before you pay for a hundred mo
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-053)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Google Ads enhanced conversions for leads](https://support.google.com/google-ads/answer/15713840)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Why a $20 Lead Can Cost More Than a $100 Lead. **lowob** RESEARCH. Published 21 November 2026. https://lowob.com/research/why-a-20-lead-can-cost-more-than-a-100-lead/
-
-```bibtex
-@online{lowob2026whya20leadcancostmorethana100lead,
-  author  = {Wells, Chris},
-  title   = {Why a $20 Lead Can Cost More Than a $100 Lead},
-  organization = {lowob},
-  date    = {2026-11-21},
-  urldate = {2026-11-21},
-  url     = {https://lowob.com/research/why-a-20-lead-can-cost-more-than-a-100-lead/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/why-a-20-lead-can-cost-more-than-a-100-lead/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 21 November 2026: First published.

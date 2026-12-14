@@ -4,10 +4,10 @@ Source: https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
+Updated: 2026-12-13
 Function: Revenue
 
-> Summary: At 2,000 tickets a month, seats alone cost $340-$460 a month, so per-resolution AI always raises the software bill. But in a worked example with 500 tickets per agent and $4,500 loaded agent cost, a human-handled ticket costs about $9, while an AI resolution costs $0.50 (HubSpot) to $2.00 (Zendesk pay-as-you-go). Salesforce charges $2.00 on every conversation, resolved or not. Total cost falls about $7.70 to $8.50 for every ticket the AI truly resolves, so the resolution rate matters more than the vendor's price.
+> Summary: At 2,000 tickets a month, per-seat software is cheaper on paper. Once labor counts, every real AI resolution at $0.50-$2 beats a ~$9 human ticket.
 
 <section id="answer">
 
@@ -21,7 +21,7 @@ Function: Revenue
 
 | Fact | Detail |
 |---|---|
-| Intercom Fin price | $0.99 per outcome, at most once per conversation, nothing charged if Fin can't answer or the customer asks for a human ([Intercom](https://www.intercom.com/pricing)) |
+| Intercom Fin price | $0.99 per outcome for a resolution, procedure handoff, disqualification or self-serve routing; $9.99 per qualification; $1.99 per Voice outcome; at most once per conversation, nothing charged if Fin can't answer or the customer asks for a human ([Intercom](https://www.intercom.com/pricing)) |
 | Intercom seats | Advanced $85 per seat a month, billed annually ([Intercom](https://www.intercom.com/pricing)) |
 | Zendesk seats | Suite Professional $115 per agent a month, billed annually ([Zendesk](https://www.zendesk.com/pricing/)) |
 | Zendesk automated resolutions | 10 included per agent a month on Suite Professional; committed $1.50 each, pay as you go $2.00 ([Zendesk](https://www.zendesk.com/pricing/)) |
@@ -36,7 +36,7 @@ Per-seat pricing charges a fixed fee for each person who logs in. Your bill foll
 
 Per-resolution pricing charges for results. A "resolution" (Intercom calls it an "outcome", Zendesk an "automated resolution") is a ticket the AI closes with no human stepping in. Your bill follows how much work the AI finishes. One ownership note: Intercom, now renamed Fin, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Its pricing page still carries the Intercom name and its own price list, so it's treated as a separate product here.
 
-Most support platforms now sell both at once: seats for the humans, a per-resolution fee for the AI. Salesforce is the odd one out here. Its $2 option is charged per conversation, where the others charge per resolution. The pricing page gives only the price. The definition sits in a Salesforce Help article on billable usage: a conversation is consumed when the customer sends a first message, and its window closes when the user ends the chat or, for a signed-in user, 24 hours after it starts ([Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)). Nothing in those terms excludes a conversation the agent fails to resolve or hands to a human. So the $2 is owed on every conversation the AI agent takes part in, and a signed-in customer who comes back the next day starts a second one. For a broader view of the three models, see [Seats, usage or outcomes](/research/seats-usage-or-outcomes/).
+Most support platforms now sell both at once: seats for the humans, a per-resolution fee for the AI. Salesforce is the odd one out here. Its $2 option is charged per conversation, where the others charge per resolution. The pricing page gives only the price. The definition sits in a Salesforce Help article on billable usage: a conversation is consumed when the customer sends a first message, and its window closes when the user ends the chat or, for a signed-in user, 24 hours after it starts ([Salesforce Help](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)). Nothing in those terms excludes a conversation the agent fails to resolve or hands to a human. So the $2 is owed on every conversation the AI agent takes part in, and a signed-in customer who comes back the next day starts a second one. For a broader view of the three models, see [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/).
 
 ## How was the worked example built?
 
@@ -47,7 +47,7 @@ These numbers are a **lowob** worked example. They aren't vendor data, so replac
 - **Loaded agent cost:** $4,500 a month (salary, benefits, tools, management). This is the number to replace first.
 - **AI resolution rate:** 20%, 40% and 60%. The AI sees every ticket first; the rest go to humans.
 - **Fractional agents:** headcount is allowed to be 2.4 or 1.6 so the curve is smooth. Real teams hire whole people, so real savings come in steps.
-- **Intercom:** Advanced at $85 a seat plus Fin at $0.99 per outcome.
+- **Intercom:** Advanced at $85 a seat plus Fin at $0.99 per outcome, assuming every outcome is a resolution (qualifications cost $9.99).
 - **Zendesk:** Suite Professional at $115 an agent, 10 included resolutions per agent, then $1.50 committed.
 - **HubSpot:** about $0.50 per resolved conversation. Seats are not modeled, because HubSpot seat pricing depends on the hub and tier.
 - **Salesforce:** $2 per conversation, billed on all 2,000, because Salesforce's published terms count a conversation from the customer's first message whether or not the agent resolves it. One ticket is treated as one conversation. Service seats are not modeled.
@@ -79,7 +79,7 @@ At a 40% resolution rate, the AI closes 800 tickets. Humans handle 1,200, which 
 
 Every option beats the $18,000 baseline. Intercom and Zendesk, the two with seats included, differ by $444 a month. Moving from 40% to 60% resolution saves $3,080 to $3,600 on any of them.
 
-Salesforce buyers have a second route. On Flex Credits a standard action is 20 credits, or $0.10. If a conversation takes four actions, 2,000 conversations burn 160,000 credits and cost $800, against $4,000 on the per-conversation option. The flat $2 only wins when a conversation needs more than 20 actions. Like the per-conversation price, Flex Credits are charged for activity whether or not it leads to a result, so escalated conversations still cost money. For the credit math, see [AI credits explained](/research/ai-credits-explained/).
+Salesforce buyers have a second route. On Flex Credits a standard action is 20 credits, or $0.10. If a conversation takes four actions, 2,000 conversations burn 160,000 credits and cost $800, against $4,000 on the per-conversation option. The flat $2 only wins when a conversation needs more than 20 actions. Like the per-conversation price, Flex Credits are charged for activity whether or not it leads to a result, so escalated conversations still cost money. For the credit math, see [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 **Pick this when.** Choose a per-resolution vendor (Intercom, Zendesk, HubSpot) when you're unsure of the resolution rate, because you pay nothing for the AI's failures. Choose metered credits when conversations are short and the agent rarely escalates. Choose flat per-conversation pricing only when conversations are long and a fixed unit matters more to you than the lowest cost.
 
@@ -89,8 +89,9 @@ Run the math per ticket. In this example a human-handled ticket costs $4,500 / 5
 
 So price per resolution is the smaller lever. Intercom at 50% resolution ($10,160 total, seats included) beats HubSpot at 40% ($11,200, seats excluded).
 
-![At 60% AI resolution monthly cost falls to $7,800 to $11,200. Line chart of monthly total cost at 2,000 tickets as AI resolution rises from 0% to 60%, with a second panel that zooms in on 40% to 60%. Lines end at Salesforce $11,200, Zendesk $9,160, Intercom $8,524 and HubSpot $7,800. Intercom, Zendesk and HubSpot start at about $18,000 and Salesforce at $22,000](/assets/research/batch-a/per-resolution-vs-per-seat-ai-support-pricing-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example using Intercom, Zendesk, HubSpot and Salesforce public pricing, Dec 12, 2026.*
+![At 60% AI resolution monthly cost falls to $7,800 to $11,200. Line chart of monthly total cost at 2,000 tickets as AI resolution rises from 0% to 60%, with a second panel that zooms in on 40% to 60%. Lines end at Salesforce $11,200, Zendesk $9,160, Intercom $8,524 and HubSpot $7,800. Intercom, Zendesk and HubSpot start at about $18,000 and Salesforce at $22,000](https://lowob.com/assets/research/batch-a/per-resolution-vs-per-seat-ai-support-pricing-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example using Intercom, Zendesk, HubSpot and Salesforce public pricing, Dec 12, 2026.* [Link to this chart](#figure-1)
 
 The savings only show up if you staff fewer hours. If the AI takes 40% of tickets and you keep four full agents, you pay for software and labor both.
 
@@ -100,8 +101,9 @@ Also, "resolved" is the vendor's definition. Zendesk counts a resolution as veri
 
 The ranking holds at both volumes and the dollar gaps get bigger.
 
-![Salesforce's per-conversation bill reaches $20,000 at 10,000 tickets. Grouped bar chart of monthly software cost at 40% AI resolution. At 500 tickets: Intercom $249, Zendesk $360, HubSpot $100, Salesforce $1,000. At 2,000: $996, $1,440, $400, $4,000. At 10,000: $4,980, $7,200, $2,000, $20,000](/assets/research/batch-a/per-resolution-vs-per-seat-ai-support-pricing-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example using vendor pricing pages, Dec 12, 2026.*
+![Salesforce's per-conversation bill reaches $20,000 at 10,000 tickets. Grouped bar chart of monthly software cost at 40% AI resolution. At 500 tickets: Intercom $249, Zendesk $360, HubSpot $100, Salesforce $1,000. At 2,000: $996, $1,440, $400, $4,000. At 10,000: $4,980, $7,200, $2,000, $20,000](https://lowob.com/assets/research/batch-a/per-resolution-vs-per-seat-ai-support-pricing-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example using vendor pricing pages, Dec 12, 2026.* [Link to this chart](#figure-2)
 
 At 500 tickets, one agent covers the queue. Labor savings only arrive if the AI frees part of a role for other work. That makes small teams the most likely to pay for AI without saving labor.
 
@@ -115,7 +117,7 @@ Zendesk's included resolutions barely matter at any of these volumes: 10 per age
 - **You can't reduce staffing.** Coverage hours, languages or phone duty may fix your headcount. Then per-resolution fees are pure added cost, and a seat-based assistant for agents (Intercom Copilot at $29 a teammate, Zendesk Copilot at $50 an agent) may be the better buy.
 - **Unpredictable volume with no cap.** Per-resolution bills rise with every busy week. A third-party guide from eesel says Zendesk overage has "no graceful cap" and that the only kill switch is pausing the AI entirely ([eesel](https://www.eesel.ai/blog/zendesk-ai-pricing)). Zendesk's help center, in an article that covers the platform before the May 2026 tiers, says an account can either allow overage or pause the AI agent at the limit ([Zendesk help center](https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents)).
 
-For how these fees behave at renewal, see [Renewal Season, chapter 8: AI support agents](/research/renewal-season/08-ai-support-agents/). For how credits translate into dollars, see [AI credits explained](/research/ai-credits-explained/) and the [2027 AI credit cost benchmarks](/research/ai-credit-cost-benchmarks-2027/).
+For how these fees behave at renewal, see [Renewal Season, chapter 8: AI support agents](https://lowob.com/research/renewal-season/08-ai-support-agents/). For how credits translate into dollars, see [AI credits explained](https://lowob.com/research/ai-credits-explained/) and the [2027 AI credit cost benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/).
 
 ## What **lowob** would do
 
@@ -141,11 +143,11 @@ Per ticket the AI resolves: about $0.50 at HubSpot, $0.99 with Intercom Fin and 
 
 ### How does Intercom Fin compare with Zendesk automated resolutions on cost?
 
-Fin is $0.99 per outcome. Zendesk is $1.50 committed or $2.00 pay as you go, after 10 included per agent a month on Suite Professional. At 800 AI resolutions a month, that is $792 for Fin and $1,164 for Zendesk at the committed rate ($1,552 pay as you go), before seats.
+Fin is $0.99 per outcome, covering a resolution, procedure handoff, disqualification or self-serve routing ($9.99 for a qualification, $1.99 for a Voice outcome). Zendesk is $1.50 committed or $2.00 pay as you go, after 10 included per agent a month on Suite Professional. At 800 AI resolutions a month, that is $792 for Fin and $1,164 for Zendesk at the committed rate ($1,552 pay as you go), before seats.
 
 ### What is Intercom Fin's price per resolution?
 
-$0.99 per outcome on all plans, charged at most once per conversation. Nothing is charged if Fin can't answer, fails an action, or the customer asks for a human ([Intercom](https://www.intercom.com/pricing)).
+$0.99 per outcome for a resolution, procedure handoff, disqualification or self-serve routing, charged at most once per conversation. A qualification (a booked call or started trial) is $9.99 and a Fin Voice outcome $1.99. Nothing is charged if Fin can't answer, fails an action, or the customer asks for a human ([Intercom](https://www.intercom.com/pricing)).
 
 ### How much does a Zendesk automated resolution cost?
 
@@ -161,18 +163,11 @@ Use your own data. A vendor's average says little about your tickets. Tag a samp
 
 ## Next move
 
-If you want this model run on your real ticket data and vendor quotes, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n11). To see where support fits in the rest of your tools, try the free [stack builder](/synapse/stack/).
+If you want this model run on your real ticket data and vendor quotes, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n11). To see where support fits in the rest of your tools, try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n11).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n11)
 
-## Related research
-
-- [Renewal Season, chapter 8: AI support agents](/research/renewal-season/08-ai-support-agents/)
-- [AI credits explained](/research/ai-credits-explained/)
-- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](/research/seat-vs-consumption-pricing-budget-predictability/)
-- [How much does an AI credit cost? 2027 benchmarks](/research/ai-credit-cost-benchmarks-2027/)
-- [What is outcome-based pricing for AI?](/research/what-is-outcome-based-pricing-for-ai/)
-- [AI credit overages explained](/research/what-are-ai-credit-overages/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n11).
 
 ## Sources
 
@@ -186,3 +181,17 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [eesel: Understanding Zendesk AI pricing (third party)](https://www.eesel.ai/blog/zendesk-ai-pricing)
 
 *Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- December 13, 2026: Fin is not a flat $0.99: the page now says $0.99 covers resolution, procedure handoff, disqualification and self-serve routing, with $9.99 per qualification and $1.99 per Voice outcome. The worked example assumes resolutions only. The Fin and Zendesk comparison answer now says per outcome too.
+- Dec 12, 2026: First published.
+
+## Related research
+
+- [Renewal Season, chapter 8: AI support agents](https://lowob.com/research/renewal-season/08-ai-support-agents/)
+- [AI credits explained](https://lowob.com/research/ai-credits-explained/)
+- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)
+- [How much does an AI credit cost? 2027 benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/)
+- [What is outcome-based pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/)
+- [AI credit overages explained](https://lowob.com/research/what-are-ai-credit-overages/)

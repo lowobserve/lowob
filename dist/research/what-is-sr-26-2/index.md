@@ -7,7 +7,7 @@ Published: 2026-11-16
 Updated: 2026-12-13
 Function: Strategy
 
-> Summary: SR 26-2 is the Federal Reserve's April 17, 2026 supervision letter transmitting the 12-page interagency Revised Guidance on Model Risk Management, also issued as OCC Bulletin 2026-13 and FDIC FIL-15-2026. It supersedes SR 11-7. The Fed letter calls it most relevant to banking organizations with over $30 billion in total assets. Footnote 3 of the guidance puts generative and agentic AI models outside its scope and keeps non-generative, non-agentic AI models inside. The guidance says it sets no enforceable standards, and no document read states an effective date. This page lists 24 practices the guidance describes, each with a section and page reference.
+> Summary: SR 26-2 is the Fed's April 17, 2026 letter on model risk guidance. Who it covers, how footnote 3 treats AI, and a 24-item checklist tied to section and page.
 
 <section id="answer">
 
@@ -18,6 +18,8 @@ Function: Strategy
 **IN SHORT:** The AI point in SR 26-2 is easy to get half right. The carve-out covers generative and agentic AI only, and it lives in a footnote to the attached guidance. The letter itself never mentions AI. AI models of the other kind, non-generative and non-agentic, stay inside it. The checklist below turns the guidance into 24 items, each with its section and page, so you can check any line against the PDF yourself.
 
 This page reports what public supervisory documents say, with section or page for each point. It is not legal advice. **lowob** read the Federal Reserve and OCC copies of the guidance on December 13, 2026, through page 12, partway into Section VII. Quotations are kept to short fragments; check them against the PDF before reusing one.
+
+To see how SR 26-2 lines up with the other frameworks, use the [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/).
 
 ## Key facts
 
@@ -57,10 +59,11 @@ The guidance has no numbered paragraphs. Any reference to it, including every re
 
 Each agency sent the same text under its own number. The OCC's is [Bulletin 2026-13](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html), announced in [News Release 2026-29](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-29.html). The FDIC's is [FIL-15-2026](https://www.fdic.gov/news/financial-institution-letters/2026/agencies-revise-interagency-model-risk-management-guidance). One number to keep apart from these is OCC Bulletin 2026-54. That is a separate OCC document from November 2026 about AI, covered near the end of this page, and it is easy to mistake for the OCC's version of SR 26-2.
 
-For what moved between the 2011 text and this one, see [SR 11-7 vs SR 26-2: what changed](/research/sr-26-2-vs-sr-11-7/). This page covers the 2026 text on its own terms.
+For what moved between the 2011 text and this one, see [SR 11-7 vs SR 26-2: what changed](https://lowob.com/research/sr-26-2-vs-sr-11-7/). This page covers the 2026 text on its own terms.
 
-![All three agencies issued the guidance on April 17, 2026. Timeline of four dates from October 2025 to December 2026: OCC Bulletin 2025-26, the three April 17 issuances, OCC Bulletin 2026-54, and the December 13 check that found no effective date.](/assets/research/batch-b/what-is-sr-26-2-2.svg)
-*Chart: **lowob** RESEARCH. Source: Federal Reserve SR 26-2, OCC Bulletins 2025-26, 2026-13 and 2026-54, FDIC FIL-15-2026 (read Dec 13, 2026)*
+![All three agencies issued the guidance on April 17, 2026. Timeline of four dates from October 2025 to December 2026: OCC Bulletin 2025-26, the three April 17 issuances, OCC Bulletin 2026-54, and the December 13 check that found no effective date.](https://lowob.com/assets/research/batch-b/what-is-sr-26-2-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Federal Reserve SR 26-2, OCC Bulletins 2025-26, 2026-13 and 2026-54, FDIC FIL-15-2026 (read Dec 13, 2026)* [Link to this chart](#figure-1)
 
 ## Who does SR 26-2 apply to?
 
@@ -123,7 +126,7 @@ Section III sets up the ideas the rest depends on. Model risk, in paraphrase, is
 
 **Development and use (Section IV, pp. 5-7).** Development starts with a clear statement of purpose. Developer judgment shapes design and assumptions. Testing, including out-of-sample and out-of-time tests, comparison with alternatives and data review, scales with complexity and materiality and may be more limited for less material models. Users need to understand a model's limits. Using a model beyond its intended purpose adds risk, so an extended use calls for further analysis and a review of controls.
 
-**Validation and monitoring (Section V, pp. 7-10).** Validation checks reliability, limitations and errors, and generally happens before first use. Urgent needs may allow earlier use; in that case limitations are communicated and controls such as use limits or closer monitoring apply. Timing and frequency depend on purpose, methodology, how often the model changes, data limits and practical constraints. The text sets no fixed schedule, and the words "annual" and "annually" do not appear in it. Validation has three components: conceptual soundness, outcomes analysis and ongoing model monitoring. Outcomes analysis compares outputs with real-world outcomes and includes back-testing; persistent deviations may call for adjustment, recalibration or redevelopment. Monitoring tracks performance as products, exposures, data or markets change, which is the problem covered in [what is model drift](/research/what-is-model-drift/).
+**Validation and monitoring (Section V, pp. 7-10).** Validation checks reliability, limitations and errors, and generally happens before first use. Urgent needs may allow earlier use; in that case limitations are communicated and controls such as use limits or closer monitoring apply. Timing and frequency depend on purpose, methodology, how often the model changes, data limits and practical constraints. The text sets no fixed schedule, and the words "annual" and "annually" do not appear in it. Validation has three components: conceptual soundness, outcomes analysis and ongoing model monitoring. Outcomes analysis compares outputs with real-world outcomes and includes back-testing; persistent deviations may call for adjustment, recalibration or redevelopment. Monitoring tracks performance as products, exposures, data or markets change, which is the problem covered in [what is model drift](https://lowob.com/research/what-is-model-drift/).
 
 **Governance and controls (Section VI, pp. 10-12).** Policies set expectations and a framework for judging model risk, and procedures set monitoring and control steps; how elaborate they are depends on model usage and the size of the organization. Accountability is clearly defined, and conflicts of interest, such as reporting lines that mix development and validation, are addressed. Internal audit assesses whether model risk practices are rigorous, effective and carried out per policy, and generally does not repeat development or validation work. Outside work needs oversight and integration into the bank's own activities. The model inventory holds enough information to understand model risk for each model and in aggregate. Documentation supports continuity, the tracking of recommendations and exceptions, and remediation.
 
@@ -131,7 +134,7 @@ One absence in Section VI is worth stating exactly. The 2026 text sets out no du
 
 **Vendor and third-party products (Section VII, pp. 11-12).** Covered in the vendor section below.
 
-For the discipline behind these terms, see [what is model risk management](/research/what-is-model-risk-management/).
+For the discipline behind these terms, see [what is model risk management](https://lowob.com/research/what-is-model-risk-management/).
 
 ## What does an SR 26-2 checklist look like?
 
@@ -146,41 +149,42 @@ The imperative verbs in the table (decide, keep, validate and the rest) are **lo
 
 | # | Checklist item | Reference | Owner (**lowob**'s grouping) |
 |---|---|---|---|
-| | **II. Purpose and Scope** | | |
+| | **II. Purpose and Scope** | |  |
 | 1 | Decide whether each tool meets the 2026 definition of a model; record spreadsheets and deterministic rule-based tools as outside it | II, p. 3 | Model risk function |
 | 2 | Identify generative and agentic AI tools and name the risk and governance practice that controls them | II, fn 3, p. 3 | Model risk function |
 | 3 | Keep non-generative, non-agentic AI models within model risk management | II, fn 3, p. 3 | Model risk function |
 | 4 | Check whether the bank is above $30 billion in total assets, or has significant model risk below it | II, pp. 2-3 | Senior management |
-| | **III. Overview of Model Risk and Model Risk Management** | | |
+| | **III. Overview of Model Risk and Model Risk Management** | |  |
 | 5 | Rate each model's materiality from its purpose and its exposure | III (pp. 3-5) | Model owner |
 | 6 | Arrange effective challenge by people with expertise, independence and standing | III, p. 5 | Validator |
-| | **IV. Model Development and Model Use** | | |
+| | **IV. Model Development and Model Use** | |  |
 | 7 | Write a clear statement of purpose for each model | IV, Model Development (pp. 5-7) | Model owner |
 | 8 | Scale development testing to complexity and materiality | IV, pp. 5-7 | Model owner |
 | 9 | Make sure users understand the model's limitations | IV, Model Use (pp. 5-7) | Model owner |
 | 10 | Analyze and review controls before using a model beyond its purpose | IV, pp. 6-7 | Model owner |
-| | **V. Model Validation and Monitoring** | | |
+| | **V. Model Validation and Monitoring** | |  |
 | 11 | Validate generally before first use; if a model is used earlier, communicate its limits and apply controls such as use limits | V, pp. 7-9 | Validator |
 | 12 | Set validation timing and frequency from purpose, method, change frequency and data limits | V, p. 7 | Validator |
 | 13 | Review conceptual soundness | V, Conceptual Soundness (pp. 7-10) | Validator |
 | 14 | Run outcomes analysis, including back-testing; act on persistent deviations | V, p. 9 | Validator |
 | 15 | Monitor performance as products, exposures, data and markets change | V, pp. 9-10 | Model owner |
-| | **VI. Governance and Controls** | | |
+| | **VI. Governance and Controls** | |  |
 | 16 | Keep policies and procedures sized to model use | VI, p. 10 | Senior management |
 | 17 | Define accountability and deal with conflicts between development and validation | VI, Roles and Responsibilities (pp. 10-12) | Senior management |
 | 18 | Have internal audit assess rigor and adherence to policy | VI, pp. 10-11 | Internal audit |
 | 19 | Oversee external resources and fold their work into the bank's own process | VI (pp. 10-12) | Senior management |
 | 20 | Keep an inventory with enough information to see model risk singly and in aggregate | VI, Model Inventory, p. 11 | Model risk function |
 | 21 | Document for continuity, tracking of recommendations and exceptions, and remediation | VI, Documentation, p. 11 | Model owner |
-| | **VII. Vendor and Other Third-Party Products** | | |
+| | **VII. Vendor and Other Third-Party Products** | |  |
 | 22 | Validate vendor models; understand their conceptual soundness, design, development data and performance | VII, pp. 11-12 | Validator, with vendor evidence |
 | 23 | Monitor vendor models and analyze their outcomes | VII (pp. 11-12) | Model owner, with vendor evidence |
 | 24 | Document, justify and evaluate vendor customizations | VII (pp. 11-12) | Model owner and vendor |
 
 A note on item 1. The definition and its exclusions are stated in the text. Going back through an existing inventory to re-screen each entry against them is **lowob**'s inference about what a bank would do with that definition; the guidance does not describe a re-screening exercise.
 
-![Governance and controls has the most checklist items, six of 24. Bar chart of checklist items per section of the 2026 guidance: Section II four, III two, IV four, V five, VI six, VII three. An own count.](/assets/research/batch-b/what-is-sr-26-2-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** count of the checklist above, from the Revised Guidance on Model Risk Management (Fed and OCC copies, read Dec 13, 2026)*
+![Governance and controls has the most checklist items, six of 24. Bar chart of checklist items per section of the 2026 guidance: Section II four, III two, IV four, V five, VI six, VII three. An own count.](https://lowob.com/assets/research/batch-b/what-is-sr-26-2-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** count of the checklist above, from the Revised Guidance on Model Risk Management (Fed and OCC copies, read Dec 13, 2026)* [Link to this chart](#figure-2)
 
 ### Two items that are **lowob**'s inference only
 
@@ -197,8 +201,9 @@ Keeping either practice is a choice the bank makes for its own reasons. The 2026
 
 Sorting the 24 stated items by the person who would naturally do the work puts a third of them with the model's owner and another quarter with the validator.
 
-![The model owner carries 8 of the 24 checklist items. Bar chart of an own grouping by owner: model owner 8, validator 6, model risk function 4, senior management 4, internal audit 1, model owner and vendor 1.](/assets/research/batch-b/what-is-sr-26-2-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** grouping of the checklist above; the guidance assigns no owners and sets out no board duties*
+![The model owner carries 8 of the 24 checklist items. Bar chart of an own grouping by owner: model owner 8, validator 6, model risk function 4, senior management 4, internal audit 1, model owner and vendor 1.](https://lowob.com/assets/research/batch-b/what-is-sr-26-2-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** grouping of the checklist above; the guidance assigns no owners and sets out no board duties* [Link to this chart](#figure-3)
 
 The split is 8 for the model owner, 6 for the validator, 4 each for the model risk function and senior management, 1 for internal audit and 1 shared between the model owner and a vendor. That adds up to 24. No item lands on the board, because the 2026 text sets out no board duties.
 
@@ -219,7 +224,7 @@ The guidance says nothing about what a vendor hands over. The table below is the
 
 The last two rows come from a different document, the OCC framework described in the final section, and they concern the generative and agentic systems that footnote 3 leaves out. A vendor selling a non-generative scoring model to a bank is looking at the first four rows. A vendor selling an agent to a national bank is looking mainly at the last two.
 
-If you sell into banks, the cheapest preparation is the first row: a plain document on what the model is for, how it was built and on what data. The related pieces go deeper on the records side: the [AI audit trail checklist](/research/ai-audit-trail-checklist/) for decision records, [what is an AI bill of materials](/research/what-is-an-ai-bill-of-materials/) for component disclosure, and [model risk management software](/research/model-risk-management-software/) for the tools banks use to hold all of it.
+If you sell into banks, the cheapest preparation is the first row: a plain document on what the model is for, how it was built and on what data. The related pieces go deeper on the records side: the [AI audit trail checklist](https://lowob.com/research/ai-audit-trail-checklist/) for decision records, [what is an AI bill of materials](https://lowob.com/research/what-is-an-ai-bill-of-materials/) for component disclosure, and [model risk management software](https://lowob.com/research/model-risk-management-software/) for the tools banks use to hold all of it.
 
 ## Is SR 26-2 binding?
 
@@ -247,9 +252,9 @@ Its first footnote connects the two documents: it says Bulletin 2026-13's princi
 
 **No agency FAQ was found.** The FDIC, for its part, rescinded FIL-22-2017 and FIL-27-2021 when it issued FIL-15-2026.
 
-If your bank also falls under other AI rules, the [AI model risk crosswalk](/research/ai-model-risk-crosswalk/) lines this guidance up against them, and [AI model risk for small banks](/research/ai-model-risk-small-banks/) covers the view from under the $30 billion line.
+If your bank also falls under other AI rules, the [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/) lines this guidance up against them, and [AI model risk for small banks](https://lowob.com/research/ai-model-risk-small-banks/) covers the view from under the $30 billion line.
 
-## What we'd do
+## What **lowob** would do
 
 **lowob**'s view, for a model risk lead at a bank and for a vendor selling to one. None of this comes from the guidance.
 
@@ -262,55 +267,60 @@ If your bank also falls under other AI rules, the [AI model risk crosswalk](/res
 ## Common questions
 
 ### What is SR 26-2?
+
 A Federal Reserve supervision letter dated April 17, 2026 that transmits the 12-page interagency "Revised Guidance on Model Risk Management." The OCC and FDIC issued the same text as Bulletin 2026-13 and FIL-15-2026.
 
 ### Is there an official SR 26-2 checklist?
+
 None was found. The guidance is prose with no numbered paragraphs and says it sets no prescriptive requirements. The 24-item checklist on this page is **lowob**'s reading aid, with a section and page for each item.
 
 ### Does SR 26-2 apply to generative AI?
+
 No. Footnote 3 of the attached guidance (Section II, p. 3) places generative and agentic AI models outside its scope. The footnote adds that organizations should still use their risk management and governance practices to set controls for what the guidance does not cover.
 
 ### Does SR 26-2 cover AI models that aren't generative?
+
 Yes. The same footnote says the principles apply to traditional statistical and quantitative models and to non-generative, non-agentic AI models.
 
 ### Does SR 26-2 apply to agentic AI?
+
 No, by the same footnote. For national banks, the OCC's separate Bulletin 2026-54 gives examiners a framework that its own footnote describes as more applicable to generative and agentic systems. The bulletin says it sets no supervisory expectations for banks.
 
 ### Is SR 26-2 binding?
+
 The guidance says it "does not set forth enforceable standards or prescriptive requirements" and that non-compliance with it will not result in supervisory criticism. Footnote 1 says supervisory action may still follow violations of law or unsafe or unsound practices.
 
 ### When does SR 26-2 take effect?
+
 No effective date or transition period is stated in the Fed letter, the OCC bulletin and release, the FDIC letter or the pages of the guidance read. All are dated April 17, 2026.
 
 ### Does SR 26-2 apply to banks under $30 billion?
+
 The guidance says it is expected to be most relevant above $30 billion and may still be relevant to smaller organizations with significant model risk. The OCC and FDIC cover documents each phrase this differently, so read your own agency's.
 
 ### Does SR 26-2 set an annual validation schedule?
+
 No fixed schedule appears. Section V (p. 7) ties timing and frequency to purpose, methodology, how often the model changes, data limits and practical constraints, and the words "annual" and "annually" are not in the document.
 
 ### What is the OCC's version of SR 26-2?
+
 OCC Bulletin 2026-13, "Model Risk Management: Revised Guidance," April 17, 2026. OCC Bulletin 2026-54 is a different document, the November 2026 AI examiner framework.
 
 ### Does SR 26-2 replace SR 11-7?
-The Fed letter says SR 26-2 supersedes SR 11-7 and SR 21-8. The side-by-side is in [SR 11-7 vs SR 26-2](/research/sr-26-2-vs-sr-11-7/).
+
+The Fed letter says SR 26-2 supersedes SR 11-7 and SR 21-8. The side-by-side is in [SR 11-7 vs SR 26-2](https://lowob.com/research/sr-26-2-vs-sr-11-7/).
 
 ## Next move
 
 Print the checklist, open the guidance PDF beside it, and mark each of the 24 items as done, partly done or not applicable for one material model.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r03) for a one-hour look at how your AI and model inventory lines up with the text, or [Book **lowob** CORTEX](/contact/?offer=cortex&source=batchb-bb-r03) to put the records behind it in one place.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r03)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r03).
+[Or book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=batchb-bb-r03)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r03) for a one-hour look at how your AI and model inventory lines up with the text, or [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=batchb-bb-r03) to put the records behind it in one place.
 
-- [SR 11-7 vs SR 26-2: what changed in model risk guidance](/research/sr-26-2-vs-sr-11-7/)
-- [What is model risk management?](/research/what-is-model-risk-management/)
-- [AI audit trail checklist](/research/ai-audit-trail-checklist/)
-- [Model risk management software](/research/model-risk-management-software/)
-- [What is model drift?](/research/what-is-model-drift/)
-- [What is an AI bill of materials?](/research/what-is-an-ai-bill-of-materials/)
-- [AI model risk crosswalk](/research/ai-model-risk-crosswalk/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r03).
 
 ## Sources
 
@@ -327,9 +337,19 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 
 Not read for this update: the FDIC's own PDF copy of the guidance and the FDIC press release. The read of the guidance stopped inside Section VII on page 12, so any text after the vendor-customization paragraph is not reflected here.
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Corrected the AI scope statement: the exclusion is in footnote 3 of the attached guidance, covers generative and agentic AI only, and the same footnote keeps non-generative, non-agentic AI models in scope. Added the 24-item checklist with section and page references, two inference-only items shown separately, a vendor-side table, FDIC FIL-15-2026, OCC Bulletin 2025-26, each agency's size wording, the finding that no effective date is stated, and three charts. The OCC's Bulletin 2026-13 is now cited from the OCC directly. Removed quotations that could not be confirmed word for word, an unsourced claim about who copied SR 11-7, and claims that rested on law-firm memos not re-read.
 - November 16, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [SR 11-7 vs SR 26-2: what changed in model risk guidance](https://lowob.com/research/sr-26-2-vs-sr-11-7/)
+- [What is model risk management?](https://lowob.com/research/what-is-model-risk-management/)
+- [AI audit trail checklist](https://lowob.com/research/ai-audit-trail-checklist/)
+- [Model risk management software](https://lowob.com/research/model-risk-management-software/)
+- [What is model drift?](https://lowob.com/research/what-is-model-drift/)
+- [What is an AI bill of materials?](https://lowob.com/research/what-is-an-ai-bill-of-materials/)
+- [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/)

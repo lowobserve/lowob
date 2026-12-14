@@ -1,9 +1,18 @@
 # How to manage paid media and build the stack behind it
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 8 December 2026 · 5-minute read · Distribution*
+Source: https://lowob.com/research/paid-media-management-stack/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-08
+Function: Distribution
 
+> Summary: Build a practical paid-media stack for spend, tracking and lead quality. See which checks to automate and which numbers belong in the CRM.
 
-**IN SHORT:** Start with a buying account, a way to verify the customer journey, a sales or order record, and a spend ledger. Automate repetitive checks where someone can verify the result. Add another tool when a specific failure costs more than the work of owning it.
+<section id="answer">
+
+**In short:** Start with a buying account, a way to verify the customer journey, a sales or order record, and a spend ledger. Automate repetitive checks where someone can verify the result. Add another tool when a specific failure costs more than the work of owning it.
+
+</section>
 
 **If you already know this:** the reconciliation that matters runs from platform-attributed conversions to confirmed forms to CRM status. Fix the handoff that loses real requests before you tune bidding, because the bidding system learns from whatever you send it.
 
@@ -14,7 +23,7 @@ This is a stack problem you can diagnose without buying a dashboard. Give the ad
 ## Give each number an owner
 
 | Job | First tool to use | What the operator checks |
-| --- | --- | --- |
+|---|---|---|
 | Spend and delivery | Native buying account and ledger | Spend against the approved dates, limits and invoices |
 | Tags and journey | Browser events and Tag Assistant when applicable | What fired on a test action, including failed and duplicate attempts |
 | Intake | Form receipt, phone records and CRM | Whether a real request reached a staffed owner |
@@ -23,7 +32,7 @@ This is a stack problem you can diagnose without buying a dashboard. Give the ad
 
 In the case, reconcile the missing form receipt IDs before trusting a successful connector status. A browser event proves something happened in a browser. Look in the CRM to verify delivery. Treat a delayed or unreviewed sales stage as pending rather than quietly classifying it as weak traffic. [Google tag troubleshooting](https://support.google.com/google-ads/answer/9148089) · [Google Ads Change History](https://support.google.com/google-ads/answer/2454137)
 
-![Bar chart of an illustrative Monday reconciliation: 20 platform-attributed conversions, 20 confirmed forms, 4 qualified in the CRM and 2 form requests missing from the CRM.](/assets/research/growth/paid-media-management-stack-1.svg)
+![Bar chart of an illustrative Monday reconciliation: 20 platform-attributed conversions, 20 confirmed forms, 4 qualified in the CRM and 2 form requests missing from the CRM.](https://lowob.com/assets/research/growth/paid-media-management-stack-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -43,9 +52,9 @@ A successful form submit arrives quickly. A qualified lead requires a human deci
 
 Say a $5,500 media flight produced eleven qualified leads. Media cost was $500 per qualified lead. With $3,500 of setup and management, the first-flight cost was about $818. The two calculations answer different questions. One helps you assess the cost of reaching prospects. The other tells you what the business spent to operate the flight. If Monday's problem is that seven leads still need a decision, a dashboard will reproduce that count. Fix the sales queue or stage definition first.
 
-## What we'd do
+## What **lowob** would do
 
-We'd start with four basics and add a tool only when a specific failure costs more than owning it.
+**lowob** would start with four basics and add a tool only when a specific failure costs more than owning it.
 
 1. **Set up a buying account, journey checks,** a sales record and a spend ledger.
 2. **Give each number an owner.**
@@ -70,22 +79,11 @@ One named person per number, from spend to qualified leads to sales. When a numb
 
 Figures are fictional. Tool descriptions apply to the linked workflows, with feature access depending on configuration. [**lowob** commercial systems research](https://lowob.com/research/marketing-2027-commercial-systems/)
 
-## Related research
+## Learn it step by step
 
-- [Commercial Systems in 2027: The Stack Behind the Marketing Plan](https://lowob.com/research/marketing-2027-commercial-systems/)
-- [Manage paid media in-house or hire an agency? Start with the work](https://lowob.com/research/in-house-vs-agency-paid-media/)
-- [How to build a conversion funnel from organic content](https://lowob.com/research/organic-content-conversion-funnel/)
-- [How to use AI for content without losing the evidence or your voice](https://lowob.com/research/ai-content-editorial-guardrails/)
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
 
-## Next move
-
-[Reconcile the Monday records](../cases/01-reconcile.md) and [run a failed-delivery drill](../cases/03-automation.md).
-
-[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=growth-stack)
-
-Starts with a stack audit.
-
-[Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
 
 ## Sources and notes
 
@@ -97,25 +95,22 @@ Starts with a stack audit.
 - [Google Analytics 4 BigQuery Export](https://support.google.com/analytics/answer/9358801)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How to manage paid media and build the stack behind it. **lowob** RESEARCH. Published 8 December 2026. https://lowob.com/research/paid-media-management-stack/
-
-```bibtex
-@online{lowob2026paidmediamanagementstack,
-  author  = {Wells, Chris},
-  title   = {How to manage paid media and build the stack behind it},
-  organization = {lowob},
-  date    = {2026-12-08},
-  urldate = {2026-12-08},
-  url     = {https://lowob.com/research/paid-media-management-stack/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/paid-media-management-stack/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 8 December 2026: First published.
+- Dec 8, 2026: First published.
+
+## Related research
+
+- [Commercial Systems in 2027: The Stack Behind the Marketing Plan](https://lowob.com/research/marketing-2027-commercial-systems/)
+- [Manage paid media in-house or hire an agency? Start with the work](https://lowob.com/research/in-house-vs-agency-paid-media/)
+- [How to build a conversion funnel from organic content](https://lowob.com/research/organic-content-conversion-funnel/)
+- [How to use AI for content without losing the evidence or your voice](https://lowob.com/research/ai-content-editorial-guardrails/)
+- [Paid Social vs Google Shopping: How to Compare Without Double-Counting Sales](https://lowob.com/research/paid-social-shopping-reconciliation/)
+
+## Next move
+
+Starts with a stack audit.
+
+[Reconcile the Monday records](https://lowob.com/research/learn/paid-media/monday-file-1-what-happened-to-the-leads/)
+
+[run a failed-delivery drill](https://lowob.com/research/learn/paid-media/monday-file-3-automate-the-recovery/)

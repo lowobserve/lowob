@@ -1,11 +1,11 @@
-# AI Search Statistics for 2027: Traffic, Citations, Clicks
+# AI Search Statistics for 2027 Planning: Traffic, Citations and Clicks
 
 Source: https://lowob.com/research/ai-search-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-09
 Function: Distribution
-Research checked: 2026-11-28
 
 > Summary: 46 AI search statistics to plan 2027 on: AI Mode and ChatGPT usage, AI Overview click-through rates, citation effects and AI referral traffic, each dated.
 
@@ -15,12 +15,14 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** People use AI answers at Google scale, they click less when one appears, and the clicks that do come from AI tend to convert well. Being cited is worth roughly twice the clicks of not being cited, but still less than having no AI answer at all. Every row below has its own date and link, and we refresh the page monthly.
+**IN SHORT:** People use AI answers at Google scale, they click less when one appears, and the clicks that do come from AI tend to convert well. Being cited is worth roughly twice the clicks of not being cited, but still less than having no AI answer at all. Every row below has its own date and link, and the page is refreshed monthly.
+
+**What this means for 2027:** Plan 2027 on fewer clicks from ranking alone and more value from being cited in the answer. Track citations next to rankings; the free [AI visibility check](https://lowob.com/voice/ai-visibility/) shows where you stand.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Google AI Mode users | 1 billion+ monthly active (Google, Jul 22, 2026) |
 | ChatGPT users | 900 million weekly (Feb 2026); about 1 billion reported Jul 2026 |
 | Click loss for the top result when an AI Overview shows | 58% lower CTR (Ahrefs, Dec 2025 data) |
@@ -31,14 +33,14 @@ Research checked: 2026-11-28
 | AI retail visitors' conversion vs other traffic | 54% higher (Adobe, May 2026) |
 | Statistics on this page | 46, with dates and links; CSV download available |
 
-## How we built this list
+## How this list was built
 
-We kept a number only if we could open its source and see the figure, the date and the sample. Most AI search "stats" online are recycled from one or two studies without dates, which matters a lot in a field where Seer's CTR figure moved 85% in two months.
+A number stays on the list only if its source opens and shows the figure, the date and the sample. Most AI search "stats" online are recycled from one or two studies without dates, which matters a lot in a field where Seer's CTR figure moved 85% in two months.
 
-1. **Original data first.** Google's own earnings remarks, Pew, Ahrefs, Seer, Similarweb, Cloudflare, Adobe, Demandbase. When we rely on a news outlet (The Next Web for ChatGPT's user count, Search Engine Land for Conductor's details), we name it.
-2. **Dates on every row.** Some important studies use 2025 data (Pew, Conductor, Cloudflare's crawl ratios). We keep them because nothing newer measures the same thing as well, and we show the data period.
+1. **Original data first.** Google's own earnings remarks, Pew, Ahrefs, Seer, Similarweb, Cloudflare, Adobe, Demandbase. Where a news outlet is the source (The Next Web for ChatGPT's user count, Search Engine Land for Conductor's details), it is named.
+2. **Dates on every row.** Some important studies use 2025 data (Pew, Conductor, Cloudflare's crawl ratios). They stay because nothing newer measures the same thing as well, and the data period is shown.
 3. **Click studies measure different things.** Ahrefs uses Search Console data for 300,000 keywords; Pew tracks 900 real people's browsing; Seer uses 53 client accounts. Don't add them together.
-4. **Monthly refresh.** We recheck links, add new studies, and log changes.
+4. **Monthly refresh.** Links are rechecked, new studies added, and changes logged.
 
 If you already know this: Seer's own caveats matter. It's correlational, one account makes up 47% of the informational not-cited impressions, and stronger brands are more likely to be cited in the first place.
 
@@ -47,7 +49,7 @@ If you already know this: Seer's own caveats matter. It's correlational, one acc
 ### Usage
 
 | # | Statistic | Value | Unit | Date | Source |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | 1 | Google AI Mode monthly active users | 1 billion+ | users | Jul 22, 2026 | [Google Q2 2026 remarks](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/) |
 | 2 | Gemini app monthly active users | 950 million | users | Jul 22, 2026 | [Google Q2 2026 remarks](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/) |
 | 3 | Gemini app users | 1 billion | users (Google did not say monthly) | Oct 28, 2026 | [9to5Google](https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/) |
@@ -63,7 +65,7 @@ If you already know this: Seer's own caveats matter. It's correlational, one acc
 ### Prevalence
 
 | # | Statistic | Value | Unit | Date | Source |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | 12 | Google searches that showed an AI summary | 18 | % of searches | Mar 2025 | [Pew Research](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) |
 | 13 | Google searches that triggered an AI Overview | 25.11 | % of 21.9M searches | Sep 15 to Oct 12, 2025 | [Conductor via Search Engine Land](https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653) |
 | 14 | AI Overview rate, Health Care searches | 48.7 | % of searches | Sep to Oct 2025 | [Conductor via Search Engine Land](https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653) |
@@ -75,7 +77,7 @@ If you already know this: Seer's own caveats matter. It's correlational, one acc
 ### Clicks
 
 | # | Statistic | Value | Unit | Date | Source |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | 19 | Lower CTR for the top-ranking page when an AI Overview shows | 58 | % reduction | Dec 2025 vs Dec 2023 | [Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/) |
 | 20 | Same measure in Ahrefs' earlier study | 34.5 | % reduction | Apr 2025 | [Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/) |
 | 21 | CTR reduction at position 2 / position 5 | 50.8 / 32.6 | % reduction | Dec 2025 | [Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/) |
@@ -91,7 +93,7 @@ If you already know this: Seer's own caveats matter. It's correlational, one acc
 ### Referrals
 
 | # | Statistic | Value | Unit | Date | Source |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | 30 | AI referrals as a share of all website traffic | 1.08 | % of sessions (13,770 domains) | May to Sep 2025 | [Conductor via Search Engine Land](https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653) |
 | 31 | ChatGPT share of AI referral traffic | 87.4 | % of AI referrals | May to Sep 2025 | [Conductor via Search Engine Land](https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653) |
 | 32 | AI referral share, IT industry | 2.8 | % of sessions | May to Sep 2025 | [Conductor via Search Engine Land](https://searchengineland.com/ai-1-traffic-mostly-chatgpt-464653) |
@@ -108,7 +110,7 @@ If you already know this: Seer's own caveats matter. It's correlational, one acc
 ### Buyers
 
 | # | Statistic | Value | Unit | Date | Source |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | 42 | Software buyers who start research with an AI chatbot more often than Google | 51 | % (29% in 2025) | Mar 2026 | [G2](https://company.g2.com/news/g2-research-the-answer-economy) |
 | 43 | Buyers who think more highly of a vendor included in a chatbot answer | 85 | % of buyers | Mar 2026 | [G2](https://company.g2.com/news/g2-research-the-answer-economy) |
 | 44 | Business buyers who use AI in the buying process | 94 | % of buyers | Published Jan 2026 | [Forrester](https://www.forrester.com/blogs/b2b_buyers_make_zero_click_buying_number_one/) |
@@ -150,51 +152,73 @@ As a starting point and a filter. G2 found 51% of software buyers start research
 Illustrative numbers only. Say your "best tools for X" comparison page gets 200,000 impressions a year on informational and comparison queries.
 
 | Scenario | Clicks per 1M (Seer, 2025) | Illustrative clicks a year |
-| --- | --- | --- |
+|---|---|---|
 | No AI Overview | about 33,500 | about 6,700 |
 | AI Overview, you're cited | about 20,743 | about 4,150 |
 | AI Overview, you're not cited | about 9,445 | about 1,890 |
 
 The gap between cited and not cited (about 2,260 clicks here) is what citation work is worth on that page. Since 95.4% of comparison queries show an overview in Seer's data, the "no AI Overview" row is unlikely for this page type.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Split your Search Console data.** Separate queries that trigger AI Overviews from those that don't, and track CTR for each monthly.
 2. **List your comparison and question pages.** They're the most exposed. Check which ones get cited today.
-3. **Write for citation.** Lead each section with a direct answer, dated facts and a clear source, the way this page is built. Our guide to [generative engine optimization](https://lowob.com/research/what-is-generative-engine-optimization/) covers the mechanics.
+3. **Write for citation.** Lead each section with a direct answer, dated facts and a clear source, the way this page is built. The guide to [generative engine optimization](https://lowob.com/research/what-is-generative-engine-optimization/) covers the mechanics.
 4. **Rebuild your homepage for AI arrivals.** Most ChatGPT referrals now land there; make sure it says who you serve and where to go next.
-5. **Tag AI referrals in analytics.** Create a channel group for chatgpt.com, gemini.google.com, perplexity.ai and claude.ai so you can see conversion, not just volume.
+5. **Tag AI referrals in analytics.** Create a channel group for chatgpt.com, gemini.google.com, perplexity.ai and claude.ai so you can see conversion alongside volume.
 6. **Recheck quarterly.** These numbers moved sharply inside six months; your baseline will too.
+
+Check whether ChatGPT and other assistants mention, cite and recommend you with the free [AI visibility check](https://lowob.com/voice/ai-visibility/). [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
-**How much do AI Overviews reduce clicks?**
+### How much do AI Overviews reduce clicks?
+
 Ahrefs found the top-ranking page gets 58% lower click-through when an AI Overview appears, comparing December 2025 with December 2023. Pew found people clicked a traditional result on 8% of visits with an AI summary versus 15% without one.
 
-**What is the click-through rate when an AI Overview appears?**
+### What is the click-through rate when an AI Overview appears?
+
 Seer Interactive measured organic CTR on AI Overview queries at 1.3% in December 2025, rising to 2.4% in February 2026, against 3.8% on queries without one. Your own numbers will differ by query type and brand.
 
-**Does being cited in an AI Overview help?**
+### Does being cited in an AI Overview help?
+
 Yes, relative to not being cited. Seer found cited brands earned about 120% more clicks per impression than brands that weren't cited, but still about 38% fewer than on pages with no AI Overview.
 
-**How much traffic does AI search send to websites?**
+### How much traffic does AI search send to websites?
+
 Still a small share. Conductor measured AI referrals at 1.08% of sessions across 13,770 domains in mid-2025, and ChatGPT sent 87.4% of them. Google still accounts for about 88% of referral traffic on Cloudflare's network as of June 2026.
 
-**How many people use Google AI Mode?**
+### How many people use Google AI Mode?
+
 More than 1 billion monthly active users, Google said on July 22, 2026. AI Mode searches run about three times longer than traditional searches, per the Q3 2026 earnings call.
 
-**How many people use ChatGPT?**
-OpenAI's last confirmed figure in our sources is 900 million weekly active users in February 2026. The Information reported in July 2026 that ChatGPT was about to reach 1 billion weekly users, based on internal figures.
+### How many people use ChatGPT?
 
-**How often do AI Overviews appear?**
+OpenAI's last confirmed figure in the sources here is 900 million weekly active users in February 2026. The Information reported in July 2026 that ChatGPT was about to reach 1 billion weekly users, based on internal figures.
+
+### How often do AI Overviews appear?
+
 It depends on the query. Conductor saw them on 25.11% of 21.9 million US searches in fall 2025. Seer found them on 36% of informational queries, 5% of transactional ones and 95.4% of comparison queries.
 
-**Does AI search traffic convert?**
+### Does AI search traffic convert?
+
 In retail, increasingly yes. Adobe found AI-referred visitors to US retail sites converted 54% better than other traffic in May 2026, a reversal from a year earlier when they converted at about half the rate.
+
+On the calendar · **groundcontrol**
+
+- Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
-This week, export 90 days of Search Console data and tag which of your top 50 queries show an AI Overview. Then read [what SEO is now](https://lowob.com/research/what-seo-is-now/) and our [B2B marketing statistics 2026](https://lowob.com/research/b2b-marketing-statistics-2026/) to see how buyers' AI use fits the rest of the funnel.
+This week, export 90 days of Search Console data and tag which of your top 50 queries show an AI Overview. Then read [what SEO is now](https://lowob.com/research/what-seo-is-now/) and [B2B Marketing Statistics for 2027 Planning, Sourced and Dated](https://lowob.com/research/b2b-marketing-statistics-2026/) to see how buyers' AI use fits the rest of the funnel.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
+[Download CSV](https://lowob.com/data/ai-search-statistics-2026.csv)
 
 ## Sources
 
@@ -219,6 +243,6 @@ This week, export 90 days of Search Console data and tag which of your top 50 qu
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
-## Files
+## Changelog
 
-- [Download CSV](https://lowob.com/data/ai-search-statistics-2026.csv)
+- Nov 29, 2026: First published.

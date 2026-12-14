@@ -7,7 +7,7 @@ Published: 2026-11-16
 Updated: 2026-12-12
 Function: Strategy
 
-> Summary: Choose Langfuse if you need free self-hosting, long retention or a team of more than one person, because Core ($29) and Pro ($199) are flat with unlimited users. Choose LangSmith if you build on LangChain or LangGraph and want its agent hosting and evaluators, budgeting $39 per seat plus pay-as-you-go traces. Both accept OpenTelemetry, so test one real agent trace in each before committing.
+> Summary: Pick Langfuse to self-host free or for teams of 2+ (flat $29 or $199). Pick LangSmith for LangChain and LangGraph agents ($39 per seat). Dec 12 prices.
 
 <section id="answer">
 
@@ -16,6 +16,8 @@ Function: Strategy
 </section>
 
 **IN SHORT:** Both tools trace LLM apps, run evals and accept OpenTelemetry. They differ on hosting, pricing model and retention. Langfuse is open source, flat-priced and keeps data up to 3 years on Pro. LangSmith is proprietary, priced per seat, keeps base traces 14 days and is the native choice if you build on LangChain or LangGraph. Prices checked December 12, 2026.
+
+What would your workload cost? The [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/) prices six tools at three volumes.
 
 ## Key facts
 
@@ -46,8 +48,9 @@ Commercially, Langfuse sells a flat-priced platform. LangSmith sells seats plus 
 
 ## How much do Langfuse and LangSmith cost by team size?
 
-![At 25 people LangSmith Plus costs $975 and Langfuse Core $29. Grouped bar chart of monthly base cost for 1, 5, 10 and 25 people: LangSmith Plus $39 to $975, Langfuse Core flat $29, Langfuse Pro flat $199](/assets/research/batch-a/langfuse-vs-langsmith-1.svg)
-*Chart: **lowob** RESEARCH. Source: LangChain and Langfuse pricing pages, December 12, 2026. Plan fee only, before usage.*
+![At 25 people LangSmith Plus costs $975 and Langfuse Core $29. Grouped bar chart of monthly base cost for 1, 5, 10 and 25 people: LangSmith Plus $39 to $975, Langfuse Core flat $29, Langfuse Pro flat $199](https://lowob.com/assets/research/batch-a/langfuse-vs-langsmith-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: LangChain and Langfuse pricing pages, December 12, 2026. Plan fee only, before usage.* [Link to this chart](#figure-1)
 
 LangSmith Plus is $39 per seat. Five people cost $195 a month, ten cost $390 and 25 cost $975. Langfuse Core stays $29 and Pro stays $199 at any headcount. Langfuse Core is cheaper from the first seat, and Pro becomes cheaper than LangSmith Plus at six people ($234 vs $199). A seat is any distinct user, including invited users, and LangSmith gives no credit for seats removed mid-month.
 
@@ -99,33 +102,33 @@ The gap narrows when runs get very deep, because LangSmith charges per trace and
 
 **Agent hosting.** LangSmith Plus includes one small serverless Agent Server, with more compute billed in LSUs. Langfuse doesn't host agents, though it now lists an AI Gateway for routing model calls and tracking spend.
 
-**Privacy.** Langfuse masks data with a client-side function. Self-hosted deployments with an Enterprise license can also mask at ingestion ([Langfuse docs](https://langfuse.com/docs/observability/features/masking), [self-hosted masking](https://langfuse.com/self-hosting/security/data-masking)). LangSmith supports `LANGSMITH_HIDE_INPUTS`, `LANGSMITH_HIDE_OUTPUTS` and rule-based masking ([LangSmith docs](https://docs.langchain.com/langsmith/mask-inputs-outputs)). Its controls over who can see trace inputs and outputs are on Enterprise plans. The guide to [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/) covers both tools' masking in detail.
+**Privacy.** Langfuse masks data with a client-side function. Self-hosted deployments with an Enterprise license can also mask at ingestion ([Langfuse docs](https://langfuse.com/docs/observability/features/masking), [self-hosted masking](https://langfuse.com/self-hosting/security/data-masking)). LangSmith supports `LANGSMITH_HIDE_INPUTS`, `LANGSMITH_HIDE_OUTPUTS` and rule-based masking ([LangSmith docs](https://docs.langchain.com/langsmith/mask-inputs-outputs)). Its controls over who can see trace inputs and outputs are on Enterprise plans. The guide to [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/) covers both tools' masking in detail.
 
 ## Should you self-host or use the cloud?
 
-![Four-step decision path: data must stay in, who runs it, compare the bill, test a real trace](/assets/research/batch-a/langfuse-vs-langsmith-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** analysis of Langfuse and LangChain pricing and self-hosting pages, December 12, 2026.*
+![Four-step decision path: data must stay in, who runs it, compare the bill, test a real trace](https://lowob.com/assets/research/batch-a/langfuse-vs-langsmith-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** analysis of Langfuse and LangChain pricing and self-hosting pages, December 12, 2026.* [Link to this chart](#figure-2)
 
 1. **Must traces stay inside your network?** If yes, self-host. Langfuse's core is free to run. LangSmith offers hybrid and self-hosted deployment only on Enterprise.
 
-   Self-hosted Langfuse is not the same product as Langfuse Cloud Pro. Project-level access control, data retention policies, audit logs and ingestion masking need a self-hosted Enterprise license, which is custom-priced ([Langfuse](https://langfuse.com/pricing-self-host)). Without a retention policy, self-hosted Langfuse keeps data indefinitely ([Langfuse](https://langfuse.com/docs/administration/data-retention)).
-2. **Who will run it?** Self-hosting means you own the database, storage, upgrades and on-call. If no one on your team will take that on, use the cloud.
-3. **Compare the bill.** Price the cloud plan at today's volume and at 10x, then set that against infrastructure plus staff time.
-4. **Test a real trace.** Send one real agent run over OpenTelemetry to both tools before you commit.
+Self-hosted Langfuse is not the same product as Langfuse Cloud Pro. Project-level access control, data retention policies, audit logs and ingestion masking need a self-hosted Enterprise license, which is custom-priced ([Langfuse](https://langfuse.com/pricing-self-host)). Without a retention policy, self-hosted Langfuse keeps data indefinitely ([Langfuse](https://langfuse.com/docs/administration/data-retention)). 2. **Who will run it?** Self-hosting means you own the database, storage, upgrades and on-call. If no one on your team will take that on, use the cloud. 3. **Compare the bill.** Price the cloud plan at today's volume and at 10x, then set that against infrastructure plus staff time. 4. **Test a real trace.** Send one real agent run over OpenTelemetry to both tools before you commit.
 
 ## What's the verdict?
 
 - **Pick Langfuse** if you need self-hosting, have more than one or two people who need access, or want 90 days to 3 years of history without add-ons.
 - **Pick LangSmith** if your stack is LangChain or LangGraph, you want to deploy agents on the same platform, or your runs are very deep (past about 100 steps each) and few people need seats.
-- **Either way,** instrument with OpenTelemetry so the choice is reversible. For deep agent tracing, see [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/).
+- **Either way,** instrument with OpenTelemetry so the choice is reversible. For deep agent tracing, see [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Count who needs access. Above five people, per-seat pricing becomes the main cost.
 2. Measure one real run: how many observations and scores it creates.
 3. Price both at today's volume and at 10x, with the retention you need.
 4. Ask LangChain for the trace overage rate in writing, and what Developer costs after December 31.
 5. Run both on the same traces for two weeks, then decide.
+
+Both tools have a **lowob** SYNAPSE review: [Langfuse](https://lowob.com/synapse/tools/langfuse/) and the new [LangSmith review](https://lowob.com/synapse/tools/langsmith/), with plans and limits checked December 13, 2026.
 
 ## Common questions
 
@@ -135,7 +138,7 @@ For teams of two or more, usually yes, because Langfuse Core ($29) and Pro ($199
 
 ### Is there an open-source alternative to LangSmith?
 
-Yes. Langfuse is the closest: its core is MIT-licensed, free to self-host and covers tracing, prompt management, evals and datasets. Arize Phoenix and Comet Opik are also open source. See the comparison of [LLM observability tools](/research/top-5-llm-observability-and-evaluation-platforms/).
+Yes. Langfuse is the closest: its core is MIT-licensed, free to self-host and covers tracing, prompt management, evals and datasets. Arize Phoenix and Comet Opik are also open source. See the comparison of [LLM observability tools](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 
 ### Is Langfuse self-hosted or cloud better?
 
@@ -165,19 +168,23 @@ ClickHouse acquired Langfuse on January 16, 2026. Langfuse said it stays open so
 
 LangSmith Developer is $0 for one seat and 5k base traces, and the page says it is free for new users until December 31. Usage beyond that is pay as you go.
 
+In this series · LLM observability
+
+- [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/) Definition hub
+- [What Are Traces and Spans in LLM Applications?](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/) Concepts
+- [LLM Observability vs Application Monitoring](https://lowob.com/research/llm-observability-vs-apm/) Comparison with APM
+- [LLM Observability Tools](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) Tools ranked
+- [LLM Observability Pricing Compared (November 2026)](https://lowob.com/research/llm-observability-pricing-compared/) Pricing
+- [OpenTelemetry GenAI Semantic Conventions](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) Standard reference
+- [OpenAI Evals Alternatives: 5 Eval Platforms to Move To](https://lowob.com/research/openai-evals-alternatives/) Eval alternatives
+
 ## Next move
 
-This choice is one part of a bigger stack decision that also covers models, a gateway and evals. **lowob** SYNAPSE maps it and prices it at your volume. [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-r13), or try the free [stack builder](/synapse/stack/).
+This choice is one part of a bigger stack decision that also covers models, a gateway and evals. **lowob** SYNAPSE maps it and prices it at your volume. [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r13), or try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-r13).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r13)
 
-## Related research
-
-- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
-- [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [OpenTelemetry GenAI semantic conventions explained](/research/opentelemetry-genai-semantic-conventions-explained/)
-- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
-- [Seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-r13).
 
 ## Sources
 
@@ -197,6 +204,8 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [LangChain: new controls for sensitive data in traces](https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith)
 - [UsagePricing: LangSmith reprice, July 21, 2026](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)
 
+*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 12, 2026: Verdict moved to the top. Rechecked all prices. Added "What changed since November 28" (LangSmith Developer free through December 31, LSU pricing, Langfuse plan cards without volume tiers, Langfuse trace evaluations beta, LangSmith trace-visibility controls). Added a cost-by-team-size chart, a feature matrix, a self-host vs cloud decision path and two new worked examples. Added the break-even run depth, the self-hosted Enterprise license limits and two questions on open-source alternatives and self-hosting.
@@ -205,4 +214,10 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - November 17, 2026: Minor update.
 - November 16, 2026: First published.
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/)
+- [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [OpenTelemetry GenAI semantic conventions explained](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/)
+- [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/)
+- [Seat vs consumption pricing and budget predictability](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)

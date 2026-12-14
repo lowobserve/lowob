@@ -4,8 +4,8 @@ Source: https://lowob.com/research/roll-back-ai-workflow-keep-learning/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: Contain, restore, learn and retest. How to pause a failing AI workflow, get manual work moving again and keep the evidence needed to decide what's next.
 
@@ -20,23 +20,20 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Steps | Contain, restore, learn, retest |
 | Contain | New jobs stop; team knows which outputs to ignore |
 | Restore | Manual owners take the next accounts |
 | Keep | Test IDs, outcome counts, config versions, approved examples |
 | Two owners | System contained vs work actually resumed |
 
-
-![Key facts: Steps: Contain, restore, learn, retest; Contain: New jobs stop; team knows which outputs to ignore; Restore: Manual owners take the next accounts](https://lowob.com/assets/research/batch-3/roll-back-ai-workflow-keep-learning.svg)
-
 ## How do you pause an AI workflow safely?
 
-An account-brief tool is live and reviewers are rewriting half its output. We'd pause the path that produces work for the team before asking everyone to keep reviewing it. Then we'd preserve enough evidence to understand what failed. A rollout can be reversed without erasing the decision that led to it.
+An account-brief tool is live and reviewers are rewriting half its output. Pause the path that produces work for the team before asking everyone to keep reviewing it. Then preserve enough evidence to understand what failed. A rollout can be reversed without erasing the decision that led to it.
 
 Suppose the CRM notes workflow creates drafts every morning. Stop the job, verify that scheduled requests and related access are disabled where needed, and tell account owners how to resume the manual process. Confirm what happens to existing drafts before any further distribution. Keep approved test examples and outcome counts under your retention rules.
 
-| Step | What we'd verify |
+| Step | What to verify |
 |---|---|
 | Contain | New jobs stop and the team understands which outputs to disregard |
 | Restore | The manual owner can take the next account through the workflow |
@@ -47,11 +44,11 @@ Protect the distinction between withdrawing an operating process and abandoning 
 
 ## What to check before you commit
 
-**Know which result rollback has to restore.** Continuity has to work across every dependency, not just the tool. For an AI workflow, define a recovery check in units the business can see. Suppose a group has 12 priority accounts due for review tomorrow. Stopping the job is the first milestone. Reassigning all 12 to their manual owners and confirming accepted briefs by the deadline is the commercial recovery check. The two can happen hours apart.
+**Know which result rollback has to restore.** Continuity has to work across every dependency, well beyond the tool. For an AI workflow, define a recovery check in units the business can see. Suppose a group has 12 priority accounts due for review tomorrow. Stopping the job is the first milestone. Reassigning all 12 to their manual owners and confirming accepted briefs by the deadline is the commercial recovery check. The two can happen hours apart.
 
-We'd preserve test identifiers, outcome counts, configuration versions and approved examples where retention allows. Keep a manual baseline in the retest, because the original process may have changed since launch. Assign one owner to determine whether the system is contained, and another to confirm the sales work actually resumed. That separates system status from the restoration the business can promise.
+Preserve test identifiers, outcome counts, configuration versions and approved examples where retention allows. Keep a manual baseline in the retest, because the original process may have changed since launch. Assign one owner to determine whether the system is contained, and another to confirm the sales work actually resumed. That separates system status from the restoration the business can promise.
 
-## What we'd do
+## What **lowob** would do
 
 1. Stop new jobs and confirm scheduled requests and related access are disabled.
 2. Tell owners which outputs to ignore and how to resume the manual process.
@@ -61,16 +58,20 @@ We'd preserve test identifiers, outcome counts, configuration versions and appro
 
 ## Common questions
 
-**When should you roll back an AI tool?**
+### When should you roll back an AI tool?
+
 When reviewers are rewriting a large share of output or errors reach decisions, and fixes aren't quick.
 
-**Does rolling back mean the project failed?**
+### Does rolling back mean the project failed?
+
 Not necessarily. It means this version didn't work. Preserved evidence shows whether a narrower retest is worth it.
 
-**What should be kept after a rollback?**
+### What should be kept after a rollback?
+
 Test cases, outcome counts, configuration versions and approved examples, within your retention rules.
 
-**Who confirms the rollback is complete?**
+### Who confirms the rollback is complete?
+
 One person confirms the system is contained; another confirms the business work resumed.
 
 ## Next move
@@ -79,9 +80,19 @@ Write the rollback steps for your live AI workflow now, including who reassigns 
 
 Related: [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [NIST AI RMF](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.100-1.pdf)
 - [NVIDIA reinstatement filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

@@ -1,16 +1,21 @@
 # What Are AI Guardrails?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-are-ai-guardrails/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-09 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-09
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: AI guardrails are controls placed around a language model to check what goes in, what comes out and what actions it takes. Products from AWS, NVIDIA and others offer content filters, topic blocks, data masking and grounding checks. Filters catch some failures; the controls that matter most for a commercial team are narrow permissions and human approval before anything sends.
+> Summary: AI guardrails are checks around a model that screen inputs, outputs and actions against rules. Main types, what they catch and miss, and where to start.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 AI guardrails are controls placed around a language model that check its inputs, its outputs and the actions it takes against a set of rules. They can block harmful content, keep an assistant on topic, mask personal data, flag answers not supported by sources and limit which tools an agent may call. Guardrails reduce risk but do not remove it. The strongest ones are design choices: narrow permissions and a person approving anything that leaves the company.
 
+</section>
 
 ## What AI guardrails mean
 
@@ -21,7 +26,7 @@ NVIDIA's NeMo Guardrails documentation gives a useful map of where checks can si
 Amazon Bedrock Guardrails describes the checks by type rather than position. Content filters cover categories such as hate, violence, misconduct and prompt attacks. Denied topics block subjects you define. Word filters block specific terms. Sensitive information filters block or mask personal data. Contextual grounding checks flag responses not supported by the source material. Automated reasoning checks validate responses against logical rules.
 
 | Guardrails are | Guardrails are not |
-| --- | --- |
+|---|---|
 | Rules applied to inputs, outputs and actions | A guarantee of safe or correct output |
 | Configurable by the business, per use case | The same as the model's built-in safety training |
 | A layer you can test and log | A substitute for narrow permissions |
@@ -29,18 +34,18 @@ Amazon Bedrock Guardrails describes the checks by type rather than position. Con
 
 ## Why guardrails matter for a commercial team
 
-The risks are now catalogued. OWASP's 2025 Top 10 for LLM applications lists, in order: prompt injection, sensitive information disclosure, supply chain, data and model poisoning, improper output handling, excessive agency, system prompt leakage, vector and embedding weaknesses, misinformation and unbounded consumption. Most map to a guardrail type. Input rails address injection. Sensitive information filters address disclosure. Grounding checks address misinformation.
+The risks are now cataloged. OWASP's 2025 Top 10 for LLM applications lists, in order: prompt injection, sensitive information disclosure, supply chain, data and model poisoning, improper output handling, excessive agency, system prompt leakage, vector and embedding weaknesses, misinformation and unbounded consumption. Most map to a guardrail type. Input rails address injection. Sensitive information filters address disclosure. Grounding checks address misinformation.
 
 For a revenue team the practical failures are specific. A support assistant quotes a discount it was never authorized to offer. A proposal assistant pastes one client's details into another's draft. An inbound email contains hidden instructions that tell an agent to forward the pipeline report. A content filter does little about the first two. An execution rail and a permission model do.
 
-NIST's July 2024 generative AI profile treats guardrails as something to maintain, not install once. Its suggested actions include regularly reviewing security and safety guardrails, especially when a system is used in new circumstances, and regularly evaluating vulnerabilities to circumvention of safety measures. It also recommends AI red-teaming.
+NIST's July 2024 generative AI profile treats guardrails as something to maintain over time. Its suggested actions include regularly reviewing security and safety guardrails, especially when a system is used in new circumstances, and regularly evaluating vulnerabilities to circumvention of safety measures. It also recommends AI red-teaming.
 
 In **lowob**'s view, filters are the outer layer. The inner layer is the autonomy dial: answer, draft, act with approval, act and report, act alone. A guardrail that blocks bad output after the fact is useful. An agent that can only draft, never send, does not need the guardrail to be perfect.
 
 ## Where to start with guardrails
 
 | Layer | What it checks | Commercial example | Typical product category |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Permissions | What the agent can reach and do | Read-only CRM access; draft-only email | Identity and access management |
 | Input | Messages and documents before the model | Strip hidden instructions from inbound email | Prompt attack filters |
 | Retrieval | Which sources may be used | Only approved case studies and current price list | Retrieval rails, access-controlled stores |
@@ -48,11 +53,11 @@ In **lowob**'s view, filters are the outer layer. The inner layer is the autonom
 | Output | The reply before a person sees it | Mask personal data; flag ungrounded claims | Content filters, grounding checks |
 | Human approval | The final decision to send | Named reviewer for every client-facing message | Workflow approval step |
 
-Start from the inside. Scope permissions first, because they limit damage whatever the model does. Add an approval step for anything client-facing. Then add filters for the failures you have actually seen in testing, not every category a product offers.
+Start from the inside. Scope permissions first, because they limit damage whatever the model does. Add an approval step for anything client-facing. Then add filters for the failures you have actually seen in testing. Every category a product offers is overkill.
 
 The common mistakes are relying on the model's own refusals, switching on a vendor's default filters without testing them on real traffic, and running guardrails without logging what they blocked. AWS's documentation recommends benchmarking configurations with its built-in test tools. A guardrail with no record of what it caught cannot be tuned or audited.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Guardrails are checks around the model.** They screen inputs, outputs and actions against your rules.
 - **Permissions come first.** An agent that cannot send does not rely on a perfect filter.
@@ -85,6 +90,10 @@ Options include cloud services such as Amazon Bedrock Guardrails, open-source li
 - [NIST, AI 600-1: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), July 2024. US standards body guidance.
 - The autonomy dial and inside-out ordering are **lowob**'s working method.
 
+## Changelog
+
+- Jul 9, 2026: First published.
+
 ## Related research
 
 - [What Is Prompt Injection?](https://lowob.com/research/what-is-prompt-injection/)
@@ -97,4 +106,6 @@ Options include cloud services such as Amazon Bedrock Guardrails, open-source li
 
 List the tools each AI assistant or agent in your team can call. Remove any send, delete or bulk-update action that does not have a named person approving it.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

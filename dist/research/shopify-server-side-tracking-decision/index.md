@@ -4,8 +4,8 @@ Source: https://lowob.com/research/shopify-server-side-tracking-decision/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: Fix duplicate tags and test orders first. Move to a scoped server-side pilot only if gaps remain against eligible orders. Symptoms, checks and decisions.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | First check | Test orders, including accelerated checkout |
 | Duplicates | Remove overlapping tags or verify deduplication |
 | Missing events | Check checkout path, routing, consent |
 | Pilot when | Gaps persist after cleanup |
 | Transaction IDs | Unique per order; reused IDs suppress conversions |
 
-
-![Diagram: Test order (record ID and value); Browser and server (trace what each sends); Destination (count one eligible order)](https://lowob.com/assets/research/batch-3/shopify-server-side-tracking-decision.svg)
-
 ## Do you need server-side tracking?
 
-A $75 order can sit in Shopify once and show up twice in an ad platform. We'd put that receipt on screen before discussing a new app. Where did the two events come from? What happened when someone refreshed the confirmation page?
+A $75 order can sit in Shopify once and show up twice in an ad platform. Put that receipt on screen before discussing a new app. Where did the two events come from? What happened when someone refreshed the confirmation page?
 
 Place your own order and record which destinations receive it, with its amount, currency, timestamp and transaction ID. Re-run it through an accelerated payment option. Keep a note of the consent state for the test. Where both a browser and server send a purchase, check exactly how that destination recognizes the same order.
 
@@ -55,7 +52,7 @@ Keep a small log finance can reproduce, including what each destination should c
 - **Ignoring consent state** when comparing counts.
 - **Expecting cleaner counts to show incrementality.** That needs a test.
 
-## What we'd do
+## What **lowob** would do
 
 1. Place your own order and record each destination's amount, currency, timestamp and transaction ID.
 2. Repeat with an accelerated payment option and note the consent state.
@@ -65,16 +62,20 @@ Keep a small log finance can reproduce, including what each destination should c
 
 ## Common questions
 
-**What is server-side tracking?**
+### What is server-side tracking?
+
 Sending conversion events from a server rather than only the shopper's browser, which can recover events browsers miss.
 
-**Why are my purchases counted twice?**
+### Why are my purchases counted twice?
+
 Usually because an app integration and a custom tag both send the purchase event.
 
-**Will server-side tracking improve ROAS?**
+### Will server-side tracking improve ROAS?
+
 It can improve the count of reported conversions. It doesn't show whether ads caused the sales.
 
-**What does Google say about transaction IDs?**
+### What does Google say about transaction IDs?
+
 Use a unique ID per order for deduplication; a reused or hardcoded ID can suppress valid conversions.
 
 ## Next move
@@ -83,6 +84,10 @@ Place one test order today and screenshot how it appears in Shopify and each ad 
 
 Related: [What is lead source attribution?](https://lowob.com/research/what-is-lead-source-attribution/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Ads documentation on unique transaction IDs](https://support.google.com/google-ads/answer/6386790)
@@ -90,3 +95,9 @@ Related: [What is lead source attribution?](https://lowob.com/research/what-is-l
 - [Google Analytics ecommerce events](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my purchase tracking](https://lowob.com/the-read/)

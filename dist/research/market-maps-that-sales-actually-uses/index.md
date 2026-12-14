@@ -1,41 +1,46 @@
 # Market Maps That Sales Actually Uses
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/market-maps-that-sales-actually-uses/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-20 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-20
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Most market maps are slides of logos in boxes that sellers never open. A usable map is a list of named accounts held in the CRM, tiered by fit and potential, with the trigger that makes each one timely, an owner and a status. This piece sets out the layers of a working map, how to tier it, how triggers and the installed base make it actionable, and the monthly rhythm that keeps it from going stale.
+> Summary: A market map sales uses is a list of named accounts in the CRM, tiered, with triggers, owners and status. How to build one and keep it current.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A market map that sales uses is not a slide. It is a list of named accounts held in the CRM, each with a segment, a tier, the trigger that makes it timely, an owner and a status, refreshed on a fixed rhythm. Most maps fail because they describe the market rather than direct the work. Gartner found 84% of sales leaders said analytics had less influence on sales performance than expected, and Forrester found sellers choosing from an average of 1,400 sales assets. Another document will not help. A working map turns the segment choice from Part 3 into a weekly list of who to call and why.
 
+</section>
 
 Every commercial team has a market map somewhere. Usually it was built for a board meeting or a fundraise: a grid of categories, logos in boxes, perhaps a total addressable market figure in the corner. It describes the market accurately. Nobody in sales opens it again.
 
-That is not a failure of effort. It is a failure of form. Sellers work from lists, not landscapes. A map that cannot be filtered, assigned and updated in the system they already use competes with everything else on their screen, and loses. Gartner's 2023 survey of 501 sellers found 77% struggled to complete their assigned tasks efficiently. A map that adds work will be ignored.
+That is not a failure of effort. It is a failure of form. Sellers work from lists. Landscapes are for planning. A map that cannot be filtered, assigned and updated in the system they already use competes with everything else on their screen, and loses. Gartner's 2023 survey of 501 sellers found 77% struggled to complete their assigned tasks efficiently. A map that adds work will be ignored.
 
 ## Why most market maps die in a slide deck
 
 Five properties separate a map that is used from one that is admired.
 
 | Property | Slide map | Working map |
-| --- | --- | --- |
+|---|---|---|
 | Unit | Categories and logos | Named accounts with a record each |
 | Location | A deck or a design file | The CRM, as fields and views |
 | Ownership | Whoever built it | An owner per account and an owner for the map |
 | Timing | A snapshot | A trigger and status per account, refreshed monthly |
 | Action | None implied | A next step per tier |
 
-The analytics evidence explains why form matters. A Gartner survey of 303 sales leaders, reported in February 2024, found 84% said analytics had less influence on sales performance than expected, and recommended a decision-driven approach: start from the decision a seller has to make, not from the data available. Forrester's 2022 research found reps had an average of 1,400 sales assets to choose from. A market map built as one more asset joins that pile.
+The analytics evidence explains why form matters. A Gartner survey of 303 sales leaders, reported in February 2024, found 84% said analytics had less influence on sales performance than expected, and recommended a decision-driven approach: start from the decision a seller has to make, and gather data for that. Forrester's 2022 research found reps had an average of 1,400 sales assets to choose from. A market map built as one more asset joins that pile.
 
 ## The layers of a working map
 
 A working map has four layers. Each lives in the CRM or in a tool connected to it.
 
 | Layer | Contains | Where it lives | Who updates it |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Universe | Every account that meets the segment filters from Part 3 | Account records, tagged by segment | Revenue operations, quarterly |
 | Fit and tier | Fit score, potential and tier for each account | Account fields | Revenue operations, with sales input, quarterly |
 | Timing | Current trigger, its date and source | Account field or activity | Sellers and data feeds, continuously |
@@ -47,27 +52,27 @@ The universe should be finite and countable. If it holds 1,200 accounts, everyon
 
 Tiers decide where effort goes. They should combine fit (how closely the account resembles customers who won, stayed and grew) with potential (the realistic value if it buys). Current spend is a weak proxy for either.
 
-Gartner research reported in 2021 found that customers elevated to key-account status mainly for their large spend were 51% less likely to increase it over time, and that 58% of B2B sales organizations missed key-account quota. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities, found top performers prioritized accounts and personas they had successfully closed before. Fit, in other words, predicts better than size.
+Gartner research reported in 2021 found that customers promoted to key-account status mainly for their large spend were 51% less likely to increase it over time, and that 58% of B2B sales organizations missed key-account quota. Ebsta's 2024 benchmarks, drawn from 4.2 million opportunities, found top performers prioritized accounts and personas they had successfully closed before. Fit, in other words, predicts better than size.
 
 | Tier | Typical share of the universe | Criteria | Coverage | Motion |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Tier 1 | 5% to 10% | High fit, high potential | Named owner, account plan, multi-threaded | Account-based, with partner and executive involvement |
 | Tier 2 | 20% to 30% | High fit, moderate potential, or the reverse | Named owner, triggered outreach | Signal-led sequences and events |
 | Tier 3 | The rest | Meets segment filters | Pooled or marketing-led | Content, partners and inbound |
 | Excluded | Recorded separately | Fails a disqualifier | None | Taken only as a recorded exception |
 
-The shares are illustrative starting points, not benchmarks. What matters is that Tier 1 is small enough for each account to have a plan. The account-based approach for Tier 1 is covered in our explainer ([What is account-based marketing?](https://lowob.com/research/what-is-account-based-marketing/)).
+The shares are illustrative starting points. Set your own from your data. What matters is that Tier 1 is small enough for each account to have a plan. The account-based approach for Tier 1 is covered in the explainer ([What is account-based marketing?](https://lowob.com/research/what-is-account-based-marketing/)).
 
 ## Triggers make the map timely
 
 A tier says who matters. A trigger says why now. Without triggers, sellers work the map alphabetically or by habit.
 
-A trigger is evidence that an account's commercial conditions have changed in a way that alters the likelihood, timing or value of a purchase: a regulatory deadline, a new executive, an expansion, a failed implementation, a contract renewal date. Our piece on signal-based outbound sets out how to score signals by recency, relevance, magnitude, access and proof ([Signal-based outbound](https://lowob.com/research/signal-based-outbound/)).
+A trigger is evidence that an account's commercial conditions have changed in a way that alters the likelihood, timing or value of a purchase: a regulatory deadline, a new executive, an expansion, a failed implementation, a contract renewal date. The piece on signal-based outbound sets out how to score signals by recency, relevance, magnitude, access and proof ([Signal-based outbound](https://lowob.com/research/signal-based-outbound/)).
 
 The evidence for timing is consistent. Ebsta found high-intent accounts closed at 3.4 times the velocity of others. Gartner's 2025 survey of 632 buyers found 73% actively avoided suppliers who sent irrelevant outreach. A trigger is what makes outreach relevant.
 
 | Trigger type | Example | Source | Decay |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Regulatory | A rule with a compliance date that affects the account | Regulator publications | Slow: months to the deadline |
 | People | New head of the buying function | Public profiles, announcements | Medium: first 90 days matter most |
 | Corporate | Expansion, acquisition, new market entry | Filings, press | Medium |
@@ -85,10 +90,10 @@ Most market maps show only prospects. The installed base often holds faster reve
 McKinsey's 2021 analysis of B2B commercial analytics described a distributor that was losing customers representing up to 30% of its yearly sales and, by focusing analytics on churn first, added $5 million to $10 million in run-rate revenue within eight months. Gartner's account-growth research found organizations that frequently update account plans are three times more likely to build customer decision confidence.
 
 | Customer (illustrative) | Core offer | Offer B | Offer C | Renewal date | Next step |
-| --- | --- | --- | --- | --- | --- |
-| Account 1 | Bought | Declined, 2025: budget | Fit, not discussed | Q2 | Introduce C with a reference |
+|---|---|---|---|---|---|
+| Account 1 | Bought | Declined, 2025: budget | Fit still undiscussed | Q2 | Introduce C with a reference |
 | Account 2 | Bought | Bought | Not a fit | Q4 | Renewal review |
-| Account 3 | Bought | Fit, in discussion | Fit, not discussed | Q1 | Resolve B before renewal |
+| Account 3 | Bought | Fit, in discussion | Fit still undiscussed | Q1 | Resolve B before renewal |
 
 Recording why an offer was declined, and when, is what lets the firm return at the right moment.
 
@@ -99,7 +104,7 @@ Maps decay. People change jobs, companies are acquired and triggers expire. Vali
 The maintenance rhythm is modest and fits the operating rhythm in Part 6.
 
 | Cadence | Task | Owner |
-| --- | --- | --- |
+|---|---|---|
 | Weekly | Update status and next step on owned accounts | Account owners |
 | Monthly | Refresh triggers; expire stale ones; review Tier 1 coverage | Revenue operations and sales lead |
 | Quarterly | Re-score fit and potential; re-tier; review exclusions | Commercial lead |
@@ -109,21 +114,12 @@ Every re-tiering is a decision. Recording who moved an account, why and with wha
 
 Illustrative example: from slide to CRM
 
-Decision
-:   Retire the market map slide and rebuild it as CRM fields: segment, tier, trigger with date, owner and status, with a saved view per seller.
-
-Reason and owner
-:   Sellers reported working from personal lists; only a minority of Tier 1 accounts had any logged contact in the previous quarter. Owned by the revenue operations lead; agreed with the head of sales.
-
-What changed
-:   The weekly pipeline meeting opens with Tier 1 coverage; triggers older than 90 days expire automatically; re-tiering requires a recorded reason.
-
 Illustrative: a composite of a 150-person emerging technology firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Build lists, not landscapes.** A map sellers use is a set of named accounts in the CRM.
-- **Tier on fit, not spend.** Accounts that resemble customers who won and grew deserve the effort.
+- **Build lists. Landscapes are for planning.** A map sellers use is a set of named accounts in the CRM.
+- **Tier on fit. Spend alone misleads.** Accounts that resemble customers who won and grew deserve the effort.
 - **Add the trigger and its date.** Timing is what turns a list into a week of work.
 - **Map the installed base.** Whitespace and declined offers, with reasons, are often the fastest revenue.
 
@@ -168,6 +164,10 @@ Status weekly, triggers monthly, tiers quarterly and the segment choice annually
 - [Validity, The State of CRM Data Management in 2025](https://validity.com/resource-center/the-state-of-crm-data-management-in-2025). Vendor-run survey of 602 CRM users.
 - Tier shares, trigger decay periods and the whitespace table are **lowob**'s illustration.
 
+## Changelog
+
+- Jul 20, 2026: First published.
+
 ## Related research
 
 - [Segment Selection With Evidence](https://lowob.com/research/segment-selection-with-evidence/)
@@ -180,4 +180,6 @@ Status weekly, triggers monthly, tiers quarterly and the segment choice annually
 
 Count the accounts in your target segment that have an owner, a tier and a dated trigger in the CRM today. If the answer is under half, rebuild the map there before adding any new data source.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

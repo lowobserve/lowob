@@ -1,16 +1,21 @@
 # What Is Data Enrichment?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-data-enrichment/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-05 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-05
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Data enrichment fills gaps in contact and company records using external providers, so routing, scoring and segmentation have something to work with. It is now built into major CRMs and offered as multi-provider waterfalls. This explainer covers how enrichment works, how it differs from data hygiene, the privacy rules that apply, and how to set it up so it improves records rather than overwriting them.
+> Summary: Data enrichment adds missing details to CRM records, such as company size, industry or job title, from outside sources. How it works and what to protect.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Data enrichment is the process of adding missing or more current details to CRM records from outside sources. Typical additions are company size, industry, location and technology for accounts, and job title, seniority and contact details for people. It makes records usable for routing, scoring and segmentation, but it can also overwrite good data with bad, so the setup matters as much as the provider.
 
+</section>
 
 ## What data enrichment means
 
@@ -20,8 +25,8 @@ HubSpot's documentation shows the typical inputs: first name, last name and work
 
 It is different from CRM data hygiene, though the two are often bought together.
 
-|  | Data enrichment | CRM data hygiene |
-| --- | --- | --- |
+| | Data enrichment | CRM data hygiene |
+|---|---|---|
 | Purpose | Add missing or newer attributes | Keep existing records correct |
 | Source | External providers | Internal rules, checks and people |
 | Typical work | Append industry, size, title, phone | Deduplicate, standardize, archive |
@@ -50,7 +55,7 @@ Enrichment also carries legal obligations. The UK Information Commissioner's Off
 
 ## How to set it up
 
-1. **Decide which fields matter.** List the five to ten fields that drive routing, scoring and reporting. Enrich those, not everything a provider offers.
+1. **Decide which fields matter.** List the five to ten fields that drive routing, scoring and reporting. Enrich those. Skip the rest of what a provider offers.
 2. **Protect what people entered.** Keep the default of not overwriting existing values. Allow overwrite only for fields where the provider is more reliable than your team, such as employee count.
 3. **Record the source and date.** Each enriched value should carry where it came from and when. Without that, nobody can tell a stale value from a fresh one.
 4. **Separate company and personal data.** Treat appended phone numbers and personal emails as a privacy decision, with a lawful basis written down.
@@ -58,12 +63,12 @@ Enrichment also carries legal obligations. The UK Information Commissioner's Off
 
 In **lowob**'s terms, enrichment is wiring you rent. The record of who decided which fields to trust, and why, is yours.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Enrich the fields you use.** Coverage of unused fields is cost without value.
 - **Never overwrite by default.** A human-entered value is usually better than an appended one.
 - **Track source and date.** An enriched field without provenance cannot be trusted later.
-- **Treat contact data as a privacy decision.** Regulators expect due diligence, not vendor assurances.
+- **Treat contact data as a privacy decision.** Regulators expect your own due diligence. Vendor assurances aren't enough.
 
 ## Common questions
 
@@ -90,10 +95,14 @@ It can be, with a lawful basis and transparency. The UK ICO says buying and appe
 - [Information Commissioner's Office, Collect information and generate leads](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/collect-information-and-generate-leads). UK regulator guidance; under review following the Data (Use and Access) Act 2025.
 - [TechTarget, 4 data quality challenges that hinder data operations](https://www.techtarget.com/news/4-data-quality-challenges-that-hinder-data-operations/843537/), October 2022. Trade press citing a Gartner estimate; methodology not given.
 
+## Changelog
+
+- Sep 5, 2026: First published.
+
 ## Related research
 
 - [What Is CRM Data Hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [Buy Context. Own Judgment. What Enterprise AI Teams Should Build](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/)
 - [Cold Outreach Works Better With a Real Reason to Talk](https://lowob.com/research/signal-based-outbound/)
 
@@ -101,4 +110,6 @@ It can be, with a lawful basis and transparency. The UK ICO says buying and appe
 
 Export 100 recently enriched records and check 20 against the company's website or LinkedIn. Count the wrong values by field, and switch off overwrite for any field with more than a couple of errors.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

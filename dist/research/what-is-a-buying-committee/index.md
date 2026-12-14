@@ -4,8 +4,8 @@ Source: https://lowob.com/research/what-is-a-buying-committee/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-13
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-28
 
 > Summary: A buying committee is everyone who shapes a B2B purchase. The roles, how big it is in 2026 surveys, how AI research changes it, and how to map one.
 
@@ -15,12 +15,12 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Assume a group, not a buyer. Committees are large, they often disagree, and they get bigger when the product touches AI. Map the roles on every opportunity, give the group content that helps it agree, and make sure what AI assistants say about you is accurate, because that's where the committee starts.
+**IN SHORT:** Assume a group of buyers. Committees are large, they often disagree, and they get bigger when the product touches AI. Map the roles on every opportunity, give the group content that helps it agree, and make sure what AI assistants say about you is accurate, because that's where the committee starts.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Typical size, Forrester 2026 | 13 internal stakeholders and 9 external influencers per decision |
 | With genAI features in the purchase | 14 on average, against 7 without (Forrester, 2026) |
 | Range, Gartner 2025 | 5 to 16 people across up to four functions (632 buyers) |
@@ -33,9 +33,9 @@ Research checked: 2026-11-28
 
 ## What does buying committee mean?
 
-A buying committee is everyone at the customer who takes part in deciding a purchase. Not just the person who signs, but the people who use it, test it, fund it, approve it and negotiate the contract.
+A buying committee is everyone at the customer who takes part in deciding a purchase. That includes the person who signs and also the people who use it, test it, fund it, approve it and negotiate the contract.
 
-The idea is old. Webster and Wind's 1972 model described organizational buying as a decision-making process involving many people, not a single purchaser. Johnston and Bonoma measured real buying centers across 31 firms and 62 purchases in 1981. The labels differ by audience:
+The idea is old. Webster and Wind's 1972 model described organizational buying as a decision-making process involving many people, rarely a single purchaser. Johnston and Bonoma measured real buying centers across 31 firms and 62 purchases in 1981. The labels differ by audience:
 
 - **Buying center:** the academic term.
 - **Buying group:** what Gartner and Forrester say.
@@ -48,7 +48,7 @@ They describe the same thing. The committee is rarely a formal body with a membe
 Six roles show up in almost every mid-size B2B purchase. One person can hold two roles, and on large deals one role can be a whole team.
 
 | Role | What they care about | What they ask AI before meeting you | Record in CRM | Warning sign |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | **Economic buyer** | Return and risk to the budget | "What does this category cost and what's the payback?" | Name, budget, decision date | Never met by the seller |
 | **Champion** | Solving their own problem, and looking good doing it | "Which vendors solve this, and who's best for a team like ours?" | Name, internal case, who they report to | Can't name the approver |
 | **Users** | Workload and fit with how they work | "What do reviewers complain about?" | Name, requirements | No user has seen the product |
@@ -56,7 +56,7 @@ Six roles show up in almost every mid-size B2B purchase. One person can hold two
 | **Procurement** | Terms, price, supplier risk | "What's a fair price? What are the alternatives?" | Name, process, timeline | Process discovered at the last minute |
 | **Legal** | Liability and contract terms | "What should we push back on in this contract?" | Name, redline status | Redlines arrive after the close date |
 
-The "ask AI" column is our illustration of the kind of question each role brings, not survey data. The point is that every role now arrives with an answer already formed.
+The "ask AI" column is an illustration of the kind of question each role brings, with no survey data behind it. The point is that every role now arrives with an answer already formed.
 
 Two roles are getting more weight. Forrester's 2026 research found procurement in a decision-making role in 53% of buying cycles and C-suite leaders in 68%. G2's 2025 survey found departmental leaders and end-user champions both gaining decision power year over year, by 6 and 5 percentage points.
 
@@ -65,7 +65,7 @@ Two roles are getting more weight. Forrester's 2026 research found procurement i
 Bigger than most pipelines assume. Forrester's latest figure is 13 internal stakeholders and nine external influencers per decision. But surveys disagree, and the reasons matter.
 
 | Source | Year | Finding | Sample |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Johnston and Bonoma | 1981 | Size grows with the purchase's importance, complexity and formality | 31 firms, 62 purchases |
 | Gartner, buyer enablement | Undated | Typically six to ten stakeholders | More than 250 B2B customers |
 | Forrester, State of Business Buying | 2024 | 13 on average; 89% of purchases involve two or more departments | Not stated in the release |
@@ -90,7 +90,7 @@ It moves the early work out of your sight. Committee members now ask AI assistan
 What the 2025 and 2026 surveys show:
 
 | Finding | Source |
-| --- | --- |
+|---|---|
 | 94% of business buyers report using AI during their buying process | Forrester blog, January 2026 |
 | GenAI tools were the most cited meaningful interaction type for researching purchases | Forrester via Digital Commerce 360, January 2026 |
 | 45% used GenAI on a recent purchase, mainly to gather vendor and product information | Gartner, March and May 2026 |
@@ -107,7 +107,7 @@ Four effects matter for sellers:
 3. **Trust in AI answers is limited.** Gartner found 69% of buyers prefer to validate AI-generated insights with sales reps, and 51% said they're more likely to meet misleading information from GenAI. Forrester found 20% felt less confident after hitting inaccurate AI information, and procurement felt it most, at 28%. That's your opening: be the source that checks out.
 4. **AI purchases bring more people.** Forrester found buying groups for purchases with genAI features averaged 14 people, against seven without. When a product touches data and risk, security, legal and compliance all want a seat.
 
-What hasn't changed: Gartner's 2026 survey found buyers used an average of seven information sources, and TrustRadius found 74% still use reviews. AI is one more source the committee consults, not a replacement for the others.
+What hasn't changed: Gartner's 2026 survey found buyers used an average of seven information sources, and TrustRadius found 74% still use reviews. AI is one more source the committee consults alongside the others.
 
 ## Why does the committee matter for your pipeline?
 
@@ -122,7 +122,7 @@ The same survey shows what helps:
 Three practical consequences:
 
 - **Single-threaded deals are fragile.** If one contact is your only link, the deal dies when they change jobs, lose an argument or go quiet.
-- **Score accounts, not leads.** One engaged person is a signal; three roles engaged is a deal. See [lead scoring vs account scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/).
+- **Score accounts. Single leads mislead.** One engaged person is a signal; three roles engaged is a deal. See [lead scoring vs account scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/).
 - **Sell to agreement.** Your job is less to persuade one champion and more to help the group reach a decision it can defend.
 
 ## How do you map a buying committee? A worked example
@@ -130,7 +130,7 @@ Three practical consequences:
 **Illustrative example.** A 600-person company is evaluating a $120,000-a-year software contract. After the second call, the account executive has three contacts in the CRM.
 
 | Role | Person | Engaged? | Gap |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Champion | Head of Operations | Yes, weekly calls | |
 | Users | Two team leads | Yes, attended demo | |
 | Economic buyer | COO | No | Never met |
@@ -138,7 +138,7 @@ Three practical consequences:
 | Procurement | Unknown | No | Process unknown |
 | Legal | Unknown | No | Not identified |
 
-Three people, but only two roles filled out of six. The pipeline says "stage 3, 60%." The committee map says single-threaded. The next move isn't another demo; it's asking the champion three questions:
+Three people, but only two roles filled out of six. The pipeline says "stage 3, 60%." The committee map says single-threaded. Another demo won't help. The next move is asking the champion three questions:
 
 1. Who else needs to say yes, and who could say no?
 2. What does your security review involve, and how long did the last one take?
@@ -151,10 +151,10 @@ Then turn the answers into a [mutual action plan](https://lowob.com/research/wha
 - Ask early who else will be involved, and record each person as a contact role on the opportunity.
 - Fill every role, even with "unknown," so gaps show up in reports.
 - Check for empty roles at every pipeline meeting, starting with late-stage deals.
-- Send the group one shared document that states the problem in their words, not a different deck to each person.
+- Send the group one shared document that states the problem in their words. A different deck for each person splits them.
 - Have the account owner approve any AI-drafted follow-ups before they go out.
 
-## What we'd do
+## What **lowob** would do
 
 1. **This week:** open your five largest deals and count the contacts with a recorded role. Flag any deal with fewer than three roles filled as single-threaded.
 2. **Add the six roles** as required contact roles on opportunities past discovery.
@@ -164,38 +164,51 @@ Then turn the answers into a [mutual action plan](https://lowob.com/research/wha
 
 ## Common questions
 
-**What is a buying committee?**
+### What is a buying committee?
+
 The group of people at a customer who shape a B2B purchase: the ones who use, evaluate, fund, approve and contract for it. Researchers call it the buying center; Gartner and Forrester call it the buying group.
 
-**Who is on a B2B buying committee?**
+### Who is on a B2B buying committee?
+
 Usually an economic buyer who owns the budget, a champion, users, IT or security reviewers, procurement and legal. Larger purchases add finance, executives and people outside the company, such as advisers.
 
-**How many people are on a buying committee?**
+### How many people are on a buying committee?
+
 Forrester's 2026 report puts the typical decision at 13 internal stakeholders plus nine external influencers. Gartner's 2025 survey found 5 to 16 people across up to four functions. For software, G2 reports groups of three to four becoming more common.
 
-**What's the difference between a buying committee and a buying center?**
+### What's the difference between a buying committee and a buying center?
+
 None in substance. Buying center is the academic term from the 1970s and 1980s, buying group is the analyst term, and buying committee is what most sellers say.
 
-**How is AI changing the buying committee?**
+### How is AI changing the buying committee?
+
 Members now research with AI assistants before they talk to sellers, so the shortlist often forms without you. Gartner found 45% of buyers used GenAI on a recent purchase, and 69% prefer to check AI-generated insights with a sales rep.
 
-**Do AI features make buying committees bigger?**
+### Do AI features make buying committees bigger?
+
 Forrester says yes: purchases that include genAI features had buying groups of 14 on average, against seven for purchases without them. More people want a say when AI touches data, security and risk.
 
-**Why do buying committees stall deals?**
+### Why do buying committees stall deals?
+
 Because they disagree. Gartner found 74% of buyer teams showed unhealthy conflict during the decision. Groups that reach consensus are 2.5 times as likely to report a high-quality deal.
 
-**How do you sell to a buying committee?**
+### How do you sell to a buying committee?
+
 Map every role on the opportunity, build content for the group's shared problem rather than one person's, and agree a mutual action plan with a named buyer owner for each step. Treat a deal with one engaged contact as at risk.
+
+On the calendar · **groundcontrol**
+
+- Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
-Run the five-deal role count from step 1 before your next pipeline meeting. For the wider numbers behind it, see our [B2B sales statistics for 2026](https://lowob.com/research/b2b-sales-statistics-2026/), and use [MEDDICC](https://lowob.com/research/what-is-meddicc/) to qualify the deals where the economic buyer is still a blank.
+Run the five-deal role count from step 1 before your next pipeline meeting. For the wider numbers behind it, see the [B2B Sales Statistics for 2027 Planning: Cycle Length, Win Rates, Buying Groups and AI](https://lowob.com/research/b2b-sales-statistics-2026/), and use [MEDDICC](https://lowob.com/research/what-is-meddicc/) to qualify the deals where the economic buyer is still a blank.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Added Forrester 2026 committee size (13 internal, 9 external; 14 vs 7 with genAI features), G2, Gartner 2026, 6sense and TrustRadius data; a section on how AI research changes the committee; an expanded roles table; a worked mapping example; a diagram; and five new FAQ.
-- 2026-11-13: First published.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -216,3 +229,8 @@ Run the five-deal role count from step 1 before your next pipeline meeting. For 
 - [HG Insights: TrustRadius 2026 B2B Buying Disconnect report, July 15, 2026](https://hginsights.com/news/trustradius-2026-b2b-buying-disconnect-report-reveals-ai-has-changed-how-buyers-research-but-not-what-they-trust/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Added Forrester 2026 committee size (13 internal, 9 external; 14 vs 7 with genAI features), G2, Gartner 2026, 6sense and TrustRadius data; a section on how AI research changes the committee; an expanded roles table; a worked mapping example; a diagram; and five new FAQ.
+- Nov 13, 2026: First published.

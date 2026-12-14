@@ -1,53 +1,39 @@
----
-title: Keep Work and Personal AI Apart from Day One
-seoTitle: 'Separate Work and Personal AI: The Personal Firewall'
-slug: personal-os/04-the-firewall
-description: Why your personal assistant and your work assistant must never share accounts, memory or connections, and how to set up the four
-  walls and the crossover rules.
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 4
-part: I · The case
-primary_query: separate work and personal ai
-secondary_queries:
-- using personal ai account for work
-- shadow ai personal accounts
-- work life separation ai
-- can my employer see my chatgpt
-- personal vs work ai account
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/08-permissions-and-scorecard/
-- /research/personal-os/23-guardrails/
-- /research/personal-os/23-guardrails/
-- /research/company-brain/06-owners-and-permissions/
-- /research/company-brain/20-human-gates/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/04-the-firewall-1.svg
----
-
 # Keep work and personal AI apart from day one
 
-<p class="research-dek">Why your own assistant and your company's AI should never share an account, a memory or a device, and how to keep them apart.</p>
+Source: https://lowob.com/research/personal-os/04-the-firewall/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-08
+Function: Strategy
 
-*Chapter 4 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part I: The case*
+> Summary: Why your personal assistant and your work assistant must never share accounts, memory or connections, and how to set up the four walls and the crossover rules.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 4 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part I: The case*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+Why your own assistant and your company's AI should never share an account, a memory or a device, and how to keep them apart.
 
-<div class="ch-open"><p class="ch-open-k">Read this first</p><p class="ch-open-q">Have you ever pasted something from work into your personal ChatGPT, or the other way round?</p><p><strong>In this chapter:</strong> how to keep your work AI and your personal AI apart.</p><p><strong>You'll leave with:</strong> a short check you can run tonight.</p><p class="ch-open-new">New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.</p></div>
+*Updated December 8, 2026 · Next review: June 2027*
 
-**IN SHORT:** Your personal OS and your company's brain must never share an account, a memory, a connection or a device profile. The reason is practical, not abstract. A personal assistant that has read work email holds your employer's data on terms your employer never agreed to. A work assistant that knows about your health, money or family holds your life on terms you never agreed to, in an account you'll lose the day you leave. In 2026 the line blurred badly: one study found work happening on personal AI accounts nearly two-thirds of the time. The fix is four walls (accounts, memory, connections, devices) and a short list of crossover rules for the things that legitimately move between them, like your calendar availability. Build the walls before you connect anything.
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
 
-**Go deeper:** [The Permission Problem: When Commercial Context Leaks](/research/the-permission-problem-when-commercial-context-leaks/) shows how leaks happen at work, and [What Is Shadow AI?](/research/what-is-shadow-ai/) explains why employers care.
+Read this first
+
+Have you ever pasted something from work into your personal ChatGPT, or the other way round?
+
+**In this chapter:** how to keep your work AI and your personal AI apart.
+
+**You'll leave with:** a short check you can run tonight.
+
+New here? You don't need the earlier chapters. A personal OS is a few short notes and files about your life, kept somewhere you own, that any AI assistant can read and follow.
+
+<section id="answer">
+
+**IN SHORT:** Your personal OS and your company's brain must never share an account, a memory, a connection or a device profile. The reason is practical. A personal assistant that has read work email holds your employer's data on terms your employer never agreed to. A work assistant that knows about your health, money or family holds your life on terms you never agreed to, in an account you'll lose the day you leave. In 2026 the line blurred badly: one study found work happening on personal AI accounts nearly two-thirds of the time. The fix is four walls (accounts, memory, connections, devices) and a short list of crossover rules for the things that legitimately move between them, like your calendar availability. Build the walls before you connect anything.
+
+</section>
+
+**Go deeper:** [The Permission Problem: When Commercial Context Leaks](https://lowob.com/research/the-permission-problem-when-commercial-context-leaks/) shows how leaks happen at work, and [What Is Shadow AI?](https://lowob.com/research/what-is-shadow-ai/) explains why employers care.
 
 ## Key facts
 
@@ -58,9 +44,9 @@ chart: /assets/research/personal-os/04-the-firewall-1.svg
 | 38% of US workers had put work information into a personal AI account their employer doesn't control; only 35.8% said their employer has a clear written AI policy | Jul 2026 | [Kolmogorov Law survey, via KEYT](https://keyt.com/stacker-ai/2026/07/30/nearly-2-in-5-us-workers-have-put-company-information-into-personal-ai-accounts-and-most-dont-know-it-can-be-illegal/) |
 | 43% of people using personal AI accounts for work said they wanted to keep that use private from their employer | Jul 2026 | [Zapier survey, via WSB-TV](https://wsbtv.com/news/79-workers-have/YG44FEP3IQ7QZKV6VTUIQY7ZS4) |
 
-![Most activity on personal AI accounts is work: 64.5% of activity on personal accounts is business use; 45.6% of personal AI activity runs on employer plans; 38% of US workers put work information in personal AI accounts.](/assets/research/personal-os/04-the-firewall-1.svg)
+![Most activity on personal AI accounts is work: 64.5% of activity on personal accounts is business use; 45.6% of personal AI activity runs on employer plans; 38% of US workers put work information in personal AI accounts.](https://lowob.com/assets/research/personal-os/04-the-firewall-1.svg)
 
-*Chart: **lowob** RESEARCH. Sources: Harmonic Security, May 2026; Kolmogorov Law, Jul 2026.*
+*Chart: **lowob** RESEARCH. Sources: Harmonic Security, May 2026; Kolmogorov Law, Jul 2026.* [Link to this chart](#figure-1)
 
 ## Why does the firewall come before everything else?
 
@@ -74,9 +60,9 @@ The data says this isn't an edge case. Harmonic Security found employees doing w
 
 ## The four walls
 
-![The four walls between personal and work: accounts, memory, connections, devices.](/assets/research/personal-os/04-the-firewall-2.svg)
+![The four walls between personal and work: accounts, memory, connections, devices.](https://lowob.com/assets/research/personal-os/04-the-firewall-2.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 ### Wall 1: accounts
 
@@ -91,9 +77,9 @@ Separate sign-ins for everything that holds memory or connects to data.
 
 Each assistant should only remember its own side of your life.
 
-- Read the memory in each account ([Chapter 1](/research/personal-os/01-your-life-is-a-fingerprint/) asked you to). Delete anything that belongs on the other side.
+- Read the memory in each account ([Chapter 1](https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/) asked you to). Delete anything that belongs on the other side.
 - Turn off memory in the work assistant for anything personal, or use its temporary or incognito mode for the occasional personal question. Better: don't ask it personal questions.
-- Keep your core files ([Chapter 3](/research/personal-os/03-own-the-core/)) in your personal drive. A work version of your profile, if you want one, is a different, shorter file that says nothing about your private life.
+- Keep your core files ([Chapter 3](https://lowob.com/research/personal-os/03-own-the-core/)) in your personal drive. A work version of your profile, if you want one, is a different, shorter file that says nothing about your private life.
 
 ### Wall 3: connections
 
@@ -101,7 +87,7 @@ Each assistant connects only to its own side.
 
 - The personal assistant connects to personal email, calendar, drive and, if you choose, a read-only money view. Never to work email, Slack, CRM or work drive.
 - The work assistant connects only to what your employer approves. Never to personal email or bank accounts.
-- Check the connected-apps list on both sides now. Remove anything that crosses ([Chapter 8](/research/personal-os/08-permissions-and-scorecard/)).
+- Check the connected-apps list on both sides now. Remove anything that crosses ([Chapter 8](https://lowob.com/research/personal-os/08-permissions-and-scorecard/)).
 
 ### Wall 4: devices and browsers
 
@@ -118,27 +104,27 @@ Some things legitimately need to cross. Write down exactly what, and how.
 | What crosses | Direction | How | Rule |
 |---|---|---|---|
 | Your availability | Personal → work | Free/busy only, from the personal calendar into the work calendar | Show "busy," never the title or details |
-| Work hours | Work → personal | A recurring block on the personal calendar | The personal assistant knows when you're working, not what on |
+| Work hours | Work → personal | A recurring block on the personal calendar | The personal assistant knows when you're working, with no detail on what |
 | Expense receipts | Personal → work | Forward the single receipt to the work expense tool | Never connect the personal bank to work tools |
 | Your work contacts who are also friends | Both | One entry on each side, each with only its own context | No shared contact database |
 | Professional development, job search | Personal only | Personal assistant, personal email | Never on employer systems |
 | Self-employed or founder? Company money | Company only | Company accounts, company tools | Personal and business finances never in one view |
 
-That last row is the one founders and the self-employed get wrong most. If you run a company, its books, clients and team belong in the company's systems, governed the company's way. That's what [**lowob** SYNAPSE](/synapse/) builds for businesses, and why the personal OS is a separate thing. Your personal OS may know that you run a company, and when you're busy with it. It shouldn't hold the company's data.
+That last row is the one founders and the self-employed get wrong most. If you run a company, its books, clients and team belong in the company's systems, governed the company's way. That's what [**lowob** SYNAPSE](https://lowob.com/synapse/) builds for businesses, and why the personal OS is a separate thing. Your personal OS may know that you run a company, and when you're busy with it. It shouldn't hold the company's data.
 
 ## What about founders and the self-employed?
 
 When you are the company, the walls feel artificial. Build them anyway, for three reasons.
 
 1. **Clients and partners will ask.** Security questionnaires now ask where client data goes and which AI tools touch it. "My personal ChatGPT" is not an answer that survives a review.
-2. **The company may outlive your role in it.** Sell it, take on partners or hire a successor, and the company's memory needs to go with the company, not sit in your personal account.
+2. **The company may outlive your role in it.** Sell it, take on partners or hire a successor, and the company's memory needs to go with the company. Your personal account is the wrong home for it.
 3. **Taxes and liability.** Mixed personal and business records make tax season harder and can weaken the separation between you and your company. Talk to your accountant; the firewall makes their job easier.
 
 The setup is the same four walls, with the company as the "work" side: a company domain for business email, company accounts for business AI, company drive for business files.
 
 ## What if my employer doesn't give me an AI assistant?
 
-Then you have three honest options. Ask for one. Use your personal assistant only for work that contains no company, client or colleague information: general research, learning, drafting from scratch. Or don't use AI for that work. What you shouldn't do is paste company data into a personal account and hope. In the 2026 surveys, the most common reason for using personal accounts was simply that people preferred them, and the second was that getting an approved tool was too slow. Both are reasons to ask, not to leak.
+Then you have three honest options. Ask for one. Use your personal assistant only for work that contains no company, client or colleague information: general research, learning, drafting from scratch. Or don't use AI for that work. What you shouldn't do is paste company data into a personal account and hope. In the 2026 surveys, the most common reason for using personal accounts was simply that people preferred them, and the second was that getting an approved tool was too slow. Both are reasons to ask first. Neither justifies a leak.
 
 ## How to tell your firewall is working
 
@@ -179,7 +165,7 @@ Rarely dramatic. Usually one of these:
 | Employee with no approved assistant | Don't use a personal assistant for work content. Use it for your own learning and planning, with no client or company data. |
 | Self-employed or founder | You own both sides, but the wall still matters: client confidentiality, tax records and audits. Separate workspaces, separate stores. |
 | Regulated work (health, finance, law) | Assume no personal tool may touch work data. Check your firm's policy before anything else. |
-| Two jobs or a side business | Three spaces, not two. Each client or employer gets its own. |
+| Two jobs or a side business | Three spaces, kept apart. Each client or employer gets its own. |
 
 ## How long does it take to build the wall?
 
@@ -187,31 +173,45 @@ About an afternoon for most people: create or confirm separate accounts, move an
 
 ## How will you know the wall holds?
 
-![The firewall over 90 days: day 30, separate accounts and stores; day 60, a crossover test with made-up data passes; day 90, the quarterly firewall check is booked and nothing has crossed unapproved.](/assets/research/personal-os/04-the-firewall-3.svg)
+![The firewall over 90 days: day 30, separate accounts and stores; day 60, a crossover test with made-up data passes; day 90, the quarterly firewall check is booked and nothing has crossed unapproved.](https://lowob.com/assets/research/personal-os/04-the-firewall-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 Run the test from the worksheet with made-up data: ask your personal assistant about a fake client, and your work assistant about a fake family appointment. Neither should know.
 
 ## Three ways to build the wall
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The firewall check worksheet, once a quarter | A password manager with separate vaults and a phone work profile ([security picks](/research/lowob-top-picks-2027-security-and-privacy/)) | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch04-ways) sets up the spaces and crossover rules; [**lowob** SYNAPSE](/synapse/) does the company side |
+| What it looks like | The firewall check worksheet, once a quarter | A password manager with separate vaults and a phone work profile ([security picks](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)) | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch04-ways) sets up the spaces and crossover rules; [**lowob** SYNAPSE](https://lowob.com/synapse/) does the company side |
 | Best for | Employees with simple setups | Founders and the self-employed | Anyone handling client or regulated data |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best Password Managers and Data Removal Services for 2027](https://lowob.com/cortex/stack/passwords-and-privacy/)
+- [The Best AI Email and Calendar Apps for 2027](https://lowob.com/cortex/stack/email-and-calendar/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+Maya, a tax partner, writes one rule at the top of her assistant's profile: never accept anything about a client. The firewall is the reason she can use a personal assistant at all.
+
+Read the portrait: [A Personal OS for Lawyers and Accountants: Client Secrets Stay Out](https://lowob.com/research/personal-os-for-lawyers-and-accountants/)
 
 ## More from **lowob** RESEARCH
 
-- [What Is an AI Acceptable Use Policy?](/research/what-is-an-ai-acceptable-use-policy/): what your employer's policy should say.
-- [What Is Permission-Aware Retrieval?](/research/what-is-permission-aware-retrieval/): how company systems decide who sees what.
-- [Owners and Permissions](/research/company-brain/06-owners-and-permissions/): the company side of the wall.
-- [What Is Zero Data Retention?](/research/what-is-zero-data-retention/): what happens to what you type.
+- [What Is an AI Acceptable Use Policy?](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/): what your employer's policy should say.
+- [What Is Permission-Aware Retrieval?](https://lowob.com/research/what-is-permission-aware-retrieval/): how company systems decide who sees what.
+- [Owners and Permissions](https://lowob.com/research/company-brain/06-owners-and-permissions/): the company side of the wall.
+- [What Is Zero Data Retention?](https://lowob.com/research/what-is-zero-data-retention/): what happens to what you type.
 
 ## What the research says, in plain English
 
 Three findings explain why a clear line between work and personal AI is worth the effort.
 
-**1. Work and home are different roles, and switching between them takes effort.** Researchers who study daily life describe work and home as roles we move between many times a day. Every switch has a small cost, and blurred lines make the switching harder. [1]
+**1. Work and home are different roles, and switching between them takes effort.** Researchers who study daily life describe work and home as roles people move between many times a day. Every switch has a small cost, and blurred lines make the switching harder. [1]
 
 *What it means for you:* separate accounts and browser profiles make the switch automatic, so you don't have to think about which assistant you're talking to.
 
@@ -219,17 +219,17 @@ Three findings explain why a clear line between work and personal AI is worth th
 
 *What it means for you:* there's no single right setup. Write down your own crossover rules and stick to them.
 
-**3. Privacy is about information staying where it was shared.** An influential way of thinking about privacy says the problem isn't sharing as such. It's information moving out of the setting it was shared in, like a health detail you told your family ending up in a work tool. [3]
+**3. Privacy is about information staying where it was shared.** An influential way of thinking about privacy says the problem is information moving out of the setting it was shared in, like a health detail you told your family ending up in a work tool. [3]
 
 *What it means for you:* the question for any crossover is simple. Would the person who shared this expect it to end up here?
 
-**What we don't know yet.** This research predates AI assistants that remember. How much personal detail drifts into work tools, and the reverse, is only starting to be measured, mostly by security companies rather than independent researchers.
+**What isn't known yet.** This research predates AI assistants that remember. How much personal detail drifts into work tools, and the reverse, is only starting to be measured, mostly by security companies rather than independent researchers.
 
 ## If you already know this:
 
 The walls are boring and they're the whole game. Separate accounts, separate memories, separate connections, separate browser profiles, and a written list of what crosses (availability as free/busy, receipts one at a time, nothing else). Do it now, while each side is small; separating them later means reading through years of mixed memory.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Move every life-admin account off your work email** this week.
 2. **Read both assistants' memories** and delete anything from the other side.
@@ -242,52 +242,45 @@ The walls are boring and they're the whole game. Separate accounts, separate mem
 
 | Wall | Personal side | Work side | Crossings found | Fixed? |
 |---|---|---|---|---|
-| Accounts | | | | |
-| Memory | | | | |
-| Connections | | | | |
-| Devices and browsers | | | | |
-| Crossover rules written? | | | | |
+| Accounts | |  | |  |
+| Memory | |  | |  |
+| Connections | |  | |  |
+| Devices and browsers | |  | |  |
+| Crossover rules written? | |  | |  |
 
 ## Common questions
 
-**Should I use my personal ChatGPT or Claude for work?**
-Not for anything containing company, client or colleague information, unless your employer explicitly allows it. Use the tool your employer provides, or ask for one.
+**Should I use my personal ChatGPT or Claude for work?** Not for anything containing company, client or colleague information, unless your employer explicitly allows it. Use the tool your employer provides, or ask for one.
 
-**Can my employer see my AI chats?**
-On an employer-provided account, often yes: admins can typically see usage and sometimes content, depending on the plan and settings. Assume they can. Your personal account on your personal email is different, but not if you use it on a work device they monitor.
+**Can my employer see my AI chats?** On an employer-provided account, often yes: admins can typically see usage and sometimes content, depending on the plan and settings. Assume they can. Your personal account on your personal email is different, but not if you use it on a work device they monitor.
 
-**What should never cross from work to personal?**
-Client, customer, colleague and company data of any kind, including documents, emails, numbers and credentials.
+**What should never cross from work to personal?** Client, customer, colleague and company data of any kind, including documents, emails, numbers and credentials.
 
-**What can safely cross?**
-Free/busy availability, a work-hours block, and individual receipts forwarded for expenses. Write the list down and keep it short.
+**What can safely cross?** Free/busy availability, a work-hours block, and individual receipts forwarded for expenses. Write the list down and keep it short.
 
-**I'm self-employed. Do I really need two of everything?**
-Two accounts, yes: one for the business, one for your life. It protects your clients, makes tax time easier, and means the business can be sold or handed over cleanly.
+**I'm self-employed. Do I really need two of everything?** Two accounts, yes: one for the business, one for your life. It protects your clients, makes tax time easier, and means the business can be sold or handed over cleanly.
 
-**Can I use my personal ChatGPT or Claude for work?**
-Only if your employer allows it, and never with confidential or client data. When in doubt, use the work tool or nothing.
+**Can I use my personal ChatGPT or Claude for work?** Only if your employer allows it, and never with confidential or client data. When in doubt, use the work tool or nothing.
 
-**What can cross the wall?**
-Specific facts you approve, one at a time, like "busy 2 to 3 p.m." Never raw records.
+**What can cross the wall?** Specific facts you approve, one at a time, like "busy 2 to 3 p.m." Never raw records.
 
 ## Next move
 
-Run the firewall check above. Then read [Chapter 8: what your assistant can see](/research/personal-os/08-permissions-and-scorecard/) and, when you're ready to act, [Chapter 23: what it may do alone](/research/personal-os/23-guardrails/). For your own life, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch04). For your company's side of the wall, [book **lowob** SYNAPSE](/contact/?offer=synapse&source=pos-ch04); [The Company Brain's chapter on owners and permissions](/research/company-brain/06-owners-and-permissions/) and [its chapter on human gates](/research/company-brain/20-human-gates/) cover the rules there.
+Run the firewall check above. Then read [Chapter 8: what your assistant can see](https://lowob.com/research/personal-os/08-permissions-and-scorecard/) and, when you're ready to act, [Chapter 23: what it may do alone](https://lowob.com/research/personal-os/23-guardrails/). For your own life, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch04). For your company's side of the wall, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=pos-ch04); [The Company Brain's chapter on owners and permissions](https://lowob.com/research/company-brain/06-owners-and-permissions/) and [its chapter on human gates](https://lowob.com/research/company-brain/20-human-gates/) cover the rules there.
 
-*Previous: [Chapter 3: Own the core, rent the parts](/research/personal-os/03-own-the-core/) · Next: [Chapter 5: The life audit](/research/personal-os/05-the-life-audit/)*
+*Previous: [Chapter 3: Own the core, rent the parts](https://lowob.com/research/personal-os/03-own-the-core/) · Next: [Chapter 5: The life audit](https://lowob.com/research/personal-os/05-the-life-audit/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
 
-- **3 Dec 2026:** First published as Chapter 4 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
+- **Dec 3, 2026:** First published as Chapter 4 of The Personal OS.
 
 ## References
 
-1. Ashforth, B. E., Kreiner, G. E., & Fugate, M. (2000). All in a day's work: Boundaries and micro role transitions. *Academy of Management Review, 25*(3), 472–491.
-2. Kossek, E. E., Lautsch, B. A., & Eaton, S. C. (2006). Telecommuting, control, and boundary management: Correlates of policy use and practice, job control, and work–family effectiveness. *Journal of Vocational Behavior, 68*(2), 347–367.
-3. Nissenbaum, H. (2004). Privacy as contextual integrity. *Washington Law Review, 79*(1), 119–157.
+1. Ashforth, B. E., Kreiner, G. E., & Fugate, M. (2000). All in a day's work: Boundaries and micro role transitions. *Academy of Management Review, 25*(3), 472-491.
+2. Kossek, E. E., Lautsch, B. A., & Eaton, S. C. (2006). Telecommuting, control, and boundary management: Correlates of policy use and practice, job control, and work-family effectiveness. *Journal of Vocational Behavior, 68*(2), 347-367.
+3. Nissenbaum, H. (2004). Privacy as contextual integrity. *Washington Law Review, 79*(1), 119-157.
 
 ## Sources
 

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/what-is-a-deal-desk/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-16
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-28
 
 > Summary: A deal desk reviews and approves non-standard deals. The process flow, an approval matrix template you can copy, who sits on it, and how to set one up.
 
@@ -15,12 +15,12 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** Most deals should never touch the deal desk. Write an approval matrix with discount bands, approvers and response times, escalate automatically when an approver goes quiet, and log every exception with its reason. Then review the log each quarter, because a repeated exception is a pricing problem, not a sales one.
+**IN SHORT:** Most deals should never touch the deal desk. Write an approval matrix with discount bands, approvers and response times, escalate automatically when an approver goes quiet, and log every exception with its reason. Then review the log each quarter, because a repeated exception is a pricing problem. Sales isn't the cause.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it is | A function that approves and structures non-standard deals |
 | Usually staffed from | Sales operations, finance and legal |
 | Core document | The approval matrix: request type, approver, response time |
@@ -55,7 +55,7 @@ Because small price leaks are expensive, and slow approvals cost deals.
 
 **Most companies don't capture the price they set.** Simon-Kucher's 2025 Global Pricing Study, covering more than 2,200 business leaders in 28 countries, found companies realize less than half of their intended price increases on average. Discounting at the deal level is one of the places that gap opens.
 
-**Slow approvals hurt too.** In Everstage's 2026 survey of 195 VP-level revenue leaders in North America, 47% said it took three or more days to approve a pricing exception, and 40% still built quotes and set pricing by hand. The survey is vendor-run and self-reported, but it matches what we see: the delay, not the policy, is what sellers complain about.
+**Slow approvals hurt too.** In Everstage's 2026 survey of 195 VP-level revenue leaders in North America, 47% said it took three or more days to approve a pricing exception, and 40% still built quotes and set pricing by hand. The survey is vendor-run and self-reported, but it matches what **lowob** sees: sellers complain about the delay. The policy bothers them less.
 
 **And it's under-invested.** In McKinsey's November 2025 survey of 419 respondents, 62% ranked discount approval and governance a top-three impact opportunity, but only 22% made it a top-three investment priority.
 
@@ -66,7 +66,7 @@ Because small price leaks are expensive, and slow approvals cost deals.
 Every request goes through the same seven steps. The goal is that most stop at step 2.
 
 | Step | What happens | Who | Time limit |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | 1. Request | Seller submits the deal with the ask and the reason (competitor, budget, term, strategic logo) | Seller | n/a |
 | 2. Matrix check | Is the ask within the seller's or manager's authority? If yes, it passes straight through | Deal desk owner or CPQ rules | Minutes |
 | 3. Route | Send to the named approver for that row of the matrix | Deal desk owner | Same day |
@@ -75,14 +75,14 @@ Every request goes through the same seven steps. The goal is that most stop at s
 | 6. Decide and log | Approve, reject or counter; record the discount, terms, reason, approver and expected outcome | Approver, then owner | Same day as decision |
 | 7. Review quarterly | Look for repeated exceptions, approval times and win rates on discounted deals | Owner, finance, sales leader | Quarterly |
 
-Salesforce describes a similar four-stage version: intake, cross-team collaboration, approval and execution, then hand-off and follow-up. Ours splits out the matrix check, the escalation and the log, because those are where most deal desks break.
+Salesforce describes a similar four-stage version: intake, cross-team collaboration, approval and execution, then hand-off and follow-up. The version here splits out the matrix check, the escalation and the log, because those are where most deal desks break.
 
 ## Approval matrix template
 
-The approval matrix is the one document a deal desk can't run without. Copy this, then change the bands to fit your margins. The numbers below are illustrative, not a recommendation for your business.
+The approval matrix is the one document a deal desk can't run without. Copy this, then change the bands to fit your margins. The numbers below are illustrative. Set your own for your business.
 
 | Request | Threshold | Approver | Response time | If silent | What to log |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Discount | Up to 10% off list | Seller, within policy | Immediate | n/a | Discount and reason |
 | Discount | Over 10% to 20% | Sales manager | Same day | Goes to sales leader after 1 business day | Discount, reason, competitor if any |
 | Discount | Over 20%, or any multi-year ramp | Deal desk owner and finance | 1 business day | Goes to CFO or CRO | Discount, term, reason, expected margin |
@@ -95,7 +95,7 @@ Three rules make the matrix work:
 
 1. **Every row has a time limit.** Without one, the deal desk becomes the queue sellers route around.
 2. **Every row has an escalation.** Silence moves the request up a level; it never stalls.
-3. **Most deals pass row one.** If more than about a quarter of deals need approval, your list price or your bands are wrong. That's our rule of thumb, not an industry benchmark.
+3. **Most deals pass row one.** If more than about a quarter of deals need approval, your list price or your bands are wrong. That's a rule of thumb. No industry benchmark sets it.
 
 For the policy side (how to set bands and what to trade for a discount), see [discount governance](https://lowob.com/research/discount-governance/).
 
@@ -106,35 +106,35 @@ A seller asks for 25% off a $120,000 annual deal to beat a competitor. Under the
 - **Without a deal desk:** the manager approves 25% on a Friday to hit the quarter. Revenue: $90,000 a year. Nobody records why.
 - **With a deal desk:** finance counters with 15% off on a two-year term, paid annually upfront. Revenue: $102,000 a year for two years. The exception is logged as "competitive, two-year trade."
 
-The difference is $12,000 a year on one deal. If the log later shows ten of these a quarter against the same competitor, the fix isn't more approvals, it's a packaging or price change for that segment.
+The difference is $12,000 a year on one deal. If the log later shows ten of these a quarter against the same competitor, more approvals won't help. The fix is a packaging or price change for that segment.
 
 ## Who sits on a deal desk, and when do you need one?
 
 The usual members are sales operations, finance and legal. Salesforce adds marketing for some businesses. In practice, the setup depends on size:
 
 | Company size | Typical setup | Owner |
-| --- | --- | --- |
+|---|---|---|
 | Under about 50 people | No formal desk; a written matrix and the founder or CFO as approver | Founder or finance lead |
 | About 50 to 200 | One named owner plus approvers from finance and legal | RevOps or finance lead |
 | About 200 to 500 | Part-time team with a shared queue and CPQ approval rules | Head of deal desk or RevOps |
 | 500+ | Dedicated team, often with deal structuring for large pursuits | Dedicated deal desk lead |
 
-These bands are our guidance, not a standard. The real trigger is pain: approvals that are slow, inconsistent or untracked, or an average discount that keeps creeping up.
+These bands are guidance. No standard sets them. The real trigger is pain: approvals that are slow, inconsistent or untracked, or an average discount that keeps creeping up.
 
 ## What tools support a deal desk?
 
 You can start with a form, a shared inbox and a spreadsheet log. Once volume grows, quoting tools route approvals for you. Based on vendor documentation as of November 2026:
 
 | Tool | What the approvals feature does | Plan needed |
-| --- | --- | --- |
+|---|---|---|
 | HubSpot quote approvals | Standard: triggers on property filters such as discount amount, up to 10 approvers, one or all must approve. Advanced: triggers on amount, discount, SKU, billing frequency, net terms and more, with up to five sequential stages of up to 10 approvers each | Standard on Revenue Hub Professional or Enterprise; advanced on Enterprise only. You can't run both at once |
 | Salesforce Advanced Approvals (CPQ) | Rules with conditions such as a discount over 20%, sent to an approver or group; serial or parallel paths; every triggered rule must approve; a preview flowchart of the chain | Salesforce CPQ or Revenue Cloud |
 
 AI is starting to show up here too. McKinsey's survey found about 15% of respondents use generative AI for discount approval and governance today, expected to reach about 40% within one to three years.
 
-## What we'd do
+## What **lowob** would do
 
-1. **Name one owner this week.** RevOps or finance. One person, not a committee.
+1. **Name one owner this week.** RevOps or finance. One person in charge.
 2. **Copy the matrix above** and change the bands to fit your margins. Get the CFO and sales leader to sign it.
 3. **Set the escalation rule.** Every row gets a time limit and a next approver.
 4. **Start the log.** Discount, terms, reason, approver, outcome. A spreadsheet is fine.
@@ -143,38 +143,45 @@ AI is starting to show up here too. McKinsey's survey found about 15% of respond
 
 ## Common questions
 
-**What is a deal desk?**
+### What is a deal desk?
+
 A team, or in a smaller company one named person, that reviews deals falling outside standard pricing, discount or contract terms. It routes each request to the right approver, keeps the response fast and records every exception.
 
-**What does a deal desk do?**
+### What does a deal desk do?
+
 It takes in non-standard requests, checks them against an approval matrix, routes them to the right approver, structures complex deals such as multi-year ramps, and logs each exception with its reason. Good ones also review the log each quarter to fix pricing.
 
-**Who sits on a deal desk?**
+### Who sits on a deal desk?
+
 Usually people from sales operations, finance and legal, sometimes with marketing or product. At a company under about 200 people, one revenue operations or finance lead often runs it with a few named approvers.
 
-**When does a company need a deal desk?**
+### When does a company need a deal desk?
+
 When non-standard deals are frequent enough that approvals become slow, inconsistent or untracked. A rising average discount, or the same exception being negotiated from scratch every week, is the early warning.
 
-**What is an approval matrix?**
+### What is an approval matrix?
+
 A table that maps each type of request, such as a discount band or a change to payment terms, to the person who must approve it and how fast they must respond. It's the core document of a deal desk.
 
-**How fast should a deal desk respond?**
+### How fast should a deal desk respond?
+
 Same day for routine discounts and one business day for most finance decisions is a sensible default. In Everstage's 2026 survey of 195 revenue leaders, 47% said a pricing exception took three or more days to approve.
 
-**What's the difference between a deal desk and RevOps?**
+### What's the difference between a deal desk and RevOps?
+
 RevOps owns the whole revenue system: data, tools, process and planning. A deal desk is one function inside or next to it, focused on approving and structuring individual non-standard deals.
 
-**Do you need CPQ software to run a deal desk?**
+### Do you need CPQ software to run a deal desk?
+
 No. You can start with a written matrix, a request form and a log. CPQ (configure, price, quote) tools such as Salesforce or HubSpot quote approvals help once volume grows, because they route approvals automatically.
 
 ## Next move
 
 Copy the approval matrix into a doc this week, fill in your own bands and names, and get it signed by finance and the sales leader. Then read [discount governance](https://lowob.com/research/discount-governance/) for setting the bands, and [RevOps vs sales ops](https://lowob.com/research/revops-vs-sales-ops/) for where the deal desk sits.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Added a seven-step process flow with diagram; expanded the approval matrix into a copyable template with escalation and logging columns; added a worked example, a sizing table and a tools table (HubSpot, Salesforce); added McKinsey 2026 and Simon-Kucher 2025 pricing data; expanded FAQ to eight questions.
-- 2026-08-16: First published.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -188,3 +195,8 @@ Copy the approval matrix into a doc this week, fill in your own bands and names,
 - [Salesforce Trailhead: Discover Advanced Approvals](https://trailhead.salesforce.com/content/learn/modules/advanced-approvals-for-admins/discover-advanced-approvals)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 28, 2026: Added a seven-step process flow with diagram; expanded the approval matrix into a copyable template with escalation and logging columns; added a worked example, a sizing table and a tools table (HubSpot, Salesforce); added McKinsey 2026 and Simon-Kucher 2025 pricing data; expanded FAQ to eight questions.
+- Aug 16, 2026: First published.

@@ -1,11 +1,20 @@
 # Where Your Advertising Dollar Goes After You Press Buy
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 23 November 2026 · 8-minute read · Distribution*
+Source: https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-23
+Function: Distribution
 
+> Summary: Trace your programmatic invoice to publisher records. Check what each fee bought and price impressions on those that meet your conditions.
+
+<section id="answer">
+
+**In short:** Follow the advertising dollar from the buyer's invoice to the publisher-side record. Compare what you can reconcile, what the fees paid for and what the inventory (the ad space being sold) delivered. Renew a route on evidence you chose. A clean example the seller picked proves little.
+
+</section>
 
 The invoice adds up until you ask where the last six hundred dollars went. A familiar publisher name on the delivery report can't answer that. Before you renew the route, trace a real sample of spend from your invoice to the publisher's side.
-
-**IN SHORT:** Follow the advertising dollar from the buyer's invoice to the publisher-side record. Compare what you can reconcile, what the fees paid for and what the inventory (the ad space being sold) delivered. Renew a route on evidence you chose. A clean example the seller picked proves little.
 
 **If you already know this:** industry benchmarks now say roughly half of programmatic (ads bought automatically across many sites through software) spend reaches publishers. Use that as context. It makes a poor target. A higher share on poorly measured inventory can be a worse deal than a lower share on inventory you can verify.
 
@@ -18,7 +27,7 @@ The invoice adds up until you ask where the last six hundred dollars went. A fam
 | Advertisers enforcing quality rules converted 56.7% of programmatic spend into impressions that were fraud-free, measurable, viewable and not on made-for-advertising sites | Q4 2025 | [ANA Q4 2025 Programmatic Transparency Benchmark](https://www.ana.net/content/show/id/pr-2026-02-programatic) |
 | The ANA benchmark grew out of its 2023 supply chain study, which found $22 billion of open web ad spending could be better optimized | 2023 | [Fiducia, on the ANA benchmark](https://www.fiducia.eco/post/the-ana-q3-2025-programmatic-transparency-benchmark-reveals-13-6b-in-efficiency-gains-as-programmat) |
 
-![Bar chart: the share of programmatic ad spend reaching publishers rose from about 36% in 2023 to 47.1% in Q3 2025 in the ANA benchmark.](/assets/research/dec26/where-your-advertising-dollar-goes-after-you-press-buy-1.svg)
+![Bar chart: the share of programmatic ad spend reaching publishers rose from about 36% in 2023 to 47.1% in Q3 2025 in the ANA benchmark.](https://lowob.com/assets/research/dec26/where-your-advertising-dollar-goes-after-you-press-buy-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: ANA Programmatic Transparency Benchmark, Q3 2025.* [Link to this chart](#figure-1)
 
@@ -36,7 +45,7 @@ Here's an illustrative month. The invoice says $10,000. The buyer can point to t
 | Evidenced publisher-side proceeds | $7,400 |
 | Unreconciled | $600 |
 
-![Of $10,000 buyer cost, $1,200 is buying, $800 intermediary costs, $7,400 evidenced publisher proceeds and $600 is unreconciled.](/assets/research/dec26/where-your-advertising-dollar-goes-after-you-press-buy-2.svg)
+![Of $10,000 buyer cost, $1,200 is buying, $800 intermediary costs, $7,400 evidenced publisher proceeds and $600 is unreconciled.](https://lowob.com/assets/research/dec26/where-your-advertising-dollar-goes-after-you-press-buy-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-2)
 
@@ -80,22 +89,22 @@ The direct deal wins on evidence, but it may not reach enough of the audience. T
 
 | Field | Route A | Route B |
 |---|---|---|
-| Period and currency | | |
-| Gross buyer cost | | |
-| Buying fee (basis) | | |
-| Intermediary costs (basis) | | |
-| Publisher-side proceeds with evidence | | |
-| Unreconciled amount | | |
-| Impressions billed / measurable / qualifying | | |
-| Cost per thousand qualifying impressions | | |
-| Rebates or volume incentives disclosed? | | |
-| Gap owner and due date | | |
+| Period and currency | |  |
+| Gross buyer cost | |  |
+| Buying fee (basis) | |  |
+| Intermediary costs (basis) | |  |
+| Publisher-side proceeds with evidence | |  |
+| Unreconciled amount | |  |
+| Impressions billed / measurable / qualifying | |  |
+| Cost per thousand qualifying impressions | |  |
+| Rebates or volume incentives disclosed? | |  |
+| Gap owner and due date | |  |
 
 **Rule for the next buy:** an unexplained amount above ______ or measurable coverage below ______ blocks approval.
 
-## What we'd do
+## What **lowob** would do
 
-We'd trace a sample of spend you choose yourself before renewing a route.
+**lowob** would trace a sample of spend you choose yourself before renewing a route.
 
 1. **Line up the contract, invoice and delivery file** for one period.
 2. **Choose the sample yourself,** including a discounted deal, an adjustment and a poor placement.
@@ -127,23 +136,6 @@ Give it an owner and a date, and keep it visible. Small gaps often turn out to b
 
 Often, within limits set by contracts. Ask what fields they can share, and where they can't, ask what independent evidence they can supply instead.
 
-## Related research
-
-- [You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)
-- [Programmatic Supply Paths: What the Agency Owes the Buyer](https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/)
-- [Why the Cheapest Impressions Can Be the Most Expensive](https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/)
-- [A Television Commercial Without a Television Budget](https://lowob.com/research/a-television-commercial-without-a-television-budget/)
-
-## Next move
-
-Ask for a sample the seller didn't select and leave the unexplained difference visible until reconciled.
-
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-061)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
 ## Sources and notes
 
 - [ANA: Q3 2025 Programmatic Transparency Benchmark](https://www.ana.net/content/show/id/pr-2025-11-transparency)
@@ -153,25 +145,22 @@ Starts with a free one-hour consultation.
 - [IAB Tech Lab: CTV programmatic guide](https://iabtechlab.com/standards/advanced-tv/ctv-programmatic-guide/)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Where Your Advertising Dollar Goes After You Press Buy. **lowob** RESEARCH. Published 23 November 2026. https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/
-
-```bibtex
-@online{lowob2026whereyouradvertisingdollargoesafteryoupr,
-  author  = {Wells, Chris},
-  title   = {Where Your Advertising Dollar Goes After You Press Buy},
-  organization = {lowob},
-  date    = {2026-11-23},
-  urldate = {2026-11-23},
-  url     = {https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 23 November 2026: First published.
+- Nov 23, 2026: First published.
+
+## Related research
+
+- [You Are Buying Media and You Do Not Trust the Numbers. You Are Right Not To.](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)
+- [Programmatic Supply Paths: What the Agency Owes the Buyer](https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/)
+- [Why the Cheapest Impressions Can Be the Most Expensive](https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/)
+- [A Television Commercial Without a Television Budget](https://lowob.com/research/a-television-commercial-without-a-television-budget/)
+- [Where to advertise: guides for 100 markets and tasks](https://lowob.com/reach/guides/)
+
+## Next move
+
+Ask for a sample the seller didn't select and leave the unexplained difference visible until reconciled.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-061)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

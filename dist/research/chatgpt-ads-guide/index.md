@@ -1,31 +1,23 @@
----
-title: 'How ChatGPT Ads Work Going Into 2027: Formats, Ads Manager, CPC Costs and Measurement'
-seoTitle: 'ChatGPT Ads for 2027: How They Work, CPC Costs, Targeting'
-slug: chatgpt-ads-guide
-description: ChatGPT ads launched at a $60 CPM in Feb 2026; advertisers now report
-  CPCs of about $3 to $10. Formats, buying, targeting, measurement and real costs.
-pillar: Distribution
-type: explainer
-primary_query: how do chatgpt ads work
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-29'
-nextReview: 2027-02
-related:
-- /research/advertising-2027-ai-answers/
-- /research/how-to-measure-ai-search-visibility/
-- /research/ai-search-citations-2027/
-- /research/what-seo-is-now/
-- /research/what-is-a-geo-lift-test/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # How ChatGPT Ads Work Going Into 2027: Formats, Ads Manager, CPC Costs and Measurement
 
-*Updated 29 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/chatgpt-ads-guide/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-09
+Function: Distribution
+
+> Summary: ChatGPT ads launched at a $60 CPM in Feb 2026; advertisers now report CPCs of about $3 to $10. Formats, buying, targeting, measurement and real costs.
+
+*Updated December 9, 2026 · Next review: February 2027*
+
+<section id="answer">
 
 **IN SHORT:** ChatGPT shows sponsored cards below its answers to logged-in Free and Go users, never inside the answer itself. You buy them in OpenAI's self-serve Ads Manager on cost per thousand impressions (CPM) or cost per click (CPC). The pilot launched at a $60 CPM in February 2026; advertisers now report CPCs from about $3 to over $10, with click-through rates under 1% in the US.
+
+</section>
+
+**What this means for 2027:** Treat ChatGPT ads as a 2027 test with a fixed cap and your own conversion tracking. The CPCs of about $3 to $10 come from advertiser reports, not from OpenAI.
 
 ## Key facts
 
@@ -45,18 +37,18 @@ They are sponsored cards that appear below a relevant ChatGPT conversation. Each
 
 Two things matter for planning:
 
-- **The ad never changes the answer.** It sits under the response. Your brand being recommended inside the answer is a separate, organic problem (see [how to measure AI search visibility](/research/how-to-measure-ai-search-visibility/)).
+- **The ad never changes the answer.** It sits under the response. Your brand being recommended inside the answer is a separate, organic problem (see [how to measure AI search visibility](https://lowob.com/research/how-to-measure-ai-search-visibility/)).
 - **Only part of the audience is reachable.** Ads go to logged-in Free and Go users. Plus, Pro and Business subscribers are excluded ([PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/)). For B2B, that's a real gap: one SEO software team that tested the platform suspected its professional buyers were on paid, ad-free plans ([SE Ranking](https://seranking.com/blog/how-to-advertise-on-chatgpt/)).
 
 ## The 2026 timeline
 
 | Date | What changed | Source |
 |---|---|---|
-| 9 Feb 2026 | US pilot goes live at $60 CPM | [PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/) |
-| 26 Mar 2026 | Pilot passes $100M annualized revenue; Canada, Australia, New Zealand announced | [PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/) |
+| Feb 9, 2026 | US pilot goes live at $60 CPM | [PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/) |
+| Mar 26, 2026 | Pilot passes $100M annualized revenue; Canada, Australia, New Zealand announced | [PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/) |
 | Apr 2026 | CPMs reported as low as $25; minimum spend cut to $50,000 | [Digiday](https://digiday.com/marketing/everything-is-coming-down-chatgpt-ads-are-getting-cheaper) |
-| 5 May 2026 | Ads Manager beta open to all US advertisers, CPC bidding added | [PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/) |
-| Aug 2026 | Brazil and Mexico live; "Maximize results" becomes default bid strategy; 52 countries by 31 Aug | [Search Engine Journal](https://www.searchenginejournal.com/6-months-into-chatgpt-ads-advertisers-still-dont-know-what-good-looks-like/587583/) |
+| May 5, 2026 | Ads Manager beta open to all US advertisers, CPC bidding added | [PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/) |
+| Aug 2026 | Brazil and Mexico live; "Maximize results" becomes default bid strategy; 52 countries by Aug 31 | [Search Engine Journal](https://www.searchenginejournal.com/6-months-into-chatgpt-ads-advertisers-still-dont-know-what-good-looks-like/587583/) |
 
 Since then OpenAI has added conversion-optimized CPC (oCPC) for product feed campaigns, product carousels, and tests of larger image cards ([Search Engine Land](https://www.searchengineland.com/chatgpt-ads-rolls-out-ocpc-campaigns-aam-and-product-carousels-400357), [Search Engine Land](https://searchengineland.com/chatgpt-ads-introduces-new-measurement-tools-and-visual-ad-formats-496998)).
 
@@ -96,8 +88,11 @@ Sources: [Digiday](https://digiday.com/marketing/everything-is-coming-down-chatg
 
 Market matters a lot. Synter reported CPCs of $5.10 in the UK, $10.62 in the US, $17.59 in Australia and $22.89 in New Zealand ([Search Engine Journal](https://www.searchenginejournal.com/6-months-into-chatgpt-ads-advertisers-still-dont-know-what-good-looks-like/587583/)). For context, Gupta Media put LinkedIn CPMs at $39.19 and Google Display at $10.33 ([Digiday](https://digiday.com/marketing/everything-is-coming-down-chatgpt-ads-are-getting-cheaper)), so ChatGPT is priced like LinkedIn, well above display.
 
-![ChatGPT ad click-through rate by market: Brazil 1.91%, Mexico 1.55%, Japan 1.53%, South Korea 1.21%, Canada 0.75%, UK 0.74%, US 0.73%, Australia 0.67%, New Zealand 0.60%.](/assets/research/charts/chatgpt-ads-guide-1.svg)
-*Chart: **lowob** RESEARCH. Source: Graphite "State of ChatGPT Ads", Similarweb panel data to 16 Sep 2026, via [Search Engine Journal](https://www.searchenginejournal.com/chatgpt-ad-ctr-markets-report/591384/).*
+*Chart: **lowob** RESEARCH. Source: Graphite "State of ChatGPT Ads", Similarweb panel data to Sep 16, 2026, via [Search Engine Journal](https://www.searchenginejournal.com/chatgpt-ad-ctr-markets-report/591384/).*
+
+![ChatGPT ad click-through rate by market: Brazil 1.91%, Mexico 1.55%, Japan 1.53%, South Korea 1.21%, Canada 0.75%, UK 0.74%, US 0.73%, Australia 0.67%, New Zealand 0.60%.](https://lowob.com/assets/research/charts/chatgpt-ads-guide-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ## A worked example: what a $10,000 US test buys
 
@@ -108,7 +103,7 @@ This is a **lowob** RESEARCH planning model built from the reported numbers abov
 | Budget | $10,000 | $10,000 |
 | CPC | $3.16 (SE Ranking) | $10.62 (Synter, US) |
 | Clicks | ~3,165 | ~942 |
-| Landing page conversion rate (your own number; we assume 2%) | 2% | 2% |
+| Landing page conversion rate (your own number; 2% assumed here) | 2% | 2% |
 | Leads or sign-ups | ~63 | ~19 |
 | Cost per lead | ~$158 | ~$530 |
 
@@ -126,7 +121,7 @@ The details:
 - **No conversation data.** Reporting covers impressions, clicks, spend, CTR, CPC, CPM and conversions, in aggregate. You can't see the chats behind a click ([PPC Land](https://ppc.land/openai-opens-chatgpt-ads-manager-to-all-us-businesses-with-cpc-bidding/)).
 - **Third-party measurement** now includes Northbeam, DV Rockerbox, INCRMNTAL, Triple Whale, Kochava, Tenjin and Airbridge ([Search Engine Land](https://searchengineland.com/chatgpt-ads-introduces-new-measurement-tools-and-visual-ad-formats-496998), [Search Engine Land](https://www.searchengineland.com/chatgpt-ads-rolls-out-ocpc-campaigns-aam-and-product-carousels-400357)).
 
-Our view: treat platform-reported conversions as directional and run a holdout or [geo lift test](/research/what-is-a-geo-lift-test/) before you scale. Check your privacy notice covers sharing conversion data with OpenAI; this is not legal advice.
+Treat platform-reported conversions as directional and run a holdout or [geo lift test](https://lowob.com/research/what-is-a-geo-lift-test/) before you scale. Check your privacy notice covers sharing conversion data with OpenAI; this is not legal advice.
 
 ## Who should test ChatGPT ads now?
 
@@ -137,45 +132,39 @@ Our view: treat platform-reported conversions as directional and run a holdout o
 | Teams that can send server-side conversions | Teams with no conversion tracking beyond form fills |
 | Markets with lower CPCs (UK, LatAm) | Very small budgets that can't reach statistical signal |
 
-## What we'd do
+## What **lowob** would do
 
 1. **Set up the pixel and Conversions API before the first dollar.** Without a conversion signal the Clicks objective optimizes for curiosity.
 2. **Build three landing pages for three intents.** Your page is part of your targeting.
 3. **Start with CPC at OpenAI's $3 to $5 suggestion** and raise only where conversion data justifies it.
 4. **Cap the test at a fixed budget and two to four weeks.** Judge on cost per lead or sale against your paid search benchmark. Ignore CTR.
-5. **Keep working on organic citations in parallel.** The ad sits below the answer; being in the answer is still the bigger prize (see [AI search citations in 2027](/research/ai-search-citations-2027/)).
+5. **Keep working on organic citations in parallel.** The ad sits below the answer; being in the answer is still the bigger prize (see [AI search citations in 2027](https://lowob.com/research/ai-search-citations-2027/)).
+
+The [ad budget planner](https://lowob.com/reach/planner/) starts from your contribution per order and shows which channels can break even. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
-**How do ChatGPT ads work?**
-ChatGPT shows a sponsored card below a relevant answer to logged-in Free and Go users. Advertisers buy through OpenAI's Ads Manager on CPM or CPC, and a relevance-weighted auction decides which ad shows. The ad does not change the answer.
+**How do ChatGPT ads work?** ChatGPT shows a sponsored card below a relevant answer to logged-in Free and Go users. Advertisers buy through OpenAI's Ads Manager on CPM or CPC, and a relevance-weighted auction decides which ad shows. The ad does not change the answer.
 
-**How much do ChatGPT ads cost?**
-The pilot launched at a $60 CPM in February 2026, and CPMs were reported as low as $25 by April. Advertisers report CPCs from about $3 to over $10 in the US, with OpenAI suggesting a $3 to $5 starting bid.
+**How much do ChatGPT ads cost?** The pilot launched at a $60 CPM in February 2026, and CPMs were reported as low as $25 by April. Advertisers report CPCs from about $3 to over $10 in the US, with OpenAI suggesting a $3 to $5 starting bid.
 
-**Is there a minimum spend for ChatGPT ads?**
-The early pilot required $250,000, cut to $50,000 in April 2026. The self-serve Ads Manager opened to all US advertisers in May 2026; check the current terms in Ads Manager before planning.
+**Is there a minimum spend for ChatGPT ads?** The early pilot required $250,000, cut to $50,000 in April 2026. The self-serve Ads Manager opened to all US advertisers in May 2026; check the current terms in Ads Manager before planning.
 
-**Can I target keywords in ChatGPT ads?**
-No. There are no exact-match keywords. You add context hints at the ad group level and the system also reads your landing page and copy to match ads to conversations.
+**Can I target keywords in ChatGPT ads?** No. There are no exact-match keywords. You add context hints at the ad group level and the system also reads your landing page and copy to match ads to conversations.
 
-**Do Plus and Pro users see ChatGPT ads?**
-No. Ads show to Free and Go users. Plus, Pro and Business subscribers, and users who are or appear to be under 18, are excluded.
+**Do Plus and Pro users see ChatGPT ads?** No. Ads show to Free and Go users. Plus, Pro and Business subscribers, and users who are or appear to be under 18, are excluded.
 
-**What is a good CTR for ChatGPT ads?**
-Panel data from Graphite and Similarweb put US CTR at 0.73% through mid-September 2026, with Brazil at 1.91%. Individual tests report 0.7% to 1.3%. There is no trusted benchmark yet, so compare against your own search campaigns.
+**What is a good CTR for ChatGPT ads?** Panel data from Graphite and Similarweb put US CTR at 0.73% through mid-September 2026, with Brazil at 1.91%. Individual tests report 0.7% to 1.3%. There is no trusted benchmark yet, so compare against your own search campaigns.
 
-**Can I see which conversations triggered my ad?**
-No. Reporting is aggregated: impressions, clicks, spend, CTR, CPC, CPM and conversions. OpenAI does not share individual conversation data with advertisers.
+**Can I see which conversations triggered my ad?** No. Reporting is aggregated: impressions, clicks, spend, CTR, CPC, CPM and conversions. OpenAI does not share individual conversation data with advertisers.
 
 ## Next move
 
 Pick one product or offer, write a landing page that answers the exact question a buyer would type into ChatGPT, and install the OpenAI Pixel on it this week. That page is useful for organic AI answers even if you never run the ad.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **29 Nov 2026:** First published. Timeline, buying, targeting, reported CPC/CPM/CTR data, measurement setup, $10,000 worked example.
-- **Next review, Feb 2027:** re-check minimums, new markets, conversion bidding beyond product feeds, published benchmarks.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -187,3 +176,9 @@ Pick one product or offer, write a landing page that answers the exact question 
 - [OpenAI Help: Conversion measurement](https://help.openai.com/en/articles/20001409-conversion-measurement)
 - [Search Engine Land: ChatGPT Ads rolls out oCPC campaigns, AAM and product carousels](https://www.searchengineland.com/chatgpt-ads-rolls-out-ocpc-campaigns-aam-and-product-carousels-400357)
 - [Search Engine Land: ChatGPT Ads introduces new measurement tools and visual ad formats](https://searchengineland.com/chatgpt-ads-introduces-new-measurement-tools-and-visual-ad-formats-496998)
+
+## Changelog
+
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** re-check minimums, new markets, conversion bidding beyond product feeds, published benchmarks.

@@ -1,14 +1,24 @@
 # What's Exposed and What Holds
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Strategy*
+Source: https://lowob.com/research/renewal-season/04-exposure-map/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Strategy
 
-*[Renewal Season](/research/renewal-season/) · Chapter 4 of 25 · Part I: The crack*
+> Summary: Sort your software budget into high, moderate and low exposure to AI agents and in-house builds. The test, the evidence, and what to do with each pile.
+
+<section id="answer">
+
+**In short:** Software is most exposed when its value is the interface, it's priced only per seat, it holds little data of its own and carries few compliance needs. It holds best when it's a system of record with years of data, compliance built in and agents that depend on its data to work. In 2026, 32% of organizations skipped at least one software purchase to build instead. Sort every contract into high, moderate or low exposure before renewal season starts, and treat each pile differently.
+
+</section>
+
+*[Renewal Season](https://lowob.com/research/renewal-season/) · Chapter 4 of 25 · Part I: The crack*
 
 Mara printed the software budget and used three highlighters. Green for the systems Halden couldn't run a day without. Yellow for the tools people liked but could live without. Pink for anything she suspected a smart engineer could rebuild over a long weekend. By lunch, a third of the page was pink.
 
 *Halden & Co. is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company is cited.*
-
-**IN SHORT:** Software is most exposed when its value is the interface, it's priced only per seat, it holds little data of its own and carries few compliance needs. It holds best when it's a system of record with years of data, compliance built in and agents that depend on its data to work. In 2026, 32% of organizations skipped at least one software purchase to build instead. Sort every contract into high, moderate or low exposure before renewal season starts, and treat each pile differently.
 
 **If you already know this:** the test is in "Run the test on your own stack." The worked example in "The build that looks cheap" is the part most teams get wrong.
 
@@ -21,7 +31,7 @@ Mara printed the software budget and used three highlighters. Green for the syst
 | About two in ten organizations are scaling coding agents, and 31% of large enterprises | 2026 | [McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) |
 | About one in five organizations say AI operating costs, including tokens, constrain their AI use | 2026 | [McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) |
 
-![Bar chart: 32% of organizations overall and 41% in the technology sector decided against buying at least one software product because they could build it with agentic coding tools.](/assets/research/saas/rs-04-1.svg)
+![Bar chart: 32% of organizations overall and 41% in the technology sector decided against buying at least one software product because they could build it with agentic coding tools.](https://lowob.com/assets/research/saas/rs-04-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: McKinsey, The state of AI in 2026; technology-sector figure as reported by Asianet Newsable.* [Link to this chart](#figure-1)
 
@@ -37,13 +47,13 @@ A CFO-focused analysis of the 2026 selloff sorted software into three tiers, and
 
 The McKinsey figure shows buyers already acting on the first tier. Nearly a third have skipped at least one purchase because building was viable ([McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)). That figure counts organizations that skipped *at least one* product, which could be a small internal tool. It doesn't measure how much spending moved.
 
-![Exposure map: lower exposure means keep, moderate means rent, high exposure means replace or build.](/assets/research/saas/rs-04-2.svg)
+![Exposure map: lower exposure means keep, moderate means rent, high exposure means replace or build.](https://lowob.com/assets/research/saas/rs-04-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: tiers from The SaaS CFO (2026); placement by **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 ## Run the test on your own stack
 
-Mara's highlighters map onto the tiers. Here's how Halden's budget sorted, by category.
+Mara's highlighters map onto the tiers. Halden's budget sorted like this, by category.
 
 | Category | Exposure | Why |
 |---|---|---|
@@ -60,7 +70,7 @@ The pattern is consistent: the record holds, the screen on top of it doesn't.
 
 ## The build that looks cheap
 
-Pink rows tempt people to build. Here's a worked example using **lowob** RESEARCH rules of thumb, which first appeared in our [2027 report on AI coding](/research/ai-coding-2027/).
+Pink rows tempt people to build. A worked example follows, using **lowob** RESEARCH rules of thumb, which first appeared in the [2027 report on AI coding](https://lowob.com/research/ai-coding-2027/).
 
 A 200-person company pays $15 per user per month for an internal request tracker: $36,000 a year. An engineer with a coding agent builds a working version in two weeks. The build looks almost free.
 
@@ -68,7 +78,7 @@ Then the company owns hosting, security reviews, access control, bug fixes and e
 
 Building is still the right call for some pink rows: the ones specific to how your company works, used by one team, with no compliance needs. For the rest, the build is most valuable as bargaining power at the renewal table.
 
-![Cumulative cost: subscription $36K, $72K and $108K over three years; building and owning it $38K, $68K and $98K. Worked example.](/assets/research/saas/rs-04-3.svg)
+![Cumulative cost: subscription $36K, $72K and $108K over three years; building and owning it $38K, $68K and $98K. Worked example.](https://lowob.com/assets/research/saas/rs-04-3.svg)
 
 *Chart: **lowob** RESEARCH. Source: lowob RESEARCH rules of thumb rather than survey data.* [Link to this chart](#figure-3)
 
@@ -90,7 +100,7 @@ Building is still the right call for some pink rows: the ones specific to how yo
 
 Of Halden's 61 rows, 14 came out pink. Mara approved builds for four of them, each with an owner and an end date. The other ten went into the renewal calendar as "replace or consolidate." The first green row to be challenged was the CRM, in chapter 5, where the record is safe and the screen on top isn't.
 
-## What we'd do
+## What **lowob** would do
 
 1. Score every contract against the five high-exposure signals; three or more puts it in the high pile.
 2. For each high-exposure tool, write down whether you'd replace it, consolidate it or build it.
@@ -98,7 +108,9 @@ Of Halden's 61 rows, 14 came out pink. Mara approved builds for four of them, ea
 4. For low-exposure systems, negotiate export rights and API access as hard as price.
 5. Revisit the sort every six months; challengers move tools between piles fast.
 
-> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](/contact/?offer=read&source=renewal-ch04) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](https://lowob.com/contact/?offer=read&source=renewal-ch04) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+The [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/) turns your contract list into a keep, rent-short or replace call, with a calendar of notice dates. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -114,10 +126,6 @@ Systems of record with years of data, built-in compliance and audit trails, wher
 
 Often for the first version, rarely over three years. Hosting, security, access control and maintenance usually bring the cost close to the subscription within one to two years.
 
-## Next move
-
-Sort your own stack with the free [2027 stack builder](/synapse/stack/) and the [2027 Stack Audit](/research/the-2027-stack-audit/), or book **lowob** SYNAPSE and we'll run the sort with you. Building a tool that belongs in the rent pile? [Suggest it for review](/contact/?offer=review&source=renewal-ch04).
-
 ## Sources and notes
 
 - [McKinsey: The state of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)
@@ -125,3 +133,15 @@ Sort your own stack with the free [2027 stack builder](/synapse/stack/) and the 
 - [The SaaS CFO: The SaaSpocalypse](https://www.thesaascfo.com/the-saaspocalypse-ai-agents-vibe-coding-and-the-changing-economics-of-saas/)
 - The build example uses **lowob** RESEARCH rules of thumb rather than survey data.
 - Halden & Co. and its people are a composite built for this series. Its numbers are illustrative.
+
+## Changelog
+
+- Dec 9, 2026: First published.
+
+## Next move
+
+Sort your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/) and the [2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/), or book **lowob** SYNAPSE to run the sort together. Building a tool that belongs in the rent pile? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch04).
+
+[2027 stack builder](https://lowob.com/synapse/stack/)
+
+[2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/)

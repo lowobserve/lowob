@@ -4,10 +4,10 @@ Source: https://lowob.com/research/tokenized-fund-distributor-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
-> Summary: A tokenized fund distribution pilot should test the exit, not just the subscription. Four stages, who does which step, and how to price the servicing work.
+> Summary: A tokenized fund distribution pilot should test the exit as well as the subscription. Four stages, who does which step, and how to price the servicing work.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Stages | Onboard, subscribe, redeem, support |
 | Start with | The exit: usable proceeds and a statement |
 | Example effort | 20 min to subscribe, 45 min plus escalation to redeem |
 | Roles to assign | Administrator, transfer agent, custodian, distributor |
 | Strongest evidence | A clean second transaction |
 
-
-![Key facts: Stages: Onboard, subscribe, redeem, support; Start with: The exit: usable proceeds and a statement; Example effort: 20 min to subscribe, 45 min plus escalation to redeem](https://lowob.com/assets/research/batch-3/tokenized-fund-distributor-pilot.svg)
-
 ## How do you pilot distributing a tokenized fund?
 
-We'd start by choosing a customer and walking that customer through the exit. In a fund distribution pilot it's easy to spend the whole review demonstrating subscriptions. The buyer and distributor also need to know what happens when the investor wants their money back and who supports them through the process.
+Start by choosing a customer and walking that customer through the exit. In a fund distribution pilot it's easy to spend the whole review demonstrating subscriptions. The buyer and distributor also need to know what happens when the investor wants their money back and who supports them through the process.
 
 Suppose a distributor serves a small group of eligible corporate treasury customers. Have the product and compliance teams confirm who may participate, which share class they can access, and which methods are available to subscribe or redeem. Run the test through the actual parties and terms for that product. Keep the team's hypothetical figures and terms out of any customer-facing material.
 
@@ -47,11 +44,11 @@ Then price the work the distributor is taking on. If the first subscription need
 
 ## What to check before you commit
 
-**Price the second operating pass.** Tokenization can change some steps in a product workflow while leaving others with an administrator, transfer agent, custodian or distributor. We'd assign each step before the pilot. For illustration, if a subscription takes 20 minutes of onboarding time and a redemption takes 45 minutes plus a support escalation, the economics should include the latter even if customers typically enter first. Identify which work is expected per customer and which can be shared across the cohort.
+**Price the second operating pass.** Tokenization can change some steps in a product workflow while leaving others with an administrator, transfer agent, custodian or distributor. Assign each step before the pilot. For illustration, if a subscription takes 20 minutes of onboarding time and a redemption takes 45 minutes plus a support escalation, the economics should include the latter even if customers typically enter first. Identify which work is expected per customer and which can be shared across the cohort.
 
 Agree with the product and compliance owners on what the pilot may demonstrate. Check whether the investor actually has an option when a particular route is unavailable, then document the outcome on the same day as the exception. A clean second transaction is stronger evidence of repeatability than another slide showing the first subscription. The Bank for International Settlements (BIS) annual report provides market context, while the product terms control what an operator should promise.
 
-## What we'd do
+## What **lowob** would do
 
 1. Have product and compliance confirm eligible customers, share class and available routes.
 2. Assign each step to a party: administrator, transfer agent, custodian or distributor.
@@ -61,16 +58,20 @@ Agree with the product and compliance owners on what the pilot may demonstrate. 
 
 ## Common questions
 
-**What is a tokenized money market fund?**
+### What is a tokenized money market fund?
+
 A fund whose shares are represented as tokens on a blockchain, often alongside conventional share classes.
 
-**What should a distributor test first?**
+### What should a distributor test first?
+
 Redemption. Customers need to know how they get usable cash back and who helps when it goes wrong.
 
-**Who handles operations in a tokenized fund?**
+### Who handles operations in a tokenized fund?
+
 It varies. Tokenization changes some steps but others stay with the administrator, transfer agent or custodian. Map them before the pilot.
 
-**Can pilot figures go in marketing?**
+### Can pilot figures go in marketing?
+
 Not hypothetical ones. Keep test terms out of customer-facing material until approved.
 
 ## Next move
@@ -79,8 +80,18 @@ Draw the redemption path for one eligible customer, with a named party on every 
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

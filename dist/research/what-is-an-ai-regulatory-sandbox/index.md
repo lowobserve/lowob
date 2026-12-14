@@ -4,10 +4,10 @@ Source: https://lowob.com/research/what-is-an-ai-regulatory-sandbox/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-13
 Function: Strategy
-Research checked: 2026-11-28
 
-> Summary: An AI regulatory sandbox lets you test an AI product under a regulator's supervision. EU, UK, US state and Singapore programs compared, how to apply, what you get.
+> Summary: An AI regulatory sandbox lets you test an AI product under a regulator's supervision. EU, UK, US state and Singapore programs compared, and how to apply.
 
 <section id="answer">
 
@@ -20,16 +20,20 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | EU requirement | At least one AI sandbox per member state, operational by August 2, 2027 (AI Act Article 57) |
 | Deadline change | Moved from August 2, 2026 by the Digital Omnibus on AI, in force July 27, 2026 |
 | EU operating rules | Implementing Regulation (EU) 2026/2487, dated November 10, 2026 |
 | EU decision time | Within 3 months of a complete application |
 | EU cost | Core services free for SMEs, start-ups and public bodies |
 | EU exit report | No later than 45 working days after you finish |
-| UK FCA Supercharged Sandbox | Cohort 2: 21 organizations from 199 applications, July 13 to December 31, 2026; no third cohort announced as of November 28, 2026 |
+| UK FCA Supercharged Sandbox | Cohort 2: 21 organizations from 199 applications, July 13 to December 31, 2026; no third cohort announced as of December 13, 2026 |
 | Texas | Up to 36 months of testing; law effective January 1, 2026 |
 | Utah | Office of AI Policy launched July 8, 2024; offers regulatory mitigation agreements |
+
+![Key numbers: At least one AI sandbox per member state, operational by August 2, 2027 (AI Act Article 57); Moved from August 2, 2026 by the Digital Omnibus on AI, in force July 27, 2026; Implementing Regulation (EU) 2026/2487, dated November 10, 2026; Within 3 months of a complete application](https://lowob.com/assets/research/visuals/what-is-an-ai-regulatory-sandbox-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## How does an AI regulatory sandbox work?
 
@@ -43,20 +47,20 @@ Three things make a sandbox different from just asking a lawyer:
 2. **Some rules can bend, within limits.** The FCA can waive or modify rules that are unduly hard to meet during a test, but it can't waive national or international law. Texas can waive certain state laws for participants during the test.
 3. **The test is bounded.** Limited time, limited users, agreed safeguards. If risks get out of hand, the regulator can suspend you.
 
-**If you already know this:** the EU exit report is not a declaration of conformity or a market approval. Under Implementing Regulation 2026/2487, market surveillance authorities and notified bodies must recognize it and take it into account. That makes it useful evidence in a later conformity assessment, not a shortcut past one.
+**If you already know this:** the EU exit report is not a declaration of conformity or a market approval. Under Implementing Regulation 2026/2487, market surveillance authorities and notified bodies must recognize it and take it into account. That makes it useful evidence in a later conformity assessment. The assessment still has to happen.
 
 ## Where can you join an AI sandbox? Sandboxes by country
 
 Availability changes fast, so check each program's page before you plan around it. This table reflects what each official source said in November 2026.
 
 | Jurisdiction | Program | Who runs it | Who it's for | What you get | Status |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | EU (each member state) | National AI regulatory sandbox under AI Act Article 57 | National competent authority | Providers of AI systems not yet on the market, being substantially modified, or newly high-risk | Guidance, sandbox plan, exit report, protection from AI Act fines if you follow the plan in good faith | Required by August 2, 2027 |
 | EU-wide | EU-level AI sandbox | The AI Office | Systems under AI Office supervision (Article 75(1)); priority for SMEs, start-ups and small mid-caps | Same framework at EU level | Allowed under the Digital Omnibus |
 | Spain | National AI sandbox | Spanish AI authority (AESIA) | High-risk AI systems | Supervised testing | Running since 2025; hosted 12 high-risk systems, per the European Parliament's research service |
 | UK | FCA Regulatory Sandbox | Financial Conduct Authority | Authorized and unauthorized firms, plus tech firms serving UK financial services | Restricted authorization, individual guidance, waivers, no enforcement action letters | Open year-round |
-| UK | FCA Supercharged Sandbox | FCA with technology partners | Firms building AI for UK financial services; no FCA authorization needed | GPU compute, tooling, synthetic data, expert support, showcase | Cohort-based; Cohort 2 access ends December 31, 2026; no Cohort 3 window announced as of November 28, 2026 |
-| UK | FCA AI Live Testing | FCA with technical partner Advai | Firms ready to deploy AI in UK financial markets | Tailored support on governance, risk management and monitoring | Second cohort closed March 24, 2026 and began testing from late April; no later cohort announced |
+| UK | FCA Supercharged Sandbox | FCA with technology partners | Firms building AI for UK financial services; no FCA authorization needed | GPU compute, tooling, synthetic data, expert support, showcase | Cohort-based; Cohort 2 access ends December 31, 2026; no Cohort 3 window announced as of December 13, 2026 |
+| UK | FCA AI Live Testing | FCA with technical partner Advai | Firms ready to deploy AI in UK financial markets | Tailored support on governance, risk management and monitoring | Second cohort closed March 24, 2026, tests through the end of 2026; no later cohort announced |
 | Texas, US | AI regulatory sandbox program | Department of Information Resources | Companies testing AI systems in Texas | Up to 36 months; no attorney general charges or agency penalties for waived laws during the test | Law effective January 1, 2026 |
 | Utah, US | Regulatory mitigation agreements | Office of Artificial Intelligence Policy | Companies using AI in Utah | Temporary, negotiated regulatory mitigation, with limits and safeguards | Active; agreements listed publicly |
 | Singapore | Global AI Assurance Sandbox | IMDA and the AI Verify Foundation | Deployers of generative and agentic AI apps, and testing firms | Third-party technical testing, a published case study within 3 months, some funding | Ongoing, built on a 2025 pilot |
@@ -94,14 +98,14 @@ You apply with a written proposal, and the regulator picks the ones it can learn
 - [ ] Evidence the product is ready enough to test (a demo, a pilot, a model card)
 - [ ] For EU programs outside the EU: a named EU-based authorized representative
 
-**Timelines.** In the EU, you hear back within three months of a complete application, and you can appeal a rejection. After selection, you agree the sandbox plan; duration is set in proportion to the project, and extensions need to be requested at least 30 calendar days before the planned end. FCA Supercharged Sandbox Cohort 2 opened applications on May 5, 2026, closed them June 1, told applicants June 26 and launched July 13. Plan on a quarter from first draft to first test, and watch the FCA page for the next window: none was open on November 28, 2026.
+**Timelines.** In the EU, you hear back within three months of a complete application, and you can appeal a rejection. After selection, you agree the sandbox plan; duration is set in proportion to the project, and extensions need to be requested at least 30 calendar days before the planned end. FCA Supercharged Sandbox Cohort 2 opened applications on May 5, 2026, closed them June 1, told applicants June 26 and launched July 13. Plan on a quarter from first draft to first test, and watch the FCA page for the next window: none was open on December 13, 2026.
 
 ## What do you actually get, and what don't you get?
 
 You get regulatory certainty about one product, in writing. You don't get a pass.
 
 | You get | You don't get |
-| --- | --- |
+|---|---|
 | The regulator's reading of the rules for your product | Approval to market the product |
 | EU: no AI Act administrative fines if you follow the plan and guidance in good faith | Immunity from claims by people your product harms |
 | FCA: possible waivers and no enforcement action letters for the test | Waivers of national or international law |
@@ -138,12 +142,12 @@ Who should apply:
 Who shouldn't:
 
 - Products outside any regulated category
-- Teams that need to ship in weeks, not quarters
+- Teams that need to ship in weeks
 - Companies unwilling to show the regulator their model, data and failure cases
 
 One more angle: sandbox participation is a credible signal in sales and fundraising, but only after you're in and only if you describe it accurately. "Selected for the FCA Supercharged Sandbox" is a fact. "FCA-approved" is not, and saying it can cause you real trouble.
 
-## What we'd do
+## What **lowob** would do
 
 1. **This week, write the one-sentence regulatory question** your product can't answer without a regulator. If you can't write it, you don't need a sandbox.
 2. **Map your markets to programs** using the table above, and open each program's page to check the current window.
@@ -154,37 +158,52 @@ One more angle: sandbox participation is a credible signal in sales and fundrais
 
 ## Common questions
 
-**What is an AI regulatory sandbox?**
+### What is an AI regulatory sandbox?
+
 A program where a regulator supervises you while you test an AI product, for a limited time, under an agreed plan. You get guidance and sometimes relief from specific rules. You don't get a license to break the law or a shield from customer claims.
 
-**Does the EU AI Act require sandboxes?**
+### Does the EU AI Act require sandboxes?
+
 Yes. Article 57 requires every member state to have at least one AI regulatory sandbox. The Digital Omnibus moved the deadline to August 2, 2027, and lets the AI Office run an EU-level sandbox too.
 
-**Is an EU AI sandbox free?**
+### Is an EU AI sandbox free?
+
 Core regulatory services are free for SMEs, start-ups and public bodies under Implementing Regulation (EU) 2026/2487. Other participants may pay cost-based fees, and providers based outside the EU pay a participation fee and need an EU representative.
 
-**Does a sandbox protect me from fines?**
+### Does a sandbox protect me from fines?
+
 Partly. In the EU, if you follow the sandbox plan and act on guidance in good faith, you won't face administrative fines under the AI Act. You stay liable for damage to third parties. The FCA's no enforcement action letters likewise don't limit your liability to consumers.
 
-**What is the FCA sandbox for AI?**
+### What is the FCA sandbox for AI?
+
 The FCA runs three relevant programs: the Regulatory Sandbox for testing with real consumers, the Supercharged Sandbox for experimenting with compute and data, and AI Live Testing for firms ready to deploy AI in UK financial markets.
 
-**Does the US have AI regulatory sandboxes?**
+### Does the US have AI regulatory sandboxes?
+
 Not federally, but some states do. Texas runs a sandbox with up to 36 months of testing under its 2025 AI law, and Utah's Office of AI Policy signs regulatory mitigation agreements with individual companies.
 
-**Is a sandbox worth it for a start-up?**
-Only if you're in a regulated category and a specific rule is blocking you. Entry takes months, you share a lot of information with the regulator, and the output is guidance, not approval. If nothing regulatory is in your way, ship normally.
+### Is a sandbox worth it for a start-up?
 
-**How long does it take to get into an EU AI sandbox?**
+Only if you're in a regulated category and a specific rule is blocking you. Entry takes months, you share a lot of information with the regulator, and the output is guidance. Approval is a separate step. If nothing regulatory is in your way, ship normally.
+
+### How long does it take to get into an EU AI sandbox?
+
 Under Implementing Regulation (EU) 2026/2487, the authority must tell you its decision no later than three months after a complete application. After that you agree a sandbox plan, and the exit report comes no later than 45 working days after you finish.
+
+On the calendar · **groundcontrol**
+
+- Dec 2, 2026 [EU AI Act: new prohibitions and synthetic-content marking apply](https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article) Rule
+- Jan 1, 2027 [Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec) Rule
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
-Write your one-sentence regulatory question today. If you're in UK financial services, read our breakdown of the [FCA's approach to agentic AI](https://lowob.com/news/fca-agentic-ai-approach/) first; if the question is really about investor confidence, start with [raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/).
+Write your one-sentence regulatory question today. If you're in UK financial services, read the breakdown of the [FCA's approach to agentic AI](https://lowob.com/news/fca-agentic-ai-approach/) first; if the question is really about investor confidence, start with [raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: checked the EU implementing regulation's text and corrected the exit report timing to "no later than 45 working days"; clarified that authorities may publish non-confidential findings without your agreement; noted that no new FCA Supercharged Sandbox or AI Live Testing cohort was open or announced as of November 28, 2026; added an eighth FAQ on EU timelines; added visual direction.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -203,3 +222,7 @@ Write your one-sentence regulatory question today. If you're in UK financial ser
 - [AI Verify Foundation: Global AI Assurance Sandbox](https://aiverifyfoundation.sg/ai-assurance/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

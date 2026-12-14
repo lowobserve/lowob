@@ -4,10 +4,9 @@ Source: https://lowob.com/research/b2b-referral-program-examples/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Distribution
 
-> Summary: Six B2B companies publish referral terms that can be read: Mercury, Ramp, BILL, Xero, Intuit's professional tax products and BambooHR. As read on December 13, 2026, flat referrer rewards run from $100 at BambooHR to $500 at Intuit, Mercury pays $250 to each side, BILL's terms page states $75 to $600 by credit line, and Xero pays 30% of the referee's subscription for up to 12 months. Most pay only after the referred customer pays or uses the account, stated waits run from about a day to about seven weeks, and the fraud rules worth copying are self-referral bans, new-customer lookbacks, channel exclusions, clawbacks and caps.
+> Summary: Six B2B referral programs with published terms: flat rewards of $100 to $500, Xero's 30% for 12 months, what triggers payout, how fast it pays, the fraud rules.
 
 <section id="answer">
 
@@ -15,7 +14,7 @@ Function: Distribution
 
 </section>
 
-**IN SHORT:** A B2B referral program is a written offer to reward someone, usually a customer or an adviser, for introducing a new customer. The reward amount is the part people compare, and it's the least interesting part of the terms. What separates a program that works from one that pays for fake sign-ups is the trigger (the event that makes a referral count), the wait before payment and the fraud rules. This page collects those terms from six published programs. For how to run a referral partner program day to day without paying for deals you already had, start with [referral partners without leakage](/research/referral-partners-without-leakage/), which this page supports.
+**IN SHORT:** A B2B referral program is a written offer to reward someone, usually a customer or an adviser, for introducing a new customer. The reward amount is the part people compare, and it's the least interesting part of the terms. What separates a program that works from one that pays for fake sign-ups is the trigger (the event that makes a referral count), the wait before payment and the fraud rules. This page collects those terms from six published programs. For how to run a referral partner program day to day without paying for deals you already had, start with [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/), which this page supports.
 
 ## Key facts
 
@@ -38,14 +37,15 @@ BambooHR caps at $100. Mercury pays $250. Intuit pays $250 or $500 depending on 
 
 Two terms are worth defining here. The **referrer** (Intuit says advocate) is the person or firm making the introduction. The **referee** (Intuit says friend) is the business being introduced. Some programs reward only the referrer, and some reward both.
 
-![Outside BILL, published referrer rewards run from $100 to $500. Bar chart of the one-time reward to the referrer: Intuit $500 or $250, Mercury $250, BambooHR $100; BILL's stated $75 to $600 by credit line and $100 AP/AR in gray.](/assets/research/batch-d/b2b-referral-program-examples-1.svg)
-*Chart: **lowob** RESEARCH. Source: BILL referral terms (page shows placeholder text), Intuit, Mercury and BambooHR program pages, read October 13 to December 13, 2026*
+![Outside BILL, published referrer rewards run from $100 to $500. Bar chart of the one-time reward to the referrer: Intuit $500 or $250, Mercury $250, BambooHR $100; BILL's stated $75 to $600 by credit line and $100 AP/AR in gray.](https://lowob.com/assets/research/batch-d/b2b-referral-program-examples-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: BILL referral terms (page shows placeholder text), Intuit, Mercury and BambooHR program pages, read October 13 to December 13, 2026* [Link to this chart](#figure-1)
 
 Xero is the outlier. Its FAQ says the referrer earns 30% of the referee's net subscription every month for up to 12 months, or until the referee stops paying, with a maximum of 25 referred subscribers per referrer.
 
 **Worked example (illustrative).** A referee on a $50 a month Xero plan who stays 12 months earns the referrer 0.30 × $50 × 12 = $180. At that plan price, the 25-referee cap limits one referrer to 25 × $180 = $4,500. The $50 plan price is an assumption for the arithmetic, and real plan prices vary.
 
-That structure puts Xero closer to an affiliate commission than to a thank-you, which is the line drawn in [affiliate vs referral vs partner programs](/research/affiliate-vs-partner-vs-referral/); published affiliate rates are compared in [affiliate commission rates in 2027](/research/affiliate-commission-rates/). The cap is the main difference. Past 25 referees, the FAQ leaves no room to keep earning.
+That structure puts Xero closer to an affiliate commission than to a thank-you, which is the line drawn in [affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/); published affiliate rates are compared in [affiliate commission rates in 2027](https://lowob.com/research/affiliate-commission-rates/). The cap is the main difference. Past 25 referees, the FAQ leaves no room to keep earning.
 
 ## Which B2B companies publish their referral rewards?
 
@@ -62,7 +62,7 @@ Six companies' terms were read for this page. Four publish a dollar amount for e
 | Xero | Customers | 30% of subscription, up to 12 months, up to 25 referees | An in-market promotion | Cash via Impact |
 | Ramp | Accounting firms; customers | Not published | Not published | ACH; virtual card |
 
-**How the picks are made.** These are B2B programs whose terms could be read in full on December 13, 2026, or from a dated stored copy, and that aren't already covered on other **lowob** pages. Google Workspace, Dropbox, Pipedrive and Wise rewards and Shopify's $2,500 partner referral are in [affiliate vs referral vs partner programs](/research/affiliate-vs-partner-vs-referral/), and Shopify's no-prior-contact rule is in [partner program: types, tiers and how to start one](/research/what-is-a-partner-program/). Gusto's referral terms returned a site error on two URLs, and Rippling's appear to run on a third-party platform page that wasn't read, so neither is included.
+**How the picks are made.** These are B2B programs whose terms could be read in full on December 13, 2026, or from a dated stored copy, and that aren't already covered on other **lowob** pages. Google Workspace, Dropbox, Pipedrive and Wise rewards and Shopify's $2,500 partner referral are in [affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/), and Shopify's no-prior-contact rule is in [partner program: types, tiers and how to start one](https://lowob.com/research/what-is-a-partner-program/). Gusto's referral terms returned a site error on two URLs, and Rippling's appear to run on a third-party platform page that wasn't read, so neither is included.
 
 Two caveats travel with this table. BILL's terms page shows "Lorem ipsum" placeholder text and carries no date, so it may be a draft, and every BILL figure here is what the page states on December 13, 2026. BambooHR's terms were read from its UK-path legal page, which says it applies to adults resident in the US or Canada; the US page wasn't compared.
 
@@ -78,7 +78,7 @@ All four types appear, and the choice says something about who the program is fo
 
 **Virtual cards** are Ramp's customer reward, with the amount shown only in the app.
 
-The platform choice matters to the person being paid. A partner platform such as PartnerStack or Impact means the referrer signs up for an account, uploads tax details and withdraws from there. For an accountant referring two clients a year, that's friction. For a firm referring twenty, it's a statement they can reconcile. The platforms themselves are compared in [partner platforms compared](/research/partner-ecosystem-platforms/), and the tools that sit around them are in the [partner referral onboarding stack](/reach/guides/partner-referral-onboarding-stack/).
+The platform choice matters to the person being paid. A partner platform such as PartnerStack or Impact means the referrer signs up for an account, uploads tax details and withdraws from there. For an accountant referring two clients a year, that's friction. For a firm referring twenty, it's a statement they can reconcile. The platforms themselves are compared in [partner platforms compared](https://lowob.com/research/partner-ecosystem-platforms/), and the tools that sit around them are in the [partner referral onboarding stack](https://lowob.com/reach/guides/partner-referral-onboarding-stack/).
 
 ## What has to happen before a referral pays out?
 
@@ -86,8 +86,9 @@ In all six programs, the full reward needs the referred business to pay for or u
 
 The **payout trigger** is the event in the terms that turns an introduction into a paid referral. Read it before the amount, because it decides how many referrals ever pay.
 
-![Mercury and Ramp pay only after the account is used. Three groups of payout triggers: BambooHR pays $25 at a demo; BILL AP/AR, Xero, BambooHR and Intuit pay on a paid plan; Mercury, Ramp and BILL Spend & Expense need account use.](/assets/research/batch-d/b2b-referral-program-examples-2.svg)
-*Chart: **lowob** RESEARCH. Source: Mercury, Ramp, BILL, Xero, BambooHR and Intuit program terms, read October 13 to December 13, 2026*
+![Mercury and Ramp pay only after the account is used. Three groups of payout triggers: BambooHR pays $25 at a demo; BILL AP/AR, Xero, BambooHR and Intuit pay on a paid plan; Mercury, Ramp and BILL Spend & Expense need account use.](https://lowob.com/assets/research/batch-d/b2b-referral-program-examples-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Mercury, Ramp, BILL, Xero, BambooHR and Intuit program terms, read October 13 to December 13, 2026* [Link to this chart](#figure-2)
 
 | Program | Trigger | Window |
 |---|---|---|
@@ -111,8 +112,9 @@ BILL's sliding scale is a trigger and an amount at once.
 
 The stated waits run from about a day at Mercury to about seven weeks at Ramp, and two of the six programs don't publish a timeline at all.
 
-![Stated payout waits run from about a day to about seven weeks. Range chart in weeks after the trigger: Mercury support article about 1 to 11 days, Intuit up to 4 weeks, Mercury agreement up to 5 weeks, Ramp partner up to about 7 weeks.](/assets/research/batch-d/b2b-referral-program-examples-3.svg)
-*Chart: **lowob** RESEARCH. Source: Mercury support article and Customer Referral Agreement, Ramp support, Intuit; **lowob** reading of the published wording*
+![Stated payout waits run from about a day to about seven weeks. Range chart in weeks after the trigger: Mercury support article about 1 to 11 days, Intuit up to 4 weeks, Mercury agreement up to 5 weeks, Ramp partner up to about 7 weeks.](https://lowob.com/assets/research/batch-d/b2b-referral-program-examples-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Mercury support article and Customer Referral Agreement, Ramp support, Intuit; **lowob** reading of the published wording* [Link to this chart](#figure-3)
 
 | Program | Timing as published | Source |
 |---|---|---|
@@ -141,7 +143,7 @@ Mercury publishes two separate agreements. The [Customer Referral Agreement](htt
 
 Ramp splits the same way. Its [partner referrals article](https://support.ramp.com/hc/en-us/articles/16222043391379) is written for accounting firms: when a referred client qualifies, both the client and the partner firm earn a reward, paid by ACH, with tiers shown in Ramp's Advisor Console. Its [customer referrals article](https://support.ramp.com/hc/en-us/articles/47146617227795-Customer-referrals) pays customers by virtual card, with the amount shown in the app.
 
-The pattern in both is that customer rewards are public and fixed, while partner fees are private, set in a portal or console. That's a sensible split. A customer needs to see the offer to act on it. A partner firm is one relationship, and Ramp shows its partner tiers only inside the Advisor Console. If your buyers are referred mostly by advisers, the partner terms matter more than the customer reward, and the [what is a partner program](/research/what-is-a-partner-program/) page covers how to write them. Intuit's program sits between the two: it's accountant to accountant, run like a customer program with public gift card amounts.
+The pattern in both is that customer rewards are public and fixed, while partner fees are private, set in a portal or console. That's a sensible split. A customer needs to see the offer to act on it. A partner firm is one relationship, and Ramp shows its partner tiers only inside the Advisor Console. If your buyers are referred mostly by advisers, the partner terms matter more than the customer reward, and the [what is a partner program](https://lowob.com/research/what-is-a-partner-program/) page covers how to write them. Intuit's program sits between the two: it's accountant to accountant, run like a customer program with public gift card amounts.
 
 ## What fraud and promotion rules do programs publish?
 
@@ -166,9 +168,9 @@ Five of the six programs publish at least one rule against gaming (Ramp's articl
 
 A **clawback** is the vendor's right to take back a reward already paid, usually when a referral turns out to be fake or is closed quickly. A **lookback** is the period the vendor checks for a prior relationship before treating a customer as new: 12 months at BILL, and up to three years for negatively closed accounts at Mercury.
 
-BILL's channel exclusion deserves the most attention from anyone running partners alongside a customer program. It stops the same customer from being paid out twice, once to a customer referrer and once to a partner or a salesperson. That's the duplicate-claim leak described in [referral partners without leakage](/research/referral-partners-without-leakage/), and the registration rules in [what is deal registration](/research/what-is-deal-registration/) are the partner-side version of the same control.
+BILL's channel exclusion deserves the most attention from anyone running partners alongside a customer program. It stops the same customer from being paid out twice, once to a customer referrer and once to a partner or a salesperson. That's the duplicate-claim leak described in [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/), and the registration rules in [what is deal registration](https://lowob.com/research/what-is-deal-registration/) are the partner-side version of the same control.
 
-Intuit is the only program in this sample that writes a disclosure rule into its terms. The [disclosure section of affiliate vs referral vs partner programs](/research/affiliate-vs-partner-vs-referral/#what-disclosure-rules-apply-to-paid-recommendations) covers what US and UK regulators publish on labeling paid recommendations.
+Intuit is the only program in this sample that writes a disclosure rule into its terms. The [disclosure section of affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/#what-disclosure-rules-apply-to-paid-recommendations) covers what US and UK regulators publish on labeling paid recommendations.
 
 ## What tax paperwork do referral rewards trigger?
 
@@ -210,51 +212,52 @@ Two things in this list are not for everyone. A revenue share such as Xero's sui
 ## Common questions
 
 ### What is a referral partner program?
+
 A program that pays a firm or person, often an accountant, adviser or consultant, for introducing clients to a vendor. Mercury and Ramp run referral partner programs separate from their customer referral offers, with fees set privately in a partner portal or console.
 
 ### What are some B2B referral program examples?
+
 Mercury pays $250 to each side, Intuit pays tax professionals $250 or $500 in gift cards, BambooHR pays up to $100, BILL's page states $75 to $600, and Xero pays 30% of the subscription for up to 12 months. Terms read December 13, 2026.
 
 ### How much should a B2B referral program pay?
+
 No published benchmark sets a right amount. Outside BILL, the flat rewards in this sample run from $100 to $500 per referral (BILL's terms page states $75 to $600), and the amount should follow from what a new customer is worth to you.
 
 ### What is the difference between a partner referral program and a customer referral program?
+
 A customer program rewards one-off introductions from existing customers with a public, fixed reward. A partner program pays firms that refer repeatedly, usually with a private fee and stricter marketing rules, as Mercury's two agreements show.
 
 ### When do referral bonuses get paid?
+
 After the payout trigger is met, which is usually a payment or real use of the account. Mercury typically pays the following Monday, Intuit can take up to 4 weeks, and Ramp pays partners by the third week of the following month. BILL and BambooHR don't publish timing.
 
 ### Do both people get a referral bonus?
+
 Sometimes. Mercury pays $250 to both the referrer and the referred business, Intuit gives the friend $100, and Ramp's partner program rewards both the client and the partner firm. BILL and BambooHR don't state a reward for the referred side.
 
 ### Can you refer your own business to get a referral bonus?
+
 Not at Mercury or BILL. Mercury's support article says you can't refer a business you own, and BILL's page states that self-referrals are excluded.
 
 ### Are B2B referral rewards taxable?
+
 This page can't answer that for your situation. Mercury states it may report bonuses on Form 1099-MISC or 1042-S, and BambooHR asks for a W-9 or Social Insurance Number at US$599 or more. Ask an accountant.
 
 ### What is a referral clawback?
+
 A vendor's right to take back a reward already paid, for example when a referral was fake or promoted against the rules. Mercury's agreements give it the right to withhold, cap or claw back rewards.
 
 ### How do B2B member-to-member referral programs work?
+
 A member-to-member program is a customer referral program: an existing customer introduces another business, and one or both are rewarded once the new customer pays or uses the product. Mercury and Intuit reward both sides; BambooHR's terms state a reward only for the referrer.
 
 ## Next move
 
-Write down your program's trigger, payout timing and fraud rules in one paragraph each, then compare them with the tables above. If any of the three is missing, fix it before you raise the reward. The operating side, from registration to the monthly review, is in [referral partners without leakage](/research/referral-partners-without-leakage/).
+Write down your program's trigger, payout timing and fraud rules in one paragraph each, then compare them with the tables above. If any of the three is missing, fix it before you raise the reward. The operating side, from registration to the monthly review, is in [referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-20) for a one-hour look at your referral and partner terms and where value leaks. Choosing the software to run it? See the [partner referral onboarding stack](/reach/guides/partner-referral-onboarding-stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-20)
 
-## Related research
-
-- [Referral partners without leakage](/research/referral-partners-without-leakage/)
-- [Affiliate vs referral vs partner program: key differences](/research/affiliate-vs-partner-vs-referral/)
-- [Partner program: types, tiers and how to start one](/research/what-is-a-partner-program/)
-- [What is deal registration?](/research/what-is-deal-registration/)
-- [Partner platforms compared: PartnerStack, Impact, Crossbeam](/research/partner-ecosystem-platforms/)
-- [How to design a referral program for high-consideration luxury products](/research/referral-test-considered-purchase/)
-- [Affiliate commission rates in 2027: rates by category](/research/affiliate-commission-rates/)
-- [Partner incentive programs: MDF, SPIFFs and rebates](/research/partner-incentive-programs/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-20) for a one-hour look at your referral and partner terms and where value leaks. Choosing the software to run it? See the [partner referral onboarding stack](https://lowob.com/reach/guides/partner-referral-onboarding-stack/).
 
 ## Sources
 
@@ -268,8 +271,19 @@ Write down your program's trigger, payout timing and fraud rules in one paragrap
 - [Intuit Accountants: Referral program](https://accountants.intuit.com/referral-program/) (stored copy dated October 13, 2026)
 - [BambooHR: Rewards program terms](https://www.bamboohr.com/uk/legal/rewards-program-terms) (stored copy dated December 7, 2026)
 
+*Last checked December 13, 2026. Reward amounts, Intuit's program window (ends April 15, 2027) and Xero's beta program change often; check each source before relying on a figure. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published with referral terms from Mercury, Ramp, BILL, Xero, Intuit professional tax products and BambooHR, three charts, a trigger table, a payout timing table and a fraud rules table.
 
-*Last checked December 13, 2026. Reward amounts, Intuit's program window (ends April 15, 2027) and Xero's beta program change often; check each source before relying on a figure. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Referral partners without leakage](https://lowob.com/research/referral-partners-without-leakage/)
+- [Affiliate vs referral vs partner program: key differences](https://lowob.com/research/affiliate-vs-partner-vs-referral/)
+- [Partner program: types, tiers and how to start one](https://lowob.com/research/what-is-a-partner-program/)
+- [What is deal registration?](https://lowob.com/research/what-is-deal-registration/)
+- [Partner platforms compared: PartnerStack, Impact, Crossbeam](https://lowob.com/research/partner-ecosystem-platforms/)
+- [How to design a referral program for high-consideration luxury products](https://lowob.com/research/referral-test-considered-purchase/)
+- [Affiliate commission rates in 2027: rates by category](https://lowob.com/research/affiliate-commission-rates/)
+- [Partner incentive programs: MDF, SPIFFs and rebates](https://lowob.com/research/partner-incentive-programs/)

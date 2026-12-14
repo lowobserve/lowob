@@ -4,10 +4,9 @@ Source: https://lowob.com/research/ai-credit-burndown/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A credit burndown tracks cumulative AI credits used against the pool you prepaid, month by month, with a growth rate added. A straight-line forecast made early in a term undercounts a growing workload: in an illustrative Salesforce pool of 1.2 million credits growing 8% a month, the month-3 straight-line projection is about 360,000 credits short of the true year. Vendors treat the edge of the pool differently, so the right move past it differs: Salesforce bills at the contracted rate, Microsoft blocks agents at 125% of prepaid capacity unless pay-as-you-go is attached, and HubSpot pauses features at a limit 50% above monthly credits.
+> Summary: Track a prepaid AI credit pool month by month, add a growth rate, and decide when to buy another pack or cap usage. Worked Salesforce, Microsoft, HubSpot cases.
 
 <section id="answer">
 
@@ -15,9 +14,9 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** Forecast the whole term. Put a growth rate in the projection, check it monthly, and know what each vendor does at the edge of the pool: Salesforce bills extra credits at your contracted rate, Microsoft blocks agents at 125% of prepaid capacity unless a pay-as-you-go plan is attached, and HubSpot pauses features at a limit set 50% above your monthly credits. For what a credit is and how vendors price it, start with [AI credits explained](/research/ai-credits-explained/).
+**IN SHORT:** Forecast the whole term. Put a growth rate in the projection, check it monthly, and know what each vendor does at the edge of the pool: Salesforce bills extra credits at your contracted rate, Microsoft blocks agents at 125% of prepaid capacity unless a pay-as-you-go plan is attached, and HubSpot pauses features at a limit set 50% above your monthly credits. For what a credit is and how vendors price it, start with [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
-This page is the forecasting step that comes after the budget. The [AI credits explained](/research/ai-credits-explained/) hub covers price per credit and burn rates. The [AI credit overages guide](/research/what-are-ai-credit-overages/) covers what each vendor does when you run out, and gives a straight-line formula for the current month. Here the question is the full term: an annual pool, a monthly pack or a monthly allowance, tracked from the first month to renewal.
+This page is the forecasting step that comes after the budget. The [AI credits explained](https://lowob.com/research/ai-credits-explained/) hub covers price per credit and burn rates. The [AI credit overages guide](https://lowob.com/research/what-are-ai-credit-overages/) covers what each vendor does when you run out, and gives a straight-line formula for the current month. Here the question is the full term: an annual pool, a monthly pack or a monthly allowance, tracked from the first month to renewal.
 
 ## Key facts
 
@@ -36,14 +35,13 @@ This page is the forecasting step that comes after the budget. The [AI credits e
 
 **Credit burndown** is the running record of how much of a prepaid credit pool you've used, set against how much of the term has passed. A **pool** is the block of credits you bought or were given for a period. The burndown answers one question each month: at the current pace, will the pool run out before the term ends, or will credits be left to expire?
 
-The simplest forecast is a straight line. The [overages guide](/research/what-are-ai-credit-overages/) gives **lowob**'s straight-line formula for a single month: used so far, divided by days elapsed, times days in the month. Stretched across a term, the same idea says: cumulative use divided by months elapsed, times months in the term.
+The simplest forecast is a straight line. The [overages guide](https://lowob.com/research/what-are-ai-credit-overages/) gives **lowob**'s straight-line formula for a single month: used so far, divided by days elapsed, times days in the month. Stretched across a term, the same idea says: cumulative use divided by months elapsed, times months in the term.
 
 That works for a flat workload. A new AI workload often grows through its first year as teams add use cases, connect more channels and route more tickets to the agent. A straight line built from the early months bakes in the early, smaller months.
 
 The burndown adds one term to that line. The method is **lowob**'s own:
 
-**Next month's use = this month's use × (1 + monthly growth).**
-**On track = cumulative use + projected use for the remaining months ≤ pool.**
+**Next month's use = this month's use × (1 + monthly growth).** **On track = cumulative use + projected use for the remaining months ≤ pool.**
 
 Here is the cost of skipping the growth term, using the worked example below. With 8% monthly growth, the straight-line projection made in month 3 is 779,136 credits for the year. The true year comes to 1,138,628. The gap is 359,492 credits, about 360,000. A team reading the month-3 straight line would think it had bought far too much.
 
@@ -61,12 +59,13 @@ The shape of the pool decides what a burndown is for. An annual pool can be spen
 
 A note on Microsoft packs. None of the three Microsoft pages read on December 13 says whether unused pack credits carry into the next month. The "resets monthly" wording on the billing page points to a monthly allocation, but it doesn't say so outright. Ask your Microsoft rep and get the answer in writing.
 
-A **rolling** pool, where unused credits carry forward for some period, is the friendliest shape for a burndown, because an under-forecast month isn't lost. Salesforce and HubSpot don't offer one, and Microsoft's pages don't say. The [rollover guide](/research/do-ai-credits-roll-over/) lists the vendors that do.
+A **rolling** pool, where unused credits carry forward for some period, is the friendliest shape for a burndown, because an under-forecast month isn't lost. Salesforce and HubSpot don't offer one, and Microsoft's pages don't say. The [rollover guide](https://lowob.com/research/do-ai-credits-roll-over/) lists the vendors that do.
 
 People search for quarterly AI development credit packs. No vendor page read for this guide sells a quarterly pool. Salesforce's Pre-Commit option has a true-up at the end of the term, and none at the end of each quarter. You can still review a burndown quarterly; the pool itself runs for the contract term or the month.
 
-![Microsoft charges 25% more per credit past the pool than in a pack. Bar chart of list price per credit inside and past the pool: Salesforce $0.005 both, Microsoft $0.008 in a pack and $0.010 past it, HubSpot $0.010 both](/assets/research/batch-d/ai-credit-burndown-3.svg)
-*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft and HubSpot pricing pages (Dec 13, 2026)*
+![Microsoft charges 25% more per credit past the pool than in a pack. Bar chart of list price per credit inside and past the pool: Salesforce $0.005 both, Microsoft $0.008 in a pack and $0.010 past it, HubSpot $0.010 both](https://lowob.com/assets/research/batch-d/ai-credit-burndown-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft and HubSpot pricing pages (Dec 13, 2026)* [Link to this chart](#figure-1)
 
 At list prices only Microsoft charges more past the edge: $200 divided by 25,000 is $0.008 a credit in a pack, against $0.01 pay-as-you-go, which is 25% more. Salesforce and HubSpot charge the same per credit on both sides of the line.
 
@@ -107,8 +106,9 @@ In this illustrative worked example, a team buys 1,200,000 Flex Credits for one 
 
 *Straight-line projection = cumulative ÷ months elapsed × 12. Illustrative; not vendor data.*
 
-![At 10% monthly growth, the 1.2M-credit pool runs out in month 12. Illustrative line chart of cumulative credits used against a 1.2 million credit pool at 0%, 8% and 10% monthly growth](/assets/research/batch-d/ai-credit-burndown-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example at Salesforce Flex Credit list price (Dec 13, 2026)*
+![At 10% monthly growth, the 1.2M-credit pool runs out in month 12. Illustrative line chart of cumulative credits used against a 1.2 million credit pool at 0%, 8% and 10% monthly growth](https://lowob.com/assets/research/batch-d/ai-credit-burndown-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example at Salesforce Flex Credit list price (Dec 13, 2026)* [Link to this chart](#figure-2)
 
 Run the same pool at three growth rates and the year ends three different ways.
 
@@ -120,7 +120,7 @@ Run the same pool at three growth rates and the year ends three different ways.
 
 The asymmetry is the useful part. At flat use, $2,400 of a $6,000 purchase expires, because unused Flex Credits don't carry into later terms. At 10% growth, the overage costs about $415, billed at the contracted rate with no penalty. Under list pricing, buying too much is the costlier mistake with Salesforce, by a wide margin. Negotiated Flex Credit prices go through Salesforce sales and couldn't be checked for this guide, so confirm your own contracted rate before you rely on that.
 
-Two Salesforce rules shape the choice of model. Flex Credits and the $2 per conversation meter can't both be used in the same org. And conversation pricing, add-ons and Agentforce 1 Editions aren't available with PayGo or Pre-Commit. Salesforce's [pricing page](https://www.salesforce.com/agentforce/pricing/) says its pricing is subject to change. For the full price list, see [Salesforce Agentforce pricing](/research/salesforce-agentforce-pricing/).
+Two Salesforce rules shape the choice of model. Flex Credits and the $2 per conversation meter can't both be used in the same org. And conversation pricing, add-ons and Agentforce 1 Editions aren't available with PayGo or Pre-Commit. Salesforce's [pricing page](https://www.salesforce.com/agentforce/pricing/) says its pricing is subject to change. For the full price list, see [Salesforce Agentforce pricing](https://lowob.com/research/salesforce-agentforce-pricing/).
 
 ## When should you buy another Microsoft Copilot Studio pack instead of paying as you go?
 
@@ -136,8 +136,9 @@ The rule comes straight from the list prices, checked December 13, 2026. A pack 
 | 9 packs | 9 × $200 | $1,800 |
 | All pay-as-you-go | 216,000 × $0.01 | $2,160 |
 
-![Eight packs plus pay-as-you-go is cheapest for 216,000 credits a month. Bar chart: 8 packs plus pay-as-you-go $1,760, 9 packs $1,800, all pay-as-you-go $2,160](/assets/research/batch-d/ai-credit-burndown-2.svg)
-*Chart: **lowob** RESEARCH. Source: Microsoft Copilot Studio pricing (Dec 13, 2026); **lowob** worked example*
+![Eight packs plus pay-as-you-go is cheapest for 216,000 credits a month. Bar chart: 8 packs plus pay-as-you-go $1,760, 9 packs $1,800, all pay-as-you-go $2,160](https://lowob.com/assets/research/batch-d/ai-credit-burndown-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Microsoft Copilot Studio pricing (Dec 13, 2026); **lowob** worked example* [Link to this chart](#figure-3)
 
 The overage here is 16,000 credits, under the 20,000 line, so the ninth pack doesn't pay. The same rule at other volumes:
 
@@ -149,7 +150,7 @@ The overage here is 16,000 credits, under the 20,000 line, so the ninth pack doe
 
 The cheapest mix only holds with a pay-as-you-go plan attached. Without one, [Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management) says agents in the environment are blocked once the tenant reaches 125% of prepaid capacity, including conversations in progress. For 8 packs that's 250,000 credits. Capacity is pooled across the whole tenant, so every agent's usage counts toward that 125% point.
 
-Check two things before you count credits at all. Microsoft lists no charge on these meters when the user has a Microsoft 365 Copilot license, and its billing rates vary by feature: 1 credit for a classic answer, 2 for a generative answer, 5 for an agent action, 10 for tenant graph grounding, 8 per page of content processing. Tenant graph grounding at 10 credits costs five times a generative answer at 2. More detail is in [Microsoft Copilot pricing](/research/microsoft-copilot-pricing-2026/).
+Check two things before you count credits at all. Microsoft lists no charge on these meters when the user has a Microsoft 365 Copilot license, and its billing rates vary by feature: 1 credit for a classic answer, 2 for a generative answer, 5 for an agent action, 10 for tenant graph grounding, 8 per page of content processing. Tenant graph grounding at 10 credits costs five times a generative answer at 2. More detail is in [Microsoft Copilot pricing](https://lowob.com/research/microsoft-copilot-pricing-2026/).
 
 ## What do HubSpot credit packs actually change?
 
@@ -166,7 +167,7 @@ What the packs do decide is the **account credit limit**, which HubSpot sets aut
 | 70 packs | 75,000 | 70 × $10 = $700 | 112,500 | 2,250 |
 | 60 packs + overage | 65,000 | $600 + 10,000 × $0.010 = $700 | 97,500 | 1,950 |
 
-Both cost $700. The 70-pack option gives you room for 300 more resolutions before the agent pauses. For a support agent, a pause mid-month is a service outage, so size the packs to your busiest month and let the price take care of itself. For the full HubSpot rate sheet, see [HubSpot credits explained](/research/hubspot-credits-explained/).
+Both cost $700. The 70-pack option gives you room for 300 more resolutions before the agent pauses. For a support agent, a pause mid-month is a service outage, so size the packs to your busiest month and let the price take care of itself. For the full HubSpot rate sheet, see [HubSpot credits explained](https://lowob.com/research/hubspot-credits-explained/).
 
 ## When should you cap usage instead of buying more?
 
@@ -180,7 +181,7 @@ The vendors give you different levers. GitHub lets admins set budgets at the ent
 - **Customer-facing agents.** Don't rely on a hard stop. On Microsoft, attach a pay-as-you-go plan so a busy month doesn't block a live conversation. On HubSpot, buy packs to set the limit above your peak.
 - **Annual pools with no overage penalty.** A cap mostly protects you from a runaway workflow, since overage is billed at the contracted rate. Watch the burndown instead.
 
-A setting in an admin console can change. If a cap matters, put it in the contract; the [usage cap clause](/research/ai-usage-cap-contract-clause/) sets out what that clause needs.
+A setting in an admin console can change. If a cap matters, put it in the contract; the [usage cap clause](https://lowob.com/research/ai-usage-cap-contract-clause/) sets out what that clause needs.
 
 ## Which alerts should fire, and at what percentage?
 
@@ -200,7 +201,7 @@ Monthly percentage alerts suit monthly pools. On an annual pool, 75% used might 
 | Waste forecast | Projected term use falls under 80% of the pool | Move work onto the pool, or plan a smaller commitment at renewal |
 | Pool used vs term elapsed | Share of pool used runs 15 points or more ahead of share of term gone | Re-measure growth; check for a runaway workflow |
 
-The 80% and 15-point thresholds are **lowob**'s starting points; no vendor publishes them. Tighten them once you know how steady your workload is. The [AI meter budget planner](/research/ai-meter-budget-planner/) handles the monthly side, and the [AI credit cost calculator](/research/ai-credit-cost-calculator/) prices each task.
+The 80% and 15-point thresholds are **lowob**'s starting points; no vendor publishes them. Tighten them once you know how steady your workload is. The [AI meter budget planner](https://lowob.com/research/ai-meter-budget-planner/) handles the monthly side, and the [AI credit cost calculator](https://lowob.com/research/ai-credit-cost-calculator/) prices each task.
 
 ## What should you change at renewal once you have twelve months of burn?
 
@@ -210,7 +211,7 @@ Twelve months of burn gives you a measured growth rate and a measured peak month
 - **Microsoft.** Compare your year's total against the P3 tiers in the [Copilot Credits Guide](https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide). Discounts run from 5% at 300,000 credits to 20% at 300,000,000, and unused P3 credits expire at the end of the annual term. Microsoft's pricing page also lists prepaid Copilot Credit Commit Units with up to 20% savings for paying upfront. A discount only pays if you burn the credits.
 - **HubSpot.** Set packs to your peak month from the year, since the price per credit is the same either way and the limit is what moves.
 
-Then take the terms to the vendor: rollover, overage rate and notice before burn rates change. The [AI credit negotiation guide](/research/can-you-negotiate-ai-credits/) covers each one. For renewal dates, the **lowob** CORTEX [renewals planner](/cortex/renewals/) makes a calendar file so the review comes before the charge.
+Then take the terms to the vendor: rollover, overage rate and notice before burn rates change. The [AI credit negotiation guide](https://lowob.com/research/can-you-negotiate-ai-credits/) covers each one. For renewal dates, the **lowob** CORTEX [renewals planner](https://lowob.com/cortex/renewals/) makes a calendar file so the review comes before the charge.
 
 ## What **lowob** would do
 
@@ -224,52 +225,52 @@ Then take the terms to the vendor: rollover, overage rate and notice before burn
 ## Common questions
 
 ### What is credit burndown?
+
 The running record of credits used from a prepaid pool against time elapsed in the term. It shows whether you'll run out early or leave credits to expire.
 
 ### How do you forecast AI credit usage?
+
 Log monthly use, measure month-over-month growth, apply it to the remaining months and add the result to cumulative use. Compare the total with the pool. A straight line from early months undercounts a growing workload.
 
 ### How far off is a straight-line credit forecast?
+
 It depends on growth. In the illustrative Salesforce example above, at 8% monthly growth the month-3 straight line projects 779,136 credits against a true year of 1,138,628, about 360,000 short.
 
 ### Are there quarterly AI credit packs?
+
 None of the vendor pages read for this guide sells a quarterly pool. Salesforce Flex Credits run for the contract term, with a term-end true-up on Pre-Commit; Microsoft packs and HubSpot credits are monthly.
 
 ### When is another Copilot Studio credit pack worth buying?
+
 At list prices, when monthly pay-as-you-go overage would pass 20,000 credits. A $200 pack equals 20,000 credits at $0.01.
 
 ### What happens when Copilot Studio credits run out?
+
 Microsoft blocks agents at 125% of prepaid capacity, including conversations in progress, unless the environment has a pay-as-you-go plan, which is billed for the overage instead.
 
 ### Does buying more HubSpot credit packs save money?
+
 Not per credit. Packs and overage both cost $0.010. More packs raise the account limit, which is set 50% above total monthly credits, so features pause later.
 
 ### Is there an overage penalty on Salesforce Flex Credits?
+
 Salesforce says "There is no overage penalty." Extra usage is billed at the contracted rate, monthly in arrears. Unused credits don't carry into later terms.
 
 ### Is it better to cap AI credit usage or allow overage?
+
 Cap internal tools and experiments, where a pause is cheap. Allow overage, or buy headroom, for customer-facing agents, where a pause interrupts a customer.
 
 ### Do AI credits roll over?
-Not at Salesforce or HubSpot. Microsoft's pages read on December 13 don't say for monthly packs; P3 credits expire at the end of the annual term. The [rollover guide](/research/do-ai-credits-roll-over/) covers other vendors.
+
+Not at Salesforce or HubSpot. Microsoft's pages read on December 13 don't say for monthly packs; P3 credits expire at the end of the annual term. The [rollover guide](https://lowob.com/research/do-ai-credits-roll-over/) covers other vendors.
 
 ## Next move
 
-Pull last month's usage from each AI vendor and start the burndown table this week. The method and the vendor prices are in the [AI credits explained](/research/ai-credits-explained/) hub.
+Pull last month's usage from each AI vendor and start the burndown table this week. The method and the vendor prices are in the [AI credits explained](https://lowob.com/research/ai-credits-explained/) hub.
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchd-bd-01) to set up usage tracking, alerts and caps across your AI tools. Not sure what you're paying for yet? Try the free [AI credit cost calculator](/research/ai-credit-cost-calculator/).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-01)
 
-## Related research
-
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](/research/ai-credits-explained/)
-- [AI Credit Overages Explained: What Happens When You Run Out](/research/what-are-ai-credit-overages/)
-- [Do AI Credits Roll Over? Vendor Rollover Rules](/research/do-ai-credits-roll-over/)
-- [Can AI Credits Be Negotiated? Credits, Overages, Seats](/research/can-you-negotiate-ai-credits/)
-- [How to Write a Usage Cap Into an AI Contract](/research/ai-usage-cap-contract-clause/)
-- [AI Meter Budget Planner: Usage, Caps, Spend](/research/ai-meter-budget-planner/)
-- [Credit-Based Pricing: How to Design AI Credits That Sell](/research/credit-based-pricing/)
-- [Seat to Usage Pricing: A Migration Plan With Examples](/research/seat-to-usage-pricing-migration/)
-- [How to Cut AI Seats Before Renewal: Rules by Vendor](/research/reduce-ai-seats-before-renewal/)
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-01) to set up usage tracking, alerts and caps across your AI tools. Not sure what you're paying for yet? Try the free [AI credit cost calculator](https://lowob.com/research/ai-credit-cost-calculator/).
 
 ## Sources
 
@@ -281,8 +282,20 @@ Pull last month's usage from each AI vendor and start the burndown table this we
 - [HubSpot Knowledge Base: Understand HubSpot Credits and billing (updated Nov 12, 2026)](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
 - [GitHub: GitHub Copilot is moving to usage-based billing (Apr 27, 2026)](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published with Salesforce, Microsoft and HubSpot prices checked December 13, 2026, three worked examples and three charts.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credit Overages Explained: What Happens When You Run Out](https://lowob.com/research/what-are-ai-credit-overages/)
+- [Do AI Credits Roll Over? Vendor Rollover Rules](https://lowob.com/research/do-ai-credits-roll-over/)
+- [Can AI Credits Be Negotiated? Credits, Overages, Seats](https://lowob.com/research/can-you-negotiate-ai-credits/)
+- [How to Write a Usage Cap Into an AI Contract](https://lowob.com/research/ai-usage-cap-contract-clause/)
+- [AI Meter Budget Planner: Usage, Caps, Spend](https://lowob.com/research/ai-meter-budget-planner/)
+- [Credit-Based Pricing: How to Design AI Credits That Sell](https://lowob.com/research/credit-based-pricing/)
+- [Seat to Usage Pricing: A Migration Plan With Examples](https://lowob.com/research/seat-to-usage-pricing-migration/)
+- [How to Cut AI Seats Before Renewal: Rules by Vendor](https://lowob.com/research/reduce-ai-seats-before-renewal/)

@@ -1,25 +1,30 @@
 # What Is a Closed-Lost Reason, and Why Does It Matter for AI?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-a-closed-lost-reason/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-15 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-15
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A closed-lost reason is the field that records why a deal was lost. It is usually optional, often blank, and frequently wrong, yet it is the main link between a commercial outcome and its cause. This explainer covers what the field is, why AI systems depend on it, and how to design a reason list people will fill in honestly.
+> Summary: A closed-lost reason is the recorded cause of a lost deal. It is the field AI systems need most to learn from outcomes, and the one CRMs most often leave blank.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A closed-lost reason is the value recorded in the CRM to explain why an opportunity was lost, usually chosen from a fixed list with a short note. It is the field that connects an outcome to a cause. For AI systems that score, forecast or recommend, it is the difference between knowing that deals are lost and knowing why, and without it they can only learn correlation.
 
+</section>
 
 ## What a closed-lost reason is
 
 When an opportunity closes without a sale, the CRM marks it lost. HubSpot's default sales pipeline, for example, ends in a "Closed lost" stage with 0% probability, and its default deal properties include a separate "Closed lost reason" field. Salesforce, Microsoft Dynamics 365 and most other CRMs offer an equivalent, standard or custom.
 
-The field is simple. Its value is not. It is the only structured place where a firm says what it believes caused a loss. In *The field that makes a record a judgment* we argued that one field, recorded at the moment of decision, is what turns a log into something a system can learn from. On the commercial line, this is that field.
+The field is simple. Its value is not. It is the only structured place where a firm says what it believes caused a loss. In *The field that makes a record a judgment* the argument was that one field, recorded at the moment of decision, is what turns a log into something a system can learn from. On the commercial line, this is that field.
 
 | Good closed-lost reason | Poor closed-lost reason |
-| --- | --- |
+|---|---|
 | Chosen from 6 to 10 fixed values | Free text, different every time |
 | Plus a one-line note in the buyer's terms | "Price" with no context |
 | Includes "no decision" as an option | Every loss blamed on a competitor |
@@ -47,14 +52,14 @@ Validity's 2026 State of CRM Data survey found 45% of marketers already used age
 1. **Keep it to six to ten values.** Long lists produce "other". A workable starting set is shown below.
 2. **Separate the reason from the competitor.** Record "lost to competitor" as the reason and the competitor's name in its own field.
 3. **Require a one-line note.** A short sentence in the buyer's own terms carries most of the value.
-4. **Make it required at close, not before.** Asking earlier invites guessing.
+4. **Make it required at close.** Asking earlier invites guessing.
 5. **Verify a sample.** Interview a handful of lost buyers each quarter and compare their answer with the recorded reason. Report the match rate.
 
 | Reason value | Use when |
-| --- | --- |
+|---|---|
 | No decision / status quo | Buyer did not proceed with anyone |
 | Lost to competitor | Buyer chose another provider (name in separate field) |
-| Price or commercial terms | Terms, not value, were the stated blocker |
+| Price or commercial terms | Terms were the stated blocker, with value accepted |
 | Fit or capability gap | Requirements we could not meet |
 | Timing or budget | Need is real but deferred |
 | Champion or sponsor left | Internal change on the buyer's side |
@@ -63,7 +68,7 @@ Validity's 2026 State of CRM Data survey found 45% of marketers already used age
 
 The last value matters. Excluding admin closures keeps the analysis honest.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **It is the cause field.** Without it, a lost deal is an outcome with nothing to attach it to.
 - **Seller reasons need checking.** Verify a sample against buyer interviews each quarter.
@@ -96,10 +101,14 @@ AI systems learn from outcomes. Without accurate reasons, they can only find cor
 - [Challenger, How to Overcome Customer Indecision Using the JOLT Effect Approach](https://challengerinc.com/losing-to-customer-indecision/), February 2024. Summary of Dixon and McKenna's research.
 - Validity, State of CRM Data 2026, as reported by [MarTech](https://martech.org/marketers-know-ai-is-using-bad-data-to-make-decisions/), August 2026. Vendor-run survey of 500 marketers.
 
+## Changelog
+
+- Jul 15, 2026: First published.
+
 ## Related research
 
 - [The Field That Makes a Record a Judgment](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
 - [What Is Revenue Intelligence?](https://lowob.com/research/what-is-revenue-intelligence/)
@@ -108,4 +117,6 @@ AI systems learn from outcomes. Without accurate reasons, they can only find cor
 
 Export last quarter's lost deals and count how many have no reason, and how many say "other". If the two together exceed a third, replace the list this week and make it required at close.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

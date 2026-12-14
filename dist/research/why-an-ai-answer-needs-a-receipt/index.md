@@ -1,11 +1,20 @@
 # Why an AI Answer Needs a Receipt
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 3 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/why-an-ai-answer-needs-a-receipt/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Function: Synapse
 
+> Summary: A link alone proves little. Give AI answers that drive decisions a receipt: source, rule, calculation and limits, so a colleague can reach the same number.
+
+<section id="answer">
+
+**In short:** Give any AI answer that matters a receipt: the source, the date, the calculation and the limits. A permitted reviewer should be able to reproduce the conclusion or challenge it.
+
+</section>
 
 A link to a dashboard isn't much of a receipt if the filters have changed by the time you open it. Leave the next reader enough to reproduce the answer they're about to act on.
-
-**IN SHORT:** Give any AI answer that matters a receipt: the source, the date, the calculation and the limits. A permitted reviewer should be able to reproduce the conclusion or challenge it.
 
 **If you already know this:** don't drop incomplete cases from a rate, and don't count them all as failures. Show them as unknown next to the confirmed results, and say the rate may change as they mature.
 
@@ -20,7 +29,7 @@ The assistant says twelve inquiries qualified and links to a dashboard. When the
 | Calculation | 12 divided by 30, or 40% under stated conditions |
 | Exceptions | Missing linkage and unresolved outcomes reported separately |
 
-![Twelve qualified opportunities from thirty inquiries is 40% under the documented scope. Timing and unresolved cases still matter.](/assets/research/dec26/why-an-ai-answer-needs-a-receipt-1.svg)
+![Twelve qualified opportunities from thirty inquiries is 40% under the documented scope. Timing and unresolved cases still matter.](https://lowob.com/assets/research/dec26/why-an-ai-answer-needs-a-receipt-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Have a reviewer repeat the calculation without asking the author. They should fi
 
 If a dashboard is the right source, link an approved filtered view or a versioned reference the reader is allowed to open. Don't export the underlying records into an article or a shared message just to make the evidence portable. Explain what changed whenever a count is revised. A receipt earns its place when someone can challenge it and the work holds up.
 
-## What we'd do
+## What **lowob** would do
 
-We'd attach a receipt to any AI answer someone will act on, so the next reader can check it.
+Attach a receipt to any AI answer someone will act on, so the next reader can check it.
 
 1. **Attach the source, date and calculation** to each important claim.
 2. **Mark what was observed,** calculated or inferred.
@@ -63,11 +72,20 @@ The source, the date, the calculation and the limits, with each claim marked as 
 
 As unknown, next to the confirmed results, with a note that the rate may change as they mature. Leaving them out or counting them as failures both distort the rate.
 
+## Sources and notes
+
+- [NIST Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 3, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [A Shared Commercial Dictionary Is More Valuable Than Another Dashboard](https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/)
-- [When the Company Forgets What It Knows](https://lowob.com/research/when-the-company-forgets-what-it-knows/)
+- [When the Company Forgets What It Knows](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
 - [Why Two Departments Can Give AI Two Different Answers](https://lowob.com/research/why-two-departments-can-give-ai-two-different-answers/)
 
 ## Next move
@@ -76,34 +94,4 @@ Give a skeptical reviewer the approved view and see whether they reach the same 
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-089)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [NIST Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Why an AI Answer Needs a Receipt. **lowob** RESEARCH. Published 3 December 2026. https://lowob.com/research/why-an-ai-answer-needs-a-receipt/
-
-```bibtex
-@online{lowob2026whyanaianswerneedsareceipt,
-  author  = {Wells, Chris},
-  title   = {Why an AI Answer Needs a Receipt},
-  organization = {lowob},
-  date    = {2026-12-03},
-  urldate = {2026-12-03},
-  url     = {https://lowob.com/research/why-an-ai-answer-needs-a-receipt/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/why-an-ai-answer-needs-a-receipt/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 3 December 2026: First published.

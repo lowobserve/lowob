@@ -4,8 +4,8 @@ Source: https://lowob.com/research/ecommerce-product-page-diagnostic/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: A good product page answers five buyer questions near the price: right product, fit, what's included, delivery and returns. How to test it with three shoppers.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Buyer questions | Right product, fit, contents, delivery, returns |
 | Where | Close to the variant selector and price |
 | Test with | Three people who haven't seen the page, on a phone |
 | Example | A $78 desk shelf needs interior width and load rating |
-| Judge by | Completed orders and returns, not just add-to-cart |
-
-
-![Key facts: Buyer questions: Right product, fit, contents, delivery, returns; Where: Close to the variant selector and price; Test with: Three people who haven't seen the page, on a phone](https://lowob.com/assets/research/batch-3/ecommerce-product-page-diagnostic.svg)
+| Judge by | Completed orders and returns, beyond add-to-cart |
 
 ## What does a product page need to answer?
 
-Open the exact page a new customer lands on from the ad. Use a phone, with the same product, country and money they see in the ad. Now try to buy it without using anything you know from working at the company. We find that exercise more reliable than reviewing the design file. A beautiful page can still leave someone wondering whether the product fits, what comes in the box or when it will arrive.
+Open the exact page a new customer lands on from the ad. Use a phone, with the same product, country and money they see in the ad. Now try to buy it without using anything you know from working at the company. That exercise is more reliable than reviewing the design file. A beautiful page can still leave someone wondering whether the product fits, what comes in the box or when it will arrive.
 
 Take a $78 desk shelf. The campaign shows it sitting over a keyboard and under a monitor. The shopper needs to know the shelf's usable interior width and the monitor's weight limit. A photograph can establish the use. Dimensions and a load rating establish whether this particular setup works. Put both close to the variant and price. If those numbers change across sizes, update the information when the shopper changes the size.
 
@@ -54,26 +51,30 @@ Show a first-time buyer the exact paid destination and ask them to identify pric
 
 Time the task and record where the buyer hesitates. Repeat after the edit on the same device and offer. Keep accessibility and checkout friction visible as different findings.
 
-## What we'd do
+## What **lowob** would do
 
 1. Open the exact page the ad sends people to, on a phone, in the shopper's country and currency.
 2. Check the five questions are answered near the price, and update when the variant changes.
 3. Give three new people a realistic brief and ask them to complete a test checkout.
 4. Record where they hesitate or choose the wrong variant, change one thing and rerun.
-5. Compare orders and returns before and after, not just add-to-cart rate.
+5. Compare orders and returns before and after. Add-to-cart rate alone misleads.
 
 ## Common questions
 
-**What should be on an ecommerce product page?**
+### What should be on an ecommerce product page?
+
 Price and variant, fit or compatibility details, what's included, a delivery estimate for the shopper's location, and the main return condition.
 
-**How do I test a product page without a big study?**
+### How do I test a product page without a big study?
+
 Watch three people try to buy on a phone. If two get stuck in the same place, that's the first fix.
 
-**Is add-to-cart rate a good success measure?**
+### Is add-to-cart rate a good success measure?
+
 It's a useful early sign. Check completed orders and returns before putting more budget behind the page.
 
-**Should dimensions change when the size changes?**
+### Should dimensions change when the size changes?
+
 Yes. If the numbers differ by size, update them when the shopper picks a size.
 
 ## Next move
@@ -82,8 +83,18 @@ Click your own best-performing ad and try to buy on your phone without using ins
 
 Related: [The build order for retail, DTC and luxury](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/) · [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Merchant Center product data specification](https://support.google.com/merchants/answer/7052112)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my growth plan](https://lowob.com/the-read/)

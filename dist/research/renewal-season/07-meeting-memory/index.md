@@ -1,14 +1,24 @@
 # The Meeting Is the New System of Record
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Revenue*
+Source: https://lowob.com/research/renewal-season/07-meeting-memory/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Revenue
 
-*[Renewal Season](/research/renewal-season/) · Chapter 7 of 25 · Part II: Front office*
+> Summary: Meeting notes became a commodity in 2026 and meeting memory became infrastructure. How Granola, Gong and the note-takers compare, and what to renew.
+
+<section id="answer">
+
+**In short:** AI meeting notes became a commodity in 2026, and the value moved to the record those notes create. Granola, which records on the user's own computer with no bot in the call, raised $125 million at a $1.5 billion valuation in March 2026 and opened its notes to other AI tools through an API and an MCP server. Gong stays built around the deal and its analytics. Choose by whether you need team memory, deal analytics or both, and keep the transcripts somewhere you control.
+
+</section>
+
+*[Renewal Season](https://lowob.com/research/renewal-season/) · Chapter 7 of 25 · Part II: Front office*
 
 The customer left in March, and the exit interview was short. "Your team promised the integration by the end of the year." Nobody at Halden remembered promising it. The call had been recorded by one tool, summarized by another, and the summary sat in a seller's personal folder. The promise was in the transcript, on minute 34.
 
 *Halden & Co. is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company is cited.*
-
-**IN SHORT:** AI meeting notes became a commodity in 2026, and the value moved to the record those notes create. Granola, which records on the user's own computer with no bot in the call, raised $125 million at a $1.5 billion valuation in March 2026 and opened its notes to other AI tools through an API and an MCP server. Gong stays built around the deal and its analytics. Choose by whether you need team memory, deal analytics or both, and keep the transcripts somewhere you control.
 
 **If you already know this:** the governance questions are in "What to settle before you record everything." They matter more than the choice of tool.
 
@@ -21,7 +31,7 @@ The customer left in March, and the exit interview was short. "Your team promise
 | Granola launched an MCP server in February 2026 and Personal and Enterprise APIs with the Series C | 2026 | [tl;dv](https://tldv.io/ko/blog/granola-review/); [DEV Community](https://dev.to/gentic_news/granola-secures-125m-series-c-at-15b-valuation-pivots-from-meeting-notes-to-enterprise-ai-agent-p9l) |
 | Granola itself acknowledges that AI meeting notes are becoming a commodity | Mar 2026 | [TechCrunch](https://techcrunch.com/2026/03/25/granola-raises-125m-hits-1-5b-valuation-as-it-expands-from-meeting-notetaker-to-enterprise-ai-app/) |
 
-![Granola's valuation rose from $250 million in May 2025 to $1.5 billion in March 2026.](/assets/research/saas/rs-07-1.svg)
+![Granola's valuation rose from $250 million in May 2025 to $1.5 billion in March 2026.](https://lowob.com/assets/research/saas/rs-07-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: TechCrunch; The Next Web.* [Link to this chart](#figure-1)
 
@@ -47,10 +57,9 @@ The transcription tools that join as bots, such as Otter and Fireflies, compete 
 
 The tool matters less than four policies, written down before the first recording.
 
-![Four policies: consent, storage, access and retention.](/assets/research/saas/rs-07-2.svg)
+![Four policies: consent, storage, access and retention.](https://lowob.com/assets/research/saas/rs-07-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: lowob RESEARCH.* [Link to this chart](#figure-2)
-
 
 Without these, recording everything creates a liability faster than it creates memory.
 
@@ -67,17 +76,17 @@ Without these, recording everything creates a liability faster than it creates m
 
 - **Revenue and customer success leaders** who lose context between calls and handoffs.
 - **Operations and IT** deciding where conversational data lives and who can read it.
-- **Anyone building a company brain**, because meetings are the largest unrecorded source of context. Our [Company Brain series](/research/company-brain/) covers how to wire it in.
+- **Anyone building a company brain**, because meetings are the largest unrecorded source of context. The [Company Brain series](https://lowob.com/research/company-brain/) covers how to wire it in.
 
 ## What Halden decided
 
 Halden found it was paying for three note-takers and one conversation-intelligence seat bundle. Mara kept the analytics for the sales team, consolidated everyone else onto one notes layer with an API, and wrote the four policies before turning it on company-wide. Customer promises now land in the CRM automatically, with the minute they were made. The next queue to break was one no meeting tool ever saw: the community, in chapter 9.
 
-![Halden went from three note-taking tools and five places transcripts lived to one of each, keeping one analytics tool. Illustrative.](/assets/research/saas/rs-07-3.svg)
+![Halden went from three note-taking tools and five places transcripts lived to one of each, keeping one analytics tool. Illustrative.](https://lowob.com/assets/research/saas/rs-07-3.svg)
 
 *Chart: **lowob** RESEARCH. Source: Halden & Co., a composite company. Figures are illustrative.* [Link to this chart](#figure-3)
 
-## What we'd do
+## What **lowob** would do
 
 1. Count every meeting tool and seat your company pays for, including the ones inside suites.
 2. Write the consent, storage, access and retention policies first.
@@ -85,7 +94,9 @@ Halden found it was paying for three note-takers and one conversation-intelligen
 4. Keep deal analytics for the teams that use it for coaching.
 5. Test whether your AI assistant can answer "what did we promise this customer?" from your notes.
 
-> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](/contact/?offer=read&source=renewal-ch07) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](https://lowob.com/contact/?offer=read&source=renewal-ch07) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+Want the same sort for your own stack? The [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/) takes about ten minutes. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -101,10 +112,6 @@ Basic notes are now included in many suites. Paying separately makes sense for n
 
 Recording rules vary by country and US state, and some require everyone's consent. Set a company policy with legal advice and tell participants before recording.
 
-## Next move
-
-Find out where your meeting data lives with the free [2027 stack builder](/synapse/stack/), or book **lowob** SYNAPSE to wire meetings into your company brain. Building a meeting or memory tool? [Suggest it for review](/contact/?offer=review&source=renewal-ch07).
-
 ## Sources and notes
 
 - [TechCrunch: Granola raises $125M](https://techcrunch.com/2026/03/25/granola-raises-125m-hits-1-5b-valuation-as-it-expands-from-meeting-notetaker-to-enterprise-ai-app/)
@@ -116,3 +123,15 @@ Find out where your meeting data lives with the free [2027 stack builder](/synap
 - [MeetGeek: Granola vs Gong](https://meetgeek.ai/comparison/granola-vs-gong)
 - [TechCrunch: Granola's 2025 round and competitors](https://techcrunch.com/?p=3005784)
 - Halden & Co. and its people are a composite built for this series. Its numbers are illustrative.
+
+## Changelog
+
+- Dec 9, 2026: First published.
+
+## Next move
+
+Find out where your meeting data lives with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to wire meetings into your company brain. Building a meeting or memory tool? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch07).
+
+[2027 stack builder](https://lowob.com/synapse/stack/)
+
+[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch07)

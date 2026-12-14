@@ -1,27 +1,37 @@
 # The Renewal Meeting
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 10-minute read · Strategy*
+Source: https://lowob.com/research/renewal-season/01-the-renewal-meeting/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Strategy
 
-*[Renewal Season](/research/renewal-season/) · Chapter 1 of 25 · Part I: The crack*
+> Summary: Software investors priced in the end of the seat in 2026. What that means for the renewals on your desk in 2027, and the one question to ask of every contract.
+
+<section id="answer">
+
+**In short:** In early 2026, investors marked down software companies on the fear that AI agents would shrink seat counts and that buyers could build simple tools for themselves. For buyers, that turned every 2027 renewal into a real decision. Ask of each contract whether you would buy it if you were starting today, sort the answers into keep, rent and build, and bring credible alternatives into every negotiation.
+
+</section>
+
+*[Renewal Season](https://lowob.com/research/renewal-season/) · Chapter 1 of 25 · Part I: The crack*
 
 The renewal calendar arrived as a spreadsheet with 61 rows. Mara, the CFO, sorted it by contract value, deleted the column called "Owner sentiment" and added one called "Would we buy this today?" Then she booked a meeting with every budget holder in the company for the same week.
 
 *Halden & Co. is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company is cited.*
 
-**IN SHORT:** In early 2026, investors marked down software companies on the fear that AI agents would shrink seat counts and that buyers could build simple tools for themselves. For buyers, that turned every 2027 renewal into a real decision. Ask of each contract whether you would buy it if you were starting today, sort the answers into keep, rent and build, and bring credible alternatives into every negotiation.
-
-**If you already know this:** the market story is settled. The useful part of this chapter is the sorting method in "What Mara asked" and the renewal stress test in "What we'd do." The rest of the series applies them one category at a time.
+**If you already know this:** the market story is settled. The useful part of this chapter is the sorting method in "What Mara asked" and the renewal stress test in "What **lowob** would do." The rest of the series applies them one category at a time.
 
 ## Key facts
 
 | Fact | As of | Source |
 |---|---|---|
-| The S&P Software & Services Index lost 25% of its value between 12 January, when Anthropic introduced Claude Cowork, and 23 February 2026 | Feb 2026 | [DeepLearning.AI, The Batch](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound) |
+| The S&P Software & Services Index lost 25% of its value between January 12, when Anthropic introduced Claude Cowork, and February 23, 2026 | Feb 2026 | [DeepLearning.AI, The Batch](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound) |
 | The average forward earnings multiple for software companies fell from roughly 39x to about 21x within a few months | 2026 | [The SaaS CFO](https://www.thesaascfo.com/the-saaspocalypse-ai-agents-vibe-coding-and-the-changing-economics-of-saas/) |
 | 32% of organizations had decided against buying at least one software product or feature because they could build it with agentic coding tools | 2026 | [McKinsey, The state of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) |
 | In the technology sector, 41% reported forgoing a purchase in favor of building | 2026 | [Asianet Newsable, on McKinsey](https://newsable.asianetnews.com/business/firms-using-ai-coding-tools-to-build-software-ditching-purchases-articleshow-w2qa7zx) |
 
-![Bar chart: the average forward earnings multiple for software companies fell from about 39 times to about 21 times in a few months of 2026.](/assets/research/saas/rs-01-1.svg)
+![Bar chart: the average forward earnings multiple for software companies fell from about 39 times to about 21 times in a few months of 2026.](https://lowob.com/assets/research/saas/rs-01-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: The SaaS CFO (2026).* [Link to this chart](#figure-1)
 
@@ -35,9 +45,9 @@ The selloff was about two fears, and both land on a buyer's desk.
 
 **The second fear was the build.** Coding agents made it cheap to copy a simple tool. By mid-2026, nearly a third of organizations surveyed by McKinsey had decided against buying at least one product or feature because they could build it ([McKinsey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)).
 
-Prices recovered some ground. When Anthropic announced integrations with Docusign, FactSet, Intuit and Salesforce on 24 February, software stocks bounced without recovering their losses ([DeepLearning.AI](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound)). The lasting change was in the room where software gets bought.
+Prices recovered some ground. When Anthropic announced integrations with Docusign, FactSet, Intuit and Salesforce on February 24, software stocks bounced without recovering their losses ([DeepLearning.AI](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound)). The lasting change was in the room where software gets bought.
 
-![Timeline: Claude Cowork on 12 January, eleven plugins on 30 January, a 4% index fall and $285 billion lost in early February, the index down 25% by 23 February, and a partial bounce on 24 February.](/assets/research/saas/rs-01-2.svg)
+![Timeline: Claude Cowork on January 12, eleven plugins on January 30, a 4% index fall and $285 billion lost in early February, the index down 25% by February 23, and a partial bounce on February 24.](https://lowob.com/assets/research/saas/rs-01-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: DeepLearning.AI, The Batch (2026).* [Link to this chart](#figure-2)
 
@@ -65,7 +75,7 @@ Mara's question, "would we buy this today?", has three useful answers. Every row
 
 The order matters. Most companies jump to "build" because it's exciting, and then discover the maintenance bill. Halden starts with "keep", because the records are where the risk lives, and works outward. The phrase the series ends on comes from this table: **own the record, rent the speed.**
 
-![Halden sorted 61 contracts: 19 keep, 27 rent, 6 build and 6 cancel. Illustrative.](/assets/research/saas/rs-01-3.svg)
+![Halden sorted 61 contracts: 19 keep, 27 rent, 6 build and 6 cancel. Illustrative.](https://lowob.com/assets/research/saas/rs-01-3.svg)
 
 *Chart: **lowob** RESEARCH. Source: Halden & Co., a composite company. Figures are illustrative.* [Link to this chart](#figure-3)
 
@@ -73,10 +83,9 @@ The order matters. Most companies jump to "build" because it's exciting, and the
 
 Halden's 61 rows group into the categories the series follows, in roughly the order they come up for renewal.
 
-![Renewal calendar: support and community January to March; CRM, data and meetings February to April; website, outbound, ledger and planning April to June; IT, recruiting, legal and procurement June to August; issue tracking, analytics and internal tools August to October; counteroffers, pricing and decisions November to December.](/assets/research/saas/rs-01-4.svg)
+![Renewal calendar: support and community January to March; CRM, data and meetings February to April; website, outbound, ledger and planning April to June; IT, recruiting, legal and procurement June to August; issue tracking, analytics and internal tools August to October; counteroffers, pricing and decisions November to December.](https://lowob.com/assets/research/saas/rs-01-4.svg)
 
 *Chart: **lowob** RESEARCH. Source: Renewal Season series plan.* [Link to this chart](#figure-4)
-
 
 Each chapter follows one renewal through to Mara's answer. Some contracts survive with a better price. Some are replaced. A few are kept because the challenger isn't ready.
 
@@ -90,7 +99,7 @@ Each chapter follows one renewal through to Mara's answer. Some contracts surviv
 
 By the end of the meeting week, Mara had an answer on 58 of the 61 rows: 19 keep, 27 rent (some of them from the same vendor at a different price), 6 build and 6 cancel outright. Three rows were left open, the ones nobody could explain. The first renewal on the calendar was the support platform, due in January. That's chapter 8.
 
-## What we'd do
+## What **lowob** would do
 
 1. Export every software contract with its renewal date, owner, seat count and annual cost into one sheet.
 2. Add a column for "would we buy this today?" and answer it with keep, rent, build or cancel.
@@ -98,7 +107,9 @@ By the end of the meeting week, Mara had an answer on 58 of the 61 rows: 19 keep
 4. For the top ten contracts by value, name one credible alternative before the renewal conversation starts.
 5. Give every build row an owner, a security review and an end date before anyone writes code.
 
-> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](/contact/?offer=read&source=renewal-ch01) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](https://lowob.com/contact/?offer=read&source=renewal-ch01) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+The [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/) turns your contract list into a keep, rent-short or replace call, with a calendar of notice dates. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -118,10 +129,6 @@ Ninety days before the notice date, which is often 30 to 60 days before the rene
 
 The press name for the sharp fall in software stocks in early 2026, after Anthropic's Claude Cowork plugins raised fears that AI agents would replace seat-based software.
 
-## Next move
-
-Run the keep, rent and build pass on your own stack with the free [2027 stack builder](/synapse/stack/), or book **lowob** SYNAPSE and we'll run it with you. Building something that belongs in this series? [Suggest it for review](/contact/?offer=review&source=renewal-ch01).
-
 ## Sources and notes
 
 - [DeepLearning.AI, The Batch: Claude Cowork plugins trigger a SaaS stock selloff](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound)
@@ -129,3 +136,15 @@ Run the keep, rent and build pass on your own stack with the free [2027 stack bu
 - [McKinsey: The state of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)
 - [Asianet Newsable: Firms using AI coding tools to build software](https://newsable.asianetnews.com/business/firms-using-ai-coding-tools-to-build-software-ditching-purchases-articleshow-w2qa7zx)
 - Halden & Co. and its people are a composite built for this series. Its numbers are illustrative.
+
+## Changelog
+
+- Dec 9, 2026: First published.
+
+## Next move
+
+Run the keep, rent and build pass on your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE and run it together. Building something that belongs in this series? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch01).
+
+[2027 stack builder](https://lowob.com/synapse/stack/)
+
+[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch01)

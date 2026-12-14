@@ -1,11 +1,20 @@
 # A Marketing Package That Reaches Past the Ad Account
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 26 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-26
+Function: Revenue
 
+> Summary: A managed marketing package should name an owner for every step from ad to customer. Scope the handoffs and report on the same customers monthly.
+
+<section id="answer">
+
+**In short:** A managed marketing package should name an owner for every step, from creative and spend to the qualified handoff to sales. Spell out the work and the accounts, and use the same commercial measure in every renewal report.
+
+</section>
 
 A campaign can only end at the ad account if the client wanted impressions. If they wanted buyers, the contract has to say who receives them and who fixes the handoff when it fails.
-
-**IN SHORT:** A managed marketing package should name an owner for every step, from creative and spend to the qualified handoff to sales. Spell out the work and the accounts, and use the same commercial measure in every renewal report.
 
 **If you already know this:** an underspend or unused reserve needs an owner and a next approval. Reporting it as if it were spent makes the program look worse and the next decision harder.
 
@@ -18,7 +27,7 @@ The buyer delivered fifty leads. Sales says eighteen are outside the delivery ar
 | Qualification and contact | CRM owner applies fit rule and follows up on eligible records |
 | Measurement and review | Finance and commercial owners reconcile incurred spend and mature outcomes |
 
-![The $12,000 envelope includes a $7,000 media cap. If billed media is $6,500, creative and management bring incurred program costs to $11,500.](/assets/research/dec26/the-marketing-package-should-not-end-at-the-ad-account-1.svg)
+![The $12,000 envelope includes a $7,000 media cap. If billed media is $6,500, creative and management bring incurred program costs to $11,500.](https://lowob.com/assets/research/dec26/the-marketing-package-should-not-end-at-the-ad-account-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ Pick one inquiry and trace it through the statement of work. Who owns the claim 
 
 Have the monthly review check contracted work, observed results and the next approval separately. Pausing to fix intake can be a useful deliverable if the problem is real and the scope covers it. If the team proposes adding a channel, make the case against the delivery capacity left and the total cost. The contract should help the client decide what to buy next, using accounts and evidence they can still reach when the engagement ends.
 
-## What we'd do
+## What **lowob** would do
 
-We'd write the package so every step from creative to qualified handoff has a named owner.
+**lowob** would write the package so every step from creative to qualified handoff has a named owner.
 
 1. **Set the cap, the costs in scope** and who owns accounts and invoices.
 2. **Name who can pause a broken page** or an overloaded campaign.
@@ -61,11 +70,26 @@ Name one person on each side, with a single lead definition used by the ads, the
 
 Spend against the cap, the qualified handoffs to sales and the same commercial measure every month. If a reserve or underspend exists, show who owns it and what approval comes next.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 26, 2026: First published.
+
 ## Related research
 
 - [The Monday Morning Ad Spend Meeting](https://lowob.com/research/the-monday-morning-ad-spend-meeting/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
 - [Should You Hire a Media Buyer or Bring in an Agency?](https://lowob.com/research/should-you-hire-a-media-buyer-or-bring-in-an-agency/)
+- [How to Brief an Agency for Product-Level Paid Media](https://lowob.com/research/product-level-paid-media-agency-brief/)
 
 ## Next move
 
@@ -73,33 +97,4 @@ Walk one inquiry from media through the contract and find the place no named per
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-070)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). A Marketing Package That Reaches Past the Ad Account. **lowob** RESEARCH. Published 26 November 2026. https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/
-
-```bibtex
-@online{lowob2026themarketingpackageshouldnotendattheadac,
-  author  = {Wells, Chris},
-  title   = {A Marketing Package That Reaches Past the Ad Account},
-  organization = {lowob},
-  date    = {2026-11-26},
-  urldate = {2026-11-26},
-  url     = {https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 26 November 2026: First published.

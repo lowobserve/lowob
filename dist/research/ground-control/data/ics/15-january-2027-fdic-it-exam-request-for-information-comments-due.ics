@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:15-january-2027-fdic-it-exam-request-for-information-comments-due@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:FDIC request for information on IT exams: comments due
+URL:https://lowob.com/research/ground-control/regulation/#15-january-2027-fdic-it-exam-request-for-information-comments-due
+DESCRIPTION:File a short comment on how your product is controlled and tested in a bank
+END:VEVENT
+END:VCALENDAR

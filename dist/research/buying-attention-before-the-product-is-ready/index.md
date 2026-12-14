@@ -1,11 +1,20 @@
 # Buying Attention Before the Product Is Ready
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 22 November 2026 · 4-minute read · Strategy*
+Source: https://lowob.com/research/buying-attention-before-the-product-is-ready/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-22
+Function: Strategy
 
+> Summary: Only pay for attention you can serve. Tie ad spend to real capacity, cap what customers can buy and know what happens when you're full.
+
+<section id="answer">
+
+**In short:** Only pay for attention to a promise your product and team can keep. Tie campaign pacing to real delivery capacity, support coverage and a handoff you've tested.
+
+</section>
 
 Ads can start working before the business is ready for the customers they bring. Test the promise at the point of booking or checkout, where someone has to be able to keep it.
-
-**IN SHORT:** Only pay for attention to a promise your product and team can keep. Tie campaign pacing to real delivery capacity, support coverage and a handoff you've tested.
 
 **If you already know this:** a platform spending cap can't see your support queue. Cap the promise where the customer accepts it, in the booking or checkout flow as well as in the ad account.
 
@@ -19,7 +28,7 @@ The launch site promises onboarding next week. Six of the delivery team's fiftee
 | Modeled additional starts | 12 |
 | Modeled excess demand | 3 |
 
-![A team with 15 slots and six existing commitments has nine available, three fewer than the campaign plans to add.](/assets/research/dec26/buying-attention-before-the-product-is-ready-1.svg)
+![A team with 15 slots and six existing commitments has nine available, three fewer than the campaign plans to add.](https://lowob.com/assets/research/dec26/buying-attention-before-the-product-is-ready-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -45,9 +54,9 @@ The team has nine open slots before any buffer. If it keeps two for rescheduling
 
 Agree what happens on the first day the schedule breaks. Who confirms a delay, who changes approved copy and who can pause delivery? Test a real booking, a cancellation and a waitlist response before you increase reach. Use what you learn in the next acquisition decision. A good launch test can prove people want the product and, at the same time, prove you need more capacity before buying more demand.
 
-## What we'd do
+## What **lowob** would do
 
-We'd fund attention only for a promise the team can keep this week, because ads can outrun operations in a day.
+**lowob** would fund attention only for a promise the team can keep this week, because ads can outrun operations in a day.
 
 1. **Trace one buyer from ad to first usable result.**
 2. **Name who confirms availability** and who can stop the campaign.
@@ -68,11 +77,26 @@ Ask the people who deliver and support the product how many new customers they c
 
 Exactly what they get and when. Report sign-ups as interest and paid starts as a separate result, so the waiting list isn't counted as revenue.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 22, 2026: First published.
+
 ## Related research
 
 - [What Should Be in a Ninety-Day Commercial Decision Log?](https://lowob.com/research/what-should-be-in-a-ninety-day-commercial-decision-log/)
 - [The Campaign Works. Fix the Landing Page.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)
 - [The AI Budget a CFO Will Approve](https://lowob.com/research/the-ai-budget-a-cfo-will-approve/)
+- [How to Brief an Agency for Product-Level Paid Media](https://lowob.com/research/product-level-paid-media-agency-brief/)
 
 ## Next move
 
@@ -80,33 +104,4 @@ Try the booking just beyond capacity before sending more people to the offer.
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-057)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Buying Attention Before the Product Is Ready. **lowob** RESEARCH. Published 22 November 2026. https://lowob.com/research/buying-attention-before-the-product-is-ready/
-
-```bibtex
-@online{lowob2026buyingattentionbeforetheproductisready,
-  author  = {Wells, Chris},
-  title   = {Buying Attention Before the Product Is Ready},
-  organization = {lowob},
-  date    = {2026-11-22},
-  urldate = {2026-11-22},
-  url     = {https://lowob.com/research/buying-attention-before-the-product-is-ready/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/buying-attention-before-the-product-is-ready/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 22 November 2026: First published.

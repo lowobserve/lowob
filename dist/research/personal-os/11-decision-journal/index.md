@@ -1,50 +1,29 @@
----
-title: 'Write Down How You Decide: A Decision Journal'
-seoTitle: 'Decision Journal Template: Teach AI How You Decide'
-slug: personal-os/11-decision-journal
-description: 'The layer that turns an assistant into something closer to you: a five-field decision journal, a prediction log, and the agreement
-  score that tells you what your OS has earned.'
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 11
-part: III · The core and the gateways
-primary_query: decision journal
-secondary_queries:
-- decision journal template
-- how to make better decisions
-- teach ai how i think
-- ai digital twin decisions
-- personal decision log
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/10-profile-rules-voice/
-- /research/personal-os/24-running-it/
-- /research/personal-os/25-destination-digital-twin/
-- /research/company-brain/13-capturing-reasoning/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/11-decision-journal-1.svg
----
-
 # Write down how you decide: a decision journal
 
-<p class="research-dek">Five fields per decision, so your assistant learns your judgment and you learn from your own track record.</p>
+Source: https://lowob.com/research/personal-os/11-decision-journal/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-13
+Function: Strategy
 
-*Chapter 11 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part III: The core and the gateways*
+> Summary: Teach an assistant how you decide: a five-field decision journal, a prediction log, and the agreement score that shows what your personal OS has earned.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 11 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part III: The core and the gateways*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+Five fields per decision, so your assistant learns your judgment and you learn from your own track record.
+
+*Updated December 13, 2026 · Next review: June 2027*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+<section id="answer">
 
 **IN SHORT:** Your rules say what you've already decided. Your reasoning says *how* you decide, and it's the part of you no product can copy, because it was never written down. The decision journal fixes that with a light habit: for each significant decision, five fields (the decision, the evidence, what else you considered, what would change your mind, and later, what happened). Alongside it runs a **prediction log**: for routine decisions, your OS guesses first, you decide, and you record whether it matched. Over months, the journal makes your assistant's suggestions sound like your thinking, and the prediction log produces an **agreement score** per domain. That score is the honest measure of how close your OS is to a digital twin, and the gate for giving it more autonomy.
 
-**Go deeper:** [The Company Brain, Chapter 13](/research/company-brain/13-capturing-reasoning/) captures reasoning for a team, and [Calibration Is the Honest Learning Signal](/research/calibration-is-the-honest-learning-signal/) explains the agreement score's logic.
+</section>
+
+**Go deeper:** [The Company Brain, Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/) captures reasoning for a team, and [Calibration Is the Honest Learning Signal](https://lowob.com/research/calibration-is-the-honest-learning-signal/) explains the agreement score's logic.
 
 ## Key facts
 
@@ -54,9 +33,9 @@ chart: /assets/research/personal-os/11-decision-journal-1.svg
 | The best frontier model scored roughly 60% on a long-horizon memory benchmark | Oct 2025 | [Patronus MEMTRACK](https://arxiv.org/abs/2510.01353) |
 | A test of assistants reading ten years of Apple Watch data produced discouraging results | Jan 2026 | [MacRumors, on a Washington Post test](https://www.macrumors.com/2026/01/27/chatgpt-apple-health-integration-flaws/) |
 
-![The decision journal's five fields, and the prediction log producing an agreement score by domain.](/assets/research/personal-os/11-decision-journal-1.svg)
+![The decision journal's five fields, and the prediction log producing an agreement score by domain.](https://lowob.com/assets/research/personal-os/11-decision-journal-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 ## Why Sam took the job
 
@@ -89,13 +68,13 @@ You don't journal what to have for lunch. You journal decisions that are:
 - **Surprising to others:** anything someone close to you would ask "why?" about.
 - **Ones you'd want to remember:** "why did I pick this school, this insurer, this contractor?"
 
-Most people write two to five entries a week. Ten minutes at the weekly review catches anything missed ([Chapter 24](/research/personal-os/24-running-it/)).
+Most people write two to five entries a week. Ten minutes at the weekly review catches anything missed ([Chapter 24](https://lowob.com/research/personal-os/24-running-it/)).
 
 ## Make it easy to write
 
-- **Voice it.** A phone automation that turns a voice memo into a journal entry ([Chapter 13](/research/personal-os/13-build-your-own-connectors/)) makes it a 60-second habit.
+- **Voice it.** A phone automation that turns a voice memo into a journal entry ([Chapter 13](https://lowob.com/research/personal-os/13-build-your-own-connectors/)) makes it a 60-second habit.
 - **Let the OS draft it.** After you make a decision in a conversation with your assistant, ask it to draft the five fields for you to correct.
-- **Keep it in your core,** as one document or a simple table, so any assistant can read it ([Chapter 3](/research/personal-os/03-own-the-core/)).
+- **Keep it in your core,** as one document or a simple table, so any assistant can read it ([Chapter 3](https://lowob.com/research/personal-os/03-own-the-core/)).
 - **Keep it private by default.** Mark entries about other people's health, money or relationships as restricted, like the Health folder.
 
 ## The prediction log: where the twin starts
@@ -106,10 +85,10 @@ For **routine** decisions in a domain, before you decide, let the OS predict. Th
 
 | Date | Domain | Decision | OS predicted | I decided | Match? |
 |---|---|---|---|---|---|
-| 1 Dec | Invitations | Neighbor's party Saturday | Decline (soccer game) | Decline | Yes |
-| 1 Dec | Email | Reply needed today? (7 emails) | 3 need replies | Same 3 | Yes |
-| 2 Dec | Money | Renew photo-editing plan | Cancel (unused 3 months) | Cancel | Yes |
-| 3 Dec | Time | Book dentist | Thursday 4 p.m. | Tuesday 11 a.m. (Thursday is pickup) | No |
+| Dec 1 | Invitations | Neighbor's party Saturday | Decline (soccer game) | Decline | Yes |
+| Dec 1 | Email | Reply needed today? (7 emails) | 3 need replies | Same 3 | Yes |
+| Dec 2 | Money | Renew photo-editing plan | Cancel (unused 3 months) | Cancel | Yes |
+| Dec 3 | Time | Book dentist | Thursday 4 p.m. | Tuesday 11 a.m. (Thursday is pickup) | No |
 
 The miss is as useful as the matches: the OS didn't know Thursday is pickup day. That becomes a rule.
 
@@ -121,9 +100,9 @@ The miss is as useful as the matches: the OS didn't know Thursday is pickup day.
 
 After a month, count matches per domain:
 
-![Scheduling lags the other domains after three months: agreement scores of email triage 94%, invitations 91%, renewals 88%, scheduling 76%.](/assets/research/personal-os/11-decision-journal-2.svg)
+![Scheduling lags the other domains after three months: agreement scores of email triage 94%, invitations 91%, renewals 88%, scheduling 76%.](https://lowob.com/assets/research/personal-os/11-decision-journal-2.svg)
 
-*Chart: **lowob** RESEARCH. Composite example.*
+*Chart: **lowob** RESEARCH. Composite example.* [Link to this chart](#figure-2)
 
 | Domain | Predictions | Matches | Agreement |
 |---|---|---|---|
@@ -132,7 +111,7 @@ After a month, count matches per domain:
 | Renewals | 16 | 14 | 88% |
 | Scheduling | 34 | 26 | 76% |
 
-The agreement score is your evidence for [Chapter 25](/research/personal-os/25-destination-digital-twin/). A domain that holds a high score for long enough can be promoted: from predicting, to drafting the action for your approval, to acting alone where the stakes are low and reversible. A domain whose score drops tells you something changed in your life that the OS hasn't caught up with.
+The agreement score is your evidence for [Chapter 25](https://lowob.com/research/personal-os/25-destination-digital-twin/). A domain that holds a high score for long enough can be promoted: from predicting, to drafting the action for your approval, to acting alone where the stakes are low and reversible. A domain whose score drops tells you something changed in your life that the OS hasn't caught up with.
 
 Be honest about scale. Independent tests keep finding AI memory far less reliable than vendors claim. Your agreement score is the only number about *your* twin that you can trust, because you made it.
 
@@ -140,20 +119,20 @@ Be honest about scale. Independent tests keep finding AI memory far less reliabl
 
 | Action | OS alone | You approve | Only you |
 |---|---|---|---|
-| Read the journal and use it in suggestions | Yes | | |
-| Draft journal entries from conversations | Yes | | |
-| Make predictions and log them | Yes | | |
-| Mark a prediction matched or missed | | | Only you |
+| Read the journal and use it in suggestions | Yes | |  |
+| Draft journal entries from conversations | Yes | |  |
+| Make predictions and log them | Yes | |  |
+| Mark a prediction matched or missed | |  | Only you |
 | Add a new rule from a miss | | Yes | |
-| Share journal contents with anyone | | | Never |
+| Share journal contents with anyone | |  | Never |
 
 ## What are the red flags in a decision journal?
 
 - **Only big decisions.** The twin is built from small, frequent ones: invitations, renewals, scheduling.
-- **No "what would change my mind" field.** Without it, the journal records outcomes, not reasoning.
+- **No "what would change my mind" field.** Without it, the journal records outcomes and loses the reasoning.
 - **Writing the reason after you know how it turned out.** Write it at the time.
 - **An agreement score you never check.** It's the only honest measure of whether the OS knows you.
-- **Predictions on health or family judgments.** Keep those out entirely ([Chapter 21](/research/personal-os/21-health-and-body/)).
+- **Predictions on health or family judgments.** Keep those out entirely ([Chapter 21](https://lowob.com/research/personal-os/21-health-and-body/)).
 
 ## What changes for different lives?
 
@@ -170,9 +149,9 @@ Two minutes per significant decision, and a voice note works. The prediction log
 
 ## How will you know it's working?
 
-![The decision journal over 90 days: day 30, decisions logged in two domains; day 60, predictions logged weekly; day 90, an agreement score above 90% in at least one domain.](/assets/research/personal-os/11-decision-journal-3.svg)
+![The decision journal over 90 days: day 30, decisions logged in two domains; day 60, predictions logged weekly; day 90, an agreement score above 90% in at least one domain.](https://lowob.com/assets/research/personal-os/11-decision-journal-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 ## What objections come up?
 
@@ -188,22 +167,36 @@ Sam logged invitations for a month. The OS predicted accept or decline for each 
 
 ## Three ways to do it
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The two worksheets below | A notes app with a decision template ([notes picks](/research/lowob-top-picks-2027-personal-notes/)); see also [tools for a founder's decision ledger](/research/top-5-tools-for-a-founders-decision-ledger/) | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch11-ways): we set up the journal and the prediction log with you |
+| What it looks like | The two worksheets below | A notes app with a decision template ([notes picks](https://lowob.com/research/lowob-top-picks-2027-personal-notes/)); see also [tools for a founder's decision ledger](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/) | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch11-ways): the journal and the prediction log, set up with you |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best Notes Apps and Document Tools for 2027](https://lowob.com/cortex/stack/notes-and-documents/)
+- [The Best AI Personal Assistants for 2027](https://lowob.com/cortex/stack/ai-personal-assistants/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+Sam keeps a short decision journal during the raise: which investors he chose, why, and what he'd do differently next round.
+
+Read the portrait: [A Personal OS for Founders and Investors](https://lowob.com/research/personal-os-for-founders-and-investors/)
 
 ## More from **lowob** RESEARCH
 
-- [What Is a Decision Record?](/research/what-is-a-decision-record/)
-- [Decision Record Template](/research/decision-record-template/)
-- [Two People: The Founder's Ledger](/research/two-people-the-founders-ledger/)
-- [The Field That Makes a Record a Judgment](/research/the-field-that-makes-a-record-a-judgment/)
+- [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/)
+- [Decision Record Template](https://lowob.com/research/decision-record-template/)
+- [Two People: The Founder's Ledger](https://lowob.com/research/two-people-the-founders-ledger/)
+- [The Field That Makes a Record a Judgment](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/)
 
 ## If you already know this:
 
 The fourth field (what would change your mind) is the one that teaches. The prediction log is the one that measures. Start predicting in two routine domains (email triage and invitations are easiest), score monthly, and only promote a domain when its score has held for months.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Create the journal** in your core with the five fields.
 2. **Write entries for your last three significant decisions,** from memory.
@@ -215,45 +208,39 @@ The fourth field (what would change your mind) is the one that teaches. The pred
 
 | Date | Decision | Evidence | Alternatives | What would change my mind | Outcome (later) |
 |---|---|---|---|---|---|
-| | | | | | |
+| |  | |  | |  |
 
 ## Worksheet: the prediction log
 
 | Date | Domain | Decision | OS predicted | I decided | Match? | New rule? |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| |  | |  | |  | |
 
 ## Common questions
 
-**What is a decision journal?**
-A short record of significant decisions: what you decided, on what evidence, what else you considered, what would change your mind, and later, what happened. It improves your own decisions and teaches an assistant how you think.
+**What is a decision journal?** A short record of significant decisions: what you decided, on what evidence, what else you considered, what would change your mind, and later, what happened. It improves your own decisions and teaches an assistant how you think.
 
-**How do I teach AI how I think?**
-Write down your reasoning as well as your preferences: a decision journal with the "what would change my mind" field, plus standing rules. Then measure it with a prediction log.
+**How do I teach AI how I think?** Write down your reasoning as well as your preferences: a decision journal with the "what would change my mind" field, plus standing rules. Then measure it with a prediction log.
 
-**Can AI make decisions for me?**
-For routine, low-stakes, reversible decisions, it can earn that, domain by domain, once a prediction log shows it agrees with you consistently. For new or important decisions, no.
+**Can AI make decisions for me?** For routine, low-stakes, reversible decisions, it can earn that, domain by domain, once a prediction log shows it agrees with you consistently. For new or important decisions, no.
 
-**How much time does this take?**
-Five minutes per significant decision, a few seconds per prediction, and ten minutes a month to score.
+**How much time does this take?** Five minutes per significant decision, a few seconds per prediction, and ten minutes a month to score.
 
-**What's the difference between a decision journal and a diary?**
-A diary records what happened. A decision journal records why you chose, what you weighed and what would change your mind.
+**What's the difference between a decision journal and a diary?** A diary records what happened. A decision journal records why you chose, what you weighed and what would change your mind.
 
-**How high should the agreement score be before the OS acts?**
-Above 90% for a month in that domain, and only for low-stakes, reversible actions.
+**How high should the agreement score be before the OS acts?** Above 90% for a month in that domain, and only for low-stakes, reversible actions.
 
 ## Next move
 
-Write three journal entries and start predicting in two domains. Then read [Chapter 12: connectors and MCP](/research/personal-os/12-connectors-and-mcp/). For the company version, see [The Company Brain, Chapter 13](/research/company-brain/13-capturing-reasoning/). To set it up with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch11).
+Write three journal entries and start predicting in two domains. Then read [Chapter 12: connectors and MCP](https://lowob.com/research/personal-os/12-connectors-and-mcp/). For the company version, see [The Company Brain, Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/). To set it up with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch11).
 
-*Previous: [Chapter 10: Your mind on paper](/research/personal-os/10-profile-rules-voice/) · Next: [Chapter 12: Gateways](/research/personal-os/12-connectors-and-mcp/)*
+*Previous: [Chapter 10: Your mind on paper](https://lowob.com/research/personal-os/10-profile-rules-voice/) · Next: [Chapter 12: Gateways](https://lowob.com/research/personal-os/12-connectors-and-mcp/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
 
-- **3 Dec 2026:** First published as Chapter 11 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
+- **Dec 3, 2026:** First published as Chapter 11 of The Personal OS.
 
 ## Sources
 

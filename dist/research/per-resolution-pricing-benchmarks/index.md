@@ -1,33 +1,23 @@
----
-title: 'Per-Resolution Pricing in AI Customer Service: What Fin, Zendesk, Salesforce,
-  Sierra and Decagon Charge (2026)'
-seoTitle: AI Customer Service Price per Resolution: 2027 Guide
-slug: per-resolution-pricing-benchmarks
-description: Public per-resolution prices run from $0.99 (Fin) to $2.00 (Zendesk pay-as-you-go).
-  How the vendors compare and how to test a quote.
-pillar: Revenue
-type: comparison
-primary_query: ai customer service price per resolution
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-02
-related:
-- /research/ai-customer-service-2027/
-- /research/per-resolution-vs-per-outcome-pricing/
-- /research/top-5-ai-customer-service-agents-by-pricing-model/
-- /research/what-is-outcome-based-pricing-for-ai/
-- /research/salesforce-agentforce-pricing/
-- /research/how-much-does-an-ai-agent-cost/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Per-Resolution Pricing in AI Customer Service: What Fin, Zendesk, Salesforce, Sierra and Decagon Charge (2027 Guide)
 
-*Updated 30 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/per-resolution-pricing-benchmarks/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-09
+Function: Revenue
+
+> Summary: Public per-resolution prices run from $0.99 (Fin) to $2.00 (Zendesk pay-as-you-go). How the vendors compare and how to test a quote.
+
+*Updated December 9, 2026 · Next review: February 2027*
+
+<section id="answer">
 
 **IN SHORT:** Among vendors that publish prices, Fin charges $0.99 per resolved conversation (it calls them outcomes), Zendesk $1.50 committed or $2.00 pay-as-you-go per automated resolution, and Salesforce $2 per conversation, resolved or not. Sierra and Decagon don't publish rates. The headline number matters less than two details: what counts as a "resolution," and whether you pay for conversations that fail.
+
+</section>
+
+For how to price an agent so procurement says yes, see [Pricing an agent the buyer can model](https://lowob.com/research/selling-ai-agents-pricing/).
 
 ## Key facts
 
@@ -42,7 +32,7 @@ dateModified: '2026-11-30'
 
 ## What does each vendor charge per resolution?
 
-Public list prices on 30 November 2026:
+Public list prices on November 30, 2026:
 
 | Vendor | Pricing unit | List price | Charged when the AI fails? | Minimum or platform fee |
 |---|---|---|---|---|
@@ -52,20 +42,24 @@ Public list prices on 30 November 2026:
 | Salesforce Agentforce | Per action (Flex Credits) | $0.10 | Yes, per action | Salesforce licenses |
 | Sierra | Per outcome | Not published | Typically not | Custom contract |
 | Decagon | Per conversation or per resolution | Not published | Depends on model | Custom contract |
-| Gorgias | Per resolved conversation | Not shown on the pricing page we loaded | No | Helpdesk plan |
+| Gorgias | Per resolved conversation | Not shown on the pricing page as loaded | No | Helpdesk plan |
 
 Sources: [Fin](https://fin.ai/pricing), [Zendesk](https://www.zendesk.com/pricing/), [Salesforce](https://www.salesforce.com/agentforce/pricing/), [CloudTalk on Sierra](https://www.cloudtalk.io/blog/sierra-ai-pricing/), [Decagon](https://decagon.ai/resources/pricing-ai-agent), [Gorgias](https://www.gorgias.com/pricing).
 
-![Public list price per resolved conversation or outcome in US dollars: Fin AI Agent $0.99, Zendesk committed $1.50, Fin Voice $1.99, Zendesk pay-as-you-go $2.00, Salesforce Agentforce per conversation $2.00.](/assets/research/charts/per-resolution-pricing-benchmarks-1.svg)
-*Chart: **lowob** RESEARCH. Sources: [Fin](https://fin.ai/pricing), [Zendesk](https://www.zendesk.com/pricing/), [Salesforce](https://www.salesforce.com/agentforce/pricing/) pricing pages, 30 Nov 2026. Agentforce is per conversation, not per resolution.*
+*Chart: **lowob** RESEARCH. Sources: [Fin](https://fin.ai/pricing), [Zendesk](https://www.zendesk.com/pricing/), [Salesforce](https://www.salesforce.com/agentforce/pricing/) pricing pages, Nov 30, 2026. Agentforce charges per conversation, whether or not it resolves.*
 
-One quirk of the market right now: Salesforce owns Fin. The acquisition completed on 10 September 2026, and Salesforce says Fin "will continue to serve its customers" as part of Salesforce's AI Labs ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). So the same parent company sells AI customer service at $0.99 per successful outcome (Fin) and $2 per conversation (Agentforce). Salesforce hasn't said whether those will converge. We'd expect some change in 2027 and would avoid multi-year commitments that assume either price holds.
+![Public list price per resolved conversation or outcome in US dollars: Fin AI Agent $0.99, Zendesk committed $1.50, Fin Voice $1.99, Zendesk pay-as-you-go $2.00, Salesforce Agentforce per conversation $2.00.](https://lowob.com/assets/research/charts/per-resolution-pricing-benchmarks-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+
+One quirk of the market right now: Salesforce owns Fin. The acquisition completed on September 10, 2026, and Salesforce says Fin "will continue to serve its customers" as part of Salesforce's AI Labs ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). So the same parent company sells AI customer service at $0.99 per successful outcome (Fin) and $2 per conversation (Agentforce). Salesforce hasn't said whether those will converge. Some change in 2027 seems likely, so avoid multi-year commitments that assume either price holds.
 
 ## What counts as a "resolution"?
 
 This is where quotes that look alike stop being alike.
 
 **Fin** counts an outcome when ([Fin](https://fin.ai/pricing)):
+
 - the customer confirms the issue is resolved, or
 - the customer doesn't ask for more help after Fin responds, or
 - Fin completes a workflow (a Procedure), including handoffs.
@@ -90,7 +84,7 @@ Neither publishes rates, so anything you read is secondhand.
 
 **Decagon.** Decagon's own post describes two models: a fixed rate per incoming conversation, or "a higher fixed rate for each fully resolved conversation, with no charge for escalations," with larger commitments lowering the rate. It says "the vast majority of our customers choose per-conversation pricing" ([Decagon](https://decagon.ai/resources/pricing-ai-agent)). Metronome's pricing index adds volume discounts of up to 30% at 1 million-plus conversations and cites a $400,000 median annual contract without a source ([Metronome](https://metronome.com/pricing-index/decagon)).
 
-We find the Decagon detail telling. A vendor offering both models says most buyers pick per-conversation, which suggests that once you know your resolution rate, the predictable bill wins.
+The Decagon detail is telling. A vendor offering both models says most buyers pick per-conversation, which suggests that once you know your resolution rate, the predictable bill wins.
 
 ## How do you compare a per-resolution quote with a per-conversation quote?
 
@@ -122,9 +116,9 @@ The other thing to see: per-resolution pricing gets more expensive as your AI ge
 | Complex, multi-step requests | Per-resolution | Per-action costs climb with steps |
 | Finance needs a fixed budget | Per-conversation with a commitment | Volume is easier to forecast than outcomes |
 
-Our view: start on per-resolution while you tune the agent, then renegotiate onto per-conversation or committed volume once your resolution rate settles. For the theory behind the two models, see [per-resolution vs per-outcome pricing](/research/per-resolution-vs-per-outcome-pricing/).
+The **lowob** view: start on per-resolution while you tune the agent, then renegotiate onto per-conversation or committed volume once your resolution rate settles. For the theory behind the two models, see [per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Measure your baseline.** Monthly conversation volume, and what share are simple enough for an AI today.
 2. **Pilot two vendors on the same traffic** for 30 days. Use list pricing; don't negotiate yet.
@@ -132,37 +126,31 @@ Our view: start on per-resolution while you tune the agent, then renegotiate ont
 4. **Convert to cost per conversation handled** with the table above, using your audited resolution rate.
 5. **Negotiate with the data.** Ask for a committed rate below list once you can forecast volume, and avoid long terms while Salesforce's two price points (Fin and Agentforce) are still separate.
 
+The [community and CX benchmark](https://lowob.com/synapse/cx-benchmark/) prices your queue at public per-resolution rates. [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
-**How much does AI customer service cost per resolution?**
-Public list prices in November 2026 run from $0.99 per outcome (Fin) to $1.50 committed and $2.00 pay-as-you-go per automated resolution (Zendesk). Salesforce Agentforce charges $2 per conversation whether or not it resolves. Sierra and Decagon don't publish rates.
+**How much does AI customer service cost per resolution?** Public list prices in November 2026 run from $0.99 per outcome (Fin) to $1.50 committed and $2.00 pay-as-you-go per automated resolution (Zendesk). Salesforce Agentforce charges $2 per conversation whether or not it resolves. Sierra and Decagon don't publish rates.
 
-**How much does Fin charge per resolution?**
-Fin charges $0.99 per outcome for its AI agent and $1.99 per voice outcome, with a $49 monthly minimum that includes 50 outcomes when used with an existing helpdesk. Salesforce completed its acquisition of Fin on 10 September 2026.
+**How much does Fin charge per resolution?** Fin charges $0.99 per outcome for its AI agent and $1.99 per voice outcome, with a $49 monthly minimum that includes 50 outcomes when used with an existing helpdesk. Salesforce completed its acquisition of Fin on September 10, 2026.
 
-**What is Zendesk's price per automated resolution?**
-Zendesk charges $1.50 per committed automated resolution and $2.00 pay-as-you-go. Suite Team plans include 5 automated resolutions per agent per month and Suite Professional includes 10.
+**What is Zendesk's price per automated resolution?** Zendesk charges $1.50 per committed automated resolution and $2.00 pay-as-you-go. Suite Team plans include 5 automated resolutions per agent per month and Suite Professional includes 10.
 
-**Does Salesforce own Fin?**
-Yes. Salesforce completed its acquisition of Fin, formerly Intercom, on 10 September 2026. Salesforce says Fin will continue to serve its customers as part of Salesforce's AI Labs, and Fin's pricing page still lists $0.99 per outcome.
+**Does Salesforce own Fin?** Yes. Salesforce completed its acquisition of Fin, formerly Intercom, on September 10, 2026. Salesforce says Fin will continue to serve its customers as part of Salesforce's AI Labs, and Fin's pricing page still lists $0.99 per outcome.
 
-**How much does Sierra AI cost?**
-Sierra doesn't publish prices. Third-party estimates put its per-resolution charge at about $1 to $2.50 and annual platform contracts from about $150,000, but Sierra hasn't confirmed these.
+**How much does Sierra AI cost?** Sierra doesn't publish prices. Third-party estimates put its per-resolution charge at about $1 to $2.50 and annual platform contracts from about $150,000, but Sierra hasn't confirmed these.
 
-**Is per-resolution pricing cheaper than per-conversation pricing?**
-Not always. Per-resolution is cheaper when your AI resolves a low share of conversations, because you don't pay for failures. As the resolution rate rises, per-conversation or per-action pricing often becomes cheaper.
+**Is per-resolution pricing cheaper than per-conversation pricing?** Not always. Per-resolution is cheaper when your AI resolves a low share of conversations, because you don't pay for failures. As the resolution rate rises, per-conversation or per-action pricing often becomes cheaper.
 
-**What counts as a resolution in AI customer service pricing?**
-It varies by vendor. Fin counts an outcome when the customer confirms resolution, doesn't ask for more help, or Fin completes a workflow. Zendesk counts requests resolved without escalation to a human. Always ask for the exact billing event.
+**What counts as a resolution in AI customer service pricing?** It varies by vendor. Fin counts an outcome when the customer confirms resolution, doesn't ask for more help, or Fin completes a workflow. Zendesk counts requests resolved without escalation to a human. Always ask for the exact billing event.
 
 ## Next move
 
 Export one month of support conversations and tag a random 200 as "an AI could fully handle this" or not. That share is your expected resolution rate, and it's the number every quote above depends on.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. Public per-resolution and per-conversation prices for Fin, Zendesk and Salesforce Agentforce; secondhand data on Sierra and Decagon; resolution definitions; 10,000-conversation comparison model. Fin shown as owned by Salesforce (completed 10 Sep 2026).
-- **Next review, Feb 2027:** check whether Salesforce aligns Fin and Agentforce pricing, re-check Zendesk rates, and look for published Gorgias, Ada, Sierra or Decagon prices.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -174,3 +162,9 @@ Export one month of support conversations and tag a random 200 as "an AI could f
 - [Metronome: Pricing index, Decagon](https://metronome.com/pricing-index/decagon)
 - [CloudTalk: Sierra AI pricing guide](https://www.cloudtalk.io/blog/sierra-ai-pricing/)
 - [Gorgias: Pricing](https://www.gorgias.com/pricing)
+
+## Changelog
+
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** check whether Salesforce aligns Fin and Agentforce pricing, re-check Zendesk rates, and look for published Gorgias, Ada, Sierra or Decagon prices.

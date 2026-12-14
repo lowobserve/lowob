@@ -4,8 +4,8 @@ Source: https://lowob.com/research/multi-location-inquiry-to-booking-crm/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: Route calls and forms across locations so nobody asks the customer to start again. Events, first routes, closing conditions and a two-location pilot.
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Routing inputs | Service, preferred area, availability |
 | Missed call | Coverage queue with a callback deadline |
 | Web form | Location or central desk; booked or reason recorded |
 | Options | Scheduler follow-up, central CRM, local tools with shared queue |
 | Measure | Unique inquiries, contact time, booked, attended |
-
-
-![Diagram: Two locations (receive one inquiry); Shared queue (assign one owner); Booking (record attended or closed)](https://lowob.com/assets/research/batch-3/multi-location-inquiry-to-booking-crm.svg)
 
 ## How should a multi-location business handle inquiries?
 
@@ -44,7 +41,7 @@ At a three-location fitness studio, the useful routing inputs are the service, t
 
 Test the scheduling tool's built-in follow-up, a central CRM linked to the scheduler, and local tools with a shared queue. Use one missed call that comes back as a form submission. See if the second person can respond without asking the prospect to start again.
 
-Mindbody profiles MVP Dance Fit opening a second studio and making bookings available at both. We'd test the prospect who calls both locations before booking. Which person picks up that conversation?
+Mindbody profiles MVP Dance Fit opening a second studio and making bookings available at both. Test the prospect who calls both locations before booking. Which person picks up that conversation?
 
 Start with two locations for a week. Compare unique inquiries, contact time, appointments booked and appointments attended. Look at the ones that moved between locations because those can fall between reports that make sense one location at a time.
 
@@ -55,7 +52,7 @@ Start with two locations for a week. Compare unique inquiries, contact time, app
 - **Full locations** that don't offer an alternative.
 - **Location-level reports** that miss inquiries moving between studios.
 
-## What we'd do
+## What **lowob** would do
 
 1. Call two of your locations about the same service and note what each asks.
 2. Set routing on service, area and availability, with one owner for cross-location offers.
@@ -65,16 +62,20 @@ Start with two locations for a week. Compare unique inquiries, contact time, app
 
 ## Common questions
 
-**Do multi-location studios need a CRM?**
+### Do multi-location studios need a CRM?
+
 When inquiries move between locations or get lost between calls and forms, a shared record helps.
 
-**How fast should missed calls be returned?**
+### How fast should missed calls be returned?
+
 Set a deadline you can meet and measure against it.
 
-**Should we merge duplicate inquiries?**
+### Should we merge duplicate inquiries?
+
 When you're confident it's the same person. Otherwise keep them separate and review.
 
-**What should we measure?**
+### What should we measure?
+
 Unique inquiries, time to contact, appointments booked and attended.
 
 ## Next move
@@ -83,8 +84,18 @@ Mystery-shop your own business: call one location, then fill in the web form at 
 
 Related: [CRM vs CDP vs data warehouse](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Mindbody case study, MVP Dance Fit](https://www.mindbodyonline.com/education/case-study/how-mvp-dance-fit-expanded-with-mindbody)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Find where my inquiries stop turning into bookings](https://lowob.com/the-read/)

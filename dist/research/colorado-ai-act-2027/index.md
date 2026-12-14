@@ -1,17 +1,26 @@
 # Colorado's Rewritten AI Act: What Changes on Jan 1, 2027
 
+Source: https://lowob.com/research/colorado-ai-act-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-29
+Updated: 2026-12-13
+Function: Strategy
+
+> Summary: Colorado's SB 26-189 replaced its 2024 AI Act with a notice-and-review law starting Jan 1, 2027. Old vs new, who's covered, what employers do, enforcement.
+
 <section id="answer">
 
 **Colorado's rewritten AI law, SB 26-189, takes effect on January 1, 2027 and replaces the 2024 Colorado AI Act.** It drops impact assessments and risk programs. Instead, if software materially influences a decision about someone's job, loan, housing, insurance, health care or education, you must tell them, explain adverse outcomes within 30 days, and offer correction and human review.
 
 </section>
 
-**IN SHORT:** Colorado swapped a governance-heavy law for a disclosure-first one. Fewer internal documents, more customer-facing duties, and a broader definition of the technology covered. If you hire in Colorado with AI screening tools, or sell such tools, you have about a month to get notices, review steps and records in place.
+**IN SHORT:** Colorado swapped a governance-heavy law for a disclosure-first one. Fewer internal documents, more customer-facing duties, and a broader definition of the technology covered. If you hire in Colorado with AI screening tools, or sell such tools, you have under three weeks to get notices, review steps and records in place.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Law | Senate Bill 26-189, "Automated Decision-Making Technology" |
 | Signed | May 14, 2026, by Governor Jared Polis (Chapter 131) |
 | Votes | Senate 34-1; House 57-6 |
@@ -24,12 +33,16 @@
 | Cure period | 60 days, for actions filed before January 1, 2030 |
 | Rules | Adopted by the Department of Law on November 19, 2026; final 20 days after publication |
 
+![Key numbers: Senate Bill 26-189, "Automated Decision-Making Technology"; May 14, 2026, by Governor Jared Polis (Chapter 131); Senate 34-1; House 57-6; January 1, 2027](https://lowob.com/assets/research/visuals/colorado-ai-act-2027-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## What changed from the 2024 law?
 
 The short version: the new law stopped telling companies how to govern AI internally and started telling them what to say to the people affected. Here's the comparison, built from the bill summary and four law firm analyses.
 
 | Topic | SB 24-205 (2024) | SB 26-189 (2026) |
-| --- | --- | --- |
+|---|---|---|
 | What's regulated | "High-risk artificial intelligence systems" | "Covered automated decision-making technology" (ADMT) |
 | Trigger | AI is a substantial or significant factor in a decision | ADMT output "materially influences" a decision (more than a trivial factor) |
 | Does the tool need to "infer"? | Yes, the AI definition required inference | No; a scoring or ranking tool can qualify without it |
@@ -57,10 +70,10 @@ A consequential decision is one about access to or eligibility for education, em
 ### What's not covered
 
 | Usually outside the law | Why |
-| --- | --- |
+|---|---|
 | Spreadsheets, antivirus, basic infrastructure | Excluded technology |
 | Tools that only organize, summarize, translate or present information for a person to review | No score, ranking or prediction |
-| Scheduling, routing and workflow tools | Administrative, not decision-making |
+| Scheduling, routing and workflow tools | Administrative tasks only, with no decision-making |
 | Cybersecurity, fraud prevention, identity verification, anti-money-laundering, sanctions screening | Carved out of "consequential decisions" |
 | Consumer chat tools not meant for consequential decisions | Excluded |
 
@@ -94,7 +107,7 @@ Employment is where most companies will feel this law first, because AI resume s
 
 From January 1, 2027, vendors that market ADMT for consequential decisions must give deployers understandable documentation: intended and known harmful uses, training data categories (to the extent known), known limitations and risks, instructions for appropriate use and human review, and anything deployers need for their own notices. They must notify deployers of material updates within a reasonable time and keep records for three years.
 
-The protection for vendors: developers generally aren't liable when a deployer uses the system outside its intended or documented use, provided the developer met its own duties. That makes your documentation a legal shield, not just a sales asset.
+The protection for vendors: developers generally aren't liable when a deployer uses the system outside its intended or documented use, provided the developer met its own duties. That makes your documentation a legal shield as well as a sales asset.
 
 ## How is it enforced?
 
@@ -112,10 +125,10 @@ Three things to watch:
 2. **The xAI lawsuit.** xAI sued the Attorney General on April 9, 2026, and the US Department of Justice intervened on April 24. Under a stay the court approved on April 27, the Attorney General won't bring enforcement for conduct occurring before 14 days after a ruling on xAI's injunction motion, which xAI must file within 28 days after final rules for SB 24-205 or its replacement. In practice, enforcement could lag the January 1 date. Don't plan around that; plan to comply.
 3. **A companion law.** HB 26-1263, the Chatbot Safety Act, was signed July 1, 2026 and also takes effect January 1, 2027. The same rules cover both.
 
-## What we'd do
+## What **lowob** would do
 
 1. This week, list every tool that touches a hiring, lending, housing, insurance, health or education decision about a Colorado person.
-2. Email each vendor and ask for its SB 26-189 developer documentation by mid-December.
+2. Email each vendor and ask for its SB 26-189 developer documentation before Christmas.
 3. Draft the pre-use notice and the 30-day adverse outcome template now; adjust when the final rules publish.
 4. Pick and train two human reviewers with real authority to overturn a result.
 5. Turn on three-year retention for decision logs and notices.
@@ -123,37 +136,45 @@ Three things to watch:
 
 ## Common questions
 
-**When does the Colorado AI Act take effect?**
+### When does the Colorado AI Act take effect?
+
 The rewritten law, SB 26-189, takes effect on January 1, 2027. It replaced the 2024 law, SB 24-205, which was due to start on June 30, 2026 and never did.
 
-**What is SB 26-189?**
+### What is SB 26-189?
+
 Colorado's 2026 law on automated decision-making technology. It repeals and reenacts the 2024 AI Act with a narrower set of duties focused on notice, explanation, correction, human review and record keeping. Governor Polis signed it on May 14, 2026.
 
-**Does the Colorado AI law apply to employers?**
+### Does the Colorado AI law apply to employers?
+
 Yes, if you use covered technology that materially influences hiring, firing, promotion or other employment decisions. Employees and job applicants count as consumers under the law, so they get notices and review rights.
 
-**Are impact assessments still required in Colorado?**
+### Are impact assessments still required in Colorado?
+
 No. SB 26-189 removed the explicit duty of reasonable care, the deployer risk management program and the annual impact assessments that the 2024 law required.
 
-**Who enforces the Colorado AI Act, and what are the penalties?**
+### Who enforces the Colorado AI Act, and what are the penalties?
+
 Only the Colorado Attorney General, under the Colorado Consumer Protection Act. That statute allows civil penalties of up to $20,000 per violation, or $50,000 where an elderly person is involved, and each consumer or transaction can count separately. There's no private right of action.
 
-**Is there a cure period?**
+### Is there a cure period?
+
 Yes. Before suing, the Attorney General must give notice and 60 days to fix the problem, where a fix is possible. That doesn't apply to knowing or repeated violations, and the cure right ends on January 1, 2030.
 
-**Could enforcement start later than January 1, 2027?**
+### Could enforcement start later than January 1, 2027?
+
 Possibly. Under a court-approved agreement in xAI's lawsuit, the Attorney General won't bring enforcement for conduct before 14 days after a ruling on xAI's planned injunction motion. That motion is due 28 days after final rules are in place, so practical enforcement may lag the effective date.
 
-**What counts as materially influencing a decision?**
+### What counts as materially influencing a decision?
+
 The law treats it as a factor that is more than trivial and actually affects the outcome, for example by ranking candidates. The Attorney General's draft rules add a presumption that certain outputs materially influence a decision, which a business can rebut by showing the output was a minor factor.
 
 ## Next move
 
 Send the vendor documentation request in step 2 today. Then put January 1, 2027 alongside the other deadlines in [the 10 AI regulatory dates to watch through 2027](https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2027/), and if you're starting from zero, read [what AI governance is](https://lowob.com/research/what-is-ai-governance/) first.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: First published, with the November 19, 2026 rule adoption and the xAI stay terms.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -170,3 +191,7 @@ Send the vendor documentation request in step 2 today. Then put January 1, 2027 
 *This page explains the law; it isn't legal advice. Check your situation with counsel.*
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

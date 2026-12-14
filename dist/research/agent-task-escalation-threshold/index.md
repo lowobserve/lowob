@@ -4,10 +4,10 @@ Source: https://lowob.com/research/agent-task-escalation-threshold/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
-> Summary: Set agent escalation rules by the decision the output supports, not a confidence score. A labeled test set, the cost of false alarms vs misses, and a worked example.
+> Summary: Set agent escalation rules by the decision the output supports. Confidence scores mislead. A labeled test set, false alarms vs misses, a worked example.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Base rules on | The decision the output supports |
 | Escalate when | Sources conflict or a required source is missing |
 | Always route | Permanent changes to the authorized owner |
 | Example test | 50 cases, 10 truly need escalation |
 | Trade-off | Stricter rule: 25 reviews vs 17, zero misses vs one |
 
-
-![Key facts: Base rules on: The decision the output supports; Escalate when: Sources conflict or a required source is missing; Always route: Permanent changes to the authorized owner](https://lowob.com/assets/research/batch-3/agent-task-escalation-threshold.svg)
-
 ## When should an AI agent hand work to a human?
 
-An agent can get ten pieces of an account brief right and still stop a deal by getting the renewal date wrong. We'd set escalation rules by the decision the output supports. A vague confidence score tells the reviewer very little about what could go wrong or what to check.
+An agent can get ten pieces of an account brief right and still stop a deal by getting the renewal date wrong. Set escalation rules by the decision the output supports. A vague confidence score tells the reviewer very little about what could go wrong or what to check.
 
 A finance team testing a renewal brief could let the agent draft a summary from an approved account record, require a review when dates conflict, and reserve any forecast change for the account owner. Put those rules in the test before deciding whether the pilot saves time. Include a case where two credible sources disagree and a case where the required document is missing.
 
@@ -46,11 +43,11 @@ Track false alarms alongside missed escalations. If ten harmless alerts cost ten
 
 ## What to check before you commit
 
-**Calibrate the rule on errors that matter.** NIST's generative AI profile gives organizations a risk-management reference for evaluating and monitoring these systems. We'd translate that into a small, labeled test set for each task. In an illustrative 50-case renewal test, suppose ten cases truly need escalation. A rule that catches nine and raises eight other alerts leaves one missed exception and 17 total reviews. A stricter rule catches all ten and raises 15 other alerts, for 25 reviews. At four minutes per review, the stricter rule costs 32 additional minutes on that sample. Decide what the single missed case could cost before approving the lighter rule.
+**Calibrate the rule on errors that matter.** NIST's generative AI profile gives organizations a risk-management reference for evaluating and monitoring these systems. In practice, that translates into a small, labeled test set for each task. In an illustrative 50-case renewal test, suppose ten cases truly need escalation. A rule that catches nine and raises eight other alerts leaves one missed exception and 17 total reviews. A stricter rule catches all ten and raises 15 other alerts, for 25 reviews. At four minutes per review, the stricter rule costs 32 additional minutes on that sample. Decide what the single missed case could cost before approving the lighter rule.
 
 Run this separately for an internal summary and a forecast update. Record how reviewers resolved the borderline cases, then make those cases part of the next release. Keep the threshold tied to a specific action. The appropriate rule can change when a draft becomes a write into a system the business relies on.
 
-## What we'd do
+## What **lowob** would do
 
 1. List each task the agent does and the decision it feeds.
 2. Write a trigger and handoff per task: missing source, conflicting sources, permanent change.
@@ -60,16 +57,20 @@ Run this separately for an internal summary and a forecast update. Record how re
 
 ## Common questions
 
-**What is a good escalation rate for an AI agent?**
+### What is a good escalation rate for an AI agent?
+
 One that catches the cases that matter at a review cost the team can absorb. It depends on what a miss costs.
 
-**Should I use model confidence scores?**
+### Should I use model confidence scores?
+
 Not alone. Rules tied to concrete conditions, like conflicting sources, tell reviewers what to check.
 
-**How do I test escalation rules?**
+### How do I test escalation rules?
+
 Run them on labeled past cases and count caught exceptions, misses and false alarms.
 
-**Does NIST give guidance on this?**
+### Does NIST give guidance on this?
+
 NIST's Generative AI Profile is a risk-management reference for evaluating and monitoring systems. Turn it into task-level tests for your workflow.
 
 ## Next move
@@ -78,8 +79,18 @@ Label 50 recent cases for one agent task as needs review or fine. Run your curre
 
 Related: [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [NIST generative AI profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

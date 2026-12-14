@@ -1,33 +1,21 @@
----
-title: 'Marketing Mix Modeling Tools Compared: Meridian vs Robyn vs PyMC-Marketing
-  (and When to Pay a Vendor)'
-seoTitle: 'MMM Tools Compared: Meridian, Robyn, PyMC-Marketing, Vendors'
-slug: marketing-mix-modeling-tools-compared
-description: Google Meridian, Meta Robyn and PyMC-Marketing are free. Recast, Haus
-  and others charge. What each does, who it suits, and how to pick an MMM tool in
-  2026.
-pillar: Growth
-type: comparison
-primary_query: marketing mix models
-gsc_evidence: Cluster of 40 MMM/measurement queries, 246 impressions, avg position
-  29. 'marketing mix modelling' sits at 16; 'marketing optimization models' at 10.
-  No comparison page yet.
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-29'
-related:
-- /research/what-is-marketing-mix-modeling/
-- /research/attribution-vs-incrementality/
-- /research/what-is-a-geo-lift-test/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Marketing Mix Modeling Tools Compared: Meridian vs Robyn vs PyMC-Marketing (and When to Pay a Vendor)
 
-*Updated 29 November 2026 · Next review: February 2027 · By Chris Wells*
+Source: https://lowob.com/research/marketing-mix-modeling-tools-compared/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Growth
+
+> Summary: Google Meridian, Meta Robyn and PyMC-Marketing are free. Recast, Haus and others charge. What each does, who it suits, and how to pick an MMM tool for 2027.
+
+*Updated December 8, 2026 · Next review: February 2027*
+
+<section id="answer">
 
 **IN SHORT:** Three free, open-source tools now do most of what an expensive marketing mix model (MMM) used to: Google's Meridian, Meta's Robyn and PyMC-Marketing. They're free to download but not free to run, because someone has to prepare two or more years of clean data and judge the output. Pay a vendor when you don't have that person, or when you need incrementality tests to keep the model honest.
+
+</section>
 
 ## Key facts
 
@@ -40,12 +28,15 @@ dateModified: '2026-11-30'
 | 46.9% of US marketers planned to invest more in MMM over the next year | Jul 2025 | [eMarketer/TransUnion](https://www.emarketer.com/content/mmm--incrementality--other-measurement-trends-that-will-define-2026) |
 | Rule of thumb: MMM needs about 104 weeks of spend and sales data across 4+ channels | Nov 2026 | **lowob** RESEARCH |
 
-![Marketers trust experiments more than models: Incrementality tests 60%; MMM 40%; In-platform or MTA 37%; First or last touch 31%; Post-purchase surveys 29%.](/assets/research/charts/marketing-mix-modeling-tools-compared-1.svg)
 *Chart: **lowob** RESEARCH. Source: Haus 2026 Marketing Decision Confidence Index via eMarketer.*
+
+![Marketers trust experiments more than models: Incrementality tests 60%; MMM 40%; In-platform or MTA 37%; First or last touch 31%; Post-purchase surveys 29%.](https://lowob.com/assets/research/charts/marketing-mix-modeling-tools-compared-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ## What an MMM tool actually does
 
-A marketing mix model looks at your sales history next to your spend in every channel, plus things you don't control (seasonality, price changes, the economy), and estimates how much each channel added. It works on totals, not individual users, so it doesn't need cookies or tracking. That's why it came back after privacy changes broke user-level attribution. Our [MMM explainer](/research/what-is-marketing-mix-modeling/) covers the basics.
+A marketing mix model looks at your sales history next to your spend in every channel, plus things you don't control (seasonality, price changes, the economy), and estimates how much each channel added. It works on totals, not individual users, so it doesn't need cookies or tracking. That's why it came back after privacy changes broke user-level attribution. The [MMM explainer](https://lowob.com/research/what-is-marketing-mix-modeling/) covers the basics.
 
 Every modern MMM handles two effects:
 
@@ -82,11 +73,11 @@ Commercial MMM and measurement vendors (Recast, Haus, Measured, Mutinex and othe
 2. **Experiments built in.** Haus, for example, leads with incrementality testing (switching ads off in some regions to measure the real effect).
 3. **Regular refreshes.** A model run once a year is a report. A model refreshed monthly is a planning tool.
 
-Survey data supports paying for proof. In Haus's 2026 survey of 500 US senior decision-makers, 60% said they trust independent incrementality testing most, 20 points ahead of MMM at 40% ([eMarketer, on Haus](https://www.emarketer.com/content/incrementality-testing-earns-marketers--top-trust)). We'd read that as a case for using both. Experiments give the model ground truth, and the model fills in everything you can't test.
+Survey data supports paying for proof. In Haus's 2026 survey of 500 US senior decision-makers, 60% said they trust independent incrementality testing most, 20 points ahead of MMM at 40% ([eMarketer, on Haus](https://www.emarketer.com/content/incrementality-testing-earns-marketers--top-trust)). That reads as a case for using both. Experiments give the model ground truth, and the model fills in everything you can't test.
 
 ## Who should run MMM at all
 
-MMM needs enough history and enough variation to learn from. Rough rules we use:
+MMM needs enough history and enough variation to learn from. Rough rules to work from:
 
 | You probably have enough for MMM if... | You probably don't if... |
 |---|---|
@@ -95,21 +86,19 @@ MMM needs enough history and enough variation to learn from. Rough rules we use:
 | Spend levels that changed over time | Spend has been flat every week |
 | Annual paid media above roughly $1M | You spend a few thousand a month |
 
-Below that line, run simple holdout tests and track [lead source attribution](/research/what-is-lead-source-attribution/) instead. A model built on thin data gives confident-looking numbers that don't mean much.
+Below that line, run simple holdout tests and track [lead source attribution](https://lowob.com/research/what-is-lead-source-attribution/) instead. A model built on thin data gives confident-looking numbers that don't mean much.
 
 ## How the market feels about measurement right now
 
 Marketers are investing but not yet satisfied. Nearly half (46.9%) of US brand and agency marketers planned to invest more in MMM over the following year, per a July 2025 EMARKETER and TransUnion survey ([eMarketer](https://www.emarketer.com/content/mmm--incrementality--other-measurement-trends-that-will-define-2026)). Yet up to 75% of US buy-side leaders say core approaches, including attribution, incrementality tests and MMM, underperform, according to the IAB's State of Data 2026 ([eMarketer, on IAB](https://www.emarketer.com/content/75--of-marketers-say-measurement-broken-ai-becomes-rebuild-strategy)).
 
-In our experience the tool is rarely what's broken. The data going in is, or nobody acts on what comes out.
+In **lowob**'s experience the tool is rarely what's broken. The data going in is, or nobody acts on what comes out.
 
 ## Open source vs paid: the comparison
 
-<div id="compare">
-
 | Tool | Type | Data needed | Time to first model | Price | Calibration with experiments |
-| --- | --- | --- | --- | --- | --- |
-| **Google Meridian** | Open source (Apache 2.0) | KPI, media spend and exposure, controls; 2 to 3 years weekly; geo-level preferred | Not stated; depends on your team (we'd plan on weeks, not days) | Free; you pay for people and GPU compute | Yes: experiment results as priors; GeoX for geo tests |
+|---|---|---|---|---|---|
+| **Google Meridian** | Open source (Apache 2.0) | KPI, media spend and exposure, controls; 2 to 3 years weekly; geo-level preferred | Not stated; depends on your team (plan on weeks rather than days) | Free; you pay for people and GPU compute | Yes: experiment results as priors; GeoX for geo tests |
 | **Meta Robyn** | Open source (MIT) | Granular datasets with many variables; no user-level data | Not stated | Free | Yes: geo tests, lift studies, MTA as ground truth |
 | **PyMC-Marketing** | Open source (Apache 2.0) | Aggregate spend and outcomes | Not stated | Free | Yes: lift tests, ROAS or CAC priors |
 | **Recast** | SaaS | Not stated publicly | Not stated | Quote only | Yes: GeoLift results feed the MMM |
@@ -118,8 +107,6 @@ In our experience the tool is rarely what's broken. The data going in is, or nob
 | **Prescient AI** | SaaS | 112 integrations | Live within 2 weeks | Quote only, annual; for $100K+/month ad spend | Validation layer (details not stated) |
 | **Haus** | SaaS | Not stated publicly | Not stated | Quote only | Causal MMM built on its experiments (Plus, Enterprise) |
 
-</div>
-
 "Not stated" means the vendor's own pages didn't say. Ask in the demo.
 
 ## Google Meridian vs Robyn: which should you use?
@@ -127,7 +114,7 @@ In our experience the tool is rarely what's broken. The data going in is, or nob
 Use Meridian for most new projects, and Robyn if you're an R team with rich digital data and an existing Robyn workflow. Both are free and both calibrate against experiments. The differences are in approach and momentum.
 
 | | Google Meridian | Meta Robyn |
-| --- | --- | --- |
+|---|---|---|
 | Method | Bayesian (priors and credible intervals) | Ridge regression with automated hyperparameter search (Nevergrad) |
 | Language | Python | R, with a beta Python wrapper |
 | Geo-level modeling | Yes, recommended | Not a stated focus |
@@ -137,11 +124,11 @@ Use Meridian for most new projects, and Robyn if you're an R team with rich digi
 | Hardware | GPU recommended | Not stated |
 | GitHub stars (Nov 2026) | About 1,600 | About 1,500 |
 
-**If you already know this:** Meridian's docs are candid about data limits. A national model with 12 channels, 6 controls and 8 knots has about 26 parameters; two years of weekly data gives roughly 4 data points per parameter, which Google calls too low. Its suggested fix is to combine channels, cut knots and add a year of data, getting to about 15 points per parameter. That's the most useful paragraph in any MMM doc we read, and it applies to every tool on this page.
+**If you already know this:** Meridian's docs are candid about data limits. A national model with 12 channels, 6 controls and 8 knots has about 26 parameters; two years of weekly data gives roughly 4 data points per parameter, which Google calls too low. Its suggested fix is to combine channels, cut knots and add a year of data, getting to about 15 points per parameter. That's the most useful paragraph in any of the MMM docs reviewed, and it applies to every tool on this page.
 
 ## How much spend do you need before MMM is worth it?
 
-Our rule of thumb is about $1 million a year in paid media, spread across at least three channels, with real variation in spend from week to week. No vendor publishes a hard floor, so treat this as our view, not a rule.
+A workable rule of thumb is about $1 million a year in paid media, spread across at least three channels, with real variation in spend from week to week. No vendor publishes a hard floor, so treat this as an opinion.
 
 ![Which marketing mix modeling option fits your annual paid media spend: under $1 million, run lift tests and skip MMM; $1 million to $5 million, open-source Meridian or Robyn with an analyst, or a self-serve tool; over $5 million, a paid platform or managed service, calibrated with experiments.](https://lowob.com/research/marketing-mix-modeling-tools/lowob-mmm-spend-fit.svg)
 
@@ -156,7 +143,7 @@ The license is free; the analyst isn't. The median US data scientist earned $120
 **Worked example (illustrative numbers):** a brand with $8 million a year in paid media across six channels.
 
 | Option | What you pay | What you get |
-| --- | --- | --- |
+|---|---|---|
 | Meridian in-house | About $60,000 a year for half of a median data scientist's salary, before overhead, plus compute | Full control; you own the data work, validation and refreshes |
 | Cassandra Managed (published rates, in euros) | 0.6% of media spend is €48,000 a year on €8 million; the plan is listed from €5,400 a month (€64,800 a year), so budget for the higher figure | Up to 9 MMMs and 25 geo tests a year, weekly support |
 | Quote-only platform | Ask; budget against the two lines above | Connectors, refreshes and a team |
@@ -171,10 +158,10 @@ Most tools on this page support it, though Cassandra's and Prescient's pricing p
 
 ## lowob scores
 
-We score each tool out of 5 on five equal criteria: fit for mid-market budgets, transparency of method, calibration support, time to a usable first model, and pricing clarity. Scores are based on vendor documentation and public pricing as of November 2026, not hands-on use.
+Each tool is scored out of 5 on five equal criteria: fit for mid-market budgets, transparency of method, calibration support, time to a usable first model, and pricing clarity. Scores are based on vendor documentation and public pricing as of November 2026. The tools weren't used hands-on.
 
 | Tool | Score | Best for | Why |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Google Meridian | 4.5 | Teams with a data scientist and $1M+ spend | Free, transparent, strong calibration and a no-code planner; you supply the people |
 | PyMC-Marketing | 4.0 | Python teams wanting full Bayesian control | Flexible and well documented; more build work than Meridian |
 | Recast | 4.0 | Brands that want a vendor-run Bayesian model plus geo tests | Experiments feed the model; no public price |
@@ -184,7 +171,7 @@ We score each tool out of 5 on five equal criteria: fit for mid-market budgets, 
 | Prescient AI | 3.5 | DTC brands at $100K+/month | Daily models, many integrations; quote only |
 | Haus | 3.5 | Brands that start with experiments | Strong on tests; Causal MMM only on Plus and Enterprise |
 
-## How we'd test it
+## How to test it
 
 1. Take two years of your weekly spend and outcome data.
 2. Hold out the last 12 weeks.
@@ -192,42 +179,35 @@ We score each tool out of 5 on five equal criteria: fit for mid-market budgets, 
 4. Run one geo lift test on your biggest channel and check which model's estimate lands closest.
 5. Check the stability of each model's channel ranking across two refreshes a month apart.
 
-## What we'd do
+## What **lowob** would do
 
-1. **Check your data first.** Pull 104 weeks of sales and spend by channel into one sheet. If you can't, that's the project, not the model.
-2. **Run one lift test before the model.** A geo holdout on your biggest channel gives you a number to calibrate against. See our [geo-lift explainer](/research/what-is-a-geo-lift-test/).
+1. **Check your data first.** Pull 104 weeks of sales and spend by channel into one sheet. If you can't, that's the project. The model comes after.
+2. **Run one lift test before the model.** A geo holdout on your biggest channel gives you a number to calibrate against. See the [geo-lift explainer](https://lowob.com/research/what-is-a-geo-lift-test/).
 3. **Start with Meridian or Robyn**, depending on whether your analyst prefers Python or R.
 4. **Compare the model to the test.** If they disagree badly, trust the test and fix the model.
 5. **Refresh quarterly** and tie each refresh to a budget decision. A model nobody acts on is overhead.
 
 ## Common questions
 
-**What is the best marketing mix modeling tool?**
-There isn't one. Meridian suits Python teams with Google-heavy media; Robyn suits fast exploration in R; PyMC-Marketing suits teams that want custom Bayesian models. Vendors suit teams without in-house modeling skills.
+**What is the best marketing mix modeling tool?** There isn't one. Meridian suits Python teams with Google-heavy media; Robyn suits fast exploration in R; PyMC-Marketing suits teams that want custom Bayesian models. Vendors suit teams without in-house modeling skills.
 
-**Is Google Meridian free?**
-Yes. Meridian is open source. Google also offers it inside Google Analytics 360 for teams that want a managed version.
+**Is Google Meridian free?** Yes. Meridian is open source. Google also offers it inside Google Analytics 360 for teams that want a managed version.
 
-**What's the difference between MMM and attribution?**
-Attribution follows individual users' clicks and credits touchpoints. MMM uses aggregate spend and sales over time to estimate each channel's contribution, without tracking users. See [attribution vs incrementality](/research/attribution-vs-incrementality/).
+**What's the difference between MMM and attribution?** Attribution follows individual users' clicks and credits touchpoints. MMM uses aggregate spend and sales over time to estimate each channel's contribution, without tracking users. See [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/).
 
-**How much data do you need for marketing mix modeling?**
-Usually two or more years of weekly data, across several channels whose spend changed over time. Less data tends to produce unstable results.
+**How much data do you need for marketing mix modeling?** Usually two or more years of weekly data, across several channels whose spend changed over time. Less data tends to produce unstable results.
 
-**What are the advantages and disadvantages of marketing mix modeling?**
-Advantages: privacy-safe, covers offline channels, shows diminishing returns. Disadvantages: needs lots of history, gives channel-level not campaign-level answers, and can mislead if priors or data are poor.
+**What are the advantages and disadvantages of marketing mix modeling?** Advantages: privacy-safe, covers offline channels, shows diminishing returns. Disadvantages: needs lots of history, gives channel-level not campaign-level answers, and can mislead if priors or data are poor.
 
-**Should we build MMM in-house or hire a vendor?**
-Build in-house if you have an analyst who can own data prep and explain results. Hire a vendor if you don't, or if you want experiments run alongside the model.
+**Should we build MMM in-house or hire a vendor?** Build in-house if you have an analyst who can own data prep and explain results. Hire a vendor if you don't, or if you want experiments run alongside the model.
 
 ## Next move
 
 Open a sheet and try to fill 104 rows of weekly spend by channel and weekly revenue. If you get all the way down, you're ready for MMM. If you stall partway, fix tracking first.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **29 Nov 2026:** First published. Includes Meridian's 2026 releases (GA360, Studio, GeoX) and Haus 2026 trust data.
-- **Next review, Feb 2027:** check Meridian release notes, new Robyn versions and the 2027 EMARKETER/IAB measurement surveys.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -237,3 +217,28 @@ Open a sheet and try to fill 104 rows of weekly spend by channel and weekly reve
 - [eMarketer: MMM, incrementality and measurement trends for 2026](https://www.emarketer.com/content/mmm--incrementality--other-measurement-trends-that-will-define-2026)
 - [eMarketer: Incrementality testing earns marketers' top trust (Haus 2026)](https://www.emarketer.com/content/incrementality-testing-earns-marketers--top-trust)
 - [eMarketer: 75% of marketers say measurement is broken (IAB State of Data 2026)](https://www.emarketer.com/content/75--of-marketers-say-measurement-broken-ai-becomes-rebuild-strategy)
+- [Google: Meridian is now available to everyone (January 29, 2025)](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/)
+- [Google for Developers: Meridian](https://developers.google.com/meridian)
+- [Meridian on GitHub](https://github.com/google/meridian)
+- [Meridian docs: collect and organize your data](https://developers.google.com/meridian/docs/user-guide/collect-data)
+- [Meridian docs: amount of data needed](https://developers.google.com/meridian/docs/pre-modeling/amount-data-needed)
+- [Google: new Meridian tool puts MMM insights in marketers' hands (Scenario Planner, February 19, 2026)](https://blog.google/products/ads-commerce/new-meridian-tool-puts-mmm-insights-directly-in-marketers-hands/)
+- [PPC Land: Data Manager, GeoX and Meridian Studio (May 5, 2026)](https://ppc.land/googles-pre-gml-measurement-push-data-manager-geox-and-meridian-studio/)
+- [PPC Land: Meridian lands inside Analytics 360 (May 20, 2026)](https://ppc.land/meridian-lands-inside-analytics-360-as-google-links-ad-spend-to-future-sales/)
+- [Meta Robyn: project site](https://facebookexperimental.github.io/Robyn/)
+- [Robyn on GitHub](https://github.com/facebookexperimental/Robyn)
+- [PyMC-Marketing documentation](https://www.pymc-marketing.io/en/stable/)
+- [Recast: homepage](https://getrecast.com/)
+- [Cassandra: pricing](https://cassandra.app/pricing)
+- [Lifesight: pricing](https://lifesight.io/pricing/)
+- [Prescient AI: pricing](https://www.prescientai.com/pricing)
+- [Haus: pricing](https://www.haus.io/pricing)
+- [Sellforte: how much ad spend is needed for MMM (February 12, 2025)](https://sellforte.com/blog/how-much-ad-spend-is-needed-for-marketing-mix-modeling)
+- [EMARKETER: nearly half of US marketers plan to invest in MMM](https://www.emarketer.com/content/nearly-half-of-us-marketers-plan-invest-mmm-over-next-year)
+- [MarTech: 75% of marketers say measurement is falling short (IAB State of Data 2026, February 3, 2026)](https://martech.org/75-of-marketers-say-their-measurement-systems-are-falling-short/)
+- [US Bureau of Labor Statistics: data scientists, pay](https://www.bls.gov/ooh/math/data-scientists.htm)
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** check Meridian release notes, new Robyn versions and the 2027 EMARKETER/IAB measurement surveys.

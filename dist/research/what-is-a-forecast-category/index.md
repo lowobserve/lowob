@@ -1,16 +1,21 @@
 # What Is a Forecast Category?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-a-forecast-category/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-01 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-01
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: A forecast category records a seller's judgment of whether a deal will close in the current period. Salesforce, HubSpot and Microsoft Dynamics all ship similar categories and all let them default from deal stage. The category is only useful when it is defined in writing, can differ from stage, and is checked against what actually closed.
+> Summary: A forecast category is a seller's judgment of whether a deal will close this period, such as Pipeline, Best Case or Commit, kept separate from the deal's stage.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A forecast category is a label a seller puts on a deal to say how likely it is to close in the current period, typically Pipeline, Best Case or Commit. It is separate from the deal's stage, which says where the deal is in the sales process. The category is useful only when each label has a written definition and can differ from what the stage implies.
 
+</section>
 
 ## What a forecast category means
 
@@ -21,7 +26,7 @@ The two often agree, but not always. A deal can sit in the negotiation stage whi
 The three most common CRMs use similar labels.
 
 | Product | Default categories | How the category is set |
-| --- | --- | --- |
+|---|---|---|
 | Salesforce | Pipeline, Best Case, Most Likely (optional), Commit, Closed | Default mapping from opportunity stage; admins can change it |
 | HubSpot | Not forecasted, Pipeline, Best case, Most likely, Commit, Closed won | Deal property; can be automated from deal stage or set by hand |
 | Microsoft Dynamics 365 | Pipeline, Best case, Committed, Omitted, Won, Lost | Set on the opportunity; Won and Lost set automatically on close |
@@ -43,7 +48,7 @@ The method question, how to combine stage-weighted numbers, seller calls and man
 Write one line of evidence for each category. Sellers then argue about facts rather than feelings. An illustrative set:
 
 | Category | Evidence required | Who can set it |
-| --- | --- | --- |
+|---|---|---|
 | Pipeline | Qualified opportunity with a close date in the period | Seller |
 | Best Case | Proposal delivered; buyer has a decision date in the period | Seller |
 | Commit | Economic buyer has confirmed; paper process has started | Seller, reviewed by manager |
@@ -53,10 +58,10 @@ Three rules keep the labels honest. Let the stage set a default, but require a r
 
 In **lowob**'s model, moving a deal into Commit is a recorded decision. It has an owner, a reason, a status and an expected outcome: this amount, by this date. The outcome is written back when the period closes, which is how a sales team learns whose Commit can be trusted.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Stage and category are different fields.** Stage is progress; category is a judgment about this period.
-- **Write the evidence for each label.** Commit should mean something specific, not confidence.
+- **Write the evidence for each label.** Commit should mean something specific. Confidence isn't evidence.
 - **Watch the automation.** Stage-driven categories save time but can erase the seller's view.
 - **Score the categories.** Compare Commit with what closed, every period.
 
@@ -84,6 +89,10 @@ A deal excluded from all forecast totals, for example because it is on hold or b
 - [HubSpot Knowledge Base, Set up the forecast tool](https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool?data=data), undated. Vendor product documentation.
 - [Microsoft Learn, Capture forecast category for opportunity](https://learn.microsoft.com/en-ca/dynamics365/sales/capture-forecast-category-opportunity), undated. Vendor product documentation; source of the category definitions quoted.
 
+## Changelog
+
+- Oct 1, 2026: First published.
+
 ## Related research
 
 - [Forecasting That Holds](https://lowob.com/research/forecasting-that-holds/)
@@ -96,4 +105,6 @@ A deal excluded from all forecast totals, for example because it is on hold or b
 
 Pull every deal currently in Commit and ask each seller for one sentence of evidence. Any deal without a confirmed buyer and a started paper process is a candidate to move back to Best Case.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

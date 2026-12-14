@@ -4,8 +4,8 @@ Source: https://lowob.com/research/choose-skus-shopping-test/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: Pick Shopping test SKUs by acquisition ceiling, stock depth in the variants that sell, and the job of the test. A worked three-product table and stock rules.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Starting list | Three products you could sell more of this week |
 | Acquisition ceiling | Contribution before ads minus the contribution you want left |
 | Example ceilings | $46 starter set, $64 jacket, $90 made-to-order shelf |
 | Stock rule | Pause threshold per advertised variant, plus a backup |
 | Week-one review | Qualifying orders, acquisition cost, returns, remaining stock |
 
-
-![Key facts: Starting list: Three products you could sell more of this week; Acquisition ceiling: Contribution before ads minus the contribution you want left; Example ceilings: $46 starter set, $64 jacket, $90 made-to-order shelf](https://lowob.com/assets/research/batch-3/choose-skus-shopping-test.svg)
-
 ## How do you pick products for a Shopping test?
 
-A merchant brings us a catalog of 28 pieces and asks how much to put behind Shopping. We'll ask which three products they could sell more of this week without running out of inventory, changing the offer or disappointing a customer. That usually gets us to an answer about budget more quickly than giving the whole catalog an equal chance.
+A merchant brings **lowob** a catalog of 28 pieces and asks how much to put behind Shopping. The first question is which three products they could sell more of this week without running out of inventory, changing the offer or disappointing a customer. That usually gets to an answer about budget more quickly than giving the whole catalog an equal chance.
 
 Start with the job of the test. If the job is learning whether cold customers will buy at an acceptable price, choose offers with a clear product description, enough depth in the variants people buy, and a checkout someone can finish without talking to the founder. If the job is learning whether a distinctive higher-priced piece generates qualified interest, give it a separate budget and decide what evidence is useful before it sells. Mixing the two makes the reports difficult to use.
 
@@ -46,7 +43,7 @@ The figures illustrate the arithmetic. In an actual account, start with revenue 
 
 Give each SKU a stock boundary too. A jacket might have 30 units on hand and only two in the size the ad is most likely to sell. If those two units are gone by Wednesday, your remaining spend is testing a different offer. Record a pause threshold for the advertised variants and pick the backup before launch.
 
-At the end of week one we'd compare qualifying new orders, acquisition cost, returns and remaining inventory. Keep a product in the next batch because you can repeat the economics and fulfill the next order. A SKU with a handful of orders and no stock left can still tell you something about demand. It needs a different decision from the one that can carry the next $500 in spend.
+At the end of week one, compare qualifying new orders, acquisition cost, returns and remaining inventory. Keep a product in the next batch because you can repeat the economics and fulfill the next order. A SKU with a handful of orders and no stock left can still tell you something about demand. It needs a different decision from the one that can carry the next $500 in spend.
 
 ## Make the shortlist defensible
 
@@ -54,26 +51,30 @@ For two $80 products, an illustrative $30 versus $45 contribution before adverti
 
 Keep one backup with similar appeal and a verified destination. Record what happens once the lead product crosses a stock or shipping threshold.
 
-## What we'd do
+## What **lowob** would do
 
 1. Decide the job: test cold-buyer demand at a price, or test interest in a higher-consideration piece. Don't mix them.
 2. For each candidate, calculate contribution before ads and the acquisition ceiling.
-3. Check stock in the sizes or variants the ad will actually sell, not the total.
+3. Check stock in the sizes or variants the ad will actually sell. The total can hide gaps.
 4. Compare price and shipping with what buyers will see beside yours.
 5. Set a pause threshold and a backup SKU for every product in the test.
 
 ## Common questions
 
-**Should I advertise my whole catalog on Google Shopping?**
+### Should I advertise my whole catalog on Google Shopping?
+
 Not at first. A small, chosen set gives each product enough spend to learn from. Expand once the first products show repeatable economics.
 
-**How do I calculate an acquisition ceiling?**
+### How do I calculate an acquisition ceiling?
+
 Start with revenue after discounts, subtract product, shipping, payment and expected return costs, then subtract the contribution you want left. What remains is the most you can pay to acquire the order.
 
-**Is the highest-margin product the best test?**
+### Is the highest-margin product the best test?
+
 Not if it needs a lot of explanation or has thin stock. A slightly lower-margin product that's easy to buy and well stocked may teach you more.
 
-**What happens when a test SKU sells out?**
+### What happens when a test SKU sells out?
+
 Your remaining spend is testing a different offer. Pause at the threshold you set and switch to the backup.
 
 ## Next move
@@ -82,9 +83,19 @@ Open your catalog and pick the three products you could sell more of this week w
 
 Related: [How to read a media plan](https://lowob.com/research/how-to-read-a-media-plan/) · [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Merchant Center product data specification](https://support.google.com/merchants/answer/7052112)
 - [Shopify customer reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my growth plan](https://lowob.com/the-read/)

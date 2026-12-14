@@ -4,14 +4,14 @@ Source: https://lowob.com/research/what-is-incrementality-testing/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-28
 
 > Summary: Incrementality testing measures what your marketing caused by holding some people or places back. Methods, sample size, cost, and how to read the result.
 
 <section id="answer">
 
-**Incrementality testing measures what your marketing actually caused by holding some people or places back and comparing them with those who saw it.** The difference between the two groups is the incremental lift. It's the honest check on attribution, which only tells you which ads were near a sale, not whether they made it happen.
+**Incrementality testing measures what your marketing actually caused by holding some people or places back and comparing them with those who saw it.** The difference between the two groups is the incremental lift. It's the honest check on attribution, which only tells you which ads were near a sale. Whether they made it happen is a separate question.
 
 </section>
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Use among US brands and agencies | 76% run incrementality tests, the most common approach (IAB, February 2026, n=430) |
 | Use all three methods | 39% combine incrementality, attribution and MMM (IAB, February 2026) |
 | Test frequency | Buyers expect testing to grow from 3 to 5 tests a year to 11+ (IAB, February 2026) |
@@ -36,7 +36,7 @@ It's a controlled experiment applied to marketing. You take a population, split 
 
 The control group tells you what would have happened anyway. Some people would have bought without seeing a single ad: loyal customers, people who searched your brand name, people a friend sent. Attribution counts many of those sales as ad-driven. An incrementality test doesn't, because the control group buys them too.
 
-That's why the two numbers often disagree. Attribution answers "which touchpoints were present before the sale?" Incrementality answers "how many extra sales did the spend cause?" Only the second one tells you whether to spend another dollar. We go deeper on the difference in [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/).
+That's why the two numbers often disagree. Attribution answers "which touchpoints were present before the sale?" Incrementality answers "how many extra sales did the spend cause?" Only the second one tells you whether to spend another dollar. The difference gets a fuller treatment in [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/).
 
 A "lift test" is the same thing. Ad platforms call their versions conversion lift (did people buy?) or brand lift (did people remember the ad?).
 
@@ -45,16 +45,16 @@ A "lift test" is the same thing. Ad platforms call their versions conversion lif
 There are five common designs. The right one depends on where the ads run and whether you can track individuals.
 
 | Method | How the control works | Best for | Cost | The catch |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | User holdout (platform conversion lift) | Platform randomly withholds your ads from a share of users | Single-platform digital: Google, Meta | Lost sales in the holdout; Google from $5,000 spend | The platform grades its own homework, and it measures one channel only |
 | Ghost ads | Control users see whatever they'd normally see; the platform logs where your ad would have shown | Display and social where offered | No extra media cost for the control | Only available where the platform builds it |
 | PSA test | Control users are shown an unrelated ad, often a charity public service ad | Older display setups, custom deals | You pay for the control's impressions | Biased on platforms that optimize delivery |
 | Geo-lift | Turn spend on in some regions, off or held flat in matched regions | TV, radio, out-of-home, retail, cross-channel | Lost sales in holdout regions, plus analysis time | Lower statistical power; needs stable regional data |
 | On/off (time-based) | Stop the channel for a period and compare with before | Last resort | Lost sales while paused | Seasonality and news can swamp the result |
 
-**PSA tests are mostly obsolete, and here's why.** In their 2016 paper on ghost ads, Johnson, Lewis and Nubbemeyer note that PSAs cost real money and coordination, and that platforms which optimize delivery show the PSA and your ad to different kinds of people. That breaks the comparison. Ghost ads fix both problems by logging the impressions your ad would have won without buying anything for the control.
+**PSA tests are mostly obsolete, for two reasons.** In their 2016 paper on ghost ads, Johnson, Lewis and Nubbemeyer note that PSAs cost real money and coordination, and that platforms which optimize delivery show the PSA and your ad to different kinds of people. That breaks the comparison. Ghost ads fix both problems by logging the impressions your ad would have won without buying anything for the control.
 
-**Geo-lift is the workhorse for everything outside a walled garden.** Meta's open-source GeoLift tool uses the Augmented Synthetic Control Method: it builds a weighted blend of untreated regions that tracked your test regions closely before the test, then compares the two during it. Meta's own documentation says people-based tests have higher power and recommends them where possible. We cover geo design in [what is a geo-lift test](https://lowob.com/research/what-is-a-geo-lift-test/).
+**Geo-lift is the workhorse for everything outside a walled garden.** Meta's open-source GeoLift tool uses the Augmented Synthetic Control Method: it builds a weighted blend of untreated regions that tracked your test regions closely before the test, then compares the two during it. Meta's own documentation says people-based tests have higher power and recommends them where possible. Geo design is covered in [what is a geo-lift test](https://lowob.com/research/what-is-a-geo-lift-test/).
 
 ## How big does the test need to be?
 
@@ -82,7 +82,7 @@ Less than it used to, but more than the media line suggests. There are four cost
 3. **Control media, for PSA tests only.** The 2016 ghost ads paper estimated that PSAs for a 30% control group would have raised one retargeting test's cost by 43%.
 4. **People and time.** Someone has to design, monitor and read the test, and nobody can change the campaign while it runs.
 
-If you use a third-party testing vendor, add their fee. We don't quote vendor prices here because the main ones don't publish them.
+If you use a third-party testing vendor, add their fee. Vendor prices aren't quoted here because the main ones don't publish them.
 
 ## How do you read the results?
 
@@ -107,11 +107,11 @@ Then read the uncertainty. Google's Bayesian reports give a credible interval an
 
 ## When is incrementality testing not worth it?
 
-When the decision doesn't hinge on the answer, or when you can't get enough volume. A channel spending $2,000 a month with 20 conversions won't produce a readable test. Neither will a B2B program with a six-month sales cycle and 40 deals a quarter, at least not on closed revenue; test on an earlier signal like qualified pipeline instead (see our [B2B incrementality test guide](https://lowob.com/research/b2b-incrementality-test-guide/)).
+When the decision doesn't hinge on the answer, or when you can't get enough volume. A channel spending $2,000 a month with 20 conversions won't produce a readable test. Neither will a B2B program with a six-month sales cycle and 40 deals a quarter, at least not on closed revenue; test on an earlier signal like qualified pipeline instead (see the [B2B incrementality test guide](https://lowob.com/research/b2b-incrementality-test-guide/)).
 
-It's also not a replacement for a full model. Tests measure one channel at one time. Marketing mix modeling estimates every channel at once from history, and tests are the best way to calibrate it. The IAB found only 39% of brands and agencies use all three methods together; that's the setup we'd aim for. More in [what is marketing mix modeling](https://lowob.com/research/what-is-marketing-mix-modeling/).
+It's also not a replacement for a full model. Tests measure one channel at one time. Marketing mix modeling estimates every channel at once from history, and tests are the best way to calibrate it. The IAB found only 39% of brands and agencies use all three methods together; that's the setup to aim for. More in [what is marketing mix modeling](https://lowob.com/research/what-is-marketing-mix-modeling/).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Pick the channel with the biggest gap between spend and doubt.** Usually branded search, retargeting or a large social budget, where attribution credit looks too good.
 2. **Write the decision down first.** "If iCPA is under $X we keep spending; if over $Y we cut by half." No decision, no test.
@@ -123,33 +123,51 @@ It's also not a replacement for a full model. Tests measure one channel at one t
 
 ## Common questions
 
-**What is incrementality testing in simple terms?**
+### What is incrementality testing in simple terms?
+
 It's a controlled experiment for marketing. You show ads to one group and hold back a similar group, then compare. The gap between the two is what your marketing actually caused, as opposed to what it got credit for.
 
-**What's the difference between incrementality and attribution?**
+### What's the difference between incrementality and attribution?
+
 Attribution assigns credit for conversions that happened to the touchpoints people saw. Incrementality asks whether those conversions would have happened anyway. Attribution is a bookkeeping rule; incrementality is a measurement.
 
-**What is a lift test?**
+### What is a lift test?
+
 Another name for an incrementality test. Ad platforms call theirs conversion lift or brand lift. The lift is the percentage increase in the test group's outcome over the control group's.
 
-**How much does an incrementality test cost?**
+### How much does an incrementality test cost?
+
 Google lowered the minimum spend for its incrementality experiments to $5,000, from tests that could cost upwards of $100,000. The bigger cost is usually the sales you give up in the holdout group, plus weeks of time.
 
-**How long should an incrementality test run?**
+### How long should an incrementality test run?
+
 Long enough to cover at least one full purchase cycle and hit your planned sample size, whichever takes longer. Meta's GeoLift guidance uses the full-purchase-cycle rule, and Google's lift reports need several days before results appear.
 
-**What is a holdout group?**
+### What is a holdout group?
+
 The people or regions you deliberately don't advertise to during the test. They show what would have happened without the campaign. They must be randomly chosen or carefully matched, or the comparison is meaningless.
 
-**Is a geo-lift test better than a user holdout?**
+### Is a geo-lift test better than a user holdout?
+
 Neither is better in general. User holdouts have more statistical power and work inside one platform. Geo-lift works for channels without user-level tracking, like TV, radio, retail or cross-platform spend.
 
-**What if my test result is inconclusive?**
-It means the test couldn't tell the effect apart from noise, not that the effect is zero. Check whether you had enough conversions, then either run longer, raise spend, or accept that the channel's effect is smaller than you hoped.
+### What if my test result is inconclusive?
+
+It means the test couldn't tell the effect apart from noise. The effect may still be real. Check whether you had enough conversions, then either run longer, raise spend, or accept that the channel's effect is smaller than you hoped.
+
+In this series · Incrementality
+
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/) Comparison
+- [How to Run an Incrementality Test on a B2B Budget](https://lowob.com/research/b2b-incrementality-test-guide/) How-to on a B2B budget
+- [What Is a Geo-Lift Test?](https://lowob.com/research/what-is-a-geo-lift-test/) Method: geo-lift
 
 ## Next move
 
 Pick your most over-credited channel and write the one-line decision rule for it this week. Then read [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/) to see where your current numbers are likely inflated, and [what is a geo-lift test](https://lowob.com/research/what-is-a-geo-lift-test/) if the channel isn't on Google or Meta.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -165,3 +183,7 @@ Pick your most over-credited channel and write the one-line decision rule for it
 - [James Hanley, McGill: The 16 s-squared over d-squared rule for sample size (after Lehr, 1992)](https://jhanley.biostat.mcgill.ca/c607/ch07/16_s_sq_over_d_sq.pdf)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

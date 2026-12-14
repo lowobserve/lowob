@@ -4,10 +4,9 @@ Source: https://lowob.com/research/llm-tracing-customer-facing-applications/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
 Function: Strategy
 
-> Summary: Langfuse, LangSmith and Datadog Agent Observability all document the controls a customer-facing LLM app needs: masking before export, limits on who sees content, and retention settings. Log every turn's structure, model, token counts, finish reasons, tool names, errors and user feedback, but keep prompt and tool content off by default (OpenTelemetry's NO_CONTENT). When you need content, mask it in the client before export (Langfuse mask functions, LangSmith hide and anonymizer options), restrict who can see it (LangSmith added input/output access controls on November 17, 2026), and set retention as a backstop.
+> Summary: Langfuse, LangSmith and Datadog can all trace customer-facing apps. Log structure on every turn, mask content before export and set short retention.
 
 <section id="answer">
 
@@ -39,8 +38,9 @@ That's no reason to stop tracing. A customer-facing app needs it more, because f
 
 In four places, all of them opt-in under the OpenTelemetry GenAI conventions: input messages, output messages, tool call arguments and tool call results. System instructions and tool definitions are also content attributes, but they usually hold your own text and nothing from the customer.
 
-![Four opt-in attributes carry customer content in a trace. Span tree of one customer support turn with the content attributes highlighted for redaction: input messages, output messages, tool call arguments and tool call results. Model, tokens, tool names, errors and feedback scores are marked safe to keep.](/assets/research/batch-a/llm-tracing-customer-facing-applications-1.svg)
-*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai v0.1.0](https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs/gen-ai); **lowob** worked example*
+![Four opt-in attributes carry customer content in a trace. Span tree of one customer support turn with the content attributes highlighted for redaction: input messages, output messages, tool call arguments and tool call results. Model, tokens, tool names, errors and feedback scores are marked safe to keep.](https://lowob.com/assets/research/batch-a/llm-tracing-customer-facing-applications-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai v0.1.0](https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs/gen-ai); **lowob** worked example* [Link to this chart](#figure-1)
 
 Two more leak paths are easy to miss. Model replies can echo what the customer said, so masking inputs alone is not enough. And Langfuse warns against putting personal data in OpenTelemetry baggage (context values that propagate across services), since it travels with every downstream call, including calls to third-party APIs ([Langfuse](https://langfuse.com/integrations/native/opentelemetry)).
 
@@ -53,7 +53,7 @@ Log these on every customer turn, with content capture off:
 - **Tool calls:** gen_ai.tool.name, gen_ai.tool.call.id, error.type when a tool failed.
 - **Outcome:** whether a human took over, and the user's feedback score.
 
-That is enough to answer most support questions: which conversations failed, at which step, on which model, and at what cost. For the full per-step list in agent workflows, see [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/).
+That is enough to answer most support questions: which conversations failed, at which step, on which model, and at what cost. For the full per-step list in agent workflows, see [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/).
 
 ## What do the content capture levels mean?
 
@@ -99,7 +99,7 @@ Mask in the client, so raw customer data never reaches the tracing vendor. This 
 - **LangSmith:** you want to switch inputs and outputs off with two environment variables, or you are on Enterprise and need to limit who reads content.
 - **Datadog Agent Observability:** you already run Datadog and want its Sensitive Data Scanner applied to LLM spans.
 
-For plan prices, see [LLM observability pricing compared](/research/llm-observability-pricing-compared/). For a wider shortlist, see [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/).
+For plan prices, see [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/). For a wider shortlist, see [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 
 ## Who should be able to see trace content?
 
@@ -138,7 +138,7 @@ Attach it to the trace the customer is rating, so you can filter bad answers and
 
 A thumbs-down plus the trace structure usually tells you what broke without reading the conversation.
 
-## What we'd do
+## What **lowob** would do
 
 1. Ship with content capture at no_content and test it in staging.
 2. Log conversation ID, a non-identifying user ID, model, tokens, tool names, errors and feedback on every turn.
@@ -190,18 +190,11 @@ Store an internal ID or hash in place of a name or email, and set it on every sp
 
 ## Next move
 
-If you want tracing set up for a customer-facing app with masking, access and retention decided up front, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n01). To see where tracing fits in your stack, try the free [stack builder](/synapse/stack/).
+If you want tracing set up for a customer-facing app with masking, access and retention decided up front, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n01). To see where tracing fits in your stack, try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n01).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n01)
 
-## Related research
-
-- [LLM observability for multi-step agents: what to trace and why](/research/llm-observability-multi-step-agents/)
-- [OpenTelemetry for AI agents: a setup guide](/research/opentelemetry-for-ai-agents-setup-guide/)
-- [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/)
-- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
-- [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [AI support agents: renewal season](/research/renewal-season/08-ai-support-agents/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n01).
 
 ## Sources
 
@@ -224,3 +217,16 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Braintrust: Pricing](https://www.braintrust.dev/pricing)
 
 *Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Dec 12, 2026: First published.
+
+## Related research
+
+- [LLM observability for multi-step agents: what to trace and why](https://lowob.com/research/llm-observability-multi-step-agents/)
+- [OpenTelemetry for AI agents: a setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/)
+- [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/)
+- [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/)
+- [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [AI support agents: renewal season](https://lowob.com/research/renewal-season/08-ai-support-agents/)

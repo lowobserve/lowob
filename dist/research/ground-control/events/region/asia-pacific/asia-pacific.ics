@@ -97,6 +97,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hong-kong-crypto-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Hong Kong Crypto Festival 2027
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:The organizer's event listing gives March 17 to 18\, 2027 and
+  marks the dates as to be confirmed. The venue is to be announced.\nOrga
+ nizer: https://luma.com/1m4fxhgq\nDetails: https://lowob.com/research/gr
+ ound-control/events/hong-kong-crypto-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-fes
+ tival-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:adfest-2027@lowob.com
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270318
@@ -121,6 +137,20 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mi
  trol/events/milken-institute-global-investors-symposium-hong-kong-2027/
 URL:https://lowob.com/research/ground-control/events/milken-institute-glo
  bal-investors-symposium-hong-kong-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:teamz-summit-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:TEAMZ Summit 2027
+LOCATION:Happo-en\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.teamz.co.jp/en\nDetails: https://lowob.com/research/ground-control/eve
+ nts/teamz-summit-2027/
+URL:https://lowob.com/research/ground-control/events/teamz-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -276,16 +306,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:computex-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
 SUMMARY:COMPUTEX 2027
-LOCATION:Taipei World Trade Center Hall 1 named\, Taiwan
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.computextaipei.com.tw/\nDetails: https://lowob.com/research/ground
- -control/events/computex-2027/
+LOCATION:TaiNEX 1 and 2\, TWTC and TICC\, Taipei\, Taiwan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.computex.biz/\nDetails: https://lowob.com/research/ground-control/even
+ ts/computex-2027/
 URL:https://lowob.com/research/ground-control/events/computex-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

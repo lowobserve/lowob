@@ -4,8 +4,8 @@ Source: https://lowob.com/research/it-revenue-ai-workflow-signoff/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: A joint sign-off for AI workflows: revenue owns usefulness, scope and exceptions; IT owns access, logging and fallback. A one-page record and a worked example.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Revenue owns | Useful output, review criteria, volume, reviewer |
 | IT owns | Systems, permissions, logging, retention, switch-off |
 | Both own | Exceptions, fallback, go-live decision |
 | Example | 18 of 20 drafts useful, plus a separate control check |
 | Record | Versioned, with scope limits and re-approval triggers |
 
-
-![Key facts: Revenue owns: Useful output, review criteria, volume, reviewer; IT owns: Systems, permissions, logging, retention, switch-off; Both own: Exceptions, fallback, go-live decision](https://lowob.com/assets/research/batch-3/it-revenue-ai-workflow-signoff.svg)
-
 ## Who should approve an AI workflow before it goes live?
 
-An IT team can approve a connection and a sales leader can approve a demo without either approving a workflow. Before rollout we'd put the task, data, handoff and expected result on one page and ask both teams to mark where they are accountable.
+An IT team can approve a connection and a sales leader can approve a demo without either approving a workflow. Before rollout, put the task, data, handoff and expected result on one page and ask both teams to mark where they are accountable.
 
 Take an agent that proposes research notes for new inbound accounts. Revenue defines what an accepted note looks like, which evidence is useful and how quickly the team needs it. IT confirms source access, logging, retention and the process for disabling the integration. Both need to agree on how unclear or sensitive cases reach a person and what happens when that person is unavailable.
 
@@ -49,9 +46,9 @@ Put the unresolved decisions at the top of the meeting. If the team cannot opera
 
 **Use a joint acceptance record.** NIST's distinction between governance, measurement and management is helpful here. A sales acceptance metric should have an IT counterpart where the outcome depends on a control. For example, "90% of internal drafts are usable" might be a sales measure, while "every sampled draft stayed within the approved workspace" is a control check. In a 20-account test, 18 useful drafts could meet the first threshold. A serious access exception still needs its own decision even if the team hits that productivity target.
 
-We'd put the pilot volume, quality bar, approval owners, escalation triggers and rollback owner in a versioned record. Include what still requires approval when the pilot adds a second territory or an external customer channel. The form should survive a change of team lead. Record the decision and its limits before the group widens scope.
+Put the pilot volume, quality bar, approval owners, escalation triggers and rollback owner in a versioned record. Include what still requires approval when the pilot adds a second territory or an external customer channel. The form should survive a change of team lead. Record the decision and its limits before the group widens scope.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write the task, data sources, handoffs and expected result on one page.
 2. Mark which decisions revenue owns and which IT owns.
@@ -61,16 +58,20 @@ We'd put the pilot volume, quality bar, approval owners, escalation triggers and
 
 ## Common questions
 
-**Why do AI pilots stall between IT and sales?**
+### Why do AI pilots stall between IT and sales?
+
 Because each side approved its part and nobody approved the whole workflow, including exceptions and fallback.
 
-**What should an AI rollout sign-off include?**
+### What should an AI rollout sign-off include?
+
 Task, data, output location, review standard, exceptions, logging, rollback owner and scope limits.
 
-**Can a pilot pass on productivity and still fail?**
+### Can a pilot pass on productivity and still fail?
+
 Yes. A serious access exception needs its own decision even if the usefulness target is met.
 
-**When does an AI workflow need re-approval?**
+### When does an AI workflow need re-approval?
+
 When scope changes, for example a new region, more volume or contact with customers.
 
 ## Next move
@@ -79,8 +80,18 @@ Draft the one-page record for your next AI workflow and send it to one revenue l
 
 Related: [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [NIST AI Risk Management Framework](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.100-1.pdf)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

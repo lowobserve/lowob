@@ -1,11 +1,20 @@
 # Answer Engine Visibility Needs a Citation Strategy
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 6 November 2026 · 8-minute read · Growth*
+Source: https://lowob.com/research/answer-engine-visibility-needs-a-citation-strategy/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-06
+Function: Growth
 
+> Summary: AI answers that cite you need to get your claims right. Test 40 buyer questions, fix the source page behind any wrong answer and rerun the set.
+
+<section id="answer">
+
+**In short:** Test a fixed set of buyer questions and check whether the cited pages back up the answers. Give readers a primary evidence page they can verify, then rerun the same questions before you read anything into the result.
+
+</section>
 
 Seeing your name in an AI answer is satisfying. Following the citation and finding it supports last year's number is more instructive. Track whether the source can survive the click.
-
-**IN SHORT:** Test a fixed set of buyer questions and check whether the cited pages back up the answers. Give readers a primary evidence page they can verify, then rerun the same questions before you read anything into the result.
 
 **If you already know this:** an AI answer that links to you is only worth something if the link supports the claim. Count mentions, citations and grounded citations as three separate numbers. The third one is the one you can improve with editorial work.
 
@@ -18,7 +27,7 @@ Seeing your name in an AI answer is satisfying. Following the citation and findi
 | 58% of the Pew panel ran at least one Google search that produced an AI summary during the month | March 2025 data | [Pew Research Center](https://www.pewresearch.org/internet/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) |
 | Google reported AI Overviews reaching about 2.5 billion monthly users | May 2026 | [Dataconomy, reporting Google I/O 2026](https://dataconomy.com/2026/06/12/ai-overviews-25-billion-monthly-users/) |
 
-![Bar chart: users clicked a traditional search result in 15% of visits without an AI summary and 8% with one, and clicked a link inside the summary in about 1% of visits.](/assets/research/dec26/answer-engine-visibility-needs-a-citation-strategy-1.svg)
+![Bar chart: users clicked a traditional search result in 15% of visits without an AI summary and 8% with one, and clicked a link inside the summary in about 1% of visits.](https://lowob.com/assets/research/dec26/answer-engine-visibility-needs-a-citation-strategy-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Pew Research Center, July 2025.* [Link to this chart](#figure-1)
 
@@ -47,7 +56,7 @@ The unit in the baseline is a single answer to a specific prompt on a particular
 | Answer mentions the company without linking its benchmark | 3 | What other evidence the reader can verify |
 | Answer does not mention the company | 32 | Whether someone else answers the question more directly |
 
-![Forty illustrative answers yielded eight mentions, five benchmark links and three answers that cited the benchmark correctly.](/assets/research/dec26/answer-engine-visibility-needs-a-citation-strategy-2.svg)
+![Forty illustrative answers yielded eight mentions, five benchmark links and three answers that cited the benchmark correctly.](https://lowob.com/assets/research/dec26/answer-engine-visibility-needs-a-citation-strategy-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-2)
 
@@ -75,7 +84,7 @@ If grounded citations improve from three to six in forty answers, the observed c
 
 ## A worked repair: one stale benchmark
 
-Here's how one round of repair might go. The figures are illustrative.
+This is how one round of repair might go. The figures are illustrative.
 
 | Step | What the team found | What they changed | Round 2 result |
 |---|---|---|---|
@@ -89,22 +98,22 @@ Grounded citations went from three to six. The team can point to the two page ch
 
 | Field | Round 1 | Round 2 |
 |---|---|---|
-| Test dates | | |
-| Surfaces tested (exact names, modes, browsing on or off) | | |
-| Locale | | |
-| Prompts in panel | | |
-| Total answers | | |
-| Mentions | | |
-| Citations to our pages | | |
-| Citations that pass the evidence check | | |
-| Disputed citations and how resolved | | |
-| Pages changed between rounds | | |
+| Test dates | |  |
+| Surfaces tested (exact names, modes, browsing on or off) | |  |
+| Locale | |  |
+| Prompts in panel | |  |
+| Total answers | |  |
+| Mentions | |  |
+| Citations to your pages | |  |
+| Citations that pass the evidence check | |  |
+| Disputed citations and how resolved | |  |
+| Pages changed between rounds | |  |
 
-**Decision rule:** we change a page when a citation fails the evidence check and the fault is on our side. We don't change a page to chase a mention.
+**Decision rule:** change a page when a citation fails the evidence check and the fault is on your side. Don't change a page to chase a mention.
 
-## What we'd do
+## What **lowob** would do
 
-We'd fix the evidence a buyer would use anyway before chasing AI answer rankings, because a citation only helps if the page survives the click.
+Fix the evidence a buyer would use anyway before chasing AI answer rankings, because a citation only helps if the page survives the click.
 
 1. **Collect twenty real buyer questions** from sales calls and evaluation documents, and lock the list before you test.
 2. **Run each one on two named AI tools** with the date, location and settings recorded.
@@ -136,6 +145,17 @@ After a meaningful page change, and otherwise on a fixed cadence such as quarter
 
 Record it as an error outside your control and keep the page as it is. If the same misreading recurs, check whether an ambiguous sentence or table is inviting it.
 
+## Sources and notes
+
+- [Pew Research Center: Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/internet/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
+- [Dataconomy: AI Overviews at 2.5 billion monthly users (reporting Google I/O 2026)](https://dataconomy.com/2026/06/12/ai-overviews-25-billion-monthly-users/)
+- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 6, 2026: First published.
+
 ## Related research
 
 - [Commercial Systems in 2027: The Stack Behind the Marketing Plan](https://lowob.com/research/marketing-2027-commercial-systems/)
@@ -149,36 +169,4 @@ Take one wrong citation and fix the problem at its source if the fault is yours 
 
 [Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=dec26-011)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Pew Research Center: Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/internet/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
-- [Dataconomy: AI Overviews at 2.5 billion monthly users (reporting Google I/O 2026)](https://dataconomy.com/2026/06/12/ai-overviews-25-billion-monthly-users/)
-- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Answer Engine Visibility Needs a Citation Strategy. **lowob** RESEARCH. Published 6 November 2026. https://lowob.com/research/answer-engine-visibility-needs-a-citation-strategy/
-
-```bibtex
-@online{lowob2026answerenginevisibilityneedsacitationstra,
-  author  = {Wells, Chris},
-  title   = {Answer Engine Visibility Needs a Citation Strategy},
-  organization = {lowob},
-  date    = {2026-11-06},
-  urldate = {2026-11-06},
-  url     = {https://lowob.com/research/answer-engine-visibility-needs-a-citation-strategy/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/answer-engine-visibility-needs-a-citation-strategy/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 6 November 2026: First published.

@@ -1,15 +1,21 @@
 # What Is AI Orchestration?
 
 Source: https://lowob.com/research/what-is-ai-orchestration/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-11 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-11
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: AI orchestration is the coordination of models, tools, data and human steps so they run as one process. It ranges from fixed workflows, where code sets the path, to agents that choose their own steps. Vendor guidance is to start with the simplest pattern that works, because each added step trades cost and latency for capability.
+> Summary: AI orchestration coordinates models, tools, data and people into one working process. The main patterns, how it differs from agents and MCP, and where to start.
+
+<section id="answer">
 
 AI orchestration is the coordination of AI models, tools, data sources and human steps so they work together as one process. It decides which model handles which step, what data each step sees, which tools can be called, and where a person approves. It ranges from fixed workflows, where code sets the path, to agents that decide their own next step. Most commercial processes are best served by the simpler end.
 
-*Figure: The Build Order, end to end. This piece maps the whole route.*
+</section>
+
+The Build Order, end to end. This piece maps the whole route.
 
 ## What AI orchestration means
 
@@ -20,7 +26,7 @@ IBM describes three parts. Integration links models to tools, databases and othe
 Anthropic's "Building effective agents", published in December 2024, gives the most useful distinction for buyers. In a workflow, models and tools are orchestrated through predefined code paths. In an agent, the model directs its own process and tool use. Both are orchestration. The difference is who decides the next step: your code or the model.
 
 | Orchestration is | Orchestration is not |
-| --- | --- |
+|---|---|
 | The control flow across models, tools and people | A model or an agent in itself |
 | Where approval steps and limits are enforced | A connector standard such as MCP |
 | A choice between fixed paths and model-chosen paths | Automatically multi-agent |
@@ -31,10 +37,10 @@ Anthropic's "Building effective agents", published in December 2024, gives the m
 Anthropic's five workflow patterns cover most commercial uses.
 
 | Pattern | How it works | Commercial example |
-| --- | --- | --- |
+|---|---|---|
 | Prompt chaining | Steps run in sequence, with checks between them | Extract call notes, then draft a follow-up, then check tone |
 | Routing | Classify the input, then send it to a specialized step | Sort inbound email into sales, support or billing |
-| Parallelisation | Run subtasks at once, or the same task several times and compare | Score a lead against five criteria in parallel |
+| Parallelization | Run subtasks at once, or the same task several times and compare | Score a lead against five criteria in parallel |
 | Orchestrator-workers | A central model splits a task and delegates parts | Assemble an RFP response from several source libraries |
 | Evaluator-optimizer | One model drafts, another critiques, in a loop | Draft a proposal section, then check it against the brief |
 
@@ -44,21 +50,21 @@ The tooling ranges widely. IBM lists LangChain for building modular AI applicati
 
 Anthropic adds a caution about frameworks: they speed up setup but can hide the underlying prompts and responses, which makes debugging harder. It suggests starting with direct API calls, since many patterns need only a few lines of code.
 
-In **lowob**'s model, orchestration is where the operating rules become real. "Nothing sends without a person" is not a policy document; it is an approval step in the flow that the agent cannot route around. The orchestration layer should also write each decision, with its reason, owner and outcome, to a record the business owns.
+In **lowob**'s model, orchestration is where the operating rules become real. "Nothing sends without a person" is an approval step in the flow that the agent cannot route around. A policy document alone wouldn't stop it. The orchestration layer should also write each decision, with its reason, owner and outcome, to a record the business owns.
 
 ## Where to start, and common mistakes
 
 | Decision | Start here | Move on when |
-| --- | --- | --- |
+|---|---|---|
 | Workflow or agent | Fixed workflow with set steps | The path genuinely varies case by case |
 | Number of models | One model, one or two calls | Evals show a step needs a specialist |
 | Approval | A person approves every external action | Eval data supports a higher autonomy level |
 | Framework | Direct API calls or the vendor's built-in tools | State, retries and resumption become hard to manage by hand |
 | Logging | Every step, input and output | Never stop |
 
-The common mistakes follow from skipping that order. Teams build a multi-agent system for a task a three-step chain would handle. They adopt a framework before they understand the prompts it sends. They put the approval step at the end of a long chain, so a reviewer sees only the final draft and none of the reasoning. Anthropic notes that agents' autonomy brings higher costs and the potential for compounding errors. Each extra step should earn its place on an eval, not on a diagram.
+The common mistakes follow from skipping that order. Teams build a multi-agent system for a task a three-step chain would handle. They adopt a framework before they understand the prompts it sends. They put the approval step at the end of a long chain, so a reviewer sees only the final draft and none of the reasoning. Anthropic notes that agents' autonomy brings higher costs and the potential for compounding errors. Each extra step should earn its place on an eval. A diagram proves nothing.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Orchestration is control flow.** It decides which model, tool and person acts at each step.
 - **Workflows before agents.** Fixed paths cost less and are easier to audit.
@@ -86,9 +92,13 @@ Not to start. Anthropic suggests beginning with direct API calls. Frameworks hel
 ## Sources and notes
 
 - [IBM, What is AI orchestration?](https://www.ibm.com/think/topics/ai-orchestration), accessed November 2026. Vendor explainer.
-- [Anthropic, Building effective agents](https://www.anthropic.com/research/building-effective-agents), 19 December 2024. Vendor engineering guidance; some tooling has since changed.
+- [Anthropic, Building effective agents](https://www.anthropic.com/research/building-effective-agents), December 19, 2024. Vendor engineering guidance; some tooling has since changed.
 - [LangChain, LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview), accessed November 2026. Vendor documentation; customer names are vendor-reported.
 - The approval-in-the-flow principle and the starting order are **lowob**'s working method.
+
+## Changelog
+
+- Jul 11, 2026: First published.
 
 ## Related research
 
@@ -101,4 +111,6 @@ Not to start. Anthropic suggests beginning with direct API calls. Frameworks hel
 
 Map one commercial process your team wants to automate as a list of steps. Mark which steps need a model, which need a tool and where a person must approve, before choosing any software.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

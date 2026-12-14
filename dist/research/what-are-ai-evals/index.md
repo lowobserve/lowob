@@ -1,16 +1,21 @@
 # What Are AI Evals?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-are-ai-evals/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-27 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-27
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Evals are structured tests that measure an AI system's output against agreed criteria, using a set of real examples and a scoring method. Vendor guidance from OpenAI and Anthropic puts evals before prompt tuning or fine-tuning and warns against judging quality by feel. A small, task-specific eval set is the cheapest control a commercial team can build.
+> Summary: AI evals are structured tests that measure whether an AI system does a task well, using real examples and agreed scoring. How they work and how to build one.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 AI evals, short for evaluations, are structured tests that measure whether an AI system does a specific task well. Each eval pairs a set of realistic inputs with a way of scoring the outputs, by exact match, by a person or by another model. Evals turn "it seems to work" into a number you can track across prompt changes, model upgrades and vendors. They are the basis for deciding how much autonomy an AI tool gets.
 
+</section>
 
 ## What AI evals mean
 
@@ -21,7 +26,7 @@ There are two broad kinds. Public benchmarks compare models on shared datasets, 
 The UK AI Security Institute's Inspect framework shows the standard structure. A dataset holds samples, each with an input and a target answer or grading guidance. A solver produces the output, from a single model call to a full agent using tools over many turns. A scorer grades the output by text comparison, model grading or a custom scheme.
 
 | An eval is | An eval is not |
-| --- | --- |
+|---|---|
 | A fixed set of real examples with agreed scoring | A demo on a few hand-picked prompts |
 | Repeated on every prompt, model or vendor change | A one-off acceptance test |
 | Specific to one task and its failure modes | A general measure of model intelligence |
@@ -36,7 +41,7 @@ OpenAI's guide sets out five stages: set an objective, collect a dataset, define
 Grading is where most of the effort goes.
 
 | Method | Strengths | Weaknesses | Commercial example |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Code-based | Fast, reliable, cheap at scale | Misses nuance | Did the lead get the right segment label? |
 | Model-based | Fast, flexible, handles judgment | Must be validated; position and length bias | Does the brief cite only facts in the CRM record? |
 | Human | Highest quality, most flexible | Slow and expensive | Would you send this proposal section? |
@@ -55,12 +60,12 @@ An illustrative example: a mid-size services firm wants an assistant to draft pr
 4. **Choose scoring.** Code checks for the date and opportunity name; a model grader with a pass-or-fail rubric for invented facts; a human spot-check of 10%.
 5. **Run and record a baseline.** Rerun on every prompt change, model upgrade or vendor switch.
 
-Keep the eval set in your own records, not inside a vendor tool. It is the asset that lets you switch models without starting over.
+Keep the eval set in your own records. A vendor tool can disappear. It is the asset that lets you switch models without starting over.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Evals replace impressions with scores.** A fixed set of real cases makes quality measurable.
-- **Build custom, not benchmark.** Your tasks and failure modes are what matter.
+- **Build custom evals. Public benchmarks miss your work.** Your tasks and failure modes are what matter.
 - **Validate model graders.** Check them against people before trusting them at scale.
 - **Own the eval set.** It is what lets you change model or vendor safely.
 
@@ -89,15 +94,23 @@ Enough to cover the real variety of inputs, including edge cases. Many teams sta
 - [UK AI Security Institute, Inspect](https://inspect.aisi.org.uk), accessed November 2026. Government-backed open-source framework.
 - The account brief example and the link to autonomy levels are **lowob**'s illustration and working method.
 
+## Changelog
+
+- Sep 27, 2026: First published.
+
 ## Related research
 
 - [Approval Rate Measures Fatigue Too](https://lowob.com/research/approval-rate-measures-fatigue-too/)
 - [Top 5 LLM Observability and Evaluation Platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
 - [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
 - [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/)
+- [Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict](https://lowob.com/research/langfuse-vs-langsmith/)
+- [What Is Synthetic Data?](https://lowob.com/research/what-is-synthetic-data/)
 
 ## Next move
 
 Choose the one AI task your team relies on most and write down 30 past cases with the output you would have accepted. Score your current setup against them and keep the result as a baseline.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

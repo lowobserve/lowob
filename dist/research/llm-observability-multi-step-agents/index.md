@@ -4,14 +4,13 @@ Source: https://lowob.com/research/llm-observability-multi-step-agents/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
 Function: Strategy
 
-> Summary: Langfuse, LangSmith, Datadog Agent Observability and Arize AX all support multi-step workflows: each documents nested agent traces and reads OpenTelemetry gen_ai.* spans. Record each run as one trace with an agent span at the root and plan, model (inference) and tool spans nested under it. Roll cost and tokens up from model spans only, since the spec says usage on different span types is not additive, and alert on tool calls or inference calls per run to catch loops.
+> Summary: Langfuse, LangSmith, Datadog and Arize AX all show multi-step agent runs as nested traces. What to record per step, how to total cost and how to catch loops.
 
 <section id="answer">
 
-**Langfuse, LangSmith, Datadog Agent Observability and Arize AX all support multi-step workflows: each documents nested agent traces and reads OpenTelemetry gen_ai.* spans. Trace each agent run as one tree, with an agent span at the root and plan, model and tool spans nested under it. Roll cost and tokens up from the model spans only, and alert when tool calls per run jump, which is how loops show up. Picking the wrong tool is a smaller risk than your own instrumentation leaving steps out.**
+**Langfuse, LangSmith, Datadog Agent Observability and Arize AX all support multi-step workflows: each documents nested agent traces and reads OpenTelemetry gen_ai.\* spans. Trace each agent run as one tree, with an agent span at the root and plan, model and tool spans nested under it. Roll cost and tokens up from the model spans only, and alert when tool calls per run jump, which is how loops show up. Picking the wrong tool is a smaller risk than your own instrumentation leaving steps out.**
 
 </section>
 
@@ -33,14 +32,15 @@ Function: Strategy
 
 Because the failure is rarely in one call. An agent can return a confident answer after a tool silently failed, or call the same tool five times. It can pick a bad plan in step one and spend the next ten steps on it. A log of model calls shows none of that. A trace does, because it keeps the parent-child structure: which step caused which.
 
-![Two repeated tool calls add 2.4 seconds to an 11.6-second run. Illustrative trace waterfall of one 11.6-second agent run: a plan step, a knowledge-base search, two model calls, three identical lookup_order tool calls in a row (the last two highlighted as a loop), and a final answer.](/assets/research/batch-a/llm-observability-multi-step-agents-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative timings, not measured)*
+![Two repeated tool calls add 2.4 seconds to an 11.6-second run. Illustrative trace waterfall of one 11.6-second agent run: a plan step, a knowledge-base search, two model calls, three identical lookup_order tool calls in a row (the last two highlighted as a loop), and a final answer.](https://lowob.com/assets/research/batch-a/llm-observability-multi-step-agents-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative timings, not measured)* [Link to this chart](#figure-1)
 
 In this illustrative run, the agent called lookup_order three times in a row. Each call succeeded on its own. Only the trace shows that the second and third were wasted, adding 2.4 seconds and two tool calls to a run that should have taken about 9 seconds.
 
 ## What should you record at each step?
 
-Use one span per step, named with the gen_ai.* conventions, and record the following on each.
+Use one span per step, named with the gen_ai.\* conventions, and record the following on each.
 
 **What to record per step in a multi-step agent.** Span types from OpenTelemetry semantic-conventions-genai v0.1.0.
 
@@ -65,13 +65,13 @@ Use one span per step, named with the gen_ai.* conventions, and record the follo
 
 **Feedback.** Attach scores as a gen_ai.evaluation.result event on the span being judged, so a bad score points to the step that earned it as well as the run.
 
-For the code, see the [OpenTelemetry for AI agents setup guide](/research/opentelemetry-for-ai-agents-setup-guide/).
+For the code, see the [OpenTelemetry for AI agents setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/).
 
 ## Can you replay an agent run from a trace?
 
 Only if you recorded what went in. A trace with content capture off shows structure, timing, tokens and errors. That's enough to see where a run went wrong. You can't re-run a step from it, because the prompt and tool arguments are missing.
 
-There are two ways to keep inputs without copying customer data across your tracing tool. Set content capture to EVENT_ONLY, so content goes to log events that can have a shorter retention than spans. Or use the spec's upload hooks, which store content elsewhere and put only a reference on the span (gen_ai.input.messages_ref and similar). Either way, decide who can see it first. The piece on [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/) covers masking.
+There are two ways to keep inputs without copying customer data across your tracing tool. Set content capture to EVENT_ONLY, so content goes to log events that can have a shorter retention than spans. Or use the spec's upload hooks, which store content elsewhere and put only a reference on the span (gen_ai.input.messages_ref and similar). Either way, decide who can see it first. The piece on [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/) covers masking.
 
 ## How do you roll up cost and tokens per run?
 
@@ -85,7 +85,7 @@ Tools differ in how they handle this:
 - **LangSmith** totals tokens and cost per thread, but only for runs that carry the thread metadata. Set session_id or thread_id on child runs too.
 - **Datadog** bills Agent Observability per LLM span ingested, and one agent workflow can produce several. Tool, retrieval and workflow spans are not billed. Its free tier covers up to 40,000 LLM spans a month ([Datadog pricing](https://www.datadoghq.com/pricing/?product=llm-observability)).
 
-Run depth also drives the tracing bill itself. Langfuse counts every observation and score as a billable unit, LangSmith counts one trace per run, and Datadog counts model calls only. A 12-step run is 1 LangSmith trace but 12 or more Langfuse units. [LLM observability pricing compared](/research/llm-observability-pricing-compared/) prices the same run in each unit.
+Run depth also drives the tracing bill itself. Langfuse counts every observation and score as a billable unit, LangSmith counts one trace per run, and Datadog counts model calls only. A 12-step run is 1 LangSmith trace but 12 or more Langfuse units. [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/) prices the same run in each unit.
 
 Watch cost per run and ignore cost per call, because a cheaper model that needs three more steps can cost more per answer.
 
@@ -103,7 +103,7 @@ Set a hard step limit in the agent itself too. Tracing only tells you a loop hap
 
 All four tracked here document it, based on vendor documentation as of December 12, 2026. They were not tested hands-on.
 
-| Platform | How it shows agent structure | Reads OTel gen_ai.* |
+| Platform | How it shows agent structure | Reads OTel gen_ai.\* |
 |---|---|---|
 | Langfuse | Observation types including agent, tool, chain and retriever; agent graph inferred from nesting, with aggregated and expanded views | Yes, over OTLP HTTP |
 | LangSmith | Child runs inside a trace; threads group multi-turn runs | Yes; gen_ai.tool.name sets the run type to tool |
@@ -115,11 +115,11 @@ All four tracked here document it, based on vendor documentation as of December 
 - **Langfuse:** you want an agent graph that draws loops as cycles, or you need to self-host.
 - **LangSmith:** the agent is built on LangGraph or LangChain and you evaluate multi-turn threads.
 - **Datadog Agent Observability:** your services already report to Datadog and the agent makes many tool calls per model call.
-- **Arize AX:** you already emit OpenTelemetry gen_ai.* spans and want them ingested without a client-side processor.
+- **Arize AX:** you already emit OpenTelemetry gen_ai.\* spans and want them ingested without a client-side processor.
 
-None of the four can show a step you didn't instrument, so the instrumentation matters more than which one you pick. For prices, see [LLM observability pricing compared](/research/llm-observability-pricing-compared/). For a wider shortlist, see [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/). For the two most often compared, see [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/).
+None of the four can show a step you didn't instrument, so the instrumentation matters more than which one you pick. For prices, see [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/). For a wider shortlist, see [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/). For the two most often compared, see [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Instrument one agent end to end: agent span at the root, every tool wrapped, model calls auto-instrumented.
 2. Add a dashboard for cost per run and tool calls per run, built from inference spans and the v0.1.0 run metrics.
@@ -134,11 +134,11 @@ One trace per agent run, with a root agent span and child spans for each plan, m
 
 ### Which LLM observability platforms support multi-step workflows?
 
-Langfuse, LangSmith, Datadog Agent Observability and Arize AX all document nested agent traces and read OpenTelemetry gen_ai.* spans. This is based on vendor documentation as of December 12, 2026, not hands-on tests.
+Langfuse, LangSmith, Datadog Agent Observability and Arize AX all document nested agent traces and read OpenTelemetry gen_ai.\* spans. This is based on vendor documentation as of December 12, 2026, not hands-on tests.
 
 ### How do you trace multi-step AI agents?
 
-Open one agent span per run, wrap every tool call in its own span, and let model calls nest under the step that made them. Use the OpenTelemetry gen_ai.* names so any of the four platforms can read the result.
+Open one agent span per run, wrap every tool call in its own span, and let model calls nest under the step that made them. Use the OpenTelemetry gen_ai.\* names so any of the four platforms can read the result.
 
 ### Should I sum tokens on agent spans and model spans?
 
@@ -158,19 +158,11 @@ invoke_agent means the model drives the steps through tool calls. invoke_workflo
 
 ## Next move
 
-If you want agent tracing, cost-per-run dashboards and loop alerts set up across your tools, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n02). To map the rest of your stack, try the free [stack builder](/synapse/stack/).
+If you want agent tracing, cost-per-run dashboards and loop alerts set up across your tools, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n02). To map the rest of your stack, try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n02).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n02)
 
-## Related research
-
-- [OpenTelemetry for AI agents: a setup guide](/research/opentelemetry-for-ai-agents-setup-guide/)
-- [OpenTelemetry GenAI semantic conventions explained](/research/opentelemetry-genai-semantic-conventions-explained/)
-- [LLM observability tools: 10 platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
-- [Langfuse vs LangSmith](/research/langfuse-vs-langsmith/)
-- [Why AI agent projects fail](/research/why-ai-agent-projects-fail/)
-- [LLM tracing for customer-facing applications](/research/llm-tracing-customer-facing-applications/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n02).
 
 ## Sources
 
@@ -191,3 +183,17 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Arize: Arize AX supports OpenTelemetry GenAI semantic conventions (August 11, 2026)](https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/)
 
 *Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Dec 12, 2026: First published.
+
+## Related research
+
+- [OpenTelemetry for AI agents: a setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/)
+- [OpenTelemetry GenAI semantic conventions explained](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/)
+- [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/)
+- [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/)
+- [Why AI agent projects fail](https://lowob.com/research/why-ai-agent-projects-fail/)
+- [LLM tracing for customer-facing applications](https://lowob.com/research/llm-tracing-customer-facing-applications/)

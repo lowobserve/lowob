@@ -1,20 +1,25 @@
 # The Handover From Sales to Delivery
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/the-handover-from-sales-to-delivery/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-23 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-23
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Forrester found that 81% of B2B buyers are dissatisfied with the provider they chose, and win-loss interviews suggest some won customers are already at risk on signature. Much of that risk is created at the handover, when the deal team's knowledge of promises, stakeholders and concessions fails to reach delivery. This piece sets out a handover pack, a timing rule and a measure that tells you whether it is working.
+> Summary: The sales-to-delivery handover is where promises, risks and reasons get lost. What a handover pack should hold, when it should happen and how to measure it.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 The handover from sales to delivery is the point where a won deal becomes work, and where most of what the deal team learned is lost. A good handover passes on more than the contract: the promises made, the buying group and its politics, the concessions and why they were granted, the risks raised, and what success means to the buyer. Forrester's 2024 research found 81% of B2B buyers dissatisfied with the provider they chose. The handover cannot fix a bad sale, but it is the cheapest place to stop a good sale turning into a disappointed customer.
 
+</section>
 
 In most firms of 20 to 500 people, the person who wins the work is not the person who does it. That is true in software, where an account executive hands to an onboarding team, and in services, where a partner who sold the engagement passes it to a project lead. Even where the seller stays involved, a new group of people starts making decisions about the client.
 
-The handover is the moment knowledge has to cross that line. In [*Handovers are where reasoning pours out*](https://lowob.com/research/handovers-are-where-reasoning-pours-out/) we argued that the facts usually survive a handover while the reasons behind them do not. The commercial version of that problem is sharp, because the reasons often carry money: a discount granted against a promise, a timeline agreed to beat a rival, a scope line dropped to get under a budget.
+The handover is the moment knowledge has to cross that line. [*Handovers are where reasoning pours out*](https://lowob.com/research/handovers-are-where-reasoning-pours-out/) argued that the facts usually survive a handover while the reasons behind them do not. The commercial version of that problem is sharp, because the reasons often carry money: a discount granted against a promise, a timeline agreed to beat a rival, a scope line dropped to get under a budget.
 
 ## What goes wrong, and how often
 
@@ -22,12 +27,12 @@ The evidence on what buyers experience after signing is thin but consistent.
 
 Forrester's *State of Business Buying, 2024* found that 81% of buyers were dissatisfied with the provider they chose at the end of the purchase process, and that 86% of purchases stalled at some point. It put the average buying group at 13 people, with 89% of purchases involving two or more departments. Delivery teams inherit all of those people, most of whom they have never met. Forrester's analyst Barbara Winters, writing on the same research, added that the dissatisfaction ran to 91% among Gen Z and Millennial buyers, and that buyers were not satisfied with the technology, domain and industry expertise providers demonstrated. Expertise is exactly what a delivery team shows first, and it shows less of it when it starts without the deal team's context.
 
-A Showpad interview with Clozd's co-founder, published in August 2026, reported that about 10% of closed-won customers were already at risk when interviewed after the decision, often because of implementation problems or doubts about the solution. It is a vendor figure without a published sample, so we treat it as indicative. It describes a customer who signed while unconvinced, and a delivery team that may not know.
+A Showpad interview with Clozd's co-founder, published in August 2026, reported that about 10% of closed-won customers were already at risk when interviewed after the decision, often because of implementation problems or doubts about the solution. It is a vendor figure without a published sample, so treat it as indicative. It describes a customer who signed while unconvinced, and a delivery team that may not know.
 
 Gartner's 2026 survey of 646 B2B buyers found that buyers with high decision confidence were twice as likely to report a high-quality deal. Decision confidence is built during the sale and either reinforced or eroded in the first weeks of delivery. The handover decides which.
 
 | Failure at handover | What delivery experiences | Typical cost |
-| --- | --- | --- |
+|---|---|---|
 | Promise not passed on | Client cites a commitment nobody in delivery recognizes | Unplanned scope, or a credibility loss in week one |
 | Concession without its reason | Delivery treats a discounted line as standard | Margin given away twice |
 | Stakeholder map missing | The skeptic in the buying group is not engaged | Late objections, slower sign-off |
@@ -49,11 +54,11 @@ The Bridge Group's 2026 study adds a structural point. It found 38% of account e
 A handover pack is short. Its value comes from containing the things that are in nobody's system yet. Most of them are reasons.
 
 | Section | What it records | Who writes it | Why delivery needs it |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | What we sold | Scope, exclusions, and the reason for each exclusion | Deal lead | Prevents excluded work drifting back in |
 | What we promised | Every commitment made in meetings or emails, verbatim where possible | Deal lead | These are the client's expectations, whatever the contract says |
 | What success means | The buyer's own measure, in their words | Deal lead, confirmed with the buyer | Lets delivery report against the right outcome |
-| The buying group | Who decided, who influenced, who was skeptical and why | Deal lead | Delivery needs to win the skeptic, not only the sponsor |
+| The buying group | Who decided, who influenced, who was skeptical and why | Deal lead | Delivery needs to win the skeptic as well as the sponsor |
 | Concessions | Every discount or term beyond standard, with the reason and the approver | Deal desk or revenue lead | Stops delivery treating a concession as a precedent |
 | Risks | Known doubts, competing priorities, dependencies on the client | Deal lead and delivery lead together | Turns surprises into managed risks |
 | Open questions | What nobody knows yet | Both | Gives the kickoff an agenda |
@@ -62,7 +67,7 @@ Two of these sections connect to other parts of the commercial system. Concessio
 
 [*The context layer, followed through one account*](https://lowob.com/research/the-context-layer-followed-through-one-account/) showed how an account's history ends up scattered across inboxes, recordings, proposal versions and memory. The handover pack is the commercial team's deliberate answer: one document, written once, that delivery can trust.
 
-## Timing: before signature, not after
+## Timing: before signature
 
 Most handovers happen after the contract is signed. By then the deal team's attention has moved to the next opportunity, and the incentive to write anything down has passed.
 
@@ -75,7 +80,7 @@ Three timing rules work better.
 **Hold a joint kickoff.** The first client meeting after signature should include the deal lead, the delivery lead and the buyer's sponsor. The deal lead's job in that meeting is to restate the promises and the success measure in front of everyone.
 
 | Deal size | Delivery involvement before signature | Pack | Kickoff |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Small, standard scope | None | Template, completed by the seller | Delivery-led |
 | Mid-size or custom scope | Review of the draft proposal | Full pack, reviewed by delivery | Joint |
 | Large or strategic | Meeting with the buyer before the final proposal | Full pack, signed off by both leads | Joint, with the buyer's sponsor |
@@ -94,20 +99,11 @@ The surprise log is also a decision record. Each recurring surprise is a reason 
 
 Illustrative example: the concession that crossed the line
 
-Decision
-:   Add a concessions section to the handover pack, linked to the discount approval record, and make it a condition of the final deal stage.
-
-Reason and owner
-:   Delivery logged the same surprise on three engagements in a quarter: a reduced day rate agreed in exchange for a case study, which delivery did not know to request. Owned by the revenue lead, agreed with the head of delivery.
-
-What changed
-:   Concessions now arrive with their reason and their condition. Surprises per engagement are reviewed monthly.
-
 Illustrative: a composite of a mid-size consulting firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Pass on reasons, not only facts.** Why a discount, exclusion or timeline was agreed matters more than the fact that it was.
+- **Pass on reasons as well as facts.** Why a discount, exclusion or timeline was agreed matters more than the fact that it was.
 - **Write the pack before signature.** After signature, the context and the incentive both leave.
 - **Introduce delivery early on large deals.** It tests deliverability and builds the buyer's confidence.
 - **Count surprises.** Material surprises in the first 30 days are the honest measure of a handover.
@@ -127,7 +123,7 @@ Gateway card
 
 ### What should be included in a sales-to-delivery handover?
 
-The scope and its exclusions, every promise made, the buyer's own success measure, the buying group and its sceptics, any concessions with their reasons, known risks and open questions.
+The scope and its exclusions, every promise made, the buyer's own success measure, the buying group and its skeptics, any concessions with their reasons, known risks and open questions.
 
 ### When should the sales handover to delivery happen?
 
@@ -146,23 +142,30 @@ Forrester's 2024 research found 81% of B2B buyers dissatisfied with the provider
 - [Forrester, The State of Business Buying, 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), December 2024. Analyst press release; sample size for this report not stated.
 - [Showpad, What buyer win-loss interviews reveal about the sales execution gap](https://www.showpad.com/blog/what-buyer-win-loss-interviews-reveal-about-the-sales-execution-gap), August 2026. Vendor blog presenting Clozd's findings; sample not stated.
 - [Gartner, Sales Survey Finds 67% of B2B Buyers Prefer a Rep-Free Experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 2026. Survey of 646 B2B buyers, August to September 2025.
-- [Deltek, Professional services billable utilisation at a historic low](https://www.deltek.com/resources/articles/professional-services-billable-utilization-historic-low/), October 2026. Vendor summary of SPI Research's 2026 benchmark; sample not stated.
-- [Forrester, The State of Business Buying, 2024 (blog)](https://www.forrester.com/blogs/state-of-business-buying-2024/), Barbara Winters, 4 December 2024. Analyst commentary on the report; sample size not stated.
+- [Deltek, Professional services billable utilization at a historic low](https://www.deltek.com/resources/articles/professional-services-billable-utilization-historic-low/), October 2026. Vendor summary of SPI Research's 2026 benchmark; sample not stated.
+- [Forrester, The State of Business Buying, 2024 (blog)](https://www.forrester.com/blogs/state-of-business-buying-2024/), Barbara Winters, December 4, 2024. Analyst commentary on the report; sample size not stated.
 - [Deltek, 2026 SPI Professional Services Maturity Benchmark Report](https://info.deltek.com/professional-services-benchmarks-report), 2026. Vendor-hosted report page; "hundreds" of firms, compared against over 500; full report gated.
 - [SaaS Capital, SaaS Retention Benchmarks for Private B2B Companies](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), September 2025. Lender's survey of private SaaS firms; sample size not given in the text.
 - [The Bridge Group, 2026 AE Models, Motions and Metrics](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics), June 2026. Survey of 158 B2B companies.
 - The pack, timing and failure tables are **lowob**'s illustrations, drawn from patterns across engagements.
 
+## Changelog
+
+- Oct 23, 2026: First published.
+
 ## Related research
 
 - [Handovers Are Where Reasoning Pours Out](https://lowob.com/research/handovers-are-where-reasoning-pours-out/)
 - [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
-- [The Transitions That Break the Brain](https://lowob.com/research/the-transitions-that-break-the-brain/)
+- [The Transitions That Break the Brain](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [Account Planning for the Top Twenty](https://lowob.com/research/account-planning-for-the-top-twenty/)
+- [From Signed Deal to First Value: The Startup Onboarding Handoff](https://lowob.com/research/startup-sales-to-onboarding-handoff/)
 
 ## Next move
 
 Ask the delivery lead on your most recent engagement to list what they learned in the first month that the deal team already knew. Turn that list into the first version of your handover pack.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

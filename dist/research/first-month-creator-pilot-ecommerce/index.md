@@ -4,10 +4,10 @@ Source: https://lowob.com/research/first-month-creator-pilot-ecommerce/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
-> Summary: A four-week creator pilot: one product, two creators, clear terms and disclosure, then a repeat, license or stop decision. How to judge reach and asset value separately.
+> Summary: A four-week creator pilot: one product, two creators, clear terms and disclosure, then repeat, license or stop. Judge reach and asset value apart.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Scope | One product, two creators, four weeks |
 | Week 4 decision | Repeat, license or stop |
 | Example fees | $800 post vs $450 post plus $300 paid usage |
 | Disclosure | Required in the endorsement itself (FTC, US) |
 | Two bars | Audience reach and asset quality |
 
-
-![Key facts: Scope: One product, two creators, four weeks; Week 4 decision: Repeat, license or stop; Example fees: $800 post vs $450 post plus $300 paid usage](https://lowob.com/assets/research/batch-3/first-month-creator-pilot-ecommerce.svg)
-
 ## How do you run a first creator campaign?
 
-We'd pick one product and one thing a creator can show better than the brand's catalog page. A maker launching a compact blender might need someone to demonstrate cleanup or show which cups fit. The audience needs to recognize the problem. The merchant needs an in-stock offer and a product page that answers the question the video opens up.
+Pick one product and one thing a creator can show better than the brand's catalog page. A maker launching a compact blender might need someone to demonstrate cleanup or show which cups fit. The audience needs to recognize the problem. The merchant needs an in-stock offer and a product page that answers the question the video opens up.
 
 Price the post and any separate paid usage explicitly. Agree on an audience fit check, deliverables, review, due dates and what would earn another month. Confirm disclosure expectations before any asset goes live. In the US, the FTC's creator guidance explains the need to disclose material connections in the endorsement itself.
 
@@ -51,7 +48,7 @@ One creator can reach a useful audience without making an asset that works in pa
 
 Review the product demonstration and disclosures before publishing. Capture screenshots or approved assets for the campaign record, including the visible disclosure. If only one creator shows product capacity clearly, record that as creative evidence even if neither audience generated enough orders for a confident budget decision. It gives you a better brief for the second shoot and a distinct reason to license the first asset.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick one product with stock and a page that answers the question the video will raise.
 2. Choose two creators whose audience recognizes the problem.
@@ -61,16 +58,20 @@ Review the product demonstration and disclosures before publishing. Capture scre
 
 ## Common questions
 
-**How much should a small brand pay a creator?**
+### How much should a small brand pay a creator?
+
 It varies widely. Price the post and paid usage rights separately so you can judge each on what it delivered.
 
-**Do creator posts need disclosure?**
+### Do creator posts need disclosure?
+
 In the US, yes. The FTC expects material connections to be disclosed in the endorsement itself.
 
-**How do I measure a creator campaign?**
+### How do I measure a creator campaign?
+
 Qualified visits and buying signals from tracked links or codes for the post, and paid performance against your own creative for the asset.
 
-**What if neither creator drives many sales?**
+### What if neither creator drives many sales?
+
 You may still have a strong demo worth licensing. Record that as creative evidence, separate from the sales result.
 
 ## Next move
@@ -79,8 +80,18 @@ Write the one question your product page can't answer as well as a person could 
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [FTC creator disclosure guidance](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

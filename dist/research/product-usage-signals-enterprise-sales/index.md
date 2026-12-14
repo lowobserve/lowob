@@ -4,10 +4,10 @@ Source: https://lowob.com/research/product-usage-signals-enterprise-sales/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
-> Summary: Route accounts to sales on signals a person can interpret: team adoption, relied-on integrations, buying questions. Rules, stop conditions and how to start weekly.
+> Summary: Route accounts to sales on signals a person can read: team adoption, relied-on integrations, buying questions. Rules, stop conditions, a weekly start.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Solo experimentation | Self-serve help, no rep outreach |
 | Several users across weeks | Offer a workflow review |
 | Production use plus buying question | Route to an accountable rep |
 | Start with | A weekly queue reviewed by reps |
 | Vendor example | 10% conversion lift (OpenPhone, per Pocus) |
 
-
-![Diagram: Solo use (offer self-serve help); Team adoption (review workflow); Buying question (assign sales owner)](https://lowob.com/assets/research/batch-3/product-usage-signals-enterprise-sales.svg)
-
 ## Which product usage signals mean an account is ready for sales?
 
-One developer runs 300 tests. At another account, six people are sharing projects and an integration runs every week. If sales only sees an activity count, the first account gets the call. We'd want to know what the rep could actually help the second team do.
+One developer runs 300 tests. At another account, six people are sharing projects and an integration runs every week. If sales only sees an activity count, the first account gets the call. The better question is what the rep could actually help the second team do.
 
 Choose a few signals a person can interpret: sustained adoption across a team, an integration people rely on, or a buying question they've already raised. Match product identities to known accounts before sending the suggestion. When the match is uncertain, let a person review it and show the rep only what they need.
 
@@ -55,7 +52,7 @@ Pick a few closed deals and a few accounts that went nowhere. Review what was vi
 - **Reps cutting across an active deal** owned by someone else.
 - **Outreach that only says "we noticed you logged in."**
 
-## What we'd do
+## What **lowob** would do
 
 1. Choose two or three signals a person can explain to a customer.
 2. Match product users to known accounts and send uncertain matches for review.
@@ -65,16 +62,20 @@ Pick a few closed deals and a few accounts that went nowhere. Review what was vi
 
 ## Common questions
 
-**What is a product-qualified lead?**
+### What is a product-qualified lead?
+
 An account whose product usage suggests it's ready for a sales conversation, based on agreed signals.
 
-**Which product signals predict enterprise deals?**
+### Which product signals predict enterprise deals?
+
 Typically team-wide adoption, integrations in regular use and explicit buying questions, but check against your own closed deals.
 
-**Should reps contact every active user?**
+### Should reps contact every active user?
+
 No. Solo experimentation is better served by self-serve help.
 
-**How do I start product-led sales?**
+### How do I start product-led sales?
+
 With a weekly reviewed list from analytics and CRM, before building live routing.
 
 ## Next move
@@ -83,9 +84,19 @@ Pull five deals you won and five that stalled. Note which product signals were v
 
 Related: [What is a buying committee?](https://lowob.com/research/what-is-a-buying-committee/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Pocus case study, OpenPhone](https://www.pocus.com/blog/openphone-case-study)
 - [PostHog group analytics](https://posthog.com/docs/product-analytics/group-analytics)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my product-to-sales handoff](https://lowob.com/the-read/)

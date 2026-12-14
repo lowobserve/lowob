@@ -4,8 +4,8 @@ Source: https://lowob.com/research/measure-brand-event-commerce-campaign/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Measure a retail event in three windows: before, during and after. Registrations, fittings, orders and contribution, with a worked shoe-fitting example.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Windows | Before, during, after |
 | Example funnel | 50 attend, 18 fittings, 9 orders |
 | Example economics | $360 contribution vs $500 costs |
 | Split buyers | First-time vs returning |
 | Next run | Change one thing, same window |
 
-
-![Key facts: Windows: Before, during, after; Example funnel: 50 attend, 18 fittings, 9 orders; Example economics: $360 contribution vs $500 costs](https://lowob.com/assets/research/batch-3/measure-brand-event-commerce-campaign.svg)
-
 ## How do you measure whether a retail event worked?
 
-An event can be worth running before it shows up in the store's daily sales report. It can also generate good sales on the day and leave the brand with no way to repeat them. We'd decide which of those questions we want to answer before sending the first invite.
+An event can be worth running before it shows up in the store's daily sales report. It can also generate good sales on the day and leave the brand with no way to repeat them. Decide which of those questions to answer before sending the first invite.
 
 Consider a running retailer holding a shoe-fit session. Assign a registration route, an event landing page and a clear plan for linking orders where the store has appropriate consent. Track attendance and fitting slots separately from purchases. A shopper who attends and returns online next week should show up in an agreed view if the evidence supports it. Avoid claiming that an event drove an order simply because the dates overlap.
 
@@ -42,7 +39,7 @@ Consider a running retailer holding a shoe-fit session. Assign a registration ro
 | During | Attended fittings, qualified leads and orders | Which activity was worth staffing? |
 | After | Follow-up visits, qualifying orders and contribution | Does the event deserve a second run? |
 
-If 50 people attend, 18 take a fitting and 9 buy inside the defined window, work out the cost of those orders and what you learned about fit. Log weather, offer changes or stock interruptions that could affect the result. We'd bring one improvement to the next event, such as a tighter invite list or a better post-fitting follow-up, rather than trying to redesign everything at once.
+If 50 people attend, 18 take a fitting and 9 buy inside the defined window, work out the cost of those orders and what you learned about fit. Log weather, offer changes or stock interruptions that could affect the result. Bring one improvement to the next event, such as a tighter invite list or a better post-fitting follow-up, rather than trying to redesign everything at once.
 
 ## What to check before you commit
 
@@ -50,7 +47,7 @@ If 50 people attend, 18 take a fitting and 9 buy inside the defined window, work
 
 Suppose the nine qualifying orders leave $40 in contribution each before event costs. At $500 in venue and staffing costs, that's $360 of observed order contribution and a $140 shortfall on those orders alone, without claiming they were all incremental. If the event served as research too, document the separate decision it changed. A reasonable follow-up is to reduce fixed cost or improve appointment conversion, then use the same window for the next event.
 
-## What we'd do
+## What **lowob** would do
 
 1. Decide what the event is for: sales, research or both.
 2. Give registrations a route and landing page, and agree how orders link back with consent.
@@ -60,16 +57,20 @@ Suppose the nine qualifying orders leave $40 in contribution each before event c
 
 ## Common questions
 
-**How do you measure ROI on an in-store event?**
+### How do you measure ROI on an in-store event?
+
 Count qualifying orders in a set window, calculate their contribution and compare it with event costs, without claiming every sale was caused by the event.
 
-**What if buyers purchase online later?**
+### What if buyers purchase online later?
+
 Count them if you can link the records with consent and within the agreed window.
 
-**Can an event be worth running at a loss?**
+### Can an event be worth running at a loss?
+
 If it serves another declared purpose, such as research, yes. Record that decision separately.
 
-**What should change between events?**
+### What should change between events?
+
 One thing at a time, like the invite list or follow-up, so you learn what improved.
 
 ## Next move
@@ -78,8 +79,18 @@ Before your next event, write the measurement window and the definition of a qua
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Shopify customer reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

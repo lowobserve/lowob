@@ -1,31 +1,36 @@
 # Decision Record Template: Fields, Example and How to Use It
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/decision-record-template/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-16 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A decision record template is a fixed set of fields for one decision: what was decided, why, who owns it, its status, the expected outcome, the check date and the falsifier. This guide gives the full template as a table, a filled composite example and the usage rules borrowed from architecture decision records: never edit an accepted record, supersede it.
+> Summary: A copyable decision record template: every field to fill, a filled composite example, and the rules for status, the falsifier, the check date and supersession.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A decision record template is a fixed set of fields for writing down one decision: what was decided, why, who owns it, its status, the expected outcome, the date to check it and the falsifier that would prove it wrong. The template below has 18 fields, of which 10 are required. Copy it into a spreadsheet or database, fill it at the moment of decision, and never edit an accepted record: supersede it with a new one.
 
+</section>
 
-This template is the record layer of **lowob**'s model of the enterprise brain, set out in [The enterprise brain is a record, not a mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/). The brain is a loop: store, wiring, record, reasoning and learning. Connectors and models can be rented. The record of what the company decided, and why, has to be written by the company, and this is the form to write it in.
+This template is the record layer of **lowob**'s model of the enterprise brain, set out in [The enterprise brain is a record, not a mind](https://lowob.com/research/company-brain/13-capturing-reasoning/). The brain is a loop: store, wiring, record, reasoning and learning. Connectors and models can be rented. The record of what the company decided, and why, has to be written by the company, and this is the form to write it in.
 
 ## What is a decision record template?
 
 It is a standard form for capturing one decision so that a later reader, human or AI agent, can see what was chosen, why, by whom, whether it is still current and whether it worked. The [decision record explainer](https://lowob.com/research/what-is-a-decision-record/) covers the concept; this page is the working form.
 
-Software teams have used the pattern since 2011. Nygard's November 2011 post set out five sections and asked that the whole document be "one or two pages long". Fowler's 2026 entry says to keep it "typically a single page". The UK Department for Science, Innovation and Technology's framework, published 4 November 2025, requires a title, date, status, context, decision, consequences, stakeholders consulted and links to supporting documents. Business decisions need all of that, plus the fields that let the decision be graded later.
+Software teams have used the pattern since 2011. Nygard's November 2011 post set out five sections and asked that the whole document be "one or two pages long". Fowler's 2026 entry says to keep it "typically a single page". The UK Department for Science, Innovation and Technology's framework, published November 4, 2025, requires a title, date, status, context, decision, consequences, stakeholders consulted and links to supporting documents. Business decisions need all of that, plus the fields that let the decision be graded later.
 
 ## Which fields does a decision record need?
 
 Ten fields are required on every material decision; the other eight are recommended once the habit holds. Copy the table as it stands.
 
 | # | Field | What to write | Required | Convention it comes from |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | 1 | ID | A sequential number, such as DR-0042. Never reuse a number | Yes | Nygard 2011: numbers are "sequential and monotonic" |
 | 2 | Title | A short noun phrase naming the decision | Recommended | Nygard 2011 |
 | 3 | Question | What was being decided, in one line | Recommended | MADR 4.0: context and problem statement |
@@ -52,7 +57,7 @@ Field 16 takes "none" when nothing is replaced; a blank looks like a forgotten l
 The example below shows every field filled for one pricing decision. It is a composite, assembled from patterns common in mid-size B2B firms, not a record from any one company, and the figures are illustrative.
 
 | Field | Composite example entry |
-| --- | --- |
+|---|---|
 | ID | DR-0042 |
 | Title | Mid-market renewal discount cap |
 | Question | What is the most a seller can discount a mid-market renewal without finance approval? |
@@ -101,7 +106,7 @@ Engineering teams keep architecture records as numbered Markdown files in the co
 
 Record only the decisions that recur and carry money; [The commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) lists ten.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Ten fields are required.** ID, decision, reason, owner, date, status, expected outcome, falsifier, check date and supersedes.
 - **The falsifier makes it gradable.** Measure, threshold, date and observer, written before discussion.
@@ -132,17 +137,21 @@ Create a new record, link it to the old one, and set the old record's status to 
 
 ## Sources and notes
 
-- [Michael Nygard, Documenting Architecture Decisions](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions), Cognitect blog, 15 November 2011. The original ADR proposal; written for software projects.
-- [Martin Fowler, Architecture Decision Record](https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html), updated 24 March 2026. Practitioner reference; credits Nygard.
-- [MADR, Markdown Architectural Decision Records](https://adr.github.io/madr), version 4.0.0, 17 September 2024. Open-source template; architecture-focused, though the project says it can be used for any decision.
-- [GOV.UK, Architectural Decision Record framework](https://www.gov.uk/government/publications/architectural-decision-record-framework/architectural-decision-record-framework), DSIT, 4 November 2025. Public-sector standard; mandated only for cross-government decisions.
+- [Michael Nygard, Documenting Architecture Decisions](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions), Cognitect blog, November 15, 2011. The original ADR proposal; written for software projects.
+- [Martin Fowler, Architecture Decision Record](https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html), updated March 24, 2026. Practitioner reference; credits Nygard.
+- [MADR, Markdown Architectural Decision Records](https://adr.github.io/madr), version 4.0.0, September 17, 2024. Open-source template; architecture-focused, though the project says it can be used for any decision.
+- [GOV.UK, Architectural Decision Record framework](https://www.gov.uk/government/publications/architectural-decision-record-framework/architectural-decision-record-framework), DSIT, November 4, 2025. Public-sector standard; mandated only for cross-government decisions.
 - [AWS Prescriptive Guidance, Using architectural decision records](https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/welcome.html), March 2022. Vendor guidance for software teams.
-- [Martin Fowler, Bitemporal History](https://www.martinfowler.com/articles/bitemporal-history.html), 7 April 2021. Source for the as-of and as-at distinction.
+- [Martin Fowler, Bitemporal History](https://www.martinfowler.com/articles/bitemporal-history.html), April 7, 2021. Source for the as-of and as-at distinction.
 - The 18-field template, the required set, the falsifier field and the composite example are **lowob**'s working method. The example is a composite and its figures are illustrative.
+
+## Changelog
+
+- Nov 16, 2026: First published.
 
 ## Related research
 
-- [The Enterprise Brain Is a Record, Not a Mind](https://lowob.com/research/the-enterprise-brain-is-a-record-not-a-mind/)
+- [The Enterprise Brain Is a Record](https://lowob.com/research/company-brain/13-capturing-reasoning/)
 - [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/)
 - [The Field That Makes a Record a Judgment](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/)
 - [Business Decision Records vs Architecture Decision Records](https://lowob.com/research/business-decision-records-vs-architecture-decision-records/)
@@ -152,4 +161,6 @@ Create a new record, link it to the old one, and set the old record's status to 
 
 Copy the template into a shared sheet this week and fill it for the last discount or pricing exception your team approved. Every field you cannot fill from memory or the CRM is a field to capture at the next decision.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

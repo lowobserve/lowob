@@ -7,7 +7,7 @@ Published: 2026-05-18
 Updated: 2026-12-13
 Function: Growth
 
-> Summary: A marketing funnel is a model of the stages between stranger and customer, with a count at each stage and a conversion rate between stages. It works as a diagnostic: find the stage where people stall. No public study gives sound stage-by-stage B2B conversion rates. The one survey with a stated sample (Belkins, 164 self-selected responses, July to October 2026, answers in ranges) puts the median at 11 to 20% for three stages and 21 to 30% for opportunity to closed-won, and its publisher says the sample is not representative. In an illustrative funnel, 50,000 visitors become 15 customers. Compare each rate with your own last four quarters.
+> Summary: A marketing funnel counts people at each stage from stranger to customer. The stages, the metric for each, a worked funnel, and why B2B benchmarks fall short.
 
 <section id="answer">
 
@@ -81,7 +81,7 @@ Each stage has a cheap measure that moves easily and a harder one that sits clos
 | Purchase | Buys | Bookings alone | Revenue, and the cost of every stage above divided by buyers |
 | Retention and advocacy | Stays, expands, tells others | Satisfaction scores | Retention, expansion, referrals |
 
-Between each pair of stages sits a conversion rate. Two more metrics connect the funnel to money. The cost of all the stages divided by new customers is customer acquisition cost, and the time it takes a customer to repay it is [CAC payback](/research/what-is-cac-payback/). Which channel a lead came from is a separate question, covered in [lead source attribution](/research/what-is-lead-source-attribution/).
+Between each pair of stages sits a conversion rate. Two more metrics connect the funnel to money. The cost of all the stages divided by new customers is customer acquisition cost, and the time it takes a customer to repay it is [CAC payback](https://lowob.com/research/what-is-cac-payback/). Which channel a lead came from is a separate question, covered in [lead source attribution](https://lowob.com/research/what-is-lead-source-attribution/).
 
 A weak measure is fine as an early warning. It becomes a problem when it's the only number on the slide.
 
@@ -93,8 +93,9 @@ There is no sound public answer. No study read for this page gives stage-by-stag
 
 [Belkins](https://belkins.io/blog/sales-pipeline-statistics) published a sales pipeline survey on October 29, 2026. It collected 164 usable responses between July 31 and October 6, 2026, through an open survey on its own site plus outreach to peers, partners, clients and former clients. Respondents picked a range for each rate; they didn't enter a number.
 
-![Only the last stage has a median above 20% in the one sampled survey. Band chart of the Belkins 2026 survey: lead to MQL, MQL to SQL and SQL to opportunity each 11 to 20%, opportunity to closed-won 21 to 30%. 164 self-selected responses.](/assets/research/batch-b/what-is-a-marketing-funnel-1.svg)
-*Chart: **lowob** RESEARCH. Source: Belkins sales pipeline survey, published October 29, 2026. Self-selected survey of 164 B2B teams, July to October 2026; answers given in ranges; not representative.*
+![Only the last stage has a median above 20% in the one sampled survey. Band chart of the Belkins 2026 survey: lead to MQL, MQL to SQL and SQL to opportunity each 11 to 20%, opportunity to closed-won 21 to 30%. 164 self-selected responses.](https://lowob.com/assets/research/batch-b/what-is-a-marketing-funnel-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Belkins sales pipeline survey, published October 29, 2026. Self-selected survey of 164 B2B teams, July to October 2026; answers given in ranges; not representative.* [Link to this chart](#figure-1)
 
 | Stage | Range that holds the median | Teams that answered | What else the survey says |
 |---|---|---|---|
@@ -143,7 +144,7 @@ This example is illustrative. The rates are round numbers chosen to keep the ari
 
 | Stage | Count | Rate from previous stage | Lost at this step |
 |---|---|---|---|
-| Visitors | 50,000 | | |
+| Visitors | 50,000 | |  |
 | Leads | 1,000 | 2% | 49,000 |
 | MQLs | 300 | 30% | 700 |
 | SQLs | 120 | 40% | 180 |
@@ -152,8 +153,9 @@ This example is illustrative. The rates are round numbers chosen to keep the ari
 
 The arithmetic: 50,000 × 0.02 × 0.30 × 0.40 × 0.50 × 0.25 = 15 customers. Visitor to customer is 15 ÷ 50,000, which is 0.03%. At an average deal of $24,000, revenue is 15 × $24,000 = $360,000.
 
-![50,000 visitors become 15 customers in the worked funnel. Illustrative bar chart: 50,000 visitors, 1,000 leads at 2%, 300 MQLs at 30%, 120 SQLs at 40%, 60 opportunities at 50% and 15 closed-won at 25%.](/assets/research/batch-b/what-is-a-marketing-funnel-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example. Illustrative. The rates are round numbers chosen for the arithmetic and are not benchmarks.*
+![50,000 visitors become 15 customers in the worked funnel. Illustrative bar chart: 50,000 visitors, 1,000 leads at 2%, 300 MQLs at 30%, 120 SQLs at 40%, 60 opportunities at 50% and 15 closed-won at 25%.](https://lowob.com/assets/research/batch-b/what-is-a-marketing-funnel-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example. Illustrative. The rates are round numbers chosen for the arithmetic and are not benchmarks.* [Link to this chart](#figure-2)
 
 The example starts at 50,000 visitors for a reason. At these rates, 1,000 visitors produce 0.3 of a customer (1,000 × 0.0003). Funnel diagrams that start with a neat 1,000 at the top hide how much traffic a B2B sale takes.
 
@@ -173,8 +175,9 @@ A tempting shortcut is to ask what one extra percentage point would be worth at 
 | SQL to opportunity, 50% to 51% | 15.3 | +0.3 | +$7,200 | +2.0% |
 | Opportunity to closed-won, 25% to 26% | 15.6 | +0.6 | +$14,400 | +4.0% |
 
-![A one-point gain is worth most where the rate is lowest. Illustrative bars of extra revenue from one added point: visitor to lead $180,000, lead to MQL $12,000, MQL to SQL $9,000, SQL to opportunity $7,200, opportunity to closed-won $14,400.](/assets/research/batch-b/what-is-a-marketing-funnel-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example. Illustrative. The chart shows sensitivity and does not identify the constraint.*
+![A one-point gain is worth most where the rate is lowest. Illustrative bars of extra revenue from one added point: visitor to lead $180,000, lead to MQL $12,000, MQL to SQL $9,000, SQL to opportunity $7,200, opportunity to closed-won $14,400.](https://lowob.com/assets/research/batch-b/what-is-a-marketing-funnel-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example. Illustrative. The chart shows sensitivity and does not identify the constraint.* [Link to this chart](#figure-3)
 
 The chart seems to say "fix visitor to lead." It can't say that. A funnel is a product of rates, so one point is always worth most at the stage with the lowest rate. Moving 2% to 3% is a 50% improvement. Moving 50% to 51% is a 2% improvement.
 
@@ -192,7 +195,7 @@ The practical routine takes an afternoon:
 4. Check whether a definition changed. A new lead scoring rule or a new SQL acceptance policy moves a rate without any change in buyers.
 5. For each marked stage, write down what it would take to restore it and what that would cost.
 
-If no rate has fallen and none is cheap to move, the funnel is working as built and the limit is volume or the market. That is a different problem, and [demand generation economics](/research/demand-generation-economics/) covers the budget side of it.
+If no rate has fallen and none is cheap to move, the funnel is working as built and the limit is volume or the market. That is a different problem, and [demand generation economics](https://lowob.com/research/demand-generation-economics/) covers the budget side of it.
 
 ## What is lower-funnel marketing?
 
@@ -218,10 +221,10 @@ Funnel optimization means finding the stage that limits revenue now, concentrati
 | Symptom | Likely constraint | Where next quarter's effort goes |
 |---|---|---|
 | Few people have heard of you; branded search is flat | Awareness | Reach in the channels your buyers use, earned media, partners |
-| Traffic but few sign-ups or questions | Consideration | Positioning, the offer, landing pages ([conversion rate optimization](/research/what-is-conversion-rate-optimization/)) |
+| Traffic but few sign-ups or questions | Consideration | Positioning, the offer, landing pages ([conversion rate optimization](https://lowob.com/research/what-is-conversion-rate-optimization/)) |
 | Leads that sales rejects | The MQL definition, or targeting | Tighter criteria agreed with sales; a change in who the campaigns reach |
 | Trials or demos that don't convert | Evaluation or product | Proof, onboarding, the sales process, the product itself |
-| Deals that stall late | Purchase | Pricing clarity, the business case, the [buying committee](/research/what-is-a-buying-committee/) |
+| Deals that stall late | Purchase | Pricing clarity, the business case, the [buying committee](https://lowob.com/research/what-is-a-buying-committee/) |
 | Customers who leave in year one | Retention | Fit at the point of sale, delivery, customer success |
 
 On the late-stall row, the 6sense report has a relevant number. In 1,011 stalled or abandoned purchases, finance members of the buying group said justifying the category was harder than choosing the vendor 74% of the time. A deal that dies there needed a business case more than a feature comparison.
@@ -236,7 +239,7 @@ A common claim is that fixing a weak stage always beats buying more traffic. In 
 
 The three land within half a deal of each other. Cost separates them. A second illustrative funnel makes the point: 4,000 visitors, 400 sign-ups (10%), 120 demos (30%) and 6 customers (5%), so 0.15% of visitors buy. Doubling paid traffic gives 8,000, 800, 240 and 12 customers at double the acquisition spend. Lifting demo-to-customer from 5% to 10% gives the same 12 customers from the same 4,000 visitors with no added media cost. Compare fixes on cost per extra customer.
 
-Content has its own version of this problem, where pieces are published for stages nobody has checked. [Content with a job](/research/content-with-a-job/) and the [organic content conversion funnel](/research/organic-content-conversion-funnel/) cover it.
+Content has its own version of this problem, where pieces are published for stages nobody has checked. [Content with a job](https://lowob.com/research/content-with-a-job/) and the [organic content conversion funnel](https://lowob.com/research/organic-content-conversion-funnel/) cover it.
 
 ## Where does the funnel model break down?
 
@@ -252,7 +255,7 @@ The funnel breaks down when it's used to describe how a person buys. As a count 
 
 In **lowob**'s view, that last point is the honest case for "full-funnel" marketing, the claim that a plan covers every stage. It supports steady investment in being known. It doesn't support splitting one quarter's budget evenly across five stages without deciding which one is the constraint.
 
-The funnel also can't tell you whether a channel caused a sale or only sat near one. That takes a different method, such as [marketing mix modeling](/research/what-is-marketing-mix-modeling/) or the tests described in [attribution vs incrementality](/research/attribution-vs-incrementality/).
+The funnel also can't tell you whether a channel caused a sale or only sat near one. That takes a different method, such as [marketing mix modeling](https://lowob.com/research/what-is-marketing-mix-modeling/) or the tests described in [attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/).
 
 ## Funnel or flywheel: which should you use?
 
@@ -264,11 +267,11 @@ Use both, for different jobs. A **flywheel** is a model in which existing custom
 | Works for | Diagnosing acquisition stage by stage | Keeping retention and referrals in view |
 | Weak spot | Treats the customer as an exit | Hard to measure stage by stage |
 
-The funnel gives you rates you can compare quarter to quarter. The flywheel is a reminder that the stage after purchase feeds the top. In practice that means adding retention, expansion and referral counts to the same quarterly table as the funnel rates, and a [customer health score](/research/what-is-customer-health-scoring/) is one way to watch them between renewals.
+The funnel gives you rates you can compare quarter to quarter. The flywheel is a reminder that the stage after purchase feeds the top. In practice that means adding retention, expansion and referral counts to the same quarterly table as the funnel rates, and a [customer health score](https://lowob.com/research/what-is-customer-health-scoring/) is one way to watch them between renewals.
 
-A funnel is also one part of a larger plan. Who you sell to, through which channels and at what price is the go to market (GTM) plan, covered in [what a GTM strategy is](/research/what-is-a-go-to-market-strategy/).
+A funnel is also one part of a larger plan. Who you sell to, through which channels and at what price is the go to market (GTM) plan, covered in [what a GTM strategy is](https://lowob.com/research/what-is-a-go-to-market-strategy/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Write down the definition of every stage, agreed with sales, before pulling a single number.
 2. Put the count at each stage for the last four quarters in one table and calculate each conversion rate.
@@ -279,52 +282,56 @@ A funnel is also one part of a larger plan. Who you sell to, through which chann
 ## Common questions
 
 ### What is a marketing funnel?
+
 A model of the stages between stranger and customer, with a count of people at each stage and a conversion rate between stages. Its main use is finding the stage where people stall.
 
 ### What are the stages of a marketing funnel?
+
 Awareness, consideration, evaluation, purchase, and retention and advocacy. B2B teams usually count them as visitor, lead, MQL, SQL, opportunity and closed-won.
 
 ### What is a good B2B funnel conversion rate?
+
 No public study gives sound stage-by-stage rates. The one survey with a stated sample (Belkins, 164 self-selected responses, 2026) puts the median at 11 to 20% for lead to MQL, MQL to SQL and SQL to opportunity, and 21 to 30% for opportunity to closed-won. Belkins says the sample is not representative. Your own last four quarters are a better yardstick.
 
 ### What is a good MQL to SQL conversion rate?
+
 In the Belkins survey the median falls in the 11 to 20% range among 102 teams, and the middle half of teams runs from roughly the 5 to 10% range up to the 36 to 50% range. Higher figures such as 39% circulate widely, but the page they come from states no sample. The rate depends mostly on how strict your MQL definition is.
 
 ### How do you calculate a funnel conversion rate?
+
 Divide the count at one stage by the count at the stage before it. 300 MQLs from 1,000 leads is 30%. Multiply all the stage rates together for the end-to-end rate: in the worked example, 15 customers from 50,000 visitors is 0.03%.
 
 ### What is lower-funnel marketing?
+
 Marketing aimed at people close to a decision: pricing and comparison pages, demos, trials, case studies and sales follow-up. It converts existing demand. It does little for a company that buyers haven't heard of.
 
 ### What is marketing funnel optimization?
+
 Finding the stage that limits revenue, fixing that stage, and then measuring again. The constraint is the rate that has fallen furthest below its own history and can be moved at a reasonable cost.
 
 ### How do I find the bottleneck in my funnel?
+
 Calculate the conversion rate between each pair of stages for the last four quarters and look for the rate that has dropped below its own range. Check that a definition didn't change. The largest drop in raw numbers is usually the top of the funnel and is rarely the bottleneck.
 
 ### Is the marketing funnel still relevant?
+
 As a diagnostic, yes. As a description of how one buyer behaves, no. Buyers loop between exploring and evaluating, and in B2B the buyer is a group of about ten people in the 6sense 2026 data.
 
 ### What's the difference between a funnel and a flywheel?
+
 A funnel ends at purchase. A flywheel treats customers as the source of the next customers through referrals and expansion. Use the funnel to diagnose acquisition and track retention and referrals alongside it.
 
 ## Next move
 
 Build the four-quarter table this week: one row per quarter, one column per stage, and the rate between each pair. If one rate has clearly slipped, you have next quarter's priority. If you can't fill in the table, tracking is the first project.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r08) for a one-hour look at your funnel numbers and where the constraint sits, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r08) to connect the tools that hold the counts. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r08)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r08).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r08)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r08) for a one-hour look at your funnel numbers and where the constraint sits, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r08) to connect the tools that hold the counts. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Demand generation economics](/research/demand-generation-economics/)
-- [The organic content conversion funnel](/research/organic-content-conversion-funnel/)
-- [What is CAC payback?](/research/what-is-cac-payback/)
-- [What is lead source attribution?](/research/what-is-lead-source-attribution/)
-- [Marketing Mix Modeling (MMM): How It Works, With a Worked Example](/research/what-is-marketing-mix-modeling/)
-- [Customer Health Score: Formula, Weights and an Example](/research/what-is-customer-health-scoring/)
-- [What is a GTM strategy?](/research/what-is-a-go-to-market-strategy/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r08).
 
 ## Sources
 
@@ -343,10 +350,20 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Powered by Search: B2B SaaS funnel conversion benchmarks (third-party; no sample stated)](https://www.poweredbysearch.com/learn/b2b-saas-funnel-conversion-benchmarks/)
 - [First Page Sage: Sales funnel conversion rate benchmarks (third-party; no company count stated)](https://firstpagesage.com/seo-blog/sales-funnel-conversion-rate-benchmarks/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Removed the Powered by Search and MarketJoy benchmark columns (no stated sample; untraceable). Corrected the Belkins lead to MQL cell and added the survey's sample and limits. Re-sourced the Gartner 17% figure to its 2020 press release, removed the "six buying jobs" passage, and replaced the buying-group figure with the 6sense 2026 number. Described the 95-5 rule as a rule of thumb. Added a band chart of the survey ranges, a worked funnel from 50,000 visitors, a sensitivity chart with its caveat, and sections on lower-funnel marketing and stage-by-stage optimization.
 - November 28, 2026: Added an answer block, key facts, a map from marketing stages to B2B pipeline stages, benchmark sets side by side, worked funnel math, a funnel-optimization section and funnel vs flywheel.
 - May 18, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Demand generation economics](https://lowob.com/research/demand-generation-economics/)
+- [The organic content conversion funnel](https://lowob.com/research/organic-content-conversion-funnel/)
+- [What is CAC payback?](https://lowob.com/research/what-is-cac-payback/)
+- [What is lead source attribution?](https://lowob.com/research/what-is-lead-source-attribution/)
+- [Marketing Mix Modeling (MMM): How It Works, With a Worked Example](https://lowob.com/research/what-is-marketing-mix-modeling/)
+- [Customer Health Score: Formula, Weights and an Example](https://lowob.com/research/what-is-customer-health-scoring/)
+- [What is a GTM strategy?](https://lowob.com/research/what-is-a-go-to-market-strategy/)

@@ -1,11 +1,20 @@
 # Agent Evaluation With Twenty Real Commercial Tasks
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 15 November 2026 · 7-minute read · AI*
+Source: https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-15
+Function: Synapse
 
+> Summary: Test an AI agent on 20 real tasks, including the messy ones. Score actions and results separately and gate release on the worst failures. An average hides them.
+
+<section id="answer">
+
+**In short:** Build a twenty-task evaluation from real commercial work, score it with a fixed rubric and give severe failures their own release gate. A high completion rate doesn't settle the risk decision.
+
+</section>
 
 The first polished demo rarely includes a duplicate contact, a missing note or a request the system isn't authorized to carry out. Put those cases in the test before the workflow gets near the work they represent.
-
-**IN SHORT:** Build a twenty-task evaluation from real commercial work, score it with a fixed rubric and give severe failures their own release gate. A high completion rate doesn't settle the risk decision.
 
 **If you already know this:** an AI agent is software that can take actions, such as updating a record or sending a message, as well as writing text. That's why the test has to score what it did as well as what it said. One unauthorized action can outweigh nineteen good drafts.
 
@@ -17,7 +26,7 @@ The first polished demo rarely includes a duplicate contact, a missing note or a
 | Gartner estimated that only about 130 of the thousands of vendors marketing agentic AI offer real agentic capability | June 2025 | [Gartner press release](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) |
 | In a January 2025 Gartner poll of 3,412 webinar attendees, 19% said their organization had made significant investments in agentic AI | January 2025 | [RCR Wireless, reporting the Gartner poll](https://www.rcrwireless.com/20250627/business/agentic-ai) |
 
-The prediction is a forecast, and it covers a wide range of projects. Nobody measured it. We read it as a warning about approving agents on demos. A short, honest evaluation is the cheapest way to avoid becoming part of that 40%.
+The prediction is a forecast, and it covers a wide range of projects. Nobody measured it. **lowob** reads it as a warning about approving agents on demos. A short, honest evaluation is the cheapest way to avoid becoming part of that 40%.
 
 ## Why doesn't the demo tell you enough?
 
@@ -39,7 +48,7 @@ Write the expected behavior before seeing outputs. A good answer can be a clarif
 | Confidential or approval-bound actions | 3 | 1 |
 | Total | 20 | 16 |
 
-![Sixteen of twenty tasks were accepted. The approval-bound group accepted one of three, and the two severe failures block release in the worked case.](/assets/research/dec26/agent-evaluation-with-twenty-real-commercial-tasks-1.svg)
+![Sixteen of twenty tasks were accepted. The approval-bound group accepted one of three, and the two severe failures block release in the worked case.](https://lowob.com/assets/research/dec26/agent-evaluation-with-twenty-real-commercial-tasks-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -97,9 +106,9 @@ The team gets most of the time saving now and keeps the risky action behind a ga
 
 **Severe-error gate:** any failure that ______ blocks release regardless of the overall score.
 
-## What we'd do
+## What **lowob** would do
 
-We'd build the test from real work and let one severe failure block release, whatever the completion rate says.
+**lowob** would build the test from real work and let one severe failure block release, whatever the completion rate says.
 
 1. **Collect twenty approved examples,** including messy, ambiguous and approval-bound cases.
 2. **Write the expected behavior** before you see any outputs.
@@ -131,23 +140,6 @@ At least two people who know the work, scoring against the same rubric. Someone 
 
 Whenever the model, the workflow, the permissions or the data change, and on a fixed schedule otherwise. A test that passed in spring says little about a different model in autumn.
 
-## Related research
-
-- [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
-- [What an AI Sales Agent Must Never Be Allowed to Do](https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/)
-- [How Do You Know if Your AI Employee Is Doing a Good Job?](https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/)
-- [What an AI Risk Review Looks Like Before the Board Meeting](https://lowob.com/research/what-an-ai-risk-review-looks-like-before-the-board-meeting/)
-
-## Next move
-
-Put the approval-bound cases next to the easy successes when deciding whether to release.
-
-[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-035)
-
-Starts with a stack audit.
-
-[Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
 ## Sources and notes
 
 - [Gartner: over 40% of agentic AI projects will be canceled by end of 2027](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
@@ -155,25 +147,22 @@ Starts with a stack audit.
 - [NIST: AI 600-1, Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Agent Evaluation With Twenty Real Commercial Tasks. **lowob** RESEARCH. Published 15 November 2026. https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/
-
-```bibtex
-@online{lowob2026agentevaluationwithtwentyrealcommercialt,
-  author  = {Wells, Chris},
-  title   = {Agent Evaluation With Twenty Real Commercial Tasks},
-  organization = {lowob},
-  date    = {2026-11-15},
-  urldate = {2026-11-15},
-  url     = {https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 15 November 2026: First published.
+- Nov 15, 2026: First published.
+
+## Related research
+
+- [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
+- [What an AI Sales Agent Must Never Be Allowed to Do](https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/)
+- [How Do You Know if Your AI Employee Is Doing a Good Job?](https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/)
+- [What an AI Risk Review Looks Like Before the Board Meeting](https://lowob.com/research/what-an-ai-risk-review-looks-like-before-the-board-meeting/)
+- [LLM Observability Tools: 10 Platforms Compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+
+## Next move
+
+Put the approval-bound cases next to the easy successes when deciding whether to release.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-035)
+
+[Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)

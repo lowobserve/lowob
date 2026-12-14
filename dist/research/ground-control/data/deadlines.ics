@@ -41,12 +41,21 @@ DESCRIPTION:The $600 discount on Standard passes ends.
 URL:https://asia.money2020.com/register-now
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-14-entrepreneur-first-bangalore-ai-infra-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Entrepreneur First Bangalore AI Infra 2027
+DESCRIPTION:Apply by December 14\, 2026. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco.
+URL:https://apply.joinef.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-canada-ai-compute-access-fund-statement-of-interest@lowob.com
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Canada AI Compute Access Fund: statement of interest
-DESCRIPTION:Submit a statement of interest for the AI Compute Access Fund.
+DESCRIPTION:The current call is limited to Health and Life Sciences projects. Submit a statement of interest by 11:59 pm ET\; full applications\, by invitation\, are due January 4\, 2027. Compute costs of $100\,000 to $5 million.
 URL:https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund
 END:VEVENT
 BEGIN:VEVENT
@@ -59,6 +68,15 @@ DESCRIPTION:Apply to the Innovation Fund for AI-enabled financial health.
 URL:https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-11-16-cooperative-ai-phd-fellowship-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Cooperative AI PhD Fellowship 2027
+DESCRIPTION:The 2027 round is open: apply by 23:59 anywhere on earth on December 20\, 2026. Fellows get compute\, conference and wellbeing budgets.
+URL:https://www.cooperativeai.com/calls-for-proposals/cooperative-ai-phd-fellowships
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-prezenti-grants-round-closes@lowob.com
 DTSTAMP:20261213T000000Z
 SEQUENCE:1
@@ -69,6 +87,15 @@ DESCRIPTION:Season 3 pools: Frontier for AI and agent infrastructure\, Anchor fo
 URL:https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-04-entrepreneur-first-bangalore-winter-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Entrepreneur First Bangalore Winter 2027
+DESCRIPTION:Apply by January 4\, 2027. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco.
+URL:https://apply.joinef.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05-nih-sbir-sttr-omnibus@lowob.com
 DTSTAMP:20261213T000000Z
 SEQUENCE:1
@@ -77,6 +104,15 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:NIH SBIR/STTR omnibus
 DESCRIPTION:Health-related small-business R&D including AI and ML diagnostics. Next window Apr 5\, 2027.
 URL:https://sbir.cancer.gov/funding/opportunities/omnibussolicitation
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-entrepreneur-first-london-spring-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Entrepreneur First London Spring 2027
+DESCRIPTION:Apply by January 10\, 2027. The program starts in April 2027 in London and spends its last three months in San Francisco.
+URL:https://apply.joinef.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-berkeley-skydeck-batch-24-applications-open@lowob.com
@@ -109,6 +145,24 @@ DESCRIPTION:2027 work program adopted Nov 5\, 2026. Full-proposal cut-offs Jan 2
 URL:https://eic.ec.europa.eu/eic-accelerator_en
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-26-founder-institute-spring-2027-early-deadline@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Founder Institute Spring 2027\, early deadline
+DESCRIPTION:Global Silicon Valley Spring 2027 is fully virtual. Final deadline Mar 2\, program starts Mar 17\, 2027. Includes the Agentic Track\, an AI-personalized curriculum. Founders pledge 2.5% to the Equity Collective.
+URL:https://fi.co/program
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-alliance-dao-next-cohort-early-admission@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Alliance DAO next cohort\, early admission
+DESCRIPTION:Alliance lists early admission Jan 27\, regular admission Mar 24 and a program start of May 10\, in person in New York. The apply page names no cohort and no year. Interview invites go out within a week of applying.
+URL:https://alliance.xyz/apply
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-01-south-park-commons-spring-2027-fellowship@lowob.com
 DTSTAMP:20261213T000000Z
 SEQUENCE:1
@@ -138,6 +192,15 @@ DESCRIPTION:Applications due February 15\, 2027 at 8pm PT\; decisions March 5\, 
 URL:https://www.ycombinator.com/apply
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-26-eda-build-to-scale-2027-applications-close@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:EDA Build to Scale 2027 applications close
+DESCRIPTION:Up to $7 million per award\, about $145 million in total for 30 to 40 awards. Applicants are states\, tribes\, cities\, universities\, nonprofits and other organizations that support entrepreneurs\; individuals are not eligible. Due 4:59 pm ET.
+URL:https://simpler.grants.gov/opportunity/a4cfaa8f-89c1-4f3d-a218-7679759702d8
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-uk-fca-crypto-authorization-application-window-closes@lowob.com
 DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270228
@@ -145,6 +208,15 @@ DTEND;VALUE=DATE:20270301
 SUMMARY:UK FCA crypto authorization application window closes
 DESCRIPTION:Application window for crypto authorization under the new UK regime.
 URL:https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-founder-institute-spring-2027-final-deadline@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Founder Institute Spring 2027\, final deadline
+DESCRIPTION:Applications close Mar 2\, 2027\; the fully virtual Global Silicon Valley program starts Mar 17. The early deadline is Jan 26.
+URL:https://fi.co/program
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-nsf-sbir-sttr-phase-i-second-fy27-window@lowob.com
@@ -185,6 +257,15 @@ DTEND;VALUE=DATE:20270321
 SUMMARY:Ethereum Foundation PhD Fellowship 2027
 DESCRIPTION:$24\,000 over one year\; the 2026 round funded seven to eight fellowships. No 2027 round announced (checked December 13\, 2026).
 URL:https://esp.ethereum.foundation/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-alliance-dao-next-cohort-regular-admission@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Alliance DAO next cohort\, regular admission
+DESCRIPTION:Regular admission deadline on the Alliance apply page. Early admission closes Jan 27 and the program starts May 10 in New York. The page names no cohort and no year.
+URL:https://alliance.xyz/apply
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-05-nih-sbir-sttr-omnibus-second-window@lowob.com

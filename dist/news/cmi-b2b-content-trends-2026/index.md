@@ -6,14 +6,18 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: CMI and MarketingProfs' B2B trends survey, released November 2026: 88% use AI, 60% call their content effective, 31% saw traffic fall. What to change.
 
+<section id="answer">
+
 **The CMI and MarketingProfs B2B content marketing trends report, released November 4, 2026, finds AI made content faster but not better.** 88% of B2B marketers use AI tools, yet only 12% call their content highly effective. 31% saw web traffic fall, mostly blaming AI search, and owned media is now the top budget priority for 2027.
+
+</section>
 
 **IN SHORT:** The 17th edition of this survey is the clearest benchmark yet that speed isn't the bottleneck. Teams report more volume and more pressure, and buyers trust practical, expert content. The budget shift toward owned media and events says marketers are building audiences they control.
 
 ## Key facts
 
-|  |  |
-| --- | --- |
+| | |
+|---|---|
 | Report | B2B Content and Marketing Trends: Insights for 2027 (17th annual) |
 | Published | November 4, 2026 (CMI summary by Robert Rose) |
 | Fieldwork | June 23 to August 11, 2026 |
@@ -23,7 +27,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 | Rate content effective | 60% (12% highly) |
 | Saw website traffic fall | 31%; 79% of them blame AI search |
 
-*Chart:* *lowob* *RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+![Key numbers: 1,132 1,132 responses; 861 B2B marketers analyzed, mostly North America; 88% 88%; 59% 59%, up from 28% a year earlier; 60% 60% (12% highly)](https://lowob.com/assets/news/visuals/cmi-b2b-content-trends-2026-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -34,7 +40,7 @@ Pressure is rising. 65% faced more pressure to produce faster. The effects they 
 ## The benchmarks worth keeping
 
 | Benchmark | Figure |
-| --- | --- |
+|---|---|
 | AI agent uses: content management | 69% of agent users |
 | Top effectiveness driver: relevance and quality | 47% |
 | Sales alignment as an effectiveness driver | 26% |
@@ -58,7 +64,7 @@ Pressure is rising. 65% faced more pressure to produce faster. The effects they 
 
 A caution: this is a self-reported survey of marketers, mostly in North America, and "effective" is their own rating. Use it for direction and peer comparison. It can't prove what works.
 
-## What we'd do
+## What **lowob** would do
 
 **Dated block, November 28, 2026.** What changed: AI is everywhere in content production, and traffic from search is uneven. Who it affects: B2B content and demand teams planning 2027. What to do:
 
@@ -104,21 +110,21 @@ Most don't. 52% have no AI disclosure policy and only 8% disclose AI use on ever
 
 ## Next move
 
-Audit your last 10 published pieces and mark which had a clear job. Kill or merge the rest, using [content with a job](https://lowob.com/research/content-with-a-job/) as the test, and compare your numbers with our [B2B Marketing Statistics for 2027 Planning, Sourced and Dated](https://lowob.com/research/b2b-marketing-statistics-2026/).
+Audit your last 10 published pieces and mark which had a clear job. Kill or merge the rest, using [content with a job](https://lowob.com/research/content-with-a-job/) as the test, and compare your numbers with the [B2B Marketing Statistics for 2027 Planning, Sourced and Dated](https://lowob.com/research/b2b-marketing-statistics-2026/).
 
 ## Changelog
 
-* 2026-11-28: Edited and fact-checked before launch: rechecked every figure against CMI's November 4, 2026 summary and confirmed the full-report page; fixed the AI policy claim in What we'd do (52% lack a disclosure policy, 37% lack rules on when not to use AI, not "neither"); added paid media (30%, up 5) and the managers' burnout figure; removed "cheaper" from the answer block because the survey doesn't measure cost; added an eighth Common question and visual direction.
+- 2026-11-28: Edited and fact-checked before launch: rechecked every figure against CMI's November 4, 2026 summary and confirmed the full-report page; fixed the AI policy claim in What we'd do (52% lack a disclosure policy, 37% lack rules on when not to use AI, not "neither"); added paid media (30%, up 5) and the managers' burnout figure; removed "cheaper" from the answer block because the survey doesn't measure cost; added an eighth Common question and visual direction.
 
 ## Go deeper
 
-* [AI Marketing: Judgment Is the New Moat](https://lowob.com/research/judgment-is-the-moat/)
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [AI Marketing: Judgment Is the New Moat](https://lowob.com/research/judgment-is-the-moat/)
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [Content Marketing Institute: What the 2027 B2B Content and Marketing Trends Report reveals (Robert Rose, Nov 4, 2026)](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research)
-* [Content Marketing Institute: B2B Content and Marketing Trends, Insights for 2027 (full report, registration)](https://contentmarketinginstitute.com/b2b-research/2027-b2b-content-marketing-trends-insights-download)
+- [Content Marketing Institute: What the 2027 B2B Content and Marketing Trends Report reveals (Robert Rose, Nov 4, 2026)](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research)
+- [Content Marketing Institute: B2B Content and Marketing Trends, Insights for 2027 (full report, registration)](https://contentmarketinginstitute.com/b2b-research/2027-b2b-content-marketing-trends-insights-download)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
@@ -130,7 +136,7 @@ Audit your last 10 published pieces and mark which had a clear job. Kill or merg
 2. [What happened](#what-happened)
 3. [The benchmarks worth keeping](#the-benchmarks-worth-keeping)
 4. [Why it matters](#why-it-matters)
-5. [What we'd do](#what-wed-do)
+5. [What **lowob** would do](#what-wed-do)
 6. [Common questions](#common-questions)
 7. [Next move](#next-move)
 8. [Changelog](#changelog)

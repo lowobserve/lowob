@@ -4,8 +4,8 @@ Source: https://lowob.com/research/weekly-account-review-crm-call-notes/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: A weekly account brief that starts with what changed, shows each fact's source, separates fact from recommendation and keeps conflicts visible until resolved.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Fields | What changed, timeline, risk, next action |
 | Every fact | Shown with its source and date |
 | Conflicts | Stay visible until an owner resolves them |
 | Recommendations | Never presented as approved forecast changes |
 | Success test | A decision without reopening every note |
 
-
-![Key facts: Fields: What changed, timeline, risk, next action; Every fact: Shown with its source and date; Conflicts: Stay visible until an owner resolves them](https://lowob.com/assets/research/batch-3/weekly-account-review-crm-call-notes.svg)
-
 ## What should a weekly account brief contain?
 
-A weekly account meeting should start with what changed. If someone has to read six weeks of notes aloud before the group can name the next action, the account brief isn't doing its job. We'd make the process about a small set of decisions and put the evidence beside each one.
+A weekly account meeting should start with what changed. If someone has to read six weeks of notes aloud before the group can name the next action, the account brief isn't doing its job. Make the process about a small set of decisions and put the evidence beside each one.
 
 Imagine a software provider reviewing Acme Supply, an illustrative account. The CRM says there is a July renewal. The most recent call notes say the buyer wants procurement involved before any pricing discussion. The account owner wants to schedule a commercial review. The brief should show the renewal date and where it came from, show the buyer's stated dependency and avoid guessing who procurement is.
 
@@ -53,7 +50,7 @@ If the call notes ask for procurement and the CRM lists a renewal, show each sta
 
 Measure how often the owner can reach a decision without reopening every note. Retain unclear or conflicting evidence as a named exception, and use approved access boundaries.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pull changes since last week from the CRM and call notes, with links back to each source.
 2. Fill the same four fields for every account: what changed, timeline, risk, next action.
@@ -63,16 +60,20 @@ Measure how often the owner can reach a decision without reopening every note. R
 
 ## Common questions
 
-**What should be in an account review?**
+### What should be in an account review?
+
 What changed, key dates with their sources, risks, and the next action with an owner.
 
-**Can AI write account briefs from CRM data?**
+### Can AI write account briefs from CRM data?
+
 Yes, as a draft, if it shows sources and doesn't guess where records are missing or disagree.
 
-**What if the CRM and call notes disagree?**
+### What if the CRM and call notes disagree?
+
 Show both, with dates, and name the person who will confirm. Don't let the last document read silently win.
 
-**How long should the weekly account review take?**
+### How long should the weekly account review take?
+
 Short enough that each account ends in a decision. If you need to reread history, the brief needs fixing.
 
 ## Next move
@@ -81,8 +82,18 @@ Rewrite one account in your next review using the four fields and a source link 
 
 Related: [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

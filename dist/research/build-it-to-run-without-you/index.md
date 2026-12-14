@@ -1,20 +1,30 @@
 # Build It to Run Without You
 
 Source: https://lowob.com/research/build-it-to-run-without-you/
-Publisher: lowob (https://lowob.com)
-Published: 2026-03-27 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-03-27
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons. Knowledge walks out with people, platforms decide ownership by whose business holds the account, and EU law now backs the right to export from software providers. Build for handover from day one, write handover into any outside scope, and score yourself on ten questions to find and fix the weakest link first.
+> Summary: A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons.
+
+<section id="answer">
 
 A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons. Most firms lose the last two first. A Panopto survey estimated 42% of institutional knowledge is unique to the individual in the role, so it leaves when they do. Build for handover from day one, write handover into any outside scope, then score yourself across all ten parts of this series and fix the weakest link first.
+
+</section>
+
+![Steps: Own the accounts. Every ad, social, email, analytics, domain and community admin account should be in the; Keep the reasons. Three lines per major decision: what was chosen, what was rejected; Write handover in at the start. Put it in an outside partner's scope on day one.; Respect the stop signs. A zero on product truth, evidence or real customers outranks the total score.](https://lowob.com/assets/research/visuals/build-it-to-run-without-you-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 This is Part 10 of [Raise, Rally, Revenue](https://lowob.com/research/raise-rally-revenue/), the series that treats fundraising, community and customers as one commercial system. The first nine parts build the system. This one makes sure the company keeps it.
 
 ## What "owning it" means
 
 | Asset | What to own | Common failure |
-| --- | --- | --- |
+|---|---|---|
 | Accounts | Ad, social, email, analytics, domain, community admin rights, all in the company's name | Agency or ex-employee holds the logins |
 | Records | Evidence log, investor pipeline, partner list, customer source data | Spread across personal inboxes and DMs |
 | Routines | Runbooks for recurring work: investor update, partner launch, community ritual, monthly report | Only one person knows how it's done |
@@ -24,9 +34,9 @@ The last row is the one almost nobody keeps, and the one that saves the most mon
 
 ## Why the reasons row matters most
 
-Software teams formalized this problem fifteen years ago. In 2011 Michael Nygard proposed the architecture decision record: a short, numbered note per significant decision, with its context, the decision, its status and its consequences. His argument was that a newcomer who does not know why a decision was made has two bad options: to accept it blindly or to reverse it blindly. Superseded records are kept, not deleted, so the history stays readable.
+Software teams formalized this problem fifteen years ago. In 2011 Michael Nygard proposed the architecture decision record: a short, numbered note per significant decision, with its context, the decision, its status and its consequences. His argument was that a newcomer who does not know why a decision was made has two bad options: to accept it blindly or to reverse it blindly. Superseded records are kept, so the history stays readable.
 
-Commercial teams face the same choice every time someone leaves. Panopto's 2018 survey of 1,000 workers estimated that 42% of institutional knowledge is unique to the individual in the role, and that knowledge workers spent 5.3 hours a week waiting for information from colleagues or recreating it. In a small GTM team, the person who knows why the paid channel was cut, or why a partner was dropped, is often the founder or the agency. Our explainer on [what a decision record is](https://lowob.com/research/what-is-a-decision-record/) sets out the fields and how to write one well.
+Commercial teams face the same choice every time someone leaves. Panopto's 2018 survey of 1,000 workers estimated that 42% of institutional knowledge is unique to the individual in the role, and that knowledge workers spent 5.3 hours a week waiting for information from colleagues or recreating it. In a small GTM team, the person who knows why the paid channel was cut, or why a partner was dropped, is often the founder or the agency. The explainer on [what a decision record is](https://lowob.com/research/what-is-a-decision-record/) sets out the fields and how to write one well.
 
 > A good partner should be trying to make themselves unnecessary for the work they've finished.
 
@@ -36,14 +46,14 @@ Ownership of an ad or analytics account is not a matter of goodwill. It is how t
 
 Large advertisers have noticed. In the ANA's 2023 survey of 162 members, owning, controlling and protecting first-party data was one of the stated reasons for moving work in-house. A small company can get the same protection without an in-house agency: open every account in its own name and grant access outward.
 
-Regulation is moving the same way for the tools that hold the records. The EU Data Act's switching rules have applied since 12 September 2025 to cloud and SaaS providers serving EU customers. Contracts must allow a customer to start switching on no more than two months' notice, the switch must normally complete within 30 days, the data that can be exported must be specified, and from 12 January 2027 switching charges are prohibited. That helps with the CRM and the analytics stack. It does nothing for a spreadsheet in an ex-employee's personal drive, which is why the records row says shared, owned tools.
+Regulation is moving the same way for the tools that hold the records. The EU Data Act's switching rules have applied since September 12, 2025 to cloud and SaaS providers serving EU customers. Contracts must allow a customer to start switching on no more than two months' notice, the switch must normally complete within 30 days, the data that can be exported must be specified, and from January 12, 2027 switching charges are prohibited. That helps with the CRM and the analytics stack. It does nothing for a spreadsheet in an ex-employee's personal drive, which is why the records row says shared, owned tools.
 
 ## If you bring in outside help
 
-Write handover into the scope at the start, not the end. Accounts opened in your name. Reports in a format your team can produce without the agency. A final session that walks your team through every runbook. A good partner should be trying to make themselves unnecessary for the work they've finished.
+Write handover into the scope at the start. Accounts opened in your name. Reports in a format your team can produce without the agency. A final session that walks your team through every runbook. A good partner should be trying to make themselves unnecessary for the work they've finished.
 
 | Clause | What it says | Why |
-| --- | --- | --- |
+|---|---|---|
 | Account ownership | All accounts opened in the company's name; agency granted access | Nobody can hold the company hostage with logins |
 | Data and files | Raw data, creative source files and reports delivered and stored in company tools | The history stays when the agency goes |
 | Reporting format | Reports the company's team can reproduce without the agency | Continuity after handover |
@@ -51,14 +61,14 @@ Write handover into the scope at the start, not the end. Accounts opened in your
 | Handover session | A final walkthrough with the team that will take over | Tacit knowledge gets transferred |
 | Decision record | The agency's reasons, including what it tried and dropped | The next team does not repeat failures |
 
-The same discipline applies inside the company. Our piece on [the handover from sales to delivery](https://lowob.com/research/the-handover-from-sales-to-delivery/) shows where promises and reasons get lost between teams, and [what a system of record is](https://lowob.com/research/what-is-a-system-of-record/) covers how to decide which tool is authoritative for each kind of data.
+The same discipline applies inside the company. The piece on [the handover from sales to delivery](https://lowob.com/research/the-handover-from-sales-to-delivery/) shows where promises and reasons get lost between teams, and [what a system of record is](https://lowob.com/research/what-is-a-system-of-record/) covers how to decide which tool is authoritative for each kind of data.
 
 ## The ten-question self-score
 
 Score each question 0 to 5. Zero means "not at all"; five means "done, with evidence I could show an investor today."
 
 | # | Question | Part |
-| --- | --- | --- |
+|---|---|---|
 | 1 | Do fundraising, community and customer work run off one calendar with one owner? | 1 |
 | 2 | Is there a one-sentence product truth, and a belief statement per audience? | 2 |
 | 3 | Is there a dated evidence log with incentivized and organic activity separated? | 3 |
@@ -88,13 +98,13 @@ The order matters more than any single tactic in these ten parts. Name the buyer
 
 That's the whole system. Most teams have pieces of it. Very few have it in order.
 
-*If you'd like a second pair of eyes on your score, bring us the commercial problem.*
+*If you'd like a second pair of eyes on your score, bring the commercial problem to **lowob**.*
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Own the accounts.** Every ad, social, email, analytics, domain and community admin account should be in the company's name.
 - **Keep the reasons.** Three lines per major decision: what was chosen, what was rejected, what would change your mind.
-- **Write handover in at the start.** Put it in an outside partner's scope on day one, not at the end.
+- **Write handover in at the start.** Put it in an outside partner's scope on day one.
 - **Respect the stop signs.** A zero on product truth, evidence or real customers outranks the total score.
 
 Gateway card
@@ -128,12 +138,16 @@ Put handover in the scope from the start: accounts opened in your name, reports 
 
 ## Sources and notes
 
-- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), 15 November 2011. Practitioner essay that introduced architecture decision records; written for software teams.
-- [HR Dive, Inefficient knowledge sharing costs large US businesses $47M a year](https://www.hrdive.com/news/inefficient-knowledge-sharing-costs-large-us-businesses-47m-a-year/527892/), 18 July 2018. Reports a Panopto survey of 1,000 workers; vendor research, older.
-- [Meta for Developers, Business-to-business asset management](https://developers.facebook.com/docs/business-management-apis/business-asset-management/guides/business-to-business). Platform documentation on owner and agency access; describes the API, not the user interface.
+- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), November 15, 2011. Practitioner essay that introduced architecture decision records; written for software teams.
+- [HR Dive, Inefficient knowledge sharing costs large US businesses $47M a year](https://www.hrdive.com/news/inefficient-knowledge-sharing-costs-large-us-businesses-47m-a-year/527892/), July 18, 2018. Reports a Panopto survey of 1,000 workers; vendor research, older.
+- [Meta for Developers, Business-to-business asset management](https://developers.facebook.com/docs/business-management-apis/business-asset-management/guides/business-to-business). Platform documentation on owner and agency access; it describes the API only, without the user interface.
 - [Latham & Watkins, EU Data Act: significant new switching requirements](https://www.lw.com/en/insights/2025/08/EU-Data-Act-Significant-New-Switching-Requirements-Due-to-Take-Effect-for-Data-Processing-Services), August 2025. Law firm summary of Regulation (EU) 2023/2854; applies to providers serving EU customers.
-- [ANA, In-house agencies no longer a trend: they're here to stay](https://ana.net/content/show/id/79185), 2 May 2023. Survey of 162 ANA members; large US advertisers.
+- [ANA, In-house agencies no longer a trend: they're here to stay](https://ana.net/content/show/id/79185), May 2, 2023. Survey of 162 ANA members; large US advertisers.
 - The ownership table, handover clauses and self-score are **lowob**'s framework.
+
+## Changelog
+
+- Mar 27, 2026: First published.
 
 ## Related research
 
@@ -142,10 +156,12 @@ Put handover in the scope from the start: accounts opened in your name, reports 
 - [Raise, Rally, Revenue: The Whole Series on One Page](https://lowob.com/research/raise-rally-revenue/)
 - [Built to Be Kept Without Us](https://lowob.com/research/built-to-be-kept-without-us/)
 - [Buy Context. Own Judgment. What Enterprise AI Teams Should Build](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/)
-- ["The Story Isn't Landing"](https://lowob.com/research/the-story-isnt-landing/)
+- [When the Pitch Story Falls Flat](https://lowob.com/research/the-story-isnt-landing/)
 
 ## Next move
 
-Write handover into an outside partner's scope at the start, not the end. This week, list every account your GTM work runs on, note whose name each is in, and move the ones that are not yours.
+Write handover into an outside partner's scope at the start. This week, list every account your GTM work runs on, note whose name each is in, and move the ones that are not yours.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/recruit-five-customer-advisors/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Recruit five customers around one workflow you're changing: operators, buyers and someone who disagrees. Screening, the invitation and a 45-minute session.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Group size | Five |
 | Example mix | Finance lead, daily operator, implementer, two exception handlers |
 | Session | 45 minutes on a real example |
 | Screen on | What they personally did in the last month |
 | Avoid | All nominees from one account manager |
 
-
-![Key facts: Group size: Five; Example mix: Finance lead, daily operator, implementer, two exception handlers; Session: 45 minutes on a real example](https://lowob.com/assets/research/batch-3/recruit-five-customer-advisors.svg)
-
 ## How do you build a customer advisory group?
 
-Five useful customers can tell you more than a large panel that has nothing in common. We'd recruit around a workflow the company is about to change. Ask who runs it frequently, who handles the exceptions and who can explain the buying decision. Give each person a reason for spending time with you.
+Five useful customers can tell you more than a large panel that has nothing in common. Recruit around a workflow the company is about to change. Ask who runs it frequently, who handles the exceptions and who can explain the buying decision. Give each person a reason for spending time with you.
 
 For an invoicing tool, recruit a finance lead, a daily operator, an implementation owner and two people from teams dealing with recurring exceptions. Invite them to review a short workflow and one decision the team hasn't made yet. Be clear about the time, any compensation, how comments will be used and whether participants can speak publicly about the work.
 
@@ -43,15 +40,15 @@ For an invoicing tool, recruit a finance lead, a daily operator, an implementati
 | Make the invitation | State the time, role, benefit and expectations |
 | Close the loop | Send a concise summary of changes and remaining questions |
 
-We'd run a 45-minute session with an actual example and follow up with the decision the company made. Keep disagreement visible. The most useful advisor may be the person who shows that a feature works for a larger department and creates work for a small one. That distinction can shape positioning, pricing and which customer to pursue first.
+Run a 45-minute session with an actual example and follow up with the decision the company made. Keep disagreement visible. The most useful advisor may be the person who shows that a feature works for a larger department and creates work for a small one. That distinction can shape positioning, pricing and which customer to pursue first.
 
 ## What to check before you commit
 
 **Recruit against the decision, then look for disagreement.** If the team is changing invoice exception handling, avoid recruiting five customers nominated by the same account manager. Use a short screen that asks what process they personally ran in the last month and how they resolved an exception. For balance, look for frequent users, someone who implemented the system and a buyer who recently rejected a similar proposal.
 
-We'd use a shared worksheet for the meeting. Give each person a recent, representative scenario and ask where they would hesitate or ask for help. Record the evidence behind disagreement and route it into the next operating test. Do not infer prevalence from five participants. The value is identifying a credible difference in needs or process that larger-scale research can check.
+Use a shared worksheet for the meeting. Give each person a recent, representative scenario and ask where they would hesitate or ask for help. Record the evidence behind disagreement and route it into the next operating test. Do not infer prevalence from five participants. The value is identifying a credible difference in needs or process that larger-scale research can check.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write the workflow or decision you're changing in one line.
 2. Shortlist buyers and operators with recent firsthand experience, from more than one account manager.
@@ -61,17 +58,21 @@ We'd use a shared worksheet for the meeting. Give each person a recent, represen
 
 ## Common questions
 
-**How many people should be on a customer advisory board?**
+### How many people should be on a customer advisory board?
+
 Small enough to have a real conversation, often around five for a specific decision.
 
-**Should advisory customers be paid?**
+### Should advisory customers be paid?
+
 Often, or offered something of equal value. State it in the invitation.
 
-**Who should be in the group?**
+### Who should be in the group?
+
 People who run the workflow, handle its exceptions and made the buying decision, including a skeptic.
 
-**Can I use advisory feedback as market data?**
-No. Five views show differences worth testing, not how common they are.
+### Can I use advisory feedback as market data?
+
+No. Five views show differences worth testing. They can't show how common each one is.
 
 ## Next move
 
@@ -79,8 +80,18 @@ Write the one decision you'd want five customers to weigh in on this quarter. Th
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [SBA guidance on customer and market research](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

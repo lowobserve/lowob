@@ -1,16 +1,21 @@
 # Proposal Standards That Win and Teach
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/proposal-standards/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-03 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-03
+Updated: 2026-12-13
 Function: Revenue
 
-> Summary: Buyers now evaluate suppliers with fewer seller interactions, in groups of a dozen or more, so a proposal has to make the case without its author in the room. A proposal standard sets what every proposal must prove and who signs it off. Tagged with its outcome and the buyer's reasons, each proposal also becomes evidence the firm can learn from.
+> Summary: A B2B proposal is read by people the seller never meets. What it must prove, the sections and review gates it needs, and how each one teaches the firm.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A proposal standard is a short, written rule set that says what every proposal must prove, which sections it must contain, who reviews it and what gets recorded once the buyer decides. It matters because the proposal is now read mostly by people the seller never meets. Forrester's 2024 survey found an average of 13 people involved in a B2B purchase, and Gartner's 2026 survey found two-thirds of buyers preferred a rep-free experience. A proposal that wins makes the case for change, the case for this supplier and the case for acting now, in that order, for readers who were not in the room. A proposal that teaches is tagged with its outcome and the buyer's reasons, so the next one starts from evidence.
 
+</section>
 
 Most firms have a proposal template. Fewer have a proposal standard. The template fixes the fonts and the order of sections. The standard fixes what each section must prove, what evidence counts and who has to agree before the document leaves the building.
 
@@ -26,7 +31,7 @@ The third fact is indecision. Matt Dixon and Ted McKenna's research on about 2.5
 
 ## What a proposal must prove
 
-A useful standard defines a proposal by what it must prove, not by what it must contain. Three cases, in order, cover most B2B decisions.
+A useful standard defines a proposal by what it must prove. A list of contents misses the point. Three cases, in order, cover most B2B decisions.
 
 The case for change: why the buyer should act at all, stated in the buyer's terms and numbers. This is where the metrics and pain gathered in qualification belong (Part 20 compared the frameworks that collect them). Without it, the proposal is a quote.
 
@@ -35,24 +40,24 @@ The case for this supplier: why this firm, against the named alternatives, inclu
 The case for acting now: what it costs to wait, what the first step is and how risk is limited. This is the section that answers indecision. A smaller first phase, a clear exit point or a guarantee on a defined outcome all reduce the buyer's fear of getting it wrong.
 
 | Section | What it must prove | Evidence that counts | Who signs it off |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Summary (one page) | The whole case, readable without the rest | The buyer's own figures and stated objectives | Account owner |
 | The buyer's situation | That the firm understood the problem | Quotes or figures from discovery, confirmed with the buyer | Account owner |
-| Proposed approach | That the approach fits this buyer, not buyers in general | Method, phases, named team, comparable work | Delivery lead |
+| Proposed approach | That the approach fits this buyer in particular | Method, phases, named team, comparable work | Delivery lead |
 | Evidence | That the firm has done this before | Case studies, references, outcomes with dates | Account owner |
 | Commercials | That price and terms are clear and defensible | Price, assumptions, what is excluded, approved discount if any | Finance or deal desk |
 | Risk and first step | That acting now is safer than waiting | Phase one scope, exit points, decision date | Account owner and delivery lead |
 
 The summary deserves its own rule. It should stand alone, because it is the page most readers will see and the page an AI assistant will most often be asked to condense. If it cannot be read by the CFO in two minutes and understood, the rest of the document will not rescue it.
 
-> The proposal is read by people the seller never met. Write it for them, not for the meeting.
+> The proposal is read by people the seller never met. Write it for them. The meeting is only one moment.
 
 ## Review gates
 
 A standard needs a small number of review points with named owners. Too many and the proposal arrives late; too few and pricing or delivery promises slip through.
 
 | Gate | Question it answers | Owner | When |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Qualification | Should we write this at all? | Sales manager | Before drafting starts |
 | Solution | Can we deliver what we are about to promise? | Delivery lead | Before the approach section is final |
 | Commercials | Is the price inside policy, and is any exception approved and recorded? | Finance or deal desk | Before pricing is shared |
@@ -70,26 +75,17 @@ The second half of the standard happens after the buyer decides. Every proposal 
 
 The buyer's reasons are the hard part, and the seller's own account is not enough. Clozd, a win-loss research vendor, reports that buyer and seller explanations of lost deals align only about 15% of the time in its interview data. The explainer on [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) covers how to get the buyer's view, and [What is a closed-lost reason?](https://lowob.com/research/what-is-a-closed-lost-reason/) covers how to code it.
 
-Once tagged, the proposal library becomes evidence. After two quarters a firm can compare won and lost proposals on things it controls: whether the summary used the buyer's figures, whether a phased first step was offered, how far the price moved from the first draft. Those comparisons are the material for revising the standard. They are also what makes a proposal library useful to an AI assistant later: a model drafting from tagged, outcome-linked proposals is drawing on what worked, not just on what was written.
+Once tagged, the proposal library becomes evidence. After two quarters a firm can compare won and lost proposals on things it controls: whether the summary used the buyer's figures, whether a phased first step was offered, how far the price moved from the first draft. Those comparisons are the material for revising the standard. They are also what makes a proposal library useful to an AI assistant later: a model drafting from tagged, outcome-linked proposals draws on what worked, as well as what was written.
 
 Illustrative example: adding a first-step section
 
-Decision
-:   Make a priced, time-limited first phase a required section in every proposal above a set value.
-
-Reason and owner
-:   Two quarters of tagged proposals showed most large losses ending in no decision, and buyer interviews cited the risk of a full commitment. Agreed by the head of sales and the delivery lead; owned by the proposal manager.
-
-What changed
-:   Every large proposal now offers a first phase with an exit point. The firm will compare no-decision rates for the following two quarters before deciding whether to extend the rule to smaller proposals.
-
 Illustrative: a composite of a mid-size consulting and implementation firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Write for the readers you never meet.** A dozen people may read the proposal; most will not have been in the meeting.
 - **Prove three cases in order.** Change, this supplier, and acting now; the third answers indecision.
-- **Gate before writing, not only before sending.** The pursue-or-pass decision saves more time than any edit.
+- **Gate before writing as well as before sending.** The pursue-or-pass decision saves more time than any edit.
 - **Tag every proposal with its outcome and the buyer's reasons.** That is what turns a folder of documents into evidence.
 
 Gateway card
@@ -131,16 +127,23 @@ Tag each proposal with its outcome, the buyer's stated reasons from a win-loss i
 - [Clozd, Win-loss analysis guide](https://clozd.com/guides/win-loss-analysis). Vendor-reported alignment figure; methodology not published.
 - [Forrester, The Great Sales Content Disconnect](https://www.forrester.com/blogs/the-great-sales-content-disconnect), April 2022. Analyst blog; asset count is an average across surveyed firms.
 
+## Changelog
+
+- December 13, 2026: Repointed links to merged pages: the marketing RFP guide now lives at /research/marketing-rfp-template/.
+- Oct 3, 2026: First published.
+
 ## Related research
 
 - [What Makes a Case Study Believable](https://lowob.com/research/what-makes-a-case-study-believable/)
 - [What Is Win-Loss Analysis?](https://lowob.com/research/what-is-win-loss-analysis/)
 - [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
-- [How to Run a Marketing RFP Without Wasting a Quarter](https://lowob.com/research/how-to-run-a-marketing-rfp/)
+- [Marketing RFP Template: How to Write One and Score It](https://lowob.com/research/marketing-rfp-template/)
 - [Discount Governance](https://lowob.com/research/discount-governance/)
 
 ## Next move
 
 Take your last five lost proposals and hand the summary page of each to someone who was never involved. Ask them to say, in one sentence, why the buyer should act now. Where they cannot, that is the section the standard should fix first.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

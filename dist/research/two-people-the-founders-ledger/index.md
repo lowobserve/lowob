@@ -1,13 +1,23 @@
 # Two People: The Founders' Ledger
 
 Source: https://lowob.com/research/two-people-the-founders-ledger/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-07
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: At two people, the enterprise brain is a single append-only decision document and a 30-minute weekly review. Its job is to stop two honest founders remembering the same decision differently, a problem with good evidence behind it, and it is worth more than any tool at this stage.
+> Summary: At two people, the enterprise brain is a single document and a weekly habit.
+
+<section id="answer">
 
 At two people, the enterprise brain is a single document and a weekly habit. Its job is to stop two honest people remembering the same decision differently, and it is worth more than any tool you could buy at this stage. One append-only ledger, one line per material decision with its reason, what was rejected, what would prove it wrong and where the founders disagreed, reviewed for 30 minutes a week.
+
+</section>
+
+![Steps: Assume your memories differ. Founders remember decisions differently because memory favors their own view.; Write the disagreement down. Recording who held which view, at the time, defuses the argument later.; Add a falsifier. What would prove the decision wrong, and when to check.; Keep the habit small. One document, 30 minutes a week, AI drafting with human acceptance.; Build nothing else yet. No knowledge b](https://lowob.com/assets/research/visuals/two-people-the-founders-ledger-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 This is the first rung of [*The scale ladder*](https://lowob.com/research/the-scale-ladder/), the series on how a company's decision record should change as it grows. At two people, the problem the record must solve is false shared memory.
 
@@ -30,7 +40,7 @@ The cost of that strain is large. CNN, reporting Harvard Business School profess
 One document, append-only, that both founders can see. Each material decision gets a short entry.
 
 | Field | What goes in it | Why it matters |
-| --- | --- | --- |
+|---|---|---|
 | Date and decision | One line, written as a commitment | Fixes what was decided before memory edits it |
 | Why | A sentence or two | The reason is what drifts first |
 | What was rejected | The options not taken | Stops the same debate restarting from zero |
@@ -40,7 +50,7 @@ One document, append-only, that both founders can see. Each material decision ge
 
 The disagreement line is the one most founders skip and most need. "We disagreed on the price; A wanted higher; we went with B's view and agreed to review after twenty deals" is a far better artifact than two memories of the same argument. It also corrects for the bias above: writing down the other founder's view at the time is, in effect, the "consider the other person's contribution" step that reduced overclaiming in Caruso's study, from 140% to about 123% on average.
 
-The falsifier line matters for a different reason. A decision with no stated test cannot be learned from, at any size. Our piece [*The field that makes a record a judgment*](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/) sets out why this one field separates judgment from a press release. Our explainer [*What is a decision record?*](https://lowob.com/research/what-is-a-decision-record/) covers the basic structure.
+The falsifier line matters for a different reason. A decision with no stated test cannot be learned from, at any size. The piece [*The field that makes a record a judgment*](https://lowob.com/research/the-field-that-makes-a-record-a-judgment/) sets out why this one field separates judgment from a press release. The explainer [*What is a decision record?*](https://lowob.com/research/what-is-a-decision-record/) covers the basic structure.
 
 Append-only means entries are never edited away. When the founders change their minds, they write a new entry that names the old one and says why. Software teams reached the same convention independently: Michael Nygard's 2011 format for architecture decision records keeps a reversed decision and marks it as superseded, because it still matters that the choice was once made.
 
@@ -48,9 +58,9 @@ Append-only means entries are never edited away. When the founders change their 
 
 Thirty minutes once a week. Read last week's entries. Add any that were missed. Check any falsifier whose date has passed. That is the entire system.
 
-AI makes it cheaper. Record and transcribe the founders' calls, with everyone's consent, and have a model draft candidate ledger entries from them. The founders correct and accept. Capture drops from a chore to a few minutes of editing. Our ranking of [AI notetakers for decision capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/) compares tools on what matters here, extracting what was decided and why, and our explainer on [conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) covers the wider category.
+AI makes it cheaper. Record and transcribe the founders' calls, with everyone's consent, and have a model draft candidate ledger entries from them. The founders correct and accept. Capture drops from a chore to a few minutes of editing. The ranking of [AI notetakers for decision capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/) compares tools on what matters here, extracting what was decided and why, and the explainer on [conversation intelligence](https://lowob.com/research/what-is-conversation-intelligence/) covers the wider category.
 
-A model's draft is a proposal, not the record: the founders accept or correct each entry. Keep the transcript linked as the source. For tool choices, our [*Top 5 tools for a founders' decision ledger*](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/) notes that none of the common options is truly append-only, so the discipline has to come from the habit.
+A model's draft is a proposal, not the record: the founders accept or correct each entry. Keep the transcript linked as the source. For tool choices, the [*Top 5 tools for a founders' decision ledger*](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/) notes that none of the common options is truly append-only, so the discipline has to come from the habit.
 
 ## Uses you will discover
 
@@ -72,9 +82,9 @@ The arithmetic supports the restraint. Two people have exactly one communication
 
 Founding teams with no written decision record experiencing no more disputes about past decisions, and no slower onboarding of early hires, than those with one. The overclaiming research suggests that is unlikely, but it has not been tested on founding teams directly.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Assume your memories differ.** Founders remember decisions differently because memory favors their own view, not because of a trust problem.
+- **Assume your memories differ.** Founders remember decisions differently because memory favors their own view. It's rarely a trust problem.
 - **Write the disagreement down.** Recording who held which view, at the time, defuses the argument later.
 - **Add a falsifier.** What would prove the decision wrong, and when to check.
 - **Keep the habit small.** One document, 30 minutes a week, AI drafting with human acceptance.
@@ -100,11 +110,15 @@ A shared document both founders can edit and export is enough. The discipline of
 
 ## Sources and notes
 
-- [Caruso, Epley and Bazerman, The costs and benefits of undoing egocentric responsibility assessments in groups](https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Caruso-et_al_Undoing_Egocentrism_JPSP2006.pdf), Journal of Personality and Social Psychology, 2006. Summarises Ross and Sicoly (1979); studies of couples and academics, not founders.
-- [CNN Money, Fighting co-founders doom startups](https://money.cnn.com/2014/02/24/smallbusiness/startups-entrepreneur-cofounder), 24 February 2014. Secondary reporting of Noam Wasserman's research; methods not described in the article.
-- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), 15 November 2011. Practitioner essay on software teams.
-- [Project Wizards, Brooks's law (glossary)](https://www.projectwizards.net/en/project-management-glossary/brooks-law). Vendor glossary summarising Brooks's 1975 book; the formula counts possible channels.
+- [Caruso, Epley and Bazerman, The costs and benefits of undoing egocentric responsibility assessments in groups](https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Caruso-et_al_Undoing_Egocentrism_JPSP2006.pdf), Journal of Personality and Social Psychology, 2006. Summarizes Ross and Sicoly (1979); studies of couples and academics, with no founders in the samples.
+- [CNN Money, Fighting co-founders doom startups](https://money.cnn.com/2014/02/24/smallbusiness/startups-entrepreneur-cofounder), February 24, 2014. Secondary reporting of Noam Wasserman's research; methods not described in the article.
+- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), November 15, 2011. Practitioner essay on software teams.
+- [Project Wizards, Brooks's law (glossary)](https://www.projectwizards.net/en/project-management-glossary/brooks-law). Vendor glossary summarizing Brooks's 1975 book; the formula counts possible channels.
 - The ledger fields table is **lowob**'s framework.
+
+## Changelog
+
+- Oct 7, 2026: First published.
 
 ## Related research
 
@@ -118,4 +132,6 @@ A shared document both founders can edit and export is enough. The discipline of
 
 Open one shared document today and write entries for the last three material decisions, including where you disagreed. Put a 30-minute weekly review in both calendars.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

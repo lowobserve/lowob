@@ -7,7 +7,7 @@ Published: 2026-11-16
 Updated: 2026-12-13
 Function: Strategy
 
-> Summary: SR 11-7, the Federal Reserve's 2011 guidance on model risk management, was superseded by SR 26-2 on April 17, 2026. The OCC (Bulletin 2026-13) and FDIC (FIL-15-2026) issued the same 12-page text and rescinded their 2011 and 2017 issuances. The guidance says it does not set enforceable standards or prescriptive requirements, is most relevant to banking organizations with over $30 billion in total assets, and in footnote 3 puts generative and agentic AI models outside its scope while keeping other AI models in. By lowob's own count, 10 of 24 SR 11-7 expectations are kept, 9 changed and 5 removed.
+> Summary: SR 26-2 superseded SR 11-7 on April 17, 2026. A 24-row comparison with page references: what was kept, changed and removed, plus the generative AI footnote.
 
 <section id="answer">
 
@@ -18,6 +18,8 @@ Function: Strategy
 **IN SHORT:** If you still type "SR 11-7" into a search bar, the document to read now is the 12-page guidance attached to SR 26-2. It covers the same ground as the 21-page original (development, validation, governance, vendor products) in fewer pages. The differences that matter most are a $30 billion "most relevant" line, a model definition with new exclusions, no fixed review cadence, no board duties, and a footnote that puts generative and agentic AI models outside the guidance while keeping other AI models inside it.
 
 This page is general information about published supervisory documents. It is not legal advice.
+
+The [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/) maps 12 controls across SR 26-2, OCC 2026-54, the NIST AI RMF and the EU AI Act.
 
 ## Key facts
 
@@ -65,14 +67,15 @@ One text with three cover documents, all dated April 17, 2026. The text is the "
 
 The FDIC page read for this piece does not describe the subject of FIL-27-2021. The FDIC's own PDF copy of the guidance could not be opened on December 13, so every page reference below comes from the Federal Reserve and OCC copies.
 
-The Federal Reserve letter is two pages and does not mention AI at all. What the letter says, and how the guidance is laid out section by section, is covered in [SR 26-2 explained: scope, expectations and a checklist](/research/what-is-sr-26-2/). The guidance has seven headed sections, from an Introduction through VII Vendor and Other Third-Party Products, and no numbered paragraphs, so every reference on this page is to a section and a page. Page numbers for the 2026 text are approximate at section boundaries.
+The Federal Reserve letter is two pages and does not mention AI at all. What the letter says, and how the guidance is laid out section by section, is covered in [SR 26-2 explained: scope, expectations and a checklist](https://lowob.com/research/what-is-sr-26-2/). The guidance has seven headed sections, from an Introduction through VII Vendor and Other Third-Party Products, and no numbered paragraphs, so every reference on this page is to a section and a page. Page numbers for the 2026 text are approximate at section boundaries.
 
 On its own status, the guidance says it "does not set forth enforceable standards or prescriptive requirements" (Introduction, p. 2), and footnote 1 (p. 1) says supervisory action may still follow from violations of law or from unsafe or unsound practices caused by poor model risk management. Because SR 11-7 made no such statement, this is one of the 2026 additions. How each agency words the related point on supervisory criticism is set out in the explainer. This page reports those statements as written and draws no conclusion about legal effect from them.
 
-One number gets confused with all of this. OCC Bulletin 2026-13 is the OCC's issuance of the model risk guidance. [OCC Bulletin 2026-54](/news/occ-bulletin-2026-54/), dated November 4, 2026, is a different document: an examiner framework for AI issued by the OCC alone.
+One number gets confused with all of this. OCC Bulletin 2026-13 is the OCC's issuance of the model risk guidance. [OCC Bulletin 2026-54](https://lowob.com/news/occ-bulletin-2026-54/), dated November 4, 2026, is a different document: an examiner framework for AI issued by the OCC alone.
 
-![SR 11-7 stood for 15 years before SR 26-2 superseded it. Vertical timeline of eight dated US model risk issuances from OCC Bulletin 2000-16 in May 2000 to OCC Bulletin 2026-54 in November 2026, with April 17, 2026 highlighted.](/assets/research/batch-b/sr-26-2-vs-sr-11-7-1.svg)
-*Chart: **lowob** RESEARCH. Source: Federal Reserve SR 11-7 and SR 26-2; OCC Bulletins 2025-26, 2026-13 and 2026-54; FDIC FIL-22-2017 and FIL-15-2026 (read Dec 13, 2026)*
+![SR 11-7 stood for 15 years before SR 26-2 superseded it. Vertical timeline of eight dated US model risk issuances from OCC Bulletin 2000-16 in May 2000 to OCC Bulletin 2026-54 in November 2026, with April 17, 2026 highlighted.](https://lowob.com/assets/research/batch-b/sr-26-2-vs-sr-11-7-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Federal Reserve SR 11-7 and SR 26-2; OCC Bulletins 2025-26, 2026-13 and 2026-54; FDIC FIL-22-2017 and FIL-15-2026 (read Dec 13, 2026)* [Link to this chart](#figure-1)
 
 | Date | Issuance | Agency |
 |---|---|---|
@@ -94,8 +97,9 @@ By **lowob**'s reading, 10 of 24 SR 11-7 expectations are kept in the 2026 guida
 
 The method: 24 expectations were taken from the headed sections of the SR 11-7 attachment, and each was checked against the 2026 text. "Kept" means the same practice is described. "Changed" means the topic is present with different content. "Removed" means the 2011 wording or topic was not found in the 2026 text as read. Two limits apply. The research behind this page read the 2026 guidance twice, in the Federal Reserve and OCC copies, and both reads stopped partway through Section VII on page 12, so anything after the vendor-customization paragraph was not read. And the reads were tool-assisted, which is why this page paraphrases and gives page numbers where it could have quoted. Every claim on this page that a word is absent from the 2026 text ("must," "annual," "board," "conservatism" and the rest) rests on one read of the OCC copy that stopped partway through page 12. A text search of the PDF settles each one. Check any row you plan to rely on against both PDFs.
 
-![By this page's count, 5 of 24 SR 11-7 expectations were removed. Stacked horizontal bars by SR 11-7 section showing how many expectations the 2026 guidance kept, changed or removed, with a total row of 10 kept, 9 changed and 5 removed.](/assets/research/batch-b/sr-26-2-vs-sr-11-7-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** count of 24 SR 11-7 expectations against the 2026 guidance as read Dec 13, 2026; pages in the table below*
+![By this page's count, 5 of 24 SR 11-7 expectations were removed. Stacked horizontal bars by SR 11-7 section showing how many expectations the 2026 guidance kept, changed or removed, with a total row of 10 kept, 9 changed and 5 removed.](https://lowob.com/assets/research/batch-b/sr-26-2-vs-sr-11-7-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** count of 24 SR 11-7 expectations against the 2026 guidance as read Dec 13, 2026; pages in the table below* [Link to this chart](#figure-2)
 
 | # | SR 11-7 expectation (section, page) | Where it sits in the 2026 guidance | **lowob**'s reading | Basis |
 |---|---|---|---|---|
@@ -168,32 +172,33 @@ The page count tells the rest. The 2011 attachment ran 21 pages and the 2026 gui
 
 As noted above, SR 11-7 never mentions AI. The 2026 guidance takes up generative and agentic AI in footnote 3 of the attached guidance (Section II, p. 3). The two-page Federal Reserve letter says nothing on the subject.
 
-The footnote opens: "Generative AI and agentic AI models are novel and rapidly evolving." The OCC's news release repeats its conclusion that "they are not within the scope of this guidance." The same footnote says the guidance's principles apply to traditional statistical and quantitative models and to non-generative, non-agentic AI models, and that organizations should still use their risk management and governance practices to set controls for tools or systems the guidance does not cover. So "SR 26-2 excludes AI" is wrong, and "SR 26-2 excludes generative and agentic AI models" is right. How the footnote sorts different kinds of tool is covered in [SR 26-2 explained](/research/what-is-sr-26-2/).
+The footnote opens: "Generative AI and agentic AI models are novel and rapidly evolving." The OCC's news release repeats its conclusion that "they are not within the scope of this guidance." The same footnote says the guidance's principles apply to traditional statistical and quantitative models and to non-generative, non-agentic AI models, and that organizations should still use their risk management and governance practices to set controls for tools or systems the guidance does not cover. So "SR 26-2 excludes AI" is wrong, and "SR 26-2 excludes generative and agentic AI models" is right. How the footnote sorts different kinds of tool is covered in [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/).
 
 On April 17, 2026 the OCC's release said the three agencies plan to issue a request for information on model risk management, with particular attention to banks' use of AI, including generative and agentic AI. Two searches on December 13, 2026 found no published request. The Federal Register was not searched directly, so treat that as unconfirmed.
 
 The OCC, acting alone, issued Bulletin 2026-54 on November 4, 2026, an examiner framework for what the OCC now calls "super intelligence," its term for the technologies previously called artificial intelligence. The bulletin says the framework "does not establish supervisory expectations for banks," and a footnote in the framework document says Bulletin 2026-13's principles apply to non-generative and non-agentic models and describes the framework as more applicable to generative and agentic ones. Nothing read for this page says what the Federal Reserve or the FDIC apply to generative AI beyond footnote 3.
 
-For how the two OCC documents line up with other frameworks, see the [AI model risk crosswalk](/research/ai-model-risk-crosswalk/).
+For how the two OCC documents line up with other frameworks, see the [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/).
 
 ## Which banks does the change affect most?
 
 The documents say where the guidance is most relevant, which is the closest they come to answering this. The Federal Reserve letter calls the guidance "most relevant to banking organizations with over $30 billion in total assets" that it regulates. This page treats $30 billion as a relevance line in the agencies' words and does not call it a cut-off.
 
-![The 2026 guidance names one asset figure: $30 billion. Bar chart of total-asset figures in the scope wording of three documents: none stated in SR 11-7 in 2011, $1 billion in FDIC FIL-22-2017, and $30 billion in the 2026 guidance.](/assets/research/batch-b/sr-26-2-vs-sr-11-7-3.svg)
-*Chart: **lowob** RESEARCH. Source: SR 11-7 attachment; FDIC FIL-22-2017; SR 26-2 and the 2026 guidance, Section II (read Dec 13, 2026)*
+![The 2026 guidance names one asset figure: $30 billion. Bar chart of total-asset figures in the scope wording of three documents: none stated in SR 11-7 in 2011, $1 billion in FDIC FIL-22-2017, and $30 billion in the 2026 guidance.](https://lowob.com/assets/research/batch-b/sr-26-2-vs-sr-11-7-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: SR 11-7 attachment; FDIC FIL-22-2017; SR 26-2 and the 2026 guidance, Section II (read Dec 13, 2026)* [Link to this chart](#figure-3)
 
 What changed is that a figure appeared at all. The 2011 guidance stated no asset threshold: it applied as appropriate to all banking organizations supervised by the Federal Reserve. The FDIC's 2017 adoption used $1 billion, with an exception for smaller institutions whose model use was significant, complex or higher in risk. An OCC news release from September 18, 2025, as cited in Bulletin 2025-26, defines community banks as institutions with up to $30 billion in assets, and Sullivan & Cromwell links the 2026 figure to the OCC's September 2025 move of institutions below $30 billion into its community bank portfolio.
 
-Below the line, Section II of the guidance says it may still be relevant to smaller organizations with significant model risk. The Federal Reserve, OCC and FDIC cover documents word smaller-bank scope differently, and this page does not try to reconcile them. The three wordings are set side by side in [SR 26-2 explained](/research/what-is-sr-26-2/), and the [small-bank version of this question](/research/ai-model-risk-small-banks/) has its own page.
+Below the line, Section II of the guidance says it may still be relevant to smaller organizations with significant model risk. The Federal Reserve, OCC and FDIC cover documents word smaller-bank scope differently, and this page does not try to reconcile them. The three wordings are set side by side in [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/), and the [small-bank version of this question](https://lowob.com/research/ai-model-risk-small-banks/) has its own page.
 
 ## What do banks now ask AI vendors?
 
-The guidance does not say. It describes what a bank does with a vendor product and lists no questions for vendors. Any list of what a supplier will be asked for is inference, and **lowob**'s version, with stated and inferred items marked row by row, is the vendor-side checklist in [SR 26-2 explained](/research/what-is-sr-26-2/).
+The guidance does not say. It describes what a bank does with a vendor product and lists no questions for vendors. Any list of what a supplier will be asked for is inference, and **lowob**'s version, with stated and inferred items marked row by row, is the vendor-side checklist in [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/).
 
 What can be compared is the text, and little in it is new. The 2011 guidance already said vendors provide developmental evidence, testing results and limitations, and that banks still validate their own use (pp. 15-16). The 2026 Section VII (pp. 11-12) says vendor products can be hard to validate because vendors may withhold proprietary code, data or methodology, and that the guidance's principles still apply. It describes the bank understanding the product's conceptual soundness, design, development data and performance, and says customizations are documented, justified and evaluated during validation. What moved is the location: vendor products were a sub-heading under Validation in 2011 and are a top-level section in 2026. What was not found is the 2011 sentence on vendor contingency plans, row 18 above.
 
-For generative and agentic products, the OCC's framework attached to Bulletin 2026-54 names third-party considerations (provider agent visibility, incidents, liability, change and exit) and gives hallucination, misfire, drift and manipulation as examples of incident types a bank may choose to define. It does not set a vocabulary, and it is an OCC document only. Decision records are covered in more depth in [what an AI audit trail is](/research/what-is-an-ai-audit-trail/).
+For generative and agentic products, the OCC's framework attached to Bulletin 2026-54 names third-party considerations (provider agent visibility, incidents, liability, change and exit) and gives hallucination, misfire, drift and manipulation as examples of incident types a bank may choose to define. It does not set a vocabulary, and it is an OCC document only. Decision records are covered in more depth in [what an AI audit trail is](https://lowob.com/research/what-is-an-ai-audit-trail/).
 
 ## Should a bank rebuild its SR 11-7 program?
 
@@ -203,9 +208,9 @@ What follows is **lowob**'s view. A rebuild looks like the wrong first move, bec
 
 Who this section is not for: a community bank with a handful of simple models. The scope wording in Section II and your regulator's cover letter matter more to you than the 24 rows do.
 
-Readers new to the subject can start with [what model risk management is](/research/what-is-model-risk-management/). Tooling is covered in [model risk management software](/research/model-risk-management-software/).
+Readers new to the subject can start with [what model risk management is](https://lowob.com/research/what-is-model-risk-management/). Tooling is covered in [model risk management software](https://lowob.com/research/model-risk-management-software/).
 
-## What we'd do
+## What **lowob** would do
 
 This is **lowob**'s view on where to spend reading time, in order.
 
@@ -220,52 +225,54 @@ This is **lowob**'s view on where to spend reading time, in order.
 **If you sell models or AI to banks**
 
 1. Work out which side of footnote 3 each product sits on, and say so in your documentation.
-2. Work through the vendor-side checklist in [SR 26-2 explained](/research/what-is-sr-26-2/) once, and keep the result current.
-3. For generative or agentic products sold to national banks, make decision records exportable. The record types in the OCC framework are a reasonable starting list, and [tracing for multi-step agents](/research/llm-observability-multi-step-agents/) shows how they get captured.
+2. Work through the vendor-side checklist in [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/) once, and keep the result current.
+3. For generative or agentic products sold to national banks, make decision records exportable. The record types in the OCC framework are a reasonable starting list, and [tracing for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/) shows how they get captured.
 
 ## Common questions
 
 ### What is SR 11-7?
+
 SR 11-7 is the Federal Reserve supervision letter "Guidance on Model Risk Management," issued April 4, 2011 with the OCC, which published it as Bulletin 2011-12. Its 21-page attachment described how banks develop, validate and govern models. SR 26-2 superseded it on April 17, 2026.
 
 ### Is SR 11-7 still in effect?
+
 The Federal Reserve's SR 26-2 letter says it supersedes SR 11-7. The OCC rescinded Bulletin 2011-12 and the FDIC rescinded FIL-22-2017 on the same date. The Federal Reserve's SR 11-7 web page showed no superseded banner when checked on December 13, 2026.
 
 ### What replaced SR 11-7?
+
 SR 26-2, "Revised Guidance on Model Risk Management," dated April 17, 2026. The OCC issued the same text as Bulletin 2026-13 and the FDIC as FIL-15-2026. SR 26-2 also supersedes SR 21-8, the 2021 interagency statement on BSA/AML models.
 
 ### What is the difference between SR 11-7 and SR 26-2?
+
 The 2026 guidance is 12 pages against 21. It adds a $30 billion "most relevant" line, changes the definition of a model, sets no fixed review cadence, contains no board duties and puts generative and agentic AI models outside its scope. By **lowob**'s count, 10 of 24 expectations are kept, 9 changed and 5 removed.
 
 ### Does SR 26-2 require annual model validation?
+
 The 2026 text sets no fixed schedule, and the words "annual" and "annually" do not appear in it. SR 11-7's "at least annually" wording applied to periodic review of each model. The 2026 text ties validation timing to purpose, methodology, change frequency and data limits.
 
 ### Does SR 26-2 cover generative AI?
+
 Footnote 3 of the attached guidance places generative AI and agentic AI models outside its scope. The same footnote says the principles apply to non-generative, non-agentic AI models, and that organizations should still set controls for tools the guidance does not cover.
 
 ### Which banks does SR 26-2 apply to?
+
 The Federal Reserve letter calls the guidance most relevant to banking organizations with over $30 billion in total assets. The guidance says it may still be relevant to smaller organizations with significant model risk. The OCC and FDIC cover documents word smaller-bank scope differently from the Federal Reserve's and from each other.
 
 ### Is OCC Bulletin 2026-54 the OCC's version of SR 26-2?
+
 No. The OCC's issuance of the model risk guidance is Bulletin 2026-13, dated April 17, 2026. Bulletin 2026-54, dated November 4, 2026, is a separate examiner framework for AI issued by the OCC alone.
 
 ## Next move
 
 Open the 12-page guidance and the table above side by side, and check the five removed rows first. If you sell into banks and want a second reader on your evidence pack, bring it to a call.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r02) for a one-hour look at how your product or program lines up with the published text, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r02) to connect the tools that hold your model records.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r02)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r02).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r02)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r02) for a one-hour look at how your product or program lines up with the published text, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r02) to connect the tools that hold your model records.
 
-- [SR 26-2 explained](/research/what-is-sr-26-2/)
-- [What is model risk management?](/research/what-is-model-risk-management/)
-- [The AI model risk crosswalk](/research/ai-model-risk-crosswalk/)
-- [Model risk management software](/research/model-risk-management-software/)
-- [AI model risk for small banks](/research/ai-model-risk-small-banks/)
-- [What is an AI audit trail?](/research/what-is-an-ai-audit-trail/)
-- [OCC Bulletin 2026-54: the AI examiner framework](/news/occ-bulletin-2026-54/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r02).
 
 ## Sources
 
@@ -284,6 +291,8 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [FDIC FIL-22-2017: Adoption of Supervisory Guidance on Model Risk Management (June 7, 2017)](https://www.fdic.gov/news/financial-institution-letters/2017/fil17022.html)
 - [Sullivan & Cromwell: Federal Banking Agencies Issue Revised Guidance on Model Risk Management (April 29, 2026; law firm reading)](https://www.sullcrom.com/insights/memo/2026/April/OCC-Fed-FDIC-Issue-Revised-Guidance-Model-Risk-Management)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the "SR 11-7" query. Claims rechecked on December 13, 2026 against the Federal Reserve, OCC and FDIC documents listed above, some read as stored copies; the 2026 guidance was read through part of page 12. Replaced the side-by-side table with a 24-row, page-referenced count. Corrected "annual validation" to periodic review at least annually. Replaced "targets banks over $30 billion" with the agencies' "most relevant" wording and pointed to each agency's smaller-bank wording. Added that footnote 3 keeps non-generative, non-agentic AI models in scope. Dropped "non-binding" in favor of the guidance's own words. Added FDIC FIL-15-2026 and OCC Bulletin 2025-26. Cited OCC Bulletin 2026-13 at the OCC's own page. Removed claims that rested on two law firm notes not reread for this update, four vendor questions that could not be traced to the OCC framework, and the re-tiering checklist. Moved the vendor evidence table to the vendor-side checklist in SR 26-2 explained, removed the illustrative $45 billion bank case, and cut passages that repeated that page. Corrected the Sullivan & Cromwell memo title. Added three charts.
@@ -291,4 +300,12 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - November 17, 2026: Page updated.
 - November 16, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/)
+- [What is model risk management?](https://lowob.com/research/what-is-model-risk-management/)
+- [The AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/)
+- [Model risk management software](https://lowob.com/research/model-risk-management-software/)
+- [AI model risk for small banks](https://lowob.com/research/ai-model-risk-small-banks/)
+- [What is an AI audit trail?](https://lowob.com/research/what-is-an-ai-audit-trail/)
+- [OCC Bulletin 2026-54: the AI examiner framework](https://lowob.com/news/occ-bulletin-2026-54/)

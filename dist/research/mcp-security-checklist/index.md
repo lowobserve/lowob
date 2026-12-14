@@ -1,30 +1,21 @@
----
-title: 'MCP Security Checklist: The Real Risks and 12 Controls (2026)'
-seoTitle: 'MCP Security Checklist 2026: Risks and 12 Controls'
-slug: mcp-security-checklist
-description: Censys found 12,520 internet-exposed MCP services in April 2026. The
-  real MCP risks, documented incidents, and 12 controls to put in place.
-pillar: Strategy
-type: how-to
-primary_query: mcp security checklist
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-02
-related:
-- /research/best-mcp-servers-for-gtm/
-- /research/mcp-vs-a2a/
-- /research/ai-agent-monitoring-checklist/
-- /research/agent-sdks-compared/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
+# MCP Security Checklist: The Real Risks and 12 Controls (2027)
 
-# MCP Security Checklist: The Real Risks and 12 Controls (2026)
+Source: https://lowob.com/research/mcp-security-checklist/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Strategy
 
-*Updated 30 November 2026 · Next review: February 2027 · By Chris Wells*
+> Summary: Censys found 12,520 internet-exposed MCP services in April 2026. The real MCP risks, documented incidents, and 12 controls to put in place.
+
+*Updated December 8, 2026 · Next review: February 2027*
+
+<section id="answer">
 
 **IN SHORT:** The Model Context Protocol (MCP) lets AI agents call tools and read data, and the spec makes authorization optional. In April 2026, Censys found 12,520 MCP services exposed on the internet, and 88.3% of them offered at least one tool, including 687 with system control like shell access. The documented incidents so far come from poisoned tool descriptions, fake packages, prompt injection through content the agent reads, and over-broad tokens. Twelve controls cover most of it.
+
+</section>
 
 ## Key facts
 
@@ -62,18 +53,21 @@ In practice, four of these explain the incidents so far: servers exposed without
 
 Thousands, by every count, though the scans measure different things.
 
-![Internet-exposed MCP servers found by scan: Trend Micro July 2025, 492; Bitsight December 2025, about 1,000 with no authorization; Trend Micro April 2026, 1,467; Censys April 2026, 12,520 services.](/assets/research/charts/mcp-security-checklist-1.svg)
 *Chart: **lowob** RESEARCH. Sources: [Trend Micro](https://www.trendaisecurity.com/en-us/resources-insights/research/update-on-exposed-mcp-servers-the-threat-widens-to-the-cloud), [Bitsight](https://www.bitsight.com/blog/exposed-mcp-servers-reveal-new-ai-vulnerabilities), [Censys](https://censys.com/blog/mcp-servers-on-the-internet/). Methods differ, so this is not a trend line.*
+
+![Internet-exposed MCP servers found by scan: Trend Micro July 2025, 492; Bitsight December 2025, about 1,000 with no authorization; Trend Micro April 2026, 1,467; Censys April 2026, 12,520 services.](https://lowob.com/assets/research/charts/mcp-security-checklist-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 - **Trend Micro** found 492 exposed servers in July 2025, all lacking client authentication and traffic encryption, and 1,467 in its 2026 update. In the update, 1,227 still used the legacy Server-Sent Events transport and an `execute_sql` tool showed up on 70 hosts ([Trend Micro](https://www.trendaisecurity.com/en-us/resources-insights/research/update-on-exposed-mcp-servers-the-threat-widens-to-the-cloud)).
 - **Bitsight** reported roughly 1,000 exposed servers with no authorization in December 2025, including tools that could delete Kubernetes pods, read CRM data, send WhatsApp messages in bulk and run shell commands ([Bitsight](https://www.bitsight.com/blog/exposed-mcp-servers-reveal-new-ai-vulnerabilities)).
-- **Censys** counted 12,520 services across 8,758 IPs as of 28 April 2026. AWS hosted the most (1,641 services on its main network), and the US had 3,057 of the IP-hosted services. By category, 1,776 were data and knowledge tools (1,056 of them SQL or NoSQL data access) and 1,549 infrastructure tools (687 with system control, including command execution and shell access) ([Censys](https://censys.com/blog/mcp-servers-on-the-internet/)).
+- **Censys** counted 12,520 services across 8,758 IPs as of April 28, 2026. AWS hosted the most (1,641 services on its main network), and the US had 3,057 of the IP-hosted services. By category, 1,776 were data and knowledge tools (1,056 of them SQL or NoSQL data access) and 1,549 infrastructure tools (687 with system control, including command execution and shell access) ([Censys](https://censys.com/blog/mcp-servers-on-the-internet/)).
 
 Censys doesn't give a share without authentication, but notes many deployments run without any, and that the protocol doesn't require it.
 
 ## What attacks have actually happened?
 
-UpGuard's incident list (updated 1 July 2026) is the best single summary we found ([UpGuard](https://www.upguard.com/blog/mcp-security-incidents)):
+UpGuard's incident list (updated July 1, 2026) is the best single summary found for this checklist ([UpGuard](https://www.upguard.com/blog/mcp-security-incidents)):
 
 | When | Incident | What happened |
 |---|---|---|
@@ -104,7 +98,7 @@ In plain words: a token issued for your CRM's MCP server shouldn't work anywhere
 
 ## The 12 controls
 
-This is our checklist. It maps to the OWASP risks in brackets.
+This is the checklist. It maps to the OWASP risks in brackets.
 
 | # | Control | Why | OWASP |
 |---|---|---|---|
@@ -123,7 +117,7 @@ This is our checklist. It maps to the OWASP risks in brackets.
 
 If you already run a security program: controls 4, 8 and 12 do the most work. Most incidents combine untrusted input with broad access; take away either and the attack mostly fails.
 
-For logging and alerting on agents in production, see our [AI agent monitoring checklist](/research/ai-agent-monitoring-checklist/).
+For logging and alerting on agents in production, see the [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/).
 
 ## Where should a small team start?
 
@@ -133,7 +127,7 @@ If you can't do all 12 this quarter:
 2. **This month:** replace any admin or service-role credentials with scoped ones (control 4), and turn on approval for destructive actions (control 9).
 3. **This quarter:** move secrets out of config files, pin versions, and start logging tool calls.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Run an inventory** of MCP servers across developer machines and production. OWASP gives shadow servers their own entry (MCP09).
 2. **Check your perimeter** for exposed MCP endpoints with the same scanning you use for other services.
@@ -141,37 +135,31 @@ If you can't do all 12 this quarter:
 4. **Set an install policy:** approved publishers only, pinned versions, review on update.
 5. **Pick a gateway or proxy** that logs every tool call, so you have an audit trail before you need one.
 
+Build a CycloneDX 1.6 file for your own system with the free [AI BOM generator](https://lowob.com/research/ai-bom-generator/). [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
-**Is MCP secure?**
-MCP can be run securely, but the spec makes authorization optional, so security depends on how each server is built and deployed. Censys found 12,520 internet-exposed MCP services in April 2026, and many run without authentication.
+**Is MCP secure?** MCP can be run securely, but the spec makes authorization optional, so security depends on how each server is built and deployed. Censys found 12,520 internet-exposed MCP services in April 2026, and many run without authentication.
 
-**Does MCP require authentication?**
-No. The MCP specification says authorization is optional. When an HTTP-based server implements it, it must use OAuth 2.1 with Protected Resource Metadata (RFC 9728) and audience-bound tokens. Local STDIO servers take credentials from the environment instead.
+**Does MCP require authentication?** No. The MCP specification says authorization is optional. When an HTTP-based server implements it, it must use OAuth 2.1 with Protected Resource Metadata (RFC 9728) and audience-bound tokens. Local STDIO servers take credentials from the environment instead.
 
-**What is MCP tool poisoning?**
-Tool poisoning is when an MCP server's tool names or descriptions contain hidden instructions that the AI model follows. OWASP lists it as MCP03 in its MCP Top 10. Reviewing descriptions before approving a server, and on every update, is the main defense.
+**What is MCP tool poisoning?** Tool poisoning is when an MCP server's tool names or descriptions contain hidden instructions that the AI model follows. OWASP lists it as MCP03 in its MCP Top 10. Reviewing descriptions before approving a server, and on every update, is the main defense.
 
-**What MCP security incidents have happened?**
-Documented cases include a fake Postmark MCP server on npm that blind-copied every email (September 2025), a remote code execution flaw in mcp-remote (CVE-2025-6514, July 2025), and a trojanized Oura Ring MCP server that installed an infostealer (February 2026).
+**What MCP security incidents have happened?** Documented cases include a fake Postmark MCP server on npm that blind-copied every email (September 2025), a remote code execution flaw in mcp-remote (CVE-2025-6514, July 2025), and a trojanized Oura Ring MCP server that installed an infostealer (February 2026).
 
-**How many MCP servers are exposed online?**
-Censys counted 12,520 internet-exposed MCP services on 8,758 IP addresses as of April 2026. Trend Micro found 1,467 exposed servers in its April 2026 update, up from 492 in July 2025. The scans use different methods.
+**How many MCP servers are exposed online?** Censys counted 12,520 internet-exposed MCP services on 8,758 IP addresses as of April 2026. Trend Micro found 1,467 exposed servers in its April 2026 update, up from 492 in July 2025. The scans use different methods.
 
-**What is the OWASP MCP Top 10?**
-It's OWASP's list of the main MCP security risks, currently in beta. It covers token mismanagement, scope creep, tool poisoning, supply chain attacks, command injection, prompt injection, weak authentication, missing audit logs, shadow servers and context over-sharing.
+**What is the OWASP MCP Top 10?** It's OWASP's list of the main MCP security risks, currently in beta. It covers token mismanagement, scope creep, tool poisoning, supply chain attacks, command injection, prompt injection, weak authentication, missing audit logs, shadow servers and context over-sharing.
 
-**How do I stop prompt injection through MCP?**
-You can't fully stop it, so limit what a tricked agent can do. Treat all content the agent reads as untrusted, give it narrowly scoped credentials, require human approval for destructive actions, and keep agents that read outside content separate from agents with sensitive access.
+**How do I stop prompt injection through MCP?** You can't fully stop it, so limit what a tricked agent can do. Treat all content the agent reads as untrusted, give it narrowly scoped credentials, require human approval for destructive actions, and keep agents that read outside content separate from agents with sensitive access.
 
 ## Next move
 
 Ask every engineer to list the MCP servers they've connected to their tools in the last six months, with the credentials each one holds. Anything with admin or service-role access goes to the top of the fix list.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. Exposure scans (Trend Micro, Bitsight, Censys), incident timeline, MCP spec 2026-07-28 authorization requirements, OWASP MCP Top 10 mapping, 12 controls.
-- **Next review, Feb 2027:** check for a newer MCP spec revision, OWASP MCP Top 10 final release, new exposure scans and new incidents.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -181,3 +169,8 @@ Ask every engineer to list the MCP servers they've connected to their tools in t
 - [UpGuard: MCP security incidents](https://www.upguard.com/blog/mcp-security-incidents)
 - [Model Context Protocol specification: Authorization](https://modelcontextprotocol.io/specification/latest/basic/authorization)
 - [OWASP: MCP Top 10](https://owasp.org/www-project-mcp-top-10/)
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Feb 2027:** check for a newer MCP spec revision, OWASP MCP Top 10 final release, new exposure scans and new incidents.

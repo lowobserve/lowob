@@ -1,11 +1,20 @@
 # The AI Budget a CFO Will Approve
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 30 November 2026 · 4-minute read · Strategy*
+Source: https://lowob.com/research/the-ai-budget-a-cfo-will-approve/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Function: Strategy
 
+> Summary: Get an AI budget approved by splitting fixed costs, variable usage and a finance-held reserve, with a clear rule for releasing it.
+
+<section id="answer">
+
+**In short:** Ask finance to approve a capped AI program: committed costs, a range for demand, and a rule for releasing reserve when accepted work justifies it.
+
+</section>
 
 A CFO can approve an AI budget once the plan says which commitments are binding, which costs grow with the work, and what evidence lets the team draw on the reserve.
-
-**IN SHORT:** Ask finance to approve a capped AI program: committed costs, a range for demand, and a rule for releasing reserve when accepted work justifies it.
 
 **If you already know this:** a forecast isn't permission to spend. If demand rises, that calls for more budget. It doesn't release the reserve. Track what you're allowed to spend apart from what you expect to need.
 
@@ -18,7 +27,7 @@ The CFO gets a $60,000 request with one page of benefits and no way to tell whic
 | Reserve held by finance | $10,000 |
 | Total authorization | $60,000 |
 
-![The base variable plan is $25,000. A joint 20% growth in volume and unit cost makes it $36,000, $1,000 above plan plus a $10,000 reserve.](/assets/research/dec26/the-ai-budget-a-cfo-will-approve-1.svg)
+![The base variable plan is $25,000. A joint 20% growth in volume and unit cost makes it $36,000, $1,000 above plan plus a $10,000 reserve.](https://lowob.com/assets/research/dec26/the-ai-budget-a-cfo-will-approve-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Keep the authorization ledger separate from the demand forecast. If volume alone
 
 At the first review, reconcile accepted work as well as cash and commitments. Check how much review and delivery staffing the budget paid for. Bring any assumptions that turned out wrong back to the approval record, rather than quietly editing the original model. The budget earns expansion when the result justifies the next commitment.
 
-## What we'd do
+## What **lowob** would do
 
-We'd ask finance to approve a capped program with a reserve and a release rule, because a CFO can approve a limit but not a hope.
+**lowob** would ask finance to approve a capped program with a reserve and a release rule, because a CFO can approve a limit but not a hope.
 
 1. **Show fixed commitments** with their dates and cancellation terms.
 2. **Give a demand range** built on a measured baseline.
@@ -63,13 +72,22 @@ Fixed commitments with their dates and cancellation terms, a demand range from a
 
 Write down in advance what happens: which commitments end, what reserve returns and who decides. That plan is part of what makes the budget approvable.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 30, 2026: First published.
+
 ## Related research
 
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [The Market Entry Memo That Can Kill a Launch](https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/)
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
+- [AI in 2027: The Money Moves From Building to Proving](https://lowob.com/research/ai-budgets-2027/)
 
 ## Next move
 
@@ -77,33 +95,4 @@ Write who can release reserve and what happens if the stress case is larger than
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-080)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The AI Budget a CFO Will Approve. **lowob** RESEARCH. Published 30 November 2026. https://lowob.com/research/the-ai-budget-a-cfo-will-approve/
-
-```bibtex
-@online{lowob2026theaibudgetacfowillapprove,
-  author  = {Wells, Chris},
-  title   = {The AI Budget a CFO Will Approve},
-  organization = {lowob},
-  date    = {2026-11-30},
-  urldate = {2026-11-30},
-  url     = {https://lowob.com/research/the-ai-budget-a-cfo-will-approve/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-ai-budget-a-cfo-will-approve/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 30 November 2026: First published.

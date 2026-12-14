@@ -4,10 +4,9 @@ Source: https://lowob.com/research/reduce-ai-seats-before-renewal/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: On the ChatGPT, Google Workspace, GitHub Copilot and Claude Team plans you can remove a user at any time, but the paid seat count only falls on a date the vendor sets. As of December 13, 2026, ChatGPT Business and Google Workspace annual plans keep the paid count until renewal, GitHub Copilot lowers it at the next billing cycle with no refund, Claude Team gives no credit for removed members, and Microsoft new commerce allows a prorated refund only in the first seven days of a term. Set the lower count before the renewal date in each vendor's own way. Monthly terms allow cuts any month but list at 20% to 25% more than annual.
+> Summary: You can remove most AI seats any day, but the bill drops only on set dates. The seat rules for ChatGPT, Google Workspace, GitHub, Claude Team and Microsoft.
 
 <section id="answer">
 
@@ -17,9 +16,9 @@ Function: Revenue
 
 **IN SHORT:** The seat you can't get money back on is the one you already committed to. Find the unused seats a quarter before renewal, check each vendor's reduction rule, and set the lower number before the date. OpenAI makes you schedule the reduction, Google makes you change the renewal options or remove users first, and GitHub stops billing a removed seat at the end of the cycle. Monthly terms let you cut every month, at list prices 20% to 25% higher than annual (checked December 13, 2026).
 
-This is the step after the audit. If you haven't yet listed every tool and seat your company pays for, start with the [tool inventory chapter](/research/company-brain/05-tool-inventory/), which covers the five places seats hide. This page covers what to do with that list: which vendor lets you cut when, what waiting costs, and what to change before the date.
+This is the step after the audit. If you haven't yet listed every tool and seat your company pays for, start with the [tool inventory chapter](https://lowob.com/research/company-brain/05-tool-inventory/), which covers the five places seats hide. This page covers what to do with that list: which vendor lets you cut when, what waiting costs, and what to change before the date.
 
-Two free tools do the calendar work. The **lowob** SYNAPSE [renewal checker](/synapse/renewal-checker/) puts seats paid next to seats active for each contract and works out the give-notice-by date. The [**lowob** CORTEX renewals planner](/cortex/renewals/) does the same arithmetic for subscriptions you pay for yourself and exports the charge dates to a calendar file.
+Two free tools do the calendar work. The **lowob** SYNAPSE [renewal checker](https://lowob.com/synapse/renewal-checker/) puts seats paid next to seats active for each contract and works out the give-notice-by date. The [**lowob** CORTEX renewals planner](https://lowob.com/cortex/renewals/) does the same arithmetic for subscriptions you pay for yourself and exports the charge dates to a calendar file.
 
 ## Key facts
 
@@ -89,8 +88,9 @@ Here is how the money moves for one renewal. This is an illustrative worked exam
 | Keep 26 annual, put the other 14 on monthly in a second workspace | 26 annual + 14 monthly | $6,240 + 14 × $25 × 12 = $10,440 | −$840 (costs more) |
 | Cut to 26 and add 4 monthly seats in a second workspace | 26 annual + 4 monthly | $6,240 + 4 × $25 × 12 = $7,440 | $2,160 |
 
-![Cutting 14 unused seats at renewal saves $3,360 a year. Illustrative bars for 40 ChatGPT Business Standard seats, 26 active: renew all 40 $9,600, cut to 26 $6,240, 26 annual plus 4 monthly $7,440, plus 14 monthly $10,440.](/assets/research/batch-d/reduce-ai-seats-before-renewal-1.svg)
-*Chart: **lowob** RESEARCH. Source: OpenAI Help Center, ChatGPT Business billing (checked Dec 13, 2026); **lowob** worked example*
+![Cutting 14 unused seats at renewal saves $3,360 a year. Illustrative bars for 40 ChatGPT Business Standard seats, 26 active: renew all 40 $9,600, cut to 26 $6,240, 26 annual plus 4 monthly $7,440, plus 14 monthly $10,440.](https://lowob.com/assets/research/batch-d/reduce-ai-seats-before-renewal-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: OpenAI Help Center, ChatGPT Business billing (checked Dec 13, 2026); **lowob** worked example* [Link to this chart](#figure-1)
 
 Missing the date in this example costs $3,360: the 14 idle seats renew for a full year at $240 each, because OpenAI applies reductions on annual billing at the next annual renewal. Keeping all 14 as monthly seats is the worst option on the table, $840 more than renewing everything, since each monthly seat costs $300 a year against $240.
 
@@ -100,8 +100,9 @@ The two mixed rows need a caveat. OpenAI says switching between monthly and annu
 
 Only for seats you'll need for part of the year. At list prices checked December 13, 2026, monthly seats cost 20% more than annual at Microsoft and 25% more at OpenAI.
 
-![Monthly seats cost 20% to 25% more than annual seats. Monthly premium over annual price: Microsoft 365 Copilot Business 20% ($21.00 vs $25.20), ChatGPT Business Standard 25% ($20 vs $25), ChatGPT Business Premium 25% ($100 vs $125).](/assets/research/batch-d/reduce-ai-seats-before-renewal-2.svg)
-*Chart: **lowob** RESEARCH. Source: Microsoft 365 Copilot pricing page; OpenAI Help Center, ChatGPT Business billing (checked Dec 13, 2026)*
+![Monthly seats cost 20% to 25% more than annual seats. Monthly premium over annual price: Microsoft 365 Copilot Business 20% ($21.00 vs $25.20), ChatGPT Business Standard 25% ($20 vs $25), ChatGPT Business Premium 25% ($100 vs $125).](https://lowob.com/assets/research/batch-d/reduce-ai-seats-before-renewal-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Microsoft 365 Copilot pricing page; OpenAI Help Center, ChatGPT Business billing (checked Dec 13, 2026)* [Link to this chart](#figure-2)
 
 | Plan | Annual (per user a month) | Monthly (per user a month) | Monthly premium |
 |---|---|---|---|
@@ -111,8 +112,9 @@ Only for seats you'll need for part of the year. At list prices checked December
 
 The break-even is simple arithmetic. At a 25% premium, a monthly seat is cheaper than an annual one only if it's needed for fewer than 9.6 months of the year (12 ÷ 1.25). At Microsoft's 20% premium the line is 10 months (12 ÷ 1.2). For one ChatGPT Business Standard seat, nine months on monthly costs $225 (9 × $25) against $240 annual, and ten months costs $250.
 
-![A monthly ChatGPT seat is cheaper if needed under 9.6 months. Line chart: annual seat flat at $240 a year; monthly seat rises $25 a month, $150 at 6 months, $300 at 12, crossing the annual line at 9.6 months.](/assets/research/batch-d/reduce-ai-seats-before-renewal-3.svg)
-*Chart: **lowob** RESEARCH. Source: OpenAI Help Center, ChatGPT Business billing (checked Dec 13, 2026); **lowob** arithmetic*
+![A monthly ChatGPT seat is cheaper if needed under 9.6 months. Line chart: annual seat flat at $240 a year; monthly seat rises $25 a month, $150 at 6 months, $300 at 12, crossing the annual line at 9.6 months.](https://lowob.com/assets/research/batch-d/reduce-ai-seats-before-renewal-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: OpenAI Help Center, ChatGPT Business billing (checked Dec 13, 2026); **lowob** arithmetic* [Link to this chart](#figure-3)
 
 So monthly fits contractors, seasonal teams and people on a trial. It's a poor fit for anyone who uses the tool every month, who will pay 20% to 25% more for an exit they never take.
 
@@ -120,13 +122,13 @@ Microsoft's promotion moves the comparison in the first year. Copilot Business i
 
 ## How do you find the seats to cut?
 
-Compare two numbers for every AI plan: seats paid, from the invoice, and seats active, by a definition you agree before you look at names. The [tool inventory chapter](/research/company-brain/05-tool-inventory/) covers where seats hide (billing, expenses, single sign-on and admin consoles, the browser and the team), so this page won't repeat it.
+Compare two numbers for every AI plan: seats paid, from the invoice, and seats active, by a definition you agree before you look at names. The [tool inventory chapter](https://lowob.com/research/company-brain/05-tool-inventory/) covers where seats hide (billing, expenses, single sign-on and admin consoles, the browser and the team), so this page won't repeat it.
 
-Agree what "active" means first. A login is a weak signal; [When paying for AI seats stops making sense](/research/when-paying-for-ai-seats-stops-making-sense/) covers how to define active use over a fair window and how to protect roles that need a tool rarely but urgently. The [2027 Stack Audit](/research/the-2027-stack-audit/) has the workbook if you want the full seven passes.
+Agree what "active" means first. A login is a weak signal; [When paying for AI seats stops making sense](https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/) covers how to define active use over a fair window and how to protect roles that need a tool rarely but urgently. The [2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/) has the workbook if you want the full seven passes.
 
-Expect seats outside IT's view. Zylo's 2026 index reports that business units control 81% of SaaS spend and IT directly manages 15%. Personal and team accounts paid on a card are where [shadow AI](/research/what-is-shadow-ai/) lives, and they renew on their own dates.
+Expect seats outside IT's view. Zylo's 2026 index reports that business units control 81% of SaaS spend and IT directly manages 15%. Personal and team accounts paid on a card are where [shadow AI](https://lowob.com/research/what-is-shadow-ai/) lives, and they renew on their own dates.
 
-Put the two numbers in the **lowob** SYNAPSE [renewal checker](/synapse/renewal-checker/), one row per plan. Its "Seats paid" and "Seats active" columns give you the unused seat count next to the renewal date.
+Put the two numbers in the **lowob** SYNAPSE [renewal checker](https://lowob.com/synapse/renewal-checker/), one row per plan. Its "Seats paid" and "Seats active" columns give you the unused seat count next to the renewal date.
 
 ## What should you cut first?
 
@@ -135,9 +137,9 @@ Cut by deadline, then by size. A seat on a plan renewing in six weeks matters mo
 1. **Seats on the plans renewing soonest.** An annual ChatGPT Business or Workspace renewal in the next quarter comes first.
 2. **Seats assigned to people who have left.** Full price, no use, and no one to object.
 3. **Premium seats used at a standard level.** On ChatGPT Business, Premium costs $100 per user a month on annual against $20 for Standard, a gap of $80 a month or $960 a year per seat ($80 × 12). The billing page read covers seat-count reductions; check how OpenAI times a move from Premium to Standard before you count on it.
-4. **Overlap.** Two assistants for the same person, where one does the job. [Which AI assistant, which seats](/research/which-ai-assistant-which-seats/) covers buying for the first workflow and expanding on evidence.
+4. **Overlap.** Two assistants for the same person, where one does the job. [Which AI assistant, which seats](https://lowob.com/research/which-ai-assistant-which-seats/) covers buying for the first workflow and expanding on evidence.
 
-Leave for last the quiet seats held by people with critical but occasional work, such as a quarterly close or a board pack. Cutting one of those to save $240 and buying it back mid-close is the trade to avoid. For per-vendor seat prices, see the [AI assistant pricing comparison](/research/ai-assistant-pricing-compared-2026/).
+Leave for last the quiet seats held by people with critical but occasional work, such as a quarterly close or a board pack. Cutting one of those to save $240 and buying it back mid-close is the trade to avoid. For per-vendor seat prices, see the [AI assistant pricing comparison](https://lowob.com/research/ai-assistant-pricing-compared-2026/).
 
 ## What do you need to change before the renewal date?
 
@@ -154,7 +156,7 @@ A different setting at each vendor. Removing people is the step everyone does; t
 
 Sources for every row: [OpenAI](https://help.openai.com/en/articles/8792536), [Google](https://knowledge.workspace.google.com/admin/billing/reduce-user-licenses), [GitHub Docs](https://docs.github.com/en/copilot/reference/copilot-billing/license-changes), [Claude Help Center](https://support.claude.com/en/articles/12997503), [Microsoft Learn](https://learn.microsoft.com/en-us/partner-center/customers/new-commerce-cancellation-policy), all checked December 13, 2026. Google's Admin console path is the one its help page gave on that date; menus move, so confirm it before renewal week.
 
-Enterprise contracts can add a notice clause on top of these product rules. Read the order form for it, enter the notice period in the [renewal checker](/synapse/renewal-checker/), and work back from the date it gives. [A 90-Day Customer Renewal Playbook](/research/the-renewal-conversation-should-start-ninety-days-earlier/) treats days before expiry as a rough planning guide, and [Which SaaS Tools Will AI Replace? An Exposure Map](/research/renewal-season/04-exposure-map/) covers which tools to renew short while you test a replacement.
+Enterprise contracts can add a notice clause on top of these product rules. Read the order form for it, enter the notice period in the [renewal checker](https://lowob.com/synapse/renewal-checker/), and work back from the date it gives. [A 90-Day Customer Renewal Playbook](https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/) treats days before expiry as a rough planning guide, and [Which SaaS Tools Will AI Replace? An Exposure Map](https://lowob.com/research/renewal-season/04-exposure-map/) covers which tools to renew short while you test a replacement.
 
 Watch the add-seat side as well. OpenAI and GitHub both prorate added seats, and on ChatGPT Business annual billing added seats remain committed through the end of the current annual term. So a seat added in month eleven is paid for through the end of that term, whoever ends up using it.
 
@@ -180,7 +182,7 @@ Ask for the terms the published rules don't give you. Of the plans on this page,
 | Annual for core users, monthly for the rest, in one subscription | OpenAI applies a cadence switch to all seats, which forces a second workspace today |
 | The per-user reduction rule, from the partner or the order form | Microsoft's cancellation page doesn't spell out mid-term reductions for per-user licenses |
 
-A **true-down** is the opposite of a true-up: a contract right to lower the committed count to what you actually use. None of the vendor pages read for this piece offers one as a published term. That makes it a negotiation item, and it's worth more than a few points off list price on a plan with a lot of idle seats. For the credit side of the same conversation, see [Can you negotiate AI credits?](/research/can-you-negotiate-ai-credits/), and for vendor-specific price history, the [GitHub Copilot](/research/github-copilot-pricing-2027/) and [Google Workspace Gemini](/research/google-workspace-gemini-pricing-2027/) pricing pages.
+A **true-down** is the opposite of a true-up: a contract right to lower the committed count to what you actually use. None of the vendor pages read for this piece offers one as a published term. That makes it a negotiation item, and it's worth more than a few points off list price on a plan with a lot of idle seats. For the credit side of the same conversation, see [Can you negotiate AI credits?](https://lowob.com/research/can-you-negotiate-ai-credits/), and for vendor-specific price history, the [GitHub Copilot](https://lowob.com/research/github-copilot-pricing-2027/) and [Google Workspace Gemini](https://lowob.com/research/google-workspace-gemini-pricing-2027/) pricing pages.
 
 ## What **lowob** would do
 
@@ -193,52 +195,52 @@ A **true-down** is the opposite of a true-up: a contract right to lower the comm
 ## Common questions
 
 ### Can you reduce AI seats in the middle of a contract?
+
 You can remove users at any time on the ChatGPT, Google, GitHub and Claude plans covered here. On annual terms the paid count stays the same until renewal at OpenAI and Google, GitHub drops it at the next billing cycle, and Microsoft refunds only in the first seven days of a term.
 
 ### How do I reduce seats in ChatGPT Business?
+
 Remove the members, then schedule a seat reduction. The reduction takes effect at the start of the next billing cycle, or at the next annual renewal on annual billing. Removing a member alone frees the seat without lowering the paid count.
 
 ### Are unused ChatGPT Business seats refundable?
+
 OpenAI's help page says unused seats are generally non-refundable, as of December 13, 2026.
 
 ### Can I reduce Google Workspace licenses before renewal?
+
 Yes. On the annual plan you can remove licenses mid-term, but the payment stays the same until renewal. Set the renewal option to auto-renew with fewer licenses and remove or move users before the date, since the contract renews for the number of user accounts that day.
 
 ### Does GitHub Copilot refund a removed seat?
+
 No. A removed seat bills to the end of the current cycle with no refund for unused time, and the lower count starts with the next cycle.
 
 ### Does Claude Team give a credit when you remove members?
+
 No. Anthropic's Team billing FAQ says removing members doesn't generate a credit or refund. The freed seat can be reassigned.
 
 ### Can I cancel Microsoft 365 Copilot licenses mid-term?
+
 Under Microsoft's new commerce policy, license-based subscriptions get a prorated refund only within seven calendar days of purchase, and the window reopens only at renewal into a new term. Ask your partner for the mid-term reduction rule in writing.
 
 ### How much do per-seat AI assistant licenses cost?
+
 At list prices checked December 13, 2026: ChatGPT Business Standard $20 per user a month annual or $25 monthly, Premium $100 or $125; Microsoft 365 Copilot Business $21 annual or $25.20 monthly; GitHub Copilot Business $19 and Enterprise $39.
 
 ### Is it cheaper to pay monthly or annually for AI seats?
+
 Annually, for anyone who needs the seat most of the year. At a 25% monthly premium, monthly only wins if the seat is needed for fewer than 9.6 months; at 20%, fewer than 10.
 
 ### How many software licenses go unused?
+
 Zylo's 2026 SaaS Management Index, a study of its own customers' data, reports an average of 36% of SaaS licenses unused against what it calls industry-recommended utilization levels. It covers all SaaS, so it isn't specific to AI seats.
 
 ## Next move
 
-List every AI plan with its renewal date, seats paid and seats active in the [renewal checker](/synapse/renewal-checker/) this week, and put the nearest give-notice-by date in your calendar. For subscriptions on your own card, the [**lowob** CORTEX renewals planner](/cortex/renewals/) does the same.
+List every AI plan with its renewal date, seats paid and seats active in the [renewal checker](https://lowob.com/synapse/renewal-checker/) this week, and put the nearest give-notice-by date in your calendar. For subscriptions on your own card, the [**lowob** CORTEX renewals planner](https://lowob.com/cortex/renewals/) does the same.
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchd-bd-04) to sort which AI tools to keep, cut or replace before the next renewal.
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-04)
 
-## Related research
-
-- [How Do You Audit Every AI Tool and Seat? (Checklist)](/research/company-brain/05-tool-inventory/)
-- [When Paying for AI Seats Stops Making Sense](/research/when-paying-for-ai-seats-stops-making-sense/)
-- [Which SaaS Tools Will AI Replace? An Exposure Map](/research/renewal-season/04-exposure-map/)
-- [A 90-Day Customer Renewal Playbook](/research/the-renewal-conversation-should-start-ninety-days-earlier/)
-- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](/research/seat-vs-consumption-pricing-budget-predictability/)
-- [Microsoft 365 Copilot Pricing for 2027: $21 vs $30](/research/microsoft-copilot-pricing-2026/)
-- [Seat to Usage Pricing: A Migration Plan With Examples](/research/seat-to-usage-pricing-migration/)
-- [AI Credit Burndown: Forecast Before the Overage Bill](/research/ai-credit-burndown/)
-- [Credit-Based Pricing: How to Design AI Credits That Sell](/research/credit-based-pricing/)
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-04) to sort which AI tools to keep, cut or replace before the next renewal.
 
 ## Sources
 
@@ -253,8 +255,20 @@ List every AI plan with its renewal date, seats paid and seats active in the [re
 - [Slack Help Center: Fair Billing Policy](https://slack.com/help/articles/218915077)
 - [Zylo: 2026 SaaS Management Index press release, January 29, 2026 (vendor study)](https://zylo.com/news/2026-saas-management-index)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published, with seat-reduction rules for ChatGPT Business, Google Workspace, GitHub Copilot, Claude Team and Microsoft new commerce, Slack's Fair Billing Policy as a contrast, an illustrative 40-seat worked example and the monthly-versus-annual break-even.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [How Do You Audit Every AI Tool and Seat? (Checklist)](https://lowob.com/research/company-brain/05-tool-inventory/)
+- [When Paying for AI Seats Stops Making Sense](https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/)
+- [Which SaaS Tools Will AI Replace? An Exposure Map](https://lowob.com/research/renewal-season/04-exposure-map/)
+- [A 90-Day Customer Renewal Playbook](https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/)
+- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)
+- [Microsoft 365 Copilot Pricing for 2027: $21 vs $30](https://lowob.com/research/microsoft-copilot-pricing-2026/)
+- [Seat to Usage Pricing: A Migration Plan With Examples](https://lowob.com/research/seat-to-usage-pricing-migration/)
+- [AI Credit Burndown: Forecast Before the Overage Bill](https://lowob.com/research/ai-credit-burndown/)
+- [Credit-Based Pricing: How to Design AI Credits That Sell](https://lowob.com/research/credit-based-pricing/)

@@ -22,33 +22,33 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ai-and-big-data-expo-global-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270205
 SUMMARY:AI & Big Data Expo Global 2027
 LOCATION:Olympia London\, United Kingdom
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.ai-expo.net/global\nDetails: https://lowob.com/research/ground-con
- trol/events/ai-and-big-data-expo-global-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ai-expo.net/global\nDetails: https://lowob.com/research/ground-control
+ /events/ai-and-big-data-expo-global-2027/
 URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo
  -global-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-ai-cannes-festival-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270212
 SUMMARY:World AI Cannes Festival (WAICF) 2027
 LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //waicf.com/\nDetails: https://lowob.com/research/ground-control/events/
- world-ai-cannes-festival-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://wa
+ icf.com/\nDetails: https://lowob.com/research/ground-control/events/worl
+ d-ai-cannes-festival-2027/
 URL:https://lowob.com/research/ground-control/events/world-ai-cannes-fest
  ival-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -192,13 +192,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gitex-ai-latam-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:GITEX AI LATAM 2027
 LOCATION:Centro de Convenciones Anhembi (Distrito Anhembi)\, São Paulo\,
   Brazil
-DESCRIPTION:Dates not yet confirmed by the organizer.\nDetails: https://l
- owob.com/research/ground-control/events/gitex-ai-latam-2027/
+DESCRIPTION:These dates come from the organizer's press release of Octobe
+ r 14\, 2025. They are not yet on an event page of its own.\nOrganizer: h
+ ttps://www.gitex.com/media/gitex-expands-to-latin-america-propelling-us9
+ 50-billion-digital-future\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/gitex-ai-latam-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -344,16 +348,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gitex-africa-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270429
 SUMMARY:GITEX Africa 2027
 LOCATION:Marrakech\, Morocco
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //gitexafrica.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/gitex-africa-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://gi
+ texafrica.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/gitex-africa-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-africa-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -465,16 +469,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:computex-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
 SUMMARY:COMPUTEX 2027
-LOCATION:Taipei World Trade Center Hall 1 named\, Taiwan
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.computextaipei.com.tw/\nDetails: https://lowob.com/research/ground
- -control/events/computex-2027/
+LOCATION:TaiNEX 1 and 2\, TWTC and TICC\, Taipei\, Taiwan
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.computex.biz/\nDetails: https://lowob.com/research/ground-control/even
+ ts/computex-2027/
 URL:https://lowob.com/research/ground-control/events/computex-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -840,16 +844,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:humanx-europe-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270923
 SUMMARY:HumanX Europe 2027
 LOCATION:RAI Amsterdam\, Netherlands
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.humanx.co/europe\nDetails: https://lowob.com/research/ground-contr
- ol/events/humanx-europe-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.humanx.co/europe\nDetails: https://lowob.com/research/ground-control/e
+ vents/humanx-europe-2027/
 URL:https://lowob.com/research/ground-control/events/humanx-europe-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -878,6 +882,20 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://wo
  /world-summit-ai-2027/
 URL:https://lowob.com/research/ground-control/events/world-summit-ai-2027
  /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-expo-africa-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:AI Expo Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ai
+ expoafrica.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/ai-expo-africa-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-africa-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

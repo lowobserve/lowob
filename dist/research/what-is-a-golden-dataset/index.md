@@ -4,8 +4,8 @@ Source: https://lowob.com/research/what-is-a-golden-dataset/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-13
 Function: Strategy
-Research checked: 2026-11-28
 
 > Summary: A golden dataset is the set of real inputs with known-good answers you test every AI change against. How to build, size, label and version one.
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it is | Reviewed test inputs plus reference answers or pass/fail criteria |
 | What "golden" means | Someone with domain knowledge confirmed the expected output |
 | Starting size | 20 to 50 tasks drawn from real failures (Anthropic, January 2026) |
@@ -28,7 +28,7 @@ Research checked: 2026-11-28
 | First review pass | At least 100 diverse traces, 30 or more annotated by you (Husain and Shankar) |
 | Labels for an AI judge | 100 to 200 labeled examples per failure mode (Husain and Shankar) |
 | Refresh cadence | Quarterly, or monthly for fast-changing products (OpenRouter, September 2026) |
-| OpenAI Evals platform | Read-only October 31, 2026; scheduled shutdown November 30, 2026 |
+| OpenAI Evals platform | Read-only October 31, 2026; shut down November 30, 2026 |
 
 ## What is a golden dataset, exactly?
 
@@ -48,11 +48,11 @@ Because every change to an AI system has side effects you can't see in a demo. S
 
 Anthropic's engineering team makes the timing point bluntly: waiting too long makes evals harder, because you end up reverse-engineering what success meant from a system that's already live. Early changes tend to have large effects, so a small, real set catches them.
 
-There's a second reason this matters now. OpenAI's docs say its Evals platform became read-only for existing users on October 31, 2026 and is scheduled to shut down on November 30, 2026. Teams that kept their test sets only inside that dashboard are moving them right now. A golden dataset you own, in plain files, survives any tool change. See our guide to [OpenAI Evals alternatives](https://lowob.com/research/openai-evals-alternatives/) for where to run it next.
+There's a second reason this matters now. OpenAI's docs say its Evals platform became read-only for existing users on October 31, 2026 and shut down on November 30, 2026. Teams that kept their test sets only inside that dashboard had to move them before that date. A golden dataset you own, in plain files, survives any tool change. See the guide to [OpenAI Evals alternatives](https://lowob.com/research/openai-evals-alternatives/) for where to run it next.
 
 ## How do you build a golden dataset from tickets and CRM data?
 
-You build it from what real users already sent you, not from examples you invent. Anthropic recommends starting with the manual checks you run before a release and the tasks users commonly attempt, then mining your bug tracker and support queue once you're live. OpenAI's best practices page gives the same advice in different words: log everything as you develop so you can mine the logs for good eval cases.
+You build it from what real users already sent you. Invented examples miss the hard cases. Anthropic recommends starting with the manual checks you run before a release and the tasks users commonly attempt, then mining your bug tracker and support queue once you're live. OpenAI's best practices page gives the same advice in different words: log everything as you develop so you can mine the logs for good eval cases.
 
 ![How a golden dataset is built, from tickets and CRM data to a versioned test set](https://lowob.com/research/what-is-a-golden-dataset/lowob-golden-dataset-loop.svg)
 
@@ -73,7 +73,7 @@ Cover both sides. Anthropic's point is that one-sided sets produce one-sided sys
 Small enough to label well, big enough to cover your real failure types: start in the dozens, grow into the hundreds.
 
 | Purpose | Size | Source |
-| --- | --- | --- |
+|---|---|---|
 | Exploring one specific issue | About 10 items | Langfuse, OpenRouter |
 | First repeatable suite | 20 to 50 tasks from real failures | Anthropic; Langfuse and OpenRouter FAQs |
 | Error analysis review | At least 100 diverse traces | Husain and Shankar |
@@ -114,7 +114,7 @@ Two rules keep history readable. Archive items instead of deleting them, so old 
 
 ## Worked example: a support assistant (illustrative numbers)
 
-These numbers are illustrative, not from a real company. A software company has an AI assistant drafting replies to support tickets and wants to swap to a cheaper model.
+These numbers are illustrative and come from no real company. A software company has an AI assistant drafting replies to support tickets and wants to swap to a cheaper model.
 
 - **Pull:** 2,400 closed tickets from the last 30 days. Random sample of 300, plus 40 hand-picked from rare intents (cancellations, security questions).
 - **Clean:** Scrub personal data. Deduplicate down to 140 distinct cases.
@@ -123,44 +123,56 @@ These numbers are illustrative, not from a real company. A software company has 
 - **Run:** The current model passes 51 of 60 (85%). Three of the nine failures turn out to be bad expected answers, so those get fixed. Version 1.0 goes into Git.
 - **Decide:** The cheaper model scores 49 of 60 but fails 7 of 12 escalation cases. The decision is now specific: switch, but add an escalation rule first, and rerun.
 
-## What we'd do
+## What **lowob** would do
 
 1. **This week, pull 200 real cases.** Export recent closed tickets or CRM activity for one workflow your AI touches. Scrub personal data before anyone opens it in a tool.
-2. **Name one owner.** Pick the person who knows what a great answer looks like, not the person who knows the eval tool.
+2. **Name one owner.** Pick the person who knows what a great answer looks like. Knowing the eval tool matters less.
 3. **Read 100 and write down what goes wrong.** Group the notes into five to eight failure types.
 4. **Label 30 to 50 items** with pass/fail rubrics, weighted toward your worst failure types, with should-not-do cases included.
-5. **Commit version 1.0 to Git** as JSONL with the rubric and today's pass rate. If any test sets still live in OpenAI's Evals dashboard, export them before the November 30, 2026 shutdown date.
+5. **Commit version 1.0 to Git** as JSONL with the rubric and today's pass rate. OpenAI's Evals dashboard shut down on November 30, 2026, so keep every test set in files you control.
 6. **Run it on every change** and add every new production failure as a new item.
 
 ## Common questions
 
-**What is a golden dataset?**
+### What is a golden dataset?
+
 A fixed, reviewed set of real inputs paired with known-good answers or explicit pass criteria. You run your AI system against it before every meaningful change, so you can see whether the change made things better or worse.
 
-**How many examples does a golden dataset need?**
+### How many examples does a golden dataset need?
+
 Start with 20 to 50 reviewed items drawn from real failures. Grow toward 100 to 1,000 for checks on bigger changes, and keep a smaller subset of tens to low hundreds for quick checks on every pull request.
 
-**Is a golden dataset the same as training data?**
+### Is a golden dataset the same as training data?
+
 No. Training data teaches a model; a golden dataset tests it. If your golden items leak into fine-tuning data or prompt examples, your scores go up without the system getting better, so keep the two apart.
 
-**Who should label a golden dataset?**
+### Who should label a golden dataset?
+
 Someone who knows the domain well enough to say what a correct answer is, such as a senior support agent for a support bot. One trusted owner should make final calls, with a second person labeling a sample to check the rubric.
 
-**Can I use synthetic data in a golden dataset?**
+### Can I use synthetic data in a golden dataset?
+
 Yes, to fill gaps where real traffic is thin, such as rare intents or attacks. Flag synthetic items, review them as strictly as real ones, and keep real production inputs as the core of the set.
 
-**How often should a golden dataset be updated?**
+### How often should a golden dataset be updated?
+
 Add new items whenever production shows you a new failure. Review the whole set about quarterly, or monthly if your product changes fast, and retire items only when the behavior no longer exists or the expected answer is now wrong.
 
-**What's the difference between a golden dataset and a golden record?**
+### What's the difference between a golden dataset and a golden record?
+
 A golden dataset is a test set for AI systems. A golden record is the single trusted version of a customer or account in your data, merged from duplicates. Both are about trust, but they do different jobs.
 
-**What happens to golden datasets stored in OpenAI's Evals platform?**
-OpenAI says its Evals platform became read-only for existing users on October 31, 2026 and is scheduled to shut down on November 30, 2026. If your test sets live there, export them now and store them in your own repository.
+### What happened to golden datasets stored in OpenAI's Evals platform?
+
+OpenAI says its Evals platform became read-only for existing users on October 31, 2026 and shut down on November 30, 2026. Keep test sets in your own repository so a vendor shutdown cannot take them with it.
 
 ## Next move
 
-Pick one AI workflow, export 200 real cases from it this week, and get your best domain expert to label 30. Then read [what AI evals are](https://lowob.com/research/what-are-ai-evals/) to decide how to grade them, and our [OpenAI Evals alternatives](https://lowob.com/research/openai-evals-alternatives/) guide to pick where to run them.
+Pick one AI workflow, export 200 real cases from it this week, and get your best domain expert to label 30. Then read [what AI evals are](https://lowob.com/research/what-are-ai-evals/) to decide how to grade them, and the [OpenAI Evals alternatives](https://lowob.com/research/openai-evals-alternatives/) guide to pick where to run them.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -173,3 +185,7 @@ Pick one AI workflow, export 200 real cases from it this week, and get your best
 - [OpenAI: Getting started with datasets (Evals platform deprecation notice)](https://developers.openai.com/api/docs/guides/evaluation-getting-started)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

@@ -1,13 +1,23 @@
 # Agency vs Consultancy vs Advisor vs Fractional: Explained
 
 Source: https://lowob.com/research/agency-vs-consultancy-vs-advisor/
-Publisher: lowob (https://lowob.com)
-Published: 2026-02-02 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-02-02
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Agencies sell execution, consultancies sell answers, advisors sell judgment over time, and fractional executives sell part-time ownership of a function. The names overlap and the markets behind them are moving: fractional titles have more than tripled since 2019 and a fifth of CMOs say AI has cut their reliance on agencies. Match the purchase to what you are missing, and insist on a paid, scoped first step from anyone offering more than one.
+> Summary: What an agency, a consultancy, an advisor and a fractional executive each sell, how each is paid, and which problem each one fits.
+
+<section id="answer">
 
 Agencies sell execution, consultancies sell answers, advisors sell judgment over time, and fractional executives sell part-time ownership of a function. Each is paid differently, and the payment tells you what you are really buying. The four markets are shifting at once: Lightcast counts at least 34,000 US workers with "fractional" in their title, up 265% since 2019, and Gartner found 22% of CMOs say generative AI has reduced their reliance on agencies for creativity and strategy. Match the purchase to what you are missing, and insist on a paid, scoped first step from anyone offering more than one.
+
+</section>
+
+![Steps: Buy by what you receive. Work product, a recommendation, better decisions or a running function are four; Read the fee for the product. How someone is paid shows what they are really selling.; Do not expect execution at advisor rates. It is the most common mismatch and the easiest to prevent.; Ask for a paid first step from hybrids.](https://lowob.com/assets/research/visuals/agency-vs-consultancy-vs-advisor-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Companies looking for marketing help are usually offered four different things under overlapping names. Knowing which one you are buying saves months.
 
@@ -21,8 +31,8 @@ Companies looking for marketing help are usually offered four different things u
 
 **A fractional executive sells a part-time leader.** You receive someone who takes ownership of a function for a fixed number of days per week, manages people and vendors, and is accountable for results. Fractional leaders are paid a monthly fee scaled to their time, and the deliverable is a function that runs. Go Fractional, a marketplace, reports that fractional CMOs on its platform averaged 27 hours a week over the 90 days to mid-2026.
 
-|  | Agency | Consultancy | Advisor | Fractional executive |
-| --- | --- | --- | --- | --- |
+| | Agency | Consultancy | Advisor | Fractional executive |
+|---|---|---|---|---|
 | You receive | Work product | A recommendation | Better decisions | A function that runs |
 | Who does the work | Their team | Their analysts, then yours | You | They lead; your team and vendors deliver |
 | Typical payment | Retainer, project, % of spend, performance | Project or day rate | Small monthly fee, equity or both | Monthly fee scaled to days per week |
@@ -35,7 +45,7 @@ The names have drifted. Agencies call themselves consultancies because it sounds
 
 Each drift produces a mismatch between what is being paid for and what is being received. The most common failure is hiring an advisor, paying advisor rates, and expecting execution.
 
-Two market shifts are widening the overlap. The first is AI. Gartner's 2025 survey of 402 marketing leaders found 39% planned to cut agency budgets and 22% said generative AI had already reduced their reliance on external agencies for creativity and strategy. When drafts get cheaper, every provider starts describing itself as strategic. Our piece on [why judgment is becoming the marketing moat](https://lowob.com/research/judgment-is-the-moat/) covers the effect in detail.
+Two market shifts are widening the overlap. The first is AI. Gartner's 2025 survey of 402 marketing leaders found 39% planned to cut agency budgets and 22% said generative AI had already reduced their reliance on external agencies for creativity and strategy. When drafts get cheaper, every provider starts describing itself as strategic. The piece on [why judgment is becoming the marketing moat](https://lowob.com/research/judgment-is-the-moat/) covers the effect in detail.
 
 The second is the growth of fractional work. Lightcast, a labor-market analytics firm, found US fractional job postings more than doubled in 2025, and that 97% of fractional postings in 2026 came from small and medium-sized companies. Marketing and PR made up 10% of postings, behind finance at 46%. A growing supply of part-time leaders means more people offering a mix of advice and ownership, often without saying which.
 
@@ -54,7 +64,7 @@ If you know roughly what to do but face decisions weekly that would benefit from
 If the function has no leader and you cannot yet justify a full-time one, you need a fractional executive.
 
 | What you are missing | Buy | Watch for |
-| --- | --- | --- |
+|---|---|---|
 | Hands, with a clear plan | Agency, or fractional leader with a team | Scope that drifts toward what the provider sells best |
 | The plan itself, on a large question | Consultancy | No budget set aside for execution |
 | A second view on recurring decisions | Advisor | Being asked to do work at advisor rates |
@@ -64,11 +74,11 @@ The table works only if you can state the gap in a sentence. A [go-to-market str
 
 ## The hybrid, and its condition
 
-Some firms combine advice with execution: a short diagnostic that leads into building and running the thing that was recommended. That is what we do. The advantage is that the recommendation is made by the people who will have to deliver it, which tends to produce recommendations that are achievable.
+Some firms combine advice with execution: a short diagnostic that leads into building and running the thing that was recommended. That is what **lowob** does. The advantage is that the recommendation is made by the people who will have to deliver it, which tends to produce recommendations that are achievable.
 
 The condition that makes a hybrid honest is a paid, scoped first step with a defined end, so that the advice is not a free sales pitch for the execution. A one-week diagnostic that costs money and produces a written answer is advice. A free proposal is marketing.
 
-The wider market supports the caution. The European Association of Communications Agencies surveyed 412 agencies in 2025 and found the average new-business pitch cost an agency about €43,800 in people and expenses. That cost does not disappear. It is recovered in the fees of the engagement that follows, which is why free strategy tends to recommend whatever the provider sells. Our explainer on [what a distribution diagnostic is](https://lowob.com/research/what-is-a-distribution-diagnostic/) sets out what a paid first step should contain.
+The wider market supports the caution. The European Association of Communications Agencies surveyed 412 agencies in 2025 and found the average new-business pitch cost an agency about €43,800 in people and expenses. That cost does not disappear. It is recovered in the fees of the engagement that follows, which is why free strategy tends to recommend whatever the provider sells. The explainer on [what a distribution diagnostic is](https://lowob.com/research/what-is-a-distribution-diagnostic/) sets out what a paid first step should contain.
 
 ## Questions to ask any of them
 
@@ -80,11 +90,11 @@ Five questions sort the four quickly:
 4. **What happens to my accounts, data and relationships if we stop?** The answer shows who owns the asset.
 5. **What is not included?** The profitable part of many engagements sits just outside the original description.
 
-Clear answers to those five questions tell you which of the four you are actually talking to, whatever the website says. Our guide to [how marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/) goes further on question three, and [Build it to run without you](https://lowob.com/research/build-it-to-run-without-you/) on question four.
+Clear answers to those five questions tell you which of the four you are actually talking to, whatever the website says. The guide to [how marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/) goes further on question three, and [Build it to run without you](https://lowob.com/research/build-it-to-run-without-you/) on question four.
 
 Agencies sell execution, consultancies sell answers, advisors sell judgment, and fractional leaders sell part-time ownership. Match the purchase to the gap, and insist on a paid, scoped first step from anyone offering more than one.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Buy by what you receive.** Work product, a recommendation, better decisions or a running function are four different purchases.
 - **Read the fee for the product.** How someone is paid shows what they are really selling.
@@ -111,14 +121,18 @@ The Founder Institute's FAST template suggests 0.25% at seed for an advisor who 
 
 ## Sources and notes
 
-- [Gartner, 2025 CMO Spend Survey](https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue), 12 May 2025. Analyst survey of 402 marketing leaders in North America, the UK and Europe; mostly larger companies.
-- [Lightcast, The rise of fractional leadership](https://lightcast.io/blog/rise-of-fractional-leadership), 20 August 2026. Labour-market analytics vendor using its own job-posting and profile data; US posting counts are small in absolute terms.
-- [Go Fractional, 2026 State of Fractional Work](https://www.gofractional.com/docs/2026_State_of_Fractional_Work-Go_Fractional.pdf), updated 9 June 2026. Marketplace vendor report from its own platform data and a survey of 213 fractional professionals; not representative of the whole market.
-- [Consultancy.uk, Global technology consulting market to surpass $400 billion in 2026](https://www.consultancy.uk/news/42532/global-technology-consulting-market-to-surpass-400-billion-in-2026), 19 December 2025. Reports Source Global Research forecasts and buyer survey; covers firms with more than 50 consultants and excludes outsourcing.
-- [Founder Institute, FAST Agreement](https://fi.co/fast), Version 3, July 2026. Standard advisor template from an accelerator; suggested equity ranges, not market data.
+- [Gartner, 2025 CMO Spend Survey](https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue), May 12, 2025. Analyst survey of 402 marketing leaders in North America, the UK and Europe; mostly larger companies.
+- [Lightcast, The rise of fractional leadership](https://lightcast.io/blog/rise-of-fractional-leadership), August 20, 2026. Labor-market analytics vendor using its own job-posting and profile data; US posting counts are small in absolute terms.
+- [Go Fractional, 2026 State of Fractional Work](https://www.gofractional.com/docs/2026_State_of_Fractional_Work-Go_Fractional.pdf), updated June 9, 2026. Marketplace vendor report from its own platform data and a survey of 213 fractional professionals; not representative of the whole market.
+- [Consultancy.uk, Global technology consulting market to surpass $400 billion in 2026](https://www.consultancy.uk/news/42532/global-technology-consulting-market-to-surpass-400-billion-in-2026), December 19, 2025. Reports Source Global Research forecasts and buyer survey; covers firms with more than 50 consultants and excludes outsourcing.
+- [Founder Institute, FAST Agreement](https://fi.co/fast), Version 3, July 2026. Standard advisor template from an accelerator; the equity ranges are suggestions with no market data behind them.
 - [FRED, Total Revenue for Advertising Agencies](https://fred.stlouisfed.org/data/REVEF54181ALLEST) and [Public Relations Agencies](https://fred.stlouisfed.org/data/REVEF54182ALLEST), US Census Bureau Service Annual Survey. Employer firms only; latest year shown is 2022.
-- [EACA, Europe's billion euro pitching problem](https://eaca.eu/eaca-cost-of-pitching-2025/), 11 June 2025. Trade-association survey of 412 member agencies; self-reported costs.
+- [EACA, Europe's billion euro pitching problem](https://eaca.eu/eaca-cost-of-pitching-2025/), June 11, 2025. Trade-association survey of 412 member agencies; self-reported costs.
 - The comparison and choice tables are **lowob**'s framework.
+
+## Changelog
+
+- Feb 2, 2026: First published.
 
 ## Related research
 
@@ -128,9 +142,12 @@ The Founder Institute's FAST template suggests 0.25% at seed for an advisor who 
 - [The Agency You Hired Spent $50K. What Did You Actually Get?](https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/)
 - [In Emerging Tech, the Only Strategy Question Is Which Bets You Can Take Back.](https://lowob.com/research/emerging-tech-reversible-bets/)
 - [What Are TAM, SAM and SOM?](https://lowob.com/research/what-is-tam-sam-som/)
+- [RevOps Consulting: What It Costs, What You Get, and When to Hire Instead](https://lowob.com/research/revops-consulting/)
 
 ## Next move
 
 Before your next call with an outside provider, write down in one sentence what you are missing: hands, a plan, a second view or a leader. Then ask them the five questions above and check whether their answers match the sentence.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

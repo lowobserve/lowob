@@ -4,14 +4,13 @@ Source: https://lowob.com/research/churn-reasons/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A churn reason is the coded cause recorded when a customer cancels or downgrades. Keep a short list of reason codes, set involuntary reasons (failed payments) by system rather than by people, and record the customer's stated reason and the account owner's view separately. Stripe's optional cancellation survey offers eight standard reasons plus up to 25 custom ones; Chargebee can make a reason mandatory and adds dunning reasons automatically. In Churnkey's 2024 vendor data, budget limitations (32.97%) and infrequent usage (30.6%) led stated reasons. Report reasons by revenue lost as well as by count, because a few large losses can outweigh many small ones.
+> Summary: Churn reason codes, cancellation surveys and save offers: what Stripe, Chargebee and Gainsight support, what customers say, and how to report reasons by ARR.
 
 <section id="answer">
 
-**A churn reason is the coded cause you record when a customer cancels or shrinks a contract. Keep a short list of codes, let the billing system set the involuntary ones (failed payments), and store the customer's stated reason apart from the account owner's view. Stripe and Chargebee both capture a reason at cancellation, but Stripe's survey is optional for the customer. Then report the reasons by revenue lost, because a count of logos hides the losses that hurt. The measures themselves (logo churn, revenue churn, gross and net) are defined in [what is customer churn](/research/what-is-customer-churn/).**
+**A churn reason is the coded cause you record when a customer cancels or shrinks a contract. Keep a short list of codes, let the billing system set the involuntary ones (failed payments), and store the customer's stated reason apart from the account owner's view. Stripe and Chargebee both capture a reason at cancellation, but Stripe's survey is optional for the customer. Then report the reasons by revenue lost, because a count of logos hides the losses that hurt. The measures themselves (logo churn, revenue churn, gross and net) are defined in [what is customer churn](https://lowob.com/research/what-is-customer-churn/).**
 
 </section>
 
@@ -32,17 +31,17 @@ Function: Revenue
 
 ## What is a churn reason, and how is it different from a closed-lost reason?
 
-A churn reason is the value recorded, usually from a fixed list plus a short note, to say why an existing customer canceled or cut what they pay. It is the post-sale twin of the [closed-lost reason](/research/what-is-a-closed-lost-reason/), which records why a prospect never bought.
+A churn reason is the value recorded, usually from a fixed list plus a short note, to say why an existing customer canceled or cut what they pay. It is the post-sale twin of the [closed-lost reason](https://lowob.com/research/what-is-a-closed-lost-reason/), which records why a prospect never bought.
 
-The two fields look alike and behave differently. A closed-lost reason is written by a seller about a buyer who was never a customer, usually after a handful of calls. A churn reason describes someone who used the product, sometimes for years, so there is far more evidence available: usage history, support tickets, the [customer health score](/research/what-is-customer-health-scoring/), renewal notes. There are also more ways for the record to be captured. A self-serve customer clicks a reason in a cancellation flow. A contract customer tells an account manager on a call, or says nothing and lets the renewal lapse.
+The two fields look alike and behave differently. A closed-lost reason is written by a seller about a buyer who was never a customer, usually after a handful of calls. A churn reason describes someone who used the product, sometimes for years, so there is far more evidence available: usage history, support tickets, the [customer health score](https://lowob.com/research/what-is-customer-health-scoring/), renewal notes. There are also more ways for the record to be captured. A self-serve customer clicks a reason in a cancellation flow. A contract customer tells an account manager on a call, or says nothing and lets the renewal lapse.
 
 That second difference shapes everything below. Self-serve churn gets its reason at the billing layer. Contract churn gets its reason on a renewal record, written by a person. A company with both kinds can end up with two half-lists that don't match, and then its reason reports can't be added together.
 
-Downgrades need a reason too. A customer who cuts seats from 100 to 40 has churned 60% of that revenue at a flat seat price (illustrative), and Gainsight counts downsell amounts inside its churn actuals (more below). If only full cancellations carry a reason, the reason report misses part of [gross revenue churn](/research/nrr-vs-grr/).
+Downgrades need a reason too. A customer who cuts seats from 100 to 40 has churned 60% of that revenue at a flat seat price (illustrative), and Gainsight counts downsell amounts inside its churn actuals (more below). If only full cancellations carry a reason, the reason report misses part of [gross revenue churn](https://lowob.com/research/nrr-vs-grr/).
 
 ## Voluntary or involuntary: which kind of churn is it?
 
-Voluntary churn is a customer deciding to leave. Involuntary churn is a customer lost because payment failed: an expired card, a declined charge, a dunning cycle (the sequence of retries and reminders after a failed payment) that ran out. They need separate codes because they have separate fixes, and the [churn explainer](/research/what-is-customer-churn/) makes the same point about the rate itself.
+Voluntary churn is a customer deciding to leave. Involuntary churn is a customer lost because payment failed: an expired card, a declined charge, a dunning cycle (the sequence of retries and reminders after a failed payment) that ran out. They need separate codes because they have separate fixes, and the [churn explainer](https://lowob.com/research/what-is-customer-churn/) makes the same point about the rate itself.
 
 The cleanest way to keep them apart is to let the system set involuntary reasons and never let a person pick one. Chargebee does this automatically. When dunning ends in cancellation for unpaid invoices, it adds reasons such as Not Paid, No Card, Fraud Review Failed, Non Compliant EU Customer, Tax Calculation Failed, Currency incompatible with Gateway and Non Compliant Customer ([Chargebee](https://chargebee.com/docs/billing/2.0/site-configuration/reason-codes)). Anything carrying one of those codes belongs in the billing team's queue, away from the customer success review.
 
@@ -71,7 +70,7 @@ This is the starting list **lowob** would use for a B2B subscription business. I
 | Payment failed | Dunning ended in cancellation | System only | none |
 | Other | Truly none of the above, note required | Customer or owner | `Other reason` |
 
-Three rules make the list hold up. First, one primary reason per churn event, with an optional contributing reason, so the report adds up to 100%. Second, the competitor's name goes in its own field, as the [closed-lost reasons report](/research/closed-lost-reasons-report/) sets up for sales. Third, review "Other" every quarter and either promote a repeated note to a code or delete it from the list.
+Three rules make the list hold up. First, one primary reason per churn event, with an optional contributing reason, so the report adds up to 100%. Second, the competitor's name goes in its own field, as the [closed-lost reasons report](https://lowob.com/research/closed-lost-reasons-report/) sets up for sales. Third, review "Other" every quarter and either promote a repeated note to a code or delete it from the list.
 
 ## What do billing tools offer out of the box (Stripe, Chargebee)?
 
@@ -99,7 +98,7 @@ For contract customers, on the renewal record: the renewal opportunity that clos
 
 Gainsight works this way. In Gainsight Renewal Center, churn reasons are configured in Data Management and reported in the churn chart by setting Category to Primary Reason. A Gainsight staff reply in its community says this shipped in version 6.17, partly meeting a community request for 12 standard reasons such as Cost of Ownership, Low Adoption, Switch to Competitor and Other; the shipped list itself was not found, and the thread shows no dates ([Gainsight community](https://communities.gainsight.com/ideas/standard-churn-reasons-in-renewal-center-9709)). Gainsight counts churn actuals as the Target Amount of closed-lost renewals plus downsell amounts, so its churn reasons attach to lost or downsold renewal opportunities ([Gainsight support](https://support.gainsight.com/Gainsight_NXT/Renewal_Center/03User_Guides/Renewal_Center_Analytics_Calculations)).
 
-Whether HubSpot or Salesforce has a standard churn-reason field was not researched for this page. The approach that works in either is the one the [closed-lost reasons report](/research/closed-lost-reasons-report/) builds for new business, applied to renewal opportunities: a required custom reason picklist when a renewal closes lost or downsold, a competitor field, and a report grouped by reason. Run renewals on a calendar, as [renewals and expansion](/research/renewals-and-expansion/) sets out, and each lost renewal produces its record on schedule.
+Whether HubSpot or Salesforce has a standard churn-reason field was not researched for this page. The approach that works in either is the one the [closed-lost reasons report](https://lowob.com/research/closed-lost-reasons-report/) builds for new business, applied to renewal opportunities: a required custom reason picklist when a renewal closes lost or downsold, a competitor field, and a report grouped by reason. Run renewals on a calendar, as [renewals and expansion](https://lowob.com/research/renewals-and-expansion/) sets out, and each lost renewal produces its record on schedule.
 
 If you run both self-serve and contract customers, pipe the billing reason into the CRM so one report covers both. The Stripe webhook above is one route.
 
@@ -107,8 +106,9 @@ If you run both self-serve and contract customers, pipe the billing reason into 
 
 Mostly money and low usage, at least in the one large dataset this research found, which comes from a vendor. Churnkey, a retention software vendor, reports that across its customers in 2024, budget limitations accounted for 32.97% of voluntary churn and infrequent usage for 30.6%. Together that is about 64% of stated reasons ([Churnkey](https://churnkey.co/reports/state-of-retention-2025)).
 
-![Stated cancellation reasons in Churnkey's 2024 vendor data. Bars of stated reasons, share of voluntary churn: budget 32.97%, infrequent usage 30.6%, other 17.85%, expectations not met 8.63%, technical 4.69%, alternative 4.28%, usability 0.98%.](/assets/research/batch-d/churn-reasons-1.svg)
-*Chart: **lowob** RESEARCH. Source: Churnkey, State of Retention 2025 (2024 data), read December 13, 2026*
+![Stated cancellation reasons in Churnkey's 2024 vendor data. Bars of stated reasons, share of voluntary churn: budget 32.97%, infrequent usage 30.6%, other 17.85%, expectations not met 8.63%, technical 4.69%, alternative 4.28%, usability 0.98%.](https://lowob.com/assets/research/batch-d/churn-reasons-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Churnkey, State of Retention 2025 (2024 data), read December 13, 2026* [Link to this chart](#figure-1)
 
 Read the basis before using it. Churnkey says the data covers over $3 billion in subscription revenue, 15 million subscriptions, 3 million cancellation sessions and 6 million failed payments across over a thousand companies, all for 2024. It doesn't report a B2B and B2C split, so treat it as a mixed picture of subscription cancellations and keep it away from your board deck as a B2B benchmark. No B2B-only survey of stated churn reasons with a named sample was found.
 
@@ -118,16 +118,17 @@ Two numbers in it matter more than the top bars. "Other" at 17.85% is the third-
 
 Because the cancel form catches a customer at the moment they least want to explain, and the easy answers are price and "not using it". In **lowob**'s view, both are often true and rarely the whole cause. A team stops using a tool for a reason: the sponsor left, onboarding stalled, a rival product arrived through another department. "Too expensive" often means "not worth it", which is a value problem dressed as a price problem.
 
-The data has three gaps to plan for. Stripe lets customers skip the survey, so some share of every cancellation carries no stated reason at all ([Stripe docs](https://docs.stripe.com/customer-management/cancellation-page)). Contract customers often don't fill in a form; the reason is whatever the account owner writes, after the fact. And owner-written reasons drift in the way the [closed-lost explainer](/research/what-is-a-closed-lost-reason/) describes for sales: toward the easiest answer, which that page says is usually price or a competitor.
+The data has three gaps to plan for. Stripe lets customers skip the survey, so some share of every cancellation carries no stated reason at all ([Stripe docs](https://docs.stripe.com/customer-management/cancellation-page)). Contract customers often don't fill in a form; the reason is whatever the account owner writes, after the fact. And owner-written reasons drift in the way the [closed-lost explainer](https://lowob.com/research/what-is-a-closed-lost-reason/) describes for sales: toward the easiest answer, which that page says is usually price or a competitor.
 
-The fix is to keep two fields: the reason the customer gave, in their words, and the reason the account owner believes after looking at usage and history. Where they disagree, the gap is the finding. For accounts above a revenue threshold you pick, run a short exit interview; the question bank in [win-loss interview questions](/research/win-loss-interview-questions/) is written for lost deals and makes a starting point for churned customers. Then feed the confirmed reasons back into your health score, so the next [back-test of the score](/research/customer-health-score-template/) is checked against why customers really left, and any churn scoring built on it has something true to learn from.
+The fix is to keep two fields: the reason the customer gave, in their words, and the reason the account owner believes after looking at usage and history. Where they disagree, the gap is the finding. For accounts above a revenue threshold you pick, run a short exit interview; the question bank in [win-loss interview questions](https://lowob.com/research/win-loss-interview-questions/) is written for lost deals and makes a starting point for churned customers. Then feed the confirmed reasons back into your health score, so the next [back-test of the score](https://lowob.com/research/customer-health-score-template/) is checked against why customers really left, and any churn scoring built on it has something true to learn from.
 
 ## How do you report churn reasons by revenue as well as count?
 
 Show two columns for every reason: share of churned accounts and share of ARR lost. The first tells you what happens most. The second tells you what costs most. They often disagree.
 
-![Two competitor losses: 10% of churned logos, 40% of ARR lost. Illustrative paired bars for 20 churned accounts and $400,000 ARR lost, comparing each reason's share of accounts with its share of ARR; competitor losses are 10% and 40%.](/assets/research/batch-d/churn-reasons-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative)*
+![Two competitor losses: 10% of churned logos, 40% of ARR lost. Illustrative paired bars for 20 churned accounts and $400,000 ARR lost, comparing each reason's share of accounts with its share of ARR; competitor losses are 10% and 40%.](https://lowob.com/assets/research/batch-d/churn-reasons-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative)* [Link to this chart](#figure-2)
 
 **Worked example (illustrative).** An invented B2B company loses 20 accounts worth $400,000 in ARR over a year.
 
@@ -143,14 +144,15 @@ Show two columns for every reason: share of churned accounts and share of ARR lo
 
 Share by count is accounts divided by 20: budget cut is 6 ÷ 20 = 30%. Share by ARR is ARR lost divided by $400,000: competitor losses are $160,000 ÷ $400,000 = 40%. By count, the story is budget and adoption. By revenue, two competitor losses, averaging $80,000 each ($160,000 ÷ 2), are the largest problem, and a departed champion costs more than every budget cut combined ($90,000 against $60,000).
 
-The count view would send the team to work on discounts and onboarding. The revenue view sends it to find out why two large customers chose a rival and whether others are close to doing the same. Keep the involuntary line in the report, but out of the conversation about product and service: $10,000 here is a billing fix. The revenue figures also feed straight into [renewal forecasting](/research/renewal-forecasting/), where reasons from past losses tell you which open renewals to mark at risk.
+The count view would send the team to work on discounts and onboarding. The revenue view sends it to find out why two large customers chose a rival and whether others are close to doing the same. Keep the involuntary line in the report, but out of the conversation about product and service: $10,000 here is a billing fix. The revenue figures also feed straight into [renewal forecasting](https://lowob.com/research/renewal-forecasting/), where reasons from past losses tell you which open renewals to mark at risk.
 
 ## Which churn reasons can a save offer fix?
 
 Only the ones where the customer still wants the product but can't justify it right now. A save offer is something offered in the cancellation flow, such as a discount, a pause or a cheaper plan, to keep the customer. In Churnkey's data, discounts made up 53.9% of accepted retention offers, "other" 20.2%, pauses 19.2% and plan changes 6.7% ([Churnkey](https://churnkey.co/reports/state-of-retention-2025)).
 
-![Accepted save offers by type in Churnkey's vendor data. Bar chart of accepted retention offers by type as a share of all accepted offers: discount 53.9%, other 20.2%, pause 19.2%, plan change 6.7%.](/assets/research/batch-d/churn-reasons-2.svg)
-*Chart: **lowob** RESEARCH. Source: Churnkey, State of Retention 2025, read December 13, 2026*
+![Accepted save offers by type in Churnkey's vendor data. Bar chart of accepted retention offers by type as a share of all accepted offers: discount 53.9%, other 20.2%, pause 19.2%, plan change 6.7%.](https://lowob.com/assets/research/batch-d/churn-reasons-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Churnkey, State of Retention 2025, read December 13, 2026* [Link to this chart](#figure-3)
 
 That chart shows the mix of offers that were accepted. It is not an acceptance rate, and it doesn't say how long saved customers stayed. Stripe's portal supports the simplest version: a retention coupon at cancellation, and "lost benefit" messages of up to 80 characters per product feature ([Stripe docs](https://docs.stripe.com/customer-management/cancellation-page)).
 
@@ -179,52 +181,52 @@ Offers to the wrong reasons have a cost. A discount given to a customer who left
 ## Common questions
 
 ### What are churn reasons?
+
 The coded causes recorded when a customer cancels or reduces what they pay, usually a value from a fixed list plus a short note. They let you count and size why revenue leaves.
 
 ### What is a good churn reason codes list?
+
 About ten primary reasons covering price, low adoption, missing capability, competitor, quality, usability, service, champion left, acquisition, need ended and payment failed, plus "Other" with a required note. Cut it to what your customers actually say.
 
 ### What is the difference between voluntary and involuntary churn?
+
 Voluntary churn is a customer choosing to leave. Involuntary churn is a customer lost to a failed payment. Code them separately, with involuntary codes set by the billing system.
 
 ### What percentage of churn is involuntary?
+
 No reliable published figure was found. Churnkey's 2025 report gives two contradictory numbers, and Stripe's and Recurly's releases give none. Measure your own share from system-set codes.
 
 ### Why do customers cancel subscriptions?
+
 In Churnkey's 2024 vendor data, budget limitations (32.97%) and infrequent usage (30.6%) were the top stated reasons for voluntary churn. That data doesn't separate B2B from B2C, and stated reasons often hide the cause.
 
 ### How do you add a cancellation survey in Stripe?
+
 Stripe's customer portal includes an optional cancellation survey. You pick at least two of eight standard reasons and can add up to 25 custom ones. Customers can still cancel without answering.
 
 ### Can you make a cancellation reason mandatory?
+
 In Chargebee, yes: once a reason is mandatory it applies in both the UI and the API. Stripe's docs say customers can cancel without picking a reason.
 
 ### Where should churn reasons be stored for B2B accounts?
+
 On the renewal record that closed lost or downsold, with the amount and date. Gainsight Renewal Center reports churn reasons this way.
 
 ### How do you report churn reasons?
+
 Show each reason's share of churned accounts and its share of ARR lost side by side. A reason that is 10% of logos can be 40% of lost revenue.
 
 ### What is churn scoring?
-A score that estimates how likely an account is to churn, usually built from health signals. Confirmed churn reasons are what you test it against; see [what is customer health scoring](/research/what-is-customer-health-scoring/).
+
+A score that estimates how likely an account is to churn, usually built from health signals. Confirmed churn reasons are what you test it against; see [what is customer health scoring](https://lowob.com/research/what-is-customer-health-scoring/).
 
 ## Next move
 
 Pull last year's cancellations and lost renewals and code each one with the list above. Then sort by ARR lost. If the top reason by revenue differs from the one your team talks about, start with that account list.
 
-The measures behind the reasons are in [what is customer churn](/research/what-is-customer-churn/). For a second opinion on what your churn is really telling you, [book **lowob** READ](/contact/?offer=read&source=batchd-bd-15), a one-hour diagnosis of your reasons, your renewal records and where the revenue is going.
+[book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-15)
 
-## Related research
-
-- [What is customer churn?](/research/what-is-customer-churn/)
-- [What is a closed-lost reason?](/research/what-is-a-closed-lost-reason/)
-- [Closed-lost reasons report in Salesforce and HubSpot](/research/closed-lost-reasons-report/)
-- [Win-loss interview questions](/research/win-loss-interview-questions/)
-- [Customer health score: formula, weights and an example](/research/what-is-customer-health-scoring/)
-- [Customer health score template](/research/customer-health-score-template/)
-- [How to forecast renewals and NRR, step by step](/research/renewal-forecasting/)
-- [Renewals and expansion](/research/renewals-and-expansion/)
-- [NRR vs GRR](/research/nrr-vs-grr/)
+The measures behind the reasons are in [what is customer churn](https://lowob.com/research/what-is-customer-churn/). For a second opinion on what your churn is really telling you, [book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-15), a one-hour diagnosis of your reasons, your renewal records and where the revenue is going.
 
 ## Sources
 
@@ -236,8 +238,20 @@ The measures behind the reasons are in [what is customer churn](/research/what-i
 - [Stripe blog: Subscription business leaders are looking for a better way to combat churn (November 13, 2024)](https://stripe.com/es-us/blog/subscription-business-leaders-are-looking-for-a-better-way-to-combat-churn)
 - [Recurly press release: Failed payments could cost subscription companies (January 9, 2024)](https://recurly.com/press/failed-payments-could-cost-subscription-companies-more-than-102-billion-in-2025-uk/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is customer churn?](https://lowob.com/research/what-is-customer-churn/)
+- [What is a closed-lost reason?](https://lowob.com/research/what-is-a-closed-lost-reason/)
+- [Closed-lost reasons report in Salesforce and HubSpot](https://lowob.com/research/closed-lost-reasons-report/)
+- [Win-loss interview questions](https://lowob.com/research/win-loss-interview-questions/)
+- [Customer health score: formula, weights and an example](https://lowob.com/research/what-is-customer-health-scoring/)
+- [Customer health score template](https://lowob.com/research/customer-health-score-template/)
+- [How to forecast renewals and NRR, step by step](https://lowob.com/research/renewal-forecasting/)
+- [Renewals and expansion](https://lowob.com/research/renewals-and-expansion/)
+- [NRR vs GRR](https://lowob.com/research/nrr-vs-grr/)

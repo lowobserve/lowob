@@ -1,11 +1,20 @@
 # When Retail Media Is More Than Sponsored Search
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/when-retail-media-is-more-than-sponsored-search/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-09
+Function: Distribution
 
+> Summary: Give each retail media placement a job and judge it on added sales at your own margin. A $24,000 sales report can be a break-even campaign.
+
+<section id="answer">
+
+**In short:** Sponsored search catches shoppers who are already looking on a retailer's site. Judge other placements on the shopper behavior they're meant to change, then turn the results into the brand's extra profit.
+
+</section>
 
 A shopper typing your product's name is doing something very different from a shopper seeing it for the first time. So give each placement a different job, then work back to what the brand earns when one extra unit sells.
-
-**IN SHORT:** Sponsored search catches shoppers who are already looking on a retailer's site. Judge other placements on the shopper behavior they're meant to change, then turn the results into the brand's extra profit.
 
 **If you already know this:** the retailer reports shelf-price sales. You earn net revenue per unit, minus direct cost. Run the renewal conversation on your own number.
 
@@ -22,7 +31,7 @@ A search placement wins attention for a query the shopper has already typed. A b
 | Off-site media | Consider the item and later visit or buy | Reached audience, permitted outcome linkage, credible comparison |
 | In-store media | Notice the item during a store visit | Store and daypart delivery, availability and relevant store outcomes |
 
-![At $5 contribution per incremental unit and $5,000 in media, 1,000 units cover media; 600 units leave a $2,000 shortfall before additional costs.](/assets/research/dec26/when-retail-media-is-more-than-sponsored-search-1.svg)
+![At $5 contribution per incremental unit and $5,000 in media, 1,000 units cover media; 600 units leave a $2,000 shortfall before additional costs.](https://lowob.com/assets/research/dec26/when-retail-media-is-more-than-sponsored-search-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ Use the same arithmetic in your renewal meeting. Agree whether the cost includes
 
 Ask for stock levels by SKU (a single product variant, such as one size or color) and by store or region. Record prices, discounts and placement dates. If more shoppers saw out-of-stock products during the campaign, separate what was delivered from what could be sold. Competitor promotions and substitutions matter too: the retailer can celebrate category growth while the brand gets fewer profitable extra sales. Where you can, use a comparison that stays fair for the whole campaign. If the data only supports a directional read, budget the next test with that in mind. [IAB commerce media incrementality guidance](https://www.iab.com/guidelines/guidelines-for-incremental-measurement-in-commerce-media/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd give each retail placement a job and judge it on what the brand earns per extra unit. The retailer's sales total hides that.
+**lowob** would give each retail placement a job and judge it on what the brand earns per extra unit. The retailer's sales total hides that.
 
 1. **Write the shopper behavior each placement should change** and the window you'll read it in.
 2. **Translate the retailer's numbers** into your margin per incremental unit.
@@ -61,12 +70,24 @@ Use a window that fits how often people buy the product. Write it down before la
 
 Ask for what it can share at SKU and week level, and note the limits in your read. If you can't tell whether the placement changed behavior, fund it as a test instead of a renewal.
 
+## Sources and notes
+
+- [IAB/MRC retail media measurement guidelines](https://www.iab.com/wp-content/uploads/2024/01/IAB_Retail_Media_Measurement_Guidelines_January2024.pdf)
+- [IAB commerce media incrementality guidance](https://www.iab.com/guidelines/guidelines-for-incremental-measurement-in-commerce-media/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 9, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [The Shelf Is Now an Advertising Platform](https://lowob.com/research/the-shelf-is-now-an-advertising-platform/)
 - [Build a Publisher Distribution Deal Without Losing the Audience](https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/)
 - [The CTV Test a Midmarket Brand Can Evaluate](https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/)
+- [Google Shopping Readiness Audit for an Independent Ecommerce Brand](https://lowob.com/research/google-shopping-readiness-ecommerce/)
+- [When Does a Brand Need a PIM, EDI or Both?](https://lowob.com/research/pim-vs-edi-retail-readiness/)
 
 ## Next move
 
@@ -74,35 +95,4 @@ Pick a SKU whose availability and brand margin you can check through the next fl
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-020)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [IAB/MRC retail media measurement guidelines](https://www.iab.com/wp-content/uploads/2024/01/IAB_Retail_Media_Measurement_Guidelines_January2024.pdf)
-- [IAB commerce media incrementality guidance](https://www.iab.com/guidelines/guidelines-for-incremental-measurement-in-commerce-media/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). When Retail Media Is More Than Sponsored Search. **lowob** RESEARCH. Published 9 November 2026. https://lowob.com/research/when-retail-media-is-more-than-sponsored-search/
-
-```bibtex
-@online{lowob2026whenretailmediaismorethansponsoredsearch,
-  author  = {Wells, Chris},
-  title   = {When Retail Media Is More Than Sponsored Search},
-  organization = {lowob},
-  date    = {2026-11-09},
-  urldate = {2026-11-09},
-  url     = {https://lowob.com/research/when-retail-media-is-more-than-sponsored-search/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/when-retail-media-is-more-than-sponsored-search/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 9 November 2026: First published.

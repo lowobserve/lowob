@@ -1,16 +1,21 @@
 # What Is Selling Time, and Why Do Sellers Spend So Little of It Selling?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-seller-time-to-sell/
-Publisher: lowob (https://lowob.com)
-Published: 2026-05-17 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-05-17
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Selling time is the share of a seller's working week spent engaging prospects and clients. Salesforce's surveys have put it between roughly 30% and 40% for years, with the rest lost to administration, internal meetings and data entry. This explainer defines the measure, explains where time goes, and sets out how to recover it without simply adding tools.
+> Summary: Selling time is the share of a seller's week spent with prospects and clients. Surveys put it at 30% to 40%. Here is where the rest goes and how to recover it.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Selling time is the share of a seller's working week spent directly engaging prospects and clients: prospecting, meetings, calls and correspondence with buyers. Large surveys put it at roughly 30% to 40% of the week. The rest goes to administration, internal coordination, data entry and searching for information, most of which can be reduced by better process before any AI tool is added.
 
+</section>
 
 ## What selling time means
 
@@ -19,7 +24,7 @@ Selling time is a simple ratio: hours spent engaging buyers divided by total wor
 The measure matters because it is the capacity of the sales team. A firm with ten sellers at 30% selling time has the equivalent of three full-time sellers in front of clients.
 
 | Counts as selling time | Does not count |
-| --- | --- |
+|---|---|
 | Prospecting calls and emails | Updating CRM fields |
 | Discovery and needs meetings | Internal pipeline reviews |
 | Proposal walk-throughs with the buyer | Writing proposals alone |
@@ -36,7 +41,7 @@ Salesforce's 2026 report, a survey of more than 4,000 sales professionals, put t
 
 ### Where the rest goes
 
-The causes are mostly structural, not individual:
+The causes are mostly structural, more than individual:
 
 1. **Data entry.** Logging calls, emails and meetings by hand, often twice.
 2. **Information search.** Finding the latest proposal, pricing, case study or the history of an account.
@@ -50,10 +55,10 @@ Gartner reported in 2020 that buyers considering a purchase spend only 17% of th
 
 ## How to recover selling time
 
-The first gains come from process, not tools. AI then helps with the remainder, provided it works from clean records.
+The first gains come from process. Tools help later. AI then helps with the remainder, provided it works from clean records.
 
 | Lever | What it removes | Example action |
-| --- | --- | --- |
+|---|---|---|
 | Automatic capture | Manual activity logging | Turn on email and calendar sync in the CRM |
 | Fewer required fields | Form-filling at every stage | Require fields only at stage entry and close |
 | Content in one place | Searching for past work | One indexed library of proposals and cases |
@@ -65,12 +70,12 @@ Salesforce's 2026 research found 54% of sellers had used AI agents, with nearly 
 
 Measure before and after. A two-week time diary for three or four sellers, split into the categories above, gives a baseline that any change can be judged against.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Selling time is capacity.** At 30% to 40%, most of a sales team's paid hours are not spent with buyers.
 - **The causes are structural.** Data entry, search, coordination and weak qualification account for most lost time.
 - **Fix process first.** Automatic capture and fewer required fields recover hours before AI is involved.
-- **Use AI to draft, not decide.** The safest early gains come from summaries and drafts a person approves.
+- **Use AI to draft. People decide.** The safest early gains come from summaries and drafts a person approves.
 
 ## Common questions
 
@@ -97,15 +102,21 @@ They can remove drafting and logging work. The gain depends on clean CRM data an
 - Salesforce, State of Sales 2026, as reported by [Rework](https://resources.rework.com/news/sales-tech/salesforce-state-of-sales-2026-ai-agents-sales-ops). Source of the AI agent adoption figures.
 - [Gartner, Gartner Says 80% of B2B Sales Interactions Between Suppliers and Buyers Will Occur in Digital Channels by 2025](https://gartner.com/en/newsroom/press-releases/2020-09-15-gartner-says-80--of-b2b-sales-interactions-between-su), September 2020.
 
+## Changelog
+
+- May 17, 2026: First published.
+
 ## Related research
 
 - [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
 - [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [How to Write an Ideal Customer Profile Sales Will Use](https://lowob.com/research/how-to-write-an-icp/)
 
 ## Next move
 
 Ask three sellers to keep a simple time diary for one week, split into the categories in the first table. The share spent with buyers is your baseline, and the largest non-selling category is your first fix.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/stop-hold-scale-paid-campaign/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: Scale a campaign when kept contribution, stock and repeatable buying all support it. A worked example, a stop/hold/scale table and who has to sign off.
 
@@ -20,27 +20,24 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Example contribution per order | $64 before media |
 | Acquisition ceiling | $44, leaving $20 per order |
 | Reported cost per conversion | $40 (8 conversions on $320) |
 | Cost per qualifying order | $64 (5 qualifying orders) |
 | Sign-off needed from | Media lead, merchant, finance or founder |
 
-
-![Key facts: Example contribution per order: $64 before media; Acquisition ceiling: $44, leaving $20 per order; Reported cost per conversion: $40 (8 conversions on $320)](https://lowob.com/assets/research/batch-3/stop-hold-scale-paid-campaign.svg)
-
 ## How do you know when a campaign is ready to scale?
 
-A campaign having a good Saturday is a poor reason to double the budget on Sunday. We'd first ask what sold, who bought it and what the brand could afford to pay for a second set of similar orders. Spend can go up when the reason for the result is clear enough to test again.
+A campaign having a good Saturday is a poor reason to double the budget on Sunday. First ask what sold, who bought it and what the brand could afford to pay for a second set of similar orders. Spend can go up when the reason for the result is clear enough to test again.
 
 Assume a product contributes $64 per order before media. The founder wants $20 remaining, which leaves $44 for acquisition. The campaign reports eight conversions on $320 of spend. If all eight are qualifying new orders, acquisition is $40 on that definition. Suppose two were existing customers and one order was refunded. If the remaining five qualify, the same spend works out to $64 per qualifying order. The commercial decision changes even though the original report looked acceptable.
 
 Use that reconciliation alongside volume and stock. A strong product can sell through the variants featured in the ad faster than replenishment. A paid channel can also find customers in a market the team cannot serve economically. Both are reasons to stop buying the current combination while preserving what you learned about the message.
 
-| Decision | Evidence we'd look for | Next move |
+| Decision | Evidence to look for | Next move |
 |---|---|---|
-| Scale | Buying behavior repeats, unit economics leave room and fulfillment can support more orders | Increase spend in a defined step and observe the next tranche |
+| Scale | Buying behavior repeats, unit economics leave room and fulfillment can support more orders | Increase spend in a defined step and observe the next round of orders |
 | Hold | The signal is promising but stock, refunds, attribution or sample size needs more time | Set a review date and name exactly what evidence to collect |
 | Stop | Orders miss the contribution target or the team identifies a material problem in inventory, creative or checkout | Pause the affected combination and assign the fix |
 
@@ -54,26 +51,30 @@ A daily spend of $300 produces ten orders. If only eight qualify and leave $48 c
 
 Agree on a spending step and the next date for review. Record what gets paused if the campaign cannot maintain the same offer, customer mix or delivery promise.
 
-## What we'd do
+## What **lowob** would do
 
 1. Reconcile platform conversions to qualifying new orders: remove existing customers, refunds and cancellations.
-2. Compare cost per qualifying order with your acquisition ceiling, not the platform's number.
+2. Compare cost per qualifying order with your acquisition ceiling. The platform's own number flatters.
 3. Confirm stock and delivery can support more orders in the featured variants.
 4. If scaling, raise spend in one defined step and set the review date.
 5. Compare the next batch of orders with the first, and decide again on the new numbers.
 
 ## Common questions
 
-**How much should I increase ad spend when a campaign works?**
+### How much should I increase ad spend when a campaign works?
+
 In one defined step you can review, rather than doubling overnight. Many teams use 20% to 50% at a time, then compare the new customers with the earlier ones before the next step.
 
-**Why does cost per order look worse after reconciliation?**
+### Why does cost per order look worse after reconciliation?
+
 Platforms count conversions their own way, including returning customers and orders later refunded. Removing those often raises the real cost per new customer.
 
-**When should I hold instead of scale?**
+### When should I hold instead of scale?
+
 When the signal looks good but rests on few orders, unsettled refunds or uncertain stock. Set a review date and name the evidence you need.
 
-**Who should decide to scale a campaign?**
+### Who should decide to scale a campaign?
+
 The media lead recommends pacing, the merchant confirms stock and delivery, and finance or the founder confirms which costs count. One meeting, one decision.
 
 ## Next move
@@ -82,8 +83,18 @@ Take your best campaign from last week. Recount its conversions as qualifying ne
 
 Related: [Programmatic media numbers you can trust](https://lowob.com/research/programmatic-media-numbers-you-can-trust/) · [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Shopify customer reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my growth plan](https://lowob.com/the-read/)

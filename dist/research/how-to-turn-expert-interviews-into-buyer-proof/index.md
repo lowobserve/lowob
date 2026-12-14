@@ -1,11 +1,20 @@
 # How to Turn Expert Interviews Into Buyer Proof
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 8 November 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/how-to-turn-expert-interviews-into-buyer-proof/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-08
+Function: Growth
 
+> Summary: Turn expert interviews into proof buyers can check. Ask about real cases, verify the record and publish the exceptions alongside the wins.
+
+<section id="answer">
+
+**In short:** Turn expert interviews into buyer proof by capturing what happened, checking the record behind it and showing the limits. Give the buyer something a colleague can verify without having been in the interview.
+
+</section>
 
 "We can deploy in a week" sounds like proof until a buyer asks when the clock starts. Go back to the expert who said it and find the case that moved fastest, the one that got stuck, and the difference the buyer could control.
-
-**IN SHORT:** Turn expert interviews into buyer proof by capturing what happened, checking the record behind it and showing the limits. Give the buyer something a colleague can verify without having been in the interview.
 
 **If you already know this:** keep three dates per case: scope accepted, prerequisites done, work accepted. Each answers a different buyer question, and blending them is how a fair claim turns into a misleading one.
 
@@ -23,7 +32,7 @@ Ask for the dates from a source you're allowed to use. Record three of them sepa
 | Accepted in ten days | 1 | Shows a real longer path |
 | Paused before access approval | 1 | Remains visible outside the elapsed-time comparison |
 
-![Three of five cases completed within seven days after prerequisites. Another took ten days and one stopped before access approval.](/assets/research/dec26/how-to-turn-expert-interviews-into-buyer-proof-1.svg)
+![Three of five cases completed within seven days after prerequisites. Another took ten days and one stopped before access approval.](https://lowob.com/assets/research/dec26/how-to-turn-expert-interviews-into-buyer-proof-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Give the card to a sales colleague and a technical reviewer who weren't part of 
 
 If the next two deployments stall at access approval, ask whether the page is helping buyers plan staff and expectations. The claim about the feature might still hold once prerequisites are done. But you may need a separate procurement-readiness checklist, or a more prominent timeline of what depends on what. Version the change rather than quietly editing a quote sales has already shared. Then track whether the new material helps buyers take the next step, and how often reviewers still ask the same question.
 
-## What we'd do
+## What **lowob** would do
 
-We'd go back to the expert with a specific case, because a typical estimate can't travel through procurement and a dated example can.
+Go back to the expert with a specific case, because a typical estimate can't travel through procurement and a dated example can.
 
 1. **Ask for the fastest case, the stuck case** and what the buyer could have controlled.
 2. **Record three dates for each case:** scope accepted, prerequisites done, work accepted.
@@ -62,6 +71,15 @@ Keep it and change the claim to fit. A proof card that shows its exceptions surv
 
 Whenever a new case lands or a date in an old one changes. Keep earlier versions, so anyone who received the card can see what changed.
 
+## Sources and notes
+
+- [GOV.UK in-depth interview guidance](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 8, 2026: First published.
+
 ## Related research
 
 - [Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.](https://lowob.com/research/claude-voice-of-customer-research/)
@@ -75,34 +93,4 @@ Ask an expert what happened in the case that did not fit the claim.
 
 [Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=dec26-016)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [GOV.UK in-depth interview guidance](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How to Turn Expert Interviews Into Buyer Proof. **lowob** RESEARCH. Published 8 November 2026. https://lowob.com/research/how-to-turn-expert-interviews-into-buyer-proof/
-
-```bibtex
-@online{lowob2026howtoturnexpertinterviewsintobuyerproof,
-  author  = {Wells, Chris},
-  title   = {How to Turn Expert Interviews Into Buyer Proof},
-  organization = {lowob},
-  date    = {2026-11-08},
-  urldate = {2026-11-08},
-  url     = {https://lowob.com/research/how-to-turn-expert-interviews-into-buyer-proof/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/how-to-turn-expert-interviews-into-buyer-proof/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 8 November 2026: First published.

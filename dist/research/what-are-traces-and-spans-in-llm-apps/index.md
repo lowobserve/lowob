@@ -4,8 +4,8 @@ Source: https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-28
 
 > Summary: A trace is one request's full journey through your LLM app; spans are its steps. How it works, OpenTelemetry GenAI names, an example agent trace and tools.
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Trace | The path of one request through your app; every span in it shares one trace ID |
 | Span | One unit of work: name, parent span ID, start and end timestamps, attributes, events, links, status |
 | Span status values | `Unset` (default), `Error`, `Ok` |
@@ -52,12 +52,12 @@ Spans nest. A child span is a sub-operation of its parent, which is how a trace 
 
 ## Why do LLM apps and agents need tracing?
 
-Because the model, not your code, decides some of the steps. In a normal web app, you wrote every function call, so a stack trace and a log line usually tell you what went wrong. In an agent, the model chooses which tool to call, with what arguments, and whether to call another model afterward. The same question can take three steps on Monday and twelve on Tuesday.
+Because the model decides some of the steps. Your code doesn't control them all. In a normal web app, you wrote every function call, so a stack trace and a log line usually tell you what went wrong. In an agent, the model chooses which tool to call, with what arguments, and whether to call another model afterward. The same question can take three steps on Monday and twelve on Tuesday.
 
 That creates four problems that only a trace solves:
 
 1. **Wrong answers.** You need to see which step produced the bad input. Was the retrieval empty, did the tool return an error, or did the model ignore a correct tool result?
-2. **Slow answers.** A five-second response might be one slow tool, not a slow model. The timeline shows it at a glance.
+2. **Slow answers.** A five-second response might be one slow tool. The model may be fine. The timeline shows it at a glance.
 3. **Cost.** Tokens are billed per model call. A trace adds them up per request, so you can see that one kind of question costs ten times another.
 4. **Loops.** Agents sometimes repeat a tool call or keep re-planning. A trace with 30 spans where you expected 6 is the fastest way to spot it.
 
@@ -65,10 +65,12 @@ The OpenTelemetry GenAI metrics even include counters built for this: `gen_ai.in
 
 ## What does an agent trace look like?
 
+![Waterfall chart of one illustrative agent trace: a root invoke_agent span of about 4.8 seconds containing three chat model spans and two execute_tool spans, laid out on a 0 to 5 second timeline.](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/lowob-llm-trace-waterfall.svg)
+
 Here is one illustrative trace for a support agent asked "Where is order 1042?". The names follow the OpenTelemetry GenAI conventions; the timings and the model name are made up for the example.
 
 | Span | Parent | Kind | Illustrative duration | What it records |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | `invoke_agent support_agent` | none (root) | Internal | 4.8 s | The whole run |
 | `chat model-a` | root | Client | 1.2 s | Model decides to look up the order |
 | `execute_tool lookup_order` | root | Internal | 0.5 s | Order database call |
@@ -97,14 +99,14 @@ Six spans for a simple question. Add retrieval, a guardrail check, a retry and a
 }
 ```
 
-Read that span and you know which provider was called, how many tokens went in and out, and that the model stopped to request a tool, not because it finished. Multiply by every span and you have the full story of the request.
+Read that span and you know which provider was called, how many tokens went in and out, and that the model stopped to request a tool before it had finished. Multiply by every span and you have the full story of the request.
 
 ## Which OpenTelemetry GenAI attributes matter?
 
-Start with the handful that tell you what was called, what it cost and how it ended. The full list is long; these are the ones we'd make sure every span carries.
+Start with the handful that tell you what was called, what it cost and how it ended. The full list is long; these are the ones every span should carry.
 
 | Attribute | Requirement level | What it tells you |
-| --- | --- | --- |
+|---|---|---|
 | `gen_ai.operation.name` | Required | The operation: `chat`, `generate_content`, `execute_tool`, `invoke_agent` and so on |
 | `gen_ai.provider.name` | Required | Who served it, for example `openai`, `aws.bedrock`, `gcp.vertex_ai` |
 | `gen_ai.request.model` | Conditionally required (if available) | The model you asked for |
@@ -118,7 +120,7 @@ Start with the handful that tell you what was called, what it cost and how it en
 
 Three things in the fine print are worth knowing:
 
-- **Status is Development.** Every `gen_ai` span and attribute in the GenAI repository showed Development status when we checked on November 28, 2026. Development status means names can still change, so pin the version your instrumentation uses.
+- **Status is Development.** Every `gen_ai` span and attribute in the GenAI repository showed Development status when checked on November 28, 2026. Development status means names can still change, so pin the version your instrumentation uses.
 - **The conventions moved.** The GenAI pages on opentelemetry.io now point to a separate repository, `open-telemetry/semantic-conventions-genai`, and say the old location is no longer maintained.
 - **Agents versus workflows.** The agent span uses `invoke_agent` when the model drives control flow through tool calls, and `invoke_workflow` when your application defines the flow, as with a LangGraph graph or a CrewAI crew.
 
@@ -128,21 +130,21 @@ Only when you've decided to, because prompts often contain customer data. Under 
 
 There is also a middle path: the conventions define `_ref` attributes, such as `gen_ai.input.messages_ref`, that point to content stored somewhere else (an S3 bucket, for example). That keeps the trace light and lets you apply stricter access rules to the text itself.
 
-Our view: in development, capture everything. In production, start with no content, add it for a sampled slice of traffic, and make sure whoever can read traces is allowed to read customer messages.
+The practical rule: in development, capture everything. In production, start with no content, add it for a sampled slice of traffic, and make sure whoever can read traces is allowed to read customer messages.
 
 ## Which tools support LLM tracing?
 
-Most LLM tracing tools now accept OpenTelemetry data, so the choice is less about lock-in than it was. This summary is based on each project's public README as of November 2026, not hands-on testing.
+Most LLM tracing tools now accept OpenTelemetry data, so the choice is less about lock-in than it was. This summary is based on each project's public README as of November 2026. They weren't tested hands-on.
 
 | Tool | License | How it relates to OpenTelemetry | Self-host |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Langfuse | MIT | Says it's built on OpenTelemetry; accepts OTLP traces from any instrumented app or collector. Part of ClickHouse since January 2026, per its README | Yes |
 | Arize Phoenix | Elastic License 2.0 (source-available) | Tracing uses OpenTelemetry-based instrumentation via Arize's OpenInference libraries | Yes; Arize AX is the managed option |
-| OpenLLMetry (Traceloop) | Apache 2.0 | A set of OpenTelemetry extensions; sends to existing observability backends | Instrumentation only, not a backend |
+| OpenLLMetry (Traceloop) | Apache 2.0 | A set of OpenTelemetry extensions; sends to existing observability backends | Instrumentation only, with no backend |
 
-Your existing application monitoring vendor may also ingest GenAI spans. If you already pay for one, check its GenAI support before adding a separate tool. Our pages on [LLM observability vs APM](https://lowob.com/research/llm-observability-vs-apm/) and [what LLM observability is](https://lowob.com/research/what-is-llm-observability/) cover that decision.
+Your existing application monitoring vendor may also ingest GenAI spans. If you already pay for one, check its GenAI support before adding a separate tool. The pages on [LLM observability vs APM](https://lowob.com/research/llm-observability-vs-apm/) and [what LLM observability is](https://lowob.com/research/what-is-llm-observability/) cover that decision.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Instrument one flow this week.** Pick your highest-traffic AI feature and add OpenTelemetry-based instrumentation for your framework. Don't start with everything.
 2. **Name the root span after the job.** `invoke_agent support_agent` is searchable; `run` isn't.
@@ -154,33 +156,55 @@ Your existing application monitoring vendor may also ingest GenAI spans. If you 
 
 ## Common questions
 
-**What is LLM tracing?**
+### What is LLM tracing?
+
 LLM tracing records every step your application takes to answer one request: each model call, tool call and retrieval, with timing, tokens and errors. The full record is a trace, and each step inside it is a span.
 
-**What's the difference between a trace and a span?**
+### What's the difference between a trace and a span?
+
 A trace is the whole journey of one request. A span is one unit of work inside it, with a name, start and end time, attributes and a parent. Every span in a trace shares the same trace ID.
 
-**Why do AI agents need tracing more than chatbots?**
+### Why do AI agents need tracing more than chatbots?
+
 An agent decides its own steps, so one answer can involve many model and tool calls in an order you didn't write. Without a trace, you only see the final answer, not which step went wrong or which one burned the tokens.
 
-**What are the OpenTelemetry GenAI semantic conventions?**
+### What are the OpenTelemetry GenAI semantic conventions?
+
 A shared set of span names and attribute names for AI operations, such as gen_ai.operation.name and gen_ai.usage.input_tokens. They let any compliant tool read your traces. As of November 28, 2026 they are at Development status, so names can still change.
 
-**Does LLM tracing record prompts and responses?**
+### Does LLM tracing record prompts and responses?
+
 Not by default under the OpenTelemetry GenAI conventions. Content capture is opt-in and controlled by OTEL_INSTRUMENTATION_GENAI_CAPTURE_CONTENT, which defaults to NO_CONTENT. Turn it on deliberately, and think about personal data first.
 
-**What is a root span?**
+### What is a root span?
+
 The first span in a trace, with no parent. It covers the whole request from start to finish. In an agent trace it is usually the invoke_agent or invoke_workflow span.
 
-**Which tools support LLM tracing?**
+### Which tools support LLM tracing?
+
 Open-source options include Langfuse (MIT license), Arize Phoenix (Elastic License 2.0, self-hosted) and Traceloop's OpenLLMetry instrumentation (Apache 2.0). All three are built on or accept OpenTelemetry data.
 
-**Is LLM tracing the same as LLM observability?**
+### Is LLM tracing the same as LLM observability?
+
 Tracing is the core of it. Observability adds metrics, such as cost and latency over time, and evaluations, which score whether answers were any good. You need traces first because the other two are built from them.
+
+In this series · LLM observability
+
+- [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/) Definition hub
+- [LLM Observability vs Application Monitoring](https://lowob.com/research/llm-observability-vs-apm/) Comparison with APM
+- [LLM Observability Tools](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) Tools ranked
+- [LLM Observability Pricing Compared (November 2026)](https://lowob.com/research/llm-observability-pricing-compared/) Pricing
+- [Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict](https://lowob.com/research/langfuse-vs-langsmith/) Head-to-head
+- [OpenTelemetry GenAI Semantic Conventions](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) Standard reference
+- [OpenAI Evals Alternatives: 5 Eval Platforms to Move To](https://lowob.com/research/openai-evals-alternatives/) Eval alternatives
 
 ## Next move
 
-Pick one agent, trace 100 real requests, and sort them by span count. The top five will tell you more about your agent than any benchmark. For the attribute details, read our guide to the [OpenTelemetry GenAI semantic conventions](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/).
+Pick one agent, trace 100 real requests, and sort them by span count. The top five will tell you more about your agent than any benchmark. For the attribute details, read the guide to the [OpenTelemetry GenAI semantic conventions](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/).
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -198,3 +222,7 @@ Pick one agent, trace 100 real requests, and sort them by span count. The top fi
 - [Traceloop OpenLLMetry README (GitHub)](https://raw.githubusercontent.com/traceloop/openllmetry/main/README.md)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

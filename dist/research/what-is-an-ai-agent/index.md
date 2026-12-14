@@ -1,26 +1,31 @@
 # What Is an AI Agent, and Where Does It Fit in the Brain?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-an-ai-agent/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-05 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-05
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: An AI agent is a model working in a loop toward a goal, choosing its next step and acting through tools within set limits. Capability is rising quickly on long software tasks, enterprise adoption is broad but mostly supervised, and reliability falls sharply between 50% and 80% success. Agents create durable value only when they read from a decision record and write outcomes back to it.
+> Summary: A working definition of an AI agent, what the evidence says agents can and cannot do in late 2026, and the five places they connect to a company's brain.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 An AI agent is a model working in a loop toward a goal: it chooses its next step, acts through tools, checks the result and repeats until it finishes or a limit stops it. Agents can now complete long, well-specified software tasks, and most large companies report using them, but reliability falls sharply as tasks lengthen and most production agents still hand work back to a person. They become valuable to a business when they are plugged into a company's brain: the wiring that connects its systems, the record of what it decided and why, a gate before anything leaves the building, and a path for outcomes to flow back.
 
+</section>
 
 The word "agent" now covers almost everything sold with a model inside it. A chat window that answers questions, a workflow that runs the same five steps every night, and a system that decides its own next move while holding a user's email permissions are routinely marketed under the same label. Gartner has a name for the practice, "agent washing", and in mid-2025 it estimated that only about 130 of the thousands of vendors making agentic claims offered genuine agentic capability.
 
-The confusion matters because the label decides what gets bought, what gets approved and who is accountable when something goes wrong. A chat assistant can give a wrong answer. An agent can take a wrong action, confidently, with real permissions. This piece sets out a working definition, what the evidence says agents can do today, and how they connect to the system we call the enterprise brain. It is the reference point for the rest of The Build Order.
+The confusion matters because the label decides what gets bought, what gets approved and who is accountable when something goes wrong. A chat assistant can give a wrong answer. An agent can take a wrong action, confidently, with real permissions. This piece sets out a working definition, what the evidence says agents can do today, and how they connect to the system this series calls the enterprise brain. It is the reference point for the rest of The Build Order.
 
 ## A working definition of an AI agent
 
 An AI agent is a model working in a loop toward a goal. It decides what to do next, uses tools to act, observes the result, and repeats until the goal is met or a limit stops it.
 
-We wrote in *A loop with good context* that the loop itself is becoming a commodity. The frameworks that run it are converging, and the protocols that connect it to tools are standardizing. What separates a useful agent from a risky one is everything around the loop. Five components define it:
+*A loop with good context* made the point that the loop itself is becoming a commodity. The frameworks that run it are converging, and the protocols that connect it to tools are standardizing. What separates a useful agent from a risky one is everything around the loop. Five components define it:
 
 1. **Goal.** A statement of what done looks like and when to stop: "a two-page brief for Tuesday's meeting", "every deal with no activity in 30 days flagged", "a draft quote for this request using the current price book".
 2. **Loop.** Reason about the next step, act, observe, decide again. This is the defining feature. A script follows a fixed path; an agent chooses its path.
@@ -30,8 +35,8 @@ We wrote in *A loop with good context* that the loop itself is becoming a commod
 
 ### Three things sold as agents
 
-|  | Chat assistant | Workflow automation | AI agent |
-| --- | --- | --- | --- |
+| | Chat assistant | Workflow automation | AI agent |
+|---|---|---|---|
 | Who chooses the next step | The person | The designer, in advance | The model, within limits |
 | Acts on company systems | Rarely | Yes, in fixed ways | Yes, in ways it selects |
 | Typical failure | A wrong or invented answer | Breaks when inputs change | A wrong action, taken confidently |
@@ -40,14 +45,14 @@ We wrote in *A loop with good context* that the loop itself is becoming a commod
 
 Gartner's own guidance draws the same line: many use cases positioned as agentic do not need agentic implementations, and automation remains the better tool for routine, stable workflows. A useful test for any product labeled an agent is to ask what it decides for itself. If the answer is nothing, it is automation, and it should be bought, tested and priced as automation.
 
-### Autonomy is a dial, not a switch
+### Autonomy is a dial you can turn up or down
 
-The more useful question is how much an agent may do without a person. We use a five-level scale.
+The more useful question is how much an agent may do without a person. This series uses a five-level scale.
 
-*Figure: Autonomy is a dial, not a switch. Client-facing work stays at level 2 or below until there is evidence to move it.*
+Autonomy is a dial you can turn up or down. Client-facing work stays at level 2 or below until there is evidence to move it.
 
 | Level | What the agent does | Commercial example |
-| --- | --- | --- |
+|---|---|---|
 | 0. Answer | Responds to a question | "What did we propose to this client last year?" |
 | 1. Draft | Prepares work for a person to review | A meeting brief; a follow-up email waiting in a queue |
 | 2. Act with approval | Takes an action once a named person approves | Updates deal stages after a manager signs off |
@@ -65,20 +70,20 @@ The evidence in late 2026 supports two statements at once: agent capability is i
 The most cited independent measure is METR's task-completion time horizon. METR estimates how long a task takes a human expert, then measures the length of task at which an agent succeeds a given share of the time. Its January 2026 suite (Time Horizon 1.1) expanded to 228 tasks across software engineering, machine learning and cybersecurity, including 31 tasks estimated at eight or more human hours.
 
 | Measure | What was reported | Source status |
-| --- | --- | --- |
+|---|---|---|
 | METR's January 2026 update | Claude Opus 4.5 at about 320 minutes (5.3 hours) of expert work at a 50% success rate | Published by METR |
 | Later 2026 assessments | About 14.5 hours at 50% for Claude Opus 4.6; about 16 to 20 hours at 50% and 3 to 4 hours at 80% for the strongest agents assessed in February to March 2026 | Reported in secondary coverage of METR's work |
 | Trend | Time horizon roughly doubling every four to seven months, depending on the window measured | METR's fitted trend, as reported |
 | Caveat | METR treats estimates above 16 hours as unreliable; tasks are software, ML and cyber tasks | Published by METR |
 
-Two points matter for a business reader. First, the gap between the 50% and 80% figures is large: a task an agent completes half the time is a draft, not a delegated job. Design around the reliable number. Second, these are well-specified technical tasks with checkable answers. Commercial work is messier: goals are vaguer, data is incomplete, and success is judged weeks later.
+Two points matter for a business reader. First, the gap between the 50% and 80% figures is large: a task an agent completes half the time is a draft. Nobody can delegate it yet. Design around the reliable number. Second, these are well-specified technical tasks with checkable answers. Commercial work is messier: goals are vaguer, data is incomplete, and success is judged weeks later.
 
 ### Adoption: broad, but mostly supervised
 
 Surveys agree that agents are now common in large companies and disagree on how deep that goes.
 
 | Source | Sample | Finding |
-| --- | --- | --- |
+|---|---|---|
 | Zapier, 2026 | Enterprise leaders | 71% report agents in production, up from 40% in 2025; most agents still need a person to finish the job |
 | Mayfield CXO Survey, 2026 | 266 IT and innovation leaders, Fortune 2000 | 42% in production; 72% in production or pilot |
 | ChapsVision / Sinequa, 2026 | 740 executives at $1bn+ companies | 51% report agents in live production, but most deployments are assistive rather than agentic |
@@ -90,12 +95,12 @@ Read together, these describe agents arriving inside software companies already 
 
 ### In commercial work specifically
 
-Salesforce's 2026 State of Sales survey of more than 4,000 sales professionals found that sellers spend about 40% of their time selling. Sellers using agents expect them to cut prospect research time by about a third and email drafting time by a similar share, and top-performing sellers were 1.7 times more likely than underperformers to use agents for prospecting. The survey is vendor-run, and expected savings are not measured savings, but the pattern is consistent with what we see: the time agents recover sits in research, preparation, data entry and first drafts.
+Salesforce's 2026 State of Sales survey of more than 4,000 sales professionals found that sellers spend about 40% of their time selling. Sellers using agents expect them to cut prospect research time by about a third and email drafting time by a similar share, and top-performing sellers were 1.7 times more likely than underperformers to use agents for prospecting. The survey is vendor-run, and expected savings are not measured savings, but the pattern is consistent with what shows up in practice: the time agents recover sits in research, preparation, data entry and first drafts.
 
-For a mid-size commercial team, our working view of the current boundary:
+For a mid-size commercial team, a working view of the current boundary:
 
 | Reliable today | Useful with a person in the loop | Not yet, or not wisely |
-| --- | --- | --- |
+|---|---|---|
 | Research an account and write a brief | Draft outbound and follow-up emails | Send client communications unsupervised |
 | Summarize calls and extract next steps | Update CRM stages and fields | Set prices or approve discounts |
 | De-duplicate, tag and flag stale records | Draft quotes from a price book | Make low-volume strategic calls |
@@ -104,25 +109,25 @@ For a mid-size commercial team, our working view of the current boundary:
 
 ### Two limits that point straight at the brain
 
-**Memory over time.** Agents struggle to track how things changed over long periods. Patronus AI's MEMTRACK benchmark, built from realistic work spread across Slack, Linear and Git, found current models and memory add-ons struggling with long-horizon state and with conflicting information. Our own reading, in *Retrieval is not the bottleneck*, is that most failures come after search: the right material is found, then weighed badly when facts have changed. A bigger memory does not solve that. A record that marks which decision is current does.
+**Memory over time.** Agents struggle to track how things changed over long periods. Patronus AI's MEMTRACK benchmark, built from realistic work spread across Slack, Linear and Git, found current models and memory add-ons struggling with long-horizon state and with conflicting information. The reading in *Why AI Memory Fails When the Data Is There* is that most failures come after search: the right material is found, then weighed badly when facts have changed. A bigger memory does not solve that. A record that marks which decision is current does.
 
 **Untrusted content.** OWASP's 2025 Top 10 for LLM applications ranks prompt injection first and lists "excessive agency" sixth: the risk that a model with too many tools and too much permission turns a small error into a damaging action. An agent that reads inbound email, holds a user's access and can send messages combines all three conditions. OWASP's recommended controls are architectural: minimize tool scope and permissions, require approval for high-risk actions, and log every tool call.
 
 ## How agents plug into the enterprise brain
 
-This is the center of the series. We define the brain as a loop, not a product: it connects what a company stores, remembers what it decided and why, reasons across both, and learns when outcomes come back. A CRM, a drive or a search index is the store. Agents are the reasoning layer, the part that connects the dots. They depend on every other layer, and they plug into it at five points.
+This is the center of the series. The series defines the brain as a loop rather than a product: it connects what a company stores, remembers what it decided and why, reasons across both, and learns when outcomes come back. A CRM, a drive or a search index is the store. Agents are the reasoning layer, the part that connects the dots. They depend on every other layer, and they plug into it at five points.
 
-*Figure: Five plug points: identity and limits, context in, precedent in, the gate, and the outcome written back.*
+Five plug points: identity and limits, context in, precedent in, the gate, and the outcome written back.
 
-**1. Identity and limits.** Every agent should act as its own registered identity with its own permissions, not borrow a person's login. That makes each action traceable and keeps access narrow. Large vendors now treat agents as accounts to be registered and governed; Microsoft reported nearly 40 million agents registered in its control plane within two months of launch. A mid-size firm needs the same idea at small scale: a register listing each agent, what it may touch, its autonomy level and its owner.
+**1. Identity and limits.** Every agent should act as its own registered identity with its own permissions. Borrowing a person's login hides what it did. That makes each action traceable and keeps access narrow. Large vendors now treat agents as accounts to be registered and governed; Microsoft reported nearly 40 million agents registered in its control plane within two months of launch. A mid-size firm needs the same idea at small scale: a register listing each agent, what it may touch, its autonomy level and its owner.
 
 **2. Context in, through the wiring.** The agent reads company systems through connectors. The Model Context Protocol has become the common standard: Anthropic donated it to the Linux Foundation's Agentic AI Foundation in December 2025, when more than 10,000 MCP servers had been published, and Google's Agent2Agent protocol for agent-to-agent communication also sits under the Linux Foundation. For buyers the consequence is practical: a connector built to an open standard works with more than one assistant, which makes the wiring layer less of a lock-in than it was two years ago.
 
-**3. Precedent in, from the record.** Before acting, the agent sees the few most comparable past decisions: what was decided, the reason, the outcome, and at least one case that went badly. We call this the precedent slot. It is the difference between an agent that knows what is true and one that knows what the company does.
+**3. Precedent in, from the record.** Before acting, the agent sees the few most comparable past decisions: what was decided, the reason, the outcome, and at least one case that went badly. This is the precedent slot. It is the difference between an agent that knows what is true and one that knows what the company does.
 
 **4. The gate.** Anything that leaves the building passes a named person who approves it, and the approval is logged with who approved, when, and what they saw. The gate is also where autonomy is set. An agent can be promoted from level 1 to level 2 for one task, on evidence, without being trusted everywhere.
 
-**5. Outcome written back.** When the result arrives (the deal closes, the quote is lost, the campaign underperforms), it is written back to the decision that caused it. In *The first two-fifths* we argued that this is the step almost nobody builds. It is also the step that lets the next run start from what actually happened.
+**5. Outcome written back.** When the result arrives (the deal closes, the quote is lost, the campaign underperforms), it is written back to the decision that caused it. *The first two-fifths* argued that this is the step almost nobody builds. It is also the step that lets the next run start from what actually happened.
 
 > The agent's own loop runs in minutes. The brain's loop, from decision to outcome to precedent, runs over months. A company that builds only the first gets faster. A company that builds both gets better.
 
@@ -136,12 +141,12 @@ Before any agent goes live, three questions should have written answers:
 - Which tools can it use, and which systems can it read?
 - For one complete run, can you show what it saw, what it did and who approved the output?
 
-If any answer is missing, it is not ready. Our guide *Top 5 agent frameworks for production* covers the engineering side: whether a run can pause for approval, survive a crash and swap models.
+If any answer is missing, it is not ready. The guide *Top 5 agent frameworks for production* covers the engineering side: whether a run can pause for approval, survive a crash and swap models.
 
 ### Where agents earn their keep, by industry
 
 | Industry | Where agents are useful now | The limit that matters most |
-| --- | --- | --- |
+|---|---|---|
 | Professional services | Meeting briefs, proposal first drafts, research | Client confidentiality and conflicts |
 | Financial services and fintech | Alert triage, case preparation, memo drafting | Reconstructing the chain for a supervisor |
 | Media and publishing | Insertion orders, delivery reconciliation, renewal briefs | Sales context kept out of editorial |
@@ -153,18 +158,9 @@ If any answer is missing, it is not ready. Our guide *Top 5 agent frameworks for
 
 Illustrative example: an agent register
 
-Decision
-:   Every agent in the firm gets a one-line register entry: goal, tools, systems it can read, autonomy level and owner.
-
-Reason and owner
-:   Three tools were being called agents and nobody could say what each one could touch. Owned by the head of operations.
-
-What changed
-:   An "autonomous SDR" proposal is declined; the overnight CRM clean-up is reclassified as a level 3 agent with a nightly report.
-
 Illustrative: a composite of an 80-person advisory firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **An agent is a loop with tools and limits.** If it does not choose its next step, buy it as automation.
 - **Plan around the reliable number.** Agents complete far longer tasks at 50% success than at 80%.
@@ -201,7 +197,7 @@ Through five points: their own identity and permissions, context read through co
 
 ### Why do so many agentic AI projects fail?
 
-Gartner cites escalating costs, unclear business value and inadequate risk controls. In our experience the common root is an agent given a vague goal, broad permissions and no record of past decisions to work from.
+Gartner cites escalating costs, unclear business value and inadequate risk controls. In **lowob**'s experience the common root is an agent given a vague goal, broad permissions and no record of past decisions to work from.
 
 ## Sources and notes
 
@@ -215,18 +211,25 @@ Gartner cites escalating costs, unclear business value and inadequate risk contr
 - [Patronus AI, MEMTRACK](https://arxiv.org/abs/2510.01353), October 2025. Simulated multi-platform workflows.
 - [OWASP Top 10 for LLM Applications 2025](https://www.hackerone.com/blog/owasp-top-10-llms-2025-how-genai-risks-are-evolving), via HackerOne's summary.
 - [IT Brief, Anthropic donates MCP to new Agentic AI Foundation](https://itbrief.com.au/story/anthropic-donates-mcp-to-new-agentic-ai-foundation), January 2026.
-- The capability boundary table and autonomy scale are **lowob**'s working framework for mid-size commercial teams, not a benchmark.
+- The capability boundary table and autonomy scale are **lowob**'s working framework for mid-size commercial teams. It isn't a benchmark.
+
+## Changelog
+
+- Jun 5, 2026: First published.
 
 ## Related research
 
 - [A Loop With Good Context](https://lowob.com/research/a-loop-with-good-context/)
 - [The First Two-Fifths](https://lowob.com/research/the-first-two-fifths/)
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
 - [Top 5 Agent Frameworks for Production, by State Model and Cloud](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/)
 - [The 5 Agent Memory Layers Worth Testing, and How to Test Them](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)
+- [What an AI Agent Should Hand Off When a CRM Record Is Wrong](https://lowob.com/research/agent-account-record-exception-handoff/)
 
 ## Next move
 
 List every tool in your company that someone calls an agent. For each one, can you say what it can touch, what level of autonomy it has and who approves what it sends? If the list surprises you, start there.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

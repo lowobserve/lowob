@@ -1,16 +1,21 @@
 # What Is a Computer-Use Agent?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-a-computer-use-agent/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-26 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-26
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A computer-use agent reads screenshots and decides where to click and what to type, so it can work in software with no API. Benchmarks show it well below human success rates, and anything on screen can try to instruct it. Providers advise an isolated machine, minimal access and a person confirming every consequential action.
+> Summary: A computer-use agent is AI that operates software through screenshots, clicks and keystrokes. Where it helps, how reliable it is, and the controls it needs.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 A computer-use agent is an AI agent that operates software the way a person does: it looks at screenshots and decides where to click, what to type and when to scroll. It can work in applications that have no API or connector. It is also slower, less reliable and more exposed to manipulation than an agent working through APIs. Providers advise running it on an isolated machine with minimal access, and asking a person to confirm anything with real-world consequences.
 
+</section>
 
 ## What a computer-use agent means
 
@@ -18,8 +23,8 @@ Most agents act through [function calls](https://lowob.com/research/what-is-func
 
 Anthropic's documentation is explicit that the model never touches the machine. The application receives the model's requests, translates them into actions in its own computing environment, captures screenshots and returns them. The available actions include taking a screenshot, zooming, clicking, dragging, scrolling, typing and pressing keys.
 
-|  | API-based agent | Computer-use agent | RPA robot |
-| --- | --- | --- | --- |
+| | API-based agent | Computer-use agent | RPA robot |
+|---|---|---|---|
 | How it acts | Structured calls to APIs and tools | Clicks and keystrokes chosen from screenshots | Scripted clicks and keystrokes |
 | Needs an API | Yes | No | No |
 | When a screen changes | Not affected | Often copes, by reading the new screen | Usually breaks |
@@ -35,7 +40,7 @@ The evidence on reliability is sobering. OSWorld tested agents on 369 tasks in r
 
 Providers' own limitations lists agree. Anthropic warns that the model "might make mistakes or hallucinate when outputting specific coordinates", that reliability may be lower in niche applications, and that it may be too slow compared with a person. Microsoft notes its tool can struggle with dropdowns, date pickers and custom widgets, and "might repeat actions or get stuck". In OpenAI's own examples, one text-editing task succeeded 4 times in 10.
 
-It is also costly in tokens. Anthropic's pricing page, accessed 16 November 2026, lists about 4,520 tokens of overhead for its computer-use toolset definition, before any screenshots are added.
+It is also costly in tokens. Anthropic's pricing page, accessed November 16, 2026, lists about 4,520 tokens of overhead for its computer-use toolset definition, before any screenshots are added.
 
 Security is the larger issue. A computer-use agent reads everything on screen, including text placed there by others. Anthropic's documentation states that instructions on webpages or in images "might override your instructions". It now scans screenshots with classifiers for [prompt injection](https://lowob.com/research/what-is-prompt-injection/), but says its other precautions remain important. Microsoft warns that pauses for clarification "might not trigger in every situation where a person would want a pause", and that they should not be relied on as a fail-safe.
 
@@ -44,7 +49,7 @@ This is why **lowob** places computer use low on the [autonomy dial](https://low
 ## How to pilot one safely
 
 | Control | What it means in practice |
-| --- | --- |
+|---|---|
 | Isolated machine | A dedicated virtual machine or container, never a person's own laptop |
 | Least-privilege account | Its own login, read-only where possible; see [agent identity](https://lowob.com/research/what-is-agent-identity/) |
 | No credentials in reach | Anthropic advises against giving the model login details |
@@ -55,7 +60,7 @@ This is why **lowob** places computer use low on the [autonomy dial](https://low
 
 Start with a read-only task, such as collecting order status from a partner portal into a draft summary.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **It works through the screen.** Screenshots in, clicks and keystrokes out.
 - **Reach comes at a price.** Slower and less reliable than API-based agents.
@@ -83,10 +88,14 @@ Only when no API or connector exists and the task cannot wait for one. Where an 
 ## Sources and notes
 
 - [Xie et al., OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://arxiv.org/abs/2404.07972), April 2024. Academic benchmark; scores reflect models available at publication.
-- [OpenAI, Computer-Using Agent](https://openai.com/index/computer-using-agent/), 23 January 2025. Vendor-reported benchmark results.
-- [Anthropic, Computer use tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool), accessed November 2026. Vendor documentation; the feature is labelled beta.
+- [OpenAI, Computer-Using Agent](https://openai.com/index/computer-using-agent/), January 23, 2025. Vendor-reported benchmark results.
+- [Anthropic, Computer use tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool), accessed November 2026. Vendor documentation; the feature is labeled beta.
 - [Microsoft, FAQ for computer use in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/faqs-computer-use), accessed November 2026. Vendor documentation.
-- [Anthropic, Pricing (Claude API documentation)](https://platform.claude.com/docs/en/about-claude/pricing), accessed 16 November 2026. Vendor list prices and token overheads; change often.
+- [Anthropic, Pricing (Claude API documentation)](https://platform.claude.com/docs/en/about-claude/pricing), accessed November 16, 2026. Vendor list prices and token overheads; change often.
+
+## Changelog
+
+- Sep 26, 2026: First published.
 
 ## Related research
 
@@ -100,4 +109,6 @@ Only when no API or connector exists and the task cannot wait for one. Where an 
 
 List the systems your commercial team uses that have no API or connector. For the one used most, run a computer-use agent read-only on a separate virtual machine for a week, and compare its summaries with a person's.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

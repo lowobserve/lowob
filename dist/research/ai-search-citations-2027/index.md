@@ -4,33 +4,38 @@ Source: https://lowob.com/research/ai-search-citations-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
 > Summary: Most AEO and GEO advice isn't backed by evidence. What controlled studies show actually gets a page cited by AI answers, and what to stop spending on in 2027.
 
+<section id="answer">
+
 **IN SHORT:** AI tools now shape which vendors buyers shortlist, but they send little traffic directly. The best controlled evidence says AI answers favor pages that are relevant, recent, and full of specific, checkable facts, especially pricing. Most of what's sold as AEO (answer engine optimization) or GEO (generative engine optimization), like llms.txt files and extra schema markup, shows little or no effect. In 2027, put facts on the page and get talked about where AI reads.
 
-## 1. AI is where decisions start, not where traffic comes from
+</section>
+
+## 1. AI is where decisions start, even though it sends little traffic
 
 Two numbers explain the situation.
 
-**AI shapes decisions.** G2 found AI chatbots are now the top source influencing which vendors make B2B software shortlists ([G2](https://learn.g2.com/g2-2026-ai-search-insight-report?rd=1)). Semrush found 66% of US business professionals regularly use AI to research vendors ([Semrush](https://www.semrush.com/blog/how-ai-shapes-b2b-buying/)). See our [B2B buying piece](https://lowob.com/research/b2b-buying-2027/).
+**AI shapes decisions.** G2 found AI chatbots are now the top source influencing which vendors make B2B software shortlists ([G2](https://learn.g2.com/g2-2026-ai-search-insight-report?rd=1)). Semrush found 66% of US business professionals regularly use AI to research vendors ([Semrush](https://www.semrush.com/blog/how-ai-shapes-b2b-buying/)). See the [B2B buying piece](https://lowob.com/research/b2b-buying-2027/).
 
 **AI sends few clicks.** Ahrefs' tracker of 74,752 websites found all AI chatbots combined sent 3.5 million visitors in March 2026, 0.28% of total web traffic, versus Google at 28.12% ([Ahrefs](https://ahrefs.com/blog/ai-chatbot-traffic/)). SE Ranking found AI referral traffic grew 16 times from 2024 to 2026 but is still a very small share of visits ([SE Ranking](https://seranking.com/blog/ai-traffic-study/)). Similarweb counted 770.7 million AI referral visits per month worldwide between June 2025 and May 2026, more than double the year before ([Similarweb](https://aisearch.similarweb.com/blog/ai-referral-traffic-by-industry/)).
 
-**What it means:** judge AI visibility by whether you're named in the answer, not by the traffic it sends. A buyer who reads your name in a shortlist answer may come back later through direct or branded search, which your analytics won't credit to AI.
+**What it means:** judge AI visibility by whether you're named in the answer. The traffic it sends is a weak signal. A buyer who reads your name in a shortlist answer may come back later through direct or branded search, which your analytics won't credit to AI.
 
 And it's fragmenting. Similarweb found ChatGPT's share of generative AI web visits fell from about 76% in June 2025 to about 53% by May 2026, with Gemini and Claude gaining ([Similarweb](https://aisearch.similarweb.com/blog/gen-ai-stats/)). Optimizing for one assistant isn't enough.
 
 ![Bar chart of share of web traffic in March 2026: Google 28.12%, all AI chatbots combined 0.28%.](https://lowob.com/assets/research/2027/ai-search-citations-2027-1.svg)
-*Chart: lowob RESEARCH. Source: Ahrefs.*
 
-Here's what that looks like in practice. On 28 November 2026 we asked Google AI Mode: "What are the best CRM software options for a 50-person B2B company? Give me a shortlist." The answer opened with a recommendation, listed six vendors with strengths and watch-outs for each, and ended with a comparison table covering each vendor's main strength, how much admin effort it needs, and the kind of sales team it suits.
+*Chart: lowob RESEARCH. Source: Ahrefs.* [Link to this chart](#figure-1)
+
+Here's what that looks like in practice. On November 28, 2026 Google AI Mode got this prompt: "What are the best CRM software options for a 50-person B2B company? Give me a shortlist." The answer opened with a recommendation, listed six vendors with strengths and watch-outs for each, and ended with a comparison table covering each vendor's main strength, how much admin effort it needs, and the kind of sales team it suits.
 
 The sources shown beside the answer were two comparison articles from small B2B sites, dated August and October 2026, and a Reddit thread from June 2026. None of the six vendors' own websites was among the three sources shown first. A buyer gets the full comparison without visiting any vendor's site, and what they read is drawn from third parties writing about those vendors. That matches the pattern in the studies below: recent, specific, comparative content and community discussion are what get used.
 
-(One run on one day; results vary. We explain why that matters in section 7.)
+(One run on one day; results vary. Why that matters is explained in section 7.)
 
 ## 2. What the evidence says works
 
@@ -53,14 +58,15 @@ How big were the effects? For pricing, odds ratios ranged from about 6 (GPT-5 Mi
 
 What gets cited in practice backs this up, at least for brand questions. Omniscient Digital ran 240 prompts that each named a specific brand across ChatGPT, Perplexity, Gemini, AI Mode and AI Overviews, collecting 23,387 unique sources. Reviews and social proof made up 57% of citations, directories and reference sites 17%, product and commercial pages 12%, and education and thought leadership 5.4% ([Omniscient Digital](https://beomniscient.com/blog/content-types-cited-in-llms/)). Note that these were branded queries; unbranded category questions may cite educational content more often. Ahrefs' own data shows most of its AI referrals landing on free tools, product pages and its homepage rather than articles ([Ahrefs](https://ahrefs.com/blog/ai-search-traffic-by-page-type-ahrefs/)).
 
-At the domain level, community and reference sites lead. Peec AI's analysis of 30 million citations ranked Reddit first, then YouTube, LinkedIn and Wikipedia ([Peec AI](https://docs.peec.ai/research/most-cited-domains-in-ai-search)). Our [community piece](https://lowob.com/research/community-owned-audience-2027/) covers why that matters.
+At the domain level, community and reference sites lead. Peec AI's analysis of 30 million citations ranked Reddit first, then YouTube, LinkedIn and Wikipedia ([Peec AI](https://docs.peec.ai/research/most-cited-domains-in-ai-search)). The [community piece](https://lowob.com/research/community-owned-audience-2027/) covers why that matters.
 
 **Plain version:** AI answers reward pages that answer the question, with current, specific, checkable facts, especially price. And they lean on what other people say about you.
 
-If you already know this: this cuts against how most content teams work. Long, unpriced thought leadership is the weakest-performing content type for AI citation in the data above. That includes articles like this one. The way to make research like this useful to AI is to fill it with specific, dated, sourced numbers, which is what we've tried to do.
+If you already know this: this cuts against how most content teams work. Long, unpriced thought leadership is the weakest-performing content type for AI citation in the data above. That includes articles like this one. The way to make research like this useful to AI is to fill it with specific, dated, sourced numbers, which is what this piece tries to do.
 
 ![Bar chart of AI citations by content type for branded prompts: reviews and social proof 57%, directory and reference sites 17%, product and commercial pages 12%, education and thought leadership 5.4%.](https://lowob.com/assets/research/2027/ai-search-citations-2027-2.svg)
-*Chart: lowob RESEARCH. Source: Omniscient Digital, 2026.*
+
+*Chart: lowob RESEARCH. Source: Omniscient Digital, 2026.* [Link to this chart](#figure-2)
 
 ## 3. What the evidence says doesn't work
 
@@ -72,13 +78,13 @@ If you already know this: this cuts against how most content teams work. Long, u
 
 ## 4. What changes in 2027
 
-- **Ads in the answer.** ChatGPT Ads reached a $1 billion run rate by August 2026 ([OpenAI](https://openai.com/en-US/index/expanding-access-to-ai-with-chatgpt-ads/)). Paid and organic will sit side by side in AI answers, as they do in search. See our [advertising piece](https://lowob.com/research/advertising-2027-ai-answers/).
+- **Ads in the answer.** ChatGPT Ads reached a $1 billion run rate by August 2026 ([OpenAI](https://openai.com/en-US/index/expanding-access-to-ai-with-chatgpt-ads/)). Paid and organic will sit side by side in AI answers, as they do in search. See the [advertising piece](https://lowob.com/research/advertising-2027-ai-answers/).
 - **Fewer clicks from Google.** AI Overviews already cut top-result clicks by 58% in Ahrefs' study ([Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/?iframe=yes)).
 - **More citations overall.** Similarweb found the share of ChatGPT answers citing a web source rose more than fivefold in a year, to 6.8% ([The Next Web, on Similarweb](https://thenextweb.com/news/similarweb-2026-generative-ai-landscape-ai-search-fragmentation)). There's more room to be cited, and more competition for it.
 
 ## 5. The scale of Google's AI search
 
-Most AI search activity still happens inside Google, not in chat apps. Google says AI Overviews reach 2.5 billion monthly users and AI Mode passed 1 billion monthly users about a year after launch, with AI Mode queries more than doubling every quarter ([Google](https://business.google.com/in/think/search-and-video/ai-search-proven-roi/); [Google](https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/?afsrc=1)). The average AI Mode query is three times as long as a traditional search, and more than one in six AI Mode searches use voice, images or video ([Search Engine Journal](https://www.searchenginejournal.com/google-shares-first-ai-mode-usage-data-after-one-year/575443/)). Similarweb data reported by TechCrunch found AI Overviews now appear on 43% of searches, up from 15% a year earlier ([TechCrunch](https://techcrunch.com/?p=3146884)).
+Most AI search activity still happens inside Google. Chat apps are a smaller share. Google says AI Overviews reach 2.5 billion monthly users and AI Mode passed 1 billion monthly users about a year after launch, with AI Mode queries more than doubling every quarter ([Google](https://business.google.com/in/think/search-and-video/ai-search-proven-roi/); [Google](https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/?afsrc=1)). The average AI Mode query is three times as long as a traditional search, and more than one in six AI Mode searches use voice, images or video ([Search Engine Journal](https://www.searchenginejournal.com/google-shares-first-ai-mode-usage-data-after-one-year/575443/)). Similarweb data reported by TechCrunch found AI Overviews now appear on 43% of searches, up from 15% a year earlier ([TechCrunch](https://techcrunch.com/?p=3146884)).
 
 Monthly users isn't the same as share of searches. Datos clickstream data put AI Mode at 0.16% of US desktop search activity in March 2026 ([Marketing Association NZ](https://marketing.org.nz/resource-hub/ai/the-implications-for-search-googles-ai-mode-hits-one-billion-users)). AI Overviews, which appear on regular results pages, are the bigger practical exposure for most sites today.
 
@@ -113,14 +119,14 @@ Based on the controlled evidence above, every page you want cited should have:
 | Specifications and honest comparisons | Completeness adds smaller gains | Moderate |
 | Sourced, specific numbers stated confidently | Trust cues add smaller gains | Moderate |
 | Reviews and third-party mentions | Reviews dominate branded citations | Observational |
-| Schema markup | Fine for search features, not an AI lever | No measurable AI effect |
+| Schema markup | Fine for search features, with little effect on AI answers | No measurable AI effect |
 | llms.txt | Almost never requested | No effect |
 
 ## 9. Three scenarios for 2027
 
 | Scenario | What happens | Signs it's happening |
 |---|---|---|
-| **Base case (our view)** | AI answers keep growing; few clicks; citation favors specific, current, priced pages and community sources | Rising citation share in ChatGPT answers; AI Overviews on more queries |
+| **Base case (lowob view)** | AI answers keep growing; few clicks; citation favors specific, current, priced pages and community sources | Rising citation share in ChatGPT answers; AI Overviews on more queries |
 | **Upside** | AI platforms send more traffic (bigger links, more citations) | AI referral share rising well above 1% of traffic |
 | **Downside** | Paid placement crowds out organic citations in AI answers | Ads above or inside most commercial AI answers |
 
@@ -133,9 +139,9 @@ Based on the controlled evidence above, every page you want cited should have:
 | Through 2027 | Peer-reviewed versions of the 2026 GEO preprints | Whether the findings hold up |
 | Through 2027 | Reddit and other community licensing renewals | Which sources AI can draw on |
 
-## The case against our view
+## The case against this view
 
-The evidence base is thin and young. The strongest controlled study uses a B2C product-review corpus and pairwise tests, its authors work in marketing software, and it hasn't yet been replicated. The variance study has 20 brands. Vendors with much larger proprietary datasets may know things these papers don't. And AI providers change retrieval constantly, so anything that works today may not work in six months. We'd treat our checklist as the best current evidence, not settled science, and re-test quarterly.
+The evidence base is thin and young. The strongest controlled study uses a B2C product-review corpus and pairwise tests, its authors work in marketing software, and it hasn't yet been replicated. The variance study has 20 brands. Vendors with much larger proprietary datasets may know things these papers don't. And AI providers change retrieval constantly, so anything that works today may not work in six months. Treat the checklist here as the best current evidence, open to change, and re-test quarterly.
 
 ## Glossary
 
@@ -150,11 +156,11 @@ The evidence base is thin and young. The strongest controlled study uses a B2C p
 
 ## The 2027 call
 
-**Our call:** by the end of 2027, pages that show explicit pricing and dated, sourced figures will be cited by AI answers measurably more often than comparable pages without them, and the AEO tool market will shift from "optimization" to measurement across many prompts and engines.
+**The call:** by the end of 2027, pages that show explicit pricing and dated, sourced figures will be cited by AI answers measurably more often than comparable pages without them, and the AEO tool market will shift from "optimization" to measurement across many prompts and engines.
 
-**What would prove us wrong:** a replicated controlled study showing structural or markup changes produce large citation gains, or AI providers publicly weighting a specific format or file (such as llms.txt) in their retrieval.
+**What would prove this wrong:** a replicated controlled study showing structural or markup changes produce large citation gains, or AI providers publicly weighting a specific format or file (such as llms.txt) in their retrieval.
 
-## What we'd do
+## What **lowob** would do
 
 Stop or pause:
 
@@ -168,47 +174,73 @@ Start:
 2. **Put dates and numbers on every key page.** "Updated November 2026" and specific, sourced figures.
 3. **Build comparison and spec pages.** Honest ones, including where competitors are better.
 4. **Get reviewed and discussed where AI reads.** Review sites, Reddit, LinkedIn, YouTube.
-5. **Measure across many prompts and engines monthly.** Track the share of answers that name you, not single screenshots.
+5. **Measure across many prompts and engines monthly.** Track the share of answers that name you. Single screenshots mislead.
 
 ## Common questions
 
-**What is AEO or GEO?**
+### What is AEO or GEO?
+
 Answer engine optimization (AEO) and generative engine optimization (GEO) are names for trying to get your brand cited or mentioned in AI-generated answers from tools like ChatGPT, Gemini and Google AI Overviews.
 
-**What makes a page more likely to be cited by AI?**
+### What makes a page more likely to be cited by AI?
+
 In a controlled 2026 study of 252,000 trials across six models, the biggest factors were topical relevance, explicit pricing on the page, recency and list position. Formatting and structure changes showed minimal impact.
 
-**Does llms.txt help with AI search?**
+### Does llms.txt help with AI search?
+
 The evidence says no. Ahrefs found 97% of llms.txt files on 137,210 domains received zero requests of any kind.
 
-**Does schema markup help AI citations?**
+### Does schema markup help AI citations?
+
 A matched-control study found no meaningful effect in ChatGPT or AI Mode, and a significant decline in Google AI Overview citations. Schema can still help regular search features.
 
-**How much traffic do AI chatbots send to websites?**
+### How much traffic do AI chatbots send to websites?
+
 Not much yet. Ahrefs found all AI chatbots combined sent about 0.28% of web traffic in March 2026, versus about 28% from Google. AI matters more for whether buyers hear your name than for clicks.
 
-**How many people use Google's AI search features?**
+### How many people use Google's AI search features?
+
 Google says AI Overviews reach 2.5 billion monthly users and AI Mode passed 1 billion. AI Overviews now appear on about 43% of searches, according to Similarweb data.
 
-**Is the +40% GEO improvement real?**
-Not as a general claim. It measured word-count share inside an answer when the page was already one of five sources in context, not whether pages get retrieved or visited. A 2026 critical survey rejects it as a general result.
+### Is the +40% GEO improvement real?
 
-**How should I track my brand in AI answers?**
+Not as a general claim. It measured word-count share inside an answer when the page was already one of five sources in context. It didn't measure whether pages get retrieved or visited. A 2026 critical survey rejects it as a general result.
+
+### How should I track my brand in AI answers?
+
 Across many prompts, paraphrases, engines and languages, monthly. A 2026 study found single answers carry almost no brand signal; spreading queries across languages and models matters far more than repeating one prompt.
 
-**Do reviews help with AI citations?**
+### Do reviews help with AI citations?
+
 For branded questions, yes. Omniscient Digital found reviews and social proof made up 57% of citations when prompts named a specific brand.
 
-**Which matters more for AI search: Google or ChatGPT?**
+### Which matters more for AI search: Google or ChatGPT?
+
 For most sites, Google's AI Overviews and AI Mode, because of their scale. But ChatGPT's share of AI chatbot use is falling as Gemini and Claude grow, so cover several engines.
+
+groundcontrol inline package block. Insert immediately BEFORE
+
+so **lowob** READ stays the last CTA on the page.
+
+groundcontrol · Issue 01 · The 2027 Outlook
+
+Take this call into the room.
+
+This piece is free. Subscribers also get its full-form edition, a ready-to-present deck, and the research package behind it: 25 sources and 2 charts, with the method and limits.
+
+Free. One email a month, checked by hand. [See what's in the package →](https://lowob.com/research/ground-control/2027/) Your email is handled under the [Privacy policy](https://lowob.com/privacy/).
 
 ## Next move
 
 Add a visible price or starting price and a "last updated" date to your three most important pages this week. It's the cheapest change with the strongest evidence behind it.
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Method and limits
 
-Controlled evidence on AI citation is still thin; we weight the studies with controls (pairwise trials, matched controls, variance decomposition) above vendor case studies. Several sources are preprints that haven't been peer reviewed. Citation patterns shift as AI providers change their retrieval, so check findings against your own monthly measurements.
+Controlled evidence on AI citation is still thin; studies with controls (pairwise trials, matched controls, variance decomposition) are weighted above vendor case studies here. Several sources are preprints that haven't been peer reviewed. Citation patterns shift as AI providers change their retrieval, so check findings against your own monthly measurements.
 
 ## References
 
@@ -237,3 +269,7 @@ Controlled evidence on AI citation is still thin; we weight the studies with con
 23. Marketing Association NZ, on Datos AI Mode share. https://marketing.org.nz/resource-hub/ai/the-implications-for-search-googles-ai-mode-hits-one-billion-users
 24. Finimize, Reddit's growth is slowing. https://finimize.com/content/rddt-asset-snapshot
 25. PPC Land, Reddit ad revenue and search visibility. https://ppc.land/reddit-ad-revenue-gains-54-to-847m-as-daily-users-stall-at-130-3m/
+
+## Changelog
+
+- Nov 29, 2026: First published.

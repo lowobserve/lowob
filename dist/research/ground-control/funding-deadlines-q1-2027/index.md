@@ -4,10 +4,9 @@ Source: https://lowob.com/research/ground-control/funding-deadlines-q1-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: groundcontrol by lowob BETA
 
-> Summary: As of December 13, 2026, 24 dated AI and crypto funding and application deadlines remain open between December 17, 2026 and August 15, 2027, 16 of them by March 31, 2027. Each was re-checked against the funder's page: 14 are confirmed there, 2 rest on a national contact point, and 8 are groundcontrol estimates the funder has not published. Y Combinator's Spring 2027 on-time deadline is February 15, 2027, a week later than groundcontrol shows. The first EIC Accelerator cut-off is January 20, 2027.
+> Summary: 24 dated AI and crypto funding and application deadlines from December 2026 to August 2027, each re-checked on the funder's page on December 13, 2026.
 
 <section id="answer">
 
@@ -15,7 +14,7 @@ Function: groundcontrol by lowob BETA
 
 </section>
 
-**IN SHORT:** This table is the dated, citable version of the [groundcontrol deadlines page](/research/ground-control/deadlines/) and its [CSV](/research/ground-control/data/deadlines.csv). Deadlines before December 13, 2026 are removed. Every remaining row says whether the funder's page confirms it, changes it, or does not publish it yet, with the link that was read. The [CSV](/research/ground-control/data/funding-deadlines-q1-2027.csv) is free to reuse with a link back.
+**IN SHORT:** This table is the dated, citable version of the [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/) and its [CSV](https://lowob.com/research/ground-control/data/deadlines.csv). Deadlines before December 13, 2026 are removed. Every remaining row says whether the funder's page confirms it, changes it, or does not publish it yet, with the link that was read. The [CSV](https://lowob.com/research/ground-control/data/funding-deadlines-q1-2027.csv) is free to reuse with a link back.
 
 ## Key numbers
 
@@ -95,7 +94,7 @@ Each item below is where the groundcontrol deadlines page and the funder's page 
 | South Park Commons | "$400k for 7% on a SAFE plus $600k guaranteed" | "$1M Founder Fellowship"; Spring 2027 applications not open yet; split not stated | [southparkcommons.com/apply](https://www.southparkcommons.com/apply) |
 | RAISE the Stakes | "The competition page still shows the prior cycle" | Homepage describes a Frontier Lounge as "RAISE the Stakes, reshaped," with Demo Day July 8 | [raisesummit.com](https://www.raisesummit.com/) |
 | Deadlines page header | "Closes this week" lists November 30 and December 4 items | Those dates have passed; the script hides them, which leaves the heading over an empty list | groundcontrol page markup |
-| Deadlines data | Rolling programs checked September 9, 2026 in the CSV | November 16, 2026 in the JSON | [deadlines.csv](/research/ground-control/data/deadlines.csv), [deadlines.json](/research/ground-control/data/deadlines.json) |
+| Deadlines data | Rolling programs checked September 9, 2026 in the CSV | November 16, 2026 in the JSON | [deadlines.csv](https://lowob.com/research/ground-control/data/deadlines.csv), [deadlines.json](https://lowob.com/research/ground-control/data/deadlines.json) |
 
 ## What was removed
 
@@ -139,7 +138,7 @@ These 21 programs take applications without a deadline. They are listed as groun
 
 ## Method
 
-1. **Scope.** Every dated row on the [groundcontrol deadlines page](/research/ground-control/deadlines/) and in its CSV, plus its three announced-but-undated items, read December 13, 2026.
+1. **Scope.** Every dated row on the [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/) and in its CSV, plus its three announced-but-undated items, read December 13, 2026.
 2. **Past deadlines.** Rows with a deadline before December 13, 2026 are removed. A row dated to an event whose submission call has already closed is removed too.
 3. **Re-check.** Each remaining row is read against the funder's or organizer's own page on December 13, 2026. Results: Matches, Changed, Added in this edition, Partly re-checked, or Not published by funder.
 4. **Tags.** CONFIRMED: read on the funder's page that day. THIRD-PARTY: read on a national contact point or another named intermediary. NOT PUBLISHED: the funder's page was read and shows no 2027 date.
@@ -149,58 +148,60 @@ These 21 programs take applications without a deadline. They are listed as groun
 
 ## What **lowob** would do with this table
 
-Pick the two or three programs where the company already meets every rule, then work back from the earliest deadline. For federal programs, registration steps (SAM.gov for DARPA, a Project Pitch for NSF) take longer than the application, so they set the real start date. For estimated rows, set a reminder for the week the funder published last cycle and check the page then. Raising alongside grants? [Raising for an AI company](/research/raising-for-an-ai-company/) and [Fundraising in 2027](/research/fundraising-2027-vc-family-offices/) cover the investor side.
+Pick the two or three programs where the company already meets every rule, then work back from the earliest deadline. For federal programs, registration steps (SAM.gov for DARPA, a Project Pitch for NSF) take longer than the application, so they set the real start date. For estimated rows, set a reminder for the week the funder published last cycle and check the page then. Raising alongside grants? [Raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) and [Fundraising in 2027](https://lowob.com/research/fundraising-2027-vc-family-offices/) cover the investor side.
 
 ## Common questions
 
 ### When is the Y Combinator Spring 2027 deadline?
+
 February 15, 2027 at 8:00 pm PT for on-time applications, with decisions by March 5, per YC's apply page on December 13, 2026. Later applications are still considered.
 
 ### When is the next EIC Accelerator cut-off?
+
 January 20, 2027 at 5:00 pm Brussels time. The later 2027 cut-offs are March 17, September 1 and November 4. Short proposals can be submitted any time.
 
 ### When are the NSF SBIR Phase I deadlines in 2027?
+
 March 4 and July 7, 2027, at 5:00 pm local time. A Project Pitch invitation is required first, and Phase I awards go up to $305,000.
 
 ### When are the NIH SBIR/STTR deadlines in 2027?
+
 January 5 and April 5, 2027 are the standard receipt dates for the omnibus solicitations PA-27-100 and PA-27-102.
 
 ### What crypto grants have deadlines in early 2027?
+
 Prezenti Season 3 on Celo closes December 29, 2026. The other web3 programs on the page either run on rolling review (Ethereum Foundation ESP, Solana Foundation, Starknet, Aptos and others) or have not published 2027 dates yet. The UK FCA cryptoasset authorization window, a regulatory step, closes February 28, 2027.
 
 ### Is the Slush 100 2027 date confirmed?
+
 No. The Slush 100 page still shows the 2026 cycle. Slush 2027 itself runs December 1 to 2, 2027 in Helsinki, and the winner gets EUR 500,000 at 0% equity.
 
 ### How current is this table?
+
 Every row was checked December 13, 2026. The next full update is due in April 2027.
 
 ### Can the table be reused?
+
 Yes. The CSV is free to reuse with a link to this page as the source.
+
+## Next move
+
+Deciding which grant, accelerator or round fits the company before the first quarter fills up? [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batche-gc-funding-deadlines-q1-2027) for a one-hour look at the funding plan, or read how [**lowob** READ](https://lowob.com/the-read/) works first.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batche-gc-funding-deadlines-q1-2027)
 
 ## How to cite this table
 
 groundcontrol by **lowob** BETA. "AI and crypto funding deadlines, Q1 2027." Chris Wells, December 13, 2026. https://lowob.com/research/ground-control/funding-deadlines-q1-2027/
 
-## Next move
-
-Deciding which grant, accelerator or round fits the company before the first quarter fills up? [Book **lowob** READ](/contact/?offer=read&source=batche-gc-funding-deadlines-q1-2027) for a one-hour look at the funding plan, or read how [**lowob** READ](/the-read/) works first.
-
 ## groundcontrol pages
 
-- [groundcontrol by **lowob** BETA overview](/research/ground-control/)
-- [Deadlines and grants](/research/ground-control/deadlines/)
-- [Funding directory](/research/ground-control/directory/)
-- [Regulatory dates](/research/ground-control/regulation/)
-- [2027 conference calendar](/research/ground-control/events/)
-- [groundcontrol Events Index, Q1 2027](/research/ground-control/events-index-q1-2027/)
-
-## Related research
-
-- [Fundraising in 2027: what VCs and family offices want](/research/fundraising-2027-vc-family-offices/)
-- [Raising for an AI company](/research/raising-for-an-ai-company/)
-- [Raising for agentic companies in 2027](/research/raising-for-agentic-companies-2027/)
-- [Raising in a regulated category](/research/raising-in-a-regulated-category/)
-- [Startup and investor events 2027](/research/startup-investor-events-2027/)
+- [groundcontrol by **lowob** BETA overview](https://lowob.com/research/ground-control/)
+- [Deadlines and grants](https://lowob.com/research/ground-control/deadlines/)
+- [Funding directory](https://lowob.com/research/ground-control/directory/)
+- [Regulatory dates](https://lowob.com/research/ground-control/regulation/)
+- [2027 conference calendar](https://lowob.com/research/ground-control/events/)
+- [groundcontrol Events Index, Q1 2027](https://lowob.com/research/ground-control/events-index-q1-2027/)
 
 ## Sources
 
@@ -231,8 +232,16 @@ All read December 13, 2026.
 - [ETHDenver](https://www.ethdenver.com/)
 - [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/), [CSV](https://lowob.com/research/ground-control/data/deadlines.csv) and [JSON](https://lowob.com/research/ground-control/data/deadlines.json)
 
+*Last checked December 13, 2026. Next update: April 2027. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First edition (Q1 2027). Removed 33 past deadlines, re-checked 24 dated and 3 undated rows, added Canada's January 4, 2027 full-application deadline, moved Y Combinator to February 15, 2027.
 
-*Last checked December 13, 2026. Next update: April 2027. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Fundraising in 2027: what VCs and family offices want](https://lowob.com/research/fundraising-2027-vc-family-offices/)
+- [Raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/)
+- [Raising for agentic companies in 2027](https://lowob.com/research/raising-for-agentic-companies-2027/)
+- [Raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/)
+- [Startup and investor events 2027](https://lowob.com/research/startup-investor-events-2027/)

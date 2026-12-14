@@ -7,17 +7,17 @@ X-WR-CALNAME:AI & Big Data Expo Global 2027
 BEGIN:VEVENT
 UID:ai-and-big-data-expo-global-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270205
 SUMMARY:AI & Big Data Expo Global 2027
 LOCATION:Olympia London\, United Kingdom
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.ai-expo.net/global\nDetails: https://lowob.com/research/ground-con
- trol/events/ai-and-big-data-expo-global-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ai-expo.net/global\nDetails: https://lowob.com/research/ground-control
+ /events/ai-and-big-data-expo-global-2027/
 URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo
  -global-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

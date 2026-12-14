@@ -1,21 +1,27 @@
 # The Commercial System: What It Is, and Why Most Firms Run Without One
 
 Source: https://lowob.com/research/the-commercial-system-what-it-is/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-02 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-02
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A commercial system is the connected set of choices, definitions, records and routines a firm uses to decide whom to serve, create demand, reach buyers and win and keep revenue. Most firms run these as four functions with four sets of definitions, and the losses sit at the seams between them. The commercial system is also what The Build Order's brain operates on: the commercial line is where the brain starts because this is where decisions are frequent and graded.
+> Summary: A commercial system joins strategy, growth, distribution and revenue under shared definitions and records. Why most firms lack one, and how to build it.
 
-A commercial system is the connected set of choices, definitions, records and routines by which a firm decides whom to serve, creates demand, reaches buyers and wins and keeps revenue. We split it into four parts: Strategy, Growth, Distribution and Revenue. Most firms run all four as activity rather than as a system, with separate definitions and tools, and the money is lost at the seams. The commercial system is also what The Build Order's brain runs on: the brain starts at the commercial line because decisions there are frequent and quickly graded, but it can only learn from a system that has agreed what its words mean.
+<section id="answer">
 
-*Figure: The Build Order: three decisions, four layers on the commercial line, then three gateways before the brain spreads.*
+A commercial system is the connected set of choices, definitions, records and routines by which a firm decides whom to serve, creates demand, reaches buyers and wins and keeps revenue. It has four parts: Strategy, Growth, Distribution and Revenue. Most firms run all four as activity rather than as a system, with separate definitions and tools, and the money is lost at the seams. The commercial system is also what The Build Order's brain runs on: the brain starts at the commercial line because decisions there are frequent and quickly graded, but it can only learn from a system that has agreed what its words mean.
+
+</section>
+
+The Build Order: three decisions, four layers on the commercial line, then three gateways before the brain spreads.
 
 Ask the head of marketing, the head of sales and the finance director at a 100-person firm what a qualified opportunity is. In most firms the answers differ, and the board pack, the pipeline review and the campaign report end up describing different businesses.
 
 That gap is the subject of this series. The Build Order set out how to build a company's brain. The Commercial System is its companion: it covers what the brain operates on.
 
-## Most firms have commercial activity, not a commercial system
+## Most firms have commercial activity without a commercial system
 
 Activity can look like a system from inside. There is a CRM, a marketing calendar, a partner list, a pipeline meeting and a pricing sheet. Each works. None was designed with the others in mind.
 
@@ -25,10 +31,10 @@ Revenue operations is part of the answer. Forrester defines it as an iterative c
 
 ## The four parts, and the decisions each owns
 
-We divide the commercial system into four parts. The division follows decisions, not departments. A firm of 30 people may have one person making decisions in all four.
+**lowob** divides the commercial system into four parts. The division follows decisions. Departments don't define it. A firm of 30 people may have one person making decisions in all four.
 
 | Part | The question it answers | Main recurring decisions | What it should leave on record | How it is graded |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Strategy | Where do we compete, and on what terms? | Segment, ideal customer, position, price architecture, account priorities | The chosen segment and its disqualifiers, the position, the price rules | Win rate and margin in the chosen segment over two to four quarters |
 | Growth | How do the right buyers come to know and prefer us? | Campaign spend, content priorities, tests, brand investment | Each test with its hypothesis, budget and result | Qualified pipeline created, cost per qualified opportunity |
 | Distribution | Through whom and where do we reach buyers? | Partner selection, channel terms, events, marketplaces | Each partner or channel with its expected and actual contribution | Partner-sourced and partner-influenced revenue, channel cost |
@@ -51,7 +57,7 @@ A buyer who meets the firm through a partner, a webinar, a search result and a s
 Marketing usually runs campaigns competently, and sales usually runs deals competently. The money leaks where one part hands to another.
 
 | Seam | What should pass across it | What usually passes instead |
-| --- | --- | --- |
+|---|---|---|
 | Strategy to Growth | A named segment with disqualifiers | A broad description and a list of job titles |
 | Growth to Revenue | Opportunities with a buying group attached | Individual leads, scored on activity |
 | Distribution to Revenue | Partner-sourced deals, tagged at creation | Deals whose source is argued about at commission time |
@@ -65,17 +71,17 @@ The Revenue-to-Strategy seam is the least visible. Without recorded loss reasons
 
 ## How the commercial system relates to The Build Order
 
-The Build Order argued that the brain should start at the commercial line ([Why the brain starts at the commercial line](https://lowob.com/research/why-the-brain-starts-at-the-commercial-line/)), because decisions that are frequent, similar, quickly graded and defended are where a decision system learns first. Almost every recurring decision in the four-part table passes that test. The commercial system supplies the definitions and decisions; The Build Order supplies the layers that store, connect, record and learn from them.
+The Build Order argued that the brain should start at the commercial line ([Why the brain starts at the commercial line](https://lowob.com/research/company-brain/16-relationship-intelligence/)), because decisions that are frequent, similar, quickly graded and defended are where a decision system learns first. Almost every recurring decision in the four-part table passes that test. The commercial system supplies the definitions and decisions; The Build Order supplies the layers that store, connect, record and learn from them.
 
 | Commercial system element | Build Order layer | What breaks if it is missing |
-| --- | --- | --- |
+|---|---|---|
 | Agreed definitions: segment, qualified opportunity, stage, loss reason | Rules the store follows | The CRM holds data nobody can compare |
 | Systems of record for accounts, deals, partners and campaigns | Store | Context is spread across inboxes and memory |
 | Shared view of each account across the four parts | Context layer | Each function sees a fragment of the buyer |
 | Recorded decisions: segment choice, price exceptions, partner terms, forecast calls | Decision record | Outcomes cannot be traced to the judgment that caused them |
 | Operating rhythm that reviews outcomes | Learning | The firm repeats its errors at the same cadence |
 
-The order matters. A brain wired onto a commercial line with no shared definitions will reason fluently over inconsistent data. Our explainer sets out the components in more detail ([What is a commercial operating system?](https://lowob.com/research/what-is-a-commercial-operating-system/)), and Part 9 of The Build Order lists the decisions worth recording first ([The ten commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)).
+The order matters. A brain wired onto a commercial line with no shared definitions will reason fluently over inconsistent data. The explainer sets out the components in more detail ([What is a commercial operating system?](https://lowob.com/research/what-is-a-commercial-operating-system/)), and Part 9 of The Build Order lists the decisions worth recording first ([The ten commercial decisions worth recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)).
 
 This series takes the four parts in order. Parts 2 to 6 cover Strategy: positioning, segment selection, pricing architecture, market maps and the operating rhythm that holds the system together.
 
@@ -83,7 +89,7 @@ This series takes the four parts in order. Parts 2 to 6 cover Strategy: position
 
 A commercial system does not require a new department. In firms of 20 to 500 people it usually requires four things, most of which cost time rather than money.
 
-**One accountable owner.** Someone must own the seams, not just the parts: often the founder in a small firm, a revenue operations lead in a larger one. Specialists without a single named owner of the commercial problem become a roster ([The modular GTM team](https://lowob.com/research/the-modular-gtm-team/)).
+**One accountable owner.** Someone must own the seams as well as the parts: often the founder in a small firm, a revenue operations lead in a larger one. Specialists without a single named owner of the commercial problem become a roster ([The modular GTM team](https://lowob.com/research/the-modular-gtm-team/)).
 
 **One set of definitions.** Segment, qualified opportunity, stage entry criteria, partner-sourced, loss reasons. Agreed once, changed only by a recorded decision.
 
@@ -95,21 +101,12 @@ A 20-person firm can run all of this in a shared document and a weekly meeting; 
 
 Illustrative example: one definition of a qualified opportunity
 
-Decision
-:   Replace three competing definitions of a qualified opportunity (marketing's, sales' and the partner team's) with one, tied to the ideal customer profile and a named buying-group contact.
-
-Reason and owner
-:   Board reports and pipeline reviews showed pipeline figures that differed by more than a third depending on who prepared them. Agreed by the leadership team; owned by the commercial lead.
-
-What changed
-:   Marketing reports opportunities, not leads; partner deals are tagged at creation; the definition is reviewed quarterly and any change is recorded with its reason.
-
 Illustrative: a composite of a 70-person emerging technology firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Design the seams, not just the parts.** Most commercial losses happen where one function hands work to another.
-- **Divide by decision, not department.** Strategy, Growth, Distribution and Revenue each own recurring decisions that can be recorded and graded.
+- **Design the seams as well as the parts.** Most commercial losses happen where one function hands work to another.
+- **Divide by decision. Departments are the wrong unit.** Strategy, Growth, Distribution and Revenue each own recurring decisions that can be recorded and graded.
 - **Agree the words before wiring the tools.** A brain built on inconsistent definitions reasons well over bad inputs.
 - **Start small and on the record.** One owner, one set of definitions, one decision record and one rhythm is enough to begin.
 
@@ -127,7 +124,7 @@ Gateway card
 
 ### What is a commercial system in business?
 
-It is the connected set of choices, definitions, records and routines a firm uses to decide whom to serve, create demand, reach buyers and win and keep revenue. We divide it into Strategy, Growth, Distribution and Revenue.
+It is the connected set of choices, definitions, records and routines a firm uses to decide whom to serve, create demand, reach buyers and win and keep revenue. It divides into Strategy, Growth, Distribution and Revenue.
 
 ### What is the difference between a commercial system and revenue operations?
 
@@ -143,27 +140,34 @@ With definitions: agree what a qualified opportunity and a loss reason are, then
 
 ## Sources and notes
 
-- [Kotler, Rackham and Krishnaswamy, "Ending the War Between Sales and Marketing", Harvard Business Review](https://store.hbr.org/product/ending-the-war-between-sales-and-marketing/R0607E), July 2006. Interview-based; predates current buying behaviour.
-- [Gartner, 75% of the highest-growth companies will deploy a RevOps model](https://www.gartner.com/en/newsroom/press-releases/2021-05-17-gartner-predicts-75--of-the-highest-growth-companies-), May 2021. A prediction, not a measured outcome.
+- [Kotler, Rackham and Krishnaswamy, "Ending the War Between Sales and Marketing", Harvard Business Review](https://store.hbr.org/product/ending-the-war-between-sales-and-marketing/R0607E), July 2006. Interview-based; predates current buying behavior.
+- [Gartner, 75% of the highest-growth companies will deploy a RevOps model](https://www.gartner.com/en/newsroom/press-releases/2021-05-17-gartner-predicts-75--of-the-highest-growth-companies-), May 2021. A prediction, with no measured outcome yet.
 - [Forrester, Revenue Operations: Driving Better Customer Experiences and Growth](https://www.forrester.com/blogs/forrester-decisions-for-revenue-operations), June 2023. Analyst definition.
 - [McKinsey, Five fundamental truths: How B2B winners keep growing](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing), September 2024. Survey of nearly 4,000 decision makers; self-reported.
-- [Forrester, The State of Business Buying, 2024](https://www.forrester.com/blogs/state-of-business-buying-2024/), December 2024. Survey of more than 16,000 buyers; methodology summarised, not published in full.
+- [Forrester, The State of Business Buying, 2024](https://www.forrester.com/blogs/state-of-business-buying-2024/), December 2024. Survey of more than 16,000 buyers; methodology summarized, without full publication.
 - [Gartner, B2B buyers spend 17% of their time meeting suppliers](https://gcom.pdo.aws.gartner.com/smarterwithgartner/b2b-sales-reps-maximize-customer-interactions), August 2018. Survey of 750 buyers in complex purchases; older data.
 - [Gartner, 67% of B2B buyers prefer a rep-free experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 2026. Survey of 646 buyers, fielded August to September 2025.
 - [Forrester, Saying Goodbye to MQLs](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 2023. Analyst blog citing Forrester research.
 - [Validity, The State of CRM Data Management in 2025](https://validity.com/resource-center/the-state-of-crm-data-management-in-2025). Vendor-run survey of 602 CRM users and stakeholders.
 - The four-part model and the seam tables are **lowob**'s framework, drawn from patterns across engagements.
 
+## Changelog
+
+- Jul 2, 2026: First published.
+
 ## Related research
 
-- [Your Startup Needs a GTM Strategy, Not Just a List of Tactics](https://lowob.com/research/gtm-strategy-vs-tactics/)
-- [Why the Brain Starts at the Commercial Line](https://lowob.com/research/why-the-brain-starts-at-the-commercial-line/)
+- [From a List of Tactics to a GTM Strategy](https://lowob.com/research/gtm-strategy-vs-tactics/)
+- [Why the Brain Starts at the Commercial Line](https://lowob.com/research/company-brain/16-relationship-intelligence/)
 - [What Is a Commercial Operating System?](https://lowob.com/research/what-is-a-commercial-operating-system/)
 - [You Don't Have Three Problems](https://lowob.com/research/you-dont-have-three-problems/)
 - [The Modular GTM Team: Specialist Depth Without a Full-Service Agency](https://lowob.com/research/the-modular-gtm-team/)
+- [What a Marketing and Commercial Audit Should Cover: A 60-Point Checklist](https://lowob.com/research/marketing-audit-checklist/)
 
 ## Next move
 
 Ask three leaders to write down, separately, what a qualified opportunity is. If the answers differ, that definition is the first decision your commercial system needs to record.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

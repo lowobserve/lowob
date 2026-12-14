@@ -4,8 +4,8 @@ Source: https://lowob.com/research/bank-app-payment-acceptance-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: A bank should add payment acceptance for a segment that needs to get paid often. Measure activation, first receipt and repeat use on the same time window.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Start with | One segment that gets paid often |
 | Stages | Offer, activation, first receipt, repeat and support |
 | Example cohort | 30 activate, 12 receive, 4 repeat |
 | Repeat measure | Second receipt within a set period of the first |
 | Example context | Mastercard Accept for issuers; PNC with Coinbase |
 
-
-![Key facts: Start with: One segment that gets paid often; Stages: Offer, activation, first receipt, repeat and support; Example cohort: 30 activate, 12 receive, 4 repeat](https://lowob.com/assets/research/batch-3/bank-app-payment-acceptance-pilot.svg)
-
 ## How should a bank test payment acceptance in its app?
 
-A bank with a trusted app has a distribution opportunity. We'd ask which customer needs to receive money often enough to care. A feature can earn a lot of curiosity during launch week and still be a poor use of the home screen. Put the second transaction in the plan before measuring the first.
+A bank with a trusted app has a distribution opportunity. The first question is which customer needs to receive money often enough to care. A feature can earn a lot of curiosity during launch week and still be a poor use of the home screen. Put the second transaction in the plan before measuring the first.
 
 Start with one customer segment, such as independent service providers who already use a business account. Ask how they receive payment today, where they get stuck and whether the proposed feature fits that moment. Run onboarding, first receipt and reconciliation with a small approved cohort. Validate product availability and payment options with the participating bank and acquiring provider.
 
@@ -49,9 +46,9 @@ Illustratively, if 30 customers activate, 12 receive a payment and four use it a
 
 **Define repeat use before reading activation.** PNC's stablecoin acceptance with Coinbase is an institutional example of adding a payment route with an existing banking destination. It offers no benchmark for a consumer app, but it shows why the cash destination belongs in the product design. For your cohort, count second receipts within a stated period from each customer's first receipt. Give every customer the same time to qualify. In the earlier example, four second receipts out of twelve first users is one-third only if all twelve have completed that period.
 
-Then separate customers who had no occasion to get paid again from those who chose another route. Those are different product signals. We'd ask a small sample to walk through the alternative they used and why. That gives the bank a specific next decision about discoverability, payment terms or service.
+Then separate customers who had no occasion to get paid again from those who chose another route. Those are different product signals. Ask a small sample to walk through the alternative they used and why. That gives the bank a specific next decision about discoverability, payment terms or service.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick one segment that already banks with you and needs to get paid regularly.
 2. Ask how they get paid today and where it breaks.
@@ -61,16 +58,20 @@ Then separate customers who had no occasion to get paid again from those who cho
 
 ## Common questions
 
-**Why do banks want to offer payment acceptance?**
+### Why do banks want to offer payment acceptance?
+
 They already have the customer's trust and app attention, and acceptance can keep business payments in the bank's ecosystem.
 
-**What's the right success metric?**
-Repeat use by a defined segment, not activations or launch-week signups.
+### What's the right success metric?
 
-**How long should a pilot run?**
+Repeat use by a defined segment. Activations and launch-week signups don't count.
+
+### How long should a pilot run?
+
 Long enough for every customer in the cohort to have had the same chance to get paid a second time.
 
-**What if customers activate but don't use it?**
+### What if customers activate but don't use it?
+
 Ask why: some had no need yet, others chose a different route. Those need different fixes.
 
 ## Next move
@@ -79,8 +80,18 @@ Name the one customer segment that would use acceptance every week, and find ten
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [PNC service announcement](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

@@ -1,70 +1,68 @@
----
-title: The Top 100 Crypto Projects for 2027, With Short Reviews
-seoTitle: Top 100 Crypto Projects for 2027, Reviewed
-slug: top-100-crypto-projects-2027
-description: 100 crypto projects to watch in 2027, from Bitcoin ($1.31T) to stablecoins,
-  DeFi, perps and RWA, with 2026 hacks flagged. Not investment advice.
-pillar: Strategy
-type: top-100
-primary_query: top crypto projects 2027
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-03
-related:
-- /research/crypto-market-structure-2027/
-- /research/stablecoins-2027-genius-act/
-- /research/stablecoin-distribution/
-- /research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
-- /research/airdrops-points-community-incentives/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # The Top 100 Crypto Projects for 2027, With Short Reviews
 
-*Updated 30 November 2026 · Next review: March 2027 · By Chris Wells*
+Source: https://lowob.com/research/top-100-crypto-projects-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Strategy
 
-**IN SHORT:** These are the 100 crypto projects we'd watch in 2027, grouped by what they do, each with a market cap or key figure and the catch. Bitcoin (about $1.31T on 30 Nov 2026) is still worth more than every other coin in CoinGecko's top 100 combined. The story of 2026 was risk, though: Binance lost about $6.3B in the largest crypto theft on record. This isn't investment advice.
+> Summary: 100 crypto projects to watch in 2027, from Bitcoin ($1.31T) to stablecoins, DeFi, perps and RWA, with 2026 hacks flagged. Not investment advice.
+
+*Updated December 8, 2026 · Next review: March 2027*
+
+<section id="answer">
+
+**IN SHORT:** These are the 100 crypto projects **lowob** would watch in 2027, grouped by what they do, each with a market cap or key figure and the catch. Bitcoin (about $1.31T on Nov 30, 2026) is still worth more than every other coin in CoinGecko's top 100 combined. The story of 2026 was risk, though: Binance lost about $6.3B in the largest crypto theft on record. This isn't investment advice.
+
+</section>
 
 ## Key facts
+
 | Fact | As of | Source |
 |---|---|---|
-| Bitcoin market cap was about $1.31T (about $1.39T on 16 Nov) | 30 Nov 2026 | [CoinGecko](https://www.coingecko.com/) |
-| Top 10 by market cap: BTC, ETH, USDT, BNB, USDC, XRP, SOL, TRX, HYPE, ZEC | 16 Nov 2026 | **lowob** RESEARCH (CoinGecko) |
-| Total stablecoin supply was $288.87B; USDT $175.33B, USDC $69.24B | 16 Nov 2026 | [Stablecoin Insider](https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-16/) |
-| Binance was hacked for about $6.3B to $6.4B | 29 Oct 2026 | [StealthEx](https://stealthex.io/blog/2026-crypto-hacks-report/) |
-| Bitget was hacked for $387.5M | 24 Sep 2026 | [StealthEx](https://stealthex.io/blog/2026-crypto-hacks-report/) |
+| Bitcoin market cap was about $1.31T (about $1.39T on Nov 16) | Nov 30, 2026 | [CoinGecko](https://www.coingecko.com/) |
+| Top 10 by market cap: BTC, ETH, USDT, BNB, USDC, XRP, SOL, TRX, HYPE, ZEC | Nov 16, 2026 | **lowob** RESEARCH (CoinGecko) |
+| Total stablecoin supply was $288.87B; USDT $175.33B, USDC $69.24B | Nov 16, 2026 | [Stablecoin Insider](https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-16/) |
+| Binance was hacked for about $6.3B to $6.4B | Oct 29, 2026 | [StealthEx](https://stealthex.io/blog/2026-crypto-hacks-report/) |
+| Bitget was hacked for $387.5M | Sep 24, 2026 | [StealthEx](https://stealthex.io/blog/2026-crypto-hacks-report/) |
 | KelpDAO lost about $292M in a bridge exploit | Apr 2026 | [StealthEx](https://stealthex.io/blog/2026-crypto-hacks-report/) |
 | Kalshi was valued at $22B after a $1B raise | May 2026 | [The Block](https://www.theblock.co/post/400413/kalshi-hits-22-billion-valuation-after-1-billion-raise-led-by-coatue) |
-| GENIUS Act stablecoin rules take effect | 18 Jan 2027 | **lowob** RESEARCH |
+| GENIUS Act stablecoin rules take effect | Jan 18, 2027 | **lowob** RESEARCH |
 
-![Horizontal bar chart of the largest 2026 crypto thefts in $M: Binance 6,300, Bitget 387.5, KelpDAO 292, Drift 285, Tectonic 120.4 (111.2 later reversed), Coldcard wallets 116, Nesa 50, Mercado Bitcoin 40, Humanity 32, Step Finance 27.](/assets/research/top100/top-100-crypto-projects-2027-1.svg)
 *Chart: **lowob** RESEARCH. Source: StealthEx 2026 Crypto Hacks Report.*
 
-## How we chose
+![Horizontal bar chart of the largest 2026 crypto thefts in $M: Binance 6,300, Bitget 387.5, KelpDAO 292, Drift 285, Tectonic 120.4 (111.2 later reversed), Coldcard wallets 116, Nesa 50, Mercado Bitcoin 40, Humanity 32, Step Finance 27.](https://lowob.com/assets/research/top100/top-100-crypto-projects-2027-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+
+## How the list was chosen
+
 - **What gets a project in:** size (market cap or stablecoin supply), real usage (fees, volume, assets tokenized), or being a 2027 test case (new chains, prediction markets, tokenized funds).
 - **Groups, not a pure ranking:** the numbers run by category, then mostly by market cap inside each one.
-- **Figures:** market caps come from CoinGecko, checked on 30 Nov 2026, and stablecoin supply from Stablecoin Insider (16 Nov 2026). Sources count supply differently, so you'll see gaps between them.
+- **Figures:** market caps come from CoinGecko, checked on Nov 30, 2026, and stablecoin supply from Stablecoin Insider (Nov 16, 2026). Sources count supply differently, so you'll see gaps between them.
 - **2026 exploits are called out** in the entry whenever a project, its chain or its exchange was hacked or exploited in 2026.
-- **Left out:** most pure memecoins (Dogecoin stays because of its liquidity), tokens we couldn't tie to an active product, and companies we advise.
-- **Date checked:** 29 to 30 November 2026.
+- **Left out:** most pure memecoins (Dogecoin stays because of its liquidity), tokens **lowob** couldn't tie to an active product, and companies it advises.
+- **Date checked:** November 29 to 30, 2026.
 - **Not an endorsement, not investment advice:** being listed isn't a recommendation to buy, and no project paid to be here. That goes for every entry below. Crypto assets can lose most of their value quickly.
 
-![Horizontal bar chart of stablecoin supply in $B: USDT 175.33, USDC 69.24, USDS 5.34, USDe 4.87, DAI 4.63, USD1 3.08, RLUSD 2.79, USDG 2.65, PYUSD 2.60, U 1.63.](/assets/research/top100/top-100-crypto-projects-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: Stablecoin Insider, 16 Nov 2026.*
+*Chart: **lowob** RESEARCH. Source: Stablecoin Insider, Nov 16, 2026.*
+
+![Horizontal bar chart of stablecoin supply in $B: USDT 175.33, USDC 69.24, USDS 5.34, USDe 4.87, DAI 4.63, USD1 3.08, RLUSD 2.79, USDG 2.65, PYUSD 2.60, U 1.63.](https://lowob.com/assets/research/top100/top-100-crypto-projects-2027-2.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 
 If you already know this: read the status column and the 2026 exploit notes first. Most 2026 losses came from stolen keys and single-verifier bridge routes, not new smart-contract bugs, so in 2027 the due-diligence question is operational security.
 
 ## Layer 1 chains
 
-A layer 1 is a base blockchain that settles its own transactions. Market caps are from CoinGecko, checked 30 Nov 2026.
+A layer 1 is a base blockchain that settles its own transactions. Market caps are from CoinGecko, checked Nov 30, 2026.
 
 ### 1. Bitcoin (BTC)
 
 **Layer 1 · $1.31T market cap (CoinGecko) ([source](https://www.coingecko.com/))**
 
-The original crypto asset and still the largest by far: ~$1.39T on 16 Nov 2026, ~$1.31T when we checked on 30 Nov. Institutions hold it first, through ETFs and treasuries. A 5% swing in two weeks is normal here.
+The original crypto asset and still the largest by far: ~$1.39T on Nov 16, 2026, ~$1.31T when **lowob** checked on Nov 30. Institutions hold it first, through ETFs and treasuries. A 5% swing in two weeks is normal here.
 
 ### 2. Ethereum (ETH)
 
@@ -82,7 +80,7 @@ The XRP Ledger and its token, used for payments and now home to Ripple's RLUSD s
 
 **Layer 1 · $78.4B market cap (CoinGecko) ([source](https://www.coingecko.com/))**
 
-The chain and token tied to Binance, which powers a large share of retail trading in Asia. On 29 Oct 2026 Binance suffered the largest crypto theft on record (about $6.3B to $6.4B); Binance says it covers losses.
+The chain and token tied to Binance, which powers a large share of retail trading in Asia. On Oct 29, 2026 Binance suffered the largest crypto theft on record (about $6.3B to $6.4B); Binance says it covers losses.
 
 ### 5. Solana (SOL)
 
@@ -100,7 +98,7 @@ Carries a large share of USDT transfers, especially in emerging markets, and sta
 
 **Layer 1 (memecoin) · $9.40B market cap (CoinGecko) ([source](https://www.coingecko.com/))**
 
-The oldest memecoin, with deep liquidity on most exchanges. We keep it as a gauge of retail sentiment. There are no cash flows or product roadmap of note.
+The oldest memecoin, with deep liquidity on most exchanges. **lowob** keeps it as a gauge of retail sentiment. There are no cash flows or product roadmap of note.
 
 ### 8. Cardano (ADA)
 
@@ -230,7 +228,7 @@ Adds smart contracts on top of Bitcoin. If Bitcoin DeFi grows, this matters; for
 
 **Layer 2 · No token; Base is "exploring" a network token ([source](https://www.theblock.co/amp/post/370668/coinbase-incubated-base-network-beginning-to-explore-native-token-creator-jesse-pollak-says))**
 
-Coinbase's Ethereum layer 2, a main home for consumer apps, and where Coinbase launched tokenized stocks for non-US users, per Crypto Briefing. A token decision would be a major 2027 event. No token exists as of our check.
+Coinbase's Ethereum layer 2, a main home for consumer apps, and where Coinbase launched tokenized stocks for non-US users, per Crypto Briefing. A token decision would be a major 2027 event. No token exists as of the **lowob** check.
 
 ### 29. MegaETH (MEGA)
 
@@ -240,13 +238,13 @@ A "real-time" Ethereum layer 2 that claims 10 ms blocks, and a test of whether u
 
 ## Stablecoins
 
-Supply figures from Stablecoin Insider's 16 Nov 2026 snapshot: $288.87B total.
+Supply figures from Stablecoin Insider's Nov 16, 2026 snapshot: $288.87B total.
 
 ### 30. Tether (USDT)
 
 **Stablecoin · $175.33B supply ([source](https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-16/))**
 
-The largest stablecoin, about 61% of the $288.87B total, dominant in offshore trading and emerging-market payments. GENIUS Act rules from 18 Jan 2027 put pressure on non-US issuers serving Americans.
+The largest stablecoin, about 61% of the $288.87B total, dominant in offshore trading and emerging-market payments. GENIUS Act rules from Jan 18, 2027 put pressure on non-US issuers serving Americans.
 
 ### 31. USD Coin (USDC)
 
@@ -258,7 +256,7 @@ Circle's regulated dollar stablecoin and the default for US-regulated payments u
 
 **Stablecoin · $5.34B supply ([source](https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-16/))**
 
-The successor to DAI from the Sky (formerly Maker) protocol. CoinGecko shows a higher figure ($8.55B) than our source, a reminder that supply counts differ by method.
+The successor to DAI from the Sky (formerly Maker) protocol. CoinGecko shows a higher figure ($8.55B) than the **lowob** source, a reminder that supply counts differ by method.
 
 ### 33. Ethena USDe
 
@@ -300,7 +298,7 @@ PayPal's stablecoin, with PayPal and Venmo distribution behind it. Usage outside
 
 **Stablecoin · $1.63B supply ([source](https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-16/))**
 
-A newer dollar stablecoin that reached the top 10 by supply in 2026. Beyond supply, we have little verified detail.
+A newer dollar stablecoin that reached the top 10 by supply in 2026. Beyond supply, **lowob** has little verified detail.
 
 ### 40. Falcon USD (USDF)
 
@@ -324,7 +322,7 @@ Circle's euro stablecoin under MiCA and the main regulated euro option. Euro sta
 
 **Stablecoin · Launched for the US market, Jan 2026 ([source](https://fortune.com/2026/01/27/crypto-giant-tether-pushes-into-the-u-s-with-usat-stablecoin-to-challenge-circle/))**
 
-Tether's US-regulated stablecoin, built to comply with US rules and aimed squarely at USDC. We didn't verify its current supply.
+Tether's US-regulated stablecoin, built to comply with US rules and aimed squarely at USDC. **lowob** didn't verify its current supply.
 
 ## DeFi: lending, exchanges and restaking
 
@@ -408,7 +406,7 @@ Perps (perpetual futures) are borrowed-money bets with no expiry date.
 
 **Perpetuals exchange · $16.2B market cap (CoinGecko) ([source](https://www.coingecko.com/))**
 
-An on-chain perpetuals exchange that led 2026 non-stablecoin crypto revenue ($429M to 15 Sep, per CCN) and took about 63% of perp DEX share in Q2. HIP-3 stock perps trade 24/7. Trading and validator power are concentrated.
+An on-chain perpetuals exchange that led 2026 non-stablecoin crypto revenue ($429M to Sep 15, per CCN) and took about 63% of perp DEX share in Q2. HIP-3 stock perps trade 24/7. Trading and validator power are concentrated.
 
 ### 57. Aster (ASTER)
 
@@ -420,7 +418,7 @@ A perp DEX linked to the BNB network that challenged Hyperliquid on volume. The 
 
 **Perpetuals exchange · $708M market cap (CoinGecko) ([source](https://www.coingecko.com/))**
 
-A zero-fee perp DEX that lost $10.4M through a compromised API key on 16 Nov 2026, per StealthEx. Trust after a fresh incident is the question.
+A zero-fee perp DEX that lost $10.4M through a compromised API key on Nov 16, 2026, per StealthEx. Trust after a fresh incident is the question.
 
 ### 59. Injective (INJ)
 
@@ -430,7 +428,7 @@ A chain built for trading apps, up against Hyperliquid.
 
 ### 60. Drift Protocol
 
-**Perpetuals exchange · ~$285M to $295M exploit (1 Apr 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
+**Perpetuals exchange · ~$285M to $295M exploit (Apr 1, 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
 
 A Solana perps exchange drained in about 12 minutes through pre-signed admin transactions, 2026's largest DeFi exploit after KelpDAO. Check recovery status before you use it.
 
@@ -538,13 +536,13 @@ A storage network where demand from paying customers is still small.
 
 ### 77. Liquid Network
 
-**Bitcoin sidechain · ~4,000 BTC exploit (6 Sep 2026); 3,400 BTC returned ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
+**Bitcoin sidechain · ~4,000 BTC exploit (Sep 6, 2026); 3,400 BTC returned ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
 
 A Bitcoin sidechain exchanges use for fast transfers. It was exploited in 2026, and most funds came back the next day. Federated custody is the weak point.
 
 ### 78. Across Protocol
 
-**Bridge · Frontend DNS hijack (10 Nov 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
+**Bridge · Frontend DNS hijack (Nov 10, 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
 
 A cross-chain bridge whose website frontend was hijacked through DNS in November 2026. Check the URL and the contract before you sign anything.
 
@@ -552,7 +550,7 @@ A cross-chain bridge whose website frontend was hijacked through DNS in November
 
 ### 79. Binance
 
-**Exchange · ~$6.3B to $6.4B stolen (29 Oct 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
+**Exchange · ~$6.3B to $6.4B stolen (Oct 29, 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
 
 The largest crypto exchange, now out of the EU market. It suffered the largest crypto theft on record, attributed to North Korea-linked TraderTraitor; about $3B was frozen and Binance says it covers losses. Trust and regulatory fallout carry into 2027.
 
@@ -560,7 +558,7 @@ The largest crypto exchange, now out of the EU market. It suffered the largest c
 
 **Exchange and Base · Launched tokenized stocks on Base for non-US users ([source](https://cryptobriefing.com/coinbase-launches-tokenized-stocks-on-base-for-non-us-users/))**
 
-The largest US-listed crypto exchange and the company behind Base, helped by GENIUS Act clarity. We didn't verify current earnings.
+The largest US-listed crypto exchange and the company behind Base, helped by GENIUS Act clarity. **lowob** didn't verify current earnings.
 
 ### 81. Circle
 
@@ -578,7 +576,7 @@ The issuer of USDT and USAT and one of the most profitable firms in crypto, now 
 
 **Exchange · $1.13B market cap (CoinGecko) ([source](https://www.coingecko.com/))**
 
-A large offshore exchange, hacked on 24 Sep 2026 for $387.5M through a hot-wallet key compromise. Trust is the open question.
+A large offshore exchange, hacked on Sep 24, 2026 for $387.5M through a hot-wallet key compromise. Trust is the open question.
 
 ### 84. OKX (OKB)
 
@@ -630,7 +628,7 @@ A crypto lending and card platform. Centralized lending carries custody risk.
 
 ### 92. Coldcard
 
-**Hardware wallet · ~$116M lost from 5,200+ addresses (weak key generation, from 30 Jul 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
+**Hardware wallet · ~$116M lost from 5,200+ addresses (weak key generation, from Jul 30, 2026) ([source](https://stealthex.io/blog/2026-crypto-hacks-report/))**
 
 A Bitcoin hardware wallet popular with long-term holders. Weak key generation led to losses, per StealthEx. Check firmware advisories and move funds if you're affected.
 
@@ -686,46 +684,44 @@ A privacy-focused AI chat app with a token. Token value and usage may not move t
 
 A decentralized GPU network for rendering and AI jobs, though enterprises still prefer contracted clouds.
 
-## What we'd do
+## What **lowob** would do
+
 1. **Check your exposure to 2026 incidents.** Filter the dataset's status column for "exploited", "hacked" or "incident". If any of your treasury, collateral or partners show up, make sure there's a recovery plan.
-2. **Plan for the GENIUS Act.** The rules take effect 18 Jan 2027. If you hold or pay in stablecoins and have US customers, list the issuers you use and whether each will be compliant.
+2. **Plan for the GENIUS Act.** The rules take effect Jan 18, 2027. If you hold or pay in stablecoins and have US customers, list the issuers you use and whether each will be compliant.
 3. **Ask every bridge and restaking partner how many verifiers they use.** KelpDAO lost its money on a route with one.
-4. **Don't confuse big with used.** Market cap isn't usage. Before you build on a project, look at its fees or volume, not its price.
+4. **Don't confuse big with used.** Market cap isn't usage. Before you build on a project, look at its fees or volume. Price tells you little.
 5. **Download the dataset** and keep it with your vendor list.
+
+To meet these teams in person, see the [crypto conferences 2027](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/) worth the trip, in date order.
 
 ## Common questions
 
-**What are the biggest crypto projects going into 2027?**
-By market cap on 16 Nov 2026: Bitcoin, Ethereum, Tether, BNB, USDC, XRP, Solana, TRON, Hyperliquid and Zcash. Bitcoin alone was about $1.31T on 30 Nov 2026, per CoinGecko.
+**What are the biggest crypto projects going into 2027?** By market cap on Nov 16, 2026: Bitcoin, Ethereum, Tether, BNB, USDC, XRP, Solana, TRON, Hyperliquid and Zcash. Bitcoin alone was about $1.31T on Nov 30, 2026, per CoinGecko.
 
-**What was the biggest crypto hack of 2026?**
-Binance, on 29 Oct 2026. About $6.3B to $6.4B was stolen, the largest crypto theft on record, and it was attributed to North Korea-linked TraderTraitor. About $3B was frozen, and Binance says it covers user losses.
+**What was the biggest crypto hack of 2026?** Binance, on Oct 29, 2026. About $6.3B to $6.4B was stolen, the largest crypto theft on record, and it was attributed to North Korea-linked TraderTraitor. About $3B was frozen, and Binance says it covers user losses.
 
-**Which DeFi protocols were exploited in 2026?**
-The big ones were KelpDAO (about $292M, April), Drift (about $285M to $295M, April), Tectonic on Cronos ($120.4M, mostly reversed by a rollback) and Step Finance (about $27M to $40M, January). Aave took an indirect hit through rsETH collateral, and Lighter lost $10.4M in November.
+**Which DeFi protocols were exploited in 2026?** The big ones were KelpDAO (about $292M, April), Drift (about $285M to $295M, April), Tectonic on Cronos ($120.4M, mostly reversed by a rollback) and Step Finance (about $27M to $40M, January). Aave took an indirect hit through rsETH collateral, and Lighter lost $10.4M in November.
 
-**How big is the stablecoin market?**
-$288.87B on 16 Nov 2026, per Stablecoin Insider. Tether (USDT) had $175.33B and USDC $69.24B, about 85% between them.
+**How big is the stablecoin market?** $288.87B on Nov 16, 2026, per Stablecoin Insider. Tether (USDT) had $175.33B and USDC $69.24B, about 85% between them.
 
-**Is Hyperliquid still the leading perp DEX?**
-Yes. It led 2026 on revenue among non-stablecoin projects ($429M to 15 Sep, per CCN) and held about 63% of perp DEX share in Q2. Aster and Lighter compete, but Aster's token fell about 75% as Hyperliquid pulled ahead.
+**Is Hyperliquid still the leading perp DEX?** Yes. It led 2026 on revenue among non-stablecoin projects ($429M to Sep 15, per CCN) and held about 63% of perp DEX share in Q2. Aster and Lighter compete, but Aster's token fell about 75% as Hyperliquid pulled ahead.
 
-**Are prediction markets crypto?**
-Partly. Polymarket runs on crypto rails and was valued around $9B after a $2B investment from ICE. Kalshi is a US-regulated exchange, not a token, valued at $22B in May 2026. They're both here because they compete for the same users.
+**Are prediction markets crypto?** Partly. Polymarket runs on crypto rails and was valued around $9B after a $2B investment from ICE. Kalshi is a US-regulated exchange with no token, valued at $22B in May 2026. They're both here because they compete for the same users.
 
-**Is this list investment advice?**
-No. It's research for operators, builders and partners. Prices move fast, and many tokens fall more than 80% in downturns, so do your own research.
+**Is this list investment advice?** No. It's research for operators, builders and partners. Prices move fast, and many tokens fall more than 80% in downturns, so do your own research.
 
 ## Next move
+
 Open the dataset and filter status for 2026 incidents. If a protocol, chain or exchange you rely on is flagged, ask its team this week for its post-incident report and what changed.
 
-## Changelog
-- **30 Nov 2026:** First published. 100 projects in 10 categories, 2 charts, dataset at /data/top100/top-100-crypto-projects-2027.csv.
-- **Next review, Mar 2027:** re-check market caps, GENIUS Act effects after 18 Jan 2027, Binance recovery, any Base token decision, new 2027 exploits, and Kalshi and Polymarket rounds.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
-- [CoinGecko: market caps (checked 30 Nov 2026)](https://www.coingecko.com/)
-- [Stablecoin Insider: supply snapshot, 16 Nov 2026](https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-16/)
+
+- [CoinGecko: market caps (checked Nov 30, 2026)](https://www.coingecko.com/)
+- [Stablecoin Insider: supply snapshot, Nov 16, 2026](https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-16/)
 - [StealthEx: 2026 Crypto Hacks Report](https://stealthex.io/blog/2026-crypto-hacks-report/)
 - [KuCoin News: DeFi users withdraw $10B after KelpDAO exploit](https://www.kucoin.com/news/flash/defi-users-withdraw-10-billion-after-292m-kelpdao-exploit)
 - [The Block: Kalshi hits $22B valuation](https://www.theblock.co/post/400413/kalshi-hits-22-billion-valuation-after-1-billion-raise-led-by-coatue)
@@ -742,4 +738,11 @@ Open the dataset and filter status for 2026 incidents. If a protocol, chain or e
 - [Cointelegraph: Ethena USDe contracts](https://cointelegraph.com/news/ethena-usde-contracts-as-fiat-stablecoins-add-billions)
 - [Yahoo Finance: Aster slumps 75%](https://finance.yahoo.com/news/aster-slumps-75-lows-hyperliquid-144407840.html)
 - [KuCoin News: Bittensor subsidies outpace revenue](https://www.kucoin.com/news/flash/bittensor-faces-valuation-risk-as-52m-subsidies-outpace-organic-revenue)
-- **lowob** RESEARCH verified facts: 16 Nov 2026 top 10, Hyperliquid revenue (CCN) and share (CoinGecko/CoinGape), Binance hack details, Polymarket valuation, GENIUS Act date
+- **lowob** RESEARCH verified facts: Nov 16, 2026 top 10, Hyperliquid revenue (CCN) and share (CoinGecko/CoinGape), Binance hack details, Polymarket valuation, GENIUS Act date
+
+[Download the full dataset (CSV)](https://lowob.com/data/top100/top-100-crypto-projects-2027.csv)
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Mar 2027:** re-check market caps, GENIUS Act effects after Jan 18, 2027, Binance recovery, any Base token decision, new 2027 exploits, and Kalshi and Polymarket rounds.

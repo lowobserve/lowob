@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** Nvidia reportedly told server makers to hold shipments to Malaysia, Singapore, Thailand and Indonesia while it checks partners' US export compliance.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: If you rent GPUs in the region, ask your provider how it screens customers and whether Q1 expansion plans; Don't count on new regional capacity for Q1 launches; line up a second provider.; Build inference budgets with a supply buffer.](https://lowob.com/assets/news/visuals/nvidia-southeast-asia-shipment-pause-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ According to the Wall Street Journal, as reported by TechCrunch, Nvidia told ser
 
 Southeast Asia has been a fast-growing source of GPU capacity. A pause, even a short one, can delay new capacity and push up prices for teams renting compute there.
 
-## What we'd do
+## What **lowob** would do
 
 1. If you rent GPUs in the region, ask your provider how it screens customers and whether Q1 expansion plans changed.
 2. Don't count on new regional capacity for Q1 launches; line up a second provider.
@@ -26,11 +28,11 @@ Southeast Asia has been a fast-growing source of GPU capacity. A pause, even a s
 
 ## Go deeper
 
-* [How AI Companies Should Budget for Inference in 2027](https://lowob.com/research/ai-inference-budget-2027/)
+- [How AI Companies Should Budget for Inference in 2027](https://lowob.com/research/ai-inference-budget-2027/)
 
 ## Sources
 
-* [TechCrunch, Nov 26, citing the WSJ](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
+- [TechCrunch, Nov 26, citing the WSJ](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
 
 *Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -40,5 +42,5 @@ Southeast Asia has been a fast-growing source of GPU capacity. A pause, even a s
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [Sources](#sources)

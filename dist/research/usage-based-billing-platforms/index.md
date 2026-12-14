@@ -7,7 +7,7 @@ Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A usage-based billing platform turns usage events such as tokens or API calls into priced invoices and, for AI products, keeps a running balance of prepaid credits. All three specialist platforms were acquired in 2026 and are still sold under their own names: Metronome by Stripe (January 14), Orb by Adyen (July 1) and m3ter by Salesforce (July 1). On an illustrative workload of $200,000 billed a month and 50 million events, list prices run from $16,788 to $43,200 a year for the plans that publish every rate (Stripe Billing's $16,800 assumes no event fee because its pricing page states none); Orb does not publish its event charge and m3ter publishes no prices. Documentation read on December 13, 2026 shows real-time credit burn-down at Metronome, Orb and Lago, while basic Stripe Billing applies credits only when an invoice finalizes.
+> Summary: Stripe Billing, Metronome, Orb, m3ter, Lago and Chargebee compared on prepaid credits, real-time metering, price changes, list cost and who owns each one now.
 
 <section id="answer">
 
@@ -16,6 +16,8 @@ Function: Revenue
 </section>
 
 **IN SHORT:** Shortlist on three questions before price. Does the credit balance drop as usage arrives, or only when the invoice closes? Can you see usage in real time? Can you change a price mid-cycle without a rebuild? Documentation read on December 13, 2026 answers those for Stripe Billing, Metronome, Orb and Lago. Too little of m3ter's and Chargebee's documentation was read to answer for them, so this page marks them "not checked" and gives no platform a score. Nothing here was tested hands-on.
+
+For list prices across 26 AI products, see the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/), updated quarterly with a free CSV.
 
 ## Key facts
 
@@ -59,7 +61,7 @@ Step 4 is where an AI product gets into trouble. Stripe's documentation says tha
 
 More sellers are heading into that problem. In a poll of 230 B2B software and AI companies fielded in April and May 2026, Kyle Poyar's [Growth Unhinged](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026) found 29% use AI credits and 33% more plan to within 6 to 12 months. Hybrid pricing reached 37%, up from 25% twelve months earlier, and three in four software companies changed either pricing or packaging in the last year (the year to May 2026). One disclosure belongs next to those numbers: the newsletter is sponsored by Metronome, a vendor on this page, now owned by Stripe.
 
-This page covers the system that sends the bill. Choosing the pricing model comes first, and that work is in [AI Pricing: How AI Products Are Priced and How to Price One](/research/how-to-price-an-ai-product/), [usage-based pricing for AI](/research/what-is-usage-based-pricing-for-ai/), [hybrid pricing](/research/what-is-hybrid-pricing-for-ai/) and [Seat-Based Pricing: How It Works and Where AI Breaks It](/research/what-is-seat-based-pricing-for-ai/).
+This page covers the system that sends the bill. Choosing the pricing model comes first, and that work is in [AI Pricing: How AI Products Are Priced and How to Price One](https://lowob.com/research/how-to-price-an-ai-product/), [usage-based pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/), [hybrid pricing](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) and [Seat-Based Pricing: How It Works and Where AI Breaks It](https://lowob.com/research/what-is-seat-based-pricing-for-ai/).
 
 ## Which platforms are worth shortlisting in 2027?
 
@@ -114,7 +116,7 @@ Commits matter once you sign enterprise deals. A commit is an amount the custome
 | Lago | Partial. Minimum commitments can be set per customer subscription. Ramps not seen | Low-balance alerts. Recurring top-up rules per wallet with minimum and maximum limits | Not confirmed from the pages read |
 | Chargebee | "Contract terms" listed on Enterprise | Usage limits and alerts listed on the pricing page. Top-ups not checked | RevRec is a separate product priced by demo or quote |
 
-One more thing to read before you configure anything is burn order, meaning which credit gets spent first when a customer holds several. Every platform has a default. Stripe applies grants by priority, then earlier expiry, then promotional before paid ([Stripe Docs](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)). Metronome burns rollover commits first, then prepaid commits and credits, then post-paid commits, and the commit type outranks the priority field. Orb starts with license allocations, then blocks scoped to specific items, then the blocks soonest to expire. m3ter draws down the balance with the earlier end date first, and its documentation says balances with identical end dates draw down in an unpredictable order. Lago runs wallet priority from 1 to 50. For how buyers experience these rules, see [AI credits explained](/research/ai-credits-explained/).
+One more thing to read before you configure anything is burn order, meaning which credit gets spent first when a customer holds several. Every platform has a default. Stripe applies grants by priority, then earlier expiry, then promotional before paid ([Stripe Docs](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)). Metronome burns rollover commits first, then prepaid commits and credits, then post-paid commits, and the commit type outranks the priority field. Orb starts with license allocations, then blocks scoped to specific items, then the blocks soonest to expire. m3ter draws down the balance with the earlier end date first, and its documentation says balances with identical end dates draw down in an unpredictable order. Lago runs wallet priority from 1 to 50. For how buyers experience these rules, see [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 ## What does each platform cost at the same volume?
 
@@ -122,8 +124,9 @@ At list price, between $16,788 and $43,200 a year for the plans that publish eve
 
 The scenario is illustrative: an AI company billing $200,000 a month ($2.4 million a year) across 50 million usage events a month. Annual cost is the monthly figure times 12, before payment processing, tax, add-ons, implementation and any negotiated discount.
 
-![Where every rate is published, annual list cost runs from $16,788 (Chargebee) to $43,200 (Metronome Starter); Stripe Billing's $16,800 assumes no event fee because its page states none. Orb and Lago Scale are partial bars and are left unranked.](/assets/research/batch-b/usage-based-billing-platforms-1.svg)
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages read Dec 13, 2026; **lowob** worked example*
+![Where every rate is published, annual list cost runs from $16,788 (Chargebee) to $43,200 (Metronome Starter); Stripe Billing's $16,800 assumes no event fee because its page states none. Orb and Lago Scale are partial bars and are left unranked.](https://lowob.com/assets/research/batch-b/usage-based-billing-platforms-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: vendor pricing pages read Dec 13, 2026; **lowob** worked example* [Link to this chart](#figure-1)
 
 | Plan | Monthly arithmetic | Annual list cost |
 |---|---|---|
@@ -142,7 +145,7 @@ Orb's $14,400 is the lowest number in the table, and it would be wrong to call O
 
 Events move the total more than the percentage does. Of Metronome Starter's $3,600 a month, $2,000 is event fees, which is $24,000 of the $43,200 a year. Of Lago Launch's $2,400 a month, $1,000 is event fees, which is $12,000 of the $28,800 a year. On Metronome the event fee equals the volume fee at 40 million events a month for this billing level (40,000,000 ÷ 1,000 × $0.04 = $1,600), and above that the events cost more than the percentage.
 
-That makes pre-aggregation the largest cost lever in the published prices. Send one event per request instead of one per token and the count drops. If this workload were aggregated to 5 million events a month, Metronome Starter would cost $1,600 + $200 = $1,800 a month, or $21,600 a year. The design choices behind that are in [usage-based billing meter design](/research/usage-based-billing-meter-design/).
+That makes pre-aggregation the largest cost lever in the published prices. Send one event per request instead of one per token and the count drops. If this workload were aggregated to 5 million events a month, Metronome Starter would cost $1,600 + $200 = $1,800 a month, or $21,600 a year. The design choices behind that are in [usage-based billing meter design](https://lowob.com/research/usage-based-billing-meter-design/).
 
 Enterprise needs change the picture again. On Orb, commitments, NetSuite and Salesforce sync and revenue reports are Enterprise only. On Metronome, NetSuite, Salesforce and cloud marketplace integrations sit on Custom. Both are by quote, so the public plan prices above describe a self-serve company. Chargebee's two formulas cross at $66,000 of monthly invoicing (99 ÷ 0.0015), which matches the breakeven its page states.
 
@@ -174,7 +177,7 @@ Vendors report two to three weeks for a new build at a single customer and 8 wee
 | Lago | 8 to 12 weeks | Migration from another billing system, under 500 customers | [Lago migration guide](https://getlago.com/blog/billing-system-migration), vendor guidance with no method or sample |
 | Lago | 3 to 6 months | Mid-market migration | Same |
 | Lago | 6 to 12 months | Complex enterprise migration | Same |
-| Stripe Billing, Chargebee, Zuora, Maxio | No figure found | | |
+| Stripe Billing, Chargebee, Zuora, Maxio | No figure found | |  |
 
 The two shortest rows are best cases chosen by the vendor. Lago's guide is the most useful for planning because it describes the slow part: a parallel run of 4 to 8 weeks with both systems billing side by side. It names proration, tax timing, time zones and rounding as the usual causes of mismatched invoices.
 
@@ -183,7 +186,7 @@ The two shortest rows are best cases chosen by the vendor. Lago's guide is the m
 Most failures trace to a default nobody chose. Each item below is a documented platform behavior, read on December 13, 2026. None is an incident report.
 
 - **Credits that settle at invoice time.** Basic Stripe Billing applies credit grants at finalization, so a customer can pass zero mid-cycle.
-- **Zero that doesn't stop usage.** Orb bills overage at month end unless your application enforces a block, and Orb notes its automatic top-ups have no maximum. A spend cap is your code's job. The buyer's side of this is in [AI credit overages explained](/research/what-are-ai-credit-overages/).
+- **Zero that doesn't stop usage.** Orb bills overage at month end unless your application enforces a block, and Orb notes its automatic top-ups have no maximum. A spend cap is your code's job. The buyer's side of this is in [AI credit overages explained](https://lowob.com/research/what-are-ai-credit-overages/).
 - **A real-time balance behind a paywall.** Lago marks its ongoing balance as a premium feature.
 - **Per-event pricing.** At $0.04 per 1,000 events on Metronome Starter and $20 per million on Lago Launch, metering every token multiplies the bill.
 - **Rate and cardinality limits.** Stripe's meter events API takes 1,000 calls a second per account and one concurrent call per customer per meter. Its API v2 streams take up to 10,000 requests a second with up to 100 events each. Dimension limits are 10,000 unique combinations per meter per hour and 100 per customer ([Stripe Docs](https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api)).
@@ -202,7 +205,7 @@ Subscription platforms have moved toward usage too. Chargebee Flow includes 100 
 
 Revenue recognition deserves its own line in the decision because it's often a separate purchase. Stripe Revenue Recognition is priced apart from Billing, starting at $25 a month for up to $10,000 of monthly volume and then 0.25% ([Stripe](https://stripe.com/revenue-recognition/pricing)). Metronome holds the revenue data and leaves journal entries to your ERP. Orb puts revenue reports on Enterprise. Chargebee sells RevRec by quote. Those are product features. No source read for this page covers how prepaid credits and commitments should be treated in your accounts, so this page says nothing on it; ask your accountant.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write the billable event in one sentence, and count how many events a month it produces at one per request.
 2. Decide whether a customer's balance must stop at zero. If yes, cross off any platform that settles credits at invoice time.
@@ -215,53 +218,56 @@ Revenue recognition deserves its own line in the decision because it's often a s
 ## Common questions
 
 ### What is a usage-based billing platform?
+
 Software that takes raw usage events, such as API calls or tokens, totals them per customer, prices them and produces invoices. Platforms built for AI products also track prepaid credit balances and enterprise commitments.
 
 ### Who owns Metronome, Orb and m3ter?
+
 Stripe owns Metronome (completed January 14, 2026). Adyen owns Orb (closed July 1, 2026). Salesforce owns m3ter (completed July 1, 2026). All three are still sold under their own names as of December 13, 2026.
 
 ### Is Orb still independent?
+
 No. Adyen closed its acquisition on July 1, 2026. Orb says it continues as a stand-alone product and supports other payment processors, and its pricing page lists both Adyen and Stripe integrations. Adyen says it will integrate Orb's billing into its own offering.
 
 ### Metronome vs Orb vs m3ter: what's the difference?
+
 Metronome and Orb both document real-time credit burn-down and publish a self-serve price. Orb keeps commitments and revenue reports on Enterprise. m3ter publishes no prices and says its pricing is designed for mid-size and large B2B SaaS. Too little m3ter documentation was read to compare its credit features.
 
 ### Stripe Billing with Metronome vs m3ter vs Orb: which fits a growing AI company?
+
 If payments already run on Stripe and you need prepaid credits, Metronome is Stripe's recommended starting point for new integrations. Orb fits a self-serve start at $6.00 per credit once you know its event rate. m3ter is quote-only. All prices here are US list prices in USD; local tax and currency terms were not checked.
 
 ### Can Stripe Billing handle prepaid AI credits?
+
 Partly. Basic usage-based billing supports credit grants, but Stripe's documentation says credits are reconciled only at invoice time, so a customer can exceed the balance during the cycle. Stripe points to Metronome for real-time burndown.
 
 ### How much does a usage-based billing platform cost?
+
 Most charge a percentage of billed volume, and some add a fee per event. List prices on December 13, 2026: Stripe Billing 0.7%, Metronome Starter 0.8% plus $0.04 per 1,000 events, Lago Launch 0.7% plus $20 per million events after one-time free allowances, and Chargebee 0.80% or $99 plus 0.65%.
 
 ### Does m3ter publish its pricing?
+
 No. Its pricing page names a monthly core platform fee, add-ons, a support package and implementation services, with no amounts, and asks you to talk to sales.
 
 ### Is there an open-source usage-based billing tool?
+
 Yes. Lago publishes a self-hosted edition under the AGPLv3 license with no license fee, alongside paid cloud plans.
 
 ### How long does it take to implement a billing platform?
+
 Vendor-reported figures run from two weeks (a Metronome customer story) and three weeks (Orb's Vercel case study) for new builds to 8 to 12 weeks, or as long as 6 to 12 months, for migrations in Lago's guide. None is independently measured.
 
 ## Next move
 
 Before you book a demo, write the credit rules your customer will see: what a credit buys, when it expires and what happens at zero. Then run step 5 above in two vendors' sandboxes.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r06) for a one-hour look at your pricing model and billing setup, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r06) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r06)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r06).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r06)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r06) for a one-hour look at your pricing model and billing setup, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r06) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [AI Pricing: How AI Products Are Priced and How to Price One](/research/how-to-price-an-ai-product/)
-- [Seat-based pricing: how it works and where AI breaks it](/research/what-is-seat-based-pricing-for-ai/)
-- [Usage-based pricing for AI](/research/what-is-usage-based-pricing-for-ai/)
-- [Usage-based billing meter design](/research/usage-based-billing-meter-design/)
-- [Hybrid pricing for AI](/research/what-is-hybrid-pricing-for-ai/)
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](/research/ai-credits-explained/)
-- [AI Credit Overages Explained: What Happens When You Run Out](/research/what-are-ai-credit-overages/)
-- [How much does an AI credit cost? 2027 benchmarks](/research/ai-credit-cost-benchmarks-2027/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r06).
 
 ## Sources
 
@@ -294,9 +300,20 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Zuora: Pricing](https://www.zuora.com/pricing/)
 - [Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026; sponsored by Metronome)](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Corrected Orb's ownership (Adyen, since July 1, 2026) and removed every "independent" label. Added m3ter (Salesforce). Removed the five-point score, the Stripe "100 million events included" line, the "from $620" Stripe plan price and an unsourced accounting sentence. Costs restated as annual, with Orb shown as partial. Implementation times moved to a table labeled vendor-reported. Folded in the ownership notes from the AI pricing and billing tools page. The cost chart is retitled to the spread of fully published list costs, with no vendor highlighted; the capability grid is now a table instead of a picture.
 - November 29, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [AI Pricing: How AI Products Are Priced and How to Price One](https://lowob.com/research/how-to-price-an-ai-product/)
+- [Seat-based pricing: how it works and where AI breaks it](https://lowob.com/research/what-is-seat-based-pricing-for-ai/)
+- [Usage-based pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/)
+- [Usage-based billing meter design](https://lowob.com/research/usage-based-billing-meter-design/)
+- [Hybrid pricing for AI](https://lowob.com/research/what-is-hybrid-pricing-for-ai/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credit Overages Explained: What Happens When You Run Out](https://lowob.com/research/what-are-ai-credit-overages/)
+- [How much does an AI credit cost? 2027 benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/)

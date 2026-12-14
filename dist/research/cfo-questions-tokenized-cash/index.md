@@ -4,10 +4,10 @@ Source: https://lowob.com/research/cfo-questions-tokenized-cash/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
-> Summary: Before treasury accepts a stablecoin or tokenized deposit: who owes it, when it's usable, how it's accounted for and what happens on failure. Questions and evidence.
+> Summary: Before treasury accepts a stablecoin or tokenized deposit: who owes it, when it's usable, how it's accounted for, and what happens on failure.
 
 <section id="answer">
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Four questions | Who owes it, when usable, accounting, failure handling |
 | Different instruments | Stablecoins and tokenized deposits (BIS) |
 | Demo requirement | One normal and one delayed settlement |
 | Reviewers | Finance, counsel, accounting, banking partner |
 | Define in writing | What counts as cash available |
-
-
-![Key facts: Four questions: Who owes it, when usable, accounting, failure handling; Different instruments: Stablecoins and tokenized deposits (BIS); Demo requirement: One normal and one delayed settlement](https://lowob.com/assets/research/batch-3/cfo-questions-tokenized-cash.svg)
 
 ## What should finance check before accepting stablecoins?
 
@@ -43,15 +40,15 @@ Consider a B2B seller that wants to accept a token from one overseas customer. A
 | Can we account for it? | Matching transaction reference, statement and ledger treatment review |
 | What happens on failure? | Support owner and a tested exception procedure |
 
-We'd ask for one normal settlement and one delayed case in the demonstration. If the provider can show only the successful transfer, there is still a treasury decision to make. Model the cost of holding an unfinished payment overnight and assign an owner who can resolve it. The result should be a clear approval boundary with limits and an agreed record of what counts as done.
+Ask for one normal settlement and one delayed case in the demonstration. If the provider can show only the successful transfer, there is still a treasury decision to make. Model the cost of holding an unfinished payment overnight and assign an owner who can resolve it. The result should be a clear approval boundary with limits and an agreed record of what counts as done.
 
 ## What to check before you commit
 
-**Draw the claim before reviewing the product.** The Bank for International Settlements (BIS) discusses stablecoins and tokenized deposits as distinct instruments. We'd make the provider name the issuer or deposit-taking institution, identify the contractual counterparty and describe which customer can convert the instrument under what conditions. Ask counsel and accounting to determine the applicable treatment using the actual agreements. A similar interface can conceal different ownership, service or redemption arrangements.
+**Draw the claim before reviewing the product.** The Bank for International Settlements (BIS) discusses stablecoins and tokenized deposits as distinct instruments. Make the provider name the issuer or deposit-taking institution, identify the contractual counterparty and describe which customer can convert the instrument under what conditions. Ask counsel and accounting to determine the applicable treatment using the actual agreements. A similar interface can conceal different ownership, service or redemption arrangements.
 
-For a $100,000 shipment due to release after receipt, we'd require an agreed definition of "cash available," an approved settlement record and a contact for any difference between the intended and actual net amount. Then show what treasury can do about the shipment if the confirmation is visible and the bank credit is delayed. That is the purchase decision the CFO has to support. The right operating limit depends on the documented claim and the result of a complete receipt.
+For a $100,000 shipment due to release after receipt, require an agreed definition of "cash available," an approved settlement record and a contact for any difference between the intended and actual net amount. Then show what treasury can do about the shipment if the confirmation is visible and the bank credit is delayed. That is the purchase decision the CFO has to support. The right operating limit depends on the documented claim and the result of a complete receipt.
 
-## What we'd do
+## What **lowob** would do
 
 1. Ask the provider to diagram the customer agreement, the asset received, who converts it and the destination account.
 2. Name the issuer or deposit-taking bank and the contractual counterparty.
@@ -61,16 +58,20 @@ For a $100,000 shipment due to release after receipt, we'd require an agreed def
 
 ## Common questions
 
-**Is a stablecoin the same as a tokenized deposit?**
+### Is a stablecoin the same as a tokenized deposit?
+
 No. A tokenized deposit is a bank liability; a stablecoin is issued by a separate issuer holding reserves. The claim and redemption terms differ.
 
-**How should a company account for stablecoins?**
+### How should a company account for stablecoins?
+
 Ask your accountants to decide based on the specific instrument and agreements; treatment can differ by instrument.
 
-**What is the main risk for treasury?**
+### What is the main risk for treasury?
+
 A payment that shows as received but can't yet be used or converted, especially near a cutoff.
 
-**Should we limit how much we accept?**
+### Should we limit how much we accept?
+
 Yes, at first. Set an operating limit tied to the documented claim and a tested settlement.
 
 ## Next move
@@ -79,8 +80,18 @@ Ask your proposed provider for a one-page diagram of who owes what at each step.
 
 Related: [Fintech go-to-market: trust and distribution](https://lowob.com/research/fintech-gtm-trust-distribution/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

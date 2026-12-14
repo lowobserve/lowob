@@ -1,14 +1,24 @@
 # From Contact Database to Workflow
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 9-minute read · Revenue*
+Source: https://lowob.com/research/renewal-season/06-gtm-data-orchestration/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Revenue
 
-*[Renewal Season](/research/renewal-season/) · Chapter 6 of 25 · Part II: Front office*
+> Summary: Clay grew to an estimated $150M ARR by orchestrating 150-plus data providers while ZoomInfo grew 1.5%. What changed in sales data, and how to renew yours.
+
+<section id="answer">
+
+**In short:** Sales data moved from owning a contact database to orchestrating many sources inside a workflow. Clay, which pulls from more than 150 data providers, reached an estimated $150 million ARR by May 2026 and a $7.1 billion valuation, while ZoomInfo's revenue grew about 1.5% and it launched workflow products of its own. Teams with someone who can build in revenue operations get the most from orchestration. Teams without one often do better with a single database.
+
+</section>
+
+*[Renewal Season](https://lowob.com/research/renewal-season/) · Chapter 6 of 25 · Part II: Front office*
 
 The sales data renewal landed on a Tuesday: a five-figure annual contract for contact records, priced by seat and by export credit. That afternoon, Halden's revenue operations lead built the same target list in a spreadsheet-style workflow tool, pulling from six data providers, scoring each account against last quarter's wins and drafting a first line for every contact. It took her three hours.
 
 *Halden & Co. is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company is cited.*
-
-**IN SHORT:** Sales data moved from owning a contact database to orchestrating many sources inside a workflow. Clay, which pulls from more than 150 data providers, reached an estimated $150 million ARR by May 2026 and a $7.1 billion valuation, while ZoomInfo's revenue grew about 1.5% and it launched workflow products of its own. Teams with someone who can build in revenue operations get the most from orchestration. Teams without one often do better with a single database.
 
 **If you already know this:** the pricing trap is in "What the new pricing changes." The decision is in "Switch, stay or stack."
 
@@ -21,7 +31,7 @@ The sales data renewal landed on a Tuesday: a five-figure annual contract for co
 | In March 2026 Clay split pricing into data credits and workflow "actions," cutting data costs 50% to 90% | Mar 2026 | [Sacra](https://sacra.com/research/clay-crosses-150m-year/) |
 | ZoomInfo's revenue was $1.24 billion, up 1.5% year over year, and its stock was down 97% from its 2021 peak | 2026 | [Sacra](https://sacra.com/research/clay-crosses-150m-year/) |
 
-![Clay's estimated ARR: $30 million in 2024, $108 million at the end of 2025, $115 million in January 2026 and $150 million in May 2026.](/assets/research/saas/rs-06-1.svg)
+![Clay's estimated ARR: $30 million in 2024, $108 million at the end of 2025, $115 million in January 2026 and $150 million in May 2026.](https://lowob.com/assets/research/saas/rs-06-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Sacra estimates (2026).* [Link to this chart](#figure-1)
 
@@ -43,7 +53,7 @@ ZoomInfo moved into workflows itself. It launched Copilot for automated outreach
 
 Its strongest argument is ownership. It resolves conflicting records into one entity using data it owns and keeps them current, so its own data is usually the first and last call in a waterfall ([ZoomInfo Pipeline](https://pipeline.zoominfo.com/sales/clay-alternatives)). One critic of Clay's valuation made the same case more bluntly: ZoomInfo does much of what Clay does at about ten times the revenue, on data it owns ([LeadGenius](https://www.leadgenius.com/resources/the-saas-market-has-lost-its-mind-and-clay-is-the-proof)).
 
-![ZoomInfo: $1.24 billion revenue, up 1.5%, stock down 97% from peak. Clay: $7.1 billion valuation, about $150 million ARR growing around 260%.](/assets/research/saas/rs-06-2.svg)
+![ZoomInfo: $1.24 billion revenue, up 1.5%, stock down 97% from peak. Clay: $7.1 billion valuation, about $150 million ARR growing around 260%.](https://lowob.com/assets/research/saas/rs-06-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: Sacra; ZoomInfo Pipeline (2026).* [Link to this chart](#figure-2)
 
@@ -53,7 +63,7 @@ Clay's March 2026 overhaul is a preview of chapter 22. It now bills separately f
 
 Teams that bring their own data-provider keys still pay for actions ([Sacra](https://sacra.com/c/clay/)). A busy workflow with many steps can cost more than the data it touches. Price your actual workflows, step by step, before you compare quotes.
 
-![Clay's March 2026 pricing: data credits 50% to 90% cheaper, and a charge on every workflow action.](/assets/research/saas/rs-06-3.svg)
+![Clay's March 2026 pricing: data credits 50% to 90% cheaper, and a charge on every workflow action.](https://lowob.com/assets/research/saas/rs-06-3.svg)
 
 *Chart: **lowob** RESEARCH. Source: Sacra (2026).* [Link to this chart](#figure-3)
 
@@ -76,7 +86,7 @@ Teams that bring their own data-provider keys still pay for actions ([Sacra](htt
 
 Dev renewed the database at a lower tier for one year and gave his operations lead a budget for orchestration. Within a quarter, most targeting ran through the workflow tool, using the database as one source among several. The bigger discovery was what the workflow couldn't see: what customers had said in meetings. That's chapter 7.
 
-## What we'd do
+## What **lowob** would do
 
 1. List every place your contact data comes from and what each costs per useful record.
 2. Before renewing a database, ask whether anyone on the team can build and maintain workflows.
@@ -84,7 +94,9 @@ Dev renewed the database at a lower tier for one year and gave his operations le
 4. Keep the data you've paid for in your own CRM or warehouse, whatever tool you use.
 5. Renew data contracts for one year at a time while pricing models are changing.
 
-> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](/contact/?offer=read&source=renewal-ch06) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Facing a renewal like this one?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies decide what to keep, rent or build, and how to run the renewal conversation. [Book a free consultation](https://lowob.com/contact/?offer=read&source=renewal-ch06) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+Want the same sort for your own stack? The [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/) takes about ten minutes. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -100,10 +112,6 @@ It depends on volume and workflow design. Clay's data costs fell in March 2026, 
 
 A revenue operations role that builds automated workflows for prospecting, enrichment and outreach, often in tools such as Clay.
 
-## Next move
-
-Map your sales data spend with the free [2027 stack builder](/synapse/stack/), or book **lowob** SYNAPSE to design the workflow. Running ads on that data? **lowob** [REACH](/reach/) runs the platforms. Building a data tool? [Suggest it for review](/contact/?offer=review&source=renewal-ch06).
-
 ## Sources and notes
 
 - [Sacra: Clay crosses $150M/year](https://sacra.com/research/clay-crosses-150m-year/)
@@ -114,3 +122,15 @@ Map your sales data spend with the free [2027 stack builder](/synapse/stack/), o
 - [Clay: Clay vs ZoomInfo](https://www.clay.com/blog/clay-vs-zoominfo)
 - [LeadGenius: The SaaS market has lost its mind](https://www.leadgenius.com/resources/the-saas-market-has-lost-its-mind-and-clay-is-the-proof)
 - Halden & Co. and its people are a composite built for this series. Its numbers are illustrative.
+
+## Changelog
+
+- Dec 9, 2026: First published.
+
+## Next move
+
+Map your sales data spend with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to design the workflow. Running ads on that data? **lowob** [REACH](https://lowob.com/reach/) runs the platforms. Building a data tool? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch06).
+
+[2027 stack builder](https://lowob.com/synapse/stack/)
+
+[REACH](https://lowob.com/reach/)

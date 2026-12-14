@@ -1,13 +1,23 @@
 # A $10,000 Test That Closes a Question Beats a $10,000 Bet That Leaves It Open.
 
 Source: https://lowob.com/research/tests-that-close-questions/
-Publisher: lowob (https://lowob.com)
-Published: 2026-05-13 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-05-13
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Most growth tests are small versions of what the company already wanted to do, and they end in "promising". A test closes a question when the threshold and the decision on each side are written before any money is spent. Measure two or three channels cheaply and in parallel, read the results against the thresholds, then commit budget to one channel at a time.
+> Summary: A test is defined by the decision it forces. Write the question and threshold first, test a few channels cheaply in parallel, then commit to one.
 
-A test is defined by the decision it forces, not by its size. Write the question and the threshold first, measure several channels cheaply at once, then commit to one properly. The discipline matters because most ideas do not work: Kohavi and Thomke reported that only about a third of Microsoft's experiments improved the metric they targeted, and 10% to 20% at Google and Bing. A company that cannot say in advance what result would stop it will read most of its failures as "promising".
+<section id="answer">
+
+A test is defined by the decision it forces. Its size matters less. Write the question and the threshold first, measure several channels cheaply at once, then commit to one properly. The discipline matters because most ideas do not work: Kohavi and Thomke reported that only about a third of Microsoft's experiments improved the metric they targeted, and 10% to 20% at Google and Bing. A company that cannot say in advance what result would stop it will read most of its failures as "promising".
+
+</section>
+
+![Steps: Write the decision first. A question, a threshold, a minimum volume and what happens on each side; Expect most ideas to fail. Even the best testing programs see a minority of positive results; Test in parallel, on tracking you own. Two or three channels in the same weeks, each with its own question.; Commit to one. Fund the channel that read until it is built or shows its ceiling.; Keep the ruled-out list. It](https://lowob.com/assets/research/visuals/tests-that-close-questions-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Every company says it tests before it scales. Very few can show you the question a test was designed to answer, or the decision that followed.
 
@@ -28,7 +38,7 @@ The second version is uncomfortable to write, because it commits the company to 
 Researchers have a name for this. Nosek and colleagues, in the paper published in *PNAS* in 2018 as "The preregistration revolution", define preregistration as committing to analytic steps without advance knowledge of the research outcomes. They separate prediction, which tests an idea about what will happen, from postdiction, which uses the data to explain what already did. The risk they name is hindsight bias: outcomes look more predictable after the fact. A growth report written after the money is spent is postdiction. Stefan Thomke makes the business version of the point in Harvard Business School's Working Knowledge: a sound experiment needs a testable hypothesis, a control and an organization that agrees in advance to abide by the result.
 
 | Field | Example |
-| --- | --- |
+|---|---|
 | Question | Can personal-finance creators produce funded accounts on cost-per-account terms? |
 | Threshold | Below $80 per funded account |
 | Minimum volume | At least 50 funded accounts |
@@ -71,18 +81,18 @@ This is the shape of the [diagnostic week](https://lowob.com/research/what-is-a-
 
 **Day one:** Map which channels are open to the category, which require paperwork, and which are closed. Write the question for each channel worth testing.
 
-**Days two through five:** Stand up tracking the company owns. Place the small budgets. Recruit the handful of partners or creators the test requires. Watch the early numbers for tracking failures, not for results.
+**Days two through five:** Stand up tracking the company owns. Place the small budgets. Recruit the handful of partners or creators the test requires. Watch the early numbers for tracking failures. Results come later.
 
 **Day six:** Read the results against the thresholds written on day one. No re-interpretation.
 
-**Day seven:** Write down the decision, what it cost, and what was ruled out. The ruled-out list is the most valuable page, because it is the one the company will otherwise re-argue every quarter. Our piece on [the graveyard](https://lowob.com/research/the-graveyard/) sets out how to keep that list so it can be consulted later.
+**Day seven:** Write down the decision, what it cost, and what was ruled out. The ruled-out list is the most valuable page, because it is the one the company will otherwise re-argue every quarter. The piece on [the graveyard](https://lowob.com/research/the-graveyard/) sets out how to keep that list so it can be consulted later.
 
 ## What a small test cannot tell you
 
 Honesty about limits keeps the method credible.
 
 | A one-week, small-budget test can show | It cannot show |
-| --- | --- |
+|---|---|
 | Whether a channel is open to the category | Long-run customer value |
 | Whether it converts at all | Seasonal effects |
 | Roughly what an outcome costs at small scale | How the channel behaves at ten times the volume |
@@ -90,7 +100,7 @@ Honesty about limits keeps the method credible.
 
 That is enough to decide where the next serious money goes, and it is far more than most companies know when they make that decision. For pricing questions, where the same logic applies but legal and volume limits are tighter, see [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/).
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Write the decision first.** A question, a threshold, a minimum volume and what happens on each side, before the first dollar.
 - **Expect most ideas to fail.** Even the best testing programs see a minority of positive results, so "promising" is not a result.
@@ -119,10 +129,14 @@ Whether a channel is open, whether it converts, roughly what an outcome costs at
 ## Sources and notes
 
 - [Kohavi and Thomke, The surprising power of online experiments](https://web-docs.stern.nyu.edu/executive/The%20Surprising%20Power%20of%20Online%20Experiments.pdf), *Harvard Business Review*, September to October 2017. Practitioner article from large technology firms; hit rates reflect their idea pipelines, hosted copy.
-- [Nosek, Ebersole, DeHaven and Mellor, The preregistration revolution](https://errorstatistics.com/wp-content/uploads/2017/07/nosek-et-al-preregistration-revolution.pdf), preprint of the paper published in *PNAS*, March 2018. Written for scientific research, not marketing; the principle is borrowed.
-- [Harvard Business School Working Knowledge, Creating the experimentation organization](https://www.library.hbs.edu/working-knowledge/creating-the-experimentation-organization), 4 December 2019. Interview with Stefan Thomke on his book; the one-in-ten figure is his general estimate.
-- [INFORMS, How measurable is online advertising?](https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/How-measurable-is-online-advertising), 20 March 2019. Press release on Gordon et al., *Marketing Science*; 15 Facebook experiments, consumer advertising.
+- [Nosek, Ebersole, DeHaven and Mellor, The preregistration revolution](https://errorstatistics.com/wp-content/uploads/2017/07/nosek-et-al-preregistration-revolution.pdf), preprint of the paper published in *PNAS*, March 2018. Written for scientific research; the principle is borrowed for marketing.
+- [Harvard Business School Working Knowledge, Creating the experimentation organization](https://www.library.hbs.edu/working-knowledge/creating-the-experimentation-organization), December 4, 2019. Interview with Stefan Thomke on his book; the one-in-ten figure is his general estimate.
+- [INFORMS, How measurable is online advertising?](https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/How-measurable-is-online-advertising), March 20, 2019. Press release on Gordon et al., *Marketing Science*; 15 Facebook experiments, consumer advertising.
 - The question card, limits table and diagnostic week are **lowob**'s framework.
+
+## Changelog
+
+- May 13, 2026: First published.
 
 ## Related research
 
@@ -136,4 +150,6 @@ Whether a channel is open, whether it converts, roughly what an outcome costs at
 
 Take the next channel your team wants to try and write its question card: threshold, minimum volume, window, tracking and the decision on each side. If nobody will sign the "if no" line, the test is a bet.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

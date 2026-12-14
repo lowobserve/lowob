@@ -1,19 +1,29 @@
 # Dissent Is the Data You Are Throwing Away
 
 Source: https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-10
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: When a committee decides, the minority view is smoothed out of the record, and group research shows discussion tends to bury information only some members hold. Capture independent views before discussion in one attributed line with a probability, review them against outcomes, and protect dissenters.
+> Summary: When a committee decides, the minority view is smoothed out of the record. Recorded dissent is often the most predictive signal you have, and it costs one line.
+
+<section id="answer">
 
 When a committee decides, the minority view is smoothed out of the record. Over time, recorded dissent is often the most predictive signal an organization has, and it costs one line to keep. Four decades of group research explain why it disappears: discussion favors what everyone already knows, members follow the most senior voice, and role-played objections carry less weight than real ones. Capture views before discussion, attribute them, attach a probability, and check them against outcomes.
+
+</section>
+
+![Steps: Collect views before discussion. Independence disappears once the senior person speaks.; One attributed line with a probability. Enough to score later, short enough to keep.; Separate genuine from assigned. Devil's advocacy has uses but does not belong in hit rates.; Protect the dissenter. Limited visibility, private feedback, and no performance use in year one.](https://lowob.com/assets/research/visuals/dissent-is-the-data-you-are-throwing-away-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Decision records usually store the result of a discussion: approved, with conditions. Minutes record consensus because that is what minutes are for. The analyst who argued against it, and the specific risk they named, disappears into the memory of the people who were in the room.
 
 That is a loss twice over.
 
-First, the dissent is frequently where the real falsifier lives. The person who disagreed was usually pointing at the risk that, if anything, would later materialise. When it does, the organization discovers it was warned only if someone remembers.
+First, the dissent is frequently where the real falsifier lives. The person who disagreed was usually pointing at the risk that, if anything, would later materialize. When it does, the organization discovers it was warned only if someone remembers.
 
 Second, dissent histories are the clearest view you will ever get of who reads a class of situation well. Agreement tells you little about individual judgment. Disagreement that turns out right tells you a lot.
 
@@ -26,10 +36,10 @@ Seniority makes it worse. In *Wiser*, Cass Sunstein and Reid Hastie describe gro
 Daniel Kahneman, Olivier Sibony and Cass Sunstein reach the same conclusion from a different direction. Their "decision hygiene" practices include sequencing information so judges do not leap to conclusions, and "aggregating multiple, independent judgments". Independence is the operative word. Once the room has heard the most senior view, the judgments being aggregated are no longer independent.
 
 | What happens in the room | Research finding | What it does to the record |
-| --- | --- | --- |
+|---|---|---|
 | Discussion centers on shared facts | Stasser and Titus, 1985 | The fact only the dissenter held never reaches the minutes |
 | Members follow the senior voice | Sunstein and Hastie, 2015 | Views captured after discussion are already diluted |
-| Independent judgments converge | Kahneman, Sibony and Sunstein, 2021 | The aggregate looks like agreement, not evidence |
+| Independent judgments converge | Kahneman, Sibony and Sunstein, 2021 | The aggregate looks like agreement while hiding the evidence |
 | Dissent feels risky | Edmondson, 1999 | People stop recording it, or stop holding it |
 
 ## How to capture it well
@@ -38,7 +48,7 @@ Daniel Kahneman, Olivier Sibony and Cass Sunstein reach the same conclusion from
 
 **One line, attributed, with a probability.** "Against. Customer concentration risk understated; 35% this account is lost within a year." That is enough. The probability makes it scoreable later, using the same method as in [Calibration is the honest learning signal](https://lowob.com/research/calibration-is-the-honest-learning-signal/).
 
-**Genuine, not assigned.** A designated devil's advocate produces weaker signal than real disagreement, because everyone knows it is a role. Charlan Nemeth, whose research on dissent spans decades, puts it directly: "devil's advocates don't make you think about the alternative decision." Real conviction is what makes the majority reconsider. Sunstein and Hastie do recommend devil's advocates and red teams as tools for testing a plan, and they have a place. The point is to record assigned challenges separately from genuine dissent, so the two are never mixed when hit rates are calculated.
+**Genuine dissent, never assigned.** A designated devil's advocate produces weaker signal than real disagreement, because everyone knows it is a role. Charlan Nemeth, whose research on dissent spans decades, puts it directly: "devil's advocates don't make you think about the alternative decision." Real conviction is what makes the majority reconsider. Sunstein and Hastie do recommend devil's advocates and red teams as tools for testing a plan, and they have a place. The point is to record assigned challenges separately from genuine dissent, so the two are never mixed when hit rates are calculated.
 
 > Agreement tells you little about individual judgment. Disagreement that turns out right tells you a lot.
 
@@ -47,7 +57,7 @@ Daniel Kahneman, Olivier Sibony and Cass Sunstein reach the same conclusion from
 At the falsifier check date, review the dissent alongside the outcome. Was the minority right? About the thing they named, or something else?
 
 | Field | Example | Used for |
-| --- | --- | --- |
+|---|---|---|
 | Position | Against | Separating dissent from conditional support |
 | Reason | Customer concentration risk understated | Checking whether the named risk occurred |
 | Probability | 35% the account is lost within a year | Scoring the dissent against the outcome |
@@ -61,13 +71,13 @@ Over several cycles, track each person's dissent hit rate by decision class. Aft
 
 A visible record of who predicted what can feel like exposure, and in some cultures it will suppress candour rather than encourage it. Amy Edmondson's 1999 study of 51 work teams in a manufacturing company defined team psychological safety as "a shared belief held by members of a team that the team is safe for interpersonal risk taking", and found it associated with learning behavior, which in turn related to performance. A dissent record that punishes the people who disagree will destroy the very behavior it is trying to capture.
 
-So decide deliberately who can see dissent: the panel, the function head, or only the review gate. Do not use dissent records in performance evaluation in the first year. Show people their own hit rate privately before anyone else sees it. The aim is to make disagreement safer, not riskier.
+So decide deliberately who can see dissent: the panel, the function head, or only the review gate. Do not use dissent records in performance evaluation in the first year. Show people their own hit rate privately before anyone else sees it. The aim is to make disagreement safer.
 
 ## What would prove this wrong
 
-If recorded dissent proves no more predictive of bad outcomes than majority views over a meaningful number of decisions, then dissent is noise, and the record is clutter. The group research shows why minority information gets lost; it does not prove that the minority is usually right, which is why the record needs outcomes, not just positions.
+If recorded dissent proves no more predictive of bad outcomes than majority views over a meaningful number of decisions, then dissent is noise, and the record is clutter. The group research shows why minority information gets lost; it does not prove that the minority is usually right, which is why the record needs outcomes as well as positions.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Collect views before discussion.** Independence disappears once the senior person speaks.
 - **One attributed line with a probability.** Enough to score later, short enough to keep.
@@ -78,7 +88,7 @@ If recorded dissent proves no more predictive of bad outcomes than majority view
 
 ### Why should committees record dissenting views?
 
-The dissenter is often pointing at the risk that later materialises, and dissent histories show who reads a class of situation well. Research on group discussion shows minority information is otherwise rarely surfaced or kept.
+The dissenter is often pointing at the risk that later materializes, and dissent histories show who reads a class of situation well. Research on group discussion shows minority information is otherwise rarely surfaced or kept.
 
 ### How do I capture dissent in decision meetings?
 
@@ -95,11 +105,15 @@ An experimental setup in which the best option only becomes clear if members poo
 ## Sources and notes
 
 - [Stasser and Titus, Pooling of unshared information in group decision making](https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf), *Journal of Personality and Social Psychology* 48(6), 1985. Peer-reviewed laboratory experiment with student groups.
-- [Inside Story, Groups are dumber than you think (but we can make them smarter)](https://insidestory.org.au/groups-are-dumber-than-you-think-but-we-can-make-them-smarter), Paul 't Hart, 14 May 2015. Review of Sunstein and Hastie's *Wiser*; secondary account of the book.
-- [strategy+business, How noisy is your company?](https://www.strategy-business.com/article/How-noisy-is-your-company?gko=5a57c), Theodore Kinni, 19 May 2021. Interview-based article on Kahneman, Sibony and Sunstein's *Noise*.
-- [Behavioral Scientist, Stop playing devil's advocate, and other advice for better decision making](https://behavioralscientist.org/stop-playing-devils-advocate-and-other-advice-for-better-decision-making/), 10 July 2018. Interview with Charlan Nemeth; summarises her research rather than presenting new data.
+- [Inside Story, Groups are dumber than you think (but we can make them smarter)](https://insidestory.org.au/groups-are-dumber-than-you-think-but-we-can-make-them-smarter), Paul 't Hart, May 14, 2015. Review of Sunstein and Hastie's *Wiser*; secondary account of the book.
+- [strategy+business, How noisy is your company?](https://www.strategy-business.com/article/How-noisy-is-your-company?gko=5a57c), Theodore Kinni, May 19, 2021. Interview-based article on Kahneman, Sibony and Sunstein's *Noise*.
+- [Behavioral Scientist, Stop playing devil's advocate, and other advice for better decision making](https://behavioralscientist.org/stop-playing-devils-advocate-and-other-advice-for-better-decision-making/), July 10, 2018. Interview with Charlan Nemeth; summarizes her research rather than presenting new data.
 - [Edmondson, Psychological Safety and Learning Behavior in Work Teams](https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f), *Administrative Science Quarterly* 44(2), 1999. Peer-reviewed field study of 51 teams in one company.
 - The dissent record fields are **lowob**'s working method.
+
+## Changelog
+
+- Sep 10, 2026: First published.
 
 ## Related research
 
@@ -113,4 +127,6 @@ An experimental setup in which the best option only becomes clear if members poo
 
 At the next committee decision, ask every member to write their view and a probability on paper before anyone speaks. Keep any dissent as one attributed line in the record, and diary the date you will check it.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

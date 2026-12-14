@@ -1,11 +1,20 @@
 # Building a Distribution Plan for Restricted Categories
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 11 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/building-a-distribution-plan-for-restricted-categories/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-11
+Function: Distribution
 
+> Summary: In restricted categories, plan launches around channels approved today. Match each approval to the exact ad and landing page and keep a reserve.
+
+<section id="answer">
+
+**In short:** In a restricted category, launch only through channels that can carry your actual product, claim and landing page. Put the approval evidence and a stop rule next to each channel's economics.
+
+</section>
 
 An approved explainer can give a team false confidence about a product campaign. Check the exact claim, landing page, audience and market you plan to buy, and be clear about what has to wait.
-
-**IN SHORT:** In a restricted category, launch only through channels that can carry your actual product, claim and landing page. Put the approval evidence and a stop rule next to each channel's economics.
 
 **If you already know this:** an approval covers the version that was reviewed. Change the claim, the landing page or the market and you're back to unapproved, even if the ad looks almost the same.
 
@@ -22,7 +31,7 @@ Make one record for each combination of product, claim, audience, market and lan
 | Customer newsletter | Product notice to a defined permissioned group | Approved content and audience records |
 | Direct sales | Private discussion with qualified prospects | Approved materials, scope and role-specific oversight |
 
-![Of a $24,000 envelope, $12,000 is intended for paid media, $6,000 for production and review, and $6,000 for reserve. The $12,000 media line remains uncommitted while approval is pending.](/assets/research/dec26/building-a-distribution-plan-for-restricted-categories-1.svg)
+![Of a $24,000 envelope, $12,000 is intended for paid media, $6,000 for production and review, and $6,000 for reserve. The $12,000 media line remains uncommitted while approval is pending.](https://lowob.com/assets/research/dec26/building-a-distribution-plan-for-restricted-categories-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ Look at what the publisher can deliver, who owns the follow-up and whether your 
 
 Give a named person permission to pause a placement when the approved claim, audience rules or landing page change. Write down what a restart takes, including the approver and the evidence. Keep production and budget decisions in the same log, so a creative edit can't quietly change an approved funnel. Tell partners how revisions and scheduling delays affect what they've been contracted to deliver, and get any re-approval you need before release.
 
-## What we'd do
+## What **lowob** would do
 
-We'd approve each channel for the exact product, claim and destination, because approval for one version doesn't cover the next edit.
+**lowob** would approve each channel for the exact product, claim and destination, because approval for one version doesn't cover the next edit.
 
 1. **Make one record per combination** of product, claim, audience, market and landing page.
 2. **Attach the reviewer, the version submitted** and the next check date.
@@ -61,11 +70,22 @@ One person who can see every channel, with a named reviewer for each approval. W
 
 Pause that placement, record why, and check whether the same claim runs anywhere else. Restart only once the approver has signed off on the revised version.
 
+## Sources and notes
+
+- [Google Ads financial products and services policy](https://support.google.com/adspolicy/answer/2464998)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 11, 2026: First published.
+
 ## Related research
 
 - [Build a Publisher Distribution Deal Without Losing the Audience](https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/)
 - [Media Inventory Packaging for Niche B2B Publishers](https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/)
 - [A Marketing Package That Reaches Past the Ad Account](https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/)
+- [A Distribution Diagnostic for an Independent Brand](https://lowob.com/research/distribution-diagnostic-independent-brand/)
+- [How Publisher Distribution Deals and AI Licenses Fit Together](https://lowob.com/research/publisher-distribution-ai-license-rights-map/)
 
 ## Next move
 
@@ -73,34 +93,4 @@ Match the approval to the exact creative and destination before committing the m
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-024)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Google Ads financial products and services policy](https://support.google.com/adspolicy/answer/2464998)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Building a Distribution Plan for Restricted Categories. **lowob** RESEARCH. Published 11 November 2026. https://lowob.com/research/building-a-distribution-plan-for-restricted-categories/
-
-```bibtex
-@online{lowob2026buildingadistributionplanforrestrictedca,
-  author  = {Wells, Chris},
-  title   = {Building a Distribution Plan for Restricted Categories},
-  organization = {lowob},
-  date    = {2026-11-11},
-  urldate = {2026-11-11},
-  url     = {https://lowob.com/research/building-a-distribution-plan-for-restricted-categories/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/building-a-distribution-plan-for-restricted-categories/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 11 November 2026: First published.

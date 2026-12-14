@@ -1,15 +1,21 @@
 # Account Planning for the Top Twenty
 
 Source: https://lowob.com/research/account-planning-for-the-top-twenty/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-29 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-29
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Key account programs underperform with unusual consistency: Gartner found 58% of B2B sales organizations missing quota on key accounts and most rebuilding their programs repeatedly. The causes are selection by size of spend, plans that are written once, and coordination that stops at the sales team. This piece sets out a selection rule, a one-page plan, a monthly review and the record that makes each plan a set of decisions rather than a document.
+> Summary: How a mid-size firm picks its top twenty accounts by growth potential, keeps one-page plans current, and reviews them monthly so they shape real decisions.
+
+<section id="answer">
 
 Account planning for the top twenty is the discipline of choosing the twenty or so customers with the most room to grow, writing a short plan for each, and reviewing those plans monthly with the people who serve the account. The evidence says most firms get the selection wrong and the cadence wrong. Gartner found customers chosen as key accounts mainly for their large spend were 51% less likely to increase it, and that organizations which update plans frequently and use them in customer decisions are three times more likely to build the customer's decision confidence. Pick by potential, keep the plan to a page, and review it every month.
 
-*Figure: The wiring turns nine places into one brief. It cannot retrieve a decision nobody wrote down; that is the record's job.*
+</section>
+
+The wiring turns nine places into one brief. It cannot retrieve a decision nobody wrote down; that is the record's job.
 
 Most firms of 20 to 500 people know who their largest customers are. Fewer have decided which customers deserve a plan, and fewer still keep those plans current after the first quarter. The result is familiar: a set of documents written during annual planning, read once in a review, and consulted again a year later.
 
@@ -27,12 +33,12 @@ That points to three failures, and the rest of this piece addresses them in orde
 
 ## Choosing the twenty
 
-Twenty is a working number, not a rule. It is about as many plans as a revenue leader can review in depth each month, and in most mid-size firms it covers a large share of revenue. A firm of 30 people may have eight; a firm of 300 may have forty split across two leaders.
+Twenty is a working number. Adjust it to your team. It is about as many plans as a revenue leader can review in depth each month, and in most mid-size firms it covers a large share of revenue. A firm of 30 people may have eight; a firm of 300 may have forty split across two leaders.
 
-The selection should weigh growth potential and the firm's ability to capture it, which Gartner calls opportunity alignment. Size of current spend is one input, not the criterion.
+The selection should weigh growth potential and the firm's ability to capture it, which Gartner calls opportunity alignment. Size of current spend is one input among several.
 
 | Criterion | What to look at | Why it matters |
-| --- | --- | --- |
+|---|---|---|
 | Headroom | Estimated total spend in your category minus what you already have | The account must have room to grow |
 | Fit | How closely the account matches your ideal customer profile | Growth is cheaper where you already deliver well |
 | Relationship breadth | Number of senior contacts and functions you serve | Single-threaded accounts are fragile |
@@ -49,9 +55,9 @@ Re-tier twice a year. Gartner's own recommendation is to monitor relationship he
 A plan that runs to twenty slides will not be read monthly. A plan that fits on one page will.
 
 | Section | Contents | Owner |
-| --- | --- | --- |
+|---|---|---|
 | The customer's goal | What the customer is trying to achieve this year, in their words | Account lead |
-| Where we help | The two or three places your work connects to that goal | Account lead |
+| Where **lowob** helps | The two or three places your work connects to that goal | Account lead |
 | Decision map | Who decides, who influences, who is skeptical, and how well you know each | Account lead and delivery lead |
 | Objectives | Two to four objectives, each with a measure and a date | Account lead |
 | Actions | The next action for each objective, with an owner from any function | Named owners |
@@ -89,7 +95,7 @@ The economic case for account planning rests on retention and expansion rather t
 For recurring-revenue firms the same logic shows in net revenue retention. SaaS Capital's 2025 benchmarks put median net revenue retention at 102% for private companies with annual contract values of $25,000 to $50,000, and found groups with retention of 110% or more grew faster than the median. Expansion has to come from somewhere, and account planning concentrates effort on the customers with the most headroom rather than spreading it evenly.
 
 | Program health signal | Healthy | Warning |
-| --- | --- | --- |
+|---|---|---|
 | Plans reviewed in the last month | All twenty | Fewer than fifteen |
 | Objectives with an owner and a date | All | Some with neither |
 | Actions owned outside sales | Several per plan | None |
@@ -104,20 +110,11 @@ That makes it a natural place for the record and the context layer to meet. The 
 
 Illustrative example: moving an account out of the twenty
 
-Decision
-:   Move the second-largest account from the growth program to a retention plan, and add a smaller account with more headroom.
-
-Reason and owner
-:   The account had little category spend left to win and a single senior contact; the replacement scored higher on headroom and strategic intent. Owned by the revenue lead, agreed with the chief executive.
-
-What changed
-:   The large account keeps a quarterly retention review with its delivery lead. The new account gets a full plan and a named executive sponsor; both are checked at the next re-tiering.
-
 Illustrative: a composite of a mid-size B2B technology firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Select by potential, not spend.** Large current spend predicts less growth than most firms expect.
+- **Select by potential. Current spend is only one input.** Large current spend predicts less growth than most firms expect.
 - **Keep the plan to one page.** The customer's goal first, then objectives with owners and dates.
 - **Review monthly, with delivery in the room.** Report by exception and decide before the meeting ends.
 - **Record each objective as a decision.** Owner, status and check date turn a plan into evidence.
@@ -141,7 +138,7 @@ As many as the revenue leader can review in depth each month, often around twent
 
 ### How do you choose key accounts?
 
-Weigh growth potential and your ability to capture it, not just current spend. Gartner found customers chosen mainly for large spend were 51% less likely to increase it over time.
+Weigh growth potential and your ability to capture it alongside current spend. Gartner found customers chosen mainly for large spend were 51% less likely to increase it over time.
 
 ### How often should account plans be reviewed?
 
@@ -163,6 +160,10 @@ The customer's goal in their words, where you help, a decision map, two to four 
 - [SaaS Capital, SaaS Retention Benchmarks for Private B2B Companies](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), September 2025. Lender's survey; sample size not stated in the text.
 - The selection, plan and health tables are **lowob**'s illustrations.
 
+## Changelog
+
+- Oct 29, 2026: First published.
+
 ## Related research
 
 - [What Is Account Planning?](https://lowob.com/research/what-is-account-planning/)
@@ -176,4 +177,6 @@ The customer's goal in their words, where you help, a decision map, two to four 
 
 List your top twenty accounts by revenue, then score each on headroom. If more than a quarter of the list has little room to grow, rebuild it before the next planning cycle.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

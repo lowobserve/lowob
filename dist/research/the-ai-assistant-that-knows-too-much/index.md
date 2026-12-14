@@ -1,11 +1,20 @@
 # The AI Assistant That Knows Too Much
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 2 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/the-ai-assistant-that-knows-too-much/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-02
+Function: Cortex
 
+> Summary: Give an AI assistant only what each task needs and match outputs to who's listening. Test with a private event and check revocation works.
+
+<section id="answer">
+
+**In short:** Give an assistant only the context its task needs, and match what it can say to who'll read it. Test what happens to existing copies when you revoke access, as well as the next answer.
+
+</section>
 
 The client asked for a time to meet. The assistant added an explanation that belonged in a private calendar. Design the job so that availability alone is enough to answer it.
-
-**IN SHORT:** Give an assistant only the context its task needs, and match what it can say to who'll read it. Test what happens to existing copies when you revoke access, as well as the next answer.
 
 **If you already know this:** an instruction to "be discreet" is not a boundary. If the assistant can read the event title, it can repeat it somewhere. Give it a source that only returns availability.
 
@@ -18,7 +27,7 @@ A client asks for a meeting. The assistant offers another time and explains that
 | External client | Approved proposed times and relevant meeting details |
 | Shared logs and notifications | Minimal authorized scheduling metadata |
 
-![The owner, work scheduler and client each need a different scope for the same calendar event.](/assets/research/dec26/the-ai-assistant-that-knows-too-much-1.svg)
+![The owner, work scheduler and client each need a different scope for the same calendar event.](https://lowob.com/assets/research/dec26/the-ai-assistant-that-knows-too-much-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Use a made-up appointment and check the work calendar view, the client draft, th
 
 Then check the old copies under their own rules. A digest generated earlier might still reveal information after future reads are cut off. The owner needs to know which copies the system controls and which it can't reach. The useful design is the smallest one that gets the meeting scheduled, with outputs and stored records that the right people can review.
 
-## What we'd do
+## What **lowob** would do
 
-We'd give the assistant only what the task needs, because it can't leak what it never saw.
+**lowob** would give the assistant only what the task needs, because it can't leak what it never saw.
 
 1. **Write the purpose** and the data a good answer needs.
 2. **Use a restricted source** built around that scope.
@@ -63,11 +72,21 @@ Give it a source built for the task, such as availability without event details.
 
 Check summaries, exports and connected services that already hold the information. Revoking access changes the next answer. It doesn't delete what was already shared.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 2, 2026: First published.
+
 ## Related research
 
 - [The Personal AI Permission Map for a Shared Household](https://lowob.com/research/the-personal-ai-permission-map-for-a-shared-household/)
 - [A Personal OS That Survives Changing Jobs](https://lowob.com/research/a-personal-os-that-survives-changing-jobs/)
 - [A Week With a Personal AI That Stays in Its Lane](https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/)
+- [**lowob** top picks for 2027: personal AI assistants](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/)
 
 ## Next move
 
@@ -75,34 +94,4 @@ Test what the recipient sees after a private calendar event and whether revocati
 
 [See **lowob** CORTEX →](https://lowob.com/cortex/?source=dec26-087)
 
-Your Personal OS, set up with you.
-
 [Or try the Personal OS Builder →](https://lowob.com/cortex/builder/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The AI Assistant That Knows Too Much. **lowob** RESEARCH. Published 2 December 2026. https://lowob.com/research/the-ai-assistant-that-knows-too-much/
-
-```bibtex
-@online{lowob2026theaiassistantthatknowstoomuch,
-  author  = {Wells, Chris},
-  title   = {The AI Assistant That Knows Too Much},
-  organization = {lowob},
-  date    = {2026-12-02},
-  urldate = {2026-12-02},
-  url     = {https://lowob.com/research/the-ai-assistant-that-knows-too-much/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-ai-assistant-that-knows-too-much/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 2 December 2026: First published.

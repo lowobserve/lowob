@@ -1,16 +1,21 @@
 # Forecasting That Holds
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/forecasting-that-holds/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-09 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-09
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Surveys find that fewer than half of sales leaders trust their forecasts and that most miss by more than 10% a quarter. The cause is rarely the method. It is that stage probabilities are borrowed, close dates slip without consequence and nobody scores past calls. A forecast holds when each call is recorded with its basis, compared with what happened, and used to correct the next one.
+> Summary: Most sales forecasts miss by more than 10%. Why, which methods fail in which ways, and how recording each call and scoring its error makes a forecast hold.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A forecast holds when the firm can say, before the period ends, how far off its last ten forecasts were and why. Most cannot. Gartner found that only 45% of sales leaders and sellers had high confidence in their organization's forecast accuracy, and a Forrester Consulting study found that 55% of revenue teams missed their quarterly forecast by more than 10% on average. The method is rarely the main problem. Stage probabilities are borrowed from software defaults, close dates slip without consequence and past calls are overwritten instead of scored. The fix is to record each forecast call with its basis, compare it with the outcome and use the error to correct the next call.
 
+</section>
 
 Every revenue team forecasts. Few check their forecasts. The number is set in week one, adjusted in week six, explained in week thirteen and then replaced by next quarter's number. The error is felt, but it is not measured, so the same bias repeats.
 
@@ -41,7 +46,7 @@ Overwritten calls. Most forecasting tools let managers adjust the number. Salesf
 The practical answer is not one better forecast. It is three, recorded together, so their differences can be seen and scored.
 
 | Forecast | What it uses | Typical failure | When it is most reliable |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Stage-weighted | Open pipeline value multiplied by the firm's own historical conversion rate per stage | Wrong when stage definitions drift or when probabilities are software defaults | Large volumes of similar deals with stable stages |
 | Seller commit | Each seller's call on which deals will close this period | Optimism early in the quarter, sandbagging near quota thresholds | Few large deals where the seller knows the buyer well |
 | Manager call | The manager's judgment across the team, adjusting for known seller bias | Reflects the manager's own pressure from above | When the manager has a scored record of past calls |
@@ -57,7 +62,7 @@ When the three numbers agree, the forecast is probably sound. When they diverge,
 The step most firms skip is keeping the calls. Each week, or at least at fixed points in the period, the firm should record its forecast as a decision with a basis, an owner and a date, and keep it once the period closes. Earlier calls are superseded, never overwritten, which is the principle set out in [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/).
 
 | Field | Example | Why it matters |
-| --- | --- | --- |
+|---|---|---|
 | Date of call | Week 4 of the quarter | Lets error be measured by how far ahead the call was made |
 | Forecast type | Manager call | Separates the three numbers |
 | Amount | The figure called | The thing to be scored |
@@ -74,18 +79,9 @@ Data quality is the foundation under all of it. Gartner's recommendations were p
 
 Illustrative example: scoring the manager call
 
-Decision
-:   Record all three forecasts each fortnight, keep them after the quarter closes, and report error by forecast type.
-
-Reason and owner
-:   The board had seen three quarters of misses above 10%, each explained differently. Agreed by the chief revenue officer; owned by revenue operations.
-
-What changed
-:   After two quarters, the stage-weighted number had the lowest error early in the quarter and the manager call had the lowest error in the last month. The firm now reports the stage-weighted number to the board until week eight, then the manager call, and will review the rule after two more quarters.
-
 Illustrative: a composite of a mid-size B2B technology firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Replace default probabilities.** Use the firm's own stage conversion history, or the stage-weighted number means nothing.
 - **Keep three numbers.** Stage-weighted, seller commit and manager call, recorded side by side; their gaps are information.
@@ -98,8 +94,8 @@ Gateway card
 
 - Stage probabilities replaced with the firm's own conversion history
 - Written definitions for each forecast category, especially Commit
-- Stage-weighted, seller and manager forecasts recorded together each week or fortnight
-- Adjustments kept with their reasons, not overwritten
+- Stage-weighted, seller and manager forecasts recorded together each week or every two weeks
+- Adjustments kept with their reasons, with nothing overwritten
 - Close-date changes logged with a reason code and a slip count
 - Error from the last four periods calculated by forecast type and owner
 
@@ -130,6 +126,10 @@ Record each forecast call with its date and owner, then compare it with actual r
 - [HubSpot Knowledge Base, Set up and customize pipelines](https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines). Vendor documentation; source of the default stage probabilities.
 - [Salesforce Trailhead, Configure Sales Forecasting in Salesforce](https://trailhead.salesforce.com/content/learn/modules/sales-forecasting/configure-sales-forecasting-in-salesforce). Vendor training documentation on forecast categories and adjustments.
 
+## Changelog
+
+- Oct 9, 2026: First published.
+
 ## Related research
 
 - [What Is Sales Forecasting, and Why Is It Usually Wrong?](https://lowob.com/research/what-is-sales-forecasting/)
@@ -138,8 +138,14 @@ Record each forecast call with its date and owner, then compare it with actual r
 - [Supersede, Never Overwrite](https://lowob.com/research/supersede-never-overwrite/)
 - [What Is CRM Data Hygiene?](https://lowob.com/research/what-is-crm-data-hygiene/)
 
+## Cited by
+
+- [Hintro: Why Your Sales Forecast Misses](https://hintro.ai/blog/sales-forecast-accuracy), November 29, 2026
+
 ## Next move
 
 Find the forecast your team gave in week four of each of the last four quarters and set it beside the actual result. If those week-four numbers cannot be found, start keeping them this week, before changing any method.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

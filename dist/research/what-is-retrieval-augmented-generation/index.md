@@ -1,16 +1,21 @@
 # What Is Retrieval-Augmented Generation (RAG)?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-retrieval-augmented-generation/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-19 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-19
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Retrieval-augmented generation is a technique where an AI system searches a knowledge base for relevant passages and adds them to the model's input before it answers. It grounds responses in your own documents, but it does not eliminate errors: a Stanford study found RAG-based legal tools still hallucinated on more than 17% of queries. Retrieval quality, source freshness and citations decide whether it works.
+> Summary: RAG lets an AI model look up relevant documents before answering, so responses draw on your data. How it works, where it fails and how to evaluate a RAG system.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Retrieval-augmented generation (RAG) is a technique in which an AI system first searches a store of documents for passages relevant to a question, then gives those passages to a language model to write its answer. It lets a general model answer from your proposals, contracts and policies without retraining it. It reduces made-up answers but does not remove them. Most RAG failures are retrieval failures, so the quality of what goes in decides the quality of what comes out.
 
+</section>
 
 ## What RAG means
 
@@ -19,7 +24,7 @@ Language models know what was in their training data, up to a cut-off date. They
 RAG solves this by looking things up at the moment of the question. The term was introduced in a May 2020 paper by Lewis and colleagues, who combined a model's built-in knowledge with a retrievable index of documents. They found the combined system produced "more specific, diverse and factual language" than a model alone.
 
 | RAG is | RAG is not |
-| --- | --- |
+|---|---|
 | Looking up relevant passages before answering | Training or fine-tuning a model on your data |
 | A way to ground answers in current documents | A guarantee that answers are correct |
 | Only as good as the documents and search behind it | A substitute for keeping source documents current |
@@ -40,7 +45,7 @@ RAG is the technology behind most "chat with your documents" features in sales t
 The main risk is trust. Vendors have described RAG as a cure for hallucination. Stanford's 2024 study tested that claim on legal research tools from LexisNexis and Thomson Reuters. Lexis+ AI and Ask Practical Law AI produced incorrect information more than 17% of the time; Westlaw AI-Assisted Research did so more than 34% of the time. These were specialist tools built on curated sources.
 
 | Question to ask of a RAG system | What good looks like |
-| --- | --- |
+|---|---|
 | Does every answer cite the passages it used? | Yes, with links to the source document |
 | How fresh are the indexed documents? | Re-indexed on change, with a visible date |
 | Does it combine keyword and meaning-based search? | Yes, hybrid search with reranking |
@@ -49,10 +54,10 @@ The main risk is trust. Vendors have described RAG as a cure for hallucination. 
 
 **lowob**'s view is that retrieval is rarely the real bottleneck. Most failures trace back to what is in the store: duplicate proposals, outdated price sheets, no record of which version was approved. RAG retrieves documents; it does not know which decision superseded which. Keeping a decision record, with status and owner, alongside the documents is what lets retrieval return the current answer rather than a plausible old one.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **RAG looks up before it answers.** It grounds a general model in your documents without retraining.
-- **It reduces errors, not to zero.** Specialist legal RAG tools still erred on more than one query in six.
+- **It reduces errors, though it can't remove them.** Specialist legal RAG tools still erred on more than one query in six.
 - **Retrieval quality decides results.** Context-aware chunks, hybrid search and reranking measurably help.
 - **Fix the store first.** Duplicate and outdated documents produce confident wrong answers.
 
@@ -77,14 +82,18 @@ Usually, but not always. Many systems combine a vector index with keyword search
 ## Sources and notes
 
 - [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401), arXiv, May 2020. Academic paper that named the technique.
-- [Anthropic, Introducing Contextual Retrieval](https://anthropic.com/research/contextual-retrieval), 19 September 2024. Vendor research on its own test sets.
+- [Anthropic, Introducing Contextual Retrieval](https://anthropic.com/research/contextual-retrieval), September 19, 2024. Vendor research on its own test sets.
 - [Stanford HAI, AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries](https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries), May 2024. Academic benchmark; tools have been updated since.
 - The evaluation questions are **lowob**'s working method.
 
+## Changelog
+
+- Jul 19, 2026: First published.
+
 ## Related research
 
-- [Retrieval Is Not the Bottleneck](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [Supersede, Never Overwrite](https://lowob.com/research/supersede-never-overwrite/)
 - [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
 
@@ -92,4 +101,6 @@ Usually, but not always. Many systems combine a vector index with keyword search
 
 Write 20 questions your team asks often, with the correct answer and source document for each. Run them through your current AI assistant and count how many it answers correctly with a citation.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

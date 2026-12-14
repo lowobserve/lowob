@@ -7,7 +7,7 @@ Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: An LLM gateway decides which model and which provider serves each request, what it costs and who sees the prompt. As of December 13, 2026, LiteLLM is the default for teams that can self-host (MIT core), OpenRouter with pinned providers suits teams that want hundreds of models on one bill (5.5% fee on credits, BYOK free to $25,000 a month), Cloudflare AI Gateway is the best value (free core features with your own provider keys), Vercel AI Gateway suits teams already on Vercel (0% token markup), Kong suits enterprises that already run Kong, Prisma AIRS AI Gateway (formerly Portkey) suits Palo Alto Networks security buyers, TrueFoundry suits teams that need a VPC or air-gapped deployment, and Helicone, which changed owners twice in 2026, suits existing users only. Azure AI Gateway starts billing $500 per gateway a month on January 1, 2027.
+> Summary: Eight LLM gateways compared for 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone, with fees, owners and ZDR controls.
 
 <section id="answer">
 
@@ -15,7 +15,7 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** A gateway sits between your app and the model providers and decides which model runs, what it costs and where your prompt goes. In 2026 two of these eight changed hands (Helicone twice) and Stripe agreed to buy a third, OpenRouter. LiteLLM's releases were compromised twice, and OpenRouter pulled 125 endpoints from zero data retention. So check one thing before price: can you pin a request to a provider you trust and stop it falling back to one you haven't reviewed? This review is based on vendor documentation and public pricing checked December 13, 2026. None of these gateways was run under production load for it; the "How to test it" section sets out how that test would run. The full directory of 17 gateways and inference tools is on the **lowob** SYNAPSE [model gateways and inference stack page](/synapse/stack/model-gateways-and-inference/).
+**IN SHORT:** A gateway sits between your app and the model providers and decides which model runs, what it costs and where your prompt goes. In 2026 two of these eight changed hands (Helicone twice) and Stripe agreed to buy a third, OpenRouter. LiteLLM's releases were compromised twice, and OpenRouter pulled 125 endpoints from zero data retention. So check one thing before price: can you pin a request to a provider you trust and stop it falling back to one you haven't reviewed? This review is based on vendor documentation and public pricing checked December 13, 2026. None of these gateways was run under production load for it; the "How to test it" section sets out how that test would run. The full directory of 17 gateways and inference tools is on the **lowob** SYNAPSE [model gateways and inference stack page](https://lowob.com/synapse/stack/model-gateways-and-inference/).
 
 ## Key facts
 
@@ -32,12 +32,13 @@ Function: Revenue
 | Azure AI Gateway | Generally available; $500 per gateway a month for up to 10 million requests from January 1, 2027 ([Microsoft](https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644)) |
 | Last checked | December 13, 2026 |
 
-![Fee on model spend runs from 0% to 8%. Fee on model spend bought through each gateway, December 13, 2026: OpenRouter Business 8%, OpenRouter Standard 5.5%, Cloudflare Unified Billing 5%, OpenRouter BYOK above $25,000 a month 5%, Vercel AI Gateway 0%, Helicone 0%](/assets/research/batch-e/best-llm-gateways-1.svg)
-*Chart: **lowob** RESEARCH. Source: OpenRouter pricing, Cloudflare AI Gateway pricing, Vercel AI Gateway pricing, Helicone AI Gateway docs (December 13, 2026)*
+![Fee on model spend runs from 0% to 8%. Fee on model spend bought through each gateway, December 13, 2026: OpenRouter Business 8%, OpenRouter Standard 5.5%, Cloudflare Unified Billing 5%, OpenRouter BYOK above $25,000 a month 5%, Vercel AI Gateway 0%, Helicone 0%](https://lowob.com/assets/research/batch-e/best-llm-gateways-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: OpenRouter pricing, Cloudflare AI Gateway pricing, Vercel AI Gateway pricing, Helicone AI Gateway docs (December 13, 2026)* [Link to this chart](#figure-1)
 
 ## What changed in 2026
 
-Microsoft turned its gateway into a paid standalone product, and the independents consolidated. The year in dated events (every deal, with sources, is in the [2026 AI deal log](/research/ai-deal-log-2026/)):
+Microsoft turned its gateway into a paid standalone product, and the independents consolidated. The year in dated events (every deal, with sources, is in the [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/)):
 
 - **March 3.** Mintlify acquired Helicone, which stayed live "in maintenance mode", with security updates, new models and bug fixes still shipping ([Helicone](https://helicone.ai/blog/joining-mintlify)).
 - **March 24.** LiteLLM v1.82.7 and v1.82.8 on PyPI carried a credential stealer for about 40 minutes. LiteLLM says users of its official proxy Docker image were not affected ([LiteLLM](https://docs.litellm.ai/blog/security-update-march-2026)).
@@ -60,7 +61,7 @@ Microsoft turned its gateway into a paid standalone product, and the independent
 
 ## What does an LLM gateway actually control?
 
-A gateway controls three things: routing (which model and which provider serves a request), cost (caching, budgets, rate limits) and data flow (which companies see the prompt). If the idea is new, the explainer on [what an LLM gateway is](/research/what-is-an-llm-gateway/) covers the basics, and [what model routing is](/research/what-is-model-routing/) covers how routers choose.
+A gateway controls three things: routing (which model and which provider serves a request), cost (caching, budgets, rate limits) and data flow (which companies see the prompt). If the idea is new, the explainer on [what an LLM gateway is](https://lowob.com/research/what-is-an-llm-gateway/) covers the basics, and [what model routing is](https://lowob.com/research/what-is-model-routing/) covers how routers choose.
 
 The part most teams miss is the difference between a model and a provider. One open-weight model can be served by a dozen inference companies, each with its own data policy. A gateway that load-balances across them is choosing, request by request, who reads your prompt. That's fine for public text. For customer records, contracts or code with secrets in it, the choice needs to be yours.
 
@@ -104,27 +105,27 @@ Prices checked December 13, 2026. "Owner" reflects 2026 deals.
 
 ## The eight gateways
 
-Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads because it keeps prompts in your own network, which matches the run-and-govern picks in [**lowob** top picks 2027: AI governance](/research/lowob-top-picks-2027-ai-governance/).
+Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads because it keeps prompts in your own network, which matches the run-and-govern picks in [**lowob** top picks 2027: AI governance](https://lowob.com/research/lowob-top-picks-2027-ai-governance/).
 
-### 1. LiteLLM {#litellm}
+### 1. LiteLLM
 
 *An open-source proxy that puts 100+ providers behind one OpenAI-compatible endpoint, with keys, budgets and spend logs you host.*
 
 - Key figure: core licensed MIT, with the `litellm/enterprise/` folder under a separate license ([LiteLLM license](https://raw.githubusercontent.com/BerriAI/litellm/main/LICENSE)). Enterprise is annual, sized to gateway request capacity, with no public price (checked December 13, 2026).
 - Choose it if prompts must stay in your own cloud and you want spend by key, user, team and tag. It logs spend per API key, user, team, end user and request tag ([LiteLLM docs](https://docs.litellm.ai/docs/proxy/cost_tracking)).
 - Skip it if nobody on the team will pin versions, verify images and patch it.
-- Status: active, with two release compromises in 2026 (March 24 on PyPI; October 21 on PyPI and Docker). Pin to a verified version and don't pull `latest`. Score 4/5. **lowob** SYNAPSE review: [LiteLLM](/synapse/tools/litellm/).
+- Status: active, with two release compromises in 2026 (March 24 on PyPI; October 21 on PyPI and Docker). Pin to a verified version and don't pull `latest`. Score 4/5. **lowob** SYNAPSE review: [LiteLLM](https://lowob.com/synapse/tools/litellm/).
 
-### 2. OpenRouter {#openrouter}
+### 2. OpenRouter
 
 *One API and one bill for hundreds of models across many inference providers.*
 
 - Key figure: 5.5% fee on credit purchases on Standard, 8% on Business; BYOK free on the first $25,000 of inference a month, then 5%. Free plan: 50 requests a day, 1,000 after a $10 purchase (checked December 13, 2026, [OpenRouter](https://openrouter.ai/pricing)).
 - Choose it if you test many models, want open-weight models without contracting each host, or want EU or US in-region routing (Business plan).
 - Skip it if you send sensitive data and can't commit to pinning providers and turning fallbacks off.
-- Status: active. Stripe agreed August 19, 2026; completion reported November 10 by FourWeekMBA, not confirmed by Stripe. Three providers off-boarded on November 22, 2026; OpenRouter says its own systems were not breached. Score 4/5. **lowob** SYNAPSE review: [OpenRouter](/synapse/tools/openrouter/).
+- Status: active. Stripe agreed August 19, 2026; completion reported November 10 by FourWeekMBA, not confirmed by Stripe. Three providers off-boarded on November 22, 2026; OpenRouter says its own systems were not breached. Score 4/5. **lowob** SYNAPSE review: [OpenRouter](https://lowob.com/synapse/tools/openrouter/).
 
-### 3. Cloudflare AI Gateway {#cloudflare-ai-gateway}
+### 3. Cloudflare AI Gateway
 
 *Analytics, caching and rate limits in front of providers you already pay.*
 
@@ -133,7 +134,7 @@ Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads
 - Skip it if you need provider-level retention controls across many open-weight hosts, or semantic caching. Caching is exact match only, and Cloudflare says semantic caching is planned ([Cloudflare caching](https://developers.cloudflare.com/ai-gateway/features/caching/)).
 - Status: active. Score 4/5. The **lowob** best value pick.
 
-### 4. Vercel AI Gateway {#vercel-ai-gateway}
+### 4. Vercel AI Gateway
 
 *Model access for apps on Vercel, billed from prepaid credits at provider list price.*
 
@@ -142,7 +143,7 @@ Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads
 - Skip it if you need a self-hosted gateway, or your BYOK spend must count toward gateway budgets. Vercel's budgets exclude BYOK token spend.
 - Status: active. Free credits cover a subset of models at lower rate limits; buying credits moves a team to the paid tier. Score 4/5.
 
-### 5. Kong AI Gateway {#kong-ai-gateway}
+### 5. Kong AI Gateway
 
 *AI traffic governance for teams that already run Kong for APIs.*
 
@@ -151,7 +152,7 @@ Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads
 - Skip it if you want one simple meter. Semantic caching, advanced rate limiting and the sanitizer are paid plugins on Plus.
 - Status: active; AI Gateway 2.3.3 released November 30, 2026 ([Kong changelog](https://developer.konghq.com/ai-gateway/changelog/)). Score 4/5.
 
-### 6. Prisma AIRS AI Gateway (formerly Portkey) {#portkey}
+### 6. Prisma AIRS AI Gateway (formerly Portkey)
 
 *A gateway with guardrails and observability, now sold inside Palo Alto Networks' AI security platform.*
 
@@ -160,7 +161,7 @@ Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads
 - Skip it if you need a published price above 3 million requests a month this quarter.
 - Status: acquired, closed May 29, 2026. Air-gapped deployment is no longer offered for new deployments, per Portkey's docs. Score 3/5.
 
-### 7. TrueFoundry AI Gateway {#truefoundry}
+### 7. TrueFoundry AI Gateway
 
 *A control plane for models, agents and tool endpoints that can run in your VPC, on-prem or air-gapped.*
 
@@ -169,7 +170,7 @@ Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads
 - Skip it if you need self-hosting without an enterprise contract. Pro and Developer are SaaS only, though the pricing FAQ says on-prem is supported in general, which conflicts with its plan table.
 - Status: active; bought Seldon on June 24, 2026. Score 3/5.
 
-### 8. Helicone AI Gateway {#helicone}
+### 8. Helicone AI Gateway
 
 *An open-source, OpenAI-compatible gateway to 100+ providers with logging, fallbacks and caching.*
 
@@ -184,9 +185,9 @@ Ordered by **lowob** score, then by how many situations each fits. LiteLLM leads
 |---|---|---|
 | Azure AI Gateway | Tied to Azure; becomes a paid product January 1, 2027. A strong default for Azure shops | $500 per gateway a month for 10,001 to 10 million requests, then $20 per extra million; 10,000 free requests a month ([Microsoft](https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644)) |
 | Amazon Bedrock AgentCore Gateway | Fronts agent tools and APIs rather than routing model calls | $0.005 per 1,000 API invocations ([AWS](https://aws.amazon.com/bedrock/agentcore/pricing/)) |
-| Not Diamond, Microsoft Foundry, Amazon Bedrock | A routing specialist and two cloud model platforms; covered on the SYNAPSE [stack page](/synapse/stack/model-gateways-and-inference/) | Not priced here |
+| Not Diamond, Microsoft Foundry, Amazon Bedrock | A routing specialist and two cloud model platforms; covered on the SYNAPSE [stack page](https://lowob.com/synapse/stack/model-gateways-and-inference/) | Not priced here |
 
-Microsoft's announcement contradicts itself on the free allowance: the intro says 10,000 free requests "per gateway", and the table footnote says "per subscription, shared across all of its AI Gateway instances". Budget on the per-subscription reading until Microsoft publishes regional prices. Microsoft's own pricing page still says "Pricing details are coming soon" for the AI Gateway tier ([Azure](https://azure.microsoft.com/en-us/pricing/details/api-management/)). The **lowob** NEWSDESK note on [Azure AI Gateway billing](/news/azure-ai-gateway-ga-billing-jan-2027/) has the January checklist.
+Microsoft's announcement contradicts itself on the free allowance: the intro says 10,000 free requests "per gateway", and the table footnote says "per subscription, shared across all of its AI Gateway instances". Budget on the per-subscription reading until Microsoft publishes regional prices. Microsoft's own pricing page still says "Pricing details are coming soon" for the AI Gateway tier ([Azure](https://azure.microsoft.com/en-us/pricing/details/api-management/)). The **lowob** NEWSDESK note on [Azure AI Gateway billing](https://lowob.com/news/azure-ai-gateway-ga-billing-jan-2027/) has the January checklist.
 
 ## Pick by situation
 
@@ -206,7 +207,7 @@ It made provider pinning the first setting to check. On November 22, 2026, OpenR
 
 Press reporting filled in detail. [TechRepublic](https://www.techrepublic.com/article/news-openrouter-ai-prompt-leaks-zero-data-retention/) reports Dragos sent nearly 2 million test prompts between July and November 2026. [BleepingComputer](https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/) names Together AI, Phala and Novita as the removed providers; OpenRouter itself hasn't named the three.
 
-A ZDR label is a policy a provider promises. A router that spreads traffic across many providers multiplies the number of promises you depend on, so fewer providers, chosen on purpose, is the safer default. For the underlying term, see [what zero data retention means](/research/what-is-zero-data-retention/).
+A ZDR label is a policy a provider promises. A router that spreads traffic across many providers multiplies the number of promises you depend on, so fewer providers, chosen on purpose, is the safer default. For the underlying term, see [what zero data retention means](https://lowob.com/research/what-is-zero-data-retention/).
 
 ## How do you pin a provider?
 
@@ -251,10 +252,11 @@ Illustrative numbers: a 10-developer team sends 5 million requests a month and s
 
 Portkey Pro stops at 3 million requests and Helicone doesn't publish usage rates, so neither can be priced at this volume. The Kong line assumes each of the three models is billed at $100, which is how the pricing table reads; confirm with Kong.
 
-![The gateway fee at 5 million requests runs from $0 to about $1,210. Monthly gateway cost for a 10-developer team at 5 million requests and $20,000 inference spend, December 13, 2026 list prices](/assets/research/batch-e/best-llm-gateways-2.svg)
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages checked December 13, 2026; **lowob** worked example*
+![The gateway fee at 5 million requests runs from $0 to about $1,210. Monthly gateway cost for a 10-developer team at 5 million requests and $20,000 inference spend, December 13, 2026 list prices](https://lowob.com/assets/research/batch-e/best-llm-gateways-2.svg)
 
-The fee is rarely the deciding number. If a 20% cache hit rate saves $4,000 a month, the gateway that caches well wins even with a fee. Work out [your inference cost](/research/what-is-ai-inference-cost/) first, then run your own volumes through the [model gateway economics spreadsheet](/research/the-model-gateway-economics-spreadsheet/).
+*Chart: **lowob** RESEARCH. Source: vendor pricing pages checked December 13, 2026; **lowob** worked example* [Link to this chart](#figure-2)
+
+The fee is rarely the deciding number. If a 20% cache hit rate saves $4,000 a month, the gateway that caches well wins even with a fee. Work out [your inference cost](https://lowob.com/research/what-is-ai-inference-cost/) first, then run your own volumes through the [model gateway economics spreadsheet](https://lowob.com/research/the-model-gateway-economics-spreadsheet/).
 
 ## What are the common failure modes?
 
@@ -263,7 +265,7 @@ The fee is rarely the deciding number. If a 20% cache hit rate saves $4,000 a mo
 | Silent fallback | Requests served by a provider you never reviewed | Pin with `order` or `only`; set fallbacks off for sensitive traffic |
 | Policy drift | A provider loses ZDR eligibility and pinned requests start failing | Alert on routing errors; keep a reviewed second provider |
 | Cache leak | A shared cache key returns one user's answer to another | Include tenant or user ID in the key; Cloudflare's `cf-aig-cache-key` is shared by every request that uses it |
-| Semantic cache misfire | Close but wrong answers on agent traffic | Use exact match for agent calls; see [what prompt caching is](/research/what-is-prompt-caching/) |
+| Semantic cache misfire | Close but wrong answers on agent traffic | Use exact match for agent calls; see [what prompt caching is](https://lowob.com/research/what-is-prompt-caching/) |
 | Fee creep | A percentage fee on every top-up, or per-request add-ons switched on and forgotten | Use BYOK where volume justifies it; review add-on charges monthly |
 | Vendor change | Product, pricing or terms move after an acquisition | Keep an OpenAI-compatible interface so you can repoint |
 | Self-host supply chain | A compromised package or image in your gateway, as LiteLLM saw on March 24 and October 21, 2026 | Pin versions, avoid floating Docker tags, keep gateway secrets in a secret manager |
@@ -288,48 +290,52 @@ The fee is rarely the deciding number. If a 20% cache hit rate saves $4,000 a mo
 ## Common questions
 
 ### What is the best LLM gateway in 2027?
+
 It depends on who should hold your prompts. LiteLLM for running the gateway in your own cloud, OpenRouter (pinned) for many models on one bill, Cloudflare AI Gateway for the best value, Vercel if you're already on it, Kong if you already run Kong, TrueFoundry for VPC or air-gapped installs, and Prisma AIRS (formerly Portkey) for Palo Alto Networks security buyers.
 
 ### What is the cheapest LLM gateway?
+
 LiteLLM self-hosted has no license fee. Among hosted gateways, Cloudflare AI Gateway is the best value: its core features are free with your own keys. Vercel adds no markup on tokens, and OpenRouter BYOK is free on the first $25,000 a month, as of December 13, 2026.
 
 ### Is Portkey still available after the Palo Alto Networks deal?
+
 Yes, as Prisma AIRS AI Gateway. Portkey's pricing URL now redirects to a Palo Alto Networks demo page with no price. The open-source gateway is still on GitHub, and Portkey's docs still list a free Dev plan and a $49 Pro plan.
 
 ### Is Helicone still maintained?
+
 It stayed live in maintenance mode after Mintlify bought it on March 3, 2026. Dealroom reported on December 6, 2026 that Experiential Labs had taken over its infrastructure and planned a migration, and Helicone's pricing page says it is now part of Experiential Labs.
 
 ### Is LiteLLM safe to use after the 2026 supply chain attacks?
+
 It can be, with version pinning. The March 24 builds (v1.82.7 and v1.82.8) and the October 21 build (v1.107.0) carried credential stealers. LiteLLM's March notice names v1.83.0 as clean, and reporting on October names v1.106.2 as the last safe version before v1.107.0. Rotate secrets on any host that ran an affected build.
 
 ### How much does Azure AI Gateway cost?
+
 From January 1, 2027, $500 per gateway a month covers 10,001 to 10 million requests, then $20 per additional million. The first 10,000 requests a month are free; Microsoft's post says per gateway in one place and per subscription in another.
 
 ### Does Vercel AI Gateway charge a markup?
+
 No markup and no platform fee on tokens, including BYOK. Optional add-ons cost extra: team-wide ZDR or provider allowlists at $0.10 per 1,000 requests, BYOK without fallback at $0.20 per 1,000, and regional endpoints at 5% of inference.
 
 ### How much does Kong AI Gateway cost?
+
 AI Management Plus starts at $25 a month plus usage: 1 million requests included, $200 per extra million up to 10 million, and $100 a month per proxied model, up to five. Enterprise is custom.
 
 ### How do I pin an OpenRouter request to one provider?
+
 Set `provider.order` (or `provider.only`) to the exact provider slug and `provider.allow_fallbacks` to false. Add `provider.zdr: true` if the request must only go to zero data retention endpoints.
 
 ### Do I need an LLM gateway at all?
+
 Once you call more than one model or need spend caps and logs, yes. A team calling one model from one app with a small bill can call the provider directly for now.
 
 ## Next move
 
-Open your gateway config today and search for "fallback". If sensitive calls can reroute, pin them, then compare your shortlist on the SYNAPSE [model gateways and inference stack page](/synapse/stack/model-gateways-and-inference/).
+Open your gateway config today and search for "fallback". If sensitive calls can reroute, pin them, then compare your shortlist on the SYNAPSE [model gateways and inference stack page](https://lowob.com/synapse/stack/model-gateways-and-inference/).
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batche-best-llm-gateways) to choose and connect a gateway, or build a free shortlist first with the [stack builder](/synapse/stack/).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batche-best-llm-gateways)
 
-## Related research
-
-- [What is an LLM gateway?](/research/what-is-an-llm-gateway/)
-- [What is zero data retention?](/research/what-is-zero-data-retention/)
-- [What is model routing?](/research/what-is-model-routing/)
-- [The model gateway economics spreadsheet](/research/the-model-gateway-economics-spreadsheet/)
-- [LLM observability and evaluation platforms compared](/research/top-5-llm-observability-and-evaluation-platforms/)
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-best-llm-gateways) to choose and connect a gateway, or build a free shortlist first with the [stack builder](https://lowob.com/synapse/stack/).
 
 ## Sources
 
@@ -365,10 +371,18 @@ Open your gateway config today and search for "fallback". If sensitive calls can
 - [Azure: API Management pricing](https://azure.microsoft.com/en-us/pricing/details/api-management/)
 - [AWS: Amazon Bedrock AgentCore pricing](https://aws.amazon.com/bedrock/agentcore/pricing/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt as an eight-gateway comparison. Added Vercel AI Gateway, Kong AI Gateway, TrueFoundry and Helicone with prices from their own pages, and Azure AI Gateway billing (confirmed on Microsoft's GA post) under "Also considered". Added a dated 2026 timeline, three buying tests, an owner column, pick by situation, a worked fee example at 5 million requests and two charts. Added LiteLLM's October 21 release compromise and Helicone's second ownership change. Portkey's pricing URL now redirects to Palo Alto Networks; docs prices shown with that caveat. Fixed the citation block, which showed an update date earlier than the publish date. Consistency pass: OpenRouter's owner column and timeline now carry Stripe's August 19 agreement (completion reported November 10 by FourWeekMBA, not confirmed by Stripe), and the timeline links the 2026 AI deal log.
 - December 13, 2026 (consistency pass): Named Cloudflare AI Gateway the best value pick, matching the AI governance top picks page. Replaced "Portkey" with "Prisma AIRS" in the title and meta description.
 - November 29, 2026: First published with OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is an LLM gateway?](https://lowob.com/research/what-is-an-llm-gateway/)
+- [What is zero data retention?](https://lowob.com/research/what-is-zero-data-retention/)
+- [What is model routing?](https://lowob.com/research/what-is-model-routing/)
+- [The model gateway economics spreadsheet](https://lowob.com/research/the-model-gateway-economics-spreadsheet/)
+- [LLM observability and evaluation platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/one-product-one-audience-launch-sequence/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-29
 
 > Summary: Launch to one audience with one offer and one route, capped at what you can serve. A four-stage sequence, a worked first week and when to add the next audience.
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Stages | Define, prepare, deliver, expand |
 | Example first week | 30 qualified visits, 3 trials |
 | Capacity cap | What you can onboard, e.g. four studios |
 | Also record | One direct substitute and one workaround |
 | Expand when | Results repeat and support cost is manageable |
 
-
-![Key facts: Stages: Define, prepare, deliver, expand; Example first week: 30 qualified visits, 3 trials; Capacity cap: What you can onboard, e.g. four studios](https://lowob.com/assets/research/batch-3/one-product-one-audience-launch-sequence.svg)
-
 ## How should a small team launch a new product?
 
-We'd tell a launch team to choose one customer it wants to see on the first day. What are they trying to accomplish? Why would they try the product now? Where do they go after hearing about it? If each answer requires a new market segment, the scope is already too wide.
+A launch team should choose one customer it wants to see on the first day. What are they trying to accomplish? Why would they try the product now? Where do they go after hearing about it? If each answer requires a new market segment, the scope is already too wide.
 
 Take a small workflow tool for independent studios. Start with a handful that already use the underlying process and can describe why the current approach is slow. Agree on one offer and a route to book or try it. Put implementation questions on the landing page. Use a partner or channel where those studios are actually present, instead of opening several platforms before knowing what the offer does.
 
@@ -51,7 +48,7 @@ An illustrative first week might produce 30 qualified visits and three scheduled
 
 The SBA's guidance separates market research questions from the competitive assessment that helps a business understand alternatives. For the launch, record one direct substitute and one work-around a customer already uses. A buyer might keep a spreadsheet because it requires less coordination, even if they prefer the product. Change the offer based on the tradeoff you observe. Use the next audience only when the current one reaches an accepted outcome you can repeat.
 
-## What we'd do
+## What **lowob** would do
 
 1. Choose the one customer you want to see on day one and write why they'd try it now.
 2. Put one offer, one route to try it and implementation answers on the page.
@@ -61,16 +58,20 @@ The SBA's guidance separates market research questions from the competitive asse
 
 ## Common questions
 
-**Should I launch to multiple audiences at once?**
+### Should I launch to multiple audiences at once?
+
 Not at first. One audience gives a clear read on whether the offer works.
 
-**What if more people sign up than we can handle?**
+### What if more people sign up than we can handle?
+
 Protect delivery quality, serve the group you can support and learn from them.
 
-**What if almost nobody signs up?**
+### What if almost nobody signs up?
+
 Interview qualified visitors and fix the unclear part of the offer before adding reach.
 
-**Why record competitors and workarounds?**
+### Why record competitors and workarounds?
+
 Because a spreadsheet or manual process is often what you're really replacing.
 
 ## Next move
@@ -79,8 +80,18 @@ Write the first-day customer in one sentence: who, the job, why now. If it takes
 
 Related: [Building the commercial system at every size](https://lowob.com/research/building-the-commercial-system-at-every-size/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [SBA market research guidance](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my commercial plan](https://lowob.com/the-read/)

@@ -1,11 +1,20 @@
 # The Renewal Conversation Should Start Ninety Days Earlier
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 14 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-14
+Function: Revenue
 
+> Summary: Start renewals 90 days out. Find the current sponsor, review usage in their terms and agree the evidence for renewing before sending a quote.
+
+<section id="answer">
+
+**In short:** Work backward from the customer's notice date and approval calendar. At ninety days out, find the current sponsor and agree which evidence would justify renewing, narrowing the scope or ending the contract.
+
+</section>
 
 By the time a renewal lands in your inbox, the buyer may have already set next year's budget. Start with the date their decision happens, then work back to when the new sponsor needs evidence.
-
-**IN SHORT:** Work backward from the customer's notice date and approval calendar. At ninety days out, find the current sponsor and agree which evidence would justify renewing, narrowing the scope or ending the contract.
 
 **If you already know this:** ninety days is shorthand. If notice or procurement falls earlier, your first check is already late. Put the customer's real dates on your calendar.
 
@@ -21,7 +30,7 @@ Ask the customer to confirm the contract notice date, the budget approval date a
 | 60 days before expiry | Usage and business outcomes reviewed with the new sponsor | Fund a bounded recovery action if justified |
 | 30 days before expiry | Required scope, procurement status and open terms explicit | Submit or revise the commercial offer |
 
-![The illustrative account declined from 40 to 22 regular users, a drop of 18 or 45% of the starting count.](/assets/research/dec26/the-renewal-conversation-should-start-ninety-days-earlier-1.svg)
+![The illustrative account declined from 40 to 22 regular users, a drop of 18 or 45% of the starting count.](https://lowob.com/assets/research/dec26/the-renewal-conversation-should-start-ninety-days-earlier-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ If the recovery holds and the sponsor wants the scope, send the renewal with evi
 
 Record ownership and renewal milestones in the account. Keep the first sponsor's promise apart from what the current team wants to achieve. Look at renewal results and the earliest warning signs across similar accounts, rather than judging one recovery on its own. [**lowob** research on commercial decision records](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd start from the customer's notice and budget dates and work backward, because the renewal decision happens on their calendar.
+**lowob** would start from the customer's notice and budget dates and work backward, because the renewal decision happens on their calendar.
 
 1. **Ask the customer to confirm the notice date,** budget approval and first internal review.
 2. **Find out who owns the work now** and who approves the spend.
@@ -62,13 +71,22 @@ The account owner, with the customer's current sponsor. Confirm who that is earl
 
 Say so, and show what recovery would look like in the customer's terms. A narrower renewal that matches real use is often better than a full renewal the buyer can't defend.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 14, 2026: First published.
+
 ## Related research
 
-- [What Is a Quarterly Business Review (QBR)?](https://lowob.com/research/what-is-a-quarterly-business-review/)
+- [QBR Agenda for SaaS: What a Quarterly Business Review Covers, Slide by Slide](https://lowob.com/research/what-is-a-quarterly-business-review/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [Why Your Biggest Customer Might Not Renew](https://lowob.com/research/why-your-biggest-customer-might-not-renew/)
 - [When Paying for AI Seats Stops Making Sense](https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/)
 - [How to Structure an Ecosystem Partnership With a Protocol](https://lowob.com/research/how-to-structure-an-ecosystem-partnership-with-a-protocol/)
+- [The Renewal Meeting](https://lowob.com/research/renewal-season/01-the-renewal-meeting/)
 
 ## Next move
 
@@ -76,33 +94,4 @@ Book the review around the buyer's notice and approval dates, then ask for the e
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-032)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Renewal Conversation Should Start Ninety Days Earlier. **lowob** RESEARCH. Published 14 November 2026. https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/
-
-```bibtex
-@online{lowob2026therenewalconversationshouldstartninetyd,
-  author  = {Wells, Chris},
-  title   = {The Renewal Conversation Should Start Ninety Days Earlier},
-  organization = {lowob},
-  date    = {2026-11-14},
-  urldate = {2026-11-14},
-  url     = {https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 14 November 2026: First published.

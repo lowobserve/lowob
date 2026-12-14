@@ -4,8 +4,8 @@ Source: https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Agree fields, ownership and delivery for badge scans before the event, so sponsors follow up and both sides can report. Stages, owners and tests to run.
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Stages | Capture, validate and deliver, follow up, review |
 | At capture | Event, sponsor, timestamp, context, approved fields |
 | Intent | Demo request vs giveaway visitor |
 | Before the floor opens | Export owner and delivery window |
 | Report back | Meeting counts and follow-up rates |
-
-
-![Diagram: Badge scan (capture approved context); Organizer (check sponsor export); Sponsor (assign follow-up owner); Renewal (review agreed outcomes)](https://lowob.com/assets/research/batch-3/event-sponsor-lead-capture-crm-workflow.svg)
 
 ## How do event organizers make lead scans useful to sponsors?
 
@@ -56,7 +53,7 @@ Decide with sponsors what they can report back. Meeting counts and follow-up rat
 - **Duplicates and bad emails** that clog the CRM import.
 - **No agreed reporting**, so renewal talks have no evidence.
 
-## What we'd do
+## What **lowob** would do
 
 1. Agree shareable fields and permitted use with registration and privacy owners.
 2. Give booth staff a quick intent field on each scan.
@@ -66,16 +63,20 @@ Decide with sponsors what they can report back. Meeting counts and follow-up rat
 
 ## Common questions
 
-**What is lead retrieval at events?**
+### What is lead retrieval at events?
+
 Scanning attendee badges at sponsor booths to capture contact details for follow-up.
 
-**What data can organizers share with sponsors?**
+### What data can organizers share with sponsors?
+
 Only the fields attendees agreed to share, under the event's terms and privacy rules.
 
-**How do sponsors prove event ROI?**
+### How do sponsors prove event ROI?
+
 Meetings held and follow-up rates, even if pipeline details stay private.
 
-**Who should own the scan export?**
+### Who should own the scan export?
+
 A named person at each sponsor, agreed before the event.
 
 ## Next move
@@ -84,8 +85,18 @@ Ask each sponsor for the name of the person who will open the scan file on Monda
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Cvent lead export documentation](https://support.cvent.com/s/communityarticle/Exporting-Your-Leads-Post-Event)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my sponsor lead workflow](https://lowob.com/the-read/)

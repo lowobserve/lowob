@@ -1,13 +1,23 @@
 # How Marketing Teams Actually Use AI Tools
 
 Source: https://lowob.com/research/how-marketing-teams-use-ai/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-11 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-11
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: AI tools in marketing have settled into research, drafting, extraction, analysis and quality control, ideally working from shared context and named workflows with a human review rule. Surveys show near-universal use but gains mostly in speed, not quality, and few teams with rules on when not to use AI. The tools do not supply judgment, verified claims or contact with the market.
+> Summary: Past the demos, AI tools have settled into specific jobs in marketing teams. What they are used for, where they create risk, and how a small team sets them up.
+
+<section id="answer">
 
 AI works best in marketing when it helps people read, organize, draft and check real work. The problem starts when teams mistake more output for more customer understanding. Surveys now show near-universal use: 88% of B2B marketers in the 2026 CMI and MarketingProfs survey said their organization uses AI content tools. But 78% credited AI with speed and only 17% with quality, and 37% had no guidelines on when AI should not be used. The jobs that work are specific, repeatable and reviewed.
+
+</section>
+
+![Steps: Use AI on preparation and checking first.; Expect speed. Quality still needs people.; Write the "do not use" rules. Over a third of teams have none.; Keep a person on public claims. Accountability for what is published cannot be delegated to a tool.](https://lowob.com/assets/research/visuals/how-marketing-teams-use-ai-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 A few years into widespread use, AI tools in marketing teams have stopped being a novelty and become a set of habits. The habits are more specific and less dramatic than the early demonstrations suggested.
 
@@ -15,7 +25,7 @@ The surveys agree on breadth. McKinsey's State of AI survey of 1,993 respondents
 
 ## The jobs AI does well
 
-**Research and synthesis.** Reading call transcripts, support tickets, reviews and competitor pages, and pulling out patterns: the words customers use, the objections that recur, the claims competitors make. This is useful because the source material already exists but teams rarely have time to read it closely. Our piece on [voice-of-customer research with Claude](https://lowob.com/research/claude-voice-of-customer-research/) covers the method.
+**Research and synthesis.** Reading call transcripts, support tickets, reviews and competitor pages, and pulling out patterns: the words customers use, the objections that recur, the claims competitors make. This is useful because the source material already exists but teams rarely have time to read it closely. The piece on [voice-of-customer research with Claude](https://lowob.com/research/claude-voice-of-customer-research/) covers the method.
 
 **First drafts and variants.** Turning a brief, a transcript or an approved article into a first draft, a set of headlines, a social adaptation, an email sequence or a version for a different audience. Fast, competent, and only as good as the source material.
 
@@ -26,7 +36,7 @@ The surveys agree on breadth. McKinsey's State of AI survey of 1,993 respondents
 **Quality control.** Checking copy against a voice guide, a claims library, a compliance list or a banned-words list. Helpful for routine checks, provided the rules and source facts are current.
 
 | Job | What AI does reliably | Where it fails | Review rule |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Research and synthesis | Finds recurring, explicit themes across many documents | Interpretive judgments; invents tidy patterns | Every theme carries source excerpts |
 | Drafts and variants | Adapts approved material to a format or audience | Introduces claims not in the source | Claims checked against the approved library |
 | Structured extraction | Fills defined fields from notes | Fields with no clear definition | Spot-check a sample each week |
@@ -37,11 +47,11 @@ The research row deserves a caution from the evidence. Elisabeth Kirsten and col
 
 ## What this looks like in practice
 
-The deployments that report clear gains are narrow. DEPT, an agency, described AI quality-control agents in April 2025 that check brand assets for logos, colors, fonts, image relevance and template alignment. It reported that for a global online marketplace, content approval times fell by 75%, and that for a retail media platform running over 100 campaigns a month, assets were reviewed in about 20 seconds with roughly 91% accuracy. These are the agency's own figures, not an independent audit.
+The deployments that report clear gains are narrow. DEPT, an agency, described AI quality-control agents in April 2025 that check brand assets for logos, colors, fonts, image relevance and template alignment. It reported that for a global online marketplace, content approval times fell by 75%, and that for a retail media platform running over 100 campaigns a month, assets were reviewed in about 20 seconds with roughly 91% accuracy. These are the agency's own figures. Nobody independent audited them.
 
-The useful lesson is in the accuracy figure. At 91%, roughly nine assets in every hundred are judged wrongly. That is a good first pass and a poor final word. The agent removes the routine checking so a person can look at the exceptions; it does not remove the person. This is the pattern our piece [The first AI agent should be boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/) argues for: a repetitive task with clear rules, measured outputs and a human at the end.
+The useful lesson is in the accuracy figure. At 91%, roughly nine assets in every hundred are judged wrongly. That is a good first pass and a poor final word. The agent removes the routine checking so a person can look at the exceptions; it does not remove the person. This is the pattern the piece [The first AI agent should be boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/) argues for: a repetitive task with clear rules, measured outputs and a human at the end.
 
-McKinsey's data points the same way. Organizations it classed as AI high performers, about 6% of respondents, were nearly three times as likely as others to have fundamentally redesigned individual workflows. They were also more likely to have defined when model outputs need human validation. Our task-by-task guide to [AI agents in marketing](https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/) maps which jobs are ready.
+McKinsey's data points the same way. Organizations it classed as AI high performers, about 6% of respondents, were nearly three times as likely as others to have fundamentally redesigned individual workflows. They were also more likely to have defined when model outputs need human validation. The task-by-task guide to [AI agents in marketing](https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/) maps which jobs are ready.
 
 ## Where AI needs human judgment
 
@@ -49,7 +59,7 @@ AI can produce a polished argument without knowing which position a company shou
 
 The surveys suggest many teams have not drawn these lines. In the CMI survey, 54% cited ensuring accuracy as a challenge, 54% maintaining quality control and 52% maintaining brand voice. 37% said their organization had no guidelines for when AI should not be used, and 52% had no policy on disclosing AI use. Of the contributions marketers credited to AI, speed led at 78%; quality came last at 17%.
 
-Automated outreach and public replies create a different risk. A plausible but incorrect message can reach a customer or regulator before anyone notices. And a team that replaces real customer conversations with AI summaries may lose the direct observations that make its strategy useful. The best role for AI is to prepare and test material, not replace the decisions or relationships behind it. Our piece [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the approval rule.
+Automated outreach and public replies create a different risk. A plausible but incorrect message can reach a customer or regulator before anyone notices. And a team that replaces real customer conversations with AI summaries may lose the direct observations that make its strategy useful. The best role for AI is to prepare and test material, not replace the decisions or relationships behind it. The piece [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out the approval rule.
 
 > Teams that use AI to produce more output at the same quality mostly become louder.
 
@@ -59,16 +69,16 @@ Start with a shared, maintained source of truth: the company's products, approve
 
 Package each task so it runs the same way every time. Anthropic's Skills feature is one example of the format: it describes skills as "folders of instructions, scripts, and resources that Claude loads dynamically", and on Team and Enterprise plans an organization owner can provision them for every member. Other tools have equivalents. The tool matters less than writing the procedure down once.
 
-Set a review rule before automating publication. Routine formatting might need a light check, while public claims or sensitive material may require an owner or legal reviewer. Store approved outputs so each new task builds on what the team already learned. Our piece on [building a repeatable GTM workflow in Claude](https://lowob.com/research/claude-gtm-operating-system/) gives a weekly version.
+Set a review rule before automating publication. Routine formatting might need a light check, while public claims or sensitive material may require an owner or legal reviewer. Store approved outputs so each new task builds on what the team already learned. The piece on [building a repeatable GTM workflow in Claude](https://lowob.com/research/claude-gtm-operating-system/) gives a weekly version.
 
 ## Honest expectations
 
-The potential gains are meaningful: a small team can prepare research, drafts and administration faster. The gains are also bounded. The work that creates value, deciding what the company believes, talking to customers and choosing where to look, still takes people. Teams that use AI to do more of that second kind of work, with the time saved on the first, get ahead. Teams that use it to produce more output at the same quality mostly become louder. Our analysis [AI did not fix your marketing](https://lowob.com/research/ai-made-average-marketing-cheaper/) makes that case in full.
+The potential gains are meaningful: a small team can prepare research, drafts and administration faster. The gains are also bounded. The work that creates value, deciding what the company believes, talking to customers and choosing where to look, still takes people. Teams that use AI to do more of that second kind of work, with the time saved on the first, get ahead. Teams that use it to produce more output at the same quality mostly become louder. The analysis [AI did not fix your marketing](https://lowob.com/research/ai-made-average-marketing-cheaper/) makes that case in full.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Use AI on preparation and checking first.** Research, drafts, extraction and QC have clear inputs and reviewable outputs.
-- **Expect speed, not quality.** Marketers credit AI with speed far more than quality; plan review accordingly.
+- **Expect speed. Quality still needs people.** Marketers credit AI with speed far more than quality; plan review accordingly.
 - **Write the "do not use" rules.** Over a third of teams have none.
 - **Keep a person on public claims.** Accountability for what is published cannot be delegated to a tool.
 
@@ -93,22 +103,28 @@ Build a maintained source of approved facts and customer language, pick two or t
 ## Sources and notes
 
 - [Content Marketing Institute, B2B content and marketing trends research](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research), November 2026. CMI and MarketingProfs survey; 861 B2B marketers, fielded June to August 2026; mostly North American, self-reported.
-- [McKinsey, The state of AI in 2025: Agents, innovation, and transformation](https://www.mckinsey.com/featured-insights/artificial-intelligence/the-state-of-ai-2025), 5 November 2025. 1,993 respondents in 105 countries; self-reported; consultancy research.
+- [McKinsey, The state of AI in 2025: Agents, innovation, and transformation](https://www.mckinsey.com/featured-insights/artificial-intelligence/the-state-of-ai-2025), November 5, 2025. 1,993 respondents in 105 countries; self-reported; consultancy research.
 - [Kirsten et al., Decoding Complexity: Exploring Human-AI Concordance in Qualitative Coding](https://arxiv.org/html/2403.06607v1), March 2024. Preliminary workshop paper; 47 German interview transcripts; GPT-3.5 and GPT-4.
-- [DEPT, How AI agents are solving marketing's quality control crisis](https://www.deptagency.com/insight/how-ai-agents-are-solving-marketings-quality-control-crisis/), 22 April 2025. Agency publication; client figures are DEPT's own and not independently verified.
-- [Anthropic, What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills), help centre article, accessed November 2026. Vendor documentation; no update date shown.
+- [DEPT, How AI agents are solving marketing's quality control crisis](https://www.deptagency.com/insight/how-ai-agents-are-solving-marketings-quality-control-crisis/), April 22, 2025. Agency publication; client figures are DEPT's own and not independently verified.
+- [Anthropic, What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills), help center article, accessed November 2026. Vendor documentation; no update date shown.
 - The job table is **lowob**'s framework.
+
+## Changelog
+
+- Jun 11, 2026: First published.
 
 ## Related research
 
 - [AI Agents in Marketing: What They Can Do Now, Task by Task](https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/)
 - [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
-- [AI Did Not Fix Your Marketing. It Made Your Mediocrity Cheaper.](https://lowob.com/research/ai-made-average-marketing-cheaper/)
-- [Claude Is Not Your Intern. Build a Repeatable GTM Workflow](https://lowob.com/research/claude-gtm-operating-system/)
+- [AI Made Your Marketing Mediocrity Cheaper](https://lowob.com/research/ai-made-average-marketing-cheaper/)
+- [Run Your GTM Workflows Through Claude](https://lowob.com/research/claude-gtm-operating-system/)
 - [Agency Types Explained: Full-Service to Specialist](https://lowob.com/research/agency-types-field-guide/)
 
 ## Next move
 
 List every AI task your team ran last week. For each, write who reviewed the output before it was used. Any task with no named reviewer either gets one this week or stops.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

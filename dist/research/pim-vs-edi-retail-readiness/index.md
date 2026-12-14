@@ -4,10 +4,10 @@ Source: https://lowob.com/research/pim-vs-edi-retail-readiness/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
-> Summary: PIM governs product data; EDI moves orders and documents with trading partners. Which retail trigger calls for which, and three transactions that prove you're ready.
+> Summary: PIM governs product data; EDI moves orders with trading partners. Which retail trigger calls for which, and three transactions that prove readiness.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | EDI does | Moves orders, notices and invoices between partners |
 | PIM does | Governs product attributes, pack sizes and descriptions |
 | Common error | Cases ordered, units shipped |
 | Readiness test | Case pack, split shipment, return |
 | Example | GS1 US returns workflow (Macy's and Herman Kay) |
 
-
-![Diagram: Item master (approved SKU and case pack); Product data (channel listing fields); Transaction data (order, shipment and invoice)](https://lowob.com/assets/research/batch-3/pim-vs-edi-retail-readiness.svg)
-
 ## What's the difference between a PIM and EDI?
 
-A retailer sends over its onboarding guide. Before signing for a PIM or an EDI service, we'd ask operations to pull an actual purchase order and the SKU record it refers to. The expensive mistakes tend to show up in the gap between those two documents.
+A retailer sends over its onboarding guide. Before signing for a PIM or an EDI service, ask operations to pull an actual purchase order and the SKU record it refers to. The expensive mistakes tend to show up in the gap between those two documents.
 
 Take a 40-SKU brand preparing for its first chain rollout. If the buyer orders 20 cases and the warehouse sees 20 individual units, everything can transmit successfully and still be wrong. A PIM can improve descriptions, pack sizes and other product attributes. EDI moves transaction documents between trading partners. Pick the investment based on the work the retailer is asking you to do.
 
@@ -55,7 +52,7 @@ Use three transactions to decide whether you're ready: a correct case pack, a sp
 - **Returns** the retailer sends electronically that your system can't receive.
 - **One-partner mappings** that don't carry to the next retailer.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pull one real purchase order and the SKU record it refers to, and compare them.
 2. Name the retailer requirement driving the purchase: electronic orders, product data or both.
@@ -65,16 +62,20 @@ Use three transactions to decide whether you're ready: a correct case pack, a sp
 
 ## Common questions
 
-**What is EDI in retail?**
+### What is EDI in retail?
+
 Electronic data interchange: the standard way retailers and suppliers exchange purchase orders, shipment notices and invoices.
 
-**What is a PIM?**
+### What is a PIM?
+
 Product information management software that keeps product attributes consistent across channels.
 
-**Do small brands need EDI?**
+### Do small brands need EDI?
+
 When a retail partner requires it. Many chains do. Start with what the partner's guide asks for.
 
-**Should I buy a PIM before my first retail deal?**
+### Should I buy a PIM before my first retail deal?
+
 Only if product data rejections are recurring across channels. Otherwise governed data in your current system may be enough.
 
 ## Next move
@@ -83,6 +84,10 @@ Ask your next retail partner for its onboarding guide and one sample purchase or
 
 Related: [Marketplace listings for B2B](https://lowob.com/research/marketplace-listings-for-b2b/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [GS1 US case study, Macy's and Herman Kay](https://documents.gs1us.org/adobe/assets/deliver/urn%3Aaaid%3Aaem%3Ab8cc1c4c-e7ed-45c3-a8c8-97a07edc615f/macys-case-study.pdf)
@@ -90,3 +95,9 @@ Related: [Marketplace listings for B2B](https://lowob.com/research/marketplace-l
 - [GS1 EDI standards](https://www.gs1.org/standards/edi)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my retail onboarding stack](https://lowob.com/the-read/)

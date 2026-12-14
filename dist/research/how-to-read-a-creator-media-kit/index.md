@@ -1,13 +1,23 @@
 # How to Read a Creator Media Kit
 
 Source: https://lowob.com/research/how-to-read-a-creator-media-kit/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-07
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: A creator media kit is a sales document prepared by the seller. Read past the follower count to median engagement, real demographics and repeat sponsors, ask for the numbers it leaves out, check for paid relationships and fake metrics, and test on cost-per-outcome terms before buying a package.
+> Summary: A media kit is a sales document. What each number means, which figures are routinely inflated, and the questions to ask before agreeing to a creator's rate.
+
+<section id="answer">
 
 A creator media kit is a sales document prepared by the seller. Read past the follower count to median engagement, real demographics and repeat sponsors, ask for the numbers it leaves out, and test on cost-per-outcome terms before buying a package. Buyers have reason to be careful: a third of US creator ad buyers told the IAB in 2025 that finding the right creators was their biggest hurdle, and the US Federal Trade Commission now bans buying or selling fake follower and view counts used to misrepresent influence.
+
+</section>
+
+![Steps: Read it as a sales document. The seller chose which numbers to show.; Ask for medians and the missing numbers.; Get the no-fake-metrics promise in writing. Bought followers and views are a US federal rule issue.; Pay for the job. Test one piece on outcome terms before buying a package.](https://lowob.com/assets/research/visuals/how-to-read-a-creator-media-kit-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 A media kit is the document a creator or publisher sends to a company considering paying them: audience size, demographics, engagement, past partners, formats offered, and rates. It is a sales document, prepared by the seller, and it should be read as one.
 
@@ -16,7 +26,7 @@ The money involved is no longer small. The IAB estimated US advertisers spent $3
 ## What is usually in it
 
 | Section | What it shows | What it hides | What to ask for instead |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Audience size | Followers, subscribers, listeners, recipients by platform | Inactive accounts, bots, followers from years ago | Views or reach per post over ninety days |
 | Engagement | Average likes, comments, shares, views, opens, clicks | Selection of best posts; bought engagement | Median over the last thirty posts |
 | Demographics | Age, gender, location, sometimes interests | Whether the audience buys your category | Share of audience in your markets and roles |
@@ -28,7 +38,7 @@ The money involved is no longer small. The IAB estimated US advertisers spent $3
 
 **Follower count** is the least informative figure and the one most prominently displayed. It includes inactive accounts, bots, and people who followed years ago for a different reason. On platforms where reach is algorithmic, followers barely predict how many people see a post. Rival IQ's 2025 benchmark of brand accounts, vendor data that divides interactions by follower count, found median engagement fell 16% on Instagram, 34% on TikTok and 48% on X year on year. A follower count says less each year about who interacts with a post.
 
-**Average engagement** is more useful, and is routinely calculated on the creator's best-performing recent posts. Ask for the median over the last thirty posts, not the average over the best ten. One viral post can double an average; it barely moves a median. Expect smaller accounts to post higher rates. HypeAuditor's 2025 report, vendor analysis of 76 million Instagram accounts, put nano-influencers (1,000 to 10,000 followers) at a 2.19% engagement rate, the highest of any tier. A large account with a rate well above its tier deserves a second look.
+**Average engagement** is more useful, and is routinely calculated on the creator's best-performing recent posts. Ask for the median over the last thirty posts. The average over the best ten flatters. One viral post can double an average; it barely moves a median. Expect smaller accounts to post higher rates. HypeAuditor's 2025 report, vendor analysis of 76 million Instagram accounts, put nano-influencers (1,000 to 10,000 followers) at a 2.19% engagement rate, the highest of any tier. A large account with a rate well above its tier deserves a second look.
 
 **Bought numbers** are now a legal question as well as a commercial one. The FTC's August 2024 rule on reviews and testimonials prohibits buying or selling bot-generated or hijacked-account metrics, "fake indicators of social media influence", where the buyer knew or should have known they were fake and used them for a commercial purpose. Ask the creator to confirm in writing that no followers, views or engagement were bought.
 
@@ -61,18 +71,18 @@ A creator who answers those readily is a professional with a real audience. A cr
 
 ## Read it against the job
 
-The kit describes the creator. The decision depends on the job: awareness, explanation, conversion, or authority in a specialist audience. A large, lightly engaged audience may suit the first and fail at the rest. A small, deeply trusting audience may do the opposite. Our guide to [influencers, creators, KOLs and ambassadors](https://lowob.com/research/influencer-creator-kol-ambassador/) sets out which kind of person sells which job.
+The kit describes the creator. The decision depends on the job: awareness, explanation, conversion, or authority in a specialist audience. A large, lightly engaged audience may suit the first and fail at the rest. A small, deeply trusting audience may do the opposite. The guide to [influencers, creators, KOLs and ambassadors](https://lowob.com/research/influencer-creator-kol-ambassador/) sets out which kind of person sells which job.
 
 | Job | What the kit must show | Test before a package |
-| --- | --- | --- |
+|---|---|---|
 | Awareness | Verified reach in your markets | Branded search and direct traffic against a baseline |
 | Explanation | Watch time or read depth on similar topics | Questions and replies from the right roles |
 | Conversion | Past tracked sales in the category | One piece on a tracked link, paid per outcome |
 | Specialist authority | Audience of practitioners, repeat sponsors | A reference call with a peer sponsor |
 
-Match the kit's numbers to the job, test small before committing, and pay for the outcome the job requires. Our playbook on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to size the test so the answer is usable.
+Match the kit's numbers to the job, test small before committing, and pay for the outcome the job requires. The playbook on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers how to size the test so the answer is usable.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Read it as a sales document.** The seller chose which numbers to show.
 - **Ask for medians and the missing numbers.** Thirty-post median, audience in your markets, repeat sponsors, other paid relationships.
@@ -99,14 +109,18 @@ Audience overlap with other creators, share of audience in your geographies, evi
 
 ## Sources and notes
 
-- [IAB, Creator economy ad spend to reach $37 billion in 2025](https://www.iab.com/news/creator-economy-ad-spend-to-reach-37-billion-in-2025-growing-4x-faster-than-total-media-industry-according-to-iab/), 20 November 2025. Trade body study of US ad buyers; sample size not stated in the release.
-- [Goldman Sachs, The creator economy could approach half-a-trillion dollars by 2027](https://www.goldmansachs.com/insights/articles/the-creator-economy-could-approach-half-a-trillion-dollars-by-2027), 19 April 2023. Investment bank research; creator income mix from survey data; older than other sources.
-- [Federal Trade Commission, Final rule banning fake reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials), 14 August 2024. US regulator; applies to US commerce.
+- [IAB, Creator economy ad spend to reach $37 billion in 2025](https://www.iab.com/news/creator-economy-ad-spend-to-reach-37-billion-in-2025-growing-4x-faster-than-total-media-industry-according-to-iab/), November 20, 2025. Trade body study of US ad buyers; sample size not stated in the release.
+- [Goldman Sachs, The creator economy could approach half-a-trillion dollars by 2027](https://www.goldmansachs.com/insights/articles/the-creator-economy-could-approach-half-a-trillion-dollars-by-2027), April 19, 2023. Investment bank research; creator income mix from survey data; older than other sources.
+- [Federal Trade Commission, Final rule banning fake reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials), August 14, 2024. US regulator; applies to US commerce.
 - [Federal Trade Commission, Disclosures 101 for social media influencers](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers), November 2019, page updated December 2024. US regulator staff guidance.
-- [SEC, SEC charges Kim Kardashian for unlawfully touting crypto security](https://www.sec.gov/news/press-release/2022-183), 3 October 2022. US securities regulator; settled action, applies to securities promotion.
-- [Rival IQ, 2025 Social Media Industry Benchmark Report](https://www.rivaliq.com/blog/social-media-industry-benchmark-report/), 2025. Vendor research on brand accounts, not creators; engagement measured per follower.
+- [SEC, SEC charges Kim Kardashian for unlawfully touting crypto security](https://www.sec.gov/news/press-release/2022-183), October 3, 2022. US securities regulator; settled action, applies to securities promotion.
+- [Rival IQ, 2025 Social Media Industry Benchmark Report](https://www.rivaliq.com/blog/social-media-industry-benchmark-report/), 2025. Vendor research on brand accounts, so read across to creators with care; engagement measured per follower.
 - [HypeAuditor, State of Influencer Marketing 2025](https://hypeauditor.com/state-of-influencer-marketing-2025/), 2025. Vendor research; methodology not described in detail.
 - The section, question and job tables are **lowob**'s framework.
+
+## Changelog
+
+- Aug 7, 2026: First published.
 
 ## Related research
 
@@ -120,4 +134,6 @@ Audience overlap with other creators, share of audience in your geographies, evi
 
 Take the media kit on your desk and ask for three things this week: the thirty-post median, screen-shared analytics for ninety days, and a list of current paid relationships. Offer a first piece on a tracked link before discussing a package.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

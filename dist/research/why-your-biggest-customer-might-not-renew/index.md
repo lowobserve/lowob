@@ -1,11 +1,20 @@
 # Why Your Biggest Customer Might Not Renew
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 4 December 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/why-your-biggest-customer-might-not-renew/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-04
+Function: Revenue
 
+> Summary: Big customers keep paying until a new sponsor decides they don't need you. Watch usage and sponsor changes and rebuild the case before discounting.
+
+<section id="answer">
+
+**In short:** A large customer can keep paying while its internal reason to renew disappears. Rebuild that reason with the current sponsor, the real buying process and evidence of a workflow the business still needs.
+
+</section>
 
 Your biggest customer is still paying. Its sponsor has left, and the work no longer comes up in their operating review. Check who needs it today before you ask finance to count on another year.
-
-**IN SHORT:** A large customer can keep paying while its internal reason to renew disappears. Rebuild that reason with the current sponsor, the real buying process and evidence of a workflow the business still needs.
 
 **If you already know this:** a drop in users isn't a drop in contract value. Forty-five people doing important work can make a stronger case than seventy-five occasional logins, so look at what the remaining users do.
 
@@ -24,7 +33,7 @@ Check the dates for notice, renewal and procurement. Ask who uses the output, wh
 | Plausible narrower renewal scenario | $90,000 |
 | Revenue exposure in that scenario | $30,000 |
 
-![Regular users declined from 75 to 45. The modeled narrower renewal falls from $120,000 to $90,000, a $30,000 revenue exposure.](/assets/research/dec26/why-your-biggest-customer-might-not-renew-1.svg)
+![Regular users declined from 75 to 45. The modeled narrower renewal falls from $120,000 to $90,000, a $30,000 revenue exposure.](https://lowob.com/assets/research/dec26/why-your-biggest-customer-might-not-renew-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -44,9 +53,9 @@ Set a regular review of sponsor changes, fading workflows and procurement deadli
 
 Renewal reviews often treat a customer as one account when it's really several teams with different usage and authority. Ask which part of the contract the new sponsor can justify, and whether the licensed scope matches it. An account might keep a reporting workflow while dropping seats nobody uses. That narrower offer can protect value if the delivery cost and notice terms are priced properly. If an expansion depends on features the product can't provide, record that and its effect on the forecast. Through any reduction, protect the customer's continuity by confirming data access, support duties and the dates both sides need to act.
 
-## What we'd do
+## What **lowob** would do
 
-We'd rebuild the reason to renew with whoever owns the work now, before offering a discount.
+Rebuild the reason to renew with whoever owns the work now, before offering a discount.
 
 1. **Check notice, renewal and procurement dates.**
 2. **Find who uses the output** and who approves the budget today.
@@ -67,9 +76,17 @@ Whoever owns the work and approves the budget now, which may not be the person w
 
 Proof that a workflow the business still needs depends on the product, in terms procurement will accept. Ask the sponsor what they'll be asked to show.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 4, 2026: First published.
+
 ## Related research
 
-- [What Is a Quarterly Business Review (QBR)?](https://lowob.com/research/what-is-a-quarterly-business-review/)
+- [QBR Agenda for SaaS: What a Quarterly Business Review Covers, Slide by Slide](https://lowob.com/research/what-is-a-quarterly-business-review/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [The Renewal Conversation Should Start Ninety Days Earlier](https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/)
 - [When Paying for AI Seats Stops Making Sense](https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/)
@@ -81,33 +98,4 @@ Find the next sponsor and the evidence they would take to procurement before off
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-093)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Why Your Biggest Customer Might Not Renew. **lowob** RESEARCH. Published 4 December 2026. https://lowob.com/research/why-your-biggest-customer-might-not-renew/
-
-```bibtex
-@online{lowob2026whyyourbiggestcustomermightnotrenew,
-  author  = {Wells, Chris},
-  title   = {Why Your Biggest Customer Might Not Renew},
-  organization = {lowob},
-  date    = {2026-12-04},
-  urldate = {2026-12-04},
-  url     = {https://lowob.com/research/why-your-biggest-customer-might-not-renew/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/why-your-biggest-customer-might-not-renew/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 4 December 2026: First published.

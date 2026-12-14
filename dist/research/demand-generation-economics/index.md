@@ -1,16 +1,21 @@
 # Demand Generation Economics
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/demand-generation-economics/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-04 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-04
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Lead counts are the wrong unit for B2B demand: Forrester finds fewer than 1% of leads become closed deals. The useful chain runs from spend to qualified opportunities, wins, gross margin and payback. Worked back from a payback target, that chain gives every channel a maximum cost per opportunity. This piece sets out the arithmetic, the benchmarks and their limits, and why demand capture always looks cheaper than demand creation.
+> Summary: How to run B2B demand generation on unit economics: cost per qualified opportunity, CAC payback, the capture and creation split, and a budget ceiling.
 
-Demand generation should be managed on the cost of a qualified opportunity and the time it takes a won customer to pay that cost back, not on lead volume. Forrester's research finds fewer than 1% of leads convert to closed deals, so a program optimized for leads is optimized for the wrong thing. Work backwards from a payback target and every channel gets a ceiling: the most it can spend to produce one qualified opportunity. The harder part is that buyers are, by 6sense's estimate, nearly 70% through their process before they speak to a seller, so the spend that creates demand is the spend that is hardest to measure.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
 
+<section id="answer">
+
+Demand generation should be managed on the cost of a qualified opportunity and the time it takes a won customer to pay that cost back. Lead volume misleads. Forrester's research finds fewer than 1% of leads convert to closed deals, so a program optimized for leads is optimized for the wrong thing. Work backwards from a payback target and every channel gets a ceiling: the most it can spend to produce one qualified opportunity. The harder part is that buyers are, by 6sense's estimate, nearly 70% through their process before they speak to a seller, so the spend that creates demand is the spend that is hardest to measure.
+
+</section>
 
 Part 7 set out the commercial measures a board will trust. CAC payback was one of them. This part opens it up, because the number a board sees at the end of a quarter is the product of dozens of smaller spending decisions made by the marketing team during it. If those decisions are made on lead volume or cost per click, the payback figure arrives as a surprise. If they are made on the same chain the board uses, it does not.
 
@@ -20,7 +25,7 @@ Most marketing teams still report leads, and many are paid on them. The problem 
 
 That has two consequences. A team rewarded for leads will generate several per opportunity and count each one. And a team that sees three people from one company each download one asset will score them as three weak leads, when Forrester's point is that this is a stronger signal than one person downloading three. McKinsey's 2024 B2B Pulse survey of nearly 4,000 decision makers found buyers use about ten interaction channels during a purchase, double the 2016 figure, which makes any single-touch lead count even less representative.
 
-The fix is to move the unit of account up one level, to the qualified opportunity: a buying group with a confirmed need, a budget holder in contact and a dated next step. Our explainer on [the marketing funnel](https://lowob.com/research/what-is-a-marketing-funnel/) covers how stages are usually drawn; the point here is that the economics should be calculated at the opportunity stage, because that is the first point at which sales and marketing agree something real exists.
+The fix is to move the unit of account up one level, to the qualified opportunity: a buying group with a confirmed need, a budget holder in contact and a dated next step. The explainer on [the marketing funnel](https://lowob.com/research/what-is-a-marketing-funnel/) covers how stages are usually drawn; the point here is that the economics should be calculated at the opportunity stage, because that is the first point at which sales and marketing agree something real exists.
 
 ## The chain from spend to cash
 
@@ -29,7 +34,7 @@ The chain that matters has five links: spend, qualified opportunities, win rate,
 A worked quarter shows how the links combine.
 
 | Link | Illustrative figure | How it is calculated |
-| --- | --- | --- |
+|---|---|---|
 | Program spend | £60,000 | Media, events, content and tools for the quarter |
 | Qualified opportunities | 40 | Opportunities meeting the written definition |
 | Cost per qualified opportunity | £1,500 | £60,000 ÷ 40 |
@@ -73,17 +78,17 @@ The hardest problem in demand economics is that the two kinds of spend behave di
 
 The pool being captured is also small at any one time. John Dawes of the Ehrenberg-Bass Institute, in a May 2021 report for LinkedIn's B2B Institute, estimated that something like 5% of B2B buyers are in the market in a given quarter, reasoning from corporations changing providers such as their principal bank or law firm around once every five years. Capture spend competes for that 5%; creation spend reaches the other 95% before they need to buy.
 
-|  | Demand capture | Demand creation |
-| --- | --- | --- |
+| | Demand capture | Demand creation |
+|---|---|---|
 | Examples | Brand search, retargeting, review sites, inbound follow-up | Research, events, partner programs, thought leadership, outbound to new segments |
 | Time to effect | Days to weeks | Months to quarters |
 | How it looks in attribution | Cheap, because it sits next to the conversion | Expensive, because credit is diluted or lost |
 | What it actually tells you | How efficiently existing demand is harvested | Whether the pool of future buyers is growing |
 | The usual error | Over-funding it because the cost per opportunity looks low | Cutting it because the cost per opportunity looks high |
 
-Capture channels always look efficient because they sit closest to the conversion. Our piece on [attribution versus incrementality](https://lowob.com/research/attribution-vs-incrementality/) covers how to estimate what they actually cause, including converting an incrementality share into a cost per caused outcome. The economic consequence is simple: apply the cost-per-opportunity ceiling to capture channels on an incremental basis, and judge creation channels on a longer window with a leading indicator agreed in advance, such as qualified opportunities from target accounts that had no prior contact.
+Capture channels always look efficient because they sit closest to the conversion. The piece on [attribution versus incrementality](https://lowob.com/research/attribution-vs-incrementality/) covers how to estimate what they actually cause, including converting an incrementality share into a cost per caused outcome. The economic consequence is simple: apply the cost-per-opportunity ceiling to capture channels on an incremental basis, and judge creation channels on a longer window with a leading indicator agreed in advance, such as qualified opportunities from target accounts that had no prior contact.
 
-Our explainer on [brand versus performance marketing](https://lowob.com/research/brand-vs-performance-marketing/) covers the wider argument. Binet and Field's 2019 analysis of IPA effectiveness data for the B2B Institute found B2B businesses grew best with about 46% of budget on brand building and 54% on activation. Treat that as a reference point drawn from award-entry cases, not a target. For budget purposes, the practical rule is to set the split deliberately, record it, and review it annually rather than letting the quarterly cost-per-opportunity report shift money towards capture one quarter at a time.
+The explainer on [brand versus performance marketing](https://lowob.com/research/brand-vs-performance-marketing/) covers the wider argument. Binet and Field's 2019 analysis of IPA effectiveness data for the B2B Institute found B2B businesses grew best with about 46% of budget on brand building and 54% on activation. Treat that as a reference point drawn from award-entry cases. It makes a poor target. For budget purposes, the practical rule is to set the split deliberately, record it, and review it annually rather than letting the quarterly cost-per-opportunity report shift money toward capture one quarter at a time.
 
 ## Velocity is part of the cost
 
@@ -95,26 +100,17 @@ That matters for demand budgets because cycle length sets how much pipeline is n
 
 The budget itself should be recorded as a decision, in the format The Build Order uses for any commercial decision worth recording: the allocation by channel, the reason, the owner, the expected cost per qualified opportunity for each channel, and a check date. At the check date, the actual cost per opportunity and the cohort win rate are written back.
 
-After two or three quarters the record answers questions that a dashboard cannot: which channel forecasts were consistently optimistic, which channels improved with more spend and which degraded, and whether the creation budget produced the leading indicator it was meant to. Our piece on [single-channel dependency](https://lowob.com/research/single-channel-dependency/) covers the related risk of a budget that has drifted into one source.
+After two or three quarters the record answers questions that a dashboard cannot: which channel forecasts were consistently optimistic, which channels improved with more spend and which degraded, and whether the creation budget produced the leading indicator it was meant to. The piece on [single-channel dependency](https://lowob.com/research/single-channel-dependency/) covers the related risk of a budget that has drifted into one source.
 
 **Where the method strains.** Long enterprise cycles mean a quarter's cohort may not close for a year; use stage progression as a leading indicator and say so. Small volumes mean a channel producing six opportunities a quarter will show noisy win rates; pool two or three quarters before acting. And opportunity definitions must be stable, or the cost per opportunity improves simply because the bar was lowered.
 
 Illustrative example: the ceiling meets the events budget
 
-Decision
-:   Set a maximum cost per qualified opportunity of £3,000 for all capture channels, measured on incremental opportunities, and fund events on a two-quarter window against target-account opportunities.
-
-Reason and owner
-:   Events had been cut twice because their cost per lead looked high, while brand search absorbed the savings. Owned by the head of marketing; ceiling agreed with the finance director from the 12-month payback target.
-
-What changed
-:   Two paid search campaigns fell above the ceiling once measured incrementally and were cut; the events budget was restored for two quarters with a written check date.
-
 Illustrative: a composite of a mid-size B2B technology firm, built from patterns across engagements; figures are illustrative.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Count opportunities, not leads.** The qualified opportunity is the first unit sales and marketing both believe in.
+- **Count opportunities. Leads overstate it.** The qualified opportunity is the first unit sales and marketing both believe in.
 - **Run the chain both ways.** Forward it gives payback; backward it gives every channel a cost ceiling.
 - **Read payback with retention.** Cheap customers who leave are not efficient acquisition.
 - **Measure capture incrementally.** Channels next to the conversion always look cheaper than they are.
@@ -126,7 +122,7 @@ Gateway card
 
 - A written definition of a qualified opportunity, agreed by sales and marketing
 - Cost per qualified opportunity by channel for the last two quarters
-- Win rate by channel cohort, not the firm-wide average
+- Win rate by channel cohort, broken out from the firm-wide average
 - A payback target agreed with finance, and the ceiling it implies
 - The split between capture and creation stated and recorded
 - A check date for each channel's expected cost per opportunity
@@ -151,27 +147,33 @@ Work backwards from a payback target: maximum acquisition cost, minus sales cost
 
 ## Sources and notes
 
-- [Forrester, Saying Goodbye To MQLs](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), 21 November 2023. Analyst blog drawing on Forrester research; underlying sample not stated in the post.
-- [McKinsey, Five fundamental truths: How B2B winners keep growing](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing), 12 September 2024. Survey of nearly 4,000 B2B decision makers; self-reported behaviour.
+- [Forrester, Saying Goodbye To MQLs](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 21, 2023. Analyst blog drawing on Forrester research; underlying sample not stated in the post.
+- [McKinsey, Five fundamental truths: How B2B winners keep growing](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing), September 12, 2024. Survey of nearly 4,000 B2B decision makers; self-reported behavior.
 - [ChartMogul, CAC Payback](https://chartmogul.com/saas-metrics/cac-payback/). Vendor glossary; the formula is standard, the ranges are indicative.
 - [Bessemer Venture Partners, Scaling to $100 Million](https://www.bvp.com/assets/uploads/2021/09/scaling-to-100-million-by-mary-d-onofrio.pdf), 2021. Investor analysis of its own portfolio; cloud software only.
 - [Growth Unhinged and High Alpha, 2025 SaaS Benchmarks Report](https://www.growthunhinged.com/p/2025-saas-benchmarks-report), November 2025. 800+ mostly US SaaS respondents; self-reported.
-- [6sense via Business Wire, 2024 Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends), 9 October 2024. Vendor research; 6sense sells account-based marketing software.
-- [Ehrenberg-Bass Institute, Advertising effectiveness and the 95-5 rule: most B2B buyers are not in the market right now](https://marketingscience.info/news-and-insights/advertising-effectiveness-and-the-95-5-rule-most-b2b-buyers-are-not-in-the-market-right-now), John Dawes, May 2021. Academic institute report produced for LinkedIn's B2B Institute; the 5% is an estimate derived from replacement cycles, not a measured share.
-- [LinkedIn, How B2B marketing really drives growth](https://business.linkedin.com/en-uk/marketing-solutions/blog/posts/B2B-Marketing/2019/How-B2B-marketing-really-drives-growth), 16 October 2019. Platform summary of Binet and Field's B2B Institute study using IPA data; LinkedIn sells B2B advertising, and IPA cases are effectiveness award entries.
+- [6sense via Business Wire, 2024 Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends), October 9, 2024. Vendor research; 6sense sells account-based marketing software.
+- [Ehrenberg-Bass Institute, Advertising effectiveness and the 95-5 rule: most B2B buyers are not in the market right now](https://marketingscience.info/news-and-insights/advertising-effectiveness-and-the-95-5-rule-most-b2b-buyers-are-not-in-the-market-right-now), John Dawes, May 2021. Academic institute report produced for LinkedIn's B2B Institute; the 5% is an estimate derived from replacement cycles, with no direct measurement.
+- [LinkedIn, How B2B marketing really drives growth](https://business.linkedin.com/en-uk/marketing-solutions/blog/posts/B2B-Marketing/2019/How-B2B-marketing-really-drives-growth), October 16, 2019. Platform summary of Binet and Field's B2B Institute study using IPA data; LinkedIn sells B2B advertising, and IPA cases are effectiveness award entries.
 - [Pipedrive, What Is Sales Velocity](https://pipedrive.com/en/blog/sales-velocity). Vendor explainer; the formula is standard.
 - The worked quarter, the ceiling arithmetic, the capture and creation table and the example are **lowob**'s illustration; all figures are invented to show the structure.
+
+## Changelog
+
+- Aug 4, 2026: First published.
 
 ## Related research
 
 - [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [Brand vs Performance Marketing: Different Time Horizons](https://lowob.com/research/brand-vs-performance-marketing/)
 - [What Is a Marketing Funnel, and When Does It Help?](https://lowob.com/research/what-is-a-marketing-funnel/)
-- [One Channel Is Carrying You, and It Isn't Yours.](https://lowob.com/research/single-channel-dependency/)
+- [One Channel Is Carrying You, and Someone Else Owns It](https://lowob.com/research/single-channel-dependency/)
 - [CPM, CPC, CPA, CPL, ROAS Explained: Which to Run On](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/)
 
 ## Next move
 
 Agree a payback target with your finance lead and run the chain backwards to a maximum cost per qualified opportunity. Then put last quarter's channels against it and list the ones that would not have been funded.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

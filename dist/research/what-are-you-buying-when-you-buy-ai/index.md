@@ -1,11 +1,20 @@
 # What Are You Buying When You Buy AI?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 1 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/what-are-you-buying-when-you-buy-ai/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-01
+Function: Synapse
 
+> Summary: An AI product is a stack of parts from several companies. Ask for the list, who controls each part and what happens when one changes.
+
+<section id="answer">
+
+**In short:** An AI subscription buys a workflow built from several parts. List the models, identity services, connectors, logging and fallback before you rely on the product for work that matters.
+
+</section>
 
 One AI subscription can hide six operational dependencies. Draw them before you sign, and pick the one whose failure on day one would change your decision.
-
-**IN SHORT:** An AI subscription buys a workflow built from several parts. List the models, identity services, connectors, logging and fallback before you rely on the product for work that matters.
 
 **If you already know this:** check whether the fallback model follows the same data and policy rules as the primary. If it switches during an outage without telling you, the terms you reviewed may no longer apply.
 
@@ -20,7 +29,7 @@ The buyer signs for a support assistant in one line. Her risk reviewer draws six
 | Logging and evaluation | What evidence is retained and who can see it? |
 | Fallback | Can support continue if a required dependency is unavailable? |
 
-![Confirm access, model changes, data handling and recovery separately for the workflow you buy.](/assets/research/dec26/what-are-you-buying-when-you-buy-ai-1.svg)
+![Confirm access, model changes, data handling and recovery separately for the workflow you buy.](https://lowob.com/assets/research/dec26/what-are-you-buying-when-you-buy-ai-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Ask the vendor to show what happens when the ticket connector can't return a rec
 
 Before you award the contract, run a small approved comparison against the workflow you use today. Check permissions at the boundary, the expected result and the evidence left behind. If the vendor won't disclose a detail, note what substitute evidence it can provide and who accepts that limit for the real scope. An open dependency can be fine for an internal draft trial and still block work customers rely on. Say which it is before either side assumes the system is approved for more.
 
-## What we'd do
+## What **lowob** would do
 
-We'd draw the parts behind the AI product before signing, and pick the one whose failure would change your decision.
+**lowob** would draw the parts behind the AI product before signing, and pick the one whose failure would change your decision.
 
 1. **List each model, connector and service** with its provider and owner.
 2. **Mark what the contract confirms** and what the vendor hasn't disclosed.
@@ -63,11 +72,22 @@ Which models, connectors and services the product depends on, who provides each 
 
 Pick the part whose failure would change your decision, then simulate it with approved data and see what the product does. Watch for a fallback that changes which terms apply.
 
+## Sources and notes
+
+- [OWASP AI Bill of Materials](https://genai.owasp.org/owasp-aibom/)
+- [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 1, 2026: First published.
+
 ## Related research
 
 - [Vendor Exit Day: Could You Leave Your AI Stack?](https://lowob.com/research/vendor-exit-day-could-you-leave-your-ai-stack/)
 - [The Friday Afternoon AI Failure Nobody Planned For](https://lowob.com/research/the-friday-afternoon-ai-failure-nobody-planned-for/)
 - [Your AI Assistant Stopped Working. Where Do You Look First?](https://lowob.com/research/your-ai-assistant-stopped-working-where-do-you-look-first/)
+- [Seller Onboarding for Marketplaces: Buy It or Build It?](https://lowob.com/research/marketplace-seller-onboarding-build-vs-buy/)
 
 ## Next move
 
@@ -75,35 +95,4 @@ Ask which dependency the provider can replace and what evidence would make you a
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-083)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [OWASP AI Bill of Materials](https://genai.owasp.org/owasp-aibom/)
-- [US National Institute of Standards and Technology Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). What Are You Buying When You Buy AI?. **lowob** RESEARCH. Published 1 December 2026. https://lowob.com/research/what-are-you-buying-when-you-buy-ai/
-
-```bibtex
-@online{lowob2026whatareyoubuyingwhenyoubuyai,
-  author  = {Wells, Chris},
-  title   = {What Are You Buying When You Buy AI?},
-  organization = {lowob},
-  date    = {2026-12-01},
-  urldate = {2026-12-01},
-  url     = {https://lowob.com/research/what-are-you-buying-when-you-buy-ai/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/what-are-you-buying-when-you-buy-ai/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 1 December 2026: First published.

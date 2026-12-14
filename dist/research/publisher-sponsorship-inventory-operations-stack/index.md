@@ -4,8 +4,8 @@ Source: https://lowob.com/research/publisher-sponsorship-inventory-operations-st
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: Give every sponsorship placement an ID, status, hold expiry and delivery proof so two reps can't sell the same slot. States, owners and when to buy tooling.
 
@@ -15,24 +15,21 @@ Research checked: 2026-11-29
 
 </section>
 
-**IN SHORT:** Two reps promising the same Tuesday newsletter is an inventory-record problem. A CRM plus a controlled register works until packages and overlaps keep colliding. Then test vendors with a real conflict, not a demo.
+**IN SHORT:** Two reps promising the same Tuesday newsletter is an inventory-record problem. A CRM plus a controlled register works until packages and overlaps keep colliding. Then test vendors with a real conflict. Demos hide the hard cases.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Placement fields | ID, format, date, restrictions, status |
 | States | Available or held, booked, delivered or owed, invoiced |
 | Holds | Always have an expiry |
 | Start with | CRM plus a controlled inventory register |
 | Market context | $2.9B US podcast ad revenue in 2025, up 17.6% (IAB, PwC) |
 
-
-![Diagram: Hold (track expiry); Booked (reserve the slot); Delivered (capture proof or make-good); Invoiced (match agreed trigger)](https://lowob.com/assets/research/batch-3/publisher-sponsorship-inventory-operations-stack.svg)
-
 ## How do publishers track sponsorship inventory?
 
-Two salespeople both promise Tuesday's newsletter. One is selling a standalone placement. The other has included Tuesday in a quarterly package. We'd follow the slot into production and see which record the producer trusts.
+Two salespeople both promise Tuesday's newsletter. One is selling a standalone placement. The other has included Tuesday in a quarterly package. Follow the slot into production and see which record the producer trusts.
 
 Give the placement an ID, format, date, restrictions and status. Holds need an expiry. Confirmed reservations need the agreed terms. Keep creative deadlines, proof of delivery and make-good obligations with the placement so finance can see what triggers an invoice.
 
@@ -56,7 +53,7 @@ Look four weeks ahead at holds, bookings and missing creative. Give each excepti
 - **Missing creative** discovered on send day.
 - **Invoices** sent without proof of delivery.
 
-## What we'd do
+## What **lowob** would do
 
 1. Give each placement an ID and a status in one register somebody controls.
 2. Set an expiry on every hold and record agreed terms on confirmed bookings.
@@ -66,16 +63,20 @@ Look four weeks ahead at holds, bookings and missing creative. Give each excepti
 
 ## Common questions
 
-**How do newsletters manage sponsor bookings?**
+### How do newsletters manage sponsor bookings?
+
 With a placement register tracking holds, bookings, delivery and invoicing, often alongside a CRM.
 
-**Should sponsorship holds expire?**
+### Should sponsorship holds expire?
+
 Yes. Otherwise unsold slots stay blocked.
 
-**When does a publisher need ad-ops software?**
+### When does a publisher need ad-ops software?
+
 When packages and overlapping bookings regularly cause conflicts a register can't prevent.
 
-**What triggers a sponsorship invoice?**
+### What triggers a sponsorship invoice?
+
 The contracted trigger, usually delivery, with evidence attached.
 
 ## Next move
@@ -84,8 +85,18 @@ List every placement sold for the next four weeks in one sheet with an ID and st
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [IAB and PwC, 2025 Internet Advertising Revenue Report](https://www.iab.com/wp-content/uploads/2026/04/IAB_PwC_Internet_Ad_Revenue_Report_Full_Year_2025_April_2026.pdf)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my sponsorship inventory workflow](https://lowob.com/the-read/)

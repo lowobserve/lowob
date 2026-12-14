@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/news/deepseek-open-weight-release-policy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-05 · Updated: 2026-12-05
+Published: 2026-12-05
 
 > Summary: DeepSeek now sorts each new model into three tiers, and its most capable models may reach you only through its API. If you self-host DeepSeek, plan for an.
 
 **IN SHORT:** DeepSeek now sorts each new model into three tiers, and its most capable models may reach you only through its API. If you self-host DeepSeek, plan for an upgrade that may not come as a download.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Keep a second model in your plan.; Route through a gateway so you can switch without code changes.](https://lowob.com/assets/news/visuals/deepseek-open-weight-release-policy-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,22 +20,22 @@ DeepSeek now sorts each new model into three tiers, checked separately for cyber
 
 Teams that self-host DeepSeek to cut costs or keep data in house have assumed the next version would be downloadable. That's no longer a given.
 
-## What we'd do
+## What **lowob** would do
 
 1. Keep a second model in your plan.
 2. Route through a gateway so you can switch without code changes.
 
 ## Read next
 
-* [What Is an Open-Weight Model?](https://lowob.com/research/what-is-an-open-weight-model/)
+- [What Is an Open-Weight Model?](https://lowob.com/research/what-is-an-open-weight-model/)
 
 ## Go deeper
 
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [DeepSeek release policy (PDF)](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+- [DeepSeek release policy (PDF)](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
 
 *Checked December 5, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -43,6 +45,6 @@ Teams that self-host DeepSeek to cut costs or keep data in house have assumed th
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [Read next](#read-next)
 5. [Sources](#sources)

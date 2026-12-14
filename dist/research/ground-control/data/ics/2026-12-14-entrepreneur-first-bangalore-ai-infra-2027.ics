@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-14-entrepreneur-first-bangalore-ai-infra-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Entrepreneur First Bangalore AI Infra 2027
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-14-entrepreneur-first-bangalore-ai-infra-2027
+DESCRIPTION:Apply by December 14\, 2026. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco.
+END:VEVENT
+END:VCALENDAR

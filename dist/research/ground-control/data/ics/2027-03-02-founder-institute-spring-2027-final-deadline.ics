@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-02-founder-institute-spring-2027-final-deadline@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Founder Institute Spring 2027\, final deadline
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-02-founder-institute-spring-2027-final-deadline
+DESCRIPTION:Applications close Mar 2\, 2027\; the fully virtual Global Silicon Valley program starts Mar 17. The early deadline is Jan 26.
+END:VEVENT
+END:VCALENDAR

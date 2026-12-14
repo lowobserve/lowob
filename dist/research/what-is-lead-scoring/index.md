@@ -1,16 +1,21 @@
 # What Is Lead Scoring?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-lead-scoring/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-24 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-24
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Lead scoring assigns points to leads for fit and engagement so sales can prioritize. Modern CRMs offer rules-based and predictive versions, but Forrester argues that scoring individuals misses how B2B buying groups actually decide. This explainer covers how lead scores are built, what predictive scoring needs, and how to check whether a score works.
+> Summary: Lead scoring ranks leads by how well they fit your ideal customer and how engaged they are, so sales works the best ones first. How it works and where it fails.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Lead scoring is a method of ranking leads by how likely they are to become customers, so sales and marketing work the best ones first. Most scores combine fit, meaning how closely the person and company match your ideal customer, with engagement, meaning what they have done recently. Scores work as a queue-ordering tool, provided they are checked against conversions and extended from single people to the buying group.
 
+</section>
 
 ## What lead scoring means
 
@@ -19,8 +24,8 @@ A lead is a person who has shown interest. Most firms get more leads than seller
 There are two dimensions. Fit asks whether this is the kind of buyer you win: industry, company size, region, role, seniority. Engagement asks whether they are active now: pages visited, emails opened, webinars attended, meetings booked. HubSpot's lead scoring tool shows the standard design. Fit scores use property rules, engagement scores use event rules, and combined scores use both. Thresholds turn the numbers into labels: A to C for fit and 1 to 3 for engagement, so a contact labeled C1 is highly engaged but a poor fit.
 
 | Approach | How it works | Needs | Main risk |
-| --- | --- | --- | --- |
-| Rules-based | Points assigned by people for attributes and actions | An agreed ICP and a few months of data | Points reflect opinion, not evidence |
+|---|---|---|---|
+| Rules-based | Points assigned by people for attributes and actions | An agreed ICP and a few months of data | Points reflect opinion with no evidence |
 | Predictive | Model trained on which past leads converted | Volume: Einstein needs 1,000 leads and 120 conversions | Opaque; learns past biases |
 | Account or buying-group | Scores the company and its active people together | Contacts linked to accounts and opportunities | Harder to set up in lead-centric CRMs |
 
@@ -53,9 +58,9 @@ Other common failures:
 4. **Add an account view.** Count active contacts per account and test whether accounts with several engaged people convert better than single high scorers.
 5. **Record rejections.** Require a reason when sales rejects a lead, and review the reasons monthly.
 
-In **lowob**'s terms, a lead score is context, not a decision. The decision to contact, and the reason, belongs to a person and goes in the record.
+In **lowob**'s terms, a lead score is context. A person still makes the decision. The decision to contact, and the reason, belongs to a person and goes in the record.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Separate fit from engagement.** They answer different questions and fail in different ways.
 - **Check scores against conversions.** Points that do not predict outcomes are just opinions.
@@ -86,15 +91,21 @@ As a queue-ordering tool, yes. Forrester argues it should be extended to buying 
 - [Salesforce, Sales Cloud Einstein Implementation Guide](https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/sales_einstein_implementation_guide.pdf). Vendor documentation; thresholds may change between releases.
 - [Forrester, Saying Goodbye To MQLs: A Parting That Is All Sweet And No Sorrow](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 2023. Analyst blog; some conversion figures are client-reported.
 
+## Changelog
+
+- Sep 24, 2026: First published.
+
 ## Related research
 
 - [What Is Lead Source Attribution?](https://lowob.com/research/what-is-lead-source-attribution/)
 - [How to Write an Ideal Customer Profile Sales Will Use](https://lowob.com/research/how-to-write-an-icp/)
 - [What Is Account-Based Marketing? A Small-Team Version](https://lowob.com/research/what-is-account-based-marketing/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 
 ## Next move
 
 Export last year's leads with their handover score and outcome. Compare conversion for the top and bottom thirds, and if the gap is small, rewrite the fit rules first.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

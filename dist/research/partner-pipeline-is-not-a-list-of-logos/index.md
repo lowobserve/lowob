@@ -1,11 +1,20 @@
 # What Real Partner Pipeline Looks Like
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 11 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/partner-pipeline-is-not-a-list-of-logos/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-11
+Function: Revenue
 
+> Summary: Count a partner deal in pipeline once you and the partner share a named buyer, a dated next step and an owner. A logo list only shows reach.
+
+<section id="answer">
+
+**In short:** A partner pipeline starts when you and the partner can point to the same buyer, the same agreed next step and the same owner. Keep market suggestions, partner-sourced deals and work on accounts you already have in separate columns.
+
+</section>
 
 Thirty logos look impressive on a partner's slide. Two buyers have agreed to a meeting. So ask which deals the partner can open with you today, and who'll own each one after the introduction.
-
-**IN SHORT:** A partner pipeline starts when you and the partner can point to the same buyer, the same agreed next step and the same owner. Keep market suggestions, partner-sourced deals and work on accounts you already have in separate columns.
 
 **If you already know this:** a meeting on an account you were already working counts as influence. Count it as sourced only when the partner brought the account. Record it, but enter the opportunity amount once, or the partner forecast double-counts your own pipeline.
 
@@ -22,7 +31,7 @@ Start with a short registration record. Name the account, the source, the contac
 | Confirmed joint discovery | 2 | Buyer has taken a dated next step |
 | Confirmed joint discovery on an existing direct opportunity | 1 | Influence or co-sell, tracked once |
 
-![Thirty suggested accounts produced six named buyers and two confirmed joint discovery calls. One call was for an already-open opportunity.](/assets/research/dec26/partner-pipeline-is-not-a-list-of-logos-1.svg)
+![Thirty suggested accounts produced six named buyers and two confirmed joint discovery calls. One call was for an already-open opportunity.](https://lowob.com/assets/research/dec26/partner-pipeline-is-not-a-list-of-logos-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ Look at what the partner can deliver again and again. Ask for named people and e
 
 Sort deals by how long it's been since the buyer did something real. A partner call keeps the relationship warm. A new procurement step or a scoped review moves the deal. If a buyer has no clear next step, ask both owners to sort it out or let the registration expire under the agreed terms. Show which accounts moved from introduction to qualification and which went back to watching the market. That gives you a reason to fund training or joint marketing aimed at the bottleneck you can both see.
 
-## What we'd do
+## What **lowob** would do
 
-We'd give a partner deal pipeline weight only when both sides can name the same buyer, action and owner.
+**lowob** would give a partner deal pipeline weight only when both sides can name the same buyer, action and owner.
 
 1. **Use a short registration record:** account, contact, problem, next action, owners and expiry.
 2. **Agree what you'll do when you accept a registration** before either team works the account.
@@ -61,12 +70,22 @@ Pay for the work they actually do on a named buyer, as set out when you accepted
 
 When the agreed next action hasn't happened by its date. Expiry keeps the pipeline honest and frees the account for whoever can move it.
 
+## Sources and notes
+
+- [Choosing a Foreign Representative](https://www.trade.gov/choosing-foreign-representative)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 11, 2026: First published.
+
 ## Related research
 
 - [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
 - [When a Partnership Turns Into a Real Business](https://lowob.com/research/when-a-partnership-turns-into-a-real-business/)
 - [Stop Forecasting Pipeline From First Meetings](https://lowob.com/research/stop-forecasting-pipeline-from-first-meetings/)
 - [When a Partnership Is a Market Entry Strategy](https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/)
+- [How to Turn a Partner Pipeline Into Signed Experiments](https://lowob.com/research/partner-pipeline-signed-experiments/)
 
 ## Next move
 
@@ -74,34 +93,4 @@ Add a buyer action to the partner record before adding its value to the pipeline
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-026)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Choosing a Foreign Representative](https://www.trade.gov/choosing-foreign-representative)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). What Real Partner Pipeline Looks Like. **lowob** RESEARCH. Published 11 November 2026. https://lowob.com/research/partner-pipeline-is-not-a-list-of-logos/
-
-```bibtex
-@online{lowob2026partnerpipelineisnotalistoflogos,
-  author  = {Wells, Chris},
-  title   = {What Real Partner Pipeline Looks Like},
-  organization = {lowob},
-  date    = {2026-11-11},
-  urldate = {2026-11-11},
-  url     = {https://lowob.com/research/partner-pipeline-is-not-a-list-of-logos/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/partner-pipeline-is-not-a-list-of-logos/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 11 November 2026: First published.

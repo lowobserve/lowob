@@ -1,11 +1,20 @@
 # A Week With a Personal AI That Stays in Its Lane
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 6 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-06
+Function: Cortex
 
+> Summary: Try a personal AI for one week with one routine and clear limits. Count real time saved, keep money and messages with you and remove what didn't help.
+
+<section id="answer">
+
+**In short:** Give a personal AI one specific week of work and a clear permission boundary. At the end, look at how much useful work it took off your hands, what you had to correct and what you want it to forget.
+
+</section>
 
 You'll learn more about a personal assistant by living with it for five ordinary days than by spending one afternoon connecting everything. Notice the work it takes away and the decisions you still want to make yourself.
-
-**IN SHORT:** Give a personal AI one specific week of work and a clear permission boundary. At the end, look at how much useful work it took off your hands, what you had to correct and what you want it to forget.
 
 **If you already know this:** count setup time and correction time against the minutes saved. A routine that looks fast can take more than a week to pay back, and one that keeps getting a sensitive detail wrong doesn't belong in your schedule at all.
 
@@ -19,7 +28,7 @@ On Monday a consultant wants a clean calendar brief. By Friday the assistant has
 | Thursday | Summarize two travel options | Verify current price, terms and itinerary before deciding |
 | Friday | Review retained information and corrections | Remove unneeded access or temporary context |
 
-![Fifty minutes of gross savings less a twenty-minute correction leaves thirty recovered minutes before setup or maintenance.](/assets/research/dec26/a-week-with-a-personal-ai-that-does-not-take-over-your-life-1.svg)
+![Fifty minutes of gross savings less a twenty-minute correction leaves thirty recovered minutes before setup or maintenance.](https://lowob.com/assets/research/dec26/a-week-with-a-personal-ai-that-does-not-take-over-your-life-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -41,9 +50,9 @@ Remove access that didn't earn its keep. Check how the next brief works without 
 
 Ask which task you'd keep if you could only keep one connection. Decide what has to stay private, what can be shared and who can revoke it. For the first week, record setup time separately. If setup took an hour and the first week saved thirty minutes, you're thirty minutes behind. Another similar week would make that up under these assumptions. If the same mistakes keep happening, keep their real cost in the measure. A routine you can't trust with a sensitive boundary doesn't belong in your weekly schedule, however fast it is.
 
-## What we'd do
+## What **lowob** would do
 
-We'd give a personal assistant one week of real work and a clear boundary, then keep only what earned its access.
+Give a personal assistant one week of real work and a clear boundary, then keep only what earned its access.
 
 1. **Pick one recurring task** you can measure.
 2. **Keep payments and messages to others** with you.
@@ -64,6 +73,15 @@ One recurring task you can measure, such as a weekly schedule review or a readin
 
 Payments, messages to other people and anything sensitive. Let the assistant draft and prepare, and you decide and send.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 6, 2026: First published.
+
 ## Related research
 
 - [A Personal OS That Survives Changing Jobs](https://lowob.com/research/a-personal-os-that-survives-changing-jobs/)
@@ -76,34 +94,4 @@ Repeat the routine that earned its access and remove one connection that didn't.
 
 [See **lowob** CORTEX →](https://lowob.com/cortex/?source=dec26-097)
 
-Your Personal OS, set up with you.
-
 [Or try the Personal OS Builder →](https://lowob.com/cortex/builder/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). A Week With a Personal AI That Stays in Its Lane. **lowob** RESEARCH. Published 6 December 2026. https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/
-
-```bibtex
-@online{lowob2026aweekwithapersonalaithatdoesnottakeovery,
-  author  = {Wells, Chris},
-  title   = {A Week With a Personal AI That Stays in Its Lane},
-  organization = {lowob},
-  date    = {2026-12-06},
-  urldate = {2026-12-06},
-  url     = {https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 6 December 2026: First published.

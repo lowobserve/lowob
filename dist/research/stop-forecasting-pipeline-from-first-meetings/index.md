@@ -1,13 +1,22 @@
 # Stop Forecasting Pipeline From First Meetings
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 12 November 2026 · 7-minute read · Revenue*
+Source: https://lowob.com/research/stop-forecasting-pipeline-from-first-meetings/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-12
+Function: Revenue
 
+> Summary: First meetings measure activity. Pipeline starts later. Give a deal forecast weight only when the buyer does something you can verify.
+
+<section id="answer">
+
+**In short:** Use first meetings to measure activity. Give an opportunity forecast weight when the buyer provides stage-appropriate evidence, such as a sponsored evaluation, agreed scope or a dated commercial decision.
+
+</section>
 
 A good first meeting tells you something about the market. Booking future revenue against it asks the meeting to do rather too much. Give a forecast weight when the buyer has taken an action you can verify.
 
-**IN SHORT:** Use first meetings to measure activity. Give an opportunity forecast weight when the buyer provides stage-appropriate evidence, such as a sponsored evaluation, agreed scope or a dated commercial decision.
-
-**If you already know this:** most sales leaders don't trust their own forecasts, and the usual fix is more analytics. We think the cheaper fix comes first: define each stage by something the buyer did, then calibrate amount and date separately on your own history.
+**If you already know this:** most sales leaders don't trust their own forecasts, and the usual fix is more analytics. **lowob** thinks the cheaper fix comes first: define each stage by something the buyer did, then calibrate amount and date separately on your own history.
 
 ## Key facts
 
@@ -17,7 +26,7 @@ A good first meeting tells you something about the market. Booking future revenu
 | 84% of sales leaders said sales analytics had less influence on performance than they expected | 2024 | [Gartner press release](https://www.gartner.com/en/newsroom/press-releases/2024-02-06-gartner-survey-finds-sales-analytics-has-less-influence-on-sales-performance-than-what-leadership-expected) |
 | Gartner research continues to describe sales forecasting as too often inaccurate | 2024 | [Gartner research abstract](https://www.gartner.com/en/documents/5793015) |
 
-The pattern is consistent. Leaders invest in tools, and confidence doesn't follow. In our experience the problem usually sits upstream of the tool, in what counts as a stage.
+The pattern is consistent. Leaders invest in tools, and confidence doesn't follow. In **lowob**'s experience the problem usually sits upstream of the tool, in what counts as a stage.
 
 ## Why does a full pipeline still miss?
 
@@ -37,7 +46,7 @@ Validate definitions on real deals and keep a clear answer for an active opportu
 | Sponsored evaluations | 6 | Buyer accepts a scoped next step |
 | Dated proposal reviews | 2 | Decision path and timing evidenced |
 
-![Of twenty first meetings, six reached sponsored evaluation and two reached a dated proposal review. These nested counts belong to one illustrative cohort.](/assets/research/dec26/stop-forecasting-pipeline-from-first-meetings-1.svg)
+![Of twenty first meetings, six reached sponsored evaluation and two reached a dated proposal review. These nested counts belong to one illustrative cohort.](https://lowob.com/assets/research/dec26/stop-forecasting-pipeline-from-first-meetings-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -83,16 +92,16 @@ The base case is the honest single number. The range is what the hiring decision
 
 | Stage | Buyer action required | Evidence source | Owner | Time window | Historical close rate in window |
 |---|---|---|---|---|---|
-| Introduction | | | | | |
-| Sponsored evaluation | | | | | |
-| Dated proposal review | | | | | |
-| Commercial decision | | | | | |
+| Introduction | |  | |  | |
+| Sponsored evaluation | |  | |  | |
+| Dated proposal review | |  | |  | |
+| Commercial decision | |  | |  | |
 
 **Calibration check:** of the last ______ deals that reached ______, ______ closed within the window at an average of $______.
 
-## What we'd do
+## What **lowob** would do
 
-We'd give a deal forecast weight only after the buyer does something you can verify, because first meetings measure activity. Demand shows up in what the buyer does next.
+**lowob** would give a deal forecast weight only after the buyer does something you can verify, because first meetings measure activity. Demand shows up in what the buyer does next.
 
 1. **Define each stage by a buyer action,** a source and a time window.
 2. **Strip out stages that only describe what the rep did.**
@@ -124,23 +133,6 @@ Probably, at first. It will also make the forecast more believable, which is wha
 
 Usually not. Most CRMs can hold a required field for buyer evidence and a date. The change is in the definitions and the review habit.
 
-## Related research
-
-- [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
-- [Why Enterprise Deals Stall After the Demo](https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/)
-- [What Real Partner Pipeline Looks Like](https://lowob.com/research/partner-pipeline-is-not-a-list-of-logos/)
-- [Agent Evaluation With Twenty Real Commercial Tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/)
-
-## Next move
-
-Compare stages as they were recorded with what closed in the same period.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-028)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
 ## Sources and notes
 
 - [Gartner: less than 50% of sales leaders and sellers have high confidence in forecast accuracy (2020)](https://www.gartner.com/en/newsroom/press-releases/2020-02-12-gartner-says-less-than-50--of-sales-leaders-and-selle)
@@ -148,25 +140,22 @@ Starts with a free one-hour consultation.
 - [Gartner: sales forecasting research abstract (2024)](https://www.gartner.com/en/documents/5793015)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Stop Forecasting Pipeline From First Meetings. **lowob** RESEARCH. Published 12 November 2026. https://lowob.com/research/stop-forecasting-pipeline-from-first-meetings/
-
-```bibtex
-@online{lowob2026stopforecastingpipelinefromfirstmeetings,
-  author  = {Wells, Chris},
-  title   = {Stop Forecasting Pipeline From First Meetings},
-  organization = {lowob},
-  date    = {2026-11-12},
-  urldate = {2026-11-12},
-  url     = {https://lowob.com/research/stop-forecasting-pipeline-from-first-meetings/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/stop-forecasting-pipeline-from-first-meetings/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 12 November 2026: First published.
+- Nov 12, 2026: First published.
+
+## Related research
+
+- [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
+- [Why Enterprise Deals Stall After the Demo](https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/)
+- [What Real Partner Pipeline Looks Like](https://lowob.com/research/partner-pipeline-is-not-a-list-of-logos/)
+- [Agent Evaluation With Twenty Real Commercial Tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/)
+- [How to Turn a Partner Pipeline Into Signed Experiments](https://lowob.com/research/partner-pipeline-signed-experiments/)
+
+## Next move
+
+Compare stages as they were recorded with what closed in the same period.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-028)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

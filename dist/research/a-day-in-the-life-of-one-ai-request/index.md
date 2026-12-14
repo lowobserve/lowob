@@ -1,11 +1,20 @@
 # A Day in the Life of One AI Request
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 1 December 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/a-day-in-the-life-of-one-ai-request/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-01
+Function: Synapse
 
+> Summary: Follow one AI request from login to answer. Note each step's owner, evidence and time, and keep the permission checks when speeding it up.
+
+<section id="answer">
+
+**In short:** Follow one AI request as a series of steps you can observe. Record who owns each handoff, what evidence was used and where time went, without exposing sensitive content.
+
+</section>
 
 Three seconds feels long when you're waiting. A trace can show whether the model, the retrieval or a required check used that time. Follow one request all the way back to the source it relied on.
-
-**IN SHORT:** Follow one AI request as a series of steps you can observe. Record who owns each handoff, what evidence was used and where time went, without exposing sensitive content.
 
 **If you already know this:** steps that run at the same time overlap. Adding their durations overstates how long the user waited, and cutting a slow-looking step that isn't on the critical path changes nothing for the user.
 
@@ -20,7 +29,7 @@ An account manager asks a simple question before a renewal call. Three seconds l
 | Rendering | 400 ms |
 | Total observed sequential time | 3,000 ms |
 
-![The illustrative request spends 200 ms on identity, 500 ms on retrieval, 1,200 ms on generation, 700 ms on validation and 400 ms on rendering.](/assets/research/dec26/a-day-in-the-life-of-one-ai-request-1.svg)
+![The illustrative request spends 200 ms on identity, 500 ms on retrieval, 1,200 ms on generation, 700 ms on validation and 400 ms on rendering.](https://lowob.com/assets/research/dec26/a-day-in-the-life-of-one-ai-request-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -42,9 +51,9 @@ Start with the request, the intended role and the source period. If two retrieva
 
 For a questionable renewal figure, follow the references to whoever owns the number. Keep IDs and approved references in ordinary telemetry, and reserve sensitive content for evidence with proper access controls. OpenTelemetry specifically warns that telemetry can capture sensitive information by accident. Review what your instrumented workflow sends out before you widen access to troubleshooting data. [OpenTelemetry on handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd follow one request end to end before trying to speed anything up, because waiting time and working time aren't the same.
+**lowob** would follow one request end to end before trying to speed anything up, because waiting time and working time aren't the same.
 
 1. **List each step,** who owns it and its start and end times.
 2. **Mark steps that overlap** so you don't add them twice.
@@ -65,22 +74,6 @@ The slowest step the user actually waits on. Steps that run alongside others may
 
 The team that can change it. Name an owner for every handoff, so a slow or failed step has someone responsible for fixing it.
 
-## Related research
-
-- [Your AI Assistant Stopped Working. Where Do You Look First?](https://lowob.com/research/your-ai-assistant-stopped-working-where-do-you-look-first/)
-- [The Integration Audit That Finds the Broken Handoff](https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/)
-- [The Model Gateway Economics Spreadsheet](https://lowob.com/research/the-model-gateway-economics-spreadsheet/)
-
-## Next move
-
-Mark which spans overlap and distinguish a slow operation from the time the person waited.
-
-[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-082)
-
-Starts with a stack audit.
-
-[Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
 ## Sources and notes
 
 - [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/)
@@ -88,25 +81,22 @@ Starts with a stack audit.
 - [OpenTelemetry on handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). A Day in the Life of One AI Request. **lowob** RESEARCH. Published 1 December 2026. https://lowob.com/research/a-day-in-the-life-of-one-ai-request/
-
-```bibtex
-@online{lowob2026adayinthelifeofoneairequest,
-  author  = {Wells, Chris},
-  title   = {A Day in the Life of One AI Request},
-  organization = {lowob},
-  date    = {2026-12-01},
-  urldate = {2026-12-01},
-  url     = {https://lowob.com/research/a-day-in-the-life-of-one-ai-request/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/a-day-in-the-life-of-one-ai-request/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 1 December 2026: First published.
+- Dec 1, 2026: First published.
+
+## Related research
+
+- [Your AI Assistant Stopped Working. Where Do You Look First?](https://lowob.com/research/your-ai-assistant-stopped-working-where-do-you-look-first/)
+- [The Integration Audit That Finds the Broken Handoff](https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/)
+- [The Model Gateway Economics Spreadsheet](https://lowob.com/research/the-model-gateway-economics-spreadsheet/)
+- [How to Count Spans, Model Calls and Scores per Agent Run Before You Buy Observability](https://lowob.com/research/how-to-count-spans-per-agent-run/)
+- [OpenTelemetry GenAI Migration Checklist: Moving to semantic-conventions-genai v0.1.0](https://lowob.com/research/opentelemetry-genai-migration-checklist/)
+
+## Next move
+
+Mark which spans overlap and distinguish a slow operation from the time the person waited.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-082)
+
+[Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)

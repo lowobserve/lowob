@@ -4,8 +4,8 @@ Source: https://lowob.com/research/ai-sales-research-correction-loop/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
 > Summary: Stop fixing the same AI research errors every week. Log errors by root cause, fix at the source, and keep a small regression set to rerun after each change.
 
@@ -17,24 +17,23 @@ Research checked: 2026-11-29
 
 **IN SHORT:** If reviewers fix the same error every Friday, the correction only lives in the review. Group recent corrections, fix the biggest cause first, and give one owner responsibility for recurring errors.
 
+For the daily signal scan and weekly sweep, see [Building pipeline for an AI agent](https://lowob.com/research/selling-ai-agents-pipeline/).
+
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Common causes | Stale sources, entity mix-ups, date misreads, unsupported inference |
 | Start with | Ten recent corrections, grouped |
 | Regression set | Two failed examples per cause, plus good cases |
 | Record | Date, rule change, before and after |
 | Owner | One person for recurring errors |
 
-
-![Key facts: Common causes: Stale sources, entity mix-ups, date misreads, unsupported inference; Start with: Ten recent corrections, grouped; Regression set: Two failed examples per cause, plus good cases](https://lowob.com/assets/research/batch-3/ai-sales-research-correction-loop.svg)
-
 ## How do you stop AI research repeating the same errors?
 
 An account brief gets a fact wrong. The reviewer edits it before the meeting. Next week the same error returns. At that point the review process is doing what you paid it to do. The problem is that it has become the only place the correction lives.
 
-We'd record each material error in the place it originated. A future start date claimed as current might be a date interpretation error. An old executive name may come from a stale source. A missed account distinction might come from two companies sharing a name. Those need different fixes, so capture the evidence before editing the final brief.
+Record each material error in the place it originated. A future start date claimed as current might be a date interpretation error. An old executive name may come from a stale source. A missed account distinction might come from two companies sharing a name. Those need different fixes, so capture the evidence before editing the final brief.
 
 | Error pattern | Where to fix it | Acceptance check |
 |---|---|---|
@@ -53,7 +52,7 @@ Group errors into stale sources, incorrect account matching and unsupported inte
 
 Record who approves the fix and what signal will show the issue has returned. Measure accepted briefs and repeated mistakes on the same account class before widening deployment.
 
-## What we'd do
+## What **lowob** would do
 
 1. Collect the last ten material corrections reviewers made.
 2. Group them by root cause and fix the largest group first.
@@ -63,16 +62,20 @@ Record who approves the fix and what signal will show the issue has returned. Me
 
 ## Common questions
 
-**Why does AI keep making the same mistake?**
+### Why does AI keep making the same mistake?
+
 Because fixes are made to the output, not to the source or rule that caused the error.
 
-**What is a regression set?**
+### What is a regression set?
+
 A small, fixed set of past cases you rerun after each change to check old errors stay fixed and good results stay good.
 
-**How many test cases do I need?**
+### How many test cases do I need?
+
 A couple per error type is enough to start. Add new cases as new errors appear.
 
-**Who should own AI output quality?**
+### Who should own AI output quality?
+
 Reviewers correct individual outputs; one named owner fixes the system so the same errors stop.
 
 ## Next move
@@ -81,8 +84,18 @@ Ask reviewers for the last ten corrections they made. Sort them into the four ca
 
 Related: [The commercial operating rhythm](https://lowob.com/research/the-commercial-operating-rhythm/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

@@ -1,13 +1,23 @@
 # Your First Ten Customers Are Design Partners
 
 Source: https://lowob.com/research/your-first-ten-customers-are-design-partners/
-Publisher: lowob (https://lowob.com)
-Published: 2026-03-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-03-10
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Pick early customers for fit and learning, not logo value. Agree a written success test up front, work closely for six to twelve weeks on the partner's real data, and convert the ones that succeed into paying customers, case studies and references. The research on lead users and on failed AI projects points the same way: the partner with the problem badly and now, and a clear measure of success, is the one that teaches you something.
+> Summary: Pick early customers for fit and learning, ahead of logos. Agree a written success test, work closely for six to twelve weeks, then convert the ones that succeed.
 
-Pick early customers for fit and learning, not logo value. Agree a written success test up front, work closely for six to twelve weeks, and convert the ones that succeed into paying customers, case studies and references. The evidence favors this: CB Insights found 42% of 101 startup post-mortems cited no market need, and RAND's 2024 study of AI projects found that unclear problems, unclear success metrics and missing data were among the main reasons more than 80% of them fail.
+<section id="answer">
+
+Pick early customers for fit and learning. Logo value comes second. Agree a written success test up front, work closely for six to twelve weeks, and convert the ones that succeed into paying customers, case studies and references. The evidence favors this: CB Insights found 42% of 101 startup post-mortems cited no market need, and RAND's 2024 study of AI projects found that unclear problems, unclear success metrics and missing data were among the main reasons more than 80% of them fail.
+
+</section>
+
+![Steps: Pick for the problem. Logos come later.; Avoid optimal conditions. A partner too unusual or too well resourced tells you the product works when it may; Write the success test in their numbers. A measurable outcome with a date, agreed before work starts.; Get real data early. For AI products, the customer's own tickets are the test that matters.; Charge something. A small fee and a price agreed for after the pi](https://lowob.com/assets/research/visuals/your-first-ten-customers-are-design-partners-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 The first ten customers do two jobs: they pay, and they teach you what the product is for. A famous logo that never uses the product does neither. A design partner is chosen for the second job, and the first follows.
 
@@ -28,7 +38,7 @@ The third test guards against the opposite error. Amy Edmondson, writing in *Har
 Avoid the famous logo with no owner, the friend who'll say yes to anything, and the enterprise that needs nine months of procurement before you can learn anything.
 
 | Candidate | What it offers | What goes wrong |
-| --- | --- | --- |
+|---|---|---|
 | Lead user with the problem now | Specific needs, fast feedback, a real test | Few, if any, at the fringe of the segment |
 | Famous logo, no owner | A slide | No usage, so no evidence and no reference |
 | Friendly founder or investor contact | Easy yes | Feedback shaped by the relationship |
@@ -37,7 +47,7 @@ Avoid the famous logo with no owner, the friend who'll say yes to anything, and 
 
 ## Finding them
 
-Start with a named list, not a market. For a small team selling to institutions, that's account-based selling at its most basic: 30 to 50 named organizations, researched one by one, each with a specific reason to talk now. Our pieces on [account-based marketing](https://lowob.com/research/what-is-account-based-marketing/) and [signal-based outbound](https://lowob.com/research/signal-based-outbound/) cover the mechanics, and [segment selection with evidence](https://lowob.com/research/segment-selection-with-evidence/) shows how to check that the list reflects a segment you can win.
+Start with a named list. For a small team selling to institutions, that's account-based selling at its most basic: 30 to 50 named organizations, researched one by one, each with a specific reason to talk now. The pieces on [account-based marketing](https://lowob.com/research/what-is-account-based-marketing/) and [signal-based outbound](https://lowob.com/research/signal-based-outbound/) cover the mechanics, and [segment selection with evidence](https://lowob.com/research/segment-selection-with-evidence/) shows how to check that the list reflects a segment you can win.
 
 The warmest routes are usually the ones built earlier in the series: your investors' portfolio companies, your [first hundred community members](https://lowob.com/research/first-100-community-members/), and their introductions. The [round run like a sales process](https://lowob.com/research/run-the-round-like-a-sales-process/) leaves behind a list of investors who know your buyer.
 
@@ -50,7 +60,7 @@ The warmest routes are usually the ones built earlier in the series: your invest
 ## The one-page agreement
 
 | Section | What it says |
-| --- | --- |
+|---|---|
 | Problem | Their words, one paragraph |
 | Success test | A measurable outcome and the date it's checked |
 | Their commitment | A named owner, weekly time, access to data or systems |
@@ -61,24 +71,15 @@ The warmest routes are usually the ones built earlier in the series: your invest
 
 The success test is the line most agreements leave vague, and it is the one RAND's interviewees blamed first. The report's leading root cause was leadership-driven failure: the people commissioning the project did not convey the problem and the measure of success clearly. Writing the test in the partner's own numbers, with a date, removes that failure before it starts. A shared, dated plan with owners on both sides is also the core of a [mutual action plan](https://lowob.com/research/what-is-a-mutual-action-plan/), and the same format works here.
 
-Paid pilots, even at a small fee, filter for seriousness. An AI pilot that costs nothing often gets nothing in attention. Agree the price after the pilot before the pilot starts, so the success-test review is also a purchase conversation. Our piece on [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) covers how to set that first price when you have few data points.
+Paid pilots, even at a small fee, filter for seriousness. An AI pilot that costs nothing often gets nothing in attention. Agree the price after the pilot before the pilot starts, so the success-test review is also a purchase conversation. The piece on [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/) covers how to set that first price when you have few data points.
 
 ## Running it
 
 Weekly check-ins with the owner. Ship something visible every one or two weeks. Log every piece of feedback in the evidence log from [Part 3](https://lowob.com/research/raise-against-evidence-not-narrative/). At the success-test date, review honestly together: did it work, and what would make it a no-brainer to pay for?
 
-Six to twelve weeks is long enough for the partner to change how it works, and short enough to keep a decision point. If the AI product touches the partner's systems, start the security questions in week one; our piece on [the pilot that survives security review](https://lowob.com/research/the-pilot-that-survives-security-review/) sets out what to prepare.
+Six to twelve weeks is long enough for the partner to change how it works, and short enough to keep a decision point. If the AI product touches the partner's systems, start the security questions in week one; the piece on [the pilot that survives security review](https://lowob.com/research/the-pilot-that-survives-security-review/) sets out what to prepare.
 
 Illustrative example: two partners, one decision
-
-Decision
-:   Convert one of two design partners to a paid annual contract and close the other pilot with a written learning note.
-
-Reason and owner
-:   Both had agreed a success test of halving manual review time on their own tickets by week ten. One hit it with its real data; the other never connected its ticket system, so the test was never run. Owned by the founder.
-
-What changed
-:   The converted partner became the first case study. The closed pilot's note showed that a named owner without system access was not enough, so data access moved into the agreement as a precondition.
 
 Illustrative: a composite of an early-stage B2B AI company, built from patterns across engagements.
 
@@ -88,9 +89,9 @@ A product shaped by real use. Your first case studies, which are only believable
 
 That narrowing is the result. CB Insights' analysis of 101 failed startups found no market need was the most cited reason, at 42%. Ten design partners chosen for fit are the cheapest way to find out whether the need exists, and for whom, before the company spends a round finding out the hard way.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Pick for the problem, not the logo.** A partner with the problem badly and now, a named owner, resemblance to your next fifty customers and permission to talk about it.
+- **Pick for the problem. Logos come later.** A partner with the problem badly and now, a named owner, resemblance to your next fifty customers and permission to talk about it.
 - **Avoid optimal conditions.** A partner too unusual or too well resourced tells you the product works when it may not.
 - **Write the success test in their numbers.** A measurable outcome with a date, agreed before work starts.
 - **Get real data early.** For AI products, the customer's own tickets are the test that matters.
@@ -116,12 +117,16 @@ Usually because the problem and success measure were never clear, or the model w
 
 ## Sources and notes
 
-- [Lilien, Morrison, Searls, Sonnack and von Hippel, Performance assessment of the lead user idea-generation process for new product development](https://ideas.repec.org/a/inm/ormnsc/v48y2002i8p1042-1059.html), *Management Science* 48(8), 2002. Natural experiment at one company, 3M; sales figures are projections, not realised results.
-- [RAND, The root causes of failure for artificial intelligence projects and how they can succeed](https://www.rand.org/pubs/research_reports/RRA2680-1.html), 13 August 2024. Interviews with 65 practitioners, mostly non-managerial; the 80% failure figure is an estimate the report cites, not its own measurement.
-- [Fortune, MIT report: 95% of generative AI pilots at companies are failing](https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/), 18 August 2025. Press report of the MIT NANDA study (150 interviews, 350-person survey, 300 public deployments); definitions of success are the study's own.
+- [Lilien, Morrison, Searls, Sonnack and von Hippel, Performance assessment of the lead user idea-generation process for new product development](https://ideas.repec.org/a/inm/ormnsc/v48y2002i8p1042-1059.html), *Management Science* 48(8), 2002. Natural experiment at one company, 3M; sales figures are projections, with no realized results.
+- [RAND, The root causes of failure for artificial intelligence projects and how they can succeed](https://www.rand.org/pubs/research_reports/RRA2680-1.html), August 13, 2024. Interviews with 65 practitioners, mostly non-managerial; the 80% failure figure is an estimate the report cites from elsewhere.
+- [Fortune, MIT report: 95% of generative AI pilots at companies are failing](https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/), August 18, 2025. Press report of the MIT NANDA study (150 interviews, 350-person survey, 300 public deployments); definitions of success are the study's own.
 - [Edmondson, Strategies for learning from failure](https://static1.squarespace.com/static/53761774e4b0e8c9b2acd2a4/t/629fcc85185ef04c9d2549bc/1654639749195/Strategies+for+Learning+from+Failure.pdf), *Harvard Business Review*, April 2011. Practitioner essay drawing on the author's research; hosted copy.
 - [CB Insights, The top 20 reasons startups fail](https://www.mobiliseglobal.com/wp-content/uploads/2020/02/The-20-Reasons-Startups-Fail.pdf), 2019. Vendor analysis of 101 founder-written post-mortems; self-selected sample, hosted third-party copy.
 - The candidate table, agreement and example are **lowob**'s framework and illustration.
+
+## Changelog
+
+- Mar 10, 2026: First published.
 
 ## Related research
 
@@ -130,9 +135,12 @@ Usually because the problem and success measure were never clear, or the model w
 - [Pricing Experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/)
 - [Your First Ten Sponsors Are Design Partners](https://lowob.com/research/your-first-ten-sponsors-are-design-partners/)
 - [Cold Outreach Works Better With a Real Reason to Talk](https://lowob.com/research/signal-based-outbound/)
+- [What Is a Customer Advisory Board?](https://lowob.com/research/what-is-a-customer-advisory-board/)
 
 ## Next move
 
 Write your design-partner criteria on one page, then score your current pipeline against them. For the top three, draft the one-page agreement this week, with the success test in the partner's own numbers and the price after the pilot.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

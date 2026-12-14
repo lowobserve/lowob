@@ -1,15 +1,21 @@
 # What AI Agents Still Cannot Do, and How to Tell Before You Buy
 
 Source: https://lowob.com/research/what-ai-agents-still-cannot-do/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-23 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-23
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Across sixty commercial tasks in the lowob directory, none is rated for an agent acting alone and six are rated low reliability. Five failure patterns explain the limits: long horizons, changed facts, prompt injection, excessive agency and judgment calls with no graded precedent. Benchmarks confirm fast progress on well-specified tasks and much weaker reliability on messy, repeated work. A seven-question buyer test separates genuine agents from rebadged automation.
+> Summary: The limits of AI agents across 60 rated commercial tasks: five failure patterns, what METR and benchmarks show, and a buyer test for spotting agent washing.
+
+<section id="answer">
 
 AI agents can now complete multi-hour software tasks half the time, and they still cannot be trusted alone with most commercial work. Across the sixty tasks in the **lowob** directory, none is rated for level 4 (act alone), and six are rated low reliability: pricing, discounts, autonomous outbound, budget moves, shared definitions and access changes. Five failure patterns explain why: long horizons, changed facts, prompt injection, excessive agency, and judgment calls with no graded precedent. Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. A buyer who asks seven plain questions before signing can avoid being one of them.
 
-*Figure: Autonomy is a dial, not a switch. Client-facing work stays at level 2 or below until there is evidence to move it.*
+</section>
+
+Autonomy is a dial you can turn up or down. Client-facing work stays at level 2 or below until there is evidence to move it.
 
 The previous five parts of this series walked the [**lowob** Agent Task Directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/) one function at a time: sales, marketing, commercial operations, partners and customer success. This part looks across all sixty tasks at once and asks where the ceiling is, why it is there, and how a buyer can tell a genuine agent from a relabelled chatbot before the contract is signed.
 
@@ -18,7 +24,7 @@ The previous five parts of this series walked the [**lowob** Agent Task Director
 The ratings describe a clear boundary. Agents are rated highly on internal, frequent, checkable work, and held back wherever work reaches a client, commits money or changes who can see what.
 
 | Measure across 60 tasks | Count | What it says |
-| --- | --- | --- |
+|---|---|---|
 | Rated level 4 (act alone) | 0 | No commercial task in the directory warrants approval-free action with no report |
 | Rated level 3 (act and report) | 21 | Agents act within fixed bounds and report, mostly on internal records |
 | Rated level 2 (act with approval) | 7 | A named person approves each action |
@@ -31,7 +37,7 @@ The ratings describe a clear boundary. Agents are rated highly on internal, freq
 ### The six low-reliability tasks
 
 | Function | Task | Autonomy | Main risk | Failure pattern behind it |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Sales | Price a proposal | 1 Draft | Margin loss; inconsistent pricing | Judgment with no graded precedent |
 | Sales | Approve a discount | 0 Answer | Commits money without accountability | Judgment with no graded precedent |
 | Sales | Send outbound sequences autonomously | 2 Act with approval | Reputational and deliverability damage | Excessive agency; long horizon |
@@ -39,14 +45,14 @@ The ratings describe a clear boundary. Agents are rated highly on internal, freq
 | Commercial operations | Maintain shared definitions | 0 Answer | Definitions drift silently | Changed facts |
 | Commercial operations | Grant or change system access | 0 Answer | Excessive agency; data exposure | Excessive agency; prompt injection |
 
-Three of the six are commercial judgment calls on money. Two are about control of the system itself. One, autonomous outbound, is the most requested first agent in commercial teams and the one we most often advise against, for the reasons set out in [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/).
+Three of the six are commercial judgment calls on money. Two are about control of the system itself. One, autonomous outbound, is the most requested first agent in commercial teams and the one **lowob** most often advises against, for the reasons set out in [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/).
 
 ## Five failure patterns
 
 Every low rating and most medium ratings trace back to one of five patterns. None is a simple bug. Each is a property of how current agents work, and each has a control.
 
 | Pattern | What happens | Evidence | Tasks most exposed | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Long horizons | Success falls as tasks lengthen and steps compound | METR time horizons; TheAgentCompany | Autonomous outbound; end-to-end case resolution; forecasting | Break work into short, checkable steps |
 | Changed facts | The agent weighs an outdated fact as current | MEMTRACK; directory risks marked "stale" | Account research; shared definitions; QBR decks | Mark records current or superseded |
 | Prompt injection | Instructions hidden in inbound content steer the agent | OWASP LLM01:2025 | Marketplace leads; community replies; inbound email | Read-only agents for untrusted input |
@@ -59,7 +65,7 @@ The longer a task runs, the more steps can go wrong, and errors compound. Carneg
 
 ### Changed facts
 
-Commercial facts change: a price book is revised, a contact leaves, a definition of "qualified" is tightened. Patronus AI's MEMTRACK benchmark tested agents on timelines of interleaved, noisy and sometimes conflicting messages across Slack, Linear and Git. The best model reached about 60% correctness. The failure is rarely that the agent cannot find the information. It finds both the old and the new, and weighs them badly. Our view, set out in [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/), is that the fix sits in the record: each fact marked current or superseded, so the agent does not have to guess.
+Commercial facts change: a price book is revised, a contact leaves, a definition of "qualified" is tightened. Patronus AI's MEMTRACK benchmark tested agents on timelines of interleaved, noisy and sometimes conflicting messages across Slack, Linear and Git. The best model reached about 60% correctness. The failure is rarely that the agent cannot find the information. It finds both the old and the new, and weighs them badly. The view set out in [Supersede, never overwrite](https://lowob.com/research/supersede-never-overwrite/) is that the fix sits in the record: each fact marked current or superseded, so the agent does not have to guess.
 
 ### Prompt injection
 
@@ -80,7 +86,7 @@ Pricing an unusual deal, approving a discount, moving budget between channels an
 The most cited independent measure is METR's task-completion time horizon: the length of task, measured in expert human time, that an agent completes at a given success rate.
 
 | Measure | Figure | Status |
-| --- | --- | --- |
+|---|---|---|
 | Claude Opus 4.5, 50% time horizon (Time Horizon 1.1, January 2026) | About 320 minutes; 95% interval 170 to 729 minutes | Published by METR |
 | Task suite | 228 tasks, of which 31 take humans eight hours or more; only 5 of those 31 have measured human baselines | Published by METR |
 | Doubling time since 2023 | About 131 days under the updated suite | Published by METR |
@@ -89,9 +95,9 @@ The most cited independent measure is METR's task-completion time horizon: the l
 | TheAgentCompany, best agent | About 30% of 175 workplace tasks completed | Academic benchmark, September 2025 |
 | τ-bench, consistency over eight attempts | Below 25% in retail for the leading agent tested | Academic benchmark, June 2024; authors at a service AI vendor |
 
-Three readings matter for a buyer. First, the 50% figure describes a coin toss, not a delegated job. METR's original study put 80% horizons at roughly a fifth of the 50% figure, and that is closer to the reliability a commercial process needs. Second, the tasks are software, machine learning and cybersecurity tasks with checkable answers. METR's own study found lower performance on messier, less structured tasks, which is what most commercial work is. Third, consistency is its own problem. τ-bench introduced pass^k, the chance that an agent succeeds on all of k repeated trials of the same task. An agent that succeeds once may fail the next three times on an identical request. A business process runs the same task hundreds of times.
+Three readings matter for a buyer. First, the 50% figure describes a coin toss. Nobody can delegate a job on those odds. METR's original study put 80% horizons at roughly a fifth of the 50% figure, and that is closer to the reliability a commercial process needs. Second, the tasks are software, machine learning and cybersecurity tasks with checkable answers. METR's own study found lower performance on messier, less structured tasks, which is what most commercial work is. Third, consistency is its own problem. τ-bench introduced pass^k, the chance that an agent succeeds on all of k repeated trials of the same task. An agent that succeeds once may fail the next three times on an identical request. A business process runs the same task hundreds of times.
 
-The trend is real and fast. That is why the directory is re-rated quarterly. But the gap between benchmark progress and commercial reliability closes more slowly than headlines suggest. Our explainer [What Is an AI Time Horizon?](https://lowob.com/research/what-is-an-ai-time-horizon/) covers the method in more depth.
+The trend is real and fast. That is why the directory is re-rated quarterly. But the gap between benchmark progress and commercial reliability closes more slowly than headlines suggest. The explainer [What Is an AI Time Horizon?](https://lowob.com/research/what-is-an-ai-time-horizon/) covers the method in more depth.
 
 ## Why so many projects will be canceled
 
@@ -104,7 +110,7 @@ The three cancellation causes map onto the five failure patterns. Cost escalates
 Ask a vendor these seven questions. Write down the answers. A genuine agent product will answer most of them specifically. A washed one will answer in adjectives.
 
 | Question | A genuine answer | A washing answer |
-| --- | --- | --- |
+|---|---|---|
 | What does it decide for itself? | Names the choices: which tool, which record, when to stop | "It uses AI to automate your workflow" |
 | What is the stop condition? | A defined goal, step limit or spend cap | No answer, or "it runs until done" |
 | What can it touch, and with whose identity? | Lists tools and permissions; runs as its own registered identity | Uses a person's login or an admin key |
@@ -113,26 +119,17 @@ Ask a vendor these seven questions. Write down the answers. A genuine agent prod
 | What is its success rate on tasks like mine, measured how? | A rate on a defined sample, ideally repeated, with the grading method | A single demo or a customer logo |
 | How does it handle untrusted inbound content? | Separates reading from acting; names its injection controls | "Our model is trained to ignore attacks" |
 
-If the answer to the first question is "nothing", the product is automation. That is not a criticism: automation is often the right tool. It should be bought, tested and priced as automation, and our explainer [What Is Agent Washing?](https://lowob.com/research/what-is-agent-washing/) sets out how.
+If the answer to the first question is "nothing", the product is automation. That is not a criticism: automation is often the right tool. It should be bought, tested and priced as automation, and the explainer [What Is Agent Washing?](https://lowob.com/research/what-is-agent-washing/) sets out how.
 
 Illustrative example: running the buyer test on two proposals
 
-Decision
-:   Accept a meeting-preparation agent at level 1 and decline an "autonomous revenue agent" pending answers to four of the seven questions.
-
-Reason and owner
-:   The first vendor named its tools, stop condition and approval gate and replayed a run. The second could not say what its product decided for itself, ran on a shared admin key and offered a demo in place of a measured success rate. Owned by the chief operating officer.
-
-What changed
-:   The second proposal was reclassified as workflow automation and re-scoped against automation pricing; the first went into a four-week pilot with a weekly spot-check.
-
 Illustrative: a composite of a 150-person professional services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **No commercial task warrants level 4 today.** Across sixty tasks, the ceiling is act and report on internal work.
 - **Plan around the reliable number.** A 50% time horizon is a draft; the 80% horizon is roughly a fifth as long.
-- **Most limits are structural.** Long horizons, changed facts, injection, excessive agency and missing precedent each need a control, not a better model.
+- **Most limits are structural.** Long horizons, changed facts, injection, excessive agency and missing precedent each need a control. A better model won't fix them.
 - **Ask what it decides for itself.** If the answer is nothing, buy it as automation.
 
 Gateway card
@@ -171,10 +168,14 @@ Gartner expects over 40% to be canceled by the end of 2027 because of escalating
 - [Xu et al., TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](https://arxiv.org/abs/2412.14161), version of September 2025. Simulated company; results depend on the models and scaffolds tested.
 - [Yao et al., τ-bench](https://export.arxiv.org/pdf/2406.12045), June 2024. Simulated retail and airline tasks; authors from a customer service AI vendor; models since superseded.
 - [Patronus AI, MEMTRACK](https://arxiv.org/abs/2510.01353), October 2025. Workshop paper; simulated multi-platform workflows; authors are an AI evaluation vendor.
-- [OWASP, LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) and [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Community security standard; general controls, not product tests.
-- [Simon Willison, The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), June 2025. Practitioner analysis, not a standard.
+- [OWASP, LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) and [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Community security standard; general controls, with no product tests.
+- [Simon Willison, The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), June 2025. Practitioner analysis. No standards body stands behind it.
 - Gartner forecast, June 2025, as reported by [Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says) and [W.Media](https://w.media/over-40-percent-of-agentic-ai-projects-could-face-the-axe-by-end-of-2027-gartner/). Secondary reports of an analyst prediction; Gartner's own release could not be opened for this piece.
 - Task counts, ratings, failure-pattern mapping and the buyer test are **lowob**'s working framework for mid-size commercial teams, reviewed quarterly; they are not a benchmark.
+
+## Changelog
+
+- Oct 23, 2026: First published.
 
 ## Related research
 
@@ -188,4 +189,6 @@ Gartner expects over 40% to be canceled by the end of 2027 because of escalating
 
 Take the agent proposal closest to signature and put the seven buyer questions to the vendor in writing. Do not sign until you have replayed one complete run.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

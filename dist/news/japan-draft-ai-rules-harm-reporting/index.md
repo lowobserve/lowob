@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/news/japan-draft-ai-rules-harm-reporting/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-12-09
+Published: 2026-11-29 · Updated: 2026-12-13
 
-> Summary: A Cabinet Office draft would require widely used high-performance AI services in Japan to take safety measures and report serious harm, backed by orders and penalties.
+> Summary: A Cabinet Office draft would require widely used high-performance AI services in Japan to take safety measures and report serious harm, backed by penalties.
 
 **IN SHORT:** A Cabinet Office working group draft would require providers of high-performance AI services used widely in Japan to take safety measures and report serious harm, with recommendations, orders and penalties behind it.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: If you run a large model or AI service used in Japan, plan a harm-reporting process for 2027.; If you build on someone else's model, ask your vendor how it intends to comply.](https://lowob.com/assets/news/visuals/japan-draft-ai-rules-harm-reporting-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ On November 27, the Cabinet Office working group reviewing Japan's AI legal fram
 
 Japan was the light-touch example in AI regulation. Because coverage turns on use in Japan, where a provider is based may matter less than how many people in Japan use it. That adds one more jurisdiction to the compliance map for any large AI service with Japanese users.
 
-## What we'd do
+## What **lowob** would do
 
 1. If you run a large model or AI service used in Japan, plan a harm-reporting process for 2027.
 2. If you build on someone else's model, ask your vendor how it intends to comply.
@@ -29,12 +31,12 @@ There's no bill text yet, and the compute threshold that would define "high-perf
 
 ## Go deeper
 
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [Cabinet Office, working group draft summary, Nov 27, 2026 (Japanese)](https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf)
-* [Nikkei, Nov 27, 2026 (Japanese)](https://www.nikkei.com/article/DGXZQOUA278X70X21C26A1000000/)
+- [Cabinet Office, working group draft summary, Nov 27, 2026 (Japanese)](https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf)
+- [Nikkei, Nov 27, 2026 (Japanese)](https://www.nikkei.com/article/DGXZQOUA278X70X21C26A1000000/)
 
 *Checked December 9, 2026. Sources updated December 9 to the Cabinet Office draft. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -44,6 +46,6 @@ There's no bill text yet, and the compute threshold that would define "high-perf
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)

@@ -4,10 +4,9 @@ Source: https://lowob.com/research/how-to-brief-a-marketing-agency/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Growth
 
-> Summary: A working brief tells an agency you already pay what one piece of work must achieve. Guidance from the IPA, BetterBriefs and Mark Ritson says to give each brief one objective, set objectives, audience and budget together, pick a selective audience and one message with proof, agree evaluation criteria before the work starts, and keep the document short. In the 2021 BetterBriefs study, 80% of marketers said they write good briefs and 10% of creative agencies agreed. In a 2022 UK survey, 30% of marketers had clear criteria for judging the work.
+> Summary: How to brief an agency you already pay: one objective per brief, a chosen audience, a budget, one message and criteria agreed up front, with the IPA's research.
 
 <section id="answer">
 
@@ -17,7 +16,7 @@ Function: Growth
 
 **IN SHORT:** Most of the advice here comes from the BetterBriefs research and the briefing guide it produced with Mark Ritson and the UK's IPA, the industry body that published the research. The research found a wide gap between how marketers rate their own briefs and how agencies rate them, and people on both sides say rebriefs happen too often. The fix is mostly discipline: one objective, a short document, criteria set before the work, and a real conversation before anyone starts.
 
-This page is about the working brief: the one you send an agency that's already under contract, for a campaign, a project or a piece of creative. Choosing an agency is a different job with a different document. For that, use the [marketing RFP template](/research/marketing-rfp-template/), which opens with a two-page selection brief, and the guide to [running a marketing RFP](/research/marketing-rfp-template/), which covers sending it to three to five agencies and scoring the replies. Neither is repeated here.
+This page is about the working brief: the one you send an agency that's already under contract, for a campaign, a project or a piece of creative. Choosing an agency is a different job with a different document. For that, use the [marketing RFP template](https://lowob.com/research/marketing-rfp-template/), which opens with a two-page selection brief, and the guide to [running a marketing RFP](https://lowob.com/research/marketing-rfp-template/), which covers sending it to three to five agencies and scoring the replies. Neither is repeated here.
 
 ## Key facts
 
@@ -39,14 +38,15 @@ An agency brief is the document that tells an agency you already work with what 
 
 The difference shows up in what each one can leave out. A selection brief can be broad, because its job is to let agencies show how they think. A working brief has to be narrow, because the agency is about to spend your budget against it. If your selection brief said "grow qualified pipeline," the working brief says which product, which buyers, which message, which quarter and what counts as success.
 
-Specialist versions of the working brief already exist on this site. The [product-level paid media brief](/research/product-level-paid-media-agency-brief/) goes one row per promoted product. The [content brief that starts with a sales objection](/research/the-b2b-content-brief-that-starts-with-a-sales-objection/) is for B2B content. The [creator paid usage brief](/research/creator-paid-usage-agreement-brief/) covers the rights side of creator ads. This page is the general version those sit under.
+Specialist versions of the working brief already exist on this site. The [product-level paid media brief](https://lowob.com/research/product-level-paid-media-agency-brief/) goes one row per promoted product. The [content brief that starts with a sales objection](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/) is for B2B content. The [creator paid usage brief](https://lowob.com/research/creator-paid-usage-agreement-brief/) covers the rights side of creator ads. This page is the general version those sit under.
 
 ## Why do most briefs fail?
 
 Because the people who write them and the people who receive them disagree about whether they're any good, and the writers rarely find out. The 2021 BetterBriefs study, presented at EffWorks Global 2021 and published by the [IPA](https://ipa.co.uk/news/betterbriefs), surveyed more than 1,700 marketers and agency staff in over 70 countries. 80% of marketers said they write good briefs. 10% of creative agencies agreed.
 
-![Only 10% of creative agencies say the briefs they get are good. Bar chart from the 2021 BetterBriefs study comparing marketers and agencies: good briefs 80% vs 10%, clear strategy 78% vs 5%, clear language 83% vs 7%, rebriefs too often 69% vs 73%.](/assets/research/batch-d/how-to-brief-a-marketing-agency-1.svg)
-*Chart: **lowob** RESEARCH. Source: IPA, BetterBriefs Project global study (October 13, 2021), checked December 13, 2026*
+![Only 10% of creative agencies say the briefs they get are good. Bar chart from the 2021 BetterBriefs study comparing marketers and agencies: good briefs 80% vs 10%, clear strategy 78% vs 5%, clear language 83% vs 7%, rebriefs too often 69% vs 73%.](https://lowob.com/assets/research/batch-d/how-to-brief-a-marketing-agency-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: IPA, BetterBriefs Project global study (October 13, 2021), checked December 13, 2026* [Link to this chart](#figure-1)
 
 The gap holds on every quality question. 78% of marketers said their briefs give clear direction on strategy; 5% of agencies said so. 83% of marketers said briefs use clear, concise language; 7% of agencies agreed. Both sides do agree on two things. Good creative is hard to produce without a good brief (89% of marketers, 86% of agencies), and rebriefs happen too often (69% and 73%).
 
@@ -83,10 +83,11 @@ Objectives are the field to get right first. The booklet reports that 61% of mar
 
 Shorter than the one you're writing. In the booklet's data, 54% of agencies say client briefs are too long, 32% say too short, and 14% call them succinct (p. 18).
 
-![54% of agencies say client briefs are too long. Bar chart of agency views on client brief length from the IPA BetterBriefs booklet: 54% too long, 32% too short, 14% succinct.](/assets/research/batch-d/how-to-brief-a-marketing-agency-2.svg)
-*Chart: **lowob** RESEARCH. Source: IPA, BetterBriefs and Mark Ritson booklet, p. 18 (undated; cites 2021 research), checked December 13, 2026*
+![54% of agencies say client briefs are too long. Bar chart of agency views on client brief length from the IPA BetterBriefs booklet: 54% too long, 32% too short, 14% succinct.](https://lowob.com/assets/research/batch-d/how-to-brief-a-marketing-agency-2.svg)
 
-The booklet's process advice is to keep it short, move extras into an appendix, use plain language, and rewrite and share drafts before it goes out (pp. 18 to 23). The guidance summarized here doesn't set a page count. **lowob**'s working rule is that the brief itself fits on one to two pages, which matches the two-page format used in the site's [RFP template](/research/marketing-rfp-template/) and [paid media brief](/research/product-level-paid-media-agency-brief/).
+*Chart: **lowob** RESEARCH. Source: IPA, BetterBriefs and Mark Ritson booklet, p. 18 (undated; cites 2021 research), checked December 13, 2026* [Link to this chart](#figure-2)
+
+The booklet's process advice is to keep it short, move extras into an appendix, use plain language, and rewrite and share drafts before it goes out (pp. 18 to 23). The guidance summarized here doesn't set a page count. **lowob**'s working rule is that the brief itself fits on one to two pages, which matches the two-page format used in the site's [RFP template](https://lowob.com/research/marketing-rfp-template/) and [paid media brief](https://lowob.com/research/product-level-paid-media-agency-brief/).
 
 Note what the numbers say about the short side too. Nearly a third of agencies find briefs too short, so length alone doesn't fix anything. A one-page brief with three objectives and no evaluation criteria fails just as badly as a twelve-page one. The test is whether every field in the table above has one clear answer, and whether everything else has gone to the appendix.
 
@@ -104,20 +105,21 @@ Then choose the audience that can produce the behavior, and make it selective. I
 
 Here's an illustrative example of checking the three against each other. Suppose the commercial objective is 120 qualified demos in a quarter, and the working media budget for this brief is $60,000. That's $60,000 ÷ 120 = $500 per qualified demo. If your own past results say a qualified demo from this audience has cost closer to $800, the brief is asking for roughly 60% more efficiency than you've seen ($800 ÷ $500 = 1.6). Either raise the budget, lower the target, narrow the audience to buyers who convert better, or write down that this is a stretch target and judge the work with that in mind. All of these numbers are illustrative; use your own history.
 
-Doing this arithmetic in the brief is the cheapest rebrief you'll ever avoid. If you need a view on what agency fees and media should cost at your size, the [agency fees reference](/research/marketing-agency-fees-2026/) has the published ranges.
+Doing this arithmetic in the brief is the cheapest rebrief you'll ever avoid. If you need a view on what agency fees and media should cost at your size, the [agency fees reference](https://lowob.com/research/marketing-agency-fees-2026/) has the published ranges.
 
 ## What are evaluation criteria, and why set them first?
 
 Evaluation criteria are the tests the work will be judged against: which numbers it has to move, which questions the creative has to answer, and who decides. The booklet says to agree them up front. In the IPA's 2022 UK survey, only 30% of marketers said they had clear evaluation criteria for judging the work ([IPA](https://ipa.co.uk/news/betterbriefs-best-practice-guide/)).
 
-![Only 30% of UK marketers have clear criteria for judging the work. Bar chart, 2022 UK survey of 508 marketers and agency staff: 73% of agencies say briefs aren't good enough, 30% of marketers have clear criteria, 6% of agencies are clear on strategy.](/assets/research/batch-d/how-to-brief-a-marketing-agency-3.svg)
-*Chart: **lowob** RESEARCH. Source: IPA, BetterBriefs best practice guide news (July 6, 2022), checked December 13, 2026*
+![Only 30% of UK marketers have clear criteria for judging the work. Bar chart, 2022 UK survey of 508 marketers and agency staff: 73% of agencies say briefs aren't good enough, 30% of marketers have clear criteria, 6% of agencies are clear on strategy.](https://lowob.com/assets/research/batch-d/how-to-brief-a-marketing-agency-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: IPA, BetterBriefs best practice guide news (July 6, 2022), checked December 13, 2026* [Link to this chart](#figure-3)
 
 The same survey found that 73% of agencies say client briefs aren't good enough, only 6% of agencies said briefs gave them clear direction on strategy, and marketers estimate 26% of budget is wasted on poor briefs and misdirected work. That 26% and the 33% global figure from 2021 come from different surveys with different samples, so read them as two estimates, and don't add or average them.
 
 Setting criteria first matters for a plain reason. Without them, the work is judged on taste in the review meeting, by whoever is senior and present. The agency can't aim at a target nobody wrote down, and you can't tell a good result from a lucky one afterward.
 
-Good criteria map to the objective chain. One commercial measure (qualified demos, at what cost), one behavioral measure the agency can see early (demo page visits from the target accounts, say), and one or two creative tests ("does the first frame say who it's for?"). Name the source of truth for each number. If this is the gap you keep hitting, the diagnosis in [spending on marketing and not getting results](/research/marketing-spend-not-getting-results/) walks through measurement as one of the causes.
+Good criteria map to the objective chain. One commercial measure (qualified demos, at what cost), one behavioral measure the agency can see early (demo page visits from the target accounts, say), and one or two creative tests ("does the first frame say who it's for?"). Name the source of truth for each number. If this is the gap you keep hitting, the diagnosis in [spending on marketing and not getting results](https://lowob.com/research/marketing-spend-not-getting-results/) walks through measurement as one of the causes.
 
 ## How should you run the briefing meeting?
 
@@ -158,7 +160,7 @@ In **lowob**'s view, most rebriefs trace back to something the brief could have 
 
 When a rebrief is unavoidable, because the market moved or the product changed, issue it as a new version of the document, with the date, what changed and why. Then run a short playback again. A rebrief given verbally in a status call is how the agency ends up working to a brief nobody can find.
 
-If you want evidence that briefing is worth this effort, a WFA (World Federation of Advertisers) study of 69 multinationals, as reported by VideoWeek and Marketing-Interactive in September and October 2026, scored great briefing at 5.6 out of 6 as a driver of agency performance, against 3.9 for financial incentives. The [RFP guide](/research/marketing-rfp-template/) covers that study and uses it to ask whether a better brief could save you a review.
+If you want evidence that briefing is worth this effort, a WFA (World Federation of Advertisers) study of 69 multinationals, as reported by VideoWeek and Marketing-Interactive in September and October 2026, scored great briefing at 5.6 out of 6 as a driver of agency performance, against 3.9 for financial incentives. The [RFP guide](https://lowob.com/research/marketing-rfp-template/) covers that study and uses it to ask whether a better brief could save you a review.
 
 ## What **lowob** would do
 
@@ -175,51 +177,52 @@ This approach is not for a one-line production request, such as resizing ads you
 ## Common questions
 
 ### How do you brief a marketing agency?
+
 Send one short brief per objective, covering why the work is needed, the objective, a selective audience, the budget, one message with proof and agreed evaluation criteria. Then walk the agency through it in a meeting and ask it to play the brief back before work starts.
 
 ### What is the difference between an agency brief and an RFP?
-An RFP asks several agencies to compete for your business. A working brief starts a specific piece of work with an agency you've already hired. For the selection side, use the [marketing RFP template](/research/marketing-rfp-template/).
+
+An RFP asks several agencies to compete for your business. A working brief starts a specific piece of work with an agency you've already hired. For the selection side, use the [marketing RFP template](https://lowob.com/research/marketing-rfp-template/).
 
 ### What should a creative brief include?
+
 The booklet from BetterBriefs, Mark Ritson and the IPA recommends: why the work is needed, one objective, linked commercial, behavioral and attitudinal objectives, a selective audience, a budget set with the objective, one single-minded message with proof, evaluation criteria agreed up front, and a finished strategy behind it.
 
 ### How long should a marketing brief be?
+
 Short. In the booklet's data, 54% of agencies say client briefs are too long and 14% call them succinct. **lowob** aims for one to two pages with background in an appendix.
 
 ### Can one brief cover several goals?
+
 The booklet says no: one brief, one objective, and several goals mean several briefs.
 
 ### What are evaluation criteria in a brief?
+
 The tests the work will be judged against, agreed before the work is made. In the IPA's 2022 UK survey, 30% of marketers said they had clear criteria.
 
 ### Should you tell the agency your budget?
+
 Yes. The booklet says objectives, audience and budget should be set together, which the agency can't check without the number.
 
 ### What is a rebrief?
+
 A new or revised brief issued after work has started because the first one was wrong, changed or misunderstood. 69% of marketers and 73% of agencies in the 2021 BetterBriefs study said they happen too often.
 
 ### Should the agency push back on a brief?
+
 Yes, at the playback, before work starts. The booklet says a brief becomes a commitment only once the agency accepts it.
 
 ### Is there a free agency brief template?
+
 The field table on this page is free to copy. The ISBA's 2021 guide and the IPA's 2013 briefing guide also exist; the ISBA guide is for members only, and the IPA's 2013 guide wasn't read for this page.
 
 ## Next move
 
-Take the next brief you're about to send and check it against the field table: one objective, a selective audience, a budget that the arithmetic supports, and criteria written down. If you're still choosing the agency, start with [how to run a marketing RFP](/research/marketing-rfp-template/) instead.
+Take the next brief you're about to send and check it against the field table: one objective, a selective audience, a budget that the arithmetic supports, and criteria written down. If you're still choosing the agency, start with [how to run a marketing RFP](https://lowob.com/research/marketing-rfp-template/) instead.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-23) for a written, priced audit of how your company finds, wins and keeps customers, including what your agency is being asked to deliver. It starts with a free one-hour consultation and is priced from $2,000, set by scope (checked December 13, 2026). If the agency has already spent the money and you can't point to a result, read [Agency spent the budget with no results? What to do](/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/) first.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-23)
 
-## Related research
-
-- [Marketing RFP Template: How to Write One and Score It](/research/marketing-rfp-template/)
-- [Marketing RFP template](/research/marketing-rfp-template/)
-- [How to brief an agency for product-level paid media](/research/product-level-paid-media-agency-brief/)
-- [A B2B content brief for sales objections](/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
-- [What to put in a creator paid usage agreement brief](/research/creator-paid-usage-agreement-brief/)
-- [Marketing agency fees for 2027: retainers and rates](/research/marketing-agency-fees-2026/)
-- [Spending on marketing, not getting results? 7 causes](/research/marketing-spend-not-getting-results/)
-- [Agency spent the budget with no results? What to do](/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-23) for a written, priced audit of how your company finds, wins and keeps customers, including what your agency is being asked to deliver. It starts with a free one-hour consultation and is priced from $2,000, set by scope (checked December 13, 2026). If the agency has already spent the money and you can't point to a result, read [Agency spent the budget with no results? What to do](https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/) first.
 
 ## Sources
 
@@ -229,10 +232,21 @@ Take the next brief you're about to send and check it against the field table: o
 - [4A's: The best way for a client to brief an agency (members only, dated July 6, 2022)](https://www.aaaa.org/blog/the-best-way-for-a-client-to-brief-an-agency/)
 - [ISBA: How to brief your agency, a best practice guide (March 24, 2021, members only, not reviewed)](https://isba.org.uk/knowledge/how-brief-your-agency-best-practice-guide)
 - [IPA: Briefing an agency, best practice guide (February 21, 2013, not reviewed)](https://ipa.co.uk/document/briefing-an-agency-best-practice-guide)
-- WFA study of 69 multinationals, as reported by VideoWeek and Marketing-Interactive (September to October 2026) and cited on [How to write a marketing RFP](/research/marketing-rfp-template/)
+- WFA study of 69 multinationals, as reported by VideoWeek and Marketing-Interactive (September to October 2026) and cited on [How to write a marketing RFP](https://lowob.com/research/marketing-rfp-template/)
+
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Marketing RFP Template: How to Write One and Score It](https://lowob.com/research/marketing-rfp-template/)
+- [Marketing RFP template](https://lowob.com/research/marketing-rfp-template/)
+- [How to brief an agency for product-level paid media](https://lowob.com/research/product-level-paid-media-agency-brief/)
+- [A B2B content brief for sales objections](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
+- [What to put in a creator paid usage agreement brief](https://lowob.com/research/creator-paid-usage-agreement-brief/)
+- [Marketing agency fees for 2027: retainers and rates](https://lowob.com/research/marketing-agency-fees-2026/)
+- [Spending on marketing, not getting results? 7 causes](https://lowob.com/research/marketing-spend-not-getting-results/)
+- [Agency spent the budget with no results? What to do](https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/)

@@ -1,23 +1,28 @@
 # Intent Data vs First-Party Data
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/intent-data-vs-first-party-data/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-10 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-10
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Intent data, as usually sold, is a third-party feed inferring which companies are researching a topic across publisher networks. First-party data is information a firm collects directly from its own customers and prospects, with consent. Intent sees research before buyers arrive; first-party data is more accurate, owned and specific to people. Most B2B firms should organize their first-party data before adding a feed.
+> Summary: Intent data infers which companies are researching a topic; first-party data is what buyers do with you directly. How the two differ, and which to use first.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 Intent data, in the sense most vendors sell it, is a third-party feed that infers which companies are researching a topic, based on content consumed across publisher networks. First-party data is information a firm collects directly from its own customers and prospects: CRM records, website and product behavior, email engagement, support tickets and billing. Intent sees research before a buyer reaches you, at company level and with uncertainty. First-party data sees less of the market but is owned, more accurate and often tied to named people. For most B2B firms, first-party data is the cheaper and more reliable place to start.
 
+</section>
 
 ## What the two terms mean
 
-The terms overlap, so it helps to be precise. **First-party data** is everything you collect directly. Some of it signals intent, such as a pricing page visit or a trial sign-up, which is why practitioners talk about first-party intent. **Intent data** as a product category means third-party intent: research behavior captured on sites you have no relationship with, resolved to companies by a provider and sold as a feed. Our explainer on [intent data](https://lowob.com/research/what-is-intent-data/) covers how those feeds are collected, resolved and scored.
+The terms overlap, so it helps to be precise. **First-party data** is everything you collect directly. Some of it signals intent, such as a pricing page visit or a trial sign-up, which is why practitioners talk about first-party intent. **Intent data** as a product category means third-party intent: research behavior captured on sites you have no relationship with, resolved to companies by a provider and sold as a feed. The **lowob** explainer on [intent data](https://lowob.com/research/what-is-intent-data/) covers how those feeds are collected, resolved and scored.
 
 | Dimension | Third-party intent data | First-party data |
-| --- | --- | --- |
+|---|---|---|
 | Where it comes from | Publisher networks and co-ops | Your site, product, CRM, email, support, billing |
 | What it sees | Research on topics, before buyers find you | Behavior of buyers already aware of you |
 | Unit | Usually the company | Often a named person, linked to an account |
@@ -31,7 +36,7 @@ The terms overlap, so it helps to be precise. **First-party data** is everything
 
 **Coverage against accuracy.** Third-party intent's advantage is reach: it can flag accounts that have never visited your site. The cost is inference. Signals are resolved from IP addresses, logins and identity graphs, and are usually reported as a change against a baseline. First-party data covers fewer accounts, but you know what happened, when and often who did it.
 
-**Who, not just which.** Forrester's survey found the top execution challenge for intent users was identifying the right decision-makers inside accounts showing intent, and noted that few providers deliver signals from known contacts. First-party data often supplies exactly that: the three people from one account who attended a webinar and opened a proposal.
+**Who, as well as which.** Forrester's survey found the top execution challenge for intent users was identifying the right decision-makers inside accounts showing intent, and noted that few providers deliver signals from known contacts. First-party data often supplies exactly that: the three people from one account who attended a webinar and opened a proposal.
 
 **Decay.** Forrester calls intent "among the most time-sensitive data types available" and says stored signals need a decay model. The same applies to first-party engagement, but you control the timestamps and the rules.
 
@@ -44,7 +49,7 @@ The terms overlap, so it helps to be precise. **First-party data** is everything
 ## Which to use first
 
 | Situation | Where to start |
-| --- | --- |
+|---|---|
 | Website, product and CRM data are not linked to accounts | First-party: join them before buying a feed |
 | Most pipeline comes from inbound or existing customers | First-party, scored at account level |
 | Outbound to accounts that have never engaged | Third-party intent, tested against a control group |
@@ -55,7 +60,7 @@ The terms overlap, so it helps to be precise. **First-party data** is everything
 A practical sequence for a firm of 20 to 500 people:
 
 1. **List your first-party sources.** Site analytics, forms, product events, email, meetings, support and billing, each with its owner.
-2. **Link them to accounts.** Match people to companies with [entity resolution](https://lowob.com/research/what-is-entity-resolution/), in the CRM or a warehouse.
+2. **Link them to accounts.** Match people to companies with [entity resolution](https://lowob.com/research/what-is-a-golden-record/), in the CRM or a warehouse.
 3. **Define a few strong signals.** Pricing page visits, a second stakeholder engaging, a trial reaching a usage threshold.
 4. **Add third-party intent for reach.** Use it for accounts with no first-party history, and test it before scaling spend.
 5. **Compare against outcomes.** Each quarter, check which signals preceded opportunities, and drop the ones that did not.
@@ -66,7 +71,7 @@ The enterprise brain is a loop: store, wiring, record, reasoning, learning. Firs
 
 The decision to prioritize an account, the reason and the owner belong in the record. The learning step closes the loop: write back whether accounts flagged by each signal turned into opportunities, so next quarter's spend follows evidence. That write-back is itself first-party data, and over time it becomes the most valuable signal a firm holds. In outbound, a signal earns its place when it gives a seller a real reason to get in touch; see [Cold Outreach Works Better With a Real Reason to Talk](https://lowob.com/research/signal-based-outbound/).
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Intent offers reach; first-party offers truth.** One flags unknown accounts, the other shows what known buyers did.
 - **Join your own data first.** Most firms already hold stronger signals than they use.
@@ -93,11 +98,15 @@ No. In April 2025 Google said it would keep its current approach to third-party 
 
 ## Sources and notes
 
-- [Forrester, Intent Data Expectations Vs. Reality: What's Working, And Where Are The Gaps?](https://www.forrester.com/blogs/intent-data-expectations-vs-reality-whats-working-and-where-are-the-gaps), 26 October 2023. Analyst blog summarising its Q1 2023 survey; sample size not stated in the post.
-- [Forrester, The 10 Biggest Intent Data Mistakes For B2B Marketing And Sales](https://www.forrester.com/blogs/the-10-biggest-intent-data-mistakes-for-b2b-marketing-and-sales), 17 February 2023. Analyst opinion, not survey data.
-- [Google Privacy Sandbox, Next steps for Privacy Sandbox and tracking protections in Chrome](https://privacysandbox.google.com/blog/privacy-sandbox-next-steps), 22 April 2025. Primary announcement from the browser vendor.
+- [Forrester, Intent Data Expectations Vs. Reality: What's Working, And Where Are The Gaps?](https://www.forrester.com/blogs/intent-data-expectations-vs-reality-whats-working-and-where-are-the-gaps), October 26, 2023. Analyst blog summarizing its Q1 2023 survey; sample size not stated in the post.
+- [Forrester, The 10 Biggest Intent Data Mistakes For B2B Marketing And Sales](https://www.forrester.com/blogs/the-10-biggest-intent-data-mistakes-for-b2b-marketing-and-sales), February 17, 2023. Analyst opinion, with no survey data.
+- [Google Privacy Sandbox, Next steps for Privacy Sandbox and tracking protections in Chrome](https://privacysandbox.google.com/blog/privacy-sandbox-next-steps), April 22, 2025. Primary announcement from the browser vendor.
 - [BCG, The Value of First-Party Data](https://www.bcg.com/en-ca/publications/2021/the-value-of-first-party-data), March 2021. Research conducted with Google, which sells advertising; small, consumer-leaning sample.
 - The comparison table, sequence and brain-loop placement are **lowob**'s working method.
+
+## Changelog
+
+- Oct 10, 2026: First published.
 
 ## Related research
 
@@ -106,9 +115,12 @@ No. In April 2025 Google said it would keep its current approach to third-party 
 - [CRM vs CDP vs Data Warehouse: Which Holds What](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/)
 - [Lead Scoring vs Account Scoring](https://lowob.com/research/lead-scoring-vs-account-scoring/)
 - [What Is a Press Release, and When Is It Worth It?](https://lowob.com/research/what-is-a-press-release/)
+- [Top 5 B2B Intent Data Providers, and How to Test One in 30 Days](https://lowob.com/research/top-5-intent-data-providers/)
 
 ## Next move
 
 List every first-party source that records buyer behavior and mark whether it links to an account in your CRM. Fix the largest unlinked source before renewing or buying any intent feed.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

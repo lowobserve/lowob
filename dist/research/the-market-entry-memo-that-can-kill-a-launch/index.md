@@ -1,11 +1,20 @@
 # The Market Entry Memo That Can Kill a Launch
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 3 November 2026 · 9-minute read · Strategy*
+Source: https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-03
+Function: Strategy
 
+> Summary: A market entry memo should be able to stop a launch. Put one segment, buyer evidence, delivery gates, first-year economics and a stop rule on two pages.
+
+<section id="answer">
+
+**In short:** Ask for authorization to enter one reachable segment. A whole region is too broad to test. Put buyer evidence, a lawful delivery route, first-year economics and a stop rule on two pages, so the same memo can support a launch, a limited pilot or a decision to wait.
+
+</section>
 
 A launch deserves a memo that can kill it. If the only answer the document allows is "go," you've already spent the money in your head. Put one country, one buyer and one condition that would stop the launch on the first page.
-
-**IN SHORT:** Ask for authorization to enter one reachable segment. A whole region is too broad to test. Put buyer evidence, a lawful delivery route, first-year economics and a stop rule on two pages, so the same memo can support a launch, a limited pilot or a decision to wait.
 
 **If you already know this:** most US exporters are small firms, but most of the export value comes from large ones. Small companies that do well abroad usually go narrow first. The memo below is built for that: one segment, one route, a spending cap and a date when you'll decide again.
 
@@ -17,7 +26,7 @@ A launch deserves a memo that can kill it. If the only answer the document allow
 | Small and medium-sized firms accounted for $542 billion of known export value, while large firms accounted for more than 65% | 2020 to 2021 | [US Census Bureau, exporter profile](https://census.gov/foreign-trade/Press-Release/edb/edbrel2021.pdf) |
 | Small businesses account for roughly 30% to 35% of US export value; most exporters are small, but most small businesses don't export | 2024 | [SBA Office of Advocacy, issue brief](https://advocacy.sba.gov/wp-content/uploads/2024/03/Issue-Brief-No.-19-Small-Business-Exports.pdf) |
 
-![Bar chart: small and medium-sized firms were 97% of US goods exporters in 2019, while small businesses account for roughly 30% to 35% of US export value.](/assets/research/dec26/the-market-entry-memo-that-can-kill-a-launch-1.svg)
+![Bar chart: small and medium-sized firms were 97% of US goods exporters in 2019, while small businesses account for roughly 30% to 35% of US export value.](https://lowob.com/assets/research/dec26/the-market-entry-memo-that-can-kill-a-launch-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: ITA exporter database (2019); SBA Office of Advocacy (2024).* [Link to this chart](#figure-1)
 
@@ -49,7 +58,7 @@ The second page makes delivery visible. Each gate has the evidence you have toda
 | First-year economics | $40,000 revenue and $24,000 direct costs | At least $16,000 contribution at the proposed scope |
 | Capacity | One delivery slot can be reserved | Named implementation lead and hours inside the cap |
 
-![Five launch gates sit above an economics comparison. Added localization drops modeled contribution from 40% to 20%, below the 30% floor.](/assets/research/dec26/the-market-entry-memo-that-can-kill-a-launch-2.svg)
+![Five launch gates sit above an economics comparison. Added localization drops modeled contribution from 40% to 20%, below the 30% floor.](https://lowob.com/assets/research/dec26/the-market-entry-memo-that-can-kill-a-launch-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-2)
 
@@ -111,9 +120,9 @@ None of these is a failure of the memo. The third outcome is the memo working. I
 
 **Stop rule:** if by ______ we have fewer than ______ funded buyers, or the ______ gate is still closed, we ______.
 
-## What we'd do
+## What **lowob** would do
 
-We'd write the memo before anyone books flights, because a launch that can't survive two pages won't survive the first quarter.
+**lowob** would write the memo before anyone books flights, because a launch that can't survive two pages won't survive the first quarter.
 
 1. **Write the ask at the top.** One country, one buyer, a spending cap and a named launch owner.
 2. **Show your interview sample.** List who you spoke to, how you reached them and who said no.
@@ -145,22 +154,6 @@ Usually not for the test. A local hire is a strong signal and a fixed cost. Prov
 
 Write the memo anyway. It can still decide the scope and the pace. An announced market entered through one segment, with a review date, is easier to defend than a broad launch that stalls.
 
-## Related research
-
-- [When a Partnership Is a Market Entry Strategy](https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/)
-- [How to Choose the First Vertical Without Betting the Company](https://lowob.com/research/how-to-choose-the-first-vertical-without-betting-the-company/)
-- [Turn Customer Interviews Into a Defensible ICP](https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/)
-
-## Next move
-
-Put the first paid commitment and the person who can stop the launch on the same page.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-001)
-
-Starts with a free one-hour consultation.
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
 ## Sources and notes
 
 - [International Trade Administration: introducing ITA's exporter database](https://www.trade.gov/feature-article/introducing-itas-exporter-database)
@@ -169,25 +162,22 @@ Starts with a free one-hour consultation.
 - [International Trade Administration: selecting international markets](https://www.trade.gov/selecting-international-markets)
 - Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Market Entry Memo That Can Kill a Launch. **lowob** RESEARCH. Published 3 November 2026. https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/
-
-```bibtex
-@online{lowob2026themarketentrymemothatcankillalaunch,
-  author  = {Wells, Chris},
-  title   = {The Market Entry Memo That Can Kill a Launch},
-  organization = {lowob},
-  date    = {2026-11-03},
-  urldate = {2026-11-03},
-  url     = {https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
 ## Changelog
 
-- 3 November 2026: First published.
+- Nov 3, 2026: First published.
+
+## Related research
+
+- [When a Partnership Is a Market Entry Strategy](https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/)
+- [How to Choose the First Vertical Without Betting the Company](https://lowob.com/research/how-to-choose-the-first-vertical-without-betting-the-company/)
+- [Turn Customer Interviews Into a Defensible ICP](https://lowob.com/research/turn-customer-interviews-into-a-defensible-icp/)
+- [How to Run a Cross-Market Test for an Independent Brand](https://lowob.com/research/ecommerce-cross-market-test/)
+- [Selling Into a Second Country: What Goes in the Store, Feed and Warehouse](https://lowob.com/research/ecommerce-second-market-stack/)
+
+## Next move
+
+Put the first paid commitment and the person who can stop the launch on the same page.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-001)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

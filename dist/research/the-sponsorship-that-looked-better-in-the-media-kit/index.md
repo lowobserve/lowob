@@ -1,11 +1,20 @@
 # The Sponsorship That Looked Better in the Media Kit
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 25 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-25
+Function: Distribution
 
+> Summary: Price a sponsorship by the parts you can use and prove. Turn the media kit into deliverables, rights in writing and remedies for what's missed.
+
+<section id="answer">
+
+**In short:** Reprice a sponsorship based on the rights and outcomes your company can use. Turn the media kit into a list of deliverables, owners, proof and remedies.
+
+</section>
 
 The sponsor wants to reuse the speaker clip in an ad. The organizer meant you could post it on your social account. Read the actual rights before you pay for a package whose value depends on them.
-
-**IN SHORT:** Reprice a sponsorship based on the rights and outcomes your company can use. Turn the media kit into a list of deliverables, owners, proof and remedies.
 
 **If you already know this:** a badge gets you into the room. Contacting everyone in it needs separate permission. Ask how attendees are told about follow-up before you value "access."
 
@@ -17,7 +26,7 @@ Marketing wants to turn the speaker clip into paid ads. Sales wants a list of at
 | Content reuse | $10,000 | Formats, term, territory and any paid-use permissions |
 | Audience access | $8,000 | Actual meeting, introduction or authorized registration scope |
 
-![The example allocates $12,000 to placements, $10,000 to content reuse and $8,000 to audience access.](/assets/research/dec26/the-sponsorship-that-looked-better-in-the-media-kit-1.svg)
+![The example allocates $12,000 to placements, $10,000 to content reuse and $8,000 to audience access.](https://lowob.com/assets/research/dec26/the-sponsorship-that-looked-better-in-the-media-kit-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -37,9 +46,9 @@ Say the placements alone are worth testing because they reach the buyers you car
 
 Give each commitment an acceptance date. If a placement fails or a licensed clip can't be approved before the promotion, the remedy has to arrive while it's still useful. Base a renewal on what was delivered and on real buyer actions. The original promises are where the conversation started. Agree the evidence now, while both sides can still change the package. It protects the relationship too.
 
-## What we'd do
+## What **lowob** would do
 
-We'd price a sponsorship on the rights you can use. The media kit is a starting point.
+**lowob** would price a sponsorship on the rights you can use. The media kit is a starting point.
 
 1. **Start from the action you want attendees to take.**
 2. **Write down what you can use, who approves claims** and how follow-up works.
@@ -60,11 +69,22 @@ Each deliverable, who proves it was delivered, what you may do with any leads an
 
 When it keeps the rights you'll actually use and drops the ones you won't. Compare it with the best other use of the money before renewing the full package.
 
+## Sources and notes
+
+- [the Federal Trade Commission native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 25, 2026: First published.
+
 ## Related research
 
 - [Build a Publisher Distribution Deal Without Losing the Audience](https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/)
 - [The Conference Decision: Buy a Booth, Buy Media, or Just Show Up?](https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/)
 - [Media Inventory Packaging for Niche B2B Publishers](https://lowob.com/research/media-inventory-packaging-for-niche-b2b-publishers/)
+- [How Event Organizers Turn Sponsor Scans Into Follow-Up They Can Report On](https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/)
+- [The Publisher Stack for Selling Sponsorships Without Overselling Inventory](https://lowob.com/research/publisher-sponsorship-inventory-operations-stack/)
 
 ## Next move
 
@@ -72,34 +92,4 @@ Ask which package line you would still buy if the organizer could supply only th
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-066)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [the Federal Trade Commission native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Sponsorship That Looked Better in the Media Kit. **lowob** RESEARCH. Published 25 November 2026. https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/
-
-```bibtex
-@online{lowob2026thesponsorshipthatlookedbetterinthemedia,
-  author  = {Wells, Chris},
-  title   = {The Sponsorship That Looked Better in the Media Kit},
-  organization = {lowob},
-  date    = {2026-11-25},
-  urldate = {2026-11-25},
-  url     = {https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 25 November 2026: First published.

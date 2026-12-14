@@ -1,30 +1,21 @@
----
-title: How Much Traffic Do AI Overviews Take? CTR Data by Position (Updated for 2027)
-seoTitle: 'AI Overviews CTR Impact: Data by Position for 2027'
-slug: ai-overviews-ctr-impact
-description: AI Overviews cut position-1 click-through rate by about 58% (Ahrefs,
-  Feb 2026). What Seer, Ahrefs and Pew found, and what being cited is worth.
-pillar: Distribution
-type: explainer
-primary_query: how much do ai overviews reduce clicks
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-03
-related:
-- /research/ai-search-citations-2027/
-- /research/how-to-measure-ai-search-visibility/
-- /research/what-seo-is-now/
-- /research/how-to-get-cited-by-chatgpt/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # How Much Traffic Do AI Overviews Take? CTR Data by Position (Updated for 2027)
 
-*Updated 30 November 2026 · Next review: March 2027 · By Chris Wells*
+Source: https://lowob.com/research/ai-overviews-ctr-impact/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-09
+Function: Distribution
+
+> Summary: AI Overviews cut position-1 click-through rate by about 58% (Ahrefs, Feb 2026). What Seer, Ahrefs and Pew found, and what being cited is worth.
+
+*Updated December 9, 2026 · Next review: March 2027*
+
+<section id="answer">
 
 **IN SHORT:** When Google shows an AI Overview, the top organic result loses about 58% of its click-through rate, according to an Ahrefs study of 300,000 keywords published in February 2026. Seer Interactive found the same direction across 2.43 billion impressions, plus one useful wrinkle: brands cited inside the Overview get about twice the organic clicks per impression of brands that aren't cited.
+
+</section>
 
 ## Key facts
 
@@ -47,12 +38,15 @@ Two things in that study are easy to miss:
 - **Clicks were falling even without Overviews.** Position-1 CTR on plain informational queries roughly halved in two years. Some of that is other SERP features and some is changing behavior. Don't blame everything on the Overview.
 - **The hit gets smaller as you go down the page.** Position 10 loses about 19%. If you sit at position 6 to 9, you were getting few clicks to begin with, and you lose about 29 to 31% of them.
 
-![Ahrefs estimate of CTR reduction when an AI Overview shows, by position: position 1 58.0%, position 2 50.8%, position 3 46.4%, position 4 38.8%, position 5 32.6%, position 6 30.5%, position 7 29.7%, position 8 28.8%, position 9 29.7%, position 10 19.4%.](/assets/research/charts/ai-overviews-ctr-impact-1.svg)
 *Chart: **lowob** RESEARCH. Source: [Ahrefs](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/), 300,000 keywords, desktop Search Console data, Dec 2023 vs Dec 2025.*
+
+![Ahrefs estimate of CTR reduction when an AI Overview shows, by position: position 1 58.0%, position 2 50.8%, position 3 46.4%, position 4 38.8%, position 5 32.6%, position 6 30.5%, position 7 29.7%, position 8 28.8%, position 9 29.7%, position 10 19.4%.](https://lowob.com/assets/research/charts/ai-overviews-ctr-impact-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 ## What did Seer Interactive find?
 
-Seer has the biggest dataset we've seen: 53 brands, 5.47 million queries, 2.43 billion organic impressions and 296.9 million paid impressions from January 2025 to February 2026 ([Seer Interactive](https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update)).
+Seer has the biggest dataset found for this piece: 53 brands, 5.47 million queries, 2.43 billion organic impressions and 296.9 million paid impressions from January 2025 to February 2026 ([Seer Interactive](https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update)).
 
 The headline numbers move around more than Ahrefs' do:
 
@@ -64,7 +58,7 @@ The headline numbers move around more than Ahrefs' do:
 
 Source: [Seer Interactive](https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update).
 
-So the low point was late 2025, and organic CTR on Overview queries bounced back 85% between December and February. It's still well below the no-Overview line. We read the rebound as Google tuning where Overviews show and how links appear inside them. The gap is still there, and that's what we'd plan around.
+So the low point was late 2025, and organic CTR on Overview queries bounced back 85% between December and February. It's still well below the no-Overview line. The likeliest reading is that the rebound reflects Google tuning where Overviews show and how links appear inside them. The gap is still there, and that's what to plan around.
 
 Paid search is affected too. Paid CTR on queries with an Overview ran around 15 to 16%, against about 21 to 22% without one, in Seer's later months.
 
@@ -113,7 +107,7 @@ If you already know this: cut your own data by query intent crossed with citatio
 
 ## A worked example: one blog, one quarter
 
-This is a **lowob** RESEARCH planning model using Seer's 2025 informational averages, not a forecast for your site.
+This is a **lowob** RESEARCH planning model using Seer's 2025 informational averages. Your own site will differ.
 
 Say a content hub earns 2 million informational impressions a quarter, and half of them now show an Overview.
 
@@ -127,7 +121,7 @@ Not cited: about 42,900 clicks a quarter. Cited on every Overview query: about 5
 
 ## How do you measure this on your own site?
 
-Search Console doesn't give you an "AI Overview" filter, so you have to build the view yourself. What we do:
+Search Console doesn't give you an "AI Overview" filter, so you have to build the view yourself. A working method:
 
 1. **Export query-level data for 16 months.** You want a period before Overviews showed for your queries.
 2. **Tag each query by intent.** Questions, comparisons, how-tos, branded, transactional. A simple keyword rule set gets you 80% of the way.
@@ -135,50 +129,50 @@ Search Console doesn't give you an "AI Overview" filter, so you have to build th
 4. **Compare CTR by position within each bucket,** before and after. Position matters a lot, so don't compare averages across positions.
 5. **Watch clicks alongside impressions.** Seer's Q4 2025 data is the warning: impressions can double while clicks don't move.
 
-For a broader setup across ChatGPT and other engines, see [how to measure AI search visibility](/research/how-to-measure-ai-search-visibility/).
+For a broader setup across ChatGPT and other engines, see [how to measure AI search visibility](https://lowob.com/research/how-to-measure-ai-search-visibility/).
 
-## What we'd do
+## What **lowob** would do
 
 1. **Find your exposed pages this week.** Pull your top 100 informational queries and check which show an Overview. Those are the pages to rework first.
-2. **Rewrite them to be cited.** Answer in the first two sentences, put real numbers and a visible updated date on the page. Our guide to [getting cited by ChatGPT and Google's AI](/research/how-to-get-cited-by-chatgpt/) covers what the evidence supports.
+2. **Rewrite them to be cited.** Answer in the first two sentences, put real numbers and a visible updated date on the page. The guide to [getting cited by ChatGPT and Google's AI](https://lowob.com/research/how-to-get-cited-by-chatgpt/) covers what the evidence supports.
 3. **Shift some effort to queries Overviews rarely touch.** Pricing, product, alternatives and brand pages. Seer saw Overviews on 5% of transactional queries.
 4. **Re-baseline your reporting.** A 40% drop in organic clicks on informational content may have nothing to do with your team's work. Report CTR by intent and citation status so you can tell the difference.
 5. **Check paid search too.** Paid CTR also drops when an Overview shows. Look at your CPC campaigns on question-style keywords.
 
+Check whether ChatGPT and other assistants mention, cite and recommend you with the free [AI visibility check](https://lowob.com/voice/ai-visibility/). [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
-**How much do AI Overviews reduce clicks?**
-Ahrefs estimated in February 2026 that an AI Overview lowers position-1 click-through rate by about 58%, up from its 34.5% estimate in April 2025. Lower positions lose less, about 19% at position 10.
+**How much do AI Overviews reduce clicks?** Ahrefs estimated in February 2026 that an AI Overview lowers position-1 click-through rate by about 58%, up from its 34.5% estimate in April 2025. Lower positions lose less, about 19% at position 10.
 
-**Do AI Overviews reduce paid search clicks too?**
-Yes. Seer Interactive found paid CTR around 15 to 16% on queries with an Overview in late 2025 and early 2026, against about 21 to 22% on queries without one.
+**Do AI Overviews reduce paid search clicks too?** Yes. Seer Interactive found paid CTR around 15 to 16% on queries with an Overview in late 2025 and early 2026, against about 21 to 22% on queries without one.
 
-**Is it worth being cited in an AI Overview?**
-Yes. Seer's 2025 data for informational queries shows cited brands averaging 2.07% organic CTR against 0.94% for brands that weren't cited, about 120% more clicks per impression. It's still below the 3.35% on queries with no Overview.
+**Is it worth being cited in an AI Overview?** Yes. Seer's 2025 data for informational queries shows cited brands averaging 2.07% organic CTR against 0.94% for brands that weren't cited, about 120% more clicks per impression. It's still below the 3.35% on queries with no Overview.
 
-**How often do people click the links inside an AI Overview?**
-Rarely. Pew Research Center found people clicked a link inside Google's AI summary on 1% of visits in March 2025, and clicked a traditional result on 8% of visits with a summary versus 15% without.
+**How often do people click the links inside an AI Overview?** Rarely. Pew Research Center found people clicked a link inside Google's AI summary on 1% of visits in March 2025, and clicked a traditional result on 8% of visits with a summary versus 15% without.
 
-**Which searches trigger AI Overviews most?**
-Comparison, review and question queries. Seer found Overviews on 95.4% of comparison queries, 86.3% of review queries and 85.9% of question queries, against 5% of transactional queries.
+**Which searches trigger AI Overviews most?** Comparison, review and question queries. Seer found Overviews on 95.4% of comparison queries, 86.3% of review queries and 85.9% of question queries, against 5% of transactional queries.
 
-**Has organic CTR recovered from AI Overviews?**
-Partly. Seer measured organic CTR on Overview queries rising from 1.31% in December 2025 to 2.36% in February 2026, an 85% bounce. That's still below the 3.82% on queries without an Overview in the same month.
+**Has organic CTR recovered from AI Overviews?** Partly. Seer measured organic CTR on Overview queries rising from 1.31% in December 2025 to 2.36% in February 2026, an 85% bounce. That's still below the 3.82% on queries without an Overview in the same month.
 
-**Can I see AI Overview traffic in Google Search Console?**
-Not as its own filter. You need to combine Search Console query data with a rank tracker that records which queries show an Overview and whether your site is cited.
+**Can I see AI Overview traffic in Google Search Console?** Not as its own filter. You need to combine Search Console query data with a rank tracker that records which queries show an Overview and whether your site is cited.
 
 ## Next move
 
 Export your top 100 informational queries from Search Console, mark which ones show an AI Overview today and note where you're cited, then pick the five highest-impression pages where you aren't. Rewrite those five first.
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- **30 Nov 2026:** First published. Ahrefs position-level CTR impact, Seer Interactive 2026 update (cited vs not cited, prevalence by intent), Pew user-behavior data, worked example, measurement steps.
-- **Next review, Mar 2027:** check for a new Ahrefs or Seer update, any Search Console AI Overview reporting, and whether the early-2026 rebound held.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
 - [Ahrefs: Update: AI Overviews reduce clicks by 58%](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/)
 - [Seer Interactive: AIO impact on Google CTR, 2026 update](https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update)
 - [Pew Research Center: Google users are less likely to click on links when an AI summary appears in the results](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
+
+## Changelog
+
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.
+- Nov 30, 2026: First published.
+- **Next review, Mar 2027:** check for a new Ahrefs or Seer update, any Search Console AI Overview reporting, and whether the early-2026 rebound held.

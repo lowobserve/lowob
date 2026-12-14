@@ -1,16 +1,21 @@
 # What Is the Agent2Agent (A2A) Protocol?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/what-is-the-agent2agent-protocol/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-11 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-11
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: The Agent2Agent protocol is an open standard, launched by Google in April 2025 and now hosted by the Linux Foundation, that lets AI agents built on different platforms delegate tasks to each other. It complements MCP, which connects an agent to tools and data. By April 2026 more than 150 organizations supported it, but cross-vendor delegation raises questions of accountability that the protocol alone does not answer.
+> Summary: A2A is an open protocol that lets AI agents from different vendors find each other, hand off tasks and report status. How it works and how it differs from MCP.
 
-The Agent2Agent (A2A) protocol is an open standard that lets AI agents built by different vendors find each other, hand off tasks and report progress. Google launched it in April 2025 and transferred it to the Linux Foundation two months later. Where MCP connects one agent to tools and data, A2A connects agents to other agents. For most mid-size firms it matters first as a buying criterion, not something to build on.
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
 
+<section id="answer">
+
+The Agent2Agent (A2A) protocol is an open standard that lets AI agents built by different vendors find each other, hand off tasks and report progress. Google launched it in April 2025 and transferred it to the Linux Foundation two months later. Where MCP connects one agent to tools and data, A2A connects agents to other agents. For most mid-size firms it matters first as a buying criterion. Building on it can wait.
+
+</section>
 
 ## What A2A means
 
@@ -20,8 +25,8 @@ A2A defines that shared protocol. Google introduced it at Cloud Next in April 20
 
 The same update reported a first stable version, 1.0, with signed Agent Cards for cryptographic identity checks and SDKs in Python, JavaScript, Java, Go and .NET.
 
-|  | MCP | A2A |
-| --- | --- | --- |
+| | MCP | A2A |
+|---|---|---|
 | Connects | An agent to tools and data | An agent to other agents |
 | Typical exchange | "Run this query", "read this file" | "Handle this task and report back" |
 | Unit of work | A tool call, usually short | A task, which may be long-running |
@@ -43,7 +48,7 @@ This is why **lowob**'s view is that the record matters more than the wiring. A2
 Most firms with 20 to 500 people will not build A2A agents themselves in the near term. They will meet the protocol inside vendor products. That makes it a procurement question.
 
 | Question for a vendor | Why it matters |
-| --- | --- |
+|---|---|
 | Does your agent publish an A2A Agent Card? | Shows it can be called by agents from other platforms |
 | Is the Agent Card signed? | Version 1.0 supports signed cards for identity checks |
 | What permissions does a remote request run under? | A delegated task should not exceed the caller's rights |
@@ -52,7 +57,7 @@ Most firms with 20 to 500 people will not build A2A agents themselves in the nea
 
 A common mistake is to treat interoperability as a reason to add agents. More agents mean more hand-offs and more places for an error to enter. Start with one agent on one internal job, add a second only when there is a clear task to delegate, and keep the log.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **A2A connects agents; MCP connects agents to tools.** Most real systems will use both.
 - **It is now neutral infrastructure.** The Agentic AI Foundation, under the Linux Foundation, hosts it alongside MCP, and the major clouds support it.
@@ -79,21 +84,27 @@ Rarely as something to build. It matters when choosing vendors, because it deter
 
 ## Sources and notes
 
-- [Agentic AI Foundation, A2A v1.0: a builder's guide, part 1](https://aaif.io/blog/a2a-v1-0-a-builder-s-guide-part-1-discovery-tasks-and-clients), 27 August 2026. Foundation blog by an individual contributor; source for the August 2026 move into the foundation.
+- [Agentic AI Foundation, A2A v1.0: a builder's guide, part 1](https://aaif.io/blog/a2a-v1-0-a-builder-s-guide-part-1-discovery-tasks-and-clients), August 27, 2026. Foundation blog by an individual contributor; source for the August 2026 move into the foundation.
 - [The New Stack, Google's Agent2Agent protocol helps AI agents talk to each other](https://thenewstack.io/googles-agent2agent-protocol-helps-ai-agents-talk-to-each-other/), April 2025. Trade press report of Google's launch.
-- [SD Times, Google's Agent2Agent protocol finds new home at the Linux Foundation](https://sdtimes.com/ai/googles-agent2agent-protocol-finds-new-home-at-the-linux-foundation/), 23 June 2025, and [Help Net Security](https://www.helpnetsecurity.com/2025/06/24/the-linux-foundation-agent2agent/), 24 June 2025. Trade press.
-- [Linux Foundation, A2A protocol surpasses 150 organisations](https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year), 9 April 2026. Project host's press release; supporter counts are self-reported.
+- [SD Times, Google's Agent2Agent protocol finds new home at the Linux Foundation](https://sdtimes.com/ai/googles-agent2agent-protocol-finds-new-home-at-the-linux-foundation/), June 23, 2025, and [Help Net Security](https://www.helpnetsecurity.com/2025/06/24/the-linux-foundation-agent2agent/), June 24, 2025. Trade press.
+- [Linux Foundation, A2A protocol surpasses 150 organizations](https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year), April 9, 2026. Project host's press release; supporter counts are self-reported.
 - The vendor questions and deal-desk example are **lowob**'s working method; the example is illustrative.
+
+## Changelog
+
+- Aug 11, 2026: First published.
 
 ## Related research
 
 - [What Is an AI Agent, and Where Does It Fit in the Brain?](https://lowob.com/research/what-is-an-ai-agent/)
 - [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
-- [Regulators Want the Chain, Not the Model](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
+- [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
 - [Top 5 Agent Frameworks for Production, by State Model and Cloud](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/)
 
 ## Next move
 
 Add the five A2A questions to your AI vendor checklist. At your next renewal or evaluation, ask each vendor whether its agent publishes an Agent Card and how delegated tasks are logged.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -4,10 +4,9 @@ Source: https://lowob.com/research/closed-lost-reasons-report/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A closed-lost reasons report counts lost deals and lost value by a fixed reason picklist over a set close-date range, with the competitor kept in its own field. In Salesforce, Trailhead's setup adds custom Lost Reason and Competitor picklists, a validation rule that blocks Closed Lost without a reason, a report grouped by competitor and reason, and win rate as WON:SUM / CLOSED:SUM. In HubSpot, the default Closed lost reason property can be made required with a conditional stage property, and a custom single-object deals report (Professional or Enterprise, checked December 13, 2026) groups by it. Read reasons by value as well as count, and check seller reasons against buyer interviews.
+> Summary: Build a closed-lost reasons report in Salesforce and HubSpot: a short picklist, a field required at close, each vendor's report steps, and how to read it.
 
 <section id="answer">
 
@@ -15,9 +14,9 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** The report is only as good as the field behind it. Get the picklist and the required-at-close rule right first. After that, the report itself is a handful of clicks in either CRM. What a closed-lost reason is, and a starting list of values, is on the hub page, [What is a closed-lost reason?](/research/what-is-a-closed-lost-reason/). This page is the build: fields, validation, report steps in Salesforce and HubSpot, and how to read the numbers without kidding yourself.
+**IN SHORT:** The report is only as good as the field behind it. Get the picklist and the required-at-close rule right first. After that, the report itself is a handful of clicks in either CRM. What a closed-lost reason is, and a starting list of values, is on the hub page, [What is a closed-lost reason?](https://lowob.com/research/what-is-a-closed-lost-reason/). This page is the build: fields, validation, report steps in Salesforce and HubSpot, and how to read the numbers without kidding yourself.
 
-A **closed-lost deal** is an opportunity your CRM marks as lost: Closed Lost in Salesforce, a closed-lost stage in HubSpot. A **closed-lost analysis** is the habit of reading those deals together to find the causes you can fix. The report is the tool for that habit. It doesn't replace talking to buyers, which is what [win-loss analysis](/research/what-is-win-loss-analysis/) is for.
+A **closed-lost deal** is an opportunity your CRM marks as lost: Closed Lost in Salesforce, a closed-lost stage in HubSpot. A **closed-lost analysis** is the habit of reading those deals together to find the causes you can fix. The report is the tool for that habit. It doesn't replace talking to buyers, which is what [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) is for.
 
 ## Key facts
 
@@ -45,7 +44,7 @@ The minimum version has five views. A report that stops at the first can't tell 
 | Win rate by competitor | Competitor | All closed deals, close date in range | How you do against each rival, wins included |
 | Reason by segment or owner | Lost reason, then segment or owner | Same | Whether one team or market skews the totals |
 
-The fourth row is the easiest to skip, and it's the one that keeps the others honest. A loss count tells you nothing about a win rate until you add the deals you won against the same rival. The [competitor map page](/research/a-competitor-map-built-from-lost-deals-not-logos/) makes the same point about denominators.
+The fourth row is the easiest to skip, and it's the one that keeps the others honest. A loss count tells you nothing about a win rate until you add the deals you won against the same rival. The [competitor map page](https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/) makes the same point about denominators.
 
 This page covers Salesforce and HubSpot only. Other CRMs weren't checked for it.
 
@@ -53,7 +52,7 @@ This page covers Salesforce and HubSpot only. Other CRMs weren't checked for it.
 
 Use a short, fixed list with one value per cause, and record the competitor somewhere else. Free text can't be grouped, and a long list fills up with "Other".
 
-The hub page carries a starting set of eight values, from no decision to duplicate or admin, with when to use each. Copy it from [the closed-lost reason definition](/research/what-is-a-closed-lost-reason/) rather than inventing your own from scratch. The design rules that matter for reporting:
+The hub page carries a starting set of eight values, from no decision to duplicate or admin, with when to use each. Copy it from [the closed-lost reason definition](https://lowob.com/research/what-is-a-closed-lost-reason/) rather than inventing your own from scratch. The design rules that matter for reporting:
 
 - **Restrict the field to its values.** Trailhead's setup makes both Lost Reason and Competitor picklists restricted to the defined value set, so nobody can type a new value into a record ([Trailhead](https://trailhead.salesforce.com/content/learn/modules/competitor-tracking-in-salesforce/configure-the-system)).
 - **Split reason from competitor.** "Lost to competitor" is the reason. Which competitor goes in its own field. Trailhead builds them as two fields for the same reason, and tells you to hide the standard Main Competitor(s) text field.
@@ -122,8 +121,9 @@ Build two reports from the Opportunities report type, then put them on one dashb
 - Win Rate: `WON:SUM/CLOSED:SUM`
 - Loss Rate: `(CLOSED:SUM - WON:SUM)/CLOSED:SUM`
 
-![Win rate is 35% in deals against Competitor A, 60% with none named. Illustrative bar chart of 100 closed deals: Competitor A 14 won of 40, Competitor B 12 won of 25, no competitor named 21 won of 35.](/assets/research/batch-d/closed-lost-reasons-report-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); formulas from Salesforce Trailhead*
+![Win rate is 35% in deals against Competitor A, 60% with none named. Illustrative bar chart of 100 closed deals: Competitor A 14 won of 40, Competitor B 12 won of 25, no competitor named 21 won of 35.](https://lowob.com/assets/research/batch-d/closed-lost-reasons-report-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); formulas from Salesforce Trailhead* [Link to this chart](#figure-1)
 
 Those formulas, run on an illustrative set of 100 closed deals (a separate example from the 80 losses further down), work out like this. Against Competitor A, 14 won of 40 closed: 14 ÷ 40 = 35% win rate, and (40 − 14) ÷ 40 = 65% loss rate. Against Competitor B, 12 ÷ 25 = 48%, loss rate 52%. With no competitor named, 21 ÷ 35 = 60%, loss rate 40%. Across all 100 the win rate is 47 ÷ 100 = 47%.
 
@@ -147,10 +147,11 @@ The pipeline article sets three conditions ([HubSpot](https://knowledge.hubspot.
 
 So open the property and look. If it's a dropdown, edit the options to your list. If it's free text, build a new dropdown, require that one at the stage, and keep the old field for history.
 
-![HubSpot's default pipeline gives Closed lost a 0% probability. Bar chart of HubSpot default stage probabilities, from Appointment scheduled at 20% up to Contract sent at 90%, Closed won 100%, Closed lost 0%.](/assets/research/batch-d/closed-lost-reasons-report-3.svg)
-*Chart: **lowob** RESEARCH. Source: HubSpot Knowledge Base, Set up and customize pipelines, checked Dec 13, 2026*
+![HubSpot's default pipeline gives Closed lost a 0% probability. Bar chart of HubSpot default stage probabilities, from Appointment scheduled at 20% up to Contract sent at 90%, Closed won 100%, Closed lost 0%.](https://lowob.com/assets/research/batch-d/closed-lost-reasons-report-3.svg)
 
-Keep the closed stages. HubSpot's default sales pipeline runs from Appointment scheduled at 20% to Contract sent at 90%, then Closed won at 100% and Closed lost at 0%, and the pipeline article says deal pipelines must include Won and Lost stages for sales reports to process deals correctly. If you rebuild the pipeline, keep at least one Won and one Lost stage. Deal probability resumes automatic updating when a deal reaches Closed Won (100%) or Closed Lost (0%), per the [default properties article](https://knowledge.hubspot.com/properties/hubspots-default-deal-properties). How to define the open stages is on [pipeline stage definitions](/research/what-are-pipeline-stage-definitions/).
+*Chart: **lowob** RESEARCH. Source: HubSpot Knowledge Base, Set up and customize pipelines, checked Dec 13, 2026* [Link to this chart](#figure-2)
+
+Keep the closed stages. HubSpot's default sales pipeline runs from Appointment scheduled at 20% to Contract sent at 90%, then Closed won at 100% and Closed lost at 0%, and the pipeline article says deal pipelines must include Won and Lost stages for sales reports to process deals correctly. If you rebuild the pipeline, keep at least one Won and one Lost stage. Deal probability resumes automatic updating when a deal reaches Closed Won (100%) or Closed Lost (0%), per the [default properties article](https://knowledge.hubspot.com/properties/hubspots-default-deal-properties). How to define the open stages is on [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/).
 
 ## How do you build the report in HubSpot?
 
@@ -172,8 +173,9 @@ Two limits from the same article matter once data builds up. A report holds up t
 
 Read value next to count, compare against wins, exclude admin closures, and treat every seller-entered reason as a claim to check. Each of those changes the answer.
 
-![Competitor losses are 22.5% of lost deals but 33.75% of lost value. Illustrative paired bar chart of 80 closed-lost deals worth $3.2 million, share by count and share by value for six loss reasons.](/assets/research/batch-d/closed-lost-reasons-report-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); reason values from **lowob**'s closed-lost reason list*
+![Competitor losses are 22.5% of lost deals but 33.75% of lost value. Illustrative paired bar chart of 80 closed-lost deals worth $3.2 million, share by count and share by value for six loss reasons.](https://lowob.com/assets/research/batch-d/closed-lost-reasons-report-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative); reason values from **lowob**'s closed-lost reason list* [Link to this chart](#figure-3)
 
 **Illustrative worked example.** A team closes 80 deals as lost in a half-year, worth $3,200,000 in total, after excluding admin and duplicate closures. That's an average of $3,200,000 ÷ 80 = $40,000 per lost deal.
 
@@ -194,7 +196,7 @@ By count, no decision is nearly twice the next reason. By value the gap almost c
 Four more checks before you act on any of it:
 
 - **Small numbers swing.** Champion left is 4 deals. One more next quarter moves its share of count from 5% to about 6%. Don't build a program on a reason with single-digit counts.
-- **Seller reasons are a first draft.** The hub page and the [win-loss analysis explainer](/research/what-is-win-loss-analysis/) both cover how often seller-entered reasons disagree with what buyers say. Pull a sample each quarter and ask the buyer, using a [win-loss interview question set](/research/win-loss-interview-questions/).
+- **Seller reasons are a first draft.** The hub page and the [win-loss analysis explainer](https://lowob.com/research/what-is-win-loss-analysis/) both cover how often seller-entered reasons disagree with what buyers say. Pull a sample each quarter and ask the buyer, using a [win-loss interview question set](https://lowob.com/research/win-loss-interview-questions/).
 - **Watch "Other" and blanks.** If either grows past a handful, the list is missing a value or the required rule isn't firing.
 - **Keep the period fixed.** Compare the same length of period each time, and don't let the HubSpot close-date behavior above shift deals into the wrong month.
 
@@ -204,9 +206,9 @@ Review it monthly with sales leadership and quarterly with product, marketing an
 
 The monthly read is operational: are reasons filled in, is "Other" creeping, did one owner or segment move the totals, is the close-date range clean. Saving the report with its filters makes that read repeatable from month to month.
 
-The quarterly read is where decisions get made. Put the value-by-reason view, win rate by competitor and a handful of buyer interviews in the same room. The structure for running that as a standing program is on [win-loss programs](/research/win-loss-programmes/). Route each finding to an owner: pricing to finance, capability gaps to product, competitive losses to marketing, no decision to sales leadership, because **lowob** reads most inaction as a qualification problem.
+The quarterly read is where decisions get made. Put the value-by-reason view, win rate by competitor and a handful of buyer interviews in the same room. The structure for running that as a standing program is on [win-loss programs](https://lowob.com/research/win-loss-programmes/). Route each finding to an owner: pricing to finance, capability gaps to product, competitive losses to marketing, no decision to sales leadership, because **lowob** reads most inaction as a qualification problem.
 
-The same report has a post-sale twin. Cancellations need their own reason list and survey, covered in [churn reasons](/research/churn-reasons/). Keep the two lists separate. A buyer who never signed and a customer who left are different problems.
+The same report has a post-sale twin. Cancellations need their own reason list and survey, covered in [churn reasons](https://lowob.com/research/churn-reasons/). Keep the two lists separate. A buyer who never signed and a customer who left are different problems.
 
 This report isn't for a team that closes a dozen deals a year. At that volume, read every lost deal's notes and call the buyers. It earns its keep once you lose enough deals each quarter that nobody can hold them all in their head.
 
@@ -221,50 +223,52 @@ This report isn't for a team that closes a dozen deals a year. At that volume, r
 ## Common questions
 
 ### What does closed lost mean in a CRM?
+
 It's the final stage for an opportunity that ended without a sale. Salesforce calls the stage Closed Lost. In HubSpot's default sales pipeline it's "Closed lost", with a 0% deal probability.
 
 ### What are good closed lost reasons?
-A short fixed list of six to ten causes, including no decision and an admin or duplicate value you can filter out. The hub page, [What is a closed-lost reason?](/research/what-is-a-closed-lost-reason/), has a starting list with when to use each.
+
+A short fixed list of six to ten causes, including no decision and an admin or duplicate value you can filter out. The hub page, [What is a closed-lost reason?](https://lowob.com/research/what-is-a-closed-lost-reason/), has a starting list with when to use each.
 
 ### How do I create a lost reasons report in Salesforce?
+
 Create a report on the Opportunities report type, group by Competitor then Lost Reason, filter Stage equals Closed Lost, and add a close-date range. Trailhead's version adds a stacked bar chart on Record Count.
 
 ### How do I make lost reason required in Salesforce?
+
 Add a validation rule on Opportunity: `AND(ISBLANK(TEXT(Lost_Reason__c)), ISPICKVAL(StageName, "Closed Lost"))`. It blocks a save at Closed Lost until a reason is picked. Trailhead's setup uses a custom Lost Reason picklist.
 
 ### How do I make closed lost reason required in HubSpot?
+
 In pipeline settings, add Closed lost reason as a conditional stage property on the closed-lost stage and mark it Required. You need the "Edit property settings" permission, and read-only properties can't be used.
 
 ### Can I change the closed lost reason field type in HubSpot?
+
 HubSpot's documentation, as read for this page, doesn't say. Community users reported in 2024 that the default property's type couldn't be changed while it held data, and suggested creating a new dropdown property and swapping it into the stage settings.
 
 ### How do I calculate win rate by competitor in Salesforce?
+
 Group a closed opportunities report by Competitor and add the summary formula `WON:SUM/CLOSED:SUM`, formatted as a percent. Loss rate is `(CLOSED:SUM - WON:SUM)/CLOSED:SUM`.
 
 ### Why did HubSpot change my close date when I marked a deal closed lost?
+
 HubSpot sets Close date to today when a deal moves into a closed-won or closed-lost stage. It doesn't update when a deal moves between two closed-lost stages.
 
 ### What is a closed lost analysis?
-Reading lost deals together, by reason, value, competitor and segment, to find causes you can fix. It works best checked against buyer interviews, which is what [win-loss analysis](/research/what-is-win-loss-analysis/) adds.
+
+Reading lost deals together, by reason, value, competitor and segment, to find causes you can fix. It works best checked against buyer interviews, which is what [win-loss analysis](https://lowob.com/research/what-is-win-loss-analysis/) adds.
 
 ### How often should you review closed lost reasons?
+
 **lowob** suggests monthly for data quality with sales leadership, and quarterly for decisions with product, marketing and finance, alongside buyer interviews.
 
 ## Next move
 
-Pull last quarter's closed-lost deals and run the count and value views side by side. If the two rank your reasons differently, that's the conversation to have first. The hub page, [What is a closed-lost reason?](/research/what-is-a-closed-lost-reason/), has the reason list to start from.
+Pull last quarter's closed-lost deals and run the count and value views side by side. If the two rank your reasons differently, that's the conversation to have first. The hub page, [What is a closed-lost reason?](https://lowob.com/research/what-is-a-closed-lost-reason/), has the reason list to start from.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-16) for a one-hour look at your loss data, reason list and pipeline stages, and what to fix first. Mapping your CRM and the tools around it? Try the free [CRM stack guide](/synapse/stack/crm/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-16)
 
-## Related research
-
-- [What is a closed-lost reason, and why does it matter for AI?](/research/what-is-a-closed-lost-reason/)
-- [What is win-loss analysis?](/research/what-is-win-loss-analysis/)
-- [Running a win-loss program](/research/win-loss-programmes/)
-- [Win-loss interview questions](/research/win-loss-interview-questions/)
-- [Map competitors from the deals you lost](/research/a-competitor-map-built-from-lost-deals-not-logos/)
-- [What are pipeline stage definitions?](/research/what-are-pipeline-stage-definitions/)
-- [Churn reasons: how to record why customers really leave](/research/churn-reasons/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-16) for a one-hour look at your loss data, reason list and pipeline stages, and what to fix first. Mapping your CRM and the tools around it? Try the free [CRM stack guide](https://lowob.com/synapse/stack/crm/).
 
 ## Sources
 
@@ -275,8 +279,18 @@ Pull last quarter's closed-lost deals and run the count and value views side by 
 - [HubSpot Knowledge Base: Create custom single-object reports](https://knowledge.hubspot.com/reports/create-custom-single-object-reports) (updated Aug 1, 2026)
 - [HubSpot Community: Changing field type for Closed Lost Reason](https://community.hubspot.com/t/changing-field-type-for-closed-lost-reason/113407) (third-party, user posts July 31 and August 1, 2024)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published, with Salesforce and HubSpot build steps, a worked example and three charts.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is a closed-lost reason, and why does it matter for AI?](https://lowob.com/research/what-is-a-closed-lost-reason/)
+- [What is win-loss analysis?](https://lowob.com/research/what-is-win-loss-analysis/)
+- [Running a win-loss program](https://lowob.com/research/win-loss-programmes/)
+- [Win-loss interview questions](https://lowob.com/research/win-loss-interview-questions/)
+- [Map competitors from the deals you lost](https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/)
+- [What are pipeline stage definitions?](https://lowob.com/research/what-are-pipeline-stage-definitions/)
+- [Churn reasons: how to record why customers really leave](https://lowob.com/research/churn-reasons/)

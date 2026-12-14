@@ -1,29 +1,34 @@
 # Keep the Sources; Let the Summary Regenerate
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-03 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-03
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A generated summary must never be the only surviving copy of a decision, because every summary is a lossy compression made by one model on one day. Research finds model summaries drop qualifiers and add unsupported content. Keep immutable source snapshots, treat each summary as a regenerable, versioned view over them, and handle deletion with tombstones.
+> Summary: A generated summary must never be the only surviving copy of a decision. Every summary is a lossy compression made by one model on one day.
 
-A generated summary must never be the only surviving copy of a decision. Every summary is a lossy compression made by one model on one day, and research shows what gets lost: a 2025 study found model summaries of scientific papers were nearly five times more likely than expert summaries to turn hedged findings into broad generalisations. Provenance is the asset. The summary is a view. Keep immutable sources, version every summary with the model and prompt that made it, and regenerate when models improve.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
 
+<section id="answer">
 
-The tempting design stores what is useful. Each interaction becomes a clean summary, tagged and embedded. The raw notes, transcripts and documents are discarded, or left in some other system with a different retention policy. Within a year the summaries are all that remain, and nobody decided that on purpose. Our review of [AI notetakers for decision capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/) shows how easily this happens by default.
+A generated summary must never be the only surviving copy of a decision. Every summary is a lossy compression made by one model on one day, and research shows what gets lost: a 2025 study found model summaries of scientific papers were nearly five times more likely than expert summaries to turn hedged findings into broad generalizations. Provenance is the asset. The summary is a view. Keep immutable sources, version every summary with the model and prompt that made it, and regenerate when models improve.
+
+</section>
+
+The tempting design stores what is useful. Each interaction becomes a clean summary, tagged and embedded. The raw notes, transcripts and documents are discarded, or left in some other system with a different retention policy. Within a year the summaries are all that remain, and nobody decided that on purpose. The review of [AI notetakers for decision capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/) shows how easily this happens by default.
 
 ## Why that is dangerous
 
 Every summary is a compression made with a particular model, prompt and set of assumptions. It keeps what that model judged important and drops the rest. Often what it dropped is a hedge, a caveat, a minority view, or the exact wording of a commitment. Those are precisely the things a later dispute turns on.
 
-The evidence on what gets dropped is specific. Uwe Peters and Benjamin Chin-Yee had 10 large language models produce 4,900 summaries of scientific abstracts and articles, in tests run in early 2024 and March 2025, for a paper forthcoming in *Royal Society Open Science* at the time of the draft. Model summaries were "nearly five times more likely to contain broad generalizations" than expert summaries of the same articles. Some models overgeneralised in 26% to 73% of cases, while Claude models did not differ significantly from the originals. Newer models tended to do worse than older ones, and prompting for accuracy roughly doubled the odds of a generalised conclusion.
+The evidence on what gets dropped is specific. Uwe Peters and Benjamin Chin-Yee had 10 large language models produce 4,900 summaries of scientific abstracts and articles, in tests run in early 2024 and March 2025, for a paper forthcoming in *Royal Society Open Science* at the time of the draft. Model summaries were "nearly five times more likely to contain broad generalizations" than expert summaries of the same articles. Some models overgeneralized in 26% to 73% of cases, while Claude models did not differ significantly from the originals. Newer models tended to do worse than older ones, and prompting for accuracy roughly doubled the odds of a generalized conclusion.
 
-The older problem is content that was never there. Maynez and colleagues reported at ACL 2020 that human annotators found "substantial amounts of hallucinated content in all model generated summaries" they evaluated. Models have improved since, but the failure has not disappeared: Stanford researchers found retrieval-backed legal research tools still gave incorrect information in more than 17% of queries in 2024. Our explainer on [AI hallucination](https://lowob.com/research/what-is-ai-hallucination/) covers the causes.
+The older problem is content that was never there. Maynez and colleagues reported at ACL 2020 that human annotators found "substantial amounts of hallucinated content in all model generated summaries" they evaluated. Models have improved since, but the failure has not disappeared: Stanford researchers found retrieval-backed legal research tools still gave incorrect information in more than 17% of queries in 2024. The explainer on [AI hallucination](https://lowob.com/research/what-is-ai-hallucination/) covers the causes.
 
 | What a summary tends to lose | Why a later review needs it |
-| --- | --- |
+|---|---|
 | Hedges and qualifiers | "Likely in this segment" becomes "works" |
 | Minority views and dissent | The objection that turned out right disappears |
 | Exact wording of a commitment | Disputes turn on what was actually promised |
@@ -43,7 +48,7 @@ When a decision is challenged eighteen months later, by a regulator, an auditor,
 Keep immutable source snapshots. Each carries a retrieval timestamp, its origin, and who verified it if anyone did. Treat every summary as a regenerable view over those sources, versioned with the model and prompt that produced it.
 
 | Object | Mutable | Stored with it |
-| --- | --- | --- |
+|---|---|---|
 | Source snapshot (transcript, email, document) | No | Timestamp, origin, verifier, retention basis |
 | Summary | Replaced, never edited | Model, prompt version, date, links to sources |
 | Decision record | Superseded, never edited | Links to the sources and summaries it relied on |
@@ -53,9 +58,9 @@ Then three things become easy. When the model improves, regenerate the summaries
 
 ## The one hard case: deletion
 
-Immutability collides with obligations to delete: privacy requests, retention limits, the end of a client relationship. Under Article 17 of the GDPR, a controller must erase personal data "without undue delay" where one of the listed grounds applies, though the duty does not apply where processing is needed for a legal obligation or "for the establishment, exercise or defence of legal claims". Those exceptions are for lawyers to apply, case by case, not for a system to assume.
+Immutability collides with obligations to delete: privacy requests, retention limits, the end of a client relationship. Under Article 17 of the GDPR, a controller must erase personal data "without undue delay" where one of the listed grounds applies, though the duty does not apply where processing is needed for a legal obligation or "for the establishment, exercise or defense of legal claims". Those exceptions are for lawyers to apply, case by case. A system shouldn't assume them.
 
-Handle this explicitly rather than quietly. Deleting a source should leave a tombstone: what was deleted, when, why, under which obligation, and which summaries and decisions depended on it. Those dependent records are then marked as resting on removed evidence. That is honest, auditable, and much better than a summary that silently outlives its source. Our explainer on [zero data retention](https://lowob.com/research/what-is-zero-data-retention/) covers the vendor side of retention.
+Handle this explicitly rather than quietly. Deleting a source should leave a tombstone: what was deleted, when, why, under which obligation, and which summaries and decisions depended on it. Those dependent records are then marked as resting on removed evidence. That is honest, auditable, and much better than a summary that silently outlives its source. The explainer on [zero data retention](https://lowob.com/research/what-is-zero-data-retention/) covers the vendor side of retention.
 
 ## The economics
 
@@ -69,9 +74,9 @@ Design deletion as tombstones that flag dependent records, working with legal an
 
 **What would prove this wrong:** evidence that summary-only stores resolve later disputes and reviews as reliably as source-backed ones. If compression loses nothing that matters, keeping sources is overhead.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Summaries drop hedges.** Model summaries were nearly five times more likely than expert ones to overgeneralise.
+- **Summaries drop hedges.** Model summaries were nearly five times more likely than expert ones to overgeneralize.
 - **Keep sources immutable.** Timestamp, origin and verifier on every snapshot.
 - **Version every summary.** Model, prompt and links to sources, regenerated when models change.
 - **Delete with a tombstone.** Flag every summary and decision that rested on the removed source.
@@ -84,7 +89,7 @@ Yes, where the law allows. A summary keeps what one model judged important and d
 
 ### Do AI summaries leave out important details?
 
-Often. A 2025 study of 4,900 summaries from 10 models found they were nearly five times more likely than expert summaries to turn qualified findings into broad generalisations, and asking for accuracy made it worse.
+Often. A 2025 study of 4,900 summaries from 10 models found they were nearly five times more likely than expert summaries to turn qualified findings into broad generalizations, and asking for accuracy made it worse.
 
 ### How do you reconcile keeping sources with data deletion obligations?
 
@@ -96,13 +101,17 @@ The model and prompt version that produced it, the date, and links to the source
 
 ## Sources and notes
 
-- [Peters and Chin-Yee, Generalization Bias in Large Language Model Summarization of Scientific Research](https://arxiv.org/pdf/2504.00025), 2025. Academic paper (penultimate draft for *Royal Society Open Science*); scientific texts, not business records.
+- [Peters and Chin-Yee, Generalization Bias in Large Language Model Summarization of Scientific Research](https://arxiv.org/pdf/2504.00025), 2025. Academic paper (penultimate draft for *Royal Society Open Science*); the texts were scientific, so read across to business records with care.
 - [Maynez et al., On Faithfulness and Factuality in Abstractive Summarization](https://aclanthology.org/2020.acl-main.173), ACL 2020. Academic paper; models tested predate current LLMs.
 - [Shumailov et al., AI models collapse when trained on recursively generated data](https://ideas.repec.org/a/nat/nature/v631y2024i8022d10.1038_s41586-024-07566-y.html), *Nature* 631, July 2024. Academic paper on model training; applied here by analogy.
 - [Stanford HAI, AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries](https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries), May 2024. Academic study of commercial legal tools; products have changed since.
 - [UK legislation.gov.uk, GDPR Article 17: Right to erasure](https://www.legislation.gov.uk/eur/2016/679/article/17/adopted/data.htm), text as adopted 2016. Official text; national implementation and later amendments apply.
-- [EU AI Act Service Desk, Article 26](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26), consolidated text as of 27 July 2026. Official Commission resource; high-risk systems only.
+- [EU AI Act Service Desk, Article 26](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26), consolidated text as of July 27, 2026. Official Commission resource; high-risk systems only.
 - The object table and tombstone design are **lowob**'s working method; take legal advice on retention.
+
+## Changelog
+
+- Sep 3, 2026: First published.
 
 ## Related research
 
@@ -116,4 +125,6 @@ The model and prompt version that produced it, the date, and links to the source
 
 Check where the transcripts behind last quarter's three biggest decisions now live, and under what retention policy. If only the summaries survive, change the notetaker's retention settings this week and start versioning summaries with model and prompt.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

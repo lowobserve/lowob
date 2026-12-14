@@ -1,11 +1,20 @@
 # A Personal OS That Survives Changing Jobs
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 17 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/a-personal-os-that-survives-changing-jobs/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-17
+Function: Cortex
 
+> Summary: Keep the parts of your personal OS that are yours in your own accounts. Leave work data behind and rehearse the switch before your access ends.
+
+<section id="answer">
+
+**In short:** Make your personal system portable by keeping your own preferences and templates where you're allowed to take them. Leave employer information in work systems, and test the handoff before your old account is switched off.
+
+</section>
 
 A weekly planning habit can go with you to a new job. The customer notes and employer account it used to rely on may belong to someone else. Rebuild the useful part before your old login stops working.
-
-**IN SHORT:** Make your personal system portable by keeping your own preferences and templates where you're allowed to take them. Leave employer information in work systems, and test the handoff before your old account is switched off.
 
 **If you already know this:** don't use an account export to decide what's yours. When ownership is unclear, ask the person responsible first. An export settles nothing, and it can create copies you weren't entitled to.
 
@@ -22,7 +31,7 @@ List the routines you want to keep, then separate the method from the data. A we
 | Customer meeting notes and attachments | Work environment only in this example | Follow the employer's handoff and records process |
 | Work calendar | Personal view may be limited to permitted busy blocks | Confirm what continues after work access ends |
 
-![Of six illustrative routines, three work in the authorized personal environment, two can be rebuilt and one stays with the employer.](/assets/research/dec26/a-personal-os-that-survives-changing-jobs-1.svg)
+![Of six illustrative routines, three work in the authorized personal environment, two can be rebuilt and one stays with the employer.](https://lowob.com/assets/research/dec26/a-personal-os-that-survives-changing-jobs-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ Give your successor the work context they need inside the organization. Confirm 
 
 Once the new environment is ready, ask only for the work connections each task allows. Share personal availability with a work scheduler as free/busy time where that does the job. Keep personal notes and work references in their own systems. Look again at your weekly review after a month. If it keeps asking for broader access, simplify the question it's supposed to help you answer.
 
-## What we'd do
+## What **lowob** would do
 
-We'd rebuild your personal system before the old login stops working, keeping only what's yours to take.
+Rebuild your personal system before the old login stops working, keeping only what's yours to take.
 
 1. **List the routines you want to keep.** Separate the method from the employer's data.
 2. **Run your weekly review** without the old account.
@@ -61,6 +70,15 @@ Your own methods, templates and preferences, where you're allowed to take them. 
 
 Weeks before your last day, while the old account still works. Run your weekly routine without it first, so you can see what breaks.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 17, 2026: First published.
+
 ## Related research
 
 - [A Week With a Personal AI That Stays in Its Lane](https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/)
@@ -73,34 +91,4 @@ Run the weekly review without the old account before you lose access to it.
 
 [See **lowob** CORTEX →](https://lowob.com/cortex/?source=dec26-042)
 
-Your Personal OS, set up with you.
-
 [Or try the Personal OS Builder →](https://lowob.com/cortex/builder/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). A Personal OS That Survives Changing Jobs. **lowob** RESEARCH. Published 17 November 2026. https://lowob.com/research/a-personal-os-that-survives-changing-jobs/
-
-```bibtex
-@online{lowob2026apersonalosthatsurviveschangingjobs,
-  author  = {Wells, Chris},
-  title   = {A Personal OS That Survives Changing Jobs},
-  organization = {lowob},
-  date    = {2026-11-17},
-  urldate = {2026-11-17},
-  url     = {https://lowob.com/research/a-personal-os-that-survives-changing-jobs/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/a-personal-os-that-survives-changing-jobs/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 17 November 2026: First published.

@@ -1,25 +1,30 @@
 # What Is an AI Connector?
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/what-is-an-ai-connector/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-03 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-03
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: An AI connector is an integration that lets an assistant or agent read from, or act in, one business system such as a CRM, inbox or drive. Synced connectors copy content and permissions into an index; live connectors, increasingly built on MCP, fetch at query time. Connectors are wiring to rent, and the permissions they inherit are the main thing to check.
+> Summary: An AI connector makes one business system readable or writable by an AI assistant or agent. Synced vs live designs, how permissions carry over, what to check.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 An AI connector is an integration that makes one business system, such as email, a CRM or a shared drive, readable or writable by an AI assistant or agent. Some connectors copy content into an index ahead of time; others fetch it live when someone asks, increasingly through the Model Context Protocol (MCP). A good connector carries the source system's permissions with it, which makes those permissions the first thing to check. Connectors are wiring: rent them rather than build them.
 
+</section>
 
 ## What an AI connector means
 
-An assistant on its own knows only what is typed into it. A connector gives it a route into a system the company already runs. Our glossary's definition: an integration that makes one system (email, CRM, drive) readable or writable by an assistant or agent.
+An assistant on its own knows only what is typed into it. A connector gives it a route into a system the company already runs. The glossary definition: an integration that makes one system (email, CRM, drive) readable or writable by an assistant or agent.
 
 There are two main designs; Microsoft and Glean both document the two.
 
-|  | Synced (indexed) connector | Live (federated) connector |
-| --- | --- | --- |
+| | Synced (indexed) connector | Live (federated) connector |
+|---|---|---|
 | Where data sits | Copied into the AI vendor's index | Stays in the source system |
 | Freshness | As of the last sync | Current at the moment of the query |
 | Permissions | Copied with each item, as of the last sync | Checked by the source, usually through the user's own sign-in |
@@ -48,7 +53,7 @@ Anthropic's documentation also notes that enabling a connector for an organizati
 ## What to check before connecting
 
 | Question | Why it matters |
-| --- | --- |
+|---|---|
 | Does it use each person's own sign-in, or a shared credential? | Shared credentials flatten permissions |
 | How often does it sync content and permissions? | A revoked share stays visible until the next sync |
 | Which objects and fields does it read? | Pricing and notes fields are often the sensitive ones |
@@ -56,7 +61,7 @@ Anthropic's documentation also notes that enabling a connector for an organizati
 | Are its calls logged, and can you export the logs? | Audit and incident review |
 | What happens when someone leaves? | Access should end with their account |
 
-## lowob takeaways
+## What **lowob** would do
 
 - **A connector is a route into one system.** It gives an assistant read or write access.
 - **Synced and live designs trade freshness for speed.** Know which one you have.
@@ -85,6 +90,10 @@ Enterprise connectors are designed to show users only what they can already open
 - [Glean, About connectors](https://docs.glean.com/connectors/about), accessed November 2026. Vendor documentation.
 - The wiring stage and "rent the wiring, own the record" are **lowob**'s working method.
 
+## Changelog
+
+- Sep 3, 2026: First published.
+
 ## Related research
 
 - [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
@@ -96,4 +105,6 @@ Enterprise connectors are designed to show users only what they can already open
 
 For each connector your assistant already uses, find out whether it runs on each person's sign-in or on one shared account. Any shared account connected to commercial systems goes to the top of this week's list.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

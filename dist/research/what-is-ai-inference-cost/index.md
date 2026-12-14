@@ -7,7 +7,7 @@ Published: 2026-09-16
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: AI inference cost is what you pay each time a model reads a prompt and writes an answer, billed per million tokens. On December 13, 2026, list prices at Anthropic, OpenAI and Google run from $0.10 input and $0.50 output (Claude Haiku 5.5, gpt-6-luna) to $8 input and $40 output (Claude Fable 5.2, gpt-6.3-astra). Output costs 5 to 6 times input. Batch takes 50% off, and cache reads cost 2.5% to 10% of input on current Claude models. Budget on cost per finished task, because agents use far more tokens per task than chat.
+> Summary: AI inference costs $0.10 to $8 per 1M input tokens and $0.50 to $40 per 1M output tokens as of December 13, 2026. Compare 15 models and price a real task.
 
 <section id="answer">
 
@@ -19,7 +19,7 @@ Function: Revenue
 
 ## How much does AI inference cost per 1M tokens?
 
-These are list prices from each provider's own pricing page, standard tier, US dollars per million tokens, checked December 13, 2026. A **token** is the unit a model reads and writes, a chunk of text that is often part of a word ([what a token is](/research/what-is-a-token-in-ai/)). **Input** is everything you send. **Output** is everything the model writes back. A **cached input** read is a repeated prompt prefix the provider has stored and bills at a lower rate.
+These are list prices from each provider's own pricing page, standard tier, US dollars per million tokens, checked December 13, 2026. A **token** is the unit a model reads and writes, a chunk of text that is often part of a word ([what a token is](https://lowob.com/research/what-is-a-token-in-ai/)). **Input** is everything you send. **Output** is everything the model writes back. A **cached input** read is a repeated prompt prefix the provider has stored and bills at a lower rate.
 
 | Provider | Model | Input | Cached input (read) | Output | Notes |
 |---|---|---|---|---|---|
@@ -39,14 +39,15 @@ These are list prices from each provider's own pricing page, standard tier, US d
 | Anthropic | Claude Haiku 5.5 | $0.10 | $0.01 | $0.50 | Prompts up to 100,000 tokens; $0.50 input and $2.50 output above |
 | OpenAI | gpt-6-luna | $0.10 | $0.01 | $0.50 | |
 
-Want your own number? The free [AI pricing calculator](/research/ai-pricing-calculator/) works out cost per task and gross margin, and the [AI meter budget planner](/research/ai-meter-budget-planner/) turns usage into a monthly cap.
+Want your own number? The free [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) works out cost per task and gross margin, and the [AI meter budget planner](https://lowob.com/research/ai-meter-budget-planner/) turns usage into a monthly cap.
 
-![Output list prices run from $0.50 to $40 per 1M tokens. Bar chart of standard output prices for 15 models on December 13, 2026, from $40 for Claude Fable 5.2 and gpt-6.3-astra down to $0.50 for Claude Haiku 5.5 and gpt-6-luna.](/assets/research/batch-c/what-is-ai-inference-cost-1.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic, OpenAI and Google API pricing pages, checked Dec 13, 2026*
+![Output list prices run from $0.50 to $40 per 1M tokens. Bar chart of standard output prices for 15 models on December 13, 2026, from $40 for Claude Fable 5.2 and gpt-6.3-astra down to $0.50 for Claude Haiku 5.5 and gpt-6-luna.](https://lowob.com/assets/research/batch-c/what-is-ai-inference-cost-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic, OpenAI and Google API pricing pages, checked Dec 13, 2026* [Link to this chart](#figure-1)
 
 The spread between the top and bottom rows is 80 times on both input ($8 against $0.10) and output ($40 against $0.50). In **lowob**'s view most production work doesn't need the top row, and the table makes that cheap to test.
 
-Two notes on the table. OpenAI's Standard table now lists gpt-6.3-astra at the top; gpt-6.2-astra still appears in its Ultrafast and background lists, but this page could not confirm it is still sold at Standard tier. Google's page shows Gemini 4 Carbon at $4 and $20 and no longer shows its earlier price; **lowob** NEWSDESK covered [the Gemini 4 Carbon price change](/news/gemini-carbon-price-doubles-amazon-ergo/), and every December move is in [what changed in AI pricing in December 2026](/research/ai-pricing-changes-december-2026/).
+Two notes on the table. OpenAI's Standard table now lists gpt-6.3-astra at the top; gpt-6.2-astra still appears in its Ultrafast and background lists, but this page could not confirm it is still sold at Standard tier. Google's page shows Gemini 4 Carbon at $4 and $20 and no longer shows its earlier price; **lowob** NEWSDESK covered [the Gemini 4 Carbon price change](https://lowob.com/news/gemini-carbon-price-doubles-amazon-ergo/), and every December move is in [what changed in AI pricing in December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/).
 
 ## Key facts
 
@@ -65,7 +66,7 @@ Two notes on the table. OpenAI's Standard table now lists gpt-6.3-astra at the t
 
 Inference is the model doing work: reading your prompt and writing an answer. Training is building the model, which the developer pays for. Inference is paid on every call by whoever runs it, which is why it's the line on an AI budget that grows with success.
 
-For API models, the meter is tokens. You pay one rate per million tokens read and a higher rate per million written. Everything else on the bill (caching, tools, tiers, regions) adjusts one of those two rates or adds a fee on top. A subscription product such as a chat seat hides this meter from you; the vendor pays it underneath. The credit version of the same problem is covered in [AI credits explained](/research/ai-credits-explained/).
+For API models, the meter is tokens. You pay one rate per million tokens read and a higher rate per million written. Everything else on the bill (caching, tools, tiers, regions) adjusts one of those two rates or adds a fee on top. A subscription product such as a chat seat hides this meter from you; the vendor pays it underneath. The credit version of the same problem is covered in [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 This page is for teams paying API bills directly or through a gateway. If you only buy seats, the table still tells you what your vendor pays, which helps in a renewal conversation, but your contract is the price that matters.
 
@@ -99,14 +100,15 @@ So the practical rule has two halves. Ask for short, structured output (fields, 
 
 Unit prices have collapsed. Stanford's AI Index 2025 found the cost of GPT-3.5-level performance, defined as 64.8% on the MMLU benchmark, fell from $20 per million tokens in November 2022 to $0.07 in October 2024, via Gemini-1.5-Flash-8B. Stanford calls that "more than 280-fold" ([Stanford HAI, April 7, 2025](https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts)).
 
-![GPT-3.5-level performance fell from $20 to $0.07 per 1M tokens. Two bars from Stanford AI Index 2025: $20.00 per million tokens in November 2022 and $0.07 in October 2024, a drop Stanford puts at more than 280-fold.](/assets/research/batch-c/what-is-ai-inference-cost-3.svg)
-*Chart: **lowob** RESEARCH. Source: Stanford HAI, AI Index 2025, State of AI in 10 Charts (Apr 7, 2025)*
+![GPT-3.5-level performance fell from $20 to $0.07 per 1M tokens. Two bars from Stanford AI Index 2025: $20.00 per million tokens in November 2022 and $0.07 in October 2024, a drop Stanford puts at more than 280-fold.](https://lowob.com/assets/research/batch-c/what-is-ai-inference-cost-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Stanford HAI, AI Index 2025, State of AI in 10 Charts (Apr 7, 2025)* [Link to this chart](#figure-2)
 
 Epoch AI looked at six benchmarks over about three years and estimated that the price of reaching a fixed level of performance fell between 9 and 900 times a year, depending on the milestone. GPT-4-level performance on the GPQA Diamond benchmark fell about 40 times a year. Epoch adds that the fastest drops came in the most recent year and it's less clear they'll persist ([Epoch AI, March 12, 2025](https://epoch.ai/data-insights/ai-inference-price-trends)).
 
-Usage per task has climbed faster. An agent re-reads its instructions, tool definitions (see [what function calling is](/research/what-is-function-calling/)) and history at every step, and reasoning adds tokens before each answer. Anthropic reported in June 2025 that its agents used about 4 times the tokens of chat, and its multi-agent research system about 15 times. On the BrowseComp browsing evaluation, token usage alone explained 80% of the variance in performance, and 95% together with tool calls and model choice. Its multi-agent setup, with Opus 4 leading and Sonnet 4 subagents, beat single-agent Opus 4 by 90.2% on an internal research evaluation ([Anthropic, June 13, 2025](https://www.anthropic.com/engineering/multi-agent-research-system)).
+Usage per task has climbed faster. An agent re-reads its instructions, tool definitions (see [what function calling is](https://lowob.com/research/what-is-function-calling/)) and history at every step, and reasoning adds tokens before each answer. Anthropic reported in June 2025 that its agents used about 4 times the tokens of chat, and its multi-agent research system about 15 times. On the BrowseComp browsing evaluation, token usage alone explained 80% of the variance in performance, and 95% together with tool calls and model choice. Its multi-agent setup, with Opus 4 leading and Sonnet 4 subagents, beat single-agent Opus 4 by 90.2% on an internal research evaluation ([Anthropic, June 13, 2025](https://www.anthropic.com/engineering/multi-agent-research-system)).
 
-More tokens often buys better answers, which is exactly why spend grows. Gartner expects costs to climb: it predicts that by 2030 the generative AI cost per resolution in customer service will exceed $3, citing higher data center costs, vendors moving from subsidized growth to profit, and more complex, token-heavy use cases ([Gartner, January 26, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030)). That's a forecast. The list prices in this table are facts for today only. How support vendors turn that cost into a price per result is in [outcome-based pricing for AI: prices, examples and risks](/research/what-is-outcome-based-pricing-for-ai/).
+More tokens often buys better answers, which is exactly why spend grows. Gartner expects costs to climb: it predicts that by 2030 the generative AI cost per resolution in customer service will exceed $3, citing higher data center costs, vendors moving from subsidized growth to profit, and more complex, token-heavy use cases ([Gartner, January 26, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030)). That's a forecast. The list prices in this table are facts for today only. How support vendors turn that cost into a price per result is in [outcome-based pricing for AI: prices, examples and risks](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/).
 
 ## What does a real task cost? Four worked examples
 
@@ -126,8 +128,9 @@ All token counts below are illustrative; the prices are the December 13 list pri
 | Gemini 4 Hydrogen, or 3.8 Flash from January 1, 2027 | 6 × $1.50 + 0.4 × $7.50 = $12.00 | $6.00 |
 | Claude Sonnet 5.5 or gpt-6.2-sol | 6 × $2 + 0.4 × $10 = $16.00 | $8.00 |
 
-![Mid-tier models cost 20 times as much for the same overnight CRM job. Illustrative cost per night for 6M input and 0.4M output tokens: $0.80 on Claude Haiku 5.5 and gpt-6-luna, up to $16.00 on Claude Sonnet 5.5 and gpt-6.2-sol; batch halves each.](/assets/research/batch-c/what-is-ai-inference-cost-2.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic, OpenAI and Google pricing pages (Dec 13, 2026); **lowob** worked example*
+![Mid-tier models cost 20 times as much for the same overnight CRM job. Illustrative cost per night for 6M input and 0.4M output tokens: $0.80 on Claude Haiku 5.5 and gpt-6-luna, up to $16.00 on Claude Sonnet 5.5 and gpt-6.2-sol; batch halves each.](https://lowob.com/assets/research/batch-c/what-is-ai-inference-cost-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic, OpenAI and Google pricing pages (Dec 13, 2026); **lowob** worked example* [Link to this chart](#figure-3)
 
 The mid-tier models cost 20 times the small ones for the same job ($16.00 against $0.80). Over a 30-night month that's $480 against $24 at standard, or $240 against $12 on batch. If a small model gets the fields right on your real records, the larger one is buying nothing. Test the small one first, on 30 or so real records, before you decide.
 
@@ -151,7 +154,7 @@ Each step reads 15,000 tokens of context and writes 500. That's 300,000 input an
 | No caching | 0.3 × $4 + 0.01 × $20 = $1.40 | $1.40 ÷ 0.5 = $2.80 | $1.40 ÷ 0.8 = $1.75 |
 | 90% of input served from cache | 0.03 × $4 + 0.27 × $0.20 + 0.01 × $20 = $0.37 | $0.37 ÷ 0.5 = $0.75 | $0.37 ÷ 0.8 = $0.47 |
 
-(The cached run is $0.374 before rounding; the per-result figures use that.) Caching cuts the run cost by about three quarters. Lifting success from 50% to 80% cuts cost per useful result by 37.5% on its own, about what you'd expect from a big negotiated discount, and no vendor has to agree to it. For agents that chain many models, the [model gateway economics spreadsheet](/research/the-model-gateway-economics-spreadsheet/) tracks cost per accepted task.
+(The cached run is $0.374 before rounding; the per-result figures use that.) Caching cuts the run cost by about three quarters. Lifting success from 50% to 80% cuts cost per useful result by 37.5% on its own, about what you'd expect from a big negotiated discount, and no vendor has to agree to it. For agents that chain many models, the [model gateway economics spreadsheet](https://lowob.com/research/the-model-gateway-economics-spreadsheet/) tracks cost per accepted task.
 
 ### 4. Summarizing a 150,000-token document
 
@@ -172,7 +175,7 @@ Batch saves exactly half, and caching saves up to 97.5% on the cached part. They
 
 **Batch** means you submit jobs and get results later instead of in real time. Anthropic, Google and OpenAI all take 50% off input and output for it. Sonnet 5.5 drops to $1 and $5; Haiku 5.5 to $0.05 and $0.25 (or $0.25 and $1.25 above 100,000 tokens); OpenAI's astra, sol, terra and luna to $4 and $20, $1 and $5, $0.50 and $2.50, and $0.05 and $0.25. Overnight enrichment, classification and report generation are the obvious candidates. Chat and anything a customer is waiting on are not. OpenAI's Flex tier is the same half price, but its page says Astra, 6.2 Astra and 6.2 Sol don't support Flex.
 
-**Prompt caching** stores a repeated prefix so later calls read it cheaply ([what prompt caching is](/research/what-is-prompt-caching/)). On Sonnet 5.5, a cache read is $0.10 per million against $2 for normal input, and a five-minute write is $2.50. Per million tokens, one write costs $0.50 more than sending the prefix normally, and each read saves $1.90. So a prefix read even once inside the cache window has paid for itself (illustrative arithmetic from Anthropic's list prices).
+**Prompt caching** stores a repeated prefix so later calls read it cheaply ([what prompt caching is](https://lowob.com/research/what-is-prompt-caching/)). On Sonnet 5.5, a cache read is $0.10 per million against $2 for normal input, and a five-minute write is $2.50. Per million tokens, one write costs $0.50 more than sending the prefix normally, and each read saves $1.90. So a prefix read even once inside the cache window has paid for itself (illustrative arithmetic from Anthropic's list prices).
 
 Google's rules differ. Gemini 3.1 Flash-Lite charges $0.025 for cached input against $0.25, plus a storage fee Google lists at $1.00 per hour. Gemini 3.1 Pro Preview's storage is $4.50 per million tokens per hour, and 3.8 Flash's goes from $0.50 to $1.00 per hour on January 1, 2027. Gemini 4 Carbon has implicit caching only, meaning Google applies it automatically. From January 12, 2027, Google's page says Gemini 4 cache writes will cost 1.25 times base input and reads 0.05 times, with a default five-minute time to live and an opt-out for writes. The cached prices in the table above already work out to 0.05 times input on the three Gemini 4 models, so on the prices shown the new line on the bill is the write charge. Google's page describes reads as dropping to 0.05 times, so re-check the read price in January.
 
@@ -202,7 +205,7 @@ Use the lever that matches the waste. Most bills have one or two dominant causes
 | Spend and step caps | Every agent | Set per agent, ideally through a gateway |
 | Model routing | Mixed workloads | Routing mistakes cost quality |
 
-**Model routing** sends each request to the cheapest model that can handle it ([what model routing is](/research/what-is-model-routing/)). An **LLM gateway** is a proxy that sits between your apps and the providers, where you can log tokens, set caps and route ([what an LLM gateway is](/research/what-is-an-llm-gateway/); [LLM gateways compared](/research/best-llm-gateways/); the [model gateways and inference stack](/synapse/stack/model-gateways-and-inference/)).
+**Model routing** sends each request to the cheapest model that can handle it ([what model routing is](https://lowob.com/research/what-is-model-routing/)). An **LLM gateway** is a proxy that sits between your apps and the providers, where you can log tokens, set caps and route ([what an LLM gateway is](https://lowob.com/research/what-is-an-llm-gateway/); [LLM gateways compared](https://lowob.com/research/best-llm-gateways/); the [model gateways and inference stack](https://lowob.com/synapse/stack/model-gateways-and-inference/)).
 
 **lowob**'s view: the biggest saving is rarely a better price. It's sending a hard model only the hard jobs, and not re-sending the same 20,000 tokens of context uncached on every call. Fix those two before you negotiate. Who this is NOT for: if your monthly API bill is a few hundred dollars and stable, a routing layer will cost more in engineering time than it saves. Turn on caching and batch, and stop there.
 
@@ -221,56 +224,60 @@ A cost review checklist:
 2. Rank tasks by monthly cost and pick the top three.
 3. Test each on a smaller model with 30 real cases; switch where quality holds.
 4. Turn on caching for repeated prefixes and move non-urgent jobs to batch.
-5. Report cost per useful result monthly, and set next year's number with the [AI inference budget for 2027](/research/ai-inference-budget-2027/).
+5. Report cost per useful result monthly, and set next year's number with the [AI inference budget for 2027](https://lowob.com/research/ai-inference-budget-2027/).
 6. Put the dates in the calendar: Gemini 3.8 Flash doubles on January 1, Gemini 4 caching changes on January 12, and OpenAI Ultrafast goes to 6 times on March 1, 2027.
+
+The [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) works out cost per task and gross margin under four pricing models. It's free. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
 ### What is AI inference cost?
+
 The recurring cost of running an AI model each time it answers a request. For API models it's billed per token: one rate for the tokens the model reads (input) and a higher rate for the tokens it writes (output).
 
 ### How much does AI inference cost per token?
+
 On December 13, 2026, list prices run from $0.10 per million input tokens and $0.50 per million output (Claude Haiku 5.5, gpt-6-luna) to $8 and $40 (Claude Fable 5.2, gpt-6.3-astra). Per single token that's $0.0000001 to $0.000008 for input.
 
 ### What is the cheapest AI inference right now?
+
 In this table, Claude Haiku 5.5 (prompts up to 100,000 tokens) and gpt-6-luna tie at $0.10 input and $0.50 output per million tokens, and batch halves both to $0.05 and $0.25. Cheapest per token isn't always cheapest per task, so test on your own work.
 
 ### What is the difference between AI training cost and inference cost?
+
 Training is the cost of building a model, paid by its developer. Inference is the recurring cost of running it on every request, paid by whoever uses it. For a business buying AI, inference is the bill that grows with usage.
 
 ### Why is my AI bill going up if token prices are falling?
+
 Because usage per task is climbing faster than prices fall. Agents re-read their context at every step and reasoning adds tokens. Anthropic found agents used about 4 times the tokens of chat, and multi-agent systems about 15 times.
 
 ### How do I estimate inference cost for an AI agent?
-Multiply tokens read and written per step by the number of steps, then by the provider's per-million prices. Divide by the share of runs that succeed to get cost per useful result. The [AI pricing calculator](/research/ai-pricing-calculator/) does the math.
+
+Multiply tokens read and written per step by the number of steps, then by the provider's per-million prices. Divide by the share of runs that succeed to get cost per useful result. The [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) does the math.
 
 ### Why are output tokens more expensive than input tokens?
+
 Providers set output at a fixed multiple of input: 5 times on Anthropic's and OpenAI's current models, 5 to 6 times on Google's. That multiple is why short, structured outputs save money.
 
 ### How much does prompt caching save?
+
 A lot, if the same long prefix repeats. Claude Sonnet 5.5 cache reads are $0.10 per million against $2 for normal input, and Gemini 3.1 Flash-Lite charges $0.025 against $0.25 plus a storage fee. Any change to the cached prefix breaks the cache.
 
 ### Is batch processing worth it?
+
 For anything that doesn't need an answer right away, yes. Anthropic, Google and OpenAI all take 50% off input and output for batch jobs.
 
 ### Does the same text always cost the same number of tokens?
+
 No. Each provider tokenizes differently, and Anthropic says its 4.7 and later models produce about 30% more tokens for the same text. Compare cost per task as well as price per token.
 
 ## Next move
 
 Take your highest-volume AI task, count its tokens, and price it on two models from the table this week. If the gap is anything like the 20 times in the CRM example, route the easy cases first.
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchc-bc-08) to connect your models through a gateway with logging, caps and routing in place. Prefer to do it yourself? Start with the free [AI pricing calculator](/research/ai-pricing-calculator/) and [more free tools](/tools/).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchc-bc-08)
 
-## Related research
-
-- [What is a token in AI?](/research/what-is-a-token-in-ai/)
-- [What is prompt caching?](/research/what-is-prompt-caching/)
-- [What is model routing?](/research/what-is-model-routing/)
-- [AI inference budget for 2027](/research/ai-inference-budget-2027/)
-- [What changed in AI pricing: December 2026](/research/ai-pricing-changes-december-2026/)
-- [Gemini 4 Neon pricing: $3 in, $15 out](/news/gemini-4-neon-pricing/)
-- [How much does an AI credit cost? 2027 benchmarks](/research/ai-credit-cost-benchmarks-2027/)
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchc-bc-08) to connect your models through a gateway with logging, caps and routing in place. Prefer to do it yourself? Start with the free [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) and [more free tools](https://lowob.com/tools/).
 
 ## Sources
 
@@ -282,10 +289,20 @@ Take your highest-volume AI task, count its tokens, and price it on two models f
 - [Anthropic engineering: the multi-agent research system, June 13, 2025](https://www.anthropic.com/engineering/multi-agent-research-system)
 - [Gartner: GenAI cost per resolution for customer service will exceed offshore human agent costs by 2030, January 26, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the price table, now in the first screen. All prices re-checked December 13. OpenAI's top Standard model corrected from gpt-6.2-astra to gpt-6.3-astra. Added gpt-6.1-terra, gpt-6-luna, Gemini 4 Neon and Gemini 4 Hydrogen; gpt-6-luna now ties Claude Haiku 5.5 as cheapest. Gemini 4 Carbon shown at $4 and $20 without the earlier price. Gemini 3.8 Flash shows its current price until January 1, 2027. Added Gemini 4 cache pricing from January 12, 2027, Anthropic cache-read multipliers and write prices, Haiku 5.5's 406-token forced-tool overhead, OpenAI FedRAMP and Private Inference uplifts, the Gartner forecast, three charts, sections on output pricing, caching and batch, and tokenizers, and a Gemini 4 Carbon row in the long-document example.
 - November 28, 2026: Prices checked.
 - September 16, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is a token in AI?](https://lowob.com/research/what-is-a-token-in-ai/)
+- [What is prompt caching?](https://lowob.com/research/what-is-prompt-caching/)
+- [What is model routing?](https://lowob.com/research/what-is-model-routing/)
+- [AI inference budget for 2027](https://lowob.com/research/ai-inference-budget-2027/)
+- [What changed in AI pricing: December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/)
+- [Gemini 4 Neon pricing: $3 in, $15 out](https://lowob.com/news/gemini-4-neon-pricing/)
+- [How much does an AI credit cost? 2027 benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/)

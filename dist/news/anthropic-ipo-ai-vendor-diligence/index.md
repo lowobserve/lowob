@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** Anthropic priced its IPO at $83 a share, began trading on Nasdaq under ANT on November 19 and closed the offering on November 20. Public disclosures help diligence; they don't forecast model prices or uptime.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Pick the workflow that would hurt most to move and test it on a fallback provider.; Ask for contracted limits, escalation and monthly cost at normal and peak usage, including human review.; Confirm you can export evaluation sets and instructions, and how price or product changes affect the; Give finance a peak-month case using the same quality standard.](https://lowob.com/assets/news/visuals/anthropic-ipo-ai-vendor-diligence-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ Anthropic announced on November 18 that it had priced its Class A IPO at $83 per
 
 A public filing gives buyers more to read, but a financially substantial vendor can still be a hard dependency for one customer. The useful work is in the contract: who provides each service, which limits apply to your account, whether committed capacity can move across models, and how you'd switch. A team may save $2 per accepted task at normal volume and lose that advantage when more work needs review or a pricier tier.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick the workflow that would hurt most to move and test it on a fallback provider.
 2. Ask for contracted limits, escalation and monthly cost at normal and peak usage, including human review.
@@ -33,15 +35,15 @@ Related: [How to choose an AI agent platform](https://lowob.com/research/how-to-
 
 ## Go deeper
 
-* [Anthropic IPO Explained: Price, Lock-Up, Governance](https://lowob.com/research/anthropic-ipo-what-we-know/)
-* [Anthropic review](https://lowob.com/synapse/tools/anthropic/) on **lowob** SYNAPSE
+- [Anthropic IPO Explained: Price, Lock-Up, Governance](https://lowob.com/research/anthropic-ipo-what-we-know/)
+- [Anthropic review](https://lowob.com/synapse/tools/anthropic/) on **lowob** SYNAPSE
 
 ## Sources
 
-* [NBC Bay Area on the first day of trading](https://www.nbcbayarea.com/news/business/anthropic-ipo-begin-trading-nasdaq/4178595/)
-* [Anthropic IPO pricing announcement and linked closing notice](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
-* [SEC Anthropic prospectus filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/0001628280-26-074944-index.htm)
-* [Anthropic closing release](https://www.anthropic.com/news/ipo-close)
+- [NBC Bay Area on the first day of trading](https://www.nbcbayarea.com/news/business/anthropic-ipo-begin-trading-nasdaq/4178595/)
+- [Anthropic IPO pricing announcement and linked closing notice](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
+- [SEC Anthropic prospectus filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/0001628280-26-074944-index.htm)
+- [Anthropic closing release](https://www.anthropic.com/news/ipo-close)
 
 *Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -51,10 +53,6 @@ Related: [How to choose an AI agent platform](https://lowob.com/research/how-to-
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)
-
-### Related reading
-
-[How to Choose an AI Agent Platform: A Buyer's Checklist](https://lowob.com/research/how-to-choose-an-ai-agent-platform/)[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

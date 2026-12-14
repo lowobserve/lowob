@@ -1,20 +1,25 @@
 # Referral Partners Without Leakage
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/referral-partners-without-leakage/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-01 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-01
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: A B2B referral program loses value at six points: paying for deals already in the pipeline, introductions that go cold, fees paid late or disputed, referrals diverted elsewhere, contact data passed without a lawful basis, and payments the buyer never knew about. We set out a referral record and a set of terms that close each leak, and borrow two attribution rules from the largest cloud partner programs.
+> Summary: B2B referral programs leak value at six points between introduction and payment. How to register, protect, pay and disclose so partners keep referring.
 
-A referral partner is a firm or person who introduces a buyer and steps back: an adviser, a consultant, an accountant, a complementary vendor or a customer. Referral programs in B2B rarely fail for lack of introductions. They fail because value leaks between the introduction and the payment, in both directions. The vendor pays for deals it already had, the partner sees its introductions go cold or its fees arrive late, and both carry regulatory risk if contact data or payments are handled loosely. Six leaks account for most of the loss, and each is closed by a rule written before the first referral, not after the first dispute.
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
 
+<section id="answer">
+
+A referral partner is a firm or person who introduces a buyer and steps back: an adviser, a consultant, an accountant, a complementary vendor or a customer. Referral programs in B2B rarely fail for lack of introductions. They fail because value leaks between the introduction and the payment, in both directions. The vendor pays for deals it already had, the partner sees its introductions go cold or its fees arrive late, and both carry regulatory risk if contact data or payments are handled loosely. Six leaks account for most of the loss, and each is closed by a rule written before the first referral. Waiting for the first dispute is too late.
+
+</section>
 
 Referral partners are the cheapest route to a warm buyer most B2B firms have. They are also the route most often run on goodwill and a spreadsheet. A founder agrees a fee over coffee, a partner sends three introductions, one closes six months later, and nobody remembers who promised what.
 
-Our piece *Affiliate program: asset or coupon leak?* covers the consumer version of this problem: paying publishers for sales that would have happened anyway. The B2B referral problem is different. The volumes are smaller, each referral is worth more, the partner usually advises the buyer, and the relationship between vendor and partner matters more than the commission rate. Part 14 of this series covers where referral sits among partner roles. This piece covers how to run it without loss.
+The piece *Affiliate program: asset or coupon leak?* covers the consumer version of this problem: paying publishers for sales that would have happened anyway. The B2B referral problem is different. The volumes are smaller, each referral is worth more, the partner usually advises the buyer, and the relationship between vendor and partner matters more than the commission rate. Part 14 of this series covers where referral sits among partner roles. This piece covers how to run it without loss.
 
 ## Why referral partners are worth protecting
 
@@ -25,11 +30,11 @@ These are vendor and analyst surveys of self-reported behavior. Read together, t
 ## The six leaks
 
 | Leak | What happens | Who loses | Early sign | Rule that closes it |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Duplicate claim | A partner refers an account already in your pipeline or customer base | Vendor pays for revenue it had | Referred accounts with open opportunities or past contact | Check every referral against the CRM at registration; existing open opportunities are excluded |
 | Cold introduction | A referral is accepted but nobody follows up for days | Both; the partner's credibility with its client suffers | Long gap between registration and first meeting | Service level for first contact, and status visible to the partner |
 | Late or disputed fee | Fees depend on memory, are paid late or are argued over | Partner, then vendor when referrals stop | Partners asking for statements; referral volume falling | Fee schedule tied to cash received, with a monthly statement |
-| Diverted referral | The partner sends the next buyer to a rival that pays faster or responds better | Vendor | Fewer referrals from a partner whose clients still buy in the category | Faster follow-up and outcome feedback, not only a higher fee |
+| Diverted referral | The partner sends the next buyer to a rival that pays faster or responds better | Vendor | Fewer referrals from a partner whose clients still buy in the category | Faster follow-up and outcome feedback, alongside any higher fee |
 | Data without a basis | The partner passes a contact's details without telling them, or without a lawful basis | Vendor carries the compliance risk | Referred contacts surprised to hear from you | Introductions made by the partner, or evidence of what the contact agreed to |
 | Undisclosed payment | The buyer does not know its adviser is paid for the introduction | Both; reputational and legal exposure | Partners reluctant to mention the fee to clients | Written disclosure terms in the agreement |
 
@@ -44,7 +49,7 @@ The first four are commercial. The last two are regulatory, and they matter more
 Most referral disputes are disputes about facts: who introduced whom, when, and what was already in progress. A referral record settles them in advance. It belongs in the CRM, not in a partner spreadsheet, because the duplicate check and the outcome both live there.
 
 | Field | Why it exists |
-| --- | --- |
+|---|---|
 | Partner and named contact at the partner | Who to credit and who to update |
 | Referred organization and contact | What is being claimed |
 | Registration date and time | Settles "who was first" |
@@ -64,37 +69,28 @@ The largest platforms solve the same problem at scale with explicit attribution 
 Higher fees are the instinctive response when referrals slow. They rarely fix the cause. Partners stop referring when their introductions are handled badly, when they cannot see what happened, or when payment is unreliable. The terms below address those causes first.
 
 | Term | Recommended default | Reason |
-| --- | --- | --- |
+|---|---|---|
 | Registration | Written, before or at the introduction, checked against the CRM within two working days | Removes duplicate claims early |
 | Protection window | A fixed period, set to roughly your median sales cycle | Long enough to be fair, short enough to lapse if nothing happens |
-| Fee basis | A share of revenue actually received, for a defined period | Pays for outcomes, not signatures |
+| Fee basis | A share of revenue actually received, for a defined period | Pays for outcomes |
 | Payment timing | Within a fixed number of days of the customer's payment, on a monthly statement | Reliability matters more than rate |
 | Clawback | Fee reversed if the customer is refunded within a defined period | Aligns the partner with good-fit referrals |
 | Disclosure | Partner tells its client the fee exists | Removes the regulatory leak |
 | Feedback | Monthly status and closed-lost reasons shared | Improves the next referral |
 
-The fee rate itself depends on deal size, margin and how much work the partner does after the introduction, and is a pricing decision, not a program default. Part 21 of this series covers discount and fee governance more generally. Whatever the rate, record it, and record any exception with a reason and an owner. Fee exceptions are among the commercial decisions The Build Order recommends recording first (*The commercial decisions worth recording*).
+The fee rate itself depends on deal size, margin and how much work the partner does after the introduction, and it is a pricing decision. No program default fits. Part 21 of this series covers discount and fee governance more generally. Whatever the rate, record it, and record any exception with a reason and an owner. Fee exceptions are among the commercial decisions The Build Order recommends recording first (*The commercial decisions worth recording*).
 
 ## Running the program monthly
 
-A referral program with a dozen active partners needs about an hour a month of review, not a dedicated team. The review answers four questions from the referral record: how many referrals were registered and from whom; how many were duplicates; how long first contact took; and which fees are due and paid. Referral volume by partner over six months is the early warning for a diverted partner.
+A referral program with a dozen active partners needs about an hour a month of review. No dedicated team is required. The review answers four questions from the referral record: how many referrals were registered and from whom; how many were duplicates; how long first contact took; and which fees are due and paid. Referral volume by partner over six months is the early warning for a diverted partner.
 
-Our piece *The people who vouch for you* describes how a practitioner network can work as a trust system in fintech. The same logic holds here: a referral partner is lending you its reputation with a client. The program's job is to make that loan safe to repeat.
+The piece *The people who vouch for you* describes how a practitioner network can work as a trust system in fintech. The same logic holds here: a referral partner is lending you its reputation with a client. The program's job is to make that loan safe to repeat.
 
 Illustrative example: a security software firm closes its referral leaks
 
-Decision
-:   Move partner referrals from a shared spreadsheet into the CRM with registration, a duplicate check and a protection window, and pay fees monthly against cash received.
-
-Reason and owner
-:   Two partners had claimed the same account, one referral had waited eleven days for a reply, and a third partner had stopped referring after a fee arrived four months late. Owned by the head of partnerships.
-
-What changed
-:   Duplicate claims were caught at registration, first contact moved inside two working days, and partners received a monthly statement with status and closed-lost reasons. Fee exceptions were recorded with an owner.
-
 Illustrative: a composite of a mid-size security software firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Register before you credit.** A timestamp and a duplicate check against the CRM settle most disputes before they start.
 - **Speed and visibility keep partners.** A referral that goes cold costs the partner credibility with its client.
@@ -131,16 +127,20 @@ Only with care. UK ICO guidance says the receiving firm remains responsible for 
 
 ## Sources and notes
 
-- [6sense, 2025 Buyer Experience Report, via Business Wire](https://www.businesswire.com/news/home/20251112018032/en/), 12 November 2025. Vendor research; survey of 4,000+ buyers; self-reported.
-- [Forrester, The State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/), 4 December 2024. Analyst press release; full report is paywalled.
-- [Gartner, sales survey on rep-free buying](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), 9 March 2026. Survey of 646 B2B buyers.
-- [ICO, Direct marketing guidance: collect information and generate leads](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/collect-information-and-generate-leads). UK regulator guidance; applies to UK data protection and PECR, not other regimes.
+- [6sense, 2025 Buyer Experience Report, via Business Wire](https://www.businesswire.com/news/home/20251112018032/en/), November 12, 2025. Vendor research; survey of 4,000+ buyers; self-reported.
+- [Forrester, The State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/), December 4, 2024. Analyst press release; full report is paywalled.
+- [Gartner, sales survey on rep-free buying](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 9, 2026. Survey of 646 B2B buyers.
+- [ICO, Direct marketing guidance: collect information and generate leads](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/collect-information-and-generate-leads). UK regulator guidance; applies to UK data protection and PECR only.
 - [FTC, Native Advertising: A Guide for Businesses](https://ftc.gov/tips-advice/business-center/guidance/native-advertising-guide-businesses), December 2015. US regulator guidance; cited for its statement of the Endorsement Guides principle on material connections.
-- [eCFR, 16 CFR Part 255: Guides Concerning the Use of Endorsements and Testimonials in Advertising](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255), as revised 26 July 2023 (88 FR 48102). Primary US regulatory text; guides, not binding rules, and written for advertising.
+- [eCFR, 16 CFR Part 255: Guides Concerning the Use of Endorsements and Testimonials in Advertising](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255), as revised July 26, 2023 (88 FR 48102). Primary US regulatory text; guides, not binding rules, and written for advertising.
 - [legislation.gov.uk, Bribery Act 2010, sections 7 to 9](https://www.legislation.gov.uk/ukpga/2010/23/crossheading/failure-of-commercial-organisations-to-prevent-bribery). Primary UK legislation; whether a given referral fee is a bribe depends on the facts, so take legal advice.
-- [AWS, APN Customer Engagements (ACE) Program](https://aws.amazon.com/partners/programs/ace/). Vendor programme page.
+- [AWS, APN Customer Engagements (ACE) Program](https://aws.amazon.com/partners/programs/ace/). Vendor program page.
 - [Microsoft Learn, Link a partner ID to your accounts (PAL and DPOR)](https://learn.microsoft.com/en-us/partner-center/membership/link-partner-id-for-azure-performance-pal-dpor). Vendor documentation; describes Azure attribution only.
-- The six leaks, the record fields and the default terms are **lowob**'s framework, not findings from these sources. Take legal advice on disclosure and data rules in your markets.
+- The six leaks, the record fields and the default terms are **lowob**'s framework. The sources don't make these findings. Take legal advice on disclosure and data rules in your markets.
+
+## Changelog
+
+- Sep 1, 2026: First published.
 
 ## Related research
 
@@ -149,9 +149,12 @@ Only with care. UK ICO guidance says the receiving firm remains responsible for 
 - [The People Who Vouch for You](https://lowob.com/research/the-people-who-vouch-for-you/)
 - [What Is Lead Source Attribution?](https://lowob.com/research/what-is-lead-source-attribution/)
 - [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
+- [How to Design a Referral Program for High-Consideration Luxury Products](https://lowob.com/research/referral-test-considered-purchase/)
 
 ## Next move
 
 Pull every referral from the past year and check three things: how many were already in your CRM, how long first contact took, and how long fees took to pay. The worst of the three is your first leak to close.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

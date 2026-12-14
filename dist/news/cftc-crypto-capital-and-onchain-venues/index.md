@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** CFTC staff let registered venues count bitcoin, ether and payment stablecoins toward 12 months of operating costs, with haircuts. The chair says onchain venues must register or partner.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Venue operators: model how much reserve you'd keep in crypto, and keep the liquidity buffer in dollars.; Onchain perps teams wanting US users: budget for licensing or a partner exchange now.; Watch the December 15 roundtable on 24/7 trading.](https://lowob.com/assets/news/visuals/cftc-crypto-capital-and-onchain-venues-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -20,7 +22,7 @@ Days earlier, CFTC chair Michael Selig said onchain platforms that want US retai
 
 The US is offering a path, and it will take time to walk. Venues can hold part of their reserves in crypto, but onchain perpetuals still need a license or a licensed partner to reach US users.
 
-## What we'd do
+## What **lowob** would do
 
 1. Venue operators: model how much reserve you'd keep in crypto, and keep the liquidity buffer in dollars.
 2. Onchain perps teams wanting US users: budget for licensing or a partner exchange now.
@@ -28,12 +30,12 @@ The US is offering a path, and it will take time to walk. Venues can hold part o
 
 ## Go deeper
 
-* [US Crypto ETFs Going Into 2027: Every Type, Fees, Assets](https://lowob.com/research/crypto-etfs-2026/)
+- [US Crypto ETFs Going Into 2027: Every Type, Fees, Assets](https://lowob.com/research/crypto-etfs-2026/)
 
 ## Sources
 
-* [CFTC, Nov 23](https://www.cftc.gov/PressRoom/PressReleases/9331-26)
-* [The Block, Nov 19](https://www.theblock.co/news/regulation/2026-11-19-cftc-chair-selig-hyperliquid-onchain-venues-the-us-444106)
+- [CFTC, Nov 23](https://www.cftc.gov/PressRoom/PressReleases/9331-26)
+- [The Block, Nov 19](https://www.theblock.co/news/regulation/2026-11-19-cftc-chair-selig-hyperliquid-onchain-venues-the-us-444106)
 
 *Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -43,5 +45,5 @@ The US is offering a path, and it will take time to walk. Venues can hold part o
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [Sources](#sources)

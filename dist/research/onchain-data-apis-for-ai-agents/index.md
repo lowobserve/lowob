@@ -1,17 +1,26 @@
 # Onchain Data APIs AI Agents Can Call: Dune, Allium, Nansen and More
 
+Source: https://lowob.com/research/onchain-data-apis-for-ai-agents/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-29
+Updated: 2026-12-13
+Function: Distribution
+
+> Summary: Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026.
+
 <section id="answer">
 
 **An onchain data API lets your software, or an AI agent, query blockchain activity without running nodes. As of November 2026, Dune, Allium, Nansen, CoinGecko and Alchemy all offer an official MCP server, so an agent can call them directly.** Pick Dune or Allium for SQL, Nansen for labeled wallets, CoinGecko for prices, Alchemy for raw chain access.
 
 </section>
 
-**IN SHORT:** Five major providers now let an agent connect over MCP (Model Context Protocol, the standard way to plug tools into an AI assistant). They differ on what they return, how they bill (credits, compute units, or per-call stablecoin payments) and how clearly they license the data. This review is based on vendor documentation and public pricing as of November 2026, not hands-on testing.
+**IN SHORT:** Five major providers now let an agent connect over MCP (Model Context Protocol, the standard way to plug tools into an AI assistant). They differ on what they return, how they bill (credits, compute units, or per-call stablecoin payments) and how clearly they license the data. This review is based on vendor documentation and public pricing as of November 2026. The tools weren't tested hands-on.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Providers with an official MCP server | Dune, Allium, Nansen, CoinGecko, Alchemy (checked November 28, 2026) |
 | Widest stated chain coverage | Allium, "150+ chains" |
 | Dune MCP launch | Blog post dated March 3, 2026, 100+ indexed blockchains |
@@ -19,30 +28,30 @@
 | Pay per call, no account | Nansen: $0.01 (basic) or $0.05 (premium and smart money) per call in USDC via x402 or MPP |
 | Nansen Pro | $49 a month billed annually, $69 monthly, 2,000 credits |
 | Alchemy pay as you go | $0.52 per 1M compute units |
-| Latency | Not published by any of the five in the docs we read |
+| Latency | Not published by any of the five in the docs reviewed |
+
+![Key numbers: $0.01 Nansen: $0.01 (basic) or $0.05 (premium and smart money) per call in USDC via x402 or MPP; $49 $49 a month billed annually, $69 monthly, 2,000 credits; $0.52 $0.52 per 1M compute units](https://lowob.com/assets/research/visuals/onchain-data-apis-for-ai-agents-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## Which onchain data APIs can an agent call today?
 
-All five below document a hosted MCP server, which means you add one URL to Claude, ChatGPT, Cursor or your own agent and sign in. The real difference is what comes back.
+All five below document a hosted MCP server, which means you add one URL to Claude, ChatGPT, Grok Build (formerly Cursor) or your own agent and sign in. The real difference is what comes back.
 
 - **SQL warehouses (Dune, Allium):** the agent searches tables, writes SQL, runs it and reads the rows. Most flexible, most room for error.
 - **Labeled intelligence (Nansen):** the agent calls fixed endpoints such as smart money flows, holders or wallet profit and loss. Less flexible, much harder to get wrong.
 - **Market data (CoinGecko):** prices, market caps, and token and pool data across decentralized exchanges.
 - **Node and data APIs (Alchemy):** raw reads from the chain (balances, transactions, traces) plus NFT, price and portfolio endpoints.
 
-<section id="compare">
-
 ### Comparison table
 
 | Provider | Chains (as stated) | Freshness | MCP / API | License for LLM use | Price |
-| --- | --- | --- | --- | --- | --- |
-| **Dune** | 100+ indexed blockchains | Indexed tables queried by SQL; no latency figure published | Official remote MCP at `api.dune.com/mcp/v1`; OAuth or API key. REST API | Terms ban scraping and limit-dodging; no LLM-specific clause in the terms we read; Dune doesn't guarantee accuracy | API needs a trial or paid plan. Trial: 7 days, 2,500 credits. Dune's own post lists Analyst at $75 a month ($65 annual) with 4,000 credits; the post is undated, so confirm on the pricing page |
-| **Allium** | 150+ chains | Separate realtime toolset (prices, balances, transactions, positions, PnL); no latency figure published | Official remote MCP at `mcp.allium.so`; OAuth or bearer API key. SQL and realtime APIs | Not stated in the docs we read; ask | No public price list. SQL billed in Explorer Units (compute profile times run time); realtime calls 20 to 60 Developer Units each |
-| **Nansen** | 25+ or 35+ (the API page states both) | Described as real-time; no latency figure published | Official MCP at `mcp.nansen.ai` (curated and full catalog); OAuth or API key. REST API, CLI | Not checked: the terms page didn't load for us | Free: 100 trial credits, then a daily top-up to 10. Pro: $49 a month annual, $69 monthly, 2,000 credits. Or $0.01 to $0.05 per call in USDC |
+|---|---|---|---|---|---|
+| **Dune** | 100+ indexed blockchains | Indexed tables queried by SQL; no latency figure published | Official remote MCP at `api.dune.com/mcp/v1`; OAuth or API key. REST API | Terms ban scraping and limit-dodging; no LLM-specific clause in the terms reviewed; Dune doesn't guarantee accuracy | API needs a trial or paid plan. Trial: 7 days, 2,500 credits. Dune's own post lists Analyst at $75 a month ($65 annual) with 4,000 credits; the post is undated, so confirm on the pricing page |
+| **Allium** | 150+ chains | Separate realtime toolset (prices, balances, transactions, positions, PnL); no latency figure published | Official remote MCP at `mcp.allium.so`; OAuth or bearer API key. SQL and realtime APIs | Not stated in the docs reviewed; ask | No public price list. SQL billed in Explorer Units (compute profile times run time); realtime calls 20 to 60 Developer Units each |
+| **Nansen** | 25+ or 35+ (the API page states both) | Described as real-time; no latency figure published | Official MCP at `mcp.nansen.ai` (curated and full catalog); OAuth or API key. REST API, CLI | Not checked: the terms page didn't load during the review | Free: 100 trial credits, then a daily top-up to 10. Pro: $49 a month annual, $69 monthly, 2,000 credits. Or $0.01 to $0.05 per call in USDC |
 | **CoinGecko** | Not listed on the MCP page | Not published | Keyless public MCP, plus a keyed Pro MCP and a local npm server | Paid plans allow commercial use with "Data provided by CoinGecko" and a link; no reselling, sublicensing or redistribution | Demo: free, 10,000 credits a month. Basic: $29 to $35 a month (two price tables shown), 100,000 credits. Analyst: $129. Pro: $999, 2M credits |
-| **Alchemy** | 100+ chains | Direct node reads | Official remote MCP at `mcp.alchemy.com/mcp`, 168 tools; OAuth | Not stated in the MCP docs we read | Free: 30M compute units a month. Pay as you go: $0.52 per 1M compute units. Enterprise: custom |
-
-</section>
+| **Alchemy** | 100+ chains | Direct node reads | Official remote MCP at `mcp.alchemy.com/mcp`, 168 tools; OAuth | Not stated in the MCP docs reviewed | Free: 30M compute units a month. Pay as you go: $0.52 per 1M compute units. Enterprise: custom |
 
 Prices and limits checked November 28, 2026. Vendor pages win if they disagree with this table.
 
@@ -70,7 +79,7 @@ There are limits. Wallet label lookups, smart alerts and DeFi holdings need an a
 
 ## Sample agent query
 
-Here's how one question flows through two providers. The tool names come from each vendor's docs; the question and outputs are illustrative.
+This is how one question flows through two providers. The tool names come from each vendor's docs; the question and outputs are illustrative.
 
 **Prompt:** "Which tokens did smart money wallets buy most on Base in the last 7 days, and how did DEX volume for the top one change week over week?"
 
@@ -80,24 +89,24 @@ Here's how one question flows through two providers. The tool names come from ea
 
 Illustrative cost: one Nansen call at $0.05 plus one Dune execution. The Dune cost depends on how much data the query scans, which is why you test with small date ranges first.
 
-## lowob score: how we rated them
+## lowob score: how they were rated
 
-We scored each provider out of 5 on four documented criteria, weighted equally: **agent readiness** (official MCP, OAuth, clear tool list), **coverage** (stated chains and data types), **price transparency** (public price per unit), and **licensing clarity** (written terms on commercial use and redistribution). We didn't score speed or accuracy, because we haven't tested them.
+Each provider is scored out of 5 on four documented criteria, weighted equally: **agent readiness** (official MCP, OAuth, clear tool list), **coverage** (stated chains and data types), **price transparency** (public price per unit), and **licensing clarity** (written terms on commercial use and redistribution). Speed and accuracy aren't scored, because they haven't been tested.
 
 | Provider | Agent readiness | Coverage | Price transparency | Licensing clarity | lowob score |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Dune | 5 | 4 | 3 | 3 | 3.75 |
 | Allium | 5 | 5 | 2 | 2 | 3.5 |
 | Nansen | 5 | 3 | 5 | 2 | 3.75 |
 | CoinGecko | 4 | 3 | 4 | 5 | 4.0 |
 | Alchemy | 5 | 4 | 5 | 2 | 4.0 |
 
-Scores reflect documentation as of November 28, 2026. A higher score means easier to evaluate and buy, not better data.
+Scores reflect documentation as of November 28, 2026. A higher score means easier to evaluate and buy. Data quality is a separate question.
 
 ## Verdict by use case
 
-| Use case | Our pick | Why |
-| --- | --- | --- |
+| Use case | The pick | Why |
+|---|---|---|
 | Ad hoc research and dashboards | **Dune** | SQL over 100+ chains, MCP can build visualizations and dashboards, and a large public query base |
 | Wide chain coverage, realtime wallet data | **Allium** | 150+ chains plus a separate realtime toolset; ask for pricing before you build |
 | "Who is buying" and wallet labels | **Nansen** | Labeled smart money and holder data in fixed endpoints, and pay-per-call for agents |
@@ -106,7 +115,7 @@ Scores reflect documentation as of November 28, 2026. A higher score means easie
 
 Who this isn't for: if your agent only needs a token price once a day, a keyless CoinGecko call is enough, and the rest is overkill.
 
-## How we'd test it
+## How to test it
 
 1. **Same question, five providers.** Ask each for 30-day DEX volume on one chain for one token and compare with a block explorer.
 2. **Freshness.** Pull a wallet balance right after a known transaction and time how long until each provider reflects it.
@@ -114,41 +123,52 @@ Who this isn't for: if your agent only needs a token price once a day, a keyless
 4. **Failure behavior.** Ask for a chain or table that doesn't exist and see whether the agent gets a clear error or invents an answer.
 5. **Terms.** Send each vendor the same written question: may we show your data to our users inside an LLM product, and with what attribution?
 
-## What we'd do
+## What **lowob** would do
 
 1. Connect CoinGecko's keyless MCP and a Nansen free account this week; both cost nothing.
 2. Start a Dune trial on the day you have 20 real questions ready, because the 7 days and 2,500 credits go fast.
 3. Set credit caps and overage limits before any agent runs unattended.
-4. Log cost per answered question, not cost per call.
+4. Log cost per answered question. Cost per call hides retries.
 5. Get the data license in writing before the data appears in anything customer-facing.
 6. Once you're past prototyping, ask Allium and Dune for enterprise quotes side by side.
 
 ## Common questions
 
-**What is an onchain data API?**
+### What is an onchain data API?
+
 A paid service that indexes blockchains and lets your software ask questions of that data, such as balances, trades or wallet history, without running your own nodes. Some return raw chain data; others return cleaned, labeled tables you can query with SQL.
 
-**Which onchain data providers have an MCP server?**
+### Which onchain data providers have an MCP server?
+
 As of November 2026, Dune, Allium, Nansen, CoinGecko and Alchemy all document an official remote MCP server. Dune and Allium expose SQL querying, Nansen exposes labeled wallet and token data, CoinGecko exposes prices and DEX data, and Alchemy exposes node and data APIs.
 
-**Is there a free crypto data MCP server?**
+### Is there a free crypto data MCP server?
+
 CoinGecko runs a keyless public MCP server with shared rate limits, and Nansen's free plan gives 100 trial credits plus a small daily top-up. Dune's API, and so its MCP server, needs a trial or paid plan.
 
-**Can an AI agent pay for onchain data without an account?**
+### Can an AI agent pay for onchain data without an account?
+
 Yes, with Nansen. Its agentic payments let an agent pay per call in USDC over x402 or MPP, from $0.01 a call, with no API key. Most other providers still need an account and a key or OAuth sign-in.
 
-**Can I use onchain data from these APIs inside an LLM product?**
-Check the terms first. CoinGecko's paid plans allow commercial use with an attribution line but ban redistribution. None of the docs we read grant or restrict LLM use specifically, so get it in writing if your product shows the data to your own users.
+### Can I use onchain data from these APIs inside an LLM product?
 
-**What's the cheapest way to start?**
+Check the terms first. CoinGecko's paid plans allow commercial use with an attribution line but ban redistribution. None of the docs reviewed grant or restrict LLM use specifically, so get it in writing if your product shows the data to your own users.
+
+### What's the cheapest way to start?
+
 Use CoinGecko's keyless server for prices, a Nansen free account for wallet questions, and a Dune trial (7 days, 2,500 credits) for SQL. That's enough to test an agent before you pay for anything.
 
-**How fresh is the data?**
-Vendors describe realtime endpoints but don't publish latency figures in the docs we read. Allium and Nansen separate realtime tools from historical ones. Measure it yourself against a block explorer before you rely on it for trading.
+### How fresh is the data?
+
+Vendors describe realtime endpoints but don't publish latency figures in the docs reviewed. Allium and Nansen separate realtime tools from historical ones. Measure it yourself against a block explorer before you rely on it for trading.
 
 ## Next move
 
-Write down the 10 onchain questions your team asks every week, then run them through two of these servers this week. Pair this with our list of [financial data providers your agents can call today](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/), and if your questions are about protocol economics, read [protocol revenue, fees and real yield](https://lowob.com/research/protocol-revenue-fees-real-yield-and-what-to-report/) first.
+Write down the 10 onchain questions your team asks every week, then run them through two of these servers this week. Pair this with the list of [financial data providers your agents can call today](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/), and if your questions are about protocol economics, read [protocol revenue, fees and real yield](https://lowob.com/research/protocol-revenue-fees-real-yield-and-what-to-report/) first.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -174,3 +194,7 @@ Write down the 10 onchain questions your team asks every week, then run them thr
 - [Alchemy pricing](https://www.alchemy.com/pricing)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

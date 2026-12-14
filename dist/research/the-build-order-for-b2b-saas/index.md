@@ -1,16 +1,21 @@
 # The Build Order for B2B SaaS
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/the-build-order-for-b2b-saas/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-08 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-08
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: B2B SaaS looks like the easiest sector for an enterprise brain because it already holds a CRM, billing data and product telemetry. The order holds, but product usage data joins the context layer early, renewal and expansion decisions are the first worth recording, and the data customers store inside the product must never reach the commercial build.
+> Summary: How a B2B SaaS company should sequence its AI build: renewals and expansion first, product usage in the context layer, and customer content walled off.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 The Build Order holds in B2B SaaS, with one change: product usage data joins the context layer early, because in a recurring-revenue business the strongest commercial signal is what customers do inside the product. The first decisions worth recording are renewals, expansion offers and the discounts attached to both, since retention drives growth more than new logos for most private SaaS firms. The sector's wall is the content customers store inside the product. Usage metadata can inform a renewal brief. A customer's own records, tickets and documents cannot, because the vendor holds them as a processor on the customer's instructions.
 
+</section>
 
 Most sectors in this series start the build with a store that needs work and a context layer that has to be assembled from scattered systems. B2B SaaS companies start further along. Their CRM is usually current enough to forecast from, billing sits in a subscription platform, product analytics record every login and feature used, and support tickets live in a help desk with an API. That is a head start. It is also a trap, because a firm with this much context is tempted to connect all of it at once and call the result a brain.
 
@@ -25,7 +30,7 @@ The retention data shows why this matters. SaaS Capital's 2025 benchmarks for pr
 The buyer side is shifting too. Gartner's survey of 632 B2B buyers, published in June 2025, found 61% prefer to buy without a sales rep, 73% avoid suppliers that send irrelevant outreach, and 69% see inconsistencies between what a vendor's website says and what its sellers tell them. For a SaaS company, that is an argument against using the first agent to generate more outbound. It is an argument for using it to make each customer conversation better prepared.
 
 | Industry lens | B2B SaaS |
-| --- | --- |
+|---|---|
 | Where the commercial line sits | New business, but more so renewals, expansion and the discounts attached to both |
 | The store | CRM, subscription billing, product analytics, help desk |
 | What joins the context layer early | Product usage: seats active, features adopted, usage against plan limits |
@@ -39,11 +44,11 @@ The buyer side is shifting too. Gartner's survey of 632 B2B buyers, published in
 The sequence is the one set out in Part 1. What changes in SaaS is the content of each stage and the risk that comes with it.
 
 | Stage | What it means in SaaS | The main risk |
-| --- | --- | --- |
+|---|---|---|
 | Gateway 0 | An owner in revenue operations, the suite of record, and one CRM that customer success also updates | Customer success running its own tool, so renewal context never reaches the CRM |
 | Tooling | Assistant seats for account executives, customer success managers and renewal owners | Seats for the whole company before the commercial team uses them |
 | Context | CRM, email, calendar and call notes, plus product usage aggregates and billing status | Piping raw product data into the assistant instead of agreed usage measures |
-| Record | Renewal decisions, expansion offers and discounts, each with reason, owner and expected outcome | Recording only the discount, not why it was given |
+| Record | Renewal decisions, expansion offers and discounts, each with reason, owner and expected outcome | Recording only the discount, with no reason given |
 | Reasoning | A first agent that drafts renewal and account review briefs into a queue | An agent that emails customers when a usage threshold trips |
 | Gateway 1 | A named person approves every message the agent drafts | Confusing approved lifecycle templates with agent-written outreach |
 | Gateway 2 | Annual recurring revenue at stake on every recorded decision, with outcomes written back | Measuring briefs produced rather than revenue retained |
@@ -68,10 +73,10 @@ The UK Information Commissioner's Office is clear about what that means. A proce
 The practical rule for the build:
 
 - **Connect usage aggregates.** Active seats, feature adoption and usage against plan, defined once and refreshed on a schedule.
-- **Connect support metadata, not support content.** Ticket counts, categories and resolution times are context. Ticket bodies often contain the customer's own data and should be summarized into fields by the support team, or left out.
+- **Connect support metadata and leave support content out.** Ticket counts, categories and resolution times are context. Ticket bodies often contain the customer's own data and should be summarized into fields by the support team, or left out.
 - **Never connect tenant content.** The commercial assistant should have no path to what customers store in the product, whatever the technical permissions allow.
 
-Regulation in the EU raises the stakes on the renewal record. The EU Data Act's switching rules have applied since 12 September 2025 and cover SaaS, including productivity suites and CRM platforms. Customers can give a maximum of two months' notice, providers must support moving exportable data within a 30-day transition period, and switching and egress charges must be eliminated from 12 January 2027. The cost of leaving is falling. A record of why customers renewed, contracted or left becomes more valuable as that cost falls, because the firm can no longer rely on friction to hold the base.
+Regulation in the EU raises the stakes on the renewal record. The EU Data Act's switching rules have applied since September 12, 2025 and cover SaaS, including productivity suites and CRM platforms. Customers can give a maximum of two months' notice, providers must support moving exportable data within a 30-day transition period, and switching and egress charges must be eliminated from January 12, 2027. The cost of leaving is falling. A record of why customers renewed, contracted or left becomes more valuable as that cost falls, because the firm can no longer rely on friction to hold the base.
 
 ## The record and the first agent
 
@@ -89,26 +94,17 @@ The store will need work first. Validity's 2026 survey of 500 marketers, as repo
 
 Composite example: a vertical SaaS company walls off the product
 
-Decision
-:   Connect product usage aggregates and support metadata to the commercial context layer; exclude ticket bodies and all customer-stored content.
-
-Reason and owner
-:   The firm processes its customers' client records under data processing agreements, and the head of revenue operations could not show that commercial use fell within the customer's instructions. Owned by the head of revenue operations, signed off by the data protection lead.
-
-What changed
-:   Renewal briefs now show seat trends, feature adoption and ticket volume. Customer success managers report fewer surprises at renewal, and the discount field became mandatory on every renewal record.
-
 Illustrative: a composite of a vertical SaaS company of around 120 people, built from patterns across engagements.
 
 ## The gateways in SaaS
 
-**Gateway 1: nothing sends without a person.** SaaS companies already send a great deal of automated email: onboarding sequences, usage nudges, renewal reminders. Those are templates a person approved once. An agent-written message is different, because its content changes every time. The rule we use is simple. A template approved by a named owner can run on a trigger. Anything an agent composes for a specific account goes to a named approver before it leaves. Part 8 covers the gate, and *Approval rate measures fatigue too* covers what happens when a renewal team approves hundreds of drafts a week.
+**Gateway 1: nothing sends without a person.** SaaS companies already send a great deal of automated email: onboarding sequences, usage nudges, renewal reminders. Those are templates a person approved once. An agent-written message is different, because its content changes every time. The rule **lowob** uses is simple. A template approved by a named owner can run on a trigger. Anything an agent composes for a specific account goes to a named approver before it leaves. Part 8 covers the gate, and *Approval rate measures fatigue too* covers what happens when a renewal team approves hundreds of drafts a week.
 
 **Gateway 2: a dollar figure on every decision.** SaaS has the easiest version of this gateway, because every renewal and expansion already carries a contract value. The discipline is writing the outcome back to the decision that caused it. A price hold granted to keep an account should show, a year later, whether the account renewed at the expected value. Over a few quarters the record shows which save offers work and which only defer churn.
 
 **Gateway 3: commercial is ready to share its brain.** In SaaS the next functions are usually product and finance. Product wants to know which missing features lost deals; finance wants to know which discounts held. The risk is that a commitment a seller made in a renewal call enters the record looking like a roadmap decision. Before the record extends to product, decisions need a status that separates "promised to a customer" from "agreed by product".
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Bring usage in early, as agreed measures.** Product usage is the strongest commercial signal in SaaS, and raw event streams invite the assistant to define health on its own.
 - **Start with renewals and expansion.** Retention drives growth for most private SaaS firms, and these decisions carry their own contract value.
@@ -141,17 +137,21 @@ SaaS Capital's 2025 data for private B2B SaaS puts the median at 102% for compan
 
 ### Does the EU Data Act apply to SaaS companies?
 
-Yes. Its switching rules have applied since 12 September 2025 and cover SaaS, including CRM platforms and productivity suites. Customers can switch on a maximum of two months' notice, and switching charges must be eliminated from 12 January 2027.
+Yes. Its switching rules have applied since September 12, 2025 and cover SaaS, including CRM platforms and productivity suites. Customers can switch on a maximum of two months' notice, and switching charges must be eliminated from January 12, 2027.
 
 ## Sources and notes
 
-- [Gartner, 61% of B2B buyers prefer a rep-free buying experience](https://gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), 25 June 2025. Survey of 632 B2B buyers fielded August to September 2024; analyst firm research.
+- [Gartner, 61% of B2B buyers prefer a rep-free buying experience](https://gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), June 25, 2025. Survey of 632 B2B buyers fielded August to September 2024; analyst firm research.
 - [SaaS Capital, SaaS retention benchmarks for private B2B companies](https://www.saas-capital.com/research/saas-retention-benchmarks-for-private-b2b-companies/), 2025. Survey of private SaaS companies; SaaS Capital is a lender to SaaS firms, and medians vary by contract-value band.
-- [Growth Unhinged and High Alpha, 2025 SaaS Benchmarks Report](https://www.growthunhinged.com/p/2025-saas-benchmarks-report), 12 November 2025. More than 800 self-selected respondents, mostly US firms at $5M to $20M ARR; High Alpha is a venture firm.
+- [Growth Unhinged and High Alpha, 2025 SaaS Benchmarks Report](https://www.growthunhinged.com/p/2025-saas-benchmarks-report), November 12, 2025. More than 800 self-selected respondents, mostly US firms at $5M to $20M ARR; High Alpha is a venture firm.
 - [ICO, what needs to be included in a controller-processor contract](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/what-needs-to-be-included-in-the-contract/). UK regulator guidance under UK GDPR; EU GDPR Article 28 is materially similar, but check your own contracts.
-- [Cooley, new switching rules under the EU Data Act](https://www.cooley.com/news/insight/2025/2025-09-08-paas-iaas-or-saas-be-aware-new-switching-rules-will-become-applicable-in-eu), 8 September 2025. Law firm summary, not legal advice.
+- [Cooley, new switching rules under the EU Data Act](https://www.cooley.com/news/insight/2025/2025-09-08-paas-iaas-or-saas-be-aware-new-switching-rules-will-become-applicable-in-eu), September 8, 2025. Law firm summary. It isn't legal advice.
 - Validity, State of CRM Data 2026, as reported by [MarTech](https://martech.org/marketers-know-ai-is-using-bad-data-to-make-decisions/). Vendor-run survey of 500 marketers, July 2026; full report requires registration.
 - The stage table and the example are **lowob**'s illustration, drawn from patterns across engagements.
+
+## Changelog
+
+- Oct 8, 2026: First published.
 
 ## Related research
 
@@ -161,9 +161,12 @@ Yes. Its switching rules have applied since 12 September 2025 and cover SaaS, in
 - [Seats, Usage or Outcomes](https://lowob.com/research/seats-usage-or-outcomes/)
 - [The Same Build in Four Industries](https://lowob.com/research/the-same-build-in-four-industries/)
 - [The Build Order for Professional Services Firms](https://lowob.com/research/the-build-order-for-professional-services-firms/)
+- [How to Quote and Invoice Software, Implementation and Support in One Deal](https://lowob.com/research/saas-services-quote-to-cash-stack/)
 
 ## Next move
 
 List the ten renewals due in the next quarter. For each, can someone say in one line why the last discount was given? If not, start the record there, before any agent reads a single usage chart.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,19 +1,29 @@
 # Distribute Through Whoever Already Holds the Customer
 
 Source: https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-17 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-17
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: Fintech cannot buy its way to customers. Trust moves through partners who hold the relationship, practitioners who explain money, comparison and affiliate publishers, and owned channels. Paid goes last and small, because it is a reviewed category with low conversion rates, and the measures that matter are cost per funded account and retention, not sign-ups.
+> Summary: Fintech can't buy its way to customers. Trust moves through partners, practitioners, comparison sites and owned channels; measure cost per funded account.
+
+<section id="answer">
 
 Fintech cannot buy its way to customers. Trust moves through partners who already hold the relationship, practitioners who explain money, comparison and affiliate publishers, and the company's own channels. Paid advertising goes last and small: it is a reviewed category, approval can take weeks and be withdrawn, and search benchmarks show finance converting below average. The only measures that matter are cost per funded account and whether the account is still funded at 30, 90 and 365 days.
+
+</section>
+
+![Steps: Put paid last and small. It is reviewed, withdrawable and converts strangers poorly in finance.; Start with one partner who holds the segment. Embedded distribution is slow to win and slow to lose.; Pay practitioners and publishers per funded account.; Make owned pages the source of truth. Partners, publishers and answer engines all draw on them.; Measure funded accounts and retention by channel. Sign-ups that](https://lowob.com/assets/research/visuals/distribute-through-whoever-already-holds-the-customer-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## Paid is a reviewed category
 
 Ad platforms treat financial products as a category needing review. You submit licensing, business documentation, sometimes the landing pages themselves. Approval can take weeks and can be withdrawn. Certain product types are restricted outright in certain markets.
 
-The rules are specific and they move. Google's financial products and services policy requires verification in some locations, asks for licenses and registration numbers, and requires the physical address and fees to be visible on the page. In June 2026 it extended verification to 24 more European markets, with rolling enforcement from 23 July 2026. Meta has required financial ads to US audiences to run in a special ad category since January 2025, with fixed age ranges, no gender targeting and no lookalike audiences.
+The rules are specific and they move. Google's financial products and services policy requires verification in some locations, asks for licenses and registration numbers, and requires the physical address and fees to be visible on the page. In June 2026 it extended verification to 24 more European markets, with rolling enforcement from July 23, 2026. Meta has required financial ads to US audiences to run in a special ad category since January 2025, with fixed age ranges, no gender targeting and no lookalike audiences.
 
 When approved, you enter an auction shared with incumbent banks, large lenders and insurers. The incumbent next to you in the auction already has the trust you are trying to build.
 
@@ -37,7 +47,7 @@ Start with one partner who holds the segment you chose in [Part 7](https://lowob
 
 Between the product and the customer there is often a person who explains money for a living. Accountants for small businesses. Personal-finance creators for consumers. Newsletter authors for a specific profession. Bookkeepers, financial coaches, small-business advisers.
 
-These people are trusted because they are independent. Pay them as if they will stay that way. The terms that work are cost per funded account, not cost per click or per sign-up. The practitioner is paid when the customer does the thing that matters, which aligns their advice with your outcome.
+These people are trusted because they are independent. Pay them as if they will stay that way. The terms that work are cost per funded account. Cost per click or per sign-up rewards the wrong thing. The practitioner is paid when the customer does the thing that matters, which aligns their advice with your outcome.
 
 Brief them from the claims register. Give them the approved answers on safety, fees, protection and what happens when something goes wrong. Their audience will ask. If the practitioner improvises, the regulator will not blame only the practitioner.
 
@@ -52,7 +62,7 @@ Treat them as a channel with rules. They want accurate data on rates, fees and e
 A listing on a comparison site is also a trust signal in its own right. The buyer reads it as "this product is established enough to be compared."
 
 | Channel | What transfers the trust | Time to establish | How to pay |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Partners who hold the relationship | The partner's existing relationship | Months | Revenue share or per funded account |
 | Practitioners who explain | Independence and expertise | Weeks | Per funded account |
 | Comparison and affiliate publishers | Being listed beside incumbents | Weeks | Per funded account |
@@ -67,22 +77,22 @@ Every question from [Part 21](https://lowob.com/research/trust-is-the-product/)'
 
 The product is also a channel. A funded account that works well is the referral source every other channel is trying to imitate. Make it easy for a satisfied customer to send a friend, with approved wording and a tracked link, and check that referral incentives are lawful for the product and market.
 
-## Measure funded accounts, not sign-ups
+## Measure funded accounts. Sign-ups overstate it
 
 [Part 9](https://lowob.com/research/stop-reporting-reach/) said stop reporting reach. In fintech, stop reporting sign-ups too. A sign-up that never funds is a verification cost and a data liability.
 
 Measure cost per funded account by channel. Then measure whether the account is still funded at 30, 90 and 365 days, by channel. Practitioners and comparison sites will show you different retention than partners do. That difference tells you where to put the next quarter's effort. [From funded account to lifetime value](https://lowob.com/research/from-funded-account-to-lifetime-value/) covers the next step.
 
 | Checklist item | Done when |
-| --- | --- |
+|---|---|
 | Paid | Budgeted last, limited to retargeting and switch-intent search terms |
 | Embedded partner | One partner who holds your chosen segment is in integration or live |
-| Terms | Practitioner and affiliate terms set per funded account, not per click or sign-up |
+| Terms | Practitioner and affiliate terms set per funded account, never per click or sign-up |
 | Briefs | Every practitioner and publisher brief carries the claims register answers on safety, fees and problems |
 | Owned pages | A page exists for each trust question and is the source every channel links to |
 | Reporting | Cost per funded account and retention at 30, 90 and 365 days, by channel |
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Put paid last and small.** It is reviewed, withdrawable and converts strangers poorly in finance.
 - **Start with one partner who holds the segment.** Embedded distribution is slow to win and slow to lose.
@@ -110,14 +120,18 @@ Cost per funded account by channel, and whether accounts are still funded at 30,
 
 ## Sources and notes
 
-- [Google Ads, Financial products and services policy](https://support.google.com/adspolicy/answer/2464998/financial-products-and-services?hl=en-GB), checked 16 November 2026. Platform policy.
-- [Google Ads, Introducing new verification requirements for certain financial services advertisers (June 2026)](https://support.google.com/adspolicy/answer/17127726?hl=en), posted 23 June 2026. Covers 24 EEA markets.
-- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked 16 November 2026. Developer documentation; US scope.
-- [WordStream, 2026 Google Ads benchmarks](https://www.wordstream.com/blog/2026-google-ads-benchmarks), data April 2025 to March 2026. Vendor research; 13,474 US search campaigns; finance and insurance combined; measures leads, not funded accounts.
+- [Google Ads, Financial products and services policy](https://support.google.com/adspolicy/answer/2464998/financial-products-and-services?hl=en-GB), checked November 16, 2026. Platform policy.
+- [Google Ads, Introducing new verification requirements for certain financial services advertisers (June 2026)](https://support.google.com/adspolicy/answer/17127726?hl=en), posted June 23, 2026. Covers 24 EEA markets.
+- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked November 16, 2026. Developer documentation; US scope.
+- [WordStream, 2026 Google Ads benchmarks](https://www.wordstream.com/blog/2026-google-ads-benchmarks), data April 2025 to March 2026. Vendor research; 13,474 US search campaigns; finance and insurance combined; it measures leads, so funded accounts will be lower.
 - [BCG, Moving embedded finance from promise to practice](https://www.bcg.com/publications/2025/moving-embedded-finance-from-promise-practice), September 2025. Consultancy research; North America and Europe, focused on vertical software for small businesses.
-- [UK Financial Conduct Authority, FG24/1: Finalised guidance on financial promotions on social media](https://www.fca.org.uk/publications/finalised-guidance/fg24-1-finalised-guidance-financial-promotions-social-media), 26 March 2024. UK regulator guidance.
-- [UK Financial Conduct Authority, Financial promotions data 2024](https://www.fca.org.uk/data/financial-promotions-data-2024), 7 February 2025. UK regulator data.
-- [US Federal Trade Commission, Updated advertising guides to combat deceptive reviews and endorsements](https://www.ftc.gov/news-events/news/press-releases/2023/06/federal-trade-commission-announces-updated-advertising-guides-combat-deceptive-reviews-endorsements), 29 June 2023. US guidance.
+- [UK Financial Conduct Authority, FG24/1: Finalised guidance on financial promotions on social media](https://www.fca.org.uk/publications/finalised-guidance/fg24-1-finalised-guidance-financial-promotions-social-media), March 26, 2024. UK regulator guidance.
+- [UK Financial Conduct Authority, Financial promotions data 2024](https://www.fca.org.uk/data/financial-promotions-data-2024), February 7, 2025. UK regulator data.
+- [US Federal Trade Commission, Updated advertising guides to combat deceptive reviews and endorsements](https://www.ftc.gov/news-events/news/press-releases/2023/06/federal-trade-commission-announces-updated-advertising-guides-combat-deceptive-reviews-endorsements), June 29, 2023. US guidance.
+
+## Changelog
+
+- Jun 17, 2026: First published.
 
 ## Related research
 
@@ -131,4 +145,6 @@ Cost per funded account by channel, and whether accounts are still funded at 30,
 
 Track cost per funded account by channel this month, and set up the cohort report for whether accounts are still funded at 30, 90 and 365 days. Then name the one partner who already holds your chosen segment and book the first conversation.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

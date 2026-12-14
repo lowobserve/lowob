@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** At Ignite (November 17 to 20), Microsoft announced agent governance and security updates across Agent 365, Entra, Intune, Defender and Purview, at mixed release stages. Check availability per tenant and feature.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Pick one agent and map its owner, the tools and data it reaches, and who can stop it.; Have each system's administrator grant, view and revoke access, saving timestamped evidence.; Check what happens to scheduled work and existing outputs after access is removed.; Tie governance acceptance to the first deployment milestone, with business and IT owners.](https://lowob.com/assets/news/visuals/microsoft-ignite-agent-governance-rollout-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ At Ignite 2026, held November 17 to 20, Microsoft announced agent governance and
 
 Governance dashboards help with visibility, but operations needs proof that controls work across the whole workflow, including third-party systems. Picture a sales agent with access through a shared integration after an employee leaves. The first questions are who can see the connection and stop it, and whether the team can reconstruct what happened.
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick one agent and map its owner, the tools and data it reaches, and who can stop it.
 2. Have each system's administrator grant, view and revoke access, saving timestamped evidence.
@@ -33,13 +35,13 @@ Related: [AI agent monitoring checklist](https://lowob.com/research/ai-agent-mon
 
 ## Go deeper
 
-* [Agent Governance Pilot Checklist for a Mixed-Vendor Stack](https://lowob.com/research/agent-governance-mixed-vendor-pilot/)
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Agent Governance Pilot Checklist for a Mixed-Vendor Stack](https://lowob.com/research/agent-governance-mixed-vendor-pilot/)
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [Microsoft Ignite Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news)
-* [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
+- [Microsoft Ignite Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news)
+- [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
 *Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -49,10 +51,6 @@ Related: [AI agent monitoring checklist](https://lowob.com/research/ai-agent-mon
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)
-
-### Related reading
-
-[AI Agent Monitoring Checklist: What to Watch in Production](https://lowob.com/research/ai-agent-monitoring-checklist/)[The Commercial Operating Rhythm: Weekly, Monthly, Quarterly](https://lowob.com/research/the-commercial-operating-rhythm/)

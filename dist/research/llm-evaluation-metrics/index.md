@@ -4,10 +4,9 @@ Source: https://lowob.com/research/llm-evaluation-metrics/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Strategy
 
-> Summary: No published study read for this page ties offline LLM eval scores to live production outcomes, so every metric is a proxy. The evidence that exists is agreement with human raters: a GPT-4 judge matched human preferences over 80% of the time in a 2023 study, G-Eval reached a Spearman correlation of 0.514 on summaries, and BLEU's correlation with humans ranged from about -0.43 to 0.90 on similar translation tasks. Use string checks for regressions, a judge validated on your own labels for quality, faithfulness for RAG, pass^k for agents, and report a confidence interval with every score.
+> Summary: No study found here ties LLM eval scores to production quality. What exact match, BLEU, judges, faithfulness and pass^k miss, and how many test cases to run.
 
 <section id="answer">
 
@@ -15,7 +14,7 @@ Function: Strategy
 
 </section>
 
-**IN SHORT:** Each metric family misses something specific. String checks miss correct answers phrased differently. BLEU says little about a single output. Judges carry position and length bias. Faithfulness can't tell when the source document is wrong, and a single pass rate hides how often an agent fails on the next try. The number of test cases matters as much as the metric: at 100 cases, an 80% pass rate is only known to about plus or minus 7.8 points. If you're new to evals, start with [what AI evals are](/research/what-are-ai-evals/), then come back here to choose what to score.
+**IN SHORT:** Each metric family misses something specific. String checks miss correct answers phrased differently. BLEU says little about a single output. Judges carry position and length bias. Faithfulness can't tell when the source document is wrong, and a single pass rate hides how often an agent fails on the next try. The number of test cases matters as much as the metric: at 100 cases, an 80% pass rate is only known to about plus or minus 7.8 points. If you're new to evals, start with [what AI evals are](https://lowob.com/research/what-are-ai-evals/), then come back here to choose what to score.
 
 ## Key facts
 
@@ -66,8 +65,9 @@ BLEU mostly doesn't, outside system-level translation comparisons, and the sourc
 
 The best evidence on BLEU is "A Structured Review of the Validity of BLEU," published in [Computational Linguistics](https://direct.mit.edu/coli/article/44/3/393/1598/A-Structured-Review-of-the-Validity-of-BLEU). It pooled 284 correlations between BLEU and human judgments from 34 papers. At the system level in machine translation, where you compare one translation system against another across many sentences, correlations were mostly medium or high, so the review treats BLEU as useful there as a diagnostic. At the level of individual texts, correlations were low. For other kinds of language generation they were poor, and the review says the evidence does not support using BLEU to judge individual texts. Even on similar WMT translation tasks, correlations ran from about -0.43 to 0.90.
 
-![BLEU's human correlation spans -0.43 to 0.90 on similar WMT tasks. Chart of published agreement with humans: BLEU on similar WMT tasks -0.43 to 0.90, G-Eval with GPT-4 Spearman 0.514 on summaries, and a GPT-4 judge over 80% agreement with human preferences.](/assets/research/batch-d/llm-evaluation-metrics-3.svg)
-*Chart: **lowob** RESEARCH. Source: A Structured Review of the Validity of BLEU (Computational Linguistics); Liu et al., 2023; Zheng et al., 2023*
+![BLEU's human correlation spans -0.43 to 0.90 on similar WMT tasks. Chart of published agreement with humans: BLEU on similar WMT tasks -0.43 to 0.90, G-Eval with GPT-4 Spearman 0.514 on summaries, and a GPT-4 judge over 80% agreement with human preferences.](https://lowob.com/assets/research/batch-d/llm-evaluation-metrics-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: A Structured Review of the Validity of BLEU (Computational Linguistics); Liu et al., 2023; Zheng et al., 2023* [Link to this chart](#figure-1)
 
 A correlation from -0.43 to 0.90 on similar tasks means you can't know in advance which end your task sits on. OpenAI's guide lists "BLEU alone" as an anti-pattern. Its own illustrative target for a summarization eval does use ROUGE-L, at 0.40 or above on 1,000 held-out pairs, but pairs it with a G-Eval coherence score of at least 80%. Those are OpenAI's examples and should be read as such, since the guide doesn't present them as benchmarks.
 
@@ -83,17 +83,17 @@ The study most often cited is Zheng et al., ["Judging LLM-as-a-Judge with MT-Ben
 
 OpenAI's guide gives the working rules: watch for position and verbosity bias, prefer pairwise comparisons or pass/fail over fine-grained scores, control for length, and ask the judge for its reasoning before its score. It says to scale a judge only once it consistently agrees with human labels.
 
-Both studies date from 2023 and used GPT-4. Your judge, your rubric and your domain differ, so the 80% figure tells you a judge can work, and says nothing about whether yours does. The tests to run are covered in [LLM-as-a-judge explained](/research/llm-as-a-judge-explained/), and the cost of judge calls and the validation file in [what judge calls cost and how to validate a judge](/research/llm-as-a-judge-cost-and-validation/).
+Both studies date from 2023 and used GPT-4. Your judge, your rubric and your domain differ, so the 80% figure tells you a judge can work, and says nothing about whether yours does. The tests to run are covered in [LLM-as-a-judge explained](https://lowob.com/research/llm-as-a-judge-explained/), and the cost of judge calls and the validation file in [what judge calls cost and how to validate a judge](https://lowob.com/research/llm-as-a-judge-cost-and-validation/).
 
 ## How do you measure groundedness in RAG answers?
 
-Break the answer into claims and check each one against the retrieved context. **Groundedness**, which Ragas calls **faithfulness**, asks whether an answer sticks to the documents a [retrieval-augmented generation (RAG)](/research/what-is-retrieval-augmented-generation/) system pulled in.
+Break the answer into claims and check each one against the retrieved context. **Groundedness**, which Ragas calls **faithfulness**, asks whether an answer sticks to the documents a [retrieval-augmented generation (RAG)](https://lowob.com/research/what-is-retrieval-augmented-generation/) system pulled in.
 
 [Ragas defines Faithfulness](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/) as the number of claims in the response supported by the retrieved context, divided by the total number of claims, scored from 0 to 1. The response is split into claims and each claim is checked against the context. In Ragas's own example, one of two claims is supported, so the score is 0.5. Ragas also offers a version that swaps the LLM check for Vectara's HHEM-2.1-Open, a T5-based classifier trained to spot hallucinations. Related Ragas metrics cover the retrieval step and the answer's fit: Context Precision, Context Recall, Context Entities Recall, Noise Sensitivity and Response Relevancy. The Ragas page says its legacy API is slated for deprecation in version 0.4 and removal in 1.0 (checked December 13, 2026), so pin your version.
 
 For targets, OpenAI's guide gives an illustrative Q&A example: context recall of at least 0.85 and context precision above 0.7. Treat those as OpenAI's examples, since no published study shows they mark good production quality.
 
-What faithfulness misses follows from the definition. It measures consistency with the retrieved context, so an answer that faithfully repeats an out-of-date price list scores 1. It also can't tell you the retriever skipped the one document that mattered; that's what the context metrics are for. Score faithfulness and retrieval separately, and keep a few cases where the right answer is "the documents don't say." For how invented facts arise in the first place, see [what AI hallucination is](/research/what-is-ai-hallucination/).
+What faithfulness misses follows from the definition. It measures consistency with the retrieved context, so an answer that faithfully repeats an out-of-date price list scores 1. It also can't tell you the retriever skipped the one document that mattered; that's what the context metrics are for. Score faithfulness and retrieval separately, and keep a few cases where the right answer is "the documents don't say." For how invented facts arise in the first place, see [what AI hallucination is](https://lowob.com/research/what-is-ai-hallucination/).
 
 ## How should you score agents: task success, pass@k or pass^k?
 
@@ -110,10 +110,11 @@ The gap between the two numbers gets wide fast. This illustrative example assume
 | 4 | 1 − 0.0256 = 97.4% | 0.1296 = 13.0% |
 | 8 | 1 − 0.00066 = 99.9% | 0.0168 = 1.7% |
 
-![At 60% per try, all eight tries succeed only 1.7% of the time. Illustrative grouped bar chart of pass@k and pass^k at k of 1, 2, 4 and 8 for a 60% per-try success rate: pass@k rises to 99.9% while pass^k falls to 1.7%.](/assets/research/batch-d/llm-evaluation-metrics-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative; pass^k as introduced in Yao et al., τ-bench (2024)*
+![At 60% per try, all eight tries succeed only 1.7% of the time. Illustrative grouped bar chart of pass@k and pass^k at k of 1, 2, 4 and 8 for a 60% per-try success rate: pass@k rises to 99.9% while pass^k falls to 1.7%.](https://lowob.com/assets/research/batch-d/llm-evaluation-metrics-2.svg)
 
-The same agent looks nearly perfect on one number and unusable on the other. For an agent that acts without a person choosing among attempts, pass^k is the number to report. Nobody picks the best of several tries: each customer gets whichever try comes out, and pass^k shows how often the agent gets the same task right every time. pass@k fits a coding assistant where a developer reviews several drafts. How to build the task set and graders is in [how to evaluate an AI agent](/research/how-to-evaluate-an-ai-agent/), and a worked set of business tasks is in [agent evaluation with twenty real commercial tasks](/research/agent-evaluation-with-twenty-real-commercial-tasks/).
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative; pass^k as introduced in Yao et al., τ-bench (2024)* [Link to this chart](#figure-2)
+
+The same agent looks nearly perfect on one number and unusable on the other. For an agent that acts without a person choosing among attempts, pass^k is the number to report. Nobody picks the best of several tries: each customer gets whichever try comes out, and pass^k shows how often the agent gets the same task right every time. pass@k fits a coding assistant where a developer reviews several drafts. How to build the task set and graders is in [how to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/), and a worked set of business tasks is in [agent evaluation with twenty real commercial tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/).
 
 ## Why do cost and latency belong in the scorecard?
 
@@ -121,7 +122,7 @@ Because a quality score on its own rewards spending. If a variant wins by sampli
 
 The Codex numbers show the mechanism. Going from 28.8% to 70.2% took 100 samples per problem, which means roughly 100 times the generation of a single answer, plus the work of picking the winner. Agent retries and judge calls work the same way: each one is real tokens. None of the primary sources read for this page defines a standard latency metric for LLM evals, so there's no official definition to cite here. Measure the time a user actually waits for the whole task, and record cost per run from the same traces you score.
 
-Report three columns side by side for every variant: the quality metric, cost per run and time to complete. [How to track the cost of each AI agent run](/research/ai-agent-cost-per-run/) covers the cost side, including retries and tool fees. Teams running a single low-volume internal prompt can skip this; it matters once volume makes a few cents per call add up.
+Report three columns side by side for every variant: the quality metric, cost per run and time to complete. [How to track the cost of each AI agent run](https://lowob.com/research/ai-agent-cost-per-run/) covers the cost side, including retries and tool fees. Teams running a single low-volume internal prompt can skip this; it matters once volume makes a few cents per call add up.
 
 ## How many test cases do you need?
 
@@ -144,12 +145,13 @@ For a pass/fail metric, the arithmetic looks like this. The illustrative example
 | 400 | 0.0200 | ±3.9 points | √(0.16 ÷ 400) = 0.020; × 1.96 = 0.039 |
 | 1,000 | 0.0126 | ±2.5 points | √(0.16 ÷ 1,000) = 0.0126; × 1.96 = 0.025 |
 
-![With 100 test cases, an 80% pass rate is only known to plus or minus 7.8 points. Illustrative bars of 95% interval half-widths: 50 cases 11.1 points, 100 cases 7.8, 200 cases 5.5, 400 cases 3.9, 1,000 cases 2.5.](/assets/research/batch-d/llm-evaluation-metrics-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative; method from Anthropic, A statistical approach to model evaluations (2024)*
+![With 100 test cases, an 80% pass rate is only known to plus or minus 7.8 points. Illustrative bars of 95% interval half-widths: 50 cases 11.1 points, 100 cases 7.8, 200 cases 5.5, 400 cases 3.9, 1,000 cases 2.5.](https://lowob.com/assets/research/batch-d/llm-evaluation-metrics-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative; method from Anthropic, A statistical approach to model evaluations (2024)* [Link to this chart](#figure-3)
 
 At 100 cases, an 80% score means somewhere from about 72% to 88%. A prompt change that moves the score five points sits well inside that range. If your cases cluster and the standard error comes out three times the naive figure, the 100-case half-width becomes about ±23 points (7.8 × 3 = 23.4). For comparing two variants, Anthropic's note recommends paired differences on the same questions over comparing two separate scores.
 
-Small sets still have a job. A few dozen hand-picked cases catch obvious breakage and are where every eval set starts; [how to evaluate an AI agent](/research/how-to-evaluate-an-ai-agent/) covers starting sizes. They're not enough to rank two good variants against each other, and a dashboard that shows a score without its interval invites exactly that mistake.
+Small sets still have a job. A few dozen hand-picked cases catch obvious breakage and are where every eval set starts; [how to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/) covers starting sizes. They're not enough to rank two good variants against each other, and a dashboard that shows a score without its interval invites exactly that mistake.
 
 ## Which metrics should a production team track?
 
@@ -165,7 +167,7 @@ A short scorecard, layered by cost, with every row tied to a decision. The table
 | Trade-offs | Cost per run, time to complete | Traces | Every variant compared | One low-volume internal prompt |
 | Reality check | Human review of a sample | People | Monthly, or after any judge change | Nobody |
 
-The platforms that run these checks are compared in [LLM evaluation platforms compared](/research/llm-evaluation-platforms-compared/), and teams leaving OpenAI's own tooling can start with [OpenAI Evals alternatives](/research/openai-evals-alternatives/). The full tool list sits in the [observability and evals stack](/synapse/stack/observability-and-evals/), and [prompt management tools: versioning, rollback and lock-in](/research/prompt-management-tools/) covers tying each score to the prompt version that produced it.
+The platforms that run these checks are compared in [LLM evaluation platforms compared](https://lowob.com/research/llm-evaluation-platforms-compared/), and teams leaving OpenAI's own tooling can start with [OpenAI Evals alternatives](https://lowob.com/research/openai-evals-alternatives/). The full tool list sits in the [observability and evals stack](https://lowob.com/synapse/stack/observability-and-evals/), and [prompt management tools: versioning, rollback and lock-in](https://lowob.com/research/prompt-management-tools/) covers tying each score to the prompt version that produced it.
 
 ## What **lowob** would do
 
@@ -178,51 +180,54 @@ The platforms that run these checks are compared in [LLM evaluation platforms co
 ## Common questions
 
 ### What are LLM evaluation metrics?
+
 Rules that turn a model's output into a comparable score. OpenAI's guide groups them as metric-based (exact match, string match, BLEU and ROUGE, function call accuracy, executable tests), human, and LLM-as-judge.
 
 ### Which LLM evaluation metric best predicts production quality?
+
 None, on the evidence found. The research for this page found no study tying offline eval scores to live LLM app outcomes. A judge validated against your own human labels is the closest proxy for open-ended quality, and task success on the final state is the closest for agents.
 
 ### Is BLEU a good metric for LLMs?
+
 Not for single outputs. A review of 284 BLEU correlations found them mostly medium or high only for system-level machine translation, low for individual texts and poor for other generation tasks.
 
 ### How accurate is LLM-as-a-judge?
+
 In Zheng et al. (2023), a GPT-4 judge agreed with human preferences over 80% of the time, about the rate at which humans agree with each other. It showed position, verbosity and self-enhancement bias, so measure agreement on your own labeled cases.
 
 ### What is faithfulness in RAG evaluation?
+
 The share of claims in an answer that the retrieved context supports, scored 0 to 1. In Ragas, one supported claim out of two scores 0.5. It doesn't check whether the source itself is correct.
 
 ### What is the difference between pass@k and pass^k?
+
 pass@k is the chance at least one of k tries succeeds; pass^k is the chance all k succeed. At 60% per try with independent tries, pass@8 is 99.9% and pass^8 is 1.7%.
 
 ### How many test cases do you need for an LLM eval?
+
 Enough that the confidence interval is narrower than the change you care about. In an illustrative pass/fail eval at 80%, 100 independent cases give about ±7.8 points and 1,000 give about ±2.5.
 
 ### Should you report error bars on eval scores?
+
 Yes. Anthropic's 2024 note recommends a standard error with every score, clustered when questions share a source, since clustered errors can be over three times the naive ones.
 
 ### What is the best LLM evaluation platform?
-It depends on how you want scores billed and whether you need to self-host. Five platforms are compared on those terms in [LLM evaluation platforms compared](/research/llm-evaluation-platforms-compared/).
+
+It depends on how you want scores billed and whether you need to self-host. Five platforms are compared on those terms in [LLM evaluation platforms compared](https://lowob.com/research/llm-evaluation-platforms-compared/).
 
 ### What does an AI observability and evaluation platform do?
-It records traces of your model calls and runs scores on them, offline on test sets and online on live traffic. See [what LLM observability is](/research/what-is-llm-observability/) and the [top LLM observability and evaluation platforms](/research/top-5-llm-observability-and-evaluation-platforms/).
+
+It records traces of your model calls and runs scores on them, offline on test sets and online on live traffic. See [what LLM observability is](https://lowob.com/research/what-is-llm-observability/) and the [top LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 
 ## Next move
 
-Take your current eval set, count the cases and put a 95% interval on this week's score. If the interval is wider than the last change you shipped on, add cases before trusting the next comparison. New to the method? Start with [what AI evals are](/research/what-are-ai-evals/).
+Take your current eval set, count the cases and put a 95% interval on this week's score. If the interval is wider than the last change you shipped on, add cases before trusting the next comparison. New to the method? Start with [what AI evals are](https://lowob.com/research/what-are-ai-evals/).
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchd-bd-07) to wire evals, traces and cost per run into one scorecard. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-07)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchd-bd-07).
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-07) to wire evals, traces and cost per run into one scorecard. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-## Related research
-
-- [What are AI evals?](/research/what-are-ai-evals/)
-- [How to evaluate an AI agent](/research/how-to-evaluate-an-ai-agent/)
-- [LLM-as-a-judge explained](/research/llm-as-a-judge-explained/)
-- [LLM-as-a-judge: what judge calls cost and how to validate a judge](/research/llm-as-a-judge-cost-and-validation/)
-- [LLM evaluation platforms compared](/research/llm-evaluation-platforms-compared/)
-- [How to track the cost of each AI agent run](/research/ai-agent-cost-per-run/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchd-bd-07).
 
 ## Sources
 
@@ -235,8 +240,17 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Yao et al., τ-bench, arXiv 2406.12045](https://arxiv.org/abs/2406.12045)
 - [Anthropic: A statistical approach to model evaluations](https://www.anthropic.com/research/statistical-approach-to-model-evals) (checked December 13, 2026; paper: Adding Error Bars to Evals, arXiv 2411.00640)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What are AI evals?](https://lowob.com/research/what-are-ai-evals/)
+- [How to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/)
+- [LLM-as-a-judge explained](https://lowob.com/research/llm-as-a-judge-explained/)
+- [LLM-as-a-judge: what judge calls cost and how to validate a judge](https://lowob.com/research/llm-as-a-judge-cost-and-validation/)
+- [LLM evaluation platforms compared](https://lowob.com/research/llm-evaluation-platforms-compared/)
+- [How to track the cost of each AI agent run](https://lowob.com/research/ai-agent-cost-per-run/)

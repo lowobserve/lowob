@@ -4,10 +4,10 @@ Source: https://lowob.com/research/marketplace-seller-onboarding-build-vs-buy/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Strategy
-Research checked: 2026-11-29
 
-> Summary: Compare hosted, embedded and custom seller onboarding on the states that matter: listed, can sell, can get paid. Failures to test and the support hours to count.
+> Summary: Hosted vs embedded vs custom seller onboarding, compared on listed, can sell and can get paid. Failures to test and support hours to count.
 
 <section id="answer">
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Seller states | Can list, can accept orders, can get paid |
 | Hosted | Fastest launch when the provider flow fits |
 | Embedded | More continuity; provider still handles its requirements |
 | Custom | Only for unusual workflows worth maintaining |
 | Test cases | Resume halfway, more info required later, changed details |
-
-
-![Diagram: Invited (seller starts); Action required (route follow-up); Ready (enable approved activity)](https://lowob.com/assets/research/batch-3/marketplace-seller-onboarding-build-vs-buy.svg)
 
 ## Should a marketplace build its own seller onboarding?
 
@@ -55,7 +52,7 @@ Run the pilot with enough variation to see where people stop. Separate reminders
 - **Requirements added after onboarding** with no prompt to the seller.
 - **Follow-up work** left out of the cost comparison.
 
-## What we'd do
+## What **lowob** would do
 
 1. Define the states for listing, selling and getting paid, and who owns each decision.
 2. Let the payments provider supply status for checks it controls.
@@ -65,16 +62,20 @@ Run the pilot with enough variation to see where people stop. Separate reminders
 
 ## Common questions
 
-**What is hosted seller onboarding?**
+### What is hosted seller onboarding?
+
 Onboarding screens run by your payments provider, such as Stripe Connect's hosted flow, which collect the information it needs.
 
-**When should a marketplace build custom onboarding?**
+### When should a marketplace build custom onboarding?
+
 When unusual workflows justify the ongoing cost of maintaining it as requirements change.
 
-**Why separate listing from payouts?**
+### Why separate listing from payouts?
+
 Because they depend on different checks. Sellers need to know which one they're missing.
 
-**What's the hidden cost of onboarding?**
+### What's the hidden cost of onboarding?
+
 Support and operations time helping sellers finish or fix their information.
 
 ## Next move
@@ -83,8 +84,18 @@ Pick ten recent sellers who contacted support during onboarding. Tag each issue 
 
 Related: [Building the commercial system at every size](https://lowob.com/research/building-the-commercial-system-at-every-size/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Stripe Connect hosted onboarding documentation](https://docs.stripe.com/connect/hosted-onboarding)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Scope my seller onboarding workflow](https://lowob.com/the-read/)

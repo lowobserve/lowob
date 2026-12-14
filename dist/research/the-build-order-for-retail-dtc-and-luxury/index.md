@@ -1,19 +1,25 @@
 # The Build Order for Retail, DTC and Luxury
 
 Source: https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-15 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-15
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: In retail, DTC and luxury the order holds, but client consent governs what can be connected. GDPR's absolute right to object to direct marketing, California's new CCPA regulations and twenty US state privacy laws set the outer limit; what clients told an adviser in confidence sets a tighter one. The first record is who was invited or offered what, and the first agent prompts advisers rather than writing to clients.
+> Summary: How retail, DTC and luxury brands should sequence an AI build: clienteling first, consent deciding what connects, and agents that prompt human advisers.
 
-The Build Order holds in retail, DTC and luxury, but client consent governs what can be connected. The commercial line runs through clienteling: advisers, their client books and the decisions about who to invite, what to offer and when. The law sets the outer limit on that context. GDPR gives people an absolute right to object to direct marketing, including profiling; California's updated CCPA regulations took effect on 1 January 2026; and twenty US states have comprehensive privacy laws in effect in 2026. What clients told an adviser in confidence sets a tighter limit still. The first agent prompts the adviser. It never writes to the client.
+<section id="answer">
 
-*Figure: Autonomy is a dial, not a switch. Client-facing work stays at level 2 or below until there is evidence to move it.*
+The Build Order holds in retail, DTC and luxury, but client consent governs what can be connected. The commercial line runs through clienteling: advisers, their client books and the decisions about who to invite, what to offer and when. The law sets the outer limit on that context. GDPR gives people an absolute right to object to direct marketing, including profiling; California's updated CCPA regulations took effect on January 1, 2026; and twenty US states have comprehensive privacy laws in effect in 2026. What clients told an adviser in confidence sets a tighter limit still. The first agent prompts the adviser. It never writes to the client.
+
+</section>
+
+Autonomy is a dial you can turn up or down. Client-facing work stays at level 2 or below until there is evidence to move it.
 
 Retail is the sector where the gap between what a company could connect and what it should connect is widest. A DTC brand can join web sessions, email engagement, order history and loyalty data into one profile in an afternoon. A luxury house can, in principle, ingest years of adviser notes and messaging threads. The capability is not the constraint. Consent is, and so is the client's sense that a relationship with a person has not become a relationship with a database.
 
-This edition runs the full sequence (Gateway 0, tooling, context, record, reasoning and Gateways 1 to 3) for brands of 20 to 500 people: DTC labels, specialist retailers and luxury houses with boutiques and a wholesale arm. Part 10 tested the sequence on a composite jeweller. This piece generalises it to the sector and sets out the consent rules as they stand in 2026.
+This edition runs the full sequence (Gateway 0, tooling, context, record, reasoning and Gateways 1 to 3) for brands of 20 to 500 people: DTC labels, specialist retailers and luxury houses with boutiques and a wholesale arm. Part 10 tested the sequence on a composite jeweler. This piece generalizes it to the sector and sets out the consent rules as they stand in 2026.
 
 ## Where the commercial line sits
 
@@ -24,7 +30,7 @@ The luxury economics explain why those decisions matter. Bain and Altagamma's 20
 Clients are already using AI themselves. McKinsey's May 2026 research on luxury in the agentic age reported that 85% of luxury consumers in its sample use a general-purpose AI assistant for shopping decisions, while only 29% prefer to use AI shopping tools in stores. McKinsey treats those figures as directional because the luxury sample was small. Its conclusion is the useful part: human judgment should stay at the point of purchase commitment, and AI should give advisers context rather than replace them.
 
 | Industry lens | Retail, DTC and luxury |
-| --- | --- |
+|---|---|
 | Where the commercial line sits | DTC: campaigns, segments and offers. Luxury: clienteling, previews, allocation of scarce pieces |
 | The store | Commerce platform, clienteling app or CRM, point of sale, email and SMS platform |
 | What makes it harder | Adviser knowledge lives in personal notes and messaging apps |
@@ -39,17 +45,17 @@ Most sectors in this series have a regulator or a professional rule that draws t
 
 **Europe and the UK.** The UK Information Commissioner's Office describes the right to object to direct marketing as effectively absolute: if someone objects, the business must stop, and there are no grounds on which it can refuse. The right covers profiling for direct marketing too, and the ICO's own example is using location data to infer what products someone might want. A clienteling agent that scores clients for a preview is profiling for direct marketing. A client who has objected must drop out of it entirely. The ICO recommends keeping a suppression list rather than deleting the record, so the objection survives the next data import.
 
-**California.** The California Privacy Protection Agency's updated regulations took effect on 1 January 2026. They cover risk assessments, cybersecurity audits and automated decisionmaking technology. Risk assessment obligations began on 1 January 2026, with attestations due by 1 April 2028. Businesses using automated decisionmaking technology for significant decisions must comply from 1 January 2027. A brand should check with counsel whether any clienteling or offer logic falls within that definition before the agent is built, not after.
+**California.** The California Privacy Protection Agency's updated regulations took effect on January 1, 2026. They cover risk assessments, cybersecurity audits and automated decisionmaking technology. Risk assessment obligations began on January 1, 2026, with attestations due by April 1, 2028. Businesses using automated decisionmaking technology for significant decisions must comply from January 1, 2027. A brand should check with counsel whether any clienteling or offer logic falls within that definition before the agent is built.
 
-**Other US states.** MultiState counted twenty states with comprehensive privacy laws in effect in 2026, three of which (Indiana, Kentucky and Rhode Island) took effect on 1 January. These laws give consumers rights to opt out of targeted advertising, sale of their data and certain profiling, and generally require opt-in consent to process sensitive data. Rhode Island's law carries penalties of up to $10,000 per violation with no cure period.
+**Other US states.** MultiState counted twenty states with comprehensive privacy laws in effect in 2026, three of which (Indiana, Kentucky and Rhode Island) took effect on January 1. These laws give consumers rights to opt out of targeted advertising, sale of their data and certain profiling, and generally require opt-in consent to process sensitive data. Rhode Island's law carries penalties of up to $10,000 per violation with no cure period.
 
 | Consent question | What it means for the wiring |
-| --- | --- |
+|---|---|
 | Has the client objected to direct marketing? | Excluded from every prompt and segment, kept on a suppression list |
 | Did the client opt in to adviser contact? | Only then can adviser outreach history join the context layer |
 | Is any field sensitive data (health, for example sizes linked to a medical need)? | Opt-in required under most US state laws; leave out by default |
-| Was the data collected for service, not marketing? | Alterations and repairs history stays in service unless the notice covers marketing |
-| Does the logic make a significant decision about a person? | Check against California's ADMT rules, applicable from 1 January 2027 |
+| Was the data collected for service only, with marketing excluded? | Alterations and repairs history stays in service unless the notice covers marketing |
+| Does the logic make a significant decision about a person? | Check against California's ADMT rules, applicable from January 1, 2027 |
 
 > In retail, the context layer is only as wide as the client's consent. The record of who was invited and why is what the brand owns.
 
@@ -59,7 +65,7 @@ The law sets the outer limit. The sector's wall sits inside it.
 
 Luxury advisers hold knowledge no system was given: a client's anniversary, who a gift was for, a partner's name, a preference mentioned once at a fitting. Much of it lives in personal phones and messaging apps. Taylor Wessing's employment analysis of digital clienteling notes that advisers contacting clients by text and WhatsApp gives them direct access to client details, that employers must ensure that data is protected and that clients know how it will be used, and that customers may follow an adviser who leaves. It also notes that non-solicitation terms are easier to enforce where communication happens on work devices.
 
-That creates a tension the build has to resolve deliberately. The brand has a legitimate interest in moving client relationships onto its own systems, so they survive an adviser's departure. It has no license to ingest everything an adviser knows. The rule we use:
+That creates a tension the build has to resolve deliberately. The brand has a legitimate interest in moving client relationships onto its own systems, so they survive an adviser's departure. It has no license to ingest everything an adviser knows. The rule **lowob** uses:
 
 - **Connect** order history, preview attendance, stated preferences the client recorded through the brand, and outreach logged on brand channels.
 - **Move, then connect** adviser contact onto a brand-owned messaging channel with a clear notice, rather than scraping personal threads.
@@ -68,9 +74,9 @@ That creates a tension the build has to resolve deliberately. The brand has a le
 ## The build order, stage by stage
 
 | Stage | What it means in retail and luxury | The main risk |
-| --- | --- | --- |
+|---|---|---|
 | Gateway 0 | An owner in clienteling or growth, the suite of record, and one client record used in boutiques and online | Advisers keeping their real client book outside the system |
-| Tooling | Assistant seats for clienteling leads and the growth team, not every store associate | Seats issued before the client record is trusted |
+| Tooling | Assistant seats for clienteling leads and the growth team, leaving most store associates out | Seats issued before the client record is trusted |
 | Context | Order history, preview attendance, consented preferences, brand-channel outreach | Ingesting personal messaging threads and adviser notes wholesale |
 | Record | Preview invitations, allocation of scarce pieces and offer decisions, each with reason and owner | Recording the invitation but not why that client was chosen |
 | Reasoning | A first agent that prompts advisers: an anniversary near, a requested piece in stock | Agent-written messages going straight to clients |
@@ -84,15 +90,6 @@ That creates a tension the build has to resolve deliberately. The brand has a le
 
 Composite example: a luxury house moves the client book in-house
 
-Decision
-:   Move adviser outreach onto a brand-owned messaging channel over one season, and connect only that channel, order history and recorded preferences to the clienteling context layer.
-
-Reason and owner
-:   Two senior advisers had left with client relationships held on personal phones, and the brand could not show clients had agreed to their adviser notes being used for marketing. Owned by the head of clienteling, with the data protection lead.
-
-What changed
-:   Preview invitations are now recorded with a reason, and objection status is checked before any prompt. Advisers keep their own private notes outside the system, by agreement.
-
 Illustrative: a composite of a luxury house of around 200 people with boutiques and a wholesale arm, built from patterns across engagements.
 
 ## The gateways in retail
@@ -103,7 +100,7 @@ Illustrative: a composite of a luxury house of around 200 people with boutiques 
 
 **Gateway 3: commercial is ready to share its brain.** Merchandising wants to know which pieces were requested and not available; wholesale wants allocation signals. Both are legitimate uses of aggregate data. Neither needs a named client. Before the record extends, decisions and outcomes should be shareable as aggregates, with client identity staying in clienteling.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Consent sets the width of the context layer.** Design for the strictest market you sell into, and keep objections on a suppression list.
 - **Record who was invited and why.** Preview, allocation and offer decisions are frequent, similar and graded within a season.
@@ -132,7 +129,7 @@ Profiling for direct marketing needs a lawful basis and a clear notice, and peop
 
 ### Which US state privacy laws took effect in 2026?
 
-Indiana, Kentucky and Rhode Island's comprehensive privacy laws took effect on 1 January 2026, and California's updated CCPA regulations took effect the same day. MultiState counts twenty states with comprehensive privacy laws in effect in 2026.
+Indiana, Kentucky and Rhode Island's comprehensive privacy laws took effect on January 1, 2026, and California's updated CCPA regulations took effect the same day. MultiState counts twenty states with comprehensive privacy laws in effect in 2026.
 
 ### Can a retailer use sales associates' WhatsApp chats in its CRM?
 
@@ -140,14 +137,18 @@ Not by default. Clients shared those details with a person, often on a personal 
 
 ## Sources and notes
 
-- Bain and Altagamma, Luxury Study 2025, as reported by [Cyprus Mail](https://cyprus-mail.com/2025/11/20/luxury-sector-to-revive-in-2026-but-price-hikes-leave-shoppers-betrayed), 20 November 2025. Consultancy estimates; market size and customer counts are modelled.
-- [McKinsey, When AI meets desire: luxury experiences in the agentic age](https://www.mckinsey.com/industries/retail/our-insights/when-ai-meets-desire-innovating-human-centered-luxury-experiences-in-the-agentic-age), 29 May 2026. Luxury sub-sample is small and McKinsey treats it as directional.
+- Bain and Altagamma, Luxury Study 2025, as reported by [Cyprus Mail](https://cyprus-mail.com/2025/11/20/luxury-sector-to-revive-in-2026-but-price-hikes-leave-shoppers-betrayed), November 20, 2025. Consultancy estimates; market size and customer counts are modeled.
+- [McKinsey, When AI meets desire: luxury experiences in the agentic age](https://www.mckinsey.com/industries/retail/our-insights/when-ai-meets-desire-innovating-human-centered-luxury-experiences-in-the-agentic-age), May 29, 2026. Luxury sub-sample is small and McKinsey treats it as directional.
 - [ICO, Respect people's preferences (direct marketing guidance)](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/direct-marketing-guidance/respect-peoples-preferences). UK regulator guidance; EU GDPR Article 21 is materially similar.
-- [California Privacy Protection Agency, finalised regulations announcement](https://www.cppa.ca.gov/announcements/2025/20250923.html), 23 September 2025. Regulator announcement; read the regulations for definitions.
-- [MultiState, comprehensive privacy laws that take effect in 2026](https://multistate.us/insider/2026/2/4/all-of-the-comprehensive-privacy-laws-that-take-effect-in-2026), 4 February 2026. Policy tracker; the count includes Florida's narrower law.
-- [Koley Jessen, new state privacy laws effective 1 January 2026](https://www.koleyjessen.com/insights/publications/new-state-privacy-laws-effective-january-1-2026-indiana-kentucky-and-rhode-island). Law firm summary of thresholds and penalties, not legal advice.
+- [California Privacy Protection Agency, finalised regulations announcement](https://www.cppa.ca.gov/announcements/2025/20250923.html), September 23, 2025. Regulator announcement; read the regulations for definitions.
+- [MultiState, comprehensive privacy laws that take effect in 2026](https://multistate.us/insider/2026/2/4/all-of-the-comprehensive-privacy-laws-that-take-effect-in-2026), February 4, 2026. Policy tracker; the count includes Florida's narrower law.
+- [Koley Jessen, new state privacy laws effective January 1, 2026](https://www.koleyjessen.com/insights/publications/new-state-privacy-laws-effective-january-1-2026-indiana-kentucky-and-rhode-island). Law firm summary of thresholds and penalties. It isn't legal advice.
 - [Taylor Wessing, protecting customer relationships in digital personal retail](https://www.taylorwessing.com/en/insights-and-events/insights/2022/05/protecting-customer-relationships-and-the-digital-personal-retail-experience---the-employment-risks), May 2022. UK employment law perspective; older than the other sources but the principles stand.
 - The stage table, consent table and example are **lowob**'s illustration, drawn from patterns across engagements. None of this is legal advice.
+
+## Changelog
+
+- Oct 15, 2026: First published.
 
 ## Related research
 
@@ -162,4 +163,6 @@ Not by default. Clients shared those details with a person, often on a personal 
 
 Pull the list of clients invited to your last preview. For how many can you show the reason they were chosen and their current consent status? Fix both before any agent reads the list.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

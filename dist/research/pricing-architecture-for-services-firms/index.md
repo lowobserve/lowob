@@ -1,16 +1,21 @@
 # Pricing Architecture for Services Firms
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/pricing-architecture-for-services-firms/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-14 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-14
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Price is the largest profit lever most services firms have and the one they manage least. A pricing architecture is the set of rules that turns a rate card into the fee a firm actually keeps: the fee model, the packages, the discount and exception rules, scope change terms and payment terms. This piece sets out each element, shows where a typical engagement leaks value between list and pocket, and explains why every price exception should be recorded with a reason and an outcome.
+> Summary: How services firms should structure pricing: the fee model, packages, discount rules and the pocket price, with worked numbers and a record of every exception.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A pricing architecture is the set of rules that turns a firm's rate card into the fee it actually keeps: the fee model, the packages, the discount and exception rules, the scope change terms and the payment terms. Most services firms have a rate card and no architecture, so the realized price is set deal by deal. That matters because price is the strongest profit lever available. Marn and Rosiello's classic *Harvard Business Review* analysis found a 1% price improvement, with volume unchanged, lifted operating profit by 11.1%, against 3.3% for a 1% volume gain. Design the architecture once, measure the gap between list and pocket price, and record every exception so the rules can learn.
 
+</section>
 
 Part 3 of this series covered which segments to pursue. Pricing is the next Strategy decision, and in services firms it is usually the least designed. A rate card exists. Proposals are priced by the partner or founder who writes them. Discounts are agreed in the last week of a deal. Nobody can say, at year end, what the firm realized against what it quoted.
 
@@ -25,7 +30,7 @@ More recent work points the same way. McKinsey's 2026 analysis of 140 public dis
 ## What a pricing architecture contains
 
 | Element | The question it answers | What it looks like in a services firm |
-| --- | --- | --- |
+|---|---|---|
 | Value metric | What the client pays for | Days, deliverables, outcomes, a retained capacity, or a mix |
 | Fee model | How the fee is structured | Project, retainer, time and materials, success fee or hybrid |
 | Packages | Which standard offers exist | Two to four defined scopes with a price each |
@@ -39,30 +44,30 @@ Most firms have the rate card and some packages. The elements that protect reali
 
 ## Choosing the fee model
 
-The fee model decides who carries risk and what behavior the fee rewards. Our piece on how marketing services are priced makes the point that the clearest guide to a provider's incentive is what makes its fee go up ([How marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/)). The same test applies to a firm pricing its own work.
+The fee model decides who carries risk and what behavior the fee rewards. The piece on how marketing services are priced makes the point that the clearest guide to a provider's incentive is what makes its fee go up ([How marketing services are priced](https://lowob.com/research/how-marketing-services-are-priced/)). The same test applies to a firm pricing its own work.
 
 | Fee model | What it rewards | Who carries estimation risk | Suits |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Time and materials | Hours worked | The client | Unclear scope, short or exploratory work |
 | Fixed project fee | Finishing efficiently | The firm | Defined deliverables with a clear end |
 | Retainer | Keeping the relationship | Shared; drifts to the firm if scope grows | Ongoing work with a stable shape |
 | Success or outcome fee | The agreed outcome | The firm | Measurable outcomes the firm can influence |
 | Hybrid: fixed base plus variable | Both delivery and outcome | Shared | Engagements with a defined core and uncertain upside |
 
-Time-based pricing deserves particular scrutiny. It ties revenue directly to utilization, and utilization is under pressure. SPI Research's 2026 Professional Services Maturity Benchmark, published with Deltek, put billable utilization at 66.4%, its lowest in nearly two decades, against 75% for high-performing firms. Thomson Reuters' 2026 survey of more than 1,500 professionals recorded growing concern that AI may threaten billing models. If AI shortens the hours a task takes, a firm billing by the hour passes the whole gain to the client. A fixed fee or a value metric lets the firm keep part of it. Our piece on seats, usage and outcomes covers the same choice for software ([Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/)).
+Time-based pricing deserves particular scrutiny. It ties revenue directly to utilization, and utilization is under pressure. SPI Research's 2026 Professional Services Maturity Benchmark, published with Deltek, put billable utilization at 66.4%, its lowest in nearly two decades, against 75% for high-performing firms. Thomson Reuters' 2026 survey of more than 1,500 professionals recorded growing concern that AI may threaten billing models. If AI shortens the hours a task takes, a firm billing by the hour passes the whole gain to the client. A fixed fee or a value metric lets the firm keep part of it. The piece on seats, usage and outcomes covers the same choice for software ([Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/)).
 
 ## The pocket price: where services firms leak
 
 Marn and Rosiello defined the pocket price as the revenue truly left in a company's pocket from a transaction, after every deduction between list and payment. They called the chart of those deductions the pocket price waterfall. Services firms have their own version.
 
 | Step (illustrative engagement) | Amount | Remaining |
-| --- | --- | --- |
-| Work delivered at rate card: 500 hours at $200 |  | $100,000 |
+|---|---|---|
+| Work delivered at rate card: 500 hours at $200 | | $100,000 |
 | Negotiated discount at contract, 10% | −$10,000 | $90,000 |
 | Overrun absorbed without a change request: 40 hours | −$8,000 | $82,000 |
 | Invoice written off after a dispute | −$2,000 | $80,000 |
 | Cost of payment received 90 days late, at 8% a year | −$1,600 | $78,400 |
-| Pocket price |  | $78,400, or 78.4% of standard value |
+| Pocket price | | $78,400, or 78.4% of standard value |
 
 The discount is the line everyone sees. In this example it is less than half the leak. The overrun, the write-off and the slow payment are rarely reported together, because they sit with delivery, finance and the account lead respectively. A pricing architecture puts them on one page.
 
@@ -75,7 +80,7 @@ Discounts are not wrong. Undesigned discounts are. Ebsta's 2024 benchmarks, draw
 A simple rule set covers most firms.
 
 | Discount or exception | Who approves | Required on the record |
-| --- | --- | --- |
+|---|---|---|
 | Up to 5%, standard terms | The deal owner | Reason from an agreed list |
 | 5% to 15%, or a non-standard payment term | Commercial lead | Reason, what the client gives in return, expected outcome |
 | Above 15%, a cap on change requests, or a success-only fee | Founder or finance lead | Full rationale, risk to margin, review date |
@@ -93,20 +98,11 @@ Pricing for AI-assisted work adds a new question. Software vendors are moving to
 
 Illustrative example: closing the overrun leak
 
-Decision
-:   Require a change request for any overrun above 10% of estimated hours, priced at the rate card, before the work is done.
-
-Reason and owner
-:   A quarterly comparison of quoted, invoiced and collected fees showed absorbed overruns cost more than negotiated discounts across the year. Owned by the head of delivery; agreed with the commercial lead.
-
-What changed
-:   Proposals state the change threshold; project leads log overruns weekly; the pricing review now reports discounts, overruns, write-offs and days to pay on one page.
-
 Illustrative: a composite of a 120-person technical services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **Design the rules, not every price.** An architecture sets defaults, limits and an exception route.
+- **Design the rules and let them set each price.** An architecture sets defaults, limits and an exception route.
 - **Measure pocket price.** Discounts, overruns, write-offs and slow payment belong on one page.
 - **Choose the fee model by risk and reward.** Hourly billing passes efficiency gains, including AI gains, to the client.
 - **Make every discount trade for something.** Record the reason and grade the outcome.
@@ -143,12 +139,16 @@ Not always. Hourly billing suits unclear or exploratory work, but it ties revenu
 ## Sources and notes
 
 - [Marn and Rosiello, "Managing Price, Gaining Profit", Harvard Business Review](https://pages.charlotte.edu/wp-content/uploads/sites/868/2014/12/ManagingPrice.pdf), September to October 1992. Classic analysis using Compustat averages; industrial companies, older data.
-- [McKinsey, Pricing in distribution: A strategic growth engine](https://www.mckinsey.com/industries/industrials/our-insights/pricing-in-distribution-a-strategic-growth-engine), July 2026. Distribution sector, not services; case figures are McKinsey's.
-- [Deltek, Professional services billable utilisation at a historic low](https://www.deltek.com/resources/articles/professional-services-billable-utilization-historic-low/), October 2026, summarising SPI Research's 2026 benchmark. Vendor partner publication; sample not stated.
+- [McKinsey, Pricing in distribution: A strategic growth engine](https://www.mckinsey.com/industries/industrials/our-insights/pricing-in-distribution-a-strategic-growth-engine), July 2026. Distribution sector, so read across to services with care; case figures are McKinsey's.
+- [Deltek, Professional services billable utilization at a historic low](https://www.deltek.com/resources/articles/professional-services-billable-utilization-historic-low/), October 2026, summarizing SPI Research's 2026 benchmark. Vendor partner publication; sample not stated.
 - [Thomson Reuters Institute, 2026 AI in Professional Services Report](https://www.thomsonreuters.com/en/institute/reports/2026-ai-in-professional-services-report). Survey of 1,500+ professionals; attitudes rather than measured pricing change.
-- [Ebsta and Pavilion, 2024 B2B Sales Benchmarks](https://www.ebsta.com/ebsta-pavilion-b2b-sales-benchmarks-2024/). Vendor analysis of 4.2 million opportunities; association, not causation.
-- [Metronome, 2026 trends from cataloguing 50+ AI pricing models](https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models), April 2026. Vendor catalogue; qualitative findings.
+- [Ebsta and Pavilion, 2024 B2B Sales Benchmarks](https://www.ebsta.com/ebsta-pavilion-b2b-sales-benchmarks-2024/). Vendor analysis of 4.2 million opportunities; it shows association, short of causation.
+- [Metronome, 2026 trends from cataloguing 50+ AI pricing models](https://metronome.com/blog/2026-trends-from-cataloging-50-ai-pricing-models), April 2026. Vendor catalog; qualitative findings.
 - The waterfall, approval table and fee model table are **lowob**'s illustration; figures are invented for the example.
+
+## Changelog
+
+- Jul 14, 2026: First published.
 
 ## Related research
 
@@ -157,9 +157,12 @@ Not always. Hourly billing suits unclear or exploratory work, but it ties revenu
 - [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/)
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [AI Assistant Pricing Compared for 2027: Copilot, ChatGPT, Claude and Gemini for Business](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
+- [How to Quote and Invoice Software, Implementation and Support in One Deal](https://lowob.com/research/saas-services-quote-to-cash-stack/)
 
 ## Next move
 
 Take your last ten completed engagements and build the waterfall for each: standard value, discount, absorbed overrun, write-offs and days to pay. The largest line is where your pricing architecture should start.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

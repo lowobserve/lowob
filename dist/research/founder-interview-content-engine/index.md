@@ -1,13 +1,23 @@
 # One Founder Interview Should Produce a Month of Content. Here Is the System.
 
 Source: https://lowob.com/research/founder-interview-content-engine/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-20 · Updated: 2026-11-16
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-20
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Founder content fails when the founder is asked to become a full-time creator or when marketing imitates a voice it cannot access. Treat the founder's time as a source session instead: one focused interview on one thesis, AI-assisted extraction, an asset tree where each piece has a different job, a voice sheet, and an approval ladder that keeps the founder off the critical path.
+> Summary: Turn one 45-minute founder interview into a month of content: the questions, AI-assisted extraction, the asset tree, a voice sheet and an approval ladder.
+
+<section id="answer">
 
 Most founder-content programs fail for one of two reasons: the founder is asked to become a full-time creator, or a marketing team imitates the founder without regular access to how the founder actually thinks. A better system treats the founder's time as a high-value source session. One focused interview records original thinking; a structured editorial workflow turns it into multiple useful assets without diluting the point of view. The payoff is credibility: in the 2024 Edelman-LinkedIn study, 73% of decision-makers said a firm's thought leadership was a more trustworthy basis for judging its capabilities than its marketing materials.
+
+</section>
+
+![Steps: Interview for decisions. Ask what the market gets wrong, what failed and what changed.; Approve the thesis before the posts. AI ideas raise individual novelty and reduce collective variety.; Give every asset a different job. Argument, position, framework, progression, application.; Gate by judgment. Claims and first-person content get approval; approved excerpts do not.](https://lowob.com/assets/research/visuals/founder-interview-content-engine-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 Asking the founder to become a full-time creator is unsustainable. Imitating the founder produces a polished corporate voice that sounds like nobody.
 
@@ -32,7 +42,7 @@ The interviewer should challenge abstractions. When the founder says "community 
 
 These answers are also what search systems reward. Google's guidance on helpful content asks whether a page shows "first-hand expertise and a depth of knowledge" and whether it is self-evident who wrote it. A founder describing a decision they made is first-hand by definition.
 
-## Record one thesis, not fifteen topics
+## Record one thesis. Fifteen topics dilute it
 
 A 45-minute interview should revolve around one central question. That focus creates enough depth for a flagship article and enough supporting material for derivative posts.
 
@@ -59,7 +69,7 @@ There is a second reason to approve first. Doshi and Hauser's 2024 experiment in
 From one approved source interview, create the assets below. This is not ten copies of the same text. Each asset should do a different job.
 
 | Asset | Count | Its job |
-| --- | --- | --- |
+|---|---|---|
 | Flagship article, 1,200 to 1,800 words | 1 | Establishes the argument |
 | Founder LinkedIn post stating the core belief | 1 | Makes the position personal |
 | Company LinkedIn post presenting the framework | 1 | Makes it teachable |
@@ -71,7 +81,7 @@ From one approved source interview, create the assets below. This is not ten cop
 | FAQ update from questions surfaced | 1 | Converts market confusion into product education |
 | Follow-up interview brief | 1 | Deepens the thesis next month |
 
-Our piece on [content with a job](https://lowob.com/research/content-with-a-job/) sets out how to brief each asset with a reader, a decision and a next action, and [thought leadership that sales can use](https://lowob.com/research/thought-leadership-that-sales-can-use/) covers turning the flagship argument into discovery questions and objection answers. A recorded interview is also the source material a [clipping program](https://lowob.com/research/clipping-paid-distribution/) needs.
+The piece on [content with a job](https://lowob.com/research/content-with-a-job/) sets out how to brief each asset with a reader, a decision and a next action, and [thought leadership that sales can use](https://lowob.com/research/thought-leadership-that-sales-can-use/) covers turning the flagship argument into discovery questions and objection answers. A recorded interview is also the source material a [clipping program](https://lowob.com/research/clipping-paid-distribution/) needs.
 
 > One founder interview should not be squeezed for volume. It should be developed for consequence.
 
@@ -88,13 +98,13 @@ Ask Claude to preserve specific phrases from the transcript, but never invent qu
 Not every asset needs the same review burden.
 
 | Level | What it covers | Who approves | What they check |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | One | Factual, product, legal and customer claims | The owner of the claim, directly | Accuracy and permission |
 | Two | First-person founder content | The founder | Voice and intent |
 | Three | Company-channel adaptations inside established language | The content lead | Consistency with approved source |
 | Four | Reposts and excerpts of approved assets | Scheduled automatically | Nothing new is said |
 
-This prevents the founder from becoming the bottleneck while protecting the areas where their judgment matters. It is the same principle as [nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/): the gate sits where judgment is needed, and only there. Our explainer on [approval gates](https://lowob.com/research/what-is-an-approval-gate/) covers how to set them. As the team grows, [from founder-led to team-led marketing](https://lowob.com/research/from-founder-led-to-team-led-marketing/) covers which of these approvals transfer first.
+This prevents the founder from becoming the bottleneck while protecting the areas where their judgment matters. It is the same principle as [nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/): the gate sits where judgment is needed, and only there. The explainer on [approval gates](https://lowob.com/research/what-is-an-approval-gate/) covers how to set them. As the team grows, [from founder-led to team-led marketing](https://lowob.com/research/from-founder-led-to-team-led-marketing/) covers which of these approvals transfer first.
 
 ## Measure thesis resonance
 
@@ -113,7 +123,7 @@ The winning thesis can then be deepened through a case study, research report, w
 
 Founder content scales when the founder supplies the judgment and the system handles extraction, adaptation and distribution.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Interview for decisions.** Ask what the market gets wrong, what failed and what changed.
 - **Approve the thesis before the posts.** AI ideas raise individual novelty and reduce collective variety.
@@ -140,17 +150,21 @@ By thesis resonance rather than volume: substantive replies from priority buyers
 
 ## In the news
 
-- 4 November 2026 · Content Marketing Institute[CMI and MarketingProfs publish the 2026 B2B content trends](https://lowob.com/news/#2026-11-04-cmi-and-marketingprofs-publish-the-2026-b2b-content-trends)A survey of 1,132 marketers, mostly in North America. Read it for where budgets are moving, not for what works.
+- November 4, 2026 · Content Marketing Institute [CMI and MarketingProfs B2B Content Trends Report](https://lowob.com/news/cmi-b2b-content-trends-2026/) CMI and MarketingProfs' B2B trends survey, released November 2026: 88% use AI, 60% call their content effective, 31% saw traffic fall. What to change.
 
-Tracked on the [**lowob** News Desk](https://lowob.com/news/).
+Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Sources and notes
 
 - [Edelman and LinkedIn, 2024 B2B Thought Leadership Impact Report](https://www.edelman.com/sites/g/files/aatuss191/files/2024-02/_2024%20Edelman-LinkedIn%20B2B%20Thought%20Leadership%20Impact%20Report%20Final.pdf), February 2024. Agency and platform research; 3,484 executives surveyed via LinkedIn in seven countries, November to December 2023.
-- [Content Marketing Institute, 9 takeaways from the 2026 B2B content and marketing trends report](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research), 4 November 2026. Survey with MarketingProfs of 861 B2B marketers, mostly North American; self-reported.
-- [ScienceDaily, AI found to boost individual creativity, but results in less varied content](https://www.sciencedaily.com/releases/2024/07/240712222127.htm), 16 July 2024. Summary of Doshi and Hauser, Science Advances 10(28); short fiction, not business writing.
-- [Google Search Central, Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), accessed November 2026. Platform guidance; describes what Google's systems aim to reward, not a ranking formula.
+- [Content Marketing Institute, 9 takeaways from the 2026 B2B content and marketing trends report](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research), November 4, 2026. Survey with MarketingProfs of 861 B2B marketers, mostly North American; self-reported.
+- [ScienceDaily, AI found to boost individual creativity, but results in less varied content](https://www.sciencedaily.com/releases/2024/07/240712222127.htm), July 16, 2024. Summary of Doshi and Hauser, Science Advances 10(28); the texts were short fiction, so read across to business writing with care.
+- [Google Search Central, Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), accessed November 2026. Platform guidance; describes what Google's systems aim to reward, with no ranking formula.
 - The asset tree, voice sheet and approval ladder are **lowob**'s framework.
+
+## Changelog
+
+- Jun 20, 2026: First published.
 
 ## Related research
 
@@ -164,4 +178,6 @@ Tracked on the [**lowob** News Desk](https://lowob.com/news/).
 
 Book 45 minutes with the founder this month and send one central question in advance. Before anyone drafts a post, get the thesis and its three supporting claims approved in writing.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

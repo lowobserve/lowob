@@ -1,16 +1,21 @@
 # AI Agents in Partners and Distribution: What Works and What Leaks
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/ai-agents-in-partners-and-distribution/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-26 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-26
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: Partner work runs across two companies' records, which is why agents leak value here faster than anywhere else on the commercial line. Of nine partner and distribution tasks in the lowob directory, five are rated high reliability, all internal drafting or monitoring. The tasks that touch credit, conflict and terms need written rules first. Start with marketplace monitoring, enablement packs and quarterly review preparation.
+> Summary: Nine partner and channel tasks rated for how far an AI agent can take them today, the main risk, the control, and where each plugs into the brain.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 Partner and distribution work is a good place for AI agents to draft and monitor, and a poor place for them to decide. Of the nine partner tasks in the **lowob** directory, five are rated high reliability, and every one of those is internal drafting or monitoring. The tasks that settle who gets credit, which partner owns a deal, or what terms are on offer depend on rules that most partner programs have never written down. An agent cannot apply a rule that does not exist. Start with marketplace monitoring, enablement packs and quarterly review preparation, and write the rules of engagement before you automate attribution or conflict.
 
+</section>
 
 Partner programs are growing in both size and weight. Forrester's July 2025 analysis of its Partner Ecosystem Marketing Survey found 67% of respondents expected indirect revenue, meaning revenue transacted by partners, to grow above or significantly above the prior year. Canalys forecast in August 2024 that software sold through hyperscaler cloud marketplaces would rise from US$16 billion in 2023 to US$85 billion by 2028, with more than half flowing through the channel by 2027.
 
@@ -32,10 +37,10 @@ Three things leak across that boundary.
 
 ## The nine tasks, rated
 
-The table walks every partner and distribution task in the [**lowob** Agent Task Directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/), with the brain layer each one depends on most. The layers are the five parts of the loop we use across this library: store (where the data sits), context (the wiring that brings it to the agent), record (decisions with reason, owner and status), reasoning (the model and agent) and learning (outcomes written back).
+The table walks every partner and distribution task in the [**lowob** Agent Task Directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/), with the brain layer each one depends on most. The layers are the five parts of the loop used across this library: store (where the data sits), context (the wiring that brings it to the agent), record (decisions with reason, owner and status), reasoning (the model and agent) and learning (outcomes written back).
 
 | Task | Autonomy | Reliability today | Main risk | Control | Brain plug point |
-| --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|
 | Research and rank potential partners | 1 Draft | Medium | Partners chosen on surface signals | Human selection; record the reasoning | Record |
 | Draft partner outreach | 1 Draft | High | Overpromising terms | Approved terms only | Context |
 | Track referrals and attribute partner-sourced deals | 3 Act and report | Medium | Disputes over credit | Agreed attribution rules | Record |
@@ -58,7 +63,7 @@ This is the task partner leaders most want automated, and the one most likely to
 
 ### Detect channel conflict on a deal
 
-Conflict detection is a matching problem with a policy on top. Matching two registrations against the same account is well within an agent's reach. Deciding which partner wins is policy, and the agent should only flag. The control in the directory is plain: rules of engagement written down. In practice that means a one-page document covering registration windows, what counts as an approved registration, how ties are broken and who arbitrates. Without it, the agent's flags are noise and its silences are dangerous. Our explainer on [deal registration](https://lowob.com/research/what-is-deal-registration/) covers the mechanics.
+Conflict detection is a matching problem with a policy on top. Matching two registrations against the same account is well within an agent's reach. Deciding which partner wins is policy, and the agent should only flag. The control in the directory is plain: rules of engagement written down. In practice that means a one-page document covering registration windows, what counts as an approved registration, how ties are broken and who arbitrates. Without it, the agent's flags are noise and its silences are dangerous. The explainer on [deal registration](https://lowob.com/research/what-is-deal-registration/) covers the mechanics.
 
 ### Respond to marketplace leads
 
@@ -77,21 +82,21 @@ A good level 3 task: frequent, internal and checkable. The agent watches your li
 Partner tasks lean harder on the record than any other function in the directory, because partner disputes are decided by precedent. This table shows what each layer must hold before the tasks that depend on it can run.
 
 | Brain layer | What it must hold for partner work | Tasks that depend on it | What breaks without it |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Store | Partner performance data, registrations, enablement kit, marketplace listings | Quarterly reviews; enablement packs | Reviews built from partial data |
 | Context | Approved terms, brand and claims rules for both parties, marketplace feeds | Outreach; co-marketing; listing monitoring | Terms invented; partner brand misused |
 | Record | Attribution rules, rules of engagement, past disputes and their resolutions, partner selection reasons | Attribution; conflict detection; partner ranking | The agent applies last quarter's argument as policy |
 | Reasoning | Agent identity, tool scope, response-time alerts, separation of read and write permissions | Marketplace leads; all level 3 tasks | Untrusted inbound content drives actions |
 | Learning | Which partners recruited on which reasons went on to produce revenue; which disputes recurred | Partner ranking; attribution rules | The same selection mistakes repeat |
 
-The learning row is the one almost nobody builds. When an agent ranks potential partners, the ranking is a draft and the selection is a decision. Record the reasons at selection, and twelve months later write back what the partner produced. That is how the next ranking stops relying on surface signals such as logo size or social following. Our piece on [integrators, OEMs and channel partners](https://lowob.com/research/integrators-oems-and-channel-partners/) covers which partner types tend to produce revenue and which produce activity.
+The learning row is the one almost nobody builds. When an agent ranks potential partners, the ranking is a draft and the selection is a decision. Record the reasons at selection, and twelve months later write back what the partner produced. That is how the next ranking stops relying on surface signals such as logo size or social following. The piece on [integrators, OEMs and channel partners](https://lowob.com/research/integrators-oems-and-channel-partners/) covers which partner types tend to produce revenue and which produce activity.
 
 ## Start here: three tasks in order
 
 Choose first tasks that are frequent, checkable, low in blast radius and disliked, the four tests from [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/). In partner work, three pass cleanly.
 
 | Order | Task | Level | Why it goes here | What to measure for four weeks |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | 1 | Monitor marketplace listings and reviews | 3 Act and report | Internal, weekly, no partner or buyer contact | Changes caught; negative signals found by the agent versus by people |
 | 2 | Prepare partner onboarding and enablement packs | 1 Draft | Forces you to name one approved kit, which every later task needs | Time to onboard a partner; messaging inconsistencies found on review |
 | 3 | Prepare partner quarterly reviews | 1 Draft | Builds the store and exposes what the records miss | Partner manager edit time; facts added from memory that belong in the record |
@@ -102,18 +107,9 @@ Attribution and conflict detection come after these, and only once the rules are
 
 Illustrative example: writing the rules before automating attribution
 
-Decision
-:   Defer an agent that would auto-attribute partner-sourced deals; first write attribution rules and rules of engagement, then run the agent at level 3 with a weekly report.
-
-Reason and owner
-:   Two partners had claimed the same three deals in one quarter and there was no written tie-break rule; an agent would have applied whichever pattern dominated past records. Owned by the head of partnerships, with sales leadership co-signing the rules.
-
-What changed
-:   The agent's first month of attributions produced two disputes instead of a recurring dozen, and both resolutions were recorded as precedent for the next run.
-
 Illustrative: a composite of a mid-size software vendor selling through resellers and a cloud marketplace, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Draft and monitor first.** The five high-reliability partner tasks are all internal drafting or monitoring.
 - **Write the rules before you automate them.** Attribution and conflict agents apply policy; they cannot create it.
@@ -150,14 +146,18 @@ By matching deal registrations from different partners against the same account 
 
 ## Sources and notes
 
-- [Forrester, Continued Growth In Scale And Complexity: The State Of Partner Ecosystems In 2025](https://www.forrester.com/blogs/the-state-of-partner-ecosystems-2025/), July 2025. Analyst blog summarising a client survey; sample size not stated in the public post.
+- [Forrester, Continued Growth In Scale And Complexity: The State Of Partner Ecosystems In 2025](https://www.forrester.com/blogs/the-state-of-partner-ecosystems-2025/), July 2025. Analyst blog summarizing a client survey; sample size not stated in the public post.
 - [Forrester, Partner Attribution Is Broken: Here's Why B2B Executives Must Lead The Fix](https://www.forrester.com/blogs/partner-attribution-is-broken-heres-why-b2b-executives-must-lead-the-fix), September 2025. Analyst opinion; no survey figures in the public post.
 - [Canalys, Hyperscaler cloud marketplace sales to hit US$85 billion by 2028](https://canalys.com/newsroom/hyperscaler-cloud-marketplace), August 2024. Analyst forecast; covers hyperscaler marketplaces only.
 - [AWS Marketplace, Creating private offers as an AWS Marketplace Channel Partner](https://docs.aws.amazon.com/marketplace/latest/userguide/channel-partner-offers.html). Vendor documentation; one marketplace's mechanics, which change over time.
 - [US Federal Trade Commission, Final rule banning fake reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials), August 2024. US rule; other jurisdictions differ.
-- [Simon Willison, The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), June 2025. Practitioner analysis by a security-focused developer, not a standard.
-- [OWASP, LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Community security standard; controls are general, not partner-specific.
+- [Simon Willison, The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), June 2025. Practitioner analysis by a security-focused developer. No standards body stands behind it.
+- [OWASP, LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Community security standard; the controls are general and need tailoring for partners.
 - Task ratings, brain plug points and the start-here sequence are **lowob**'s working framework for mid-size commercial teams, reviewed quarterly; they are not a benchmark.
+
+## Changelog
+
+- Sep 26, 2026: First published.
 
 ## Related research
 
@@ -172,4 +172,6 @@ By matching deal registrations from different partners against the same account 
 
 Find your rules of engagement and your attribution rules. If either exists only in conversation, write it on one page and get it signed this week, before any agent is asked to apply it.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

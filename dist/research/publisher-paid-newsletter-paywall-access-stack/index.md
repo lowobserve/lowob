@@ -4,10 +4,10 @@ Source: https://lowob.com/research/publisher-paid-newsletter-paywall-access-stac
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
-> Summary: Decide where publishing, billing and access live: an integrated tool for individuals or separate layers for team seats. Setups, tests and the support cases to try.
+> Summary: Where publishing, billing and access should live: one tool for individuals or separate layers for team seats. Setups, tests and support cases.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Individuals | Integrated publishing, membership and billing |
 | Teams and custom rights | Separate billing and access layers |
 | Unproven team demand | Sell a few team accounts manually first |
 | Test cases | Sign in elsewhere, cancel and rejoin, replace a member |
 | Principle | Email preferences don't decide access |
 
-
-![Diagram: Publication (set audience); Billing (record payment state); Access (check individual or team rights)](https://lowob.com/assets/research/batch-3/publisher-paid-newsletter-paywall-access-stack.svg)
-
 ## Where should a publisher manage paid access?
 
-A paid reader clicks from the newsletter into the archive and gets asked to subscribe again. We'd fix that experience before adding a member tier. Then try one finance buyer who needs access for five colleagues and one invoice.
+A paid reader clicks from the newsletter into the archive and gets asked to subscribe again. Fix that experience before adding a member tier. Then try one finance buyer who needs access for five colleagues and one invoice.
 
 Define what an individual can open, what a team seat can open and what happens at cancellation or after a failed payment. A tool can handle publishing, billing and access together. Keep the underlying decisions distinct in your design so support can tell which part failed.
 
@@ -55,7 +52,7 @@ Screen-share a renewal, an email opt-out and a member moving teams. If staff can
 - **Email opt-outs** that remove paid access.
 - **Team seats** that break when one member leaves.
 
-## What we'd do
+## What **lowob** would do
 
 1. Define what an individual and a team seat can open, and what happens on cancellation or failed payment.
 2. Fix the paid-reader archive experience before adding tiers.
@@ -65,16 +62,20 @@ Screen-share a renewal, an email opt-out and a member moving teams. If staff can
 
 ## Common questions
 
-**Is a paid newsletter the same as a paywall?**
+### Is a paid newsletter the same as a paywall?
+
 Not quite. A newsletter delivers by email; a paywall controls site access. Many publishers need both, with one access record.
 
-**Can Ghost handle team subscriptions?**
+### Can Ghost handle team subscriptions?
+
 Ghost suits individual memberships. Team seats and custom billing often need a separate layer; test before committing.
 
-**Should unsubscribing from email cancel a membership?**
+### Should unsubscribing from email cancel a membership?
+
 No. Delivery preference and paid access are separate.
 
-**What breaks most often?**
+### What breaks most often?
+
 Payment and access getting out of sync.
 
 ## Next move
@@ -83,9 +84,19 @@ Subscribe to your own publication with a new account, then open an archive link 
 
 Related: [What is customer churn?](https://lowob.com/research/what-is-customer-churn/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [The Browser subscription FAQ](https://thebrowser.com/who/)
 - [Ghost members](https://ghost.org/help/setup-members/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my paid publishing stack](https://lowob.com/the-read/)

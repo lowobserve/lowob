@@ -1,11 +1,20 @@
 # The AI Bill That Nobody Recognizes
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 27 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/the-ai-bill-that-nobody-recognizes/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-27
+Function: Revenue
 
+> Summary: A rising AI bill with the same users usually means unused capacity, retries or review. Break the invoice into parts and fix each one separately.
+
+<section id="answer">
+
+**In short:** Match the AI invoice to the work it paid for. Separate reserved capacity, usage, retries and human review before you try to lower the total.
+
+</section>
 
 The AI invoice went up. The number of jobs that got done didn't. Before you cut a budget line that might still be paying for useful work, find out which service used up the difference.
-
-**IN SHORT:** Match the AI invoice to the work it paid for. Separate reserved capacity, usage, retries and human review before you try to lower the total.
 
 **If you already know this:** don't count review twice. If correction work is already billed in the usage line, adding internal review on top overstates your cost per task. Trace one accepted job end to end before you trust a blended rate.
 
@@ -18,7 +27,7 @@ Finance opens the AI invoice on close day and asks what the extra money bought. 
 | Retry usage, separately identified | $300 |
 | Billed total | $2,400 |
 
-![$2,400 includes $1,200 in productive usage and other billed work, $900 in unused capacity and $300 in separately identified retries.](/assets/research/dec26/the-ai-bill-that-nobody-recognizes-1.svg)
+![$2,400 includes $1,200 in productive usage and other billed work, $900 in unused capacity and $300 in separately identified retries.](https://lowob.com/assets/research/dec26/the-ai-bill-that-nobody-recognizes-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -42,9 +51,9 @@ Take one accepted job from an expensive category. Find the first run, the second
 
 At the close, ask what the next $100 should buy. If it buys more attempts in the same failing category, the first spend may need to go on a fix or a narrower route. If a committed block is about to expire, its unused balance and contract term are procurement's job. The FinOps Foundation describes a shift from cost per token toward the economics of business units, such as completed actions. That only helps when you can reproduce both the denominator (the bottom of the fraction) and the costs you included. [FinOps Foundation unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd trace the bill back to the work it paid for before cutting anything, because the line that looks wasteful may be funding the jobs that finish.
+**lowob** would trace the bill back to the work it paid for before cutting anything, because the line that looks wasteful may be funding the jobs that finish.
 
 1. **Sort invoice lines into commitments, usage, overages** and adjustments.
 2. **Match usage to the tasks it funded,** and keep unexplained amounts visible.
@@ -65,12 +74,23 @@ With two records: the invoice lines and the log of tasks the usage paid for. Mat
 
 A named owner for each class of task, with authority to pause it or approve spend outside the budget. An alert nobody acts on doesn't control cost.
 
+## Sources and notes
+
+- [Microsoft Copilot Credits setup](https://learn.microsoft.com/microsoft-365/copilot/usage-based-billing-copilot-credits-setup)
+- [FinOps Foundation unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 27, 2026: First published.
+
 ## Related research
 
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [What Is Hiding Inside an AI Subscription?](https://lowob.com/research/what-is-hiding-inside-an-ai-subscription/)
 - [When Paying for AI Seats Stops Making Sense](https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/)
 - [Would You Pay an AI Vendor Only When It Gets the Job Done?](https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/)
+- [Usage-Based Billing Starts With Deciding What to Count](https://lowob.com/research/usage-based-billing-meter-design/)
 
 ## Next move
 
@@ -78,35 +98,4 @@ Find an accepted job on the highest-variance invoice line and reconcile every at
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-071)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [Microsoft Copilot Credits setup](https://learn.microsoft.com/microsoft-365/copilot/usage-based-billing-copilot-credits-setup)
-- [FinOps Foundation unit economics](https://www.finops.org/framework/capabilities/unit-economics/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The AI Bill That Nobody Recognizes. **lowob** RESEARCH. Published 27 November 2026. https://lowob.com/research/the-ai-bill-that-nobody-recognizes/
-
-```bibtex
-@online{lowob2026theaibillthatnobodyrecognizes,
-  author  = {Wells, Chris},
-  title   = {The AI Bill That Nobody Recognizes},
-  organization = {lowob},
-  date    = {2026-11-27},
-  urldate = {2026-11-27},
-  url     = {https://lowob.com/research/the-ai-bill-that-nobody-recognizes/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-ai-bill-that-nobody-recognizes/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 27 November 2026: First published.

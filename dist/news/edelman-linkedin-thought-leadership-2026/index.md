@@ -6,14 +6,18 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: Of 1,135 executives, 84% used AI to summarize thought leadership and 89% shared it privately. What the 2026 Edelman-LinkedIn report means for B2B teams.
 
+<section id="answer">
+
 **The 2026 Edelman-LinkedIn report says B2B buyers now read thought leadership through AI and pass it around in private.** Of 1,135 executives surveyed in September 2026, 84% used AI to summarize it during vendor evaluation, and 89% of those who shared it did so privately. Evidence is what gets a piece shared. Opinion on its own rarely does.
+
+</section>
 
 **IN SHORT:** The eighth edition of this survey moves the question from "does thought leadership work" to "what happens to it after you publish." The answer: an AI summarizes it, a buyer forwards it in a chat you can't see, and the buying group uses it to judge whether you understand their problem.
 
 ## Key facts
 
-|  |  |
-| --- | --- |
+| | |
+|---|---|
 | Report | 2026 Edelman-LinkedIn B2B Thought Leadership Impact Report (eighth year; O'Dwyer's calls the study "From Found to Chosen") |
 | Published | November 2026; Edelman commentary dated November 9, 2026 |
 | Sample | 1,135 executives in 7 countries (US, UK, Canada, Germany, India, Australia, Singapore) |
@@ -23,7 +27,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 | Helped the buying group pick a vendor | 52% |
 | Suppliers who factor AI answers into strategy | 46% |
 
-*Chart:* *lowob* *RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+![Key numbers: 1,135 1,135 executives in 7 countries (US, UK, Canada, Germany, India, Australia, Singapore); 84% 84%; 89% 89%, vs 67% publicly; 52% 52%](https://lowob.com/assets/news/visuals/edelman-linkedin-thought-leadership-2026-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -47,7 +53,7 @@ Three things change for B2B teams.
 
 A caution on reading it: this is a self-reported survey from a firm that sells thought leadership services, co-sponsored by a platform that sells the ad formats that distribute it. PPC Land notes the report gives seven-country averages, no country breakdowns and no margin of error. Treat the numbers as direction. They aren't precise.
 
-## What we'd do
+## What **lowob** would do
 
 **Dated block, November 28, 2026.** What changed: buyers read through AI and share in private. Who it affects: any B2B team spending on content, research or executive bylines. What to do:
 
@@ -97,19 +103,19 @@ Pick your last flagship piece and check whether its main claim and its evidence 
 
 ## Changelog
 
-* 2026-11-28: Edited and fact-checked before launch: removed two figures we couldn't find in any source (84% of suppliers distributing through social feeds; 70% valuing thought leadership more from current vendors) and replaced the second with O'Dwyer's 89% long-term-partner finding; attributed fieldwork dates to press coverage; added two FAQs; added visual direction.
+- 2026-11-28: Edited and fact-checked before launch: removed two figures that couldn't be found in any source (84% of suppliers distributing through social feeds; 70% valuing thought leadership more from current vendors) and replaced the second with O'Dwyer's 89% long-term-partner finding; attributed fieldwork dates to press coverage; added two FAQs; added visual direction.
 
 ## Go deeper
 
-* [Proof and Positioning for AI Agent Companies](https://lowob.com/research/selling-ai-agents-proof-and-positioning/)
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Proof and Positioning for AI Agent Companies](https://lowob.com/research/selling-ai-agents-proof-and-positioning/)
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [Edelman: 2026 B2B Thought Leadership Impact Report](https://www.edelman.com/expertise/Business-Marketing/2026-b2b-thought-leadership-report)
-* [Edelman: Thought leadership isn't just what you say, it's what people do with it (Nov 9, 2026)](https://www.edelman.com/insights/thought-leadership-isnt-just-what-you-say-its-what-people-do-it)
-* [O'Dwyer's: Thought leadership counts in B2B buying decisions (Nov 13, 2026)](https://www.odwyerpr.com/story/public/25611/2026-11-13/thought-leadership-counts-b2b-buying-decisions.html)
-* [PPC Land: 82% of B2B buyers value thought leadership more as AI spreads (Nov 14, 2026)](https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/)
+- [Edelman: 2026 B2B Thought Leadership Impact Report](https://www.edelman.com/expertise/Business-Marketing/2026-b2b-thought-leadership-report)
+- [Edelman: Thought leadership isn't just what you say, it's what people do with it (Nov 9, 2026)](https://www.edelman.com/insights/thought-leadership-isnt-just-what-you-say-its-what-people-do-it)
+- [O'Dwyer's: Thought leadership counts in B2B buying decisions (Nov 13, 2026)](https://www.odwyerpr.com/story/public/25611/2026-11-13/thought-leadership-counts-b2b-buying-decisions.html)
+- [PPC Land: 82% of B2B buyers value thought leadership more as AI spreads (Nov 14, 2026)](https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
@@ -120,7 +126,7 @@ Pick your last flagship piece and check whether its main claim and its evidence 
 1. [Key facts](#key-facts)
 2. [What happened](#what-happened)
 3. [Why it matters](#why-it-matters)
-4. [What we'd do](#what-wed-do)
+4. [What **lowob** would do](#what-wed-do)
 5. [Common questions](#common-questions)
 6. [Next move](#next-move)
 7. [Changelog](#changelog)

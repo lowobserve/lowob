@@ -1,11 +1,20 @@
 # The Customer Journey After the First Advertisement
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 5 December 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/the-customer-journey-after-the-first-advertisement/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-05
+Function: Growth
 
+> Summary: Losing money on first orders works only if repeat orders arrive. Set how many you need, and by when, before raising ad spend.
+
+<section id="answer">
+
+**In short:** Judge paid acquisition on a customer's first and later orders, in a cohort (a group that started in the same period) that's had time to mature. Count repeat contribution (revenue left after the direct costs of each sale) and follow-up costs before you decide how much the next customer is worth paying for.
+
+</section>
 
 The first order puts cash in the till and can still lose money after media. Check how many later orders the same customers have to place before you buy the next group of customers on that promise.
-
-**IN SHORT:** Judge paid acquisition on a customer's first and later orders, in a cohort (a group that started in the same period) that's had time to mature. Count repeat contribution (revenue left after the direct costs of each sale) and follow-up costs before you decide how much the next customer is worth paying for.
 
 **If you already know this:** a repeat program that runs on discounts can raise order counts while cutting contribution per order. Model the real margin next to the repeat count, or the threshold moves without you noticing.
 
@@ -24,7 +33,7 @@ Map what happens after the ad, the purchase and the delivery. Give staff ownersh
 | Contribution per repeat order | $35 |
 | Repeat orders needed for positive modeled contribution | 35 |
 
-![At $35 contribution per repeat order, the illustrative cohort needs 35 repeats to move above zero. Thirty leaves a $150 loss and forty leaves $200 contribution.](/assets/research/dec26/the-customer-journey-after-the-first-advertisement-1.svg)
+![At $35 contribution per repeat order, the illustrative cohort needs 35 repeats to move above zero. Thirty leaves a $150 loss and forty leaves $200 contribution.](https://lowob.com/assets/research/dec26/the-customer-journey-after-the-first-advertisement-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -44,9 +53,9 @@ Tell finance when first-order media is billed and when repeat contribution usual
 
 If the thirty-order scenario shows up, check delivery times, stock and how repeat orders are counted before blaming the emails. If the oldest eligible cohort has matured and is still below the threshold, lower what you're willing to pay for the next batch of customers, or test a fix to the customer experience. A repeat program that lifts orders by relying on discounts can push contribution per repeat order below the starting $35. Model that real margin next to the repeat count. Run the same math with forty repeat orders at $25 each. The extra $1,000 covers the first-order loss but leaves $200 of program cost uncovered.
 
-## What we'd do
+## What **lowob** would do
 
-We'd set the repeat-order threshold before buying the next cohort, because the first order rarely pays back on its own.
+**lowob** would set the repeat-order threshold before buying the next cohort, because the first order rarely pays back on its own.
 
 1. **Map what happens after the purchase** and who owns each step.
 2. **Track how many customers repeat** and how many orders they place.
@@ -67,12 +76,23 @@ Long enough for most repeat orders to arrive, based on how often customers norma
 
 Check whether it's a timing effect or a real drop before changing spend. Compare it with mature cohorts from the same season, and look at contribution per order alongside the count.
 
+## Sources and notes
+
+- [GA4 Cohort exploration](https://support.google.com/analytics/answer/9670133)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 5, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [The Ads Are Working. So Why Is Cash Getting Tighter?](https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/)
 - [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
 - [Three Dashboards Claim the Same Sale](https://lowob.com/research/three-dashboards-claim-the-same-sale/)
+- [What Did That Ad Campaign Actually Earn? An Order-Level Margin Stack](https://lowob.com/research/ecommerce-order-level-margin-stack/)
+- [When to Count Repeat Purchases in Your Acquisition Budget](https://lowob.com/research/repeat-purchase-acquisition-budget/)
 
 ## Next move
 
@@ -80,34 +100,4 @@ Set the repeat-order threshold and when those orders must arrive before increasi
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-095)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [GA4 Cohort exploration](https://support.google.com/analytics/answer/9670133)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Customer Journey After the First Advertisement. **lowob** RESEARCH. Published 5 December 2026. https://lowob.com/research/the-customer-journey-after-the-first-advertisement/
-
-```bibtex
-@online{lowob2026thecustomerjourneyafterthefirstadvertise,
-  author  = {Wells, Chris},
-  title   = {The Customer Journey After the First Advertisement},
-  organization = {lowob},
-  date    = {2026-12-05},
-  urldate = {2026-12-05},
-  url     = {https://lowob.com/research/the-customer-journey-after-the-first-advertisement/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-customer-journey-after-the-first-advertisement/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 5 December 2026: First published.

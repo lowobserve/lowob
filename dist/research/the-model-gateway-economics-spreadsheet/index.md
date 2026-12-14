@@ -1,11 +1,20 @@
 # The Model Gateway Economics Spreadsheet
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 15 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/the-model-gateway-economics-spreadsheet/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-15
+Function: Synapse
 
+> Summary: A cheaper AI route can cost more once someone fixes its output. Compare routes on cost per accepted task, with review time included.
+
+<section id="answer">
+
+**In short:** Compare model gateways on cost per accepted task, speed, coverage and the failures you won't tolerate. Keep routing, fallbacks, retries and human review in the same worksheet.
+
+</section>
 
 The cheaper request can turn into the more expensive job once a reviewer has fixed it. Budget for the finished workflow, and keep retries, slow cases and repair costs in plain view.
-
-**IN SHORT:** Compare model gateways on cost per accepted task, speed, coverage and the failures you won't tolerate. Keep routing, fallbacks, retries and human review in the same worksheet.
 
 **If you already know this:** price per request can fall while the bill rises, because harder cases slide into fallbacks and review. Split the panel by task type before you trust any average.
 
@@ -23,7 +32,7 @@ Use one task ID even when several requests go into the result. Record the task t
 | Additional review cost in model | $0 | $90 |
 | Included cost per accepted task | $0.33 | $0.45 |
 
-![The fixed route costs about 33 cents per accepted task. The candidate appears to cost 30 cents before review and rises to 45 cents after review.](/assets/research/dec26/the-model-gateway-economics-spreadsheet-1.svg)
+![The fixed route costs about 33 cents per accepted task. The candidate appears to cost 30 cents before review and rises to 45 cents after review.](https://lowob.com/assets/research/dec26/the-model-gateway-economics-spreadsheet-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Track how much demand the route can handle without loosening any hard requiremen
 
 Tag cost records by business workflow, and include platform subscriptions, gateway charges and any fees in the view you've chosen. Keep unallocated costs visible until their owner can reconcile them. Use the vendor's current price list rather than baking a remembered model price into the article or the worksheet. A trace can keep routing and fallback details next to metering and timing. [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/) · [**lowob**'s AI credit budgeting research](https://lowob.com/research/ai-credits-explained/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd compare gateways on the cost of an accepted task, because the cheapest request can become the most expensive result.
+**lowob** would compare gateways on the cost of an accepted task, because the cheapest request can become the most expensive result.
 
 1. **Put one whole workflow on each row,** with retries, fallbacks and review time.
 2. **Run both routes on the same task panel** and acceptance rule.
@@ -62,12 +71,23 @@ Big enough to include every task type that could change the answer, hard cases e
 
 When a vendor changes prices or models, and in any case every month against real bills. Use the vendor's current price sheets.
 
+## Sources and notes
+
+- [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 15, 2026: First published.
+
 ## Related research
 
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [When a Cheaper AI Model Costs More](https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/)
 - [The $5 AI Feature That Costs $8 to Deliver](https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/)
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
+- [What Account Research Automation Really Costs Per Brief](https://lowob.com/research/account-research-automation-operating-cost/)
+- [Cost Per Task: The Model an AI Buying Committee Needs](https://lowob.com/research/ai-buying-committee-cost-per-task/)
 
 ## Next move
 
@@ -75,34 +95,4 @@ Ask what the cheaper route costs once the reviewer has turned the output into ac
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-036)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/traces/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Model Gateway Economics Spreadsheet. **lowob** RESEARCH. Published 15 November 2026. https://lowob.com/research/the-model-gateway-economics-spreadsheet/
-
-```bibtex
-@online{lowob2026themodelgatewayeconomicsspreadsheet,
-  author  = {Wells, Chris},
-  title   = {The Model Gateway Economics Spreadsheet},
-  organization = {lowob},
-  date    = {2026-11-15},
-  urldate = {2026-11-15},
-  url     = {https://lowob.com/research/the-model-gateway-economics-spreadsheet/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-model-gateway-economics-spreadsheet/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 15 November 2026: First published.

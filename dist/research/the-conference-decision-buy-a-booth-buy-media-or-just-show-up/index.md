@@ -1,11 +1,20 @@
 # The Conference Decision: Buy a Booth, Buy Media, or Just Show Up?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 7 December 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-07
+Function: Distribution
 
+> Summary: Compare a booth, event media and meetings-only attendance on reachable buyers and what each must earn. Most event value comes from meetings booked beforehand.
+
+<section id="answer">
+
+**In short:** Compare a booth, event media and just attending for meetings on three things: the buyers you can reach, your permission to follow up and the extra contribution (revenue left after the direct costs of each sale) each option has to earn.
+
+</section>
 
 Four meetings are already on the calendar. Before you buy a booth, ask what it would add to them. Then compare the media package and the smaller trip on the same basis.
-
-**IN SHORT:** Compare a booth, event media and just attending for meetings on three things: the buyers you can reach, your permission to follow up and the extra contribution (revenue left after the direct costs of each sale) each option has to earn.
 
 **If you already know this:** judge the booth on the difference it makes. The total includes sales you'd have made anyway. Meetings that would happen anyway don't count toward it.
 
@@ -17,7 +26,7 @@ A team has budget for one conference. The organizer offers a booth and a newslet
 | Event media with production | $8,000 | 3 |
 | Meeting-only attendance | $4,000 | 2 |
 
-![At $3,000 expected contribution per qualified outcome, the modeled booth needs six outcomes, event media three, and meeting-only attendance two.](/assets/research/dec26/the-conference-decision-buy-a-booth-buy-media-or-just-show-up-1.svg)
+![At $3,000 expected contribution per qualified outcome, the modeled booth needs six outcomes, event media three, and meeting-only attendance two.](https://lowob.com/assets/research/dec26/the-conference-decision-buy-a-booth-buy-media-or-just-show-up-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -35,15 +44,15 @@ Set a review date before refundable commitments lock in. Count meetings the targ
 
 ## Count outcomes at the same point after every event
 
-Record event delivery and accepted conversations separately. Give every follow-up an owner and a date. Review after the same qualification window for every route. Separate progress with buyers you already had from new demand, and model contribution the same way for every event. An event can be worth attending for learning or commercial access that doesn't reduce to a sales forecast. Say so openly, and compare the options against that goal. [**lowob** groundcontrol event and market context](https://lowob.com/research/ground-control/)
+Record event delivery and accepted conversations separately. Give every follow-up an owner and a date. Review after the same qualification window for every route. Separate progress with buyers you already had from new demand, and model contribution the same way for every event. An event can be worth attending for learning or commercial access that doesn't reduce to a sales forecast. Say so openly, and compare the options against that goal. [groundcontrol by **lowob** BETA event and market context](https://lowob.com/research/ground-control/)
 
 ## Use the calendar to make a decision at the margin
 
 By the cutoff, you might have four strong meetings that would happen with or without a sponsorship. If the booth costs $14,000 more than attending for meetings, it has to earn extra value against that difference. At $3,000 of expected contribution per comparable outcome, you'd need at least five extra outcomes to cover the added cost. Contracted demos, qualified introductions or another defensible result make that claim testable. A media buy can have a different goal, such as reaching buyers who'd never visit the booth. Say what it is, and keep the same cost basis. After the conference, record whether the route changed the meetings you were going to get anyway.
 
-## What we'd do
+## What **lowob** would do
 
-We'd buy the booth only if it adds meetings you wouldn't get by just showing up.
+**lowob** would buy the booth only if it adds meetings you wouldn't get by just showing up.
 
 1. **Count the meetings and costs** you'd have anyway.
 2. **Compare booth, media and attendance** on the same basis.
@@ -64,12 +73,23 @@ Count the meetings you'd get by attending anyway, then judge the booth on the ex
 
 Before the travel and booking terms expire. After that, the cost of changing your mind rises, and the decision makes itself.
 
+## Sources and notes
+
+- [Federal Trade Commission native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Dec 7, 2026: First published.
+
 ## Related research
 
-- [groundcontrol: what to watch in 2027](https://lowob.com/research/ground-control/)
+- [Get ahead of 2027.](https://lowob.com/research/ground-control/)
 - [The Conference Calendar as a Commercial Intelligence System](https://lowob.com/research/the-conference-calendar-as-a-commercial-intelligence-system/)
 - [The Sponsorship That Looked Better in the Media Kit](https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/)
 - [Build a Publisher Distribution Deal Without Losing the Audience](https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/)
+- [How Event Organizers Turn Sponsor Scans Into Follow-Up They Can Report On](https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/)
+- [Sponsorship, Affiliate or Paid Creative? How to Choose and Price Each](https://lowob.com/research/sponsorship-affiliate-paid-creative-choice/)
 
 ## Next move
 
@@ -77,34 +97,4 @@ Subtract the cost and meetings you would have anyway before asking what the boot
 
 [Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=dec26-100)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Federal Trade Commission native advertising guide](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Conference Decision: Buy a Booth, Buy Media, or Just Show Up?. **lowob** RESEARCH. Published 7 December 2026. https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/
-
-```bibtex
-@online{lowob2026theconferencedecisionbuyaboothbuymediaor,
-  author  = {Wells, Chris},
-  title   = {The Conference Decision: Buy a Booth, Buy Media, or Just Show Up?},
-  organization = {lowob},
-  date    = {2026-12-07},
-  urldate = {2026-12-07},
-  url     = {https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 7 December 2026: First published.

@@ -1,11 +1,20 @@
 # What Is Hiding Inside an AI Subscription?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 29 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/what-is-hiding-inside-an-ai-subscription/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-29
+Function: Synapse
 
+> Summary: An AI subscription's flat fee hides allowances, overage and third-party costs. Map what's metered and run one task past the limit on paper.
+
+<section id="answer">
+
+**In short:** Before you buy an AI subscription, map what it includes, what it meters, what it caps and what another supplier bills for. Then test that map on a real workflow.
+
+</section>
 
 The seat gets you into the product. What happens when you ask it to read, retrieve, retry or keep a scheduled job running is usually the more useful budget question.
-
-**IN SHORT:** Before you buy an AI subscription, map what it includes, what it meters, what it caps and what another supplier bills for. Then test that map on a real workflow.
 
 **If you already know this:** don't assume an alert stops spending. Check whether hitting the cap blocks the work, sends a warning or keeps billing to another account, and set your own pause rule to match.
 
@@ -19,7 +28,7 @@ The subscription is approved at the seat price. The first invoice is bigger, bec
 | Hypothetical extra unit charge | $0.02 |
 | Modeled overage | $300 |
 
-![At 65,000 monthly units and a 50,000-unit allowance, 15,000 units fall outside the included volume.](/assets/research/dec26/what-is-hiding-inside-an-ai-subscription-1.svg)
+![At 65,000 monthly units and a 50,000-unit allowance, 15,000 units fall outside the included volume.](https://lowob.com/assets/research/dec26/what-is-hiding-inside-an-ai-subscription-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Pick a task people will run again and again. Record what happens when it calls a
 
 Make sure the right person can see usage reports before a busy period or a renewal. If the plan includes 50,000 units and a heavy month needs 85,000, a team with only a 15,000-unit alert buffer can find the limit too late. Set a pause or a notification that matches how the contract really behaves. Don't assume an alert blocks spending. And write down which routine work can wait if the cap holds.
 
-## What we'd do
+## What **lowob** would do
 
-We'd map what the subscription includes, meters and caps before signing, and test it on an ordinary job.
+**lowob** would map what the subscription includes, meters and caps before signing, and test it on an ordinary job.
 
 1. **Walk one routine task through every operation** it triggers.
 2. **Match each operation to how it's billed.**
@@ -62,12 +71,23 @@ Third-party services the subscription calls on, usage past the allowance and int
 
 Check whether hitting the cap blocks work, warns you or keeps billing, then set your own pause rule to match. Name who can approve going over.
 
+## Sources and notes
+
+- [Microsoft usage-based billing](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/billing-credit-overview)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
 ## Related research
 
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
 - [When Paying for AI Seats Stops Making Sense](https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/)
 - [What Are You Buying When You Buy AI?](https://lowob.com/research/what-are-you-buying-when-you-buy-ai/)
+- [Replit vs Lovable Pricing: What Each App Builder Includes and How Usage Beyond the Plan Is Billed](https://lowob.com/research/replit-vs-lovable-pricing/)
+- [Usage-Based Billing Starts With Deciding What to Count](https://lowob.com/research/usage-based-billing-meter-design/)
 
 ## Next move
 
@@ -75,34 +95,4 @@ Run one ordinary task beyond the allowance in your model and check what the cont
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-077)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [Microsoft usage-based billing](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/billing-credit-overview)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). What Is Hiding Inside an AI Subscription?. **lowob** RESEARCH. Published 29 November 2026. https://lowob.com/research/what-is-hiding-inside-an-ai-subscription/
-
-```bibtex
-@online{lowob2026whatishidinginsideanaisubscription,
-  author  = {Wells, Chris},
-  title   = {What Is Hiding Inside an AI Subscription?},
-  organization = {lowob},
-  date    = {2026-11-29},
-  urldate = {2026-11-29},
-  url     = {https://lowob.com/research/what-is-hiding-inside-an-ai-subscription/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/what-is-hiding-inside-an-ai-subscription/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 29 November 2026: First published.

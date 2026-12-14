@@ -4,8 +4,8 @@ Source: https://lowob.com/research/customer-health-score-template/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-28
 
 > Summary: A starter customer health score with seven weighted signals, red, yellow and green thresholds, spreadsheet formulas, a worked example and a CSV to copy.
 
@@ -20,7 +20,7 @@ Research checked: 2026-11-28
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Signals in this template | 7, weights totaling 100% |
 | Suggested range | 5 to 7 factors, 10 to 20 points each on a 100-point scale (ChurnZero) |
 | Status bands (this template) | Green 75 to 100, Yellow 50 to 74, Red 0 to 49 |
@@ -30,18 +30,22 @@ Research checked: 2026-11-28
 | HubSpot health scores | Service Hub Professional or Enterprise; up to 50 scores |
 | Review cadence | Data daily or weekly; weights quarterly |
 
+![Key numbers: 7, weights totaling 100%; 5 to 7 factors, 10 to 20 points each on a 100-point scale (ChurnZero); Green 75 to 100, Yellow 50 to 74, Red 0 to 49; Red 0 to 50, Yellow 50 to 80, Green 80 to 100](https://lowob.com/assets/research/visuals/customer-health-score-template-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+
 ## What is a customer health score for?
 
-A health score tells your customer success team which accounts need attention before renewal, in one number they can sort by. It isn't a prediction of churn on its own. It's a way to make sure nobody finds out a customer stopped using the product the week the renewal invoice goes out.
+A health score tells your customer success team which accounts need attention before renewal, in one number they can sort by. Its job is to make sure nobody finds out a customer stopped using the product the week the renewal invoice goes out.
 
-If you're new to the idea, start with our explainer on [what customer health scoring is](https://lowob.com/research/what-is-customer-health-scoring/). This page is the practical part: a model you can copy today.
+If you're new to the idea, start with the explainer on [what customer health scoring is](https://lowob.com/research/what-is-customer-health-scoring/). This page is the practical part: a model you can copy today.
 
 ## The template
 
 Here's the starter model. Each signal is scored 100 (green), 50 (yellow) or 0 (red) against its threshold, then weighted.
 
 | # | Signal | Metric (last 30 days unless noted) | Weight | 100 (green) | 50 (yellow) | 0 (red) |
-| --- | --- | --- | --- | --- | --- | --- |
+|---|---|---|---|---|---|---|
 | 1 | Seat utilization | Active users / licensed seats | 20% | 75% or more | 50 to 74% | under 50% |
 | 2 | Core feature adoption | Key features used / key features available | 15% | 60% or more | 30 to 59% | under 30% |
 | 3 | Usage trend | Active users vs prior 90-day average | 15% | flat or up | down 1 to 19% | down 20% or more |
@@ -49,11 +53,11 @@ Here's the starter model. Each signal is scored 100 (green), 50 (yellow) or 0 (r
 | 5 | Sentiment | Latest NPS (0 to 10) or CSM pulse (1 to 5) | 15% | NPS 9 to 10, pulse 4 to 5 | NPS 7 to 8, pulse 3 | NPS 0 to 6, pulse 1 to 2 |
 | 6 | Relationship | Champion met in last 60 days; exec sponsor named | 15% | both | one | neither |
 | 7 | Commercial | Invoices in last 2 billing cycles | 10% | paid on time | one late | any overdue 30+ days |
-| | **Total** | | **100%** | | | |
+| | **Total** | | **100%** | |  | |
 
-Why these weights: usage signals (1 to 3) carry half the score because they're behavior, not opinion, and they move first. Sentiment and relationship carry 30% because usage can look fine right up until a new executive decides to switch vendors. Support and billing carry 20% because they matter, but they're often noisy.
+Why these weights: usage signals (1 to 3) carry half the score because they record behavior, and they move first. Sentiment and relationship carry 30% because usage can look fine right up until a new executive decides to switch vendors. Support and billing carry 20% because they matter, but they're often noisy.
 
-The thresholds are starting points, not benchmarks. A 75% seat utilization bar is right for a tool everyone should use daily, like a CRM; it's wrong for a tool a finance team opens at month end. Set them from your own data: look at your healthiest renewing customers and put the green line just below where most of them sit.
+The thresholds are starting points. Set your own from your data. A 75% seat utilization bar is right for a tool everyone should use daily, like a CRM; it's wrong for a tool a finance team opens at month end. Set them from your own data: look at your healthiest renewing customers and put the green line just below where most of them sit.
 
 The ChurnZero guidance of 5 to 7 factors at 10 to 20 points each is why no signal here is below 10% or above 20%. A factor worth 5 points can swing from green to red and barely move the total, which teaches the team to ignore it.
 
@@ -116,7 +120,7 @@ Keep it to two or three. Every override is a rule the team has to remember and t
 Here's one account run through the template (illustrative numbers).
 
 | Signal | Value | Score | Weight | Weighted |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Seat utilization | 62% | 50 | 20 | 1,000 |
 | Core feature adoption | 70% | 100 | 15 | 1,500 |
 | Usage trend | down 25% | 0 | 15 | 0 |
@@ -124,7 +128,7 @@ Here's one account run through the template (illustrative numbers).
 | Sentiment | NPS 8 | 50 | 15 | 750 |
 | Relationship | both | 100 | 15 | 1,500 |
 | Commercial | paid on time | 100 | 10 | 1,000 |
-| **Total** | | | **100** | **6,250** |
+| **Total** | |  | **100** | **6,250** |
 
 Score: 6,250 / 100 = **62.5, yellow.** The total looks fine-ish. The row that matters is usage trend: active users fell a quarter in a month. The status gets the account onto this week's list; the red row tells the CSM what to ask about. That's why you show the signal breakdown next to the score, never just the number.
 
@@ -137,7 +141,7 @@ Building it takes a week if your usage data is reachable, longer if it isn't.
 1. **Pick the signals you can actually measure.** If you can't get feature adoption out of your product today, drop it and spread its weight. A blank row is better than a guessed one.
 2. **Set thresholds from your own renewals.** Pull your last 20 renewed accounts and set green just below where most of them sat.
 3. **Build the sheet** with the three formulas above. One row per account, one column per signal.
-4. **Back-test it.** Score last year's accounts as they looked 90 days before renewal. What share of the accounts that churned were red or yellow? What share of the red accounts actually churned? If churned accounts were mostly green, your signals are wrong, not your weights.
+4. **Back-test it.** Score last year's accounts as they looked 90 days before renewal. What share of the accounts that churned were red or yellow? What share of the red accounts actually churned? If churned accounts were mostly green, your signals are wrong. The weights are fine.
 5. **Agree the plays.** Red gets a CSM call within a week; yellow gets a review at the next check-in. A score with no action attached is a dashboard nobody opens.
 6. **Review quarterly.** Move weight toward the signals that showed up in churn and expansion, away from the ones that didn't.
 
@@ -152,14 +156,14 @@ GitLab's handbook shows why. It grades license utilization by subscription age: 
 Yes, and once the spreadsheet version has proven itself for a quarter, you should. The spreadsheet is for finding the right signals; the platform is for keeping the data fresh without someone pasting it in.
 
 | Tool | How scoring works | Notes |
-| --- | --- | --- |
+|---|---|---|
 | Spreadsheet | This template, weighted average | Free; manual data refresh |
 | HubSpot customer success workspace | Points per rule, grouped (for example 1:1 engagement, tickets, NPS), with three status labels | Service Hub Professional or Enterprise; up to 50 scores, each for up to five segments; multiple scores on Enterprise only |
 | Gainsight Scorecards | Weighted measures and measure groups, numeric, color or grade schemes | Weights in a group can't exceed 100% |
 
-HubSpot is the one that needs translating: it adds and subtracts points rather than averaging percentages, with a cap per group, and can decay a score over time. Give each signal a point cap equal to its weight here (20, 15 and so on) and you'll land close. For a wider look at the platforms, see our [customer success platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
+HubSpot is the one that needs translating: it adds and subtracts points rather than averaging percentages, with a cap per group, and can decay a score over time. Give each signal a point cap equal to its weight here (20, 15 and so on) and you'll land close. For a wider look at the platforms, see the [customer success platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Copy the CSV into a sheet today and score your top 20 accounts by hand.
 2. Show the list to your CSMs and ask which scores look wrong. Their gut is your first test.
@@ -170,33 +174,47 @@ HubSpot is the one that needs translating: it adds and subtracts points rather t
 
 ## Common questions
 
-**What should a customer health score include?**
+### What should a customer health score include?
+
 Five to seven signals across product usage, support, sentiment, relationship and billing. Usage should carry the most weight because it's the hardest to fake, but a score built only on usage misses the champion who just left.
 
-**How do you calculate a customer health score?**
+### How do you calculate a customer health score?
+
 Score each signal 0, 50 or 100 against a threshold, multiply each by its weight, and divide the total by the sum of the weights. In a spreadsheet that's one SUMPRODUCT divided by one SUM.
 
-**What is a good customer health score?**
+### What is a good customer health score?
+
 In this template, 75 to 100 is green, 50 to 74 is yellow and below 50 is red. Tools set their own bands: Gainsight's default color scheme uses 80 for green, while GitLab's Gainsight setup uses 76.
 
-**How many signals should a health score have?**
+### How many signals should a health score have?
+
 Five to seven. ChurnZero suggests that range, with 10 to 20 points per factor on a 100-point scale, so each one can move the score. More signals dilute each other and make the score harder to explain.
 
-**How do you handle missing data in a health score?**
+### How do you handle missing data in a health score?
+
 Leave the cell blank and divide by the weights of the signals you did score, so the gap doesn't count as a zero. Gainsight does the same by redistributing a missing measure's weight across the rest.
 
-**Should new customers have a different health score?**
+### Should new customers have a different health score?
+
 Yes. A customer in month two shouldn't be judged on the same usage bar as one in year two. GitLab, for example, grades license utilization differently by subscription age.
 
-**How often should you update weights?**
+### How often should you update weights?
+
 Refresh the data daily or weekly, but change the weights only quarterly, after checking which signals actually showed up in accounts that churned or expanded.
 
-**Can I build a health score in HubSpot?**
+### Can I build a health score in HubSpot?
+
 Yes, on Service Hub Professional or Enterprise, in the customer success workspace. It works on points per rule rather than percentage weights, so translate the weights in this template into point values.
 
 ## Next move
 
 This week, score your top 20 accounts with the template and back-test five that churned. If the concept is still fuzzy, read [what customer health scoring is](https://lowob.com/research/what-is-customer-health-scoring/) first; if you're ready to automate, compare [customer success platforms](https://lowob.com/research/customer-success-platforms-compared/).
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
+[Download CSV](https://lowob.com/data/customer-health-score-template.csv)
 
 ## Sources
 
@@ -208,6 +226,6 @@ This week, score your top 20 accounts with the template and back-test five that 
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
-## Files
+## Changelog
 
-- [Download CSV](https://lowob.com/data/customer-health-score-template.csv)
+- Nov 29, 2026: First published.

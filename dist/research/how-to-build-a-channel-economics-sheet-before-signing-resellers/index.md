@@ -1,11 +1,20 @@
 # How to Build a Channel Economics Sheet Before Signing Resellers
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 10 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-10
+Function: Distribution
 
+> Summary: Before quoting a reseller discount, compare what each route keeps, how much work the partner removes and who owns renewal. A worked example.
+
+<section id="answer">
+
+**In short:** Quote a reseller discount only after you've compared what each route earns, which work it takes off your plate, how cash moves and who controls the customer at renewal.
+
+</section>
 
 The reseller wants thirty percent. Before you decide whether that's expensive, ask which work leaves with the discount, and which work will still land on your team when the customer needs help.
-
-**IN SHORT:** Quote a reseller discount only after you've compared what each route earns, which work it takes off your plate, how cash moves and who controls the customer at renewal.
 
 **If you already know this:** run the sheet backward. Start from the contribution you need and work out the largest discount that still clears it. Then you're negotiating from your own number instead of reacting to theirs.
 
@@ -22,7 +31,7 @@ Build the sheet around the same customer, scope, service window and end price. F
 | Vendor direct selling and delivery cost | $24,000 | $12,000 |
 | Vendor contribution before overhead | $36,000 | $30,000 |
 
-![At a $60,000 end price, illustrative contribution is $36,000 direct and $30,000 through resale, or $25,000 if $5,000 of support returns to the vendor.](/assets/research/dec26/how-to-build-a-channel-economics-sheet-before-signing-resellers-1.svg)
+![At a $60,000 end price, illustrative contribution is $36,000 direct and $30,000 through resale, or $25,000 if $5,000 of support returns to the vendor.](https://lowob.com/assets/research/dec26/how-to-build-a-channel-economics-sheet-before-signing-resellers-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ Ask the reseller to walk you through the first escalation and the first renewal.
 
 Start with named accounts or a limited territory. Write down the support level that would reopen the discount, who approves exceptions and how a deal is registered when both teams already know the buyer. At the first review, swap quoted delivery hours for recorded ones, and separate accounts the partner sourced, accounts you sold together and accounts that were already open. Look at the partner's economics too. A deal that leaves the reseller unable to pay for selling or support is unlikely to deliver the work you're counting on.
 
-## What we'd do
+## What **lowob** would do
 
-We'd work out what each route earns before quoting a reseller discount, because a discount set first is hard to take back.
+Work out what each route earns before quoting a reseller discount, because a discount set first is hard to take back.
 
 1. **Compare direct and reseller routes** on the same customer, scope and price.
 2. **Add the support work each route removes or returns,** and when cash arrives.
@@ -63,6 +72,15 @@ A change in price, in the support the reseller actually provides, or in who cont
 
 Decide before signing. Whoever owns the record and the renewal conversation shapes what you keep over time, so put it in writing next to the discount.
 
+## Sources and notes
+
+- [Choosing a Foreign Representative](https://www.trade.gov/choosing-foreign-representative)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 10, 2026: First published.
+
 ## Related research
 
 - [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
@@ -76,34 +94,4 @@ Work backward from the contribution you need to the discount you can support.
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-021)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Choosing a Foreign Representative](https://www.trade.gov/choosing-foreign-representative)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How to Build a Channel Economics Sheet Before Signing Resellers. **lowob** RESEARCH. Published 10 November 2026. https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/
-
-```bibtex
-@online{lowob2026howtobuildachanneleconomicssheetbeforesi,
-  author  = {Wells, Chris},
-  title   = {How to Build a Channel Economics Sheet Before Signing Resellers},
-  organization = {lowob},
-  date    = {2026-11-10},
-  urldate = {2026-11-10},
-  url     = {https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 10 November 2026: First published.

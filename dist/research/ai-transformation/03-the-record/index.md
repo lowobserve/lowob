@@ -1,14 +1,24 @@
 # The Record: Why Agents Need a Company That Writes Things Down
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 8-minute read · Strategy*
+Source: https://lowob.com/research/ai-transformation/03-the-record/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Strategy
 
-*[AI Transformation](/research/ai-transformation/) · Chapter 3 of 5*
+> Summary: Chapter 3 of lowob's AI Transformation series: an agent applies the wrong fee schedule, and the fix turns out to be the company's written record, with an owner.
+
+<section id="answer">
+
+**In short:** Most confident wrong answers from AI agents come from what the company never wrote down: old policies, exceptions kept in people's heads, decisions left in chat threads. The 2025 MIT NANDA study traced most failed pilots to tools that couldn't retain context or learn. The fix is a company record that people and agents both read, kept current by a named owner, with every policy dated and every exception written as a rule.
+
+</section>
+
+*[AI Transformation](https://lowob.com/research/ai-transformation/) · Chapter 3 of 5*
 
 In the second week of the pilot, the dispute agent refunded nothing it shouldn't have, because a person approved everything. But it drafted forty-one wrong answers in a row on one merchant category, all with the same calm confidence. It was applying the current fee schedule to transactions from early 2025. The old schedule existed. It lived in a spreadsheet in a shared drive, named "FINAL v3 use this one."
 
 *Calloway & Finch is a composite company built for this series. Its people, numbers and decisions are illustrative. Every figure about a real company or survey is cited.*
-
-**IN SHORT:** Most confident wrong answers from AI agents come from what the company never wrote down: old policies, exceptions kept in people's heads, decisions left in chat threads. The 2025 MIT NANDA study traced most failed pilots to tools that couldn't retain context or learn. The fix is a company record that people and agents both read, kept current by a named owner, with every policy dated and every exception written as a rule.
 
 ## Key facts
 
@@ -24,7 +34,7 @@ Lena asked a simple question after the bad week: where does our dispute policy a
 
 About a third was in the official policy document. The rest was scattered: chat threads where a manager had decided an edge case two years ago, old spreadsheets in the shared drive, and rules that existed only in the heads of three senior analysts. One of those analysts was about to go on parental leave.
 
-![Where Calloway & Finch's dispute rules actually lived: 34% in the official policy document, 27% in chat threads, 22% in old shared-drive files and 17% only in people's heads. Illustrative.](/assets/research/at/at-03-1.svg)
+![Where Calloway & Finch's dispute rules actually lived: 34% in the official policy document, 27% in chat threads, 22% in old shared-drive files and 17% only in people's heads. Illustrative.](https://lowob.com/assets/research/at/at-03-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Calloway & Finch, a composite company. Figures are illustrative.* [Link to this chart](#figure-1)
 
@@ -51,11 +61,11 @@ Calloway & Finch made three decisions.
 
 **A loop.** Every time an analyst overrode the agent, the reason went into a short note. Once a month the owner turned repeated overrides into written rules. The record got better because the agent was wrong in public.
 
-![Dispute agent drafts overridden by analysts fell from 31% in week one to 8% by week ten as missing rules were written into the record. Illustrative.](/assets/research/at/at-03-2.svg)
+![Dispute agent drafts overridden by analysts fell from 31% in week one to 8% by week ten as missing rules were written into the record. Illustrative.](https://lowob.com/assets/research/at/at-03-2.svg)
 
 *Chart: **lowob** RESEARCH. Source: Calloway & Finch, a composite company. Figures are illustrative.* [Link to this chart](#figure-2)
 
-This is the argument of **lowob**'s [Company Brain series](/research/company-brain/): a company's knowledge becomes an asset when it lives in one place that people and agents both read, with someone accountable for it. Without that, every agent the company buys inherits the same gaps.
+This is the argument of **lowob**'s [Company Brain series](https://lowob.com/research/company-brain/): a company's knowledge becomes an asset when it lives in one place that people and agents both read, with someone accountable for it. Without that, every agent the company buys inherits the same gaps.
 
 ## Own the record, rent the tools
 
@@ -63,7 +73,7 @@ The record also changed how Calloway & Finch thought about software. Once the di
 
 That's the logic behind a finding in McKinsey's 2026 survey: about a third of organizations had chosen to build at least one product or feature themselves instead of buying it. Building gets cheaper when the company's knowledge is already organized.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Trace every rule back to its source.** For one workflow, find where each rule really lives.
 2. **Date every policy.** Agents need to know which version applied when.
@@ -71,7 +81,9 @@ That's the logic behind a finding in McKinsey's 2026 survey: about a third of or
 4. **Name an owner with time to do it.** Keeping the record current is a job, with time set aside for it.
 5. **Turn overrides into rules monthly.** The agent's mistakes are your best list of gaps.
 
-> **Agents giving confident wrong answers?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies get their knowledge into one record that people and agents both read, and connect it to the tools they already use. [Book a free consultation on AI transformation](/contact/?topic=ai-transformation&source=at-03) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Agents giving confident wrong answers?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies get their knowledge into one record that people and agents both read, and connect it to the tools they already use. [Book a free consultation on AI transformation](https://lowob.com/contact/?topic=ai-transformation&source=at-03) or email [chris@lowob.com](mailto:chris@lowob.com).
+
+The [AI readiness scorecard](https://lowob.com/the-read/ai-readiness/) asks ten yes-or-no questions and tells you which level to fix first. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -87,21 +99,6 @@ One store of the company's policies, decisions and exceptions, kept current by n
 
 The leader of each workflow owns the record for that workflow, with one person accountable for keeping it current. A central team can set the format and the tools.
 
-## Related research
-
-- [AI Transformation: What It Actually Means for an Organization in 2027](https://lowob.com/research/ai-transformation/)
-- [Chapter 2: One Workflow, End to End](https://lowob.com/research/ai-transformation/02-one-workflow/)
-- [Chapter 4: The People Question](https://lowob.com/research/ai-transformation/04-the-people-question/)
-- [The Company Brain, in 25 Chapters](https://lowob.com/research/company-brain/)
-
-## Next move
-
-Pick one workflow and find where its rules really live. The answer is usually the start of the conversation.
-
-[Talk to Chris about your company record →](https://lowob.com/contact/?topic=ai-transformation&source=at-03-next)
-
-Free one-hour consultation. Or email [chris@lowob.com](mailto:chris@lowob.com).
-
 ## Sources and notes
 
 - [The Register: MIT NANDA, The GenAI Divide](https://www.theregister.com/software/2025/08/18/generative-ai-does-nothing-for-95-percent-of-companies/1118115) (August 2025)
@@ -109,12 +106,21 @@ Free one-hour consultation. Or email [chris@lowob.com](mailto:chris@lowob.com).
 - [McKinsey: The state of AI in 2026: On the road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) (August 2026)
 - Calloway & Finch is a composite company. Its people and numbers are illustrative.
 
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Record: Why Agents Need a Company That Writes Things Down. **lowob** RESEARCH. Published 9 December 2026. https://lowob.com/research/ai-transformation/03-the-record/
-
 ## Changelog
 
-- 9 December 2026: First published.
+- Dec 9, 2026: First published.
+
+## Related research
+
+- [AI Transformation: What It Actually Means for an Organization in 2027](https://lowob.com/research/ai-transformation/)
+- [One Workflow, End to End: Redesigning Work Around Agents](https://lowob.com/research/ai-transformation/02-one-workflow/)
+- [The People Question: What to Tell a Team When the Board Expects Cuts](https://lowob.com/research/ai-transformation/04-the-people-question/)
+- [Build your company brain in 2027, in 25 chapters](https://lowob.com/research/company-brain/)
+
+## Next move
+
+Pick one workflow and find where its rules really live. The answer is usually the start of the conversation.
+
+[Talk to Chris about your company record →](https://lowob.com/contact/?topic=ai-transformation&source=at-03-next)
+
+[chris@lowob.com](mailto:chris@lowob.com)

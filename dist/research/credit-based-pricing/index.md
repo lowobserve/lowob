@@ -4,10 +4,9 @@ Source: https://lowob.com/research/credit-based-pricing/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: Credit-based pricing sells a prepaid unit that each AI action uses up at a published rate. A seller designing one has seven decisions: what a credit is worth, how many credits each action costs, whether credits expire, how packs, subscriptions and pay-as-you-go compare, what happens at zero, how rates change, and what the billing system must track. On December 13, 2026, list prices ran from $0.005 a credit at Salesforce to data credits from $0.05 at Clay, and buying outside a plan cost 0% (HubSpot) to 30% (Clay top-ups) more per credit.
+> Summary: How to design a credit system for an AI product: credit value, rates per action, rollover, packs vs pay-as-you-go, caps and billing, with 7 vendor examples.
 
 <section id="answer">
 
@@ -15,9 +14,9 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** Credits solve a seller's problem. One pool can cover a cheap answer and an expensive agent run, priced differently, without a new line on the invoice for each. They create a buyer's problem, because the unit hides the price of the work. The designs that sell make the conversion easy (a credit pegged to a dollar, or an action that costs a round number), publish the rate per action, say plainly what expires, and put a cap or an alert in front of the customer before the bill does. The buyer's side of the same system is in [AI credits explained](/research/ai-credits-explained/).
+**IN SHORT:** Credits solve a seller's problem. One pool can cover a cheap answer and an expensive agent run, priced differently, without a new line on the invoice for each. They create a buyer's problem, because the unit hides the price of the work. The designs that sell make the conversion easy (a credit pegged to a dollar, or an action that costs a round number), publish the rate per action, say plainly what expires, and put a cap or an alert in front of the customer before the bill does. The buyer's side of the same system is in [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
-This page is for the seller: a founder, product lead or finance owner building a credit system. If you're the buyer trying to read someone else's, start with [AI credits explained](/research/ai-credits-explained/), the hub for this series, and the per-action numbers in [AI credit cost benchmarks](/research/ai-credit-cost-benchmarks-2027/).
+This page is for the seller: a founder, product lead or finance owner building a credit system. If you're the buyer trying to read someone else's, start with [AI credits explained](https://lowob.com/research/ai-credits-explained/), the hub for this series, and the per-action numbers in [AI credit cost benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/).
 
 ## Key facts
 
@@ -40,7 +39,7 @@ AI companies use credits because their actions don't cost the same to serve. Sal
 
 It's spreading. In Kyle Poyar's Growth Unhinged survey of about 230 B2B software and AI companies, run April to May 2026, 29% use AI credits and another 33% plan to within 6 to 12 months ([Growth Unhinged](https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)). The newsletter is sponsored by Metronome, the Stripe product that Stripe recommends for prepaid credits.
 
-Credits aren't for every product. If your AI does one thing at a roughly even cost, charge for that thing directly, per document or per resolution, and skip the conversion step. Credits earn their complexity when you have three or more actions with costs far apart, or when you expect to add features faster than you can reprice. The wider choice between seats, usage, credits and outcomes is covered in [how to price an AI product](/research/how-to-price-an-ai-product/) and [hybrid pricing for AI](/research/what-is-hybrid-pricing-for-ai/).
+Credits aren't for every product. If your AI does one thing at a roughly even cost, charge for that thing directly, per document or per resolution, and skip the conversion step. Credits earn their complexity when you have three or more actions with costs far apart, or when you expect to add features faster than you can reprice. The wider choice between seats, usage, credits and outcomes is covered in [how to price an AI product](https://lowob.com/research/how-to-price-an-ai-product/) and [hybrid pricing for AI](https://lowob.com/research/what-is-hybrid-pricing-for-ai/).
 
 ## Should a credit be worth a fixed dollar amount or an abstract unit?
 
@@ -54,8 +53,9 @@ Abstract units do give the seller room. You can change what a credit buys withou
 
 Lovable shows what happens when a unit gets redefined. When it changed its credit system, it converted old balances at $0.25 a credit on Pro and $0.50 on Business ([Lovable](https://docs.lovable.dev/introduction/plans-and-credits)). Those are conversion rates, published on the docs page. Lovable's plan prices aren't on that page.
 
-![Published credit prices run from $0.005 to $0.05 and up. Bar chart of list price per credit on December 13, 2026: Salesforce $0.005, Microsoft $0.008 pack and $0.010 PAYG, HubSpot $0.010, Figma $0.024 and $0.030, Clay data credits from $0.05.](/assets/research/batch-d/credit-based-pricing-1.svg)
-*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft, HubSpot, Figma and Clay pricing pages (checked Dec 13, 2026). Each credit buys different work, so price per credit doesn't compare across vendors; see [cost per action](/research/ai-credit-cost-benchmarks-2027/). Lovable's $0.25 and $0.50 are conversion rates, so they're left off. PAYG means pay-as-you-go.*
+![Published credit prices run from $0.005 to $0.05 and up. Bar chart of list price per credit on December 13, 2026: Salesforce $0.005, Microsoft $0.008 pack and $0.010 PAYG, HubSpot $0.010, Figma $0.024 and $0.030, Clay data credits from $0.05.](https://lowob.com/assets/research/batch-d/credit-based-pricing-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Salesforce, Microsoft, HubSpot, Figma and Clay pricing pages (checked Dec 13, 2026). Each credit buys different work, so price per credit doesn't compare across vendors; see [cost per action](https://lowob.com/research/ai-credit-cost-benchmarks-2027/). Lovable's $0.25 and $0.50 are conversion rates, so they're left off. PAYG means pay-as-you-go.* [Link to this chart](#figure-1)
 
 The per-credit prices in the chart, with the arithmetic:
 
@@ -78,7 +78,7 @@ The vendors' rate cards show how wide the spread can be inside one product. Micr
 
 Variable pricing like Lovable's is honest about cost but harder to predict. A fixed count per action, like HubSpot's, is easy to budget and puts the cost risk on you. Pick based on how much your cost per action swings. If the expensive run costs ten times the cheap one and you can't tell in advance which you'll get, a fixed rate either overcharges the cheap run or loses money on the costly one.
 
-Two smaller choices build trust. Clay doesn't charge for enrichments that return nothing, and a customer who brings their own API key skips data credits, though each run still counts as an action ([Clay](https://www.clay.com/pricing)). Both tell the buyer the meter tracks value delivered. For how to define the event you count, see [usage-based billing meter design](/research/usage-based-billing-meter-design/).
+Two smaller choices build trust. Clay doesn't charge for enrichments that return nothing, and a customer who brings their own API key skips data credits, though each run still counts as an action ([Clay](https://www.clay.com/pricing)). Both tell the buyer the meter tracks value delivered. For how to define the event you count, see [usage-based billing meter design](https://lowob.com/research/usage-based-billing-meter-design/).
 
 Here's a rate sheet built that way. It is illustrative. The credit is pegged at $0.01, like GitHub's dollar-based design, and the cost to serve each action is **lowob**'s assumption; no vendor published it.
 
@@ -90,10 +90,11 @@ Here's a rate sheet built that way. It is illustrative. The credit is pegged at 
 
 Gross margin is (price minus cost) divided by price. Short answer: ($0.02 − $0.004) ÷ $0.02 = 80%. Research task: ($0.25 − $0.07) ÷ $0.25 = 72%. Agent run: ($1.00 − $0.35) ÷ $1.00 = 65%.
 
-![In this illustrative rate sheet, the agent run earns the least margin. Bar chart of gross margin per action at $0.01 a credit: short answer 80%, research task 72%, agent workflow run 65%. Costs are assumed.](/assets/research/batch-d/credit-based-pricing-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative). Cost to serve is an assumption made for the example.*
+![In this illustrative rate sheet, the agent run earns the least margin. Bar chart of gross margin per action at $0.01 a credit: short answer 80%, research task 72%, agent workflow run 65%. Costs are assumed.](https://lowob.com/assets/research/batch-d/credit-based-pricing-3.svg)
 
-The heaviest action earns the thinnest margin, and in many AI products it's also the one usage grows into. Price the agent run with the most care, and recheck it each time the model underneath changes cost. The margin target itself is covered in [how to price an AI product](/research/how-to-price-an-ai-product/).
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative). Cost to serve is an assumption made for the example.* [Link to this chart](#figure-2)
+
+The heaviest action earns the thinnest margin, and in many AI products it's also the one usage grows into. Price the agent run with the most care, and recheck it each time the model underneath changes cost. The margin target itself is covered in [how to price an AI product](https://lowob.com/research/how-to-price-an-ai-product/).
 
 ## Should credits roll over or expire?
 
@@ -115,14 +116,15 @@ Clay is the warning. Its plan table says Flex keeps up to 1 month of credits and
 
 Lovable's design suits lumpy usage. Plan credits roll over while the subscription is active, with a fixed life, and top-ups get a year. A customer who has a quiet month loses nothing, and the seller still clears old balances on a known schedule.
 
-Expiry rules go into the billing system as dates. In Stripe, a grant has an effective date and an optional expiry date, and when several grants apply Stripe uses them in this order: priority, then earliest expiry, then promotional before paid, then earliest effective date, then earliest created ([Stripe](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)). Using the soonest-to-expire credits first is in the buyer's favor, so say on your pricing page that you do it. The buyer-side rules for 12 vendors are in [do AI credits roll over?](/research/do-ai-credits-roll-over/). How unused prepaid credits are treated in your accounts is a question for your accountant, and this page doesn't cover it.
+Expiry rules go into the billing system as dates. In Stripe, a grant has an effective date and an optional expiry date, and when several grants apply Stripe uses them in this order: priority, then earliest expiry, then promotional before paid, then earliest effective date, then earliest created ([Stripe](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)). Using the soonest-to-expire credits first is in the buyer's favor, so say on your pricing page that you do it. The buyer-side rules for 12 vendors are in [do AI credits roll over?](https://lowob.com/research/do-ai-credits-roll-over/). How unused prepaid credits are treated in your accounts is a question for your accountant, and this page doesn't cover it.
 
 ## How should packs, subscriptions and pay-as-you-go be priced against each other?
 
 Charge more for flexibility and less for commitment, and keep the gap small enough that pay-as-you-go stays a fair safety valve. On published prices the gap runs from zero to 30%.
 
-![Off-plan credits cost 0% to 30% more; Clay's top-ups are highest. Bar chart of extra cost per credit outside the plan: HubSpot overage vs pack 0%, Microsoft PAYG vs pack 25%, Figma PAYG vs subscription 25%, Clay top-ups 30%.](/assets/research/batch-d/credit-based-pricing-2.svg)
-*Chart: **lowob** RESEARCH. Source: HubSpot credits, Microsoft Copilot Studio pricing and Copilot Credits Guide, Figma AI credits blog, Clay pricing (checked Dec 13, 2026). Microsoft: $0.01 vs $0.008. Figma: $0.030 vs $0.024.*
+![Off-plan credits cost 0% to 30% more; Clay's top-ups are highest. Bar chart of extra cost per credit outside the plan: HubSpot overage vs pack 0%, Microsoft PAYG vs pack 25%, Figma PAYG vs subscription 25%, Clay top-ups 30%.](https://lowob.com/assets/research/batch-d/credit-based-pricing-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: HubSpot credits, Microsoft Copilot Studio pricing and Copilot Credits Guide, Figma AI credits blog, Clay pricing (checked Dec 13, 2026). Microsoft: $0.01 vs $0.008. Figma: $0.030 vs $0.024.* [Link to this chart](#figure-3)
 
 Each vendor uses the gap differently.
 
@@ -146,7 +148,7 @@ Decide this before launch and put the switch in the customer's hands. The vendor
 
 The admin's choice is the design to copy for business buyers. A hard stop that takes down a customer's live app is the most expensive outcome for both sides, because the customer's own users see it. Lovable softens one edge of this: a check-in pauses a Build message at 20 credits by default, so one long request stops for a check before it spends more.
 
-Alerts should fire before the money does. HubSpot's 75%, 85% and 90% steps are a fair default. The buyer-side view of overage is in [AI credit overages explained](/research/what-are-ai-credit-overages/), and forecasting a pool month by month is in [AI credit burndown](/research/ai-credit-burndown/).
+Alerts should fire before the money does. HubSpot's 75%, 85% and 90% steps are a fair default. The buyer-side view of overage is in [AI credit overages explained](https://lowob.com/research/what-are-ai-credit-overages/), and forecasting a pool month by month is in [AI credit burndown](https://lowob.com/research/ai-credit-burndown/).
 
 ## How do you change a credit rate without breaking trust?
 
@@ -156,7 +158,7 @@ Figma launched its AI credits subscription on March 11, 2026 and started enforci
 
 Lovable converted old balances into the new credit at stated rates, $0.25 a credit on Pro and $0.50 on Business ([Lovable](https://docs.lovable.dev/introduction/plans-and-credits)). Publishing the rate lets a customer check that nothing was taken.
 
-The rate card itself needs a date on it. If a customer can't see what an action cost last month, they can't tell whether you changed it. For notice periods, shadow bills and grandfathering when moving customers onto a new model, see [seat to usage pricing migration](/research/seat-to-usage-pricing-migration/).
+The rate card itself needs a date on it. If a customer can't see what an action cost last month, they can't tell whether you changed it. For notice periods, shadow bills and grandfathering when moving customers onto a new model, see [seat to usage pricing migration](https://lowob.com/research/seat-to-usage-pricing-migration/).
 
 ## What does your billing system need to support credits?
 
@@ -170,7 +172,7 @@ It needs a ledger of grants with dates, a meter that reports usage, rules for wh
 
 All from [Stripe's billing credits documentation](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits). Those are Stripe's own platform rules, and other billing systems set their own.
 
-Two consequences follow. Because credits apply at invoice finalization, the balance a customer sees mid-month is best taken from your meter, so build that view yourself. And because grants don't cover seat prices, a hybrid plan (seat plus credits) needs the seat billed one way and the credits another. Stripe also names Metronome, now part of Stripe, as its recommended platform for prepaid credits and credit burndown ([Stripe](https://docs.stripe.com/billing/subscriptions/usage-based)). Other options are compared in [usage-based billing platforms](/research/usage-based-billing-platforms/).
+Two consequences follow. Because credits apply at invoice finalization, the balance a customer sees mid-month is best taken from your meter, so build that view yourself. And because grants don't cover seat prices, a hybrid plan (seat plus credits) needs the seat billed one way and the credits another. Stripe also names Metronome, now part of Stripe, as its recommended platform for prepaid credits and credit burndown ([Stripe](https://docs.stripe.com/billing/subscriptions/usage-based)). Other options are compared in [usage-based billing platforms](https://lowob.com/research/usage-based-billing-platforms/).
 
 ## Which credit designs should you copy?
 
@@ -197,56 +199,55 @@ Clay also shows what to avoid: rollover rules and prices that disagree on the sa
 5. Ship alerts at 75%, 85% and 90%, and let the admin choose between a cap and overage.
 6. Date every version of the rate card, and convert old balances at a published rate when you change it.
 
-Test the price on new customers before you move existing ones. The [AI pricing calculator](/research/ai-pricing-calculator/) runs the margin math for your own numbers.
+Test the price on new customers before you move existing ones. The [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) runs the margin math for your own numbers.
 
 ## Common questions
 
 ### What is credit-based pricing?
+
 A model where customers buy or receive a balance of credits, and each action in the product uses up a published number of them. A rate card turns the credit into a price per action.
 
 ### How do credits work in software pricing?
+
 The customer holds a balance. Each billable action deducts credits at the rate on the card. When the balance runs out, the product either bills overage, pauses, or lets an admin choose, depending on the seller's rules.
 
 ### How much should one AI credit cost?
+
 There's no standard. Published list prices on December 13, 2026 ran from $0.005 at Salesforce to data credits from $0.05 at Clay. Peg yours to something easy, such as $0.01, and set the credits per action from your cost to serve.
 
 ### How do you sell AI credits?
+
 Include a pool with the plan, sell packs or a subscription for more, and offer pay-as-you-go as a safety valve. Publish the rate per action and the expiry rule on the pricing page.
 
 ### What is an AI credit model?
+
 Another name for credit-based pricing in AI products: a prepaid pool of credits covering several AI features at different rates. Salesforce, Microsoft, HubSpot, Figma, Clay and Lovable all publish one.
 
 ### Should AI credits expire?
+
 Paid credits should last long enough to survive a quiet month. Lovable lets plan credits roll over for a fixed time and gives top-ups 12 months. Promotional credits usually carry an expiry, which Stripe's rules allow.
 
 ### Should pay-as-you-go cost more than a credit pack?
+
 At three of the four vendors compared here, it does. Microsoft and Figma charge 25% more for pay-as-you-go, Clay 30% more for top-ups, and HubSpot charges the same for both.
 
 ### Can Stripe handle prepaid credits?
+
 Yes, through credit grants on metered prices. Grants don't apply to seat prices, one-off invoices or setup fees, and a customer can hold at most 100 unused grants. Stripe recommends Metronome for prepaid credits and burndown.
 
 ### What happens when a customer runs out of AI credits?
+
 It depends on the design. Salesforce bills overage at the contracted rate, HubSpot pauses features at its account limit, Microsoft blocks agents at 125% of prepaid capacity without pay-as-you-go, and GitHub lets admins choose.
 
 ## Next move
 
-Write your rate card on one page this week: credit value, credits per action, cost to serve, margin, expiry rule and what happens at zero. If any line is hard to write, that's the line your customers will ask about. The buyer's side of the same system is in [AI credits explained](/research/ai-credits-explained/).
+Write your rate card on one page this week: credit value, credits per action, cost to serve, margin, expiry rule and what happens at zero. If any line is hard to write, that's the line your customers will ask about. The buyer's side of the same system is in [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-03) for a one-hour review of your credit design and rate card before it goes live.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-03)
 
-Building a billing or pricing tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchd-bd-03).
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-03) for a one-hour review of your credit design and rate card before it goes live.
 
-## Related research
-
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](/research/ai-credits-explained/)
-- [How Much Does an AI Credit Cost? 2027 Benchmarks](/research/ai-credit-cost-benchmarks-2027/)
-- [Do AI Credits Roll Over? Vendor Rollover Rules](/research/do-ai-credits-roll-over/)
-- [AI Pricing: How AI Products Are Priced and How to Price](/research/how-to-price-an-ai-product/)
-- [What Is Hybrid Pricing for AI Products?](/research/what-is-hybrid-pricing-for-ai/)
-- [Usage-Based Billing Starts With Deciding What to Count](/research/usage-based-billing-meter-design/)
-- [Seat to Usage Pricing: A Migration Plan With Examples](/research/seat-to-usage-pricing-migration/)
-- [AI Credit Burndown: Forecast Before the Overage Bill](/research/ai-credit-burndown/)
-- [How to Cut AI Seats Before Renewal: Rules by Vendor](/research/reduce-ai-seats-before-renewal/)
+Building a billing or pricing tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchd-bd-03).
 
 ## Sources
 
@@ -264,8 +265,20 @@ Building a billing or pricing tool that belongs here? [Suggest it for review](/c
 - [Clay: Pricing](https://www.clay.com/pricing) (checked December 13, 2026)
 - [Lovable Docs: Plans and credits](https://docs.lovable.dev/introduction/plans-and-credits) (checked December 13, 2026)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [How Much Does an AI Credit Cost? 2027 Benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/)
+- [Do AI Credits Roll Over? Vendor Rollover Rules](https://lowob.com/research/do-ai-credits-roll-over/)
+- [AI Pricing: How AI Products Are Priced and How to Price](https://lowob.com/research/how-to-price-an-ai-product/)
+- [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/)
+- [Usage-Based Billing Starts With Deciding What to Count](https://lowob.com/research/usage-based-billing-meter-design/)
+- [Seat to Usage Pricing: A Migration Plan With Examples](https://lowob.com/research/seat-to-usage-pricing-migration/)
+- [AI Credit Burndown: Forecast Before the Overage Bill](https://lowob.com/research/ai-credit-burndown/)
+- [How to Cut AI Seats Before Renewal: Rules by Vendor](https://lowob.com/research/reduce-ai-seats-before-renewal/)

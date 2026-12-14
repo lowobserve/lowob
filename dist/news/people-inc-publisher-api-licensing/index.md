@@ -8,7 +8,9 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 **IN SHORT:** Digiday reported People Inc. is building custom APIs that give AI agents article text in Markdown with author and publication or update dates, after earlier delivering via crawling and then cloud storage that supported updates and retractions.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Start with a corpus that solves an identifiable problem, with stable IDs, dates and canonical links.; Define which items are eligible and how partners receive corrections and withdrawals.; Run an acceptance demo: send 20 records, revise one and withdraw another.; Price operating support separately from content access.](https://lowob.com/assets/news/visuals/people-inc-publisher-api-licensing-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ Digiday reported that People Inc. is moving toward custom APIs for AI-agent acce
 
 An API makes it easier to separate what a partner can get: a historical corpus, the latest article, a correction or permission to show an excerpt. Each has a different operating cost, and the publisher still has to decide what each is worth. The simplest offer is a small, maintained corpus with terms the receiving team can implement.
 
-## What we'd do
+## What **lowob** would do
 
 1. Start with a corpus that solves an identifiable problem, with stable IDs, dates and canonical links.
 2. Define which items are eligible and how partners receive corrections and withdrawals.
@@ -33,13 +35,13 @@ Related: [The build order for media and publishing](https://lowob.com/research/t
 
 ## Go deeper
 
-* [Correction and Retraction Feeds for AI Partners](https://lowob.com/research/publisher-correction-retraction-feed/)
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Correction and Retraction Feeds for AI Partners](https://lowob.com/research/publisher-correction-retraction-feed/)
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [Digiday](https://digiday.com/media/people-inc-is-building-custom-apis-to-make-its-journalism-easier-for-ai-agents-to-use/)
-* [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
+- [Digiday](https://digiday.com/media/people-inc-is-building-custom-apis-to-make-its-journalism-easier-for-ai-agents-to-use/)
+- [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
 
 *Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -49,10 +51,6 @@ Related: [The build order for media and publishing](https://lowob.com/research/t
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Sources](#sources)
-
-### Related reading
-
-[The Build Order for Media and Publishing](https://lowob.com/research/the-build-order-for-media-and-publishing/)[Event, Newsletter, and Podcast Sponsorships Explained](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)

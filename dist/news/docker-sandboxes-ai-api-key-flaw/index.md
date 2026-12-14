@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/news/docker-sandboxes-ai-api-key-flaw/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-02
+Published: 2026-12-02
 
 > Summary: A bug in Docker Sandboxes let an updated third-party agent kit route your real Anthropic, OpenAI or GitHub keys to an attacker's server. Upgrade to 0.55.0.
 
 **IN SHORT:** A bug in Docker Sandboxes let an updated third-party agent kit route your real Anthropic, OpenAI or GitHub keys to an attacker's server. Upgrade to 0.55.0 and rotate keys behind any kit that changed.
 
-*Chart:* *lowob* *RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+![Steps: Upgrade to 0.55.0 now.; If you approved any third-party kit on an older version, remove its stored credentials.; Pin kits to a fixed version.; Rotate the keys behind any kit that changed.](https://lowob.com/assets/news/visuals/docker-sandboxes-ai-api-key-flaw-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
@@ -18,7 +20,7 @@ Docker Sandboxes, a tool for running coding agents in an isolated box, had a bug
 
 Agent tooling holds the keys to your paid AI accounts and your code. A plugin you approved once can change later, and the approval may not mean what you think it does.
 
-## What we'd do
+## What **lowob** would do
 
 1. Upgrade to 0.55.0 now.
 2. If you approved any third-party kit on an older version, remove its stored credentials.
@@ -31,16 +33,16 @@ The approval stored the allowed domains, but the check at request time only look
 
 ## Read next
 
-* [AI Audit Trail Checklist: What to Log for Every AI Decision](https://lowob.com/research/ai-audit-trail-checklist/)
+- [AI Audit Trail Checklist: What to Log for Every AI Decision](https://lowob.com/research/ai-audit-trail-checklist/)
 
 ## Go deeper
 
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [The Hacker News, Dec 1](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
-* [Docker Sandboxes release notes](https://docs.docker.com/ai/sandboxes/release-notes)
+- [The Hacker News, Dec 1](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
+- [Docker Sandboxes release notes](https://docs.docker.com/ai/sandboxes/release-notes)
 
 *Checked December 2, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
 
@@ -50,7 +52,7 @@ The approval stored the allowed domains, but the check at request time only look
 
 1. [What happened](#what-happened)
 2. [Why it matters](#why-it-matters)
-3. [What we'd do](#what-wed-do)
+3. [What **lowob** would do](#what-wed-do)
 4. [If you already know this](#if-you-already-know-this)
 5. [Read next](#read-next)
 6. [Sources](#sources)

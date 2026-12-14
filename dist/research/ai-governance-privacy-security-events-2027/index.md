@@ -7,7 +7,7 @@ Published: 2026-12-08
 Updated: 2026-12-13
 Function: Strategy
 
-> Summary: The ten AI governance, privacy and security events worth the trip in 2027 are the IAPP Global Summit (March 21 to 24, Washington, DC), RSAC 2027 Conference (April 5 to 8, San Francisco), IAPP Privacy. Security. Risk. + AI Governance Global (September 14 to 17, Vancouver), IAPP UK Intensive + AI Governance Global (April 5 to 8, London), IAPP Europe Congress (November 15 to 18, Brussels), the Gartner Cybersecurity & Risk Management Summit (June 14 to 16, National Harbor), Black Hat USA (July 31 to August 5, Las Vegas), Infosecurity Europe (June 8 to 10, London), DEF CON 35 (August 5 to 8, Las Vegas) and Black Hat Europe (2027 dates not announced). RSAC 2026 drew nearly 44,000 attendees. Checked December 13, 2026.
+> Summary: Ten AI governance, privacy and security events for 2027: dates, cities, claimed size, published prices and who each suits. Nine of ten dated as of Dec 13, 2026.
 
 <section id="answer">
 
@@ -15,7 +15,7 @@ Function: Strategy
 
 </section>
 
-**IN SHORT:** Legal and governance teams should start with the IAPP Global Summit in March, then pick London in April or Vancouver in September for AI governance. Security buyers and sellers should start with RSAC. Teams covering both have a problem: RSAC and IAPP's London event run April 5 to 8, the same days. Only the two IAPP events in Washington and London publish prices. Price the whole trip with the [conference trip budget](/research/conference-trip-budget/) and test it in the [conference ROI calculator](/research/ground-control/conference-roi/). For the rule dates these events discuss, see [groundcontrol regulatory dates](/research/ground-control/regulation/).
+**IN SHORT:** Legal and governance teams should start with the IAPP Global Summit in March, then pick London in April or Vancouver in September for AI governance. Security buyers and sellers should start with RSAC. Teams covering both have a problem: RSAC and IAPP's London event run April 5 to 8, the same days. Only the two IAPP events in Washington and London publish prices. Price the whole trip with the [conference trip budget](https://lowob.com/research/conference-trip-budget/) and test it in the [conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/). For the rule dates these events discuss, see [groundcontrol regulatory dates](https://lowob.com/research/ground-control/regulation/).
 
 ## Key facts
 
@@ -42,23 +42,24 @@ These are the 2027 changes found on organizer pages, checked December 13, 2026.
 
 ## All ten at a glance
 
-Dates are 2027. Size is what the organizer claims, as worded on its page. "Not published on pages read" means the organizer page and the groundcontrol listing, both read December 13, 2026, gave no figure. Prices in pounds are shown as published. Download the [data file](/assets/research/batch-e/ai-governance-privacy-security-events-2027.csv) to sort or filter it.
+Dates are 2027. Size is what the organizer claims, as worded on its page. "Not published on pages read" means the organizer page and the groundcontrol listing, both read December 13, 2026, gave no figure. Prices in pounds are shown as published. Download the [data file](https://lowob.com/assets/research/batch-e/ai-governance-privacy-security-events-2027.csv) to sort or filter it.
 
 | Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range (checked Dec 13, 2026) | Buyer it suits | Dates confirmed |
 |---|---|---|---|---|---|---|---|
-| 1 | [IAPP Global Summit 2027](/research/ground-control/events/iapp-global-summit-2027/) | Mar 21 to 24 | Washington, DC | Not published on pages read | Conference from $1,545 (member early bird); training from $645; workshops $795 | Privacy, AI governance and legal leaders setting the compliance agenda | Y |
-| 2 | [RSAC 2027 Conference](/research/ground-control/events/rsac-conference-2027/) | Apr 5 to 8 | San Francisco, CA | Nearly 44,000 attendees (2026); release statistics say 43,500+ | Not published on pages read | CISOs, security and risk leaders, and vendors selling into security teams | Y |
-| 4 | [IAPP UK Intensive + AI Governance Global 2027](/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/) | Apr 5 to 8 | London, UK | 100+ speakers, 36+ sessions, 20+ exhibitors | Conference from £1,195 (early bird to Jan 15); training from £995; workshops £685 | UK and European privacy and AI governance leads | Y |
-| 8 | [Infosecurity Europe 2027](/research/ground-control/events/infosecurity-europe-2027/) | Jun 8 to 10 | London, UK | Not published on pages read | Not published; register-interest only | European security and compliance teams and vendors selling to them | Y |
-| 6 | [Gartner Cybersecurity & Risk Management Summit 2027](/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-us-2027/) | Jun 14 to 16 | National Harbor, MD | 4,500+ CISOs and cybersecurity leaders | Not published on pages read | Security and risk executives who want analyst guidance and peer benchmarks | Y |
-| 7 | [Black Hat USA 2027](/research/ground-control/events/black-hat-usa-2027/) | Jul 31 to Aug 5 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security leaders and AI red teams who need current attack research | Y |
-| 9 | [DEF CON 35](/research/ground-control/events/def-con-35-2027/) | Aug 5 to 8 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security practitioners and AI red teamers who want hands-on research | Y |
-| 3 | [IAPP Privacy. Security. Risk. + AI Governance Global 2027](/research/ground-control/events/iapp-privacy-security-risk-ai-governance-global-2027/) | Sep 14 to 17 | Vancouver, Canada | 200+ speakers, 50+ sessions, 50+ exhibitors | Not published on pages read | AI governance, privacy engineering and risk teams in North America | Y |
+| 1 | [IAPP Global Summit 2027](https://lowob.com/research/ground-control/events/iapp-global-summit-2027/) | Mar 21 to 24 | Washington, DC | Not published on pages read | Conference from $1,545 (member early bird); training from $645; workshops $795 | Privacy, AI governance and legal leaders setting the compliance agenda | Y |
+| 2 | [RSAC 2027 Conference](https://lowob.com/research/ground-control/events/rsac-conference-2027/) | Apr 5 to 8 | San Francisco, CA | Nearly 44,000 attendees (2026); release statistics say 43,500+ | Not published on pages read | CISOs, security and risk leaders, and vendors selling into security teams | Y |
+| 4 | [IAPP UK Intensive + AI Governance Global 2027](https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/) | Apr 5 to 8 | London, UK | 100+ speakers, 36+ sessions, 20+ exhibitors | Conference from £1,195 (early bird to Jan 15); training from £995; workshops £685 | UK and European privacy and AI governance leads | Y |
+| 8 | [Infosecurity Europe 2027](https://lowob.com/research/ground-control/events/infosecurity-europe-2027/) | Jun 8 to 10 | London, UK | Not published on pages read | Not published; register-interest only | European security and compliance teams and vendors selling to them | Y |
+| 6 | [Gartner Cybersecurity & Risk Management Summit 2027](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-us-2027/) | Jun 14 to 16 | National Harbor, MD | 4,500+ CISOs and cybersecurity leaders | Not published on pages read | Security and risk executives who want analyst guidance and peer benchmarks | Y |
+| 7 | [Black Hat USA 2027](https://lowob.com/research/ground-control/events/black-hat-usa-2027/) | Jul 31 to Aug 5 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security leaders and AI red teams who need current attack research | Y |
+| 9 | [DEF CON 35](https://lowob.com/research/ground-control/events/def-con-35-2027/) | Aug 5 to 8 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security practitioners and AI red teamers who want hands-on research | Y |
+| 3 | [IAPP Privacy. Security. Risk. + AI Governance Global 2027](https://lowob.com/research/ground-control/events/iapp-privacy-security-risk-ai-governance-global-2027/) | Sep 14 to 17 | Vancouver, Canada | 200+ speakers, 50+ sessions, 50+ exhibitors | Not published on pages read | AI governance, privacy engineering and risk teams in North America | Y |
 | 5 | IAPP Europe Congress 2027 | Nov 15 to 18 | Brussels, Belgium | Not published on pages read | Not published on pages read | EU data protection officers, privacy counsel and teams tracking EU AI Act enforcement | Y |
-| 10 | [Black Hat Europe 2027](/research/ground-control/events/black-hat-europe-2027/) | Not announced | London, UK (2026 host city) | Not published on pages read | Not published on pages read | European security leaders who want Black Hat research closer to home | N |
+| 10 | [Black Hat Europe 2027](https://lowob.com/research/ground-control/events/black-hat-europe-2027/) | Not announced | London, UK (2026 host city) | Not published on pages read | Not published on pages read | European security leaders who want Black Hat research closer to home | N |
 
-![RSAC and the IAPP London event share the week of April 5. Timeline of 2027 AI governance, privacy and security events from the IAPP Global Summit on March 21 to the IAPP Europe Congress on November 15 to 18.](/assets/research/batch-e/ai-governance-privacy-security-events-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: organizer pages and groundcontrol event pages, read Dec 13, 2026*
+![RSAC and the IAPP London event share the week of April 5. Timeline of 2027 AI governance, privacy and security events from the IAPP Global Summit on March 21 to the IAPP Europe Congress on November 15 to 18.](https://lowob.com/assets/research/batch-e/ai-governance-privacy-security-events-2027-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: organizer pages and groundcontrol event pages, read Dec 13, 2026* [Link to this chart](#figure-1)
 
 ## How the ten were picked
 
@@ -76,9 +77,9 @@ Three tests for whether it's worth the trip:
 
 | Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range (checked Dec 13, 2026) | Buyer it suits | Dates confirmed |
 |---|---|---|---|---|---|---|---|
-| 1 | [IAPP Global Summit 2027](/research/ground-control/events/iapp-global-summit-2027/) | Mar 21 to 24 | Washington, DC | Not published on pages read | Conference from $1,545 (member early bird); training from $645; workshops $795 | Privacy, AI governance and legal leaders setting the compliance agenda | Y |
-| 4 | [IAPP UK Intensive + AI Governance Global 2027](/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/) | Apr 5 to 8 | London, UK | 100+ speakers, 36+ sessions, 20+ exhibitors | Conference from £1,195 (early bird to Jan 15); training from £995; workshops £685 | UK and European privacy and AI governance leads | Y |
-| 3 | [IAPP Privacy. Security. Risk. + AI Governance Global 2027](/research/ground-control/events/iapp-privacy-security-risk-ai-governance-global-2027/) | Sep 14 to 17 | Vancouver, Canada | 200+ speakers, 50+ sessions, 50+ exhibitors | Not published on pages read | AI governance, privacy engineering and risk teams in North America | Y |
+| 1 | [IAPP Global Summit 2027](https://lowob.com/research/ground-control/events/iapp-global-summit-2027/) | Mar 21 to 24 | Washington, DC | Not published on pages read | Conference from $1,545 (member early bird); training from $645; workshops $795 | Privacy, AI governance and legal leaders setting the compliance agenda | Y |
+| 4 | [IAPP UK Intensive + AI Governance Global 2027](https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/) | Apr 5 to 8 | London, UK | 100+ speakers, 36+ sessions, 20+ exhibitors | Conference from £1,195 (early bird to Jan 15); training from £995; workshops £685 | UK and European privacy and AI governance leads | Y |
+| 3 | [IAPP Privacy. Security. Risk. + AI Governance Global 2027](https://lowob.com/research/ground-control/events/iapp-privacy-security-risk-ai-governance-global-2027/) | Sep 14 to 17 | Vancouver, Canada | 200+ speakers, 50+ sessions, 50+ exhibitors | Not published on pages read | AI governance, privacy engineering and risk teams in North America | Y |
 | 5 | IAPP Europe Congress 2027 | Nov 15 to 18 | Brussels, Belgium | Not published on pages read | Not published on pages read | EU data protection officers, privacy counsel and teams tracking EU AI Act enforcement | Y |
 
 Pick by situation:
@@ -87,7 +88,7 @@ Pick by situation:
 - Enterprise buyers: The IAPP Global Summit, where privacy and AI governance leaders set the year's agenda.
 - Investors: None of these is built for investors.
 - Builders: IAPP Privacy. Security. Risk. + AI Governance Global in Vancouver, which puts governance, legal and engineering staff in one room.
-- Budget under $5,000: The UK Intensive conference from £1,195 or the Global Summit conference from $1,545 at the member rate, both before January 15, 2027; add the trip lines from the [conference trip budget](/research/conference-trip-budget/).
+- Budget under $5,000: The UK Intensive conference from £1,195 or the Global Summit conference from $1,545 at the member rate, both before January 15, 2027; add the trip lines from the [conference trip budget](https://lowob.com/research/conference-trip-budget/).
 
 ### 1. IAPP Global Summit 2027
 
@@ -98,7 +99,7 @@ Pick by situation:
 - Choose it if: you run or advise a privacy or AI governance program in the US and want regulators, counsel and peers in one place.
 - Skip it if: you only need training. Training and workshops are priced separately and can be bought without the full week.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Early-bird rate ends January 15, 2027.
-- Listing: [groundcontrol page for IAPP Global Summit 2027](/research/ground-control/events/iapp-global-summit-2027/) · [organizer site](https://iapp.org/conference/iapp-global-summit)
+- Listing: [groundcontrol page for IAPP Global Summit 2027](https://lowob.com/research/ground-control/events/iapp-global-summit-2027/) · [organizer site](https://iapp.org/conference/iapp-global-summit)
 
 ### 3. IAPP Privacy. Security. Risk. + AI Governance Global 2027
 
@@ -109,7 +110,7 @@ Pick by situation:
 - Choose it if: your team puts AI and privacy rules into practice and needs governance, legal and engineering people in one room.
 - Skip it if: your US travelers lack passports or a cross-border budget. The 2027 edition is in Canada.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Prices not published.
-- Listing: [groundcontrol page for IAPP Privacy. Security. Risk. + AI Governance Global 2027](/research/ground-control/events/iapp-privacy-security-risk-ai-governance-global-2027/) · [organizer site](https://iapp.org/conference/iapp-ai-governance-global-north-america)
+- Listing: [groundcontrol page for IAPP Privacy. Security. Risk. + AI Governance Global 2027](https://lowob.com/research/ground-control/events/iapp-privacy-security-risk-ai-governance-global-2027/) · [organizer site](https://iapp.org/conference/iapp-ai-governance-global-north-america)
 
 ### 4. IAPP UK Intensive + AI Governance Global 2027
 
@@ -120,9 +121,7 @@ Pick by situation:
 - Choose it if: you need a practical view of EU AI Act and UK rules in the spring, without waiting for Brussels in November.
 - Skip it if: the same people must also cover RSAC. Both run April 5 to 8.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Prices published.
-- Listing: [groundcontrol page for IAPP UK Intensive + AI Governance Global 2027](/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/) · [organizer site](https://iapp.org/conference/iapp-uk-intensive)
-
-<a id="iapp-europe-congress-2027"></a>
+- Listing: [groundcontrol page for IAPP UK Intensive + AI Governance Global 2027](https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/) · [organizer site](https://iapp.org/conference/iapp-uk-intensive)
 
 ### 5. IAPP Europe Congress 2027
 
@@ -133,7 +132,7 @@ Pick by situation:
 - Choose it if: your work depends on how EU privacy and AI rules are enforced, and you want that discussion in Brussels.
 - Skip it if: your obligations are US-only.
 - Status: Dates published on the organizer page as future dates, December 13, 2026. Venue not named.
-- Listing: No groundcontrol event page yet; see the [IAPP series in groundcontrol](/research/ground-control/events/series/iapp/) · [organizer site](https://iapp.org/conferences)
+- Listing: No groundcontrol event page yet; see the [IAPP series in groundcontrol](https://lowob.com/research/ground-control/events/series/iapp/) · [organizer site](https://iapp.org/conferences)
 
 ## Security shows: RSAC, Gartner, Black Hat, Infosecurity Europe and DEF CON
 
@@ -147,12 +146,12 @@ Three tests for whether it's worth the trip:
 
 | Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range (checked Dec 13, 2026) | Buyer it suits | Dates confirmed |
 |---|---|---|---|---|---|---|---|
-| 2 | [RSAC 2027 Conference](/research/ground-control/events/rsac-conference-2027/) | Apr 5 to 8 | San Francisco, CA | Nearly 44,000 attendees (2026); release statistics say 43,500+ | Not published on pages read | CISOs, security and risk leaders, and vendors selling into security teams | Y |
-| 8 | [Infosecurity Europe 2027](/research/ground-control/events/infosecurity-europe-2027/) | Jun 8 to 10 | London, UK | Not published on pages read | Not published; register-interest only | European security and compliance teams and vendors selling to them | Y |
-| 6 | [Gartner Cybersecurity & Risk Management Summit 2027](/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-us-2027/) | Jun 14 to 16 | National Harbor, MD | 4,500+ CISOs and cybersecurity leaders | Not published on pages read | Security and risk executives who want analyst guidance and peer benchmarks | Y |
-| 7 | [Black Hat USA 2027](/research/ground-control/events/black-hat-usa-2027/) | Jul 31 to Aug 5 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security leaders and AI red teams who need current attack research | Y |
-| 9 | [DEF CON 35](/research/ground-control/events/def-con-35-2027/) | Aug 5 to 8 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security practitioners and AI red teamers who want hands-on research | Y |
-| 10 | [Black Hat Europe 2027](/research/ground-control/events/black-hat-europe-2027/) | Not announced | London, UK (2026 host city) | Not published on pages read | Not published on pages read | European security leaders who want Black Hat research closer to home | N |
+| 2 | [RSAC 2027 Conference](https://lowob.com/research/ground-control/events/rsac-conference-2027/) | Apr 5 to 8 | San Francisco, CA | Nearly 44,000 attendees (2026); release statistics say 43,500+ | Not published on pages read | CISOs, security and risk leaders, and vendors selling into security teams | Y |
+| 8 | [Infosecurity Europe 2027](https://lowob.com/research/ground-control/events/infosecurity-europe-2027/) | Jun 8 to 10 | London, UK | Not published on pages read | Not published; register-interest only | European security and compliance teams and vendors selling to them | Y |
+| 6 | [Gartner Cybersecurity & Risk Management Summit 2027](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-us-2027/) | Jun 14 to 16 | National Harbor, MD | 4,500+ CISOs and cybersecurity leaders | Not published on pages read | Security and risk executives who want analyst guidance and peer benchmarks | Y |
+| 7 | [Black Hat USA 2027](https://lowob.com/research/ground-control/events/black-hat-usa-2027/) | Jul 31 to Aug 5 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security leaders and AI red teams who need current attack research | Y |
+| 9 | [DEF CON 35](https://lowob.com/research/ground-control/events/def-con-35-2027/) | Aug 5 to 8 | Las Vegas, NV | Not published on pages read | Not published on pages read | Security practitioners and AI red teamers who want hands-on research | Y |
+| 10 | [Black Hat Europe 2027](https://lowob.com/research/ground-control/events/black-hat-europe-2027/) | Not announced | London, UK (2026 host city) | Not published on pages read | Not published on pages read | European security leaders who want Black Hat research closer to home | N |
 
 Pick by situation:
 
@@ -160,7 +159,7 @@ Pick by situation:
 - Enterprise buyers: The Gartner summit, for its claimed 4,500+ CISOs, or RSAC for volume.
 - Investors: RSAC, which runs the Innovation Sandbox contest for security startups.
 - Builders: Black Hat USA and DEF CON, back to back in Las Vegas.
-- Budget under $5,000: None of the six publishes a 2027 pass price yet; check again in the new year and price the trip with the [conference trip budget](/research/conference-trip-budget/).
+- Budget under $5,000: None of the six publishes a 2027 pass price yet; check again in the new year and price the trip with the [conference trip budget](https://lowob.com/research/conference-trip-budget/).
 
 ### 2. RSAC 2027 Conference
 
@@ -171,7 +170,7 @@ Pick by situation:
 - Choose it if: you sell to security teams or need a fast read on which AI controls buyers are adopting.
 - Skip it if: you have no meetings booked. The expo is crowded and San Francisco hotels fill early.
 - Status: Dates confirmed by the organizer, December 13, 2026. Pass prices not published on pages read.
-- Listing: [groundcontrol page for RSAC 2027 Conference](/research/ground-control/events/rsac-conference-2027/) · [organizer site](https://www.rsaconference.com/library/press-release/2026-closing-release)
+- Listing: [groundcontrol page for RSAC 2027 Conference](https://lowob.com/research/ground-control/events/rsac-conference-2027/) · [organizer site](https://www.rsaconference.com/library/press-release/2026-closing-release)
 
 ### 6. Gartner Cybersecurity & Risk Management Summit 2027
 
@@ -182,7 +181,7 @@ Pick by situation:
 - Choose it if: you buy security programs and want analyst time, or you sell to senior security buyers.
 - Skip it if: you need a low-cost pass. Gartner links pricing to a separate page and published no figure on the page read.
 - Status: Dates and venue confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for Gartner Cybersecurity & Risk Management Summit 2027](/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-us-2027/) · [organizer site](https://www.gartner.com/en/conferences/na/security-risk-management-us)
+- Listing: [groundcontrol page for Gartner Cybersecurity & Risk Management Summit 2027](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-us-2027/) · [organizer site](https://www.gartner.com/en/conferences/na/security-risk-management-us)
 
 ### 7. Black Hat USA 2027
 
@@ -193,7 +192,7 @@ Pick by situation:
 - Choose it if: you brief boards or auditors on current threats, or sell into security research teams.
 - Skip it if: you cannot cover Las Vegas costs in August. Trainings and briefings are priced separately when published.
 - Status: Dates confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for Black Hat USA 2027](/research/ground-control/events/black-hat-usa-2027/) · [organizer site](https://www.blackhat.com/upcoming.html)
+- Listing: [groundcontrol page for Black Hat USA 2027](https://lowob.com/research/ground-control/events/black-hat-usa-2027/) · [organizer site](https://www.blackhat.com/upcoming.html)
 
 ### 8. Infosecurity Europe 2027
 
@@ -204,7 +203,7 @@ Pick by situation:
 - Choose it if: your buyers are UK and European security teams and you want them in one hall.
 - Skip it if: you want a research-led program. The show has a strong vendor focus.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Registration not yet open.
-- Listing: [groundcontrol page for Infosecurity Europe 2027](/research/ground-control/events/infosecurity-europe-2027/) · [organizer site](https://www.infosecurityeurope.com/)
+- Listing: [groundcontrol page for Infosecurity Europe 2027](https://lowob.com/research/ground-control/events/infosecurity-europe-2027/) · [organizer site](https://www.infosecurityeurope.com/)
 
 ### 9. DEF CON 35
 
@@ -215,7 +214,7 @@ Pick by situation:
 - Choose it if: your team is already in Las Vegas for Black Hat and wants hands-on research.
 - Skip it if: you are a compliance or legal attendee. There is little structure for that role.
 - Status: Dates confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for DEF CON 35](/research/ground-control/events/def-con-35-2027/) · [organizer site](https://defcon.org/)
+- Listing: [groundcontrol page for DEF CON 35](https://lowob.com/research/ground-control/events/def-con-35-2027/) · [organizer site](https://defcon.org/)
 
 ### 10. Black Hat Europe 2027
 
@@ -226,15 +225,15 @@ Pick by situation:
 - Choose it if: you are a European team that cannot justify August in Las Vegas.
 - Skip it if: you need to lock 2027 travel now. Wait for the dates.
 - Status: Dates not announced as of December 13, 2026.
-- Listing: [groundcontrol page for Black Hat Europe 2027](/research/ground-control/events/black-hat-europe-2027/) · [organizer site](https://www.blackhat.com/upcoming.html)
+- Listing: [groundcontrol page for Black Hat Europe 2027](https://lowob.com/research/ground-control/events/black-hat-europe-2027/) · [organizer site](https://www.blackhat.com/upcoming.html)
 
 ## Which weeks clash?
 
-The big clash is April 5 to 8: RSAC in San Francisco and IAPP UK Intensive + AI Governance Global in London run the same four days, so teams covering both security and governance must split. POSSIBLE Miami, on the [marketing list](/research/marketing-advertising-events-2027/), also overlaps. Black Hat USA ends August 5, the day DEF CON starts, which suits teams staying in Las Vegas for both. Infosecurity Europe (June 8 to 10) and Gartner (June 14 to 16) are a week apart on two continents. The [groundcontrol AI calendar](/research/ground-control/events/sector/ai/) and [cybersecurity calendar](/research/ground-control/events/sector/cybersecurity/) show every clash by week.
+The big clash is April 5 to 8: RSAC in San Francisco and IAPP UK Intensive + AI Governance Global in London run the same four days, so teams covering both security and governance must split. POSSIBLE Miami, on the [marketing list](https://lowob.com/research/marketing-advertising-events-2027/), also overlaps. Black Hat USA ends August 5, the day DEF CON starts, which suits teams staying in Las Vegas for both. Infosecurity Europe (June 8 to 10) and Gartner (June 14 to 16) are a week apart on two continents. The [groundcontrol AI calendar](https://lowob.com/research/ground-control/events/sector/ai/) and [cybersecurity calendar](https://lowob.com/research/ground-control/events/sector/cybersecurity/) show every clash by week.
 
 ## How do you know if the trip is worth it?
 
-For governance and privacy teams, the test is what the event replaces: outside counsel hours, a training course or a regulator briefing you would otherwise buy. For vendors, it is pipeline. Either way, price six lines (passes, hotel, meals, flights, ground transport and staff time) with the [conference trip budget](/research/conference-trip-budget/). In its illustrative two-person, four-night trip, staff time is $6,000 of $11,250. Then enter the total and the meetings you expect in the [conference ROI calculator](/research/ground-control/conference-roi/) to get a cost per qualified conversation.
+For governance and privacy teams, the test is what the event replaces: outside counsel hours, a training course or a regulator briefing you would otherwise buy. For vendors, it is pipeline. Either way, price six lines (passes, hotel, meals, flights, ground transport and staff time) with the [conference trip budget](https://lowob.com/research/conference-trip-budget/). In its illustrative two-person, four-night trip, staff time is $6,000 of $11,250. Then enter the total and the meetings you expect in the [conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/) to get a cost per qualified conversation.
 
 ## What **lowob** would do
 
@@ -247,45 +246,46 @@ For governance and privacy teams, the test is what the event replaces: outside c
 ## Common questions
 
 ### When is RSAC 2027?
+
 RSAC 2027 Conference runs April 5 to 8, 2027 at the Moscone Center in San Francisco, with events also at the Yerba Buena Center for the Arts. RSA Conference 2027 and RSAC 2027 are the same event.
 
 ### How many people attend RSAC?
+
 The organizer's closing release for 2026 says nearly 44,000 attendees, and lists 43,500+ in its statistics.
 
 ### When is the IAPP Global Summit 2027?
+
 March 21 to 24, 2027 at the Walter E. Washington Convention Center in Washington, DC. Training runs March 21 to 22 and workshops March 22.
 
 ### When is IAPP PSR 2027?
+
 IAPP Privacy. Security. Risk. + AI Governance Global 2027 runs September 14 to 17 at the Vancouver Convention Centre. The conference days are September 16 to 17.
 
 ### When is the IAPP Europe Congress 2027?
+
 November 15 to 18, 2027 in Brussels, listed on the IAPP conferences page as future dates, checked December 13, 2026.
 
 ### How much does the IAPP UK Intensive cost?
+
 The main conference starts at £1,195, with an early-bird rate ending January 15. Training starts at £995 and workshops cost £685.
 
 ### When is Black Hat USA 2027?
+
 July 31 to August 5, 2027 at the Mandalay Bay Convention Center in Las Vegas. DEF CON 35 follows August 5 to 8.
 
 ### When is the Gartner Security and Risk Management Summit 2027?
+
 Gartner now calls it the Cybersecurity & Risk Management Summit. It runs June 14 to 16, 2027 at the Gaylord National Resort & Convention Center in National Harbor, Maryland.
 
 ### When is Black Hat Europe 2027?
+
 Not announced. Black Hat's upcoming events page, checked December 13, 2026, lists Europe only for 2026 (December 7 to 10 at ExCeL London).
 
 ## Next move
 
-Pick the event where your buyers or peers will be, then get on the agenda instead of the expo floor. [Book **lowob** VOICE](/contact/?offer=voice&source=batche-ai-governance-privacy-security-events-2027) for speaking submissions, press and visibility around those events. Or see every date in the [groundcontrol by **lowob** BETA events calendar](/research/ground-control/events/).
+Pick the event where your buyers or peers will be, then get on the agenda instead of the expo floor. [Book **lowob** VOICE](https://lowob.com/contact/?offer=voice&source=batche-ai-governance-privacy-security-events-2027) for speaking submissions, press and visibility around those events. Or see every date in the [groundcontrol by **lowob** BETA events calendar](https://lowob.com/research/ground-control/events/).
 
-## Related research
-
-- [How to budget a conference trip in 2027, line by line](/research/conference-trip-budget/)
-- [Conference ROI calculator](/research/ground-control/conference-roi/)
-- [The 10 AI regulation dates to watch through 2027](/research/the-10-ai-regulatory-dates-to-watch-through-2027/)
-- [What is the NIST AI Risk Management Framework?](/research/what-is-the-nist-ai-risk-management-framework/)
-- [AI conferences for banks and insurers 2027](/research/top-10-applied-ai-events-nov-2026-jun-2027/)
-- [AI infrastructure and developer events 2027](/research/ai-infrastructure-developer-events-2027/)
-- [Top 100 AI, crypto and GTM conferences 2027](/research/top-100-conferences-2027/)
+[Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=batche-ai-governance-privacy-security-events-2027)
 
 ## Sources
 
@@ -304,9 +304,19 @@ Pick the event where your buyers or peers will be, then get on the agenda instea
 
 Rankings are **lowob**'s judgment of who attends, whether business gets done there and what a small team pays to get value. No survey is behind them. Facts tagged to groundcontrol come from its event pages, which record the organizer page read on December 13, 2026.
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Added two category walk-throughs with tests and a comparison table each, a "what changed" block, organizer-claimed sizes and published prices, "pick by situation" lines, a timeline chart, a data file and ItemList markup. Corrected IAPP Europe Congress 2027 from "not announced" to November 15 to 18. Added the Gartner venue. Confirmed RSAC 2027 Conference as the organizer's name for the event. Ranks unchanged.
 - December 8, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [How to budget a conference trip in 2027, line by line](https://lowob.com/research/conference-trip-budget/)
+- [Conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/)
+- [The 10 AI regulation dates to watch through 2027](https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2027/)
+- [What is the NIST AI Risk Management Framework?](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)
+- [AI conferences for banks and insurers 2027](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/)
+- [AI infrastructure and developer events 2027](https://lowob.com/research/ai-infrastructure-developer-events-2027/)
+- [Top 100 AI, crypto and GTM conferences 2027](https://lowob.com/research/top-100-conferences-2027/)

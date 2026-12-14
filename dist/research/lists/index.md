@@ -1,13 +1,12 @@
-# Lists and Rankings: Every lowob RESEARCH Top 100, Top 5 and Top Pick
+# Lists and rankings: every lowob RESEARCH top 100, top 5 and top pick
 
 Source: https://lowob.com/research/lists/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Research
 
-> Summary: The lowob RESEARCH lists hub groups all 58 list pages by type and topic: 10 top 100 lists with CSV datasets, 10 top 5 reviews, 3 best X comparisons, 19 lowob top picks 2027 pages (9 business, 10 personal), 12 dated event and deadline lists (including the groundcontrol Q1 2027 events index and funding deadlines), the 2026 AI deal log, and 3 related guides. Each entry shows a one-line summary and the date the page was last updated, and three free kits (an AI SDR scoring rubric, a 30-day intent data lift test and the stack audit workbook) are available as CSV files.
+> Summary: Every lowob list in one place: 10 top 100s, 10 top 5 reviews, 19 top picks pages and more, grouped by type and topic, each with the date it was last updated.
 
 <section id="answer">
 

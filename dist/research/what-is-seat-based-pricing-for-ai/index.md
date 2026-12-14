@@ -7,7 +7,7 @@ Published: 2026-09-18
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: Seat-based pricing charges a fixed fee for each named user per period, whatever that person uses. It is also called per-seat or per-user pricing. It holds up when every user costs about the same to serve. AI usage does not behave that way: in an illustrative example that prices usage at API list rates, a $20 seat breaks even at 333 tasks a month. That is why 11 of the 26 products in the lowob AI Pricing Index pair a seat with a meter, and why GitHub kept its Copilot seat prices in 2026 but attached usage credits to them.
+> Summary: Seat-based pricing charges a fixed fee per named user. See dated AI seat prices, what each seat includes, and the usage level where a flat $20 seat loses money.
 
 <section id="answer">
 
@@ -16,6 +16,8 @@ Function: Revenue
 </section>
 
 **IN SHORT:** A seat is the simplest price in software: headcount times price equals the bill. For AI products the seat survives, but it rarely stands alone. Most published AI seats carry a usage limit, a credit pool or a meter on top, because a heavy user can cost more to serve than the seat brings in. If you sell on seats, know your break-even usage per seat. If you buy them, read what the seat includes before you read the price.
+
+The [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) compares the pricing models of 26 AI products going into 2027.
 
 ## Key facts
 
@@ -28,7 +30,7 @@ Function: Revenue
 | Seat limits | Claude Team 2 to 150 seats; Claude Enterprise 20-seat minimum; Microsoft 365 Copilot Business up to 300 users ([Anthropic](https://support.claude.com/en/articles/9266767-what-is-the-team-plan), [Microsoft](https://www.microsoft.com/en-us/copilot/pricing/business)) |
 | Confirmed move to seat plus credits | GitHub Copilot, announced April 27, 2026 and effective June 1, 2026. Seat prices stayed the same; on Business ($19, 1,900 credits) and Enterprise ($39, 3,900 credits) the included credits equal the seat price at the $0.01 overage rate ([GitHub Docs](https://docs.github.com/en/copilot/get-started/plans), checked December 13, 2026; [GitHub](https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)) |
 | Worked break-even (illustrative) | A $20 seat against usage at $0.06 a task breaks even at 333 tasks a month. API list price is used as a stated proxy for cost |
-| Seat plus a meter | 11 of 26 products in the [**lowob** AI Pricing Index](/research/ai-pricing-index/), counted December 13, 2026. Seat only: 3 |
+| Seat plus a meter | 11 of 26 products in the [**lowob** AI Pricing Index](https://lowob.com/research/ai-pricing-index/), counted December 13, 2026. Seat only: 3 |
 | Exposure to agents | Gartner puts up to $234 billion of enterprise application spending as exposed to "agentic arbitrage" between now and 2030 ([Gartner, July 1, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence)) |
 
 All prices are US list prices in dollars, before tax. Each carries the date it was read. Vendors change them, and their own pages win.
@@ -66,7 +68,7 @@ Beyond the headline number, a seat price is tuned with four levers that show up 
 | Minimums and ceilings | Claude Team runs from 2 to 150 seats; Claude Enterprise starts at 20 seats; Copilot Business and Google Workspace Business stop at 300 users |
 | What sits inside the seat | An allowance (GitHub's 1,900 credits), a rate limit (Claude Team's weekly limit), or nothing at all (Claude Enterprise, where all usage is billed on top) |
 
-The fourth lever is the one that matters for AI, and most of this page is about it. Choosing the price level and the unit is a longer subject, covered in [AI Pricing: How AI Products Are Priced and How to Price One](/research/how-to-price-an-ai-product/) and [what a value metric is](/research/what-is-a-value-metric/).
+The fourth lever is the one that matters for AI, and most of this page is about it. Choosing the price level and the unit is a longer subject, covered in [AI Pricing: How AI Products Are Priced and How to Price One](https://lowob.com/research/how-to-price-an-ai-product/) and [what a value metric is](https://lowob.com/research/what-is-a-value-metric/).
 
 ## What do AI seats cost today?
 
@@ -92,8 +94,9 @@ Standard workplace-assistant seats list between $14 and $30 a month, with a prem
 | Support | Zendesk Suite Professional | $115 per agent | Billed annually | 10 automated resolutions per agent a month, then charged per resolution | Dec 12 |
 | CRM agents | [Salesforce Agentforce](https://www.salesforce.com/agentforce/pricing/) add-ons | $150 per user; Industries $175 | Per month | Sold as unmetered | Dec 12 |
 
-![Four AI assistant seats from three vendors list at exactly $20. Dot plot of 22 list prices per seat per month in four categories, from $14 for Google Workspace Business Standard to $200 for Grok Teams Ultra.](/assets/research/batch-b/what-is-seat-based-pricing-for-ai-1.svg)
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages and docs, read Dec 12 and 13, 2026 (two older stored copies marked)*
+![Four AI assistant seats from three vendors list at exactly $20. Dot plot of 22 list prices per seat per month in four categories, from $14 for Google Workspace Business Standard to $200 for Grok Teams Ultra.](https://lowob.com/assets/research/batch-b/what-is-seat-based-pricing-for-ai-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: vendor pricing pages and docs, read Dec 12 and 13, 2026 (two older stored copies marked)* [Link to this chart](#figure-1)
 
 Four notes on reading the table.
 
@@ -105,13 +108,13 @@ OpenAI's own pages disagree on the smallest ChatGPT Business workspace. The pric
 
 ChatGPT Enterprise and Google Workspace Enterprise don't publish a seat price. Both are sold through sales.
 
-For the plans side by side with their limits, see [AI assistant pricing compared](/research/ai-assistant-pricing-compared-2026/) and the [four-vendor plan comparison](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
+For the plans side by side with their limits, see [AI assistant pricing compared](https://lowob.com/research/ai-assistant-pricing-compared-2026/) and the [four-vendor plan comparison](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
 
 ## Why does AI strain per-seat pricing?
 
 A seat price assumes each user costs the vendor about the same to serve. With AI features, cost follows usage, and usage varies a great deal from one person to the next and from one model to the next.
 
-Start with the model. Vendors don't publish their cost to serve, so the only primary number available is API list price: what a product built on someone else's model pays before discounts. Take one task as a single model call with 20,000 input tokens and 2,000 output tokens. At Anthropic's [list prices](https://claude.com/pricing), checked December 12, 2026, it costs 0.02 × $2 + 0.002 × $10 = $0.06 on Sonnet 5.5, $0.003 on Haiku 5.5, $0.12 on Opus 5.5 and $0.24 on Fable 5.2. The full table is in [AI Pricing: How AI Products Are Priced and How to Price One](/research/how-to-price-an-ai-product/). The same task costs 80 times more on the top model than on the cheapest one ($0.24 ÷ $0.003). An agent that makes ten calls of that size to finish one job multiplies each figure by ten, so $0.06 becomes $0.60. A seat price can't see either difference.
+Start with the model. Vendors don't publish their cost to serve, so the only primary number available is API list price: what a product built on someone else's model pays before discounts. Take one task as a single model call with 20,000 input tokens and 2,000 output tokens. At Anthropic's [list prices](https://claude.com/pricing), checked December 12, 2026, it costs 0.02 × $2 + 0.002 × $10 = $0.06 on Sonnet 5.5, $0.003 on Haiku 5.5, $0.12 on Opus 5.5 and $0.24 on Fable 5.2. The full table is in [AI Pricing: How AI Products Are Priced and How to Price One](https://lowob.com/research/how-to-price-an-ai-product/). The same task costs 80 times more on the top model than on the cheapest one ($0.24 ÷ $0.003). An agent that makes ten calls of that size to finish one job multiplies each figure by ten, so $0.06 becomes $0.60. A seat price can't see either difference.
 
 GitHub said as much when it changed Copilot's billing. Its [April 27, 2026 post](https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/) says agentic usage brings much higher compute and inference costs, and that its earlier premium-request model was no longer sustainable.
 
@@ -142,8 +145,9 @@ This example is illustrative. The cost side uses API list price as a stated prox
 | 1,000 | $60 | −$40.00 | −200% |
 | 2,000 | $120 | −$100.00 | −500% |
 
-![In this example a $20 seat breaks even at 333 tasks a month. Illustrative line chart of vendor margin per seat, falling from $20 at zero tasks to minus $100 at 2,000 tasks, with usage priced at Sonnet 5.5 API list price.](/assets/research/batch-b/what-is-seat-based-pricing-for-ai-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example; API list price from claude.com/pricing, checked Dec 12, 2026*
+![In this example a $20 seat breaks even at 333 tasks a month. Illustrative line chart of vendor margin per seat, falling from $20 at zero tasks to minus $100 at 2,000 tasks, with usage priced at Sonnet 5.5 API list price.](https://lowob.com/assets/research/batch-b/what-is-seat-based-pricing-for-ai-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example; API list price from claude.com/pricing, checked Dec 12, 2026* [Link to this chart](#figure-2)
 
 Change the model and the line moves a long way. With the same task and the same $20 seat, break-even is 6,667 tasks at Haiku 5.5 list ($20 ÷ $0.003), 167 at Opus 5.5 ($20 ÷ $0.12) and 83 at Fable 5.2 ($20 ÷ $0.24), which is under four tasks a working day. A ten-call agentic task at Sonnet list costs $0.60, and $20 ÷ $0.60 is 33 tasks a month. A $100 premium seat at Sonnet list breaks even at 1,667 tasks ($100 ÷ $0.06).
 
@@ -174,14 +178,15 @@ For a buyer, the limit of a seat is that it charges for access whether or not an
 3. **The term.** Monthly billing costs 25% more per seat at Anthropic and OpenAI ($25 against $20). Annual billing fixes the seat count before you know who will use the tool.
 4. **Minimums and ceilings.** A 20-seat minimum or a 150-seat ceiling decides which plan you can buy at all.
 
-![11 of 26 tracked AI products pair a seat with a meter. Bar chart of this site's AI Pricing Index, Q1 2027: seat plus a meter 11, no per-seat price 8, no public price 4, seat only 3. A count of tracked products.](/assets/research/batch-b/what-is-seat-based-pricing-for-ai-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** AI Pricing Index data file, Q1 2027, counted Dec 13, 2026*
+![11 of 26 tracked AI products pair a seat with a meter. Bar chart of this site's AI Pricing Index, Q1 2027: seat plus a meter 11, no per-seat price 8, no public price 4, seat only 3. A count of tracked products.](https://lowob.com/assets/research/batch-b/what-is-seat-based-pricing-for-ai-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** AI Pricing Index data file, Q1 2027, counted Dec 13, 2026* [Link to this chart](#figure-3)
 
 The index counts 26 products this site chose to track and doesn't measure the whole market. The three seat-only rows are two meeting-notes tools and Google Workspace Business Standard, which bundles Gemini into the seat. Four more products publish no price.
 
 No primary statistic on unused AI seats (shelfware) turned up in the research, so none is quoted. Your own admin report is the better source.
 
-The budgeting side of this choice, including caps, commits and how monthly spend swings under each model, is covered in [Flat seat vs consumption pricing for AI tools: which is easier to budget?](/research/seat-vs-consumption-pricing-budget-predictability/)
+The budgeting side of this choice, including caps, commits and how monthly spend swings under each model, is covered in [Flat seat vs consumption pricing for AI tools: which is easier to budget?](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)
 
 ## When is a seat still the right unit?
 
@@ -197,7 +202,7 @@ That describes a daily assistant for writing, research or coding help with a rat
 | Buyer needs one fixed annual number | Fits | Fits with a cap | Risky |
 | Pilot with unproven demand | Risky on an annual term | Fits | Fits |
 
-A seat is the wrong unit for an agent that resolves tickets or processes invoices for the whole company. There's no person to count, and the vendor's cost grows with volume while seat revenue stands still. It's also wrong for a seller who can't measure usage per seat, because that seller has no idea where its own break-even sits. The full choice between models is in [seats, usage or outcomes](/research/seats-usage-or-outcomes/).
+A seat is the wrong unit for an agent that resolves tickets or processes invoices for the whole company. There's no person to count, and the vendor's cost grows with volume while seat revenue stands still. It's also wrong for a seller who can't measure usage per seat, because that seller has no idea where its own break-even sits. The full choice between models is in [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/).
 
 ## How do companies move from seats to hybrid pricing?
 
@@ -226,9 +231,9 @@ If you sell on seats and expect to follow, this is the order **lowob** would wor
 5. Hold existing customers' seat price steady through the change, and consider a credit bridge like GitHub's three months of promotional credits.
 6. Price agent work separately, by usage or outcome, and leave seats for people.
 
-Metering and invoicing a seat plus credits takes a billing system that can count usage, which is its own buying decision. See [Usage-Based Billing Platforms Compared for AI Products](/research/usage-based-billing-platforms/). For how the combined model is put together, see [what hybrid pricing for AI looks like](/research/what-is-hybrid-pricing-for-ai/).
+Metering and invoicing a seat plus credits takes a billing system that can count usage, which is its own buying decision. See [Usage-Based Billing Platforms Compared for AI Products](https://lowob.com/research/usage-based-billing-platforms/). For how the combined model is put together, see [what hybrid pricing for AI looks like](https://lowob.com/research/what-is-hybrid-pricing-for-ai/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Selling on seats: pull tasks per seat for your top 20 accounts and mark each one against your break-even line. If more than a handful of seats sit past it, add an allowance before the next renewal cycle.
 2. Don't sell an unmetered AI seat unless usage per person is bounded by the job, or the price is high enough to cover your heaviest decile.
@@ -236,55 +241,74 @@ Metering and invoicing a seat plus credits takes a billing system that can count
 4. Start a pilot on monthly billing even where it costs more (25% more at Anthropic and OpenAI). Move proven seats to annual once weekly use is clear.
 5. Put promotional end dates in the renewal calendar. Microsoft's $18 Copilot Business price applied only to the first year of sign-ups made between July 1 and December 31, 2026; the list price on its page, read December 13, 2026, is $21.
 
-To see which model holds its margin on your heaviest customers, run the [AI pricing calculator](/research/ai-pricing-calculator/).
+To see which model holds its margin on your heaviest customers, run the [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/).
+
+To see which pricing model holds its margin on your heaviest customers, run the [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/). [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
 ### What is seat-based pricing?
+
 A pricing model where the customer pays a fixed fee for each named user per period, usually a month, whether that person uses the product heavily or never opens it.
 
 ### Is per-seat pricing the same as per-user pricing?
+
 Yes. Vendors use "per user", "per seat", "per agent" and "per granted seat" for the same idea, a license assigned to one person.
 
 ### How much does an AI seat cost?
+
 As of December 12 and 13, 2026, Claude Team Standard, ChatGPT Business Standard and Notion Business each list at $20 per seat per month. GitHub Copilot Business is $19, and Microsoft 365 Copilot Business is $21 paid yearly. Premium assistant seats from Anthropic and OpenAI are $100 on annual billing.
 
 ### Why is seat-based pricing a problem for AI tools?
+
 The vendor's cost follows usage, and a seat charges the same for every user. In the illustrative example on this page, a $20 seat priced against API list rates loses money past 333 tasks a month.
 
 ### What are the limitations of seat-based pricing?
+
 For buyers, it charges for access whether or not the seat is used, and many AI seats carry limits or a meter the headline price leaves out. For sellers, a few heavy users can cost more to serve than their seats bring in.
 
 ### Are AI seat plans really flat-rate?
+
 Rarely. In the **lowob** AI Pricing Index, 11 of 26 tracked products pair a seat with a meter and 3 publish a seat with no meter. Most of the seats in the table above have a usage limit, a credit pool or usage billed on top.
 
 ### Is seat-based pricing going away?
+
 It is being combined with meters more than it is being dropped. GitHub kept its seat prices and attached credits to them. Bain found about one in five AI-native software companies still relies mostly on per-seat licensing.
 
 ### Is monthly or annual billing cheaper per seat?
+
 Annual. Claude Team and ChatGPT Business seats cost $20 on annual billing and $25 monthly, so monthly is 25% more. Annual billing locks the seat count for the year.
 
 ### What is a seat minimum?
+
 The smallest number of seats a plan can be bought with. Claude Enterprise has a 20-seat minimum, and Claude Team runs from 2 to 150 seats.
+
+In this series · AI pricing
+
+- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [How to Price an AI Product](https://lowob.com/research/how-to-price-an-ai-product/) How-to
+- [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
+- [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) Outcome-based
+- [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) Hybrid
+- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/) Value metric
+- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) Per-resolution vs per-outcome
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) Credits
+- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/) Calculator
+- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/) Overages
+- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/) Statistics
+- [How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)](https://lowob.com/research/ai-agent-pricing-teardown-2026/) Teardown of 20 companies
 
 ## Next move
 
 Sellers: pull last month's usage per seat for one large account and mark each seat against your break-even. Buyers: pull the same report from your vendor's admin console and count the seats that did nothing.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r05) for a one-hour look at your pricing or your AI spend, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r05) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r05)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r05).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r05)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r05) for a one-hour look at your pricing or your AI spend, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r05) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [AI Pricing: How AI Products Are Priced and How to Price One](/research/how-to-price-an-ai-product/)
-- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](/research/seat-vs-consumption-pricing-budget-predictability/)
-- [Usage-Based Billing Platforms Compared for AI Products](/research/usage-based-billing-platforms/)
-- [Seats, usage or outcomes?](/research/seats-usage-or-outcomes/)
-- [What is hybrid pricing for AI products?](/research/what-is-hybrid-pricing-for-ai/)
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](/research/ai-credits-explained/)
-- [Per-resolution vs per-seat pricing for AI customer support at 2,000 tickets a month](/research/per-resolution-vs-per-seat-ai-support-pricing/)
-- [AI Pricing Index](/research/ai-pricing-index/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r05).
 
 ## Sources
 
@@ -311,7 +335,9 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Bain & Company: AI Pricing: A Reality Check on Effort, Usage and Outcomes (August 10, 2026)](https://www.bain.com/insights/ai-pricing-a-reality-check-on-effort-usage-and-outcomes/)
 - [Kyle Poyar, Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026; sponsored by Metronome)](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)
 - [ICONIQ: 2026 State of AI Report](https://www.iconiq.com/growth/insights/state-of-ai-2026)
-- [**lowob** AI Pricing Index, Q1 2027](/research/ai-pricing-index/)
+- [**lowob** AI Pricing Index, Q1 2027](https://lowob.com/research/ai-pricing-index/)
+
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
@@ -321,4 +347,13 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - November 17, 2026: Updated.
 - September 18, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [AI Pricing: How AI Products Are Priced and How to Price One](https://lowob.com/research/how-to-price-an-ai-product/)
+- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)
+- [Usage-Based Billing Platforms Compared for AI Products](https://lowob.com/research/usage-based-billing-platforms/)
+- [Seats, usage or outcomes?](https://lowob.com/research/seats-usage-or-outcomes/)
+- [What is hybrid pricing for AI products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [Per-resolution vs per-seat pricing for AI customer support at 2,000 tickets a month](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/)
+- [AI Pricing Index](https://lowob.com/research/ai-pricing-index/)

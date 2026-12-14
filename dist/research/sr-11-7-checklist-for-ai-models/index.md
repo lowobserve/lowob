@@ -4,10 +4,9 @@ Source: https://lowob.com/research/sr-11-7-checklist-for-ai-models/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Strategy
 
-> Summary: SR 11-7, the Federal Reserve's 2011 model risk guidance, was superseded by SR 26-2 on April 17, 2026, and the OCC rescinded its copy the same day. Its structure still works as an internal checklist for an LLM use case: development and use, validation (conceptual soundness, ongoing monitoring, outcomes analysis), governance and inventory, and vendor evidence. Footnote 3 of the 2026 guidance puts generative and agentic AI outside its scope while telling banks to set controls through their own risk management, so an LLM checklist is an internal governance tool. It does not show compliance with any agency text.
+> Summary: SR 11-7 was superseded on April 17, 2026, yet its sections still make a usable frame. A 24-check list for an LLM use case: build, validation, inventory, vendor.
 
 <section id="answer">
 
@@ -15,7 +14,7 @@ Function: Strategy
 
 </section>
 
-**IN SHORT:** If your model risk policy still follows SR 11-7's headings, you can run an LLM through it without rewriting the policy. The 24 checks below are grouped under the letter's own sections, and each names the text it comes from. For the background on model risk management, start at the hub, [what is model risk management](/research/what-is-model-risk-management/). For what replaced the 2011 letter and how the two texts differ, read [SR 11-7 vs SR 26-2](/research/sr-26-2-vs-sr-11-7/) and [SR 26-2 explained](/research/what-is-sr-26-2/). This page doesn't repeat them.
+**IN SHORT:** If your model risk policy still follows SR 11-7's headings, you can run an LLM through it without rewriting the policy. The 24 checks below are grouped under the letter's own sections, and each names the text it comes from. For the background on model risk management, start at the hub, [what is model risk management](https://lowob.com/research/what-is-model-risk-management/). For what replaced the 2011 letter and how the two texts differ, read [SR 11-7 vs SR 26-2](https://lowob.com/research/sr-26-2-vs-sr-11-7/) and [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/). This page doesn't repeat them.
 
 This page reports what published supervisory documents say. It isn't legal or compliance advice.
 
@@ -38,8 +37,9 @@ This page reports what published supervisory documents say. It isn't legal or co
 
 The agencies say it has been replaced. The Federal Reserve's [SR 26-2 letter](https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm), dated April 17, 2026 and signed by Randall D. Guynn, says it supersedes SR 11-7 and SR 21-8, the 2021 statement on BSA/AML models. The OCC's [Bulletin 2026-13](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html) rescinds Bulletin 2011-12, the OCC's copy of the 2011 guidance, along with the Comptroller's Handbook booklet on model risk and Bulletin 1997-24 on credit scoring models.
 
-![SR 11-7 lasted 15 years before SR 26-2 superseded it in April 2026. Timeline: SR 11-7 April 4, 2011; SR 21-8 April 9, 2021; FDIC exam module October 2025 still citing SR 11-7; SR 26-2 April 17, 2026; OCC 2026-54 November 4, 2026.](/assets/research/batch-d/sr-11-7-checklist-for-ai-models-1.svg)
-*Chart: **lowob** RESEARCH. Source: Federal Reserve SR 11-7 and SR 26-2; OCC Bulletins 2026-13 and 2026-54; FDIC exam module rc-mrm (dated 10/25), checked December 13, 2026*
+![SR 11-7 lasted 15 years before SR 26-2 superseded it in April 2026. Timeline: SR 11-7 April 4, 2011; SR 21-8 April 9, 2021; FDIC exam module October 2025 still citing SR 11-7; SR 26-2 April 17, 2026; OCC 2026-54 November 4, 2026.](https://lowob.com/assets/research/batch-d/sr-11-7-checklist-for-ai-models-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Federal Reserve SR 11-7 and SR 26-2; OCC Bulletins 2026-13 and 2026-54; FDIC exam module rc-mrm (dated 10/25), checked December 13, 2026* [Link to this chart](#figure-1)
 
 Two traps catch people who search "SR 11-7." The [SR 11-7 page](https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm) itself carries no superseded or inactive notice, and its footer gives a last update of August 19, 2011. And the Fed's [FRRS page](https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm) titled "Supervisory Guidance on Model Risk Management," the name of the 2011 attachment, now shows the 2026 text. Anyone looking for the 2011 attachment through that URL now gets the 2026 version.
 
@@ -65,12 +65,13 @@ Scale was built in from the start. The letter applied to Fed-supervised banking 
 
 Sometimes, and you have to decide and write down why. The letter's test is a quantitative method that turns input data into quantitative estimates (p. 2). An LLM that scores a complaint for severity, classifies a transaction or estimates a probability fits that wording more easily than one that drafts a customer email. A chat assistant that only writes prose is a harder fit, and **lowob**'s view is that a policy which forces it through the definition will produce paperwork without much control.
 
-In 2026 the question has a second layer. On **lowob**'s reading, a chat assistant built on a generative model falls under footnote 3's exclusion from the revised guidance, whatever your old definition says. So the record you keep should answer two questions: is this a model under your internal policy, and is it inside or outside the 2026 guidance's scope? Both answers go in the inventory entry. The UK statement handles the definition differently, covered in [PRA SS1/23 and AI models](/research/pra-ss1-23-ai-models/).
+In 2026 the question has a second layer. On **lowob**'s reading, a chat assistant built on a generative model falls under footnote 3's exclusion from the revised guidance, whatever your old definition says. So the record you keep should answer two questions: is this a model under your internal policy, and is it inside or outside the 2026 guidance's scope? Both answers go in the inventory entry. The UK statement handles the definition differently, covered in [PRA SS1/23 and AI models](https://lowob.com/research/pra-ss1-23-ai-models/).
 
 The FDIC module offers a cleaner way to see an LLM use case. It splits any model into three components: an information input component, a processing component that turns inputs into estimates, and a reporting component that turns estimates into business information ([FDIC module](https://www.fdic.gov/risk-management-manual-examination-policies/rc-mrm.pdf), p. 1).
 
-![In an LLM use case, the vendor model is only the processing part. Diagram of three boxes: input (prompt, retrieved documents, user data), processing (vendor model plus orchestration), reporting (output shown to a user or acted on).](/assets/research/batch-d/sr-11-7-checklist-for-ai-models-2.svg)
-*Chart: **lowob** RESEARCH. Source: FDIC, Model Risk Management: Core Analysis Procedures (dated 10/25), p. 1; **lowob** reading, illustrative*
+![In an LLM use case, the vendor model is only the processing part. Diagram of three boxes: input (prompt, retrieved documents, user data), processing (vendor model plus orchestration), reporting (output shown to a user or acted on).](https://lowob.com/assets/research/batch-d/sr-11-7-checklist-for-ai-models-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: FDIC, Model Risk Management: Core Analysis Procedures (dated 10/25), p. 1; **lowob** reading, illustrative* [Link to this chart](#figure-2)
 
 That split matters because, in **lowob**'s view, many of the failures a bank would care about sit outside the vendor model. A stale retrieval index is an input problem. A screen that presents a guess as a fact is a reporting problem. Both are yours to own, and the vendor's evaluation results won't test either.
 
@@ -105,12 +106,13 @@ Seven checks. The letter names the three core validation elements: evaluation of
 | 12 | Effective challenge is on the record | Written findings from objective, informed reviewers, and the owner's response | Letter p. 2 |
 | 13 | Periodic review "at least annually but more frequently if warranted" | Plus a review on any vendor model version change, prompt change or retrieval change | Letter p. 3; FRBSF copy |
 
-![Validation holds 7 of the 24 checks, the most of the four areas. Bar chart of checks per area in this page's checklist: development and use 6, validation 7, governance, inventory and documentation 6, vendor 5.](/assets/research/batch-d/sr-11-7-checklist-for-ai-models-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** count of the checklist on this page, not an agency count*
+![Validation holds 7 of the 24 checks, the most of the four areas. Bar chart of checks per area in this page's checklist: development and use 6, validation 7, governance, inventory and documentation 6, vendor 5.](https://lowob.com/assets/research/batch-d/sr-11-7-checklist-for-ai-models-3.svg)
 
-Back-testing, in the letter's sense, compares actual outcomes with model forecasts over a sample period not used in development ([FRBSF copy](https://www.frbsf.org/wp-content/uploads/2011-0525.pdf)). The LLM version of check 11 keeps the second half of that definition strictly. If the cases you score the model on are the same cases you used to tune the prompt, the result tells you how well you tuned the prompt to those cases. How many cases you need, and how to read an error rate, is the subject of [how to validate an LLM under model risk rules](/research/how-to-validate-an-llm-for-model-risk/).
+*Chart: **lowob** RESEARCH. Source: **lowob** count of the checklist on this page, not an agency count* [Link to this chart](#figure-3)
 
-Check 13 is the one most likely to be wrong in an old policy. An annual cycle made sense for a model that changed when the bank changed it. A vendor LLM changes when the vendor ships a new version or retires the old one. The OCC's AI framework makes the same point in examiner terms: retraining, prompt changes and vendor updates can change behavior ([OCC framework](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf)). The 2026 guidance sets no fixed frequency and ties timing to purpose, methodology, how often the model changes and data limits (pp. 7-8). Drift detection is covered in [how to detect model drift](/research/what-is-model-drift/#how-do-you-detect-model-drift).
+Back-testing, in the letter's sense, compares actual outcomes with model forecasts over a sample period not used in development ([FRBSF copy](https://www.frbsf.org/wp-content/uploads/2011-0525.pdf)). The LLM version of check 11 keeps the second half of that definition strictly. If the cases you score the model on are the same cases you used to tune the prompt, the result tells you how well you tuned the prompt to those cases. How many cases you need, and how to read an error rate, is the subject of [how to validate an LLM under model risk rules](https://lowob.com/research/how-to-validate-an-llm-for-model-risk/).
+
+Check 13 is the one most likely to be wrong in an old policy. An annual cycle made sense for a model that changed when the bank changed it. A vendor LLM changes when the vendor ships a new version or retires the old one. The OCC's AI framework makes the same point in examiner terms: retraining, prompt changes and vendor updates can change behavior ([OCC framework](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf)). The 2026 guidance sets no fixed frequency and ties timing to purpose, methodology, how often the model changes and data limits (pp. 7-8). Drift detection is covered in [how to detect model drift](https://lowob.com/research/what-is-model-drift/#how-do-you-detect-model-drift).
 
 Check 12 is easy to fake. The letter says effective challenge depends on incentives, competence and influence. A reviewer who reports to the use-case owner, or who can't stop a launch, gives you a signature and not much else.
 
@@ -127,7 +129,7 @@ Six checks from the letter's governance section, with inventory fields from the 
 | 18 | Roles are clear: board tolerance, senior management mitigation, internal audit review | Name who accepts the residual risk of the use case and who audits the framework | Letter p. 4 |
 | 19 | Work by outside parties follows "a clearly written and agreed-upon scope of work" | A consultant's red-team or validation engagement has a written scope | Letter p. 4 |
 
-The model version string in check 14 is the field most worth adding. Vendors retire models on their own schedule, and an entry that says only "GPT" or "Claude" can't tell you which validation applies to what's running. The template in the [AI inventory template](/research/ai-inventory-template/) has the full field list. For the documentation file itself, see [how to document an AI model for regulators](/research/how-to-document-an-ai-model-for-regulators/). If you track these entries in a tool, the options are compared in [model risk management software](/research/model-risk-management-software/).
+The model version string in check 14 is the field most worth adding. Vendors retire models on their own schedule, and an entry that says only "GPT" or "Claude" can't tell you which validation applies to what's running. The template in the [AI inventory template](https://lowob.com/research/ai-inventory-template/) has the full field list. For the documentation file itself, see [how to document an AI model for regulators](https://lowob.com/research/how-to-document-an-ai-model-for-regulators/). If you track these entries in a tool, the options are compared in [model risk management software](https://lowob.com/research/model-risk-management-software/).
 
 ## Checklist part 4: what to get from the LLM vendor
 
@@ -141,13 +143,13 @@ Five checks. The letter says validation applies "equally to models developed in-
 | 23 | Your own use is validated, including sensitivity analysis and benchmarking | Prompt-variation tests and a comparison against a second model | FDIC module p. 3 |
 | 24 | The vendor's deprecation and retirement terms are on file | Notice period and what "deprecated" and "retired" mean | **lowob** addition |
 
-Check 24 is a **lowob** addition with no basis in SR 11-7. A hosted model can stop working on a date you don't set. As one example, Anthropic's [model deprecations page](https://platform.claude.com/docs/en/about-claude/model-deprecations) says it gives "at least 60 days' notice" before retiring a publicly released model. A deprecated model still works but is no longer recommended and has a retirement date. A retired model fails requests (checked December 13, 2026). Sixty days is a short window for a re-validation that an annual cycle never planned for. The [model retirement playbook](/research/model-retirement-playbook/) and [how to migrate off a deprecated AI model](/research/how-to-migrate-off-a-deprecated-ai-model/) cover the switch itself.
+Check 24 is a **lowob** addition with no basis in SR 11-7. A hosted model can stop working on a date you don't set. As one example, Anthropic's [model deprecations page](https://platform.claude.com/docs/en/about-claude/model-deprecations) says it gives "at least 60 days' notice" before retiring a publicly released model. A deprecated model still works but is no longer recommended and has a retirement date. A retired model fails requests (checked December 13, 2026). Sixty days is a short window for a re-validation that an annual cycle never planned for. The [model retirement playbook](https://lowob.com/research/model-retirement-playbook/) and [how to migrate off a deprecated AI model](https://lowob.com/research/how-to-migrate-off-a-deprecated-ai-model/) cover the switch itself.
 
-Vendors selling into banks can work from the other side of this list. The [AI evidence file for bank vendors](/research/ai-evidence-file-for-bank-vendors/) sets out the documents a bank's reviewer will ask for.
+Vendors selling into banks can work from the other side of this list. The [AI evidence file for bank vendors](https://lowob.com/research/ai-evidence-file-for-bank-vendors/) sets out the documents a bank's reviewer will ask for.
 
 ## What did SR 26-2 change for this checklist?
 
-Two changes matter most for an LLM, in **lowob**'s reading. The full comparison is in [SR 11-7 vs SR 26-2](/research/sr-26-2-vs-sr-11-7/). The validation points that touch this checklist:
+Two changes matter most for an LLM, in **lowob**'s reading. The full comparison is in [SR 11-7 vs SR 26-2](https://lowob.com/research/sr-26-2-vs-sr-11-7/). The validation points that touch this checklist:
 
 | Item | SR 11-7 letter (2011) | 2026 guidance |
 |---|---|---|
@@ -161,13 +163,13 @@ Sources: [SR 11-7 letter](https://www.federalreserve.gov/supervisionreg/srletter
 
 The first change is the scope footnote, covered above. The second is review timing. In 2026 validation generally happens before first use, an urgent need may allow earlier use with added controls, and no fixed frequency is set: timing depends on purpose, methodology, how often the model changes and data limits (pp. 7-8). In **lowob**'s view that fits a vendor LLM better than "at least annually," which is why check 13 adds event triggers.
 
-A few other 2026 points bear on the checklist. The 2026 text drops formal tiering and asks for materiality based on exposure and purpose, and immaterial models still need identifying and monitoring for changes in materiality (p. 4). It says validation quality depends on the rigor of the review rather than on organizational structure (p. 8). Its vendor section (VII, pp. 11-13) accepts that a bank may not get a vendor's code, data or methodology, and still expects the bank to understand the vendor model's conceptual soundness, design, development data and performance, and to document, justify and evaluate customizations. The section doesn't mention contingency planning. The 2026 inventory expectation is information enough to understand model risk one model at a time and in aggregate (p. 11). The OCC bulletin adds that the guidance "does not set forth enforceable standards or prescriptive requirements" ([OCC](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html)). A 24-item checklist built on the 2026 text alone is on [SR 26-2 explained](/research/what-is-sr-26-2/).
+A few other 2026 points bear on the checklist. The 2026 text drops formal tiering and asks for materiality based on exposure and purpose, and immaterial models still need identifying and monitoring for changes in materiality (p. 4). It says validation quality depends on the rigor of the review rather than on organizational structure (p. 8). Its vendor section (VII, pp. 11-13) accepts that a bank may not get a vendor's code, data or methodology, and still expects the bank to understand the vendor model's conceptual soundness, design, development data and performance, and to document, justify and evaluate customizations. The section doesn't mention contingency planning. The 2026 inventory expectation is information enough to understand model risk one model at a time and in aggregate (p. 11). The OCC bulletin adds that the guidance "does not set forth enforceable standards or prescriptive requirements" ([OCC](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html)). A 24-item checklist built on the 2026 text alone is on [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/).
 
 ## Where does the OCC's AI framework pick up what SR 26-2 left out?
 
 For national banks, at the examiner's desk. OCC Bulletin 2026-54, "Super Intelligence: Supervisory Framework," dated November 4, 2026, is an examiner resource that "does not establish supervisory expectations for banks" ([OCC](https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html)). Footnote 1 of the framework says Bulletin 2026-13's model risk principles apply to non-generative, non-agentic models, and that the framework is more applicable to generative and agentic systems ([framework PDF](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf); page numbers approximate).
 
-So an LLM use case at a national bank has two references to line up against: this checklist for your own governance, and the OCC framework for what an examiner may look at. The pillars and tiers are explained in [OCC Bulletin 2026-54 explained](/research/occ-bulletin-2026-54-explained/), and the [AI model risk crosswalk](/research/ai-model-risk-crosswalk/) maps controls across the frameworks.
+So an LLM use case at a national bank has two references to line up against: this checklist for your own governance, and the OCC framework for what an examiner may look at. The pillars and tiers are explained in [OCC Bulletin 2026-54 explained](https://lowob.com/research/occ-bulletin-2026-54-explained/), and the [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/) maps controls across the frameworks.
 
 One more document may arrive. The OCC bulletin says the agencies plan "to issue in the near future a request for information" on model risk management, with attention to AI including generative and agentic AI. No such request from the three agencies was found in a search on December 13, 2026. If it appears, the scope of footnote 3 is the first thing to recheck.
 
@@ -184,54 +186,54 @@ This checklist is for a bank or lender with a model risk policy already organize
 ## Common questions
 
 ### Is SR 11-7 still in effect?
+
 The Federal Reserve's SR 26-2 letter, dated April 17, 2026, says it supersedes SR 11-7. The OCC rescinded its copy, Bulletin 2011-12, the same day. The old SR 11-7 web page doesn't say so (checked December 13, 2026).
 
 ### What is SR 11-7 compliance?
+
 A phrase for aligning a model risk program with the 2011 guidance. Since that guidance is superseded, what a given policy, contract or audit means by it is for the bank and its counsel to read. This page draws no conclusion about legal effect.
 
 ### What replaced SR 11-7?
-SR 26-2, "Revised Guidance on Model Risk Management," April 17, 2026. The OCC issued Bulletin 2026-13, "Model Risk Management: Revised Guidance," the same day. The details are in [SR 11-7 vs SR 26-2](/research/sr-26-2-vs-sr-11-7/).
+
+SR 26-2, "Revised Guidance on Model Risk Management," April 17, 2026. The OCC issued Bulletin 2026-13, "Model Risk Management: Revised Guidance," the same day. The details are in [SR 11-7 vs SR 26-2](https://lowob.com/research/sr-26-2-vs-sr-11-7/).
 
 ### What are the three elements of model validation in SR 11-7?
+
 Evaluation of conceptual soundness, ongoing monitoring and outcomes analysis. The letter mentions benchmarking under monitoring and back-testing under outcomes analysis. The 2026 guidance keeps all three.
 
 ### Does SR 11-7 apply to AI?
+
 SR 11-7 is superseded. Its letter defines a model as a quantitative method turning input data into quantitative estimates, so an AI tool was in or out on that test. The 2026 guidance applies to non-generative, non-agentic AI and places generative and agentic AI outside its scope.
 
 ### Does SR 11-7 apply to LLMs?
+
 SR 11-7 itself is superseded, so the live question is whether your own policy, if it was built on SR 11-7, covers LLMs. An LLM producing a score or classification fits the 2011 definition more easily than one drafting text, and a generative model falls under footnote 3's exclusion in 2026. Record the decision either way.
 
 ### How often does SR 11-7 require model validation?
+
 The letter calls for periodic review of each model "at least annually but more frequently if warranted." The 2026 guidance sets no fixed frequency.
 
 ### Does SR 11-7 cover vendor models?
+
 Yes. The letter says validation applies equally to in-house and vendor models. The FDIC exam module adds that banks should get developmental evidence from the vendor and validate their own use.
 
 ### What is effective challenge in model risk management?
+
 The letter defines it as "critical analysis by objective, informed parties." It says its effectiveness depends on incentives, competence and influence.
 
 ### Is there an official SR 11-7 checklist?
+
 No agency published one. The checklist on this page is **lowob**'s, built on the letter's sections and the FDIC exam module, and each item names its source.
 
 ## Next move
 
-Pick one live LLM use case and run checks 14 and 16 this week: the inventory entry and the scope decision. If either takes longer than an hour, the gap is the finding. For the wider picture, go back to [what is model risk management](/research/what-is-model-risk-management/) and [SR 26-2 explained](/research/what-is-sr-26-2/).
+Pick one live LLM use case and run checks 14 and 16 this week: the inventory entry and the scope decision. If either takes longer than an hour, the gap is the finding. For the wider picture, go back to [what is model risk management](https://lowob.com/research/what-is-model-risk-management/) and [SR 26-2 explained](https://lowob.com/research/what-is-sr-26-2/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-09) for a one-hour diagnosis of how your AI use cases sit against your model risk policy.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-09)
 
-The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with calendar files to download, on the [groundcontrol by **lowob** BETA regulatory dates](/research/ground-control/regulation/) page.
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-09) for a one-hour diagnosis of how your AI use cases sit against your model risk policy.
 
-## Related research
-
-- [What is model risk management](/research/what-is-model-risk-management/)
-- [SR 11-7 vs SR 26-2: what replaced SR 11-7 and what changed](/research/sr-26-2-vs-sr-11-7/)
-- [SR 26-2 explained: scope, expectations and a checklist](/research/what-is-sr-26-2/)
-- [How to validate an LLM under model risk rules](/research/how-to-validate-an-llm-for-model-risk/)
-- [PRA SS1/23 and AI models](/research/pra-ss1-23-ai-models/)
-- [AI credit decisions: explainability and adverse action](/research/ai-explainability-adverse-action/)
-- [OCC Bulletin 2026-54 explained](/research/occ-bulletin-2026-54-explained/)
-- [AI inventory template](/research/ai-inventory-template/)
-- [AI model risk crosswalk](/research/ai-model-risk-crosswalk/)
+The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with calendar files to download, on the [groundcontrol by **lowob** BETA regulatory dates](https://lowob.com/research/ground-control/regulation/) page.
 
 ## Sources
 
@@ -247,8 +249,20 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 - [FDIC: Model Risk Management: Core Analysis Procedures (dated 10/25)](https://www.fdic.gov/risk-management-manual-examination-policies/rc-mrm.pdf)
 - [Anthropic: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is model risk management](https://lowob.com/research/what-is-model-risk-management/)
+- [SR 11-7 vs SR 26-2: what replaced SR 11-7 and what changed](https://lowob.com/research/sr-26-2-vs-sr-11-7/)
+- [SR 26-2 explained: scope, expectations and a checklist](https://lowob.com/research/what-is-sr-26-2/)
+- [How to validate an LLM under model risk rules](https://lowob.com/research/how-to-validate-an-llm-for-model-risk/)
+- [PRA SS1/23 and AI models](https://lowob.com/research/pra-ss1-23-ai-models/)
+- [AI credit decisions: explainability and adverse action](https://lowob.com/research/ai-explainability-adverse-action/)
+- [OCC Bulletin 2026-54 explained](https://lowob.com/research/occ-bulletin-2026-54-explained/)
+- [AI inventory template](https://lowob.com/research/ai-inventory-template/)
+- [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk/)

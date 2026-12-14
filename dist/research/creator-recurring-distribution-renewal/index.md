@@ -4,10 +4,10 @@ Source: https://lowob.com/research/creator-recurring-distribution-renewal/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
-> Summary: Renew a creator for a defined job, not more content. Four renewal tests, a worked example showing how thin margins flip, and how to structure a bounded follow-up.
+> Summary: Renew a creator for a defined job. More content alone isn't a reason. Four renewal tests, a worked example of how thin margins flip, and how to scope a follow-up.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Renewal tests | Audience fit, asset usefulness, economics, operating fit |
 | Example month | 20 orders at $52 contribution, $700 fee, $250 media |
 | Example result | $90 left; five fewer orders means a $170 loss |
 | Renew for | A defined job with a minimum outcome |
 | Alternative | Occasional projects if repeat demand is uncertain |
 
-
-![Key facts: Renewal tests: Audience fit, asset usefulness, economics, operating fit; Example month: 20 orders at $52 contribution, $700 fee, $250 media; Example result: $90 left; five fewer orders means a $170 loss](https://lowob.com/assets/research/batch-3/creator-recurring-distribution-renewal.svg)
-
 ## When should a brand sign a creator to an ongoing deal?
 
-A creator has one excellent month. We'd want to know which part of it we can buy again. Maybe the asset answered an important buyer question. Maybe a discount or seasonal spike did much of the work. A recurring deal should come with a reason the second and third month can be useful after the first story has already run.
+A creator has one excellent month. The question is which part of it can be bought again. Maybe the asset answered an important buyer question. Maybe a discount or seasonal spike did much of the work. A recurring deal should come with a reason the second and third month can be useful after the first story has already run.
 
 Consider a cookware retailer that bought two demonstrations. The first explained capacity and generated questions the product page could answer. The second delivered more views and few qualified visits. Instead of asking for "more content," give the creator two real buyer questions and compare the output to the existing asset and paid alternative. Look at support demand and product availability before deciding whether the creator can own a consistent channel role.
 
@@ -51,7 +48,7 @@ Renew for a specific job with review points, appropriate usage terms and an exit
 
 Review what the brand actually owns or may keep using, what the creator needs to deliver and which promotion or product condition carried the first result. Use an approved comparable test if you want to make a claim about incremental orders. Otherwise record the contribution as observed under the agreed attribution method. Renew for a defined job such as answering fresh buyer questions each month, with a minimum useful outcome and a date to decide whether to continue.
 
-## What we'd do
+## What **lowob** would do
 
 1. Identify what drove the first result: the asset, the audience, an offer or the season.
 2. Brief the creator on two real buyer questions instead of asking for more content.
@@ -61,16 +58,20 @@ Review what the brand actually owns or may keep using, what the creator needs to
 
 ## Common questions
 
-**Should I sign a creator to a long-term contract?**
+### Should I sign a creator to a long-term contract?
+
 Only after a second, bounded test shows the result repeats without the original promotion or season.
 
-**What should a recurring creator deal cover?**
+### What should a recurring creator deal cover?
+
 A specific job, deliverables, usage rights, a minimum useful outcome and dates to review or end.
 
-**How do I know if results will repeat?**
+### How do I know if results will repeat?
+
 Separate the effect of discounts and timing from the creative and audience, then run a follow-up.
 
-**Is a monthly retainer better than per-project?**
+### Is a monthly retainer better than per-project?
+
 Only if there's useful work every month. Otherwise occasional projects may serve better.
 
 ## Next move
@@ -79,8 +80,18 @@ List what was different about your best creator month: offer, season, product, t
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Ads guidance on conversion lift and attribution](https://support.google.com/google-ads/answer/12003020)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

@@ -1,17 +1,23 @@
 # The Same Build in Four Industries
 
 Source: https://lowob.com/research/the-same-build-in-four-industries/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-06 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-06
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Four composite cases test The Build Order across sectors. A mid-market lender moves the record ahead of the first agent because supervisors may ask it to reconstruct decisions. A regional publisher needs a firewall between sales and editorial context. A parts distributor learns fastest because quotes are graded in days. A luxury jeweller connects less, by design. Three patterns hold across all four.
+> Summary: A lender, a publisher, a parts distributor and a jeweler run the same build order. It holds in three, bends in one, and each gets stuck at a different gateway.
 
-We ran The Build Order through four composite firms in different sectors: a mid-market lender, a regional publisher, an industrial parts distributor and a luxury jeweller. The commercial line was the right place to start in all four, the wiring was necessary but not sufficient, and the best first agent was always unglamorous. The wider evidence points the same way. Validity's 2026 survey of 500 marketers found only 21% considered their CRM data very well prepared for AI, a reminder that every one of these firms started with a store that needed work before any agent could rely on it. Salesforce's 2026 State of Sales survey of more than 4,000 sales professionals found sellers spend about 40% of their time selling, which is why the first agents in all four firms targeted preparation and administration rather than the conversation itself. And Gartner's forecast that over 40% of agentic AI projects will be canceled by 2027, on cost, unclear value or weak risk controls, describes exactly what a boring first agent and a logged gate are designed to avoid.
+<section id="answer">
+
+The Build Order was run through four composite firms in different sectors: a mid-market lender, a regional publisher, an industrial parts distributor and a luxury jeweler. The commercial line was the right place to start in all four, the wiring was necessary but not sufficient, and the best first agent was always unglamorous. The wider evidence points the same way. Validity's 2026 survey of 500 marketers found only 21% considered their CRM data very well prepared for AI, a reminder that every one of these firms started with a store that needed work before any agent could rely on it. Salesforce's 2026 State of Sales survey of more than 4,000 sales professionals found sellers spend about 40% of their time selling, which is why the first agents in all four firms targeted preparation and administration rather than the conversation itself. And Gartner's forecast that over 40% of agentic AI projects will be canceled by 2027, on cost, unclear value or weak risk controls, describes exactly what a boring first agent and a logged gate are designed to avoid.
+
+</section>
 
 Two things changed with the sector. Regulation moved the decision record ahead of the first agent at the lender, and the time it takes for an outcome to arrive decided how fast each firm learned.
 
-*Figure: Orange marks the gateway where each firm got stuck. Green marks where the lender changed the order: the record came before the first agent.*
+Orange marks the gateway where each firm got stuck. Green marks where the lender changed the order: the record came before the first agent.
 
 The first nine parts of this series set out a sequence for building a company's brain: three decisions before any tool, the commercial line as the starting point, the wiring, the record, a first agent and an approval gate. The obvious question is whether the sequence travels. Advisory and services firms have unusually clean commercial decisions: pitches are discrete, the people who win work also deliver it, and the CRM maps reasonably well to how the business runs.
 
@@ -23,9 +29,9 @@ This piece tests the sequence in four other sectors. Each firm is a composite, b
 
 **The wiring.** Email, calendar and the CRM connect as they would anywhere. The difference is what stays out. Identity checks, credit files and account data sit in systems the commercial build must not touch, and the data-access approver named at Gateway 0 does real work. A compliance officer, not the build owner, decides what crosses the wall.
 
-**The record and the first agent.** Here the order bends. Before any agent drafts anything, the lender builds a record of pricing exceptions: the request, the reason, the approver, the expected outcome and the check date. In *Regulators want the chain, not the model* we argued that supervisors inspect the chain of evidence, approval and outcome rather than the model's internals, and supervisory commentary on autonomous AI in US broker-dealers points the same way. The first agent, when it arrives, prepares relationship managers for broker meetings from the CRM and that record. It writes nothing outbound.
+**The record and the first agent.** Here the order bends. Before any agent drafts anything, the lender builds a record of pricing exceptions: the request, the reason, the approver, the expected outcome and the check date. The piece *Regulators Want the Chain of Decisions* argued that supervisors inspect the chain of evidence, approval and outcome rather than the model's internals, and supervisory commentary on autonomous AI in US broker-dealers points the same way. The first agent, when it arrives, prepares relationship managers for broker meetings from the CRM and that record. It writes nothing outbound.
 
-**The gateway that bit.** Gateway 1. Every client-facing word already passes compliance review, so "nothing sends without a person" is an existing rule the system must respect. The friction is volume: once drafting is cheap, review queues fill. Our earlier piece *Approval rate measures fatigue too* is the warning: a reviewer approving almost every draft may simply be tired.
+**The gateway that bit.** Gateway 1. Every client-facing word already passes compliance review, so "nothing sends without a person" is an existing rule the system must respect. The friction is volume: once drafting is cheap, review queues fill. The earlier piece *Approval rate measures fatigue too* is the warning: a reviewer approving almost every draft may simply be tired.
 
 **Did the order hold?** No. The record moved ahead of the first agent, and the audit trail became part of the context layer rather than an addition to it.
 
@@ -43,7 +49,7 @@ This piece tests the sequence in four other sectors. Each firm is a composite, b
 
 ## A parts distributor
 
-**Where the commercial line is.** A distributor of around 220 people sells industrial components to manufacturers and contractors. Its commercial line is not a pipeline in the CRM sense; it is quoting. Inside sales staff answer requests for quotes all day, deciding which to quote, what discount to offer against the price book and what lead time to promise.
+**Where the commercial line is.** A distributor of around 220 people sells industrial components to manufacturers and contractors. Its commercial line is quoting, which differs from a pipeline in the CRM sense. Inside sales staff answer requests for quotes all day, deciding which to quote, what discount to offer against the price book and what lead time to promise.
 
 **The wiring.** The "CRM" turns out to be the ERP's customer table, plus the price book and a library of specification sheets. That changes the build more than the order. The context layer is mostly the ERP, and the definitions that matter are product codes, customer tiers and what counts as "in stock".
 
@@ -53,22 +59,22 @@ This piece tests the sequence in four other sectors. Each firm is a composite, b
 
 **Did the order hold?** Yes, and it moved fastest. The lesson for other sectors is that the shorter the outcome lag, the sooner the record pays.
 
-## A luxury jeweller
+## A luxury jeweler
 
-**Where the commercial line is.** A jeweller of around 60 people, with showrooms and a wholesale arm, sells through client advisers and a network of dealers. Its commercial decisions are which clients to invite to private previews, which pieces to place with which dealers, and how to price bespoke commissions.
+**Where the commercial line is.** A jeweler of around 60 people, with showrooms and a wholesale arm, sells through client advisers and a network of dealers. Its commercial decisions are which clients to invite to private previews, which pieces to place with which dealers, and how to price bespoke commissions.
 
-**The wiring.** The relationship lives in places most build plans ignore: advisers' client books, messaging apps and the order history in the commerce platform. Connecting them raises the sharpest consent question of the four. Clients shared anniversaries, preferences and sizes with an adviser, not with a system. The wiring follows what clients agreed to, and some of the most valuable context is deliberately never connected.
+**The wiring.** The relationship lives in places most build plans ignore: advisers' client books, messaging apps and the order history in the commerce platform. Connecting them raises the sharpest consent question of the four. Clients shared anniversaries, preferences and sizes with an adviser, who kept them in memory. The wiring follows what clients agreed to, and some of the most valuable context is deliberately never connected.
 
 **The record and the first agent.** The first record is preview invitations: who was invited, why, and whether they bought within ninety days. Volume is lower than quoting but the decisions are similar enough to learn from across a season. The first agent prompts advisers rather than clients: an anniversary approaching, a piece matching a past request arriving, a dealer who has not reordered. The adviser decides whether to reach out.
 
-**The gateway that bit.** Gateway 1, in reverse. The risk is not that a bad message is sent; it is that a good relationship starts to feel automated. The firm adopts a stricter rule than "nothing sends without a person": nothing reaches a client that the adviser did not write.
+**The gateway that bit.** Gateway 1, in reverse. The bigger risk is that a good relationship starts to feel automated. A bad message is easier to catch. The firm adopts a stricter rule than "nothing sends without a person": nothing reaches a client that the adviser did not write.
 
 **Did the order hold?** Yes. The commercial line came first and the record paid back within a season, but the wiring step was smaller than anywhere else, by choice.
 
 ## What held, and what bent
 
-|  | Lender | Publisher | Distributor | Jeweller |
-| --- | --- | --- | --- | --- |
+| | Lender | Publisher | Distributor | Jeweler |
+|---|---|---|---|---|
 | Commercial line | Broker referrals and pricing exceptions | Advertising and sponsorship sales | Quoting | Clienteling and dealer placement |
 | Main context | CRM; credit data walled off | Rate cards, inventory, delivery reports | ERP, price book, specifications | Client books, messaging, order history |
 | First record | Pricing exceptions | Rate exceptions | Discount reasons on quotes | Preview invitations |
@@ -87,24 +93,15 @@ Three findings held in all four firms.
 
 The wider evidence points the same way. Validity's 2026 survey of 500 marketers found only 21% considered their CRM data very well prepared for AI, a reminder that every one of these firms started with a store that needed work before any agent could rely on it. Salesforce's 2026 State of Sales survey of more than 4,000 sales professionals found sellers spend about 40% of their time selling, which is why the first agents in all four firms targeted preparation and administration rather than the conversation itself. And Gartner's forecast that over 40% of agentic AI projects will be canceled by 2027, on cost, unclear value or weak risk controls, describes exactly what a boring first agent and a logged gate are designed to avoid.
 
-Two things changed with the sector. Regulation moved the record ahead of the first agent at the lender. And the outcome lag set the pace of learning: days at the distributor, a season at the jeweller, months at the lender.
+Two things changed with the sector. Regulation moved the record ahead of the first agent at the lender. And the outcome lag set the pace of learning: days at the distributor, a season at the jeweler, months at the lender.
 
 > The shorter the time between a decision and its outcome, the sooner the record pays for itself.
 
 Illustrative example: the distributor's discount rule
 
-Decision
-:   Stop discretionary discounts beyond the standard tier on two product lines for one quarter.
-
-Reason and owner
-:   Six months of recorded outcomes showed no higher win rate for discounted quotes in those lines. Owned by the sales director.
-
-What changed
-:   Quotes in those lines carry a flag so outcomes can be compared; the rule is reviewed after a quarter.
-
 Illustrative: all four firms in this piece are composites built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **The commercial line travels.** It looks different in every sector, but it is always where decisions are most frequent and most gradable.
 - **Find the sector's wall.** Credit files, the newsroom, client confidences: every industry has context that must never be connected.
@@ -124,7 +121,7 @@ Gateway card
 
 ### Does the same AI build order work in every industry?
 
-It held in three of the four sectors we tested. In regulated sectors such as lending, the decision record and audit trail should come before the first agent, because supervisors may ask the firm to reconstruct automated decisions.
+It held in three of the four sectors tested. In regulated sectors such as lending, the decision record and audit trail should come before the first agent, because supervisors may ask the firm to reconstruct automated decisions.
 
 ### What is the best first AI agent for a distributor?
 
@@ -140,16 +137,20 @@ Yes, if agents prompt client advisers rather than clients, and nothing reaches a
 
 ## Sources and notes
 
-- Supervisory expectations for autonomous AI in US broker-dealers summarised from [Snell & Wilmer on FINRA's 2026 oversight report](https://www.swlaw.com/publication/finras-2026-oversight-report-signals-a-supervisory-reckoning-for-autonomous-ai/).
+- Supervisory expectations for autonomous AI in US broker-dealers summarized from [Snell & Wilmer on FINRA's 2026 oversight report](https://www.swlaw.com/publication/finras-2026-oversight-report-signals-a-supervisory-reckoning-for-autonomous-ai/).
 - Validity, State of CRM Data 2026, as reported by [MarTech](https://martech.org/marketers-know-ai-is-using-bad-data-to-make-decisions/). Survey of 500 marketers, July 2026.
 - [Salesforce, State of Sales 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/). Vendor-run survey of 4,000+ sales professionals.
 - Gartner forecast, June 2025, as reported by [Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says).
 - All four firms are composites drawn from patterns across **lowob**'s briefs and engagements; staff numbers are illustrative.
-- The distributor finding describes a recurring pattern, not a measured study.
+- The distributor finding describes a recurring pattern, with no measured study behind it.
+
+## Changelog
+
+- Aug 6, 2026: First published.
 
 ## Related research
 
-- [Regulators Want the Chain, Not the Model](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
+- [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
 - [Where Judgment Arrives First](https://lowob.com/research/where-judgment-arrives-first/)
 - [Approval Rate Measures Fatigue Too](https://lowob.com/research/approval-rate-measures-fatigue-too/)
 - [The First Two-Fifths](https://lowob.com/research/the-first-two-fifths/)
@@ -159,4 +160,6 @@ Yes, if agents prompt client advisers rather than clients, and nothing reaches a
 
 Which of these four looks most like your business, and at which gateway would you get stuck? Answer that before choosing a single tool.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

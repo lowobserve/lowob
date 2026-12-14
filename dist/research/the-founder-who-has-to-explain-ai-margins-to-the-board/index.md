@@ -1,11 +1,20 @@
 # The Founder Who Has to Explain AI Margins to the Board
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 29 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/the-founder-who-has-to-explain-ai-margins-to-the-board/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-29
+Function: Revenue
 
+> Summary: Explain an AI margin drop with a simple bridge from revenue to the costs that moved, then give the board one testable decision.
+
+<section id="answer">
+
+**In short:** Explain AI margins with a bridge that runs from revenue and customer mix to routing, retries and review. Put a decision and an accountable owner next to the variance.
+
+</section>
 
 The board sees the margin percentage move and wants one explanation. Start with the actual cost lines and the customers using them. Then bring a fix the operating team can test.
-
-**IN SHORT:** Explain AI margins with a bridge that runs from revenue and customer mix to routing, retries and review. Put a decision and an accountable owner next to the variance.
 
 **If you already know this:** a cost spread across every customer calls for a different fix than the same cost concentrated in one workflow sold to a few accounts. Show the board where it sits before proposing anything.
 
@@ -20,7 +29,7 @@ The board sees revenue hold steady while contribution (revenue left after the di
 | Increase in retries and fallback cost | $2,000 |
 | New contribution at unchanged revenue | $55,000 |
 
-![At unchanged $100,000 revenue, $8,000 in added review and $2,000 in retries reduce contribution from $65,000 to $55,000.](/assets/research/dec26/the-founder-who-has-to-explain-ai-margins-to-the-board-1.svg)
+![At unchanged $100,000 revenue, $8,000 in added review and $2,000 in retries reduce contribution from $65,000 to $55,000.](https://lowob.com/assets/research/dec26/the-founder-who-has-to-explain-ai-margins-to-the-board-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -44,9 +53,9 @@ Put the extra $10,000 next to a practical fix. If narrowing the eligible work co
 
 Give the board a date to review both the result and its side effects. Some work may cost more because the product is attracting exactly the customers it was built for. Then a price or packaging change may make more sense than pushing them onto a cheaper route. Keep acquisition, cost to serve and revenue recognition on finance's agreed basis, so the bridge answers a commercial question and can be repeated next quarter.
 
-## What we'd do
+## What **lowob** would do
 
-We'd bring the board one margin decision with an owner and a date. A page of variances can go in the appendix.
+**lowob** would bring the board one margin decision with an owner and a date. A page of variances can go in the appendix.
 
 1. **Build the bridge from revenue and customer mix** to routing, retries and review.
 2. **Mark which costs are estimates.**
@@ -67,6 +76,14 @@ A bridge from revenue and customer mix to routing, retries and review, with esti
 
 One change with an owner, a quality condition and a review date. A specific decision is easier for directors to approve and to check later than a general plan to improve margins.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
 ## Related research
 
 - [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
@@ -74,6 +91,7 @@ One change with an owner, a quality condition and a review date. A specific deci
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
 - [The $5 AI Feature That Costs $8 to Deliver](https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/)
 - [When a Partnership Turns Into a Real Business](https://lowob.com/research/when-a-partnership-turns-into-a-real-business/)
+- [The Agency Stack That Shows Which Projects Actually Make Money](https://lowob.com/research/agency-project-margin-stack/)
 
 ## Next move
 
@@ -81,33 +99,4 @@ Have the board approve a testable margin intervention with a quality condition a
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-078)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Founder Who Has to Explain AI Margins to the Board. **lowob** RESEARCH. Published 29 November 2026. https://lowob.com/research/the-founder-who-has-to-explain-ai-margins-to-the-board/
-
-```bibtex
-@online{lowob2026thefounderwhohastoexplainaimarginstotheb,
-  author  = {Wells, Chris},
-  title   = {The Founder Who Has to Explain AI Margins to the Board},
-  organization = {lowob},
-  date    = {2026-11-29},
-  urldate = {2026-11-29},
-  url     = {https://lowob.com/research/the-founder-who-has-to-explain-ai-margins-to-the-board/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-founder-who-has-to-explain-ai-margins-to-the-board/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 29 November 2026: First published.

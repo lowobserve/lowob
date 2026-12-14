@@ -4,10 +4,9 @@ Source: https://lowob.com/research/claude-plans-explained/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Strategy
 
-> Summary: As of December 13, 2026, Anthropic sells Claude as Free, Pro ($20 a month or $200 a year), Max ($100) and Ultra ($200), plus Team seats at $25 or $125 a month and an Enterprise seat at $20 a month on annual billing with all usage charged on top at API rates. Pro, Max and Ultra carry the same tools; higher tiers add usage (5x Pro on Max, 10x Pro per week on Ultra), the top model Fable inside the plan for up to half the weekly limit, and monthly API credits. Pro's own allowance is not published, so the multiples cannot be turned into messages or hours. A practical approach is to start on Pro, read the usage meter for a week, and move up only when ordinary work reaches the weekly limit.
+> Summary: Every Claude plan in December 2026: Free, Pro $20, Max $100, Ultra $200, Team and Enterprise. What changes at each step, what 5x and 10x mean, who should wait.
 
 <section id="answer">
 
@@ -57,12 +56,13 @@ Until October 30, 2026 the two upper plans were "Max 5x" and "Max 20x". The firs
 
 Pro is the only individual plan with an annual price. It costs $20 billed monthly or $200 paid up front for a year, which the pricing page displays as $17 a month. Twelve monthly payments come to $240, so the annual plan saves $40 a year (12 × $20 = $240; $240 − $200 = $40). Max and Ultra are billed monthly and have no annual option.
 
-![Dot chart of Claude plan prices per month, December 2026. Free $0. Pro $20 on monthly billing, $16.67 on annual. Max $100 and Ultra $200, monthly only. Team Standard $25 or $20, Team Premium $125 or $100. Enterprise $20 a seat plus usage.](/assets/research/batch-b/claude-plans-explained-1.svg)
-*Chart: **lowob** RESEARCH. Source: [Claude pricing](https://claude.com/pricing) (Dec 13, 2026)*
+![Dot chart of Claude plan prices per month, December 2026. Free $0. Pro $20 on monthly billing, $16.67 on annual. Max $100 and Ultra $200, monthly only. Team Standard $25 or $20, Team Premium $125 or $100. Enterprise $20 a seat plus usage.](https://lowob.com/assets/research/batch-b/claude-plans-explained-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: [Claude pricing](https://claude.com/pricing) (Dec 13, 2026)* [Link to this chart](#figure-1)
 
 Team seats drop by a fifth on annual billing, and Enterprise is annual only.
 
-These are US web prices before tax, and tax follows the billing address of the payment method ([invoice article](https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices)). The pricing page prints no regional prices and no mobile price list. App-store subscriptions are managed by Apple or Google, and Anthropic's [Ultra article](https://support.claude.com/en/articles/17728952), read December 12, says the mobile price may differ. Changing currency means cancelling, waiting out the term and buying again. Anthropic reserves the right to change prices and plans.
+These are US web prices before tax, and tax follows the billing address of the payment method ([invoice article](https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices)). The pricing page prints no regional prices and no mobile price list. App-store subscriptions are managed by Apple or Google, and Anthropic's [Ultra article](https://support.claude.com/en/articles/17728952), read December 12, says the mobile price may differ. Changing currency means canceling, waiting out the term and buying again. Anthropic reserves the right to change prices and plans.
 
 The pages read don't say what happens to a prepaid Pro year on a move up to Max, which has no annual price, so annual Pro suits someone already settled on Pro.
 
@@ -109,8 +109,9 @@ One number does exist. The [Pro usage help article](https://support.claude.com/e
 
 Plan price divided by stated multiple gives the price per glass without knowing the glass's size.
 
-![Bar chart, illustrative: plan price divided by Anthropic's stated weekly multiple of Pro. Pro monthly $20.00, Pro annual $16.67, Max $20.00 ($100 ÷ 5), Ultra $20.00 ($200 ÷ 10). The size of 1x is not published.](/assets/research/batch-b/claude-plans-explained-2.svg)
-*Chart: **lowob** RESEARCH. Source: [Claude pricing](https://claude.com/pricing) (Dec 13, 2026); **lowob** arithmetic (illustrative)*
+![Bar chart, illustrative: plan price divided by Anthropic's stated weekly multiple of Pro. Pro monthly $20.00, Pro annual $16.67, Max $20.00 ($100 ÷ 5), Ultra $20.00 ($200 ÷ 10). The size of 1x is not published.](https://lowob.com/assets/research/batch-b/claude-plans-explained-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: [Claude pricing](https://claude.com/pricing) (Dec 13, 2026); **lowob** arithmetic (illustrative)* [Link to this chart](#figure-2)
 
 On monthly billing every tier costs $20 a glass: $20 ÷ 1, $100 ÷ 5 and $200 ÷ 10. There is no volume discount. The same holds for Team seats on the per-session multiples from the Team article, where $25 ÷ 1.25 and $125 ÷ 6.25 are both $20.00. Only annual billing lowers the unit price, to $16.67 on Pro ($200 ÷ 12) and $16.00 on Team seats ($20 ÷ 1.25).
 
@@ -124,7 +125,7 @@ A second test puts a floor under each plan: divide the monthly fee by Anthropic'
 
 *Table: **lowob** RESEARCH. Source: [Claude pricing](https://claude.com/pricing), plan and API prices; **lowob** arithmetic (illustrative). Books = tokens × 0.75 words ÷ 90,000.*
 
-A plan that gives you less than its floor costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The floor measures cost only, and says nothing about the size of the allowance; [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/) sets it beside outside measurements.
+A plan that gives you less than its floor costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The floor measures cost only, and says nothing about the size of the allowance; [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/) sets it beside outside measurements.
 
 Heavier models drain the same limit faster, so a week of Opus is shorter than a week of Sonnet, and both the pricing page and the Pro usage article say Anthropic may add other caps (weekly, monthly, by model or by feature) at its discretion.
 
@@ -132,13 +133,13 @@ Heavier models drain the same limit faster, so a week of Opus is shorter than a 
 
 The pricing page gives three options: wait for the reset, move to a bigger plan, or turn on usage credits.
 
-**Usage credits** let requests continue past a limit at standard API rates. They are off by default, with an optional monthly spend cap ([usage credits article](https://support.claude.com/en/articles/12429409), read December 12). Credits bought on or after December 7, 2026 expire 12 months after purchase, and purchases are non-refundable with narrow exceptions. Cancelling doesn't refund them; they stay on the account and need an active paid plan to be spent ([cancellation article](https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription)).
+**Usage credits** let requests continue past a limit at standard API rates. They are off by default, with an optional monthly spend cap ([usage credits article](https://support.claude.com/en/articles/12429409), read December 12). Credits bought on or after December 7, 2026 expire 12 months after purchase, and purchases are non-refundable with narrow exceptions. Canceling doesn't refund them; they stay on the account and need an active paid plan to be spent ([cancellation article](https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription)).
 
 Illustrative, at the API prices read December 12: $20 ÷ $10 per million Sonnet 5.5 output tokens is 2 million tokens, about 1.5 million words at 750 words per 1,000 tokens. On Fable 5.2, $20 ÷ $40 is 0.5 million tokens, about 375,000 words. Those count output only, and input is billed too, so real work buys less.
 
 Monthly API credits on Max, Ultra and Team can't be spent as usage credits, so a Max subscriber at the weekly limit with $100 of unused API credit still waits or pays. The cancellation article also mentions "limit resets" to use before a plan ends; how one is obtained or priced was not found on the pages read.
 
-Pay-as-you-go attached to a coding agent is the riskiest setting in the product, and the monthly cap is its only guard, so set the cap before the first top-up. Prepaid AI credit in general is covered in [AI credits explained](/research/ai-credits-explained/) and [AI credit overages explained](/research/what-are-ai-credit-overages/).
+Pay-as-you-go attached to a coding agent is the riskiest setting in the product, and the monthly cap is its only guard, so set the cap before the first top-up. Prepaid AI credit in general is covered in [AI credits explained](https://lowob.com/research/ai-credits-explained/) and [AI credit overages explained](https://lowob.com/research/what-are-ai-credit-overages/).
 
 ## Which Claude plans include Claude Code and other agent tools?
 
@@ -162,7 +163,7 @@ Duet left research preview on December 10, 2026 and is on Pro, Max, Ultra and Te
 
 For sizing, the shared pool matters most. Web, desktop, mobile, Claude Code and Duet all draw on the same limits, so a morning of agent work in the terminal leaves less for chat in the afternoon.
 
-Tech Times and The New Stack reported that Anthropic announced in May 2026 that Agent SDK and scripted use would move to a separate monthly credit from June 15, then paused the change by email on June 15 with the words "nothing has changed". Whether Agent SDK use with a subscription login still draws on plan limits today could not be verified, so check the usage meter after a scripted run. Product notes are in the **lowob** reviews of [Claude](/cortex/tools/claude/) and [Claude Code](/synapse/tools/claude-code/).
+Tech Times and The New Stack reported that Anthropic announced in May 2026 that Agent SDK and scripted use would move to a separate monthly credit from June 15, then paused the change by email on June 15 with the words "nothing has changed". Whether Agent SDK use with a subscription login still draws on plan limits today could not be verified, so check the usage meter after a scripted run. Product notes are in the **lowob** reviews of [Claude](https://lowob.com/cortex/tools/claude/) and [Claude Code](https://lowob.com/synapse/tools/claude-code/).
 
 ## How do Team and Enterprise seats differ from individual plans?
 
@@ -178,7 +179,7 @@ The pricing page lists what Team lacks: SCIM (automated user provisioning), audi
 
 The Register reported in April 2026, citing a company spokesperson, that the usage-based model began with renewals in November 2025 and that the single $20 seat arrived in February 2026.
 
-The 20-seat minimum comes to $400 a month before anyone sends a message (20 × $20), billed annually. That trade is examined in [seat vs consumption pricing and budget predictability](/research/seat-vs-consumption-pricing-budget-predictability/), the seat-level comparison is in [ChatGPT Business vs Claude Team](/research/chatgpt-business-vs-claude-team/), and the **lowob** review of [Claude Enterprise](/synapse/tools/claude-enterprise/) covers the product.
+The 20-seat minimum comes to $400 a month before anyone sends a message (20 × $20), billed annually. That trade is examined in [seat vs consumption pricing and budget predictability](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/), the seat-level comparison is in [ChatGPT Business vs Claude Team](https://lowob.com/research/chatgpt-business-vs-claude-team/), and the **lowob** review of [Claude Enterprise](https://lowob.com/synapse/tools/claude-enterprise/) covers the product.
 
 **Education** is sold to institutions with discounted rates and API credits, at no published price; no individual student discount on Pro or Max was found on the vendor pages read.
 
@@ -208,13 +209,13 @@ Who shouldn't upgrade:
 - Anyone counting the API credit as a discount who has no API use.
 - A company that wants a fixed bill, or a team hoping to share one allowance. Enterprise has no allowance, and Team limits are per person.
 
-How Claude's ladder sits next to the other three vendors is in [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
+How Claude's ladder sits next to the other three vendors is in [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
 
 ## How do upgrades, cancellations and refunds work?
 
 An upgrade between paid plans on the web takes effect immediately and resets the billing cycle. Anthropic bills one full cycle of the new plan minus the unused value of the old one, and any excess becomes account credit ([invoice article](https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices)).
 
-Cancelling works at any time through the platform used to subscribe, takes effect at the end of the billing period, and needs at least 24 hours before renewal. Pro, Max and Ultra accounts then revert to Free ([cancellation article](https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription)).
+Canceling works at any time through the platform used to subscribe, takes effect at the end of the billing period, and needs at least 24 hours before renewal. Pro, Max and Ultra accounts then revert to Free ([cancellation article](https://support.claude.com/en/articles/8325617-cancel-your-pro-or-max-subscription)).
 
 Refunds are generally not given except under the consumer terms or local law. Users in the EEA and UK have a 14-day withdrawal right in the app, and Apple and Google handle refunds for purchases made in their stores.
 
@@ -224,8 +225,9 @@ The billing articles read don't describe a downgrade path from Ultra to Max or f
 
 Names, limits and Fable rules moved in 2026, though no change to individual list prices was found in the sources read.
 
-![Timeline of dated changes to Claude plans, November 2025 to December 2026. Filled markers were read on an Anthropic page, open markers are press reports only. Highlighted: October 30, 2026, Max 5x renamed Max and Max 20x renamed Ultra.](/assets/research/batch-b/claude-plans-explained-3.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic changelog and help pages (Dec 12 and 13, 2026); press reports as named in the chart*
+![Timeline of dated changes to Claude plans, November 2025 to December 2026. Filled markers were read on an Anthropic page, open markers are press reports only. Highlighted: October 30, 2026, Max 5x renamed Max and Max 20x renamed Ultra.](https://lowob.com/assets/research/batch-b/claude-plans-explained-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic changelog and help pages (Dec 12 and 13, 2026); press reports as named in the chart* [Link to this chart](#figure-3)
 
 | Date | Change | Source |
 |---|---|---|
@@ -246,7 +248,7 @@ Names, limits and Fable rules moved in 2026, though no change to individual list
 
 Notebookcheck reported the 25% rise in baseline weekly limits on the same day the 50% summer boost ended, which against the boosted level is a fall of about 17% (125 ÷ 150 = 0.833). Neither that change nor the reported 33% cut in July could be confirmed on an Anthropic page. Seven of the fourteen rows are press only, and only the first page of Anthropic's changelog (December 8 to 11) loaded for this check, so earlier vendor entries may be missing.
 
-## What we'd do
+## What **lowob** would do
 
 1. Buy Pro monthly and open Settings > Usage at the same time each day for a week, noting the percentage and what you did.
 2. Move to Max when ordinary work reaches the weekly limit, or when Fable at API rates on Pro adds up.
@@ -258,53 +260,56 @@ Notebookcheck reported the 25% rise in baseline weekly limits on the same day th
 ## Common questions
 
 ### How much is Claude Pro?
+
 $20 a month billed monthly, or $200 paid up front for a year, which the pricing page shows as $17 a month. US price before tax, checked December 13, 2026.
 
 ### What is the difference between Claude Pro and Max?
+
 Max costs $100 a month and gives 5x Pro's usage per five hours and per week. It also includes Fable for up to half the weekly limit, $100 of monthly API credits and priority at busy times. The tools are the same on both.
 
 ### What is the difference between Claude Max and Ultra?
+
 Ultra costs $200 against $100 and gives 10x Pro per week against 5x. It has no five-hour limit once Anthropic has verified the account, and $200 of monthly API credits. The cost per unit of weekly usage is the same.
 
 ### Is Claude Ultra the old Max 20x?
+
 Yes. Ultra is the former Max 20x plan at the same $200, renamed on October 30, 2026 and now described as 10x Pro per week with no five-hour limit for verified accounts.
 
 ### How many messages do you get with Claude Pro?
+
 Anthropic doesn't publish a count and says there is no fixed number. A help article gives an example of about 45 short messages per five hours on a lighter model, as an illustration only. The copy read was undated.
 
 ### Does Claude Pro include Claude Code?
+
 Yes. Claude Code is on Pro, Max, Ultra, both Team seat types and Enterprise. Free has no Claude Code. The coding agent draws on the same limits as chat.
 
 ### Does Claude Pro include Fable?
+
 Only by paying. On Pro and Team Standard, each Fable message is billed through usage credits at API rates. Max, Ultra and Team Premium include Fable for up to 50% of the weekly limit.
 
 ### What happens when you hit the Claude usage limit?
+
 You wait for the reset, upgrade, or turn on usage credits, which bill at standard API rates. Credits are off by default and a monthly spend cap can be set.
 
 ### Is there a Claude student discount?
+
 None was found on the vendor pages read. Anthropic sells a university-wide Education plan to institutions and publishes no price for it.
 
 ### Is Claude Team cheaper than Pro?
+
 On annual billing a Standard seat is $20 per month, the same as monthly Pro, with a two-seat minimum. On monthly billing it is $25. It adds SSO, admin controls and a no-training default.
 
 ## Next move
 
 Open Settings > Usage today and note the two percentages, session and week. Check again in seven days. If the weekly figure never passed 50%, the plan you're on is big enough.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-n01) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-n01) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-n01)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-n01).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n01)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-n01) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n01) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
-- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/)
-- [ChatGPT plans explained: Free, Go, Plus and three Pros (December 2026)](/research/chatgpt-plans-explained/)
-- [Grok plans explained: what replaced SuperGrok (December 2026)](/research/grok-plans-explained/)
-- [Muse vs Muse Code vs Meta One: which plan is which? (December 2026)](/research/muse-vs-muse-code-vs-meta-one/)
-- [AI assistant pricing 2027](/research/ai-assistant-pricing-compared-2026/)
-- [ChatGPT Business vs Claude Team](/research/chatgpt-business-vs-claude-team/)
-- [AI credits explained](/research/ai-credits-explained/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-n01).
 
 ## Sources
 
@@ -327,8 +332,19 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Anthropic help: About free Claude usage (stored copy, undated)](https://support.claude.com/en/articles/8602283-about-free-claude-usage)
 - Press, attributed in the text: The Register (Thomas Claburn, Apr 16, 2026); [Notebookcheck (Aug 29, 2026)](https://www.notebookcheck.net/Anthropic-announces-a-25-increase-to-Claude-Code-limits-but-there-s-a-17-catch.1382735.0.html); [Tech Times (Jun 2, 2026)](https://techtimes.com/articles/317625/20260602/anthropic-ends-subscription-subsidy-agents-june-15-credit-pool-replaces-flat-rate-access.htm); The New Stack (Paul Sawers, Jun 16, 2026); [The Decoder (Jul 18, 2026)](https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/); [PricingSaaS (Oct 31, 2026)](https://pricingsaas.com/news/article/anthropic-splits-max-into-max-100-and-ultra-200-dropping-the-20x-label)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published. Prices and limits checked December 13, 2026; help articles marked "read December 12" were not re-read on the 13th.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
+- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/)
+- [ChatGPT plans explained: Free, Go, Plus and three Pros (December 2026)](https://lowob.com/research/chatgpt-plans-explained/)
+- [Grok plans explained: what replaced SuperGrok (December 2026)](https://lowob.com/research/grok-plans-explained/)
+- [Muse vs Muse Code vs Meta One: which plan is which? (December 2026)](https://lowob.com/research/muse-vs-muse-code-vs-meta-one/)
+- [AI assistant pricing 2027](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
+- [ChatGPT Business vs Claude Team](https://lowob.com/research/chatgpt-business-vs-claude-team/)
+- [AI credits explained](https://lowob.com/research/ai-credits-explained/)

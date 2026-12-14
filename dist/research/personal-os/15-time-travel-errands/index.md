@@ -1,50 +1,29 @@
----
-title: Calendar, Travel and Errands with AI
-seoTitle: AI Scheduling Assistant for Calendar, Travel and Errands
-slug: personal-os/15-time-travel-errands
-description: 'Make your personal OS run your time: one calendar of record, holds and buffers, protected time, travel from booking to return, loyalty
-  points, deliveries and errands.'
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 15
-part: IV · Life, domain by domain
-primary_query: ai scheduling assistant
-secondary_queries:
-- ai travel planner
-- google ai mode book hotel
-- ai calendar assistant personal
-- track loyalty points expiration
-- errand planning app
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/09-the-record/
-- /research/personal-os/14-email-and-messages/
-- /research/personal-os/16-people/
-- /research/company-brain/24-running-it/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/15-time-travel-errands-1.svg
----
-
 # Calendar, travel and errands with AI
 
-<p class="research-dek">One calendar of record, trips handled from booking to boarding, and errands that don't depend on memory.</p>
+Source: https://lowob.com/research/personal-os/15-time-travel-errands/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-13
+Function: Strategy
 
-*Chapter 15 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part IV: Life, domain by domain*
+> Summary: Make your personal OS run your time: one calendar of record, holds and buffers, protected time, travel from booking to return, loyalty points and errands.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 15 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part IV: Life, domain by domain*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+One calendar of record, trips handled from booking to boarding, and errands that don't depend on memory.
+
+*Updated December 13, 2026 · Next review: June 2027*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+<section id="answer">
 
 **IN SHORT:** Time is the domain where a personal OS earns trust fastest, because mistakes are visible and most of them are cheap. This chapter covers three linked areas: your **calendar** (one calendar of record, tentative holds, travel buffers, protected time, shared and family calendars), **travel** (from booking confirmation to itinerary, documents, points and the trip home), and **errands** (deliveries, returns, appointments and the weekly run). The OS proposes and holds; you confirm. Assistants and search engines can now track flight prices and book hotels inside a conversation, which makes the rule simple: they can plan and hold, never pay.
 
-**Go deeper:** [What Is an Approval Gate?](/research/what-is-an-approval-gate/) explains why holds stay tentative until you confirm.
+</section>
+
+**Go deeper:** [What Is an Approval Gate?](https://lowob.com/research/what-is-an-approval-gate/) explains why holds stay tentative until you confirm.
 
 ## Key facts
 
@@ -55,9 +34,9 @@ chart: /assets/research/personal-os/15-time-travel-errands-1.svg
 | OpenAI launched apps in ChatGPT with Expedia and Booking.com among the first partners | 2025 | [PhocusWire](https://www.phocuswire.com/google-agentic-travel-booking-ai) |
 | Gmail's AI Inbox surfaces to-dos from important emails, such as dentist appointments and the soccer season | Jan 2026 | [Google (Spanish edition)](https://blog.google/intl/es-es/noticias-compania/gmail-entra-en-la-era-de-gemini/) |
 
-![The time domain: calendar of record at the center, with holds, buffers, protected time, travel and errands feeding in.](/assets/research/personal-os/15-time-travel-errands-1.svg)
+![The time domain: calendar of record at the center, with holds, buffers, protected time, travel and errands feeding in.](https://lowob.com/assets/research/personal-os/15-time-travel-errands-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 ## The flight home
 
@@ -72,7 +51,7 @@ Now his OS turns every booking confirmation into calendar events within an hour,
 | **Calendar of record** | Your personal commitments | Calendar connector |
 | **Shared calendars** | Family, partner, kids' activities | Shared calendar subscription |
 | **Work hours** | When you're unavailable (free/busy only) | Free/busy share across the wall |
-| **Rotas and schedules** | Shifts, custody schedules, classes | Import or automation ([Chapter 13](/research/personal-os/13-build-your-own-connectors/)) |
+| **Rotas and schedules** | Shifts, custody schedules, classes | Import or automation ([Chapter 13](https://lowob.com/research/personal-os/13-build-your-own-connectors/)) |
 | **Booking confirmations** | Flights, hotels, restaurants, appointments, tickets | Email, parsed into events |
 | **Travel accounts** | Airlines, hotels, rail, rental cars | Confirmation emails; loyalty accounts |
 | **Loyalty programs** | Points, miles, status, expiry dates | Monthly statement emails; Accounts file |
@@ -91,9 +70,9 @@ Now his OS turns every booking confirmation into calendar events within an hour,
 
 ## Travel, from booking to home
 
-![A trip in the personal OS: booking parsed, documents checked, itinerary built, reminders set, return and expenses closed out.](/assets/research/personal-os/15-time-travel-errands-2.svg)
+![A trip in the personal OS: booking parsed, documents checked, itinerary built, reminders set, return and expenses closed out.](https://lowob.com/assets/research/personal-os/15-time-travel-errands-2.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 | Stage | What the OS does | What you do |
 |---|---|---|
@@ -104,7 +83,7 @@ Now his OS turns every booking confirmation into calendar events within an hour,
 | **During** | Daily brief in local time; gate and schedule changes | Decide |
 | **After** | Files receipts in Travel, flags expense claims, notes points earned, asks one question for the decision journal ("would you stay there again?") | Answer |
 
-Assistants and search tools can now plan and even complete parts of bookings in conversation. In your OS, the rule doesn't change: planning, comparing and holding are fine; paying stays with you ([Chapter 23](/research/personal-os/23-guardrails/)).
+Assistants and search tools can now plan and even complete parts of bookings in conversation. In your OS, the rule doesn't change: planning, comparing and holding are fine; paying stays with you ([Chapter 23](https://lowob.com/research/personal-os/23-guardrails/)).
 
 ## How do errands fit in?
 
@@ -132,19 +111,19 @@ Scheduling is a good second domain for the prediction log.
 | Which invitations you'd decline | Match rate per month |
 | What you'd pack | Items added or removed from the suggested list |
 
-In our composite examples, scheduling agreement starts lower than email triage, because protected time and family logistics take a while to write down. Every miss usually becomes a rule ("Thursday is pickup").
+In the composite examples here, scheduling agreement starts lower than email triage, because protected time and family logistics take a while to write down. Every miss usually becomes a rule ("Thursday is pickup").
 
 ## What may the OS do on its own here?
 
 | Action | OS alone | You approve | Only you |
 |---|---|---|---|
-| Read calendars and confirmations | Yes | | |
-| Add tentative holds, travel time, reminders | Yes | | |
-| Turn confirmations into events | Yes, flagged in the brief | | |
-| Propose changes to shared calendars | Yes, as suggestions | | |
+| Read calendars and confirmations | Yes | |  |
+| Add tentative holds, travel time, reminders | Yes | |  |
+| Turn confirmations into events | Yes, flagged in the brief | |  |
+| Propose changes to shared calendars | Yes, as suggestions | |  |
 | Accept or decline invitations | | Yes | |
 | Message sitters, family or hosts | | Yes | |
-| Book, pay, cancel bookings | | | Only you |
+| Book, pay, cancel bookings | |  | Only you |
 
 ## How do you build it this weekend?
 
@@ -181,9 +160,9 @@ Ninety minutes, mostly in your calendar settings.
 
 ## How will you know time is under control?
 
-![Time over 90 days: day 30, one calendar of record with protected blocks; day 60, every trip with one itinerary and no wrong time zones; day 90, errands batched and no double bookings.](/assets/research/personal-os/15-time-travel-errands-3.svg)
+![Time over 90 days: day 30, one calendar of record with protected blocks; day 60, every trip with one itinerary and no wrong time zones; day 90, errands batched and no double bookings.](https://lowob.com/assets/research/personal-os/15-time-travel-errands-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 ## What objections come up?
 
@@ -199,21 +178,35 @@ A three-day work trip with a personal dinner on the last night. Four confirmatio
 
 ## Three ways to do it
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The time sources worksheet | [Email and calendar picks](/research/lowob-top-picks-2027-personal-email-calendar/), including Reclaim.ai for protected time | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch15-ways): we set up the calendar rules and the trip routine with you |
+| What it looks like | The time sources worksheet | [Email and calendar picks](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/), including Reclaim.ai for protected time | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch15-ways): the calendar rules and the trip routine, set up with you |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best AI Email and Calendar Apps for 2027](https://lowob.com/cortex/stack/email-and-calendar/)
+- [The Best Family Organizer Apps for 2027](https://lowob.com/cortex/stack/family-organizers/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+Ana's assistant builds each trip from one confirmation email and adds a one-page brief of who she knows in the city.
+
+Read the portrait: [A Personal OS for Founders and Investors](https://lowob.com/research/personal-os-for-founders-and-investors/)
 
 ## More from **lowob** RESEARCH
 
-- [What Is Agentic Commerce?](/research/what-is-agentic-commerce/): assistants that book and buy.
-- [What Are Agent Payment Protocols?](/research/what-are-agent-payment-protocols/)
-- [The Actions Layer](/research/company-brain/15-the-actions-layer/)
+- [What Is Agentic Commerce?](https://lowob.com/research/what-is-agentic-commerce/): assistants that book and buy.
+- [What Are Agent Payment Protocols?](https://lowob.com/research/what-are-agent-payment-protocols/)
+- [The Actions Layer](https://lowob.com/research/company-brain/15-the-actions-layer/)
 
 ## If you already know this:
 
 One calendar of record, tentative holds, buffers and named protected time. Parse every confirmation into events and check documents against travel dates. Let tools plan and hold; you book and pay. Put errands on one list and run them weekly.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Name your calendar of record** and subscribe to shared calendars as overlays.
 2. **Write the seven calendar rules** and your protected blocks.
@@ -225,39 +218,33 @@ One calendar of record, tentative holds, buffers and named protected time. Parse
 
 | Source | What it holds | Door | Connected? | Rules that apply |
 |---|---|---|---|---|
-| | | | | |
+| |  | |  | |
 
 ## Common questions
 
-**Can AI manage my calendar?**
-It can propose and hold: turn confirmations into events, add travel time, flag conflicts and suggest slots. Accepting and declining should stay with you, at least until it has proven it matches you.
+**Can AI manage my calendar?** It can propose and hold: turn confirmations into events, add travel time, flag conflicts and suggest slots. Accepting and declining should stay with you, at least until it has proven it matches you.
 
-**Can AI book travel for me?**
-Search and assistant tools can now plan trips, track prices and help complete hotel bookings in conversation. In a personal OS, let them plan and hold; you book and pay.
+**Can AI book travel for me?** Search and assistant tools can now plan trips, track prices and help complete hotel bookings in conversation. In a personal OS, let them plan and hold; you book and pay.
 
-**How do I keep track of loyalty points?**
-Add each program to your Accounts file, forward monthly statements to Streams, and let the OS note balances and expiry dates in the brief when one is close.
+**How do I keep track of loyalty points?** Add each program to your Accounts file, forward monthly statements to Streams, and let the OS note balances and expiry dates in the brief when one is close.
 
-**How do I stop forgetting returns?**
-Have the OS extract return windows from order emails and remind you a few days before they close.
+**How do I stop forgetting returns?** Have the OS extract return windows from order emails and remind you a few days before they close.
 
-**Should my assistant book travel for me?**
-It can find and compare options and hold them. You book and pay.
+**Should my assistant book travel for me?** It can find and compare options and hold them. You book and pay.
 
-**How do I stop double bookings?**
-One calendar of record; everything else subscribes to it or feeds it.
+**How do I stop double bookings?** One calendar of record; everything else subscribes to it or feeds it.
 
 ## Next move
 
-Set your calendar rules and protected time, then read [Chapter 16: people](/research/personal-os/16-people/). To set it up with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch15).
+Set your calendar rules and protected time, then read [Chapter 16: people](https://lowob.com/research/personal-os/16-people/). To set it up with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch15).
 
-*Previous: [Chapter 14: Email and messages](/research/personal-os/14-email-and-messages/) · Next: [Chapter 16: People](/research/personal-os/16-people/)*
+*Previous: [Chapter 14: Email and messages](https://lowob.com/research/personal-os/14-email-and-messages/) · Next: [Chapter 16: People](https://lowob.com/research/personal-os/16-people/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Added "Build it this weekend" with a step-by-step build, a ready-to-use prompt and 30-day targets; added a chart; facts rechecked.
 
-- **3 Dec 2026:** First published as Chapter 15 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Added "Build it this weekend" with a step-by-step build, a ready-to-use prompt and 30-day targets; added a chart; facts rechecked.
+- **Dec 3, 2026:** First published as Chapter 15 of The Personal OS.
 
 ## Sources
 

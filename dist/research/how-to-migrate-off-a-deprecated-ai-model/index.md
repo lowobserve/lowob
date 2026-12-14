@@ -4,10 +4,9 @@ Source: https://lowob.com/research/how-to-migrate-off-a-deprecated-ai-model/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
 Function: Strategy
 
-> Summary: To migrate off a deprecated AI model, find every place the model name appears (code, configs, environment variables and no-code tools), map each to the vendor's named replacement, rerun your evals, reprice the workload, and roll out behind a feature flag with a rollback path. OpenAI's shutdown dates are December 11, 2026 for gpt-5, o3 and four other models, December 15, 2026 for self-serve fine-tuning, and January 14, 2027 for GPT-4o and GPT-4.1. A shut-down model no longer accepts API requests, and OpenAI's deprecations page lists no automatic redirect.
+> Summary: OpenAI shutdown dates: gpt-5 and o3 on Dec 11, 2026; GPT-4o and GPT-4.1 on Jan 14, 2027. Find each model name, rerun evals, reprice, roll out by flag.
 
 <section id="answer">
 
@@ -37,8 +36,9 @@ On December 11, 2026, OpenAI shut down gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro,
 
 December 15, 2026 is the end date for self-serve fine-tuning. From that date OpenAI accepts no new jobs, removes the Fine-tuning tab from the dashboard, and shuts down the job endpoints, so past jobs, events and checkpoints can no longer be looked up. OpenAI's advice is to save job and file IDs and download any files you need by that date. Fine-tuned models keep working for inference until their base model shuts down, and `GET /v1/models` still lists them. A fine-tune built on GPT-4o runs until January 14, 2027.
 
-![OpenAI shut off gpt-5 and o3, and GPT-4o follows on January 14. Timeline of OpenAI shutdowns from December 11, 2026 to June 1, 2027](/assets/research/batch-a/how-to-migrate-off-a-deprecated-ai-model-1.svg)
-*Chart: **lowob** RESEARCH. Source: [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations), checked Dec 12, 2026.*
+![OpenAI shut off gpt-5 and o3, and GPT-4o follows on January 14. Timeline of OpenAI shutdowns from December 11, 2026 to June 1, 2027](https://lowob.com/assets/research/batch-a/how-to-migrate-off-a-deprecated-ai-model-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations), checked Dec 12, 2026.* [Link to this chart](#figure-1)
 
 The rest of the published calendar, by shutdown date:
 
@@ -107,7 +107,7 @@ Watch for four things: accuracy on your own cases, output format (JSON that pars
 
 Set the pass rule before you run anything. A workable one is that the new model matches or beats the old score on accuracy, produces zero format failures and stays inside your latency limit. If the cheapest replacement misses the rule, test the next tier up before you rewrite prompts.
 
-If the old model is already shut down, compare against stored outputs from your logs. Tracing pays off here, because your logs are the before picture. The [OpenTelemetry setup guide for AI agents](/research/opentelemetry-for-ai-agents-setup-guide/) shows how to record it, and [What is model drift?](/research/what-is-model-drift/) explains why outputs shift even when the name stays the same.
+If the old model is already shut down, compare against stored outputs from your logs. Tracing pays off here, because your logs are the before picture. The [OpenTelemetry setup guide for AI agents](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/) shows how to record it, and [What is model drift?](https://lowob.com/research/what-is-model-drift/) explains why outputs shift even when the name stays the same.
 
 Check one more dependency. OpenAI shut down its hosted Evals product on November 30, 2026. If your eval set lived there, it now has to run from your own code or another tool.
 
@@ -121,7 +121,7 @@ Work out the new price from token counts and set the old invoice aside. A **lowo
 
 Then apply the discounts that fit. The Batch API is 50% below standard prices for work that can wait, which takes the gpt-6.2-sol example from $400 to $200. Eligible background requests run 30% below standard with a two-hour completion window and 40% below with eight hours. Cached input on gpt-6.2-sol is $0.10 per million, a twentieth of the normal input price ([OpenAI](https://developers.openai.com/api/docs/pricing)).
 
-Newer models can also use more or fewer tokens for the same task, especially reasoning models. Measure token counts in your eval run instead of assuming they match, then multiply by the prices above. For how per-token prices turn into plan credits and overage bills, see [AI credits explained](/research/ai-credits-explained/).
+Newer models can also use more or fewer tokens for the same task, especially reasoning models. Measure token counts in your eval run instead of assuming they match, then multiply by the prices above. For how per-token prices turn into plan credits and overage bills, see [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
 ## Steps 5 and 6: How do you roll out without an outage?
 
@@ -131,8 +131,9 @@ Keep a rollback, meaning a single switch back to a model that still runs. After 
 
 If the old model is already shut down, there is no traffic to split. Ship the replacement that passed step 3 in full, keep the second-best one configured as the fallback, and watch the same three signals.
 
-![Six-step migration checklist in two rows of three: find names, map, rerun evals, price it, flag rollout, keep rollback](/assets/research/batch-a/how-to-migrate-off-a-deprecated-ai-model-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** analysis.*
+![Six-step migration checklist in two rows of three: find names, map, rerun evals, price it, flag rollout, keep rollback](https://lowob.com/assets/research/batch-a/how-to-migrate-off-a-deprecated-ai-model-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** analysis.* [Link to this chart](#figure-2)
 
 ## When does an AI gateway pay for itself?
 
@@ -162,7 +163,7 @@ At $2,000 a month in model spend, a 5.5% fee is $110 a month and a 5% fee is $10
 
 **Pick a gateway when** you call more than one model or vendor, or model names live in more than a handful of services. **Pick one config file when** a single app calls a single vendor. It gives you the one-line change without another system to run.
 
-## What we'd do
+## What **lowob** would do
 
 1. Search code, configs, env vars and every no-code tool for the names OpenAI shut down on December 11, 2026. Fix anything that is failing first.
 2. Record fine-tuning job and file IDs and download the files you need. OpenAI's end date for the self-serve fine-tuning API and dashboard is December 15, 2026. After that date, `GET /v1/models` is the way to list your fine-tuned models.
@@ -206,18 +207,11 @@ No. One config file with all model names does most of the job. A gateway adds fa
 
 ## Next move
 
-If you want help finding every model dependency and building the eval set, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n06). To see where a gateway fits in your tools, try the free [stack builder](/synapse/stack/).
+If you want help finding every model dependency and building the eval set, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n06). To see where a gateway fits in your tools, try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n06).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n06)
 
-## Related research
-
-- [What is model drift?](/research/what-is-model-drift/)
-- [OpenTelemetry for AI agents: setup guide](/research/opentelemetry-for-ai-agents-setup-guide/)
-- [Top 5 LLM observability and evaluation platforms](/research/top-5-llm-observability-and-evaluation-platforms/)
-- [LLM observability pricing compared](/research/llm-observability-pricing-compared/)
-- [AI credits explained](/research/ai-credits-explained/)
-- [Why AI agent projects fail](/research/why-ai-agent-projects-fail/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n06).
 
 ## Sources
 
@@ -231,3 +225,16 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Vercel: Best AI gateways (published by a gateway vendor)](https://vercel.com/i/best-ai-gateways)
 
 *Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Dec 12, 2026: First published.
+
+## Related research
+
+- [What is model drift?](https://lowob.com/research/what-is-model-drift/)
+- [OpenTelemetry for AI agents: setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/)
+- [Top 5 LLM observability and evaluation platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
+- [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/)
+- [AI credits explained](https://lowob.com/research/ai-credits-explained/)
+- [Why AI agent projects fail](https://lowob.com/research/why-ai-agent-projects-fail/)

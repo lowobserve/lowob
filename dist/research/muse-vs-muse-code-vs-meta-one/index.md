@@ -4,10 +4,9 @@ Source: https://lowob.com/research/muse-vs-muse-code-vs-meta-one/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Strategy
 
-> Summary: Meta sells three separate subscriptions with similar names. Muse is a personal AI agent: free with a limit, Power at $20 a month for 500 million Muse tokens a week, Maximum at $100 for 3 billion. Muse Code is a coding agent for the terminal with four plans at $5, $15, $50 and $200 a month, sized as 1x, 5x, 20x and 80x of the base plan. Meta One is a subscription for Facebook, Instagram and WhatsApp features with more Meta AI image and video creation, from $2.99 to $19.99 a month for personal plans. As of December 13, 2026, Meta's pages list no Muse agent allowance and no Muse Code access in any Meta One plan, and no page says in words that they are excluded. Training is on by default for the Muse agent and for Muse Code subscriptions, and both can be switched off.
+> Summary: Muse is Meta's AI agent ($0, $20, $100). Muse Code is its coding tool ($5 to $200). Meta One is a social-app subscription. Prices checked December 13, 2026.
 
 <section id="answer">
 
@@ -124,8 +123,9 @@ Here is exactly what the two Meta One pages do and don't say, as read on Decembe
 
 One press account reads differently. Tubefilter (September 17, 2026) described Core and Premium as buying more use of the Muse chatbot. Meta's own pages tie the allowance to Meta AI features in the apps, and this page follows Meta's pages.
 
-![Dot plot of monthly prices: Muse $0, $20, $100; Muse Code $5, $15, $50, $200; Meta One Plus plans $2.99 and $3.99, Core $7.99, Premium $19.99, one cent under Muse Power.](/assets/research/batch-b/muse-vs-muse-code-vs-meta-one-3.svg)
-*Chart: **lowob** RESEARCH. Source: Meta Help Center, dev.meta.ai and Meta Newsroom (Dec 13, 2026)*
+![Dot plot of monthly prices: Muse $0, $20, $100; Muse Code $5, $15, $50, $200; Meta One Plus plans $2.99 and $3.99, Core $7.99, Premium $19.99, one cent under Muse Power.](https://lowob.com/assets/research/batch-b/muse-vs-muse-code-vs-meta-one-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Meta Help Center, dev.meta.ai and Meta Newsroom (Dec 13, 2026)* [Link to this chart](#figure-1)
 
 The chart shows why people mix these up. Muse Power is $20.00 and Meta One Premium is $19.99, a cent apart and two different purchases. Buy Premium expecting an agent and, on what Meta's pages list, you get more image and video generation in Instagram, Facebook and WhatsApp.
 
@@ -137,8 +137,9 @@ Meta publishes a token figure for two plans only: Muse Power at 500 million a we
 
 A **token** is the unit a model reads and writes in, a piece of a word. Meta doesn't define a Muse token.
 
-![Bar chart of Muse weekly allowances: Free 100M tokens (reported by press), Power 500M, Maximum 3B. A second panel shows Muse Code plans as 1x, 5x, 20x and 80x of the Everyday allowance.](/assets/research/batch-b/muse-vs-muse-code-vs-meta-one-1.svg)
-*Chart: **lowob** RESEARCH. Source: Meta Help Center and dev.meta.ai (Dec 13, 2026); press reports (Free)*
+![Bar chart of Muse weekly allowances: Free 100M tokens (reported by press), Power 500M, Maximum 3B. A second panel shows Muse Code plans as 1x, 5x, 20x and 80x of the Everyday allowance.](https://lowob.com/assets/research/batch-b/muse-vs-muse-code-vs-meta-one-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Meta Help Center and dev.meta.ai (Dec 13, 2026); press reports (Free)* [Link to this chart](#figure-2)
 
 | Product and plan | Published weekly tokens | What is published instead |
 |---|---|---|
@@ -154,14 +155,15 @@ Meta's [extra-tokens help page](https://www.meta.com/help/subscriptions/28153473
 
 Anyone can buy extra tokens, subscriber or not, in the app or at muse.ai under Settings. Purchased and promotional tokens don't expire and survive plan changes. They can't be transferred and are non-refundable except where the law requires. Pack sizes and prices appear only in the purchase flow, and the page doesn't say whether purchased tokens or the weekly allowance get used first.
 
-For a sense of scale, here is the conversion the usage comparison on this site uses. Take 750 words per 1,000 tokens and call a book 90,000 words, a common length for a novel. Power's 500 million tokens × 0.75 is 375 million words, or about 4,200 books a week. Maximum's 3 billion × 0.75 is 2.25 billion words, or 25,000 books. Applying the rule to Muse is an assumption, because Meta has not said a Muse token equals a model token. Nobody needs 4,200 books a week read for them, and in a launch-day test Gizmodo's reporter built two small games, a website, 50 music variations and 50 animations, among other things, and saw Muse's own meter at about 6% of the free weekly allowance. The full treatment is in [How much AI do you actually get for $20, $100 and $200 a month?](/research/how-much-ai-usage-do-you-get/).
+For a sense of scale, here is the conversion the usage comparison on this site uses. Take 750 words per 1,000 tokens and call a book 90,000 words, a common length for a novel. Power's 500 million tokens × 0.75 is 375 million words, or about 4,200 books a week. Maximum's 3 billion × 0.75 is 2.25 billion words, or 25,000 books. Applying the rule to Muse is an assumption, because Meta has not said a Muse token equals a model token. Nobody needs 4,200 books a week read for them, and in a launch-day test Gizmodo's reporter built two small games, a website, 50 music variations and 50 animations, among other things, and saw Muse's own meter at about 6% of the free weekly allowance. The full treatment is in [How much AI do you actually get for $20, $100 and $200 a month?](https://lowob.com/research/how-much-ai-usage-do-you-get/).
 
 ## What does a dollar buy on each plan?
 
 On Muse, Maximum is the cheaper plan per token: $33.33 a month per billion weekly tokens, against $40.00 on Power. On Muse Code the price per unit of allowance halves between the first plan and the third. Meta One can't be priced this way because it has no published quantity. All of the arithmetic below is illustrative, worked from Meta's list prices.
 
-![Two-panel bar chart. Muse Power costs $40.00 a month per billion weekly tokens and Maximum $33.33. Muse Code costs $5.00, $3.00, $2.50 and $2.50 per 1x of the Everyday allowance. Illustrative.](/assets/research/batch-b/muse-vs-muse-code-vs-meta-one-2.svg)
-*Chart: **lowob** RESEARCH. Source: Meta Help Center and dev.meta.ai (Dec 13, 2026); **lowob** arithmetic (illustrative)*
+![Two-panel bar chart. Muse Power costs $40.00 a month per billion weekly tokens and Maximum $33.33. Muse Code costs $5.00, $3.00, $2.50 and $2.50 per 1x of the Everyday allowance. Illustrative.](https://lowob.com/assets/research/batch-b/muse-vs-muse-code-vs-meta-one-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Meta Help Center and dev.meta.ai (Dec 13, 2026); **lowob** arithmetic (illustrative)* [Link to this chart](#figure-3)
 
 **Muse (worked example).** A month is taken as 52 ÷ 12 = 4.33 weeks.
 
@@ -176,7 +178,7 @@ That's the same discount the usage comparison states per 500 million weekly toke
 
 Two limits on this arithmetic. Muse Code prices can't be divided by tokens, because Meta publishes no token allowance for it. And a Muse token can't be priced at API rates, because Meta doesn't equate the two.
 
-A second test puts a floor under each plan without defining a Muse token: divide the monthly fee by Meta's pay-as-you-go price for top-model output, Muse Wonder at $20 per million tokens on the [API price page](https://dev.meta.ai/docs/pricing-rate-limits) as read December 12, and count the result in 90,000-word books at 750 words per 1,000 tokens. Illustrative: $20 buys 1 million tokens, about 8 books, and $100 buys 5 million, about 42. The floor measures cost only, and says nothing about the size of the allowance. How that compares with other vendors is in [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
+A second test puts a floor under each plan without defining a Muse token: divide the monthly fee by Meta's pay-as-you-go price for top-model output, Muse Wonder at $20 per million tokens on the [API price page](https://dev.meta.ai/docs/pricing-rate-limits) as read December 12, and count the result in 90,000-word books at 750 words per 1,000 tokens. Illustrative: $20 buys 1 million tokens, about 8 books, and $100 buys 5 million, about 42. The floor measures cost only, and says nothing about the size of the allowance. How that compares with other vendors is in [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
 
 ## Does Meta train on what you do in Muse and Muse Code?
 
@@ -242,7 +244,7 @@ Four things to re-check before relying on this page: country availability, the M
 
 One note on method. Meta's US help URLs returned an empty page on December 13, so the Muse subscriptions and Meta One Premium articles were read in English under another locale's address, and the data-management article in its UK version. The links on this page go to the versions that were read.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write down which job you're buying: an agent for tasks, a coding tool, or social-app features. Then match the job to the product name, and confirm the price at checkout matches the table above.
 2. Start Muse on Free. Watch the weekly meter for two resets before paying $20.
@@ -254,52 +256,56 @@ One note on method. Meta's US help URLs returned an empty page on December 13, s
 ## Common questions
 
 ### What is the difference between Muse and Meta One?
+
 Muse is Meta's personal AI agent, with Free, Power ($20) and Maximum ($100) plans. Meta One is a subscription for Facebook, Instagram and WhatsApp features with more Meta AI image and video creation. They're bought and billed separately.
 
 ### Does Meta One include Muse?
+
 Meta's pages list no Muse agent allowance in any Meta One plan, and no page says in words that it is excluded. Core ($7.99) and Premium ($19.99) raise AI allowances inside Meta's social apps. Muse Power ($20) is a separate subscription.
 
 ### Does Meta One Premium include Muse Code?
+
 Meta's pages list no Muse Code access in any Meta One plan, Premium included. Muse Code has its own four subscriptions, from $5 to $200 a month.
 
 ### Muse Power vs Maximum: what's the difference?
+
 Power is $20 a month with 500 million Muse tokens a week and 10 phone calls a day. Maximum is $100 with 3 billion tokens and 20 calls. Meta publishes no other difference between them.
 
 ### Is Muse Code included with Muse Power or Maximum?
+
 Meta's Muse subscriptions page doesn't list it. Muse Code is sold on its own at $5, $15, $50 and $200 a month.
 
 ### How many tokens do you get with Muse Power?
+
 500 million Muse tokens a week for $20 a month. Maximum is 3 billion for $100. Meta does not define a Muse token.
 
 ### Is Muse free?
+
 Yes, with a usage limit. Meta's help page doesn't print the size of the limit. Press reports put it at 100 million tokens a week, a figure that isn't on a Meta page.
 
 ### What happens when you run out of Muse tokens?
+
 You wait for the weekly reset, subscribe or upgrade, or buy extra tokens. Extra tokens don't expire, and their prices appear only in the purchase flow. On Muse Code you wait or upgrade, and Maximum Usage can only wait.
 
 ### Does Meta train on Muse conversations?
+
 The setting is on when you first use Muse on the standard secure VM, according to Meta's data-management help page. You can turn it off under Settings, Data controls, `Help improve our AI models`, and the change covers previous interactions. Muse Code subscriptions have Contributor mode on by default.
 
 ### Is Muse available in my country?
+
 Meta's posts confirm the US and Canada, Singapore and Australia. 9to5Mac reported an EU launch on December 7, 2026. Meta calls the subscriptions limited testing, and no full country list was found.
 
 ## Next move
 
 Open your app-store and card statements and look for any Meta charge near $20. Check whether it says Muse or Meta One, and whether that's the product you meant to buy.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-n04) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-n04) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-n04)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-n04).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n04)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-n04) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n04) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
-- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](/research/how-much-ai-usage-do-you-get/)
-- [AI assistant pricing 2027](/research/ai-assistant-pricing-compared-2026/)
-- [What an AI subscription really includes](/research/what-is-hiding-inside-an-ai-subscription/)
-- [Claude plans explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)](/research/claude-plans-explained/)
-- [ChatGPT plans explained: Free, Go, Plus and three Pros (December 2026)](/research/chatgpt-plans-explained/)
-- [Grok plans explained: what replaced SuperGrok (December 2026)](/research/grok-plans-explained/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-n04).
 
 ## Sources
 
@@ -315,8 +321,18 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Meta help: How to manage your Muse data](https://www.meta.com/en-gb/help/superintelligence/2225571704857152/) (UK version, read Dec 13, 2026)
 - Press and third parties, attributed in the text: [9to5Mac on the EU launch (Dec 7, 2026)](https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/), [The New Stack on Muse Code (Sep 1, 2026)](https://thenewstack.io/muse-code-sdk-pricing/), [TechCrunch on Meta One (Sep 15, 2026)](https://techcrunch.com/2026/09/15/meta-expands-subscription-push-with-new-ai-focused-plans/), [ToolColumn on Muse Code plans (third-party, updated Nov 22, 2026)](https://www.toolcolumn.com/learn/muse-code-pricing-and-plans), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published. Prices, allowances and data settings checked against Meta's pages on December 13, 2026.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
+- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/)
+- [AI assistant pricing 2027](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
+- [What an AI subscription really includes](https://lowob.com/research/what-is-hiding-inside-an-ai-subscription/)
+- [Claude plans explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)](https://lowob.com/research/claude-plans-explained/)
+- [ChatGPT plans explained: Free, Go, Plus and three Pros (December 2026)](https://lowob.com/research/chatgpt-plans-explained/)
+- [Grok plans explained: what replaced SuperGrok (December 2026)](https://lowob.com/research/grok-plans-explained/)

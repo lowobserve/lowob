@@ -1,26 +1,28 @@
-# How 20 AI Companies Price Their Agents Going Into 2027
+# How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)
 
 Source: https://lowob.com/research/ai-agent-pricing-teardown-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-13
 Function: Revenue
-Research checked: 2026-11-28
 
-> Summary: We read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each.
+> Summary: lowob read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each.
 
 <section id="answer">
 
-**Most AI companies price agents with a recurring fee plus metered usage.** We read 20 public pricing pages in November 2026: 14 pair a subscription, seat or plan fee with an allowance of credits, minutes or resolutions; 4 charge mainly per unit; 1 (Fin) uses pure outcome pricing; and 1 publishes no prices. Few publish what happens at the limit.
+**Most AI companies price agents with a recurring fee plus metered usage.** A read of 20 public pricing pages in November 2026 found that 14 pair a subscription, seat or plan fee with an allowance of credits, minutes or resolutions; 4 charge mainly per unit; 1 (Fin) uses pure outcome pricing; and 1 publishes no prices. Few publish what happens at the limit.
 
 </section>
+
+![Of 20 AI agent pricing pages checked in November 2026, 14 pair a recurring fee with metered usage, 4 charge mainly per unit, 1 uses pure outcome pricing and 1 publishes no price.](https://lowob.com/research/ai-agent-pricing-teardown-2026/ai-agent-pricing-teardown-2026-models.svg)
 
 **IN SHORT:** The hybrid model has won: a fee to get in, an allowance to show value, and a meter for the rest. Outcome pricing is talked about far more than it's used. The details that separate good pricing pages from bad ones are a unit a buyer can understand and a published overage rate.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Pricing pages reviewed | 20, all checked November 28, 2026 |
 | Recurring fee plus metered usage | 14 of 20 |
 | Mainly pay per unit (credits or minutes) | 4 of 20 |
@@ -31,17 +33,17 @@ Research checked: 2026-11-28
 | Lowest published per-unit voice rate | $0.05 per minute hosting fee (Vapi), plus provider costs |
 | Method | Vendor pricing pages and docs only; no hands-on testing |
 
-## How we did this
+## How this was done
 
-We picked 20 companies selling AI agents or agent-like products across sales and CRM, customer support, automation, coding and app building, general assistants and voice. We read each company's own pricing page or docs on November 28, 2026, and recorded the pricing model, the billing unit, the list price, what happens beyond the included amount, and any free tier. We did not test the products or negotiate with vendors, and list prices are not what large customers pay. Where a page didn't say something, the table says "not stated." This page is refreshed monthly; each row is also a record in our statistics dataset with the value, unit, date and source URL.
+The sample is 20 companies selling AI agents or agent-like products across sales and CRM, customer support, automation, coding and app building, general assistants and voice. Each company's own pricing page or docs was read on November 28, 2026, to record the pricing model, the billing unit, the list price, what happens beyond the included amount, and any free tier. The products were not tested and no prices were negotiated, and list prices are not what large customers pay. Where a page didn't say something, the table says "not stated." This page is refreshed monthly; each row is also a record in the statistics dataset with the value, unit, date and source URL.
 
 ## The 20-row table
 
 | # | Company and product | Model | Billing unit | List price | Beyond the allowance | Free tier | Checked |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Salesforce Agentforce | Usage (credits) | Flex Credit; 20 per agent action | $500 per 100,000 credits ($0.005 each; $0.10 per action) | Billed at contracted rate, monthly in arrears; "no overage penalty" | Not stated; Agentforce 1 Editions include 2.5M Flex Credits per org per year | 2026-11-28 |
+|---|---|---|---|---|---|---|---|
+| 1 | Salesforce Agentforce | Usage (credits) | Flex Credit; 20 per agent action | $500 per 100,000 credits ($0.005 each; $0.10 per action) | Billed at contracted rate, monthly in arrears; "no overage penalty" | Not stated; Agentforce 1 Editions (Max Edition) include 2.75M Flex Credits per org per year | 2026-12-13 |
 | 2 | Microsoft Copilot Studio | Usage (credits) | Copilot Credit; 5 per agent action, 2 per generative answer | $200 per 25,000-credit pack per month; pay as you go also offered | Agents blocked at 125% of prepaid capacity unless a pay-as-you-go meter is set | $200 Azure credit with a free Azure account | 2026-11-28 |
-| 3 | HubSpot Breeze agents | Fee plus credits | HubSpot Credit; 50 per Customer Agent resolution | $0.010 per credit; packs of 1,000 for $10 | Billed per credit at the pay-as-you-go rate above the monthly limit; features can be paused; unused credits expire monthly | Free CRM at $0; paid plans include 500 (Starter), 5,000 (Professional), 10,000 (Enterprise) credits | 2026-11-28 |
+| 3 | HubSpot Agent Hub (formerly Breeze agents) | Fee plus credits | HubSpot Credit; 50 per Customer Agent resolution | $0.010 per credit; packs of 1,000 for $10 | Billed per credit at the pay-as-you-go rate above the monthly limit; features can be paused; unused credits expire monthly | Free CRM at $0; paid plans include 500 (Starter), 5,000 (Professional), 10,000 (Enterprise) credits | 2026-11-28 |
 | 4 | Fin (Intercom) | Outcome | Outcome (resolution or configured handoff) | $0.99 per outcome; $1.99 per voice outcome | At most one outcome per conversation; spending limits and alerts available | 14-day free trial (not counted as a free tier) | 2026-11-28 |
 | 5 | Zendesk AI agents | Fee plus outcome | Automated resolution | Plans from $19 per agent per month (annual); $1.50 committed or $2.00 pay-as-you-go per resolution | Usage beyond allowance billed on consumption | 5 resolutions per agent per month (Team plans), 10 (Suite Professional) | 2026-11-28 |
 | 6 | Gorgias AI Agent | Fee plus outcome | Resolved conversation | Not stated on the page | Not stated | Not stated | 2026-11-28 |
@@ -51,7 +53,7 @@ We picked 20 companies selling AI agents or agent-like products across sales and
 | 10 | Zapier Agents | Tier plus allowance | Activity | Pro: $400 billed annually ($33.33 a month) for 1,500 activities a month | Not stated for Agents | 400 activities a month | 2026-11-28 |
 | 11 | Clay | Tier plus credits | Action and data credit | Launch headlined at $167 a month; data credits from $0.05 each | Extra data credits at a 30% premium (Launch, Growth) | 500 actions and 100 data credits a month | 2026-11-28 |
 | 12 | Devin | Tier plus quota | Usage quota (unit not named) | Pro $20, Teams $80, Max $200 a month | Extra usage at API pricing (Pro, Max) | Free plan with a light quota | 2026-11-28 |
-| 13 | Cursor | Tier plus usage pool | Shared AI usage pool, refreshed weekly | Plus $8 (Grok models only), Premium $30, Super $100, Ultra $200 a month; Teams from $30 per user; pool is shared with Grok | Top-offs, or wait for the weekly refresh | Free plan, limited | 2026-11-28 |
+| 13 | Grok Build (formerly Cursor) | Tier plus usage pool | Shared AI usage pool, refreshed weekly | Plus $8 (Grok models only), Premium $30, Super $100, Ultra $200 a month; Teams from $30 per user; pool is shared with Grok | Top-offs, or wait for the weekly refresh | Free plan, limited | 2026-11-28 |
 | 14 | GitHub Copilot | Seat plus credits | GitHub AI Credit | Pro $10 (1,500 credits), Pro+ $39 (7,000), Max $100 (20,000); Business $19 and Enterprise $39 per seat | $0.01 per extra AI credit (Business, Enterprise) | Copilot Free | 2026-11-28 |
 | 15 | Replit Agent | Tier plus credits | Usage credits (effort-based) | Core $20 a month ($18 annual) with $20 of credits; Pro $100 with $100 | Not stated on the pricing page | Free Mode limits on Core | 2026-11-28 |
 | 16 | Lovable | Tier plus credits | Credit | Pro $25 and Business $50 a month, each listing 100 monthly credits | On-demand top-ups; rollovers | Free plan | 2026-11-28 |
@@ -68,20 +70,20 @@ Notes on the fine print: Clay's plan cards ($167 Launch, $446 Growth) don't matc
 
 **Outcome pricing is rare.** Only Fin charges purely per outcome. Zendesk and Gorgias charge per resolution, but alongside a helpdesk plan. Outcome pricing needs an outcome both sides can count, and support resolution is one of the few that qualifies. Fin's terms show the work involved: no charge if Fin can't answer or the customer asks for a human, and at most one outcome per conversation.
 
-**Credits are everywhere, and they don't compare.** Salesforce, Microsoft, HubSpot, Lindy, Clay, GitHub, Replit and Lovable all sell credits, and each credit means something different. A HubSpot credit is $0.010, a Salesforce credit $0.005, a GitHub AI credit $0.01 on overage. The number that matters is cost per task. Our explainer on [AI credits](https://lowob.com/research/ai-credits-explained/) shows how to convert.
+**Credits are everywhere, and they don't compare.** Salesforce, Microsoft, HubSpot, Lindy, Clay, GitHub, Replit and Lovable all sell credits, and each credit means something different. A HubSpot credit is $0.010, a Salesforce credit $0.005, a GitHub AI credit $0.01 on overage. The number that matters is cost per task. The explainer on [AI credits](https://lowob.com/research/ai-credits-explained/) shows how to convert.
 
 **Overage terms are the weak spot.** About half of the pages give an explicit overage rate. The rest say extra usage is billed, or don't say. Microsoft's docs are unusually clear about enforcement: agents are blocked at 125% of prepaid capacity unless you set a pay-as-you-go meter.
 
-**Free tiers are small and time-boxed.** Thirteen offer a free plan or free credits (we don't count time-limited trials or allowances inside paid plans), usually enough to see the product work, not enough to run a workflow: 15 call minutes at ElevenLabs, $5 of credit at Vapi, $50 of credit for 7 days at Lindy.
+**Free tiers are small and time-boxed.** Thirteen offer a free plan or free credits (time-limited trials and allowances inside paid plans don't count), usually enough to see the product work, not enough to run a workflow: 15 call minutes at ElevenLabs, $5 of credit at Vapi, $50 of credit for 7 days at Lindy.
 
-**Coding tools moved from flat to metered.** GitHub moved Copilot to usage-based billing with GitHub AI Credits from June 1, 2026 (annual Pro and Pro+ subscribers move when their plan ends), and Devin, Cursor, Replit and Claude all describe usage allowances that reset daily, weekly or monthly rather than unlimited use.
+**Coding tools moved from flat to metered.** GitHub moved Copilot to usage-based billing with GitHub AI Credits from June 1, 2026 (annual Pro and Pro+ subscribers move when their plan ends), and Devin, Grok Build (formerly Cursor), Replit and Claude all describe usage allowances that reset daily, weekly or monthly rather than unlimited use.
 
 ## Worked example: one task, three pricing models
 
 These numbers are illustrative. Say a support team gets 4,000 conversations a month and an AI agent resolves 2,000 of them.
 
-| Model | Example vendor | How we counted | Monthly AI cost |
-| --- | --- | --- | --- |
+| Model | Example vendor | How they were counted | Monthly AI cost |
+|---|---|---|---|
 | Pure outcome | Fin | 2,000 outcomes × $0.99 | $1,980 |
 | Fee plus outcome | Zendesk, 10 agents on Suite Professional | 100 included resolutions; 1,900 × $2.00, assuming the pay-as-you-go rate applies (Zendesk's page doesn't say which rate covers usage above the allowance) | $3,800 in resolutions, plus seats |
 | Fee plus credits | HubSpot | 2,000 × 50 credits = 100,000 credits × $0.010 | $1,000, less included credits, plus seats |
@@ -90,7 +92,7 @@ The cheapest-looking unit is not the cheapest bill, and the seat fees sit outsid
 
 ## What should you copy?
 
-If you're pricing your own AI product, here's what the better pages do. Our guide to [pricing an AI product](https://lowob.com/research/how-to-price-an-ai-product/) goes deeper.
+If you're pricing your own AI product, the better pages do the following. The guide to [pricing an AI product](https://lowob.com/research/how-to-price-an-ai-product/) goes deeper.
 
 - [ ] **Name a unit the buyer understands.** Resolutions, minutes and sessions beat abstract credits. If you must use credits, publish credits per action, as HubSpot and Microsoft do.
 - [ ] **Publish the overage rate.** GitHub's $0.01 per AI credit and Zendesk's $2.00 per pay-as-you-go resolution remove a reason not to buy.
@@ -101,14 +103,14 @@ If you're pricing your own AI product, here's what the better pages do. Our guid
 
 What not to copy: headline prices that differ from the plan table, units with no published conversion to tasks, and enterprise-only pages for products sold to small teams.
 
-## How we'd test it
+## How to test it
 
-This teardown is based on vendor documentation and public pricing as of November 2026. To go further, we'd run the same three tasks (answer a support question, enrich a lead, draft and send an email) through each relevant product for a month, record units burned per task, and compare the invoice to the list price. We'd also ask each vendor for its order form overage clause and default behavior at 100% and 125% of allowance.
+This teardown is based on vendor documentation and public pricing as of November 2026. The next step would be to run the same three tasks (answer a support question, enrich a lead, draft and send an email) through each relevant product for a month, record units burned per task, and compare the invoice to the list price. The same test would also ask each vendor for its order form overage clause and default behavior at 100% and 125% of allowance.
 
 ## Verdict by use case
 
-| Use case | Model we'd prefer as a buyer | Why |
-| --- | --- | --- |
+| Use case | Preferred model for a buyer | Why |
+|---|---|---|
 | Customer support agents | Outcome, with a written definition | Ties cost to the result you want; Fin's terms show how to limit disputes |
 | Sales and CRM agents | Fee plus credits, with a cap | Tasks vary too much for one outcome; caps protect the budget |
 | Coding agents | Seat plus allowance, with a budget | Predictable per developer; budgets stop heavy users draining a pool |
@@ -117,7 +119,7 @@ This teardown is based on vendor documentation and public pricing as of November
 
 For the trade-offs between models in more depth, see [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Pick the three competitors closest to you from this table and write down their unit, allowance and overage rate.
 2. Convert each to cost per task for your buyer's typical month.
@@ -126,39 +128,68 @@ For the trade-offs between models in more depth, see [seats, usage or outcomes](
 5. Add a committed rate below pay as you go to reward bigger contracts.
 6. Put a monthly reminder on the calendar to recheck competitors' pages.
 
+The [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) works out cost per task and gross margin under four pricing models. It's free. [More free tools](https://lowob.com/tools/).
+
 ## Common questions
 
-**How do most AI companies price their agents?**
-With a recurring fee plus metered usage. In our 20-page sample, 14 pair a subscription, seat or plan fee with an allowance of credits, minutes or resolutions, and charge for usage beyond it.
+### How do most AI companies price their agents?
 
-**Who uses pure outcome pricing for AI agents?**
-In our sample, only Fin by Intercom, at $0.99 per outcome with no separate platform fee stated for the standalone product. Zendesk and Gorgias also charge per resolution, but on top of a helpdesk plan.
+With a recurring fee plus metered usage. In the 20-page sample, 14 pair a subscription, seat or plan fee with an allowance of credits, minutes or resolutions, and charge for usage beyond it.
 
-**What is a typical price per AI agent action?**
+### Who uses pure outcome pricing for AI agents?
+
+In the sample, only Fin by Intercom, at $0.99 per outcome with no separate platform fee stated for the standalone product. Zendesk and Gorgias also charge per resolution, but on top of a helpdesk plan.
+
+### What is a typical price per AI agent action?
+
 There isn't one, because units differ. A Salesforce agent action is 20 Flex Credits, or $0.10. A Microsoft Copilot Studio agent action is 5 credits, about $0.04 at pack rates. A HubSpot Customer Agent resolution is 50 credits, or $0.50.
 
-**How are AI voice agents priced?**
+### How are AI voice agents priced?
+
 Per minute. Retell lists $0.07 to $0.31 per minute depending on components, Vapi charges a $0.05 per minute hosting fee plus provider costs at cost, and ElevenLabs bundles minutes into monthly plans.
 
-**Do AI agent vendors publish overage rates?**
-About half of our sample did. GitHub charges $0.01 per extra AI credit on Business and Enterprise, Zendesk lists $2.00 per pay-as-you-go resolution, and Lindy sells top-ups at $10 per 1,000 credits. Others say only that extra usage is billed.
+### Do AI agent vendors publish overage rates?
 
-**Do AI agent companies offer free tiers?**
-Most do. 13 of our 20 offer a free plan, free credits or a free allowance, often small: ElevenLabs gives 15 call minutes, Retell $10 in credits and Vapi $5.
+About half of the sample did. GitHub charges $0.01 per extra AI credit on Business and Enterprise, Zendesk lists $2.00 per pay-as-you-go resolution, and Lindy sells top-ups at $10 per 1,000 credits. Others say only that extra usage is billed.
 
-**What should I copy for my own AI pricing?**
+### Do AI agent companies offer free tiers?
+
+Most do. 13 of the 20 offer a free plan, free credits or a free allowance, often small: ElevenLabs gives 15 call minutes, Retell $10 in credits and Vapi $5.
+
+### What should I copy for my own AI pricing?
+
 A clear unit, a published overage rate, an included allowance that shows value, and controls such as pausing or caps. Avoid units buyers can't relate to a task.
 
-**How often is this teardown updated?**
-Monthly. Every row carries the date we checked the vendor's own page, and vendors change prices often, so their pages win if they differ.
+### How often is this teardown updated?
+
+Monthly. Every row carries the date the vendor's own page was checked, and vendors change prices often, so their pages win if they differ.
+
+In this series · AI pricing
+
+- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [How to Price an AI Product](https://lowob.com/research/how-to-price-an-ai-product/) How-to
+- [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
+- [Seat-Based Pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) Seat-based
+- [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) Outcome-based
+- [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) Hybrid
+- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/) Value metric
+- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) Per-resolution vs per-outcome
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) Credits
+- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/) Calculator
+- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/) Overages
+- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/) Statistics
+
+In the **groundcontrol** directory
+
+[Fin](https://lowob.com/research/ground-control/directory/#fin)
 
 ## Next move
 
-Put your own pricing page in row 21 of this table this week and see where it's vague. Then compare against the wider market numbers in our [AI pricing statistics for 2026](https://lowob.com/research/ai-pricing-statistics-2026/).
+Put your own pricing page in row 21 of this table this week and see where it's vague. Then compare against the wider market numbers in the [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/).
 
-## Changelog
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
 
-- 2026-11-28: Edited and fact-checked before launch: rechecked all 20 pricing pages; updated Lindy (now $49.99 Team plan with 5,000 credits); removed an unverified HubSpot auto-upgrade claim and added monthly credit expiry; noted Fin's 14-day trial, Cursor's Grok-shared pool, ElevenLabs promotions and Clay's conflicting prices; added the GitHub changelog as the source for the June 1, 2026 billing change; defined how free tiers were counted; added a figure and visual direction.
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -187,3 +218,9 @@ Put your own pricing page in row 21 of this table this week and see where it's v
 - [ElevenLabs: ElevenAgents pricing](https://elevenlabs.io/pricing/agents)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- December 13, 2026: Salesforce row: Agentforce 1 Editions (Max Edition) include 2.75M Flex Credits a year, per Salesforce's pricing page checked December 13, 2026.
+- Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.
+- Nov 29, 2026: First published.

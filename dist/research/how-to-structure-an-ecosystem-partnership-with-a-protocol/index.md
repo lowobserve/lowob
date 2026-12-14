@@ -1,11 +1,20 @@
 # How to Structure an Ecosystem Partnership With a Protocol
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 13 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/how-to-structure-an-ecosystem-partnership-with-a-protocol/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-13
+Function: Revenue
 
+> Summary: Structure a protocol partnership around separate payments for building and adoption, a checkable usage definition and a maintenance owner.
+
+<section id="answer">
+
+**In short:** A protocol partnership needs a working integration, an adoption measure someone else can check, and an owner for maintenance once the first funding runs out. Tie each payment to the evidence it can prove.
+
+</section>
 
 A joint announcement is the easy part. The partnership really starts when someone can show the integration works, someone is responsible for users, and both sides know what has to happen before more money moves.
-
-**IN SHORT:** A protocol partnership needs a working integration, an adoption measure someone else can check, and an owner for maintenance once the first funding runs out. Tie each payment to the evidence it can prove.
 
 **If you already know this:** completed transactions aren't users. Strip out internal and scripted checks, then be honest that repeat activity and multiple addresses can still inflate what's left.
 
@@ -21,7 +30,7 @@ Describe the supported scope in plain language. What can an eligible user do, ho
 | Scoped integration accepted | Working representative cases and a support handoff | $15,000 |
 | Adoption observation complete | Agreed report, definitions and exception history | $9,000 |
 
-![Illustrative releases of $6,000 for design, $15,000 for an accepted integration and $9,000 for observation and handoff sum to $30,000.](/assets/research/dec26/how-to-structure-an-ecosystem-partnership-with-a-protocol-1.svg)
+![Illustrative releases of $6,000 for design, $15,000 for an accepted integration and $9,000 for observation and handoff sum to $30,000.](https://lowob.com/assets/research/dec26/how-to-structure-an-ecosystem-partnership-with-a-protocol-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -37,9 +46,9 @@ Before the launch announcement, agree who approves co-marketing wording and whos
 
 Name who maintains the integration and handles incident communication for the agreed period. Work through what happens if the protocol changes, the partner has to pause a feature or the grant ends. Agree who sends notices and which maintenance evidence the next funding review will look at. A commercial decision log should keep the dates, scope, reviewer and status for each payment. [**lowob** research on commercial decision records](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd release each round of partnership money only against evidence the person releasing it can check.
+Release each round of partnership money only against evidence the person releasing it can check.
 
 1. **Separate building the integration** from proving outside adoption.
 2. **Agree how to tell test activity from real users** before you count anything.
@@ -60,6 +69,15 @@ Tie each payment to something the person releasing it can check: a design, an ac
 
 Someone still has to maintain the integration and send notices when the protocol changes. Name that owner, and the budget behind them, before the last payment goes out.
 
+## Sources and notes
+
+- [Ethereum Ecosystem Support Program](https://esp.ethereum.foundation/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 13, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
@@ -73,34 +91,4 @@ Make the first milestone verifiable by the person who can release it.
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-029)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Ethereum Ecosystem Support Program](https://esp.ethereum.foundation/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How to Structure an Ecosystem Partnership With a Protocol. **lowob** RESEARCH. Published 13 November 2026. https://lowob.com/research/how-to-structure-an-ecosystem-partnership-with-a-protocol/
-
-```bibtex
-@online{lowob2026howtostructureanecosystempartnershipwith,
-  author  = {Wells, Chris},
-  title   = {How to Structure an Ecosystem Partnership With a Protocol},
-  organization = {lowob},
-  date    = {2026-11-13},
-  urldate = {2026-11-13},
-  url     = {https://lowob.com/research/how-to-structure-an-ecosystem-partnership-with-a-protocol/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/how-to-structure-an-ecosystem-partnership-with-a-protocol/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 13 November 2026: First published.

@@ -1,43 +1,25 @@
----
-title: Personal OS
-seoTitle: 'Build Your Own AI Personal Assistant: The Personal OS'
-slug: your-life-is-a-fingerprint
-description: Every AI vendor wants to run your life from its own app. Your life doesn't fit one app. Why to build a personal OS you own, and how
-  far we are from a digital twin.
-pillar: Strategy
-type: preface
-series: Build Your Personal OS in 2027
-primary_query: build your own ai assistant
-secondary_queries:
-- personal ai operating system
-- personal os ai
-- ai that runs your life
-- digital twin of yourself
-- personal ai assistant 2027
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-related:
-- /research/personal-os/
-- /research/personal-os/01-your-life-is-a-fingerprint/
-- /research/personal-os/03-own-the-core/
-- /research/personal-os/25-destination-digital-twin/
-- /research/company-brain/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/flagship-1.svg
----
+# Your life is a fingerprint
 
-# Personal OS
+Source: https://lowob.com/research/your-life-is-a-fingerprint/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-08
+Function: Strategy
 
-<p class="research-dek">Your life is a fingerprint. Build one that fits, instead of buying one that doesn't.</p>
+> Summary: An essay on why no single AI vendor can run your life, what to own instead, and how far anyone is from a digital twin you can trust.
 
-*Updated 3 December 2026 · By Chris Wells*
+Your life is a fingerprint. Build one that fits, instead of buying one that doesn't.
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+*Updated December 8, 2026*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+<section id="answer">
 
 **IN SHORT:** In 2026 every AI company decided it should run your life. One assistant now reads your bank accounts, another your health records, a third your whole Google account; family apps read your kids' school emails, and pet collars read your vet bills. Each holds a slice of you, on its own terms, and none of them fits, because no two lives have the same shape. Your mix of work, family, money, health, home, pets and habits is as individual as a fingerprint. This piece argues for a different approach: build a **personal OS** around a core you own (who you are, how you decide, what you've got, and what plugs into what) and rent the assistants, models and apps as replaceable parts, connected through open standards. The destination is a digital twin that knows you well enough to act like you. Nobody is there yet. This is how you start building toward it, and the 25-chapter series that follows shows every step.
+
+</section>
 
 ## Sunday, 9:40 p.m.
 
@@ -75,11 +57,11 @@ There's a second problem. The assistant that's best today won't be best in eight
 
 ## Build the core, rent the parts
 
-The alternative is the one we use for companies in [The Company Brain](/research/company-brain/): separate the part that's *yours* from the parts you rent.
+The alternative is the one used for companies in [The Company Brain](https://lowob.com/research/company-brain/): separate the part that's *yours* from the parts you rent.
 
-![The Personal OS: a core you own (profile, rules, reasoning, people, accounts, records) in the middle; connectors around it; rented assistants, apps and devices on the outside.](/assets/research/personal-os/flagship-1.svg)
+![The Personal OS: a core you own (profile, rules, reasoning, people, accounts, records) in the middle; connectors around it; rented assistants, apps and devices on the outside.](https://lowob.com/assets/research/personal-os/flagship-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 **The core is yours.** It's small, and it's mostly writing:
 
@@ -95,25 +77,25 @@ The alternative is the one we use for companies in [The Company Brain](/research
 
 When a better assistant comes along, you point it at your core and it knows you on day one. When an app gets bought and changes its terms, you unplug it and lose nothing that matters. That's what "built, not bought" means. It doesn't mean writing software. For most people it means writing a handful of short documents, choosing what to connect, and checking in for fifteen minutes a week.
 
-## What I'm building, and what it's taught me so far
+## What one working build has taught so far
 
-I started building my own personal OS in November 2026, partly because I build these systems for companies and wanted to know what it's like to be the customer. The first version is a tracker and a dashboard: what's due, where the money stands, what I'm paying for that I shouldn't be, and what I could sell or claw back.
+This series grew out of a real build. In November 2026, **lowob**'s founder started a personal OS of his own, partly to experience as a customer the systems **lowob** builds for companies. The first version is a tracker and a dashboard: what's due, where the money stands, which subscriptions should go, and what could be sold or clawed back.
 
-Three things surprised me.
+Three things stood out.
 
-**The audit was the product.** Listing every account, subscription, device and recurring obligation was worth more than any automation that followed. You can't wire up a life you haven't mapped. [Chapter 5](/research/personal-os/05-the-life-audit/) is the map.
+**The audit was the product.** Listing every account, subscription, device and recurring obligation was worth more than any automation that followed. You can't wire up a life you haven't mapped. [Chapter 5](https://lowob.com/research/personal-os/05-the-life-audit/) is the map.
 
-**The rules mattered more than the model.** The assistant got noticeably better the day I wrote down ten standing rules, and not at all the day I switched to a newer model.
+**The rules mattered more than the model.** The assistant got noticeably better the day ten standing rules were written down. Switching to a newer model made no difference.
 
-**The wall between work and personal had to come first.** I run a business, and everything in my life touches it. Without a clear line, personal details drift into work tools and client details drift into personal ones. [Chapter 4](/research/personal-os/04-the-firewall/) is the wall.
+**The wall between work and personal had to come first.** Running a business means it touches everything else. Without a clear line, personal details drift into work tools and client details drift into personal ones. [Chapter 4](https://lowob.com/research/personal-os/04-the-firewall/) is the wall.
 
 ## Destination: your digital twin
 
-The promise behind all of this is a digital twin: an AI that knows you well enough to act as you would. We think that's the right destination. We also think almost everything sold as one today is overselling.
+The promise behind all of this is a digital twin: an AI that knows you well enough to act as you would. **lowob** thinks that's the right destination, and that almost everything sold as one today is overselling.
 
 Here's the honest picture, in three levels:
 
-| Level | What it does | Where we are |
+| Level | What it does | Where things stand |
 |---|---|---|
 | **A twin of how you write** | Drafts that sound like you | Mostly here, with a good style guide and examples |
 | **A twin of your routines** | Predicts your repeat decisions: which emails need you, which invitations you'd decline, how you'd schedule a week, which renewals you'd question | Possible now, one domain at a time, if you measure it |
@@ -121,11 +103,11 @@ Here's the honest picture, in three levels:
 
 The evidence is sobering. When a Washington Post reporter gave ChatGPT ten years of Apple Watch data in early 2026, the results were poor, and Claude did only slightly better. Independent tests of AI memory keep finding the best systems well below what vendors claim. A system that's right about you two times in three can draft for you. It can't speak for you.
 
-But the second level is within reach, and the way to get there is measurable. Before you make a routine decision, let your personal OS predict it. Record what you actually chose. Watch the agreement rate. When it matches you, say, 95% of the time on scheduling for three months, that domain earns a promotion: from drafting, to acting with your approval, to acting alone where the stakes are low. When the rate drops, that's the signal you've changed and it hasn't. A twin isn't something you buy. It's something your OS earns, domain by domain. [Chapter 25](/research/personal-os/25-destination-digital-twin/) shows how.
+But the second level is within reach, and the way to get there is measurable. Before you make a routine decision, let your personal OS predict it. Record what you actually chose. Watch the agreement rate. When it matches you, say, 95% of the time on scheduling for three months, that domain earns a promotion: from drafting, to acting with your approval, to acting alone where the stakes are low. When the rate drops, that's the signal you've changed and it hasn't. A twin is something your OS earns, domain by domain. [Chapter 25](https://lowob.com/research/personal-os/25-destination-digital-twin/) shows how.
 
 ## What the series covers
 
-**Part I: The case.** [Your life is a fingerprint](/research/personal-os/01-your-life-is-a-fingerprint/) · [The four layers](/research/personal-os/02-the-four-layers/) · [Own the core, rent the parts](/research/personal-os/03-own-the-core/) · [The firewall](/research/personal-os/04-the-firewall/)
+**Part I: The case.** [Your life is a fingerprint](https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/) · [The four layers](https://lowob.com/research/personal-os/02-the-four-layers/) · [Own the core, rent the parts](https://lowob.com/research/personal-os/03-own-the-core/) · [The firewall](https://lowob.com/research/personal-os/04-the-firewall/)
 
 **Part II: The life audit.** Every part of your life AI can now touch, in 14 domains; your accounts and digital trail; the devices that watch you; the scorecard for every tool.
 
@@ -139,26 +121,22 @@ But the second level is within reach, and the way to get there is measurable. Be
 
 ## Common questions
 
-**What is a personal OS?**
-A set of files you own (who you are, your rules, your reasoning, your people and accounts) plus the doors that let any assistant you choose work from them. The assistant is rented; the core is yours.
+**What is a personal OS?** A set of files you own (who you are, your rules, your reasoning, your people and accounts) plus the doors that let any assistant you choose work from them. The assistant is rented; the core is yours.
 
-**Can AI become my digital twin?**
-Not yet. It can write like you today and handle routines domain by domain once it has earned it. Deciding like you on new problems is not close, which is why the series ends with a promotion ladder rather than a promise.
+**Can AI become my digital twin?** Not yet. It can write like you today and handle routines domain by domain once it has earned it. Deciding like you on new problems is not close, which is why the series ends with a promotion ladder rather than a promise.
 
-**Why not just use one assistant for everything?**
-You can, as long as your core lives in files you can take with you. Then switching assistants is an afternoon, not a rebuild.
+**Why not just use one assistant for everything?** You can, as long as your core lives in files you can take with you. Then switching assistants takes an afternoon, with no rebuild.
 
-**Where do I start?**
-With [the life audit](/research/personal-os/05-the-life-audit/), or with the one-page [field guide](/research/how-to-build-your-own-ai-personal-assistant/) if you want a working morning brief this week. The parts we'd rent are in the [**lowob** top picks for 2027](/research/lowob-top-picks-2027-personal-assistants/).
+**Where do I start?** With [the life audit](https://lowob.com/research/personal-os/05-the-life-audit/), or with the one-page [field guide](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/) if you want a working morning brief this week. The parts worth renting are in the [**lowob** top picks for 2027](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/).
 
 ## Next move
 
-Start with [Chapter 1](/research/personal-os/01-your-life-is-a-fingerprint/), then read [the firewall](/research/personal-os/04-the-firewall/) before you connect anything. If you'd rather build it with someone who's done it, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-flagship). It starts with a free one-hour consultation.
+Start with [Chapter 1](https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/), then read [the firewall](https://lowob.com/research/personal-os/04-the-firewall/) before you connect anything. If you'd rather build it with someone who's done it, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-flagship). It starts with a free one-hour consultation.
 
 ## Changelog
-- **3 Dec 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
 
-- **3 Dec 2026:** First published.
+- **Dec 3, 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
+- **Dec 3, 2026:** First published.
 
 ## Sources
 

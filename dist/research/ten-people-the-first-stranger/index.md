@@ -1,13 +1,23 @@
 # Ten People: The First Stranger
 
 Source: https://lowob.com/research/ten-people-the-first-stranger/
-Publisher: lowob (https://lowob.com)
-Published: 2026-10-09 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-10-09
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: Somewhere between the third and tenth hire, a company gains people who were not there when anything was decided. The decision record's job becomes answering 'why do we do it this way?' without a founder in the room. A topic wiki is the trap; a time-ordered ledger readable by strangers, with a few 'why we do it' pages and first definitions, is the defense.
+> Summary: Somewhere between the third and the tenth hire, the company gains people who were not there when anything was decided.
+
+<section id="answer">
 
 Somewhere between the third and the tenth hire, the company gains people who were not there when anything was decided. The enterprise brain's job becomes answering "why do we do it this way?" without a founder in the room. The founders' ledger stays, rewritten so strangers can read it, with three additions: short "why we do it this way" pages, a handful of first definitions with owners, and onboarding through the record. The trap is a topic wiki.
+
+</section>
+
+![Steps: Measure founder load. If the questions founders answer each week grow with every hire; Write for strangers. Context in the first line, no private shorthand, links to evidence.; Add three things only. "Why we do it" pages, first definitions with owners, onboarding through the record.; Let the assistant log its gaps.; Avoid the wiki. Topic pages decay; time-ordered records are superseded, with the originals kept](https://lowob.com/assets/research/visuals/ten-people-the-first-stranger-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
 
 This is the second rung of [*The scale ladder*](https://lowob.com/research/the-scale-ladder/). The previous rung, [*Two people: the founders' ledger*](https://lowob.com/research/two-people-the-founders-ledger/), dealt with false shared memory. At ten people the problem is the first stranger.
 
@@ -31,14 +41,14 @@ Michael Nygard's 2011 case for architecture decision records describes exactly w
 
 Three additions earn their place.
 
-**"Why we do it this way" pages.** Short explanations of the five to ten practices new people question most: pricing, how leads are qualified, why a particular tool, why a market was deprioritised. Each links to the ledger entries behind it.
+**"Why we do it this way" pages.** Short explanations of the five to ten practices new people question most: pricing, how leads are qualified, why a particular tool, why a market was deprioritized. Each links to the ledger entries behind it.
 
 **First definitions.** The handful of terms that already cause confusion. What counts as a qualified lead. What "launched" means. When a customer is "active". Write them down once, with an owner. This is the seed of the glossary the next rung needs.
 
 **Onboarding through the record.** Every new hire spends part of their first week reading the ledger. It is the fastest way to absorb how the company thinks, and their questions reveal which entries are unclear.
 
 | Addition | What it contains | Owner | Done when |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Readable ledger | Every entry rewritten with context in the first line | Founders | A new hire can follow the last 20 entries unaided |
 | "Why we do it" pages | Five to ten practices, each linked to its ledger entries | The founder who made the call | New hires stop asking about those practices |
 | First definitions | Five to ten terms that already cause confusion | One named person per term | Two people give the same answer to "what counts as active?" |
@@ -48,21 +58,21 @@ Three additions earn their place.
 
 This is the first point where an assistant over the record is clearly worth it. A new hire asks "why did we stop selling to agencies?" and gets the ledger entry, the date and the reason. The question no longer interrupts a founder. If the record cannot answer, the question is logged, and the founder writes the missing entry once instead of answering it five times.
 
-The mechanism is ordinary retrieval, covered in our explainer [*What is retrieval-augmented generation?*](https://lowob.com/research/what-is-retrieval-augmented-generation/). Two conditions make it work at this size. The assistant must answer from the ledger and cite the entry, not from a model's general knowledge. And the unanswered-question log must be reviewed weekly, in the same 30 minutes as the ledger review, or the gaps never close.
+The mechanism is ordinary retrieval, covered in the explainer [*What is retrieval-augmented generation?*](https://lowob.com/research/what-is-retrieval-augmented-generation/). Two conditions make it work at this size. The assistant must answer from the ledger and cite the entry. A model's general knowledge doesn't count. And the unanswered-question log must be reviewed weekly, in the same 30 minutes as the ledger review, or the gaps never close.
 
 ## The trap
 
-The trap at ten people is a wiki. Someone sets up a large knowledge base, populates it enthusiastically for two weeks, and then it decays. Wikis organized by topic go stale because nobody owns keeping them current. A decision record organized by time does not go stale in the same way, because old entries are meant to be old; they are superseded, not updated.
+The trap at ten people is a wiki. Someone sets up a large knowledge base, populates it enthusiastically for two weeks, and then it decays. Wikis organized by topic go stale because nobody owns keeping them current. A decision record organized by time does not go stale in the same way, because old entries are meant to be old; they are superseded, and the original stays.
 
-|  | Topic wiki | Time-ordered decision record |
-| --- | --- | --- |
+| | Topic wiki | Time-ordered decision record |
+|---|---|---|
 | Organized by | Subject | Date of decision |
 | What "out of date" means | A page that is silently wrong | An entry that has been superseded, with a link to its successor |
 | Who maintains it | Nobody in particular | Whoever made the decision |
 | What a newcomer learns | What someone once wrote about a topic | What was decided, why, and what replaced it |
 | Failure mode | Decays within weeks of launch | Gaps where decisions were not written down, visible in the question log |
 
-Our piece [*Supersede, never overwrite*](https://lowob.com/research/supersede-never-overwrite/) explains why keeping the old view, linked to the new one, is safer than editing it away. The first hire is one of [*the transitions that break the brain*](https://lowob.com/research/the-transitions-that-break-the-brain/), and our explainer [*What is a system of record?*](https://lowob.com/research/what-is-a-system-of-record/) shows where the ledger fits.
+The piece [*Supersede, never overwrite*](https://lowob.com/research/supersede-never-overwrite/) explains why keeping the old view, linked to the new one, is safer than editing it away. The first hire is one of [*the transitions that break the brain*](https://lowob.com/research/company-brain/01-what-a-company-brain-is/), and the explainer [*What is a system of record?*](https://lowob.com/research/what-is-a-system-of-record/) shows where the ledger fits.
 
 **In practice:** count questions answered by founders each week, and aim for that number to fall as headcount rises. Rewrite ledger entries so someone who was not there can follow them. Write "why we do it this way" pages for the five most-questioned practices, and make reading the ledger part of every new hire's first week.
 
@@ -70,13 +80,13 @@ Our piece [*Supersede, never overwrite*](https://lowob.com/research/supersede-ne
 
 Ten-person companies where founders answer every contextual question without strain or slowdown. Then the record is premature at this size, and the effort belongs at the next rung, [*Fifty people: when words start to mean different things*](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/), where teams form and vocabularies drift.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Measure founder load.** If the questions founders answer each week grow with every hire, the founders have become the memory.
 - **Write for strangers.** Context in the first line, no private shorthand, links to evidence.
 - **Add three things only.** "Why we do it" pages, first definitions with owners, onboarding through the record.
-- **Let the assistant log its gaps.** An unanswered question becomes one written entry, not five interruptions.
-- **Avoid the wiki.** Topic pages decay; time-ordered records are superseded, not updated.
+- **Let the assistant log its gaps.** An unanswered question becomes one written entry in place of five interruptions.
+- **Avoid the wiki.** Topic pages decay; time-ordered records are superseded, with the originals kept.
 
 ## Common questions
 
@@ -99,10 +109,14 @@ The decision ledger and the "why we do it this way" pages. They are the fastest 
 ## Sources and notes
 
 - [McKinsey Global Institute, The social economy](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-social-economy), July 2012. Consultancy estimate across large firms; predates generative AI.
-- [Diane Coutu, Why Teams Don't Work (interview with J. Richard Hackman)](https://bu.edu/sph/files/2019/01/Why-Teams-Don%E2%80%99t-Work.pdf), Harvard Business Review, May 2009. Interview, hosted copy; about teams, not companies.
-- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), 15 November 2011. Practitioner essay on software teams.
-- [Project Wizards, Brooks's law (glossary)](https://www.projectwizards.net/en/project-management-glossary/brooks-law). Vendor glossary summarising Brooks's 1975 book.
+- [Diane Coutu, Why Teams Don't Work (interview with J. Richard Hackman)](https://bu.edu/sph/files/2019/01/Why-Teams-Don%E2%80%99t-Work.pdf), Harvard Business Review, May 2009. Interview, hosted copy; it's about teams, so read across to whole companies with care.
+- [Michael Nygard, Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), November 15, 2011. Practitioner essay on software teams.
+- [Project Wizards, Brooks's law (glossary)](https://www.projectwizards.net/en/project-management-glossary/brooks-law). Vendor glossary summarizing Brooks's 1975 book.
 - The additions table and the wiki comparison are **lowob**'s framework.
+
+## Changelog
+
+- Oct 9, 2026: First published.
 
 ## Related research
 
@@ -116,4 +130,6 @@ The decision ledger and the "why we do it this way" pages. They are the fastest 
 
 For one week, tally every question a founder answers about why something is done. Turn the three most frequent into "why we do it this way" pages linked to their ledger entries.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -4,10 +4,9 @@ Source: https://lowob.com/research/seat-to-usage-pricing-migration/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A move off seats can keep the seat as a floor and meter the usage inside it, as GitHub did with Copilot on June 1, 2026. The migration runs in order: pick a meter customers can see, shadow-bill real accounts for two or three billing cycles without charging, give notice, let annual contracts finish on the old terms, change each subscription in the billing system deliberately, and ship budgets and caps on day one. GitHub gave 35 days of notice with a preview bill and three months of promotional credits; Replit gave 13 days; Cursor's change took effect the day it was announced and it later refunded unexpected charges.
+> Summary: Moving from seat to usage pricing? Keep the seat as a floor, shadow-bill real accounts, give notice and ship caps. GitHub gave 35 days, Replit 13, Cursor 0.
 
 <section id="answer">
 
@@ -17,7 +16,7 @@ Function: Revenue
 
 **IN SHORT:** A seat is a fixed fee per named user. A usage price charges per unit of work, so the bill moves with volume. Switching is mostly an operations project: choose a meter the customer can check, find out who pays more before anyone is charged, and give those accounts time and tools. GitHub gave 35 days and a preview bill; Cursor gave none in 2025 and ended up apologizing and refunding charges.
 
-This page is for a software company changing its own price list. If you're deciding which model to sell in the first place, start with [seats, usage or outcomes](/research/seats-usage-or-outcomes/). For what a seat is and where AI strains it, read the hub page on [seat-based pricing for AI](/research/what-is-seat-based-pricing-for-ai/), which also lists the vendors that have made this move. That list isn't repeated here; this page covers the steps.
+This page is for a software company changing its own price list. If you're deciding which model to sell in the first place, start with [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/). For what a seat is and where AI strains it, read the hub page on [seat-based pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/), which also lists the vendors that have made this move. That list isn't repeated here; this page covers the steps.
 
 ## Key facts
 
@@ -33,12 +32,13 @@ This page is for a software company changing its own price list. If you're decid
 
 ## Why are software companies moving from seats to usage?
 
-Because AI work costs the vendor money per task, and a seat charges the same whether a user runs ten tasks or ten thousand. A heavy user on a flat seat can cost more to serve than the seat brings in. The [seat-based pricing page](/research/what-is-seat-based-pricing-for-ai/) works through that break-even with the arithmetic shown.
+Because AI work costs the vendor money per task, and a seat charges the same whether a user runs ten tasks or ten thousand. A heavy user on a flat seat can cost more to serve than the seat brings in. The [seat-based pricing page](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) works through that break-even with the arithmetic shown.
 
 The survey data points in one direction. In Kyle Poyar's 2026 survey of about 230 B2B software and AI companies, run April to May 2026, 37% use **hybrid pricing** (a fixed fee plus a usage charge), up from 25% twelve months earlier. Three in four changed their pricing or packaging in the last year. 29% use AI credits, and 33% plan to introduce them within 6 to 12 months. About one in two companies over $50M in annual recurring revenue plan to add AI credits this year ([Growth Unhinged](https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)). One disclosure: the newsletter is sponsored by Metronome, a usage billing product now owned by Stripe, which sells the kind of system a migration needs.
 
-![Hybrid pricing rose to 37% of surveyed companies, from 25%. Bar chart of survey shares: hybrid pricing 37% vs 25% a year earlier, 75% changed pricing, 29% use AI credits, 33% plan them, 29% let customers choose, up from 21%.](/assets/research/batch-d/seat-to-usage-pricing-migration-2.svg)
-*Chart: **lowob** RESEARCH. Source: Kyle Poyar, Growth Unhinged, The state of B2B monetization in 2026 (survey April to May 2026)*
+![Hybrid pricing rose to 37% of surveyed companies, from 25%. Bar chart of survey shares: hybrid pricing 37% vs 25% a year earlier, 75% changed pricing, 29% use AI credits, 33% plan them, 29% let customers choose, up from 21%.](https://lowob.com/assets/research/batch-d/seat-to-usage-pricing-migration-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Kyle Poyar, Growth Unhinged, The state of B2B monetization in 2026 (survey April to May 2026)* [Link to this chart](#figure-1)
 
 The move isn't for everyone. If your cost per user is flat and nobody uses ten times more than anyone else, a seat is still the simplest price to sell and to budget. A pricing change also costs you sales time, support time and some goodwill, so it needs a cost problem big enough to pay for that. The same survey found that 29% of companies let customers choose between several pricing models, up from 21%, which is one way to make the change without forcing it on anyone.
 
@@ -46,14 +46,14 @@ The move isn't for everyone. If your cost per user is flat and nobody uses ten t
 
 Keep it, in most cases. Three of the four vendors on this page kept the subscription and changed what it buys. Salesforce started from a per-conversation price and added credits and user licenses beside it.
 
-- **GitHub** left every Copilot seat price where it was and made the included credits equal the seat price in dollars, with anything past that metered. GitHub's blog gives that rule; GitHub's plans page lists different allowances for Pro and Pro+, so read the [Copilot pricing breakdown](/research/github-copilot-pricing-2027/) for the current figures.
+- **GitHub** left every Copilot seat price where it was and made the included credits equal the seat price in dollars, with anything past that metered. GitHub's blog gives that rule; GitHub's plans page lists different allowances for Pro and Pro+, so read the [Copilot pricing breakdown](https://lowob.com/research/github-copilot-pricing-2027/) for the current figures.
 - **Cursor** kept the Pro plan and turned its 500-request allowance into $20 a month of frontier-model usage at API pricing, with unlimited Tab and Auto and more usage at cost.
 - **Salesforce** now sells an Agentforce User License at $5 per user a month that needs Flex Credits for metered use, and per-user add-ons at $150 per user a month with unmetered employee usage ([Salesforce pricing](https://www.salesforce.com/agentforce/pricing/), checked December 13, 2026). Its move ran from per-conversation pricing to credits plus seats.
 - **Replit** kept its Core and Teams plans and changed how Agent work is priced.
 
 A seat floor protects two things: the buyer's budget line and your minimum revenue per account. It also keeps the renewal conversation about headcount, which procurement already knows how to approve. The usage charge then picks up the heavy accounts.
 
-Drop the seat entirely only when no person sits behind the work, such as an agent answering your customers' customers. In that case a seat has nothing to count. Salesforce's $2 per conversation price, which came before its Flex Credits, has no seat in it at all, and the [Agentforce pricing page](/research/salesforce-agentforce-pricing/) tracks how it has changed since. How the two parts fit together is covered in [what hybrid pricing for AI looks like](/research/what-is-hybrid-pricing-for-ai/).
+Drop the seat entirely only when no person sits behind the work, such as an agent answering your customers' customers. In that case a seat has nothing to count. Salesforce's $2 per conversation price, which came before its Flex Credits, has no seat in it at all, and the [Agentforce pricing page](https://lowob.com/research/salesforce-agentforce-pricing/) tracks how it has changed since. How the two parts fit together is covered in [what hybrid pricing for AI looks like](https://lowob.com/research/what-is-hybrid-pricing-for-ai/).
 
 ## How do you pick the meter customers will accept?
 
@@ -70,7 +70,7 @@ A per-action price is the easiest of these to forecast. Salesforce's line for it
 
 Note what GitHub left unmetered. Code completions and Next Edit suggestions stay included and don't use credits, so the most frequent action never draws on the pool. In **lowob**'s view, leaving your highest-frequency, lowest-cost action inside the seat is the most direct way to shrink the share of customers who notice the change.
 
-Defining one billable event that finance and engineering count the same way, deduplicating retries and keeping a usage ledger are covered in [usage-based billing meter design](/research/usage-based-billing-meter-design/). If your meter is a credit, see [credit-based pricing](/research/credit-based-pricing/) for how to set the exchange rate.
+Defining one billable event that finance and engineering count the same way, deduplicating retries and keeping a usage ledger are covered in [usage-based billing meter design](https://lowob.com/research/usage-based-billing-meter-design/). If your meter is a credit, see [credit-based pricing](https://lowob.com/research/credit-based-pricing/) for how to set the exchange rate.
 
 ## How do you shadow-bill before you switch?
 
@@ -85,23 +85,25 @@ Here's an illustrative example. The old price is $40 per seat a month. The new p
 | C | 50 | 40,000 | $2,000 | $1,000 + $800 = $1,800 | -10% |
 | D | 5 | 30,000 | $200 | $100 + $600 = $700 | +250% |
 | E | 25 | 25,000 | $1,000 | $500 + $500 = $1,000 | 0% |
-| Total | | | $4,000 | $4,400 | +10% |
+| Total | |  | $4,000 | $4,400 | +10% |
 
 The break-even sits at 1,000 tasks per seat a month: the seat floor drops by $20, and $20 ÷ $0.02 = 1,000 tasks. Customer E runs exactly 1,000 tasks per seat (25,000 ÷ 25) and pays the same. A runs 500 and C runs 800, so they pay less. B runs 2,000 and D runs 6,000, so they pay more.
 
-![Illustrative shadow bill: customer D's bill rises 250%. Bar chart of the change in monthly bill for five illustrative accounts: A minus 25%, B plus 50%, C minus 10%, D plus 250%, E no change at 1,000 tasks a seat.](/assets/research/batch-d/seat-to-usage-pricing-migration-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative)*
+![Illustrative shadow bill: customer D's bill rises 250%. Bar chart of the change in monthly bill for five illustrative accounts: A minus 25%, B plus 50%, C minus 10%, D plus 250%, E no change at 1,000 tasks a seat.](https://lowob.com/assets/research/batch-d/seat-to-usage-pricing-migration-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative)* [Link to this chart](#figure-2)
 
 Three of five customers pay the same or less, revenue rises 10%, and the whole risk sits in one account. Customer D is the one to call first, keep on the old price longest or give a cap. Sort your real shadow bill by percentage change and you have the call list for the account team.
 
-GitHub ran its shadow bill in public: a preview bill on the Billing Overview page from early May, about a month before the switch. It answers the first question a customer asks about a new price, which is what their own bill will be. Testing a new price on a slice of customers before a full rollout is covered in [pricing experiments in B2B](/research/pricing-experiments-in-b2b/).
+GitHub ran its shadow bill in public: a preview bill on the Billing Overview page from early May, about a month before the switch. It answers the first question a customer asks about a new price, which is what their own bill will be. Testing a new price on a slice of customers before a full rollout is covered in [pricing experiments in B2B](https://lowob.com/research/pricing-experiments-in-b2b/).
 
 ## How much notice did vendors give, and what went wrong?
 
 GitHub gave 35 days, Replit gave 13, and Cursor gave none. Salesforce made its change optional, so the question of notice didn't arise.
 
-![GitHub gave 35 days of notice, the most of three forced switches. Bar chart of days between announcement and effective date: GitHub Copilot 35, Replit Agent 13, Cursor Pro 0, Salesforce Agentforce opt-in on request with no forced date.](/assets/research/batch-d/seat-to-usage-pricing-migration-1.svg)
-*Chart: **lowob** RESEARCH. Source: GitHub, Replit, Cursor and Salesforce posts, read December 13, 2026; days are arithmetic on the posted dates*
+![GitHub gave 35 days of notice, the most of three forced switches. Bar chart of days between announcement and effective date: GitHub Copilot 35, Replit Agent 13, Cursor Pro 0, Salesforce Agentforce opt-in on request with no forced date.](https://lowob.com/assets/research/batch-d/seat-to-usage-pricing-migration-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: GitHub, Replit, Cursor and Salesforce posts, read December 13, 2026; days are arithmetic on the posted dates* [Link to this chart](#figure-3)
 
 | Vendor | Announced | Effective for existing customers | Days | Transition help |
 |---|---|---|---|---|
@@ -152,7 +154,7 @@ Every existing subscription has to be changed on purpose, one at a time or by sc
 
 Read together, the docs describe a price change as an action you take on each subscription. That's this page's reading of them, and Stripe doesn't state it in these words: an existing subscription stays on its current price until you update it. So in Stripe, every customer is grandfathered until someone changes their subscription.
 
-On the metering side, Stripe's usage-based billing page says Metronome is now part of Stripe and is its recommended platform for new usage-based integrations, including adding usage pricing to existing flat-rate subscriptions, prepaid credits, commits and ramps. Basic usage billing on the Meters API stays supported, and teams already on Billing Meters don't need to migrate ([Stripe: usage-based billing](https://docs.stripe.com/billing/subscriptions/usage-based), copy dated December 9, 2026). Other options are compared in [usage-based billing platforms](/research/usage-based-billing-platforms/) and [AI pricing and billing tools](/research/ai-pricing-and-billing-tools/).
+On the metering side, Stripe's usage-based billing page says Metronome is now part of Stripe and is its recommended platform for new usage-based integrations, including adding usage pricing to existing flat-rate subscriptions, prepaid credits, commits and ramps. Basic usage billing on the Meters API stays supported, and teams already on Billing Meters don't need to migrate ([Stripe: usage-based billing](https://docs.stripe.com/billing/subscriptions/usage-based), copy dated December 9, 2026). Other options are compared in [usage-based billing platforms](https://lowob.com/research/usage-based-billing-platforms/) and [AI pricing and billing tools](https://lowob.com/research/ai-pricing-and-billing-tools/).
 
 Run the migration script against test-mode copies of your five most complicated subscriptions first: a multi-seat account, one with a discount, one mid-term, one on annual billing and one with an add-on.
 
@@ -180,7 +182,7 @@ Five things to track:
 | Refunds and credits issued | The direct cost of surprises; Cursor's refund window was June 16 to July 4, 2025 |
 | Revenue and gross margin vs the shadow-bill forecast | Whether the change paid for itself; the illustrative example forecast +10% |
 
-If actual bills run well above the shadow bill, stop moving new cohorts and find out why before the next cycle. Keep the old price live in the billing system until the second cycle closes, so a rollback needs only a schedule change. To test whether a price holds its margin on your heaviest customers before and after, run the [AI pricing calculator](/research/ai-pricing-calculator/). Market context for these numbers is collected in [AI pricing statistics for 2026](/research/ai-pricing-statistics-2026/).
+If actual bills run well above the shadow bill, stop moving new cohorts and find out why before the next cycle. Keep the old price live in the billing system until the second cycle closes, so a rollback needs only a schedule change. To test whether a price holds its margin on your heaviest customers before and after, run the [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/). Market context for these numbers is collected in [AI pricing statistics for 2026](https://lowob.com/research/ai-pricing-statistics-2026/).
 
 ## What **lowob** would do
 
@@ -195,52 +197,52 @@ If actual bills run well above the shadow bill, stop moving new cohorts and find
 ## Common questions
 
 ### What is the difference between seat based and usage based pricing?
+
 Seat pricing charges a fixed fee per named user per period. Usage pricing charges per unit of work, such as an action, a token or a task, so the bill moves with volume. In one 2026 survey, 37% of B2B software and AI companies combine the two.
 
 ### How do you move from seat based to usage based pricing?
+
 Keep the seat as a floor, pick a meter customers can check, shadow-bill real accounts for two or three cycles, give notice, let annual contracts finish their term, and ship budgets and caps before the effective date.
 
 ### What are the limitations of seat based pricing?
+
 A seat charges the same for a light user and a heavy one. When each task costs the vendor money, as AI work does, heavy users can cost more to serve than their seats bring in.
 
 ### How do software companies usually price per seat?
-A fixed monthly or annual fee per named user, often with a discount for annual billing and a usage limit inside the seat. The [seat-based pricing page](/research/what-is-seat-based-pricing-for-ai/) covers the levers with published examples.
+
+A fixed monthly or annual fee per named user, often with a discount for annual billing and a usage limit inside the seat. The [seat-based pricing page](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) covers the levers with published examples.
 
 ### How much notice should you give before a pricing change?
+
 No source here sets a standard. GitHub gave 35 days, Replit 13 and Cursor none. **lowob**'s view is at least one full billing cycle with a preview bill live, and longer if your contracts say so.
 
 ### What is shadow billing?
+
 Running the new price on real usage and calculating what each customer would have paid, without charging anyone. It shows who pays more before the first real invoice.
 
 ### Should you grandfather existing customers?
+
 Usually to the end of their current term. GitHub let annual Copilot plans keep their old pricing until they expired, while monthly plans moved on June 1, 2026.
 
 ### What did Cursor get wrong with its pricing change?
+
 Its June 16, 2025 change took effect immediately, and Cursor later said it hadn't communicated it clearly. It refunded unexpected charges from June 16 to July 4, 2025 and promised advance notice of future changes.
 
 ### Did GitHub Copilot raise its seat price when it moved to usage billing?
+
 No. Pro stayed $10 a month, Pro+ $39, Business $19 per user and Enterprise $39 per user. The change was to what the seat includes.
 
 ### Do you need a new billing system to add usage pricing?
-Not always. Stripe says teams already on its Billing Meters don't need to migrate, and recommends Metronome for new usage-based integrations. Compare options in [usage-based billing platforms](/research/usage-based-billing-platforms/).
+
+Not always. Stripe says teams already on its Billing Meters don't need to migrate, and recommends Metronome for new usage-based integrations. Compare options in [usage-based billing platforms](https://lowob.com/research/usage-based-billing-platforms/).
 
 ## Next move
 
-Run a shadow bill this week. Export last month's usage per account, apply the new price, and sort by percentage change. The top rows are your call list. For the background on seats and where AI breaks them, the hub is [seat-based pricing for AI](/research/what-is-seat-based-pricing-for-ai/).
+Run a shadow bill this week. Export last month's usage per account, apply the new price, and sort by percentage change. The top rows are your call list. For the background on seats and where AI breaks them, the hub is [seat-based pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/).
 
-[Book **lowob** READ](/contact/?offer=read&source=batchd-bd-02) for a one-hour review of your pricing change, your shadow bill and your rollout plan before customers see it.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchd-bd-02)
 
-## Related research
-
-- [Seat-Based Pricing: How It Works, Where AI Breaks It](/research/what-is-seat-based-pricing-for-ai/)
-- [Seat vs Usage vs Outcome Pricing for AI Products](/research/seats-usage-or-outcomes/)
-- [What Is Hybrid Pricing for AI Products?](/research/what-is-hybrid-pricing-for-ai/)
-- [Usage-Based Billing Starts With Deciding What to Count](/research/usage-based-billing-meter-design/)
-- [Credit-Based Pricing: How to Design AI Credits That Sell](/research/credit-based-pricing/)
-- [AI Credit Burndown: Forecast Before the Overage Bill](/research/ai-credit-burndown/)
-- [How to Cut AI Seats Before Renewal: Rules by Vendor](/research/reduce-ai-seats-before-renewal/)
-- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](/research/seat-vs-consumption-pricing-budget-predictability/)
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](/research/ai-credits-explained/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-02) for a one-hour review of your pricing change, your shadow bill and your rollout plan before customers see it.
 
 ## Sources
 
@@ -255,8 +257,20 @@ Run a shadow bill this week. Export last month's usage per account, apply the ne
 - [TechCrunch: Cursor apologizes for unclear pricing changes that upset users (July 7, 2025; headline only)](https://techcrunch.com/2025/07/07/cursor-apologizes-for-unclear-pricing-changes-that-upset-users/)
 - [The Register: Replit Agent 3 pricing (September 18, 2025; headline only)](https://www.theregister.com/2025/09/18/replit_agent3_pricing/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Seat-Based Pricing: How It Works, Where AI Breaks It](https://lowob.com/research/what-is-seat-based-pricing-for-ai/)
+- [Seat vs Usage vs Outcome Pricing for AI Products](https://lowob.com/research/seats-usage-or-outcomes/)
+- [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/)
+- [Usage-Based Billing Starts With Deciding What to Count](https://lowob.com/research/usage-based-billing-meter-design/)
+- [Credit-Based Pricing: How to Design AI Credits That Sell](https://lowob.com/research/credit-based-pricing/)
+- [AI Credit Burndown: Forecast Before the Overage Bill](https://lowob.com/research/ai-credit-burndown/)
+- [How to Cut AI Seats Before Renewal: Rules by Vendor](https://lowob.com/research/reduce-ai-seats-before-renewal/)
+- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)

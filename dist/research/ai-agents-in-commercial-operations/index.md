@@ -1,15 +1,21 @@
 # AI Agents in Commercial Operations: The RevOps Tasks Worth Handing Over
 
 Source: https://lowob.com/research/ai-agents-in-commercial-operations/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-15 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-15
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Commercial operations has the highest share of tasks an agent can run and report on, and the two tasks that must never be delegated. This guide walks the twelve operations rows of the lowob Agent Task Directory, maps each to the layer of the brain it builds or maintains, sets a starting autonomy level, and names the first three tasks to hand over.
+> Summary: Twelve RevOps tasks rated for how far an AI agent can take them today, the risk, the control, where each sits in the brain, and the first three to hand over.
+
+<section id="answer">
 
 Commercial operations is where agents can do the most on their own and where two tasks must never leave a person. Seven of the twelve operations tasks in the **lowob** Agent Task Directory are rated level 3, act and report: record clean-up, enrichment, the pipeline pack, delivery reconciliation, outcome write-back, commission calculation and agent monitoring. Three stay as drafts, and two, maintaining shared definitions and granting system access, stay with a named person. Operations is also the function that builds the brain the other agents depend on, so start with the monitoring that keeps every other agent honest.
 
-*Figure: Five plug points: identity and limits, context in, precedent in, the gate, and the outcome written back.*
+</section>
+
+Five plug points: identity and limits, context in, precedent in, the gate, and the outcome written back.
 
 Revenue operations owns the systems the rest of the commercial line runs on: the CRM, the price book, the definitions, the reports and, increasingly, the agents. That makes it different from sales or marketing. A sales agent uses the brain. An operations agent maintains it. Its mistakes are less visible to clients and more damaging to everything downstream, because a wrong merge or a drifted definition quietly corrupts every report and every other agent that reads the store.
 
@@ -18,7 +24,7 @@ The data starts in poor shape. Validity's State of CRM Data Management 2025, a s
 ## The twelve operations tasks, rated
 
 | Task | Autonomy | Reliability today | Main risk | Control |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | De-duplicate and clean CRM records | 3 Act and report | High | Wrong merge of distinct accounts | Merge rules; reversible changes; nightly report |
 | Enrich records with third-party data | 3 Act and report | Medium | Inaccurate or non-consented data | Approved sources; privacy rules |
 | Draft quotes from a price book | 1 Draft | Medium | Wrong price becomes a binding offer | Quote reviewer; price book marked current |
@@ -39,7 +45,7 @@ Level 3 here means the agent acts within written rules and reports what it did, 
 The brain is a loop: the **store** of records, the **context** layer of definitions and permissions, the **record** of decisions with reason, owner, status and expected outcome, **reasoning** by models and agents, and **learning** when outcomes are written back. Operations tasks are unusual in that several of them are the loop. Recording decisions and writing outcomes back are the record and learning layers in working form.
 
 | Task | Main layer | Start at | Move up when |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | De-duplicate and clean records | Store | 2, then 3 | Merge rules tested; pre-merge state kept |
 | Third-party enrichment | Store | 2, then 3 | Approved source list and privacy check |
 | Quotes from a price book | Context | 1 | Stays at 1 |
@@ -67,7 +73,7 @@ Both are drafts. A quote is an offer, and a stated price can bind the firm: in *
 
 ### Decision records and outcome write-back
 
-These two tasks are the record and learning layers. An agent can draft a decision record when a discount, a stage change or a budget move is approved: the decision, the reason, the owner and the expected outcome. The risk is reasons invented after the fact. Validity's survey reported that 37% of staff regularly fabricate data to tell leaders what they want to hear, which is why the reason must be captured at the moment of approval, not reconstructed at quarter end. Write-back is level 3: at each decision's check date, the agent links the outcome and the owner confirms it. Without check dates, there is nothing to write back. [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) lists where to start and [What Is Outcome Write-Back?](https://lowob.com/research/what-is-outcome-write-back/) covers the mechanics.
+These two tasks are the record and learning layers. An agent can draft a decision record when a discount, a stage change or a budget move is approved: the decision, the reason, the owner and the expected outcome. The risk is reasons invented after the fact. Validity's survey reported that 37% of staff regularly fabricate data to tell leaders what they want to hear, which is why the reason must be captured at the moment of approval. Reconstructing it at quarter end invites invention. Write-back is level 3: at each decision's check date, the agent links the outcome and the owner confirms it. Without check dates, there is nothing to write back. [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/) lists where to start and [What Is Outcome Write-Back?](https://lowob.com/research/what-is-outcome-write-back/) covers the mechanics.
 
 ### Commission calculation
 
@@ -75,7 +81,7 @@ Commission is rule-based and checkable, which suits an agent, and it is the fast
 
 ### Access, definitions and agent monitoring
 
-Granting access and maintaining definitions are level 0. OWASP's 2025 guidance on excessive agency names excessive functionality, permissions and autonomy as its root causes. It recommends that agents act in the user's own context with minimal privileges, and that authorization is enforced by downstream systems, not by the model's judgment. An agent that can change its own permissions has no meaningful limits. Definitions drift the same way: a "qualified opportunity" changes meaning one edit at a time. Each definition has a named owner, and the agent may only answer questions about it.
+Granting access and maintaining definitions are level 0. OWASP's 2025 guidance on excessive agency names excessive functionality, permissions and autonomy as its root causes. It recommends that agents act in the user's own context with minimal privileges, and that downstream systems enforce authorization. The model's judgment shouldn't be the control. An agent that can change its own permissions has no meaningful limits. Definitions drift the same way: a "qualified opportunity" changes meaning one edit at a time. Each definition has a named owner, and the agent may only answer questions about it.
 
 Monitoring is the opposite: level 3 from day one. Anthropic's guidance on building agents notes that autonomy brings "higher costs, and the potential for compounding errors", and recommends stopping conditions such as a maximum number of iterations. In operations terms that means a spend cap per agent, a loop limit, a log of every tool call and a [kill switch](https://lowob.com/research/what-is-an-ai-kill-switch/) a named person can use without asking.
 
@@ -84,21 +90,12 @@ Monitoring is the opposite: level 3 from day one. Anthropic's guidance on buildi
 ## Start here: the first three tasks
 
 1. **Monitor agent activity and cost.** Level 3, before any other agent goes live. Daily report of runs, tool calls, spend against cap and any loop stopped. Control: a named owner of the kill switch.
-2. **De-duplicate and clean CRM records.** Level 2 for four weeks: the agent proposes merges and fixes, an operations analyst approves them in batches. Move to level 3 once the merge rules hold and the pre-merge snapshot is tested. Baseline: duplicate count from the clean-up described in [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/).
+2. **De-duplicate and clean CRM records.** Level 2 for four weeks: the agent proposes merges and fixes, an operations analyst approves them in batches. Move to level 3 once the merge rules hold and the pre-merge snapshot is tested. Baseline: duplicate count from the clean-up described in [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/).
 3. **Prepare the weekly pipeline review pack.** Level 2 for two cycles, then level 3. Every figure links to the underlying records so a reviewer can check any number in one click. Baseline: hours spent building the pack.
 
 Decision records and outcome write-back follow, once the pack is trusted. Commission runs in shadow from the second quarter.
 
 Illustrative example: sequencing a RevOps agent rollout
-
-Decision
-:   Deploy agent monitoring and staged de-duplication first; defer an enrichment agent until an approved source list exists; refuse a vendor request for the agent to manage user permissions.
-
-Reason and owner
-:   The CRM could not reverse merges, so every merge is staged with a snapshot; enrichment sources had no consent review; access changes are never delegated. Owned by the head of revenue operations.
-
-What changed
-:   Duplicate counts fall over six weeks with no wrong merge reaching a seller; the pipeline pack moves to level 3 after two clean cycles.
 
 Illustrative: a composite of a mid-size B2B software firm, built from patterns across engagements.
 
@@ -106,7 +103,7 @@ Illustrative: a composite of a mid-size B2B software firm, built from patterns a
 
 The tests are those in [Part 1](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/): four weeks with the control in place, a clean weekly sample, and a recorded reason for the decision touched. Operations adds one: the change is reversible, or staged so that it can be. Any task that writes to the store without a way back stays at level 2, whatever its accuracy.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Make every change reversible first.** Where the CRM cannot undo, the agent must stage and snapshot.
 - **Capture reasons at the moment of approval.** Reasons reconstructed later are guesses.
@@ -136,7 +133,7 @@ Yes, under written merge rules with a nightly report. Some CRMs cannot reverse a
 
 ### Should an AI agent calculate sales commission?
 
-It can, after a quarter of shadow runs that match the current method. Finance should review before every payout and sample individual payments, not only totals.
+It can, after a quarter of shadow runs that match the current method. Finance should review before every payout and sample individual payments as well as totals.
 
 ### What should an AI agent never do in operations?
 
@@ -144,15 +141,19 @@ Grant or change system access, or change shared definitions. Both set the limits
 
 ## Sources and notes
 
-- [Validity, State of CRM Data Management in 2025 (press release)](https://www.prnewswire.com/news-releases/validity-releases-state-of-crm-data-management-in-2025-report-revealing-disconnect-between-data-quality-and-ai-implementation-302499899.html), 10 July 2025. Vendor survey of 602 CRM users; self-reported.
-- [HubSpot Knowledge Base, Merge records](https://knowledge.hubspot.com/records/merge-records). Vendor documentation for one CRM; behaviour differs across platforms and may change.
+- [Validity, State of CRM Data Management in 2025 (press release)](https://www.prnewswire.com/news-releases/validity-releases-state-of-crm-data-management-in-2025-report-revealing-disconnect-between-data-quality-and-ai-implementation-302499899.html), July 10, 2025. Vendor survey of 602 CRM users; self-reported.
+- [HubSpot Knowledge Base, Merge records](https://knowledge.hubspot.com/records/merge-records). Vendor documentation for one CRM; behavior differs across platforms and may change.
 - [OWASP, LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Security guidance for LLM applications; not operations-specific.
-- [Anthropic, Building effective agents](https://anthropic.com/engineering/building-effective-agents), 19 December 2024. Vendor engineering guidance; describes practice, not measured outcomes.
+- [Anthropic, Building effective agents](https://anthropic.com/engineering/building-effective-agents), December 19, 2024. Vendor engineering guidance; it describes practice, with no measured outcomes.
 - [NIST, AI 600-1: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), July 2024. Voluntary US framework; names risks without measuring frequency.
 - [Better Call GPT, Comparing Large Language Models Against Lawyers (arXiv:2401.16212)](https://arxiv.org/abs/2401.16212), January 2024. arXiv preprint; a single study on a defined set of contracts.
-- [Civil Resolution Tribunal of British Columbia, Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do). Provincial small-claims decision; persuasive, not binding elsewhere.
+- [Civil Resolution Tribunal of British Columbia, Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do). Provincial small-claims decision; persuasive elsewhere, though not binding.
 - [Zapier, 2026 AI agents survey](https://zapier.com/blog/ai-agents-survey/). Vendor-commissioned survey of 513 US managers at firms of 1,000+ staff; self-reported.
 - Autonomy levels, reliability ratings, brain-layer mapping and starting levels are **lowob**'s working framework, reviewed quarterly.
+
+## Changelog
+
+- Sep 15, 2026: First published.
 
 ## Related research
 
@@ -162,9 +163,12 @@ Grant or change system access, or change shared definitions. Both set the limits
 - [What Is Excessive Agency in AI?](https://lowob.com/research/what-is-excessive-agency/)
 - [RevOps vs Sales Ops: What Changed and Why It Matters](https://lowob.com/research/revops-vs-sales-ops/)
 - [AI Agents in Partners and Distribution: What Works and What Leaks](https://lowob.com/research/ai-agents-in-partners-and-distribution/)
+- [How to Monitor AI Agents in Production: Drift, Cost, Failures and Escalations, Mapped to OCC and NIST](https://lowob.com/research/how-to-monitor-ai-agents-in-production/)
 
 ## Next move
 
 List every agent with write access to your CRM and check two things: whether its changes can be undone, and whether it has a spend cap and a named person who can stop it. Fix whichever is missing before adding another agent.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

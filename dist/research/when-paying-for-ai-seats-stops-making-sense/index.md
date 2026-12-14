@@ -1,11 +1,20 @@
 # When Paying for AI Seats Stops Making Sense
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 27 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-27
+Function: Revenue
 
+> Summary: Usage pricing looks cheaper when seats sit idle, until a busy month. Define active use first and model peak demand before changing plans.
+
+<section id="answer">
+
+**In short:** A seat is worth its price when the access it gives supports valuable work. Compare seats assigned, seats used regularly and seats needed now and then before you swap seats for usage pricing.
+
+</section>
 
 The team has a hundred paid seats and forty-five regular users. Some seats that look unused cover work that matters once a quarter. Decide what to remove by tracing the jobs behind the logins.
-
-**IN SHORT:** A seat is worth its price when the access it gives supports valuable work. Compare seats assigned, seats used regularly and seats needed now and then before you swap seats for usage pricing.
 
 **If you already know this:** run the switch on your busiest week. An average week flatters it. In this example, a spike in demand turns a small saving into a cost.
 
@@ -19,7 +28,7 @@ The license renewal arrives with a hundred names on it. Forty-five people use th
 | Monthly billed seat cost | $3,000 |
 | Effective cost per regularly active seat | $66.67 |
 
-![The current seat plan is $3,000 per month. The hybrid base is $2,700 and rises to $3,100 with another $400 in variable demand.](/assets/research/dec26/when-paying-for-ai-seats-stops-making-sense-1.svg)
+![The current seat plan is $3,000 per month. The hybrid base is $2,700 and rises to $3,100 with another $400 in variable demand.](https://lowob.com/assets/research/dec26/when-paying-for-ai-seats-stops-making-sense-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -41,9 +50,9 @@ Use one workload that spikes near a board meeting, an annual renewal or a report
 
 Ask an authorized person to run the same approved job in the alternative setup. Compare accepted work, admin time, access scope and recovery. Keep cases that need a specialist feature apart from routine work that can move. A small trial can show whether a hybrid is worth buying, without making everyone relearn their workflow for a saving that only exists on paper.
 
-## What we'd do
+## What **lowob** would do
 
-We'd trace the jobs each seat supports before cutting seats, because a quiet login can still protect important work.
+**lowob** would trace the jobs each seat supports before cutting seats, because a quiet login can still protect important work.
 
 1. **Define active use for this tool** over a fair window.
 2. **Protect roles that need access** even when they use it rarely.
@@ -64,13 +73,25 @@ Pick a measure that fits the tool, such as regular use over a full month, and ag
 
 Then the switch may cost you money overall. Model your busiest week, and keep seats for the roles that drive those peaks.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 27, 2026: First published.
+
 ## Related research
 
 - [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [Why Your Biggest Customer Might Not Renew](https://lowob.com/research/why-your-biggest-customer-might-not-renew/)
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
 - [The $5 AI Feature That Costs $8 to Deliver](https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/)
+- [AI Pricing Statistics for 2027 Planning](https://lowob.com/research/ai-pricing-statistics-2026/)
+- [LangSmith pricing 2027: seats, traces and the rate that isn't published](https://lowob.com/research/langsmith-pricing-2027/)
+- [AI Pricing Statistics for 2027 Planning](https://lowob.com/research/ai-pricing-statistics-2026/)
+- [LangSmith pricing 2027: seats, traces and the rate that isn't published](https://lowob.com/research/langsmith-pricing-2027/)
 
 ## Next move
 
@@ -78,33 +99,4 @@ Test the alternative against a busy week before changing a renewal for everyone.
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-072)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). When Paying for AI Seats Stops Making Sense. **lowob** RESEARCH. Published 27 November 2026. https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/
-
-```bibtex
-@online{lowob2026whenpayingforaiseatsstopsmakingsense,
-  author  = {Wells, Chris},
-  title   = {When Paying for AI Seats Stops Making Sense},
-  organization = {lowob},
-  date    = {2026-11-27},
-  urldate = {2026-11-27},
-  url     = {https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 27 November 2026: First published.

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/ecommerce-variants-product-feeds/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Growth
-Research checked: 2026-11-29
 
 > Summary: Give every purchasable variant a stable ID, the right grouping and its own image and offer. A worked jacket example and the clean-browser check to run.
 
@@ -20,15 +20,12 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Unit | One stable ID per purchasable variant |
 | Group with | A shared group ID when the specification calls for it |
 | Each variant needs | Its own price, availability, image and landing state |
 | Never | Invent identifiers to fill an empty field |
 | Test | Clean browser, exact destination, add to cart |
-
-
-![Key facts: Unit: One stable ID per purchasable variant; Group with: A shared group ID when the specification calls for it; Each variant needs: Its own price, availability, image and landing state](https://lowob.com/assets/research/batch-3/ecommerce-variants-product-feeds.svg)
 
 ## How should product variants be set up in a feed?
 
@@ -54,7 +51,7 @@ A shopper searching for a medium jacket must land on the same size and offer des
 
 Exclude variants you cannot sell or represent consistently. A grouped family is useful when each eligible offer can be validated on its own.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write naming and ID rules for variants and pick one catalog owner.
 2. Give each purchasable size, color or material its own ID and attributes.
@@ -64,16 +61,20 @@ Exclude variants you cannot sell or represent consistently. A grouped family is 
 
 ## Common questions
 
-**Should each size and color be a separate item in my feed?**
+### Should each size and color be a separate item in my feed?
+
 Each purchasable variant needs its own item ID, grouped with its siblings where the product specification calls for it.
 
-**What happens if the landing page defaults to the wrong variant?**
+### What happens if the landing page defaults to the wrong variant?
+
 The shopper sees a different price, image or stock than the ad promised, which costs trust and skews your reporting.
 
-**Can I make up GTINs or identifiers?**
+### Can I make up GTINs or identifiers?
+
 No. Use real product identifiers where required and available. Invented identifiers can get items disapproved.
 
-**How do I check variant data is right?**
+### How do I check variant data is right?
+
 Open the exact destination for each variant in a clean browser session and confirm price, stock and image match the feed.
 
 ## Next move
@@ -82,9 +83,19 @@ Pick one product family with two colors and three sizes. Open all six destinatio
 
 Related: [The build order for retail, DTC and luxury](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/) · [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Google Merchant Center product data specification](https://support.google.com/merchants/answer/7052112)
 - [Google Merchant Center item group ID](https://support.google.com/merchants/answer/6324507)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my growth plan](https://lowob.com/the-read/)

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8-march-2027-salesforce-deadline-to-register-personal-agents@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Salesforce: register personal AI agents already in use
+URL:https://lowob.com/research/ground-control/regulation/#8-march-2027-salesforce-deadline-to-register-personal-agents
+DESCRIPTION:Inventory every tool that calls Salesforce through MCP or APIs and register the agents
+END:VEVENT
+END:VCALENDAR

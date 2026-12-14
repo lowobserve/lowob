@@ -1,11 +1,20 @@
 # Commercial Due Diligence Before Buying a Media Property
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 5 November 2026 · 5-minute read · Strategy*
+Source: https://lowob.com/research/commercial-due-diligence-before-buying-a-media-property/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-05
+Function: Strategy
 
+> Summary: Value a media property on what transfers and keeps earning after closing. Rebuild contribution by stream, test the audience and price the downside.
+
+<section id="answer">
+
+**In short:** Value a media property on what transfers and keeps earning after closing. Rebuild contribution by customer and by inventory (the ad space being sold), then test audience access, contract rights, repeat demand and the people the business depends on.
+
+</section>
 
 Buying a media property can mean buying revenue, relationships and a publishing schedule that somebody still has to keep. Before you put a value on the audience, take one sponsor invoice and follow it through delivery and renewal.
-
-**IN SHORT:** Value a media property on what transfers and keeps earning after closing. Rebuild contribution by customer and by inventory (the ad space being sold), then test audience access, contract rights, repeat demand and the people the business depends on.
 
 **If you already know this:** an account you can transfer isn't the same as a relationship you can transfer. If the biggest sponsor has only ever dealt with the founder, price that renewal as uncertain until you've met them.
 
@@ -22,7 +31,7 @@ Pull the contract, the invoices, the cash ledger, the makegood history and the i
 | Subscriptions | $120,000 | $40,000 | $80,000 | Validate cohorts, renewals and usable permissions |
 | Total | $600,000 | $220,000 | $380,000 | Reconcile to ledger and known obligations |
 
-![Modeled contribution falls from $380,000 to $190,000 after lost sponsor and programmatic contribution and a replacement hire.](/assets/research/dec26/commercial-due-diligence-before-buying-a-media-property-1.svg)
+![Modeled contribution falls from $380,000 to $190,000 after lost sponsor and programmatic contribution and a replacement hire.](https://lowob.com/assets/research/dec26/commercial-due-diligence-before-buying-a-media-property-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -44,9 +53,9 @@ Build a calendar of contract expiries, invoice dates and makegood obligations. L
 
 Ask the ad operations lead to reconcile gross buyer spend, platform fees and publisher proceeds for a sample period. If you plan to open more inventory or improve fill, keep that upside separate from what transfers today. A newsletter placement can be valuable precisely because there are so few of them. Add more and the whole edition may get less attention. Before you price that upside, name the test, the advertiser renewal you'll watch and the audience response that would make you stop.
 
-## What we'd do
+## What **lowob** would do
 
-We'd value the property on what transfers and keeps earning after closing, and we'd start with one sponsor invoice.
+Value the property on what transfers and keeps earning after closing, starting with one sponsor invoice.
 
 1. **Trace one sponsor invoice end to end.** Contract, delivery, makegoods, cash and who negotiated the renewal.
 2. **Rebuild contribution by customer and inventory.** Reconcile the workbook to the totals first.
@@ -67,6 +76,15 @@ Only if you can show it reaches people who respond and that you have the right t
 
 Model the deal with and without that sponsor. If the price only works when they renew, tie part of it to the renewal, for example through an earnout or a holdback, so the risk sits where the evidence is weakest.
 
+## Sources and notes
+
+- [IAB Tech Lab authorized digital sellers specification](https://iabtechlab.com/ads-txt/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 5, 2026: First published.
+
 ## Related research
 
 - [Programmatic Supply Paths: What the Agency Owes the Buyer](https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/)
@@ -79,34 +97,4 @@ Run the purchase case again without the largest sponsor and see which obligation
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-007)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [IAB Tech Lab authorized digital sellers specification](https://iabtechlab.com/ads-txt/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Commercial Due Diligence Before Buying a Media Property. **lowob** RESEARCH. Published 5 November 2026. https://lowob.com/research/commercial-due-diligence-before-buying-a-media-property/
-
-```bibtex
-@online{lowob2026commercialduediligencebeforebuyingamedia,
-  author  = {Wells, Chris},
-  title   = {Commercial Due Diligence Before Buying a Media Property},
-  organization = {lowob},
-  date    = {2026-11-05},
-  urldate = {2026-11-05},
-  url     = {https://lowob.com/research/commercial-due-diligence-before-buying-a-media-property/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/commercial-due-diligence-before-buying-a-media-property/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 5 November 2026: First published.

@@ -1,12 +1,22 @@
 # The Identity Crisis Inside Enterprise Social Software
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 9 December 2026 · 12-minute read · Strategy*
+Source: https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-09
+Function: Strategy
 
-*A companion to [Renewal Season](/research/renewal-season/), chapter 9: [Working the Queue](/research/renewal-season/09-community-and-social-care/)*
+> Summary: Sprinklr, Sprout Social and Hootsuite each rebuilt their identity in 2026. What an agent-first product like Sift AI does differently for lean teams.
+
+<section id="answer">
+
+**In short:** Enterprise social suites were built on two assumptions: the job is to measure conversations for a report, and the business grows when more people log in. AI agents broke both. The work now happens in a queue of messages that need answers, and fewer people need a seat to clear it. Small, agent-first products such as Sift AI start from the queue, reach the community channels the suites cover poorly, and open their data to other AI tools. For a lean community or support team, that's the biggest opening in this category in a decade.
+
+</section>
+
+*A companion to [Renewal Season](https://lowob.com/research/renewal-season/), chapter 9: [Working the Queue](https://lowob.com/research/renewal-season/09-community-and-social-care/)*
 
 In the space of one year, three of the biggest companies in social software each gave themselves a new name. Sprinklr now calls itself an "AI-native platform." Sprout Social became an "AI-powered Social Intelligence Platform." Hootsuite, back under its founder, rebuilt its whole product line as a "Social OS." When a company rewrites the sentence that explains what it is, something underneath has moved.
-
-**IN SHORT:** Enterprise social suites were built on two assumptions: the job is to measure conversations for a report, and the business grows when more people log in. AI agents broke both. The work now happens in a queue of messages that need answers, and fewer people need a seat to clear it. Small, agent-first products such as Sift AI start from the queue, reach the community channels the suites cover poorly, and open their data to other AI tools. For a lean community or support team, that's the biggest opening in this category in a decade.
 
 > **Disclosure.** Sift AI is a **lowob** client, and Chris Wells works with Sift on its go-to-market. He took on the work because he sees Sift as a premier example of the agent-first products now disrupting enterprise software, and a novel, powerful answer to a service community and support teams genuinely need. No vendor reviewed or paid for this piece, and every figure about Sift, Sprinklr, Sprout Social and Hootsuite comes from their own public pages and filings, linked below.
 
@@ -16,7 +26,7 @@ In the space of one year, three of the biggest companies in social software each
 
 | Fact | As of | Source |
 |---|---|---|
-| Sprinklr's revenue for the quarter to 31 October 2026 was $215.5 million, down 2% year over year, and it cut full-year guidance again | Dec 2026 | [Sprinklr results release](https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/) |
+| Sprinklr's revenue for the quarter to October 31, 2026 was $215.5 million, down 2% year over year, and it cut full-year guidance again | Dec 2026 | [Sprinklr results release](https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/) |
 | Sprout Social grew revenue 8% to $125.1 million in Q3 2026, with a record 21% non-GAAP operating margin | Nov 2026 | [Sprout Social Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001517375/000151737526000067/a3q26earningsrelease2.htm) |
 | Hootsuite launched Social OS and its Wisdom agent, and renamed Talkwalker as Lumen | Jun 2026 | [Hootsuite press release](https://www.hootsuite.com/newsroom/press-releases/hootsuite-rebuilds-for-ai-era-introducing-wisdom) |
 | Gartner put up to $234 billion of enterprise application spending at risk from agents by 2030, about 20% of SaaS spend | Jul 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence) |
@@ -32,7 +42,7 @@ The listening suite does its job. By morning it shows a sentiment dip and a spik
 
 What the team needed at 2 a.m. was a queue: every message found, sorted by how urgently it needed a reply, a draft built from the approved incident answer, and a person pressing send. That's a different product from the one they bought.
 
-![Diagram: a listening suite moves a message through listen, count, chart and report; a queue-first product moves it through find, triage, draft, approve and learn.](/assets/research/saas/what-sift-ai-shows-about-where-saas-is-heading-3.svg)
+![Diagram: a listening suite moves a message through listen, count, chart and report; a queue-first product moves it through find, triage, draft, approve and learn.](https://lowob.com/assets/research/saas/what-sift-ai-shows-about-where-saas-is-heading-3.svg)
 
 *Chart: **lowob** RESEARCH. Source: vendor product pages for Sift AI, Sprout Social, Hootsuite and Sprinklr, checked December 2026.* [Link to this chart](#figure-1)
 
@@ -48,9 +58,9 @@ Agents undercut both bets at once. When an agent can find, sort and draft the re
 
 That's the identity crisis in one sentence: the incumbents are being asked to sell the outcome while their revenue still depends on the interface.
 
-![Bar chart: four seats on Sprout Social or Hootsuite range from $396 to $1,596 a month on annual billing, before listening and AI add-ons.](/assets/research/saas/what-sift-ai-shows-about-where-saas-is-heading-2.svg)
+![Bar chart: four seats on Sprout Social or Hootsuite range from $396 to $1,596 a month on annual billing, before listening and AI add-ons.](https://lowob.com/assets/research/saas/what-sift-ai-shows-about-where-saas-is-heading-2.svg)
 
-*Chart: **lowob** RESEARCH. Source: Sprout Social and Hootsuite pricing pages, checked 8 December 2026.* [Link to this chart](#figure-2)
+*Chart: **lowob** RESEARCH. Source: Sprout Social and Hootsuite pricing pages, checked December 8, 2026.* [Link to this chart](#figure-2)
 
 ## Three incumbents, three new names
 
@@ -58,7 +68,7 @@ Each of the big three answered the crisis differently, and each answer is reason
 
 **Sprinklr went all in on AI and enterprise.** It now describes itself as an AI-native platform for unified customer experience. Its newer AI products are growing fast: management expects AI-native product ARR to grow close to 50% this fiscal year. The core business is moving the other way. Revenue for the quarter to October fell 2%, the company lowered its full-year forecast for the second quarter running, and net dollar expansion came in at 101%, below what management expected ([Sprinklr](https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/); [MarketBeat call summary](https://www.marketbeat.com/instant-alerts/transcript-sprinklr-q3-earnings-call-highlights-2026-12-02/)). Three years earlier, the same quarter grew 18% ([PPC Land](https://ppc.land/sprinklr-cuts-annual-revenue-forecast-again-as-services-sales-drop-33/)).
 
-![Bar chart: Sprinklr's same-quarter revenue growth was 18%, 8%, 9% and then minus 2% over four years.](/assets/research/saas/what-sift-ai-shows-about-where-saas-is-heading-1.svg)
+![Bar chart: Sprinklr's same-quarter revenue growth was 18%, 8%, 9% and then minus 2% over four years.](https://lowob.com/assets/research/saas/what-sift-ai-shows-about-where-saas-is-heading-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: Sprinklr results releases; PPC Land for earlier quarters.* [Link to this chart](#figure-3)
 
@@ -72,7 +82,7 @@ Sift AI describes itself as an agent-first platform for social teams. Its agents
 
 **It starts from the queue.** Measurement is the last step instead of the product. Drafts pull from the team's knowledge base, brand guidance and the conversation history, and a person reviews them, with automatic sending switched on only for workflows the team chooses, according to its website.
 
-**It lives where the community lives.** Sift covers Discord, Telegram, WhatsApp, Slack, X, Instagram, TikTok, YouTube and the app stores, among others. As of early December, Sprout Social's public pages showed no native Discord or Telegram support, and Hootsuite reached Discord only through a third-party app (vendor integration pages, checked 2 December 2026). Telegram alone passed one billion monthly users in March 2025 ([Backlinko, citing Telegram](https://backlinko.com/telegram-users)). For crypto, AI and gaming companies, those private channels are where the questions are.
+**It lives where the community lives.** Sift covers Discord, Telegram, WhatsApp, Slack, X, Instagram, TikTok, YouTube and the app stores, among others. As of early December, Sprout Social's public pages showed no native Discord or Telegram support, and Hootsuite reached Discord only through a third-party app (vendor integration pages, checked December 2, 2026). Telegram alone passed one billion monthly users in March 2025 ([Backlinko, citing Telegram](https://backlinko.com/telegram-users)). For crypto, AI and gaming companies, those private channels are where the questions are.
 
 **It's open by default.** Sift ships an MCP server, a REST API and webhooks, and says it works with Claude, ChatGPT, Cursor and Gemini CLI, according to its website. A team can ask its own assistant what members complained about this week without logging into another dashboard. That matters because the interface is exactly what Gartner says agents are routing around.
 
@@ -117,7 +127,7 @@ Seven questions sort any tool, incumbent or new:
 
 A tool that answers yes to the first five is built for the queue. A tool strong on six and seven but weak on the first five is built for the report.
 
-## What we'd do
+## What **lowob** would do
 
 1. List every channel your members use and the median time to a first reply in each, this week.
 2. Price your suite contract per answered message, including add-ons and idle seats.
@@ -127,12 +137,11 @@ A tool that answers yes to the first five is built for the queue. A tool strong 
 
 ## Where this fits
 
-This piece goes deeper on the social suites behind chapter 9 of [Renewal Season](/research/renewal-season/), a 25-chapter series on how nimble, agent-first products are taking work from the enterprise stack, and what that means for small teams.
+This piece goes deeper on the social suites behind chapter 9 of [Renewal Season](https://lowob.com/research/renewal-season/), a 25-chapter series on how nimble, agent-first products are taking work from the enterprise stack, and what that means for small teams.
 
-> **Deciding what to do about community and CX support?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies work out what their community and customer support should look like: which channels to staff, what an agent may answer alone, which tools to keep, and what a two-person team can realistically cover. [Book a free consultation on community and CX](/contact/?offer=read&topic=community-cx&source=sift-piece) or email [chris@lowob.com](mailto:chris@lowob.com).
+> **Deciding what to do about community and CX support?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies work out what their community and customer support should look like: which channels to staff, what an agent may answer alone, which tools to keep, and what a two-person team can realistically cover. [Book a free consultation on community and CX](https://lowob.com/contact/?offer=read&topic=community-cx&source=sift-piece) or email [chris@lowob.com](mailto:chris@lowob.com).
 
-> **Considering Sift AI for your team?** Talk to Chris directly about scoping it: which channels to connect, who on the team uses it, what a free trial should prove, and how to get it through security review. [Talk to Chris about scoping Sift AI](/contact/?topic=sift-scoping&source=sift-piece) or email [chris@lowob.com](mailto:chris@lowob.com).
-
+The [community and CX benchmark](https://lowob.com/synapse/cx-benchmark/) prices your queue at public per-resolution rates. [More free tools](https://lowob.com/tools/).
 
 ## Common questions
 
@@ -152,12 +161,32 @@ They're changing what buyers pay SaaS for. Gartner expects up to $234 billion of
 
 Start with drafts and a person approving every reply. Allow automatic sending only for narrow, routine workflows you've written down, and never for money, security or complaints.
 
+## Sources and notes
+
+- [Sprinklr: Third Quarter Fiscal 2027 Results](https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/) (December 2, 2026)
+- [Sprinklr: Third Quarter Fiscal 2026 Results (SEC filing)](https://sec.gov/Archives/edgar/data/1569345/000156934525000053/live10qearningsrelease.htm)
+- [MarketBeat: Sprinklr Q3 earnings call highlights](https://www.marketbeat.com/instant-alerts/transcript-sprinklr-q3-earnings-call-highlights-2026-12-02/)
+- [PPC Land: Sprinklr cuts annual revenue forecast again](https://ppc.land/sprinklr-cuts-annual-revenue-forecast-again-as-services-sales-drop-33/)
+- [Sprout Social: Third Quarter 2026 Results (SEC filing)](https://www.sec.gov/Archives/edgar/data/0001517375/000151737526000067/a3q26earningsrelease2.htm) and [Second Quarter 2026 Results](https://www.sec.gov/Archives/edgar/data/0001517375/000151737526000056/a2q26earningsrelease.htm)
+- [Quartr: Sprout Social Q3 2026 earnings summary](https://quartr.com/events/sprout-social-inc-spt-q3-2026_3eSVFCwt)
+- [Sprout Social pricing](https://sproutsocial.com/pricing/) and [Hootsuite plans](https://www.hootsuite.com/plans), checked December 8, 2026
+- [Hootsuite: Hootsuite Rebuilds for the AI Era, Introducing Wisdom](https://www.hootsuite.com/newsroom/press-releases/hootsuite-rebuilds-for-ai-era-introducing-wisdom) (June 24, 2026) and [Ryan Holmes on the relaunch](https://blog.hootsuite.com/ai-for-social-media/)
+- [Gartner: $234 Billion in Enterprise Application Software Spend Is at Risk from Agentic AI](https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence) (July 1, 2026)
+- [Inc.: SaaSpocalypse survival guide](https://www.inc.com/alison-stein/saaspocalypse-survival-guide-how-founder-led-companies-are-beating-the-backlash/91343214)
+- Sift AI product and integrations pages, checked December 8, 2026
+- [Backlinko: Telegram users](https://backlinko.com/telegram-users)
+- Channel coverage for Sprout Social and Hootsuite comes from their integration pages and app marketplaces, checked December 2, 2026.
+- The 2 a.m. scene is a composite. It isn't any one company's data.
+
+## Changelog
+
+- Dec 9, 2026: First published.
+
 ## Related research
 
-- [Chapter 18 of The Company Brain: the community and support queue](https://lowob.com/research/company-brain/18-community-queue/)
-- [**lowob** top picks for 2027: customer support](https://lowob.com/research/lowob-top-picks-2027-customer-support/)
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
-- [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/)
+- [lowob top picks for 2027: customer support and voice](https://lowob.com/research/lowob-top-picks-2027-customer-support/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [The 2027 Stack Audit: How to Audit Your Tools and Own Your Company's Memory](https://lowob.com/research/the-2027-stack-audit/)
 
 ## Next move
 
@@ -165,44 +194,4 @@ Price your current suite per answered message. If the number surprises you, that
 
 [Talk to Chris about your community and CX setup →](https://lowob.com/contact/?offer=read&topic=community-cx&source=saas-01)
 
-Free one-hour consultation. Or email [chris@lowob.com](mailto:chris@lowob.com).
-
-## Sources and notes
-
-- [Sprinklr: Third Quarter Fiscal 2027 Results](https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/) (2 December 2026)
-- [Sprinklr: Third Quarter Fiscal 2026 Results (SEC filing)](https://sec.gov/Archives/edgar/data/1569345/000156934525000053/live10qearningsrelease.htm)
-- [MarketBeat: Sprinklr Q3 earnings call highlights](https://www.marketbeat.com/instant-alerts/transcript-sprinklr-q3-earnings-call-highlights-2026-12-02/)
-- [PPC Land: Sprinklr cuts annual revenue forecast again](https://ppc.land/sprinklr-cuts-annual-revenue-forecast-again-as-services-sales-drop-33/)
-- [Sprout Social: Third Quarter 2026 Results (SEC filing)](https://www.sec.gov/Archives/edgar/data/0001517375/000151737526000067/a3q26earningsrelease2.htm) and [Second Quarter 2026 Results](https://www.sec.gov/Archives/edgar/data/0001517375/000151737526000056/a2q26earningsrelease.htm)
-- [Quartr: Sprout Social Q3 2026 earnings summary](https://quartr.com/events/sprout-social-inc-spt-q3-2026_3eSVFCwt)
-- [Sprout Social pricing](https://sproutsocial.com/pricing/) and [Hootsuite plans](https://www.hootsuite.com/plans), checked 8 December 2026
-- [Hootsuite: Hootsuite Rebuilds for the AI Era, Introducing Wisdom](https://www.hootsuite.com/newsroom/press-releases/hootsuite-rebuilds-for-ai-era-introducing-wisdom) (24 June 2026) and [Ryan Holmes on the relaunch](https://blog.hootsuite.com/ai-for-social-media/)
-- [Gartner: $234 Billion in Enterprise Application Software Spend Is at Risk from Agentic AI](https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence) (1 July 2026)
-- [Inc.: SaaSpocalypse survival guide](https://www.inc.com/alison-stein/saaspocalypse-survival-guide-how-founder-led-companies-are-beating-the-backlash/91343214)
-- Sift AI product and integrations pages, checked 8 December 2026
-- [Backlinko: Telegram users](https://backlinko.com/telegram-users)
-- Channel coverage for Sprout Social and Hootsuite comes from their integration pages and app marketplaces, checked 2 December 2026.
-- The 2 a.m. scene is a composite. It isn't any one company's data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Identity Crisis Inside Enterprise Social Software. **lowob** RESEARCH. Published 9 December 2026. https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/
-
-```bibtex
-@online{lowob2026theidentitycrisisinsideenterprisesocialsoftware,
-  author  = {Wells, Chris},
-  title   = {The Identity Crisis Inside Enterprise Social Software},
-  organization = {lowob},
-  date    = {2026-12-08},
-  urldate = {2026-12-08},
-  url     = {https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 9 December 2026: First published.
+[chris@lowob.com](mailto:chris@lowob.com)

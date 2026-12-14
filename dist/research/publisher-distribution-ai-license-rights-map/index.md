@@ -4,10 +4,10 @@ Source: https://lowob.com/research/publisher-distribution-ai-license-rights-map/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Revenue
-Research checked: 2026-11-29
 
-> Summary: Separate syndication, discovery, retrieval and training rights in partner deals. How to scope each use, review existing agreements and bundle without blurring rights.
+> Summary: Separate syndication, discovery, retrieval and training rights in partner deals. How to scope each use and review existing agreements.
 
 <section id="answer">
 
@@ -20,19 +20,16 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Uses | Syndication, discovery, retrieval, training |
 | Scope per use | Titles, display rules, updates, withdrawals, reporting |
 | Common trap | Assuming an old feed deal covers a new AI feature |
 | Bundling | One invoice, separate rights underneath |
 | Before renewal | An acceptance line per product surface |
 
-
-![Key facts: Uses: Syndication, discovery, retrieval, training; Scope per use: Titles, display rules, updates, withdrawals, reporting; Common trap: Assuming an old feed deal covers a new AI feature](https://lowob.com/assets/research/batch-3/publisher-distribution-ai-license-rights-map.svg)
-
 ## How do AI rights differ from syndication rights?
 
-A partner wants your articles in three places: a news feed, an assistant and a product the team is still building. We'd pause at that point and draw the three experiences. Different products create different uses of the same piece of work. Price and permission them as deliberately as you would any other distribution relationship.
+A partner wants your articles in three places: a news feed, an assistant and a product the team is still building. Pause at that point and draw the three experiences. Different products create different uses of the same piece of work. Price and permission them as deliberately as you would any other distribution relationship.
 
 | Use | Example ask | Scope to capture |
 |---|---|---|
@@ -43,7 +40,7 @@ A partner wants your articles in three places: a news feed, an assistant and a p
 
 Suppose a business publisher already supplies headlines to a financial terminal. A partner asks to add a retrieval feature for premium subscribers. The existing delivery route might make the integration easier. Whether that use is already covered is a question to review against the agreement. Have the commercial and rights teams mark what is permitted, what needs an amendment and what they are prepared to discuss for the new product.
 
-We'd bring a visible product demo into that conversation. Ask where the article appears, what the user can see, what persists and how the partner handles a withdrawn item. Then get an agreement on reporting for each use. One partner can have a combined invoice for operational convenience, with the rights and economics still clear underneath.
+Bring a visible product demo into that conversation. Ask where the article appears, what the user can see, what persists and how the partner handles a withdrawn item. Then get an agreement on reporting for each use. One partner can have a combined invoice for operational convenience, with the rights and economics still clear underneath.
 
 When you know which use the buyer values most, price that work and decide whether there is a reason to bundle the rest. A narrow agreement that a team can deliver and reconcile often gives both parties a better starting point for expansion.
 
@@ -53,7 +50,7 @@ For a terminal partner, list headline display, full-text syndication and generat
 
 A shared integration does not prove every use carries the same permission. Give the buyer a demo acceptance line for each product surface before bundling it into a renewal.
 
-## What we'd do
+## What **lowob** would do
 
 1. Draw each product experience the partner wants: feed, assistant, future product.
 2. Map each to a use: syndication, discovery, retrieval or training.
@@ -63,16 +60,20 @@ A shared integration does not prove every use carries the same permission. Give 
 
 ## Common questions
 
-**Does a syndication agreement cover AI retrieval?**
+### Does a syndication agreement cover AI retrieval?
+
 Not necessarily. Review the agreement; a new AI use often needs an amendment.
 
-**What is the difference between retrieval and training licenses?**
+### What is the difference between retrieval and training licenses?
+
 Retrieval uses current articles to support answers at the time of a question. Training uses a fixed corpus to build or tune a model.
 
-**Can one partner have several licenses?**
+### Can one partner have several licenses?
+
 Yes. One invoice can cover several uses, as long as the rights and economics are clear for each.
 
-**What should a demo show?**
+### What should a demo show?
+
 Where the article appears, what users see, what persists and how withdrawals are handled.
 
 ## Next move
@@ -81,9 +82,19 @@ List every partner who receives your content and which of the four uses each is 
 
 Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Press Gazette on the PLS collective AI license](https://pressgazette.co.uk/news/new-ai-licensing-scheme-helps-smaller-publishers-strike-deals-with-platforms/)
 - [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my revenue workflow](https://lowob.com/the-read/)

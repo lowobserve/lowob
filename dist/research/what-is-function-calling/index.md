@@ -7,7 +7,7 @@ Published: 2026-09-05
 Updated: 2026-12-13
 Function: Systems
 
-> Summary: Function calling, also called tool calling or tool use, lets an AI model ask your code to run a function. You send tool definitions (name, description, JSON Schema); the model returns a structured call with arguments and an ID; your code decides whether to run it and sends the result back. OpenAI introduced it on June 13, 2023. OpenAI, Anthropic and Google all work this way with different field names. Definitions are billed as input tokens, and Anthropic adds a tool-use system prompt of 286 to 804 tokens depending on model and tool_choice. MCP is an open protocol one layer up that standardizes how tools are served; MCP tools usually reach the model through function calling.
+> Summary: Function calling lets a model ask your code to run a function. Code for OpenAI, Claude and Gemini, tool_choice and strict mode, token costs, and MCP compared.
 
 <section id="answer">
 
@@ -192,8 +192,7 @@ The three APIs offer the same controls under different names. **tool_choice** de
 | One call per turn | `disable_parallel_tool_use: true`, inside tool_choice | `parallel_tool_calls: false` | No single flag described |
 | Vendor-run tools | web_search, web_fetch, code_execution, tool_search, advisor | Built-in tools, remote MCP | Built-in tools (not re-checked December 13) |
 
-Sources: [Anthropic define tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools), [Anthropic parallel tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use), [OpenAI function calling guide](https://developers.openai.com/api/docs/guides/function-calling), [Gemini function calling](https://ai.google.dev/gemini-api/docs/generate-content/function-calling.md.txt), checked December 13, 2026.
-**OpenAI.** Strict mode needs `additionalProperties: false` on every object and every property listed in `required`. An optional field stays in `required` with `"null"` added to its type, and to its enum if it has one. With `strict: true`, a schema that doesn't conform is rejected with an error. If you leave `strict` out, the Responses API tries to normalize the schema to strict and falls back to non-strict, while Chat Completions defaults to non-strict. `allowed_tools` restricts the model to a subset while the full list stays in the request, which the guide says helps caching. Setting `parallel_tool_calls` to false limits the model to zero or one call. On GPT-5 and later models, built-in tools can't be part of a parallel batch, and the guide warns that gpt-4.1-nano-2025-04-14 may emit duplicate calls, so it says to turn parallel calls off for that model ([OpenAI](https://developers.openai.com/api/docs/guides/function-calling)).
+Sources: [Anthropic define tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools), [Anthropic parallel tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use), [OpenAI function calling guide](https://developers.openai.com/api/docs/guides/function-calling), [Gemini function calling](https://ai.google.dev/gemini-api/docs/generate-content/function-calling.md.txt), checked December 13, 2026. **OpenAI.** Strict mode needs `additionalProperties: false` on every object and every property listed in `required`. An optional field stays in `required` with `"null"` added to its type, and to its enum if it has one. With `strict: true`, a schema that doesn't conform is rejected with an error. If you leave `strict` out, the Responses API tries to normalize the schema to strict and falls back to non-strict, while Chat Completions defaults to non-strict. `allowed_tools` restricts the model to a subset while the full list stays in the request, which the guide says helps caching. Setting `parallel_tool_calls` to false limits the model to zero or one call. On GPT-5 and later models, built-in tools can't be part of a parallel batch, and the guide warns that gpt-4.1-nano-2025-04-14 may emit duplicate calls, so it says to turn parallel calls off for that model ([OpenAI](https://developers.openai.com/api/docs/guides/function-calling)).
 
 **Anthropic.** `strict: true` on a custom tool makes calls match the schema, though the page cautions that behavior for missing required parameters isn't guaranteed with ambiguous prompts or less capable models. The forced choices, `any` and `tool`, return a 400 error on Claude Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5, Fable 5.1 and Mythos 5.1. For those, Anthropic says to use `auto` with strict tool use, or structured outputs. Opus 5 and Haiku 5.5 accept forced calls but return no thinking block, and manual extended thinking also errors with `any` or `tool` ([Anthropic](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools)). The single-call flag `disable_parallel_tool_use: true` sits inside the tool_choice object. With `auto` it allows at most one tool per response, and with `any` or `tool` exactly one ([Anthropic](https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use)).
 
@@ -207,8 +206,9 @@ Tool definitions are billed as input tokens on every request that carries them. 
 
 Anthropic publishes the size of that system prompt by model: the fixed cost of turning tools on, before a single definition.
 
-![Opus 4.7 with forced tool choice adds the most tokens: 804. Bar chart of the tool-use system prompt Anthropic adds per request, auto and forced: Opus 5.5, Sonnet 5.5 and Haiku 5.5 add 286 with auto.](/assets/research/batch-c/what-is-function-calling-1.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic tool use overview, checked Dec 13, 2026*
+![Opus 4.7 with forced tool choice adds the most tokens: 804. Bar chart of the tool-use system prompt Anthropic adds per request, auto and forced: Opus 5.5, Sonnet 5.5 and Haiku 5.5 add 286 with auto.](https://lowob.com/assets/research/batch-c/what-is-function-calling-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic tool use overview, checked Dec 13, 2026* [Link to this chart](#figure-1)
 
 | Model | auto or none | any or tool (forced) |
 |---|---|---|
@@ -228,8 +228,9 @@ The size of your definitions depends on the vendor, the schema and the model, so
 
 Here's an illustrative example. Assume each definition is 120 tokens. That figure is an assumption; measure your own.
 
-![At 25 tools, definitions make up 91% of the 3,286-token overhead. Illustrative stacked bars: 5 tools add 886 tokens per request (286 system prompt plus 600 definitions); 25 tools add 3,286.](/assets/research/batch-c/what-is-function-calling-2.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic tool use overview (system prompt, Dec 13, 2026); **lowob** illustrative example (120 tokens per definition)*
+![At 25 tools, definitions make up 91% of the 3,286-token overhead. Illustrative stacked bars: 5 tools add 886 tokens per request (286 system prompt plus 600 definitions); 25 tools add 3,286.](https://lowob.com/assets/research/batch-c/what-is-function-calling-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic tool use overview (system prompt, Dec 13, 2026); **lowob** illustrative example (120 tokens per definition)* [Link to this chart](#figure-2)
 
 - **Five tools (illustrative):** 286 + 5 × 120 = 286 + 600 = **886 tokens** per request, before any messages.
 - **Twenty-five tools (illustrative):** 286 + 25 × 120 = 286 + 3,000 = **3,286 tokens** per request. Definitions are 3,000 ÷ 3,286, about 91% of it.
@@ -244,11 +245,11 @@ To turn tokens into dollars, multiply by the model's input price. At 10,000 requ
 
 The monthly token counts are 10,000 × 886 = 8,860,000 and 10,000 × 3,286 = 32,860,000. These are list prices for standard requests; batch processing is half price ([Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing)).
 
-On a small model the overhead is a rounding error. On a large model at volume, going from 5 tools to 25 multiplies a fixed cost by about 3.7 (3,286 ÷ 886) before the model reads a word of the conversation. Vendor-run tools carry their own fees on top: Anthropic lists web search at $10 per 1,000 searches plus tokens, and OpenAI at $10 per 1,000 calls plus content tokens ([Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing), [OpenAI pricing](https://developers.openai.com/api/docs/pricing)). For the full price table by model, see [AI inference cost](/research/what-is-ai-inference-cost/), and for how tokens are counted, [what is a token in AI](/research/what-is-a-token-in-ai/).
+On a small model the overhead is a rounding error. On a large model at volume, going from 5 tools to 25 multiplies a fixed cost by about 3.7 (3,286 ÷ 886) before the model reads a word of the conversation. Vendor-run tools carry their own fees on top: Anthropic lists web search at $10 per 1,000 searches plus tokens, and OpenAI at $10 per 1,000 calls plus content tokens ([Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing), [OpenAI pricing](https://developers.openai.com/api/docs/pricing)). For the full price table by model, see [AI inference cost](https://lowob.com/research/what-is-ai-inference-cost/), and for how tokens are counted, [what is a token in AI](https://lowob.com/research/what-is-a-token-in-ai/).
 
 ## What's the difference between function calling and MCP?
 
-Function calling is the request a model makes inside one API call. The [Model Context Protocol (MCP)](/research/what-is-the-model-context-protocol/) is an open standard for how tools are described, discovered and served, so the same tool server can plug into many AI applications. In most setups MCP tools reach the model through function calling: the app lists a server's tools, passes them to the model as definitions, and forwards the model's call to the server.
+Function calling is the request a model makes inside one API call. The [Model Context Protocol (MCP)](https://lowob.com/research/what-is-the-model-context-protocol/) is an open standard for how tools are described, discovered and served, so the same tool server can plug into many AI applications. In most setups MCP tools reach the model through function calling: the app lists a server's tools, passes them to the model as definitions, and forwards the model's call to the server.
 
 MCP's base protocol is JSON-RPC 2.0 between hosts, clients and servers. A **host** is the AI application, a **client** is the connector inside it, and a **server** offers the tools. The current specification, version 2026-07-28, describes "stateless, self-contained requests" with capabilities negotiated per request ([MCP](https://modelcontextprotocol.io/specification/latest)).
 
@@ -265,7 +266,7 @@ MCP's base protocol is JSON-RPC 2.0 between hosts, clients and servers. A **host
 
 Sources: [MCP specification](https://modelcontextprotocol.io/specification/latest), [MCP tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md), read from copies dated October 28, 2026. The spec also says tool annotations, the hints a server gives about what a tool does, are untrusted unless they come from a trusted server.
 
-The **lowob** view: start with plain function calling for your first two or three tools. Move to MCP when the same tool, say a CRM lookup, is needed by more than one assistant, because that's when rewriting definitions per vendor starts to cost you. The longer version of that trade-off is in [MCP vs API integrations](/research/mcp-vs-api-integrations/).
+The **lowob** view: start with plain function calling for your first two or three tools. Move to MCP when the same tool, say a CRM lookup, is needed by more than one assistant, because that's when rewriting definitions per vendor starts to cost you. The longer version of that trade-off is in [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/).
 
 ## Can a remote MCP server replace your own tool code?
 
@@ -275,8 +276,9 @@ For the tool part, yes, on OpenAI and Anthropic. Both let you point the model at
 
 **Anthropic.** The MCP connector is in beta. You add an `mcp_servers` list, where each entry has type `"url"`, a `url` that must start with `https://`, a `name` and an optional `authorization_token`, plus a `tools` entry of type `mcp_toolset` with `mcp_server_name`, `default_config`, `configs` and `cache_control`. The current beta header is `mcp-client-2025-11-20`. A newer header, `mcp-client-2026-09-15`, adds tool-list pinning, and `mcp-client-2025-04-04` is deprecated. Only tool calls are supported, over Streamable HTTP and SSE transports, and local STDIO servers can't connect directly. The page states the connector isn't eligible for ZDR or HIPAA, and lists it on the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) and Microsoft Foundry. Amazon Bedrock isn't listed ([Anthropic](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector)).
 
-![The current MCP spec version is dated July 28, 2026. Timeline from OpenAI's function calling launch on June 13, 2023 through Anthropic MCP connector header versions and OpenAI's September 1, 2026 connector cutoff.](/assets/research/batch-c/what-is-function-calling-3.svg)
-*Chart: **lowob** RESEARCH. Source: OpenAI, Anthropic MCP connector doc, MCP specification, checked Dec 13, 2026. Header dates are version labels; they do not mark when each feature launched.*
+![The current MCP spec version is dated July 28, 2026. Timeline from OpenAI's function calling launch on June 13, 2023 through Anthropic MCP connector header versions and OpenAI's September 1, 2026 connector cutoff.](https://lowob.com/assets/research/batch-c/what-is-function-calling-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: OpenAI, Anthropic MCP connector doc, MCP specification, checked Dec 13, 2026. Header dates are version labels; they do not mark when each feature launched.* [Link to this chart](#figure-3)
 
 Google's docs, as read for this page, describe SDK-side automatic running of MCP tools in Python and JavaScript, which is different from the vendor making the call server-side.
 
@@ -296,12 +298,12 @@ Past about a dozen tools, **lowob** would split the assistant by task before rea
 
 Put the rules in code and treat the tool list as a permission list.
 
-- **The tool list is a permission list.** Offer `create_draft_email` and leave out `send_email`. A tool that doesn't exist can't be misused. This is the core of [excessive agency](/research/what-is-excessive-agency/).
+- **The tool list is a permission list.** Offer `create_draft_email` and leave out `send_email`. A tool that doesn't exist can't be misused. This is the core of [excessive agency](https://lowob.com/research/what-is-excessive-agency/).
 - **Rules belong in the function.** If discounts above 15% need approval, the function enforces it, whatever the model asks for. Prompts can't enforce anything.
-- **Tool output is untrusted data.** An email body or web page returned by a tool can contain instructions. That's how [prompt injection](/research/what-is-prompt-injection/) gets in.
+- **Tool output is untrusted data.** An email body or web page returned by a tool can contain instructions. That's how [prompt injection](https://lowob.com/research/what-is-prompt-injection/) gets in.
 - **Narrow tools are safer than broad ones.** A free-form `update_crm` invites mistakes. `set_deal_stage` with a fixed list of stages doesn't.
 - **Approval on anything that leaves the building.** MCP's spec says hosts must obtain explicit user consent before invoking any tool, and OpenAI's remote MCP tool asks for approval by default. Keep it that way for anything that writes.
-- **Log every call.** Record the tool name, arguments, result size and who approved it. If you can't see which tool ran with which arguments, you can't debug or audit it. The span layout for that is in [OpenTelemetry for AI agents](/research/opentelemetry-for-ai-agents-setup-guide/).
+- **Log every call.** Record the tool name, arguments, result size and who approved it. If you can't see which tool ran with which arguments, you can't debug or audit it. The span layout for that is in [OpenTelemetry for AI agents](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/).
 
 Strict mode helps with shape. It doesn't check meaning: a perfectly valid `order_id` can still belong to someone else's customer, and Anthropic's page cautions that strict behavior for missing required parameters isn't guaranteed with ambiguous prompts or less capable models ([Anthropic](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools)).
 
@@ -334,50 +336,52 @@ Suppose a sales lead asks to add `send_email`, `update_deal_amount`, `create_tas
 ## Common questions
 
 ### What is function calling?
+
 A way for an AI model to ask your application to run a function. You describe the functions; the model replies with a structured request naming one and its arguments; your code decides whether to run it and sends back the result. OpenAI introduced it on June 13, 2023.
 
 ### Is function calling the same as tool calling or tool use?
+
 Yes. OpenAI's guide says function calling is also known as tool calling, Anthropic calls it tool use, and Google calls it function calling. The mechanism is the same: a tool definition goes in, a structured call comes out, a result goes back.
 
 ### Does the model run the function itself?
+
 Not for functions you define. Your code runs them. The exception is vendor-run tools, such as Anthropic's web search or code execution, which run on the provider's side.
 
 ### What is the difference between function calling and MCP?
+
 Function calling is how a model asks for a tool inside one API request. MCP is an open protocol for how tools are described, discovered and served, so one tool server can work with many AI apps. MCP tools usually reach the model through function calling.
 
 ### How many functions can you give a model?
+
 OpenAI's guide suggests fewer than 20 available at the start of a turn, as a soft suggestion. Past that, use tool search (gpt-5.4 or later on OpenAI; a server tool on Anthropic) or split the work.
 
 ### What does strict mode do in function calling?
+
 It makes the model's arguments match your JSON Schema. OpenAI and Anthropic both support a `strict` flag, and Gemini's `VALIDATED` mode reduces malformed calls. On OpenAI, strict needs `additionalProperties: false` and every field in `required`. Validate arguments in your own code as well.
 
 ### What is tool_choice?
+
 The setting that decides whether the model may call a tool (`auto`), must call one (`any` on Anthropic, `required` on OpenAI, `ANY` on Gemini), must call a named one, or can't call any (`none`). Some Claude models, including Opus 5.5 and Sonnet 5.5, return a 400 error for the forced options.
 
 ### Do tool definitions cost money?
+
 Yes. They're billed as input tokens on every request. Anthropic adds a tool-use system prompt of 286 tokens on its 5.5 models with `auto`, and up to 804 on Opus 4.7 with forced choice, as of December 13, 2026.
 
 ### Can you make parallel function calls?
+
 Yes. A reply can hold several calls, which you match back by ID. To limit it to one, set `parallel_tool_calls: false` on OpenAI or `disable_parallel_tool_use: true` inside tool_choice on Anthropic. Gemini's docs describe no single flag.
 
 ### Is function calling safe for sending emails or updating a CRM?
+
 Only with controls. Offer draft tools instead of send tools, check every argument in code, and require a person to approve anything that reaches a customer or moves money.
 
 ## Next move
 
 Write down every tool your assistant can call and mark each one read, draft or act. Anything marked act gets a person in front of it this week. Then count the definition tokens and price them at your monthly volume with the table above.
 
-If you want your tools connected, scoped and logged without the trial and error, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchc-bc-12). To see what else your stack needs, try the free [stack builder](/synapse/stack/).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchc-bc-12)
 
-## Related research
-
-- [What is the Model Context Protocol (MCP)?](/research/what-is-the-model-context-protocol/)
-- [MCP vs API integrations](/research/mcp-vs-api-integrations/)
-- [What is an AI agent?](/research/what-is-an-ai-agent/)
-- [What is excessive agency?](/research/what-is-excessive-agency/)
-- [What is prompt injection?](/research/what-is-prompt-injection/)
-- [AI Inference Cost: Price per Token by Model (Dec 2026)](/research/what-is-ai-inference-cost/)
-- [OpenTelemetry for AI agents: a setup guide](/research/opentelemetry-for-ai-agents-setup-guide/)
+If you want your tools connected, scoped and logged without the trial and error, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchc-bc-12). To see what else your stack needs, try the free [stack builder](https://lowob.com/synapse/stack/).
 
 ## Sources
 
@@ -396,6 +400,8 @@ If you want your tools connected, scoped and logged without the trial and error,
 - [Model Context Protocol: Tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md)
 - [Patil et al.: The Berkeley Function Calling Leaderboard (BFCL), ICML 2025](https://proceedings.mlr.press/v267/patil25a.html)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around "function calling" and "tool calling." Added OpenAI's "tool calling" name; named GPT-6 Astra and GPT-6.1 Sol as requiring the Responses API; added OpenAI's behavior when `strict` is omitted, `allowed_tools`, and the parallel-call limits for GPT-5+ built-in tools and gpt-4.1-nano; extended the list of Claude models that reject forced tool choice to Fable 5.1 and 5.2 and Mythos 5.1 and 5.2; noted the Anthropic parallel flag sits inside tool_choice; added Anthropic's tool_search and advisor server tools, the `mcp-client-2026-09-15` header, the STDIO and ZDR/HIPAA limits and platform list; added the OpenAI MCP tunnel option, cost model and `connector_id` deprecation; noted the Interactions API endpoint is v1beta; added the full Anthropic token table, a worked token and dollar example at December 13 prices, three charts and new questions on tool_choice and parallel calls. Removed the past AWS re:Invent calendar item. Removed the Book **lowob** READ offer.
@@ -403,4 +409,12 @@ If you want your tools connected, scoped and logged without the trial and error,
 - November 17, 2026: Previous update.
 - September 5, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [What is the Model Context Protocol (MCP)?](https://lowob.com/research/what-is-the-model-context-protocol/)
+- [MCP vs API integrations](https://lowob.com/research/mcp-vs-api-integrations/)
+- [What is an AI agent?](https://lowob.com/research/what-is-an-ai-agent/)
+- [What is excessive agency?](https://lowob.com/research/what-is-excessive-agency/)
+- [What is prompt injection?](https://lowob.com/research/what-is-prompt-injection/)
+- [AI Inference Cost: Price per Token by Model (Dec 2026)](https://lowob.com/research/what-is-ai-inference-cost/)
+- [OpenTelemetry for AI agents: a setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/)

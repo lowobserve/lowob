@@ -7,7 +7,7 @@ Published: 2026-12-08
 Updated: 2026-12-13
 Function: Distribution
 
-> Summary: The ten media and publishing events worth the trip in 2027 are the INMA World Congress of News Media (April 26 to 30, New York), the WAN-IFRA World News Media Congress (June 7 to 9, Stockholm), the Digiday Publishing Summit (March 22 to 24, Vail), IAB NewFronts (March 22 to 25, New York), NAB Show (April 3 to 7, Las Vegas), the FIPP World Media Congress (October 19 to 21, Cape Town), MIPCOM (October 18 to 21, Cannes), IBC2027 (September 10 to 13, Amsterdam), Cannes Lions (June 21 to 25) and SXSW with its new podcast festival (March 15 to 21, Austin). All ten have 2027 dates on organizer pages as of December 13, 2026. IBC drew 41,225 attendees in 2026.
+> Summary: Ten media and publishing events for 2027 with dates, cities, claimed size, published prices and who each suits. All ten have organizer dates as of Dec 13, 2026.
 
 <section id="answer">
 
@@ -15,7 +15,7 @@ Function: Distribution
 
 </section>
 
-**IN SHORT:** News publishing leaders should start with INMA in New York in April. Magazine and specialist publishers, FIPP in Cape Town. Ad sales teams selling video, NewFronts in March. Media technology vendors, NAB in April or IBC in September. Late March is crowded: SXSW, the Digiday Publishing Summit and NewFronts fall within ten days. Price the whole trip with the [conference trip budget](/research/conference-trip-budget/) and test it in the [conference ROI calculator](/research/ground-control/conference-roi/).
+**IN SHORT:** News publishing leaders should start with INMA in New York in April. Magazine and specialist publishers, FIPP in Cape Town. Ad sales teams selling video, NewFronts in March. Media technology vendors, NAB in April or IBC in September. Late March is crowded: SXSW, the Digiday Publishing Summit and NewFronts fall within ten days. Price the whole trip with the [conference trip budget](https://lowob.com/research/conference-trip-budget/) and test it in the [conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/).
 
 ## Key facts
 
@@ -42,23 +42,24 @@ These are the 2027 changes found on organizer pages and in trade press, checked 
 
 ## All ten at a glance
 
-Dates are 2027. Size is what the organizer claims, as worded on its page. "Not published on pages read" means the organizer page and the groundcontrol listing, both read December 13, 2026, gave no figure. Download the [data file](/assets/research/batch-e/media-publishing-events-2027.csv) to sort or filter it.
+Dates are 2027. Size is what the organizer claims, as worded on its page. "Not published on pages read" means the organizer page and the groundcontrol listing, both read December 13, 2026, gave no figure. Download the [data file](https://lowob.com/assets/research/batch-e/media-publishing-events-2027.csv) to sort or filter it.
 
 | Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range (checked Dec 13, 2026) | Buyer it suits | Dates confirmed |
 |---|---|---|---|---|---|---|---|
-| 10 | [SXSW 2027 (with the SXSW Podcast Festival)](/research/ground-control/events/sxsw-2027/) | Mar 15 to 21 | Austin, TX | 500K+ participation across badges, wristbands and tickets (year not given) | $695 Music to $1,595 Platinum badge | Podcast, newsletter and digital media operators looking for partners | Y |
-| 3 | [Digiday Publishing Summit (March 2027)](/research/ground-control/events/digiday-publishing-summit-2027/) | Mar 22 to 24 | Vail, CO | Not published on pages read | $3,645 to $5,045 until Jan 11, 2027; then $3,895 to $5,245 | Digital publishing executives and the ad tech and revenue vendors who sell to them | Y |
-| 4 | [IAB NewFronts 2027](/research/ground-control/events/iab-newfronts-2027/) | Mar 22 to 25 | New York, NY | Not published on pages read | By approved pass request; no price shown | Publishers and streamers pitching video and CTV inventory, and the buyers they pitch to | Y |
-| 5 | [NAB Show 2027](/research/ground-control/events/nab-show-2027/) | Apr 3 to 7 | Las Vegas, NV | Not published on pages read | Not published; $200+ early-bird saving through January 31 | Broadcasters, streamers and the technology vendors who sell to them | Y |
-| 1 | [INMA World Congress of News Media 2027](/research/ground-control/events/inma-world-congress-of-news-media-2027/) | Apr 26 to 30 | New York, NY | No count; "the room is deliberately small" | Not published on pages read | News publishing CEOs, revenue and product leads, and vendors selling into newsrooms | Y |
-| 2 | [WAN-IFRA World News Media Congress 2027](/research/ground-control/events/78th-world-news-media-congress-2027/) | Jun 7 to 9 | Stockholm, Sweden | Not published on pages read | Not published on pages read | News publishers, editors in chief and publishing tech vendors | Y |
-| 9 | [Cannes Lions 2027](/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/) | Jun 21 to 25 | Cannes, France | Not published on pages read | Not published; pass on-sale date to be announced | Publisher ad sales and partnership leads meeting brands and agencies | Y |
-| 8 | [IBC2027](/research/ground-control/events/ibc-2027/) | Sep 10 to 13 | Amsterdam, Netherlands | 41,225 attendees from 170 countries; 1,300+ exhibitors (2026) | Not published; register interest only | European broadcasters, streamers and media technology vendors | Y |
-| 7 | [MIPCOM Cannes 2027](/research/ground-control/events/mipcom-cannes-2027/) | Oct 18 to 21 | Cannes, France | 10,100+ attendees, 3,150+ buyers, 1,350+ exhibitors (2026) | Not published on pages read | TV and video content sellers, buyers, distributors and co-production partners | Y |
-| 6 | [FIPP World Media Congress 2027](/research/ground-control/events/fipp-world-media-congress-2027/) | Oct 19 to 21 | Cape Town, South Africa | 500+ participants from 40+ countries (year not stated) | Not published on pages read | Magazine and specialist media owners, subscription and events leads | Y |
+| 10 | [SXSW 2027 (with the SXSW Podcast Festival)](https://lowob.com/research/ground-control/events/sxsw-2027/) | Mar 15 to 21 | Austin, TX | 500K+ participation across badges, wristbands and tickets (year not given) | $695 Music to $1,595 Platinum badge | Podcast, newsletter and digital media operators looking for partners | Y |
+| 3 | [Digiday Publishing Summit (March 2027)](https://lowob.com/research/ground-control/events/digiday-publishing-summit-2027/) | Mar 22 to 24 | Vail, CO | Not published on pages read | $3,645 to $5,045 until Jan 11, 2027; then $3,895 to $5,245 | Digital publishing executives and the ad tech and revenue vendors who sell to them | Y |
+| 4 | [IAB NewFronts 2027](https://lowob.com/research/ground-control/events/iab-newfronts-2027/) | Mar 22 to 25 | New York, NY | Not published on pages read | By approved pass request; no price shown | Publishers and streamers pitching video and CTV inventory, and the buyers they pitch to | Y |
+| 5 | [NAB Show 2027](https://lowob.com/research/ground-control/events/nab-show-2027/) | Apr 3 to 7 | Las Vegas, NV | Not published on pages read | Not published; $200+ early-bird saving through January 31 | Broadcasters, streamers and the technology vendors who sell to them | Y |
+| 1 | [INMA World Congress of News Media 2027](https://lowob.com/research/ground-control/events/inma-world-congress-of-news-media-2027/) | Apr 26 to 30 | New York, NY | No count; "the room is deliberately small" | Not published on pages read | News publishing CEOs, revenue and product leads, and vendors selling into newsrooms | Y |
+| 2 | [WAN-IFRA World News Media Congress 2027](https://lowob.com/research/ground-control/events/78th-world-news-media-congress-2027/) | Jun 7 to 9 | Stockholm, Sweden | Not published on pages read | Not published on pages read | News publishers, editors in chief and publishing tech vendors | Y |
+| 9 | [Cannes Lions 2027](https://lowob.com/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/) | Jun 21 to 25 | Cannes, France | Not published on pages read | Not published; pass on-sale date to be announced | Publisher ad sales and partnership leads meeting brands and agencies | Y |
+| 8 | [IBC2027](https://lowob.com/research/ground-control/events/ibc-2027/) | Sep 10 to 13 | Amsterdam, Netherlands | 41,225 attendees from 170 countries; 1,300+ exhibitors (2026) | Not published; register interest only | European broadcasters, streamers and media technology vendors | Y |
+| 7 | [MIPCOM Cannes 2027](https://lowob.com/research/ground-control/events/mipcom-cannes-2027/) | Oct 18 to 21 | Cannes, France | 10,100+ attendees, 3,150+ buyers, 1,350+ exhibitors (2026) | Not published on pages read | TV and video content sellers, buyers, distributors and co-production partners | Y |
+| 6 | [FIPP World Media Congress 2027](https://lowob.com/research/ground-control/events/fipp-world-media-congress-2027/) | Oct 19 to 21 | Cape Town, South Africa | 500+ participants from 40+ countries (year not stated) | Not published on pages read | Magazine and specialist media owners, subscription and events leads | Y |
 
-![Five of the ten fall between March 15 and April 30. Timeline of 2027 media and publishing events: SXSW March 15 to 21, Digiday Publishing Summit March 22 to 24, NewFronts March 22 to 25, NAB April 3 to 7, INMA April 26 to 30, then June to October.](/assets/research/batch-e/media-publishing-events-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: organizer pages and groundcontrol event pages, read Dec 13, 2026*
+![Five of the ten fall between March 15 and April 30. Timeline of 2027 media and publishing events: SXSW March 15 to 21, Digiday Publishing Summit March 22 to 24, NewFronts March 22 to 25, NAB April 3 to 7, INMA April 26 to 30, then June to October.](https://lowob.com/assets/research/batch-e/media-publishing-events-2027-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: organizer pages and groundcontrol event pages, read Dec 13, 2026* [Link to this chart](#figure-1)
 
 ## How the ten were picked
 
@@ -76,10 +77,10 @@ Three tests for whether it's worth the trip:
 
 | Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range (checked Dec 13, 2026) | Buyer it suits | Dates confirmed |
 |---|---|---|---|---|---|---|---|
-| 3 | [Digiday Publishing Summit (March 2027)](/research/ground-control/events/digiday-publishing-summit-2027/) | Mar 22 to 24 | Vail, CO | Not published on pages read | $3,645 to $5,045 until Jan 11, 2027; then $3,895 to $5,245 | Digital publishing executives and the ad tech and revenue vendors who sell to them | Y |
-| 1 | [INMA World Congress of News Media 2027](/research/ground-control/events/inma-world-congress-of-news-media-2027/) | Apr 26 to 30 | New York, NY | No count; "the room is deliberately small" | Not published on pages read | News publishing CEOs, revenue and product leads, and vendors selling into newsrooms | Y |
-| 2 | [WAN-IFRA World News Media Congress 2027](/research/ground-control/events/78th-world-news-media-congress-2027/) | Jun 7 to 9 | Stockholm, Sweden | Not published on pages read | Not published on pages read | News publishers, editors in chief and publishing tech vendors | Y |
-| 6 | [FIPP World Media Congress 2027](/research/ground-control/events/fipp-world-media-congress-2027/) | Oct 19 to 21 | Cape Town, South Africa | 500+ participants from 40+ countries (year not stated) | Not published on pages read | Magazine and specialist media owners, subscription and events leads | Y |
+| 3 | [Digiday Publishing Summit (March 2027)](https://lowob.com/research/ground-control/events/digiday-publishing-summit-2027/) | Mar 22 to 24 | Vail, CO | Not published on pages read | $3,645 to $5,045 until Jan 11, 2027; then $3,895 to $5,245 | Digital publishing executives and the ad tech and revenue vendors who sell to them | Y |
+| 1 | [INMA World Congress of News Media 2027](https://lowob.com/research/ground-control/events/inma-world-congress-of-news-media-2027/) | Apr 26 to 30 | New York, NY | No count; "the room is deliberately small" | Not published on pages read | News publishing CEOs, revenue and product leads, and vendors selling into newsrooms | Y |
+| 2 | [WAN-IFRA World News Media Congress 2027](https://lowob.com/research/ground-control/events/78th-world-news-media-congress-2027/) | Jun 7 to 9 | Stockholm, Sweden | Not published on pages read | Not published on pages read | News publishers, editors in chief and publishing tech vendors | Y |
+| 6 | [FIPP World Media Congress 2027](https://lowob.com/research/ground-control/events/fipp-world-media-congress-2027/) | Oct 19 to 21 | Cape Town, South Africa | 500+ participants from 40+ countries (year not stated) | Not published on pages read | Magazine and specialist media owners, subscription and events leads | Y |
 
 Pick by situation:
 
@@ -87,7 +88,7 @@ Pick by situation:
 - Enterprise buyers: INMA, for news media executives who set subscription, advertising and product budgets.
 - Investors: None of these is built for investors.
 - Builders: The Digiday Publishing Summit, where ad tech and revenue vendors meet publishing executives.
-- Budget under $5,000: The Digiday Connect Pass at $3,645 until January 11, 2027 is the only published price; publishers can ask about the discounted Publisher Pass. Add the trip lines from the [conference trip budget](/research/conference-trip-budget/).
+- Budget under $5,000: The Digiday Connect Pass at $3,645 until January 11, 2027 is the only published price; publishers can ask about the discounted Publisher Pass. Add the trip lines from the [conference trip budget](https://lowob.com/research/conference-trip-budget/).
 
 ### 1. INMA World Congress of News Media 2027
 
@@ -98,7 +99,7 @@ Pick by situation:
 - Choose it if: you sell to, or work at, large news companies and need time with the people who set subscription, advertising and product budgets.
 - Skip it if: you register late. The organizer says places are limited.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Prices not published.
-- Listing: [groundcontrol page for INMA World Congress of News Media 2027](/research/ground-control/events/inma-world-congress-of-news-media-2027/) · [organizer site](https://www.inma.org/modules/event/2027WorldCongress/)
+- Listing: [groundcontrol page for INMA World Congress of News Media 2027](https://lowob.com/research/ground-control/events/inma-world-congress-of-news-media-2027/) · [organizer site](https://www.inma.org/modules/event/2027WorldCongress/)
 
 ### 2. WAN-IFRA World News Media Congress 2027
 
@@ -109,7 +110,7 @@ Pick by situation:
 - Choose it if: you are building partnerships with news organizations outside the US.
 - Skip it if: you need the venue and price now. Neither was published on the pages read.
 - Status: Dates confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for WAN-IFRA World News Media Congress 2027](/research/ground-control/events/78th-world-news-media-congress-2027/) · [organizer site](https://wan-ifra.org/event_categories/conferences/)
+- Listing: [groundcontrol page for WAN-IFRA World News Media Congress 2027](https://lowob.com/research/ground-control/events/78th-world-news-media-congress-2027/) · [organizer site](https://wan-ifra.org/event_categories/conferences/)
 
 ### 3. Digiday Publishing Summit (March 2027)
 
@@ -120,7 +121,7 @@ Pick by situation:
 - Choose it if: you sell revenue, ad tech or AI tools to digital publishers and want three full days with them.
 - Skip it if: your team must also be at IAB NewFronts. Both run the week of March 22.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Current rate ends January 11, 2027.
-- Listing: [groundcontrol page for Digiday Publishing Summit (March 2027)](/research/ground-control/events/digiday-publishing-summit-2027/) · [organizer site](https://digiday.com/events/digiday-publishing-summit-march-2027/)
+- Listing: [groundcontrol page for Digiday Publishing Summit (March 2027)](https://lowob.com/research/ground-control/events/digiday-publishing-summit-2027/) · [organizer site](https://digiday.com/events/digiday-publishing-summit-march-2027/)
 
 ### 6. FIPP World Media Congress 2027
 
@@ -131,7 +132,7 @@ Pick by situation:
 - Choose it if: you run a newsletter or niche publishing business and want to learn from mature subscription operators.
 - Skip it if: long-haul travel to Cape Town is out of budget, or you also need MIPCOM the same week.
 - Status: Dates confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for FIPP World Media Congress 2027](/research/ground-control/events/fipp-world-media-congress-2027/) · [organizer site](https://fippcongress.com/)
+- Listing: [groundcontrol page for FIPP World Media Congress 2027](https://lowob.com/research/ground-control/events/fipp-world-media-congress-2027/) · [organizer site](https://fippcongress.com/)
 
 ## Video, broadcast and ad sales markets: NewFronts, NAB, IBC, MIPCOM, Cannes Lions and SXSW
 
@@ -145,12 +146,12 @@ Three tests for whether it's worth the trip:
 
 | Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range (checked Dec 13, 2026) | Buyer it suits | Dates confirmed |
 |---|---|---|---|---|---|---|---|
-| 10 | [SXSW 2027 (with the SXSW Podcast Festival)](/research/ground-control/events/sxsw-2027/) | Mar 15 to 21 | Austin, TX | 500K+ participation across badges, wristbands and tickets (year not given) | $695 Music to $1,595 Platinum badge | Podcast, newsletter and digital media operators looking for partners | Y |
-| 4 | [IAB NewFronts 2027](/research/ground-control/events/iab-newfronts-2027/) | Mar 22 to 25 | New York, NY | Not published on pages read | By approved pass request; no price shown | Publishers and streamers pitching video and CTV inventory, and the buyers they pitch to | Y |
-| 5 | [NAB Show 2027](/research/ground-control/events/nab-show-2027/) | Apr 3 to 7 | Las Vegas, NV | Not published on pages read | Not published; $200+ early-bird saving through January 31 | Broadcasters, streamers and the technology vendors who sell to them | Y |
-| 9 | [Cannes Lions 2027](/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/) | Jun 21 to 25 | Cannes, France | Not published on pages read | Not published; pass on-sale date to be announced | Publisher ad sales and partnership leads meeting brands and agencies | Y |
-| 8 | [IBC2027](/research/ground-control/events/ibc-2027/) | Sep 10 to 13 | Amsterdam, Netherlands | 41,225 attendees from 170 countries; 1,300+ exhibitors (2026) | Not published; register interest only | European broadcasters, streamers and media technology vendors | Y |
-| 7 | [MIPCOM Cannes 2027](/research/ground-control/events/mipcom-cannes-2027/) | Oct 18 to 21 | Cannes, France | 10,100+ attendees, 3,150+ buyers, 1,350+ exhibitors (2026) | Not published on pages read | TV and video content sellers, buyers, distributors and co-production partners | Y |
+| 10 | [SXSW 2027 (with the SXSW Podcast Festival)](https://lowob.com/research/ground-control/events/sxsw-2027/) | Mar 15 to 21 | Austin, TX | 500K+ participation across badges, wristbands and tickets (year not given) | $695 Music to $1,595 Platinum badge | Podcast, newsletter and digital media operators looking for partners | Y |
+| 4 | [IAB NewFronts 2027](https://lowob.com/research/ground-control/events/iab-newfronts-2027/) | Mar 22 to 25 | New York, NY | Not published on pages read | By approved pass request; no price shown | Publishers and streamers pitching video and CTV inventory, and the buyers they pitch to | Y |
+| 5 | [NAB Show 2027](https://lowob.com/research/ground-control/events/nab-show-2027/) | Apr 3 to 7 | Las Vegas, NV | Not published on pages read | Not published; $200+ early-bird saving through January 31 | Broadcasters, streamers and the technology vendors who sell to them | Y |
+| 9 | [Cannes Lions 2027](https://lowob.com/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/) | Jun 21 to 25 | Cannes, France | Not published on pages read | Not published; pass on-sale date to be announced | Publisher ad sales and partnership leads meeting brands and agencies | Y |
+| 8 | [IBC2027](https://lowob.com/research/ground-control/events/ibc-2027/) | Sep 10 to 13 | Amsterdam, Netherlands | 41,225 attendees from 170 countries; 1,300+ exhibitors (2026) | Not published; register interest only | European broadcasters, streamers and media technology vendors | Y |
+| 7 | [MIPCOM Cannes 2027](https://lowob.com/research/ground-control/events/mipcom-cannes-2027/) | Oct 18 to 21 | Cannes, France | 10,100+ attendees, 3,150+ buyers, 1,350+ exhibitors (2026) | Not published on pages read | TV and video content sellers, buyers, distributors and co-production partners | Y |
 
 Pick by situation:
 
@@ -158,7 +159,7 @@ Pick by situation:
 - Enterprise buyers: Cannes Lions, for brand and agency buyers of media.
 - Investors: MIPCOM, which lists investors among the studios, streamers and distributors that attend.
 - Builders: NAB Show in April or IBC in September, for media technology vendors.
-- Budget under $5,000: SXSW, with badges from $695 to $1,595 until January 21, 2027, or NewFronts by approved pass request with no price shown. Add travel and staff time with the [conference trip budget](/research/conference-trip-budget/).
+- Budget under $5,000: SXSW, with badges from $695 to $1,595 until January 21, 2027, or NewFronts by approved pass request with no price shown. Add travel and staff time with the [conference trip budget](https://lowob.com/research/conference-trip-budget/).
 
 ### 4. IAB NewFronts 2027
 
@@ -169,7 +170,7 @@ Pick by situation:
 - Choose it if: you sell or buy video and CTV inventory and want the clearest read on where budgets are going.
 - Skip it if: you do not qualify under IAB's buyer criteria. The organizer says it can cancel registrations that do not.
 - Status: Dates confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for IAB NewFronts 2027](/research/ground-control/events/iab-newfronts-2027/) · [organizer site](https://www.iab.com/events/2027-iab-newfronts/)
+- Listing: [groundcontrol page for IAB NewFronts 2027](https://lowob.com/research/ground-control/events/iab-newfronts-2027/) · [organizer site](https://www.iab.com/events/2027-iab-newfronts/)
 
 ### 5. NAB Show 2027
 
@@ -180,7 +181,7 @@ Pick by situation:
 - Choose it if: you buy or sell production, distribution or ad technology for broadcasters and streamers.
 - Skip it if: you arrive without a meeting plan. The show is very large and Las Vegas hotels fill fast.
 - Status: Dates confirmed on the organizer page, December 13, 2026. A separate NAB Show New York runs September 29 to 30, 2027.
-- Listing: [groundcontrol page for NAB Show 2027](/research/ground-control/events/nab-show-2027/) · [organizer site](https://nabshow.com/)
+- Listing: [groundcontrol page for NAB Show 2027](https://lowob.com/research/ground-control/events/nab-show-2027/) · [organizer site](https://nabshow.com/)
 
 ### 7. MIPCOM Cannes 2027
 
@@ -191,7 +192,7 @@ Pick by situation:
 - Choose it if: you have titles to sell or a budget to buy them.
 - Skip it if: you have neither. The market trades content rights.
 - Status: Dates confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for MIPCOM Cannes 2027](/research/ground-control/events/mipcom-cannes-2027/) · [organizer site](https://mipcom.com/)
+- Listing: [groundcontrol page for MIPCOM Cannes 2027](https://lowob.com/research/ground-control/events/mipcom-cannes-2027/) · [organizer site](https://mipcom.com/)
 
 ### 8. IBC2027
 
@@ -202,7 +203,7 @@ Pick by situation:
 - Choose it if: you sell into European broadcasters and streamers, or to international buyers who skip Las Vegas.
 - Skip it if: you are not in media technology. The program is large and technical.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Venue not named for 2027.
-- Listing: [groundcontrol page for IBC2027](/research/ground-control/events/ibc-2027/) · [organizer site](https://show.ibc.org/)
+- Listing: [groundcontrol page for IBC2027](https://lowob.com/research/ground-control/events/ibc-2027/) · [organizer site](https://show.ibc.org/)
 
 ### 9. Cannes Lions 2027
 
@@ -213,7 +214,7 @@ Pick by situation:
 - Choose it if: you sell media and can fill five days with brand and agency meetings.
 - Skip it if: you cannot cover Cannes lodging in June.
 - Status: Dates confirmed on the organizer page, December 13, 2026.
-- Listing: [groundcontrol page for Cannes Lions 2027](/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/) · [organizer site](https://www.canneslions.com/)
+- Listing: [groundcontrol page for Cannes Lions 2027](https://lowob.com/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/) · [organizer site](https://www.canneslions.com/)
 
 ### 10. SXSW 2027 (with the SXSW Podcast Festival)
 
@@ -224,15 +225,15 @@ Pick by situation:
 - Choose it if: you run a podcast or newsletter business and want creators, platforms, advertisers and press in one city.
 - Skip it if: you need the podcast festival days to plan travel. They had not been announced.
 - Status: Dates confirmed on the organizer page, December 13, 2026. Podcast festival day dates not announced.
-- Listing: [groundcontrol page for SXSW 2027 (with the SXSW Podcast Festival)](/research/ground-control/events/sxsw-2027/) · [organizer site](https://sxsw.com/)
+- Listing: [groundcontrol page for SXSW 2027 (with the SXSW Podcast Festival)](https://lowob.com/research/ground-control/events/sxsw-2027/) · [organizer site](https://sxsw.com/)
 
 ## Which weeks clash?
 
-Late March is the crunch. SXSW ends March 21, then the Digiday Publishing Summit (March 22 to 24) and IAB NewFronts (March 22 to 25) start the next day, and Advertising Week Europe, on the [marketing list](/research/marketing-advertising-events-2027/), runs March 22 to 24 in London. In October, MIPCOM (October 18 to 21) and FIPP (October 19 to 21) overlap on two continents. WAN-IFRA in Stockholm (June 7 to 9) and Cannes Lions (June 21 to 25) are two weeks apart. The [groundcontrol media calendar](/research/ground-control/events/sector/media/) shows every clash by week.
+Late March is the crunch. SXSW ends March 21, then the Digiday Publishing Summit (March 22 to 24) and IAB NewFronts (March 22 to 25) start the next day, and Advertising Week Europe, on the [marketing list](https://lowob.com/research/marketing-advertising-events-2027/), runs March 22 to 24 in London. In October, MIPCOM (October 18 to 21) and FIPP (October 19 to 21) overlap on two continents. WAN-IFRA in Stockholm (June 7 to 9) and Cannes Lions (June 21 to 25) are two weeks apart. The [groundcontrol media calendar](https://lowob.com/research/ground-control/events/sector/media/) shows every clash by week.
 
 ## How do you know if the trip is worth it?
 
-For sellers, the test is pipeline: how many qualified meetings with publishers, broadcasters or buyers the trip produces. For publishers, it is what the event replaces, such as a consultant, a study tour or a vendor search. Price six lines (passes, hotel, meals, flights, ground transport and staff time) with the [conference trip budget](/research/conference-trip-budget/). In its illustrative two-person, four-night trip, staff time is $6,000 of $11,250. Then enter the total and the meetings you expect in the [conference ROI calculator](/research/ground-control/conference-roi/) to get a cost per qualified conversation.
+For sellers, the test is pipeline: how many qualified meetings with publishers, broadcasters or buyers the trip produces. For publishers, it is what the event replaces, such as a consultant, a study tour or a vendor search. Price six lines (passes, hotel, meals, flights, ground transport and staff time) with the [conference trip budget](https://lowob.com/research/conference-trip-budget/). In its illustrative two-person, four-night trip, staff time is $6,000 of $11,250. Then enter the total and the meetings you expect in the [conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/) to get a cost per qualified conversation.
 
 ## What **lowob** would do
 
@@ -245,45 +246,46 @@ For sellers, the test is pipeline: how many qualified meetings with publishers, 
 ## Common questions
 
 ### When is NAB Show 2027?
+
 April 3 to 7, 2027 at the Las Vegas Convention Center. Conferences and workshops start April 3, and the show floor is open April 4 to 7.
 
 ### When is the Digiday Publishing Summit 2027?
+
 The March edition runs March 22 to 24, 2027 at The Hythe Vail in Vail, Colorado. The Connect Pass is $3,645 until January 11, 2027.
 
 ### When is the INMA World Congress 2027?
+
 April 26 to 30, 2027 in New York, with the conference at The TimesCenter on April 28 to 29.
 
 ### When is MIPCOM 2027?
+
 October 18 to 21, 2027 at the Palais des Festivals in Cannes.
 
 ### When is IBC 2027?
+
 September 10 to 13, 2027 in Amsterdam. IBC had not named the 2027 venue on the page checked December 13, 2026.
 
 ### When are the IAB NewFronts 2027?
+
 March 22 to 25, 2027 in New York, with the in-person IAB Stage on March 24. Passes are by approved request.
 
 ### When is the FIPP World Media Congress 2027?
+
 October 19 to 21, 2027 in Cape Town, South Africa. The venue was not yet named.
 
 ### Is there an ONA conference in 2027?
+
 Nieman Lab reported on November 12, 2026 that ONA is pausing its conference. Check [journalists.org](https://journalists.org/conference/) for any update.
 
 ### Is MIPTV still running?
+
 No. MIPTV gave way to MIP London in 2025, per trade press. Señal News reported on September 23, 2026 that RX France canceled MIP London for 2027 after two editions and is launching MIP Talks at ExCeL London in March 2027.
 
 ## Next move
 
-Pick the one or two events where your buyers will be, then decide what media goes behind the trip. [Book **lowob** REACH](/contact/?offer=reach&source=batche-media-publishing-events-2027) to plan event sponsorship or paid media around those weeks. Or see every date in the [groundcontrol by **lowob** BETA events calendar](/research/ground-control/events/).
+Pick the one or two events where your buyers will be, then decide what media goes behind the trip. [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batche-media-publishing-events-2027) to plan event sponsorship or paid media around those weeks. Or see every date in the [groundcontrol by **lowob** BETA events calendar](https://lowob.com/research/ground-control/events/).
 
-## Related research
-
-- [How to budget a conference trip in 2027, line by line](/research/conference-trip-budget/)
-- [Conference ROI calculator](/research/ground-control/conference-roi/)
-- [Marketing and advertising events 2027](/research/marketing-advertising-events-2027/)
-- [Creator economy, podcast and community events 2027](/research/creator-podcast-community-events-2027/)
-- [Top 100 B2B, AI and crypto newsletters and podcasts 2027](/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Top 100 AI, crypto and GTM conferences 2027](/research/top-100-conferences-2027/)
-- [Events in 2027: which conferences pay back](/research/events-2027/)
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batche-media-publishing-events-2027)
 
 ## Sources
 
@@ -305,9 +307,19 @@ Pick the one or two events where your buyers will be, then decide what media goe
 
 Rankings are **lowob**'s judgment of who attends, whether business gets done there and what a small team pays to get value. No survey is behind them. Facts tagged to groundcontrol come from its event pages, which record the organizer page read on December 13, 2026.
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Added two category walk-throughs with tests and a comparison table each, a "what changed" block, organizer-claimed sizes and published prices, "pick by situation" lines, a timeline chart, a data file and ItemList markup. Reworded the ONA note to match the source ("pausing" its conference) and added the MIP London cancellation. Ranks unchanged.
 - December 8, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [How to budget a conference trip in 2027, line by line](https://lowob.com/research/conference-trip-budget/)
+- [Conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/)
+- [Marketing and advertising events 2027](https://lowob.com/research/marketing-advertising-events-2027/)
+- [Creator economy, podcast and community events 2027](https://lowob.com/research/creator-podcast-community-events-2027/)
+- [Top 100 B2B, AI and crypto newsletters and podcasts 2027](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Top 100 AI, crypto and GTM conferences 2027](https://lowob.com/research/top-100-conferences-2027/)
+- [Events in 2027: which conferences pay back](https://lowob.com/research/events-2027/)

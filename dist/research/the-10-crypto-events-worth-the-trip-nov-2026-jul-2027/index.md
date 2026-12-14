@@ -7,7 +7,7 @@ Published: 2026-10-26
 Updated: 2026-12-13
 Function: Events
 
-> Summary: As of December 13, 2026, the 2027 crypto conference calendar runs from Plan B Forum in San Salvador (January 29 to 30) to MERGE Madrid (October 26 to 28). lowob's top three are Consensus Miami (May 4 to 6), TOKEN2049 Singapore (October 6 to 7) and EthCC[10] in Cannes (April 12 to 15). Five of its twelve shortlisted events fall between March 24 and May 6. Published ticket prices run from $149 (ETHConf General) to $4,999 (Bitcoin 2027 Whale and TOKEN2049 Singapore Special Access). Attendance figures are organizer claims and are not audited.
+> Summary: Crypto conferences 2027 by month, January to October: Consensus, ETHDenver, EthCC, TOKEN2049, Bitcoin 2027, Breakpoint and Devcon IX, with venues and prices.
 
 <section id="answer">
 
@@ -17,7 +17,7 @@ Function: Events
 
 **IN SHORT:** This page now covers the whole of 2027: 36 crypto events by month, a ranked shortlist of ten, and a fall 2027 section (Solana Breakpoint, TOKEN2049 Singapore, Devcon IX, MERGE Madrid). Every date was read on the organizer's own page or on the groundcontrol by **lowob** BETA event page that cites it, on December 13, 2026. Ticket prices are published for six events and change by date. Attendance numbers are what organizers say, so treat them as a rough guide to size.
 
-This page ranks the ten worth the trip. For every crypto and Web3 event on the 2027 calendar, 48 as of December 13, 2026, with dates, venues and calendar files, use the [groundcontrol by **lowob** BETA crypto conference calendar](/research/ground-control/events/sector/web3/).
+This page ranks the ten worth the trip. For every crypto and Web3 event on the 2027 calendar, 48 as of December 13, 2026, with dates, venues and calendar files, use the [groundcontrol by **lowob** BETA crypto conference calendar](https://lowob.com/research/ground-control/events/sector/web3/).
 
 ## Key facts
 
@@ -58,47 +58,48 @@ The calendar below lists 36 crypto events with 2027 dates published, from late J
 
 | Month | Event | Dates | City |
 |---|---|---|---|
-| January | [Plan B Forum El Salvador](/research/ground-control/events/plan-b-forum-el-salvador-2027/) | Jan 29 to 30 | San Salvador |
-| February | [Consensus Hong Kong](/research/ground-control/events/consensus-hong-kong-2027/) | Feb 1 to 3 | Hong Kong |
-| February | [Liquidity 2027](/research/ground-control/events/liquidity-2027/) | Feb 1 | Hong Kong |
-| February | [Digital Assets Forum London](/research/ground-control/events/digital-assets-forum-london-2027/) | Feb 1 to 2 | London |
-| February | [Financial Cryptography and Data Security](/research/ground-control/events/financial-cryptography-and-data-security-2027/) | Feb 8 to 12 | Barbados |
-| February | [Adopting Bitcoin Cape Town](/research/ground-control/events/adopting-bitcoin-cape-town-2027/) | Feb 26 to 27 | Cape Town |
-| March | [Digital Assets Week Asia](/research/ground-control/events/digital-assets-week-asia-2027/) | Mar 3 | Hong Kong |
-| March | [MERGE Buenos Aires](/research/ground-control/events/merge-buenos-aires-2027/) | Mar 8 to 10 | Buenos Aires |
-| March | [ETHDenver](/research/ground-control/events/ethdenver-2027/) | Mar 24 to 25 | Denver |
-| March | [Digital Asset Summit NYC](/research/ground-control/events/digital-asset-summit-nyc-2027/) | Mar 30 to Apr 1 | New York |
-| April | [DC Blockchain Summit](/research/ground-control/events/dc-blockchain-summit-2027/) | Apr 6 to 7 | Washington, DC |
-| April | [Crypto Assets Conference](/research/ground-control/events/crypto-assets-conference-2027/) | Apr 7 | Frankfurt |
-| April | [EthCC[10]](/research/ground-control/events/ethcc-2027/) | Apr 12 to 15 | Cannes |
-| April | [Stablecon EMEA](/research/ground-control/events/stablecon-emea-2027/) | Apr 14 to 15 | Lisbon |
-| April | [Hong Kong Web3 Festival](/research/ground-control/events/hong-kong-web3-festival-2027/) | Apr 19 to 21 | Hong Kong |
-| April | [TOKEN2049 Dubai](/research/ground-control/events/token-dubai-2027/) | Apr 21 to 22 | Dubai |
-| May | [Consensus Miami](/research/ground-control/events/consensus-miami-2027/) | May 4 to 6 | Miami Beach |
-| May | [BTC Prague](/research/ground-control/events/btc-prague-2027/) | May 6 to 8 | Prague |
-| May | [ETHCluj](/research/ground-control/events/ethcluj-2027/) | May 12 to 13 | Cluj |
-| May | [Next Block Expo](/research/ground-control/events/next-block-expo-2027/) | May 18 to 19 | Warsaw |
-| June | [Proof of Talk](/research/ground-control/events/proof-of-talk-paris-2027/) (invite-only) | Jun 2 to 3 | Paris |
-| June | [Crypto Valley Conference](/research/ground-control/events/crypto-valley-conference-2027/) | Jun 3 | Rotkreuz, Zug |
-| June | [ETHConf](/research/ground-control/events/ethconf-2027/) | Jun 14 to 16 | New York |
-| June | [TOKEN2049 New York](/research/ground-control/events/token-new-york-2027/) | Jun 16 to 17 | New York |
-| June | [Point Zero Forum](/research/ground-control/events/point-zero-forum-2027/) | Jun 28 to 30 | Zurich |
-| July | [Signal Week](/research/ground-control/events/signal-week-2027/) | Jul 6 to 7 | Paris |
-| July | [Bitcoin 2027](/research/ground-control/events/bitcoin-2027/) | Jul 15 to 17 | Nashville |
-| August | [Coinfest Asia](/research/ground-control/events/coinfest-asia-2027/) | Aug 19 to 20 | Bali |
-| August | [WebX](/research/ground-control/events/webx-2027/) | Aug 25 to 26 | Tokyo |
-| August | [Bitcoin Hong Kong](/research/ground-control/events/bitcoin-hong-kong-2027/) | Aug 26 to 27 | Hong Kong |
-| September | [Solana Breakpoint](/research/ground-control/events/solana-breakpoint-2027/) | Sep 8 to 10 | San Francisco |
-| September | [Ripple Swell](/research/ground-control/events/ripple-swell-2027/) | Sep 28 to 30 | New York |
-| September | [Stablecon](/research/ground-control/events/stablecon-2027/) | Sep 29 to 30 | Washington, DC |
-| October | [TOKEN2049 Singapore](/research/ground-control/events/token-singapore-2027/) | Oct 6 to 7 | Singapore |
-| October | [Devcon IX](/research/ground-control/events/devcon-9-lisbon-2027/) | Oct 12 to 14 | Lisbon |
-| October | [MERGE Madrid](/research/ground-control/events/merge-madrid-2027/) | Oct 26 to 28 | Madrid |
+| January | [Plan B Forum El Salvador](https://lowob.com/research/ground-control/events/plan-b-forum-el-salvador-2027/) | Jan 29 to 30 | San Salvador |
+| February | [Consensus Hong Kong](https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/) | Feb 1 to 3 | Hong Kong |
+| February | [Liquidity 2027](https://lowob.com/research/ground-control/events/liquidity-2027/) | Feb 1 | Hong Kong |
+| February | [Digital Assets Forum London](https://lowob.com/research/ground-control/events/digital-assets-forum-london-2027/) | Feb 1 to 2 | London |
+| February | [Financial Cryptography and Data Security](https://lowob.com/research/ground-control/events/financial-cryptography-and-data-security-2027/) | Feb 8 to 12 | Barbados |
+| February | [Adopting Bitcoin Cape Town](https://lowob.com/research/ground-control/events/adopting-bitcoin-cape-town-2027/) | Feb 26 to 27 | Cape Town |
+| March | [Digital Assets Week Asia](https://lowob.com/research/ground-control/events/digital-assets-week-asia-2027/) | Mar 3 | Hong Kong |
+| March | [MERGE Buenos Aires](https://lowob.com/research/ground-control/events/merge-buenos-aires-2027/) | Mar 8 to 10 | Buenos Aires |
+| March | [ETHDenver](https://lowob.com/research/ground-control/events/ethdenver-2027/) | Mar 24 to 25 | Denver |
+| March | [Digital Asset Summit NYC](https://lowob.com/research/ground-control/events/digital-asset-summit-nyc-2027/) | Mar 30 to Apr 1 | New York |
+| April | [DC Blockchain Summit](https://lowob.com/research/ground-control/events/dc-blockchain-summit-2027/) | Apr 6 to 7 | Washington, DC |
+| April | [Crypto Assets Conference](https://lowob.com/research/ground-control/events/crypto-assets-conference-2027/) | Apr 7 | Frankfurt |
+| April | [EthCC[10]](https://lowob.com/research/ground-control/events/ethcc-2027/) | Apr 12 to 15 | Cannes |
+| April | [Stablecon EMEA](https://lowob.com/research/ground-control/events/stablecon-emea-2027/) | Apr 14 to 15 | Lisbon |
+| April | [Hong Kong Web3 Festival](https://lowob.com/research/ground-control/events/hong-kong-web3-festival-2027/) | Apr 19 to 21 | Hong Kong |
+| April | [TOKEN2049 Dubai](https://lowob.com/research/ground-control/events/token-dubai-2027/) | Apr 21 to 22 | Dubai |
+| May | [Consensus Miami](https://lowob.com/research/ground-control/events/consensus-miami-2027/) | May 4 to 6 | Miami Beach |
+| May | [BTC Prague](https://lowob.com/research/ground-control/events/btc-prague-2027/) | May 6 to 8 | Prague |
+| May | [ETHCluj](https://lowob.com/research/ground-control/events/ethcluj-2027/) | May 12 to 13 | Cluj |
+| May | [Next Block Expo](https://lowob.com/research/ground-control/events/next-block-expo-2027/) | May 18 to 19 | Warsaw |
+| June | [Proof of Talk](https://lowob.com/research/ground-control/events/proof-of-talk-paris-2027/) (invite-only) | Jun 2 to 3 | Paris |
+| June | [Crypto Valley Conference](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/) | Jun 3 | Rotkreuz, Zug |
+| June | [ETHConf](https://lowob.com/research/ground-control/events/ethconf-2027/) | Jun 14 to 16 | New York |
+| June | [TOKEN2049 New York](https://lowob.com/research/ground-control/events/token-new-york-2027/) | Jun 16 to 17 | New York |
+| June | [Point Zero Forum](https://lowob.com/research/ground-control/events/point-zero-forum-2027/) | Jun 28 to 30 | Zurich |
+| July | [Signal Week](https://lowob.com/research/ground-control/events/signal-week-2027/) | Jul 6 to 7 | Paris |
+| July | [Bitcoin 2027](https://lowob.com/research/ground-control/events/bitcoin-2027/) | Jul 15 to 17 | Nashville |
+| August | [Coinfest Asia](https://lowob.com/research/ground-control/events/coinfest-asia-2027/) | Aug 19 to 20 | Bali |
+| August | [WebX](https://lowob.com/research/ground-control/events/webx-2027/) | Aug 25 to 26 | Tokyo |
+| August | [Bitcoin Hong Kong](https://lowob.com/research/ground-control/events/bitcoin-hong-kong-2027/) | Aug 26 to 27 | Hong Kong |
+| September | [Solana Breakpoint](https://lowob.com/research/ground-control/events/solana-breakpoint-2027/) | Sep 8 to 10 | San Francisco |
+| September | [Ripple Swell](https://lowob.com/research/ground-control/events/ripple-swell-2027/) | Sep 28 to 30 | New York |
+| September | [Stablecon](https://lowob.com/research/ground-control/events/stablecon-2027/) | Sep 29 to 30 | Washington, DC |
+| October | [TOKEN2049 Singapore](https://lowob.com/research/ground-control/events/token-singapore-2027/) | Oct 6 to 7 | Singapore |
+| October | [Devcon IX](https://lowob.com/research/ground-control/events/devcon-9-lisbon-2027/) | Oct 12 to 14 | Lisbon |
+| October | [MERGE Madrid](https://lowob.com/research/ground-control/events/merge-madrid-2027/) | Oct 26 to 28 | Madrid |
 
-Korea Blockchain Week has not announced 2027 dates. For every web3 event **lowob** tracks (48 as of December 13, 2026), use the [groundcontrol web3 filter](/research/ground-control/events/sector/web3/).
+Korea Blockchain Week has not announced 2027 dates. For every web3 event **lowob** tracks (48 as of December 13, 2026), use the [groundcontrol web3 filter](https://lowob.com/research/ground-control/events/sector/web3/).
 
-![Five of these 12 events fall between Mar 24 and May 6. Timeline of the ten ranked crypto conferences plus Breakpoint and Devcon IX in 2027, with the late March to early May cluster highlighted.](/assets/research/batch-c/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: organizer pages for each event (Dec 13, 2026)*
+![Five of these 12 events fall between Mar 24 and May 6. Timeline of the ten ranked crypto conferences plus Breakpoint and Devcon IX in 2027, with the late March to early May cluster highlighted.](https://lowob.com/assets/research/batch-c/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: organizer pages for each event (Dec 13, 2026)* [Link to this chart](#figure-1)
 
 The cluster matters for budgets more than for calendars. ETHDenver ends March 25, DAS NYC opens March 30, and Consensus Miami closes May 6. A team going to three of those five will book flights and hotels inside the same six weeks, often against the same competitors for the same rooms.
 
@@ -120,7 +121,7 @@ Builder conferences such as Devcon IX and Solana Breakpoint sit outside the ten 
 
 **4. Digital Asset Summit NYC (Mar 30 to Apr 1, Javits North).** [Blockworks](https://blockworks.com/event/digital-asset-summit-nyc-2027) lists 2,500+ attendees from 1,400+ institutions. It's the most institutional of the US shows on this list: asset managers, banks and the firms that sell to them. If your buyer works at a regulated financial institution, it can beat Consensus for you.
 
-**5. Consensus Hong Kong (Feb 1 to 3, HKCEC).** [CoinDesk](https://consensus-hongkong.coindesk.com/) claims "10,000+ executives, investors, and builders" and "200+ Fortune 500 companies." The expo floor is open only February 2 to 3. It's useful if you're entering Hong Kong or meeting Asian exchanges and investors. For the regional picture, see [where crypto companies can sell in Asia in 2027](/research/crypto-gtm-asia-2027/) and [tokenization events in Asia 2027](/research/digital-asset-tokenization-events-asia-2027/).
+**5. Consensus Hong Kong (Feb 1 to 3, HKCEC).** [CoinDesk](https://consensus-hongkong.coindesk.com/) claims "10,000+ executives, investors, and builders" and "200+ Fortune 500 companies." The expo floor is open only February 2 to 3. It's useful if you're entering Hong Kong or meeting Asian exchanges and investors. For the regional picture, see [where crypto companies can sell in Asia in 2027](https://lowob.com/research/crypto-gtm-asia-2027/) and [tokenization events in Asia 2027](https://lowob.com/research/digital-asset-tokenization-events-asia-2027/).
 
 **6. TOKEN2049 Dubai (Apr 21 to 22, Madinat Jumeirah).** The [organizer](https://www.token2049.com/dubai) lists 15,000+ attendees, 4,000+ companies, 200+ speakers and 500+ side events, and says 70%+ of attendees are C-level. The wider [TOKEN2049 Week Dubai](https://week.token2049.com/) runs April 19 to 25. The event was postponed from April 2026; [The Block reported on March 13, 2026](https://www.theblock.co/post/393543/token2049-dubai-moved-to-2027) that organizers cited regional uncertainty. Check government travel advice before you book, and buy refundable travel where you can.
 
@@ -153,8 +154,9 @@ Pick by buyer, then by budget. Most teams should go to two or three.
 
 By organizer claims, the biggest are TOKEN2049 Singapore (25,000+), the Bitcoin conference (20,000+ a year on average since 2022) and TOKEN2049 Dubai (15,000+). These are the organizers' own numbers, read on December 13, 2026. None is audited, each is counted a different way, and most don't say which year they describe.
 
-![TOKEN2049 Singapore makes the largest consistent claim, 25,000+. Bar chart of organizer-claimed attendance for eight 2027 crypto events, from TOKEN2049 Singapore at 25,000+ down to DAS NYC and ETHConf at 2,500+ each.](/assets/research/batch-c/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: TOKEN2049, BTC Inc, CoinDesk, EthCC, Blockworks and ETHGlobal event pages (Dec 13, 2026); organizer figures, not audited*
+![TOKEN2049 Singapore makes the largest consistent claim, 25,000+. Bar chart of organizer-claimed attendance for eight 2027 crypto events, from TOKEN2049 Singapore at 25,000+ down to DAS NYC and ETHConf at 2,500+ each.](https://lowob.com/assets/research/batch-c/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: TOKEN2049, BTC Inc, CoinDesk, EthCC, Blockworks and ETHGlobal event pages (Dec 13, 2026); organizer figures, not audited* [Link to this chart](#figure-2)
 
 Some well-known events publish no total at all. Consensus Miami gives only "200+ Fortune 500 companies." Solana Breakpoint, Devcon IX and Signal Week publish no 2027 attendance figure on the pages read. Size is a weak signal anyway. A 2,500-person room full of your buyers (DAS NYC lists 1,400+ institutions) can beat a 25,000-person week where most people sell what you sell.
 
@@ -174,8 +176,9 @@ Six of the events on this page had published 2027 prices on the pages read. They
 
 Not published on the organizer pages read: Consensus Hong Kong, Consensus Miami, TOKEN2049 Dubai and TOKEN2049 New York (both show a Super Early Bird on sale with no price), ETHDenver (tickets due in December), Devcon IX (waitlist) and Signal Week.
 
-![Bitcoin 2027 lists the widest ticket range, $424 to $4,999. Range chart of lowest and highest listed ticket tiers for six 2027 crypto events, in US dollars and in euros, checked December 13, 2026.](/assets/research/batch-c/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027-3.svg)
-*Chart: **lowob** RESEARCH. Source: BTC Inc, TOKEN2049, Blockworks, ETHGlobal, EthCC and BTC Prague ticket pages (Dec 13, 2026); euro prices not converted*
+![Bitcoin 2027 lists the widest ticket range, $424 to $4,999. Range chart of lowest and highest listed ticket tiers for six 2027 crypto events, in US dollars and in euros, checked December 13, 2026.](https://lowob.com/assets/research/batch-c/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: BTC Inc, TOKEN2049, Blockworks, ETHGlobal, EthCC and BTC Prague ticket pages (Dec 13, 2026); euro prices not converted* [Link to this chart](#figure-3)
 
 **Worked example (real prices, illustrative team).** Three people going to EthCC[10] on the Full Pass pay 3 × €590 = €1,770 if they buy by January 31, or 3 × €990 = €2,970 in the final wave. Waiting costs €1,200. At Bitcoin 2027, two Pro passes cost 2 × $1,099 = $2,198, while two GA passes cost 2 × $424 = $848 but skip July 15. The ticket is rarely the largest line in a trip, but it's the easiest one to get wrong by waiting.
 
@@ -202,14 +205,14 @@ Breakpoint suits teams that build on Solana and is narrow for anyone else. Devco
 
 ## How do you get value from a crypto conference?
 
-Plan the meetings before you plan the flights. The main stage is rarely where deals happen, and the side events that matter fill weeks ahead. TOKEN2049 says more than 1,000 side events run across its Singapore week, many of them free ([TOKEN2049 Week](https://week.token2049.com/), checked December 13, 2026). How to find and pick them is in [crypto conference side events: how to find and work them](/research/crypto-conference-side-events/).
+Plan the meetings before you plan the flights. The main stage is rarely where deals happen, and the side events that matter fill weeks ahead. TOKEN2049 says more than 1,000 side events run across its Singapore week, many of them free ([TOKEN2049 Week](https://week.token2049.com/), checked December 13, 2026). How to find and pick them is in [crypto conference side events: how to find and work them](https://lowob.com/research/crypto-conference-side-events/).
 
 - **Six weeks out:** name three target companies and the person you want to meet at each.
 - **Two weeks out:** send meeting requests with one sentence on why the meeting is worth their time.
 - **At the event:** skip most talks and watch the recordings later.
 - **Within 48 hours:** log every conversation (who, what they need, what you agreed, next step) and send follow-ups.
 
-Decide before you go what a good trip looks like, for example three qualified meetings, one partner and one hire. Then measure it. For a sharper test of whether a trip paid back, see [events that pay back](/research/events-that-pay-back/) and the [groundcontrol conference ROI tool](/research/ground-control/conference-roi/). For overall event budgets, see [what B2B events cost in 2027](/research/events-2027/), and for one trip line by line, [how to budget a conference trip in 2027](/research/conference-trip-budget/).
+Decide before you go what a good trip looks like, for example three qualified meetings, one partner and one hire. Then measure it. For a sharper test of whether a trip paid back, see [events that pay back](https://lowob.com/research/events-that-pay-back/) and the [groundcontrol conference ROI tool](https://lowob.com/research/ground-control/conference-roi/). For overall event budgets, see [what B2B events cost in 2027](https://lowob.com/research/events-2027/), and for one trip line by line, [how to budget a conference trip in 2027](https://lowob.com/research/conference-trip-budget/).
 
 ## What **lowob** would do
 
@@ -223,53 +226,56 @@ Decide before you go what a good trip looks like, for example three qualified me
 ## Common questions
 
 ### What are the top crypto events in 2027?
+
 The top three on this list are Consensus Miami (May 4 to 6), TOKEN2049 Singapore (October 6 to 7) and EthCC[10] in Cannes (April 12 to 15), ranked on who attends, how much business gets done and what it costs to be there. Pick by your buyer before the brand.
 
 ### What crypto conferences are in 2027?
+
 At least 36 crypto events have published 2027 dates, from Plan B Forum in San Salvador (January 29 to 30) to MERGE Madrid (October 26 to 28). The full list by month is in the calendar table above.
 
 ### When and where is TOKEN2049 in 2027?
+
 Three editions: Dubai on April 21 to 22 at Madinat Jumeirah, the first New York edition on June 16 to 17 at the Javits Center, and Singapore on October 6 to 7 at Marina Bay Sands. All three dates are on TOKEN2049's own pages as of December 13, 2026.
 
 ### When is ETHDenver 2027?
+
 March 24 to 25, 2027 at the Colorado Convention Center, inside a Rendezvous week from March 22 to 26. It's the 10th edition. Tickets were due to go live in December 2026 and were not on sale when checked on December 13.
 
 ### When is Consensus 2027?
+
 Consensus Hong Kong runs February 1 to 3, 2027 at HKCEC, Hong Kong's convention and exhibition center, with the expo open February 2 to 3. Consensus Miami runs May 4 to 6, 2027 at the Miami Beach Convention Center.
 
 ### What crypto events are on September 8, 2027?
+
 Solana Breakpoint 2027 runs September 8 to 10 at Pier 48 in San Francisco. Later that month, Ripple Swell (September 28 to 30, New York) and Stablecon (September 29 to 30, Washington, DC) follow.
 
 ### Which crypto events are in Europe in 2027?
+
 Thirteen on this page, including EthCC[10] in Cannes (April 12 to 15), BTC Prague (May 6 to 8), Signal Week in Paris (July 6 to 7), Devcon IX in Lisbon (October 12 to 14) and MERGE Madrid (October 26 to 28).
 
 ### Which crypto summit is in Cannes in 2027?
+
 EthCC[10], the Ethereum Community Conference, at the Palais des Festivals et des Congrès on April 12 to 15, 2027. The Full Pass is €590 until January 31, then €750, then €990.
 
 ### Which conferences should a stablecoin infrastructure company attend in 2027?
+
 DAS NYC (March 30 to April 1) for institutional buyers, Signal Week in Paris (July 6 to 7) for European banks and TOKEN2049 Singapore (October 6 to 7) for Asian partners. Stablecon (April in Lisbon, September in Washington, DC) and Ripple Swell (September 28 to 30) are payments-focused alternatives.
 
 ### What are the biggest crypto conferences in 2027?
+
 By organizer claims, TOKEN2049 Singapore (25,000+ attendees), the Bitcoin conference (20,000+ a year on average since 2022) and TOKEN2049 Dubai (15,000+). These are unaudited figures that each organizer counts differently.
 
 ## Next move
 
-Pick your two or three events this week, block the dates and buy any ticket with a public price ladder before its next step. For every 2027 crypto date, deadline and sponsor note, use the full [groundcontrol by **lowob** BETA web3 calendar](/research/ground-control/events/sector/web3/), or browse by series: [TOKEN2049](/research/ground-control/events/series/token2049/) and [Consensus](/research/ground-control/events/series/consensus/).
+Pick your two or three events this week, block the dates and buy any ticket with a public price ladder before its next step. For every 2027 crypto date, deadline and sponsor note, use the full [groundcontrol by **lowob** BETA web3 calendar](https://lowob.com/research/ground-control/events/sector/web3/), or browse by series: [TOKEN2049](https://lowob.com/research/ground-control/events/series/token2049/) and [Consensus](https://lowob.com/research/ground-control/events/series/consensus/).
 
-[Book **lowob** REACH](/contact/?offer=reach&source=batchc-bc-15) to plan event spend, sponsorships and the paid media around them. Starts with a free one-hour consultation.
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batchc-bc-15)
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](/contact/?offer=featured&source=batchc-bc-15). Every claim is checked at the source, and listings are never paid for.
+[Or tell **lowob** →](https://lowob.com/contact/?offer=featured&source=batchc-bc-15)
 
-## Related research
+[Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batchc-bc-15) to plan event spend, sponsorships and the paid media around them. Starts with a free one-hour consultation.
 
-- [Top 100 conferences 2027](/research/top-100-conferences-2027/)
-- [Fintech events 2027](/research/fintech-events-2027/)
-- [Where crypto companies can sell in Asia in 2027](/research/crypto-gtm-asia-2027/)
-- [Tokenization events in Asia 2027](/research/digital-asset-tokenization-events-asia-2027/)
-- [Events that pay back](/research/events-that-pay-back/)
-- [How to Budget a Conference Trip in 2027, Line by Line](/research/conference-trip-budget/)
-- [Crypto Conference Side Events: How to Find and Work Them](/research/crypto-conference-side-events/)
-- [Event guides 2027](/research/events/)
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batchc-bc-15). Every claim is checked at the source, and listings are never paid for.
 
 ## Sources
 
@@ -295,6 +301,8 @@ Running an event that belongs here, or changed your dates or prices? [Tell **low
 - [Stablecon](https://www.stablecon.com)
 - Dates for the other calendar events: the organizer page linked from each groundcontrol by **lowob** BETA event page, read December 13, 2026
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026 (rebuild): Retitled "Crypto Conferences 2027" with full-year coverage. Added a 36-event calendar by month, regional table, fall 2027 section (Breakpoint, TOKEN2049 Singapore, Devcon IX, MERGE Madrid, Ripple Swell, Stablecon), ticket price table, three charts and two worked examples. Confirmed TOKEN2049 New York (Jun 16 to 17, Javits Center) and Signal Week (Jul 6 to 7) on their own sites and removed the old caveats. Corrected RAISE Summit to Jul 6 to 8 (MACHINA stays Jul 7 to 8). Added Bitcoin 2027 prices and attendance claim, ETHDenver's 10th edition and ticket timing, and the Devcon IX venue and waitlist. Removed the unverified note that earlier EthCC editions ran in summer, the ETHDenver 2026 dates and the Permissionless note, none of which could be rechecked. Cut the November 2026 recap (DeFi Security Summit, Devcon 8, Bluechip26, Breakpoint 2026 London) to this line. Offer changed to **lowob** REACH.
@@ -302,4 +310,13 @@ Running an event that belongs here, or changed your dates or prices? [Tell **low
 - November 28, 2026: Retitled "Crypto Events 2027." Added DAS NYC, TOKEN2049 New York, Signal Week and TOKEN2049 Singapore; moved November 2026 events to a recap; added a pick-by-buyer table and worked example.
 - October 26, 2026: First published, covering November 2026 to July 2027.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Top 100 conferences 2027](https://lowob.com/research/top-100-conferences-2027/)
+- [Fintech events 2027](https://lowob.com/research/fintech-events-2027/)
+- [Where crypto companies can sell in Asia in 2027](https://lowob.com/research/crypto-gtm-asia-2027/)
+- [Tokenization events in Asia 2027](https://lowob.com/research/digital-asset-tokenization-events-asia-2027/)
+- [Events that pay back](https://lowob.com/research/events-that-pay-back/)
+- [How to Budget a Conference Trip in 2027, Line by Line](https://lowob.com/research/conference-trip-budget/)
+- [Crypto Conference Side Events: How to Find and Work Them](https://lowob.com/research/crypto-conference-side-events/)
+- [Event guides 2027](https://lowob.com/research/events/)

@@ -4,10 +4,9 @@ Source: https://lowob.com/research/stack-audit-workbook-kit/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Strategy
 
-> Summary: The lowob stack audit workbook kit is a free CSV version of the online 2027 Stack Audit workbook. It covers eight basics questions, seven passes (inventory, memory, ownership and exit, definitions, permissions, scored tasks, run cost), a keep, buy, configure or build sort, a 10-question scorecard where any memory-holding tool under 6 goes on a review list, a 90-day plan in three phases and nine safeguards. Formulas total spend, flag lock-in risk and check that a change scores at least as well before it ships.
+> Summary: The 2027 Stack Audit as one free spreadsheet: inventory, memory map, exit test, definitions, permissions, scored tasks, run cost, scorecard and a 90-day plan.
 
 <section id="answer">
 

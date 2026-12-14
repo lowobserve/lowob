@@ -1,11 +1,20 @@
 # The Podcast Ad With Something to Say
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 24 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/the-podcast-ad-with-something-to-say/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-24
+Function: Distribution
 
+> Summary: Give a podcast host one claim they can explain in their own words. Check how downloads are counted and treat promo codes as a floor.
+
+<section id="answer">
+
+**In short:** Buy a podcast ad around an explanation that fits the show, a claim you can support and a delivery measure with a clear definition.
+
+</section>
 
 The host reads the script once and asks what the product replaces. If you can't answer that in the language of the show, another thirty seconds of features won't help.
-
-**IN SHORT:** Buy a podcast ad around an explanation that fits the show, a claim you can support and a delivery measure with a clear definition.
 
 **If you already know this:** tracked orders are a floor and a ceiling at once. Some would have happened anyway, and some real responses never got tracked. Don't treat the gap between tracked contribution (revenue left after the direct costs of each sale) and the fee as the answer.
 
@@ -22,7 +31,7 @@ Start with the link between the show's audience and the problem. Give the host a
 | Added customers to cover package | 120 |
 | Orders observed on campaign route | 70 |
 
-![A $6,000 sponsorship needs 120 added orders at $50 contribution each. The route observed 70 tracked orders.](/assets/research/dec26/the-podcast-ad-with-something-to-say-1.svg)
+![A $6,000 sponsorship needs 120 added orders at $50 contribution each. The route observed 70 tracked orders.](https://lowob.com/assets/research/dec26/the-podcast-ad-with-something-to-say-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ The host should be able to put the idea in their own words without claiming an e
 
 At renewal, write down the evidence for the next buy. Say the first 70 tracked orders are all valid and contribute $50 each. That's $3,500 of observed contribution against a $6,000 fee, but some of those orders might have happened anyway, and some real responses went untracked. Neither the $2,500 gap nor the tracking count settles what the ad added. A second placement can test the next question only if the offer, audience and measurement are documented well enough to compare.
 
-## What we'd do
+## What **lowob** would do
 
-We'd give the host one claim they can explain in their own words, because that's what makes a podcast ad work.
+**lowob** would give the host one claim they can explain in their own words, because that's what makes a podcast ad work.
 
 1. **Brief the host with an approved claim and the proof behind it.**
 2. **Agree disclosures, approvals and corrections** before recording.
@@ -63,11 +72,23 @@ Keep direct responses, survey answers and estimates in separate columns, and agr
 
 Give the host an approved claim, the proof behind it and the disclosures, then let them explain it in their own words. A read that sounds like the host usually works better than one read off a page.
 
+## Sources and notes
+
+- [FTC endorsements guidance](https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews)
+- [IAB Tech Lab podcast measurement guidelines](https://iabtechlab.com/standards/podcast-measurement-guidelines/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 24, 2026: First published.
+
 ## Related research
 
 - [The CTV Test a Midmarket Brand Can Evaluate](https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/)
 - [What Happens When a Billboard Becomes a Media Buy?](https://lowob.com/research/what-happens-when-a-billboard-becomes-a-media-buy/)
 - [Where Your Advertising Dollar Goes After You Press Buy](https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/)
+- [How to Make a Founder-Led Product Ad That Answers an Objection](https://lowob.com/research/founder-led-product-ad/)
+- [Sponsorship, Affiliate or Paid Creative? How to Choose and Price Each](https://lowob.com/research/sponsorship-affiliate-paid-creative-choice/)
 
 ## Next move
 
@@ -75,35 +96,4 @@ Give the host one claim they can explain and a correction plan if the recording 
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-063)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [FTC endorsements guidance](https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews)
-- [IAB Tech Lab podcast measurement guidelines](https://iabtechlab.com/standards/podcast-measurement-guidelines/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Podcast Ad With Something to Say. **lowob** RESEARCH. Published 24 November 2026. https://lowob.com/research/the-podcast-ad-with-something-to-say/
-
-```bibtex
-@online{lowob2026thepodcastadwithsomethingtosay,
-  author  = {Wells, Chris},
-  title   = {The Podcast Ad With Something to Say},
-  organization = {lowob},
-  date    = {2026-11-24},
-  urldate = {2026-11-24},
-  url     = {https://lowob.com/research/the-podcast-ad-with-something-to-say/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-podcast-ad-with-something-to-say/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 24 November 2026: First published.

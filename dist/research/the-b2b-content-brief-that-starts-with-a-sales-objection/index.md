@@ -1,11 +1,20 @@
 # The B2B Content Brief That Starts With a Sales Objection
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 6 November 2026 · 5-minute read · Growth*
+Source: https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-06
+Function: Growth
 
+> Summary: Start a B2B content brief with a real buyer objection, the proof that answers it and the next step. Judge it by whether sales uses it and deals move.
+
+<section id="answer">
+
+**In short:** Give a B2B (business-to-business) content brief one buyer objection, an approved answer with the proof in plain view, and a next step that fits the deal stage. Then measure whether sales uses it and whether the people it reaches take that step.
+
+</section>
 
 Watch what happens when your rep's explanation gets forwarded. If the next reader comes back with the same objection, the explanation didn't travel. Build the page that gives that reader enough evidence to act.
-
-**IN SHORT:** Give a B2B (business-to-business) content brief one buyer objection, an approved answer with the proof in plain view, and a next step that fits the deal stage. Then measure whether sales uses it and whether the people it reaches take that step.
 
 **If you already know this:** the deals that get the page may be the better-run deals anyway. Before you credit the page with faster progress, look at why reps chose to send it.
 
@@ -25,7 +34,7 @@ Look through recent calls and threads for a question that delayed a meeting, cha
 | Next step | Send a completed scoping checklist to the evaluation owner |
 | Maintenance | Recheck after deployment or contractual changes |
 
-![A recorded buyer objection becomes an approved asset the sponsor forwards to security, who completes a scoping checklist.](/assets/research/dec26/the-b2b-content-brief-that-starts-with-a-sales-objection-1.svg)
+![A recorded buyer objection becomes an approved asset the sponsor forwards to security, who completes a scoping checklist.](https://lowob.com/assets/research/dec26/the-b2b-content-brief-that-starts-with-a-sales-objection-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -45,9 +54,9 @@ Make the evidence page the stable reference. A rep can send a short email with t
 
 Keep the acquisition test apart from the sales test. For paid traffic, plan one narrow audience, a spending cap and an outcome further down the funnel. Track the full program cost and the opportunities that match the objection. For sales, count eligible deals and note whether the rep sent the page before or after the buyer decided. A high click-through rate on the ad can justify testing the message further. It can't tell you whether the page works in procurement.
 
-## What we'd do
+## What **lowob** would do
 
-We'd write for the person who gets your rep's email forwarded to them, because they decide whether the deal moves.
+**lowob** would write for the person who gets your rep's email forwarded to them, because they decide whether the deal moves.
 
 1. **Pick one objection that delayed a meeting or changed scope.** Use the buyer's own words.
 2. **Answer it at the top, with the condition attached.** Put the proof right under it.
@@ -68,12 +77,22 @@ Look at deals where the objection came up. Did the rep send the page, and did th
 
 Sales supplies the objection in the buyer's words. The person who owns the evidence, often product or delivery, writes the answer. Marketing shapes the page, and someone named keeps each claim current.
 
+## Sources and notes
+
+- [Google people-first content guide](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 6, 2026: First published.
+
 ## Related research
 
 - [Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.](https://lowob.com/research/claude-voice-of-customer-research/)
 - [The Lifecycle Email Map for a High-Consideration Purchase](https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/)
 - [Why Enterprise Deals Stall After the Demo](https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/)
 - [When SEO Traffic Is the Wrong Growth Target](https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/)
+- [What to Put in a Creator Paid Usage Agreement Brief](https://lowob.com/research/creator-paid-usage-agreement-brief/)
 
 ## Next move
 
@@ -81,34 +100,4 @@ Give the page to someone who never heard the call. See which part the buyer woul
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-009)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Google people-first content guide](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The B2B Content Brief That Starts With a Sales Objection. **lowob** RESEARCH. Published 6 November 2026. https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/
-
-```bibtex
-@online{lowob2026theb2bcontentbriefthatstartswithasalesob,
-  author  = {Wells, Chris},
-  title   = {The B2B Content Brief That Starts With a Sales Objection},
-  organization = {lowob},
-  date    = {2026-11-06},
-  urldate = {2026-11-06},
-  url     = {https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 6 November 2026: First published.

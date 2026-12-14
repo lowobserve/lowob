@@ -94,18 +94,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ecommerce-day-tour-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:eCommerce Day Tour 2027
 LOCATION:Varies by country\, Madrid (opening stop)\, then 10 Latin Americ
  an countries\, Multiple
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //www.ecommerceday.org\nDetails: https://lowob.com/research/ground-contr
- ol/events/ecommerce-day-tour-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
+ w.ecommerceday.org\nDetails: https://lowob.com/research/ground-control/e
+ vents/ecommerce-day-tour-2027/
 URL:https://lowob.com/research/ground-control/events/ecommerce-day-tour-2
  027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

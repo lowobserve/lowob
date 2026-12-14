@@ -1,11 +1,20 @@
 # Would You Pay an AI Vendor Only When It Gets the Job Done?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 27 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-27
+Function: Revenue
 
+> Summary: Paying an AI vendor per outcome works when both sides agree what counts. Compare price per accepted outcome and settle a disputed case first.
+
+<section id="answer">
+
+**In short:** Outcome pricing works when buyer and vendor can both check what finished, when it counted and how reopened cases or failures change the bill. Compare the real price per accepted result. The headline rate leaves out rejected work.
+
+</section>
 
 A support case can look resolved on Friday and be back in the queue on Monday. Only agree to price on results once both sides have agreed how that exact case gets handled.
-
-**IN SHORT:** Outcome pricing works when buyer and vendor can both check what finished, when it counted and how reopened cases or failures change the bill. Compare the real price per accepted result. The headline rate leaves out rejected work.
 
 **If you already know this:** put the buyer's own audit and exception work into the price. A low fee per resolution can still cost more per confirmed outcome once you count the time spent checking it.
 
@@ -19,7 +28,7 @@ The support manager reads $2 per resolution. Procurement hears a clean price. Th
 | Bill before any adjustment | $1,200 |
 | Cost per buyer-confirmed outcome before adjustment | $2.22 |
 
-![The vendor bills 600 outcomes and the buyer confirms 540 under its own rule. A $1,200 bill costs about $2.22 per confirmed outcome before review or adjustments.](/assets/research/dec26/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done-1.svg)
+![The vendor bills 600 outcomes and the buyer confirms 540 under its own rule. A $1,200 bill costs about $2.22 per confirmed outcome before review or adjustments.](https://lowob.com/assets/research/dec26/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -43,9 +52,9 @@ Run one real or typical example through both billing rules. A customer might reo
 
 Ask what service quality looks like as cases get harder. A price that works for simple requests may leave the buyer staffing a bigger escalation queue at peak times. Show the cost of that queue, the time to an acceptable result and the outcomes stuck in dispute. An attractive billing unit stays useful as long as both sides can reconcile it, and the buyer knows which work still falls to its own team.
 
-## What we'd do
+## What **lowob** would do
 
-We'd agree how a reopened case is billed before signing outcome pricing, because the clean price hides the hard cases.
+**lowob** would agree how a reopened case is billed before signing outcome pricing, because the clean price hides the hard cases.
 
 1. **List which cases are eligible,** how escalations count and the reopen window.
 2. **Compare full running costs** on the same set of cases.
@@ -66,12 +75,22 @@ Agree a reopen window and what happens to the fee if a case comes back, before s
 
 The full running cost of the same set of cases under your current setup, including your own audit and exception work. The headline price per outcome leaves that work out.
 
+## Sources and notes
+
+- [Intercom Fin outcomes](https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 27, 2026: First published.
+
 ## Related research
 
 - [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
 - [Price an AI Workflow by the Work It Saves](https://lowob.com/research/pricing-an-ai-workflow-around-saved-work-not-tokens/)
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
 - [The $5 AI Feature That Costs $8 to Deliver](https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/)
+- [Fin pricing 2027: $0.99 an outcome, what counts and the $49 minimum](https://lowob.com/research/fin-ai-agent-pricing/)
 
 ## Next move
 
@@ -79,34 +98,4 @@ Settle a representative reopened case against both parties' rules before the fir
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-073)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Intercom Fin outcomes](https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Would You Pay an AI Vendor Only When It Gets the Job Done?. **lowob** RESEARCH. Published 27 November 2026. https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/
-
-```bibtex
-@online{lowob2026wouldyoupayanaivendoronlywhenitgetsthejo,
-  author  = {Wells, Chris},
-  title   = {Would You Pay an AI Vendor Only When It Gets the Job Done?},
-  organization = {lowob},
-  date    = {2026-11-27},
-  urldate = {2026-11-27},
-  url     = {https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 27 November 2026: First published.

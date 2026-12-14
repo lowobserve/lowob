@@ -1,16 +1,21 @@
 # What Is Deal Registration?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-deal-registration/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-12 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-12
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: Deal registration is the process by which a partner asks a vendor for a protected claim on a specific opportunity. Approved registrations usually bring exclusivity for a period, better pricing or both. Oracle, Cisco and Microsoft document working examples. For a mid-size vendor the essentials are one form, a duplicate check, a stated response time and a validity window.
+> Summary: Deal registration lets a partner claim a sales opportunity with a vendor, gaining protection or better pricing for a set period. How it works, what to define.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Deal registration is the process by which a partner tells a vendor about a specific sales opportunity and asks for a protected claim on it. If the vendor approves, the partner usually gets a period in which other partners, and often the vendor's own sellers, may not work the deal, and sometimes better pricing. It is the main tool for preventing channel conflict before it starts.
 
+</section>
 
 ## What deal registration means
 
@@ -21,7 +26,7 @@ Oracle's sales documentation sets out the full sequence. A partner submits a reg
 The protection is often commercial as well as territorial. Cisco describes its deal protection as assuring that a partner receives "the most competitive price from Cisco over any other partner".
 
 | Element | What the vendor must decide | Common approach (illustrative) |
-| --- | --- | --- |
+|---|---|---|
 | Eligibility | Which deals may be registered | New customers or new products only; above a minimum value |
 | Evidence | What proves the partner is genuinely engaged | Named contact, meeting held, stated need |
 | Duplicate check | What counts as a prior claim | Open opportunity or logged activity in the CRM before the registration date |
@@ -52,7 +57,7 @@ A vendor with a handful of partners does not need a portal. It needs one publish
 
 AI agents can help with the checking. An agent can compare a new registration against existing accounts, opportunities and activity, and draft a recommendation with the evidence attached. On **lowob**'s autonomy dial that is level 1 or 2. The approval stays with the channel manager, because the decision sets a precedent with the partner.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Registration buys a protected claim.** Usually exclusivity for a period, and sometimes better pricing.
 - **Speed is part of the promise.** A slow answer leaves partners exposed and erodes trust.
@@ -80,8 +85,12 @@ Most programs give the claim to the first valid registration, which is why a tim
 ## Sources and notes
 
 - [Oracle, Overview of Deal Registrations (Oracle Sales)](https://docs.oracle.com/en/cloud/saas/sales/fasco/overview-of-deal-registrations.html), undated. Vendor product documentation; source of the definition and lifecycle.
-- [Cisco Partner Blog, Cisco's new simplified deal registration: what you need to know](https://blogs.cisco.com/partner/ciscos-new-simplified-deal-registration-what-you-need-to-know), 9 November 2020. Vendor announcement; approval times are targets, not reported results.
+- [Cisco Partner Blog, Cisco's new simplified deal registration: what you need to know](https://blogs.cisco.com/partner/ciscos-new-simplified-deal-registration-what-you-need-to-know), November 9, 2020. Vendor announcement; approval times are targets, with no reported results.
 - [Microsoft Learn, Bulk operations for Azure IP co-sell deal registrations](https://learn.microsoft.com/en-us/partner-center/referrals/bulk-operations-deal-registrations), undated. Vendor documentation; rules apply to Azure IP co-sell only.
+
+## Changelog
+
+- Aug 12, 2026: First published.
 
 ## Related research
 
@@ -89,10 +98,12 @@ Most programs give the claim to the first valid registration, which is why a tim
 - [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
 - [Referral Partners Without Leakage](https://lowob.com/research/referral-partners-without-leakage/)
 - [What Is a Partner Program?](https://lowob.com/research/what-is-a-partner-program/)
-- [Clipping Is Not a Fad. It Is Paid Distribution With a Human Face.](https://lowob.com/research/clipping-paid-distribution/)
+- [Clipping Is Paid Distribution With a Human Face](https://lowob.com/research/clipping-paid-distribution/)
 
 ## Next move
 
 Ask your partner lead how long the last five registrations took to approve, and whether each decision and its reason is in the CRM. Any registration without both is where the next dispute will start.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

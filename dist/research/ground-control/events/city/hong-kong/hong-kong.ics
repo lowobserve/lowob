@@ -50,6 +50,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hong-kong-crypto-festival-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Hong Kong Crypto Festival 2027
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:The organizer's event listing gives March 17 to 18\, 2027 and
+  marks the dates as to be confirmed. The venue is to be announced.\nOrga
+ nizer: https://luma.com/1m4fxhgq\nDetails: https://lowob.com/research/gr
+ ound-control/events/hong-kong-crypto-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-fes
+ tival-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:milken-institute-global-investors-symposium-hong-kong-2027@lowob.com
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270322

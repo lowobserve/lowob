@@ -1,16 +1,21 @@
 # Qualification Frameworks Compared
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/qualification-frameworks-compared/
-Publisher: lowob (https://lowob.com)
-Published: 2026-09-25 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-09-25
+Updated: 2026-12-08
 Function: Revenue
 
-> Summary: Qualification frameworks are lists of questions a seller must answer before a deal is worth forecasting. They differ in what they test: the buyer's capacity to buy, the buying process or the urgency of the problem. Benchmark data suggests the framework matters less than whether it is used consistently and tied to stage rules. The choice should follow the shape of the deal.
+> Summary: BANT, CHAMP, MEDDICC and SPICED test different things. What each one checks, what the evidence says, and how to pick one that fits the deals you sell.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 A sales qualification framework is a fixed set of questions a seller must answer, with evidence from the buyer, before a deal is treated as real. The common ones test different things. BANT checks whether the buyer can buy now. CHAMP starts from the buyer's problem. MEDDICC maps how the buying organization will decide. SPICED tests whether the problem is urgent enough to act on. Benchmark data suggests that teams which apply any framework consistently outperform those which do not, and that the framework matters less than whether its answers decide stage movement. Pick the one that matches the deal you sell, then make every letter a field.
 
+</section>
 
 Most sales teams have a qualification framework in name. Fewer have one in practice. The letters appear in onboarding slides and in the pipeline review, but the CRM holds a stage, an amount and a close date, and the qualification is in the seller's head.
 
@@ -24,14 +29,14 @@ The first is the size of the buying group. Forrester's *State of Business Buying
 
 The second is that buyers do much of their evaluation without a seller present. Gartner's March 2026 survey of 646 B2B buyers found 67% preferred a rep-free experience and 45% had used AI during a recent purchase. Qualification signals that once came from conversation now have to be inferred from fewer, later meetings.
 
-Forrester has argued for some time that the unit of qualification should be the buying group, not the lead. Its analysts report that fewer than 1% of leads convert to closed deals, and that clients who delivered three or more buying group members to sales saw a 50% increase in meeting-to-closed-won conversion.
+Forrester has argued for some time that the unit of qualification should be the buying group. A single lead misses most of the people involved. Its analysts report that fewer than 1% of leads convert to closed deals, and that clients who delivered three or more buying group members to sales saw a 50% increase in meeting-to-closed-won conversion.
 
 ## What each framework tests
 
 The frameworks are not competing answers to one question. Each was built for a different kind of deal, and each tests a different risk.
 
 | Framework | Elements | What it tests | Fits best | Main gap |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | BANT | Budget, Authority, Need, Timeline | Whether this buyer can buy now | Transactional and mid-market deals with one or two decision makers | Assumes a known budget and a single authority; weak on buying groups |
 | CHAMP | Challenges, Authority, Money, Prioritization | Whether the problem is real and ranked, before money is discussed | Solution sales where budget is created after the problem is agreed | Light on how the buyer will decide |
 | MEDDICC and MEDDPICC | Metrics, Economic buyer, Decision criteria, Decision process, (Paper process), Identify or implicate pain, Champion, Competition | How the buying organization will decide and sign | Complex enterprise deals with several functions and procurement | Slower to complete; can become a form-filling exercise |
@@ -46,7 +51,7 @@ SPICED, associated with the consultancy Winning by Design, puts the critical eve
 Independent evidence comparing frameworks head to head is thin. The most detailed public data comes from Ebsta and Pavilion's 2024 benchmark, a vendor dataset of 4.2 million opportunities and more than a million hours of recorded conversations across 530 companies. Its figures are relative multipliers without published baselines, so treat them as direction rather than measurement.
 
 | Finding (Ebsta and Pavilion, 2023 data) | Figure reported |
-| --- | --- |
+|---|---|
 | Top performers following a qualification methodology effectively | 588% more likely than others |
 | Top performers with the economic buyer engaged before the solution was presented | 489% more likely |
 | Meetings and contacts to reach above 80% completion, SPICED | 4.7 meetings, 3.4 contacts |
@@ -62,7 +67,7 @@ The evidence also shows what no framework covers well. Dixon and McKenna's resea
 
 ## How to choose
 
-The choice should follow the shape of the deals, not the background of the sales leader. Three questions settle most cases.
+The choice should follow the shape of the deals. The sales leader's background is a poor guide. Three questions settle most cases.
 
 How many people sign? If one or two people decide and buy within a quarter, BANT or CHAMP is enough, and MEDDPICC will slow sellers down for little gain. If several functions and procurement are involved, a framework that maps the decision process and paper process earns its extra meetings.
 
@@ -76,7 +81,7 @@ Some firms run two: a light framework for smaller deals and a full one above a d
 
 A framework changes outcomes only when it governs stage movement. The practical build has four parts, and each one is a small change to the CRM rather than a training program.
 
-Each element becomes a field with a short evidence note, not a tick box. "Economic buyer: identified" says little; "Economic buyer: CFO, met 12 March, confirmed budget owner" can be checked.
+Each element becomes a field with a short evidence note. A tick box records nothing. "Economic buyer: identified" says little; "Economic buyer: CFO, met March 12, confirmed budget owner" can be checked.
 
 Stage exit criteria name the elements that must be complete before a deal moves. The explainer on [pipeline stage definitions](https://lowob.com/research/what-are-pipeline-stage-definitions/) covers how to write them. A deal in the proposal stage with no decision criteria recorded is a forecast risk, and the CRM should show it.
 
@@ -86,23 +91,14 @@ Completion is reviewed against outcomes. Once a quarter, compare framework compl
 
 Illustrative example: changing frameworks by deal size
 
-Decision
-:   Replace a single BANT checklist with BANT below a set deal size and MEDDPICC above it.
-
-Reason and owner
-:   Closed-lost review showed most large deals dying in procurement and no decision, neither of which BANT tests. Agreed by the revenue leader; owned by revenue operations.
-
-What changed
-:   Paper process and critical event became required fields for large deals before the proposal stage. The firm agreed to review win rates by band after two quarters before deciding whether to keep the split.
-
 Illustrative: a composite of a mid-size software firm selling to mid-market and enterprise buyers, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Choose by deal shape.** BANT and CHAMP suit small buying groups; MEDDPICC suits deals that pass through procurement; SPICED suits deals where urgency is the hard part.
 - **Consistency beats selection.** The benchmark gap between using a framework and not using one is far larger than the gap between frameworks.
 - **No framework tests indecision.** Track no-decision losses separately and treat critical events and impact as the nearest proxies.
-- **Fields, not slides.** Each element needs an evidence note and a role in stage exit criteria.
+- **Fields in place of slides.** Each element needs an evidence note and a role in stage exit criteria.
 
 Gateway card
 
@@ -144,6 +140,10 @@ Turn each element into a CRM field with an evidence note, make named elements a 
 - [MEDDICC, MEDDPICC](https://www.meddicc.com/meddpicc). Training firm's definitions of each element.
 - [Challenger, How to Overcome Customer Indecision Using the JOLT Effect Approach](https://challengerinc.com/losing-to-customer-indecision/), February 2024. Summary of Dixon and McKenna's research on about 2.5 million sales conversations; published by a training firm.
 
+## Changelog
+
+- Sep 25, 2026: First published.
+
 ## Related research
 
 - [What Is MEDDICC?](https://lowob.com/research/what-is-meddicc/)
@@ -156,4 +156,6 @@ Turn each element into a CRM field with an evidence note, make named elements a 
 
 Take the last ten deals your team lost and mark, for each, which framework element was missing or wrong at the time. The element that appears most often is the one your current framework, or your use of it, is not testing.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

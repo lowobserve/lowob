@@ -1,16 +1,21 @@
 # AI Copilot vs AI Agent: What Is the Difference?
 
-[The Build Order](/research/#the-build-order) · Agents
-
 Source: https://lowob.com/research/ai-copilot-vs-ai-agent/
-Publisher: lowob (https://lowob.com)
-Published: 2026-06-08 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-06-08
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A copilot assists a person inside their work: it answers, drafts and summarizes, and the person decides every step. An agent pursues a goal in a loop, chooses its next step and acts through tools within limits. The difference is a position on the autonomy dial, and most commercial teams should start with copilots and boring, supervised agents.
+> Summary: An AI copilot assists a person who stays in control of each step. An AI agent works toward a goal, choosing its steps and acting through tools within limits.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
+
+<section id="answer">
 
 An AI copilot assists a person who stays in control of every step: it answers questions, drafts text and summarizes, and the person decides what happens next. An AI agent is given a goal and works toward it in a loop, choosing its own next step and acting through tools within set limits. The practical difference is how far up the autonomy dial the system sits, and who is accountable when it acts.
 
+</section>
 
 ## What the terms mean
 
@@ -18,8 +23,8 @@ An AI copilot assists a person who stays in control of every step: it answers qu
 
 An agent has a goal and a loop. Anthropic's widely cited guide, *Building effective agents* (December 2024), draws the line clearly. Workflows are systems where models and tools are orchestrated through predefined code paths. Agents are systems where models dynamically direct their own processes and tool usage. Microsoft makes a similar distinction within its own products: declarative agents handle straightforward tasks inside Copilot's existing capabilities, while custom engine agents suit complex workflows where agents need autonomy to plan, make decisions and operate independently.
 
-|  | AI copilot | AI agent |
-| --- | --- | --- |
+| | AI copilot | AI agent |
+|---|---|---|
 | Starts from | A person's request | A goal |
 | Who chooses the next step | The person | The agent, within limits |
 | Acts through tools | Rarely, and only when asked | Yes, as part of the loop |
@@ -41,7 +46,7 @@ Anthropic's guide also gives the most useful buying advice: find the simplest so
 Most commercial teams should begin with a copilot for the people in one workflow, then add one supervised agent for a boring job. The four tests for that first job are that it is frequent, checkable in under a minute, low in blast radius, and disliked by the people who do it today.
 
 | Job | Copilot or agent | Dial level to start |
-| --- | --- | --- |
+|---|---|---|
 | Meeting preparation brief | Copilot, or agent drafting overnight | 1: draft |
 | CRM hygiene: stale flags, activity dates | Agent | 3: act and report, on internal fields only |
 | Follow-up emails after meetings | Agent drafting into a queue | 1: draft; a person sends |
@@ -50,7 +55,7 @@ Most commercial teams should begin with a copilot for the people in one workflow
 
 Whatever the label, one rule applies: nothing an agent produces leaves the company until a named person approves it, and every approval is logged. Move up the dial one notch at a time, after a few weeks of evidence.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **The difference is who chooses the next step.** The person with a copilot; the agent, within limits.
 - **Agents carry action risk.** A wrong action with real permissions costs more than a wrong answer.
@@ -83,6 +88,10 @@ Usually a copilot for the people in one workflow, followed by one supervised age
 - [w.media, Over 40 percent of agentic AI projects could face the axe by end of 2027: Gartner](https://w.media/over-40-percent-of-agentic-ai-projects-could-face-the-axe-by-end-of-2027-gartner/), June 2025. Analyst forecast, reported secondhand.
 - The autonomy dial and first-job tests are **lowob**'s framework.
 
+## Changelog
+
+- Jun 8, 2026: First published.
+
 ## Related research
 
 - [What Is an AI Agent, and Where Does It Fit in the Brain?](https://lowob.com/research/what-is-an-ai-agent/)
@@ -90,9 +99,12 @@ Usually a copilot for the people in one workflow, followed by one supervised age
 - [Which AI Assistant, Which Seats](https://lowob.com/research/which-ai-assistant-which-seats/)
 - [Where Judgment Arrives First](https://lowob.com/research/where-judgment-arrives-first/)
 - [What Is a Computer-Use Agent?](https://lowob.com/research/what-is-a-computer-use-agent/)
+- [Microsoft 365 Copilot Pricing for 2027: Business, Enterprise, Bundles and Copilot Credits](https://lowob.com/research/microsoft-copilot-pricing-2026/)
 
 ## Next move
 
 List the AI tools your team pays for and mark each one copilot, workflow or agent, using who chooses the next step as the test. Anything marked agent should have a named owner and an approval step before it sends.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

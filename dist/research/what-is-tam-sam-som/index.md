@@ -7,7 +7,7 @@ Published: 2026-09-04
 Updated: 2026-12-13
 Function: Capital
 
-> Summary: TAM (total addressable market) is all demand in a category, SAM (serviceable addressable or available market) is the part your current product and channels can reach, and SOM (serviceable obtainable market) is what you can win in a set period. Size them bottom-up: count real buyers from a dated source, multiply by annual contract value, cut to the accounts you can serve, and set SOM from sellers, opportunities and win rate. Using the SBA's count of 654,501 US firms with 20 to 499 employees (2022 data) and an illustrative $12,000 price, TAM is about $7.85 billion, SAM about $1.18 billion and first-year SOM $864,000.
+> Summary: TAM, SAM and SOM explained, with formulas and a bottom-up worked example built on 654,501 real US firms: TAM $7.85B, SAM $1.18B, first-year SOM $864,000.
 
 <section id="answer">
 
@@ -15,7 +15,7 @@ Function: Capital
 
 </section>
 
-**Run your own numbers:** the free [TAM, SAM and SOM calculator](/research/tam-sam-som-calculator/) does the same bottom-up math by segment, shows every formula and exports a CSV.
+**Run your own numbers:** the free [TAM, SAM and SOM calculator](https://lowob.com/research/tam-sam-som-calculator/) does the same bottom-up math by segment, shows every formula and exports a CSV.
 
 **IN SHORT:** The three numbers do different jobs. TAM tells an investor whether the prize is big enough, SAM sets the territory you sell into, and SOM sets quotas, hiring and budget. The smallest number is the one you plan against, so build it from a dated count of real buyers, your median contract value and what your sellers can actually run. A percentage lifted from an industry report gives you a number nobody can check.
 
@@ -26,7 +26,7 @@ Function: Capital
 | TAM formula | Total customers × average annual revenue per customer ([HubSpot](https://blog.hubspot.com/marketing/tam-sam-som), updated Feb 20, 2026) |
 | SAM formula | Customers who fit your business × their average annual revenue ([HubSpot](https://blog.hubspot.com/marketing/tam-sam-som)) |
 | SOM, market-share method | Last year's revenue ÷ last year's SAM, then × this year's SAM ([HubSpot](https://blog.hubspot.com/marketing/tam-sam-som)) |
-| SOM, capacity method | Sellers × opportunities per seller × win rate × contract value ([calculator](/research/tam-sam-som-calculator/)) |
+| SOM, capacity method | Sellers × opportunities per seller × win rate × contract value ([calculator](https://lowob.com/research/tam-sam-som-calculator/)) |
 | What the S in SAM stands for | "Serviceable addressable" at HubSpot, "serviceable available" at [Wing Venture Capital](https://docs.wing.vc/docs/product/understanding-tam-and-sam-and-som) |
 | Three sizing methods | Top-down, bottom-up and value theory ([Wing](https://docs.wing.vc/docs/product/understanding-tam-and-sam-and-som)) |
 | Rough startup TAM benchmark | About $10 million to $300 million, per [Wing](https://docs.wing.vc/docs/product/understanding-tam-and-sam-and-som) |
@@ -72,7 +72,7 @@ HubSpot gives these:
 - **SAM** = number of customers who fit your business × their average annual revenue
 - **SOM** (market-share method) = last year's revenue ÷ last year's SAM gives your share; that share × this year's SAM gives this year's SOM
 
-The market-share method only works once you have a year of revenue. Before that, set SOM from capacity. That's the version the [calculator](/research/tam-sam-som-calculator/) uses:
+The market-share method only works once you have a year of revenue. Before that, set SOM from capacity. That's the version the [calculator](https://lowob.com/research/tam-sam-som-calculator/) uses:
 
 ```
 TAM = all potential buyer accounts × annual contract value
@@ -82,7 +82,7 @@ SOM = (sellers × qualified opportunities per seller per year × win rate) × an
 
 Two definitions help here. **Annual contract value** is what one customer pays you in a year. **Win rate** is the share of qualified opportunities that turn into customers. For contract value, use your median closed-won deal if you have customers, because list price overstates what people pay after discounts and smaller first deals. Pre-revenue, use your planned price and label it as planned.
 
-If you sell an AI product priced on usage rather than seats, swap annual contract value for expected annual usage revenue per account at month 12, and keep a separate line for any platform or seat fee. Expansion belongs in a net revenue retention assumption, outside SOM. The pricing side of that is covered in [how to price an AI product](/research/how-to-price-an-ai-product/).
+If you sell an AI product priced on usage rather than seats, swap annual contract value for expected annual usage revenue per account at month 12, and keep a separate line for any platform or seat fee. Expansion belongs in a net revenue retention assumption, outside SOM. The pricing side of that is covered in [how to price an AI product](https://lowob.com/research/how-to-price-an-ai-product/).
 
 ## Top-down, bottom-up or value theory: which method should you use?
 
@@ -98,7 +98,7 @@ Wing's bottom-up illustration is simple: $20 a month × 12 months × 2,000 custo
 
 HubSpot recommends using both of the first two: start top-down for context, then validate bottom-up. A later section of the same page says to use top-down only as a sanity check or for initial context. **lowob** agrees with that order of trust. A top-down figure tells you if you're in the right order of magnitude. It can't tell you how many sellers to hire, and it can't survive an investor asking where the 2% came from.
 
-Who bottom-up is NOT for: a team that can't yet name its buyer. If you can't list 20 real example accounts, fix the definition first. [How to write an ICP](/research/how-to-write-an-icp/) covers that step.
+Who bottom-up is NOT for: a team that can't yet name its buyer. If you can't list 20 real example accounts, fix the definition first. [How to write an ICP](https://lowob.com/research/how-to-write-an-icp/) covers that step.
 
 ## How do you calculate TAM, SAM and SOM bottom-up? (worked example)
 
@@ -108,8 +108,9 @@ Five steps, and every input gets a source and a date. Here they are applied to a
 
 **Step 2: count the accounts from a named, dated source.** The SBA Office of Advocacy's [2025 Small Business Profile for the United States](https://advocacy.sba.gov/wp-content/uploads/2025/06/United_States_2025-State-Profile.pdf), built on Census Bureau Nonemployer Statistics and Statistics of U.S. Businesses for 2022, counts 654,501 small businesses with 20 to 499 employees.
 
-![Firms with 20 to 499 staff are 1.8% of US small businesses. Bar chart of US small businesses by size, 2022 data: 29,811,495 with no employees, 5,720,093 with 1 to 19, and 654,501 with 20 to 499.](/assets/research/batch-c/what-is-tam-sam-som-2.svg)
-*Chart: **lowob** RESEARCH. Source: SBA Office of Advocacy, 2025 Small Business Profile, United States (2022 data), checked Dec 13, 2026*
+![Firms with 20 to 499 staff are 1.8% of US small businesses. Bar chart of US small businesses by size, 2022 data: 29,811,495 with no employees, 5,720,093 with 1 to 19, and 654,501 with 20 to 499.](https://lowob.com/assets/research/batch-c/what-is-tam-sam-som-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: SBA Office of Advocacy, 2025 Small Business Profile, United States (2022 data), checked Dec 13, 2026* [Link to this chart](#figure-1)
 
 That band is small next to the rest. The same profile counts 29,811,495 businesses with no employees and 5,720,093 with 1 to 19, out of 36,186,089 small businesses in all, which the SBA says is 99.9% of US businesses. Your buyer definition decides which bar you start from, and the no-employee bar is about 46 times the size of the one used here (29,811,495 ÷ 654,501 = 45.5).
 
@@ -128,8 +129,9 @@ One caution about dates. The SBA's [FAQ released February 3, 2026](https://advoc
 | SOM (year 1) | 3 sellers × 120 opportunities × 20% win rate | 72 | 72 × $12,000 = $864,000 |
 | SOM as share of SAM | 72 ÷ 98,175 | | about 0.07% |
 
-![First-year SOM is about 0.07% of SAM in the worked example. Illustrative log-scale bars: TAM about $7.85 billion from 654,501 firms, SAM about $1.18 billion from 98,175, SOM $864,000 from 72 wins.](/assets/research/batch-c/what-is-tam-sam-som-1.svg)
-*Chart: **lowob** RESEARCH. Source: SBA Office of Advocacy 2025 US profile (2022 data); **lowob** illustrative example*
+![First-year SOM is about 0.07% of SAM in the worked example. Illustrative log-scale bars: TAM about $7.85 billion from 654,501 firms, SAM about $1.18 billion from 98,175, SOM $864,000 from 72 wins.](https://lowob.com/assets/research/batch-c/what-is-tam-sam-som-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: SBA Office of Advocacy 2025 US profile (2022 data); **lowob** illustrative example* [Link to this chart](#figure-2)
 
 Three things show up once the numbers are on the page.
 
@@ -165,8 +167,9 @@ On June 9, 2014, [Aswath Damodaran](https://aswathdamodaran.substack.com/p/a-dis
 
 On July 11, 2014, [Bill Gurley](https://abovethecrowd.com/2014/07/11/how-to-miss-by-a-mile-an-alternative-look-at-ubers-potential-market-size/) replied that using the historical taxi market assumes Uber doesn't change the size of the market. He argued that better service, lower prices (demand that is highly sensitive to price) and new uses, such as rides in the suburbs, replacing rental cars, and transporting kids and parents, would grow demand. He quoted Kalanick: research for Uber's 2009 seed pitch put San Francisco taxi and limo spend at about $120 million, and Uber's San Francisco business was already "a healthy multiple bigger." Gurley went further and argued that services like Uber could replace car ownership, especially second cars. He estimated global annual car-ownership cost at about $6 trillion and worked through capture rates of 2.5% to 12.5%.
 
-![Gurley sized Uber against a market about 60 times the taxi market. Log-scale bars: Damodaran's $100 billion taxi market vs Gurley's about $6 trillion car-ownership cost, and Uber valued at $5.9 billion vs a $17 billion round.](/assets/research/batch-c/what-is-tam-sam-som-3.svg)
-*Chart: **lowob** RESEARCH. Source: Aswath Damodaran (June 9, 2014); Bill Gurley, Above the Crowd (July 11, 2014)*
+![Gurley sized Uber against a market about 60 times the taxi market. Log-scale bars: Damodaran's $100 billion taxi market vs Gurley's about $6 trillion car-ownership cost, and Uber valued at $5.9 billion vs a $17 billion round.](https://lowob.com/assets/research/batch-c/what-is-tam-sam-som-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Aswath Damodaran (June 9, 2014); Bill Gurley, Above the Crowd (July 11, 2014)* [Link to this chart](#figure-3)
 
 The gap between the two framings is about 60 times ($6 trillion ÷ $100 billion). Gurley's case was about the boundary of the market rather than the math inside it, and that boundary is the input that separates his view from a $5.9 billion valuation.
 
@@ -176,7 +179,7 @@ The lesson for your own model is to treat the TAM boundary as a claim about the 
 
 A market big enough for the fund's return math, and a believable path to your share of it. [Wing](https://docs.wing.vc/docs/product/understanding-tam-and-sam-and-som) gives a rough benchmark for startup TAM of about $10 million to $300 million. Treat that as one firm's published guide, since no source cited here sets an industry standard.
 
-In **lowob**'s view, a bottom-up SAM and SOM with dated inputs does more for you in a pitch than a large top-down TAM, because every line can be checked. An investor who can trace 654,501 firms to an SBA table and $12,000 to your closed-won deals is debating your assumptions instead of your credibility. The Uber exchange shows how far apart two readings of one market can be. For current valuation research, see [AI startup valuations in 2026](/research/ai-startup-valuations-2026/).
+In **lowob**'s view, a bottom-up SAM and SOM with dated inputs does more for you in a pitch than a large top-down TAM, because every line can be checked. An investor who can trace 654,501 firms to an SBA table and $12,000 to your closed-won deals is debating your assumptions instead of your credibility. The Uber exchange shows how far apart two readings of one market can be. For current valuation research, see [AI startup valuations in 2026](https://lowob.com/research/ai-startup-valuations-2026/).
 
 Who a giant TAM slide is NOT for: a seed company whose plan depends on one segment. Lead with that segment's SAM and the first year's SOM, and keep the expansion story for the next slide.
 
@@ -203,7 +206,7 @@ A checklist before you show anyone the numbers:
 - [ ] You've checked the funnel can produce the opportunities SOM needs
 - [ ] Each assumption has an owner and a date to check it against results
 
-If you aren't sure which segment to size first, [segment selection with evidence](/research/segment-selection-with-evidence/) and [how to test a new segment with fifty real accounts](/research/how-to-test-a-new-segment-with-fifty-real-accounts/) come before the model. The sizing then feeds your [GTM plan](/research/what-is-a-go-to-market-strategy/); founders doing this alone can start with [GTM for founders](/research/what-is-gtm-for-founders/).
+If you aren't sure which segment to size first, [segment selection with evidence](https://lowob.com/research/segment-selection-with-evidence/) and [how to test a new segment with fifty real accounts](https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/) come before the model. The sizing then feeds your [GTM plan](https://lowob.com/research/what-is-a-go-to-market-strategy/); founders doing this alone can start with [GTM for founders](https://lowob.com/research/what-is-gtm-for-founders/).
 
 ## What **lowob** would do
 
@@ -211,57 +214,59 @@ If you aren't sure which segment to size first, [segment selection with evidence
 2. Pull median closed-won contract value from the CRM for the last 12 months. Pre-revenue, write down the planned price and mark it as planned.
 3. List each SAM cut as an assumption with a reason and the evidence behind it.
 4. Divide the revenue target by median contract value and win rate, and compare that number of opportunities with what the team actually ran last year.
-5. Put the model in the [TAM, SAM and SOM calculator](/research/tam-sam-som-calculator/), export the CSV, and review the assumptions every quarter against real wins.
+5. Put the model in the [TAM, SAM and SOM calculator](https://lowob.com/research/tam-sam-som-calculator/), export the CSV, and review the assumptions every quarter against real wins.
 
-The buyer definition and account counts are also covered on the [ICP and segmentation](/system/strategy/icp-and-segmentation/) page.
+The buyer definition and account counts are also covered on the [ICP and segmentation](https://lowob.com/system/strategy/icp-and-segmentation/) page.
 
 ## Common questions
 
 ### What is TAM SAM SOM?
+
 Three nested market-size estimates. TAM is total addressable market (all demand in the category), SAM is serviceable addressable or available market (what your product and channels can reach) and SOM is serviceable obtainable market (what you can win in a set period).
 
 ### What is the full form of TAM, SAM and SOM?
+
 Total addressable market, serviceable addressable market (HubSpot's wording) or serviceable available market (Wing's), and serviceable obtainable market.
 
 ### What is the difference between TAM and SAM?
+
 TAM counts every possible buyer in the category. SAM keeps only the buyers you can serve today, after cuts for geography, language, integrations and sectors you support.
 
 ### What is the difference between TAM and SOM?
+
 TAM is the whole prize. SOM is the part you can realistically win in a stated period given your team, budget and competitors. In the worked example here, SOM is $864,000 against a TAM of about $7.85 billion.
 
 ### What is SOM in business?
+
 Serviceable obtainable market: the revenue you can credibly capture soon. Wing notes investors sometimes use it as a short-term goal.
 
 ### What are the formulas for TAM, SAM and SOM?
+
 TAM = total customers × average annual revenue per customer. SAM = customers who fit your business × their annual revenue. SOM = sellers × opportunities per seller × win rate × contract value, or, once you have history, last year's share of SAM applied to this year's SAM.
 
 ### How do you calculate SOM?
+
 From capacity: 3 sellers × 120 opportunities × 20% win rate = 72 wins, and 72 × $12,000 = $864,000 in the illustrative example. Then check that your funnel can produce those opportunities.
 
 ### Is there a standard SOM percentage of SAM?
+
 No published standard in the sources read. For an early company, a capacity-based SOM often lands well below 1% of SAM.
 
 ### Is top-down or bottom-up market sizing better?
+
 Bottom-up for planning, since every input can be checked. HubSpot suggests starting top-down for context and validating bottom-up.
 
 ### What TAM do investors want to see?
+
 Wing gives a rough startup TAM benchmark of about $10 million to $300 million. In **lowob**'s view, a dated, bottom-up SAM and SOM persuades more than a big top-down number.
 
 ## Next move
 
-Pick one segment, find a dated count of its accounts, and run it through the [TAM, SAM and SOM calculator](/research/tam-sam-som-calculator/) this week. If the SOM that comes out is smaller than the plan you've already shown a board, bring both numbers to a call.
+Pick one segment, find a dated count of its accounts, and run it through the [TAM, SAM and SOM calculator](https://lowob.com/research/tam-sam-som-calculator/) this week. If the SOM that comes out is smaller than the plan you've already shown a board, bring both numbers to a call.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchc-bc-06) for a one-hour look at your market sizing, segment choice and the plan built on it. It starts with a free consultation.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchc-bc-06)
 
-## Related research
-
-- [TAM, SAM and SOM calculator](/research/tam-sam-som-calculator/)
-- [Segment selection with evidence](/research/segment-selection-with-evidence/)
-- [How to write an ICP](/research/how-to-write-an-icp/)
-- [How to test a new segment with fifty real accounts](/research/how-to-test-a-new-segment-with-fifty-real-accounts/)
-- [What is GTM for founders?](/research/what-is-gtm-for-founders/)
-- [AI startup valuations in 2026](/research/ai-startup-valuations-2026/)
-- [How to price an AI product](/research/how-to-price-an-ai-product/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchc-bc-06) for a one-hour look at your market sizing, segment choice and the plan built on it. It starts with a free consultation.
 
 ## Sources
 
@@ -272,10 +277,20 @@ Pick one segment, find a dated count of its accounts, and run it through the [TA
 - [Aswath Damodaran: A Disruptive Cab Ride to Riches: The Uber Payoff (June 9, 2014)](https://aswathdamodaran.substack.com/p/a-disruptive-cab-ride-to-riches-the-14-06-09)
 - [Bill Gurley: How to Miss By a Mile, an alternative look at Uber's potential market size (July 11, 2014)](https://abovethecrowd.com/2014/07/11/how-to-miss-by-a-mile-an-alternative-look-at-ubers-potential-market-size/)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the questions people search. Added HubSpot's formulas and its market-share method for SOM, Wing's three methods with its $480,000 bottom-up example and its $10 million to $300 million startup TAM benchmark, Gurley's $6 trillion car-ownership estimate and 2.5% to 12.5% capture range, and the SBA's 2026 FAQ totals with a note on the revised Census series. Dated Damodaran's post to June 9, 2014. Removed the "usually 12 to 36 months" SOM window, which neither cited source states, and a line attributing a statement about assumptions to Wing that could not be verified. Added three charts and moved the calculator link to the top of the page.
 - November 28, 2026: Updated.
 - September 4, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [TAM, SAM and SOM calculator](https://lowob.com/research/tam-sam-som-calculator/)
+- [Segment selection with evidence](https://lowob.com/research/segment-selection-with-evidence/)
+- [How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)
+- [How to test a new segment with fifty real accounts](https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/)
+- [What is GTM for founders?](https://lowob.com/research/what-is-gtm-for-founders/)
+- [AI startup valuations in 2026](https://lowob.com/research/ai-startup-valuations-2026/)
+- [How to price an AI product](https://lowob.com/research/how-to-price-an-ai-product/)

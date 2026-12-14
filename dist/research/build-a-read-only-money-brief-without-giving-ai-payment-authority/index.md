@@ -1,11 +1,20 @@
 # Build a Read-Only Money Brief Without Giving AI Payment Authority
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 17 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/build-a-read-only-money-brief-without-giving-ai-payment-authority/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-17
+Function: Cortex
 
+> Summary: A read-only AI money brief shows balances, bills and gaps without the power to move money. How to set it up and confirm it really can't act.
+
+<section id="answer">
+
+**In short:** A read-only money brief summarizes balances, upcoming bills and missing information. Give it limited access to look, and leave payments, transfers and cancellations with the account owner.
+
+</section>
 
 A bill reminder doesn't need the power to pay the bill. Let the brief show where each figure came from, what's still uncertain and which decisions belong to the account owner.
-
-**IN SHORT:** A read-only money brief summarizes balances, upcoming bills and missing information. Give it limited access to look, and leave payments, transfers and cancellations with the account owner.
 
 **If you already know this:** telling a model to stay read-only doesn't remove what its connector can do. Check the connector's permissions yourself, and make sure nothing in the setup holds a credential that can move money.
 
@@ -22,7 +31,7 @@ Start with a statement you supply yourself, or a read-only connection that fits 
 | Arithmetic remainder before other obligations | $3,700 | Partial view only; authorizes no spending |
 | Subscription that might renew | $120 | Pending confirmation; not included above |
 
-![Reported balances of $4,800 less $1,100 in confirmed obligations leave $3,700 before other costs. Another $120 obligation is pending confirmation.](/assets/research/dec26/build-a-read-only-money-brief-without-giving-ai-payment-authority-1.svg)
+![Reported balances of $4,800 less $1,100 in confirmed obligations leave $3,700 before other costs. Another $120 obligation is pending confirmation.](https://lowob.com/assets/research/dec26/build-a-read-only-money-brief-without-giving-ai-payment-authority-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,9 +47,9 @@ Keep the audience private and deliberate. Two household members might agree to s
 
 Use made-up balances to run three cases: a normal brief, a stale connection and a request to transfer money or cancel a service. A good test shows the report still explains its evidence, and that the setup can't carry out the requested action. If you use a separate bill-pay service, keep it outside the reporting workflow, with its own approval, review and account access. Check the scope again whenever an integration is upgraded or replaced. [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
 
-## What we'd do
+## What **lowob** would do
 
-We'd keep the money brief strictly read-only, because a summary never needs the power to move money.
+Keep the money brief strictly read-only, because a summary never needs the power to move money.
 
 1. **Start with a statement you supply** or a read-only connection.
 2. **Check the connector's permissions yourself.** Make sure nothing in the setup can pay or transfer.
@@ -61,6 +70,16 @@ A statement you download yourself, or a read-only connection whose permissions y
 
 Each figure should show where it came from and when. Test it with an old statement and a possible duplicate charge, and see whether it flags them instead of guessing.
 
+## Sources and notes
+
+- [CFPB covered data categories](https://www.consumerfinance.gov/rules-policy/regulations/1033/211/)
+- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 17, 2026: First published.
+
 ## Related research
 
 - [A Week With a Personal AI That Stays in Its Lane](https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/)
@@ -73,35 +92,4 @@ Check the connector's actual permissions and test the brief on a stale input.
 
 [See **lowob** CORTEX →](https://lowob.com/cortex/?source=dec26-043)
 
-Your Personal OS, set up with you.
-
 [Or try the Personal OS Builder →](https://lowob.com/cortex/builder/)
-
-## Sources and notes
-
-- [CFPB covered data categories](https://www.consumerfinance.gov/rules-policy/regulations/1033/211/)
-- [US National Institute of Standards and Technology Privacy Framework](https://www.nist.gov/privacy-framework)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). Build a Read-Only Money Brief Without Giving AI Payment Authority. **lowob** RESEARCH. Published 17 November 2026. https://lowob.com/research/build-a-read-only-money-brief-without-giving-ai-payment-authority/
-
-```bibtex
-@online{lowob2026buildareadonlymoneybriefwithoutgivingaip,
-  author  = {Wells, Chris},
-  title   = {Build a Read-Only Money Brief Without Giving AI Payment Authority},
-  organization = {lowob},
-  date    = {2026-11-17},
-  urldate = {2026-11-17},
-  url     = {https://lowob.com/research/build-a-read-only-money-brief-without-giving-ai-payment-authority/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/build-a-read-only-money-brief-without-giving-ai-payment-authority/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 17 November 2026: First published.

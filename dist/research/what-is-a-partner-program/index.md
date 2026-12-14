@@ -7,7 +7,7 @@ Published: 2026-09-19
 Updated: 2026-12-13
 Function: Distribution
 
-> Summary: A partner program is the written set of terms a company uses to work with other firms that refer, resell, deliver or build on its product. No standards body defines it. Four large public programs gate tiers on four different things: AWS on trained people and launched customer deals, Microsoft on a capability score of at least 70 out of 100, HubSpot on points earned from recurring revenue, and Shopify, in tiers dated January 1, 2027, on sales volume plus merchant count. AWS charges $2,500 a year at every tier and Microsoft $4,875 a year per designation.
+> Summary: What a partner program is, the five partner types, and what AWS, Microsoft, HubSpot and Shopify ask at each tier, with dated requirements and a starter plan.
 
 <section id="answer">
 
@@ -73,7 +73,7 @@ Vendors treat these as separate programs with separate rules. Webflow's affiliat
 
 Affiliate programs can have tiers too, set on volume alone. HubSpot's affiliate program has three levels by sign-ups a month: Starter at 0 to 29, Sprocket at 30 to 99 and Elite at 100 or more, with the level held for three months before moving up ([HubSpot](https://www.hubspot.com/partners/affiliates), read Dec 12, 2026). Kit adds a level for affiliates who refer 10 or more paying customers in a year ([Kit](https://kit.com/affiliate), read Dec 12, 2026). Webflow names Base, Pro and Premium levels and does not publish what it takes to enter them ([Webflow](https://help.webflow.com/hc/en-us/articles/33961372613011), page updated Jul 2, 2026).
 
-**lowob**'s advice is to start with one type, chosen by who already has the buyer's trust. For how the three lighter models compare on payouts and disclosure rules, see [affiliate vs referral vs partner programs](/research/affiliate-vs-partner-vs-referral/). For the heavier resale and embedding models, see [channel partners, integrators and OEMs](/research/integrators-oems-and-channel-partners/).
+**lowob**'s advice is to start with one type, chosen by who already has the buyer's trust. For how the three lighter models compare on payouts and disclosure rules, see [affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/). For the heavier resale and embedding models, see [channel partners, integrators and OEMs](https://lowob.com/research/integrators-oems-and-channel-partners/).
 
 ## How do partner tiers work?
 
@@ -104,8 +104,9 @@ An earlier version of this page said the largest programs reward skills and cust
 
 The top of each ladder sits far above the bottom. The chart shows one published requirement for each of three programs.
 
-![HubSpot's Elite tier asks 32 times the total points of Gold. Three panels. AWS launched opportunities: 3, 20, 50. HubSpot total points: Gold 345, Platinum 1,275, Diamond 3,750, Elite 11,000. Shopify attributed shops: 1, 5, 20, 25.](/assets/research/batch-b/what-is-a-partner-program-1.svg)
-*Chart: **lowob** RESEARCH. Source: AWS Services Partner Tiers (read Dec 11, 2026), HubSpot tiers page (updated Apr 10, 2026), Shopify Partner Program page (read Dec 13, 2026)*
+![HubSpot's Elite tier asks 32 times the total points of Gold. Three panels. AWS launched opportunities: 3, 20, 50. HubSpot total points: Gold 345, Platinum 1,275, Diamond 3,750, Elite 11,000. Shopify attributed shops: 1, 5, 20, 25.](https://lowob.com/assets/research/batch-b/what-is-a-partner-program-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: AWS Services Partner Tiers (read Dec 11, 2026), HubSpot tiers page (updated Apr 10, 2026), Shopify Partner Program page (read Dec 13, 2026)* [Link to this chart](#figure-1)
 
 HubSpot's Elite threshold is 31.9 times its Gold threshold in total points (11,000 ÷ 345). AWS Premier asks for 16.7 times the launched opportunities of Select (50 ÷ 3). Shopify's Diamond asks for 25 times the shops of Silver, and 20,000 times the attributed sales ($500,000,000 ÷ $25,000).
 
@@ -189,7 +190,7 @@ Sources: [Google Workspace referral FAQ](https://workspace.google.com/intl/en/la
 
 Two rules in those terms are worth copying. Shopify's "no prior contact with sales" condition is a published first-contact rule that settles in advance who gets credit when the vendor's own team was already talking to the buyer. Google's 200-user cap is a published ceiling that moves high-volume referrers into a separate program.
 
-The reward amounts for these programs are in the sibling piece, [affiliate vs referral vs partner programs](/research/affiliate-vs-partner-vs-referral/), along with what US and UK guidance says about disclosing a paid recommendation. For the ways referral deals go missing between introduction and payment, see [B2B referral partner programs: six leaks to close](/research/referral-partners-without-leakage/).
+The reward amounts for these programs are in the sibling piece, [affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/), along with what US and UK guidance says about disclosing a paid recommendation. For the ways referral deals go missing between introduction and payment, see [B2B referral partner programs: six leaks to close](https://lowob.com/research/referral-partners-without-leakage/).
 
 A referral program is a poor fit when the product needs implementation to work. The partner who introduced the customer has no stake in whether the rollout succeeds.
 
@@ -201,16 +202,17 @@ A partner gets some mix of money, funded marketing, access and status. The partn
 
 **What partners pay, as published.** Only two of the programs read publish a fee.
 
-![Bar chart of published annual partner program fees. Microsoft Solutions Partner designation $4,875, Partner Success Expanded $4,125, AWS Services Partner at any tier $2,500, Partner Success Core $925, Partner Launch $350.](/assets/research/batch-b/what-is-a-partner-program-2.svg)
-*Chart: **lowob** RESEARCH. Source: AWS Services Partner Tiers (read Dec 11, 2026), Microsoft partner benefits packages page (copy undated)*
+![Bar chart of published annual partner program fees. Microsoft Solutions Partner designation $4,875, Partner Success Expanded $4,125, AWS Services Partner at any tier $2,500, Partner Success Core $925, Partner Launch $350.](https://lowob.com/assets/research/batch-b/what-is-a-partner-program-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: AWS Services Partner Tiers (read Dec 11, 2026), Microsoft partner benefits packages page (copy undated)* [Link to this chart](#figure-2)
 
 Microsoft also sells benefits packages below the designation: Partner Launch at $350, Partner Success Core at $925 and Partner Success Expanded at $4,125 a year. HubSpot, Google Cloud, Salesforce and Atlassian publish no fee on the pages read, and Shopify's page mentions no joining fee.
 
 The fee is the small cost. AWS Premier's 20 accredited and 35 certified people are a larger one.
 
-**What it costs the vendor.** The published costs are the benefits above: credits, marketing funds, partner managers and the commission or revenue share. Shopify is the only vendor in this set that publishes a partner revenue share in full, and [the payout comparison](/research/affiliate-vs-partner-vs-referral/) has the rates. No vendor read publishes a reseller margin or partner discount, so a "typical" margin quoted elsewhere does not come from a vendor's own page.
+**What it costs the vendor.** The published costs are the benefits above: credits, marketing funds, partner managers and the commission or revenue share. Shopify is the only vendor in this set that publishes a partner revenue share in full, and [the payout comparison](https://lowob.com/research/affiliate-vs-partner-vs-referral/) has the rates. No vendor read publishes a reseller margin or partner discount, so a "typical" margin quoted elsewhere does not come from a vendor's own page.
 
-No vendor page lists the cost of time. Someone has to answer partner questions, run the training and referee disputes over who owns a deal. [Deal registration](/research/what-is-deal-registration/) is the usual mechanism for that last job.
+No vendor page lists the cost of time. Someone has to answer partner questions, run the training and referee disputes over who owns a deal. [Deal registration](https://lowob.com/research/what-is-deal-registration/) is the usual mechanism for that last job.
 
 ## How do you start a partner program without a partner team?
 
@@ -226,7 +228,7 @@ The steps below are **lowob**'s recommendation. The published programs above are
 6. **Give partners a named contact.** With no partner team, that's a salesperson or founder with a stated response time.
 7. **Hold off on tiers.** Tiers sort partners, and with fewer than ten there is nothing to sort. When you do add them, pick the gate deliberately, as HubSpot did with its five-to-one weighting toward sourced revenue.
 
-Skip a partner portal and a marketing fund at this stage. A shared document and a named contact do the work of the first, and the second needs enough partners to spread it across. When volume justifies tooling, [PartnerStack vs Impact vs Crossbeam compared](/research/partner-ecosystem-platforms/) covers the options, and [using partner overlap to find deals](/research/what-is-ecosystem-led-growth/) covers account mapping.
+Skip a partner portal and a marketing fund at this stage. A shared document and a named contact do the work of the first, and the second needs enough partners to spread it across. When volume justifies tooling, [PartnerStack vs Impact vs Crossbeam compared](https://lowob.com/research/partner-ecosystem-platforms/) covers the options, and [using partner overlap to find deals](https://lowob.com/research/what-is-ecosystem-led-growth/) covers account mapping.
 
 This starter version suits a company with a working direct sales motion and a handful of firms already sending the odd deal. It doesn't suit a company hoping partners will find its first customers, since a partner has little reason to pitch a product no buyer has asked about.
 
@@ -238,8 +240,9 @@ Watch three numbers: the share of new revenue partners source, whether partner-s
 
 No public data exists for how that share grows in a new program's first two years. The chart below is an invented illustration of one plausible shape, using new annual recurring revenue (ARR) booked each quarter, with nothing closing in the first two quarters while partners are signed and trained.
 
-![Illustrative line chart of partner-sourced share of new annual recurring revenue over eight quarters: 0%, 0%, 5.0%, 10.0%, 14.0%, 18.1%, 21.0% and 24.0%. The figures are invented for the example.](/assets/research/batch-b/what-is-a-partner-program-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative, invented figures)*
+![Illustrative line chart of partner-sourced share of new annual recurring revenue over eight quarters: 0%, 0%, 5.0%, 10.0%, 14.0%, 18.1%, 21.0% and 24.0%. The figures are invented for the example.](https://lowob.com/assets/research/batch-b/what-is-a-partner-program-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example (illustrative, invented figures)* [Link to this chart](#figure-3)
 
 | Quarter | Total new ARR ($K) | Partner-sourced ($K) | Share |
 |---|---|---|---|
@@ -260,9 +263,9 @@ The second is market-wide. Canalys forecast that 70% of 2025 customer spending o
 
 **Retention** is the check on quality. HubSpot builds it into its top two tiers with floors of 75% and 80% gross revenue retention. A small program can do the same with a spreadsheet: list each partner's customers and mark who renewed.
 
-Review the three numbers quarterly. Selling alongside the large cloud platforms is a separate motion with its own rules, covered in [co-selling with AWS and Microsoft](/research/co-selling-with-platforms/).
+Review the three numbers quarterly. Selling alongside the large cloud platforms is a separate motion with its own rules, covered in [co-selling with AWS and Microsoft](https://lowob.com/research/co-selling-with-platforms/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Write the terms on one page before recruiting a single partner, including who gets credit when sales was already talking to the buyer.
 2. Start with one partner type, chosen by who the buyer already trusts.
@@ -273,52 +276,56 @@ Review the three numbers quarterly. Selling alongside the large cloud platforms 
 ## Common questions
 
 ### What is a partner program?
+
 The written set of terms a company uses to work with other firms that refer, resell, deliver or build on its product. It covers who qualifies, what partners must do, what they receive and how shared customers are handled. No standards body defines the term.
 
 ### What is a referral partner program?
+
 A program that pays a firm for introducing a customer and asks for nothing after the introduction. Google Workspace's referral program and Shopify's Plus referral are published examples, each with conditions such as a minimum paid period or no prior contact with the vendor's sales team.
 
 ### Is a partnership program the same as a partner program?
+
 In common use, yes. "Partnership program" and "channel program" both describe a company's standing terms for working with other firms. Check which partner types a given program covers, since vendors often run several.
 
 ### What are partner program tiers?
+
 Levels that raise both requirements and benefits. AWS uses Select, Advanced and Premier. HubSpot uses Gold, Platinum, Diamond and Elite. Shopify's tiers dated January 1, 2027 are Registered, Silver, Gold, Platinum and Diamond. Microsoft has designations and no ladder.
 
 ### How does a platform partner program work?
+
 The platform publishes requirements and benefits by partner type. Service firms climb tiers by meeting the gate: launched deals at AWS, a capability score at Microsoft, revenue points at HubSpot, attributed sales at Shopify. Developers often sit outside the tiers, as Shopify's app and theme developers do.
 
 ### How much does it cost to join a partner program?
+
 Of the programs read, only AWS and Microsoft publish a fee: $2,500 a year at every AWS Services Partner tier and $4,875 a year per Microsoft Solutions Partner designation. Shopify's page mentions no joining fee. The larger cost is usually certified staff.
 
 ### What is a B2B partner program?
+
 A partner program where both the vendor and the end customer are businesses. The partners are typically agencies, consultancies, resellers or other software vendors. Every program in the tier tables above is a B2B program.
 
 ### What is the difference between a partner program and an affiliate program?
-An affiliate promotes through tracked links and is paid per sale or sign-up. A partner usually has a named relationship, requirements to meet and a role with the customer. Vendors keep them apart: Webflow bars affiliates from its Partner Program. The full comparison is in [affiliate vs referral vs partner programs](/research/affiliate-vs-partner-vs-referral/).
+
+An affiliate promotes through tracked links and is paid per sale or sign-up. A partner usually has a named relationship, requirements to meet and a role with the customer. Vendors keep them apart: Webflow bars affiliates from its Partner Program. The full comparison is in [affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/).
 
 ### What is deal registration?
-A rule that lets a partner record an opportunity so it's protected, for a set period, from other partners and from the vendor's own sellers. See [what is deal registration](/research/what-is-deal-registration/).
+
+A rule that lets a partner record an opportunity so it's protected, for a set period, from other partners and from the vendor's own sellers. See [what is deal registration](https://lowob.com/research/what-is-deal-registration/).
 
 ### How much revenue should come from partners?
+
 There is no benchmark for a new program. HubSpot reported about 49% of 2025 revenue from Solutions Partners and customers they referred, after many years of running its program. Track your own share quarter by quarter and judge the trend.
 
 ## Next move
 
 List the five firms that referred or influenced a deal in the past year. Ask each what would make them send more, and draft the one-page agreement from the answers.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r12) for a one-hour look at your partner terms and where deals are leaking, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r12) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](/synapse/stack/).
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r12)
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batchb-bb-r12).
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r12)
 
-## Related research
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r12) for a one-hour look at your partner terms and where deals are leaking, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r12) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-- [Affiliate vs referral vs partner program: key differences and what each pays](/research/affiliate-vs-partner-vs-referral/)
-- [What is deal registration? How partners claim deals](/research/what-is-deal-registration/)
-- [B2B referral partner programs: six leaks to close](/research/referral-partners-without-leakage/)
-- [PartnerStack vs Impact vs Crossbeam compared](/research/partner-ecosystem-platforms/)
-- [Co-selling with AWS and Microsoft](/research/co-selling-with-platforms/)
-- [Channel partners, integrators and OEMs](/research/integrators-oems-and-channel-partners/)
-- [Partnerships 2027: marketplaces, co-sell and agentic commerce](/research/partnerships-ecosystems-2027/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r12).
 
 ## Sources
 
@@ -338,9 +345,19 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [Kit: Affiliate program](https://kit.com/affiliate) (read Dec 12, 2026)
 - [Canalys: IT spending forecasts 2025](https://canalys.com/insights/it-spending-forecasts-2025) (analyst forecast; no publication date on the page)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt. Added the five partner types with named programs, tier requirement tables for AWS, HubSpot and Shopify, Microsoft's program name and $4,875 designation fee, a referral partner program section, three charts and a starter plan for a company with no partner team. Completed the AWS requirements (foundational certifications, accredited headcount at Advanced and Premier, minimum MRR). Fixed a typo in the AWS fee ($2,500 a year). Narrowed the claim that large programs tier on skills and customer success to AWS and Microsoft. Restated the Canalys figure as a forecast.
 - September 19, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Affiliate vs referral vs partner program: key differences and what each pays](https://lowob.com/research/affiliate-vs-partner-vs-referral/)
+- [What is deal registration? How partners claim deals](https://lowob.com/research/what-is-deal-registration/)
+- [B2B referral partner programs: six leaks to close](https://lowob.com/research/referral-partners-without-leakage/)
+- [PartnerStack vs Impact vs Crossbeam compared](https://lowob.com/research/partner-ecosystem-platforms/)
+- [Co-selling with AWS and Microsoft](https://lowob.com/research/co-selling-with-platforms/)
+- [Channel partners, integrators and OEMs](https://lowob.com/research/integrators-oems-and-channel-partners/)
+- [Partnerships 2027: marketplaces, co-sell and agentic commerce](https://lowob.com/research/partnerships-ecosystems-2027/)

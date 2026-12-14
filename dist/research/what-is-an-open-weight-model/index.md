@@ -1,16 +1,21 @@
 # What Is an Open-Weight Model?
 
-[The Build Order](/research/#the-build-order) · Gateway 0
-
 Source: https://lowob.com/research/what-is-an-open-weight-model/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-06 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-06
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: An open-weight model publishes its trained parameters so anyone permitted by the license can run and modify it. That is not the same as open source AI, which the Open Source Initiative's 2024 definition says also requires training code and data information. For a business, open weights trade per-token fees and provider control for hosting, safety and license work.
+> Summary: An open-weight model is an AI model whose trained weights are published to download and run yourself. How it differs from open source, and what to check first.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
+
+<section id="answer">
 
 An open-weight model is an AI model whose trained parameters, called weights, are published so that anyone permitted by the license can download, run and modify it on their own hardware. Open weights are not the same as open source. The Open Source Initiative's definition also requires the training code and detailed information about the training data, and many open-weight licenses add conditions on use. For a business, open weights mean control over where the model runs, in exchange for running it.
 
+</section>
 
 ## What an open-weight model means
 
@@ -21,7 +26,7 @@ The NTIA, the US Commerce Department agency directed to review the question, des
 "Open" is used loosely, so it helps to separate four levels.
 
 | Level | What is published | Example of terms |
-| --- | --- | --- |
+|---|---|---|
 | Closed, API only | Nothing; access through the provider | Provider's terms of service |
 | Open weights, restricted license | Weights, usually inference code | Custom license with use or scale limits, such as Llama 2's 700 million user clause |
 | Open weights, permissive license | Weights under a standard license | gpt-oss under Apache 2.0 |
@@ -46,7 +51,7 @@ In **lowob**'s terms, an open-weight model is still rented reasoning, even when 
 ## How to evaluate an open-weight model
 
 | Question | What to check |
-| --- | --- |
+|---|---|
 | License | Standard (Apache 2.0, MIT) or custom; user or revenue caps; acceptable use policy; limits on use of outputs |
 | Openness | Weights only, or code and training-data information too |
 | Hardware | GPU memory needed at the precision you will run |
@@ -54,7 +59,7 @@ In **lowob**'s terms, an open-weight model is still rented reasoning, even when 
 | Safety | What the developer tested; what filtering and monitoring you must add |
 | Fit | Accuracy on your own test set against your current API model |
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Open weights are downloadable parameters.** You run the model, and the prompts stay with you.
 - **Open weights are not open source.** The OSI definition also requires code and training-data information.
@@ -82,9 +87,13 @@ Not always. You avoid per-token fees but pay for hardware and staff. At steady h
 ## Sources and notes
 
 - [Open Source Initiative, The Open Source AI Definition 1.0](https://opensource.org/ai), October 2024. Standards body definition; voluntary, and developers' use of the word "open" is not bound by it.
-- [Meta, Llama 2 Community License Agreement](https://ai.meta.com/llama/license/), July 2023. Vendor licence; later Llama versions carry their own terms.
-- [OpenAI, Introducing gpt-oss](https://openai.com/index/introducing-gpt-oss/), 5 August 2025. Vendor announcement; hardware and safety claims are OpenAI's own.
-- [NTIA, NTIA Supports Open Models to Promote AI Innovation](https://www.ntia.gov/press-release/2024/ntia-supports-open-models-promote-ai-innovation), 30 July 2024. US government report summary; policy may have changed since.
+- [Meta, Llama 2 Community License Agreement](https://ai.meta.com/llama/license/), July 2023. Vendor license; later Llama versions carry their own terms.
+- [OpenAI, Introducing gpt-oss](https://openai.com/index/introducing-gpt-oss/), August 5, 2025. Vendor announcement; hardware and safety claims are OpenAI's own.
+- [NTIA, NTIA Supports Open Models to Promote AI Innovation](https://www.ntia.gov/press-release/2024/ntia-supports-open-models-promote-ai-innovation), July 30, 2024. US government report summary; policy may have changed since.
+
+## Changelog
+
+- Nov 6, 2026: First published.
 
 ## Related research
 
@@ -92,9 +101,13 @@ Not always. You avoid per-token fees but pay for hardware and staff. At steady h
 - [What Is Data Residency for AI Tools?](https://lowob.com/research/what-is-data-residency-for-ai/)
 - [What Is Fine-Tuning, and When Is It Worth It?](https://lowob.com/research/what-is-fine-tuning/)
 - [Gateway 0: Three Decisions Before Any AI Tool](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
+- [DeepSeek Publishes a Policy That Can Hold Back Its Most Capable Models From Open-Weight Release](https://lowob.com/news/deepseek-open-weight-release-policy/)
+- [NVIDIA Buying Hugging Face: What Happens to Open Models, the Hub and Its Users](https://lowob.com/research/nvidia-hugging-face-acquisition/)
 
 ## Next move
 
 For any open-weight model on your shortlist, have someone read the license in full and note any user or revenue caps, limits on outputs and the acceptable use policy. Then price one month of hosting against your current API bill.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

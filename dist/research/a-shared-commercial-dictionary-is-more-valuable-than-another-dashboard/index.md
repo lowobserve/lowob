@@ -1,11 +1,20 @@
 # A Shared Commercial Dictionary Is More Valuable Than Another Dashboard
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 14 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-14
+Function: Synapse
 
+> Summary: 120 leads and 45 accounts can both be right. Define what each number counts, who owns the rule and what decision it serves, before another dashboard.
+
+<section id="answer">
+
+**In short:** A commercial dictionary defines the records behind a number, who owns the rule and which decision the result supports. Write the definition and test it on disputed examples before you publish another dashboard.
+
+</section>
 
 Marketing counts a form. Sales counts an accepted account. The CEO hears the word "lead" twice and assumes it means one thing. Write the unit, and the decision it serves, next to the number.
-
-**IN SHORT:** A commercial dictionary defines the records behind a number, who owns the rule and which decision the result supports. Write the definition and test it on disputed examples before you publish another dashboard.
 
 **If you already know this:** version every definition and print the version on every report. When a rule changes mid-quarter, that's the only way to stop people comparing two different counts as if they were one.
 
@@ -22,7 +31,7 @@ Open the row-level examples and ask what each team counted. A submission can be 
 | Qualified account | An eligible organization that meets the written review rule | Allocate sales attention |
 | Sales-accepted account | A qualified account a named owner agrees to advance | Evaluate acquisition and handoff |
 
-![The worked cohort has 120 forms, 75 verified organizations, 50 qualified accounts and 45 sales-accepted accounts.](/assets/research/dec26/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard-1.svg)
+![The worked cohort has 120 forms, 75 verified organizations, 50 qualified accounts and 45 sales-accepted accounts.](https://lowob.com/assets/research/dec26/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -40,9 +49,9 @@ If accepted accounts used to require a booked meeting and now require a document
 
 Use dashboards to show the result and the dictionary version. Use the dictionary to settle who's responsible and where the data comes from. If two departments still disagree under the same definition and dates, send it to a reconciliation owner with real examples. [**lowob** research on golden records](https://lowob.com/research/what-is-a-golden-record/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd settle one disputed number before building another dashboard, because the argument is almost always about what was counted.
+Settle one disputed number before building another dashboard, because the argument is almost always about what was counted.
 
 1. **Open the row-level examples** behind the disputed number.
 2. **Write the rule a new analyst could run:** field, time basis, source and owner.
@@ -63,6 +72,14 @@ The team whose decision depends on the number, with one named person who approve
 
 Give them two named metrics with their own definitions. Trouble starts when one name hides two rules.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 14, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
@@ -77,33 +94,4 @@ Resolve one disputed metric against its record, date and counting unit before ch
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-034)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). A Shared Commercial Dictionary Is More Valuable Than Another Dashboard. **lowob** RESEARCH. Published 14 November 2026. https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/
-
-```bibtex
-@online{lowob2026asharedcommercialdictionaryismorevaluabl,
-  author  = {Wells, Chris},
-  title   = {A Shared Commercial Dictionary Is More Valuable Than Another Dashboard},
-  organization = {lowob},
-  date    = {2026-11-14},
-  urldate = {2026-11-14},
-  url     = {https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 14 November 2026: First published.

@@ -1,11 +1,20 @@
 # How Much of Your Ad Budget Should Be Working?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 25 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/how-much-of-your-ad-budget-should-be-working/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-25
+Function: Distribution
 
+> Summary: Working media is the share of budget that buys ad space. Agree what the ratio includes, then judge it next to results. On its own it says little.
+
+<section id="answer">
+
+**In short:** Working media is the part of the budget that buys inventory (the ad space being sold), under whatever definition you choose. Say what's in the top and bottom of the fraction before you compare packages, then judge whether the work outside media improves results.
+
+</section>
 
 There are two honest ways to say how much of this budget is working. One counts the money still held in reserve, and one doesn't. Agree which one the reader needs before you compare packages.
-
-**IN SHORT:** Working media is the part of the budget that buys inventory (the ad space being sold), under whatever definition you choose. Say what's in the top and bottom of the fraction before you compare packages, then judge whether the work outside media improves results.
 
 **If you already know this:** a high working-media ratio can hide poor inventory, and a low one can pay for a fix that earns its keep. Use the ratio to start a conversation about invoices. It's too blunt to grade the plan.
 
@@ -19,7 +28,7 @@ Finance remembers approving $50,000. The buyer reports that 78% is working. The 
 | Held reserve | $5,000 |
 | Initially committed | $45,000 |
 
-![Working media is 70% of $50,000 authorized and about 77.8% of $45,000 initially committed.](/assets/research/dec26/how-much-of-your-ad-budget-should-be-working-1.svg)
+![Working media is 70% of $50,000 authorized and about 77.8% of $45,000 initially committed.](https://lowob.com/assets/research/dec26/how-much-of-your-ad-budget-should-be-working-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -41,9 +50,9 @@ If the whole $5,000 reserve later goes into inventory, working media becomes $40
 
 Use the ratio to open a conversation about the invoice. A high share can hide poor inventory, and a lower share can fund a change that pays for itself. Ask what capability the non-media cost buys and how you'll test its value. The next meeting should bring evidence about results, and enough cost detail to stop any line nobody can explain.
 
-## What we'd do
+## What **lowob** would do
 
-We'd agree what the working-media ratio includes before using it, because two proposals can define it differently.
+Agree what the working-media ratio includes before using it, because two proposals can define it differently.
 
 1. **Define inventory, platform costs and reimbursables.**
 2. **Show authorized, committed and spent amounts** with their dates.
@@ -64,6 +73,20 @@ Whatever you define as buying inventory, as long as both proposals use the same 
 
 Ask what the extra non-media spend buys and whether it improves results, such as better tracking or creative. A lower ratio can still be the better deal.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 25, 2026: First published.
+
 ## Related research
 
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
@@ -76,33 +99,4 @@ Agree what the ratio includes before comparing it across invoices.
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-067)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). How Much of Your Ad Budget Should Be Working?. **lowob** RESEARCH. Published 25 November 2026. https://lowob.com/research/how-much-of-your-ad-budget-should-be-working/
-
-```bibtex
-@online{lowob2026howmuchofyouradbudgetshouldbeworking,
-  author  = {Wells, Chris},
-  title   = {How Much of Your Ad Budget Should Be Working?},
-  organization = {lowob},
-  date    = {2026-11-25},
-  urldate = {2026-11-25},
-  url     = {https://lowob.com/research/how-much-of-your-ad-budget-should-be-working/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/how-much-of-your-ad-budget-should-be-working/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 25 November 2026: First published.

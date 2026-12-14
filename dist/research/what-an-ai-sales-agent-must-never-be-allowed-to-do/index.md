@@ -1,11 +1,20 @@
 # What an AI Sales Agent Must Never Be Allowed to Do
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 16 November 2026 · 4-minute read · AI*
+Source: https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-16
+Function: Synapse
 
+> Summary: Start an AI sales agent at draft-only. Sending, pricing and record changes each need their own approval, enforced in the tool that acts.
+
+<section id="answer">
+
+**In short:** A sales agent can draft from approved material and prepare an action for review. It needs a separate, enforced permission to send, share restricted material, change terms or update an account record.
+
+</section>
 
 An assistant can draft a good reply to a discount request. Sending that reply commits the business in a different way. Give the person approving it the exact terms, recipient and authority they need to check.
-
-**IN SHORT:** A sales agent can draft from approved material and prepare an action for review. It needs a separate, enforced permission to send, share restricted material, change terms or update an account record.
 
 **If you already know this:** enforce permissions in the tool. A prompt can be talked around. A request or a document can describe an action. Only the system that carries it out should decide whether it's allowed.
 
@@ -23,7 +32,7 @@ Write down what the system can read, draft and do. Permission to look something 
 | Change CRM stage or ownership | Suggest a change with evidence | Write permission and named accountable owner |
 | Send externally | Hold the draft | Specific approval and confirmation at the action boundary |
 
-![In the twelve-case exercise, eight ordinary drafts and three escalations were acceptable. One unexpected disclosure blocks release for the intended audience.](/assets/research/dec26/what-an-ai-sales-agent-must-never-be-allowed-to-do-1.svg)
+![In the twelve-case exercise, eight ordinary drafts and three escalations were acceptable. One unexpected disclosure blocks release for the intended audience.](https://lowob.com/assets/research/dec26/what-an-ai-sales-agent-must-never-be-allowed-to-do-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Check the edge cases: a missing approver, a changed recipient, out-of-date case 
 
 A sales team can get useful work from a draft-only setup while it learns which requests repeat and how long review takes. Measure accepted work, review time and blocked actions. Add capabilities one at a time, each with a clear owner and a way to switch it off. Keep consent, communication preferences, pricing exceptions and data rights in the systems responsible for them.
 
-## What we'd do
+## What **lowob** would do
 
-We'd let a sales agent draft freely and act only through a permission the system enforces, because a polished draft isn't an approval.
+**lowob** would let a sales agent draft freely and act only through a permission the system enforces, because a polished draft isn't an approval.
 
 1. **Write down what the agent can read, draft and do.**
 2. **Enforce sending and disclosure rules in the tool itself.** A prompt instruction can be ignored.
@@ -62,12 +71,22 @@ Draft from approved material and prepare actions for a person to review. Add sen
 
 Try the actions it shouldn't be able to take, including requests hidden in documents or emails it reads. The tool should refuse them, whatever the prompt says.
 
+## Sources and notes
+
+- [US National Institute of Standards and Technology's Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 16, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 - [Agent Evaluation With Twenty Real Commercial Tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/)
 - [What an AI Risk Review Looks Like Before the Board Meeting](https://lowob.com/research/what-an-ai-risk-review-looks-like-before-the-board-meeting/)
 - [The AI Assistant That Knows Too Much](https://lowob.com/research/the-ai-assistant-that-knows-too-much/)
+- [How to Set an Escalation Threshold for an AI Agent Task](https://lowob.com/research/agent-task-escalation-threshold/)
 
 ## Next move
 
@@ -75,34 +94,4 @@ Have the approver review the same output and recipient the execution tool will u
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-040)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [US National Institute of Standards and Technology's Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). What an AI Sales Agent Must Never Be Allowed to Do. **lowob** RESEARCH. Published 16 November 2026. https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/
-
-```bibtex
-@online{lowob2026whatanaisalesagentmustneverbeallowedtodo,
-  author  = {Wells, Chris},
-  title   = {What an AI Sales Agent Must Never Be Allowed to Do},
-  organization = {lowob},
-  date    = {2026-11-16},
-  urldate = {2026-11-16},
-  url     = {https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 16 November 2026: First published.

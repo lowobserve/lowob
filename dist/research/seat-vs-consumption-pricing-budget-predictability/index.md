@@ -4,10 +4,9 @@ Source: https://lowob.com/research/seat-vs-consumption-pricing-budget-predictabi
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-12
-Updated: 2026-12-12
 Function: Revenue
 
-> Summary: Flat per-seat pricing is the easier AI cost to budget because spend changes only when headcount changes. Consumption pricing follows usage, so a seasonal business can see monthly bills swing two to three times. Spend caps, annual commits and hybrid plans (a seat fee plus metered usage) are the tools that make consumption pricing predictable enough to forecast.
+> Summary: Flat per-seat AI pricing is easier to budget: cost moves only with headcount. Consumption tracks usage and swings with volume. Caps and commits narrow the gap.
 
 <section id="answer">
 
@@ -22,7 +21,7 @@ Function: Revenue
 | Fact | Detail |
 |---|---|
 | Intercom Copilot | $29 per teammate a month, "Unlimited usage" ([Intercom](https://www.intercom.com/pricing)) |
-| Intercom Fin | $0.99 per outcome, at most once per conversation ([Intercom](https://www.intercom.com/pricing)) |
+| Fin (formerly Intercom, now part of Salesforce) | $0.99 per outcome, at most once per conversation ([Intercom](https://www.intercom.com/pricing)) |
 | Intercom spend controls | "Spending limits and alerts keep your costs predictable" ([Intercom](https://www.intercom.com/pricing)) |
 | Salesforce unmetered add-on | $150 per user a month for Sales, Service, Field Service and Operations ([Salesforce](https://www.salesforce.com/agentforce/pricing/)) |
 | Salesforce Flex Credits | $500 per 100,000 credits; a standard action is 20 credits (about $0.10); unused credits don't roll into later terms ([Salesforce](https://www.salesforce.com/agentforce/pricing/)) |
@@ -36,7 +35,7 @@ Function: Revenue
 
 **Consumption pricing** charges for units of work. The unit differs by vendor: Intercom charges $0.99 per Fin outcome, Salesforce sells Flex Credits at half a cent each, and Datadog bills per 10,000 traced spans. The bill is volume times price. One ownership note: Intercom, now renamed Fin, has been part of Salesforce since September 10, 2026 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)). Its pricing page still carries the Intercom name and its own price list, so it's treated as a separate product here.
 
-Some vendors offer both for the same capability. Salesforce sells Agentforce as an unmetered per-user add-on at $150 a month, or as Flex Credits consumed per action ([Salesforce](https://www.salesforce.com/agentforce/pricing/)). When one vendor sells the same capability both ways, you're choosing how to budget as much as what to buy. For the full map of models, see [Seats, usage or outcomes](/research/seats-usage-or-outcomes/) and [What is seat-based pricing for AI?](/research/what-is-seat-based-pricing-for-ai/).
+Some vendors offer both for the same capability. Salesforce sells Agentforce as an unmetered per-user add-on at $150 a month, or as Flex Credits consumed per action ([Salesforce](https://www.salesforce.com/agentforce/pricing/)). When one vendor sells the same capability both ways, you're choosing how to budget as much as what to buy. For the full map of models, see [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/) and [What is seat-based pricing for AI?](https://lowob.com/research/what-is-seat-based-pricing-for-ai/).
 
 ## Why is consumption pricing harder to budget?
 
@@ -44,8 +43,9 @@ The bill inherits every swing in your volume. If your volume doubles in November
 
 The word to know is **variance**: how far each month lands from the average. Seat spend has almost none. Consumption spend has exactly as much as your usage does, since the bill is usage times a fixed price.
 
-![Pay-per-outcome spend peaks at $1,287 while seats hold at $580. Illustrative line chart of 12 months of spend: flat seats hold at $580 a month, pay-per-outcome spend runs from $446 in February to $1,287 in December, and an $800 cap flattens the November and December peak](/assets/research/batch-a/seat-vs-consumption-pricing-budget-predictability-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example using Intercom list prices ($29 Copilot seat, $0.99 Fin outcome), Dec 12, 2026.*
+![Pay-per-outcome spend peaks at $1,287 while seats hold at $580. Illustrative line chart of 12 months of spend: flat seats hold at $580 a month, pay-per-outcome spend runs from $446 in February to $1,287 in December, and an $800 cap flattens the November and December peak](https://lowob.com/assets/research/batch-a/seat-vs-consumption-pricing-budget-predictability-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example using Intercom list prices ($29 Copilot seat, $0.99 Fin outcome), Dec 12, 2026.* [Link to this chart](#figure-1)
 
 The chart is illustrative, and it compares billing shapes. The two products aren't equivalent: Copilot helps your agents, while Fin answers customers. Assume 20 seats at $29, which is $580 every month and $6,960 a year. Then assume a support AI resolving 450 to 1,300 conversations a month with a holiday peak, at $0.99 each. Its bill runs from $446 in February to $1,287 in December, $8,346 for the year. The December bill is almost three times February's.
 
@@ -63,7 +63,7 @@ Three tools narrow the gap.
 
 **Hybrids.** A base fee plus metered usage. Many AI products now work this way: a platform or seat fee covers access and some included units, and usage covers the rest. Datadog Agent Observability Pro is $160 a month on an annual plan with 100,000 spans included, then $3.50 per 10,000 after. A team that traces 250,000 spans a month pays $160 plus 15 blocks at $3.50, which is $212.50. Budget the base as fixed and model only the overage as variable.
 
-For the mechanics of overage bills, see [AI credit overages explained](/research/what-are-ai-credit-overages/). For the unit prices behind these examples, see the [2027 AI credit cost benchmarks](/research/ai-credit-cost-benchmarks-2027/).
+For the mechanics of overage bills, see [AI credit overages explained](https://lowob.com/research/what-are-ai-credit-overages/). For the unit prices behind these examples, see the [2027 AI credit cost benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/).
 
 ## Which should you choose?
 
@@ -126,18 +126,11 @@ Yes, once you have usage history. Datadog's extra spans cost $3.50 per 10,000 on
 
 ## Next move
 
-To model seats against usage for your own tools and contracts, [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batcha-ba-n12). To map what you run today, use the free [stack builder](/synapse/stack/).
+To model seats against usage for your own tools and contracts, [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n12). To map what you run today, use the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](/contact/?offer=review&source=batcha-ba-n12).
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n12)
 
-## Related research
-
-- [Per-resolution vs per-seat pricing for AI customer support at 2,000 tickets a month](/research/per-resolution-vs-per-seat-ai-support-pricing/)
-- [AI credits explained](/research/ai-credits-explained/)
-- [AI credit overages explained](/research/what-are-ai-credit-overages/)
-- [How much does an AI credit cost? 2027 benchmarks](/research/ai-credit-cost-benchmarks-2027/)
-- [Seats, usage or outcomes](/research/seats-usage-or-outcomes/)
-- [What is seat-based pricing for AI?](/research/what-is-seat-based-pricing-for-ai/)
+Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n12).
 
 ## Sources
 
@@ -149,3 +142,16 @@ Building a tool that belongs here? [Suggest it for review](/contact/?offer=revie
 - [HubSpot Knowledge Base: Understand HubSpot Credits and billing](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
 
 *Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Dec 12, 2026: First published.
+
+## Related research
+
+- [Per-resolution vs per-seat pricing for AI customer support at 2,000 tickets a month](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/)
+- [AI credits explained](https://lowob.com/research/ai-credits-explained/)
+- [AI credit overages explained](https://lowob.com/research/what-are-ai-credit-overages/)
+- [How much does an AI credit cost? 2027 benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/)
+- [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/)
+- [What is seat-based pricing for AI?](https://lowob.com/research/what-is-seat-based-pricing-for-ai/)

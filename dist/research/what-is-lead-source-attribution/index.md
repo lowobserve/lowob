@@ -1,27 +1,32 @@
 # What Is Lead Source Attribution?
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/what-is-lead-source-attribution/
-Publisher: lowob (https://lowob.com)
-Published: 2026-08-09 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-08-09
+Updated: 2026-12-08
 Function: Growth
 
-> Summary: Lead source attribution assigns each lead, and the revenue that follows, to the channel that produced it. It is one of the most-used fields in a CRM and one of the least reliable, because most B2B buying happens before a buyer is visible. This explainer covers how the field works in common CRMs, the main attribution approaches, and a setup a mid-size firm can trust.
+> Summary: Lead source attribution records where each lead and deal came from, so a firm can see which channels produce revenue. How it works, and where it misleads.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Lead source attribution is the practice of recording where each lead came from and carrying that source through to the opportunity and the revenue it produces. In most CRMs it starts as a single field holding one value, which means it captures first touch only. It answers "which channels bring us business" well enough to steer spend, provided the source list is fixed, the field is protected, and nobody mistakes it for proof of cause.
 
+</section>
 
 ## What lead source attribution means
 
 Every commercial team wants to know which activity produced its revenue. Lead source attribution is the simplest answer: tag each lead with its origin, then follow that tag through to the deal and its value.
 
-In Salesforce, Lead Source is a standard picklist with defaults such as Web, Phone Inquiry, Partner Referral, Trade Show, Word of mouth, Employee Referral and Other. Each lead holds one value. On conversion, the value can be inherited by the contact, the account and the opportunity. A Salesforce Ben guide notes a common trap: the opportunity inherits the lead source only when created during conversion or from the contact, not when created from the account page.
+In Salesforce, Lead Source is a standard picklist with defaults such as Web, Phone Inquiry, Partner Referral, Trade Show, Word of mouth, Employee Referral and Other. Each lead holds one value. On conversion, the value can be inherited by the contact, the account and the opportunity. A Salesforce Ben guide notes a common trap: the opportunity inherits the lead source only when created during conversion or from the contact. Creating it from the account page drops the source.
 
 HubSpot works differently. A deal's Original Traffic Source comes from the associated contact with the earliest activity, and a separate Record Source property records how the deal was created.
 
 | Approach | What it credits | Strength | Weakness |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Lead source field (first touch) | The first recorded origin | Simple, complete, cheap | Ignores everything after first touch |
 | Last touch | The final interaction before conversion | Easy to track online | Overcredits search and direct traffic |
 | Multi-touch (rules-based) | Several touches by fixed weights | Shows the journey | Weights are arbitrary |
@@ -46,16 +51,16 @@ In April 2023 Google announced that first-click, linear, time-decay and position
 
 1. **Fix the list.** Eight to twelve source values, each defined in one sentence. Add a dependent "source detail" field for the campaign or event name.
 2. **Protect the field.** Make the source field read-only for users who do not need to edit it, as Salesforce Ben recommends. Corrections go through the RevOps owner.
-3. **Ask the buyer.** Add an open "How did you hear about us?" question to enquiry forms and first calls. Record the answer alongside the tracked source.
+3. **Ask the buyer.** Add an open "How did you hear about us?" question to inquiry forms and first calls. Record the answer alongside the tracked source.
 4. **Fill account source.** Set a value on existing accounts, even "unknown", so later conversions do not overwrite history.
 5. **Compare quarterly.** Put tracked source and self-reported source side by side. Large gaps show which channels tracking undercounts.
-6. **Treat it as correlation.** Attribution shows where deals entered, not what caused them. Testing cause needs holdouts, covered in *Attribution vs incrementality*.
+6. **Treat it as correlation.** Attribution shows where deals entered. It can't show what caused them. Testing cause needs holdouts, covered in *Attribution vs incrementality*.
 
 In **lowob**'s model, source is one of the eight store fields the brain reads. A fixed list and a protected value are what let an AI system group deals by source without inventing categories.
 
-## lowob takeaways
+## What **lowob** would do
 
-- **One field, first touch.** The standard lead source field records origin, not the full journey.
+- **One field, first touch.** The standard lead source field records origin only, without the full journey.
 - **Ask as well as track.** Self-reported source captures referrals and conversations that tracking cannot see.
 - **Protect the original value.** Overwritten sources destroy the history the field exists to keep.
 - **Do not read it as cause.** Attribution allocates credit; incrementality tests whether a channel made a difference.
@@ -86,16 +91,23 @@ It is imperfect but useful. Buyers' answers capture channels like referrals and 
 - [6sense via Business Wire, 6sense Launches 2024 Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends), October 2024. Vendor-run buyer survey.
 - [Gartner, Gartner Says 80% of B2B Sales Interactions Between Suppliers and Buyers Will Occur in Digital Channels by 2025](https://gartner.com/en/newsroom/press-releases/2020-09-15-gartner-says-80--of-b2b-sales-interactions-between-su), September 2020.
 
+## Changelog
+
+- Aug 9, 2026: First published.
+
 ## Related research
 
 - [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [What Is Account-Based Marketing? A Small-Team Version](https://lowob.com/research/what-is-account-based-marketing/)
-- [Your CRM Is Memory, Not a Brain](https://lowob.com/research/your-crm-is-memory-not-a-brain/)
+- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
 - [What Is a Quarterly Business Review (QBR)?](https://lowob.com/research/what-is-a-quarterly-business-review/)
 - [What Is Retargeting, and Why It Overclaims Credit](https://lowob.com/research/what-is-retargeting/)
+- [Post-Purchase Surveys vs Attribution Reports: How to Use Both](https://lowob.com/research/post-purchase-survey-attribution/)
 
 ## Next move
 
 Pull the last 20 won deals and ask each owner how the client first heard of the firm. Compare the answers with the recorded lead source and count how many differ.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

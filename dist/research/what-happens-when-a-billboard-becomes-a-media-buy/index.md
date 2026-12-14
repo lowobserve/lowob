@@ -1,11 +1,20 @@
 # What Happens When a Billboard Becomes a Media Buy?
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 24 November 2026 · 4-minute read · Distribution*
+Source: https://lowob.com/research/what-happens-when-a-billboard-becomes-a-media-buy/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-24
+Function: Distribution
 
+> Summary: Check digital billboard delivery by screen, place and time. Replacement plays should match what you bought, and proof of play stays separate from audience.
+
+<section id="answer">
+
+**In short:** Check digital out-of-home delivery by screen, venue and time of day. Keep proof that ads played, estimated audience and business results in separate reporting fields.
+
+</section>
 
 Eight hundred missing plays can be made up on paper without replacing the afternoon commute you paid to reach. A billboard buy still has a place, a time and a customer at the other end.
-
-**IN SHORT:** Check digital out-of-home delivery by screen, venue and time of day. Keep proof that ads played, estimated audience and business results in separate reporting fields.
 
 **If you already know this:** a makegood is only equivalent if it reaches the same kind of person at a useful time. A replacement after your offer ends, or across town, counts as a credit. Delivery means reaching the same kind of person at a useful time.
 
@@ -17,7 +26,7 @@ The buyer paid for three screens on the commuter route. On the final report, eig
 | Verified in agreed scope | 9,200 |
 | Outstanding | 800 |
 
-![Of 10,000 contracted plays, 9,200 were verified in scope and 800 remain outstanding.](/assets/research/dec26/what-happens-when-a-billboard-becomes-a-media-buy-1.svg)
+![Of 10,000 contracted plays, 9,200 were verified in scope and 800 remain outstanding.](https://lowob.com/assets/research/dec26/what-happens-when-a-billboard-becomes-a-media-buy-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -37,9 +46,9 @@ Look at the missing delivery by venue and time of day. A missed play on a screen
 
 Say the original buy cost $8,000 and the 9,200 delivered plays were all in scope. The cost works out to about $0.87 per verified play, against $0.80 at full delivery. That doesn't tell you the real audience cost or the refund you're owed. It does show the size of the delivery gap on the agreed count. Ask the seller for a comparable replacement or the agreed adjustment, and write down what the next campaign will check.
 
-## What we'd do
+## What **lowob** would do
 
-We'd buy screen time by venue, screen and hour, and keep proof of play apart from audience estimates.
+Buy screen time by venue, screen and hour, and keep proof of play apart from audience estimates.
 
 1. **Put venue, screen type, times and dates** in the order.
 2. **Ask how the provider proves an ad played.**
@@ -60,9 +69,18 @@ Ask the provider for proof of play by screen, venue, date and time, and check it
 
 Pick the business response before buying, such as visits, inquiries or sales in the areas near the screens, and compare it with areas that didn't get the ads.
 
+## Sources and notes
+
+- [IAB Tech Lab on DOOH and OpenRTB](https://iabtechlab.com/dooh-integrated-into-openrtb/)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 24, 2026: First published.
+
 ## Related research
 
-- [Attribution vs Incrementality: What Did Your Marketing Cause?](https://lowob.com/research/attribution-vs-incrementality/)
+- [Attribution vs Incrementality: What Did Your Marketing Actually Cause?](https://lowob.com/research/attribution-vs-incrementality/)
 - [The CTV Test a Midmarket Brand Can Evaluate](https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/)
 - [A Television Commercial Without a Television Budget](https://lowob.com/research/a-television-commercial-without-a-television-budget/)
 - [Where Your Advertising Dollar Goes After You Press Buy](https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/)
@@ -73,34 +91,4 @@ Check the replacement against the same venue, audience and deadline you bought.
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-064)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [IAB Tech Lab on DOOH and OpenRTB](https://iabtechlab.com/dooh-integrated-into-openrtb/)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). What Happens When a Billboard Becomes a Media Buy?. **lowob** RESEARCH. Published 24 November 2026. https://lowob.com/research/what-happens-when-a-billboard-becomes-a-media-buy/
-
-```bibtex
-@online{lowob2026whathappenswhenabillboardbecomesamediabu,
-  author  = {Wells, Chris},
-  title   = {What Happens When a Billboard Becomes a Media Buy?},
-  organization = {lowob},
-  date    = {2026-11-24},
-  urldate = {2026-11-24},
-  url     = {https://lowob.com/research/what-happens-when-a-billboard-becomes-a-media-buy/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/what-happens-when-a-billboard-becomes-a-media-buy/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 24 November 2026: First published.

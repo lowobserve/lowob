@@ -1,11 +1,20 @@
 # The AI Procurement Meeting Where Nobody Asks About the Exit
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 28 November 2026 · 4-minute read · Strategy*
+Source: https://lowob.com/research/the-ai-procurement-meeting-where-nobody-asks-about-the-exit/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-28
+Function: Strategy
 
+> Summary: Ask how to leave an AI vendor before you sign. Price rebuild, dual running, revalidation and surviving commitments next to the first-year fee.
+
+<section id="answer">
+
+**In short:** Ask how you'd leave an AI vendor before you buy. Price usable exports, restoring the work, checking it, running both systems for a while and any remaining contract commitments, alongside the first-year subscription.
+
+</section>
 
 The vendor says export is included. The buyer asks whether the team could finish a live workflow after the move. How long that would take belongs in the procurement comparison now.
-
-**IN SHORT:** Ask how you'd leave an AI vendor before you buy. Price usable exports, restoring the work, checking it, running both systems for a while and any remaining contract commitments, alongside the first-year subscription.
 
 **If you already know this:** a remaining minimum commitment can stretch the payback (the time it takes a customer to repay what it cost to win them) on switching by months. Ask what survives notice before you compare monthly savings.
 
@@ -18,7 +27,7 @@ Procurement asks whether the vendor can export conversations. The account execut
 | Acceptance and compliance revalidation | $2,000 |
 | Included migration cost | $14,600 |
 
-![An illustrative transition costs $14,600. A recurring $500 saving would take 29.2 months to cover it, before disruption.](/assets/research/dec26/the-ai-procurement-meeting-where-nobody-asks-about-the-exit-1.svg)
+![An illustrative transition costs $14,600. A recurring $500 saving would take 29.2 months to cover it, before disruption.](https://lowob.com/assets/research/dec26/the-ai-procurement-meeting-where-nobody-asks-about-the-exit-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -42,9 +51,9 @@ Pick a workflow with active jobs, a permissions exception and one unfinished rev
 
 The $14,600 model also assumes the company doesn't owe a remaining minimum. If another $3,400 commitment survives the exit, the same $500 monthly saving takes 36 months to cover the $18,000 modeled cost. That doesn't mean you should accept a dependency you can't govern. It gives procurement a concrete number to negotiate around, and makes it easier to fund a smaller portability fix before the decision becomes urgent.
 
-## What we'd do
+## What **lowob** would do
 
-We'd ask how to leave before agreeing to buy, because exit costs are cheapest to negotiate on day one.
+Ask how to leave before agreeing to buy, because exit costs are cheapest to negotiate on day one.
 
 1. **List the records you'd need to keep working,** approvals and permissions included.
 2. **Ask what exports in usable form** and whether access survives notice.
@@ -65,6 +74,15 @@ Usable exports, time to restore the work elsewhere and check it, a period of run
 
 Before signing, while you still have room to negotiate. Exit help and data terms are hardest to get once you're already dependent on the vendor.
 
+## Sources and notes
+
+- [NIST Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 28, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
@@ -78,34 +96,4 @@ Put the restore time and remaining payments next to the date you can give notice
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=dec26-075)
 
-Starts with a stack audit.
-
 [Or start with a commercial audit: **lowob** READ →](https://lowob.com/the-read/)
-
-## Sources and notes
-
-- [NIST Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The AI Procurement Meeting Where Nobody Asks About the Exit. **lowob** RESEARCH. Published 28 November 2026. https://lowob.com/research/the-ai-procurement-meeting-where-nobody-asks-about-the-exit/
-
-```bibtex
-@online{lowob2026theaiprocurementmeetingwherenobodyasksab,
-  author  = {Wells, Chris},
-  title   = {The AI Procurement Meeting Where Nobody Asks About the Exit},
-  organization = {lowob},
-  date    = {2026-11-28},
-  urldate = {2026-11-28},
-  url     = {https://lowob.com/research/the-ai-procurement-meeting-where-nobody-asks-about-the-exit/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-ai-procurement-meeting-where-nobody-asks-about-the-exit/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 28 November 2026: First published.

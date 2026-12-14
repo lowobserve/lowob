@@ -4,8 +4,8 @@ Source: https://lowob.com/research/what-is-ai-share-of-voice/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-28
 
 > Summary: AI share of voice is how often AI assistants name you for your category's questions versus competitors. How to measure it, a prompt set and a report template.
 
@@ -15,12 +15,12 @@ Research checked: 2026-11-28
 
 </section>
 
-**IN SHORT:** It's the old share-of-voice idea applied to AI answers instead of ads or search results. Measure it with a fixed set of real buyer questions, run each one several times per assistant, and count who gets named and who gets cited. Track the trend, not single answers, because AI answers change from run to run.
+**IN SHORT:** It's the old share-of-voice idea applied to AI answers instead of ads or search results. Measure it with a fixed set of real buyer questions, run each one several times per assistant, and count who gets named and who gets cited. Track the trend over many runs, because AI answers change from run to run.
 
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | What it measures | Your share of brand mentions in AI answers for a set of category prompts |
 | Basic formula (Ahrefs) | Responses mentioning your brand ÷ responses mentioning any tracked brand × 100 |
 | Mention-share formula (Similarweb) | Your brand mentions ÷ all brand mentions in tracked answers |
@@ -37,9 +37,9 @@ AI share of voice counts how often assistants name you when buyers ask about you
 There are two common ways to do the division, and they give different numbers, so pick one and keep it:
 
 - **Response share.** Ahrefs defines the basic version as responses that mention your brand, divided by responses that mention any tracked brand, times 100. One answer that names you counts once, however many times you're named in it.
-- **Mention share.** Similarweb calls its version Brand Mention Share: your brand mentions divided by all brand mentions across the tracked answers. It counts every brand that appears, not only the ones you chose to track.
+- **Mention share.** Similarweb calls its version Brand Mention Share: your brand mentions divided by all brand mentions across the tracked answers. It counts every brand that appears, including ones you never chose to track.
 
-Ahrefs also offers a weighted version in its Brand Radar tool, which scales each prompt by modeled search demand so a popular question counts more than an obscure one. Ahrefs is clear that those impressions are a modeled estimate, not a count of people who saw an answer.
+Ahrefs also offers a weighted version in its Brand Radar tool, which scales each prompt by modeled search demand so a popular question counts more than an obscure one. Ahrefs is clear that those impressions are a modeled estimate. Nobody counted the people who saw an answer.
 
 > **If you already know this:** Conductor uses "share of model" for the same concept, and gives an example of one brand holding 60% for payroll prompts in ChatGPT but 15% for recruitment prompts in Gemini. Report by platform and by topic before you blend anything.
 
@@ -48,14 +48,14 @@ Ahrefs also offers a weighted version in its Brand Radar tool, which scales each
 They answer three different questions, and you want all three on one page.
 
 | Metric | Question it answers | Formula |
-| --- | --- | --- |
+|---|---|---|
 | Visibility | How often do assistants name us at all? | Answers naming you ÷ all answers |
 | Share of voice | Of all the brand naming going on, how much is ours? | Your mentions ÷ all tracked brand mentions |
 | Citation share | How often is our content the linked source? | Your cited URLs ÷ all cited URLs |
 
 Similarweb's example shows why the split matters: in one campaign it reports a brand at 26.72% visibility but 11.87% mention share across 5,018 tracked answers. The brand showed up often, but so did plenty of competitors. Similarweb also separates mentions from citations, noting that an assistant can name a brand without linking its content, or link the content without naming the brand.
 
-Our view: share of voice is the headline number for leadership, visibility is the one to diagnose with, and citation share tells your content team which pages are doing the work. That last one connects directly to [generative engine optimization](https://lowob.com/research/what-is-generative-engine-optimization/).
+The **lowob** view: share of voice is the headline number for leadership, visibility is the one to diagnose with, and citation share tells your content team which pages are doing the work. That last one connects directly to [generative engine optimization](https://lowob.com/research/what-is-generative-engine-optimization/).
 
 ## Why do AI answers make this hard to measure?
 
@@ -72,24 +72,24 @@ That last point is the useful one. Rank is noise, but how often a brand appears 
 
 ## How do you measure AI share of voice?
 
-You need a prompt set, a run plan, a counting rule and a report. Here's the method we'd use.
+You need a prompt set, a run plan, a counting rule and a report. This is the method to use.
 
 1. **List your competitors.** Five to eight brands your buyers actually compare you with. More than that and the denominator gets noisy.
-2. **Write 30 to 100 prompts** in the buyer's words, grouped by intent (see the sample set below). Use wording from sales calls and support tickets, not your messaging doc.
+2. **Write 30 to 100 prompts** in the buyer's words, grouped by intent (see the sample set below). Use wording from sales calls and support tickets. Your messaging doc speaks your language, which buyers don't use.
 3. **Pick assistants.** Start with the two or three your buyers use most. Keep each one separate in the data.
 4. **Run each prompt several times.** Per Gumshoe's methodology, as described by SparkToro, one pass supports roughly ±5 points of precision and about 20 passes are needed for ±1 point. For a monthly trend, five runs per prompt per assistant is a sensible floor.
 5. **Count with a fixed rule.** For each answer, record every tracked brand named (yes or no), every URL cited, and whether the mention was positive, neutral or negative.
 6. **Calculate** visibility, share of voice and citation share, per assistant and per intent group.
 7. **Repeat on the same schedule**, with the same prompts, and change the set at most once a quarter so the trend stays comparable.
 
-Doing this by hand works for a baseline. For weekly tracking across hundreds of prompts, a tool saves the labor; we compare the options in AI search visibility tools.
+Doing this by hand works for a baseline. For weekly tracking across hundreds of prompts, a tool saves the labor; the options are compared in AI search visibility tools.
 
 ## Sample prompt set
 
 Here's an illustrative set for a made-up company selling an expense management tool to startups. Replace the category and keep the structure.
 
 | Intent group | Example prompts |
-| --- | --- |
+|---|---|
 | Category discovery | "What's the best expense management software for a 20-person startup?" / "Which corporate cards work well for remote teams?" |
 | Problem first | "How do I stop chasing employees for receipts?" / "How should a seed-stage startup handle expense reports?" |
 | Comparison | "[Competitor A] vs [Competitor B] for startups" / "Alternatives to [Competitor A]" |
@@ -101,35 +101,37 @@ Weight the set toward the first three groups. Brand-check prompts tell you about
 
 ## Worked example
 
+![Illustrative bar chart: across 600 AI answers with 880 tracked brand mentions, Competitor A holds 34.1% share of voice, Competitor B 28.4%, Competitor C 22.5% and You 15.0%, while You appear in 22% of answers.](https://lowob.com/research/what-is-ai-share-of-voice/lowob-ai-share-of-voice-example.svg)
+
 Using illustrative numbers: 40 prompts, 3 assistants, 5 runs each gives 600 answers. Across them, tracked brands are named 880 times.
 
 | Brand | Mentions | Share of voice | Visibility |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Competitor A | 300 | 34.1% | 50% |
 | Competitor B | 250 | 28.4% | 42% |
 | Competitor C | 198 | 22.5% | 33% |
 | You | 132 | 15.0% | 22% |
 
-You appear in 22% of answers but hold 15% of the conversation, last of four. Next, split by intent group. If you're strong on problem-first prompts and missing from category discovery, assistants know what you do but don't consider you a leading option. That points to third-party coverage and comparison content, not more product pages.
+You appear in 22% of answers but hold 15% of the conversation, last of four. Next, split by intent group. If you're strong on problem-first prompts and missing from category discovery, assistants know what you do but don't consider you a leading option. That points to third-party coverage and comparison content. More product pages won't help.
 
 ## Reporting template
 
 Keep the monthly report to one table plus three lines of commentary.
 
 | Field | This month | Last month | Change | Note |
-| --- | --- | --- | --- | --- |
+|---|---|---|---|---|
 | Prompts × assistants × runs | 40 × 3 × 5 | 40 × 3 × 5 | Same | Prompt set version 1.2 |
-| Share of voice, all assistants | | | | |
-| Share of voice, by assistant (one row each) | | | | |
-| Share of voice, by intent group (one row each) | | | | |
-| Visibility | | | | |
-| Citation share | | | | Top 3 cited URLs of ours |
-| Top competitor and their share | | | | |
-| Negative or inaccurate mentions | | | | Example answer, date captured |
+| Share of voice, all assistants | |  | |  |
+| Share of voice, by assistant (one row each) | |  | |  |
+| Share of voice, by intent group (one row each) | |  | |  |
+| Visibility | |  | |  |
+| Citation share | |  | | Your top 3 cited URLs |
+| Top competitor and their share | |  | |  |
+| Negative or inaccurate mentions | |  | | Example answer, date captured |
 
-Commentary lines: what moved, why we think it moved, what we're doing about it. Only call a move real if it holds for two or more periods, which is also Ahrefs's advice for separating trend from run-to-run noise. For tying this to wider brand reporting, see [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/).
+Commentary lines: what moved, why you think it moved, what you're doing about it. Only call a move real if it holds for two or more periods, which is also Ahrefs's advice for separating trend from run-to-run noise. For tying this to wider brand reporting, see [measuring brand in B2B](https://lowob.com/research/measuring-brand-in-b2b/).
 
-## What we'd do
+## What **lowob** would do
 
 1. **This week, write 30 prompts** from real buyer language and lock them as version 1.0.
 2. **Run a manual baseline** in two assistants, five runs per prompt, and log every brand and cited URL in a spreadsheet.
@@ -140,33 +142,51 @@ Commentary lines: what moved, why we think it moved, what we're doing about it. 
 
 ## Common questions
 
-**What is AI share of voice?**
+### What is AI share of voice?
+
 The share of brand mentions in AI answers to your category's questions that belong to you, compared with the competitors you track. If assistants name you 132 times and all tracked brands 880 times, your AI share of voice is 15%.
 
-**How is AI share of voice different from AI visibility?**
+### How is AI share of voice different from AI visibility?
+
 Visibility is the share of answers that name you at all. Share of voice is your slice of all brand mentions across those answers. You can be visible in 22% of answers and still hold only 15% share of voice if competitors appear more often.
 
-**Is a citation the same as a mention?**
+### Is a citation the same as a mention?
+
 No. A mention is the assistant naming your brand. A citation is the assistant linking your page as a source. Track both, because a brand can be named without being cited and cited without being named.
 
-**How many prompts do I need to measure AI share of voice?**
+### How many prompts do I need to measure AI share of voice?
+
 Enough to cover the real questions in your category, usually 30 to 100 to start, each run several times. A single pass gives a rough number; per Gumshoe's method, cited by SparkToro, one pass supports about plus or minus 5 points and about 20 passes get to plus or minus 1.
 
-**Should I track my rank in AI answers?**
+### Should I track my rank in AI answers?
+
 No. The SparkToro and Gumshoe research found the same list in the same order came back about once in a thousand runs, so position is close to random. Track how often you appear across many prompts and runs instead.
 
-**Which AI assistants should I measure?**
+### Which AI assistants should I measure?
+
 The ones your buyers use. ChatGPT, Google's AI Overviews and AI Mode, Gemini, Perplexity and Claude are the usual set. Report each one separately before you blend them, because shares differ a lot by platform.
 
-**Can I measure AI share of voice without a tool?**
+### Can I measure AI share of voice without a tool?
+
 Yes, for a first baseline. Run 30 prompts by hand in two or three assistants, record every brand named, and do the math in a spreadsheet. Move to a tool once you want weekly tracking and more runs.
 
-**What's a good AI share of voice?**
+### What's a good AI share of voice?
+
 There's no universal benchmark. Compare yourself with your direct competitors and with your share of the market. If your AI share of voice is far below your market share, assistants are underrating you and that's the gap to work on.
+
+On the calendar · **groundcontrol**
+
+- Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
+
+[See every date →](https://lowob.com/research/ground-control/)
 
 ## Next move
 
 Write your 30-prompt set today and run it once in ChatGPT by hand. Then read AI search visibility tools to decide whether tracking it weekly is worth paying for.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
@@ -178,3 +198,7 @@ Write your 30-prompt set today and run it once in ChatGPT by hand. Then read AI 
 - [SparkToro: Office Hours, can you actually track AI visibility? (May 7, 2026)](https://sparktoro.com/blog/office-hours-can-you-actually-track-ai-visibility/)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.

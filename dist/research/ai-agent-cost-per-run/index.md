@@ -4,10 +4,9 @@ Source: https://lowob.com/research/ai-agent-cost-per-run/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-13
-Updated: 2026-12-13
 Function: Strategy
 
-> Summary: To track what each AI agent run costs, give every run its own ID and attach it to every model call, tool call and retry, then total the cost per run in a gateway or tracing tool. Anthropic's usage and cost reports group spend by API key, workspace and model, so they cannot show a single run by themselves. In an illustrative eight-call run on Claude Sonnet 5.5 at December 13, 2026 list prices, one run costs $0.300, or $0.153 with five-minute prompt caching. Divide cost per run by success rate to get cost per successful task.
+> Summary: Give every agent run an ID, tag each model and tool call with it, and total tokens, tool fees and retries. A worked run costs $0.300, or $0.153 with caching.
 
 <section id="answer">
 
@@ -17,7 +16,7 @@ Function: Strategy
 
 **IN SHORT:** An agent run is one task handled end to end, and it's billed as many separate calls. Your provider's bill tells you what a model cost this month. It can't tell you what one customer request, one product feature or one failed attempt cost, because nothing on the bill knows which calls belong together. That join is your job. Put a run ID on the request path, keep cost tags few and stable, and reconcile against the invoice.
 
-This page is part of the **lowob** RESEARCH cluster on [LLM observability](/research/what-is-llm-observability/), the practice of recording what an AI system did on each request so you can debug, score and price it. If your question is what a tracing tool will charge you to store those runs, use the [LLM observability cost calculator](/research/llm-observability-cost-calculator/) instead. For per-token prices across providers, see [AI inference cost per 1M tokens](/research/what-is-ai-inference-cost/). This page covers the part in between: attributing model spend to each run so you can report cost per run, per feature and per product.
+This page is part of the **lowob** RESEARCH cluster on [LLM observability](https://lowob.com/research/what-is-llm-observability/), the practice of recording what an AI system did on each request so you can debug, score and price it. If your question is what a tracing tool will charge you to store those runs, use the [LLM observability cost calculator](https://lowob.com/research/llm-observability-cost-calculator/) instead. For per-token prices across providers, see [AI inference cost per 1M tokens](https://lowob.com/research/what-is-ai-inference-cost/). This page covers the part in between: attributing model spend to each run so you can report cost per run, per feature and per product.
 
 ## Key facts
 
@@ -36,7 +35,7 @@ This page is part of the **lowob** RESEARCH cluster on [LLM observability](/rese
 
 Four things: input tokens, output tokens, tool fees and repeated work. A token is the unit a model bills by, roughly a word fragment. Input tokens are everything the model reads on a call, and output tokens are what it writes.
 
-An agent works in a loop: it reads, decides, calls a tool, reads the result and calls the model again (the [agent loop explainer](/research/what-is-an-agent-loop/) walks through it). Each turn of that loop is a separate billed call, and each call re-sends most of what came before. System prompt, tool definitions, policy text and earlier results all go back in as input, every time. Tool definitions carry their own overhead too. Anthropic's pricing page states that tool use adds a system prompt of 286 tokens on Opus 5.5, Sonnet 5.5 and Haiku 5.5 with `auto` or `none` tool choice, and 406 on Haiku 5.5 with `any` or `tool` ([Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)).
+An agent works in a loop: it reads, decides, calls a tool, reads the result and calls the model again (the [agent loop explainer](https://lowob.com/research/what-is-an-agent-loop/) walks through it). Each turn of that loop is a separate billed call, and each call re-sends most of what came before. System prompt, tool definitions, policy text and earlier results all go back in as input, every time. Tool definitions carry their own overhead too. Anthropic's pricing page states that tool use adds a system prompt of 286 tokens on Opus 5.5, Sonnet 5.5 and Haiku 5.5 with `auto` or `none` tool choice, and 406 on Haiku 5.5 with `any` or `tool` ([Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)).
 
 Then come fees that aren't tokens at all: per-search charges, container time for code, file search calls. Last is repeated work, meaning retries and runs that fail and still bill. A cost model that only multiplies tokens by price will undercount every one of these.
 
@@ -44,7 +43,7 @@ Then come fees that aren't tokens at all: per-search charges, container time for
 
 Because the call is the wrong unit. In the worked example on this page, one model call costs $0.030 without caching (12,000 input tokens at $2 per million is $0.024, plus 600 output tokens at $10 per million is $0.006). The run costs $0.300, ten times that, once you add seven more calls, three searches and a retry.
 
-A per-call average also stays flat when runs get longer. If the same agent loops and makes 20 calls instead of 8 (illustrative), model calls alone come to 20 × $0.030 = $0.600, and the average per call hasn't moved a cent. That's why the [AI agent monitoring checklist](/research/ai-agent-monitoring-checklist/) tracks tokens per run and cost per completed task, and why the useful dashboard view is a distribution of cost per run with its most expensive runs visible.
+A per-call average also stays flat when runs get longer. If the same agent loops and makes 20 calls instead of 8 (illustrative), model calls alone come to 20 × $0.030 = $0.600, and the average per call hasn't moved a cent. That's why the [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/) tracks tokens per run and cost per completed task, and why the useful dashboard view is a distribution of cost per run with its most expensive runs visible.
 
 **lowob**'s view: report the median run and the 95th percentile run side by side. The median tells you what a normal task costs. The 95th percentile tells you what your loops and retries cost, and it moves first when something breaks.
 
@@ -87,18 +86,19 @@ One ID that's unique to the run, and a short list of stable labels that describe
 | Attempt number | `1`, `2` | Makes retries visible |
 | Outcome | `resolved`, `escalated`, `failed` | Turns cost per run into cost per successful task |
 
-If your prompts live in a registry, record the prompt version as well; [prompt management tools: versioning, rollback and lock-in](/research/prompt-management-tools/) covers how each tool labels versions.
+If your prompts live in a registry, record the prompt version as well; [prompt management tools: versioning, rollback and lock-in](https://lowob.com/research/prompt-management-tools/) covers how each tool labels versions.
 
 The split that matters is cardinality, meaning how many distinct values a field has. AWS's Bedrock guidance spells it out: use low-cardinality cost allocation tag keys such as team, environment, feature, application and costCenter, and keep high-cardinality IDs such as session or trace in request metadata only ([AWS docs](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html)). The same rule works everywhere. Keep billing tags to a few dozen values each. Run IDs live in logs and traces, where millions of values are fine.
 
-Keep personal data out of both. The same AWS page says request metadata is written to invocation logs, so keep PII out and use a hashed user ID. If you trace with OpenTelemetry, the open standard for traces and spans, the [GenAI semantic conventions explainer](/research/opentelemetry-genai-semantic-conventions-explained/) covers the standard attribute names, and [traces and spans explained](/research/what-are-traces-and-spans-in-llm-apps/) covers how one run becomes one trace. Check the source before you copy metric names: the opentelemetry.io GenAI metrics page now says it has moved to the semantic-conventions-genai repository and is no longer maintained ([OpenTelemetry](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/)).
+Keep personal data out of both. The same AWS page says request metadata is written to invocation logs, so keep PII out and use a hashed user ID. If you trace with OpenTelemetry, the open standard for traces and spans, the [GenAI semantic conventions explainer](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) covers the standard attribute names, and [traces and spans explained](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/) covers how one run becomes one trace. Check the source before you copy metric names: the opentelemetry.io GenAI metrics page now says it has moved to the semantic-conventions-genai repository and is no longer maintained ([OpenTelemetry](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/)).
 
 ## Where do you get the numbers: provider APIs, gateways or tracing tools?
 
 You'll usually need two: a per-run source for attribution and the provider's own report for the invoice total.
 
-![Neither Anthropic report splits cost by run; the other three can. Matrix of five cost data sources by whether their docs list per-run, key, team or user, and custom-tag splits, plus the smallest time grain each reports.](/assets/research/batch-d/ai-agent-cost-per-run-3.svg)
-*Chart: **lowob** RESEARCH. Source: Anthropic usage and cost API docs, LiteLLM cost tracking docs, Langfuse token and cost tracking docs (December 13, 2026); AWS Bedrock cost best practices (stored copy December 10, 2026)*
+![Neither Anthropic report splits cost by run; the other three can. Matrix of five cost data sources by whether their docs list per-run, key, team or user, and custom-tag splits, plus the smallest time grain each reports.](https://lowob.com/assets/research/batch-d/ai-agent-cost-per-run-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: Anthropic usage and cost API docs, LiteLLM cost tracking docs, Langfuse token and cost tracking docs (December 13, 2026); AWS Bedrock cost best practices (stored copy December 10, 2026)* [Link to this chart](#figure-1)
 
 | Source | Splits spend by | Smallest time grain | Per run? |
 |---|---|---|---|
@@ -110,9 +110,9 @@ You'll usually need two: a per-run source for attribution and the provider's own
 
 **Provider reports.** Anthropic's Usage and Cost Admin API has a usage endpoint that reports uncached input, cached input, cache creation and output tokens plus server tool use, and a cost endpoint that returns dollars in daily buckets ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/usage-cost-api)). It needs an Admin API key; workspace-scoped keys don't work. Both endpoints are marked legacy, and Anthropic points new integrations to a Usage and Cost Analytics API. Reading the listed dimensions, nothing in them identifies a single run. Use these reports for reconciliation. OpenAI's usage API reference couldn't be read for this piece, so its dimensions aren't described here.
 
-**Gateways.** An [LLM gateway](/research/what-is-an-llm-gateway/) is a proxy that every model call passes through, which makes it the natural place to stamp a run ID. [LiteLLM](/synapse/tools/litellm/) logs spend per API key, `user_id`, `team_id`, the legacy `user` field and `request_tags` ([LiteLLM docs](https://docs.litellm.ai/docs/proxy/cost_tracking)). Tags go in `metadata.tags`, which the docs mark as enterprise, or in the `x-litellm-tags` header; custom fields go in `metadata.spend_logs_metadata` or the `x-litellm-spend-logs-metadata` header. Two cautions from the same page. End users can send their own `user` value and shift cost, so issue per-user keys for backend calls. And `/spend/logs` returns at most 10,000 rows per request, so export on a schedule. For other options, see [best LLM gateways](/research/best-llm-gateways/).
+**Gateways.** An [LLM gateway](https://lowob.com/research/what-is-an-llm-gateway/) is a proxy that every model call passes through, which makes it the natural place to stamp a run ID. [LiteLLM](https://lowob.com/synapse/tools/litellm/) logs spend per API key, `user_id`, `team_id`, the legacy `user` field and `request_tags` ([LiteLLM docs](https://docs.litellm.ai/docs/proxy/cost_tracking)). Tags go in `metadata.tags`, which the docs mark as enterprise, or in the `x-litellm-tags` header; custom fields go in `metadata.spend_logs_metadata` or the `x-litellm-spend-logs-metadata` header. Two cautions from the same page. End users can send their own `user` value and shift cost, so issue per-user keys for backend calls. And `/spend/logs` returns at most 10,000 rows per request, so export on a schedule. For other options, see [best LLM gateways](https://lowob.com/research/best-llm-gateways/).
 
-**Tracing tools.** Langfuse either takes the cost you send (ingested) or infers it from usage and a model price definition, and ingested cost wins ([Langfuse docs](https://langfuse.com/docs/observability/features/token-and-cost-tracking)). Langfuse no longer estimates tokens from text, so if usage isn't sent, no cost is calculated. Its docs flag two double-counting traps: usage buckets must be exclusive (`input` must exclude cached tokens), and reasoning tokens counted in both `output` and `output_reasoning_tokens` are counted twice. Price changes apply only to newly ingested data, so a price fix won't rewrite last month. To size what tracing itself will cost, [count spans per agent run](/research/how-to-count-spans-per-agent-run/) first.
+**Tracing tools.** Langfuse either takes the cost you send (ingested) or infers it from usage and a model price definition, and ingested cost wins ([Langfuse docs](https://langfuse.com/docs/observability/features/token-and-cost-tracking)). Langfuse no longer estimates tokens from text, so if usage isn't sent, no cost is calculated. Its docs flag two double-counting traps: usage buckets must be exclusive (`input` must exclude cached tokens), and reasoning tokens counted in both `output` and `output_reasoning_tokens` are counted twice. Price changes apply only to newly ingested data, so a price fix won't rewrite last month. To size what tracing itself will cost, [count spans per agent run](https://lowob.com/research/how-to-count-spans-per-agent-run/) first.
 
 A gateway is a fit if many teams or apps call models and you need budgets per key or team. A tracing tool is a fit if you already trace runs for debugging and want cost on the same tree. Neither is a fit for a single prototype with one key, where the provider report is enough.
 
@@ -130,8 +130,9 @@ Here's one support-research agent run on Claude Sonnet 5.5, priced at list on De
 
 The assumptions: 8 model calls. Each call sends 12,000 input tokens, of which 10,000 are a repeated prefix (system prompt, tool definitions including the 286-token tool overhead, and policy text) and 2,000 are new. Each call returns 600 output tokens. The run makes 3 web searches, and search result tokens are counted inside the input figures. One call is retried once in full. For the caching column, all calls are assumed to land inside the five-minute cache window.
 
-![Caching takes this run from $0.300 to $0.153, mostly on input. Illustrative bar chart of one eight-call agent run on Claude Sonnet 5.5: input, output, web searches and one retried call, with and without prompt caching.](/assets/research/batch-d/ai-agent-cost-per-run-1.svg)
-*Chart: **lowob** RESEARCH. Source: Claude pricing page, checked December 13, 2026; **lowob** worked example*
+![Caching takes this run from $0.300 to $0.153, mostly on input. Illustrative bar chart of one eight-call agent run on Claude Sonnet 5.5: input, output, web searches and one retried call, with and without prompt caching.](https://lowob.com/assets/research/batch-d/ai-agent-cost-per-run-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: Claude pricing page, checked December 13, 2026; **lowob** worked example* [Link to this chart](#figure-2)
 
 | Component | No caching | Arithmetic | With 5-minute caching | Arithmetic |
 |---|---|---|---|---|
@@ -143,7 +144,7 @@ The assumptions: 8 model calls. Each call sends 12,000 input tokens, of which 10
 | Total per run | $0.300 | | $0.153 | |
 | 50,000 runs a month | $15,000 | $0.300 × 50,000 | $7,650 | $0.153 × 50,000 |
 
-The cache write price is $2.50 per million on Sonnet 5.5 and the read is $0.10 ([Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)). So the first call costs a little more than an uncached call, and every later call reads the prefix at a twentieth of the input price. At 50,000 runs a month the gap is $7,350. The [prompt caching explainer](/research/what-is-prompt-caching/) covers what breaks a cache.
+The cache write price is $2.50 per million on Sonnet 5.5 and the read is $0.10 ([Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)). So the first call costs a little more than an uncached call, and every later call reads the prefix at a twentieth of the input price. At 50,000 runs a month the gap is $7,350. The [prompt caching explainer](https://lowob.com/research/what-is-prompt-caching/) covers what breaks a cache.
 
 On OpenAI, gpt-6.2-sol has the same $2 and $10 list price and the same $10 per 1,000 web search calls, so the no-caching column comes out the same ([OpenAI pricing](https://developers.openai.com/api/docs/pricing)). OpenAI lists cached input at $0.10 per million for that model, but the page as read didn't mention a cache-write premium, so no OpenAI caching figure is given here.
 
@@ -151,8 +152,9 @@ On OpenAI, gpt-6.2-sol has the same $2 and $10 list price and the same $10 per 1
 
 Divide cost per run by the share of runs that succeed. Failed runs still bill, so their cost lands on the ones that work.
 
-![At 50% success a finished task costs $0.600, twice the run price. Illustrative grouped bar chart of cost per successful task at 50%, 70%, 80% and 90% success, without caching ($0.300 a run) and with caching ($0.153 a run).](/assets/research/batch-d/ai-agent-cost-per-run-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example on Claude pricing page list prices, December 13, 2026*
+![At 50% success a finished task costs $0.600, twice the run price. Illustrative grouped bar chart of cost per successful task at 50%, 70%, 80% and 90% success, without caching ($0.300 a run) and with caching ($0.153 a run).](https://lowob.com/assets/research/batch-d/ai-agent-cost-per-run-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example on Claude pricing page list prices, December 13, 2026* [Link to this chart](#figure-3)
 
 | Success rate | No caching ($0.300 a run) | With caching ($0.153 a run) |
 |---|---|---|
@@ -163,16 +165,16 @@ Divide cost per run by the share of runs that succeed. Failed runs still bill, s
 
 Arithmetic: $0.300 ÷ 0.5 = $0.600; $0.300 ÷ 0.7 = $0.429; $0.300 ÷ 0.8 = $0.375; $0.300 ÷ 0.9 = $0.333. With caching: $0.153 ÷ 0.5 = $0.306; ÷ 0.7 = $0.219; ÷ 0.8 = $0.191; ÷ 0.9 = $0.170.
 
-In this example, the cached agent at 50% success ($0.306) already costs less per finished task than the uncached agent at 90% ($0.333). Price and quality both move the number, and you need the outcome field on each run to see either. Success has to be defined per task, written down, and recorded against the run ID by a score, a human label or a downstream event such as a closed ticket. [LLM evaluation metrics: which predict production quality](/research/llm-evaluation-metrics/) covers which scores hold up.
+In this example, the cached agent at 50% success ($0.306) already costs less per finished task than the uncached agent at 90% ($0.333). Price and quality both move the number, and you need the outcome field on each run to see either. Success has to be defined per task, written down, and recorded against the run ID by a score, a human label or a downstream event such as a closed ticket. [LLM evaluation metrics: which predict production quality](https://lowob.com/research/llm-evaluation-metrics/) covers which scores hold up.
 
-This is the number that belongs in pricing and margin work. [Agentic company margins and cost to serve](/research/agentic-company-margins-cost-to-serve/) shows how it feeds gross margin, and [cost per task for the AI buying committee](/research/ai-buying-committee-cost-per-task/) shows how to present it to buyers. For the full budget of an agent, including build and people, see [how much an AI agent costs](/research/how-much-does-an-ai-agent-cost/).
+This is the number that belongs in pricing and margin work. [Agentic company margins and cost to serve](https://lowob.com/research/agentic-company-margins-cost-to-serve/) shows how it feeds gross margin, and [cost per task for the AI buying committee](https://lowob.com/research/ai-buying-committee-cost-per-task/) shows how to present it to buyers. For the full budget of an agent, including build and people, see [how much an AI agent costs](https://lowob.com/research/how-much-does-an-ai-agent-cost/).
 
 ## What should you alert on?
 
 Alert on run shape and unit cost, then reconcile totals daily. **lowob** would set these, with thresholds taken from two weeks of your own data:
 
 - **Cost per run above your 95th percentile.** Catches loops and context blowups on the day they start.
-- **Model and tool calls per run.** A run that exceeds its expected call count is usually looping; the [monitoring checklist](/research/ai-agent-monitoring-checklist/) covers loop signals and the OWASP guidance on limits.
+- **Model and tool calls per run.** A run that exceeds its expected call count is usually looping; the [monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/) covers loop signals and the OWASP guidance on limits.
 - **Retry rate by model and tool.** A provider or tool having a bad day shows up here before it shows up in spend.
 - **Cost per successful task, weekly.** The one number to report upward.
 - **Untagged spend.** Any cost with no run ID or feature tag means a code path bypassed the wrapper.
@@ -194,49 +196,52 @@ This setup is overkill for one prototype on one API key. It's for teams running 
 ## Common questions
 
 ### How do you calculate the cost of an AI agent run?
+
 Add up every model call in the run (input tokens × input price + output tokens × output price, with cached tokens at the cache price), plus tool fees such as web searches and container time, plus retries. In the illustrative example here that's $0.300 without caching and $0.153 with it on Claude Sonnet 5.5.
 
 ### How do you track AI cost per product or feature?
+
 Tag each run with a feature or product label at the gateway or wrapper, keep the label list short, and sum cost per run by that tag. On Bedrock, AWS recommends low-cardinality cost allocation tags such as feature or application on inference profiles.
 
 ### What is LLM cost observability?
-Recording the tokens, tool fees and cost of each model call alongside the trace of the run, so cost can be broken down by run, feature, customer or model. It's one part of [LLM observability](/research/what-is-llm-observability/).
+
+Recording the tokens, tool fees and cost of each model call alongside the trace of the run, so cost can be broken down by run, feature, customer or model. It's one part of [LLM observability](https://lowob.com/research/what-is-llm-observability/).
 
 ### What is the difference between cost per run and cost per successful task?
+
 Cost per run is what one attempt costs. Cost per successful task divides that by your success rate, because failed runs still bill. At $0.300 a run and 50% success, each finished task costs $0.600.
 
 ### Can the Anthropic usage API show cost per run?
+
 No. Its listed dimensions are API key, workspace, model, service tier, context window, data residency and speed, and the cost endpoint is daily by workspace. You need your own run ID in a gateway, tracing tool or request metadata.
 
 ### Does LiteLLM track cost per request?
+
 Yes. Its spend logs record cost per request with key, user, team and tags, and you can add custom metadata through `metadata.spend_logs_metadata` or a header. The `/spend/logs` endpoint returns at most 10,000 rows.
 
 ### How does Langfuse calculate cost?
+
 It uses the cost you send, or infers it from the usage you send and a model price definition. It doesn't estimate tokens from text, so no usage means no cost. Keep usage buckets exclusive to avoid double counting.
 
 ### Do retried or failed AI calls cost money?
+
 Failed runs bill like any other, and a retried call is another billed call. No source read here says whether a request that errors partway through is billed, so this page's example assumes a retry bills in full. Anthropic's pricing page states that failed web searches are not billed.
 
 ### How do you tag Amazon Bedrock costs by application?
+
 Tag application inference profiles for billing, activate the tags in Billing, and allow up to 24 hours for them to appear. Put session or trace IDs in request metadata, up to 16 entries per call.
 
 ### What should you alert on for AI agent costs?
+
 Cost per run above your 95th percentile, calls per run, retry rate, untagged spend and weekly cost per successful task, plus hard budgets at the gateway.
 
 ## Next move
 
-Pick your highest-volume agent, add a run ID and an outcome field this week, and price a week of real runs. Then compare what tracing them will cost in the [LLM observability cost calculator](/research/llm-observability-cost-calculator/), or start from the [LLM observability hub](/research/what-is-llm-observability/).
+Pick your highest-volume agent, add a run ID and an outcome field this week, and price a week of real runs. Then compare what tracing them will cost in the [LLM observability cost calculator](https://lowob.com/research/llm-observability-cost-calculator/), or start from the [LLM observability hub](https://lowob.com/research/what-is-llm-observability/).
 
-[Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchd-bd-06) to wire run IDs, a gateway and cost dashboards into the tools you already use. Every engagement starts with a free one-hour consultation.
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-06)
 
-## Related research
-
-- [LLM observability cost calculator](/research/llm-observability-cost-calculator/)
-- [How to count spans per agent run](/research/how-to-count-spans-per-agent-run/)
-- [AI inference cost per 1M tokens](/research/what-is-ai-inference-cost/)
-- [AI agent monitoring checklist](/research/ai-agent-monitoring-checklist/)
-- [LLM observability for multi-step agents](/research/llm-observability-multi-step-agents/)
-- [What is an LLM gateway?](/research/what-is-an-llm-gateway/)
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-06) to wire run IDs, a gateway and cost dashboards into the tools you already use. Every engagement starts with a free one-hour consultation.
 
 ## Sources
 
@@ -248,8 +253,17 @@ Pick your highest-volume agent, add a run ID and an outcome field this week, and
 - [AWS: Amazon Bedrock cost management best practices](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html) (stored copy dated December 10, 2026)
 - [OpenTelemetry: GenAI metrics page](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/) (states it has moved to the semantic-conventions-genai repository; checked December 13, 2026)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [LLM observability cost calculator](https://lowob.com/research/llm-observability-cost-calculator/)
+- [How to count spans per agent run](https://lowob.com/research/how-to-count-spans-per-agent-run/)
+- [AI inference cost per 1M tokens](https://lowob.com/research/what-is-ai-inference-cost/)
+- [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/)
+- [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/)
+- [What is an LLM gateway?](https://lowob.com/research/what-is-an-llm-gateway/)

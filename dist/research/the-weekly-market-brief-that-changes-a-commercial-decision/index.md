@@ -1,11 +1,20 @@
 # The Weekly Market Brief That Changes a Commercial Decision
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 20 November 2026 · 4-minute read · Strategy*
+Source: https://lowob.com/research/the-weekly-market-brief-that-changes-a-commercial-decision/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-20
+Function: Groundcontrol
 
+> Summary: A weekly market brief earns attention when every item links to a decision, an owner and what would reverse the call. A worked template.
+
+<section id="answer">
+
+**In short:** Write the weekly brief around a commercial decision. For every item that survives editing, show the confirmed change, the action it might affect, the owner and what evidence would reverse the recommendation.
+
+</section>
 
 The most important item in the weekly brief is the one that could change tomorrow's call. Lead with that decision, show what moved and make it clear who'll check the evidence that's still open.
-
-**IN SHORT:** Write the weekly brief around a commercial decision. For every item that survives editing, show the confirmed change, the action it might affect, the owner and what evidence would reverse the recommendation.
 
 **If you already know this:** separate what happened this week from what you happened to notice this week. Briefs that blur the two make old news look urgent.
 
@@ -24,7 +33,7 @@ Lead with one decision the reader owns. "Before quoting the next license, check 
 | Owner and review | Partnerships lead checks before issuing a quote |
 | Reversal condition | Drop the comparison if the offering is internal-only or materially different |
 
-![The illustrative internal offer earns $1,800 in modeled monthly contribution and wider distribution $2,400 if proposed rights and terms can be delivered.](/assets/research/dec26/the-weekly-market-brief-that-changes-a-commercial-decision-1.svg)
+![The illustrative internal offer earns $1,800 in modeled monthly contribution and wider distribution $2,400 if proposed rights and terms can be delivered.](https://lowob.com/assets/research/dec26/the-weekly-market-brief-that-changes-a-commercial-decision-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -38,11 +47,11 @@ This kind of arithmetic belongs in the brief when it changes the decision. Mark 
 
 ## Close the loop in the next issue
 
-The following week, show whether the owner confirmed redistribution, changed the offer or closed the question. Track how many reviewed signals led to accepted commercial actions, and what happened after. A noisy source can produce lots of headlines and very few changed decisions. When a signal turns out wrong, update the record and say so where it affects the reader's work. That gives people a reason to come back to the brief beyond a fresh set of headlines. [**lowob** groundcontrol](https://lowob.com/research/ground-control/)
+The following week, show whether the owner confirmed redistribution, changed the offer or closed the question. Track how many reviewed signals led to accepted commercial actions, and what happened after. A noisy source can produce lots of headlines and very few changed decisions. When a signal turns out wrong, update the record and say so where it affects the reader's work. That gives people a reason to come back to the brief beyond a fresh set of headlines. [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/)
 
-## What we'd do
+## What **lowob** would do
 
-We'd open every brief with one decision the reader owns, because a list of news doesn't change a meeting.
+**lowob** would open every brief with one decision the reader owns, because a list of news doesn't change a meeting.
 
 1. **Lead with the decision** and what moved this week.
 2. **Put each fact beside the action it might change** and its owner.
@@ -63,13 +72,22 @@ The person who owns the decision it's built around, plus anyone who would act on
 
 Say so in one line and keep the decision open. A short brief that says nothing has changed is more useful than padding.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 20, 2026: First published.
+
 ## Related research
 
 - [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
-- [groundcontrol: what to watch in 2027](https://lowob.com/research/ground-control/)
+- [Get ahead of 2027.](https://lowob.com/research/ground-control/)
 - [The Commercial Opportunity Hidden in a Company's Public Announcements](https://lowob.com/research/the-commercial-opportunity-hidden-in-a-company-s-public-announcements/)
-- [What a Groundcontrol Signal Needs Before It Enters Sales](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)
+- [What a groundcontrol by **lowob** BETA Signal Needs Before It Enters Sales](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)
 - [A Commercial Term Sheet for Data Partnerships](https://lowob.com/research/a-commercial-term-sheet-for-data-partnerships/)
+- [How to Run a Weekly Account Review From CRM and Call Notes](https://lowob.com/research/weekly-account-review-crm-call-notes/)
 
 ## Next move
 
@@ -77,33 +95,4 @@ Open next week's brief with the decision that last week's evidence changed.
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-050)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Weekly Market Brief That Changes a Commercial Decision. **lowob** RESEARCH. Published 20 November 2026. https://lowob.com/research/the-weekly-market-brief-that-changes-a-commercial-decision/
-
-```bibtex
-@online{lowob2026theweeklymarketbriefthatchangesacommerci,
-  author  = {Wells, Chris},
-  title   = {The Weekly Market Brief That Changes a Commercial Decision},
-  organization = {lowob},
-  date    = {2026-11-20},
-  urldate = {2026-11-20},
-  url     = {https://lowob.com/research/the-weekly-market-brief-that-changes-a-commercial-decision/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-weekly-market-brief-that-changes-a-commercial-decision/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 20 November 2026: First published.

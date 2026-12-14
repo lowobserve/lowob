@@ -1,26 +1,33 @@
 # Gateway 1: Nothing Sends Without a Person
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/nothing-sends-without-a-person/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-24 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-24
+Updated: 2026-12-08
 Function: Distribution
 
-> Summary: Gateway 1 requires that anything an agent sends outside the company passes a named approver, with the approval logged. It addresses the leading security risks in OWASP's 2025 list, satisfies supervisors who must reconstruct automated decisions, and works only if reviewers actually verify; approval rates alone measure fatigue as well as quality.
+> Summary: How to design human-in-the-loop approval for AI agents: who approves what, what to log, and how to stop review becoming a rubber stamp.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Gateway 1 is a single rule: nothing an agent produces leaves the company until a named person approves it, and every approval is logged with who, when and what they saw. It is the most common control in serious agent deployments because it addresses the leading security risks for AI systems, gives regulated firms the evidence supervisors ask for, and keeps the first mistakes internal. It only works if reviewers actually check, so the gate needs its own measures.
 
+</section>
 
 Every commercial agent eventually produces something meant for someone outside the company: a follow-up email, a proposal, a quote, a reply to a community question. The first time one goes out with the wrong figure, the wrong name or a claim the company cannot support, the program loses the trust it needs to continue.
 
-The control that prevents this is not new or sophisticated. It is a person who approves outbound work before it leaves, and a log that records the approval. It is also the one design choice that every credible agent architecture we reviewed for this series shares.
+The control that prevents this is not new or sophisticated. It is a person who approves outbound work before it leaves, and a log that records the approval. It is also the one design choice that every credible agent architecture **lowob** reviewed for this series shares.
+
+For the full playbook built on this principle, see [Selling AI Agents in 2027](https://lowob.com/research/selling-ai-agents-2027/).
 
 ## Why the gate is the industry's answer
 
 **Security.** OWASP's 2025 Top 10 for LLM applications ranks prompt injection as the leading risk and lists excessive agency (a model with too many tools and too much permission) sixth. The two combine dangerously in a commercial agent that reads inbound email, holds a user's access and can send messages. OWASP's recommended mitigations are architectural: minimize tool scope and permissions, require explicit approval for high-risk actions such as sending or deleting, and log every tool call with its parameters. A human gate before anything outbound implements the middle control directly.
 
-**Supervision.** In financial services, supervisors increasingly expect firms to reconstruct the full chain of automated activity behind a client outcome. In *Regulators want the chain, not the model* we argued that what gets inspected is the sequence of evidence, approval and outcome, not the model's internals. A logged approval is the anchor of that chain.
+**Supervision.** In financial services, supervisors increasingly expect firms to reconstruct the full chain of automated activity behind a client outcome. In *Regulators Want the Chain of Decisions*, **lowob** argued that what gets inspected is the sequence of evidence, approval and outcome, not the model's internals. A logged approval is the anchor of that chain.
 
 **Trust.** Gartner's forecast that over 40% of agentic projects will be canceled by 2027 cites inadequate risk controls among the causes. A visible gate is how a sponsor shows the board that the first mistakes will be caught internally.
 
@@ -28,14 +35,14 @@ The control that prevents this is not new or sophisticated. It is a person who a
 
 ## Designing the gate
 
-*Figure: Five plug points: identity and limits, context in, precedent in, the gate, and the outcome written back.*
+Five plug points: identity and limits, context in, precedent in, the gate, and the outcome written back.
 
-### A queue, not an inbox
+### A queue in place of an inbox
 
 Drafts land in a queue owned by the person accountable for the client relationship. Each item carries the draft, the sources the agent used and a one-line reason. The reviewer has three actions:
 
 | Action | When | What gets logged |
-| --- | --- | --- |
+|---|---|---|
 | Approve | The draft is correct as written | Approver, time, version sent |
 | Edit and approve | The draft is close; the reviewer changes it | Approver, time, the edits made |
 | Return | The draft is wrong or should not be sent | Approver, time, a short reason |
@@ -45,7 +52,7 @@ The edits and the return reasons are the most valuable data the gate produces. T
 ### Who approves what
 
 | Output | Approver | Notes |
-| --- | --- | --- |
+|---|---|---|
 | Routine follow-up to an existing client | Account owner | Fast path; spot-checked weekly |
 | First contact with a new prospect | Account owner | Check claims and personalization |
 | Proposal or pricing | Account owner plus a second approver for non-standard terms | Discounts beyond standard need finance |
@@ -61,12 +68,12 @@ The edits and the return reasons are the most valuable data the gate produces. T
 
 ## When the gate becomes a rubber stamp
 
-A gate works only if reviewers verify. The risk is well documented. In *Approval rate measures fatigue too* we set out how approval rates rise when reviewers tire, trust fluent text, see only easy cases, or when agents learn to produce safer, blander drafts. In *A reviewer who does not verify is not a control* we argued that an approval without verification is a signature, not a check.
+A gate works only if reviewers verify. The risk is well documented. In *Approval rate measures fatigue too*, **lowob** set out how approval rates rise when reviewers tire, trust fluent text, see only easy cases, or when agents learn to produce safer, blander drafts. In *An Approval Without Checking Is Only a Signature*, **lowob** argued that an approval without verification is a signature, not a check.
 
 Measure the gate itself:
 
 | Measure | How | What it tells you |
-| --- | --- | --- |
+|---|---|---|
 | Independent spot-check | A second person reviews a random few percent of approved items blind | The real error rate behind the approval rate |
 | Seeded errors | Occasionally insert a draft with a known flaw | Whether reviewers catch what they should |
 | Time on item | Distribution of review times | Approvals in seconds on complex items are not reviews |
@@ -79,7 +86,7 @@ The gate is also where trust is earned. When a task shows a low error rate on sp
 ## Where the order bends
 
 | Industry | What the gate must catch |
-| --- | --- |
+|---|---|
 | Financial services and fintech | Financial promotions, suitability, anything a supervisor may reconstruct |
 | Crypto and digital assets | Public statements that can move markets or create disclosure issues |
 | Media and publishing | Brand safety and any blurring of editorial and commercial content |
@@ -89,22 +96,13 @@ The gate is also where trust is earned. When a task shows a low error rate on sp
 
 Illustrative example: catching a wrong figure
 
-Decision
-:   Route every agent-drafted client email through the account owner's queue, with sources attached, and spot-check 5% of approvals weekly.
-
-Reason and owner
-:   A draft follow-up quoted last quarter's pricing; it was caught by chance rather than by design. Owned by the head of operations.
-
-What changed
-:   Return reasons show stale pricing as the most common error, which leads to marking price documents current or superseded in the context layer.
-
 Illustrative: a composite of a mid-size services firm, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **One rule, logged.** Nothing leaves the company without a named approver and a record of what they saw.
 - **Design for three outcomes.** Approve, edit or return; the edits and returns are the most useful data.
-- **Measure the gate.** Spot-checks and seeded errors, not approval rates alone.
+- **Measure the gate.** Spot-checks and seeded errors, alongside approval rates.
 - **Earn autonomy task by task.** Raise one level at a time, on evidence.
 
 Gateway card
@@ -139,20 +137,27 @@ An OWASP risk category describing AI systems given more tools, permissions or au
 
 - [OWASP Top 10 for LLM Applications 2025](https://www.hackerone.com/blog/owasp-top-10-llms-2025-how-genai-risks-are-evolving), via HackerOne; mitigation patterns via [this engineer's summary](https://dev.to/amasen/owasp-llm-top-10-what-every-engineer-building-with-ai-needs-to-know-in-2025-2gp8).
 - Gartner forecast, June 2025, as reported by [Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says).
-- Supervisory expectations in financial services summarised from [Snell & Wilmer on FINRA's 2026 oversight report](https://www.swlaw.com/publication/finras-2026-oversight-report-signals-a-supervisory-reckoning-for-autonomous-ai/).
+- Supervisory expectations in financial services summarized from [Snell & Wilmer on FINRA's 2026 oversight report](https://www.swlaw.com/publication/finras-2026-oversight-report-signals-a-supervisory-reckoning-for-autonomous-ai/).
 - The approval matrix and gate measures are **lowob**'s working method.
+
+## Changelog
+
+- Jul 24, 2026: First published.
 
 ## Related research
 
 - [Approval Rate Measures Fatigue Too](https://lowob.com/research/approval-rate-measures-fatigue-too/)
-- [A Reviewer Who Does Not Verify Is Not a Control](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/)
-- [Regulators Want the Chain, Not the Model](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
+- [An Approval Without Checking Is Only a Signature](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/)
+- [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
 - [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
 - [What Is AI Red Teaming?](https://lowob.com/research/what-is-ai-red-teaming/)
 - [Human-in-the-Loop vs Human-on-the-Loop](https://lowob.com/research/human-in-the-loop-vs-human-on-the-loop/)
+- [Human-in-the-Loop vs Human-on-the-Loop at a Bank: The OCC Definitions, the Tiers, and What Real Review Looks Like](https://lowob.com/research/occ-human-in-the-loop-human-on-the-loop/)
 
 ## Next move
 
 Ask who would notice, today, if an agent sent a client the wrong figure. If the answer is "the client", the gate comes before the next agent.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

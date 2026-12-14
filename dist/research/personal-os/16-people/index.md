@@ -1,50 +1,29 @@
----
-title: A Personal CRM for the People Who Matter
-seoTitle: 'Personal CRM: Keep in Touch With the People Who Matter'
-slug: personal-os/16-people
-description: 'Use your personal OS to stay close to family and friends without turning them into a database: who matters, dates, last contact,
-  gentle nudges and strict discretion.'
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 16
-part: IV · Life, domain by domain
-primary_query: personal crm
-secondary_queries:
-- how to keep in touch with friends
-- birthday reminder system
-- personal crm for friends
-- relationship reminders app
-- ai personal relationships
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/10-profile-rules-voice/
-- /research/personal-os/15-time-travel-errands/
-- /research/personal-os/23-guardrails/
-- /research/company-brain/14-connections/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/16-people-1.svg
----
-
 # A personal CRM for the people who matter
 
-<p class="research-dek">A small, private list with the few facts that help you be a better friend, and a nudge before you lose touch.</p>
+Source: https://lowob.com/research/personal-os/16-people/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-08
+Function: Strategy
 
-*Chapter 16 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part IV: Life, domain by domain*
+> Summary: Use your personal OS to stay close to family and friends without turning them into a database: who matters, dates, last contact, gentle nudges and strict discretion.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 16 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part IV: Life, domain by domain*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+A small, private list with the few facts that help you be a better friend, and a nudge before you lose touch.
+
+*Updated December 8, 2026 · Next review: June 2027*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+<section id="answer">
 
 **IN SHORT:** Most people don't lose touch on purpose. They lose touch because life is full and nobody reminds them. A personal CRM is a small, private list of the people who matter, with the few facts that help you be a better friend: how you know them, dates that matter, when you last spoke, and what's going on in their life that you'd want to ask about. Your OS keeps it current from your calendar and messages, nudges you gently, and drafts a note if you want one. Two rules make it humane rather than creepy: **nothing about anyone is ever shared**, and **the OS never sends affection on your behalf**. It reminds; you reach out.
 
-**Go deeper:** [The Company Brain, Chapter 14](/research/company-brain/14-connections/) maps relationships for a team, and [The People Who Vouch for You](/research/the-people-who-vouch-for-you/) explains why they matter.
+</section>
+
+**Go deeper:** [The Company Brain, Chapter 14](https://lowob.com/research/company-brain/14-connections/) maps relationships for a team, and [The People Who Vouch for You](https://lowob.com/research/the-people-who-vouch-for-you/) explains why they matter.
 
 ## Key facts
 
@@ -54,9 +33,9 @@ chart: /assets/research/personal-os/16-people-1.svg
 | Four in ten Americans report moderate to severe loneliness | 2026 | [RAND](https://www.rand.org/health/projects/social-connection-in-america.html) |
 | Loneliness is rising among Americans 45 and older, with work, caregiving and life transitions leaving little time for connection | 2026 | [Yahoo News, on an AARP study](https://www.yahoo.com/news/articles/aarp-study-finds-loneliness-rising-024700410.html) |
 
-![The people map: inner circle, close friends, wider network and people you rely on, with check-in cadence for each.](/assets/research/personal-os/16-people-1.svg)
+![The people map: inner circle, close friends, wider network and people you rely on, with check-in cadence for each.](https://lowob.com/assets/research/personal-os/16-people-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 ## The friend from college
 
@@ -72,7 +51,7 @@ Her OS now keeps a short list of 25 people with a rough cadence for each. Every 
 
 **It isn't:** a dossier, a social graph to mine, a tool for automating birthday messages, or anything shared with anyone.
 
-The company version ([The Company Brain, Chapter 14](/research/company-brain/14-connections/)) tracks relationships for business. This one tracks relationships for living well. The design rules are different because the stakes are different.
+The company version ([The Company Brain, Chapter 14](https://lowob.com/research/company-brain/14-connections/)) tracks relationships for business. This one tracks relationships for living well. The design rules are different because the stakes are different.
 
 ## Map: who belongs on the list
 
@@ -92,7 +71,7 @@ Start small. A list of 25 you actually keep up is worth more than 500 contacts i
 |---|---|---|
 | How you know them | College roommate | Anything they told you in confidence |
 | Dates | Birthday, anniversary, kids' birthdays | Health details unless they told you to remember |
-| Last contact | Called 4 Aug | Their messages to you, verbatim |
+| Last contact | Called Aug 4 | Their messages to you, verbatim |
 | What's going on | Started a new job in August; training for a marathon | Speculation |
 | Cadence | Monthly | Ratings or scores of people |
 | Practical | Address for cards; dietary needs for dinners | Account numbers, passwords, anything sensitive |
@@ -106,7 +85,7 @@ If you wouldn't be comfortable with the person reading their entry, it shouldn't
 | Phone contacts | Names, numbers, birthdays | Contacts sync |
 | Calendar | When you last saw someone | Calendar connector |
 | Email and messages | When you last wrote | Read-only; date of last contact only |
-| Your notes | What's going on in their life | Voice notes after calls ([Chapter 13](/research/personal-os/13-build-your-own-connectors/)) |
+| Your notes | What's going on in their life | Voice notes after calls ([Chapter 13](https://lowob.com/research/personal-os/13-build-your-own-connectors/)) |
 
 The OS updates "last contact" automatically and suggests "what's going on" notes from your own voice notes. It never copies other people's messages into the file.
 
@@ -115,7 +94,7 @@ The OS updates "last contact" automatically and suggests "what's going on" notes
 1. **Nothing about anyone is shared outward,** ever, by the OS.
 2. **The OS never sends personal messages on its own.** It reminds and, if asked, drafts.
 3. **Birthday reminders** a week ahead for inner circle (time to send something), the day before for close friends.
-4. **One or two nudges a week,** no more. A list of eight people to call is a guilt list, not a reminder.
+4. **One or two nudges a week,** no more. A list of eight people to call is a guilt list. Two names make a reminder.
 5. **Hard times get a softer touch:** if you've noted someone is going through something, the nudge says so, and the draft (if any) is short and asks nothing of them.
 6. **People who rely on you:** their information goes in a restricted section, with their agreement.
 
@@ -138,12 +117,12 @@ People is a domain to keep **out** of autonomy. The prediction log can still hel
 
 | Action | OS alone | You approve | Only you |
 |---|---|---|---|
-| Keep the People file current (last contact, dates) | Yes | | |
-| Nudge you to reach out | Yes | | |
-| Draft a note, card text or message | When asked | | |
+| Keep the People file current (last contact, dates) | Yes | |  |
+| Nudge you to reach out | Yes | |  |
+| Draft a note, card text or message | When asked | |  |
 | Add "what's going on" notes from your voice notes | | Yes | |
-| Send any personal message, card or gift | | | Only you |
-| Share anything about anyone | | | Never |
+| Send any personal message, card or gift | |  | Only you |
+| Share anything about anyone | |  | Never |
 
 ## How do you build it this weekend?
 
@@ -151,14 +130,14 @@ One evening. The People file is small on purpose.
 
 1. **Export or sync your contacts** so the OS can see names, birthdays and addresses for cards. Don't import messages.
 2. **Pick your inner circle and close friends,** usually 15 to 35 people, and put them in the People file with how you know them and their key dates. Leave everyone else out for now.
-3. **Set the cadence** for each circle (weekly, monthly, quarterly). The OS uses the date of your last call, visit or message, not the content.
+3. **Set the cadence** for each circle (weekly, monthly, quarterly). The OS uses the date of your last call, visit or message, and never reads the content.
 4. **Record one voice note** after your next call. Ask the OS to turn it into a "what's going on" line, and approve it before it's saved.
 5. **Write the nudge rule:** one or two people a week, never more, with the context that makes reaching out easy.
 6. **Book the birthday sweep:** on the first of each month, the next six weeks of birthdays and anniversaries, with time to post a card.
 
-![How the People file stays current: contacts sync, last-contact dates, your voice notes, and one or two nudges a week.](/assets/research/personal-os/16-people-2.svg)
+![How the People file stays current: contacts sync, last-contact dates, your voice notes, and one or two nudges a week.](https://lowob.com/assets/research/personal-os/16-people-2.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 > **The Sunday nudge prompt:** "From my People file, suggest one or two people I'm overdue to contact based on their circle's cadence. For each, give me one line of context from my notes and a short opener in my voice that asks nothing of them. If someone is going through something hard, say so."
 
@@ -168,7 +147,7 @@ One evening. The People file is small on purpose.
 
 - **More than eight nudges a week.** That's a guilt list.
 - **Notes you'd be embarrassed for the person to read.**
-- **Message content copied into the file.** Record the date, not the words.
+- **Message content copied into the file.** Record the date only.
 - **Health or family details someone told you in confidence.**
 - **A tool that messages people on your behalf.**
 
@@ -184,13 +163,13 @@ One evening. The People file is small on purpose.
 
 ## How will you know it's working?
 
-![People over 90 days: day 30, inner circle and close friends in the file with their dates; day 60, two or three conversations a month that wouldn't have happened; day 90, no missed birthdays and a file you'd be comfortable showing them.](/assets/research/personal-os/16-people-3.svg)
+![People over 90 days: day 30, inner circle and close friends in the file with their dates; day 60, two or three conversations a month that wouldn't have happened; day 90, no missed birthdays and a file you'd be comfortable showing them.](https://lowob.com/assets/research/personal-os/16-people-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 ## What objections come up?
 
-**"Tracking friends feels calculating."** It's a reminder, not a score. You'd write a birthday on a calendar; this is the same, with a bit more context.
+**"Tracking friends feels calculating."** It's a reminder, with no score attached. You'd write a birthday on a calendar; this is the same, with a bit more context.
 
 **"I'd rather just remember."** Most people do, until a busy year. The file holds what memory drops.
 
@@ -198,21 +177,35 @@ One evening. The People file is small on purpose.
 
 ## Three ways to do it
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The People file worksheet | Your phone contacts plus a notes file ([notes picks](/research/lowob-top-picks-2027-personal-notes/)) | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch16-ways): we set up the People file and the weekly nudge with you |
+| What it looks like | The People file worksheet | Your phone contacts plus a notes file ([notes picks](https://lowob.com/research/lowob-top-picks-2027-personal-notes/)) | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch16-ways): the People file and the weekly nudge, set up with you |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best AI Email and Calendar Apps for 2027](https://lowob.com/cortex/stack/email-and-calendar/)
+- [The Best Notes Apps and Document Tools for 2027](https://lowob.com/cortex/stack/notes-and-documents/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+Sam keeps personal notes on the people who helped him, and keeps deal notes in the company's own CRM.
+
+Read the portrait: [A Personal OS for Founders and Investors](https://lowob.com/research/personal-os-for-founders-and-investors/)
 
 ## More from **lowob** RESEARCH
 
-- [Relationship Intelligence](/research/company-brain/16-relationship-intelligence/): the company version.
-- [The People Who Vouch for You](/research/the-people-who-vouch-for-you/)
-- [What Is Entity Resolution?](/research/what-is-entity-resolution/): how systems match the same person across sources.
+- [Relationship Intelligence](https://lowob.com/research/company-brain/16-relationship-intelligence/): the company version.
+- [The People Who Vouch for You](https://lowob.com/research/the-people-who-vouch-for-you/)
+- [What Is Entity Resolution?](https://lowob.com/research/what-is-a-golden-record/): how systems match the same person across sources.
 
 ## If you already know this:
 
 Keep it small, private and humane. 25 people with cadences beats a full contacts import. Automate the remembering, never the reaching out. If a person wouldn't be comfortable reading their entry, delete it.
 
-## What we'd do
+## What **lowob** would do
 
 1. **List your inner circle and close friends:** 15 to 35 people.
 2. **Add birthdays and a cadence** for each.
@@ -224,39 +217,33 @@ Keep it small, private and humane. 25 people with cadences beats a full contacts
 
 | Name | Circle | How I know them | Dates | Cadence | Last contact | What's going on |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| |  | |  | |  | |
 
 ## Common questions
 
-**What is a personal CRM?**
-A private list of the people who matter to you, with dates, last contact and what's going on in their lives, used to remind you to stay in touch.
+**What is a personal CRM?** A private list of the people who matter to you, with dates, last contact and what's going on in their lives, used to remind you to stay in touch.
 
-**Isn't it weird to track friends in a system?**
-It can be, if it becomes a dossier or sends messages for you. Kept small, private and limited to reminders, it's a memory aid, the same as a birthday calendar.
+**Isn't it weird to track friends in a system?** It can be, if it becomes a dossier or sends messages for you. Kept small, private and limited to reminders, it's a memory aid, the same as a birthday calendar.
 
-**Should AI send birthday messages for me?**
-No. Let it remind you a week ahead and draft something if you ask. Send it yourself.
+**Should AI send birthday messages for me?** No. Let it remind you a week ahead and draft something if you ask. Send it yourself.
 
-**What should I not store about friends?**
-Anything they told you in confidence, health details they didn't ask you to remember, their messages verbatim, and anything you'd be uncomfortable with them reading.
+**What should I not store about friends?** Anything they told you in confidence, health details they didn't ask you to remember, their messages verbatim, and anything you'd be uncomfortable with them reading.
 
-**Isn't a personal CRM a bit cold?**
-Only if it replaces caring. Used well, it's a reminder to call someone you'd otherwise lose touch with.
+**Isn't a personal CRM a bit cold?** Only if it replaces caring. Used well, it's a reminder to call someone you'd otherwise lose touch with.
 
-**Should the OS draft birthday messages?**
-If you ask, a short one in your voice. You send it, and you add the personal line.
+**Should the OS draft birthday messages?** If you ask, a short one in your voice. You send it, and you add the personal line.
 
 ## Next move
 
-Write your list of 25 this week, then read [Chapter 17: bills and spending](/research/personal-os/17-bills-and-spending/). To set it up with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch16).
+Write your list of 25 this week, then read [Chapter 17: bills and spending](https://lowob.com/research/personal-os/17-bills-and-spending/). To set it up with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch16).
 
-*Previous: [Chapter 15: Time, travel and errands](/research/personal-os/15-time-travel-errands/) · Next: [Chapter 17: Money in](/research/personal-os/17-bills-and-spending/)*
+*Previous: [Chapter 15: Time, travel and errands](https://lowob.com/research/personal-os/15-time-travel-errands/) · Next: [Chapter 17: Money in](https://lowob.com/research/personal-os/17-bills-and-spending/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Added "Build it this weekend" with a step-by-step build, a ready-to-use prompt and 30-day targets; added a chart; facts rechecked.
 
-- **3 Dec 2026:** First published as Chapter 16 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Added "Build it this weekend" with a step-by-step build, a ready-to-use prompt and 30-day targets; added a chart; facts rechecked.
+- **Dec 3, 2026:** First published as Chapter 16 of The Personal OS.
 
 ## Sources
 

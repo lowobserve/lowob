@@ -1,16 +1,21 @@
 # What Is a Data Processing Agreement for AI Tools?
 
-[The Build Order](/research/#the-build-order) · Gateway 0
-
 Source: https://lowob.com/research/what-is-a-data-processing-agreement-for-ai/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-12 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-12
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A data processing agreement is the contract GDPR Article 28 requires when a vendor processes personal data on a company's behalf. For AI tools it decides whether prompts can be used beyond your instructions, which model providers act as sub-processors, and what is deleted at the end. Most vendors publish a standard one.
+> Summary: A data processing agreement sets how an AI vendor may handle personal data you send it. The GDPR Article 28 terms, and the AI clauses worth checking.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
+
+<section id="answer">
 
 A data processing agreement (DPA) is the contract that governs how a vendor processes personal data on your behalf. Article 28 of the GDPR, and of the UK GDPR, requires one whenever a processor handles personal data for a controller, with a fixed set of terms. For an AI tool, the DPA shows whether the vendor may use your prompts beyond your instructions, which model providers receive them, and what is deleted at the end.
 
+</section>
 
 ## What a DPA means
 
@@ -19,7 +24,7 @@ When a seller pastes a client email into an AI assistant, or a notetaker records
 Many AI vendors publish a standard DPA that attaches to their business terms. A personal account on a consumer plan may sit outside it, which is one reason staff using personal accounts is a data protection problem as well as a security one; see [What is shadow AI?](https://lowob.com/research/what-is-shadow-ai/).
 
 | A DPA is | A DPA is not |
-| --- | --- |
+|---|---|
 | A contract required by GDPR Article 28 | A privacy policy aimed at consumers |
 | About personal data processed for you | A guarantee that the tool's output is accurate |
 | A record of the vendor's sub-processors and transfer terms | A security audit; see [SOC 2 for AI vendors](https://lowob.com/research/soc-2-for-ai-vendors/) |
@@ -30,7 +35,7 @@ Many AI vendors publish a standard DPA that attaches to their business terms. A 
 The ICO's guidance lists the compulsory terms. Each has an AI-specific question behind it.
 
 | Article 28(3) term | What to check for an AI tool |
-| --- | --- |
+|---|---|
 | (a) Documented instructions only | Does the vendor use prompts, outputs or files for anything else, such as improving its models? |
 | (b) Confidentiality of staff | Can vendor staff review conversations, for safety or support, and under what controls? |
 | (c) Security under Article 32 | Encryption, access controls, and the audit reports offered |
@@ -44,7 +49,7 @@ Term (a) carries most of the weight for AI. A processor acting only on your inst
 
 ## What a vendor DPA looks like in practice
 
-OpenAI's published DPA, updated 1 December 2025, is a useful public reference. OpenAI states it "acts as a Data Processor on the Customer's behalf", processing customer data only to deliver the services. Customers give general authorization for sub-processors, are notified of changes, and may object within 30 days; an unresolved objection allows either side to terminate the affected service. Transfers from the EEA rely on standard contractual clauses or an adequacy decision, and UK transfers on the clauses as amended by the UK Addendum. Breaches are notified "without undue delay", with no fixed number of hours.
+OpenAI's published DPA, updated December 1, 2025, is a useful public reference. OpenAI states it "acts as a Data Processor on the Customer's behalf", processing customer data only to deliver the services. Customers give general authorization for sub-processors, are notified of changes, and may object within 30 days; an unresolved objection allows either side to terminate the affected service. Transfers from the EEA rely on standard contractual clauses or an adequacy decision, and UK transfers on the clauses as amended by the UK Addendum. Breaches are notified "without undue delay", with no fixed number of hours.
 
 Audit rights are typical of large vendors: information once a year, audits at the customer's expense, or a summary of audit reports instead. A 20-to-500-person firm will rarely negotiate these terms; its real choice is which tools to approve.
 
@@ -58,9 +63,9 @@ This summarizes the legal requirements and is not legal advice. Contracts involv
 
 ## The **lowob** view
 
-A DPA governs the vendor's copy of your data, not the record you keep yourself. **lowob**'s position is to rent the wiring and own the record, so each tool's DPA status goes on the AI inventory: signed, sub-processors checked, training on or off, retention, and reviewer. A buyer's security questionnaire will ask for that line.
+A DPA governs the vendor's copy of your data. The record you keep yourself falls outside it. **lowob**'s position is to rent the wiring and own the record, so each tool's DPA status goes on the AI inventory: signed, sub-processors checked, training on or off, retention, and reviewer. A buyer's security questionnaire will ask for that line.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **No DPA, no client data.** If a tool has no DPA for your plan, personal data should not go into it.
 - **Read term (a) first.** Use beyond your instructions, including model training, is the AI-specific risk.
@@ -87,9 +92,13 @@ Only if its terms say so. Check the DPA's instructions clause together with the 
 
 ## Sources and notes
 
-- [Springlex, GDPR Article 28: Processor](https://www.springlex.eu/en/packages/gdpr/gdpr-regulation/article-28/), reproducing Regulation (EU) 2016/679, OJ L 119, 4 May 2016. Third-party reproduction of the official text.
+- [Springlex, GDPR Article 28: Processor](https://www.springlex.eu/en/packages/gdpr/gdpr-regulation/article-28/), reproducing Regulation (EU) 2016/679, OJ L 119, May 4, 2016. Third-party reproduction of the official text.
 - [ICO, What needs to be included in the contract?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/what-needs-to-be-included-in-the-contract/), accessed November 2026. UK regulator guidance; under review after the Data (Use and Access) Act 2025.
-- [OpenAI, Data Processing Addendum](https://openai.com/policies/data-processing-addendum/), updated 1 December 2025. Vendor contract, shown as an example; terms differ by vendor and plan.
+- [OpenAI, Data Processing Addendum](https://openai.com/policies/data-processing-addendum/), updated December 1, 2025. Vendor contract, shown as an example; terms differ by vendor and plan.
+
+## Changelog
+
+- Nov 12, 2026: First published.
 
 ## Related research
 
@@ -98,9 +107,15 @@ Only if its terms say so. Check the DPA's instructions clause together with the 
 - [The Pilot That Survives Security Review](https://lowob.com/research/the-pilot-that-survives-security-review/)
 - [What Is an AI Impact Assessment?](https://lowob.com/research/what-is-an-ai-impact-assessment/)
 - [What Is an AI Bill of Materials?](https://lowob.com/research/what-is-an-ai-bill-of-materials/)
+- [What Is Synthetic Data?](https://lowob.com/research/what-is-synthetic-data/)
+- [What Is a Co-Marketing Agreement?](https://lowob.com/research/what-is-a-co-marketing-agreement/)
+- [What Is Synthetic Data?](https://lowob.com/research/what-is-synthetic-data/)
+- [What Is a Co-Marketing Agreement?](https://lowob.com/research/what-is-a-co-marketing-agreement/)
 
 ## Next move
 
 For each AI tool that touches client data, find its DPA and sub-processor list this week. Add three columns to your AI inventory: DPA signed, training on or off, and retention period.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -4,8 +4,8 @@ Source: https://lowob.com/research/marketplace-versus-direct-small-catalog/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
+Updated: 2026-12-08
 Function: Distribution
-Research checked: 2026-11-29
 
 > Summary: For a small catalog, choose marketplace or direct by what you need to learn, true per-order contribution and the hours both routes take. A worked $60 example.
 
@@ -20,21 +20,18 @@ Research checked: 2026-11-29
 ## Key facts
 
 | | |
-| --- | --- |
+|---|---|
 | Example product | $60 price, $24 to make and fulfill |
 | Marketplace example | $12 fees and ads, $24 left |
 | Direct example | $3 payment and tools plus $15 acquisition, $18 left |
 | Hidden cost | Hours to run two routes |
 | Base case | Exclude repeat sales until cohorts prove them |
 
-
-![Key facts: Example product: $60 price, $24 to make and fulfill; Marketplace example: $12 fees and ads, $24 left; Direct example: $3 payment and tools plus $15 acquisition, $18 left](https://lowob.com/assets/research/batch-3/marketplace-versus-direct-small-catalog.svg)
-
 ## Should a small brand sell on a marketplace or its own store first?
 
-We'd pick a first route based on what the store has to learn. A marketplace can give a product a place to be discovered by shoppers already buying the category. A direct store gives the merchant more control over the product story and the follow-up experience it is permitted to run. Both require work, and for a small catalog the more expensive work can be finding demand in the first place.
+Pick a first route based on what the store has to learn. A marketplace can give a product a place to be discovered by shoppers already buying the category. A direct store gives the merchant more control over the product story and the follow-up experience it is permitted to run. Both require work, and for a small catalog the more expensive work can be finding demand in the first place.
 
-Take a maker of desk accessories with three active products. A $60 product costs $24 to make and fulfill before channel expenses. In an illustrative marketplace scenario, the merchant allocates $12 per order to fees and advertising and keeps $24. Direct, payment and tools allocate $3 and paid acquisition costs $15, leaving $18. Direct might still be worthwhile if it leads to repeat sales supported by the data. We wouldn't put those sales in the base case without evidence.
+Take a maker of desk accessories with three active products. A $60 product costs $24 to make and fulfill before channel expenses. In an illustrative marketplace scenario, the merchant allocates $12 per order to fees and advertising and keeps $24. Direct, payment and tools allocate $3 and paid acquisition costs $15, leaving $18. Direct might still be worthwhile if it leads to repeat sales supported by the data. Don't put those sales in the base case without evidence.
 
 | Decision input | Marketplace | Direct |
 |---|---|---|
@@ -53,7 +50,7 @@ For a $60 order, $24 in shared variable cost leaves $36. If one route uses $12 i
 
 Allocate inventory and support time before testing. Compare the hours it takes to run both routes in addition to net contribution per kept order.
 
-## What we'd do
+## What **lowob** would do
 
 1. Write the one thing you most need to learn: is there category demand, or will buyers come back?
 2. Model contribution per kept order on each route using real fees, ad costs and fulfillment terms.
@@ -63,16 +60,20 @@ Allocate inventory and support time before testing. Compare the hours it takes t
 
 ## Common questions
 
-**Is it better to sell on Amazon or your own website?**
+### Is it better to sell on Amazon or your own website?
+
 It depends on what you need. Marketplaces bring shoppers already in the category. Your own site gives control and customer access. Compare per-order contribution and effort for your product.
 
-**Do marketplace fees make direct cheaper?**
+### Do marketplace fees make direct cheaper?
+
 Not always. Direct swaps marketplace fees for payment, tools and the cost of finding traffic, which can be higher for a new brand.
 
-**Should I count repeat purchases when comparing routes?**
+### Should I count repeat purchases when comparing routes?
+
 Only with evidence from your own customers. Keep them out of the base case and add them as a scenario once cohorts show them.
 
-**Can a three-product brand run both channels?**
+### Can a three-product brand run both channels?
+
 It can, but the hours add up. Make sure each channel has a job it does profitably before splitting stock and attention.
 
 ## Next move
@@ -81,8 +82,18 @@ Write the per-order math for one product on both routes this week, including you
 
 Related: [The build order for retail, DTC and luxury](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/) · [Attribution vs incrementality](https://lowob.com/research/attribution-vs-incrementality/)
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Sources
 
 - [Shopify customer reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports)
 
 *Written by Chris Wells, **lowob**.*
+
+## Changelog
+
+- Nov 29, 2026: First published.
+
+[Review my route to market](https://lowob.com/the-read/)

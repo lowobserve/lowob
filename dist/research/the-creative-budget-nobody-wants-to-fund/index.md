@@ -1,11 +1,20 @@
 # The Creative Budget Nobody Wants to Fund
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 22 November 2026 · 4-minute read · Growth*
+Source: https://lowob.com/research/the-creative-budget-nobody-wants-to-fund/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-22
+Function: Growth
 
+> Summary: Fund new ad concepts as their own line, separate from resizing. Test a few distinct ideas on orders and replace ads before they wear out.
+
+<section id="answer">
+
+**In short:** Give creative a budget for different hypotheses, for production and for replacements. Compare messages on an agreed result further down the funnel, with enough comparable exposure to make the result readable.
+
+</section>
 
 Six exports can still be one ad. Spend creative time on different reasons to act, then pay to produce the versions that let you test those reasons on real buyers.
-
-**IN SHORT:** Give creative a budget for different hypotheses, for production and for replacements. Compare messages on an agreed result further down the funnel, with enough comparable exposure to make the result readable.
 
 **If you already know this:** an ad can be approved and barely delivered. Before you compare concepts, check what each audience saw, how often and in which placements.
 
@@ -17,7 +26,7 @@ The agency delivers six ads on schedule. All six make the same testimonial claim
 | Production variants for eligible formats | $3,000 |
 | Total creative budget | $6,000 |
 
-![The illustrative $6,000 creative budget splits evenly across three concept directions and their production variants.](/assets/research/dec26/the-creative-budget-nobody-wants-to-fund-1.svg)
+![The illustrative $6,000 creative budget splits evenly across three concept directions and their production variants.](https://lowob.com/assets/research/dec26/the-creative-budget-nobody-wants-to-fund-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -41,9 +50,9 @@ Write the test hypothesis next to the asset name and the approved evidence. One 
 
 Make time for a replacement decision. Read comparable delivery and later quality on the review date. If a concept starts strong and fades once delivery concentrates, check reach and frequency before calling it worn out. If it keeps raising questions sales can't answer, fix the proof and the landing page. That's what the creative budget pays for: those decisions. Exported files are the smallest part.
 
-## What we'd do
+## What **lowob** would do
 
-We'd fund new reasons to buy before more resizes, because a resize can't teach you anything new about the buyer.
+**lowob** would fund new reasons to buy before more resizes, because a resize can't teach you anything new about the buyer.
 
 1. **Start each concept with a buyer problem, promise and proof,** plus what would prove it wrong.
 2. **Confirm usage rights** before choosing assets.
@@ -64,11 +73,28 @@ Enough to test a few real hypotheses and replace what wears out, protected from 
 
 When evidence shows its results have declined on the outcome you agreed. A date on the calendar isn't a reason on its own. Check delivery first, because an ad that barely ran can't have worn out.
 
+## Learn it step by step
+
+This piece is part of a free six-module **lowob** course on running paid media: budgets, tracking, the Monday spend meeting, creative, measurement and tools.
+
+[Start the free course →](https://lowob.com/research/learn/paid-media/)
+
+## Sources and notes
+
+- [Federal Trade Commission endorsement guidance](https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews)
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 22, 2026: First published.
+
 ## Related research
 
 - [The B2B Content Brief That Starts With a Sales Objection](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)
 - [The First $10,000 of Paid Media](https://lowob.com/research/the-first-10-000-of-paid-media/)
 - [Which Part of Your Marketing Made You Money?](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)
+- [How to Turn Community Feedback Into Creative Research](https://lowob.com/research/community-feedback-creative-research/)
+- [A Creative Refresh Calendar for a Small Catalog](https://lowob.com/research/creative-refresh-calendar-small-catalog/)
 
 ## Next move
 
@@ -76,34 +102,4 @@ Ask the next creative brief to identify what a new concept can teach that a resi
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=dec26-058)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- [Federal Trade Commission endorsement guidance](https://www.ftc.gov/business-guidance/advertising-marketing/endorsements-influencers-reviews)
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The Creative Budget Nobody Wants to Fund. **lowob** RESEARCH. Published 22 November 2026. https://lowob.com/research/the-creative-budget-nobody-wants-to-fund/
-
-```bibtex
-@online{lowob2026thecreativebudgetnobodywantstofund,
-  author  = {Wells, Chris},
-  title   = {The Creative Budget Nobody Wants to Fund},
-  organization = {lowob},
-  date    = {2026-11-22},
-  urldate = {2026-11-22},
-  url     = {https://lowob.com/research/the-creative-budget-nobody-wants-to-fund/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-creative-budget-nobody-wants-to-fund/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 22 November 2026: First published.

@@ -1,20 +1,25 @@
 # Positioning for Complex Markets
 
-[The Build Order](/research/#the-build-order) · The commercial line
-
 Source: https://lowob.com/research/positioning-for-complex-markets/
-Publisher: lowob (https://lowob.com)
-Published: 2026-07-07 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-07-07
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: In complex markets most buying happens without a seller present, buying groups are large and the most common outcome of a lost deal is no decision at all. A position that works there has to name the buyer, the problem, the real alternative, the difference and the proof, and it has to give each member of the buying group a reason to agree. It should be tested against win-loss evidence and recorded as a decision with an owner and a review date.
+> Summary: How to position a B2B offer when 13 people decide, buyers research alone and the main rival is no decision. Five components, a test, and how to record it.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+
+<section id="answer">
 
 Positioning is the choice of which buyer you serve, which problem you solve and which alternative you replace. In complex markets that choice has to work without a seller in the room, across a buying group of a dozen people, against a competitor that is usually inaction. Forrester's 2024 study found 13 people involved in the average purchase and 91% of purchases stalling at some point. Research by Matt Dixon and Ted McKenna found 40% to 60% of lost deals end in no decision. A position built for those conditions names the status quo as the alternative, gives each role in the buying group a reason to agree, and carries proof a buyer can check alone.
 
+</section>
 
 A complex market, for this piece, is one where the purchase is large relative to the buyer's budget, several functions must agree, the cycle runs for months and the category may still be forming. Most emerging technology sales meet all four conditions. So do many services, infrastructure and regulated products.
 
-Positioning is the first decision in the Strategy part of the commercial system described in Part 1. It shapes what Growth says, which channels Distribution chooses and how Revenue qualifies a deal. We have covered the general distinction between positioning, messaging and branding elsewhere ([Positioning vs messaging vs branding](https://lowob.com/research/positioning-vs-messaging-vs-branding/)). This piece covers what changes when the market is complex.
+Positioning is the first decision in the Strategy part of the commercial system described in Part 1. It shapes what Growth says, which channels Distribution chooses and how Revenue qualifies a deal. **lowob** has covered the general distinction between positioning, messaging and branding elsewhere ([Positioning vs messaging vs branding](https://lowob.com/research/positioning-vs-messaging-vs-branding/)). This piece covers what changes when the market is complex.
 
 ## The position has to work without you in the room
 
@@ -31,14 +36,14 @@ Most positioning work defines the competition as other vendors. In complex marke
 Dixon and McKenna's research for *The JOLT Effect*, which analyzed about 2.5 million recorded sales conversations, found 40% to 60% of lost deals ended in no decision, and that some level of buyer indecision was present in roughly nine of ten sales calls. Forrester's 2024 finding that 91% of purchases stall at some point is the same pattern seen from the buyer's side.
 
 | Alternative the buyer weighs | What the position must answer | Typical weak answer | Stronger answer |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Do nothing | Why act this quarter rather than next year | "Market-leading capability" | A cost of delay the buyer can calculate |
 | Build in-house | Why buy rather than assign the team | "Faster time to value" | What the internal build would need, in named roles and months |
 | Use an adjacent tool already owned | Why a new line item | "Purpose-built" | The specific job the owned tool cannot do, shown |
 | Hire a firm or agency | Why this model rather than people | "Scalable" | What the buyer keeps when the engagement ends |
 | A direct competitor | Why us over them | Feature comparison | The buyer type for whom the difference matters most |
 
-A position that names a direct competitor as its alternative wins comparisons it is invited to. A position that names the status quo also gets invited. When the category itself is new, the work starts earlier still: our piece on selling into markets without a budget line covers that case ([Selling what nobody has a budget line for](https://lowob.com/research/selling-what-nobody-has-a-budget-line-for/)).
+A position that names a direct competitor as its alternative wins comparisons it is invited to. A position that names the status quo also gets invited. When the category itself is new, the work starts earlier still: the **lowob** piece on selling into markets without a budget line covers that case ([Selling what nobody has a budget line for](https://lowob.com/research/selling-what-nobody-has-a-budget-line-for/)).
 
 ## A buying group needs a reason for each role
 
@@ -47,9 +52,9 @@ Forrester's 2024 study, drawing on more than 16,000 global business buyers, foun
 The fix is not a different message for every role. It is one position that each role can restate in its own terms.
 
 | Role in the buying group | What they need to believe | Evidence that persuades them |
-| --- | --- | --- |
+|---|---|---|
 | Budget holder | The problem costs more than the solution, soon | Cost of delay, comparable payback |
-| Day-to-day user | Work gets easier, not just different | A trial or demonstration on their real task |
+| Day-to-day user | Work gets easier as well as different | A trial or demonstration on their real task |
 | Technical or security reviewer | It will pass review and not create new risk | Documentation, certifications, architecture |
 | Finance or procurement | Terms are standard and the price is defensible | Pricing logic, reference contracts |
 | Executive sponsor | It supports a priority they already own | A link to a stated objective |
@@ -61,14 +66,14 @@ Forrester's 2023 analysis of lead management found that clients who brought thre
 A position can be written as one sentence: we help a named buyer solve a named problem, instead of their current alternative, because of a difference, and here is the proof. Each component can be tested.
 
 | Component | Question it answers | Weak version | Strong version |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Buyer | Who, specifically, and when | "Mid-market companies" | A segment from the ideal customer profile, with a trigger |
 | Problem | What hurts, in the buyer's words | A capability gap | A cost, risk or delay the buyer already measures |
 | Alternative | What they would do otherwise | The nearest vendor | The status quo, named |
 | Difference | What changes if they choose you | A feature list | One outcome the alternative cannot produce |
 | Proof | Why they should believe it | Logos | A checkable result from a buyer like them |
 
-The buyer component should come from the ideal customer profile, not from a separate workshop ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)). Proof is the component most often missing in emerging technology firms, because there are few customers yet. In that case the honest proof is a design partner's measured result, or a clearly labeled pilot. Our piece on believable case studies sets out what buyers accept ([What makes a case study believable](https://lowob.com/research/what-makes-a-case-study-believable/)).
+The buyer component should come from the ideal customer profile, not from a separate workshop ([How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)). Proof is the component most often missing in emerging technology firms, because there are few customers yet. In that case the honest proof is a design partner's measured result, or a clearly labeled pilot. The **lowob** piece on believable case studies sets out what buyers accept ([What makes a case study believable](https://lowob.com/research/what-makes-a-case-study-believable/)).
 
 > In a complex market the competitor you most often lose to is the buyer's current way of working.
 
@@ -83,7 +88,7 @@ A position is a hypothesis about buyers. It can be tested before and after it sh
 McKinsey's 2024 B2B Pulse survey found buyers used ten interaction channels on average and more than half would likely switch after a poor cross-channel experience. A useful operational test follows: pick five touchpoints a buyer meets before the first call and check whether each states the same buyer, problem and alternative.
 
 | Signal | What it suggests |
-| --- | --- |
+|---|---|
 | Losses mostly to no decision | The alternative or cost of delay is weak |
 | Losses mostly to one competitor | The difference is unclear for a specific buyer type |
 | Deals stall at security or procurement review | The position does not reach those roles |
@@ -100,22 +105,13 @@ This is also where positioning meets The Build Order. A brain that drafts outrea
 
 Illustrative example: repositioning against the status quo
 
-Decision
-:   Change the stated alternative from two named competitors to "managing it in spreadsheets and email", and add a cost-of-delay calculation to the first meeting.
-
-Reason and owner
-:   Win-loss interviews showed more than half of recent losses ended with no purchase at all, and buyers rarely mentioned the named competitors. Owned by the commercial lead; reviewed by the founders.
-
-What changed
-:   Website, partner materials and first-call deck were rewritten to the same sentence; the review date was set two quarters out, with no-decision rate as the measure.
-
 Illustrative: a composite of a 45-person emerging technology vendor, built from patterns across engagements.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Name the status quo.** In complex markets the most common loss is no decision, so the position must explain why to act now.
 - **Write for the buying group.** One position that each role can restate beats separate messages for each.
-- **Ship proof, not adjectives.** A checkable result from a similar buyer persuades more than any claim.
+- **Ship proof. Adjectives convince nobody.** A checkable result from a similar buyer persuades more than any claim.
 - **Record the position.** Treat it as a decision with an owner, an expected effect and a review date.
 
 Gateway card
@@ -150,13 +146,17 @@ Set a review date when the position is adopted, usually two to four quarters out
 ## Sources and notes
 
 - [Forrester, The State of Business Buying, 2024](https://www.forrester.com/blogs/state-of-business-buying-2024/), December 2024. Survey of more than 16,000 buyers; full methodology not public.
-- [Challenger, Losing to customer indecision](https://challengerinc.com/losing-to-customer-indecision/), summarising Dixon and McKenna's research for *The JOLT Effect*. Commercial training firm's summary of the authors' analysis.
+- [Challenger, Losing to customer indecision](https://challengerinc.com/losing-to-customer-indecision/), summarizing Dixon and McKenna's research for *The JOLT Effect*. Commercial training firm's summary of the authors' analysis.
 - [Gartner, B2B buyers spend 17% of their time meeting suppliers](https://gcom.pdo.aws.gartner.com/smarterwithgartner/b2b-sales-reps-maximize-customer-interactions), August 2018. Survey of 750 buyers; older data.
 - [Gartner, 61% of B2B buyers prefer a rep-free buying experience](https://gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), June 2025. Survey of 632 buyers, fielded August to September 2024.
 - [6sense, 2024 Buyer Experience Report, via Business Wire](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends), October 2024. Vendor research; sample not stated in the release.
 - [Forrester, Saying Goodbye to MQLs](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 2023. Analyst blog citing Forrester client data.
 - [McKinsey, Five fundamental truths: How B2B winners keep growing](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing), September 2024. Survey of nearly 4,000 decision makers; self-reported.
 - The alternative, buying-group and component tables are **lowob**'s framework.
+
+## Changelog
+
+- Jul 7, 2026: First published.
 
 ## Related research
 
@@ -165,9 +165,12 @@ Set a review date when the position is adopted, usually two to four quarters out
 - [What Is Win-Loss Analysis?](https://lowob.com/research/what-is-win-loss-analysis/)
 - [Selling What Nobody Has a Budget Line For](https://lowob.com/research/selling-what-nobody-has-a-budget-line-for/)
 - [The Commercial System: What It Is, and Why Most Firms Run Without One](https://lowob.com/research/the-commercial-system-what-it-is/)
+- [What a Marketing and Commercial Audit Should Cover: A 60-Point Checklist](https://lowob.com/research/marketing-audit-checklist/)
 
 ## Next move
 
 Pull your last ten lost deals and mark each as lost to a competitor or lost to no decision. If no decision is the larger group, rewrite the alternative in your position before changing anything else.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

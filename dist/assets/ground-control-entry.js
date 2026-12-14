@@ -44,7 +44,7 @@
       if (!response.ok) throw new Error("Beta signup failed");
       sent = true;
       form.reset();
-      status.textContent = "Thanks for subscribing to lowob groundcontrol.";
+      status.textContent = "Thanks for subscribing to groundcontrol by lowob BETA.";
       status.classList.add("success");
       button.textContent = "Joined";
     } catch {

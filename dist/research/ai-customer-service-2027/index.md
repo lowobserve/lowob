@@ -1,58 +1,32 @@
----
-title: 'Customer Service in 2027: Paying Per Resolution'
-seoTitle: 'AI Customer Service 2027: Per-Resolution Pricing Outlook'
-slug: ai-customer-service-2027
-description: AI support agents now cost about $1 to $2 per resolution, yet Gartner
-  finds only 4% of service leaders hit their expected AI ROI. Our 2027 outlook.
-pillar: Revenue
-type: outlook-2027
-function: Customer service and support
-groundControlMarket: AI customer service agents
-keywords:
-- ai customer service 2027
-- per-resolution pricing
-- ai support agents
-- sierra
-- fin
-- decagon
-- zendesk outcome pricing
-- agentforce pricing
-- contact center ai
-- customer service headcount
-primary_query: ai customer service 2027
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-29'
-nextReview: 2027-03
-related:
-- /research/top-5-ai-customer-service-agents-by-pricing-model/
-- /research/per-resolution-vs-per-outcome-pricing/
-- /research/what-is-outcome-based-pricing-for-ai/
-- /research/how-to-evaluate-an-ai-agent/
-- /research/ai-agents-in-customer-success-and-account-management/
-- /research/why-ai-agent-projects-fail/
-- /research/ai-budgets-2027/
-- /research/b2b-buying-2027/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Customer Service in 2027: Paying Per Resolution
 
-*Updated 29 November 2026 · Next review: March 2027 · By Chris Wells*
+Source: https://lowob.com/research/ai-customer-service-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-13
+Function: Revenue
+
+> Summary: AI support agents now cost about $1 to $2 per resolution, yet Gartner finds only 4% of service leaders hit their expected AI ROI. The 2027 outlook.
+
+*Updated December 13, 2026 · Next review: March 2027*
+
+<section id="answer">
 
 **IN SHORT:** In 2027 most companies buying AI for customer service will pay per resolved conversation, at roughly $1 to $2 each, instead of per human seat. The vendors are growing fast (Sierra reports over $400M in annualized revenue) but buyers aren't getting the payoff yet: Gartner found only 4% of service leaders have hit the return they expected. The winners in 2027 will be the teams that define "resolved" carefully, keep a fast route to a human, and fix their knowledge base before they scale.
+
+</section>
 
 ## Key facts
 
 | Fact | As of | Source |
 |---|---|---|
-| Salesforce completed its acquisition of Fin (formerly Intercom) on 10 September 2026 | Sep 2026 | [Salesforce](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx) |
+| Salesforce completed its acquisition of Fin (formerly Intercom) on September 10, 2026 | Sep 2026 | [Salesforce](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx) |
 | Fin reports an average resolution rate of 76% across more than 30,000 customer companies | Sep 2026 | [Salesforce](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx) |
 | Fin's list price starts at $0.99 per outcome | Nov 2026 | [Featurebase](https://www.featurebase.app/blog/fin-ai-pricing) |
 | Sierra reports more than $400M in annualized revenue, with over $150M added in Q3 2026 | Oct 2026 | [FourWeekMBA](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/) |
 | Agentforce lists $2 per conversation and about $0.10 per standard action via Flex Credits | Nov 2026 | [Salesforce](https://www.salesforce.com/agentforce/pricing/?bc=DB) |
-| Zendesk launched an Outcome AI Platform on 11 November 2026 where customers set an outcome budget instead of buying seats | Nov 2026 | [IT Brief Australia](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing) |
+| Zendesk launched an Outcome AI Platform on November 11, 2026 where customers set an outcome budget instead of buying seats | Nov 2026 | [IT Brief Australia](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing) |
 | Only 4% of customer service organizations have achieved the ROI they expected from AI | Nov 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives) |
 | 21% of service leaders have cut human agent headcount because of AI; 7% have already rehired | Nov 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai) |
 | 87% of customers say companies using GenAI for service must offer access to a human | Aug 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0) |
@@ -62,7 +36,7 @@ dateModified: '2026-11-30'
 
 | Number | What it tells you | Source |
 |---|---|---|
-| $0.99 to $2.00 | The list price range for one AI-handled resolution or conversation | Fin, Zendesk (estimates), Salesforce, see below |
+| $0.99 to $2.00 | The list price range for one AI-handled resolution or conversation | Fin, Zendesk, Salesforce, see below |
 | 76% | The best-known vendor's reported average resolution rate, on its own definition | Salesforce on Fin |
 | $400M+ | Sierra's reported annualized revenue, two and a half years after launch | Sierra via FourWeekMBA |
 | 4% | Service leaders who have hit their expected AI return | Gartner, Nov 2026 |
@@ -74,7 +48,7 @@ dateModified: '2026-11-30'
 
 It means you pay the vendor each time its AI agent closes a customer's issue without a human stepping in, rather than paying a monthly fee per human agent seat. If the AI hands the customer to a person, or the customer comes back angry, you usually don't pay for that conversation.
 
-The model was made famous by Intercom's Fin, which charged $0.99 per resolution. In May 2026 Intercom renamed its corporate entity to Fin, and pricing now starts at [$0.99 per outcome](https://www.featurebase.app/blog/fin-ai-pricing), with some outcome types (such as sales qualifications) priced at $9.99. Each conversation is charged once, even if the agent takes several actions. Note that Featurebase, which reports these prices, sells a competing product, so check a live quote.
+The model was made famous by Intercom's Fin, which launched at $0.99 per resolution. In May 2026 Intercom renamed its corporate entity to Fin, and pricing is now [$0.99 per outcome](https://www.featurebase.app/blog/fin-ai-pricing), covering a resolution, procedure handoff, disqualification or self-serve routing, with $9.99 per qualification and $1.99 per Voice outcome. Each conversation is charged once, even if the agent takes several actions. Note that Featurebase, which reports these prices, sells a competing product, so check a live quote.
 
 Why it spreads in 2027:
 
@@ -82,7 +56,7 @@ Why it spreads in 2027:
 2. **It moves risk to the vendor.** If the AI fails, the vendor doesn't get paid for that conversation.
 3. **Seats stop making sense.** If an AI agent does the work, a per-seat price shrinks the vendor's revenue as the product succeeds. Vendors are dropping it for that reason.
 
-If you already know this: "per resolution" and "per outcome" are drifting apart. Resolution means the ticket closed. Outcome increasingly means a business event, like a refund processed or a sale closed, which is priced higher. See [per-resolution vs per-outcome pricing](/research/per-resolution-vs-per-outcome-pricing/).
+If you already know this: "per resolution" and "per outcome" are drifting apart. Resolution means the ticket closed. Outcome increasingly means a business event, like a refund processed or a sale closed, which is priced higher. See [per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/).
 
 **What it means:** in 2027 your support budget becomes a variable cost line. Plan it like media spend: a forecast, a cap, a monthly review.
 
@@ -90,13 +64,16 @@ If you already know this: "per resolution" and "per outcome" are drifting apart.
 
 The public list prices cluster between about $1 and $2.
 
-![Horizontal bar chart of list prices per billable unit: Fin per outcome $0.99; Zendesk committed at 5,001+ resolutions about $1.00; Zendesk committed at 1 to 100 resolutions about $1.50; Agentforce per conversation $2.00; Zendesk pay-as-you-go about $2.00.](/assets/research/2027/ai-customer-service-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: Featurebase (Fin), Robylon (Zendesk, third-party estimates), Salesforce.*
+*Chart: **lowob** RESEARCH. Source: Featurebase (Fin), Zendesk's pricing page (checked December 13, 2026), Salesforce.*
+
+![Horizontal bar chart of list prices per billable unit: Fin per outcome $0.99; Zendesk committed $1.50 per automated resolution; Agentforce per conversation $2.00; Zendesk pay-as-you-go $2.00.](https://lowob.com/assets/research/2027/ai-customer-service-2027-2.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 
 | Vendor | Billing unit | List price | Notes |
 |---|---|---|---|
-| Fin (now owned by Salesforce) | Per outcome | From $0.99 | Standalone use has a 50-outcome monthly minimum ($49.50) ([Featurebase](https://www.featurebase.app/blog/fin-ai-pricing)) |
-| Zendesk | Per automated resolution | About $1.00 to $1.50 committed; about $2.00 pay-as-you-go | Third-party estimates; Zendesk doesn't publish overage dollar figures ([Robylon](https://www.robylon.ai/blog/zendesk-ai-pricing-per-resolution)) |
+| Fin (now owned by Salesforce) | Per outcome | From $0.99 | Use with an existing help desk has a $49 monthly minimum that includes 50 outcomes ([Fin](https://fin.ai/pricing), checked December 13, 2026) |
+| Zendesk | Per automated resolution | $1.50 committed; $2.00 pay-as-you-go | Confirmed on Zendesk's pricing page, December 13, 2026 ([Zendesk](https://www.zendesk.com/pricing/)) |
 | Salesforce Agentforce | Per conversation, or Flex Credits per action | $2 per conversation; $500 per 100,000 credits, 20 credits per action (about $0.10) | Voice actions are 30 credits (about $0.15) ([Salesforce](https://www.salesforce.com/agentforce/pricing/?bc=DB)) |
 | Sierra | Per outcome, negotiated | Not public | "You pay for outcomes, not tokens used" ([FourWeekMBA, quoting Sierra](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/)) |
 | Decagon | Per conversation or per resolution, negotiated | Not public | Enterprise contracts ([Featurebase guide](https://www.featurebase.app/blog/decagon-pricing.md)) |
@@ -106,7 +83,7 @@ Two details matter more than the headline price.
 - **Overage rules.** According to [Robylon](https://www.robylon.ai/blog/zendesk-ai-pricing-per-resolution), since January 2026 Zendesk overages bill automatically, with no default cap. Before that you had to opt in.
 - **The resolution window.** The same source estimates Zendesk's 72-hour window for counting a resolution can overcount by 15 to 30%. That's a third-party estimate rather than a Zendesk figure. Still, how long a customer must stay quiet before you pay changes your bill.
 
-**Worked example (**lowob** RESEARCH, illustrative):** a company handles 20,000 conversations a month. If the AI resolves 50% at $0.99, the bill is 10,000 x $0.99 = $9,900. If you pay $2 for every conversation the AI touches, whether resolved or not, the same month costs 20,000 x $2 = $40,000. The billing unit can matter more than the price.
+**Worked example (lowob RESEARCH, illustrative):** a company handles 20,000 conversations a month. If the AI resolves 50% at $0.99, the bill is 10,000 x $0.99 = $9,900. If you pay $2 for every conversation the AI touches, whether resolved or not, the same month costs 20,000 x $2 = $40,000. The billing unit can matter more than the price.
 
 So before you compare prices, compare what you're billed for, and get the definition in writing.
 
@@ -114,14 +91,17 @@ So before you compare prices, compare what you're billed for, and get the defini
 
 Three kinds of company are competing, and 2026 sorted them.
 
-**The suites.** Salesforce now owns Fin. It [signed the deal in June 2026](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin) and [completed it on 10 September 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx). The deal value was reported at about $3.6B ([Featurebase](https://www.featurebase.app/blog/fin-ai-pricing)); Salesforce's release doesn't state it. Zendesk [completed its purchase of Forethought](https://zendesk.com/newsroom/articles/zendesk-completes-forethought-acquisition/) in March 2026 and in November moved to outcome budgets.
+**The suites.** Salesforce now owns Fin. It [signed the deal in June 2026](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin) and [completed it on September 10, 2026](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx). The deal value was reported at about $3.6B ([Featurebase](https://www.featurebase.app/blog/fin-ai-pricing)); Salesforce's release doesn't state it. Zendesk [completed its purchase of Forethought](https://zendesk.com/newsroom/articles/zendesk-completes-forethought-acquisition/) in March 2026 and in November moved to outcome budgets.
 
 **The enterprise specialists.** Sierra raised $950M at a valuation of over $15B in May 2026 ([TechCrunch](https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serious)) and says it serves almost 50% of the Fortune 50. Decagon raised $250M at a $4.5B valuation in January 2026, about triple its value six months earlier ([Built In](https://builtin.com/articles/decagon-raises-250m-series-d-4b-valuation-20260130)).
 
 **The long tail.** Dozens of cheaper tools price below $1 per resolution to win smaller teams.
 
-![Line chart of Sierra's company-reported annualized revenue: about $100M in November 2025, $200M in May 2026 and $400M in October 2026.](/assets/research/2027/ai-customer-service-2027-1.svg)
 *Chart: **lowob** RESEARCH. Source: [Sierra](https://sierra.ai/uk/blog/100m-arr), [Crypto Briefing](https://cryptobriefing.com/sierra-200m-annualized-revenue-may/), [FourWeekMBA](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/). Company-reported, unaudited.*
+
+![Line chart of Sierra's company-reported annualized revenue: about $100M in November 2025, $200M in May 2026 and $400M in October 2026.](https://lowob.com/assets/research/2027/ai-customer-service-2027-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 
 Sierra's growth is the clearest sign that large companies are buying. It went from $100M to $200M in about six months and from $200M to $400M in about five, by its own account. Those figures are self-reported and give no customer count or profit.
 
@@ -133,7 +113,7 @@ Better than two years ago, and harder to compare than vendors suggest.
 
 Fin's 76% average is the best-known number. But in July 2026 Fin [changed how it calculates resolution rate](https://fin.ai/help/en/articles/15600165-update-to-fin-performance-metrics). Conversations where Fin was switched on but never got a chance to answer no longer count. In Fin's own example, resolution rate moves from 33% to 50% while the automation rate stays at 25%. Nothing about the customer's experience changed. Only the denominator did.
 
-We don't read this as deception. The new definition is arguably fairer to the AI. It does show why one vendor's "resolution rate" can't be compared with another's.
+This doesn't read as deception. The new definition is arguably fairer to the AI. It does show why one vendor's "resolution rate" can't be compared with another's.
 
 | Metric | Question it answers | Who it flatters |
 |---|---|---|
@@ -150,10 +130,13 @@ Track automation rate and repeat contacts yourself, from your own helpdesk data,
 
 Gartner's November 2026 survey of 275 service leaders found [just 4% have achieved the ROI they expected](https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives). In February, Gartner had reported that [91% of service leaders were under pressure to implement AI in 2026](https://gartner.com/en/newsroom/press-releases/2026-02-18-gartner-survey-finds-ninety-one-percent-of-customer-service-leaders-under-pressure-to-implement-ai-in-2026).
 
-![Bar chart of Gartner survey results for customer service leaders: 91% under pressure to implement AI; 31% have cut or plan to cut frontline staff because of AI; 21% have cut agent headcount; 7% have rehired after cuts; 4% have hit their expected AI ROI.](/assets/research/2027/ai-customer-service-2027-3.svg)
 *Chart: **lowob** RESEARCH. Source: Gartner surveys of service leaders, February, April and November 2026.*
 
-We see three mechanical reasons. None of them is about effort.
+![Bar chart of Gartner survey results for customer service leaders: 91% under pressure to implement AI; 31% have cut or plan to cut frontline staff because of AI; 21% have cut agent headcount; 7% have rehired after cuts; 4% have hit their expected AI ROI.](https://lowob.com/assets/research/2027/ai-customer-service-2027-3.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+
+There are three mechanical reasons. None of them is about effort.
 
 1. **The knowledge base is the product.** An AI agent can only answer from what it can read. Gartner found AI-forward organizations invest about 1.8 times more in data and knowledge foundations than in the AI use cases themselves ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives)).
 2. **The expected return assumed headcount cuts that didn't happen.** Most business cases priced in fewer agents. Section 6 shows why that rarely arrives on schedule.
@@ -189,7 +172,7 @@ Make your help center and policies readable by machines, and make the "talk to a
 
 ## 8. How should you contract for AI support in 2027?
 
-Treat the contract as the product spec. The clauses we'd insist on:
+Treat the contract as the product spec. The clauses to insist on:
 
 | Clause | Why | What good looks like |
 |---|---|---|
@@ -219,13 +202,13 @@ The cheapest rate on paper is often the most expensive contract. Negotiate the d
 | Q1 2027 | Gartner customer service leader surveys for 2027 | First read on whether the 4% ROI figure moves |
 | Through 2027 | Gartner's prediction that half of firms that cut staff will rehire | Tests the headcount case |
 | 2027 | Salesforce integration of Fin into Agentforce | Watch for repricing or bundling |
-| 18 Jan 2027 | GENIUS Act takes effect (locked fact) | Matters for fintech support flows handling stablecoin questions |
-| 2 Dec 2027 | EU AI Act high-risk stand-alone obligations apply (locked fact) | Most support bots aren't high-risk, but transparency duties already apply |
-| March 2027 | Next **lowob** review of this report | We'll re-check prices and survey data |
+| Jan 18, 2027 | GENIUS Act takes effect (locked fact) | Matters for fintech support flows handling stablecoin questions |
+| Dec 2, 2027 | EU AI Act high-risk stand-alone obligations apply (locked fact) | Most support bots aren't high-risk, but transparency duties already apply |
+| March 2027 | Next **lowob** review of this report | Prices and survey data will be re-checked |
 
-## The case against our view
+## The case against this view
 
-- **Outcome pricing may stall at the enterprise.** Large buyers like predictable budgets. Bain's work on AI pricing, cited in our locked research, found only about 10% of AI meters are outcome-based. Many "per resolution" deals may end up as prepaid bundles with overages, which is closer to capacity pricing.
+- **Outcome pricing may stall at the enterprise.** Large buyers like predictable budgets. Bain's work on AI pricing, cited in **lowob**'s locked research, found only about 10% of AI meters are outcome-based. Many "per resolution" deals may end up as prepaid bundles with overages, which is closer to capacity pricing.
 - **Resolution rates may plateau.** The easy questions (order status, password resets) are already automated. The remaining work is harder, so each extra point of automation costs more.
 - **Customers may push back harder than surveys show.** If 87% insist on a human, and a dozen brands start selling human access as premium, cutting the human path could cost more in churn than it saves.
 - **Consolidation may raise prices.** With Fin inside Salesforce and Forethought inside Zendesk, fewer independent vendors are left to keep prices low.
@@ -242,11 +225,11 @@ The cheapest rate on paper is often the most expensive contract. Negotiate the d
 
 ## The 2027 call
 
-**Our call:** by the end of 2027, most new AI customer service contracts at mid-market and enterprise companies will bill on resolutions or outcomes, list prices will settle near $1 per resolution for standard issues, and fewer than one in five buyers will report the ROI they expected. Better knowledge bases and contracts will close that gap faster than better models will.
+**The call:** by the end of 2027, most new AI customer service contracts at mid-market and enterprise companies will bill on resolutions or outcomes, list prices will settle near $1 per resolution for standard issues, and fewer than one in five buyers will report the ROI they expected. Better knowledge bases and contracts will close that gap faster than better models will.
 
-**What would prove us wrong:** Gartner's 2027 surveys show more than 20% of service leaders hitting expected ROI; or Salesforce and Zendesk move AI resolutions into flat platform fees; or a major vendor reports that most of its revenue is still seat-based.
+**What would prove this wrong:** Gartner's 2027 surveys show more than 20% of service leaders hitting expected ROI; or Salesforce and Zendesk move AI resolutions into flat platform fees; or a major vendor reports that most of its revenue is still seat-based.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Pull last quarter's contacts** and tag the top 20 reasons people get in touch. Automate the top five first.
 2. **Measure your own automation rate and 7-day repeat contact rate** before any vendor pilot, so you have a baseline.
@@ -256,72 +239,77 @@ The cheapest rate on paper is often the most expensive contract. Negotiate the d
 
 ## Common questions
 
-**How much does an AI customer service agent cost per resolution in 2027?**
-Public list prices in late 2026 run from about $0.99 (Fin, per outcome) to about $2 (Agentforce per conversation, Zendesk pay-as-you-go). Enterprise vendors like Sierra and Decagon negotiate privately. Expect volume discounts toward $1.
+**How much does an AI customer service agent cost per resolution in 2027?** Public list prices in late 2026 run from about $0.99 (Fin, per outcome) to about $2 (Agentforce per conversation, Zendesk pay-as-you-go). Enterprise vendors like Sierra and Decagon negotiate privately. Expect volume discounts toward $1.
 
-**Did Salesforce complete its acquisition of Fin?**
-Yes. Salesforce announced it had completed the acquisition of Fin, formerly Intercom, on 10 September 2026. The deal was reported at about $3.6B, though Salesforce's release didn't state a price.
+**Did Salesforce complete its acquisition of Fin?** Yes. Salesforce announced it had completed the acquisition of Fin, formerly Intercom, on September 10, 2026. The deal was reported at about $3.6B, though Salesforce's release didn't state a price.
 
-**What is a good AI resolution rate?**
-Fin reports a 76% average on its own definition, but definitions differ between vendors. Compare automation rate (AI-resolved conversations over all conversations) and repeat contacts, which you can measure yourself.
+**What is a good AI resolution rate?** Fin reports a 76% average on its own definition, but definitions differ between vendors. Compare automation rate (AI-resolved conversations over all conversations) and repeat contacts, which you can measure yourself.
 
-**Is per-resolution pricing cheaper than seats?**
-It can be, if the AI resolves a large share of contacts and you've capped overages. It can be more expensive if you pay for conversations the AI touches but doesn't solve. Model both on last month's real volume.
+**Is per-resolution pricing cheaper than seats?** It can be, if the AI resolves a large share of contacts and you've capped overages. It can be more expensive if you pay for conversations the AI touches but doesn't solve. Model both on last month's real volume.
 
-**Will AI replace customer service agents in 2027?**
-Not fully. Gartner found 21% of service leaders cut agent headcount because of AI and 7% already rehired, and predicts no Fortune 500 company will fully eliminate human service by 2028. Expect fewer, more skilled agents.
+**Will AI replace customer service agents in 2027?** Not fully. Gartner found 21% of service leaders cut agent headcount because of AI and 7% already rehired, and predicts no Fortune 500 company will fully eliminate human service by 2028. Expect fewer, more skilled agents.
 
-**What's the difference between deflection and resolution?**
-Deflection counts customers who didn't reach a person, including those who gave up. Resolution counts customers whose issue was actually solved. Pay for resolution, not deflection.
+**What's the difference between deflection and resolution?** Deflection counts customers who didn't reach a person, including those who gave up. Resolution counts customers whose issue was actually solved. Pay for resolution. Deflection can hide unhappy customers.
 
-**Which AI customer service vendors are biggest in 2026?**
-By reported revenue and funding, Sierra (over $400M annualized revenue, over $15B valuation) and Decagon ($4.5B valuation) lead the specialists. Salesforce (with Fin) and Zendesk (with Forethought) lead the suites.
+**Which AI customer service vendors are biggest in 2026?** By reported revenue and funding, Sierra (over $400M annualized revenue, over $15B valuation) and Decagon ($4.5B valuation) lead the specialists. Salesforce (with Fin) and Zendesk (with Forethought) lead the suites.
 
-**Do customers want AI customer service?**
-Half find it easier, according to Gartner, but 87% say there must be a way to reach a human. Customers are also three times more likely to use their own AI assistant than a company chatbot.
+**Do customers want AI customer service?** Half find it easier, according to Gartner, but 87% say there must be a way to reach a human. Customers are also three times more likely to use their own AI assistant than a company chatbot.
 
-**What should I put in an AI support contract?**
-A written definition of a billable resolution, a hard spend cap, exclusions for spam and abandoned chats, raw data export, price protection on change of ownership and a human handoff standard.
+**What should I put in an AI support contract?** A written definition of a billable resolution, a hard spend cap, exclusions for spam and abandoned chats, raw data export, price protection on change of ownership and a human handoff standard.
 
 ## Next move
 
 This week, export last month's support conversations and calculate one number: the share closed with no human and no repeat contact within seven days. That's your real automation baseline, and it's the number every vendor quote should be judged against.
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Method and limits
 
-We used vendor announcements, vendor help pages, analyst press releases (Gartner, Forrester), BLS data and trade coverage, all checked in November 2026. Vendor revenue and resolution figures are self-reported and unaudited. Zendesk per-resolution prices are third-party estimates. Gartner and Forrester figures come from press releases, not full reports. Scenario likelihoods are **lowob** RESEARCH judgments, not statistical forecasts. This is not legal or financial advice.
-
-## Changelog
-
-- **29 Nov 2026:** First published. Covers vendor pricing (Fin, Zendesk, Agentforce, Sierra, Decagon), Salesforce's completed Fin acquisition, Gartner and Forrester 2026 survey data and 2027 predictions, labor data and contract terms.
-- **Next review, Mar 2027:** re-check list prices, Fin pricing under Salesforce, Gartner's 2027 service surveys, Sierra and Decagon funding and revenue.
+Sources are vendor announcements, vendor help pages, analyst press releases (Gartner, Forrester), BLS data and trade coverage, all checked in November 2026. Vendor revenue and resolution figures are self-reported and unaudited. Zendesk per-resolution prices were confirmed on Zendesk's pricing page on December 13, 2026. Gartner and Forrester figures come from press releases; the full reports weren't available. Scenario likelihoods are **lowob** RESEARCH judgments. They aren't statistical forecasts. This is not legal or financial advice.
 
 ## References
 
-1. [Salesforce: Salesforce Completes Acquisition of Fin (10 Sep 2026)](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx)
-2. [Salesforce: Salesforce Signs Definitive Agreement to Acquire Fin (15 Jun 2026)](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin)
+1. [Salesforce: Salesforce Completes Acquisition of Fin (Sep 10, 2026)](https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx)
+2. [Salesforce: Salesforce Signs Definitive Agreement to Acquire Fin (Jun 15, 2026)](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin)
 3. [Featurebase: How Much Does Intercom's Fin AI Cost? 2026 Pricing Breakdown](https://www.featurebase.app/blog/fin-ai-pricing)
 4. [Fin: Update to Fin performance metrics](https://fin.ai/help/en/articles/15600165-update-to-fin-performance-metrics)
 5. [Salesforce: Agentforce Pricing](https://www.salesforce.com/agentforce/pricing/?bc=DB)
-6. [Robylon: Zendesk AI pricing per resolution (Jul 2026)](https://www.robylon.ai/blog/zendesk-ai-pricing-per-resolution)
-7. [IT Brief Australia: Zendesk launches Outcome AI Platform with new pricing](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing)
-8. [Zendesk: Zendesk completes Forethought acquisition](https://zendesk.com/newsroom/articles/zendesk-completes-forethought-acquisition/)
-9. [FourWeekMBA: Sierra Hits $400M ARR After Adding $150M in One Quarter](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/)
-10. [Sierra: $100M ARR](https://sierra.ai/uk/blog/100m-arr)
-11. [Crypto Briefing: Sierra hits $200M in annualized revenue in May](https://cryptobriefing.com/sierra-200m-annualized-revenue-may/)
-12. [TechCrunch: Sierra raises $950M (4 May 2026)](https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serious)
-13. [Built In: Decagon Raises $250M at $4.5B Valuation (30 Jan 2026)](https://builtin.com/articles/decagon-raises-250m-series-d-4b-valuation-20260130)
-14. [Featurebase: Decagon Pricing Explained (2026)](https://www.featurebase.app/blog/decagon-pricing.md)
-15. [Gartner: Just 4% of Customer Service Leaders Have Achieved the Expected ROI (4 Nov 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives)
-16. [Gartner: 21% of Service Leaders Have Reduced Human Agent Headcount Because of AI (5 Nov 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai)
-17. [Gartner: 91% of Customer Service Leaders Under Pressure to Implement AI in 2026 (18 Feb 2026)](https://gartner.com/en/newsroom/press-releases/2026-02-18-gartner-survey-finds-ninety-one-percent-of-customer-service-leaders-under-pressure-to-implement-ai-in-2026)
-18. [Gartner: 31% Have Implemented or Are Planning AI-Driven Frontline Layoffs Through 1Q27 (Apr 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-04-23-gartner-survey-finds-31-percent-of-service-and-support-leaders-have-implemented-or-are-planning-ai-driven-frontline-layoffs-through-1q27)
-19. [Gartner: AI Spending by Customer Service Leaders Has Surged by 38% (26 Aug 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-survey-finds-ai-spending-by-customer-service-leaders-has-surged-by-38-percent-despite-overall-service-and-support-function-budgets-rising-by-just-2-percent)
-20. [Gartner: 87% of Customers Say Companies Using GenAI Must Provide Access to a Human (4 Aug 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0)
-21. [Gartner: Agentic AI Will Autonomously Resolve 80% of Common Issues by 2029 (5 Mar 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290)
-22. [Gartner: None of the Fortune 500 Will Have Fully Eliminated Human Customer Service by 2028 (10 Sep 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-09-10-gartner-predicts-none-of-the-fortune-500-companies-will-have-fully-eliminated-human-customer-service-by-2028)
-23. [Forrester: 2027 B2C marketing, CX and digital predictions (21 Oct 2026)](https://www.forrester.com/press-newsroom/forresters-2027-b2c-marketing-cx-and-digital-predictions-rising-ai-costs-will-force-b2c-leaders-to-scale-back-a-third-of-ai-initiatives/)
-24. [Forrester: Predictions 2027, Human Connection Will Be the Next Battleground for Customer Success and Service](https://www.forrester.com/blogs/predictions-2027-human-connection-will-be-the-next-battleground-for-customer-success-and-service/)
-25. [BLS: Customer Service Representatives, Occupational Outlook Handbook](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm)
-26. [NBC News: Salesforce CEO confirms 4,000 layoffs](https://www.nbcnews.com/business/business-news/salesforce-ceo-confirms-4000-layoffs-need-less-heads-ai-rcna228703)
-27. [Tech.co: Klarna Reverses AI Customer Service Overhaul](https://tech.co/news/klarna-reverses-ai-overhaul)
+6. [Zendesk: Pricing (checked Dec 13, 2026)](https://www.zendesk.com/pricing/)
+7. [Robylon: Zendesk AI pricing per resolution (Jul 2026)](https://www.robylon.ai/blog/zendesk-ai-pricing-per-resolution)
+8. [IT Brief Australia: Zendesk launches Outcome AI Platform with new pricing](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing)
+9. [Zendesk: Zendesk completes Forethought acquisition](https://zendesk.com/newsroom/articles/zendesk-completes-forethought-acquisition/)
+10. [FourWeekMBA: Sierra Hits $400M ARR After Adding $150M in One Quarter](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/)
+11. [Sierra: $100M ARR](https://sierra.ai/uk/blog/100m-arr)
+12. [Crypto Briefing: Sierra hits $200M in annualized revenue in May](https://cryptobriefing.com/sierra-200m-annualized-revenue-may/)
+13. [TechCrunch: Sierra raises $950M (May 4, 2026)](https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serious)
+14. [Built In: Decagon Raises $250M at $4.5B Valuation (Jan 30, 2026)](https://builtin.com/articles/decagon-raises-250m-series-d-4b-valuation-20260130)
+15. [Featurebase: Decagon Pricing Explained (2026)](https://www.featurebase.app/blog/decagon-pricing.md)
+16. [Gartner: Just 4% of Customer Service Leaders Have Achieved the Expected ROI (Nov 4, 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives)
+17. [Gartner: 21% of Service Leaders Have Reduced Human Agent Headcount Because of AI (Nov 5, 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai)
+18. [Gartner: 91% of Customer Service Leaders Under Pressure to Implement AI in 2026 (Feb 18, 2026)](https://gartner.com/en/newsroom/press-releases/2026-02-18-gartner-survey-finds-ninety-one-percent-of-customer-service-leaders-under-pressure-to-implement-ai-in-2026)
+19. [Gartner: 31% Have Implemented or Are Planning AI-Driven Frontline Layoffs Through 1Q27 (Apr 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-04-23-gartner-survey-finds-31-percent-of-service-and-support-leaders-have-implemented-or-are-planning-ai-driven-frontline-layoffs-through-1q27)
+20. [Gartner: AI Spending by Customer Service Leaders Has Surged by 38% (Aug 26, 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-survey-finds-ai-spending-by-customer-service-leaders-has-surged-by-38-percent-despite-overall-service-and-support-function-budgets-rising-by-just-2-percent)
+21. [Gartner: 87% of Customers Say Companies Using GenAI Must Provide Access to a Human (Aug 4, 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0)
+22. [Gartner: Agentic AI Will Autonomously Resolve 80% of Common Issues by 2029 (Mar 5, 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290)
+23. [Gartner: None of the Fortune 500 Will Have Fully Eliminated Human Customer Service by 2028 (Sep 10, 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-09-10-gartner-predicts-none-of-the-fortune-500-companies-will-have-fully-eliminated-human-customer-service-by-2028)
+24. [Forrester: 2027 B2C marketing, CX and digital predictions (Oct 21, 2026)](https://www.forrester.com/press-newsroom/forresters-2027-b2c-marketing-cx-and-digital-predictions-rising-ai-costs-will-force-b2c-leaders-to-scale-back-a-third-of-ai-initiatives/)
+25. [Forrester: Predictions 2027, Human Connection Will Be the Next Battleground for Customer Success and Service](https://www.forrester.com/blogs/predictions-2027-human-connection-will-be-the-next-battleground-for-customer-success-and-service/)
+26. [BLS: Customer Service Representatives, Occupational Outlook Handbook](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm)
+27. [NBC News: Salesforce CEO confirms 4,000 layoffs](https://www.nbcnews.com/business/business-news/salesforce-ceo-confirms-4000-layoffs-need-less-heads-ai-rcna228703)
+28. [Tech.co: Klarna Reverses AI Customer Service Overhaul](https://tech.co/news/klarna-reverses-ai-overhaul)
+
+## Changelog
+
+- December 13, 2026: Zendesk's $1.50 committed and $2.00 pay-as-you-go per automated resolution confirmed on Zendesk's pricing page, replacing third-party estimates; the chart drops an unconfirmed $1.00 volume tier. Fin pricing now lists what $0.99 per outcome covers, with $9.99 per qualification and $1.99 per Voice outcome. Fin's minimum for use with an existing help desk corrected to $49 a month including 50 outcomes, per Fin's pricing page.
+- Nov 30, 2026: First published.
+- **Next review, Mar 2027:** re-check list prices, Fin pricing under Salesforce, Gartner's 2027 service surveys, Sierra and Decagon funding and revenue.
+
+**lowob** SYNAPSE · free tool
+
+### Build your 2027 stack.
+
+Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+
+[Build my stack →](https://lowob.com/synapse/stack/)

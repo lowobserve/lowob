@@ -6,14 +6,18 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 > Summary: From December 2, 2026, generative AI systems already on the EU market must mark outputs as AI-made in a machine-readable way. Who it covers and how to comply.
 
+<section id="answer">
+
 **From December 2, 2026, providers of generative AI systems that were already on the EU market before August 2, 2026 must mark their outputs as AI-generated in a machine-readable, detectable way.** That's Article 50(2) of the AI Act. New systems have had to comply since August 2. Deployers have separate labeling duties for deepfakes.
+
+</section>
 
 **IN SHORT:** The transparency rules in Article 50 have applied since August 2, 2026. The December 2 date is the end of the grace period for generative systems that launched earlier. If you build or supply a model or app that generates images, audio, video or text used in the EU, your marking needs to be live by then.
 
 ## Key facts
 
-|  |  |
-| --- | --- |
+| | |
+|---|---|
 | Rule | AI Act Article 50(2): machine-readable marking of synthetic outputs |
 | Applies since | August 2, 2026, for systems placed on the market from that date |
 | Grace period ends | December 2, 2026, for systems on the market before August 2, 2026 |
@@ -23,20 +27,22 @@ Published: 2026-11-29 · Updated: 2026-12-08
 | Omnibus | Regulation (EU) 2026/1744, adopted July 8, in force July 27, 2026 |
 | Fines | Up to €15 million or 3% of worldwide turnover (as summarized by Goodwin) |
 
-*Chart:* *lowob* *RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+![Key numbers: AI Act Article 50(2): machine-readable marking of synthetic outputs; August 2, 2026, for systems placed on the market from that date; December 2, 2026, for systems on the market before August 2, 2026; Providers of generative systems (audio, image, video, text), including general-purpose](https://lowob.com/assets/news/visuals/eu-ai-act-ai-content-marking-dec-2026-at-a-glance.svg)
+
+*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
 ## What happened
 
-* **What changed:** The transitional period for Article 50(2) ends. The Commission's FAQ sets it at December 2, 2026 for systems placed on the market before August 2, 2026.
-* **Who it affects:** Providers of systems that generate synthetic audio, images, video or text. Under Article 2 that includes providers based outside the EU if they sell into the EU or their output is used there.
-* **What to do:** Ship machine-readable marking and a way to detect it before December 2.
+- **What changed:** The transitional period for Article 50(2) ends. The Commission's FAQ sets it at December 2, 2026 for systems placed on the market before August 2, 2026.
+- **Who it affects:** Providers of systems that generate synthetic audio, images, video or text. Under Article 2 that includes providers based outside the EU if they sell into the EU or their output is used there.
+- **What to do:** Ship machine-readable marking and a way to detect it before December 2.
 
 The Digital Omnibus on AI pushed back several high-risk deadlines, but it didn't delay Article 50. Goodwin's August 3 note makes the point: the transparency rules became enforceable on August 2, 2026, and only the marking duty for generative systems already on the market got extra time.
 
 ## What exactly applies, and to whom
 
 | Duty | Who | What |
-| --- | --- | --- |
+|---|---|---|
 | Tell people they're talking to AI (50(1)) | Providers | Design chatbots so users know, unless it's obvious |
 | Mark synthetic outputs (50(2)) | Providers | Machine-readable, detectable marking |
 | Disclose deepfakes (50(4)) | Deployers | Say image, audio or video is artificial; lighter touch for clearly artistic or satirical work |
@@ -61,7 +67,7 @@ Faegre Drinker also reports that code signatories must have interoperable waterm
 
 The duty splits by role, so the first job is knowing which role you're in. If you embed someone else's model in a product you sell under your own name, get legal advice on whether you count as the provider for that product; don't assume the model vendor's marking covers you. And if you publish AI-made marketing video, the deepfake disclosure under Article 50(4) sits with you as deployer.
 
-## What we'd do
+## What **lowob** would do
 
 1. List every product feature that generates media or text for EU users, and name the provider for each.
 2. Ask each model vendor in writing what marking they apply and how it can be detected.
@@ -109,21 +115,21 @@ Email your model vendors this week asking how their outputs are marked and detec
 
 ## Changelog
 
-* 2026-11-28: Edited and fact-checked before launch: confirmed the December 2, 2026 date, the code of practice dates, the Omnibus dates and the fine level against the Commission, EUR-Lex, Goodwin and Faegre Drinker; replaced "reportedly" with a named source for the February 2, 2027 detection deadline; added Article 2 as the source for non-EU reach; added two common questions (non-EU companies, older content); removed a stray template line.
+- 2026-11-28: Edited and fact-checked before launch: confirmed the December 2, 2026 date, the code of practice dates, the Omnibus dates and the fine level against the Commission, EUR-Lex, Goodwin and Faegre Drinker; replaced "reportedly" with a named source for the February 2, 2027 detection deadline; added Article 2 as the source for non-EU reach; added two common questions (non-EU companies, older content); removed a stray template line.
 
 ## Go deeper
 
-* [AI Regulation Tracker 2027: Dates for Commercial Teams](https://lowob.com/research/ai-regulation-tracker/)
-* [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [AI Regulation Tracker 2027: Dates for Commercial Teams](https://lowob.com/research/ai-regulation-tracker/)
+- [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
 
 ## Sources
 
-* [AI Act Service Desk: Article 50, transparency obligations](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)
-* [European Commission FAQ: Code of Practice on Transparency of AI-Generated Content](https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content)
-* [EUR-Lex: Regulation (EU) 2026/1744 (Digital Omnibus on AI)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en)
-* [Goodwin: EU AI Act transparency obligations are now in force (Aug 2026)](https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force)
-* [AI Act Service Desk: Article 2, scope](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2)
-* [Faegre Drinker: Commission confirms transparency code adequate, final guidelines (Jul 2026)](https://www.faegredrinker.com/zh/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations)
+- [AI Act Service Desk: Article 50, transparency obligations](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)
+- [European Commission FAQ: Code of Practice on Transparency of AI-Generated Content](https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content)
+- [EUR-Lex: Regulation (EU) 2026/1744 (Digital Omnibus on AI)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en)
+- [Goodwin: EU AI Act transparency obligations are now in force (Aug 2026)](https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force)
+- [AI Act Service Desk: Article 2, scope](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2)
+- [Faegre Drinker: Commission confirms transparency code adequate, final guidelines (Jul 2026)](https://www.faegredrinker.com/zh/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations)
 
 *Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
@@ -136,7 +142,7 @@ Email your model vendors this week asking how their outputs are marked and detec
 3. [What exactly applies, and to whom](#what-exactly-applies-and-to-whom)
 4. [How to comply](#how-to-comply)
 5. [Why it matters](#why-it-matters)
-6. [What we'd do](#what-wed-do)
+6. [What **lowob** would do](#what-wed-do)
 7. [Common questions](#common-questions)
 8. [Next move](#next-move)
 9. [Changelog](#changelog)

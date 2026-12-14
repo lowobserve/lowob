@@ -7,7 +7,7 @@ Published: 2026-11-10
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: A quarterly business review (QBR) is a meeting held every three months to compare results with goals and agree next steps. The term has two documented meanings: a vendor's review with a customer (Gainsight, Salesforce) and a company's internal review of a team's quarter (HubSpot, GitLab). Customer QBRs run up to an hour. No standards body defines the report; Gainsight's template has seven sections. No independent survey measures whether QBRs improve retention.
+> Summary: A quarterly business review (QBR) is either a vendor's meeting with a customer or a team's internal review. What each means, the agenda and the report format.
 
 <section id="answer">
 
@@ -96,8 +96,9 @@ Below is a 60-minute agenda built on Gainsight's five elements. The timings are 
 | 40 to 50 min | Next quarter's goals | Two or three measurable goals, agreed in the room | Both |
 | 50 to 60 min | Next steps | Owners, dates and the date of the next QBR | Account owner |
 
-![The QBR agenda recommended on this page gives value 15 of its 60 minutes. Stacked bars of minutes per agenda block: a recommended 60-minute customer QBR beside the 55-minute executive review agenda Gainsight publishes.](/assets/research/batch-b/what-is-a-quarterly-business-review-1.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** recommendation; Gainsight executive business review article (read Dec 13, 2026)*
+![The QBR agenda recommended on this page gives value 15 of its 60 minutes. Stacked bars of minutes per agenda block: a recommended 60-minute customer QBR beside the 55-minute executive review agenda Gainsight publishes.](https://lowob.com/assets/research/batch-b/what-is-a-quarterly-business-review-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** recommendation; Gainsight executive business review article (read Dec 13, 2026)* [Link to this chart](#figure-1)
 
 In the sources read, the only minute-by-minute agenda is Gainsight's, and it is for an executive business review, a more senior meeting covered below. It totals 55 minutes: welcome and objectives 5, business updates 10, outcomes and value delivered 15, challenges and opportunities 10, recommendations and next steps 15.
 
@@ -134,7 +135,7 @@ For a live meeting, **lowob** expands those seven sections into ten slides, shor
 9. Next quarter's goals, drafted for discussion.
 10. Next steps and the next QBR date.
 
-Leave out roadmap tours, feature demos and upsell pricing. If an expansion makes sense it will follow from slide 9. A filled-in version is in the [QBR template](/research/qbr-template/).
+Leave out roadmap tours, feature demos and upsell pricing. If an expansion makes sense it will follow from slide 9. A filled-in version is in the [QBR template](https://lowob.com/research/qbr-template/).
 
 For accounts that get a written review instead of a meeting, one page holds it: last quarter's goals, results against each, the value figure with its arithmetic, one problem and its fix, and proposed goals for next quarter with a link to book a call.
 
@@ -153,12 +154,13 @@ Gainsight's guide lists adoption rates, feature utilization, time to value and r
 | Business outcome | Hours saved, revenue gained, cost removed | Was it worth it? |
 | Spend | Budget against actual spend | Is it costing what they expected? |
 | Experience | Support activity, feedback, satisfaction scores | Is it painful to use? |
-| Health | The [customer health score](/research/what-is-customer-health-scoring/) and its trend | Are they likely to renew? |
+| Health | The [customer health score](https://lowob.com/research/what-is-customer-health-scoring/) and its trend | Are they likely to renew? |
 
 Here is how three headline metrics would look in the report for one account over four quarters. The account is made up. It has 200 seats on a $60,000 contract, and it bought the software to cut the time six analysts spend on monthly reporting.
 
-![In this example, value passes the $60,000 contract in Q3. Three illustrative line charts for one made-up account over four quarters: reporting days fall from 5 to 3, active seats rise from 90 to 140, annualized value reaches $72,000.](/assets/research/batch-b/what-is-a-quarterly-business-review-3.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative; no real customer data*
+![In this example, value passes the $60,000 contract in Q3. Three illustrative line charts for one made-up account over four quarters: reporting days fall from 5 to 3, active seats rise from 90 to 140, annualized value reaches $72,000.](https://lowob.com/assets/research/batch-b/what-is-a-quarterly-business-review-3.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative; no real customer data* [Link to this chart](#figure-2)
 
 | Quarter | Monthly reporting time | Active seats of 200 | Annualized value |
 |---|---|---|---|
@@ -169,7 +171,7 @@ Here is how three headline metrics would look in the report for one account over
 
 The value column is days saved a month × 6 analysts × 12 months × $500, the customer's own day rate. In Q3 that is 2 × 6 × 12 × $500 = $72,000, which is 144 analyst-days a year. In Q2 it was 1 × 6 × 12 × $500 = $36,000, below the contract price. A report that shows the trend lets the customer see when the product started paying for itself, and a single quarter's snapshot can't do that.
 
-Keep your own commercial metrics out of the customer's deck. [Net revenue retention](/research/what-is-net-revenue-retention/), the recurring revenue a group of existing customers pays at the end of a period divided by what they paid at the start, counting expansion, downgrades and churn, belongs in the internal QBR. So do the sales measures HubSpot names for that meeting: win rate, average sales cycle and the share of deals lost.
+Keep your own commercial metrics out of the customer's deck. [Net revenue retention](https://lowob.com/research/what-is-net-revenue-retention/), the recurring revenue a group of existing customers pays at the end of a period divided by what they paid at the start, counting expansion, downgrades and churn, belongs in the internal QBR. So do the sales measures HubSpot names for that meeting: win rate, average sales cycle and the share of deals lost.
 
 ## How often should QBRs happen, and for which accounts?
 
@@ -193,8 +195,9 @@ Gainsight's guide matches the format to the customer segment:
 
 Here is what tiering does to the calendar, as a worked example with made-up numbers. Take a book of 60 accounts: 9 in the top tier (15%), 21 mid-market (35%) and 30 in the long tail (50%).
 
-![Tiering cuts 240 live QBRs a year to 78 in a 60-account book. Illustrative bar chart of live review meetings per year: 240 if all 60 accounts meet quarterly, 78 under tiering, with 60 written reviews for the long tail.](/assets/research/batch-b/what-is-a-quarterly-business-review-2.svg)
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative*
+![Tiering cuts 240 live QBRs a year to 78 in a 60-account book. Illustrative bar chart of live review meetings per year: 240 if all 60 accounts meet quarterly, 78 under tiering, with 60 written reviews for the long tail.](https://lowob.com/assets/research/batch-b/what-is-a-quarterly-business-review-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative* [Link to this chart](#figure-3)
 
 - Top tier: 9 accounts × 4 meetings = 36 live meetings a year.
 - Mid-market: 21 × 2 = 42 live meetings.
@@ -230,7 +233,7 @@ On internal MBRs and QBRs, FTI Consulting's October 27, 2026 article argues that
 
 A QBR is worth the hour when the customer leaves with a value figure they agree with, a problem named and owned, and goals they chose.
 
-Start with what the evidence does and doesn't say. No independent survey was found that measures the effect of QBRs on renewal, expansion or churn. Gainsight's guide supports the practice with a customer story from its own product. Statistics that circulate in QBR articles tend to be vendor-reported or untraceable, and one widely repeated figure about executive engagement and renewal could not be traced to the firm it is attributed to. 
+Start with what the evidence does and doesn't say. No independent survey was found that measures the effect of QBRs on renewal, expansion or churn. Gainsight's guide supports the practice with a customer story from its own product. Statistics that circulate in QBR articles tend to be vendor-reported or untraceable, and one widely repeated figure about executive engagement and renewal could not be traced to the firm it is attributed to.
 
 Two Gartner surveys explain why the meeting matters, though neither measures QBRs. A [Gartner release from June 2023](https://www.gartner.com/en/newsroom/press-releases/2023-06-14-gartner-survey-reveals-60-percent-of-technology-buyers-involved-in-renewal-decisions-regret-nearly-every-purchase-they-make), based on a survey of 1,503 B2B technology buyers run February through March 2023, says 60% of technology buyers involved in decisions to renew or expand as-a-service agreements regret nearly every purchase they make. And in a [Gartner survey](https://www.gartner.com/en/newsroom/press-releases/2025-05-20-gartner-survey-finds-73-percent-of-csos-are-prioritizing-growth-from-existing-customers-for-2025) of 243 chief sales officers and senior sales leaders, run October through November 2024, 73% of chief sales officers said they were prioritizing growth from existing customers for 2025, and 57% ranked account retention and growth as a top-3 priority. One measures buyer regret and the other seller priorities. Put together they describe sellers counting on renewals from buyers who often doubt the purchase. In **lowob**'s view a review that makes value visible is a reasonable answer to that, though no study shows it.
 
@@ -242,21 +245,21 @@ Here is the customer QBR doing that job. The example continues the made-up accou
 - What's not working: the finance team hasn't been trained, and they hold 40 of the 60 inactive seats.
 - Next quarter's goal: train finance, reach 2 days, and agree the value figure in writing.
 
-The renewal conversation now starts from a number the customer helped calculate, with the shortfall admitted and a plan to close it. **lowob**'s practice is to schedule one renewal value review about 120 days before the renewal date, built on the last two QBRs. How that conversation runs is in [the QBR that sells the renewal](/research/the-qbr-that-sells-the-renewal/), and the wider account view is in [what is account planning](/research/what-is-account-planning/).
+The renewal conversation now starts from a number the customer helped calculate, with the shortfall admitted and a plan to close it. **lowob**'s practice is to schedule one renewal value review about 120 days before the renewal date, built on the last two QBRs. How that conversation runs is in [the QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/), and the wider account view is in [what is account planning](https://lowob.com/research/what-is-account-planning/).
 
 Four signs the meeting isn't earning its hour:
 
 - **Customers cancel or reschedule.** They don't see value in it. Shorten it, move it to a written review, or bring a sharper agenda.
 - **You learn about churn at renewal.** You're reviewing too rarely, or reviewing usage when you should be reviewing outcomes.
 - Every QBR looks the same. You're presenting data and asking for no decisions.
-- Account managers spend more time on decks than on calls. Fix the template and pull the data automatically. The tools that do this are compared in [customer success platforms compared](/research/customer-success-platforms-compared/).
+- Account managers spend more time on decks than on calls. Fix the template and pull the data automatically. The tools that do this are compared in [customer success platforms compared](https://lowob.com/research/customer-success-platforms-compared/).
 
-## What we'd do
+## What **lowob** would do
 
 1. Rename the meetings. "Customer QBR" and "internal QBR" in every invite and file name.
 2. List your accounts by tier this week and decide which get a live customer QBR, which get a written review and which get neither.
 3. For each live account, find last quarter's goals. If nobody wrote them down, the first QBR's job is to set them.
-4. Build one ten-slide deck and reuse it, changing only slides 3 to 9. Start from the [QBR template](/research/qbr-template/) and keep the account's goals in its [account plan](/research/account-plan-template/).
+4. Build one ten-slide deck and reuse it, changing only slides 3 to 9. Start from the [QBR template](https://lowob.com/research/qbr-template/) and keep the account's goals in its [account plan](https://lowob.com/research/account-plan-template/).
 5. Have an AI assistant draft the pre-read from your notes and usage data, and have a person check every number before it goes out.
 6. End every internal QBR deck the way GitLab does, with three asks that each have an owner and a date.
 7. Book the next QBR before the current one ends, and put a renewal value review on the calendar about 120 days before each renewal.
@@ -264,50 +267,59 @@ Four signs the meeting isn't earning its hour:
 ## Common questions
 
 ### What does QBR stand for?
+
 Quarterly business review. It is a review meeting held every three months, either between a vendor and a customer or inside a company between a team and its leaders.
 
 ### What is a QBR in business?
+
 One of two meetings. In customer success it is a vendor's quarterly meeting with a customer to review results and agree goals, as Gainsight and Salesforce define it. In sales and operations it is an internal review of a team's last quarter and plan, as HubSpot and GitLab's handbook describe it.
 
 ### What is a QBR meeting with a customer?
+
 A meeting of up to an hour that covers results against last quarter's goals, the value delivered, challenges and changes in the customer's business, goals for next quarter and next steps with owners. Those are the five core elements in Gainsight's guide.
 
 ### What is a QBR report?
+
 The deck or written summary that carries the review. There is no standard format. Gainsight's template has seven sections: executive summary, key performance metrics, ROI analysis, progress against previous goals, benchmarking data, customer health update, and action items and next steps.
 
 ### Is a QBR internal or external?
+
 Both uses are documented. HubSpot states that a sales QBR is internal to the sales department and separate from the customer success QBR held with clients. If you're asked to prepare one, ask who the audience is.
 
 ### How long should a QBR be?
+
 Up to an hour for a customer QBR. Gainsight's rule of thumb is no longer than an hour and Salesforce gives one hour. HubSpot suggests under about 45 minutes for an internal sales QBR.
 
 ### How often should QBRs happen?
+
 Every three months for accounts that justify a live meeting. Gainsight suggests digital-first reviews for growth accounts and mostly automated touchpoints for small ones. **lowob**'s recommendation is quarterly for the top tier, every six months for mid-market accounts and a written review twice a year for the long tail.
 
 ### Who should attend a QBR?
+
 Gainsight's guide recommends day-to-day users plus stakeholders who can influence direction, with executives encouraged to join. Salesforce lists the account manager, an executive sponsor and a project manager, and says to keep the vendor side small.
 
 ### What is the difference between a QBR and an EBR?
+
 As Gainsight uses the terms, a QBR is quarterly and covers usage metrics and tactical progress, while an executive business review (EBR) is held once or twice a year with senior executives and covers business outcomes. Gainsight's own QBR guide also says a QBR is sometimes called an EBR, so the line isn't firm.
 
 ### Do QBRs improve retention?
+
 No independent data was found either way. No original survey measures the effect of QBRs on renewal, expansion or churn, and the figures that circulate are vendor-reported. The case for the meeting rests on reasoning: buyers who can see the value they received have less cause to regret the purchase.
+
+In this series · QBR
+
+- [QBR Template (Free, With Example)](https://lowob.com/research/qbr-template/) Template
+- [The QBR That Sells the Renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/) Strategy
 
 ## Next move
 
 Open your calendar and count the QBRs booked for next quarter. Label each one customer or internal, then check that every customer QBR has last quarter's goals written down somewhere. The ones that don't are status calls with a nicer name.
 
-[Book **lowob** READ](/contact/?offer=read&source=batchb-bb-r10) for a one-hour look at your account reviews and renewal calendar, or [Book **lowob** SYNAPSE](/contact/?offer=synapse&source=batchb-bb-r10) to connect the tools that feed the report.
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-r10)
 
-## Related research
+[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r10)
 
-- [QBR template (free, with example)](/research/qbr-template/)
-- [The QBR that sells the renewal](/research/the-qbr-that-sells-the-renewal/)
-- [What is customer health scoring?](/research/what-is-customer-health-scoring/)
-- [What is account planning?](/research/what-is-account-planning/)
-- [Account plan template](/research/account-plan-template/)
-- [What is net revenue retention?](/research/what-is-net-revenue-retention/)
-- [Renewal season: the full series](/research/renewal-season/)
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r10) for a one-hour look at your account reviews and renewal calendar, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r10) to connect the tools that feed the report.
 
 ## Sources
 
@@ -323,6 +335,8 @@ Open your calendar and count the QBRs booked for next quarter. Label each one cu
 - [Commoncog: The Amazon Weekly Business Review](https://commoncog.com/the-amazon-weekly-business-review/) (by Cedric Chin; July 2, 2024; updated June 14, 2026; third-party summary of the book *Working Backwards*)
 - [AWS Partner Network: Services Partner Tiers](https://aws.amazon.com/partners/services-tiers)
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026: Rebuilt around the definition. Retitled from "QBR Agenda for SaaS" to lead with meaning, agenda and report. Added the internal QBR as a second documented meaning, with HubSpot and GitLab as sources. Added a report section, an EBR, MBR and WBR table attributed by source, and three charts. Cited Gartner's own May 20, 2025 release for the 73% figure in place of a press summary, and corrected its sample to chief sales officers and senior sales leaders. Removed "up 6% from 2020" because Gartner's release doesn't say whether that is percent or points. Corrected the prep-time claim: 60 QBRs at three to five hours is 180 to 300 hours, roughly 35% to 58% of one person's quarter, and the three-to-five-hour figure is now labeled as an estimate. Removed unsourced MBR and WBR meeting lengths. Stated that no independent data links QBRs to retention.
@@ -330,4 +344,12 @@ Open your calendar and count the QBRs booked for next quarter. Label each one cu
 - November 17, 2026: Updated.
 - November 10, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [QBR template (free, with example)](https://lowob.com/research/qbr-template/)
+- [The QBR that sells the renewal](https://lowob.com/research/the-qbr-that-sells-the-renewal/)
+- [What is customer health scoring?](https://lowob.com/research/what-is-customer-health-scoring/)
+- [What is account planning?](https://lowob.com/research/what-is-account-planning/)
+- [Account plan template](https://lowob.com/research/account-plan-template/)
+- [What is net revenue retention?](https://lowob.com/research/what-is-net-revenue-retention/)
+- [Renewal season: the full series](https://lowob.com/research/renewal-season/)

@@ -73,7 +73,7 @@ passBtn.addEventListener('click', () => {
 passForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   const st = document.getElementById('ai-passstatus');
-  if (!passForm.consent.checked) { st.textContent = 'Tick the box so we can contact you.'; return; }
+  if (!passForm.consent.checked) { st.textContent = 'Tick the box so lowob can contact you.'; return; }
   if (!/^(www\.)?lowob\.com$/.test(location.hostname)) { st.textContent = 'Preview only. The form was checked and nothing was sent.'; return; }
   st.textContent = 'Sending…';
   const fd = new FormData();

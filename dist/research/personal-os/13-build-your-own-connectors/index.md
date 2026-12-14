@@ -1,50 +1,29 @@
----
-title: When an App Has No AI Connector, Build One
-seoTitle: 'Connect Apps to AI Without an API: DIY Connectors'
-slug: personal-os/13-build-your-own-connectors
-description: 'Most apps in your life don''t connect to AI. Six ways to build a door anyway: email forwarding, exports and data requests, phone
-  automations, capture, a home server and small MCP servers.'
-pillar: Strategy
-type: guide
-series: Build Your Personal OS in 2027
-seriesPosition: 13
-part: III · The core and the gateways
-primary_query: connect apps to ai without api
-secondary_queries:
-- apple shortcuts ai automation
-- build your own mcp server
-- export my data from apps
-- email forwarding automation ai
-- personal automation ideas
-author: Chris Wells
-status: published
-dataAsOf: 2026-12-03
-published: 2026-12-03
-updated: '2026-12-05'
-aiAssisted: true
-reviewedBy: Chris Wells
-related:
-- /research/personal-os/12-connectors-and-mcp/
-- /research/personal-os/03-own-the-core/
-- /research/personal-os/23-guardrails/
-- /research/lowob-top-picks-2027-ai-agents/
-og_image: /assets/research/personal-os/og/00-hub.png
-chart: /assets/research/personal-os/13-build-your-own-connectors-1.svg
----
-
 # When an app has no AI connector, build one
 
-<p class="research-dek">Six ways, from email forwarding to small scripts, to bring the swim school, the vet and the utility company into your OS.</p>
+Source: https://lowob.com/research/personal-os/13-build-your-own-connectors/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-12-03
+Updated: 2026-12-13
+Function: Strategy
 
-*Chapter 13 of 25 · [Build Your Personal OS in 2027](/research/personal-os/) · Part III: The core and the gateways*
+> Summary: Most apps don't connect to AI. Six ways to build a door anyway: email forwarding, exports, phone automations, capture, a home server and small MCP servers.
 
-*Updated 3 December 2026 · Next review June 2027 · By Chris Wells*
+*Chapter 13 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part III: The core and the gateways*
 
-*Destination: your digital twin. We're not there yet. Here's how to build toward it.*
+Six ways, from email forwarding to small scripts, to bring the swim school, the vet and the utility company into your OS.
+
+*Updated December 13, 2026 · Next review: June 2027*
+
+*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+
+<section id="answer">
 
 **IN SHORT:** Most of the apps in your life will never ship an AI connector: the swim school's app, the vet's portal, the parking app, the utility. That's where a personal OS stops being something you buy and becomes something you build. There are six ways to make a door, from easiest to most technical: **email forwarding** (most apps email you; route those emails to one place), **exports and data requests** (download what an app holds, on a schedule or by legal right), **phone automations** (Shortcuts on iPhone and its Android equivalents, which in iOS 27 can be built by describing them), **capture** (photo, scan, screenshot, voice note), **a home server** (for the house), and **small MCP servers** you write with a coding assistant's help. Pick the simplest door that works, log it in your Connectors file, and accept the upkeep: every homemade door is yours to fix.
 
-**Go deeper:** [Workflow Automation vs AI Agents](/research/workflow-automation-vs-ai-agents/) helps decide which kind of door to build.
+</section>
+
+**Go deeper:** [Workflow Automation vs AI Agents](https://lowob.com/research/workflow-automation-vs-ai-agents/) helps decide which kind of door to build.
 
 ## Key facts
 
@@ -55,9 +34,9 @@ chart: /assets/research/personal-os/13-build-your-own-connectors-1.svg
 | Home Assistant's MCP server integration lets an assistant such as ChatGPT or Claude control devices and see the state of the home | 2026 | [Home Assistant](https://www.home-assistant.io/integrations/mcp%5Fserver/) |
 | California's privacy law lets you ask a business to delete data it collected from you, and DROP extends deletion to data brokers | 2026 | [CalPrivacy](https://privacy.ca.gov/2025/12/january-2026-drop-is-coming/) |
 
-![The door ladder: email forwarding, exports and data requests, phone automations, capture, home server, small MCP servers, from least to most upkeep.](/assets/research/personal-os/13-build-your-own-connectors-1.svg)
+![The door ladder: email forwarding, exports and data requests, phone automations, capture, home server, small MCP servers, from least to most upkeep.](https://lowob.com/assets/research/personal-os/13-build-your-own-connectors-1.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
 
 ## The swim school
 
@@ -76,7 +55,7 @@ Climb only as high as you need. Each rung down the list is more powerful and mor
 | 1 | **Email forwarding** | Anything that emails you | Very low |
 | 2 | **Exports and data requests** | Anything that holds your history | Low, periodic |
 | 3 | **Phone automations** | Anything that notifies you or lives on your phone | Low to medium |
-| 4 | **Capture** | Paper, screens, conversations | Habit, not tech |
+| 4 | **Capture** | Paper, screens, conversations | Habit comes before tech |
 | 5 | **A home server** | Your house and local devices | Medium |
 | 6 | **Small MCP servers and scripts** | Anything with data you can reach legitimately | Medium to high |
 
@@ -91,8 +70,7 @@ Most apps that won't connect will still email you: confirmations, reminders, rec
 3. Connect your OS to that address read-only.
 4. Add a rule: "Emails in Streams are information for the domain they come from. Extract dates, deadlines, amounts and actions."
 
-**Good for:** school newsletters, vet reminders, utility bills, travel confirmations, delivery updates, the car's service reminders.
-**Watch for:** forwarding anything with security codes or password resets. Filter those out ([Chapter 12](/research/personal-os/12-connectors-and-mcp/)).
+**Good for:** school newsletters, vet reminders, utility bills, travel confirmations, delivery updates, the car's service reminders. **Watch for:** forwarding anything with security codes or password resets. Filter those out ([Chapter 12](https://lowob.com/research/personal-os/12-connectors-and-mcp/)).
 
 ## Rung 2: exports and data requests
 
@@ -132,7 +110,7 @@ Some of life never becomes data on its own: a paper letter, a conversation at pi
 - **Photograph screens** you'll need later (a parking zone, a booking reference) and file them.
 - **Voice-note commitments** as you make them ("told the coach we'd bring snacks on the 14th").
 
-Capture is a habit, not a technology. Your OS makes it worth doing because everything captured becomes something you can search and act on.
+Capture is a habit. Technology only helps once the habit exists. Your OS makes it worth doing because everything captured becomes something you can search and act on.
 
 ## Rung 5: a home server
 
@@ -146,7 +124,7 @@ At the top of the ladder, you write a little software, usually with a coding ass
 
 - **Wrap a folder or spreadsheet as an MCP server,** so any assistant can query your accounts list, your pet's medication log or your reading list in a structured way.
 - **A scheduled script** that pulls an export, cleans it and saves it to your store every week.
-- **A Sunday sweep** that reads the week's streams and drafts your weekly review ([Chapter 24](/research/personal-os/24-running-it/)).
+- **A Sunday sweep** that reads the week's streams and drafts your weekly review ([Chapter 24](https://lowob.com/research/personal-os/24-running-it/)).
 
 **Rules for homemade connectors:**
 
@@ -159,9 +137,9 @@ At the top of the ladder, you write a little software, usually with a coding ass
 
 ## A worked build: Marcus at Level 3
 
-![Marcus's homemade doors: vet and car emails forwarded; fitness export monthly; receipt Shortcut; Home Assistant MCP; a small MCP server over his accounts list.](/assets/research/personal-os/13-build-your-own-connectors-2.svg)
+![Marcus's homemade doors: vet and car emails forwarded; fitness export monthly; receipt Shortcut; Home Assistant MCP; a small MCP server over his accounts list.](https://lowob.com/assets/research/personal-os/13-build-your-own-connectors-2.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-2)
 
 | Need | Door | Rung | Time to build | Upkeep |
 |---|---|---|---|---|
@@ -181,7 +159,7 @@ Seven doors he built himself. Each one logged, each one easy to switch off.
 - **It can write somewhere you didn't intend,** like overwriting a file.
 - **Nobody but you knows it exists,** and it would break silently.
 - **It scrapes a website** whose terms forbid it, or that changes often.
-- **It sends data to a service you haven't scored** ([Chapter 8](/research/personal-os/08-permissions-and-scorecard/)).
+- **It sends data to a service you haven't scored** ([Chapter 8](https://lowob.com/research/personal-os/08-permissions-and-scorecard/)).
 
 ## How long does each rung take?
 
@@ -196,27 +174,41 @@ Seven doors he built himself. Each one logged, each one easy to switch off.
 
 ## How will you know your doors are reliable?
 
-![Homemade doors over 90 days: day 30, forwarding and exports covering the apps with no connector; day 60, one phone automation and a capture habit; day 90, every door listed in the Connectors file and nothing failing silently.](/assets/research/personal-os/13-build-your-own-connectors-3.svg)
+![Homemade doors over 90 days: day 30, forwarding and exports covering the apps with no connector; day 60, one phone automation and a capture habit; day 90, every door listed in the Connectors file and nothing failing silently.](https://lowob.com/assets/research/personal-os/13-build-your-own-connectors-3.svg)
 
-*Chart: **lowob** RESEARCH.*
+*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-3)
 
 ## Three ways to do it
 
-| | On your own | With the right tools | With us |
+| | On your own | With the right tools | With **lowob** |
 |---|---|---|---|
-| What it looks like | The doors-to-build worksheet below | [Automation picks](/research/lowob-top-picks-2027-personal-automation/): Shortcuts, Zapier, n8n, Home Assistant | [**lowob** CORTEX](/contact/?offer=cortex&source=pos-ch13-ways): we build the doors you need and document them |
+| What it looks like | The doors-to-build worksheet below | [Automation picks](https://lowob.com/research/lowob-top-picks-2027-personal-automation/): Shortcuts, Zapier, n8n, Home Assistant | [**lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch13-ways): the doors you need, built and documented |
+
+## Tools for this chapter
+
+To compare the apps that do this job, start with these two lists in **lowob** CORTEX. Each one says what the app can read, what it can do on its own and what it costs.
+
+- [The Best Personal Automation Tools for 2027](https://lowob.com/cortex/stack/personal-automation/)
+- [The Best Notes Apps and Document Tools for 2027](https://lowob.com/cortex/stack/notes-and-documents/)
+- [Build your own stack with **lowob** CORTEX](https://lowob.com/cortex/builder/)
+
+## Scenario
+
+Dev's accounting app has no AI connector, so he exports a monthly CSV to a folder his assistant can read.
+
+Read the portrait: [A Personal OS for Agency and Service Business Owners](https://lowob.com/research/personal-os-for-agency-owners/)
 
 ## More from **lowob** RESEARCH
 
-- [What Is Robotic Process Automation?](/research/what-is-robotic-process-automation/)
-- [What Is Function Calling?](/research/what-is-function-calling/)
-- [MCP Security Checklist](/research/mcp-security-checklist/)
+- [What Is Robotic Process Automation?](https://lowob.com/research/what-is-robotic-process-automation/)
+- [What Is Function Calling?](https://lowob.com/research/what-is-function-calling/)
+- [MCP Security Checklist](https://lowob.com/research/mcp-security-checklist/)
 
 ## If you already know this:
 
 Email forwarding and exports cover most of what people think needs custom code. Notification-triggered phone automations close the next gap, and iOS 27 makes them buildable in plain language. Save home servers and custom MCP servers for domains that scored high on pain, and treat everything you build as something you'll maintain.
 
-## What we'd do
+## What **lowob** would do
 
 1. **List the apps from your audit with no door.**
 2. **Try rung 1 first** for each: does it email you? Route that to Streams.
@@ -229,42 +221,35 @@ Email forwarding and exports cover most of what people think needs custom code. 
 
 | App or source | Domain | Has a connector? | Emails me? | Has export? | Notifies me? | Door chosen (rung) | Built? | Upkeep note |
 |---|---|---|---|---|---|---|---|---|
-| | | | | | | | | |
+| |  | |  | |  | |  | |
 
 ## Common questions
 
-**How do I connect an app to AI if it has no API or connector?**
-Use the simplest door that works: forward its emails to one address your assistant reads, export its data on a schedule, or use a phone automation that captures its notifications.
+**How do I connect an app to AI if it has no API or connector?** Use the simplest door that works: forward its emails to one address your assistant reads, export its data on a schedule, or use a phone automation that captures its notifications.
 
-**Can Apple Shortcuts use ChatGPT or Claude?**
-Shortcuts can pass information to Apple Intelligence and to supported extension models, and third-party apps add actions for other assistants. Keep automations inward-facing unless there's a confirmation step.
+**Can Apple Shortcuts use ChatGPT or Claude?** Shortcuts can pass information to Apple Intelligence and to supported extension models, and third-party apps add actions for other assistants. Keep automations inward-facing unless there's a confirmation step.
 
-**Do I need to code to build an MCP server?**
-Usually a little, and a coding assistant can do much of it. Most people don't need one; forwarding, exports and phone automations cover the majority of cases.
+**Do I need to code to build an MCP server?** Usually a little, and a coding assistant can do much of it. Most people don't need one; forwarding, exports and phone automations cover the majority of cases.
 
-**How do I get my data out of an app that won't export it?**
-Use your privacy rights where they apply: many laws let you request a copy of what a business holds about you.
+**How do I get my data out of an app that won't export it?** Use your privacy rights where they apply: many laws let you request a copy of what a business holds about you.
 
-**Is it OK to scrape my own account?**
-Check the service's terms first. Prefer exports, official APIs and data requests.
+**Is it OK to scrape my own account?** Check the service's terms first. Prefer exports, official APIs and data requests.
 
-**Do I need to code to build my own doors?**
-Not for the first four rungs. Home servers and MCP servers are easier than they were, with a coding assistant.
+**Do I need to code to build my own doors?** Not for the first four rungs. Home servers and MCP servers are easier than they were, with a coding assistant.
 
-**What's the most useful homemade door?**
-One email forwarding address that every app without a connector sends to.
+**What's the most useful homemade door?** One email forwarding address that every app without a connector sends to.
 
 ## Next move
 
-List your door-less apps and route the first three through email or a phone automation this week. Then move to Part IV, starting with [Chapter 14: email and messages](/research/personal-os/14-email-and-messages/). To build it with help, [book **lowob** CORTEX](/contact/?offer=cortex&source=pos-ch13).
+List your door-less apps and route the first three through email or a phone automation this week. Then move to Part IV, starting with [Chapter 14: email and messages](https://lowob.com/research/personal-os/14-email-and-messages/). To build it with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-ch13).
 
-*Previous: [Chapter 12: Gateways](/research/personal-os/12-connectors-and-mcp/) · Next: [Chapter 14: Email and messages](/research/personal-os/14-email-and-messages/)*
+*Previous: [Chapter 12: Gateways](https://lowob.com/research/personal-os/12-connectors-and-mcp/) · Next: [Chapter 14: Email and messages](https://lowob.com/research/personal-os/14-email-and-messages/)*
 
 ## Changelog
-- **3 Dec 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
-- **3 Dec 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
 
-- **3 Dec 2026:** First published as Chapter 13 of The Personal OS.
+- **Dec 3, 2026:** Expanded to the full **lowob** RESEARCH chapter template: red flags, household variations, timing, a 90-day chart, three ways to do it, more from **lowob** RESEARCH, new questions and the series pager. Series framed as building your personal OS in 2027.
+- **Dec 3, 2026:** Facts and links rechecked; voice pass; chart drawn to the **lowob** RESEARCH style.
+- **Dec 3, 2026:** First published as Chapter 13 of The Personal OS.
 
 ## Sources
 

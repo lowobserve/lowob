@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1-march-2027-bing-noarchive-and-nocache-transition-deadline@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Bing: NoArchive and NoCache sites move to the new AI preferences
+URL:https://lowob.com/research/ground-control/regulation/#1-march-2027-bing-noarchive-and-nocache-transition-deadline
+DESCRIPTION:Replace NoArchive or NoCache AI limits with the new training and grounding controls
+END:VEVENT
+END:VCALENDAR

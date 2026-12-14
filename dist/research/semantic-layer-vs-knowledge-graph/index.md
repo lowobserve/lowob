@@ -1,16 +1,21 @@
 # Semantic Layer vs Knowledge Graph
 
-[The Build Order](/research/#the-build-order) · The context layer
-
 Source: https://lowob.com/research/semantic-layer-vs-knowledge-graph/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-11 · Updated: 2026-11-17
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-11
+Updated: 2026-12-08
 Function: Strategy
 
-> Summary: A semantic layer defines metrics and business terms once so every tool calculates them the same way. A knowledge graph stores entities and named relationships so a system can follow connections. Both give AI explicit business meaning; they answer different questions, and most commercial teams need the definitions before the graph.
+> Summary: A semantic layer fixes how business numbers are calculated. A knowledge graph records how things connect. Where each helps AI and which to build first.
+
+*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+
+<section id="answer">
 
 A semantic layer fixes how business terms and numbers are calculated, such as revenue, active client or win rate, so every report and agent gets the same answer. A knowledge graph records how things connect, such as which person signed which contract and which proposal replaced which, so a system can follow those links. The semantic layer answers "how much"; the graph answers "how is this related". Both make business meaning explicit, and most commercial teams need the definitions first.
 
+</section>
 
 ## What the two terms mean
 
@@ -18,8 +23,8 @@ A [semantic layer](https://lowob.com/research/what-is-a-semantic-layer/) is a se
 
 A [knowledge graph](https://lowob.com/research/what-is-a-knowledge-graph/) stores the facts themselves as a network. The W3C's RDF 1.1 standard, a 2014 Recommendation, makes the triple the basic unit: subject, predicate, object. It also states that identifiers "have global scope", so the same identifier means the same thing wherever it appears. OWL 2, a W3C ontology language, adds "classes, properties, individuals, and data values" with formally defined meaning. A graph can say that a person works at an account, that the account holds a contract, and that the contract superseded an earlier one.
 
-|  | Semantic layer | Knowledge graph |
-| --- | --- | --- |
+| | Semantic layer | Knowledge graph |
+|---|---|---|
 | Main question | How is this number calculated? | How are these things connected? |
 | Unit | Metric, dimension, entity | Triple: subject, predicate, object |
 | Holds the data? | No; it sits over a warehouse and generates queries | Often yes; the facts are the graph |
@@ -38,17 +43,17 @@ The real difference is the kind of question each one is built for.
 
 **Semantic layers aggregate.** They are best at "what was net revenue retention in the enterprise segment last quarter", where the answer is a number and the risk is two tools calculating it differently. They rarely store individual facts about individual accounts.
 
-**Knowledge graphs traverse.** They are best at "which open deals depend on a partner whose contract ends this quarter", where the answer is a set of links that no single table holds. Someone has to keep every edge current. Graphs also depend on [entity resolution](https://lowob.com/research/what-is-entity-resolution/): if one account appears under three names, the graph has three accounts.
+**Knowledge graphs traverse.** They are best at "which open deals depend on a partner whose contract ends this quarter", where the answer is a set of links that no single table holds. Someone has to keep every edge current. Graphs also depend on [entity resolution](https://lowob.com/research/what-is-a-golden-record/): if one account appears under three names, the graph has three accounts.
 
 Semantic definitions are moving toward portability. The Apache Ossie proposal describes "a vendor-neutral format for expressing business metrics, dimensions, and their relationships," begun as the Open Semantic Interchange in September 2025 by a coalition including Snowflake, Salesforce and dbt Labs. Graphs already have W3C standards. Definitions in an open format survive a change of tool.
 
 ## Which to choose
 
 | If your problem is | Start with | Why |
-| --- | --- | --- |
-| Two dashboards or agents report different revenue | Semantic layer | The fault is in definitions, not connections |
+|---|---|---|
+| Two dashboards or agents report different revenue | Semantic layer | The fault is in definitions. Connections are fine |
 | Agents answer metric questions from raw tables | Semantic layer | Explicit meaning raises accuracy |
-| Questions need several hops across records | Knowledge graph | The answer is a path, not a total |
+| Questions need several hops across records | Knowledge graph | The answer is a path through the data |
 | Decisions need to be traced to accounts, owners and outcomes | A small knowledge graph | Supersession and links are relationships |
 | The same customer appears under several names | Entity resolution first | Neither works on duplicated entities |
 | No data team and fewer than 100 staff | Five written definitions | Software can follow once terms are agreed |
@@ -68,11 +73,11 @@ The most useful knowledge graph on the commercial line is narrower: decisions li
 
 The [vector database vs knowledge graph](https://lowob.com/research/vector-database-vs-knowledge-graph/) comparison covers the retrieval side.
 
-## lowob takeaways
+## What **lowob** would do
 
 - **Semantic layers fix calculations.** Use one when the problem is inconsistent numbers.
 - **Knowledge graphs fix connections.** Use one when answers depend on following links across records.
-- **Both supply explicit meaning.** A benchmark found that meaning, not more data, lifted accuracy.
+- **Both supply explicit meaning.** A benchmark found that meaning lifted accuracy. More data didn't.
 - **Rent the definitions layer; own the decision graph.** The record of judgment is the part to keep.
 
 ## Common questions
@@ -96,10 +101,14 @@ An Apache Incubator project that grew from the Open Semantic Interchange, launch
 ## Sources and notes
 
 - [dbt Labs documentation, About MetricFlow](https://docs.getdbt.com/docs/build/about-metricflow), accessed November 2026. Vendor documentation.
-- [W3C, RDF 1.1 Concepts and Abstract Syntax](https://w3.org/TR/rdf11-concepts/), 25 February 2014, and [W3C, OWL 2 Web Ontology Language Document Overview](https://www.w3.org/TR/owl2-overview/), 11 December 2012. Standards body Recommendations.
-- [Apache Incubator, Ossie proposal](https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/430408796/OssieProposal), last updated 16 June 2026. Project proposal; the specification is at version 0.1 and still changing.
-- [Sequeda, Allemang and Jacob, A Benchmark to Understand the Role of Knowledge Graphs on LLM Accuracy for Question Answering on Enterprise SQL Databases](https://arxiv.org/abs/2311.07509), arXiv, November 2023. Preprint by authors at a data-catalogue vendor; one insurance domain, GPT-4 only.
+- [W3C, RDF 1.1 Concepts and Abstract Syntax](https://w3.org/TR/rdf11-concepts/), February 25, 2014, and [W3C, OWL 2 Web Ontology Language Document Overview](https://www.w3.org/TR/owl2-overview/), December 11, 2012. Standards body Recommendations.
+- [Apache Incubator, Ossie proposal](https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/430408796/OssieProposal), last updated June 16, 2026. Project proposal; the specification is at version 0.1 and still changing.
+- [Sequeda, Allemang and Jacob, A Benchmark to Understand the Role of Knowledge Graphs on LLM Accuracy for Question Answering on Enterprise SQL Databases](https://arxiv.org/abs/2311.07509), arXiv, November 2023. Preprint by authors at a data-catalog vendor; one insurance domain, GPT-4 only.
 - The decision table, checklist and brain-loop placement are **lowob**'s working method.
+
+## Changelog
+
+- Nov 11, 2026: First published.
 
 ## Related research
 
@@ -113,4 +122,6 @@ An Apache Incubator project that grew from the Open Semantic Interchange, launch
 
 Write down ten questions your team asks an assistant or a dashboard each month and mark each "how much" or "how connected". If most are "how much", write the five core definitions this week and give them an owner.
 
-[Start a conversation](https://lowob.com/contact/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

@@ -1,45 +1,21 @@
----
-title: 'Physical AI in 2027: Robots, Robotaxis and Defense'
-seoTitle: 'Physical AI 2027: Robotaxis, Humanoids and Defense AI'
-slug: physical-ai-2027
-description: Physical AI startups raised $47.4B in H1 2026 and Waymo hit 500,000 paid
-  rides a week. What robots, robotaxis and defense AI look like in 2027.
-pillar: Strategy
-type: outlook-2027
-function: Market strategy
-groundControlMarket: AI
-keywords:
-- physical ai 2027
-- humanoid robots 2027
-- robotaxi 2027
-- waymo rides per week
-- defense ai
-- anduril valuation
-- humanoid shipments
-- robot foundation models
-- skild ai
-- physical intelligence
-primary_query: physical ai 2027
-author: Chris Wells
-status: published
-dataAsOf: '2026-11-30'
-nextReview: 2027-03
-related:
-- /research/ai-compute-power-memory-2027/
-- /research/fundraising-2027-vc-family-offices/
-- /research/ai-budgets-2027/
-- /research/raising-for-an-ai-company/
-- /research/what-is-an-ai-agent/
-- /research/first-customers-in-a-market-that-doesnt-exist-yet/
-datePublished: '2026-11-30'
-dateModified: '2026-11-30'
----
-
 # Physical AI in 2027: Robots, Robotaxis and Defense
 
-*Updated 30 November 2026 · Next review: March 2027 · By Chris Wells*
+Source: https://lowob.com/research/physical-ai-2027/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-30
+Updated: 2026-12-08
+Function: Strategy
+
+> Summary: Physical AI startups raised $47.4B in H1 2026 and Waymo hit 500,000 paid rides a week. What robots, robotaxis and defense AI look like in 2027.
+
+*Updated December 8, 2026 · Next review: March 2027*
+
+<section id="answer">
 
 **IN SHORT:** Physical AI means AI that moves things in the real world: cars, drones, robot arms and humanoids. Investors put $47.4 billion into physical AI startups in the first half of 2026, but the revenue is concentrated in two places: robotaxis (Waymo runs about 500,000 paid rides a week) and defense (Anduril is valued at $61 billion). Humanoid robots are real but small, with about 19,100 shipped worldwide in the first half of 2026. In 2027, sell to and build for robotaxis and defense; treat humanoids as pilots.
+
+</section>
 
 ## Key facts
 
@@ -71,14 +47,17 @@ A robotaxi network is the one physical AI product with real weekly revenue, and 
 
 Waymo's growth is the cleanest data series in physical AI. It ran about 10,000 paid rides a week in May 2023, 100,000 in August 2024 and over 200,000 in February 2025 ([TechCrunch, Feb 2025](https://techcrunch.com/2025/02/27/waymo-has-doubled-its-weekly-robotaxi-rides-in-less-than-a-year/)). By March 2026 it was at 500,000 a week, roughly ten times its May 2024 level of 50,000 ([TechCrunch, Mar 2026](https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/)).
 
-![Bar chart: Waymo weekly paid rides were 10,000 in May 2023, 50,000 in May 2024, 100,000 in August 2024, 200,000 in February 2025 and 500,000 in March 2026.](/assets/research/2027/physical-ai-2027-1.svg)
 *Chart: **lowob** RESEARCH. Source: TechCrunch, Feb 2025 and Mar 2026.*
 
-The footprint grew with it. Waymo ran fully driverless in 10 US cities by early 2026: Phoenix, San Francisco, Los Angeles, Austin, Atlanta, Miami, Dallas, Houston, San Antonio and Orlando ([TechCrunch](https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/)). In July it added Las Vegas, with Denver, San Diego and Tampa next, and London and Tokyo to follow ([Electrek](https://electrek.co/2026/07/08/waymo-driverless-las-vegas-four-new-cities/)). By late September, fleet data reviewed by TechCrunch put Waymo at about 4,000 robotaxis in 15 US cities, with about 80% of the fleet in California and Texas ([Dealroom](https://dealroom.co/news/156473-waymo-hits-4-000-robotaxis-as-texas-fleet-jumps-49-on-new-zeekr-minivans/)). Waymo's stated goal is 1 million paid rides a week by the end of 2026 ([Electrek](https://electrek.co/2026/07/08/waymo-driverless-las-vegas-four-new-cities/)). We have not seen a public figure showing it got there.
+![Bar chart: Waymo weekly paid rides were 10,000 in May 2023, 50,000 in May 2024, 100,000 in August 2024, 200,000 in February 2025 and 500,000 in March 2026.](https://lowob.com/assets/research/2027/physical-ai-2027-1.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+
+The footprint grew with it. Waymo ran fully driverless in 10 US cities by early 2026: Phoenix, San Francisco, Los Angeles, Austin, Atlanta, Miami, Dallas, Houston, San Antonio and Orlando ([TechCrunch](https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/)). In July it added Las Vegas, with Denver, San Diego and Tampa next, and London and Tokyo to follow ([Electrek](https://electrek.co/2026/07/08/waymo-driverless-las-vegas-four-new-cities/)). By late September, fleet data reviewed by TechCrunch put Waymo at about 4,000 robotaxis in 15 US cities, with about 80% of the fleet in California and Texas ([Dealroom](https://dealroom.co/news/156473-waymo-hits-4-000-robotaxis-as-texas-fleet-jumps-49-on-new-zeekr-minivans/)). Waymo's stated goal is 1 million paid rides a week by the end of 2026 ([Electrek](https://electrek.co/2026/07/08/waymo-driverless-las-vegas-four-new-cities/)). No public figure seen so far shows it got there.
 
 Tesla is the loudest challenger and, so far, a small one. Its unsupervised service launched in Austin in June 2025 and added Dallas and Houston in April 2026 with small service areas. Robotaxi Tracker data cited by Electrek in June showed about 20 active unsupervised vehicles, with 3 in Dallas and 6 in Houston; Tesla ties a big fleet ramp to its FSD v15 software, now pointed at late 2026 or early 2027 ([Electrek](https://electrek.co/2026/06/03/tesla-robotaxi-expands-entire-austin-metro-only-20-vehicles/)). Treat Tesla's timelines as claims until fleet counts move.
 
-China is the other robotaxi market at scale. Baidu's Apollo Go logged 3.2 million orders in Q1 2026, up 120% year on year, with weekly orders peaking above 350,000 in March. Pony.ai passed 1,700 vehicles in May and raised its 2026 target to 3,500; WeRide reached about 1,000 domestic robotaxis by April ([Caixin](https://www.caixinglobal.com/2026-05-28/china-robotaxi-firms-expand-fleets-despite-regulatory-pause-102448697.html)). The same report shows the risk: nearly 100 Apollo Go cars stalled together in Wuhan on 31 March 2026, and three ministries then ordered industry-wide safety fixes.
+China is the other robotaxi market at scale. Baidu's Apollo Go logged 3.2 million orders in Q1 2026, up 120% year on year, with weekly orders peaking above 350,000 in March. Pony.ai passed 1,700 vehicles in May and raised its 2026 target to 3,500; WeRide reached about 1,000 domestic robotaxis by April ([Caixin](https://www.caixinglobal.com/2026-05-28/china-robotaxi-firms-expand-fleets-despite-regulatory-pause-102448697.html)). The same report shows the risk: nearly 100 Apollo Go cars stalled together in Wuhan on March 31, 2026, and three ministries then ordered industry-wide safety fixes.
 
 If you already know this: the binding constraint for 2027 is the supply of vehicles. Waymo's Texas fleet grew 49% in about three weeks in September as new Zeekr-built Ojai minivans arrived, and MoffettNathanson expects 5,100 Ojai vehicles in the US by year-end ([Dealroom](https://dealroom.co/news/156473-waymo-hits-4-000-robotaxis-as-texas-fleet-jumps-49-on-new-zeekr-minivans/)).
 
@@ -90,16 +69,19 @@ Humanoid robots ship in the tens of thousands a year, and most come from two Chi
 
 Smart Analytics Global counted about 19,100 humanoid shipments worldwide in the first half of 2026, up 272% on a year earlier. AgiBot shipped about 8,400 (44%) and Unitree about 5,900 (31%). Chinese vendors took over 97% of shipments and Chinese customers over 85% of demand. SAG expects close to 60,000 units for the full year and about $1.6 billion in industry revenue ([TechRepublic](https://techrepublic.com/article/news-humanoid-robot-shipments-chinese-vendors)).
 
-![Bar chart: about 19,100 humanoid robots shipped in H1 2026; full-year 2026 forecasts are 60,000 from Smart Analytics Global and 75,000 from Goldman Sachs.](/assets/research/2027/physical-ai-2027-2.svg)
 *Chart: **lowob** RESEARCH. Source: Smart Analytics Global via TechRepublic, Aug 2026; Goldman Sachs via 24/7 Wall St, Sep 2026.*
+
+![Bar chart: about 19,100 humanoid robots shipped in H1 2026; full-year 2026 forecasts are 60,000 from Smart Analytics Global and 75,000 from Goldman Sachs.](https://lowob.com/assets/research/2027/physical-ai-2027-2.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 
 Goldman Sachs is more bullish. Its physical AI research sees 75,000 units in 2026, 890,000 in 2030 (raised from 256,000) and 6.5 million by 2035, a $138 billion market led by logistics, warehousing and automotive ([24/7 Wall St](https://247wallst.com/investing/2026/09/13/robots-everywhere-goldman-sachs-now-sees-6-5-million-humanoid-robots-by-2035/)). TrendForce estimates China's humanoid market at CNY 15 billion in 2026 and expects growth of at least 60% in 2027 ([TrendForce](https://www.trendforce.com/presscenter/news/20260819-13189.html)).
 
-Unitree is the first big public test. It listed on Shanghai's STAR Market on 19 August 2026 and briefly reached a CNY 444.9 billion market value, on 2025 revenue of CNY 1.699 billion, while its Q1 2026 profit fell 52.55% year on year ([TrendForce](https://www.trendforce.com/presscenter/news/20260819-13189.html)). That gap between valuation and earnings is the humanoid market in one line.
+Unitree is the first big public test. It listed on Shanghai's STAR Market on August 19, 2026 and briefly reached a CNY 444.9 billion market value, on 2025 revenue of CNY 1.699 billion, while its Q1 2026 profit fell 52.55% year on year ([TrendForce](https://www.trendforce.com/presscenter/news/20260819-13189.html)). That gap between valuation and earnings is the humanoid market in one line.
 
 In the US, the leaders are well funded but early. OfficeChai's June 2026 survey reports Figure AI valued at $39 billion after a September 2025 round, with pilots at BMW and UPS; Apptronik at about $5 billion after a $520 million extension in February 2026; Agility Robotics with about 100 Digit robots in commercial use, rented at about $30 an hour; and 1X selling its NEO home robot at $20,000 or $499 a month ([OfficeChai](https://officechai.com/ai/top-humanoid-robot-companies-2026/)). The same piece reports that Hyundai and Google DeepMind took Boston Dynamics' entire 2026 Atlas run.
 
-Tesla's Optimus plans are large on paper: a Fremont facility designed for 1 million robots a year and a target price under $20,000 ([OfficeChai](https://officechai.com/ai/top-humanoid-robot-companies-2026/)). We have not verified production volumes, so treat these as company claims.
+Tesla's Optimus plans are large on paper: a Fremont facility designed for 1 million robots a year and a target price under $20,000 ([OfficeChai](https://officechai.com/ai/top-humanoid-robot-companies-2026/)). Production volumes are unverified, so treat these as company claims.
 
 So in 2027 a humanoid deal is a paid pilot of tens of units in a warehouse or factory, priced per hour or per month. Don't build a plan around fleet-scale orders.
 
@@ -109,7 +91,7 @@ The money in robot software is going to companies building one model that can dr
 
 A robot foundation model is a single AI model trained on lots of robot data that can control different machines without being rebuilt for each one. Skild AI raised close to $1.4 billion in January 2026, led by SoftBank with NVIDIA's venture arm and Bezos Expeditions, at a valuation over $14 billion. Its Skild Brain is designed to control four-legged robots, humanoids, desktop arms and mobile manipulators without knowing each body in advance ([Business Wire](https://www.businesswire.com/news/home/20260114335623/en/Skild-AI-Raises-%241.4B-Now-Valued-Over-%2414B)).
 
-Physical Intelligence, the other well-known lab, was reported to be in early talks to raise about $1 billion at a valuation above $11 billion, roughly double its prior $5.6 billion ([Dealroom](https://dealroom.co/news/127095-robot-ai-startup-physical-intelligence-seeks-1b-at-11b-valuation/)). We have not confirmed that round closed.
+Physical Intelligence, the other well-known lab, was reported to be in early talks to raise about $1 billion at a valuation above $11 billion, roughly double its prior $5.6 billion ([Dealroom](https://dealroom.co/news/127095-robot-ai-startup-physical-intelligence-seeks-1b-at-11b-valuation/)). That round has not been confirmed as closed.
 
 The data problem is the bottleneck. Humanoid startup Sunday says it has about 10 million household task episodes from more than 500 homes ([OfficeChai](https://officechai.com/ai/top-humanoid-robot-companies-2026/)). That is how robot labs collect training data: by putting machines or recording rigs into real places.
 
@@ -125,10 +107,13 @@ Crunchbase counted $47.4 billion raised by physical AI startups in H1 2026 acros
 
 The concentration is extreme. Waymo's $16 billion round alone was nearly a third of the half-year total. Anduril raised $5 billion, Shield AI $2 billion at $12.7 billion and Saronic $1.75 billion at $9.25 billion. On the exit side, SpaceX listed in June at a $1.77 trillion valuation, and Mobileye bought humanoid startup Mentee Robotics for about $900 million ([Crunchbase News](https://news.crunchbase.com/venture/physical-ai-funding-startups-robotics-aerospace-h1-2026/)).
 
-![Horizontal bar chart: latest reported valuations are Waymo $126 billion, Anduril $61 billion, Figure AI $39 billion, Shield AI $28.8 billion, Helsing $18 billion, Skild AI $14 billion and Apptronik $5 billion.](/assets/research/2027/physical-ai-2027-3.svg)
 *Chart: **lowob** RESEARCH. Source: Crunchbase News; TechCrunch; OfficeChai, Jun and Nov 2026.*
 
-For founders, physical AI capital is available in 2027 but goes to companies with deployments or defense contracts. For a broader view of the 2027 funding market, see [Fundraising in 2027](/research/fundraising-2027-vc-family-offices/).
+![Horizontal bar chart: latest reported valuations are Waymo $126 billion, Anduril $61 billion, Figure AI $39 billion, Shield AI $28.8 billion, Helsing $18 billion, Skild AI $14 billion and Apptronik $5 billion.](https://lowob.com/assets/research/2027/physical-ai-2027-3.svg)
+
+Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+
+For founders, physical AI capital is available in 2027 but goes to companies with deployments or defense contracts. For a broader view of the 2027 funding market, see [Fundraising in 2027](https://lowob.com/research/fundraising-2027-vc-family-offices/).
 
 ## 5. Defense AI is the fastest-growing buyer
 
@@ -136,7 +121,7 @@ Defense budgets are paying for autonomy now, and the leading startups are acting
 
 Anduril doubled its valuation in under a year, from $30.5 billion in June 2025 to $61 billion in May 2026, on 2025 revenue of $2.2 billion, also double the year before. It has raised more than $11 billion in total and is part of a team building space-based interceptors for the Golden Dome missile defense program, with contracts from the US Army and the Netherlands’ defense ministry ([TechCrunch](https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/)).
 
-Shield AI, which makes autonomy software and drones, was valued at $12.7 billion in March 2026 ([Crunchbase News](https://news.crunchbase.com/venture/physical-ai-funding-startups-robotics-aerospace-h1-2026/)); OfficeChai's November 2026 list puts it at $28.8 billion ([OfficeChai](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)). On 5 November it agreed to buy radar maker Echodyne for $4.8 billion at closing plus up to $500 million on performance targets, with closing expected in early 2027 ([FourWeekMBA](https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/)). Buying sensors is how a software company becomes a systems supplier.
+Shield AI, which makes autonomy software and drones, was valued at $12.7 billion in March 2026 ([Crunchbase News](https://news.crunchbase.com/venture/physical-ai-funding-startups-robotics-aerospace-h1-2026/)); OfficeChai's November 2026 list puts it at $28.8 billion ([OfficeChai](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)). On November 5 it agreed to buy radar maker Echodyne for $4.8 billion at closing plus up to $500 million on performance targets, with closing expected in early 2027 ([FourWeekMBA](https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/)). Buying sensors is how a software company becomes a systems supplier.
 
 Europe has its own champion. Munich-based Helsing raised €600 million in June 2025 at about €12 billion ([OfficeChai](https://officechai.com/ai/most-valuable-ai-startups-in-europe-2026/)) and is listed at $18 billion in November 2026 ([OfficeChai](https://officechai.com/ai/most-valuable-ai-startups-nov-2026/)).
 
@@ -152,7 +137,7 @@ The best public evidence is still thin. More than 70% of H1 2026 humanoid shipme
 
 The same source reports a useful reality check: in May 2026, Figure's robot lost a 10-hour sorting contest to a human intern by 192 packages ([OfficeChai](https://officechai.com/ai/top-humanoid-robot-companies-2026/)). On some tasks humanoids are close to human speed, and still behind it.
 
-Our rule of thumb (**lowob** RESEARCH): a robot pilot is worth running if it can cover a shift nobody wants to staff, at an hourly cost at or below the loaded wage, without changes to the building. Most humanoid pilots in 2027 will fail the third test, which is why wheeled robots and fixed arms still win most deals.
+Rule of thumb (**lowob** RESEARCH): a robot pilot is worth running if it can cover a shift nobody wants to staff, at an hourly cost at or below the loaded wage, without changes to the building. Most humanoid pilots in 2027 will fail the third test, which is why wheeled robots and fixed arms still win most deals.
 
 Buyers should run a 90-day pilot on one job with an hourly price and a human baseline, and write the baseline down before you start.
 
@@ -160,7 +145,7 @@ Buyers should run a 90-day pilot on one job with an hourly price and a human bas
 
 Much of the commercial opportunity sits around the robots.
 
-Every robotaxi city and every robot deployment needs insurance, maintenance, charging, data labeling, remote assistance, security and financing. Those services are easier to sell than robots themselves, because the buyer (Waymo, a warehouse operator, a defense prime) already has budget. For our view of where enterprise AI budgets go next year, see [AI budgets in 2027](/research/ai-budgets-2027/). For the power and chip side, see [AI compute, power and memory in 2027](/research/ai-compute-power-memory-2027/).
+Every robotaxi city and every robot deployment needs insurance, maintenance, charging, data labeling, remote assistance, security and financing. Those services are easier to sell than robots themselves, because the buyer (Waymo, a warehouse operator, a defense prime) already has budget. For where enterprise AI budgets go next year, see [AI budgets in 2027](https://lowob.com/research/ai-budgets-2027/). For the power and chip side, see [AI compute, power and memory in 2027](https://lowob.com/research/ai-compute-power-memory-2027/).
 
 Pick one physical AI operator, list what they buy from third parties, and sell one of those things.
 
@@ -168,7 +153,7 @@ Pick one physical AI operator, list what they buy from third parties, and sell o
 
 | Scenario | What happens | Signs it's happening |
 |---|---|---|
-| **Base case (our view)** | Waymo keeps scaling and launches abroad; Chinese robotaxi operators expand in the Gulf and Europe; humanoid shipments grow but stay in the low hundreds of thousands at most; defense startups keep raising and buying hardware companies. | Waymo weekly ride updates; Apollo Go international launches; quarterly SAG or TrendForce shipment counts; Shield AI closing Echodyne. |
+| **Base case (lowob view)** | Waymo keeps scaling and launches abroad; Chinese robotaxi operators expand in the Gulf and Europe; humanoid shipments grow but stay in the low hundreds of thousands at most; defense startups keep raising and buying hardware companies. | Waymo weekly ride updates; Apollo Go international launches; quarterly SAG or TrendForce shipment counts; Shield AI closing Echodyne. |
 | **Upside** | Robot foundation models generalize faster than expected and humanoid pilots convert to fleet orders; Tesla scales unsupervised robotaxis. | Per-robot licensing prices published; orders above 1,000 units from a single non-Chinese customer; Tesla tracker counts in the hundreds. |
 | **Downside** | A serious robotaxi accident or system failure triggers a pause like Wuhan's; humanoid valuations reset after weak public results; funding concentrates further. | Regulatory pauses; Unitree profit misses; down rounds in humanoid startups. |
 
@@ -182,13 +167,13 @@ Pick one physical AI operator, list what they buy from third parties, and sell o
 | 2027, no date given | Waymo London and Tokyo launches | First robotaxi network at scale outside the US and China ([Electrek](https://electrek.co/2026/07/08/waymo-driverless-las-vegas-four-new-cities/)) |
 | Mid-2027 | H1 2027 humanoid shipment counts (SAG, TrendForce) | Shows whether 2026 forecasts were met (**lowob** RESEARCH) |
 
-## The case against our view
+## The case against this view
 
-Our view says humanoids stay small in 2027. The strongest counterargument is cost. Unitree sells a G1 humanoid from about $16,000 and 1X sells NEO at $20,000 ([OfficeChai](https://officechai.com/ai/top-humanoid-robot-companies-2026/)). At those prices, and with Chinese makers shipping thousands per quarter, volumes could compound faster than any forecast. Goldman more than tripled its 2030 forecast in one revision.
+The base case says humanoids stay small in 2027. The strongest counterargument is cost. Unitree sells a G1 humanoid from about $16,000 and 1X sells NEO at $20,000 ([OfficeChai](https://officechai.com/ai/top-humanoid-robot-companies-2026/)). At those prices, and with Chinese makers shipping thousands per quarter, volumes could compound faster than any forecast. Goldman more than tripled its 2030 forecast in one revision.
 
 A second argument is that robotaxis are already mature, so the opportunity there is crowded. Waymo controls most of its own stack, so third-party opportunities may be smaller than they look.
 
-We still think 2027 money flows mainly to robotaxis and defense, because those are the two categories with paying customers at scale today.
+The view still holds that 2027 money flows mainly to robotaxis and defense, because those are the two categories with paying customers at scale today.
 
 ## Glossary
 
@@ -203,11 +188,11 @@ We still think 2027 money flows mainly to robotaxis and defense, because those a
 
 ## The 2027 call
 
-**Our call:** in 2027, robotaxis and defense will capture most physical AI revenue and most of the largest funding rounds. Waymo will remain the largest robotaxi operator outside China. Global humanoid shipments will grow, but stay well below 500,000 units for the year, with Chinese vendors above 80% of units.
+**The call:** in 2027, robotaxis and defense will capture most physical AI revenue and most of the largest funding rounds. Waymo will remain the largest robotaxi operator outside China. Global humanoid shipments will grow, but stay well below 500,000 units for the year, with Chinese vendors above 80% of units.
 
-**What would prove us wrong:** a credible full-year 2027 humanoid count above 500,000; a non-Chinese humanoid maker shipping more than 10,000 units in a year; or Tesla running more unsupervised robotaxis than Waymo in any US city.
+**What would prove this wrong:** a credible full-year 2027 humanoid count above 500,000; a non-Chinese humanoid maker shipping more than 10,000 units in a year; or Tesla running more unsupervised robotaxis than Waymo in any US city.
 
-## What we'd do
+## What **lowob** would do
 
 1. **Map the operators.** List the robotaxi, robot and defense companies active in your region and what they buy from suppliers.
 2. **Sell the picks and shovels.** Insurance, maintenance, data, security and financing sell faster than robots.
@@ -217,42 +202,33 @@ We still think 2027 money flows mainly to robotaxis and defense, because those a
 
 ## Common questions
 
-**What is physical AI?**
-Physical AI is AI that senses and acts in the real world, such as self-driving cars, drones, warehouse robots and humanoids. Crunchbase counted $47.4 billion of venture funding into physical AI startups in the first half of 2026.
+**What is physical AI?** Physical AI is AI that senses and acts in the real world, such as self-driving cars, drones, warehouse robots and humanoids. Crunchbase counted $47.4 billion of venture funding into physical AI startups in the first half of 2026.
 
-**How many rides does Waymo do per week?**
-Waymo reported about 500,000 paid rides a week in March 2026, up from about 50,000 in May 2024. Its stated goal was 1 million paid rides a week by the end of 2026.
+**How many rides does Waymo do per week?** Waymo reported about 500,000 paid rides a week in March 2026, up from about 50,000 in May 2024. Its stated goal was 1 million paid rides a week by the end of 2026.
 
-**How many cities is Waymo in?**
-Waymo was fully driverless in 10 US cities by early 2026 and added Las Vegas in July 2026. Fleet data in September 2026 put it at about 4,000 robotaxis across 15 US cities, with London and Tokyo planned.
+**How many cities is Waymo in?** Waymo was fully driverless in 10 US cities by early 2026 and added Las Vegas in July 2026. Fleet data in September 2026 put it at about 4,000 robotaxis across 15 US cities, with London and Tokyo planned.
 
-**Is Tesla's robotaxi driverless?**
-Tesla runs an unsupervised service in Austin, Dallas and Houston, but third-party tracking in June 2026 showed only about 20 active unsupervised vehicles. Tesla links a larger ramp to FSD v15, targeted for late 2026 or early 2027.
+**Is Tesla's robotaxi driverless?** Tesla runs an unsupervised service in Austin, Dallas and Houston, but third-party tracking in June 2026 showed only about 20 active unsupervised vehicles. Tesla links a larger ramp to FSD v15, targeted for late 2026 or early 2027.
 
-**How many humanoid robots were shipped in 2026?**
-About 19,100 were shipped worldwide in the first half of 2026, according to Smart Analytics Global. Full-year forecasts range from about 60,000 (SAG) to 75,000 (Goldman Sachs).
+**How many humanoid robots were shipped in 2026?** About 19,100 were shipped worldwide in the first half of 2026, according to Smart Analytics Global. Full-year forecasts range from about 60,000 (SAG) to 75,000 (Goldman Sachs).
 
-**Who makes the most humanoid robots?**
-Chinese companies AgiBot and Unitree shipped about three-quarters of all humanoids in H1 2026, and Chinese vendors had over 97% of global shipments.
+**Who makes the most humanoid robots?** Chinese companies AgiBot and Unitree shipped about three-quarters of all humanoids in H1 2026, and Chinese vendors had over 97% of global shipments.
 
-**How much is Anduril worth?**
-Anduril raised $5 billion at a $61 billion valuation in May 2026, double its June 2025 valuation. It reported $2.2 billion of revenue in 2025.
+**How much is Anduril worth?** Anduril raised $5 billion at a $61 billion valuation in May 2026, double its June 2025 valuation. It reported $2.2 billion of revenue in 2025.
 
-**What is a robot foundation model?**
-It is one AI model that can control many kinds of robot without being retrained for each body. Skild AI raised about $1.4 billion at over $14 billion in January 2026 to build one.
+**What is a robot foundation model?** It is one AI model that can control many kinds of robot without being retrained for each body. Skild AI raised about $1.4 billion at over $14 billion in January 2026 to build one.
 
 ## Next move
 
 Write down the three physical AI operators closest to your customers or your region, and the one thing each buys from outside suppliers. If none of them buys anything you could sell, treat physical AI as a watch item for 2027 and move on.
 
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+
+[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+
 ## Method and limits
 
-We combined funding data (Crunchbase News), company announcements and press coverage (TechCrunch, Electrek, Caixin, Business Wire), shipment research (Smart Analytics Global, TrendForce) and bank forecasts (Goldman Sachs, as reported by 24/7 Wall St). Robotaxi and fleet counts come from company statements and third-party trackers and can lag. Valuations come from different dates and sources, and some come from lists rather than closed rounds; we show the date with each. Tesla production and robotaxi timelines are company claims. Where we use our own estimates or rules of thumb we label them **lowob** RESEARCH. This is not investment advice.
-
-## Changelog
-
-- **30 Nov 2026:** First published. Covers robotaxis (Waymo, Tesla, Apollo Go, Pony.ai, WeRide), humanoid shipments and forecasts, robot foundation models, H1 2026 funding, defense AI (Anduril, Shield AI, Helsing) and industrial ROI.
-- **Next review, Mar 2027:** re-check Waymo weekly rides and city list, full-year 2026 humanoid shipments, Shield AI-Echodyne close, Physical Intelligence round, Tesla unsupervised fleet count.
+This piece combines funding data (Crunchbase News), company announcements and press coverage (TechCrunch, Electrek, Caixin, Business Wire), shipment research (Smart Analytics Global, TrendForce) and bank forecasts (Goldman Sachs, as reported by 24/7 Wall St). Robotaxi and fleet counts come from company statements and third-party trackers and can lag. Valuations come from different dates and sources, and some come from lists rather than closed rounds; the date is shown with each. Tesla production and robotaxi timelines are company claims. In-house estimates and rules of thumb are labeled **lowob** RESEARCH. This is not investment advice.
 
 ## References
 
@@ -265,7 +241,7 @@ We combined funding data (Crunchbase News), company announcements and press cove
 7. Caixin Global, "China robotaxi firms expand fleets despite regulatory pause," May 2026. https://www.caixinglobal.com/2026-05-28/china-robotaxi-firms-expand-fleets-despite-regulatory-pause-102448697.html
 8. TechRepublic, "Humanoid robot shipments surge 272% as Chinese vendors capture 97% share," Aug 2026. https://techrepublic.com/article/news-humanoid-robot-shipments-chinese-vendors
 9. 24/7 Wall St, "Goldman Sachs now sees 6.5 million humanoid robots by 2035," Sep 2026. https://247wallst.com/investing/2026/09/13/robots-everywhere-goldman-sachs-now-sees-6-5-million-humanoid-robots-by-2035/
-10. TrendForce press release, 19 Aug 2026. https://www.trendforce.com/presscenter/news/20260819-13189.html
+10. TrendForce press release, Aug 19, 2026. https://www.trendforce.com/presscenter/news/20260819-13189.html
 11. OfficeChai, "Top humanoid robot companies 2026," Jun 2026. https://officechai.com/ai/top-humanoid-robot-companies-2026/
 12. Business Wire, "Skild AI raises $1.4B, now valued over $14B," Jan 2026. https://www.businesswire.com/news/home/20260114335623/en/Skild-AI-Raises-%241.4B-Now-Valued-Over-%2414B
 13. Dealroom, "Robot AI startup Physical Intelligence seeks $1B at $11B valuation," 2026. https://dealroom.co/news/127095-robot-ai-startup-physical-intelligence-seeks-1b-at-11b-valuation/
@@ -273,3 +249,16 @@ We combined funding data (Crunchbase News), company announcements and press cove
 15. FourWeekMBA, "13 AI deals in November," Nov 2026. https://fourweekmba.com/ai-13-ai-deals-in-november-openai-and-meta-named-no-price/
 16. OfficeChai, "Most valuable AI startups, November 2026." https://officechai.com/ai/most-valuable-ai-startups-nov-2026/
 17. OfficeChai, "Most valuable AI startups in Europe 2026," Mar 2026. https://officechai.com/ai/most-valuable-ai-startups-in-europe-2026/
+
+## Changelog
+
+- Nov 30, 2026: First published.
+- **Next review, Mar 2027:** re-check Waymo weekly rides and city list, full-year 2026 humanoid shipments, Shield AI-Echodyne close, Physical Intelligence round, Tesla unsupervised fleet count.
+
+**lowob** SYNAPSE · free tool
+
+### Build your 2027 stack.
+
+Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+
+[Build my stack →](https://lowob.com/synapse/stack/)

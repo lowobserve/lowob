@@ -1,11 +1,20 @@
 # The $5 AI Feature That Costs $8 to Deliver
 
-*By [Chris Wells](https://lowob.com/about/#chris) · Published 28 November 2026 · 4-minute read · Revenue*
+Source: https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/
+Publisher: lowob (https://lowob.com/)
+Author: Chris Wells
+Published: 2026-11-28
+Function: Revenue
 
+> Summary: An AI feature can lose money on its heaviest customers while the average looks fine. Price by type of job and spot complex work before the sale.
+
+<section id="answer">
+
+**In short:** Work out delivery cost by type of task before you price an AI feature. The average can be profitable while a group of customers you could identify costs more to serve than they pay.
+
+</section>
 
 A $5 feature looks profitable until the hard jobs start finding it. Once you know which customers send those jobs, you can price the promise instead of hoping the average keeps covering it.
-
-**IN SHORT:** Work out delivery cost by type of task before you price an AI feature. The average can be profitable while a group of customers you could identify costs more to serve than they pay.
 
 **If you already know this:** ask what predicts complexity before the sale. If you can spot it upfront, you can package it. If it only shows up after the buyer commits, you need a different answer.
 
@@ -17,7 +26,7 @@ The product team launches a $5 feature. A simple job costs $2 to serve. The firs
 | Complex | 20 | $8.00 | −$3.00 |
 | Weighted average | 100 | $3.20 | $1.80 |
 
-![Routine jobs cost $2 each and complex jobs cost $8. At an 80/20 mix the average is $3.20 against a $5 price.](/assets/research/dec26/the-5-ai-feature-that-costs-8-to-deliver-1.svg)
+![Routine jobs cost $2 each and complex jobs cost $8. At an 80/20 mix the average is $3.20 against a $5 price.](https://lowob.com/assets/research/dec26/the-5-ai-feature-that-costs-8-to-deliver-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: illustrative worked example (not client data).* [Link to this chart](#figure-1)
 
@@ -39,9 +48,9 @@ Say a prospective customer is expected to send 60 complex jobs and 40 routine on
 
 Price the next change against a sample of real work. A cheaper route can cut the cost of routine jobs while adding expensive review to the cases that matter. Put the result next to the customer promise as well as the metering bill. If the offer needs a clearer assisted tier, test it with real buying decisions, and track what happens to conversion as well as delivery margin.
 
-## What we'd do
+## What **lowob** would do
 
-We'd cost the feature by type of task before setting its price, because the average hides the customers who cost more than they pay.
+**lowob** would cost the feature by type of task before setting its price, because the average hides the customers who cost more than they pay.
 
 1. **Break out model, retrieval, fallback and human correction costs.**
 2. **Assign them by customer and task** where you can.
@@ -62,13 +71,22 @@ Assign model, retrieval, fallback and correction costs by customer and task type
 
 Package the complex work separately, price it to cover its cost, or set limits. Raising the price for everyone punishes the customers who were profitable.
 
+## Sources and notes
+
+- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
+
+## Changelog
+
+- Nov 28, 2026: First published.
+
 ## Related research
 
 - [How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages](https://lowob.com/research/how-to-price-an-ai-product/)
-- [AI Credits Explained: How Credit-Based Pricing Works and How to Budget](https://lowob.com/research/ai-credits-explained/)
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
 - [The AI Bill That Nobody Recognizes](https://lowob.com/research/the-ai-bill-that-nobody-recognizes/)
 - [The Model Gateway Economics Spreadsheet](https://lowob.com/research/the-model-gateway-economics-spreadsheet/)
 - [When Paying for AI Seats Stops Making Sense](https://lowob.com/research/when-paying-for-ai-seats-stops-making-sense/)
+- [Cost Per Task: The Model an AI Buying Committee Needs](https://lowob.com/research/ai-buying-committee-cost-per-task/)
 
 ## Next move
 
@@ -76,33 +94,4 @@ Price a heavy customer using the work you expect them to send, then review the o
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=dec26-074)
 
-Starts with a free one-hour consultation.
-
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
-
-## Sources and notes
-
-- Worked examples, tables and charts marked illustrative are composites built for this article. They are not client data.
-
-## How to cite this
-
-Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
-
-Cite as: Wells, C. (2026). The $5 AI Feature That Costs $8 to Deliver. **lowob** RESEARCH. Published 28 November 2026. https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/
-
-```bibtex
-@online{lowob2026the5aifeaturethatcosts8todeliver,
-  author  = {Wells, Chris},
-  title   = {The $5 AI Feature That Costs $8 to Deliver},
-  organization = {lowob},
-  date    = {2026-11-28},
-  urldate = {2026-11-28},
-  url     = {https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/}
-}
-```
-
-Each chart has its own link (for example https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
-
-## Changelog
-
-- 28 November 2026: First published.

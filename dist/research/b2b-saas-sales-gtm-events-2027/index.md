@@ -7,7 +7,7 @@ Published: 2026-12-08
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: As of December 13, 2026, the B2B SaaS, sales and go-to-market events most worth the trip in 2027 are SaaStr AI Annual (May 11 to 12, San Mateo), Dreamforce (September 21 to 23, San Francisco) and the Gartner CSO & Sales Leader Conference (May 18 to 19, Las Vegas). All ten on the list have 2027 dates on the organizer's own page. Published passes run from €899 (Forrester B2B Summit EMEA, client early bird) and $1,249 (HubSpot UNBOUND early bird) to $4,525 (Gartner CSO standard). SaaStock Europe and Gong Celebrate left the list because neither has posted 2027 dates.
+> Summary: Ten B2B SaaS, sales and GTM events for 2027 by kind, from SaaStr and Dreamforce to Gartner and Forrester, with dates and pass prices checked December 13, 2026.
 
 <section id="answer">
 
@@ -15,7 +15,7 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** The ten come in four kinds. Founder and investor events (SaaStr AI Annual, SaaSiest) are where SaaS founders, operators and VCs meet. Platform conferences (Dreamforce, HubSpot UNBOUND) gather a vendor's customers and partners. Analyst-led events (two Gartner, two Forrester) bring research and peer benchmarks at analyst prices. Marketing practitioner events (B2BMX, MarketingProfs) are smaller and hands-on. Four of the ten fall in May. SaaStock Europe and Gong Celebrate came off the list because neither has posted 2027 dates. Each event links to its page on the [groundcontrol by **lowob** BETA calendar](/research/ground-control/events/).
+**IN SHORT:** The ten come in four kinds. Founder and investor events (SaaStr AI Annual, SaaSiest) are where SaaS founders, operators and VCs meet. Platform conferences (Dreamforce, HubSpot UNBOUND) gather a vendor's customers and partners. Analyst-led events (two Gartner, two Forrester) bring research and peer benchmarks at analyst prices. Marketing practitioner events (B2BMX, MarketingProfs) are smaller and hands-on. Four of the ten fall in May. SaaStock Europe and Gong Celebrate came off the list because neither has posted 2027 dates. Each event links to its page on the [groundcontrol by **lowob** BETA calendar](https://lowob.com/research/ground-control/events/).
 
 ## Key facts
 
@@ -37,8 +37,8 @@ Function: Revenue
 - **Gong Celebrate 2027 has no date.** Gong's [Celebrate page](https://www.gong.io/events/celebrate) still shows Celebrate '26 (September 29 to October 1, 2026, Resorts World, Las Vegas) and invites visitors to "be the first in line to register for Celebrate 2027."
 - **Gartner's sales prices are published.** The Las Vegas conference is [$3,975 early until March 19, 2027, then $4,525](https://www.gartner.com/en/conferences/na/sales-us/register); London is [€3,525 plus VAT early until April 9, 2027, then €3,975](https://www.gartner.com/en/conferences/emea/sales-emea/register). Both had been "not published" on this page.
 - **SaaStr calls its 2027 show "Agentfest."** SaaStr AI Annual runs May 11 to 12 and plans 10,000+ attendees, 3,000+ scheduled one-to-one meetings and 200+ speakers ([SaaStr](https://www.saastr.com/2027aievents/)).
-- **Forrester's early bird ends soon.** The North America client early bird ($1,957) runs through December 22, 2026; from December 23 the non-client standard rate is $2,995 ([groundcontrol](/research/ground-control/events/forrester-b2b-summit-north-america-2027/)).
-- **A correction on MarketingProfs.** This page said the November 10 workshop day is sold separately. The organizer's page, as recorded by [groundcontrol](/research/ground-control/events/marketingprofs-b2b-forum-2027/) on December 13, 2026, says one full-day workshop is included in All-Access.
+- **Forrester's early bird ends soon.** The North America client early bird ($1,957) runs through December 22, 2026; from December 23 the non-client standard rate is $2,995 ([groundcontrol](https://lowob.com/research/ground-control/events/forrester-b2b-summit-north-america-2027/)).
+- **A correction on MarketingProfs.** This page said the November 10 workshop day is sold separately. The organizer's page, as recorded by [groundcontrol](https://lowob.com/research/ground-control/events/marketingprofs-b2b-forum-2027/) on December 13, 2026, says one full-day workshop is included in All-Access.
 
 ## All ten at a glance
 
@@ -46,19 +46,20 @@ Sizes are each organizer's own claim, read December 13, 2026, and are not audite
 
 | Rank | Event | Dates (2027) | City | Organizer-claimed size | Published ticket range | Buyer it suits | Dates confirmed |
 |---|---|---|---|---|---|---|---|
-| 1 | [SaaStr AI Annual](/research/ground-control/events/saastr-ai-annual-2027/) | May 11 to 12 | San Mateo (SF Bay Area) | 10,000+ planned | Not published | SaaS founders, CEOs, CROs and investors | Y |
-| 2 | [Dreamforce](/research/ground-control/events/dreamforce-2027/) | Sep 21 to 23 | San Francisco | Not published | Not published; registration opens spring 2027 | CROs, RevOps and Salesforce partners | Y |
-| 3 | [Gartner CSO & Sales Leader Conference](/research/ground-control/events/gartner-cso-and-sales-leader-conference-2027/) | May 18 to 19 | Las Vegas | 1,600+ CSOs and sales executives (2026) | $3,625 to $4,525 | CSOs and CROs at mid-size and large firms | Y |
-| 4 | [HubSpot UNBOUND](/research/ground-control/events/unbound-2027/) | Sep 8 to 10 | Boston | Not published | $1,249 to $2,199 | SMB and mid-market GTM teams on HubSpot | Y |
-| 5 | [Forrester B2B Summit North America](/research/ground-control/events/forrester-b2b-summit-north-america-2027/) | May 2 to 4 | Phoenix | Not published | $1,957 to $2,995 | B2B CMOs, demand gen and RevOps leaders | Y |
-| 6 | [SaaSiest](/research/ground-control/events/saasiest-2027/) | May 11 to 12 | Malmö | 1,000+ founders, executives and VCs | Not published | European SaaS founders and VCs | Y |
-| 7 | [Gartner CSO & Sales Leader Conference EMEA](/research/ground-control/events/gartner-cso-and-sales-leader-conference-emea-london-2027/) | Jun 7 to 8 | London | Not published | €3,025 to €3,975 plus VAT | Sales leaders running European teams | Y |
-| 8 | [B2BMX West](/research/ground-control/events/b2b-marketing-exchange-west-2027/) | Feb 22 to 24 | Carlsbad, CA | Not published | Not published (super early bird running) | Demand gen, ABM and marketing ops | Y |
-| 9 | [Forrester B2B Summit EMEA](/research/ground-control/events/forrester-b2b-summit-emea-2027/) | Sep 29 to Oct 1 | London | Not published | €899 to €1,199 (£799 to £1,099) | European B2B marketing and revenue leaders | Y |
-| 10 | [MarketingProfs B2B Forum](/research/ground-control/events/marketingprofs-b2b-forum-2027/) | Nov 10 to 12 | Boston | Not published | $1,295 to $2,595 | Lean B2B marketing teams | Y |
+| 1 | [SaaStr AI Annual](https://lowob.com/research/ground-control/events/saastr-ai-annual-2027/) | May 11 to 12 | San Mateo (SF Bay Area) | 10,000+ planned | Not published | SaaS founders, CEOs, CROs and investors | Y |
+| 2 | [Dreamforce](https://lowob.com/research/ground-control/events/dreamforce-2027/) | Sep 21 to 23 | San Francisco | Not published | Not published; registration opens spring 2027 | CROs, RevOps and Salesforce partners | Y |
+| 3 | [Gartner CSO & Sales Leader Conference](https://lowob.com/research/ground-control/events/gartner-cso-and-sales-leader-conference-2027/) | May 18 to 19 | Las Vegas | 1,600+ CSOs and sales executives (2026) | $3,625 to $4,525 | CSOs and CROs at mid-size and large firms | Y |
+| 4 | [HubSpot UNBOUND](https://lowob.com/research/ground-control/events/unbound-2027/) | Sep 8 to 10 | Boston | Not published | $1,249 to $2,199 | SMB and mid-market GTM teams on HubSpot | Y |
+| 5 | [Forrester B2B Summit North America](https://lowob.com/research/ground-control/events/forrester-b2b-summit-north-america-2027/) | May 2 to 4 | Phoenix | Not published | $1,957 to $2,995 | B2B CMOs, demand gen and RevOps leaders | Y |
+| 6 | [SaaSiest](https://lowob.com/research/ground-control/events/saasiest-2027/) | May 11 to 12 | Malmö | 1,000+ founders, executives and VCs | Not published | European SaaS founders and VCs | Y |
+| 7 | [Gartner CSO & Sales Leader Conference EMEA](https://lowob.com/research/ground-control/events/gartner-cso-and-sales-leader-conference-emea-london-2027/) | Jun 7 to 8 | London | Not published | €3,025 to €3,975 plus VAT | Sales leaders running European teams | Y |
+| 8 | [B2BMX West](https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/) | Feb 22 to 24 | Carlsbad, CA | Not published | Not published (super early bird running) | Demand gen, ABM and marketing ops | Y |
+| 9 | [Forrester B2B Summit EMEA](https://lowob.com/research/ground-control/events/forrester-b2b-summit-emea-2027/) | Sep 29 to Oct 1 | London | Not published | €899 to €1,199 (£799 to £1,099) | European B2B marketing and revenue leaders | Y |
+| 10 | [MarketingProfs B2B Forum](https://lowob.com/research/ground-control/events/marketingprofs-b2b-forum-2027/) | Nov 10 to 12 | Boston | Not published | $1,295 to $2,595 | Lean B2B marketing teams | Y |
 
-![Gartner's cheapest sales pass costs more than any rival's top tier. Range chart of published 2027 pass prices for six events, from Forrester EMEA at €899 to Gartner CSO at $4,525](/assets/research/batch-e/b2b-saas-sales-gtm-events-2027-1.svg)
-*Chart: **lowob** RESEARCH. Source: HubSpot, MarketingProfs, Forrester and Gartner registration pages (Dec 12 and 13, 2026)*
+![Gartner's cheapest sales pass costs more than any rival's top tier. Range chart of published 2027 pass prices for six events, from Forrester EMEA at €899 to Gartner CSO at $4,525](https://lowob.com/assets/research/batch-e/b2b-saas-sales-gtm-events-2027-1.svg)
+
+*Chart: **lowob** RESEARCH. Source: HubSpot, MarketingProfs, Forrester and Gartner registration pages (Dec 12 and 13, 2026)* [Link to this chart](#figure-1)
 
 ## How the ten were ranked
 
@@ -125,7 +126,7 @@ The ranking rests on three things: whether the people in the room are buyers, pe
 ### 5. Forrester B2B Summit North America (May 2 to 4, Phoenix Convention Center)
 
 - What it's for: B2B CMOs, demand gen, product marketing and RevOps leaders.
-- Key figure: $1,957 client early bird through December 22, 2026; $2,097 non-client early bird; $2,795 client and $2,995 non-client standard from December 23; five for the price of four from $7,828 ([groundcontrol](/research/ground-control/events/forrester-b2b-summit-north-america-2027/), read December 13, 2026).
+- Key figure: $1,957 client early bird through December 22, 2026; $2,097 non-client early bird; $2,795 client and $2,995 non-client standard from December 23; five for the price of four from $7,828 ([groundcontrol](https://lowob.com/research/ground-control/events/forrester-b2b-summit-north-america-2027/), read December 13, 2026).
 - Choose it if marketing and sales alignment or buyer research is your 2027 problem.
 - Skip it if you're also going to SaaStr and Gartner the same month; pick one or two of the three.
 - Status: dates confirmed.
@@ -155,7 +156,7 @@ The ranking rests on three things: whether the people in the room are buyers, pe
 ### 8. B2BMX West (February 22 to 24, Omni La Costa Resort & Spa, Carlsbad)
 
 - What it's for: B2B demand gen, ABM and marketing operations leaders.
-- Key figure: super early-bird pricing in effect, amount not shown; organizer Emerald; an AI hackathon runs inside the conference ([groundcontrol](/research/ground-control/events/b2b-marketing-exchange-west-2027/), read December 13, 2026).
+- Key figure: super early-bird pricing in effect, amount not shown; organizer Emerald; an AI hackathon runs inside the conference ([groundcontrol](https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/), read December 13, 2026).
 - Choose it if you run demand gen and want ideas before budgets lock.
 - Skip it if your fintech team is at Fintech Meetup; the dates match.
 - Status: dates confirmed.
@@ -163,13 +164,14 @@ The ranking rests on three things: whether the people in the room are buyers, pe
 ### 10. MarketingProfs B2B Forum (November 10 to 12, Omni Boston Hotel at the Seaport)
 
 - What it's for: B2B content, brand and marketing leaders at small and mid-size companies.
-- Key figure: All-Access $1,295 Kickoff Special Rate (no end date stated) to $2,595 regular; group rate for three or more; November 10 is a workshop day, with one full-day workshop included ([groundcontrol](/research/ground-control/events/marketingprofs-b2b-forum-2027/), read December 13, 2026).
+- Key figure: All-Access $1,295 Kickoff Special Rate (no end date stated) to $2,595 regular; group rate for three or more; November 10 is a workshop day, with one full-day workshop included ([groundcontrol](https://lowob.com/research/ground-control/events/marketingprofs-b2b-forum-2027/), read December 13, 2026).
 - Choose it if you're a lean marketing team that wants skills and peers.
 - Skip it if you need vendor meetings or investors.
 - Status: dates confirmed.
 
-![Four of the ten fall in May, and two share May 11 to 12. Timeline of ten 2027 events from B2BMX in February to MarketingProfs in November, with May 2 to 19 shaded.](/assets/research/batch-e/b2b-saas-sales-gtm-events-2027-2.svg)
-*Chart: **lowob** RESEARCH. Source: organizer pages via groundcontrol event pages (Dec 13, 2026)*
+![Four of the ten fall in May, and two share May 11 to 12. Timeline of ten 2027 events from B2BMX in February to MarketingProfs in November, with May 2 to 19 shaded.](https://lowob.com/assets/research/batch-e/b2b-saas-sales-gtm-events-2027-2.svg)
+
+*Chart: **lowob** RESEARCH. Source: organizer pages via groundcontrol event pages (Dec 13, 2026)* [Link to this chart](#figure-2)
 
 ## Pick by situation
 
@@ -187,17 +189,17 @@ The ranking rests on three things: whether the people in the room are buyers, pe
 
 ## Watch list: waiting for 2027 dates
 
-- **SaaStock Europe (reported to become the AI Growth Summit).** [Founderpath's page](https://founderpath.com/events/saas/saastock-europe) lists no next dates; the last edition ran October 13 to 14, 2026 in Dublin ([groundcontrol](/research/ground-control/events/saastock-europe-2027/)).
-- **Gong Celebrate.** No 2027 date on [Gong's page](https://www.gong.io/events/celebrate); the 2026 edition listed "1K+" revenue and AI transformation leaders ([groundcontrol](/research/ground-control/events/gong-celebrate-2027/)).
+- **SaaStock Europe (reported to become the AI Growth Summit).** [Founderpath's page](https://founderpath.com/events/saas/saastock-europe) lists no next dates; the last edition ran October 13 to 14, 2026 in Dublin ([groundcontrol](https://lowob.com/research/ground-control/events/saastock-europe-2027/)).
+- **Gong Celebrate.** No 2027 date on [Gong's page](https://www.gong.io/events/celebrate); the 2026 edition listed "1K+" revenue and AI transformation leaders ([groundcontrol](https://lowob.com/research/ground-control/events/gong-celebrate-2027/)).
 
 ## Also on the 2027 calendar
 
-- **Salesforce Connections:** May 19 to 20, Chicago; the 2026 pass was $899 ([groundcontrol](/research/ground-control/events/salesforce-connections-2027/)).
-- **Customer Contact Week (CCW) Las Vegas** and **Zendesk Relate**, for support and contact center teams ([groundcontrol SaaS events](/research/ground-control/events/sector/saas/)).
+- **Salesforce Connections:** May 19 to 20, Chicago; the 2026 pass was $899 ([groundcontrol](https://lowob.com/research/ground-control/events/salesforce-connections-2027/)).
+- **Customer Contact Week (CCW) Las Vegas** and **Zendesk Relate**, for support and contact center teams ([groundcontrol SaaS events](https://lowob.com/research/ground-control/events/sector/saas/)).
 
 ## What a trip costs, and how to judge it
 
-The pass is often the smaller part of the cost. In **lowob**'s [conference trip budget guide](/research/conference-trip-budget/), an illustrative two-person, four-night trip puts staff time at $6,000 of $11,250. Price yours line by line, then set a target cost per qualified conversation and test it in the [groundcontrol conference ROI tool](/research/ground-control/conference-roi/).
+The pass is often the smaller part of the cost. In **lowob**'s [conference trip budget guide](https://lowob.com/research/conference-trip-budget/), an illustrative two-person, four-night trip puts staff time at $6,000 of $11,250. Price yours line by line, then set a target cost per qualified conversation and test it in the [groundcontrol conference ROI tool](https://lowob.com/research/ground-control/conference-roi/).
 
 ## What **lowob** would do
 
@@ -210,48 +212,52 @@ The pass is often the smaller part of the cost. In **lowob**'s [conference trip 
 ## Common questions
 
 ### What are the best B2B SaaS and GTM events in 2027?
+
 SaaStr AI Annual (May 11 to 12, San Mateo), Dreamforce (September 21 to 23, San Francisco) and the Gartner CSO & Sales Leader Conference (May 18 to 19, Las Vegas) rank top three.
 
 ### When is Dreamforce 2027?
+
 September 21 to 23, 2027 at Moscone Center in San Francisco. Registration opens in spring 2027.
 
 ### When is SaaStr AI Annual 2027?
+
 May 11 to 12, 2027 at the San Mateo County Event Center in the SF Bay Area. SaaStr plans 10,000+ attendees.
 
 ### How much is the Gartner CSO & Sales Leader Conference 2027?
+
 $3,975 early until March 19, 2027, then $4,525 standard, or $3,625 for the public sector. The London edition is €3,525 plus VAT early until April 9, 2027, then €3,975.
 
 ### When is the Forrester B2B Summit 2027?
+
 North America runs May 2 to 4, 2027 at the Phoenix Convention Center. EMEA runs September 29 to October 1, 2027 in London.
 
 ### When is HubSpot UNBOUND 2027, and is it the same as INBOUND?
+
 September 8 to 10, 2027 in Boston. UNBOUND is HubSpot's renamed flagship, formerly INBOUND. Early-bird General Admission is $1,249.
 
 ### Is SaaStock Europe happening in 2027?
+
 No 2027 date was posted as of December 13, 2026. The Next Web reported in April 2026 that Founderpath bought SaaStock's conferences and planned to rebrand them as the AI Growth Summit.
 
 ### What are the best RevOps conferences in 2027?
+
 Forrester B2B Summit North America (May 2 to 4) and Dreamforce (September 21 to 23). Gong Celebrate, a RevOps-focused user conference, has not posted 2027 dates.
 
 ### Which sales conference is cheapest in 2027?
+
 Of the published prices on this list, Forrester B2B Summit EMEA's client early bird (€899 / £799) and HubSpot UNBOUND's early bird ($1,249) are lowest, checked December 13, 2026.
 
 ## Next move
 
-Choose your two events, then add the dates from the [groundcontrol events calendar](/research/ground-control/events/) or the [SaaS events sector page](/research/ground-control/events/sector/saas/).
+Choose your two events, then add the dates from the [groundcontrol events calendar](https://lowob.com/research/ground-control/events/) or the [SaaS events sector page](https://lowob.com/research/ground-control/events/sector/saas/).
 
-[Book **lowob** REACH](/contact/?offer=reach&source=batche-be-ev4) to sponsor one of these events or buy the event media around it. To get on stage or into the press around the event, see [**lowob** VOICE](/voice/). Starts with a free one-hour consultation.
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batche-be-ev4)
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](/contact/?offer=featured&source=batche-be-ev4). Every claim is checked at the source, and listings are never paid for.
+[Or tell **lowob** →](https://lowob.com/contact/?offer=featured&source=batche-be-ev4)
 
-## Related research
+[Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batche-be-ev4) to sponsor one of these events or buy the event media around it. To get on stage or into the press around the event, see [**lowob** VOICE](https://lowob.com/voice/). Starts with a free one-hour consultation.
 
-- [Top 100 AI GTM tools for 2027](/research/top-100-ai-gtm-tools-2027/)
-- [Top 100 B2B GTM experts to follow in 2027](/research/top-100-gtm-voices-2027/)
-- [How to budget a conference trip in 2027, line by line](/research/conference-trip-budget/)
-- [The conference decision: buy a booth, buy media or just show up](/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/)
-- [Events that pay back](/research/events-that-pay-back/)
-- [Event guides 2027](/research/events/)
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev4). Every claim is checked at the source, and listings are never paid for.
 
 ## Sources
 
@@ -271,9 +277,18 @@ Running an event that belongs here, or changed your dates or prices? [Tell **low
 - [The Next Web: SaaStock rebrand (April 15, 2026)](https://thenextweb.com/news/saastock-dead-shift-ai-theuma-saas-conference-rebrand)
 - Other calendar dates: the organizer page linked from each groundcontrol by **lowob** BETA event page, read December 13, 2026
 
+*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+
 ## Changelog
 
 - December 13, 2026 (rebuild): Sorted the ten into four categories, each with what changed and three tests. Added an at-a-glance table with organizer-claimed size, published ticket range and a dates-confirmed column, a pick-by-situation section, a clash section, a watch list, two charts and links to every event's groundcontrol page. Removed SaaStock Europe and Gong Celebrate, which have no 2027 dates, and added SaaSiest (May 11 to 12, Malmö) and Forrester B2B Summit EMEA (September 29 to October 1, London). Added Gartner's 2027 prices for both sales conferences, Forrester, UNBOUND and MarketingProfs prices, and SaaStr's 2027 plans. Corrected the MarketingProfs workshop day (one workshop is included in All-Access). Removed two claims that could not be rechecked: that UNBOUND 2026 sold out and that the Gartner dates were read from a mirror page. Offer changed to **lowob** REACH and **lowob** VOICE.
 - December 8, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+## Related research
+
+- [Top 100 AI GTM tools for 2027](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
+- [Top 100 B2B GTM experts to follow in 2027](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [How to budget a conference trip in 2027, line by line](https://lowob.com/research/conference-trip-budget/)
+- [The conference decision: buy a booth, buy media or just show up](https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/)
+- [Events that pay back](https://lowob.com/research/events-that-pay-back/)
+- [Event guides 2027](https://lowob.com/research/events/)
