@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 319" width="880" height="319" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, Inter, 'Helvetica Neue', sans-serif">
+<title id="t">Win rate is 35% in deals against Competitor A, 60% with none named</title><desc id="d">Illustrative lowob worked example: 100 closed opportunities grouped by the Competitor field. Win rate = WON:SUM / CLOSED:SUM, the summary formula in Salesforce Trailhead's Win / Loss by Competitor report. Competitor A: 14 won of 40 closed, win rate 35%, loss rate 65%; Competitor B: 12 won of 25 closed, win rate 48%, loss rate 52%; No competitor named: 21 won of 35 closed, win rate 60%, loss rate 40%</desc>
+<rect width="880" height="319" fill="#0e100e" />
+<rect x="0.5" y="0.5" width="879" height="318" fill="none" stroke="#1c1f1c" /><text x="32" y="44" font-size="20" font-weight="700" fill="#f2f2ee">Win rate is 35% in deals against Competitor A, 60% with none named</text>
+<text x="32" y="68" font-size="13" fill="#a8aaa4">Illustrative worked example: 100 closed opportunities, grouped by the Competitor field.</text>
+<text x="32" y="86" font-size="13" fill="#a8aaa4">Win rate = WON:SUM / CLOSED:SUM, the summary formula from Salesforce Trailhead</text>
+<text x="286" y="129" font-size="14" fill="#f2f2ee" text-anchor="end">Competitor A</text>
+<rect x="300" y="112" width="164.5" height="24" fill="#39FF14" />
+<text x="472.5" y="129" font-size="14" font-weight="600" fill="#f2f2ee">35% (14 won of 40 closed)</text>
+<text x="286" y="173" font-size="14" fill="#f2f2ee" text-anchor="end">Competitor B</text>
+<rect x="300" y="156" width="225.6" height="24" fill="#f2f2ee" />
+<text x="533.6" y="173" font-size="14" font-weight="600" fill="#f2f2ee">48% (12 won of 25 closed)</text>
+<text x="286" y="217" font-size="14" fill="#f2f2ee" text-anchor="end">No competitor named</text>
+<rect x="300" y="200" width="282.0" height="24" fill="#f2f2ee" />
+<text x="590.0" y="217" font-size="14" font-weight="600" fill="#f2f2ee">60% (21 won of 35 closed)</text>
+<line x1="32" y1="259" x2="848" y2="259" stroke="#232623" />
+<text x="32" y="282" font-size="13" fill="#7d807a">Chart: lowob RESEARCH. Source: lowob worked example (illustrative); formula from Salesforce Trailhead,</text>
+<text x="32" y="300" font-size="13" fill="#7d807a">Competitor Tracking in Salesforce, build reports and dashboards unit</text>
+</svg>

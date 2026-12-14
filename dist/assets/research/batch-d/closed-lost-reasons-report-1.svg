@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 550" width="880" height="550" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, Inter, 'Helvetica Neue', sans-serif">
+<title id="t">Competitor losses are 22.5% of lost deals but 33.75% of lost value</title><desc id="d">Illustrative lowob worked example: 80 closed-lost deals in one half-year, $3,200,000 total, admin and duplicate closures excluded. Share of lost deals by count and by value. No decision / status quo: 32 deals, 40% by count; $1,120,000, 35% by value; Lost to competitor: 18 deals, 22.5% by count; $1,080,000, 33.75% by value; Price or terms: 12 deals, 15% by count; $480,000, 15% by value; Fit or capability gap: 8 deals, 10% by count; $320,000, 10% by value; Timing or budget: 6 deals, 7.5% by count; $120,000, 3.75% by value; Champion left: 4 deals, 5% by count; $80,000, 2.5% by value</desc>
+<rect width="880" height="550" fill="#0e100e" />
+<rect x="0.5" y="0.5" width="879" height="549" fill="none" stroke="#1c1f1c" /><text x="32" y="44" font-size="20" font-weight="700" fill="#f2f2ee">Competitor losses are 22.5% of lost deals but 33.75% of lost value</text>
+<text x="32" y="68" font-size="13" fill="#a8aaa4">Illustrative worked example: 80 closed-lost deals in one half-year, $3,200,000 lost in total.</text>
+<text x="32" y="86" font-size="13" fill="#a8aaa4">Share of losses by count and by value, admin and duplicate closures excluded</text>
+<rect x="300" y="101" width="14" height="14" fill="#f2f2ee" /><text x="320" y="112" font-size="13" fill="#f2f2ee">Share by count</text>
+<rect x="435.45" y="101" width="14" height="14" fill="#a8aaa4" stroke="#f2f2ee" stroke-width="1" /><text x="455.45" y="112" font-size="13" fill="#f2f2ee">Share by value</text>
+<rect x="570.17" y="101" width="14" height="14" fill="#39FF14" /><text x="590.17" y="112" font-size="13" fill="#f2f2ee">Highlighted: competitor share by value</text>
+<text x="286" y="160" font-size="14" fill="#f2f2ee" text-anchor="end">No decision / status quo</text>
+<rect x="300" y="134" width="440.0" height="20" fill="#f2f2ee" />
+<text x="748.0" y="149" font-size="13" font-weight="600" fill="#f2f2ee">40% (32 deals)</text>
+<rect x="300" y="158" width="385.0" height="20" fill="#a8aaa4" stroke="#f2f2ee" stroke-width="1" />
+<text x="693.0" y="173" font-size="13" font-weight="600" fill="#f2f2ee">35% ($1,120k)</text>
+<text x="286" y="220" font-size="14" fill="#f2f2ee" text-anchor="end">Lost to competitor</text>
+<rect x="300" y="194" width="247.5" height="20" fill="#f2f2ee" />
+<text x="555.5" y="209" font-size="13" font-weight="600" fill="#f2f2ee">22.5% (18 deals)</text>
+<rect x="300" y="218" width="371.3" height="20" fill="#39FF14" />
+<text x="679.3" y="233" font-size="13" font-weight="600" fill="#f2f2ee">33.75% ($1,080k)</text>
+<text x="286" y="280" font-size="14" fill="#f2f2ee" text-anchor="end">Price or terms</text>
+<rect x="300" y="254" width="165.0" height="20" fill="#f2f2ee" />
+<text x="473.0" y="269" font-size="13" font-weight="600" fill="#f2f2ee">15% (12 deals)</text>
+<rect x="300" y="278" width="165.0" height="20" fill="#a8aaa4" stroke="#f2f2ee" stroke-width="1" />
+<text x="473.0" y="293" font-size="13" font-weight="600" fill="#f2f2ee">15% ($480k)</text>
+<text x="286" y="340" font-size="14" fill="#f2f2ee" text-anchor="end">Fit or capability gap</text>
+<rect x="300" y="314" width="110.0" height="20" fill="#f2f2ee" />
+<text x="418.0" y="329" font-size="13" font-weight="600" fill="#f2f2ee">10% (8 deals)</text>
+<rect x="300" y="338" width="110.0" height="20" fill="#a8aaa4" stroke="#f2f2ee" stroke-width="1" />
+<text x="418.0" y="353" font-size="13" font-weight="600" fill="#f2f2ee">10% ($320k)</text>
+<text x="286" y="400" font-size="14" fill="#f2f2ee" text-anchor="end">Timing or budget</text>
+<rect x="300" y="374" width="82.5" height="20" fill="#f2f2ee" />
+<text x="390.5" y="389" font-size="13" font-weight="600" fill="#f2f2ee">7.5% (6 deals)</text>
+<rect x="300" y="398" width="41.3" height="20" fill="#a8aaa4" stroke="#f2f2ee" stroke-width="1" />
+<text x="349.3" y="413" font-size="13" font-weight="600" fill="#f2f2ee">3.75% ($120k)</text>
+<text x="286" y="460" font-size="14" fill="#f2f2ee" text-anchor="end">Champion left</text>
+<rect x="300" y="434" width="55.0" height="20" fill="#f2f2ee" />
+<text x="363.0" y="449" font-size="13" font-weight="600" fill="#f2f2ee">5% (4 deals)</text>
+<rect x="300" y="458" width="27.5" height="20" fill="#a8aaa4" stroke="#f2f2ee" stroke-width="1" />
+<text x="335.5" y="473" font-size="13" font-weight="600" fill="#f2f2ee">2.5% ($80k)</text>
+<line x1="32" y1="506" x2="848" y2="506" stroke="#232623" />
+<text x="32" y="531" font-size="13" fill="#7d807a">Chart: lowob RESEARCH. Source: lowob worked example (illustrative); reason values from lowob's closed-lost reason list</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 475" width="880" height="475" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, Inter, 'Helvetica Neue', sans-serif">
+<title id="t">HubSpot's default pipeline gives Closed lost a 0% probability</title><desc id="d">Default deal stage probabilities in HubSpot's default sales pipeline, as published in the HubSpot Knowledge Base article Set up and customize pipelines (updated Oct 22, 2026), checked Dec 13, 2026. Appointment scheduled: 20%; Qualified to buy: 40%; Presentation scheduled: 60%; Decision maker bought-in: 80%; Contract sent: 90%; Closed won: 100%; Closed lost: 0%</desc>
+<rect width="880" height="475" fill="#0e100e" />
+<rect x="0.5" y="0.5" width="879" height="474" fill="none" stroke="#1c1f1c" /><text x="32" y="44" font-size="20" font-weight="700" fill="#f2f2ee">HubSpot's default pipeline gives Closed lost a 0% probability</text>
+<text x="32" y="68" font-size="13" fill="#a8aaa4">Deal probability by stage in HubSpot's default sales pipeline, as HubSpot publishes it. Checked Dec 13, 2026</text>
+<text x="286" y="117" font-size="14" fill="#f2f2ee" text-anchor="end">Appointment scheduled</text>
+<rect x="300" y="100" width="94.0" height="24" fill="#f2f2ee" />
+<text x="402.0" y="117" font-size="14" font-weight="600" fill="#f2f2ee">20%</text>
+<text x="286" y="161" font-size="14" fill="#f2f2ee" text-anchor="end">Qualified to buy</text>
+<rect x="300" y="144" width="188.0" height="24" fill="#f2f2ee" />
+<text x="496.0" y="161" font-size="14" font-weight="600" fill="#f2f2ee">40%</text>
+<text x="286" y="205" font-size="14" fill="#f2f2ee" text-anchor="end">Presentation scheduled</text>
+<rect x="300" y="188" width="282.0" height="24" fill="#f2f2ee" />
+<text x="590.0" y="205" font-size="14" font-weight="600" fill="#f2f2ee">60%</text>
+<text x="286" y="249" font-size="14" fill="#f2f2ee" text-anchor="end">Decision maker bought-in</text>
+<rect x="300" y="232" width="376.0" height="24" fill="#f2f2ee" />
+<text x="684.0" y="249" font-size="14" font-weight="600" fill="#f2f2ee">80%</text>
+<text x="286" y="293" font-size="14" fill="#f2f2ee" text-anchor="end">Contract sent</text>
+<rect x="300" y="276" width="423.0" height="24" fill="#f2f2ee" />
+<text x="731.0" y="293" font-size="14" font-weight="600" fill="#f2f2ee">90%</text>
+<text x="286" y="337" font-size="14" fill="#f2f2ee" text-anchor="end">Closed won</text>
+<rect x="300" y="320" width="470.0" height="24" fill="#f2f2ee" />
+<text x="778.0" y="337" font-size="14" font-weight="600" fill="#f2f2ee">100%</text>
+<text x="286" y="381" font-size="14" fill="#f2f2ee" text-anchor="end">Closed lost</text>
+<rect x="300" y="364" width="2.0" height="24" fill="#39FF14" />
+<text x="310.0" y="381" font-size="14" font-weight="600" fill="#f2f2ee">0%</text>
+<line x1="32" y1="415" x2="848" y2="415" stroke="#232623" />
+<text x="32" y="438" font-size="13" fill="#7d807a">Chart: lowob RESEARCH. Source: HubSpot Knowledge Base, Set up and customize pipelines</text>
+<text x="32" y="456" font-size="13" fill="#7d807a">(updated Oct 22, 2026), checked Dec 13, 2026</text>
+</svg>
