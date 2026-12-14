@@ -21,6 +21,21 @@ articles keep publication dates pending editorial approval.
 The source-generation and validation utilities are stored in `scripts/`. Run
 `node scripts/validate-refined-site.mjs` before deployment.
 
+## Analytics
+
+PostHog web analytics loads from the top of `dist/assets/clone.js`, the script
+every page already includes, so there is one copy to maintain. It runs in
+cookieless mode (no cookies, no local or session storage) and only on
+`lowob.com` and `www.lowob.com`; previews and local copies send nothing.
+
+- Keep the block at the top of `clone.js` when that file is regenerated.
+- A page that sets its own Content-Security-Policy must allow
+  `https://us.i.posthog.com` and `https://us-assets.i.posthog.com` in
+  `connect-src`, or its visits are silently dropped. The homepage and
+  `/research/ground-control/2027/` do this today.
+- The PostHog project must keep **Enable cookieless tracking** switched on
+  (Settings > Web analytics), or every event is discarded.
+
 ## October 2026 research release
 
 The release branch contains 133 new articles alongside the original 33. The
