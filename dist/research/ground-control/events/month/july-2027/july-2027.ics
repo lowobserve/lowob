@@ -66,16 +66,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:signal-week-formerly-paris-blockchain-week@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270708
 SUMMARY:Signal Week 2027 (formerly Paris Blockchain Week)
-LOCATION:Palais des Congres de Paris\, France
-DESCRIPTION:These dates come from press coverage of the organizer's annou
- ncement. The event's own page has not confirmed them.\nOrganizer: https:
- //signalweek.com\nDetails: https://lowob.com/research/ground-control/eve
- nts/signal-week-2027/
+LOCATION:Palais des Congrès de Paris\, France
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://si
+ gnalweek.com\nDetails: https://lowob.com/research/ground-control/events/
+ signal-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

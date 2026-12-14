@@ -1,0 +1,19 @@
+/* Batch D: pricing section on SYNAPSE and CORTEX reviews, plus phone fix for Key facts */
+.rp-unit{display:block;font-size:.86em;color:#a3aca3;margin-top:2px}
+.rp-table td:nth-child(2){white-space:nowrap}
+.rp-note{border-left:3px solid #39ff14;padding:10px 14px;margin:18px 0;color:#d8ddd8;background:rgba(255,255,255,.03)}
+.rp-cards{display:none}
+@media (max-width:640px){
+  .article-table-scroll[aria-label="Key facts"] table{min-width:0!important;width:100%!important;table-layout:fixed}
+  .article-table-scroll[aria-label="Key facts"] td{white-space:normal!important;word-break:break-word;vertical-align:top}
+  .article-table-scroll[aria-label="Key facts"] td:first-child{width:34%}
+  html body .research-article-body div.article-table-scroll.rp-table{display:none!important}
+  .rp-cards{display:block;margin:18px 0;border-top:1px solid #39ff14}
+  .rp-c{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .rp-c-name{display:block;font-weight:600;color:#fff}
+  .rp-c-price{display:block;font-size:1.1em;margin-top:2px}
+  .rp-c-meta,.rp-c-inc{display:block;font-size:.9em;color:#a3aca3;margin-top:2px}
+}
+
+/* Keep plan names whole on desktop */
+.rp-table td:first-child,.rp-table th:first-child{min-width:9.5em;word-break:normal;overflow-wrap:normal;hyphens:none}

@@ -3,7 +3,7 @@
   --black:#080808;--white:#f3f3ef;--muted:#858585;--dim:#5a5b57;--line:#2c2c2c;--line2:#444;
   --panel:#101010;--lime:#39FF14;
   --sans:Arial,Helvetica,sans-serif;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+  --mono:Arial,Helvetica,sans-serif;
 }
 #gc-package *{box-sizing:border-box;margin:0;padding:0}
 #gc-package{background:var(--black);color:var(--white);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}

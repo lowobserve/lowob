@@ -371,4 +371,19 @@ URL:https://lowob.com/research/ground-control/events/slush-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:techcrunch-disrupt-2027@lowob.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:TechCrunch Disrupt 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://te
+ chcrunch.com/events/techcrunch-disrupt/\nDetails: https://lowob.com/rese
+ arch/ground-control/events/techcrunch-disrupt-2027/
+URL:https://lowob.com/research/ground-control/events/techcrunch-disrupt-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

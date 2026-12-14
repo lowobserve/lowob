@@ -127,10 +127,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gartner-cybersecurity-risk-management-summit-2027@lowob.com
 DTSTAMP:20261213T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (US)
-LOCATION:National Harbor\, MD\, United States
+LOCATION:Gaylord National Resort & Convention Center\, National Harbor\, 
+ MD\, United States
 DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
  w.gartner.com/en/conferences/na/security-risk-management-us\nDetails: ht
  tps://lowob.com/research/ground-control/events/gartner-cybersecurity-and
