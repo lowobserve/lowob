@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>Churn Reasons: How to Record Why Customers Really Leave | lowob</title><link href="https://lowob.com/research/churn-reasons/" rel="canonical"/><link href="/research/churn-reasons/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Churn reason codes, cancellation surveys and save offers: what Stripe, Chargebee and Gainsight support, what customers say, and how to report reasons by ARR."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Churn Reasons: How to Record Why Customers Really Leave" property="og:title"/><meta content="How to code churn reasons, what Stripe, Chargebee and Gainsight capture when a customer leaves, why the stated reason misleads, and why to report reasons by ARR lost." property="og:description"/><meta content="https://lowob.com/research/churn-reasons/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Churn Reasons: How to Record Why Customers Really Leave" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Churn Reasons: How to Record Why Customers Really Leave" name="twitter:title"/><meta content="How to code churn reasons, what Stripe, Chargebee and Gainsight capture when a customer leaves, why the stated reason misleads, and why to report reasons by ARR lost." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><meta name="citation_title" content="Churn Reasons: How to Record Why Customers Really Leave"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/13"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/churn-reasons/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Churn Reasons: How to Record Why Customers Really Leave", "description": "Churn reason codes, cancellation surveys and save offers: what Stripe, Chargebee and Gainsight support, what customers say, and how to report reasons by ARR.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/churn-reasons/", "url": "https://lowob.com/research/churn-reasons/", "citation": ["https://docs.stripe.com/customer-management/cancellation-page", "https://chargebee.com/docs/billing/2.0/site-configuration/reason-codes", "https://communities.gainsight.com/ideas/standard-churn-reasons-in-renewal-center-9709", "https://support.gainsight.com/Gainsight_NXT/Renewal_Center/03User_Guides/Renewal_Center_Analytics_Calculations", "https://churnkey.co/reports/state-of-retention-2025", "https://stripe.com/es-us/blog/subscription-business-leaders-are-looking-for-a-better-way-to-combat-churn", "https://recurly.com/press/failed-payments-could-cost-subscription-companies-more-than-102-billion-in-2025-uk/"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Churn Reasons: How to Record Why Customers Really Leave", "item": "https://lowob.com/research/churn-reasons/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are churn reasons?", "acceptedAnswer": {"@type": "Answer", "text": "The coded causes recorded when a customer cancels or reduces what they pay, usually a value from a fixed list plus a short note. They let you count and size why revenue leaves."}}, {"@type": "Question", "name": "What is a good churn reason codes list?", "acceptedAnswer": {"@type": "Answer", "text": "About ten primary reasons covering price, low adoption, missing capability, competitor, quality, usability, service, champion left, acquisition, need ended and payment failed, plus \"Other\" with a required note. Cut it to what your customers actually say."}}, {"@type": "Question", "name": "What is the difference between voluntary and involuntary churn?", "acceptedAnswer": {"@type": "Answer", "text": "Voluntary churn is a customer choosing to leave. Involuntary churn is a customer lost to a failed payment. Code them separately, with involuntary codes set by the billing system."}}, {"@type": "Question", "name": "What percentage of churn is involuntary?", "acceptedAnswer": {"@type": "Answer", "text": "No reliable published figure was found. Churnkey's 2025 report gives two contradictory numbers, and Stripe's and Recurly's releases give none. Measure your own share from system-set codes."}}, {"@type": "Question", "name": "Why do customers cancel subscriptions?", "acceptedAnswer": {"@type": "Answer", "text": "In Churnkey's 2024 vendor data, budget limitations (32.97%) and infrequent usage (30.6%) were the top stated reasons for voluntary churn. That data doesn't separate B2B from B2C, and stated reasons often hide the cause."}}, {"@type": "Question", "name": "How do you add a cancellation survey in Stripe?", "acceptedAnswer": {"@type": "Answer", "text": "Stripe's customer portal includes an optional cancellation survey. You pick at least two of eight standard reasons and can add up to 25 custom ones. Customers can still cancel without answering."}}, {"@type": "Question", "name": "Can you make a cancellation reason mandatory?", "acceptedAnswer": {"@type": "Answer", "text": "In Chargebee, yes: once a reason is mandatory it applies in both the UI and the API. Stripe's docs say customers can cancel without picking a reason."}}, {"@type": "Question", "name": "Where should churn reasons be stored for B2B accounts?", "acceptedAnswer": {"@type": "Answer", "text": "On the renewal record that closed lost or downsold, with the amount and date. Gainsight Renewal Center reports churn reasons this way."}}, {"@type": "Question", "name": "How do you report churn reasons?", "acceptedAnswer": {"@type": "Answer", "text": "Show each reason's share of churned accounts and its share of ARR lost side by side. A reason that is 10% of logos can be 40% of lost revenue."}}, {"@type": "Question", "name": "What is churn scoring?", "acceptedAnswer": {"@type": "Answer", "text": "A score that estimates how likely an account is to churn, usually built from health signals. Confirmed churn reasons are what you test it against; see what is customer health scoring ."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#ff6b35"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-churn-reasons" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-churn-reasons" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>Churn Reasons: How to Record Why Customers Really Leave</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">Dec 13, 2026</time> · 13-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="churn-reasons" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A churn reason is the coded cause you record when a customer cancels or shrinks a contract. Keep a short list of codes, let the billing system set the involuntary ones (failed payments), and store the customer's stated reason apart from the account owner's view. Stripe and Chargebee both capture a reason at cancellation, but Stripe's survey is optional for the customer. Then report the reasons by revenue lost, because a count of logos hides the losses that hurt. The measures themselves (logo churn, revenue churn, gross and net) are defined in <a href="/research/what-is-customer-churn/">what is customer churn</a>.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Churn reasons are only as good as the moment you capture them and the list you capture them with. Billing tools give you a cancellation-time reason for self-serve customers. Contract customers need the reason on the lost or downsold renewal record, set by the account owner and checked against the customer's own words. A cancel-form answer tells you what to ask next more than it tells you what to fix. Read the reasons by annual recurring revenue (ARR) lost before anyone decides what to fix.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Stripe cancellation survey</td>
+<td>Cancellation in the customer portal is on by default; the reason survey is optional, and customers can cancel without picking a reason (<a href="https://docs.stripe.com/customer-management/cancellation-page">Stripe docs</a>, checked December 12, 2026)</td>
+</tr>
+<tr id="fact-2">
+<td>Stripe standard reasons</td>
+<td>Eight, of which you must display at least two; plus up to 25 custom reasons of up to 100 characters each (<a href="https://docs.stripe.com/customer-management/cancellation-page">Stripe docs</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Stripe data access</td>
+<td>Subscription page, Stripe Sigma, or the <code>customer.subscription.updated</code> webhook (<a href="https://docs.stripe.com/customer-management/cancellation-page">Stripe docs</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Chargebee reason codes</td>
+<td>Can be made mandatory for cancellation in both the UI and the API; custom reasons can't be edited after creation (<a href="https://chargebee.com/docs/billing/2.0/site-configuration/reason-codes">Chargebee docs</a>, page undated, checked December 13, 2026)</td>
+</tr>
+<tr id="fact-5">
+<td>Chargebee dunning reasons</td>
+<td>Added automatically when dunning ends in cancellation, such as Not Paid and No Card (<a href="https://chargebee.com/docs/billing/2.0/site-configuration/reason-codes">Chargebee docs</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Gainsight Renewal Center</td>
+<td>Churn reasons reported by setting the churn chart's Category to Primary Reason; churn counts closed-lost renewals plus downsell (<a href="https://communities.gainsight.com/ideas/standard-churn-reasons-in-renewal-center-9709">Gainsight community</a>, <a href="https://support.gainsight.com/Gainsight_NXT/Renewal_Center/03User_Guides/Renewal_Center_Analytics_Calculations">Gainsight support</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Stated reasons, vendor data</td>
+<td>Churnkey reports budget limitations at 32.97% and infrequent usage at 30.6% of voluntary churn in 2024 (vendor research, B2B and B2C not split) (<a href="https://churnkey.co/reports/state-of-retention-2025">Churnkey</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Involuntary share</td>
+<td>No reliable primary figure found; Churnkey's report contradicts itself (<a href="https://churnkey.co/reports/state-of-retention-2025">Churnkey</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-a-churn-reason-and-how-is-it-different-from-a-closed-lost-reason">What is a churn reason, and how is it different from a closed-lost reason?</h2>
+<p>A churn reason is the value recorded, usually from a fixed list plus a short note, to say why an existing customer canceled or cut what they pay. It is the post-sale twin of the <a href="/research/what-is-a-closed-lost-reason/">closed-lost reason</a>, which records why a prospect never bought.</p>
+<p>The two fields look alike and behave differently. A closed-lost reason is written by a seller about a buyer who was never a customer, usually after a handful of calls. A churn reason describes someone who used the product, sometimes for years, so there is far more evidence available: usage history, support tickets, the <a href="/research/what-is-customer-health-scoring/">customer health score</a>, renewal notes. There are also more ways for the record to be captured. A self-serve customer clicks a reason in a cancellation flow. A contract customer tells an account manager on a call, or says nothing and lets the renewal lapse.</p>
+<p>That second difference shapes everything below. Self-serve churn gets its reason at the billing layer. Contract churn gets its reason on a renewal record, written by a person. A company with both kinds can end up with two half-lists that don't match, and then its reason reports can't be added together.</p>
+<p>Downgrades need a reason too. A customer who cuts seats from 100 to 40 has churned 60% of that revenue at a flat seat price (illustrative), and Gainsight counts downsell amounts inside its churn actuals (more below). If only full cancellations carry a reason, the reason report misses part of <a href="/research/nrr-vs-grr/">gross revenue churn</a>.</p>
+<h2 id="voluntary-or-involuntary-which-kind-of-churn-is-it">Voluntary or involuntary: which kind of churn is it?</h2>
+<p>Voluntary churn is a customer deciding to leave. Involuntary churn is a customer lost because payment failed: an expired card, a declined charge, a dunning cycle (the sequence of retries and reminders after a failed payment) that ran out. They need separate codes because they have separate fixes, and the <a href="/research/what-is-customer-churn/">churn explainer</a> makes the same point about the rate itself.</p>
+<p>The cleanest way to keep them apart is to let the system set involuntary reasons and never let a person pick one. Chargebee does this automatically. When dunning ends in cancellation for unpaid invoices, it adds reasons such as Not Paid, No Card, Fraud Review Failed, Non Compliant EU Customer, Tax Calculation Failed, Currency incompatible with Gateway and Non Compliant Customer (<a href="https://chargebee.com/docs/billing/2.0/site-configuration/reason-codes">Chargebee</a>). Anything carrying one of those codes belongs in the billing team's queue, away from the customer success review.</p>
+<p>How big is involuntary churn? No reliable public figure was found. Churnkey's 2025 report says involuntary churn "can easily comprise 40%" of churn, yet its own 2024 monthly table shows about 1% involuntary against about 10% total, so neither number works as a benchmark (<a href="https://churnkey.co/reports/state-of-retention-2025">Churnkey</a>). Recurly's January 9, 2024 release says involuntary churn could cost subscription companies $129 billion in 2025, while its headline gives £102 billion; the release doesn't reconcile the two or give a method or a share (<a href="https://recurly.com/press/failed-payments-could-cost-subscription-companies-more-than-102-billion-in-2025-uk/">Recurly</a>). Stripe's November 13, 2024 survey of more than 2,000 subscription business leaders found 72% worried about churn hurting profits, and says a recovered monthly subscription typically lasts about seven more months. It gives no involuntary share either (<a href="https://stripe.com/es-us/blog/subscription-business-leaders-are-looking-for-a-better-way-to-combat-churn">Stripe</a>).</p>
+<p>The practical answer is to measure your own. With system-set codes, the share falls out of the reason report for free.</p>
+<h2 id="what-reason-codes-should-the-list-contain">What reason codes should the list contain?</h2>
+<p>A short list of primary reasons that covers both voluntary and involuntary churn, plus a required one-line note and a separate competitor field. In <b>lowob</b>'s view, long lists push people into "Other". Churnkey's data shows how much that bucket can absorb: "Other" is 17.85% of stated reasons (below).</p>
+<p>This is the starting list <b>lowob</b> would use for a B2B subscription business. It is a suggestion, built to map onto both the billing tools' defaults and a renewal record. It is meant to be cut down, and it suits no one as a finished list.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Primary reason</th>
+<th scope="col">Use when</th>
+<th scope="col">Set by</th>
+<th scope="col">Maps to Stripe standard reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Price or budget</td>
+<td>Cost was the stated blocker, or the budget was cut</td>
+<td>Customer or owner</td>
+<td><code>It's too expensive</code></td>
+</tr>
+<tr>
+<td>Low adoption</td>
+<td>They stopped using it, or never started</td>
+<td>Owner, checked against usage</td>
+<td><code>I no longer need it</code> (partly)</td>
+</tr>
+<tr>
+<td>Missing capability</td>
+<td>A specific gap they named</td>
+<td>Customer or owner</td>
+<td><code>I need more features</code></td>
+</tr>
+<tr>
+<td>Switched to competitor</td>
+<td>They moved to another product (name in its own field)</td>
+<td>Customer or owner</td>
+<td><code>I found an alternative</code></td>
+</tr>
+<tr>
+<td>Quality or reliability</td>
+<td>Bugs, outages, the product didn't work as sold</td>
+<td>Customer or owner</td>
+<td><code>Quality was lacking</code></td>
+</tr>
+<tr>
+<td>Too hard to use</td>
+<td>Complexity, setup, usability</td>
+<td>Customer or owner</td>
+<td><code>It was too complex to use</code></td>
+</tr>
+<tr>
+<td>Service or support</td>
+<td>Their experience with your team</td>
+<td>Customer or owner</td>
+<td><code>Customer service was lacking</code></td>
+</tr>
+<tr>
+<td>Champion or sponsor left</td>
+<td>The person who bought it left or moved</td>
+<td>Owner</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Acquired, merged or closed</td>
+<td>The customer's business changed shape</td>
+<td>Owner</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Need ended</td>
+<td>The project or use case finished</td>
+<td>Customer or owner</td>
+<td><code>I no longer need it</code></td>
+</tr>
+<tr>
+<td>Payment failed</td>
+<td>Dunning ended in cancellation</td>
+<td>System only</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>Truly none of the above, note required</td>
+<td>Customer or owner</td>
+<td><code>Other reason</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Three rules make the list hold up. First, one primary reason per churn event, with an optional contributing reason, so the report adds up to 100%. Second, the competitor's name goes in its own field, as the <a href="/research/closed-lost-reasons-report/">closed-lost reasons report</a> sets up for sales. Third, review "Other" every quarter and either promote a repeated note to a code or delete it from the list.</p>
+<h2 id="what-do-billing-tools-offer-out-of-the-box-stripe-chargebee">What do billing tools offer out of the box (Stripe, Chargebee)?</h2>
+<p>Both capture a reason at the moment of cancellation. They differ on whether the customer can skip it.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Feature</th>
+<th scope="col">Stripe customer portal</th>
+<th scope="col">Chargebee reason codes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where the reason is captured</td>
+<td>Optional cancellation survey in the customer portal</td>
+<td>Cancellation (immediate, end of term or a set date); also voiding invoices, creating credit notes and refunding credit notes</td>
+</tr>
+<tr>
+<td>Can the reason be required?</td>
+<td>No. Customers can cancel without picking a reason</td>
+<td>Yes. Once mandatory, it applies in both the UI and the API</td>
+</tr>
+<tr>
+<td>Standard list</td>
+<td>8 standard reasons; display at least 2</td>
+<td>At least one default reason must stay enabled</td>
+</tr>
+<tr>
+<td>Custom reasons</td>
+<td>Up to 25 per portal configuration, 100 characters each</td>
+<td>Allowed; can't be edited after creation, only disabled or deleted</td>
+</tr>
+<tr>
+<td>Involuntary reasons</td>
+<td>Not covered in the docs read</td>
+<td>Added automatically when dunning ends in cancellation</td>
+</tr>
+<tr>
+<td>Getting the data out</td>
+<td>Subscription page, Stripe Sigma, <code>customer.subscription.updated</code> webhook</td>
+<td>Not covered in the docs read</td>
+</tr>
+<tr>
+<td>Save tools</td>
+<td>Retention coupon in the portal; "lost benefit" messages up to 80 characters per product feature</td>
+<td>Not covered in the docs read</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources: <a href="https://docs.stripe.com/customer-management/cancellation-page">Stripe docs</a>, checked December 12, 2026; <a href="https://chargebee.com/docs/billing/2.0/site-configuration/reason-codes">Chargebee docs</a>, undated, checked December 13, 2026. Stripe's eight standard reasons, in its wording, are <code>It's too expensive</code>, <code>I need more features</code>, <code>I found an alternative</code>, <code>I no longer need it</code>, <code>Customer service was lacking</code>, <code>It was too complex to use</code>, <code>Quality was lacking</code> and <code>Other reason</code>.</p>
+<p>Two details change how you set these up. Stripe's survey is optional for the customer, so your Stripe reason data has a built-in gap: everyone who canceled without answering. Count them and report that number next to the reasons. Chargebee's custom reasons can't be edited once created, so a typo or a vague label is permanent until you disable it. Write the list in a spreadsheet first and agree it before entering a single code.</p>
+<p>Stripe's documentation changes often. Its changelog lists a Feedback Options API dated September 30, 2026, which this page did not review, so check the current docs before you build.</p>
+<h2 id="where-do-churn-reasons-live-in-a-cs-platform-or-crm">Where do churn reasons live in a CS platform or CRM?</h2>
+<p>For contract customers, on the renewal record: the renewal opportunity that closed lost, or the one that closed with a lower amount. That is where the decision happened, and it keeps reason, amount and date together.</p>
+<p>Gainsight works this way. In Gainsight Renewal Center, churn reasons are configured in Data Management and reported in the churn chart by setting Category to Primary Reason. A Gainsight staff reply in its community says this shipped in version 6.17, partly meeting a community request for 12 standard reasons such as Cost of Ownership, Low Adoption, Switch to Competitor and Other; the shipped list itself was not found, and the thread shows no dates (<a href="https://communities.gainsight.com/ideas/standard-churn-reasons-in-renewal-center-9709">Gainsight community</a>). Gainsight counts churn actuals as the Target Amount of closed-lost renewals plus downsell amounts, so its churn reasons attach to lost or downsold renewal opportunities (<a href="https://support.gainsight.com/Gainsight_NXT/Renewal_Center/03User_Guides/Renewal_Center_Analytics_Calculations">Gainsight support</a>).</p>
+<p>Whether HubSpot or Salesforce has a standard churn-reason field was not researched for this page. The approach that works in either is the one the <a href="/research/closed-lost-reasons-report/">closed-lost reasons report</a> builds for new business, applied to renewal opportunities: a required custom reason picklist when a renewal closes lost or downsold, a competitor field, and a report grouped by reason. Run renewals on a calendar, as <a href="/research/renewals-and-expansion/">renewals and expansion</a> sets out, and each lost renewal produces its record on schedule.</p>
+<p>If you run both self-serve and contract customers, pipe the billing reason into the CRM so one report covers both. The Stripe webhook above is one route.</p>
+<h2 id="what-do-cancellation-surveys-say-customers-leave-for">What do cancellation surveys say customers leave for?</h2>
+<p>Mostly money and low usage, at least in the one large dataset this research found, which comes from a vendor. Churnkey, a retention software vendor, reports that across its customers in 2024, budget limitations accounted for 32.97% of voluntary churn and infrequent usage for 30.6%. Together that is about 64% of stated reasons (<a href="https://churnkey.co/reports/state-of-retention-2025">Churnkey</a>).</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Stated cancellation reasons in Churnkey's 2024 vendor data. Bars of stated reasons, share of voluntary churn: budget 32.97%, infrequent usage 30.6%, other 17.85%, expectations not met 8.63%, technical 4.69%, alternative 4.28%, usability 0.98%." decoding="async" height="468" loading="lazy" src="/assets/research/batch-d/churn-reasons-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Churnkey, State of Retention 2025 (2024 data), read December 13, 2026</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>Read the basis before using it. Churnkey says the data covers over $3 billion in subscription revenue, 15 million subscriptions, 3 million cancellation sessions and 6 million failed payments across over a thousand companies, all for 2024. It doesn't report a B2B and B2C split, so treat it as a mixed picture of subscription cancellations and keep it away from your board deck as a B2B benchmark. No B2B-only survey of stated churn reasons with a named sample was found.</p>
+<p>Two numbers in it matter more than the top bars. "Other" at 17.85% is the third-largest reason, which means nearly one stated reason in five told the company nothing. And "alternative solution" is only 4.28%, which may say less about competitors than it seems to. <b>lowob</b>'s reading is that a customer moving to a rival has little reason to say so in a cancel form.</p>
+<h2 id="why-the-stated-reason-is-often-not-the-real-one">Why the stated reason is often not the real one</h2>
+<p>Because the cancel form catches a customer at the moment they least want to explain, and the easy answers are price and "not using it". In <b>lowob</b>'s view, both are often true and rarely the whole cause. A team stops using a tool for a reason: the sponsor left, onboarding stalled, a rival product arrived through another department. "Too expensive" often means "not worth it", which is a value problem dressed as a price problem.</p>
+<p>The data has three gaps to plan for. Stripe lets customers skip the survey, so some share of every cancellation carries no stated reason at all (<a href="https://docs.stripe.com/customer-management/cancellation-page">Stripe docs</a>). Contract customers often don't fill in a form; the reason is whatever the account owner writes, after the fact. And owner-written reasons drift in the way the <a href="/research/what-is-a-closed-lost-reason/">closed-lost explainer</a> describes for sales: toward the easiest answer, which that page says is usually price or a competitor.</p>
+<p>The fix is to keep two fields: the reason the customer gave, in their words, and the reason the account owner believes after looking at usage and history. Where they disagree, the gap is the finding. For accounts above a revenue threshold you pick, run a short exit interview; the question bank in <a href="/research/win-loss-interview-questions/">win-loss interview questions</a> is written for lost deals and makes a starting point for churned customers. Then feed the confirmed reasons back into your health score, so the next <a href="/research/customer-health-score-template/">back-test of the score</a> is checked against why customers really left, and any churn scoring built on it has something true to learn from.</p>
+<h2 id="how-do-you-report-churn-reasons-by-revenue-as-well-as-count">How do you report churn reasons by revenue as well as count?</h2>
+<p>Show two columns for every reason: share of churned accounts and share of ARR lost. The first tells you what happens most. The second tells you what costs most. They often disagree.</p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="Two competitor losses: 10% of churned logos, 40% of ARR lost. Illustrative paired bars for 20 churned accounts and $400,000 ARR lost, comparing each reason's share of accounts with its share of ARR; competitor losses are 10% and 40%." decoding="async" height="524" loading="lazy" src="/assets/research/batch-d/churn-reasons-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example (illustrative)</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p><strong>Worked example (illustrative).</strong> An invented B2B company loses 20 accounts worth $400,000 in ARR over a year.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Reason</th>
+<th scope="col">Accounts</th>
+<th scope="col">ARR lost</th>
+<th scope="col">Share by count</th>
+<th scope="col">Share by ARR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Budget cut</td>
+<td>6</td>
+<td>$60,000</td>
+<td>30%</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>Low adoption</td>
+<td>5</td>
+<td>$50,000</td>
+<td>25%</td>
+<td>12.5%</td>
+</tr>
+<tr>
+<td>Champion left</td>
+<td>3</td>
+<td>$90,000</td>
+<td>15%</td>
+<td>22.5%</td>
+</tr>
+<tr>
+<td>Switched to competitor</td>
+<td>2</td>
+<td>$160,000</td>
+<td>10%</td>
+<td>40%</td>
+</tr>
+<tr>
+<td>Acquired or merged</td>
+<td>1</td>
+<td>$30,000</td>
+<td>5%</td>
+<td>7.5%</td>
+</tr>
+<tr>
+<td>Payment failed (involuntary)</td>
+<td>3</td>
+<td>$10,000</td>
+<td>15%</td>
+<td>2.5%</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>20</td>
+<td>$400,000</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Share by count is accounts divided by 20: budget cut is 6 ÷ 20 = 30%. Share by ARR is ARR lost divided by $400,000: competitor losses are $160,000 ÷ $400,000 = 40%. By count, the story is budget and adoption. By revenue, two competitor losses, averaging $80,000 each ($160,000 ÷ 2), are the largest problem, and a departed champion costs more than every budget cut combined ($90,000 against $60,000).</p>
+<p>The count view would send the team to work on discounts and onboarding. The revenue view sends it to find out why two large customers chose a rival and whether others are close to doing the same. Keep the involuntary line in the report, but out of the conversation about product and service: $10,000 here is a billing fix. The revenue figures also feed straight into <a href="/research/renewal-forecasting/">renewal forecasting</a>, where reasons from past losses tell you which open renewals to mark at risk.</p>
+<h2 id="which-churn-reasons-can-a-save-offer-fix">Which churn reasons can a save offer fix?</h2>
+<p>Only the ones where the customer still wants the product but can't justify it right now. A save offer is something offered in the cancellation flow, such as a discount, a pause or a cheaper plan, to keep the customer. In Churnkey's data, discounts made up 53.9% of accepted retention offers, "other" 20.2%, pauses 19.2% and plan changes 6.7% (<a href="https://churnkey.co/reports/state-of-retention-2025">Churnkey</a>).</p>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Accepted save offers by type in Churnkey's vendor data. Bar chart of accepted retention offers by type as a share of all accepted offers: discount 53.9%, other 20.2%, pause 19.2%, plan change 6.7%." decoding="async" height="336" loading="lazy" src="/assets/research/batch-d/churn-reasons-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Churnkey, State of Retention 2025, read December 13, 2026</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>That chart shows the mix of offers that were accepted. It is not an acceptance rate, and it doesn't say how long saved customers stayed. Stripe's portal supports the simplest version: a retention coupon at cancellation, and "lost benefit" messages of up to 80 characters per product feature (<a href="https://docs.stripe.com/customer-management/cancellation-page">Stripe docs</a>).</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Primary reason</th>
+<th scope="col">Save offer that fits</th>
+<th scope="col">Better response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Price or budget</td>
+<td>Discount, or a plan change to a smaller tier</td>
+<td>Show value in their numbers before the next renewal</td>
+</tr>
+<tr>
+<td>Low adoption</td>
+<td>Pause</td>
+<td>Re-onboarding; find a new owner on their side</td>
+</tr>
+<tr>
+<td>Need ended</td>
+<td>Pause, if the need is seasonal</td>
+<td>Let them go cleanly; ask for a referral</td>
+</tr>
+<tr>
+<td>Missing capability</td>
+<td>Rarely</td>
+<td>Log the gap against the roadmap</td>
+</tr>
+<tr>
+<td>Switched to competitor</td>
+<td>Rarely</td>
+<td>Exit interview; check other accounts for the same signs</td>
+</tr>
+<tr>
+<td>Champion or sponsor left</td>
+<td>No</td>
+<td>Find and brief the new decision maker</td>
+</tr>
+<tr>
+<td>Acquired, merged or closed</td>
+<td>No</td>
+<td>Map the new parent company</td>
+</tr>
+<tr>
+<td>Payment failed</td>
+<td>No (a save offer is the wrong tool)</td>
+<td>Dunning: retries, card updates, reminders</td>
+</tr>
+</tbody>
+</table></div>
+<p>Offers to the wrong reasons have a cost. A discount given to a customer who left for a missing feature just lowers what they paid before leaving, and teaches the reason report that price was the problem. For contract customers, the "save" is the renewal conversation, which should start well before the cancel button.</p>
+<h2 id="what-wed-do">What <b>lowob</b> would do</h2>
+<ol>
+<li>Write a reason list of about ten primary codes plus "Other" with a required note, and a separate competitor field. Agree it before entering it into Chargebee, where codes can't be edited.</li>
+<li>Let the billing system set every involuntary code. Route those to billing, out of the customer success review.</li>
+<li>Record a reason on downgrades as well as cancellations, and on the renewal record for contract customers.</li>
+<li>Keep the customer's stated reason and the owner's assessed reason in two fields. Interview churned accounts above your revenue threshold.</li>
+<li>Report every reason by count and by ARR lost, with the number of cancellations that carried no reason at all.</li>
+<li>Match save offers to reasons. Discounts and pauses for budget and timing; nothing for a lost champion or a competitor switch.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What are churn reasons?</h3><p>The coded causes recorded when a customer cancels or reduces what they pay, usually a value from a fixed list plus a short note. They let you count and size why revenue leaves.</p><h3>What is a good churn reason codes list?</h3><p>About ten primary reasons covering price, low adoption, missing capability, competitor, quality, usability, service, champion left, acquisition, need ended and payment failed, plus "Other" with a required note. Cut it to what your customers actually say.</p><h3>What is the difference between voluntary and involuntary churn?</h3><p>Voluntary churn is a customer choosing to leave. Involuntary churn is a customer lost to a failed payment. Code them separately, with involuntary codes set by the billing system.</p><h3>What percentage of churn is involuntary?</h3><p>No reliable published figure was found. Churnkey's 2025 report gives two contradictory numbers, and Stripe's and Recurly's releases give none. Measure your own share from system-set codes.</p><h3>Why do customers cancel subscriptions?</h3><p>In Churnkey's 2024 vendor data, budget limitations (32.97%) and infrequent usage (30.6%) were the top stated reasons for voluntary churn. That data doesn't separate B2B from B2C, and stated reasons often hide the cause.</p><h3>How do you add a cancellation survey in Stripe?</h3><p>Stripe's customer portal includes an optional cancellation survey. You pick at least two of eight standard reasons and can add up to 25 custom ones. Customers can still cancel without answering.</p><h3>Can you make a cancellation reason mandatory?</h3><p>In Chargebee, yes: once a reason is mandatory it applies in both the UI and the API. Stripe's docs say customers can cancel without picking a reason.</p><h3>Where should churn reasons be stored for B2B accounts?</h3><p>On the renewal record that closed lost or downsold, with the amount and date. Gainsight Renewal Center reports churn reasons this way.</p><h3>How do you report churn reasons?</h3><p>Show each reason's share of churned accounts and its share of ARR lost side by side. A reason that is 10% of logos can be 40% of lost revenue.</p><h3>What is churn scoring?</h3><p>A score that estimates how likely an account is to churn, usually built from health signals. Confirmed churn reasons are what you test it against; see <a href="/research/what-is-customer-health-scoring/">what is customer health scoring</a>.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pull last year's cancellations and lost renewals and code each one with the list above. Then sort by ARR lost. If the top reason by revenue differs from the one your team talks about, start with that account list.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=read&amp;source=batchd-bd-15"><span class="offer-label">book <span class="lk"><b>lowob</b> READ</span> →</span></a></span></div><p>The measures behind the reasons are in <a href="/research/what-is-customer-churn/">what is customer churn</a>. For a second opinion on what your churn is really telling you, <a href="/contact/?offer=read&amp;source=batchd-bd-15">book <b>lowob</b> READ</a>, a one-hour diagnosis of your reasons, your renewal records and where the revenue is going.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://docs.stripe.com/customer-management/cancellation-page" rel="noopener noreferrer" target="_blank">Stripe docs: Customer portal cancellation page (copy dated December 12, 2026)</a></li>
+<li><a href="https://chargebee.com/docs/billing/2.0/site-configuration/reason-codes" rel="noopener noreferrer" target="_blank">Chargebee docs: Reason codes (undated)</a></li>
+<li><a href="https://communities.gainsight.com/ideas/standard-churn-reasons-in-renewal-center-9709" rel="noopener noreferrer" target="_blank">Gainsight community: Standard churn reasons in Renewal Center</a></li>
+<li><a href="https://support.gainsight.com/Gainsight_NXT/Renewal_Center/03User_Guides/Renewal_Center_Analytics_Calculations" rel="noopener noreferrer" target="_blank">Gainsight support: Renewal Center analytics calculations</a></li>
+<li><a href="https://churnkey.co/reports/state-of-retention-2025" rel="noopener noreferrer" target="_blank">Churnkey: State of Retention 2025 (2024 data; vendor research)</a></li>
+<li><a href="https://stripe.com/es-us/blog/subscription-business-leaders-are-looking-for-a-better-way-to-combat-churn" rel="noopener noreferrer" target="_blank">Stripe blog: Subscription business leaders are looking for a better way to combat churn (November 13, 2024)</a></li>
+<li><a href="https://recurly.com/press/failed-payments-could-cost-subscription-companies-more-than-102-billion-in-2025-uk/" rel="noopener noreferrer" target="_blank">Recurly press release: Failed payments could cost subscription companies (January 9, 2024)</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Churn Reasons: How to Record Why Customers Really Leave</cite>. <b>lowob</b> RESEARCH. Published December 13, 2026. <a href="/research/churn-reasons/">https://lowob.com/research/churn-reasons/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026churnreasons,
+  author  = {Wells, Chris},
+  title   = {Churn Reasons: How to Record Why Customers Really Leave},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/churn-reasons/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-customer-churn/">What is customer churn?</a></li>
+<li><a href="/research/what-is-a-closed-lost-reason/">What is a closed-lost reason?</a></li>
+<li><a href="/research/closed-lost-reasons-report/">Closed-lost reasons report in Salesforce and HubSpot</a></li>
+<li><a href="/research/win-loss-interview-questions/">Win-loss interview questions</a></li>
+<li><a href="/research/what-is-customer-health-scoring/">Customer health score: formula, weights and an example</a></li>
+<li><a href="/research/customer-health-score-template/">Customer health score template</a></li>
+<li><a href="/research/renewal-forecasting/">How to forecast renewals and NRR, step by step</a></li>
+<li><a href="/research/renewals-and-expansion/">Renewals and expansion</a></li>
+<li><a href="/research/nrr-vs-grr/">NRR vs GRR</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-a-churn-reason-and-how-is-it-different-from-a-closed-lost-reason">What is a churn reason, and how is it different from a closed-lost reason?</a></li><li><a href="#voluntary-or-involuntary-which-kind-of-churn-is-it">Voluntary or involuntary: which kind of churn is it?</a></li><li><a href="#what-reason-codes-should-the-list-contain">What reason codes should the list contain?</a></li><li><a href="#what-do-billing-tools-offer-out-of-the-box-stripe-chargebee">What do billing tools offer out of the box (Stripe, Chargebee)?</a></li><li><a href="#where-do-churn-reasons-live-in-a-cs-platform-or-crm">Where do churn reasons live in a CS platform or CRM?</a></li><li><a href="#what-do-cancellation-surveys-say-customers-leave-for">What do cancellation surveys say customers leave for?</a></li><li><a href="#why-the-stated-reason-is-often-not-the-real-one">Why the stated reason is often not the real one</a></li><li><a href="#how-do-you-report-churn-reasons-by-revenue-as-well-as-count">How do you report churn reasons by revenue as well as count?</a></li><li><a href="#which-churn-reasons-can-a-save-offer-fix">Which churn reasons can a save offer fix?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-customer-churn/" style="--next-signal:#39FF14"><div><h2>What is customer churn?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-churn-reasons">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"66aa42d9d0084817a4231f9d34349369","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script defer="" src="/assets/handoff-article.js"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
+</body></html>

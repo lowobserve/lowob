@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="google-site-verification" content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08"/><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/><link rel="stylesheet" href="/assets/site.css?v=18"/><link rel="stylesheet" href="/assets/refined.css?v=article-footer-canonical-20261112"/><link rel="stylesheet" href="/assets/research-release.css?v=1"/><link rel="stylesheet" href="/assets/scroll-reveal.css?v=6"/>
+ 
+
+<link rel="stylesheet" href="/assets/research-design.css?v=20261210-font"/><link rel="stylesheet" href="/assets/build-order.css?v=20261209"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<style id="learn-css">.learn-note{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;border-top:1px solid #2c2c2c;padding-top:16px;margin-top:40px}
+.learn-pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.learn-pager a{display:flex;align-items:center;min-height:48px;padding:12px 16px;border:1px solid #3a3a3a;border-radius:8px;background:#0c0c0c;color:#f3f3ef;text-decoration:none;font:400 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.44px;transition:border-color .2s,color .2s}
+.learn-pager a:last-child:not(:first-child){justify-content:flex-end;text-align:right}
+.learn-pager a:only-child{grid-column:2;justify-content:flex-end}
+.learn-pager a:hover,.learn-pager a:focus-visible{border-color:#39ff14;color:#39ff14;outline:none}
+.lw-download{border:1px solid #2c2c2c;border-left:3px solid #39ff14;border-radius:10px;background:#0c0c0c;padding:22px 24px;margin:36px 0}
+.lw-download h2{font:400 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.4px;color:#f3f3ef;margin:0 0 8px}
+.lw-download p{font:14.72px/1.6 Arial,Helvetica,sans-serif;color:#b8b8b4;margin:0 0 14px}
+body .research-article-body .lw-download a.lw-dl-btn,body .lw-download a.lw-dl-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:8px;background:#39ff14!important;color:#080808!important;-webkit-text-fill-color:#080808;text-decoration:none!important;background-image:none!important;font:400 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.44px;text-transform:uppercase}
+body .lw-download a.lw-dl-btn:hover,body .lw-download a.lw-dl-btn:focus-visible{background:#f3f3ef!important;outline:none}
+.lw-download .lw-dl-note{font-size:13px;margin:14px 0 0}
+@media (max-width:640px){.learn-pager{grid-template-columns:1fr}.learn-pager a:only-child{grid-column:1}.learn-pager a:last-child:not(:first-child){justify-content:flex-start;text-align:left}}
+</style><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><link href="/assets/lowob-sortable.css" rel="stylesheet"/><title>AI Credit Burndown: Forecast Before the Overage Bill | lowob</title><link href="https://lowob.com/research/ai-credit-burndown/" rel="canonical"/><link href="/research/ai-credit-burndown/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Track a prepaid AI credit pool month by month, add a growth rate, and decide when to buy another pack or cap usage. Worked Salesforce, Microsoft, HubSpot cases."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="AI Credit Burndown: Forecast Before the Overage Bill" property="og:title"/><meta content="A straight-line forecast in month 3 can miss a year of AI credit use by 360,000 credits. A month-by-month burndown method, with Salesforce, Microsoft and HubSpot worked through." property="og:description"/><meta content="https://lowob.com/research/ai-credit-burndown/" property="og:url"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="AI Credit Burndown: Forecast Before the Overage Bill" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-13" property="article:published_time"/><meta content="2026-12-13" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="AI Credit Burndown: Forecast Before the Overage Bill" name="twitter:title"/><meta content="A straight-line forecast in month 3 can miss a year of AI credit use by 360,000 credits. A month-by-month burndown method, with Salesforce, Microsoft and HubSpot worked through." name="twitter:description"/><meta content="https://lowob.com/assets/lowob-social-preview-2026-12.jpg" name="twitter:image"/><meta name="citation_title" content="AI Credit Burndown: Forecast Before the Overage Bill"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/13"/><meta name="citation_online_date" content="2026/12/13"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/ai-credit-burndown/"/><meta name="citation_language" content="en"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Credit Burndown: Forecast Before the Overage Bill", "description": "Track a prepaid AI credit pool month by month, add a growth rate, and decide when to buy another pack or cap usage. Worked Salesforce, Microsoft, HubSpot cases.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/ai-credit-burndown/", "url": "https://lowob.com/research/ai-credit-burndown/", "citation": ["https://www.salesforce.com/agentforce/pricing/", "https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio", "https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide", "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management", "https://www.hubspot.com/products/artificial-intelligence/credits", "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing", "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/"], "datePublished": "2026-12-13", "dateModified": "2026-12-13", "image": "https://lowob.com/assets/lowob-social-preview-2026-12.jpg", "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI Credit Burndown: Forecast Before the Overage Bill", "item": "https://lowob.com/research/ai-credit-burndown/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is credit burndown?", "acceptedAnswer": {"@type": "Answer", "text": "The running record of credits used from a prepaid pool against time elapsed in the term. It shows whether you'll run out early or leave credits to expire."}}, {"@type": "Question", "name": "How do you forecast AI credit usage?", "acceptedAnswer": {"@type": "Answer", "text": "Log monthly use, measure month-over-month growth, apply it to the remaining months and add the result to cumulative use. Compare the total with the pool. A straight line from early months undercounts a growing workload."}}, {"@type": "Question", "name": "How far off is a straight-line credit forecast?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on growth. In the illustrative Salesforce example above, at 8% monthly growth the month-3 straight line projects 779,136 credits against a true year of 1,138,628, about 360,000 short."}}, {"@type": "Question", "name": "Are there quarterly AI credit packs?", "acceptedAnswer": {"@type": "Answer", "text": "None of the vendor pages read for this guide sells a quarterly pool. Salesforce Flex Credits run for the contract term, with a term-end true-up on Pre-Commit; Microsoft packs and HubSpot credits are monthly."}}, {"@type": "Question", "name": "When is another Copilot Studio credit pack worth buying?", "acceptedAnswer": {"@type": "Answer", "text": "At list prices, when monthly pay-as-you-go overage would pass 20,000 credits. A $200 pack equals 20,000 credits at $0.01."}}, {"@type": "Question", "name": "What happens when Copilot Studio credits run out?", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft blocks agents at 125% of prepaid capacity, including conversations in progress, unless the environment has a pay-as-you-go plan, which is billed for the overage instead."}}, {"@type": "Question", "name": "Does buying more HubSpot credit packs save money?", "acceptedAnswer": {"@type": "Answer", "text": "Not per credit. Packs and overage both cost $0.010. More packs raise the account limit, which is set 50% above total monthly credits, so features pause later."}}, {"@type": "Question", "name": "Is there an overage penalty on Salesforce Flex Credits?", "acceptedAnswer": {"@type": "Answer", "text": "Salesforce says \"There is no overage penalty.\" Extra usage is billed at the contracted rate, monthly in arrears. Unused credits don't carry into later terms."}}, {"@type": "Question", "name": "Is it better to cap AI credit usage or allow overage?", "acceptedAnswer": {"@type": "Answer", "text": "Cap internal tools and experiments, where a pause is cheap. Allow overage, or buy headroom, for customer-facing agents, where a pause interrupts a customer."}}, {"@type": "Question", "name": "Do AI credits roll over?", "acceptedAnswer": {"@type": "Answer", "text": "Not at Salesforce or HubSpot. Microsoft's pages read on December 13 don't say for monthly packs; P3 credits expire at the end of the annual term. The rollover guide covers other vendors."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#ff6b35"><header class="topbar"><a class="brand-lockup" href="/" aria-label="lowob home"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button class="index-trigger" aria-expanded="false" aria-controls="site-index"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div class="index-layer refined-index" id="site-index" aria-hidden="true"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-ai-credit-burndown" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div class="index-radar" aria-hidden="true"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div class="lowob-mark mark-large" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-ai-credit-burndown" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article"><header class="research-article-hero"><h1>AI Credit Burndown: Forecast Before the Overage Bill</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-13">Dec 13, 2026</time> · 12-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="ai-credit-burndown" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A credit burndown tracks cumulative AI credits used against the pool you prepaid, one row per month, with a growth rate added to the forecast. Without the growth term, an early forecast undercounts a workload that's still ramping: in an illustrative 1.2 million credit Salesforce pool growing 8% a month, the straight-line projection made in month 3 is about 360,000 credits short of the true year. What you do when the forecast crosses the pool depends on the vendor's rule at the edge, so read that rule before you buy more.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Forecast the whole term. Put a growth rate in the projection, check it monthly, and know what each vendor does at the edge of the pool: Salesforce bills extra credits at your contracted rate, Microsoft blocks agents at 125% of prepaid capacity unless a pay-as-you-go plan is attached, and HubSpot pauses features at a limit set 50% above your monthly credits. For what a credit is and how vendors price it, start with <a href="/research/ai-credits-explained/">AI credits explained</a>.</p>
+<p>This page is the forecasting step that comes after the budget. The <a href="/research/ai-credits-explained/">AI credits explained</a> hub covers price per credit and burn rates. The <a href="/research/what-are-ai-credit-overages/">AI credit overages guide</a> covers what each vendor does when you run out, and gives a straight-line formula for the current month. Here the question is the full term: an annual pool, a monthly pack or a monthly allowance, tracked from the first month to renewal.</p>
+<h2 id="key-facts">Key facts</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Fact</th>
+<th scope="col">Detail (checked December 13, 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Salesforce Flex Credits</td>
+<td>$500 per 100,000 credits; an Agentforce action uses 20 credits, a voice action 30 (<a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Salesforce at the edge</td>
+<td>"There is no overage penalty." Extra usage billed at the contracted rate, monthly in arrears; unused credits don't carry into later terms (<a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Microsoft Copilot Studio packs</td>
+<td>$200 per pack per month for 25,000 Copilot Credits (<a href="https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio">Microsoft</a>); pay-as-you-go $0.01 per credit (<a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide">Copilot Credits Guide</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Microsoft at the edge</td>
+<td>Agents blocked at 125% of prepaid capacity, including conversations in progress, unless a pay-as-you-go plan is attached; enforcement resets monthly (<a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Microsoft annual pre-purchase (P3)</td>
+<td>Nine tiers from 300,000 credits at 5% off to 300,000,000 at 20% off; unused P3 credits expire at the end of the annual term (<a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide">Copilot Credits Guide</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>HubSpot credits</td>
+<td>$10 per 1,000 credits ($0.010 each); customer agent 50 credits per resolution (<a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>HubSpot at the edge</td>
+<td>Account limit set 50% above total monthly credits once packs are bought; features pause at the limit; credits expire each usage period; alerts at 75%, 85% and 90% (<a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing">HubSpot Knowledge Base</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>GitHub Copilot</td>
+<td>Admins set budgets at enterprise, cost center and user level, and choose to allow extra usage or cap spend when the pool runs out (<a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">GitHub</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-credit-burndown-and-why-does-a-straight-line-forecast-miss">What is credit burndown, and why does a straight-line forecast miss?</h2>
+<p><strong>Credit burndown</strong> is the running record of how much of a prepaid credit pool you've used, set against how much of the term has passed. A <strong>pool</strong> is the block of credits you bought or were given for a period. The burndown answers one question each month: at the current pace, will the pool run out before the term ends, or will credits be left to expire?</p>
+<p>The simplest forecast is a straight line. The <a href="/research/what-are-ai-credit-overages/">overages guide</a> gives <b>lowob</b>'s straight-line formula for a single month: used so far, divided by days elapsed, times days in the month. Stretched across a term, the same idea says: cumulative use divided by months elapsed, times months in the term.</p>
+<p>That works for a flat workload. A new AI workload often grows through its first year as teams add use cases, connect more channels and route more tickets to the agent. A straight line built from the early months bakes in the early, smaller months.</p>
+<p>The burndown adds one term to that line. The method is <b>lowob</b>'s own:</p>
+<p><strong>Next month's use = this month's use × (1 + monthly growth).</strong>
+<strong>On track = cumulative use + projected use for the remaining months ≤ pool.</strong></p>
+<p>Here is the cost of skipping the growth term, using the worked example below. With 8% monthly growth, the straight-line projection made in month 3 is 779,136 credits for the year. The true year comes to 1,138,628. The gap is 359,492 credits, about 360,000. A team reading the month-3 straight line would think it had bought far too much.</p>
+<h2 id="what-kind-of-pool-are-you-burning-annual-monthly-or-rolling">What kind of pool are you burning: annual, monthly or rolling?</h2>
+<p>The shape of the pool decides what a burndown is for. An annual pool can be spent unevenly across the year. A monthly pool resets, so a slow month wastes credits and a busy month hits the edge.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">Pool period</th>
+<th scope="col">Unused credits</th>
+<th scope="col">What happens past the pool</th>
+<th scope="col">Overage price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Salesforce Flex Credits</td>
+<td>Contract term</td>
+<td>Don't carry into the next term</td>
+<td>Billed at the contracted rate, monthly in arrears</td>
+<td>Contracted rate (list $0.005)</td>
+</tr>
+<tr>
+<td>Microsoft Copilot Studio packs</td>
+<td>Monthly (enforcement resets monthly)</td>
+<td>Pack rollover not stated on the pages read; P3 credits expire at the end of the annual term</td>
+<td>Agents blocked at 125% of prepaid capacity unless pay-as-you-go is attached</td>
+<td>$0.01 pay-as-you-go</td>
+</tr>
+<tr>
+<td>HubSpot credits</td>
+<td>Monthly</td>
+<td>Expire at the end of each usage period</td>
+<td>Features pause at the limit (monthly credits + 50%) unless auto-upgrade is on</td>
+<td>$0.010, the same as the pack price</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Table: </em><em>lowob</em><em> RESEARCH. Sources: <a href="https://www.salesforce.com/agentforce/pricing/">Salesforce</a>, <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn</a>, <a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide">Copilot Credits Guide</a>, <a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing">HubSpot Knowledge Base</a>, checked December 13, 2026.</em></p>
+<p>A note on Microsoft packs. None of the three Microsoft pages read on December 13 says whether unused pack credits carry into the next month. The "resets monthly" wording on the billing page points to a monthly allocation, but it doesn't say so outright. Ask your Microsoft rep and get the answer in writing.</p>
+<p>A <strong>rolling</strong> pool, where unused credits carry forward for some period, is the friendliest shape for a burndown, because an under-forecast month isn't lost. Salesforce and HubSpot don't offer one, and Microsoft's pages don't say. The <a href="/research/do-ai-credits-roll-over/">rollover guide</a> lists the vendors that do.</p>
+<p>People search for quarterly AI development credit packs. No vendor page read for this guide sells a quarterly pool. Salesforce's Pre-Commit option has a true-up at the end of the term, and none at the end of each quarter. You can still review a burndown quarterly; the pool itself runs for the contract term or the month.</p>
+<figure class="bo-figure handoff-figure" id="figure-1"><img alt="Microsoft charges 25% more per credit past the pool than in a pack. Bar chart of list price per credit inside and past the pool: Salesforce $0.005 both, Microsoft $0.008 in a pack and $0.010 past it, HubSpot $0.010 both" decoding="async" height="440" loading="lazy" src="/assets/research/batch-d/ai-credit-burndown-3.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Salesforce, Microsoft and HubSpot pricing pages (Dec 13, 2026)</em> <a class="figure-link" href="#figure-1">Link to this chart</a></figcaption></figure>
+<p>At list prices only Microsoft charges more past the edge: $200 divided by 25,000 is $0.008 a credit in a pack, against $0.01 pay-as-you-go, which is 25% more. Salesforce and HubSpot charge the same per credit on both sides of the line.</p>
+<h2 id="how-do-you-build-a-month-by-month-burndown-table">How do you build a month-by-month burndown table?</h2>
+<p>Five columns are enough: the month, credits used that month, cumulative credits, credits left in the pool, and the projection for the full term made in that month.</p>
+<ol>
+<li><strong>Set the pool.</strong> Total credits for the term and the date it ends.</li>
+<li><strong>Log actual use monthly.</strong> Take it from the vendor's usage page; your own task counts can drift from what the vendor bills.</li>
+<li><strong>Measure growth.</strong> Divide this month's use by last month's. Use the average of the last three months once you have them.</li>
+<li><strong>Project the rest of the term.</strong> Apply the growth rate to each remaining month and add the result to cumulative use.</li>
+<li><strong>Compare to the pool.</strong> Over it means overage is coming. Well under it means credits will expire.</li>
+</ol>
+<p>Keep the straight-line projection in the table too. Watching the two converge is how you learn whether your growth estimate is any good.</p>
+<p>One rule of thumb from <b>lowob</b>: on an annual pool, compare the share of the pool used with the share of the term gone. In the 8% example below, month 6 ends with 440,156 credits used, 37% of the pool, at 50% of the term. A straight line reads that as a comfortable underspend. The growth projection says the pool will be 95% used by year end.</p>
+<h2 id="what-does-a-salesforce-flex-credit-pool-look-like-over-a-year">What does a Salesforce Flex Credit pool look like over a year?</h2>
+<p>Take an illustrative Salesforce pre-purchase. <strong>Pre-Purchase</strong> is one of three ways Salesforce sells Flex Credits: you pay upfront for the term's usage. The other two are <strong>Pre-Commit</strong> (no upfront payment, billed monthly in arrears, with a true-up at term end if usage falls below the commitment) and <strong>PayGo</strong> (no commitment, billed monthly in arrears), per <a href="https://www.salesforce.com/agentforce/pricing/">Salesforce's pricing page</a>, checked December 13, 2026.</p>
+<p>In this illustrative worked example, a team buys 1,200,000 Flex Credits for one year. At $500 per 100,000, that's 1,200,000 ÷ 100,000 × $500 = $6,000. Month 1 uses 3,000 agent actions at 20 credits each, which is 60,000 credits. Use then grows 8% a month.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Month</th>
+<th scope="col">Use at 8% growth</th>
+<th scope="col">Cumulative</th>
+<th scope="col">Left in pool</th>
+<th scope="col">Straight-line projection made that month</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>60,000</td>
+<td>60,000</td>
+<td>1,140,000</td>
+<td>720,000</td>
+</tr>
+<tr>
+<td>2</td>
+<td>64,800</td>
+<td>124,800</td>
+<td>1,075,200</td>
+<td>748,800</td>
+</tr>
+<tr>
+<td>3</td>
+<td>69,984</td>
+<td>194,784</td>
+<td>1,005,216</td>
+<td>779,136</td>
+</tr>
+<tr>
+<td>4</td>
+<td>75,583</td>
+<td>270,367</td>
+<td>929,633</td>
+<td>811,100</td>
+</tr>
+<tr>
+<td>5</td>
+<td>81,629</td>
+<td>351,996</td>
+<td>848,004</td>
+<td>844,791</td>
+</tr>
+<tr>
+<td>6</td>
+<td>88,160</td>
+<td>440,156</td>
+<td>759,844</td>
+<td>880,311</td>
+</tr>
+<tr>
+<td>7</td>
+<td>95,212</td>
+<td>535,368</td>
+<td>664,632</td>
+<td>917,774</td>
+</tr>
+<tr>
+<td>8</td>
+<td>102,829</td>
+<td>638,198</td>
+<td>561,802</td>
+<td>957,296</td>
+</tr>
+<tr>
+<td>9</td>
+<td>111,056</td>
+<td>749,253</td>
+<td>450,747</td>
+<td>999,005</td>
+</tr>
+<tr>
+<td>10</td>
+<td>119,940</td>
+<td>869,194</td>
+<td>330,806</td>
+<td>1,043,032</td>
+</tr>
+<tr>
+<td>11</td>
+<td>129,535</td>
+<td>998,729</td>
+<td>201,271</td>
+<td>1,089,523</td>
+</tr>
+<tr>
+<td>12</td>
+<td>139,898</td>
+<td>1,138,628</td>
+<td>61,372</td>
+<td>1,138,628</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Straight-line projection = cumulative ÷ months elapsed × 12. Illustrative; not vendor data.</em></p>
+<figure class="bo-figure handoff-figure" id="figure-2"><img alt="At 10% monthly growth, the 1.2M-credit pool runs out in month 12. Illustrative line chart of cumulative credits used against a 1.2 million credit pool at 0%, 8% and 10% monthly growth" decoding="async" height="564" loading="lazy" src="/assets/research/batch-d/ai-credit-burndown-1.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: </em><em>lowob</em><em> worked example at Salesforce Flex Credit list price (Dec 13, 2026)</em> <a class="figure-link" href="#figure-2">Link to this chart</a></figcaption></figure>
+<p>Run the same pool at three growth rates and the year ends three different ways.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Monthly growth</th>
+<th scope="col">Credits used in year</th>
+<th scope="col">Unused at term end</th>
+<th scope="col">Value at $0.005</th>
+<th scope="col">Pool runs out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td>720,000</td>
+<td>480,000</td>
+<td>$2,400 expired</td>
+<td>No</td>
+</tr>
+<tr>
+<td>8%</td>
+<td>1,138,628</td>
+<td>61,372</td>
+<td>about $307 expired</td>
+<td>No</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>1,283,057</td>
+<td>83,057 over</td>
+<td>about $415 overage at list rate</td>
+<td>Month 12</td>
+</tr>
+</tbody>
+</table></div>
+<p>The asymmetry is the useful part. At flat use, $2,400 of a $6,000 purchase expires, because unused Flex Credits don't carry into later terms. At 10% growth, the overage costs about $415, billed at the contracted rate with no penalty. Under list pricing, buying too much is the costlier mistake with Salesforce, by a wide margin. Negotiated Flex Credit prices go through Salesforce sales and couldn't be checked for this guide, so confirm your own contracted rate before you rely on that.</p>
+<p>Two Salesforce rules shape the choice of model. Flex Credits and the $2 per conversation meter can't both be used in the same org. And conversation pricing, add-ons and Agentforce 1 Editions aren't available with PayGo or Pre-Commit. Salesforce's <a href="https://www.salesforce.com/agentforce/pricing/">pricing page</a> says its pricing is subject to change. For the full price list, see <a href="/research/salesforce-agentforce-pricing/">Salesforce Agentforce pricing</a>.</p>
+<h2 id="when-should-you-buy-another-microsoft-copilot-studio-pack-instead-of-paying-as-you-go">When should you buy another Microsoft Copilot Studio pack instead of paying as you go?</h2>
+<p>Add a pack when you expect to use more than 20,000 credits past your packs in a month. Below that, pay as you go.</p>
+<p>The rule comes straight from the list prices, checked December 13, 2026. A pack is $200 for 25,000 credits (<a href="https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio">Microsoft</a>). Pay-as-you-go is $0.01 per credit, billed in arrears at the end of each billing month with no upfront commitment (<a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide">Copilot Credits Guide</a>). $200 buys 20,000 pay-as-you-go credits, so a pack pays for itself once overage passes 20,000 credits, which is 80% of a pack.</p>
+<p><strong>Worked example (illustrative).</strong> An agent uses 216,000 credits a month.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Option</th>
+<th scope="col">Calculation</th>
+<th scope="col">Monthly cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 packs + pay-as-you-go</td>
+<td>8 × $200 + 16,000 × $0.01</td>
+<td>$1,760</td>
+</tr>
+<tr>
+<td>9 packs</td>
+<td>9 × $200</td>
+<td>$1,800</td>
+</tr>
+<tr>
+<td>All pay-as-you-go</td>
+<td>216,000 × $0.01</td>
+<td>$2,160</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="bo-figure handoff-figure" id="figure-3"><img alt="Eight packs plus pay-as-you-go is cheapest for 216,000 credits a month. Bar chart: 8 packs plus pay-as-you-go $1,760, 9 packs $1,800, all pay-as-you-go $2,160" decoding="async" height="308" loading="lazy" src="/assets/research/batch-d/ai-credit-burndown-2.svg" width="880"/><figcaption><em>Chart: </em><em>lowob</em><em> RESEARCH. Source: Microsoft Copilot Studio pricing (Dec 13, 2026); </em><em>lowob</em><em> worked example</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
+<p>The overage here is 16,000 credits, under the 20,000 line, so the ninth pack doesn't pay. The same rule at other volumes:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Credits a month</th>
+<th scope="col">Cheapest mix</th>
+<th scope="col">Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>180,000</td>
+<td>7 packs + 5,000 pay-as-you-go</td>
+<td>$1,450</td>
+</tr>
+<tr>
+<td>200,000</td>
+<td>8 packs</td>
+<td>$1,600</td>
+</tr>
+<tr>
+<td>240,000</td>
+<td>9 packs + 15,000 pay-as-you-go</td>
+<td>$1,950</td>
+</tr>
+</tbody>
+</table></div>
+<p>The cheapest mix only holds with a pay-as-you-go plan attached. Without one, <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn</a> says agents in the environment are blocked once the tenant reaches 125% of prepaid capacity, including conversations in progress. For 8 packs that's 250,000 credits. Capacity is pooled across the whole tenant, so every agent's usage counts toward that 125% point.</p>
+<p>Check two things before you count credits at all. Microsoft lists no charge on these meters when the user has a Microsoft 365 Copilot license, and its billing rates vary by feature: 1 credit for a classic answer, 2 for a generative answer, 5 for an agent action, 10 for tenant graph grounding, 8 per page of content processing. Tenant graph grounding at 10 credits costs five times a generative answer at 2. More detail is in <a href="/research/microsoft-copilot-pricing-2026/">Microsoft Copilot pricing</a>.</p>
+<h2 id="what-do-hubspot-credit-packs-actually-change">What do HubSpot credit packs actually change?</h2>
+<p>With HubSpot, the number of packs you buy barely changes the bill. It changes when your features stop.</p>
+<p>Packs and overage both cost $0.010 a credit. Packs are $10 per 1,000 (<a href="https://www.hubspot.com/products/artificial-intelligence/credits">HubSpot</a>), and overage is billed monthly in arrears in increments of 10 credits (<a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing">HubSpot Knowledge Base</a>). One detail: on the KB page, the $0.010 rate appears only behind a link.</p>
+<p>What the packs do decide is the <strong>account credit limit</strong>, which HubSpot sets automatically to 50% above total monthly credits once packs are bought. HubSpot's own example: 3,000 included credits plus 5,000 bought is 8,000, so the limit is 12,000. At the limit, credit-using features pause until the next reset date, unless auto-upgrade is on, which moves the account to a bigger pack. Credits reset monthly and unused ones expire.</p>
+<p><strong>Worked example (illustrative).</strong> A customer agent resolves 1,500 conversations a month at 50 credits each: 1,500 × 50 = 75,000 credits. Assume 5,000 included credits; that figure is an assumption, because the credits page and the KB both point to HubSpot's product catalog for included amounts and don't list them.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Option</th>
+<th scope="col">Credits a month</th>
+<th scope="col">Cost</th>
+<th scope="col">Limit (credits + 50%)</th>
+<th scope="col">Resolutions before pause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>70 packs</td>
+<td>75,000</td>
+<td>70 × $10 = $700</td>
+<td>112,500</td>
+<td>2,250</td>
+</tr>
+<tr>
+<td>60 packs + overage</td>
+<td>65,000</td>
+<td>$600 + 10,000 × $0.010 = $700</td>
+<td>97,500</td>
+<td>1,950</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both cost $700. The 70-pack option gives you room for 300 more resolutions before the agent pauses. For a support agent, a pause mid-month is a service outage, so size the packs to your busiest month and let the price take care of itself. For the full HubSpot rate sheet, see <a href="/research/hubspot-credits-explained/">HubSpot credits explained</a>.</p>
+<h2 id="when-should-you-cap-usage-instead-of-buying-more">When should you cap usage instead of buying more?</h2>
+<p>Cap where a pause is cheap and overspend isn't. Buy more, or allow overage, where a pause breaks something a customer sees.</p>
+<p>The vendors give you different levers. GitHub lets admins set budgets at the enterprise, cost center and user level, pool included credits across the organization, and choose either to allow extra usage at published rates or to cap spend when the pool runs out (<a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">GitHub</a>). HubSpot's limit pauses features. Microsoft's 125% rule blocks agents unless pay-as-you-go is attached. Salesforce's pricing page describes billing overage at the contracted rate.</p>
+<p><b>lowob</b>'s view, by use case:</p>
+<ul>
+<li><strong>Internal tools and experiments.</strong> Cap. A paused coding assistant or internal search agent costs an afternoon; uncapped experiments are where surprise bills come from. User-level budgets, as GitHub offers, keep one heavy user from draining the pool.</li>
+<li><strong>Customer-facing agents.</strong> Don't rely on a hard stop. On Microsoft, attach a pay-as-you-go plan so a busy month doesn't block a live conversation. On HubSpot, buy packs to set the limit above your peak.</li>
+<li><strong>Annual pools with no overage penalty.</strong> A cap mostly protects you from a runaway workflow, since overage is billed at the contracted rate. Watch the burndown instead.</li>
+</ul>
+<p>A setting in an admin console can change. If a cap matters, put it in the contract; the <a href="/research/ai-usage-cap-contract-clause/">usage cap clause</a> sets out what that clause needs.</p>
+<h2 id="which-alerts-should-fire-and-at-what-percentage">Which alerts should fire, and at what percentage?</h2>
+<p>Fire two kinds of alert: percentage of the pool used, and the forecast against the pool. The first is what vendors send. The second is the one that gives you time to act.</p>
+<p>What the vendors publish, checked December 13, 2026:</p>
+<ul>
+<li><strong>HubSpot</strong> emails billing contacts at 75%, 85% and 90% use, and when the limit is passed (<a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing">HubSpot Knowledge Base</a>).</li>
+<li><strong>Microsoft</strong> emails the tenant admin and posts a notice in the Power Platform admin center when enforcement starts at 125% (<a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management">Microsoft Learn</a>). As the page describes it, the notice comes with the block.</li>
+<li><strong>GitHub</strong>'s announcement describes budgets at three levels and gives no alert percentages (<a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">GitHub</a>).</li>
+</ul>
+<p>Monthly percentage alerts suit monthly pools. On an annual pool, 75% used might arrive in month 9 or month 11, and by then the choice is made. <b>lowob</b> adds two forecast alerts to any annual pool, checked monthly from the burndown table:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Alert</th>
+<th scope="col">Fires when</th>
+<th scope="col">What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overrun forecast</td>
+<td>Projected term use passes 100% of the pool</td>
+<td>Price the overage; on Microsoft, attach pay-as-you-go</td>
+</tr>
+<tr>
+<td>Waste forecast</td>
+<td>Projected term use falls under 80% of the pool</td>
+<td>Move work onto the pool, or plan a smaller commitment at renewal</td>
+</tr>
+<tr>
+<td>Pool used vs term elapsed</td>
+<td>Share of pool used runs 15 points or more ahead of share of term gone</td>
+<td>Re-measure growth; check for a runaway workflow</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 80% and 15-point thresholds are <b>lowob</b>'s starting points; no vendor publishes them. Tighten them once you know how steady your workload is. The <a href="/research/ai-meter-budget-planner/">AI meter budget planner</a> handles the monthly side, and the <a href="/research/ai-credit-cost-calculator/">AI credit cost calculator</a> prices each task.</p>
+<h2 id="what-should-you-change-at-renewal-once-you-have-twelve-months-of-burn">What should you change at renewal once you have twelve months of burn?</h2>
+<p>Twelve months of burn gives you a measured growth rate and a measured peak month. Use both to size the next commitment, and to pick the buying model.</p>
+<ul>
+<li><strong>Salesforce.</strong> If the year left credits to expire, commit lower: overage is billed at the contracted rate with no penalty, and unused credits don't carry into the next term. Pre-Commit avoids the upfront payment, but a term-end true-up applies if usage falls below the commitment. Remember that conversation pricing, add-ons and Agentforce 1 Editions aren't available with PayGo or Pre-Commit.</li>
+<li><strong>Microsoft.</strong> Compare your year's total against the P3 tiers in the <a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide">Copilot Credits Guide</a>. Discounts run from 5% at 300,000 credits to 20% at 300,000,000, and unused P3 credits expire at the end of the annual term. Microsoft's pricing page also lists prepaid Copilot Credit Commit Units with up to 20% savings for paying upfront. A discount only pays if you burn the credits.</li>
+<li><strong>HubSpot.</strong> Set packs to your peak month from the year, since the price per credit is the same either way and the limit is what moves.</li>
+</ul>
+<p>Then take the terms to the vendor: rollover, overage rate and notice before burn rates change. The <a href="/research/can-you-negotiate-ai-credits/">AI credit negotiation guide</a> covers each one. For renewal dates, the <b>lowob</b> CORTEX <a href="/cortex/renewals/">renewals planner</a> makes a calendar file so the review comes before the charge.</p>
+<h2 id="what-wed-do">What <b>lowob</b> would do</h2>
+<ol>
+<li>Build the five-column burndown table on day one, with the pool, the term end and the vendor's edge rule at the top.</li>
+<li>Log actual use monthly from the vendor's usage page and re-measure growth from the last three months.</li>
+<li>On Microsoft, attach a pay-as-you-go plan to any customer-facing environment and add a pack only when overage passes 20,000 credits a month.</li>
+<li>On HubSpot, buy packs to your peak month so the limit sits above it.</li>
+<li>On Salesforce, buy the annual pool toward the low end of the forecast, since overage carries no penalty and expired credits are gone.</li>
+<li>Bring the twelve-month table to renewal and negotiate from it.</li>
+</ol>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>What is credit burndown?</h3><p>The running record of credits used from a prepaid pool against time elapsed in the term. It shows whether you'll run out early or leave credits to expire.</p><h3>How do you forecast AI credit usage?</h3><p>Log monthly use, measure month-over-month growth, apply it to the remaining months and add the result to cumulative use. Compare the total with the pool. A straight line from early months undercounts a growing workload.</p><h3>How far off is a straight-line credit forecast?</h3><p>It depends on growth. In the illustrative Salesforce example above, at 8% monthly growth the month-3 straight line projects 779,136 credits against a true year of 1,138,628, about 360,000 short.</p><h3>Are there quarterly AI credit packs?</h3><p>None of the vendor pages read for this guide sells a quarterly pool. Salesforce Flex Credits run for the contract term, with a term-end true-up on Pre-Commit; Microsoft packs and HubSpot credits are monthly.</p><h3>When is another Copilot Studio credit pack worth buying?</h3><p>At list prices, when monthly pay-as-you-go overage would pass 20,000 credits. A $200 pack equals 20,000 credits at $0.01.</p><h3>What happens when Copilot Studio credits run out?</h3><p>Microsoft blocks agents at 125% of prepaid capacity, including conversations in progress, unless the environment has a pay-as-you-go plan, which is billed for the overage instead.</p><h3>Does buying more HubSpot credit packs save money?</h3><p>Not per credit. Packs and overage both cost $0.010. More packs raise the account limit, which is set 50% above total monthly credits, so features pause later.</p><h3>Is there an overage penalty on Salesforce Flex Credits?</h3><p>Salesforce says "There is no overage penalty." Extra usage is billed at the contracted rate, monthly in arrears. Unused credits don't carry into later terms.</p><h3>Is it better to cap AI credit usage or allow overage?</h3><p>Cap internal tools and experiments, where a pause is cheap. Allow overage, or buy headroom, for customer-facing agents, where a pause interrupts a customer.</p><h3>Do AI credits roll over?</h3><p>Not at Salesforce or HubSpot. Microsoft's pages read on December 13 don't say for monthly packs; P3 credits expire at the end of the annual term. The <a href="/research/do-ai-credits-roll-over/">rollover guide</a> covers other vendors.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pull last month's usage from each AI vendor and start the burndown table this week. The method and the vendor prices are in the <a href="/research/ai-credits-explained/">AI credits explained</a> hub.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=batchd-bd-01"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p><a href="/contact/?offer=synapse&amp;source=batchd-bd-01">Book <b>lowob</b> SYNAPSE</a> to set up usage tracking, alerts and caps across your AI tools. Not sure what you're paying for yet? Try the free <a href="/research/ai-credit-cost-calculator/">AI credit cost calculator</a>.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.salesforce.com/agentforce/pricing/" rel="noopener noreferrer" target="_blank">Salesforce: Agentforce pricing</a></li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-365/copilot/pricing/copilot-studio" rel="noopener noreferrer" target="_blank">Microsoft: Copilot Studio pricing</a></li>
+<li><a href="https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide" rel="noopener noreferrer" target="_blank">Microsoft: Copilot Credits Guide</a></li>
+<li><a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management" rel="noopener noreferrer" target="_blank">Microsoft Learn: Copilot Studio billing rates and management (updated Nov 24, 2026)</a></li>
+<li><a href="https://www.hubspot.com/products/artificial-intelligence/credits" rel="noopener noreferrer" target="_blank">HubSpot: HubSpot Credits</a></li>
+<li><a href="https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing" rel="noopener noreferrer" target="_blank">HubSpot Knowledge Base: Understand HubSpot Credits and billing (updated Nov 12, 2026)</a></li>
+<li><a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/" rel="noopener noreferrer" target="_blank">GitHub: GitHub Copilot is moving to usage-based billing (Apr 27, 2026)</a></li>
+</ul><p><em>Last checked December 13, 2026. Written by Chris Wells, </em><em>lowob</em><em>.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>AI Credit Burndown: Forecast Before the Overage Bill</cite>. <b>lowob</b> RESEARCH. Published December 13, 2026. <a href="/research/ai-credit-burndown/">https://lowob.com/research/ai-credit-burndown/</a></p>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@online{lowob2026aicreditburndown,
+  author  = {Wells, Chris},
+  title   = {AI Credit Burndown: Forecast Before the Overage Bill},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/ai-credit-burndown/}
+}</code></pre>
+</details>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 13, 2026: First published with Salesforce, Microsoft and HubSpot prices checked December 13, 2026, three worked examples and three charts.</li>
+</ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a></li>
+<li><a href="/research/what-are-ai-credit-overages/">AI Credit Overages Explained: What Happens When You Run Out</a></li>
+<li><a href="/research/do-ai-credits-roll-over/">Do AI Credits Roll Over? Vendor Rollover Rules</a></li>
+<li><a href="/research/can-you-negotiate-ai-credits/">Can AI Credits Be Negotiated? Credits, Overages, Seats</a></li>
+<li><a href="/research/ai-usage-cap-contract-clause/">How to Write a Usage Cap Into an AI Contract</a></li>
+<li><a href="/research/ai-meter-budget-planner/">AI Meter Budget Planner: Usage, Caps, Spend</a></li>
+<li><a href="/research/credit-based-pricing/">Credit-Based Pricing: How to Design AI Credits That Sell</a></li>
+<li><a href="/research/seat-to-usage-pricing-migration/">Seat to Usage Pricing: A Migration Plan With Examples</a></li>
+<li><a href="/research/reduce-ai-seats-before-renewal/">How to Cut AI Seats Before Renewal: Rules by Vendor</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a href="/research/#all" class="toc-all-research" aria-label="Browse all lowob research">All Research</a><div class="toc-scroll-region" role="region" aria-label="Scrollable content list and featured research" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-credit-burndown-and-why-does-a-straight-line-forecast-miss">What is credit burndown, and why does a straight-line forecast miss?</a></li><li><a href="#what-kind-of-pool-are-you-burning-annual-monthly-or-rolling">What kind of pool are you burning: annual, monthly or rolling?</a></li><li><a href="#how-do-you-build-a-month-by-month-burndown-table">How do you build a month-by-month burndown table?</a></li><li><a href="#what-does-a-salesforce-flex-credit-pool-look-like-over-a-year">What does a Salesforce Flex Credit pool look like over a year?</a></li><li><a href="#when-should-you-buy-another-microsoft-copilot-studio-pack-instead-of-paying-as-you-go">When should you buy another Microsoft Copilot Studio pack instead of paying as you go?</a></li><li><a href="#what-do-hubspot-credit-packs-actually-change">What do HubSpot credit packs actually change?</a></li><li><a href="#when-should-you-cap-usage-instead-of-buying-more">When should you cap usage instead of buying more?</a></li><li><a href="#which-alerts-should-fire-and-at-what-percentage">Which alerts should fire, and at what percentage?</a></li><li><a href="#what-should-you-change-at-renewal-once-you-have-twelve-months-of-burn">What should you change at renewal once you have twelve months of burn?</a></li><li><a href="#what-wed-do">What <b>lowob</b> would do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol><section class="toc-featured-links"><h3>Related research</h3><a href="/research/what-is-model-routing/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">What Is Model Routing?</span></a><a href="/research/the-model-gateway-economics-spreadsheet/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">The Model Gateway Economics Spreadsheet</span></a><a href="/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/" class="toc-featured-link"><span class="toc-featured-thumb toc-featured-thumb-logo"><img src="/assets/favicon.svg" alt="" width="56" height="56" loading="lazy" decoding="async"/></span><span class="toc-featured-title">How Do You Know if Your AI Employee Is Doing a Good Job?</span></a></section></div></aside></div></article><a class="service-next research-article-next" href="/research/ai-credits-explained/" style="--next-signal:#39FF14"><div><h2>AI Credits Explained: What One Costs, How They Burn, and How to Budget</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-ai-credit-burndown">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script src="/assets/clone.js?v=dec2-company-brain" defer=""></script><script src="/assets/scroll-reveal.js?v=6" defer=""></script><script src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112" defer=""></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"66aa42d9d0084817a4231f9d34349369","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script defer="" src="/assets/handoff-article.js"></script>
+<script src="/assets/lowob-sortable.js" defer></script>
+</body></html>
