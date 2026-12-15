@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/fractional-commercial-leadership/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Put a senior commercial lead in charge of priorities, pipeline, and follow-through.
+> Summary: Put a senior commercial lead in charge of priorities, pipeline, and follow-through. Main deliverable: a weekly operating cadence. First 30 days, then monthly.
 
 [Strategy](https://lowob.com/strategy/)
 
-Put a senior commercial lead in charge of priorities, pipeline, and follow-through.
+Put a senior commercial lead in charge of priorities, pipeline, and follow-through. Main deliverable: a weekly operating cadence. First 30 days, then monthly.
 
 An experienced commercial lead joins your business part time. It suits a company that needs senior judgment now and isn’t ready to hire it full time.
 

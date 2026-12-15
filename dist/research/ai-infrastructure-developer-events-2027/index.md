@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-infrastructure-developer-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-08
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Ten AI infrastructure and developer events for 2027 by kind: AI engineering, platform, open source and research, with dates checked December 13, 2026.
@@ -36,7 +36,7 @@ Function: Strategy
 - **Two confirmed events replace them.** [NVIDIA GTC](https://www.nvidia.com/gtc/) runs March 15 to 18 in San Jose, and KubeCon + CloudNativeCon North America runs November 8 to 11 in New Orleans ([groundcontrol](https://lowob.com/research/ground-control/events/kubecon-cloudnativecon-north-america-2027/)).
 - **KubeCon Europe adds AI days.** The [Linux Foundation page](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/) lists three co-located AI events: Agentics Day: MCP + Agents, Cloud Native AI + Inference Day, and Open Sovereign AI + Cloud Day.
 - **AI Engineer World's Fair targets 10,000.** After [7,500 attendees in 2026](https://www.ai.engineer/worldsfair/2027), with tickets "announcing soon."
-- **ICLR registration opens December 23, 2026.** The city and venue in California are still to be announced ([groundcontrol](https://lowob.com/research/ground-control/events/iclr-2027/)). An earlier note here about an image referencing Moscone Center was not rechecked and has been removed.
+- **ICLR registration opens December 23, 2026.** The city and venue in California are still to be announced ([groundcontrol](https://lowob.com/research/ground-control/events/iclr-2027/)). An earlier note here about an image referencing Moscone Center has been removed.
 
 ## All ten at a glance
 
@@ -258,7 +258,7 @@ Choose your two events, then add the dates from the [groundcontrol events calend
 
 [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batche-be-ev3) to sponsor one of these events or buy the event media around it. To get a talk accepted or press around the event, see [**lowob** VOICE](https://lowob.com/voice/). Starts with a free one-hour consultation.
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev3). Every claim is checked at the source, and listings are never paid for.
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev3). Every claim is checked at the source.
 
 ## Sources
 

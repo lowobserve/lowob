@@ -4,10 +4,10 @@ Source: https://lowob.com/research/how-llms-choose-sources/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-03-17
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
-> Summary: How AI answer engines find and cite sources, explained plainly, and why most marketing content never appears in their answers.
+> Summary: How AI answer engines find and cite sources, explained plainly: training data versus pages retrieved at answer time, and why most marketing is never cited.
 
 <section id="answer">
 
@@ -55,7 +55,7 @@ Start with the basics: make the page accessible to the relevant crawlers, answer
 
 The only controlled study of what changes visibility in generated answers points the same way. Pranjal Aggarwal and colleagues built GEO-bench, a benchmark of queries paired with web sources, and tested nine rewriting methods on a simulated engine (published at KDD 2024). Adding quotations improved a source's visibility measure by about 41%, adding statistics by about 31%, and citing sources by about 27%. Keyword stuffing, the oldest SEO habit, lowered it by about 8%. On Perplexity, a live engine, they reported gains of up to 37%. The authors found effects "vary across domains". This is one research setup with a 2023-era model, so treat it as evidence that substance helps. It isn't a formula.
 
-Do not promise that placing an answer in the opening paragraph or adding schema will secure an AI citation. [Google's official guidance](https://developers.google.com/search/docs/appearance/ai-features) says there are "no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary". A page must be "indexed and eligible to be shown in Google Search with a snippet".
+Do not promise that placing an answer in the opening paragraph or adding schema will secure an AI citation. [Google's official guidance](https://developers.google.com/search/docs/appearance/ai-features) says "structured data isn't required for generative AI search" and that sites don't need "new machine readable files, AI text files, markup, or Markdown". A page must be "indexed and eligible to be shown in Google Search with a snippet".
 
 Credible third-party reporting and partner documentation can help customers verify important claims. There is no known universal formula by which every assistant weighs mentions, links or corroboration.
 
@@ -109,13 +109,13 @@ On the main engines, yes. OpenAI and Anthropic use separate crawlers for search 
 
 ## In the news
 
-- October 29, 2026 · Ahrefs [Ahrefs measures how stable AI citations are](https://lowob.com/news/#2026-10-29-ahrefs-measures-how-stable-ai-citations-are) About 37,500 citations tracked over 20 days. Being cited once is not the same as being cited next week, so track it.
+- October 29, 2026 · Ahrefs[Ahrefs measures how stable AI citations are](https://lowob.com/news/#2026-10-29-ahrefs-measures-how-stable-ai-citations-are)About 37,500 citations tracked over 20 days. Being cited once is not the same as being cited next week, so track it.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Sources and notes
 
-- [Google Search Central, AI features and your website](https://developers.google.com/search/docs/appearance/ai-features), last updated December 10, 2025. Google's own documentation; its statement that AI Overview clicks are "higher quality" is not backed by published data.
+- [Google Search Central, Google's guide to optimizing for generative AI features on Google Search](https://developers.google.com/search/docs/appearance/ai-features), last updated December 2, 2026, accessed December 14, 2026. Google's own documentation; its statement that AI Overview clicks are "higher quality" is not backed by published data.
 - [Pew Research Center, Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/), July 22, 2025. Browsing data from 900 US adults, March 2025; consumer searches.
 - [Ahrefs, How Stable Are AI Citations?](https://ahrefs.com/blog/how-stable-are-ai-citations/), October 29, 2026. Vendor research; about 37,500 citations over 20 days; correlations only.
 - [Ahrefs, Only 12% of AI Cited URLs Rank in Google's Top 10 for the Original Prompt](https://ahrefs.com/fr/blog/ai-search-overlap/), August 11, 2025. Vendor research; 15,000 long-tail queries, July 2025.
@@ -128,6 +128,8 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 - Mar 17, 2026: First published.
 
+Dec 14, 2026: Google quote updated to its December 2, 2026 guide, which replaced the page cited before.
+
 ## Related research
 
 - [LLM Optimization Checklist for Content and Marketing](https://lowob.com/research/llm-optimization-checklist/)
@@ -137,6 +139,8 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [What Is App Store Optimization? Fintech and Crypto Apps](https://lowob.com/research/what-is-app-store-optimization/)
 - [AI Made Your Marketing Mediocrity Cheaper](https://lowob.com/research/ai-made-average-marketing-cheaper/)
 - [What Is llms.txt? A Plain Guide With a Working Example](https://lowob.com/research/what-is-llms-txt/)
+- [How to get a small business recommended by ChatGPT](https://lowob.com/research/how-to-get-a-small-business-recommended-by-chatgpt/)
+- [Module 10: How AI decides what to recommend and cite](https://lowob.com/research/learn/ai/how-ai-decides-what-to-cite/)
 
 ## Next move
 

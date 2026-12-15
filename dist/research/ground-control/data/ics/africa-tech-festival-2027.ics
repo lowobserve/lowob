@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Africa Tech Festival 2027
+BEGIN:VEVENT
+UID:africa-tech-festival-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Africa Tech Festival 2027
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, So
+ uth Africa
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ africatechfestival.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/africa-tech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/africa-tech-festival-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

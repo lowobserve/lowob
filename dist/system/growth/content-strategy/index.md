@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/content-strategy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Build content that answers the questions buyers ask before they buy.
+> Summary: Build content that answers the questions buyers ask before they buy. Main deliverable: editorial map. Takes 3 to 4 weeks, after a lowob READ audit.
 
 [Growth](https://lowob.com/growth/)
 
-Build content that answers the questions buyers ask before they buy.
+Build content that answers the questions buyers ask before they buy. Main deliverable: editorial map. Takes 3 to 4 weeks, after a lowob READ audit.
 
 Every piece gets a job in the buying process, so you can see content in your deals as well as your traffic reports.
 

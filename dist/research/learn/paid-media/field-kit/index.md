@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/field-kit/
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Reusable editorial, measurement and release checks for an organic-to-sales funnel.
+> Summary: Reusable editorial, measurement and release checks for an organic-to-sales funnel: commission the article, edit the claims and review before publishing.
 
 Copy the blank fields into the team's working file. Start with one article and one path. The examples use the fictional commercial maintenance firm.
 

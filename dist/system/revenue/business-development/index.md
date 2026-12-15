@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/business-development/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Open conversations with companies that have a concrete reason to work with you.
+> Summary: Open conversations with companies that have a concrete reason to work with you. Main deliverable: ranked target list, 4 to 6 weeks after a lowob READ.
 
 [Revenue](https://lowob.com/revenue/)
 
-Open conversations with companies that have a concrete reason to work with you.
+Open conversations with companies that have a concrete reason to work with you. Main deliverable: ranked target list, 4 to 6 weeks after a lowob READ.
 
 We rank targets by what both sides gain, find warm paths in, and track each conversation to an agreed next step.
 

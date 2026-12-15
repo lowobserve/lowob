@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Open Source Summit North America 2027
+BEGIN:VEVENT
+UID:open-source-summit-north-america-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:Open Source Summit North America 2027
+LOCATION:Vancouver\, BC\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-north-america/\nDetails: https:/
+ /lowob.com/research/ground-control/events/open-source-summit-north-america
+ -2027/
+URL:https://lowob.com/research/ground-control/events/open-source-summit-nor
+ th-america-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

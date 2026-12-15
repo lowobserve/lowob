@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/campaign-optimization/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Use live campaign results to decide what to change, keep, or stop.
+> Summary: Use live campaign results to decide what to change, keep, or stop. Main deliverable: decision rules, 2 to 4 weeks for an initial cycle after a lowob READ.
 
 [Distribution](https://lowob.com/distribution/)
 
-Use live campaign results to decide what to change, keep, or stop.
+Use live campaign results to decide what to change, keep, or stop. Main deliverable: decision rules, 2 to 4 weeks for an initial cycle after a lowob READ.
 
 We set the thresholds before launch, so changes follow evidence instead of whoever looked at the dashboard last.
 

@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:AAAI-27 (41st AAAI Conference on Artificial Intelligence)
 BEGIN:VEVENT
 UID:aaai-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270224
 SUMMARY:AAAI-27 (41st AAAI Conference on Artificial Intelligence)
 LOCATION:Montréal\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://aa
- ai.org/conference/aaai/aaai-27/\nDetails: https://lowob.com/research/gro
- und-control/events/aaai-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://aaai
+ .org/conference/aaai/aaai-27/\nDetails: https://lowob.com/research/ground-
+ control/events/aaai-2027/
 URL:https://lowob.com/research/ground-control/events/aaai-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

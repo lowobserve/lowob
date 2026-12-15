@@ -27,7 +27,7 @@ This page is the rate card companion to [newsletter benchmarks for 2027](https:/
 | Paved listed primary placements | $135 (Hacker News Digest) to $6,000 (Fast Company); Paved puts the average "around $5K" ([Paved help](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising), undated, checked Dec 13, 2026) |
 | Snopes | $10,000 per send at 1.0M to 1.09M subscribers, any placement; $5,000 at the May 2026 tier ([Snopes rate card](https://partners.snopes.com/rate-card-brief.html), Q3 2026, checked Dec 13, 2026) |
 | Paved category averages (reported) | $1.22 (Lifestyle) to $18.47 (Human Resources) per 1,000 subscribers, 12 months of marketplace data, reported by [PPC Land](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/), Aug 30, 2026 |
-| beehiiv Ad Network | "Campaigns start at $15k"; typical first buys $15k to $30k over 4 to 6 weeks ([beehiiv](https://www.beehiiv.com/i-want-to/advertise), stored copy Oct 26, 2026) |
+| beehiiv Ad Network | "Campaigns start at $15k"; typical first buys $15k to $30k over 4 to 6 weeks ([beehiiv](https://www.beehiiv.com/i-want-to/advertise), as of Oct 26, 2026) |
 | Paved fees to advertisers | No monthly fee, no markup to advertisers, no minimum stated ([Paved help](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising), checked Dec 13, 2026) |
 | Not published | TLDR, Dupple and Poynter give prices only on request or in a gated media kit (checked Dec 13, 2026) |
 
@@ -140,7 +140,7 @@ Networks differ most on the minimum and on who does the buying.
 | Dupple (direct seller) | Direct with the publisher | "No minimum budget" | Rates in a gated media kit |
 | Poynter (direct seller) | Direct with the publisher | Sponsor tier: 1 week for dailies, 1 month for weeklies; Partner tier: 6 months | On request |
 
-Sources, all checked December 13, 2026: [beehiiv](https://www.beehiiv.com/i-want-to/advertise) (stored copy of October 26), [beehiiv Ad Network FAQ](https://www.beehiiv.com/support/article/17507491038231-Ad-Network-FAQ), [Paved help](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising), [SparkLoop](https://help.sparkloop.app/en/articles/8958147-setting-your-partner-program-cpa), [Dupple](https://dupple.com/advertise/newsletter-advertising-rates), [Poynter](https://www.poynter.org/advertise/) (stored copy of December 3).
+Sources, all checked December 13, 2026: [beehiiv](https://www.beehiiv.com/i-want-to/advertise) (as of October 26), [beehiiv Ad Network FAQ](https://www.beehiiv.com/support/article/17507491038231-Ad-Network-FAQ), [Paved help](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising), [SparkLoop](https://help.sparkloop.app/en/articles/8958147-setting-your-partner-program-cpa), [Dupple](https://dupple.com/advertise/newsletter-advertising-rates), [Poynter](https://www.poynter.org/advertise/) (as of December 3).
 
 beehiiv says its network reaches "100M+ readers" across "thousands of vetted newsletters", with monthly readers by vertical of 15M+ in business, 12M+ in technology, 10M+ in finance, 8M+ in AI, 6M+ in marketing and 5M+ in health. It doesn't say on that page whether advertisers buy on CPM, CPC or a flat fee beyond "flexible pricing models". On the publisher side, beehiiv pays on the 20th for the prior month, reports results 96 hours after a send, and requires a paid beehiiv plan and Stripe Express. Publishers weighing the platform itself can read the [beehiiv review](https://lowob.com/synapse/tools/beehiiv/).
 
@@ -250,7 +250,7 @@ About 50% to 65% of the primary price, according to Paved. Classifieds run about
 
 ### What is the minimum spend on the beehiiv Ad Network?
 
-beehiiv's advertiser page says campaigns start at $15,000, with typical first buys of $15,000 to $30,000 over four to six weeks, managed by a beehiiv specialist. That page was a stored copy of October 26, 2026.
+beehiiv's advertiser page says campaigns start at $15,000, with typical first buys of $15,000 to $30,000 over four to six weeks, managed by a beehiiv specialist. That page is dated October 26, 2026.
 
 ### Does Paved have a minimum spend?
 
@@ -278,13 +278,13 @@ Weighing a newsletter against an event sponsorship? The [groundcontrol by **lowo
 
 - [Paved: Newsletter sponsorship rates (blog)](https://www.paved.com/blog/newsletter-sponsorship-rates/), July 29, 2026, read December 13, 2026
 - [Paved Help: newsletter ad costs and examples](https://www.paved.com/help/articles/8120741-what-s-the-cost-of-newsletter-advertising), undated, read December 13, 2026
-- [PPC Land: Paved finds HR newsletter ad rates run 15 times higher than lifestyle lists](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/), August 30, 2026, stored copy December 12, 2026
-- [beehiiv: Advertise](https://www.beehiiv.com/i-want-to/advertise), stored copy October 26, 2026
+- [PPC Land: Paved finds HR newsletter ad rates run 15 times higher than lifestyle lists](https://ppc.land/paved-finds-hr-newsletter-ad-rates-run-15-times-higher-than-lifestyle-lists/), August 30, 2026, as of December 12, 2026
+- [beehiiv: Advertise](https://www.beehiiv.com/i-want-to/advertise), as of October 26, 2026
 - [beehiiv Support: Ad Network FAQ](https://www.beehiiv.com/support/article/17507491038231-Ad-Network-FAQ), updated December 3, 2026, read December 13, 2026
-- [TLDR: Advertise](https://advertise.tldr.tech/), stored copy December 13, 2026
+- [TLDR: Advertise](https://advertise.tldr.tech/), as of December 13, 2026
 - [Snopes: Newsletter rate card](https://partners.snopes.com/rate-card-brief.html), Q3 2026, read December 13, 2026
 - [Dupple: newsletter rates page](https://dupple.com/advertise/newsletter-advertising-rates), read December 13, 2026
-- [Poynter: Advertise](https://www.poynter.org/advertise/), stored copy December 3, 2026
+- [Poynter: Advertise](https://www.poynter.org/advertise/), as of December 3, 2026
 - [SparkLoop Help: Setting your partner program CPA](https://help.sparkloop.app/en/articles/8958147-setting-your-partner-program-cpa), read December 13, 2026
 
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

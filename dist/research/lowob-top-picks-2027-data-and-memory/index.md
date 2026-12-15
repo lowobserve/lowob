@@ -4,14 +4,14 @@ Source: https://lowob.com/research/lowob-top-picks-2027-data-and-memory/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The 2027 picks for the data under an AI agent: database, semantic layer, vector search, agent memory, parsing and enterprise search, priced December 13, 2026.
 
 <section id="answer">
 
-**Own the definitions and rent the infrastructure. Write one meaning for customer, deal and pipeline that every tool reads, using the dbt Semantic Layer if your models live in dbt or Cube if you build apps, and Atlan if you need governance at scale. Store data and vectors in Supabase with pgvector before you reach for a specialist database. Add Zep when agents must track facts that change, or Mem0 for the fastest start. Use Firecrawl or Docling to get web pages and documents in cleanly, and Glean when you need search across every app.**
+**For AI agents' data, memory and context in 2027, own the definitions and rent the infrastructure. Write one meaning for customer, deal and pipeline that every tool reads, using the dbt Semantic Layer if your models live in dbt or Cube if you build apps, and Atlan if you need governance at scale. Store data and vectors in Supabase with pgvector before you reach for a specialist database. Add Zep when agents must track facts that change, or Mem0 for the fastest start. Use Firecrawl or Docling to get web pages and documents in cleanly, and Glean when you need search across every app.**
 
 </section>
 
@@ -73,7 +73,7 @@ Usually not on day one. pgvector inside Postgres covers most teams; Qdrant is th
 
 [**Qdrant**](https://lowob.com/synapse/tools/qdrant/) (open-source pick). Fast vector search, strongest at heavy filtering and self-hosting, per the comparison. Its free cloud tier is a single node with 0.5 vCPU, 1 GB of RAM and 4 GB of disk, and the open-source version is free to self-host. The paid Standard tier is usage-based, with no rates on the page ([Qdrant](https://qdrant.tech/pricing/)).
 
-Also considered: Pinecone, the most hands-off option in the comparison. Its price wasn't rechecked for this update.
+Also considered: Pinecone, the most hands-off option in the comparison. Its price was checked on December 14, 2026 and is unchanged: free Starter, Builder $20 a month, Standard from a $50 monthly minimum ([review](https://lowob.com/synapse/tools/pinecone/)).
 
 ## Which agent memory layer should you test?
 
@@ -137,7 +137,7 @@ The units in that chart differ, which is the point to take away. Supabase charge
 4. Add agent memory only when agents need to remember across sessions, and only after a test against a no-memory baseline.
 5. Version every definition. Supersede old ones instead of overwriting them.
 
-Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
+Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
 
 ## Common questions
 

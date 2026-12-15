@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Qualtrics X4 2027
+BEGIN:VEVENT
+UID:qualtrics-x4-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:Qualtrics X4 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ qualtrics.com/x4summit/\nDetails: https://lowob.com/research/ground-contro
+ l/events/qualtrics-x4-2027/
+URL:https://lowob.com/research/ground-control/events/qualtrics-x4-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

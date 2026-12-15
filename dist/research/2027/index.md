@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/2027/
 Publisher: lowob (https://lowob.com)
 
-> Summary: 62 2027 guides from lowob RESEARCH. Outlooks, stacks and plans written for 2027.
+> Summary: 62 guides written for 2027 from lowob RESEARCH: outlooks by market, the stack audit, top picks by category and plans to run in the first quarter.
 
 **lowob** / SITE MENU
 

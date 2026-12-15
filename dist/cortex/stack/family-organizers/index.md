@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/cortex/stack/family-organizers/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: 5 family organizer apps compared for 2027: Cozi, Google Family calendar, Fambot and more. What each is best for and what to watch.
+> Summary: 5 family organizer apps compared for 2027: Cozi, Google Family calendar, Fambot and more. What each is best for, how it is priced and what to watch.
 
 **Our picks:** Cozi (top pick for shared family calendar and organizer); Google Family calendar (best-value pick for shared calendar); Fambot (top pick for school overload); Ohai (also worth a look for AI family assistant by text); Skylight Calendar (top pick for kitchen wall display).
 
@@ -12,11 +12,11 @@ Published: 2026-12-08 · Updated: 2026-12-08
 
 | Tool | Verdict | Best for | Price |
 | --- | --- | --- | --- |
-| **[Cozi](https://lowob.com/cortex/tools/cozi/)** | Top pick for shared family calendar and organizer | Families who want a free shared calendar and lists, and AI import for school emails on the paid plan. | Free; Cozi Max is $79 a year. |
+| **[Cozi](https://lowob.com/cortex/tools/cozi/)** | Top pick for shared family calendar and organizer | Families who want a free shared calendar and lists, and AI import for school emails on the paid plan. | Free; Cozi Max is $79.99 a year. |
 | **[Google Family calendar](https://lowob.com/cortex/tools/google-family-calendar/)** | Best-value pick for shared calendar | All-Google families who want a free shared calendar with nothing new to install. | Free. |
 | **[Fambot](https://lowob.com/cortex/tools/fambot/)** | Top pick for school overload | Parents drowning in school email and activity chats. | Check current plans. |
 | **[Ohai](https://lowob.com/cortex/tools/ohai/)** | Also worth a look for AI family assistant by text | Parents who want to hand off family logistics by text. | Check current plans. |
-| **[Skylight Calendar](https://lowob.com/cortex/tools/skylight-calendar/)** | Top pick for kitchen wall display | Families where not everyone checks a phone calendar. | Calendar 2 (15-inch) is $299.99; Skylight Plus is an extra subscription. |
+| **[Skylight Calendar](https://lowob.com/cortex/tools/skylight-calendar/)** | Top pick for kitchen wall display | Families where not everyone checks a phone calendar. | Calendar 2 (15-inch) lists at $319.99; Skylight Plus is an extra subscription. |
 
 ## The picks
 
@@ -58,11 +58,15 @@ Start from what you already use and the job that slips most. Then check the pers
 
 [Tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/), [Meeting notes and voice recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Family%20Organizer%20Apps&source=cortex-directory). Reviews are free and editorial; nobody pays for a pick.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Family%20Organizer%20Apps&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+
+## Head to head
+
+* [Cozi vs Skylight Calendar](https://lowob.com/cortex/compare/cozi-vs-skylight-calendar/)
 
 ## Common questions
 
-**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. No vendor pays for a listing. [How we review tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval.  [How we review tools](https://lowob.com/how-we-review/).
 
 **How often are these picks updated?** Twice a year. The next review is June 2027, and each review page shows when it was last checked.
 

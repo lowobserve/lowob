@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/cortex/stack/health-hubs-and-wearables/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
 > Summary: 7 health hubs and wearables compared for 2027: Apple Health, Health Connect, ChatGPT Health and more. What each is best for and what to watch.
 
@@ -74,15 +74,17 @@ Start from what you already use and the job that slips most. Then check the pers
 
 [Tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/), [Meeting notes and voice recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Family organizer apps](https://lowob.com/cortex/stack/family-organizers/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Health%20Hubs%20and%20Wearables&source=cortex-directory). Reviews are free and editorial; nobody pays for a pick.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Health%20Hubs%20and%20Wearables&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Head to head
 
 * [Oura vs WHOOP](https://lowob.com/cortex/compare/oura-vs-whoop/)
+* [Apple Watch vs Garmin](https://lowob.com/cortex/compare/apple-watch-vs-garmin/)
+* [Oura vs Apple Watch](https://lowob.com/cortex/compare/oura-vs-apple-watch/)
 
 ## Common questions
 
-**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. No vendor pays for a listing. [How we review tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval.  [How we review tools](https://lowob.com/how-we-review/).
 
 **How often are these picks updated?** Twice a year. The next review is June 2027, and each review page shows when it was last checked.
 

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Open Source Summit Europe 2027
+BEGIN:VEVENT
+UID:open-source-summit-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:Open Source Summit Europe 2027
+LOCATION:Glasgow\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-europe/\nDetails: https://lowob.
+ com/research/ground-control/events/open-source-summit-europe-2027/
+URL:https://lowob.com/research/ground-control/events/open-source-summit-eur
+ ope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

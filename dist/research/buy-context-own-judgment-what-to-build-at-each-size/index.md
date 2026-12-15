@@ -4,14 +4,14 @@ Source: https://lowob.com/research/buy-context-own-judgment-what-to-build-at-eac
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-20
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: At every size, the same rule holds: rent the context layer as it matures, and own the record of how you decide.
+> Summary: At every size the same rule holds: rent the context layer as it matures, and own the record of how you decide. Three tests before buying anything.
 
 <section id="answer">
 
-At every size, the same rule holds: rent the context layer as it matures, and own the record of how you decide. Models, connectors, search, assistants and agent registries are products you can rent and replace. Approvals, reasoning, decision history and the ability to change vendors are what the company must control. Most firms now buy rather than build their AI, so the practical question is less "build or buy" than what to keep portable, and that answer grows with headcount.
+At every size the same rule holds: rent the context layer as it matures, and own the record of how you decide. Three tests before buying anything. Models, connectors, search, assistants and agent registries are products you can rent and replace. Approvals, reasoning, decision history and the ability to change vendors are what the company must control. Most firms now buy rather than build their AI, so the practical question is less "build or buy" than what to keep portable, and that answer grows with headcount.
 
 </section>
 

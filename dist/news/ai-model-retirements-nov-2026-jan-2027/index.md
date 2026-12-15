@@ -2,11 +2,11 @@
 
 Source: https://lowob.com/news/ai-model-retirements-nov-2026-jan-2027/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-12-13
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11 and stops new self-serve fine-tuning jobs Dec 15; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception's API stops Dec 28.
+> Summary: OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception stops Dec 28.
 
-**IN SHORT:** OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11 and stops new self-serve fine-tuning jobs Dec 15; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception's API stops Dec 28.
+**IN SHORT:** OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception stops Dec 28.
 
 ![Steps: Search code and configs for each model ID this week.; Run your own prompts on the replacement; newer models change length, tone and price.; Export Inception logs and invoices before December 28.; Put a gateway in front of your models so the next retirement is a config change.](https://lowob.com/assets/news/visuals/ai-model-retirements-nov-2026-jan-2027-at-a-glance.svg)
 

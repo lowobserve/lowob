@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/founder-content/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Turn what your founder knows firsthand into work worth reading.
+> Summary: Turn what your founder knows firsthand into work worth reading. Main deliverable: interview-to-post process, 2 to 4 weeks for setup after a lowob READ.
 
 [Growth](https://lowob.com/growth/)
 
-Turn what your founder knows firsthand into work worth reading.
+Turn what your founder knows firsthand into work worth reading. Main deliverable: interview-to-post process, 2 to 4 weeks for setup after a lowob READ.
 
 We capture what the founder knows in short interviews, so they spend minutes, not days, and the team handles the rest.
 

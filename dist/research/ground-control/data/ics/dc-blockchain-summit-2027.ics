@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:DC Blockchain Summit 2027
 BEGIN:VEVENT
 UID:dc-blockchain-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270408
 SUMMARY:DC Blockchain Summit 2027
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://dc
- blockchainsummit.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/dc-blockchain-summit-2027/
-URL:https://lowob.com/research/ground-control/events/dc-blockchain-summit
- -2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dcbl
+ ockchainsummit.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/dc-blockchain-summit-2027/
+URL:https://lowob.com/research/ground-control/events/dc-blockchain-summit-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

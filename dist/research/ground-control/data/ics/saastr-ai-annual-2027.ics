@@ -5,18 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SaaStr AI Annual 2027
 BEGIN:VEVENT
-UID:saastr-ai-annual@lowob.com
-DTSTAMP:20261213T000000Z
+UID:saastr-ai-annual-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
 SUMMARY:SaaStr AI Annual 2027
-LOCATION:San Mateo County Event Center\, San Mateo\, CA (SF Bay Area)\, U
- nited States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.saastr.com/2027aievents/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/saastr-ai-annual-2027/
-URL:https://lowob.com/research/ground-control/events/saastr-ai-annual-202
- 7/
+LOCATION:San Mateo County Event Center\, San Mateo\, CA (SF Bay Area)\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ saastr.com/2027aievents/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/saastr-ai-annual-2027/
+URL:https://lowob.com/research/ground-control/events/saastr-ai-annual-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

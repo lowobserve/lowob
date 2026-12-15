@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agent-pricing-teardown-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: lowob read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each.
@@ -58,7 +58,7 @@ The sample is 20 companies selling AI agents or agent-like products across sales
 | 15 | Replit Agent | Tier plus credits | Usage credits (effort-based) | Core $20 a month ($18 annual) with $20 of credits; Pro $100 with $100 | Not stated on the pricing page | Free Mode limits on Core | 2026-11-28 |
 | 16 | Lovable | Tier plus credits | Credit | Pro $25 and Business $50 a month, each listing 100 monthly credits | On-demand top-ups; rollovers | Free plan | 2026-11-28 |
 | 17 | Anthropic Claude | Seat plus usage | Seat, then usage at API rates | Pro $20; Max $100; Team $25 standard or $125 premium per seat monthly; Enterprise $20 per seat annual, 20-seat minimum | Usage credits at standard API rates; Enterprise usage billed at API rates | Free plan | 2026-11-28 |
-| 18 | Retell AI | Usage | Minute | $0.07 to $0.31 per minute; voice infrastructure $0.055 per minute | Pay as you go; first 20 concurrent calls free, then $8 each a month | $10 in free credits | 2026-11-28 |
+| 18 | Retell AI | Usage | Minute | About $0.07 per minute on the cheapest published mix to about $0.12 on Retell's own stack; voice infrastructure $0.055 per minute | Pay as you go; first 20 concurrent calls free, then $8 each a month | $10 in free credits | 2026-12-14 |
 | 19 | Vapi | Usage | Minute | $0.05 per minute hosting, providers at cost; Core plan $29 a month | Pay as you go | $5 in free credits | 2026-11-28 |
 | 20 | ElevenLabs ElevenAgents | Tier plus minutes | Call minute | Starter $6 (75 min), Creator $22 (275), Pro $99 (1,238), Scale $299 (3,738), Business $990 (12,375) a month, standard monthly rates (first-month and Black Friday promotions also shown) | Extra-minute rate not clearly labeled on the page; LLM costs extra | 15 minutes a month | 2026-11-28 |
 
@@ -146,7 +146,7 @@ There isn't one, because units differ. A Salesforce agent action is 20 Flex Cred
 
 ### How are AI voice agents priced?
 
-Per minute. Retell lists $0.07 to $0.31 per minute depending on components, Vapi charges a $0.05 per minute hosting fee plus provider costs at cost, and ElevenLabs bundles minutes into monthly plans.
+Per minute. Retell itemizes its price: $0.055 per minute for voice infrastructure plus model, voice and telephony, about $0.12 per minute on its own stack, Vapi charges a $0.05 per minute hosting fee plus provider costs at cost, and ElevenLabs bundles minutes into monthly plans.
 
 ### Do AI agent vendors publish overage rates?
 
@@ -166,18 +166,18 @@ Monthly. Every row carries the date the vendor's own page was checked, and vendo
 
 In this series · AI pricing
 
-- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/)Choosing a model: hub
 - [How to Price an AI Product](https://lowob.com/research/how-to-price-an-ai-product/) How-to
 - [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
 - [Seat-Based Pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) Seat-based
 - [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) Outcome-based
 - [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) Hybrid
-- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/) Value metric
-- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) Per-resolution vs per-outcome
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) Credits
-- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/) Calculator
-- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/) Overages
-- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/) Statistics
+- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/)Value metric
+- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)Per-resolution vs per-outcome
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)Credits
+- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/)Calculator
+- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/)Overages
+- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/)Statistics
 
 In the **groundcontrol** directory
 
@@ -217,9 +217,11 @@ Put your own pricing page in row 21 of this table this week and see where it's v
 - [Vapi: pricing](https://vapi.ai/pricing)
 - [ElevenLabs: ElevenAgents pricing](https://elevenlabs.io/pricing/agents)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Retell AI checked December 14, 2026; other rows November 28, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
+
+- Dec 14, 2026: Retell AI per-minute price corrected to its itemized list.
 
 - December 13, 2026: Salesforce row: Agentforce 1 Editions (Max Edition) include 2.75M Flex Credits a year, per Salesforce's pricing page checked December 13, 2026.
 - Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates.

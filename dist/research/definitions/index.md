@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/definitions/
 Publisher: lowob (https://lowob.com)
 
-> Summary: 189 definitions from lowob RESEARCH. Plain definitions of the terms commercial and AI teams use, with examples.
+> Summary: 189 definitions from lowob RESEARCH: plain explanations of the terms commercial and AI teams use, each with an example, a rule of thumb and dated sources.
 
 **lowob** / SITE MENU
 

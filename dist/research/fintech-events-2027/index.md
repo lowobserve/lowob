@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fintech-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-08
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Ten fintech conferences for 2027 in three kinds: Money20/20 shows, meetings and demo events, and regulator weeks, with dates checked December 13, 2026.
@@ -236,7 +236,7 @@ By organizer claims, the Singapore FinTech Festival (70,000+ participants in 202
 
 ### Are fintech conference tickets refundable?
 
-It depends on the organizer, and none of the pages read on December 13, 2026 for this list states a refund policy. Check the terms before you pay.
+Refund terms are set by each organizer, and none of the ten organizers' pages states a refund policy as of December 13, 2026. Check the terms before you pay.
 
 ## Next move
 
@@ -248,7 +248,7 @@ Choose your two events, then put the dates in your calendar from the [groundcont
 
 [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batche-be-ev2) to sponsor one of these events or buy the event media around it. To get on a stage or into the press around the event, see [**lowob** VOICE](https://lowob.com/voice/). Starts with a free one-hour consultation.
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev2). Every claim is checked at the source, and listings are never paid for.
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev2). Every claim is checked at the source.
 
 ## Sources
 

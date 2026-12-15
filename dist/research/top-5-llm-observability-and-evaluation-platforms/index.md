@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-5-llm-observability-and-evaluation-platfo
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-20
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The best LLM observability tools for 2027: Langfuse, LangSmith, Arize, Braintrust and Datadog, compared on self-hosting, OpenTelemetry, evals and Dec 12 prices.
@@ -114,7 +114,7 @@ Each vendor counts a different thing, so the same workload gets a different bill
 
 At 10M, Langfuse Core lists at about $821 and Datadog Pro at about $3,625. But 10M Langfuse units might be only 2.5M Datadog spans for the same agent, which lists at about $1,000 (assuming 12 units and 3 LLM calls per run). The full worked examples, including LangSmith, Arize and Braintrust, are in [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/).
 
-[**LLM observability cost calculator** See what each of these tools would cost for your own runs, spans and seats.](https://lowob.com/research/llm-observability-cost-calculator/)
+[**LLM observability cost calculator**See what each of these tools would cost for your own runs, spans and seats.](https://lowob.com/research/llm-observability-cost-calculator/)
 
 ## What about tools six to ten?
 
@@ -126,7 +126,7 @@ At 10M, Langfuse Core lists at about $821 and Datadog Pro at about $3,625. But 1
 | 9 | W&B Weave | Teams already on Weights & Biases | Pro from $60 a month with 1.5 GB of Weave ingestion |
 | 10 | HoneyHive | Small teams wanting a free hosted start | Developer free: 10k events, 30 days, 5 users; the only other plan is custom Enterprise |
 
-Sources: [Opik on GitHub](https://github.com/comet-ml/opik), [Comet pricing](https://www.comet.com/site/pricing/), [Pydantic pricing](https://pydantic.dev/pricing), [CoreWeave Forge pricing](https://www.coreweave.com/forge-pricing) and [HoneyHive](https://www.honeyhive.ai/pricing), checked December 12, 2026. Weights & Biases pricing now sits on CoreWeave's Forge pricing page. MLflow was not rechecked for this update.
+Sources: [Opik on GitHub](https://github.com/comet-ml/opik), [Comet pricing](https://www.comet.com/site/pricing/), [Pydantic pricing](https://pydantic.dev/pricing), [CoreWeave Forge pricing](https://www.coreweave.com/forge-pricing) and [HoneyHive](https://www.honeyhive.ai/pricing), checked December 12, 2026. Weights & Biases pricing now sits on CoreWeave's Forge pricing page. MLflow keeps its earlier check date.
 
 **Gone or folded in:**
 
@@ -209,11 +209,11 @@ In this series · LLM observability
 
 - [What Is LLM Observability?](https://lowob.com/research/what-is-llm-observability/) Definition hub
 - [What Are Traces and Spans in LLM Applications?](https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/) Concepts
-- [LLM Observability vs Application Monitoring](https://lowob.com/research/llm-observability-vs-apm/) Comparison with APM
+- [LLM Observability vs Application Monitoring](https://lowob.com/research/llm-observability-vs-apm/)Comparison with APM
 - [LLM Observability Pricing Compared (November 2026)](https://lowob.com/research/llm-observability-pricing-compared/) Pricing
-- [Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict](https://lowob.com/research/langfuse-vs-langsmith/) Head-to-head
+- [Langfuse vs LangSmith for 2027: Pricing, Self-Hosting, Evals and a Verdict](https://lowob.com/research/langfuse-vs-langsmith/)Head-to-head
 - [OpenTelemetry GenAI Semantic Conventions](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) Standard reference
-- [OpenAI Evals Alternatives: 5 Eval Platforms to Move To](https://lowob.com/research/openai-evals-alternatives/) Eval alternatives
+- [OpenAI Evals Alternatives: 5 Eval Platforms to Move To](https://lowob.com/research/openai-evals-alternatives/)Eval alternatives
 
 ## Next move
 

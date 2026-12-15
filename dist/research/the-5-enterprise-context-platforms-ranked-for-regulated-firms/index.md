@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-23
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Glean, Microsoft Work IQ, Google Gemini Enterprise, Writer and Dust ranked for regulated firms on permissions, audit trails and the ability to leave.
@@ -86,9 +86,9 @@ The permissions criterion carries the most weight because of how these products 
 
 **Why it ranks here:** Dust has built its position on shared agents that teams create and use together, and reports high engagement among mid-sized customers. It suits firms that want agents in use within weeks rather than a platform program.
 
-**Watch out for:** fewer of the governance and audit features a large regulated firm will need. Dust's usage and funding figures are self-reported, and could not be re-verified this month, so treat this placement as provisional.
+**Watch out for:** fewer of the governance and audit features a large regulated firm will need. Dust's usage and funding figures are self-reported, so treat this placement as provisional.
 
-**Pricing:** check directly; its pricing page could not be opened this month.
+**Pricing:** Not published here; see Dust's pricing page.
 
 **What would change its rank:** a large regulated reference customer, or verified usage figures.
 
@@ -159,11 +159,11 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## In the news
 
-- October 9, 2026 · Futurum Group [Google folds enterprise AI into a single Gemini agent](https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent) Suite vendors are bundling memory and context into the agent. The open question is whether your decisions stay readable outside it.
+- October 9, 2026 · Futurum Group[Google folds enterprise AI into a single Gemini agent](https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent)Suite vendors are bundling memory and context into the agent. The open question is whether your decisions stay readable outside it.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 

@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Techsauce Global Summit 2027
 BEGIN:VEVENT
 UID:techsauce-global-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270828
 SUMMARY:Techsauce Global Summit 2027
-LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Tha
- iland
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://su
- mmit.techsauce.co/\nDetails: https://lowob.com/research/ground-control/e
- vents/techsauce-global-summit-2027/
-URL:https://lowob.com/research/ground-control/events/techsauce-global-sum
- mit-2027/
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thail
+ and
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://summ
+ it.techsauce.co/\nDetails: https://lowob.com/research/ground-control/event
+ s/techsauce-global-summit-2027/
+URL:https://lowob.com/research/ground-control/events/techsauce-global-summi
+ t-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

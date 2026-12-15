@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/california-drop/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is California DROP worth it in 2027? Top pick for data broker deletion for California residents. Pricing, pros and alternatives.
+> Summary: California DROP is free: one request tells 600+ registered data brokers to delete your data every 45 days. California residents only; others must pay.
 
-**California DROP in one line:** DROP is California's free Delete Request and Opt-out Platform: one request that goes to every registered data broker. It is **lowob**'s top pick for data broker deletion for California residents.
+California DROP is a free state platform that sends one deletion request to every registered data broker, and brokers have had to process those requests since August 1, 2026.
 
-**IN SHORT:** One request reaches every registered broker.
+**Verdict:** Use California DROP first if you live in California, because it is free and legally binding; if you live anywhere else you cannot use it and need a paid service such as Incogni or Optery.
+
+**lowob take:** For Californians this should come before any paid removal plan. One request reaches more than 600 registered brokers, and they must re-check for your data every 45 days. It covers registered brokers only, so a paid service still helps with people-search sites outside the registry.
 
 ## California DROP with your AI assistant
 
@@ -24,22 +26,42 @@ Read next in the Personal OS guide: [Find Every Account and Subscription You Hav
 |  |  |
 | --- | --- |
 | Category | Data broker deletion for California residents |
-| lowob verdict | Top pick for data broker deletion for California residents |
+| **lowob** verdict | Top pick for data broker deletion for California residents |
 | Best for | California residents who want their data removed from broker sites at no cost. |
-| Pricing | Free. Check the vendor's site before you buy. |
+| Pricing | Free. The state says it will never charge to use it. Checked Dec 13, 2026. |
 | Watch out for | It covers registered brokers only, and only for Californians. |
 | Website | [privacy.ca.gov/drop](https://privacy.ca.gov/drop/) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## California DROP pricing in 2027
+
+California DROP is free: [the state's DROP page](https://privacy.ca.gov/drop/) says it will never charge (checked December 13, 2026).
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| DROP request | $0 | None | California residents only; covers registered data brokers, which must delete every 45 days |
+
+**Free option:** The whole service is free.
+
+**What a year costs:** $0 a year, against $95.88 for Incogni Standard or $39 for Optery Core.
+
+## California DROP watch-outs
+
+* **Data use and training:** Not applicable; DROP is a state deletion platform, not an AI product. The state says it does not retain the residency information you provide.
+* **Export:** Nothing to export.
+* **Cancellation:** Nothing to cancel. Residency is confirmed through the California Identity Gateway; no account is needed.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What California DROP is
 
-DROP is California's free Delete Request and Opt-out Platform: one request that goes to every registered data broker. Brokers began processing requests on 1 August 2026, every 45 days, tightening to every 30 days from 1 January 2027.
+DROP is California's free Delete Request and Opt-out Platform: one request that goes to every registered data broker. Brokers began processing requests on August 1, 2026, every 45 days, tightening to every 30 days from January 1, 2027.
 
 In a personal OS it belongs with [password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/). Do this before you connect anything to an assistant: one password manager, passkeys, and fewer broker listings about you.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for data broker deletion for California residents in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for data broker deletion for California residents in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). It earns the place because it is free, run by the state and binding on every registered broker. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to California DROP
 
@@ -57,15 +79,13 @@ Compare them all in [Best Password Managers and Data Removal Services](https://l
 
 * [Clay vs Apollo vs ZoomInfo: Which Data Tool for Which Team](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-california-drop-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=California%20DROP&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-california-drop-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=California%20DROP&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-california-drop). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-california-drop)
 
 ## Sources
 
-* [California DROP official site](https://privacy.ca.gov/drop/)
+* [California's DROP page](https://privacy.ca.gov/drop/) (checked December 13, 2026)
 * [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/) (with its own sources)
 
 **lowob** CORTEX · Personal OS builder
@@ -79,7 +99,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What California DROP is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What California DROP is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)

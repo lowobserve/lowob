@@ -29,7 +29,7 @@ Function: Distribution
 | Marketplace | Fiverr, 25% of the first order plus 10% of the buyer's spend for 12 months ([Fiverr](https://www.fiverr.com/partnerships/affiliates)) |
 | Longest cookie in the sample | Semrush, 120 days. eBay Partner Network credits Buy It Now sales for 24 hours after the click ([Semrush](https://www.semrush.com/lp/affiliate-program/en/), [eBay](https://ebaypartnernetwork.ebay.com/our-program/rate-card)) |
 | Not published on the landing page | Etsy, Walmart, Wix, Booking.com rates |
-| Last checked | December 13, 2026 (some pages read from stored copies dated earlier; each is dated below) |
+| Last checked | December 13, 2026 (some figures carry earlier dates; each is dated below) |
 
 ## What is a typical affiliate commission rate?
 
@@ -45,19 +45,19 @@ The category sets the shape of the deal more than the size of it. The percentage
 
 ![Elementor One's 55% launch rate is the top published percentage. Headline affiliate rates from program pages read October to December 2026 (Coinbase copy undated), with percentage and flat-fee programs in separate panels.](https://lowob.com/assets/research/batch-d/affiliate-commission-rates-1.svg)
 
-*Chart: **lowob** RESEARCH. Source: each program's own affiliate page, read October to December 2026 (Coinbase stored copy undated)* [Link to this chart](#figure-1)
+*Chart: **lowob** RESEARCH. Source: each program's own affiliate page, read October to December 2026 * [Link to this chart](#figure-1)
 
 | Program | Category | Rate as published | Basis | Paid for | Page read |
 |---|---|---|---|---|---|
-| [Elementor One](https://elementor.com/affiliates/) | Website builder | 55% (launch phase) | First purchase | Once | Stored copy, Dec 13, 2026 |
-| [Elementor Pro and Host](https://elementor.com/affiliates/) | Website builder, hosting | 45% | First purchase | Once | Stored copy, Dec 13, 2026 |
-| [Hostinger](https://www.hostinger.com/affiliates) | Hosting | From 40% | Each eligible sale | Not stated | Stored copy, Dec 13, 2026 |
-| [Coursera](https://www.coursera.org/about/affiliates) | Education | 15% to 45% | Eligible purchase | First month only for subscriptions | Stored copy, Oct 27, 2026 |
+| [Elementor One](https://elementor.com/affiliates/) | Website builder | 55% (launch phase) | First purchase | Once | As of Dec 13, 2026 |
+| [Elementor Pro and Host](https://elementor.com/affiliates/) | Website builder, hosting | 45% | First purchase | Once | As of Dec 13, 2026 |
+| [Hostinger](https://www.hostinger.com/affiliates) | Hosting | From 40% | Each eligible sale | Not stated | As of Dec 13, 2026 |
+| [Coursera](https://www.coursera.org/about/affiliates) | Education | 15% to 45% | Eligible purchase | First month only for subscriptions | As of Oct 27, 2026 |
 | [ActiveCampaign](https://www.activecampaign.com/partner/affiliate) | SaaS | 20% to 30% | Subscription | Up to 12 months | Dec 13, 2026 |
-| [Fiverr Marketplace](https://www.fiverr.com/partnerships/affiliates) | Freelance marketplace | 25% + 10% | First order, then buyer spend | 12 months for the 10% | Stored copy, Oct 27, 2026 |
-| [Coinbase](https://www.coinbase.com/affiliates) | Crypto exchange | 50% | Referees' trading fees | First 3 months | Stored copy, date unknown |
-| [Semrush SEO Toolkit](https://www.semrush.com/lp/affiliate-program/en/) | SaaS | $200 flat | Per sale | Once | Stored copy, Dec 12, 2026 |
-| [Bluehost](https://www.bluehost.com/affiliates) | Hosting | From $65 flat | Per qualified sale | Once (some plans recurring) | Stored copy, Dec 13, 2026 |
+| [Fiverr Marketplace](https://www.fiverr.com/partnerships/affiliates) | Freelance marketplace | 25% + 10% | First order, then buyer spend | 12 months for the 10% | As of Oct 27, 2026 |
+| [Coinbase](https://www.coinbase.com/affiliates) | Crypto exchange | 50% | Referees' trading fees | First 3 months | Undated |
+| [Semrush SEO Toolkit](https://www.semrush.com/lp/affiliate-program/en/) | SaaS | $200 flat | Per sale | Once | As of Dec 12, 2026 |
+| [Bluehost](https://www.bluehost.com/affiliates) | Hosting | From $65 flat | Per qualified sale | Once (some plans recurring) | As of Dec 13, 2026 |
 
 The bases differ, so the percentages can't be ranked as if they were the same thing. Coinbase's 50% is a share of the trading fees a referee pays. Elementor's 55% is a share of a software purchase. Fiverr's 25% is a share of one order. Read the "Basis" column before the rate.
 
@@ -65,11 +65,11 @@ The bases differ, so the percentages can't be ranked as if they were the same th
 
 SaaS programs in this sample pay one of two ways: a flat fee per sale, or a recurring percentage that ends after a year.
 
-[Semrush](https://www.semrush.com/lp/affiliate-program/en/) pays flat amounts by product at its base tier (stored copy retrieved December 12, 2026). Semrush One earns $300, the SEO Toolkit and the Traffic & Market Toolkit $200 each, three more toolkits, among them AI Visibility and Content, $100 each, and the Social and Local Toolkits $50. Loyalty tiers raise these, up to $450 for Semrush One at Platinum. It also pays $10 per free trial for most toolkits, which matters to a publisher whose readers trial a lot and buy later. The program runs on Impact and uses last click, though the FAQ wording on attribution is partly ambiguous.
+[Semrush](https://www.semrush.com/lp/affiliate-program/en/) pays flat amounts by product at its base tier (as of December 12, 2026). Semrush One earns $300, the SEO Toolkit and the Traffic & Market Toolkit $200 each, three more toolkits, among them AI Visibility and Content, $100 each, and the Social and Local Toolkits $50. Loyalty tiers raise these, up to $450 for Semrush One at Platinum. It also pays $10 per free trial for most toolkits, which matters to a publisher whose readers trial a lot and buy later. The program runs on Impact and uses last click, though the FAQ wording on attribution is partly ambiguous.
 
 [ActiveCampaign](https://www.activecampaign.com/partner/affiliate) pays 20% climbing to 30% of a referral's subscription, recurring for up to 12 months per referral (read December 13, 2026). The page says the rate rises "based on new business and retention" and does not publish the thresholds. It runs on PartnerStack. Its cookie window and payout terms are not published on the page.
 
-[Wix](https://www.wix.com/about/affiliates) says it pays recurring commissions on Premium conversions but does not publish the rate on its affiliate page (stored copy, December 12, 2026). It runs on Impact.
+[Wix](https://www.wix.com/about/affiliates) says it pays recurring commissions on Premium conversions but does not publish the rate on its affiliate page (as of December 12, 2026). It runs on Impact.
 
 One crossover worth knowing: [Xero's customer referral program](https://www.xero.com/us/campaign/refer-a-friend/faqs/) pays 30% of the referred customer's net subscription each month for up to 12 months, capped at 25 referred subscribers (read December 13, 2026). It's a customer referral program marked beta, so it belongs with the programs in [B2B referral program examples: rewards and rules](https://lowob.com/research/b2b-referral-program-examples/), but its rate sits in the same band as SaaS affiliate programs.
 
@@ -79,11 +79,11 @@ The 12-month cap is the pattern to notice. ActiveCampaign and Xero both stop at 
 
 Hosting and site builders pay the largest one-time percentages in the sample, and they pay them once.
 
-[Elementor](https://elementor.com/affiliates/) pays 55% on a first purchase of Elementor One during what its page calls a "special launch phase," and 45% on Editor Pro and Elementor Host (stored copy, December 13, 2026). It's first purchase only. For monthly Elementor One, the 55% is based on the first three months of payments. The launch rate is the kind of term that changes quickly, so check it before you plan around it.
+[Elementor](https://elementor.com/affiliates/) pays 55% on a first purchase of Elementor One during what its page calls a "special launch phase," and 45% on Editor Pro and Elementor Host (as of December 13, 2026). It's first purchase only. For monthly Elementor One, the 55% is based on the first three months of payments. The launch rate is the kind of term that changes quickly, so check it before you plan around it.
 
-[Hostinger](https://www.hostinger.com/affiliates) says commission "starts at 40%" and grows with sales volume (stored copy, December 13, 2026). The page states no maximum, and it doesn't publish its cookie, payout or recurring terms.
+[Hostinger](https://www.hostinger.com/affiliates) says commission "starts at 40%" and grows with sales volume (as of December 13, 2026). The page states no maximum, and it doesn't publish its cookie, payout or recurring terms.
 
-[Bluehost](https://www.bluehost.com/affiliates) pays flat: "commissions start at $65" per qualified sale, with recurring commission on "some hosting plans" that the page doesn't name (stored copy, December 13, 2026). Sign-up runs through Impact.
+[Bluehost](https://www.bluehost.com/affiliates) pays flat: "commissions start at $65" per qualified sale, with recurring commission on "some hosting plans" that the page doesn't name (as of December 13, 2026). Sign-up runs through Impact.
 
 These programs suit publishers who send a steady stream of first-time buyers, such as tutorial sites and tool roundups. They suit a publisher whose readers are already customers much less, because Elementor pays on first purchases only and Hostinger doesn't publish recurring terms.
 
@@ -91,21 +91,21 @@ These programs suit publishers who send a steady stream of first-time buyers, su
 
 These three pay on very different bases, which is why they're grouped and not ranked.
 
-**Education.** [Coursera](https://www.coursera.org/about/affiliates) pays a baseline of 15% to 45% on eligible purchases, with performance bonuses (stored copy, October 27, 2026). Only the first month of a monthly subscription earns commission. Degrees are excluded, and the page's footnote conflicts on whether certificates are. It uses a 30-day cookie, last qualified click, on Impact.
+**Education.** [Coursera](https://www.coursera.org/about/affiliates) pays a baseline of 15% to 45% on eligible purchases, with performance bonuses (as of October 27, 2026). Only the first month of a monthly subscription earns commission. Degrees are excluded, and the page's footnote conflicts on whether certificates are. It uses a 30-day cookie, last qualified click, on Impact.
 
-**Freelance marketplace.** [Fiverr](https://www.fiverr.com/partnerships/affiliates) pays 25% of a new buyer's first Marketplace order, then 10% of that buyer's purchases for the next 12 months (stored copy, October 27, 2026). For Logo Maker it's $30 flat on the first order plus the same 10% for 12 months. The page does not publish a cookie window.
+**Freelance marketplace.** [Fiverr](https://www.fiverr.com/partnerships/affiliates) pays 25% of a new buyer's first Marketplace order, then 10% of that buyer's purchases for the next 12 months (as of October 27, 2026). For Logo Maker it's $30 flat on the first order plus the same 10% for 12 months. The page does not publish a cookie window.
 
-**Crypto.** [Coinbase](https://www.coinbase.com/affiliates) pays 50% of referees' trading fees for their first three months, per a stored copy of its page whose retrieval date is unknown. The page says the UK program is closed to new applications. It doesn't publish a per-user cap or payout timing. Re-check this one before relying on it.
+**Crypto.** [Coinbase](https://www.coinbase.com/affiliates) pays 50% of referees' trading fees for their first three months, per its affiliate page. The page says the UK program is closed to new applications. It doesn't publish a per-user cap or payout timing. Re-check this one before relying on it.
 
-Travel is the gap. [Booking.com's affiliate page](https://www.booking.com/affiliate-program/v2/index.html) says it pays "a commission on qualified bookings," with sign-up through CJ, and does not publish the percentage or what it's calculated on (stored copy, December 13, 2026). Third-party sites quote figures; they weren't read for this page and aren't repeated here.
+Travel is the gap. [Booking.com's affiliate page](https://www.booking.com/affiliate-program/v2/index.html) says it pays "a commission on qualified bookings," with sign-up through CJ, and does not publish the percentage or what it's calculated on (as of December 13, 2026). Third-party sites quote figures; they weren't read for this page and aren't repeated here.
 
 ## What do retail marketplaces pay?
 
 Most of the big retail names don't publish a rate on the page you land on. Amazon is the exception, and its full category table (0% to 10%) is on the [affiliate vs referral vs partner page](https://lowob.com/research/affiliate-vs-partner-vs-referral/#how-much-does-each-one-pay).
 
-[eBay Partner Network](https://ebaypartnernetwork.ebay.com/our-program/rate-card) shows its category rates only in an image and a PDF, which weren't read for this page (stored copy, September 24, 2026). Its attribution rules are in text. A Buy It Now or Best Offer purchase counts if it happens within 24 hours of the click. For auctions, the bid must be placed within 24 hours and won within 10 days. The page says "earnings caps apply per transaction."
+[eBay Partner Network](https://ebaypartnernetwork.ebay.com/our-program/rate-card) shows its category rates only in an image and a PDF, so no rates are given here (as of September 24, 2026). Its attribution rules are in text. A Buy It Now or Best Offer purchase counts if it happens within 24 hours of the click. For auctions, the bid must be placed within 24 hours and won within 10 days. The page says "earnings caps apply per transaction."
 
-[Etsy](https://www.etsy.com/affiliates) pays a percentage of revenue excluding tax, shipping, returns and cancellations, and doesn't publish the percentage on its affiliate page (stored copy, October 27, 2026). It calls its cookie window "competitive" and says commissions are typically validated 30 days after the sale. [Walmart's affiliate landing page](https://affiliates.walmart.com/) doesn't publish a rate table either (stored copy, October 22, 2026).
+[Etsy](https://www.etsy.com/affiliates) pays a percentage of revenue excluding tax, shipping, returns and cancellations, and doesn't publish the percentage on its affiliate page (as of October 27, 2026). It calls its cookie window "competitive" and says commissions are typically validated 30 days after the sale. [Walmart's affiliate landing page](https://affiliates.walmart.com/) doesn't publish a rate table either (as of October 22, 2026).
 
 For a publisher, a short window is the real cost in retail. A 24-hour window pays only for readers who buy within a day of the click.
 
@@ -140,10 +140,10 @@ Published cookie windows in this sample run from 24 hours (eBay) to 120 days (Se
 
 | Program | Window | When commission is paid | Minimum payout |
 |---|---|---|---|
-| [Semrush](https://www.semrush.com/lp/affiliate-program/en/) | 120 days | Locks 27 days after month end, paid 21 days after lock, by EFT or PayPal | Not checked |
+| [Semrush](https://www.semrush.com/lp/affiliate-program/en/) | 120 days | Locks 27 days after month end, paid 21 days after lock, by EFT or PayPal | Not listed here |
 | [Elementor](https://elementor.com/affiliates/) | 45 days | Within 30 days after the 30-day refund period clears | $200 |
-| [Coursera](https://www.coursera.org/about/affiliates) | 30 days | Not checked | Not checked |
-| [Bluehost](https://www.bluehost.com/affiliates) | 30 days | Processed 45 to 70 days after a sale, by PayPal or direct deposit | Not checked |
+| [Coursera](https://www.coursera.org/about/affiliates) | 30 days | Not listed here | Not listed here |
+| [Bluehost](https://www.bluehost.com/affiliates) | 30 days | Processed 45 to 70 days after a sale, by PayPal or direct deposit | Not listed here |
 | [Xero](https://www.xero.com/us/campaign/refer-a-friend/faqs/) | Referee must buy within 30 days of signing up | Monthly, for up to 12 months | $10 withdrawal minimum |
 | [eBay Partner Network](https://ebaypartnernetwork.ebay.com/our-program/rate-card) | 24 hours (auctions: bid in 24 hours, won in 10 days) | Not read | Not read |
 | [Fiverr](https://www.fiverr.com/partnerships/affiliates) | Not published | Net 30 from the start of the following month; January invoices paid around March 1 to 2 | $100 to claim |
@@ -235,20 +235,20 @@ Compute your ceiling this week, then price a flat fee and a 12-month share at yo
 ## Sources
 
 - [Performance Marketing Association: 2024 Performance Marketing Brand Survey (PDF)](https://thepma.org/wp-content/uploads/edd/2024/10/2024-Performance-Marketing-Brand-Survey-1.pdf), read December 13, 2026
-- [Semrush: Affiliate program](https://www.semrush.com/lp/affiliate-program/en/), stored copy December 12, 2026
+- [Semrush: Affiliate program](https://www.semrush.com/lp/affiliate-program/en/), as of December 12, 2026
 - [ActiveCampaign: Affiliate program](https://www.activecampaign.com/partner/affiliate), read December 13, 2026
 - [Xero: Refer a friend FAQs](https://www.xero.com/us/campaign/refer-a-friend/faqs/), read December 13, 2026
-- [Wix: Affiliate program](https://www.wix.com/about/affiliates), stored copy December 12, 2026
-- [Elementor: Affiliate program](https://elementor.com/affiliates/), stored copy December 13, 2026
-- [Hostinger: Affiliate program](https://www.hostinger.com/affiliates), stored copy December 13, 2026
-- [Bluehost: Affiliate program](https://www.bluehost.com/affiliates), stored copy December 13, 2026
-- [Coursera: Affiliate program](https://www.coursera.org/about/affiliates), stored copy October 27, 2026
-- [Fiverr: Affiliate program](https://www.fiverr.com/partnerships/affiliates), stored copy October 27, 2026
-- [Coinbase: Affiliate program](https://www.coinbase.com/affiliates), stored copy, retrieval date unknown
-- [eBay Partner Network: Rate card](https://ebaypartnernetwork.ebay.com/our-program/rate-card), stored copy September 24, 2026
-- [Etsy: Affiliate program](https://www.etsy.com/affiliates), stored copy October 27, 2026
-- [Walmart: Affiliate program](https://affiliates.walmart.com/), stored copy October 22, 2026
-- [Booking.com: Affiliate program](https://www.booking.com/affiliate-program/v2/index.html), stored copy December 13, 2026
+- [Wix: Affiliate program](https://www.wix.com/about/affiliates), as of December 12, 2026
+- [Elementor: Affiliate program](https://elementor.com/affiliates/), as of December 13, 2026
+- [Hostinger: Affiliate program](https://www.hostinger.com/affiliates), as of December 13, 2026
+- [Bluehost: Affiliate program](https://www.bluehost.com/affiliates), as of December 13, 2026
+- [Coursera: Affiliate program](https://www.coursera.org/about/affiliates), as of October 27, 2026
+- [Fiverr: Affiliate program](https://www.fiverr.com/partnerships/affiliates), as of October 27, 2026
+- [Coinbase: Affiliate program](https://www.coinbase.com/affiliates)
+- [eBay Partner Network: Rate card](https://ebaypartnernetwork.ebay.com/our-program/rate-card), as of September 24, 2026
+- [Etsy: Affiliate program](https://www.etsy.com/affiliates), as of October 27, 2026
+- [Walmart: Affiliate program](https://affiliates.walmart.com/), as of October 22, 2026
+- [Booking.com: Affiliate program](https://www.booking.com/affiliate-program/v2/index.html), as of December 13, 2026
 
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 

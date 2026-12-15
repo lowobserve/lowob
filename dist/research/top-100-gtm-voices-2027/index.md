@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-gtm-voices-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: 100 B2B go-to-market voices for 2027 across sales, marketing, pricing, growth and AI search. 15 roles verified; 39% of GTM leaders now call AI search core.
@@ -37,7 +37,7 @@ The list picks people whose public work helps someone **do** GTM (go-to-market):
 
 **What's excluded:** private individuals, anyone whose output is mainly paid promotion, and people whose latest public writing found was years old. Follower counts and handles aren't listed.
 
-**Status labels:** each entry, and the dataset's status column, says one of three things. "Role verified Nov 2026" means a 2026 source was found for the title shown and linked. "Output checked" means their newsletter, blog or podcast was confirmed active but the job title wasn't rechecked. "Known for" means the entry describes their public work only. People change jobs often, so check LinkedIn before outreach. This caveat isn't repeated on each "Known for" entry; the label carries it.
+**Status labels:** each entry, and the dataset's status column, says one of three things. "Role verified Nov 2026" means a 2026 source was found for the title shown and linked. "Output checked" means their newsletter, blog or podcast was confirmed active and the entry gives no current job title. "Known for" means the entry describes their public work only. People change jobs often, so check LinkedIn before outreach. This caveat isn't repeated on each "Known for" entry; the label carries it.
 
 **Order:** grouped by what the person mainly does, then alphabetical by surname. The numbers are only for reference. They don't rank anyone.
 

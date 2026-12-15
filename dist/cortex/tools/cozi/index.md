@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/cozi/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is Cozi worth it in 2027? Top pick for shared family calendar and organizer. Pricing, pros and alternatives.
+> Summary: Cozi is a free shared family calendar with ads; Cozi Max adds AI event import for $79.99 a year. Best for mixed-phone families who want one calendar.
 
-**Cozi in one line:** Cozi is a long-running family organizer with a shared color-coded calendar, lists and meal planning. It is **lowob**'s top pick for shared family calendar and organizer.
+Cozi is a free shared family calendar with ads, and Cozi Max, the tier with AI import for school emails, costs $79.99 a year, as of December 13, 2026.
 
-**IN SHORT:** Add Cozi Max if school and activity emails are what keep slipping.
+**Verdict:** Use free Cozi if the family needs one shared calendar and lists that work on any phone; pay $79.99 for Max only if school and activity emails are what keep slipping.
+
+**lowob take:** Cozi works because every family member can use it, whatever phone they carry. The free tier shows ads, which is the cost of not paying. Max is worth it for one job: turning invitation emails into calendar events.
 
 ## Cozi with your AI assistant
 
@@ -24,12 +26,34 @@ Read next in the Personal OS guide: [Kids and Family Logistics with AI](https://
 |  |  |
 | --- | --- |
 | Category | Shared family calendar and organizer |
-| lowob verdict | Top pick for shared family calendar and organizer |
+| **lowob** verdict | Top pick for shared family calendar and organizer |
 | Best for | Families who want a free shared calendar and lists, and AI import for school emails on the paid plan. |
-| Pricing | Free; Cozi Max is $79 a year. Check the vendor's site before you buy. |
+| Pricing | Free version with ads; Cozi Max $79.99 a year. Cozi Gold's price is not on the Max page. Checked Dec 13, 2026. |
 | Watch out for | The free tier shows ads. AI import needs Cozi Max. |
 | Website | [www.cozi.com](https://www.cozi.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Cozi pricing in 2027
+
+Prices below come from [Cozi's Max page](https://www.cozi.com/cozi-max/), checked December 13, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Free | $0 | None | Shared calendar and lists, with ads |
+| Cozi Gold | Not published | Not shown | Ad-free, calendar search, up to 3 reminders per event, birthday tracker |
+| Cozi Max | $79.99 per year | Annual | Everything in Gold plus AI Event Import, AI Recipe Creator and AI Meal Planner |
+
+**Free option:** A free version with ads.
+
+**What a year costs:** A family pays $0 with ads or $79.99 a year for Max. One subscription covers the family account.
+
+## Cozi watch-outs
+
+* **Data use and training:** Cozi's privacy policy does not mention AI training. AI Event Import reads the invitation emails you send it. Source: [Cozi privacy policy](https://www.cozi.com/privacy-policy/). Checked December 14, 2026.
+* **Export:** Cozi's privacy policy says you "may be able to access, copy, update, and delete" personal information, and that an account can be deleted by email request. It does not describe an export file. Source: [Cozi privacy policy](https://www.cozi.com/privacy-policy/). Checked December 14, 2026.
+* **Cancellation:** Cozi's privacy policy does not cover cancellation or refunds. Subscriptions bought in an app store are managed there. Source: [Cozi privacy policy](https://www.cozi.com/privacy-policy/). Checked December 14, 2026.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Cozi is
 
@@ -37,9 +61,9 @@ Cozi is a long-running family organizer with a shared color-coded calendar, list
 
 In a personal OS it belongs with [family organizer apps](https://lowob.com/cortex/stack/family-organizers/). One shared calendar, something that turns school email into events, and an optional screen in the kitchen.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for shared family calendar and organizer in [**lowob** top picks for 2027: family and kids' logistics](https://lowob.com/research/lowob-top-picks-2027-family/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for shared family calendar and organizer in [**lowob** top picks for 2027: family and kids' logistics](https://lowob.com/research/lowob-top-picks-2027-family/). It earns the place because it is the shared calendar a whole family will actually open, on any phone. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Cozi
 
@@ -54,16 +78,16 @@ Compare them all in [Best Family Organizer Apps](https://lowob.com/cortex/stack/
 
 * [Kids and family logistics with AI](https://lowob.com/research/personal-os/19-kids-and-family/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-cozi-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Cozi&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-cozi-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Cozi&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-cozi). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-cozi)
 
 ## Sources
 
 * [Cozi official site](https://www.cozi.com)
+* [Cozi's Max page](https://www.cozi.com/cozi-max/) (checked December 13, 2026)
 * [**lowob** top picks for 2027: family and kids' logistics](https://lowob.com/research/lowob-top-picks-2027-family/) (with its own sources)
+* [Cozi privacy policy](https://www.cozi.com/privacy-policy/) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -76,7 +100,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Cozi is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Cozi is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)

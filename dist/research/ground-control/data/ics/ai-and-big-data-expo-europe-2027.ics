@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI & Big Data Expo Europe 2027
+BEGIN:VEVENT
+UID:ai-and-big-data-expo-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:AI & Big Data Expo Europe 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ai-expo.net/europe/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/ai-and-big-data-expo-europe-2027/
+URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo-e
+ urope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

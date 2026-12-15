@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:IAB Annual Leadership Meeting (ALM) 2027
 BEGIN:VEVENT
 UID:iab-annual-leadership-meeting-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:IAB Annual Leadership Meeting (ALM) 2027
-LOCATION:JW Marriott San Antonio Hill Country Resort & Spa\, 23808 Resort
-  Pkwy\, San Antonio\, TX 78261\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.iab.com/alm\nDetails: https://lowob.com/research/ground-control/events
- /iab-annual-leadership-meeting-2027/
-URL:https://lowob.com/research/ground-control/events/iab-annual-leadershi
- p-meeting-2027/
+LOCATION:JW Marriott San Antonio Hill Country Resort & Spa\, San Antonio\, 
+ TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/alm\nDetails: https://lowob.com/research/ground-control/events/iab
+ -annual-leadership-meeting-2027/
+URL:https://lowob.com/research/ground-control/events/iab-annual-leadership-
+ meeting-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

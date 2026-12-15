@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/revenue-architecture-and-monetization/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Connect what you sell, how you price it, and what brings customers back.
+> Summary: Connect what you sell, how you price it, and what brings customers back. Main deliverable: revenue model. Takes 4 to 6 weeks, after a lowob READ audit.
 
 [Revenue](https://lowob.com/revenue/)
 
-Connect what you sell, how you price it, and what brings customers back.
+Connect what you sell, how you price it, and what brings customers back. Main deliverable: revenue model. Takes 4 to 6 weeks, after a lowob READ audit.
 
 We find which assumptions to test before you scale, so growth doesn’t rest on one-off deals.
 

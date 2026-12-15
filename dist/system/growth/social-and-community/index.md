@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/social-and-community/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Give people a reason to return and give your team a rhythm it can sustain.
+> Summary: Give people a reason to return and give your team a rhythm it can sustain. Main deliverable: channel playbook, 3 to 5 weeks for setup after a lowob READ.
 
 [Growth](https://lowob.com/growth/)
 
-Give people a reason to return and give your team a rhythm it can sustain.
+Give people a reason to return and give your team a rhythm it can sustain. Main deliverable: channel playbook, 3 to 5 weeks for setup after a lowob READ.
 
 Every channel gets a role and an owner, and what people say reaches the product team.
 

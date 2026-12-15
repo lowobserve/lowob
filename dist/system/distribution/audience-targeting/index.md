@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/audience-targeting/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Reach the accounts and people you actually want to hear from.
+> Summary: Reach the accounts and people you actually want to hear from. Main deliverable: targeting rules. Takes 2 to 4 weeks, after a lowob READ audit.
 
 [Distribution](https://lowob.com/distribution/)
 
-Reach the accounts and people you actually want to hear from.
+Reach the accounts and people you actually want to hear from. Main deliverable: targeting rules. Takes 2 to 4 weeks, after a lowob READ audit.
 
 We turn your ideal customer into rules each ad platform can use, then check that the audience you get matches the buyer you meant.
 

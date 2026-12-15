@@ -4,7 +4,7 @@ Source: https://lowob.com/news/edelman-linkedin-thought-leadership-2026/
 Publisher: lowob (https://lowob.com)
 Published: 2026-11-29 · Updated: 2026-12-08
 
-> Summary: Of 1,135 executives, 84% used AI to summarize thought leadership and 89% shared it privately. What the 2026 Edelman-LinkedIn report means for B2B teams.
+> Summary: Key findings from the 2026 Edelman-LinkedIn B2B Thought Leadership Impact Report: of 1,135 executives, 84% used AI to summarize it and 89% shared it privately.
 
 <section id="answer">
 

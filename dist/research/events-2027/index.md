@@ -4,7 +4,7 @@ Source: https://lowob.com/research/events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: 74% of marketers say they can trace pipeline to events, yet nearly 70% are running fewer. What B2B events cost in 2027, what pays back and how to measure it.
@@ -45,7 +45,7 @@ Function: Distribution
 
 For many B2B companies, more than any other single program. And it's being spent on fewer events.
 
-Forrester's 2026 budget allocation data found nearly half of respondents in manufacturing, and in professional, business and technology services, put more than 30% of their program budgets into events ([Forrester](https://www.forrester.com/report/the-state-of-event-budget-allocation-in-b2b-marketing-programs-2026/RES192766)). **lowob** couldn't find an independent, cross-industry average for 2026 within its research budget, so treat "around a third of program spend" as typical for event-heavy sectors only.
+Forrester's 2026 budget allocation data found nearly half of respondents in manufacturing, and in professional, business and technology services, put more than 30% of their program budgets into events ([Forrester](https://www.forrester.com/report/the-state-of-event-budget-allocation-in-b2b-marketing-programs-2026/RES192766)). An independent, cross-industry average for 2026: Not published. Treat "around a third of program spend" as typical for event-heavy sectors only.
 
 Budgets are mixed. Forrester's Q1 2026 State of B2B Events survey of more than 400 event decision-makers found the share of organizations seeing event budget increases above 10% doubled year over year, but two-thirds still have flat or declining budgets ([Forrester](https://www.forrester.com/blogs/the-next-era-of-b2b-events-eight-data-backed-shifts-defining-2026/)). IDC's 2026 sponsor survey of 150 senior marketers found 58% expect event budgets to rise ([IDC](https://www.idc.com/resource-center/blog/why-b2b-tech-marketers-are-doubling-down-on-events-in-2026-2/)).
 
@@ -274,6 +274,6 @@ This page uses Forrester's 2026 events research and budget data, Cvent's 2026 Ev
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-01
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: Thirteen marketing tasks rated for how far an AI agent can take them today, the main risk, the control, where each fits in the brain and where to start.
@@ -152,7 +152,7 @@ It can propose moves with the evidence. A budget holder should approve each one 
 - [Financial Conduct Authority, FG24/1: Finalised guidance on financial promotions on social media](https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf), March 2024. UK regulated financial promotions only; this is guidance, with no new rules.
 - [Information Commissioner's Office, How do we comply with the PECR electronic mail marketing rules?](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/how-do-we-comply-with-the-pecr-electronic-mail-marketing-rules/), page dated October 2026. UK rules; other jurisdictions differ.
 - [NIST, AI 600-1: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), July 2024. Voluntary US framework; defines risks rather than measuring their frequency.
-- [Google Search Central, Google Search's guidance about AI-generated content](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content), February 2023. Google's stated policy; ranking behavior is not independently verified.
+- [Google Search Central, Google Search's guidance about AI-generated content](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content), February 2023. Google's stated policy, not a measurement of ranking behavior.
 - [Gartner, 2025 CMO Spend Survey](https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue), May 12, 2025. Analyst survey of 402 leaders, mostly at companies above $1 billion revenue; larger firms than this guide's readers.
 - [Civil Resolution Tribunal of British Columbia, Moffatt v. Air Canada, 2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do). Provincial small-claims decision; persuasive elsewhere, though not binding.
 - Autonomy levels, reliability ratings, brain-layer mapping and starting levels are **lowob**'s working framework, reviewed quarterly.

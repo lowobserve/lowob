@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ai-inference-cost/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-16
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: AI inference costs $0.10 to $8 per 1M input tokens and $0.50 to $40 per 1M output tokens as of December 13, 2026. Compare 15 models and price a real task.
@@ -47,7 +47,7 @@ Want your own number? The free [AI pricing calculator](https://lowob.com/researc
 
 The spread between the top and bottom rows is 80 times on both input ($8 against $0.10) and output ($40 against $0.50). In **lowob**'s view most production work doesn't need the top row, and the table makes that cheap to test.
 
-Two notes on the table. OpenAI's Standard table now lists gpt-6.3-astra at the top; gpt-6.2-astra still appears in its Ultrafast and background lists, but this page could not confirm it is still sold at Standard tier. Google's page shows Gemini 4 Carbon at $4 and $20 and no longer shows its earlier price; **lowob** NEWSDESK covered [the Gemini 4 Carbon price change](https://lowob.com/news/gemini-carbon-price-doubles-amazon-ergo/), and every December move is in [what changed in AI pricing in December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/).
+Two notes on the table. OpenAI's Standard table now lists gpt-6.3-astra at the top; gpt-6.2-astra still appears in its Ultrafast and background lists, and whether it is still sold at Standard tier is not published. Google's page shows Gemini 4 Carbon at $4 and $20 and no longer shows its earlier price; **lowob** NEWSDESK covered [the Gemini 4 Carbon price change](https://lowob.com/news/gemini-carbon-price-doubles-amazon-ergo/), and every December move is in [what changed in AI pricing in December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/).
 
 ## Key facts
 

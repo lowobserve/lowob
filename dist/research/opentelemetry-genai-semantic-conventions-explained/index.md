@@ -7,7 +7,7 @@ Published: 2026-11-16
 Updated: 2026-12-12
 Function: Strategy
 
-> Summary: OpenTelemetry's gen_ai.* conventions name every model, agent and tool span. All agent spans are still Development. Target genai v0.1.0 and pin it.
+> Summary: OpenTelemetry's gen_ai.* semantic conventions for model, agent and tool spans, explained. Agent spans are still in Development as of December 2026; what to pin.
 
 <section id="answer">
 

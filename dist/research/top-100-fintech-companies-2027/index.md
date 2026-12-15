@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-fintech-companies-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: 100 fintech and payments companies for 2027 in 12 groups, each with a dated figure, its owner after 2026 deals, and when to pick it. Sortable table and CSV.
@@ -80,7 +80,7 @@ A company is included if it shapes how money moves, is stored, lent or checked i
 
 **Status.** "Rechecked December 13, 2026" means a 2026 source, or the latest published one, was read on that day. "Checked November 30, 2026" means the figure and source come from the original pass on November 29 to 30 and were not reread for this update. No entry is left without a dated figure.
 
-**Exclusions.** Traditional banks and insurers unless they made a 2026 fintech move; companies that could not be confirmed as operating; and anyone **lowob** advises. Nobody paid to be included, inclusion is not an endorsement, and nothing here is investment, legal or tax advice.
+**Exclusions.** Traditional banks and insurers unless they made a 2026 fintech move; companies with no confirmed activity in 2026; and anyone **lowob** advises. Nobody paid to be included, inclusion is not an endorsement, and nothing here is investment, legal or tax advice.
 
 Crypto networks and tokens are covered in the [Top 100 crypto projects](https://lowob.com/research/top-100-crypto-projects-2027/); AI billing and payment rails also appear in the [Top 100 AI companies](https://lowob.com/research/top-100-ai-companies-2027/).
 
@@ -866,7 +866,7 @@ Check three things before you route any money to a venue. Who regulates it for y
 | Binance | About $6.3B stolen in the October 2026 hack (Binance); about $6.36B moved (TRM) (Oct 30, 2026) | Consumers, institutions | Proprietary | No 2026 change found | Rechecked Dec 13, 2026 |
 | OKX | $25B (Dealroom) (Dec 2026) | Consumers | Proprietary | No 2026 change found | Rechecked Dec 13, 2026 |
 | Crypto.com | $20B (Dealroom) (Dec 2026) | Consumers | Proprietary | No 2026 change found | Rechecked Dec 13, 2026 |
-| Hyperliquid | $721.9M annualized revenue; $335.4B 30-day perpetual volume (DefiLlama) (Dec 13, 2026) | Traders | Not checked | No 2026 change found | Rechecked Dec 13, 2026 |
+| Hyperliquid | $721.9M annualized revenue; $335.4B 30-day perpetual volume (DefiLlama) (Dec 13, 2026) | Traders | Not listed here | No 2026 change found | Rechecked Dec 13, 2026 |
 | Kalshi | $40B valuation after $1B raise (Oct 29, 2026) | Traders | Proprietary | No 2026 change found | Rechecked Dec 13, 2026 |
 | Polymarket | Reported $1B round at $21B post-money; US arm $14.77B October volume (Aug 31, 2026 (round, reported); Oct 2026 (volume)) | Traders | Proprietary | No 2026 change found | Rechecked Dec 13, 2026 |
 | BitGo | Listed in 2026 (2026) | Institutions | Proprietary | No 2026 change found | Checked Nov 30, 2026 |
@@ -971,8 +971,8 @@ A real product passes three tests that a pilot usually fails. Is the token a leg
 | DTCC Tokenization Service | Live with 20 DTC participants (Oct 28, 2026) | Institutions | Proprietary | No 2026 change found | Checked Nov 30, 2026 |
 | JPMorgan Kinexys | About $7B daily volume; JPM Coin on Ethereum (Oct 19, 2026) | Enterprise | Proprietary | No 2026 change found | Checked Nov 30, 2026 |
 | Nasdaq | Tokenized equity program targeted for H1 2027 (2026) | Issuers | Proprietary | No 2026 change found | Checked Nov 30, 2026 |
-| Ondo Finance | Tokenized stocks market $3.77B (rwa.xyz) (Nov 2026) | Institutions, non-US investors | Not checked | No 2026 change found | Checked Nov 30, 2026 |
-| Canton Network | $3.43B market cap (CoinGecko) (Nov 2026) | Banks, institutions | Not checked | No 2026 change found | Checked Nov 30, 2026 |
+| Ondo Finance | Tokenized stocks market $3.77B (rwa.xyz) (Nov 2026) | Institutions, non-US investors | Not listed here | No 2026 change found | Checked Nov 30, 2026 |
+| Canton Network | $3.43B market cap (CoinGecko) (Nov 2026) | Banks, institutions | Not listed here | No 2026 change found | Checked Nov 30, 2026 |
 
 **Pick by situation**
 

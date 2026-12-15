@@ -10,11 +10,13 @@ Function: groundcontrol by lowob BETA
 
 <section id="answer">
 
-**24 dated AI and crypto funding and application deadlines remain between December 17, 2026 and August 15, 2027, and 16 of them fall by March 31, 2027. Each was re-checked on the funder's own page on December 13, 2026: 14 are confirmed there, 2 rest on a national contact point's listing, and 8 are estimates the funder has not yet published. The nearest are Canada's AI Compute Access Fund and the GSMA Innovation Fund (both December 17, 2026). Y Combinator's Spring 2027 on-time deadline is February 15, 2027, a week later than the groundcontrol page shows.**
+**24 dated AI and crypto funding and application deadlines remain between December 17, 2026 and August 15, 2027, and 16 of them fall by March 31, 2027. Each was re-checked on the funder's own page on December 13, 2026: 14 are confirmed there, 2 rest on a national contact point's listing, and 8 are estimates the funder has not yet published. The nearest are Canada's AI Compute Access Fund and the GSMA Innovation Fund (both December 17, 2026). Y Combinator's Spring 2027 on-time deadline is February 15, 2027.**
 
 </section>
 
 **IN SHORT:** This table is the dated, citable version of the [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/) and its [CSV](https://lowob.com/research/ground-control/data/deadlines.csv). Deadlines before December 13, 2026 are removed. Every remaining row says whether the funder's page confirms it, changes it, or does not publish it yet, with the link that was read. The [CSV](https://lowob.com/research/ground-control/data/funding-deadlines-q1-2027.csv) is free to reuse with a link back.
+
+**Update, December 14, 2026.** Nine dated deadlines on the groundcontrol deadlines page are not in the table below; each was read on the funder's page on December 14, 2026: Entrepreneur First Bangalore AI Infra 2027 (December 14, 2026), Cooperative AI PhD Fellowship 2027 (December 20, 2026, 23:59 anywhere on earth), Entrepreneur First Bangalore Winter 2027 (January 4, 2027), Entrepreneur First London Spring 2027 (January 10, 2027), Founder Institute Spring 2027 (early deadline January 26, 2027; final deadline March 2, 2027), Alliance DAO (early admission January 27 and regular admission March 24; the apply page shows no year) and EDA Build to Scale 2027 (February 26, 2027, 4:59 pm ET). With them the deadlines page carries 32 dated gates ahead. Outlier Ventures Base Camp, listed under always-open programs below, shows applications closed, which leaves 20 always-open programs. Three of those were renamed by their funders and are shown under the current names.
 
 ## Key numbers
 
@@ -102,7 +104,7 @@ Each item below is where the groundcontrol deadlines page and the funder's page 
 
 ## Always-open programs
 
-These 21 programs take applications without a deadline. They are listed as groundcontrol records them and were not re-checked for this edition; confirm status on the funder's page before applying.
+These programs were listed as always open on December 13, 2026. Outlier Ventures Base Camp has since been found closed (December 14, 2026), leaving 20. They are listed as groundcontrol records them and were not re-checked for this edition; confirm status on the funder's page before applying.
 
 | Program | Funder or track | Type | Market | Last checked by groundcontrol (CSV / JSON) |
 |---|---|---|---|---|
@@ -111,27 +113,27 @@ These 21 programs take applications without a deadline. They are listed as groun
 | Starknet Seed and Growth Grants | Starknet Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | Aptos Ecosystem Grants | Aptos Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | Base Ecosystem Fund | Coinbase Ventures | Accelerator | web3 | Sep 9, 2026 / Nov 16, 2026 |
-| Filecoin Open Grants | Filecoin Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
+| Filecoin grants through ProPGF | Filecoin Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | HRF Bitcoin Development Fund | Human Rights Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | NVIDIA Inception | NVIDIA · no cohorts, no equity | Accelerator | AI | Sep 9, 2026 / Nov 16, 2026 |
 | Google Cloud AI startup program | Google Cloud | Accelerator | AI | Sep 9, 2026 / Nov 16, 2026 |
 | AWS Activate | Amazon Web Services | Accelerator | AI | Sep 9, 2026 / Nov 16, 2026 |
 | Microsoft for Startups Founders Hub | Microsoft | Accelerator | AI | Sep 9, 2026 / Nov 16, 2026 |
 | NAIRR Pilot resource requests | NSF and partners | Grant | AI | Sep 9, 2026 / n/a |
-| UKRI AIRR: Isambard-AI and Dawn | UK Research and Innovation | Grant | AI | Sep 9, 2026 / Nov 16, 2026 |
+| UKRI AIRR: Isambard-AI and Zenith | UK Research and Innovation | Grant | AI | Sep 9, 2026 / Nov 16, 2026 |
 | Antler global residencies | Antler · 25+ cities | Accelerator | AI and web3 | Sep 9, 2026 / Nov 16, 2026 |
 | Outlier Ventures Base Camp | Outlier Ventures | Accelerator | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | BNB Chain MVB / YZi Labs | BNB Chain · about three cohorts a year | Accelerator | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | Z Fellows | Z Fellows | Accelerator | AI and web3 | Sep 9, 2026 / n/a |
 | Coefficient Giving | Formerly Open Philanthropy | Grant | AI | Sep 9, 2026 / Nov 16, 2026 |
 | Transformative AI Fund | EA Funds | Grant | AI | Sep 9, 2026 / Nov 16, 2026 |
-| Arbitrum Audit Program | Arbitrum Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
+| Arbitrum Security Program | Arbitrum Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | a16z speedrun SR009 | a16z | Accelerator | AI | Sep 9, 2026 / Nov 28, 2026 |
 
 ## What could not be re-checked
 
-- **Horizon Europe topics and budgets.** The EU Funding and Tenders Portal did not load as readable text. Both deadlines (February 2 and March 18, 2027) match the listing of FFG, Austria's national contact point, which also gives the CL4-2027-04 call total as EUR 272M across 11 topics. The Human/AI collaboration topic (EUR 30M) and the four AI topic budgets (about EUR 139M) are groundcontrol's figures and were not re-checked. The FFG page files the CL4-2027-02 two-stage call under Industry, while groundcontrol lists the topic as DIGITAL-EMERGING-52.
-- **Survival and Flourishing Fund.** Only the first part of a long page could be read.
+- **Horizon Europe topics and budgets.** Topic budgets are not confirmed on the EU Funding and Tenders Portal. Both deadlines (February 2 and March 18, 2027) match the listing of FFG, Austria's national contact point, which also gives the CL4-2027-04 call total as EUR 272M across 11 topics. The Human/AI collaboration topic (EUR 30M) and the four AI topic budgets (about EUR 139M) are groundcontrol's figures and were not re-checked. The FFG page files the CL4-2027-02 two-stage call under Industry, while groundcontrol lists the topic as DIGITAL-EMERGING-52.
+- **Survival and Flourishing Fund.** No 2027 main round is announced on the fund's site; the April 22, 2027 date is an estimate.
 - **Eight estimated deadlines.** SkyDeck, South Park Commons, the Ethereum Foundation PhD Fellowship, Survival and Flourishing Fund, RAISE, VivaTech, Slush 100 and EthCC speakers: each funder page was read, and none publishes a 2027 deadline yet. Their dates remain groundcontrol estimates.
 - **GSMA grant amounts.** Not on the call page; the terms PDF was not read.
 - **The 21 always-open programs.** Not re-checked in this edition.

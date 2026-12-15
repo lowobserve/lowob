@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Signal Week 2027 (formerly Paris Blockchain Week)
 BEGIN:VEVENT
-UID:signal-week-formerly-paris-blockchain-week@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+UID:signal-week-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270708
 SUMMARY:Signal Week 2027 (formerly Paris Blockchain Week)
-LOCATION:Palais des Congrès de Paris\, France
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://si
- gnalweek.com\nDetails: https://lowob.com/research/ground-control/events/
- signal-week-2027/
+LOCATION:Palais des Congrès de Paris\, Paris\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sign
+ alweek.com\nDetails: https://lowob.com/research/ground-control/events/sign
+ al-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

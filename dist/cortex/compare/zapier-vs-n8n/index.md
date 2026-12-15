@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/cortex/compare/zapier-vs-n8n/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
 > Summary: Zapier vs n8n compared: Zapier is our top pick for no-code; n8n is our top pick to self-host. Pricing, best for and what to watch out for.
 
@@ -40,6 +40,6 @@ Before you switch, check the watch-outs in the table and the vendor's own pricin
 * [n8n review 2027](https://lowob.com/cortex/tools/n8n/)
 * [The best Personal Automation Tools for 2027](https://lowob.com/cortex/stack/personal-automation/)
 
-Reviews are free and editorial; nobody pays for a pick. [How we review tools](https://lowob.com/how-we-review/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How we review tools](https://lowob.com/how-we-review/).
 
 Want help setting up your personal OS? [Start a conversation](https://lowob.com/contact/?offer=cortex&source=cortex-compare-zapier-vs-n8n). It starts with a free one-hour consultation.

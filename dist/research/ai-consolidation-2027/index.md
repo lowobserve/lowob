@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-consolidation-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: SpaceX paid $60B for Cursor and Anthropic raised $81.3B in its IPO. What 2026's AI deals mean for 2027 M&A, and how buyers should pick vendors.
@@ -329,6 +329,6 @@ The deal list was built from company announcements, Crunchbase News, Windsor Dra
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Investopia 2027
+BEGIN:VEVENT
+UID:investopia-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270401
+SUMMARY:Investopia 2027
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://inve
+ stopia.ae/\nDetails: https://lowob.com/research/ground-control/events/inve
+ stopia-2027/
+URL:https://lowob.com/research/ground-control/events/investopia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/creators-and-kols/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Find creators your buyers trust and give them a brief they can make their own.
+> Summary: Find creators your buyers trust and give them a brief they can make their own. Main deliverable: creator shortlist, 3 to 5 weeks after a lowob READ.
 
 [Growth](https://lowob.com/growth/)
 
-Find creators your buyers trust and give them a brief they can make their own.
+Find creators your buyers trust and give them a brief they can make their own. Main deliverable: creator shortlist, 3 to 5 weeks after a lowob READ.
 
 Creators and KOLs (key opinion leaders: people whose recommendations a niche trusts) can reach buyers your ads can’t. We find the ones your buyers already listen to and give them a brief they can make their own.
 

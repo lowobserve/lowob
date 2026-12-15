@@ -14,7 +14,7 @@ This page lists all 58 **lowob** RESEARCH list pages in one place, grouped by ty
 
 </section>
 
-**IN SHORT:** Pick the list type by the decision in front of you. A top 100 maps a whole market and is the place to scan for names. A top 5 review scores a short list against a published rubric and is the place to choose. A top picks page gives one pick per job across a whole stack. The dated lists are for planning travel, funding applications and compliance work, and the deal log tracks who now owns which vendor. No vendor pays for a pick or a listing, and no link in a review earns a commission ([How **lowob** reviews](https://lowob.com/how-we-review/)).
+**IN SHORT:** Pick the list type by the decision in front of you. A top 100 maps a whole market and is the place to scan for names. A top 5 review scores a short list against a published rubric and is the place to choose. A top picks page gives one pick per job across a whole stack. The dated lists are for planning travel, funding applications and compliance work, and the deal log tracks who now owns which vendor. Reviews are editorial ([How **lowob** reviews](https://lowob.com/how-we-review/)).
 
 ## Key facts
 
@@ -225,10 +225,6 @@ Each page shows its last update, and this hub copies that date. The top 100s are
 
 They are numbered for reference, in groups by job. The top 5 reviews are the ranked pages: each orders its tools on criteria and weights stated on the page.
 
-### Does any vendor pay to be listed?
-
-No. No vendor pays for a pick or a listing, and no link in a review earns a commission. The full policy is on [How **lowob** reviews](https://lowob.com/how-we-review/).
-
 ### Can the lists be cited or reused?
 
 Yes, with credit and a link to the page used. Each list page ends with a "How to cite this" block, and the top 100 datasets are published as CSV files.
@@ -239,7 +235,7 @@ The top picks pages give one pick per job across a whole stack, while the top 5 
 
 ### How are people chosen for the voices lists?
 
-On public work only: what each person publishes and where. Each voices dataset shows which roles were verified and which were not rechecked, and that status is the first thing to read before sharing an entry.
+On public work only: what each person publishes and where. Each voices dataset shows which roles are verified and which entries give no current role, and that status is the first thing to read before sharing an entry.
 
 ## Next move
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/funnel-11-15-ai-assisted-con
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Prepare material with AI, protect customer data, verify every claim, edit into a human voice and set a release check.
+> Summary: Five lessons on AI-assisted content: prepare material with AI, protect customer data, verify every claim, edit into a human voice and set a release check.
 
 ## Lesson 11: Use AI to prepare the material
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-budgets-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Gartner forecasts about $4 trillion of AI spending in 2027, up 47.5%, with 59% on infrastructure. What it means for anyone budgeting for AI agents.
@@ -41,7 +41,7 @@ If you already know this: watch how Gartner's 2027 figure has moved. In January 
 
 ![Bar chart of Gartner's 2027 AI spending forecast: infrastructure about $2,400 billion, services about $746 billion, software about $649 billion, generative AI models about $51 billion.](https://lowob.com/assets/research/2027/ai-budgets-2027-1.svg)
 
-*Chart: lowob RESEARCH. Source: Gartner, November 2026 forecast.* [Link to this chart](#figure-1)
+*Chart: lowob RESEARCH. Source: Gartner, November 2026 forecast.*[Link to this chart](#figure-1)
 
 ## 1. Agents are in production, mostly with a human attached
 
@@ -86,7 +86,7 @@ If you already know this: McKinsey also found nearly a third of organizations de
 
 ![Bar chart from McKinsey's 2026 survey: 80% say AI improved their productivity, 44% say AI is scaling across the enterprise, 37% attribute some EBIT impact to AI, about 6% are high performers.](https://lowob.com/assets/research/2027/ai-budgets-2027-2.svg)
 
-*Chart: lowob RESEARCH. Source: McKinsey, The State of AI in 2026.* [Link to this chart](#figure-2)
+*Chart: lowob RESEARCH. Source: McKinsey, The State of AI in 2026.*[Link to this chart](#figure-2)
 
 ## 6. Budgets are already over plan
 
@@ -208,7 +208,7 @@ Gartner's 2027 CIO survey puts average IT budget growth at 3.7%, while AI fundin
 
 ### Should we build AI tools or buy them?
 
-It depends on the tool, but the line is moving toward build. McKinsey found nearly a third of organizations decided against buying software because they could build it with agentic coding tools.
+Decide tool by tool; the line is moving toward build. McKinsey found nearly a third of organizations decided against buying software because they could build it with agentic coding tools.
 
 groundcontrol inline package block. Insert immediately BEFORE
 

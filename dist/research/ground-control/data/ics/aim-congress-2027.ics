@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM Congress 2027
+BEGIN:VEVENT
+UID:aim-congress-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:AIM Congress 2027
+LOCATION:Dubai World Trade Centre (DWTC)\, Halls 1 to 4\, Dubai\, United Ar
+ ab Emirates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ aimcongress.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/aim-congress-2027/
+URL:https://lowob.com/research/ground-control/events/aim-congress-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

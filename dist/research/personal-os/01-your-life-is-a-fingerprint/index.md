@@ -4,10 +4,10 @@ Source: https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: A personal OS is a core you own, with assistants and apps plugged in as parts. What it is, what it isn't, why one vendor can't fit you, and how close anyone is to a digital twin.
+> Summary: A personal OS is a core you own, with assistants and apps plugged in as parts. What it is, why one vendor cannot fit you, and how close a digital twin is.
 
 *Chapter 1 of 25 · [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/) · Part I: The case*
 

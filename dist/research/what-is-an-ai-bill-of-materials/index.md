@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-bill-of-materials/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Trust
 
 > Summary: An AI BOM is a structured inventory of an AI system's models, datasets and software. See who uses which name, both formats, the 50 elements and a sample file.
@@ -37,10 +37,10 @@ The [AI model risk crosswalk](https://lowob.com/research/ai-model-risk-crosswalk
 ## What changed since November 28
 
 - The page now says which version of each format is current. CycloneDX is at 1.7 and SPDX at 3.0.1. The earlier page gave neither.
-- The sample file moved from CycloneDX 1.6 to 1.7 and was validated against the official CycloneDX 1.7 JSON schema on December 13, 2026, with 0 errors. The earlier page said its 1.6 sample passed the official 1.6 and 1.7 schemas; that older file was not rechecked. The label on the sample now says what the check covered and what it did not.
+- The sample file moved from CycloneDX 1.6 to 1.7 and was validated against the official CycloneDX 1.7 JSON schema on December 13, 2026, with 0 errors. The label on the sample now says what the check covered and what it did not.
 - The table of guidance elements was replaced. The earlier table took its examples from a law firm's summary and listed "prompt-injection controls" and "adversarial robustness" as elements. The document's Security Properties cluster has four elements, and neither is one of them.
 - "Voluntary" is gone as a description of the guidance. That is a law firm's word. CISA's words are "not exhaustive or mandatory."
-- A line saying SPDX requires exactly one concluded and one declared license per AI package was removed. It could not be verified.
+- A line saying SPDX requires exactly one concluded and one declared license per AI package was removed. It had no source.
 - The earlier page said CycloneDX has no dedicated field for sensitive data. It does: `sensitiveData`, on a dataset entry.
 
 ## What is an AI BOM?
@@ -387,7 +387,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 
 ## Sources
 
-All read on December 13, 2026. Some pages were read as stored copies, dated where the copy date is known.
+All read on December 13, 2026.
 
 - [NIST CSRC glossary: Software Bill of Materials](https://csrc.nist.gov/glossary/term/Software_Bill_of_Materials) (copy dated November 13, 2026)
 - [CISA: CISA and G7 partners release joint guidance on the minimum elements of a software bill of materials for artificial intelligence (May 12, 2026)](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/416bd74)

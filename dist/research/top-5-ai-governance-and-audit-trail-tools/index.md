@@ -4,14 +4,14 @@ Source: https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-23
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Governance platforms became a real category in 2026: Gartner published its first Magic Quadrant for them in June.
+> Summary: Five AI governance and audit-trail tools ranked for banks and insurers, after Gartner published its first Magic Quadrant for the category in June 2026.
 
 <section id="answer">
 
-AI governance platforms became a real category in 2026: Gartner published its first Magic Quadrant for them on June 16, assessing 13 vendors. For banks and insurers they differ most on one point. Some map explicitly to model-risk guidance such as SR 26-2; most map to the EU AI Act and the NIST framework and leave bank supervision implicit. The ranking puts IBM watsonx.governance first, ServiceNow AI Control Tower second, then Credo AI, ValidMind and ModelOp.
+IBM watsonx.governance ranks first among AI governance and audit-trail tools for banks and insurers, followed by ServiceNow AI Control Tower (which ServiceNow now sells as Super Intelligence Control Tower), Credo AI, ValidMind and ModelOp. The category became real in 2026: Gartner published its first Magic Quadrant for AI governance platforms on June 16, assessing 13 vendors. For banks and insurers the tools differ most on one point. Some map explicitly to model-risk guidance such as SR 26-2; most map to the EU AI Act and the NIST framework and leave bank supervision implicit.
 
 </section>
 
@@ -123,7 +123,7 @@ Each vendor fact was checked on the vendor's own page, an analyst's own publicat
 | Price (Nov 2026) | From $3,500 a month | Through sales | Through sales | Through sales | Not published |
 | Named regulated customer | Not verified | Not verified | Mastercard | Experian (partner) | Fidelity, RBC Capital Markets, Prudential |
 
-"Not verified" means the point could not be confirmed on a page opened for this review. The capability may still exist. Ask the vendor.
+"Not verified" means the point is not stated on the vendor pages cited. The capability may still exist. Ask the vendor.
 
 ## Left out, and why
 
@@ -192,11 +192,11 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## In the news
 
-- October 19, 2026 · FCA [FCA sets out good and poor practice for AI in financial services](https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser) Examples only, with no new rules. It is still the clearest public list of what the UK regulator wants to see.
+- October 19, 2026 · FCA[FCA sets out good and poor practice for AI in financial services](https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser)Examples only, with no new rules. It is still the clearest public list of what the UK regulator wants to see.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 

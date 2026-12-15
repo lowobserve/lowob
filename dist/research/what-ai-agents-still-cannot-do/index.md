@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-ai-agents-still-cannot-do/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-23
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The limits of AI agents across 60 rated commercial tasks: five failure patterns, what METR and benchmarks show, and a buyer test for spotting agent washing.
@@ -170,7 +170,7 @@ Gartner expects over 40% to be canceled by the end of 2027 because of escalating
 - [Patronus AI, MEMTRACK](https://arxiv.org/abs/2510.01353), October 2025. Workshop paper; simulated multi-platform workflows; authors are an AI evaluation vendor.
 - [OWASP, LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) and [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/). Community security standard; general controls, with no product tests.
 - [Simon Willison, The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), June 2025. Practitioner analysis. No standards body stands behind it.
-- Gartner forecast, June 2025, as reported by [Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says) and [W.Media](https://w.media/over-40-percent-of-agentic-ai-projects-could-face-the-axe-by-end-of-2027-gartner/). Secondary reports of an analyst prediction; Gartner's own release could not be opened for this piece.
+- Gartner forecast, June 2025, as reported by [Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says) and [W.Media](https://w.media/over-40-percent-of-agentic-ai-projects-could-face-the-axe-by-end-of-2027-gartner/). Secondary reports of an analyst prediction.
 - Task counts, ratings, failure-pattern mapping and the buyer test are **lowob**'s working framework for mid-size commercial teams, reviewed quarterly; they are not a benchmark.
 
 ## Changelog

@@ -2,11 +2,11 @@
 
 Source: https://lowob.com/research/github-copilot-pricing-2027/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
 > Summary: GitHub Copilot pricing for 2027: Pro $10, Pro+ $39, Max $100, AI Credits at $0.01, how the flex allotment works, and a worked bill for a heavy user at $150.
 
-**GitHub Copilot Pro costs $10 a month and includes $15 of AI Credits ($10 base plus $5 flex); Pro+ is $39 with $70, and Max $100 with $200.** Extra usage is $0.01 per credit.
+**GitHub Copilot Pro costs $10 a month and includes $15 of AI Credits ($10 base plus $5 flex); Pro+ is $39 with $70, and Max $100 with $200.** Copilot Business is $19 a seat with 1,900 pooled credits and Copilot Enterprise $39 with 3,900. Extra usage is $0.01 per credit.
 
 **IN SHORT:** A credit is a cent, so the plan price buys the same amount of base credit, and the variable flex allotment is what makes higher plans cheaper for heavy users. A developer using $150 of credit pays $145 on Pro, $119 on Pro+ and $100 on Max. GitHub says flex may change.
 
@@ -16,13 +16,17 @@ Published: 2026-12-09 · Updated: 2026-12-09
 
 | Plan | Price a month | Base credits | Flex allotment | Total included | Checked |
 | --- | --- | --- | --- | --- | --- |
-| Free | $0 | Limited chat and agent usage | None | No extra usage | 9 Dec 2026 |
-| Pro | $10 | $10 | $5 | $15 | 9 Dec 2026 |
-| Pro+ | $39 | $39 | $31 | $70 | 9 Dec 2026 |
-| Max | $100 | $100 | $100 | $200 | 9 Dec 2026 |
-| Business, Enterprise | Contact sales | Shared org-wide | Not shown | Admins set limits | 9 Dec 2026 |
+| Free | $0 | Limited chat and agent usage | None | No extra usage | Dec 14, 2026 |
+| Pro | $10 | $10 | $5 | $15 | Dec 14, 2026 |
+| Pro+ | $39 | $39 | $31 | $70 | Dec 14, 2026 |
+| Max | $100 | $100 | $100 | $200 | Dec 14, 2026 |
+| Business | $19 per granted seat | 1,900 credits per user, pooled | Not published | $19 per seat, shared org-wide | Dec 14, 2026 |
 
-One GitHub AI Credit is one cent. Extra usage on Pro, Pro+ and Max is $0.01 per credit, so a $10 budget buys 1,000 credits.
+| Enterprise | $39 per granted seat | 3,900 credits per user, pooled | Not published | $39 per seat, shared org-wide | Dec 14, 2026 |
+
+| Copilot access (eligible enterprises) | $0 for licensed GitHub Enterprise Cloud users, or $10 per user standalone | None | None | Usage billed from the first request | Dec 14, 2026 |
+
+One GitHub AI Credit is one cent. Extra usage is $0.01 per credit, so a $10 budget buys 1,000 credits. A 20-person team pays $380 a month on Business (20 × $19) for a shared pool of 38,000 credits, or $780 on Enterprise for 78,000.
 
 ## How do dollar-denominated credits work?
 
@@ -49,7 +53,7 @@ For the heavy user, Max saves $45 a month against Pro, entirely because of its l
 
 ## What we'd do
 
-Put everyone on Pro for a month with a budget set, read the usage report, then move only the developers above about $44 of usage to Pro+ and those above about $131 to Max. For teams, ask GitHub for the Business price and how org-wide credit sharing works. Compare against other coding tools in our [best AI coding tools](https://lowob.com/research/best-ai-coding-tools-2026/) guide and [Grok Build pricing](https://lowob.com/research/grok-build-pricing/); overage rules in general are covered in [AI credit overages](https://lowob.com/research/what-are-ai-credit-overages/), and Copilot is tracked in the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/).
+Put everyone on Pro for a month with a budget set, read the usage report, then move only the developers above about $44 of usage to Pro+ and those above about $131 to Max. For teams, Business at $19 a seat pools 1,900 credits per user, so read the first month's pooled usage before deciding who needs more, and decide up front whether admins allow paid usage past the pool. Compare against other coding tools in the [best AI coding tools](https://lowob.com/research/best-ai-coding-tools-2026/) guide, read the [GitHub Copilot review](https://lowob.com/synapse/tools/github-copilot/), and see [Grok Build pricing](https://lowob.com/research/grok-build-pricing/); overage rules in general are covered in [AI credit overages](https://lowob.com/research/what-are-ai-credit-overages/), and Copilot is tracked in the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/).
 
 Want this worked for your own numbers? [Book **lowob** READ →](https://lowob.com/contact/?offer=read&topic=ai-coding-spend&source=github-copilot-pricing-2027)
 
@@ -57,7 +61,7 @@ Want this worked for your own numbers? [Book **lowob** READ →](https://lowob.c
 
 ### How much is a GitHub AI Credit?
 
-One cent. Extra usage beyond your plan's allowance costs $0.01 per credit on Pro, Pro+ and Max.
+One cent. Extra usage beyond a plan's allowance costs $0.01 per credit, on individual and organization plans alike.
 
 ### What is the Copilot flex allotment?
 
@@ -69,14 +73,17 @@ No. Code completions and next-edit suggestions don't use credits. Agent mode, co
 
 ### How much does Copilot Business cost?
 
-The plans page doesn't list Business or Enterprise prices. It says admins set usage limits and included credits are shared org-wide.
+Copilot Business is $19 per granted seat a month with 1,900 AI Credits per user, and Copilot Enterprise is $39 with 3,900. Credits go into a shared pool, and admins decide whether paid usage past the pool is allowed. Checked December 14, 2026.
 
 ## Sources
 
-* [GitHub: Copilot plans (checked 9 Dec 2026)](https://github.com/features/copilot/plans)
+* [GitHub: Copilot plans (checked December 14, 2026)](https://github.com/features/copilot/plans)
+* [GitHub Docs: plans for GitHub Copilot (checked December 14, 2026)](https://docs.github.com/en/copilot/get-started/plans)
 
 Using a chart or the data? Credit "Source: **lowob** RESEARCH" and link to this page.
 
 Changelog
+
+- Dec 14, 2026: Copilot Business ($19) and Enterprise ($39) seat prices and pooled credits added; all prices rechecked.
 
 * 9 Dec 2026: Published.

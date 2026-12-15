@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IBM Think 2027
+BEGIN:VEVENT
+UID:ibm-think-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:IBM Think 2027
+LOCATION:Boston\, MA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ibm.com/events/think\nDetails: https://lowob.com/research/ground-control/e
+ vents/ibm-think-2027/
+URL:https://lowob.com/research/ground-control/events/ibm-think-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

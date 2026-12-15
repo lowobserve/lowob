@@ -4,16 +4,16 @@ Source: https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The lowob 2027 picks for securing a personal OS: password managers and passkeys, and services that remove your data from brokers, plus the free state tool.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
-**IN SHORT:** Do this before you connect anything to an assistant. **1Password** is the top pick for a password manager, **Bitwarden** the best free one, and **Apple Passwords** the pick for all-Apple households. Turn on passkeys wherever you're offered them. For your data on broker sites, use **California's DROP** if you live there (it's free), then consider **Incogni** or **Optery** for broader coverage, or **DeleteMe** for human-assisted removals.
+**IN SHORT:** Set up a password manager and passkeys before you connect anything to an assistant. **1Password** is the top pick for a password manager, **Bitwarden** the best free one, and **Apple Passwords** the pick for all-Apple households. Turn on passkeys wherever you're offered them. For your data on broker sites, use **California's DROP** if you live there (it's free), then consider **Incogni** or **Optery** for broader coverage, or **DeleteMe** for human-assisted removals.
 
 </section>
 
@@ -23,7 +23,7 @@ Function: Strategy
 |---|---|---|
 | The average person's password count fell from 168 in 2024 to 120 as passkeys spread | 2026 | [Compare the Cloud, citing NordPass](https://www.comparethecloud.net/news/password-counts-fall-for-the-first-time-in-six-years-as-passkeys-and-single-sign-on-gain-ground) |
 | 1Password's individual plan rose from $35.88 to $47.88 a year | Mar 2026 | [Axis Intelligence](https://axis-intelligence.com/best-password-managers-2026-12-tools-tested/) |
-| California brokers have processed DROP deletions since August 1, 2026, every 45 days, tightening to every 30 days from January 1, 2027 | 2026 | [CalPrivacy](https://privacy.ca.gov/drop-for-data-brokers/) |
+| California brokers have processed DROP deletions since August 1, 2026, every 45 days | 2026 | [CalPrivacy](https://privacy.ca.gov/drop-for-data-brokers/) |
 
 ## How the picks are made
 
@@ -89,21 +89,37 @@ Before signing up for any removal service, remember you're handing your details 
 3. Filter security codes away from what your assistant reads.
 4. File a DROP request if you're in California; consider a removal service elsewhere.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**What's the best password manager for 2027?** 1Password for most people; Bitwarden if you want free; Apple Passwords if every device you own is Apple.
+### What's the best password manager for 2027?
 
-**Are passkeys safer than passwords?** Generally, yes: there's nothing to phish or reuse. Use them wherever offered.
+1Password for most people: the most polished all-round manager, with strong family sharing and breach alerts. Bitwarden if you want free: it is open source, and its free plan covers the essentials for one person. Apple Passwords if every device you own is Apple, since it is free, built in and handles passwords, passkeys and two-factor codes.
 
-**Do data removal services work?** They reduce what's listed on broker sites, and listings come back, so continuous services re-check. Californians should file a free DROP request first.
+### Are passkeys safer than passwords?
+
+Generally, yes: there's nothing to phish or reuse. Use them wherever offered, starting with your email, bank and Apple, Google or Microsoft account. The average person's password count fell from a peak of 168 in 2024 to 120 as passkeys spread. For two-step verification, prefer an authenticator app or passkey over text messages.
+
+### Do data removal services work?
+
+They reduce what's listed on broker sites, but listings come back, so continuous services re-check. Californians should file a free DROP request first. Elsewhere, Incogni suits broad automated coverage, Optery offers a free scan and screenshot proof of removals, and DeleteMe combines automation with human agents. Score any service before handing it your details.
+
+### What is California DROP?
+
+A free state service that sends one deletion request to every registered data broker. California brokers have processed DROP deletions since August 1, 2026. If you live in California, file it before paying for any removal service, then decide whether a paid service is still worth it for wider coverage.
+
+### What should I secure before connecting an AI assistant?
+
+Everything that controls access. Move every password into one manager and turn on breach alerts. Turn on passkeys or two-step verification for email, bank and your main account, and add a hardware security key for your main email. Filter verification codes away from anything an assistant reads, and set a recovery path that doesn't depend on your phone.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

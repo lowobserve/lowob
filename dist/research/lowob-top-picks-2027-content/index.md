@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-content/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Top picks
 
 > Summary: Nine AI content picks for 2027 across writing, images, video, voice and editing, with December 2026 prices, the test each passed and how to switch away later.
@@ -48,7 +48,7 @@ Writing assistants draft, summarize and research. The test that separates them i
 
 **Claude (top pick).** Strong on long documents, careful writing and agentic work across files. Use a team or enterprise plan for company material. Pro is $20 a month ($17 a month billed yearly). Team Standard is $25 a seat a month for 2 to 150 seats ($20 billed yearly), so 20 people cost $500 a month on monthly billing. Enterprise has a 20-seat minimum, billed yearly, with usage charged on top at API rates (checked December 13, 2026). [Review](https://lowob.com/synapse/tools/claude/).
 
-**Gemini Notebook, formerly NotebookLM (best value).** Answers only from the sources you give it, which makes it the safer choice for research briefs and onboarding packs. The free tier allows 50 sources per notebook. Google AI Pro, at $19.99 a month, raises that to 300 and gives four times the limits (checked December 13, 2026). Workspace business pricing wasn't checked for this page. [Review](https://lowob.com/synapse/tools/notebooklm/).
+**Gemini Notebook, formerly NotebookLM (best value).** Answers only from the sources you give it, which makes it the safer choice for research briefs and onboarding packs. The free tier allows 50 sources per notebook. Google AI Pro, at $19.99 a month, raises that to 300 and gives four times the limits (checked December 13, 2026). Workspace Business plans, which include Gemini, start at $7 a user a month, or $14 for Gemini across the apps (checked December 14, 2026). [Review](https://lowob.com/synapse/tools/notebooklm/).
 
 **Alternatives.** ChatGPT for the broadest general assistant, Perplexity for quick cited web research, and Jasper or Writer when a marketing team needs brand rules applied across lots of content. Whatever you use, keep a style guide and a fact-check step, and have a named person approve what ships.
 
@@ -128,7 +128,7 @@ Editing, clipping and decks rarely call for the same tool. The [editing, clippin
 4. Keep a style guide, a fact-check and a named approver for everything that ships. The [editorial guardrails guide](https://lowob.com/research/ai-content-editorial-guardrails/) has a checklist.
 5. Track which pieces earn replies, links and AI citations, then make more of those.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.*
+*Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.*
 
 ## Common questions
 

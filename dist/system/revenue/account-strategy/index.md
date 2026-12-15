@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/account-strategy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Map who matters inside a priority account and agree on the next move.
+> Summary: Map who matters inside a priority account and agree on the next move. Main deliverable: one-page account plan. Takes 2 to 4 weeks, after a lowob READ audit.
 
 [Revenue](https://lowob.com/revenue/)
 
-Map who matters inside a priority account and agree on the next move.
+Map who matters inside a priority account and agree on the next move. Main deliverable: one-page account plan. Takes 2 to 4 weeks, after a lowob READ audit.
 
 It stops several teams chasing the same customer with different stories. One owner, agreed with everyone who touches the account, decides the next move.
 

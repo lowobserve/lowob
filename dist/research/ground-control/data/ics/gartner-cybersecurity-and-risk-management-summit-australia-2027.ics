@@ -3,22 +3,22 @@ VERSION:2.0
 PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Gartner Cybersecurity & Risk Management Summit 2027 (Austral
- ia)
+X-WR-CALNAME:Gartner Cybersecurity & Risk Management Summit 2027 (Australia
+ )
 BEGIN:VEVENT
-UID:gartner-cybersecurity-and-risk-management-summit-australia-2027@lowob
- .com
-DTSTAMP:20261213T000000Z
+UID:gartner-cybersecurity-and-risk-management-summit-australia-2027@lowob.c
+ om
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270317
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Australia)
-LOCATION:Sydney\, Australia
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gartner.com/en/conferences/apac/security-risk-management-australia\nDe
- tails: https://lowob.com/research/ground-control/events/gartner-cybersec
- urity-and-risk-management-summit-australia-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-cybersecurit
- y-and-risk-management-summit-australia-2027/
+LOCATION:ICC Sydney\, Sydney\, Australia
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/apac/security-risk-management-australia\nDetail
+ s: https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-australia-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-australia-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

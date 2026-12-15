@@ -4,10 +4,10 @@ Source: https://lowob.com/research/what-is-generative-engine-optimization/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
-> Summary: Generative engine optimization (GEO) means shaping content so AI answers cite it. The evidence says relevant, recent, fact-dense pages win; most GEO tricks don't.
+> Summary: Generative engine optimization (GEO) is shaping content so AI answers cite it. The evidence says relevant, recent, fact-dense pages win; most GEO tricks don't.
 
 <section id="answer">
 
@@ -27,7 +27,7 @@ Function: Distribution
 | The "+40%" figure | Mostly a rise in position-adjusted word count, 19.3 to 27.2, for one tactic (adding quotations), in a simulator where the page was already among five sources |
 | Status of that figure | Listed as "rejected as a general claim" in a July 2026 critical survey of GEO research |
 | What evidence supports | Relevance, recency, specific checkable facts, especially pricing |
-| What evidence doesn't support | llms.txt (97% of files got zero requests); adding schema (no measurable citation effect) |
+| What evidence doesn't support | llms.txt (97% of files got zero traffic); adding schema (no measurable citation effect) |
 
 ![Key numbers: November 2023, arXiv paper "GEO: Generative Engine Optimization"; KDD 2024 (ACM SIGKDD Conference); Princeton, IIT Delhi, Georgia Tech, Allen Institute for AI; Mostly a rise in position-adjusted word count, 19.3 to 27.2, for one tactic (adding quotations)](https://lowob.com/assets/research/visuals/what-is-generative-engine-optimization-at-a-glance.svg)
 
@@ -48,7 +48,7 @@ You still need SEO. AI answers retrieve from pages a search system can find. GEO
 
 **The original paper.** The researchers built a benchmark of queries, GEO-bench, and tested rewriting tactics in a simulated generative engine. The headline gain mostly measured how much of the generated answer drew on a page that was already one of five documents in context. That's a useful signal that wording affects how a source gets used. It isn't evidence that a page gets retrieved, cited or clicked, and a July 2026 critical survey of GEO research rejects the 40% as a general claim.
 
-**Later, more controlled work.** Studies that look at real AI answers point the same way: pages that are relevant to the question, recently updated and full of specific facts, especially prices, do better. Two popular technical fixes don't show up in the data. Ahrefs found that 97% of llms.txt files on 137,210 domains received zero requests in May 2026. In a separate Ahrefs study, 1,885 pages that added schema markup showed no measurable citation gain against 4,000 matched controls.
+**Later, more controlled work.** Studies that look at real AI answers point the same way: pages that are relevant to the question, recently updated and full of specific facts, especially prices, do better. Two popular technical fixes don't show up in the data. Ahrefs found that 97% of llms.txt files on 137,210 domains received zero traffic in May 2026. In a separate Ahrefs study, 1,885 pages that added schema markup showed no measurable citation gain against 4,000 matched controls.
 
 ## The lowob GEO checklist
 
@@ -84,7 +84,7 @@ Not as a general claim. It comes from the 2024 paper that coined the term and ma
 
 ### Do llms.txt or schema markup help GEO?
 
-Not on current evidence. Ahrefs found 97% of llms.txt files received zero requests, and a matched-control study of pages adding schema found no measurable citation benefit.
+Not on current evidence. Ahrefs found 97% of llms.txt files received zero traffic, and a matched-control study of pages adding schema found no measurable citation benefit.
 
 ### Can I buy my way into AI answers?
 

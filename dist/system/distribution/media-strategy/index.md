@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/media-strategy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Give every media placement a job and every budget decision a rationale.
+> Summary: Give every media placement a job and every budget decision a rationale. Main deliverable: channel plan. Takes 2 to 4 weeks, after a lowob READ audit.
 
 [Distribution](https://lowob.com/distribution/)
 
-Give every media placement a job and every budget decision a rationale.
+Give every media placement a job and every budget decision a rationale. Main deliverable: channel plan. Takes 2 to 4 weeks, after a lowob READ audit.
 
 We match channels to how your audience behaves, then decide how each one will be judged before money goes out.
 

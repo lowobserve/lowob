@@ -2,79 +2,124 @@
 
 Source: https://lowob.com/synapse/tools/litellm/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: LiteLLM is an open-source proxy and SDK that puts many model providers behind one API, with budgets, keys, rate limits and logging.
+> Summary: LiteLLM's open-source gateway is free to self-host with no license fee, and its Enterprise tier is an annual contract sized to gateway request capacity with no published price, checked December 14, 2026.
 
-**LiteLLM in one line:** LiteLLM is an open-source proxy and SDK that puts many model providers behind one API, with budgets, keys, rate limits and logging. It is **lowob**'s open-source pick for self-hosted model gateway.
+**Verdict:** Use LiteLLM if a platform team wants a model gateway in its own cloud with budgets and keys. Skip it if nobody will own upgrades and pinned versions. It is **lowob**'s top pick for model gateways.
+
+**lowob take:** Prompts stay in your own cloud, which is the reason to choose it over a hosted router. The cost is operational: a malicious v1.107.0 was served on PyPI and Docker on October 21, 2026 (press-reported), so pin exact versions and image digests. Enterprise adds SSO, audit logs and SLAs, priced per year and never per token.
 
 ## Key facts
 
 |  |  |
 | --- | --- |
 | Category | Self-hosted model gateway |
-| lowob verdict | Open-source pick for self-hosted model gateway |
+| **lowob** verdict | Top pick for model gateways |
 | Best for | Teams that want a model gateway they host themselves. |
-| Pricing | Open source; enterprise license for extra features. Check the vendor's pricing page before you buy. |
-| Watch out for | Self-hosting means owning upgrades and security. |
-| Notes | Free tier, Open source |
+| Pricing | Open source: free, self-hosted. Enterprise: annual, Not published; 30-day trial key. Checked Dec 14, 2026. |
+| What sets the bill | Nothing for open source; Enterprise is sized to request capacity |
+| Watch out for | Self-hosting means owning upgrades and security. A malicious v1.107.0 was served on PyPI and Docker on October 21, 2026 (press-reported), so pin exact versions. |
+| Notes | Open source; Enterprise by quote |
 | Website | [www.litellm.ai](https://www.litellm.ai) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## LiteLLM pricing in 2027
+
+Prices come from [LiteLLM's pricing page](https://www.litellm.ai/pricing), checked December 14, 2026.
+
+| Plan | Price | Billing | What it includes |
+| --- | --- | --- | --- |
+| Open Source | $0 | None | Virtual keys, spend tracking, budgets, rate limits, fallbacks, logging, Prometheus metrics |
+| Enterprise | Not published | Annual | SSO and SCIM, audit logs, secret managers and key rotation, RBAC, multi-region control plane, 24/7 support with SLAs, air-gapped self-hosting |
+
+**Free option:** The open-source gateway, with no license fee. Enterprise offers an instant 30-day trial key.
+
+**What sets the bill:** For open source, only your own hosting. Enterprise is priced annually on gateway request capacity, deployment architecture and support needs, and LiteLLM says never per token.
+
+**Worked cost:** Twenty engineers on the open-source gateway: $0 in license fees. The line items are the server it runs on and a few hours a month of someone's time for upgrades. Model spend goes to the providers directly at their own rates.
+
+**Who it fits:** Platform teams that want a self-hosted gateway with budgets and logging for free. Enterprises that need SSO and SLAs buy Enterprise on a quote.
+
+Before an Enterprise quote, know your monthly request volume and regions, and ask what happens when you exceed the contracted capacity. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=synapse-pricing)
+
+## Watch-outs in LiteLLM's terms
+
+* SSO, SCIM and audit logs are Enterprise only. The open-source gateway has virtual keys and budgets but not single sign-on.
+* Enterprise names "Enterprise Standard" and "SCALE" tiers and prices neither.
+* Supply chain: pin exact versions and image digests. The latest, main-latest and main-stable tags served the malicious build on October 21, 2026, Help Net Security reported.
+* Enterprise includes annual request capacity. Overage terms: Not published.
 
 ## What LiteLLM is
 
 LiteLLM is an open-source proxy and SDK that puts many model providers behind one API, with budgets, keys, rate limits and logging.
 
+**Security note.** On October 21, 2026, a malicious LiteLLM v1.107.0 was published to PyPI and Docker, and the latest, main-latest and main-stable tags served it, Help Net Security reported; Wiz names v1.106.2 as the last safe version. LiteLLM documented an earlier PyPI compromise on March 24, 2026. Pin exact versions and image digests before upgrading.
+
 In **lowob**'s stack map it sits under [model gateways and inference](https://lowob.com/synapse/stack/model-gateways-and-inference/), part of the governance layer. One door to many models: logging, caps, fallbacks and swaps.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the open-source pick for self-hosted model gateway in [**lowob** top picks for 2027: run and govern](https://lowob.com/research/lowob-top-picks-2027-ai-governance/). Every pick passes the same test: a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap.
+It's the top pick for model gateways in [**lowob** top picks for 2027: run and govern](https://lowob.com/research/lowob-top-picks-2027-ai-governance/), because prompts stay in your own cloud. [Cloudflare AI Gateway](https://lowob.com/synapse/tools/cloudflare-ai-gateway/) is the best value, and [OpenRouter](https://lowob.com/synapse/tools/openrouter/) is the pick for testing many models, with provider pinning on. The pick stands with the October 21, 2026 compromise in mind: it is a reason to pin versions, and a hosted gateway carries its own supply-chain and data risks.
 
 ## Alternatives to LiteLLM
 
-* [**OpenRouter**](https://lowob.com/synapse/tools/openrouter/): top pick for model gateway: one API, one bill. Teams that want to switch or compare models quickly.
-* **Portkey**: Best for a managed or open-source gateway with guardrails, caching and observability. Production-ready.
-* **Cloudflare AI Gateway**: Best for adding caching, rate limits and logs in front of model calls. Cheap and simple.
-* **Vercel AI Gateway**: Best for apps on Vercel that want unified model access. Vercel-native.
-* **Kong AI Gateway**: Best for enterprises that already govern APIs with Kong. Enterprise.
-* **Not Diamond**: Best for routing each prompt to the best model for cost and quality. Routing specialist.
+* [**OpenRouter**](https://lowob.com/synapse/tools/openrouter/): pick for testing many models, with provider pinning. One API and one bill; pin providers and turn fallbacks off for sensitive work. Stripe agreed to acquire it on August 19, 2026; completion was reported November 10 by FourWeekMBA and is not confirmed by Stripe.
+* [**Cloudflare AI Gateway**](https://lowob.com/synapse/tools/cloudflare-ai-gateway/): best value for model gateways. Free analytics, exact-match caching and rate limits in front of providers you already pay directly; 5% on credits bought through Unified Billing.
+* [**Vercel AI Gateway**](https://lowob.com/synapse/tools/vercel-ai-gateway/): Best for apps on Vercel that want unified model access. Vercel-native.
+* [**Groq**](https://lowob.com/synapse/tools/groq/): an inference provider to put behind the gateway when speed matters.
 
-See every option in [model gateways and inference](https://lowob.com/synapse/stack/model-gateways-and-inference/).
+Also in this category, without a **lowob** review yet: Prisma AIRS AI Gateway (formerly Portkey), Kong AI Gateway, Not Diamond. Each is listed in [model gateways and inference](https://lowob.com/synapse/stack/model-gateways-and-inference/).
+
+Side by side: [OpenRouter vs LiteLLM vs Cloudflare AI Gateway](https://lowob.com/synapse/compare/openrouter-vs-litellm-vs-cloudflare-ai-gateway/).
 
 ## Where **lowob** RESEARCH covers LiteLLM
 
-* [Best LLM Gateways 2027: OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway Compared](https://lowob.com/research/best-llm-gateways/)
+* [Best LLM Gateways 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Portkey, TrueFoundry and Helicone Compared](https://lowob.com/research/best-llm-gateways/)
 * [Watching the Agents in 2027: Observability, Evals and the Consolidation Wave](https://lowob.com/research/agent-observability-2027/)
 * [What Is an LLM Gateway?](https://lowob.com/research/what-is-an-llm-gateway/)
 * [The Top 100 AI Agent Infrastructure Tools for 2027](https://lowob.com/research/top-100-ai-agent-infrastructure-2027/)
 * [How to build your own AI personal assistant](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-litellm-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=LiteLLM&source=synapse-review). Reviews are free and editorial; nobody pays for a pick.
+## Common questions
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page. [How we review tools](https://lowob.com/how-we-review/).
+**Is LiteLLM free?** The open-source gateway is free to self-host with no license fee. Enterprise is an annual contract with no published price and a 30-day trial key. Checked December 14, 2026.
 
-Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=tool-litellm). It starts with a free one-hour consultation.
+**What does LiteLLM Enterprise add?** SSO and SCIM, audit logs, secret managers and key rotation, role-based admin, a multi-region control plane and 24/7 support with SLAs.
+
+**What does LiteLLM do?** It puts many model providers behind one API, with budgets, keys, rate limits and logging. It ships as an open-source proxy and SDK.
+
+**LiteLLM or OpenRouter?** LiteLLM is the top pick because prompts stay on infrastructure you run; that means owning upgrades and security, including pinned versions. OpenRouter is the pick for testing many models on one API and one bill.
+
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-litellm-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=LiteLLM&source=synapse-review).
+
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+
+Want LiteLLM wired into the rest of the stack? **lowob** SYNAPSE audit starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-litellm)
 
 ## Sources
 
+* [LiteLLM: pricing](https://www.litellm.ai/pricing), checked December 14, 2026
 * [LiteLLM official site](https://www.litellm.ai)
+* [Help Net Security: LiteLLM compromised in supply chain attack (October 22, 2026)](https://www.helpnetsecurity.com/2026/10/22/litellm-compromised-supply-chain-attack-pypi-docker/)
+* [LiteLLM: security update, March 2026](https://docs.litellm.ai/blog/security-update-march-2026)
 * [**lowob** top picks for 2027: run and govern](https://lowob.com/research/lowob-top-picks-2027-ai-governance/)
 
 **lowob** SYNAPSE · free tool
 
 ### Build your 2027 stack.
 
-Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)
-
-[The 2027 stack](https://lowob.com/synapse/stack/)
 
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What LiteLLM is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What LiteLLM is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)
+8. [Common questions](#common-questions)

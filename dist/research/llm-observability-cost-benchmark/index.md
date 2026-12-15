@@ -2,15 +2,15 @@
 
 Source: https://lowob.com/research/llm-observability-cost-benchmark/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
-> Summary: Six LLM observability tools priced on the same agent workload: $174 to $4,816 a month at 600,000 runs.
+> Summary: Six LLM observability tools priced on the same agent workload: $174 to $4,816 a month at 600,000 runs. The billing unit, not the entry price, sets the bill.
 
 **At 600,000 agent runs a month, the same tracing workload lists at $174 a month on Pydantic Logfire Team and $4,816 on Arize AX Pro, about 28 times apart.** At 6 million runs the gap widens to $274 against $48,340, because each tool bills a different unit and some units multiply with every step an agent takes.
 
 **IN SHORT:** Entry prices tell you almost nothing. A $50 plan becomes the most expensive here because it bills every span, while tools that bill records, units or only model calls stay cheaper as agents get busier. Price your own workload in each tool's unit, check how long traces are kept, and make sure you can export them in OpenTelemetry format before you commit.
 
-**What this means for 2027:** Agents in 2027 will make more calls per task, not fewer. Pick a tool whose bill grows with what you need to see (model calls, or records you choose to send) rather than with every internal step.
+**What this means for 2027:** Agents in 2027 will make more calls per task. Pick a tool whose bill grows with what you need to see (model calls, or records you choose to send) rather than with every internal step.
 
 Run the numbers for your own workload in the [LLM observability cost calculator](https://lowob.com/research/llm-observability-cost-calculator/).
 
@@ -25,7 +25,7 @@ Run the numbers for your own workload in the [LLM observability cost calculator]
 | Spread at 6 million runs | $274 to $48,340 a month |
 | Cheapest at pilot volume | Datadog LLM Observability Pro, $160 |
 | Rate not published | LangSmith extra traces; the $5.00 per 1,000 used here is a third-party report |
-| Edition | Q1 2027; prices checked 28 November to 9 December 2026 |
+| Edition | Q1 2027; prices checked November 28 to December 9, 2026 |
 
 ## What does the same workload cost in each tool?
 
@@ -33,12 +33,12 @@ The workload is one agent: each run makes 10 spans, three of them model calls, g
 
 | Tool and plan | Billing unit | Pilot 30,000 runs | Production 600,000 runs | Scale 6 million runs | Retention | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Pydantic Logfire Team](https://pydantic.dev/pricing) | Records: one per log, span or metric (10 per run); 5 seats included, $25 each after | $174 | $174 | $274 | 30 days | 9 Dec |
-| [Langfuse Pro](https://langfuse.com/pricing) | Units: every trace, span and score (12 per run) | $220 | $705 | $4,821 | 3 years | 9 Dec |
-| [Datadog LLM Observability Pro](https://www.datadoghq.com/pricing/?product=llm-observability) | LLM spans only (3 per run) | $160 | $755 | $6,425 | 15 days | 28 Nov |
-| [Braintrust Pro](https://www.braintrust.dev/pricing) | GB processed plus scores | $249 | $1,095 | $9,519 | 30 days | 9 Dec |
-| [LangSmith Plus (reported rate)](https://www.langchain.com/pricing) | Seats plus traces (10 seats, 1 trace per run) | $490 | $3,340 | $30,340 | 14 days | 9 Dec |
-| [Arize AX Pro](https://arize.com/docs/ax/get-started/pricing-and-usage) | Spans plus GB (10 spans per run) | $250 | $4,816 | $48,340 | 30 days | 9 Dec |
+| [Pydantic Logfire Team](https://pydantic.dev/pricing) | Records: one per log, span or metric (10 per run); 5 seats included, $25 each after | $174 | $174 | $274 | 30 days | Dec 9 |
+| [Langfuse Pro](https://langfuse.com/pricing) | Units: every trace, span and score (12 per run) | $220 | $705 | $4,821 | 3 years | Dec 9 |
+| [Datadog LLM Observability Pro](https://www.datadoghq.com/pricing/?product=llm-observability) | LLM spans only (3 per run) | $160 | $755 | $6,425 | 15 days | Nov 28 |
+| [Braintrust Pro](https://www.braintrust.dev/pricing) | GB processed plus scores | $249 | $1,095 | $9,519 | 30 days | Dec 9 |
+| [LangSmith Plus (reported rate)](https://www.langchain.com/pricing) | Seats plus traces (10 seats, 1 trace per run) | $490 | $3,340 | $30,340 | 14 days | Dec 9 |
+| [Arize AX Pro](https://arize.com/docs/ax/get-started/pricing-and-usage) | Spans plus GB (10 spans per run) | $250 | $4,816 | $48,340 | 30 days | Dec 9 |
 
 [Download the benchmark as CSV](https://lowob.com/research/llm-observability-cost-benchmark/data/llm-observability-cost-benchmark-2027-q1.csv) or [JSON](https://lowob.com/research/llm-observability-cost-benchmark/data/llm-observability-cost-benchmark-2027-q1.json).
 
@@ -54,16 +54,16 @@ The OpenTelemetry GenAI conventions are still at Development status, but all six
 
 | Tool | How to send OpenTelemetry | GenAI conventions | Watch for | Source checked |
 | --- | --- | --- | --- | --- |
-| Langfuse | OTLP over HTTP (JSON or protobuf) to /api/public/otel; no gRPC yet | Maps gen\_ai.request.model, gen\_ai.usage.\*, gen\_ai.conversation.id and tool calls | Its docs list older gen\_ai.prompt and gen\_ai.completion names for messages | 28 Nov |
-| LangSmith | OTLP to your API URL plus /otel | Maps current and deprecated token names, request settings and messages | Can fan out to a second backend through a Collector | 28 Nov |
-| Arize AX | Native ingestion since August 11, 2026 | Maps gen\_ai.\* into OpenInference fields and keeps the originals | Leaves span kind unset when it can't classify an operation | 28 Nov |
-| Datadog | OTLP http/protobuf with dd-otlp-source=llmobs | Reads the conventions from v1.37 on | Drops spans without gen\_ai.\* attributes; 3 to 5 minutes before traces appear | 28 Nov |
-| Braintrust | OTLP endpoint, US and EU | OTLP ingest documented | Scores are billed separately from data | 28 Nov |
-| Pydantic Logfire | Standard OTLP endpoint and headers | Built around the gen\_ai.\* conventions | Counts every log and metric as a record, including non-AI ones | 9 Dec |
+| Langfuse | OTLP over HTTP (JSON or protobuf) to /api/public/otel; no gRPC yet | Maps gen_ai.request.model, gen_ai.usage.*, gen_ai.conversation.id and tool calls | Its docs list older gen_ai.prompt and gen_ai.completion names for messages | Nov 28 |
+| LangSmith | OTLP to your API URL plus /otel | Maps current and deprecated token names, request settings and messages | Can fan out to a second backend through a Collector | Nov 28 |
+| Arize AX | Native ingestion since August 11, 2026 | Maps gen_ai.* into OpenInference fields and keeps the originals | Leaves span kind unset when it can't classify an operation | Nov 28 |
+| Datadog | OTLP http/protobuf with dd-otlp-source=llmobs | Reads the conventions from v1.37 on | Drops spans without gen_ai.* attributes; 3 to 5 minutes before traces appear | Nov 28 |
+| Braintrust | OTLP endpoint, US and EU | OTLP ingest documented | Scores are billed separately from data | Nov 28 |
+| Pydantic Logfire | Standard OTLP endpoint and headers | Built around the gen_ai.* conventions | Counts every log and metric as a record, including non-AI ones | Dec 9 |
 
 ## How the benchmark is built
 
-* **Prices.** List prices from each vendor's pricing page or billing docs. Langfuse, Braintrust, Arize, LangSmith and Logfire were checked on December 9, 2026. Datadog's page couldn't be read that day, so it carries our November 28 check.
+* **Prices.** List prices from each vendor's pricing page or billing docs. Langfuse, Braintrust, Arize, LangSmith and Logfire were checked on December 9, 2026. Datadog carries the November 28 check.
 * **What's counted.** Langfuse: 12 units per run (the trace, 10 spans and the score). Arize: 10 spans and 20 KB. Braintrust: 20 KB and one score. Datadog: three LLM spans. LangSmith: one trace and 10 seats. Logfire: 10 records and 10 seats.
 * **Not included.** Judge-model costs for scoring, extended retention, enterprise discounts and self-hosting. Comet Opik, W&B Weave and HoneyHive are left out because their overage rates aren't fully published.
 * **Cadence.** Quarterly, alongside the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/). Spotted an error? [Send a correction](https://lowob.com/contact/?topic=observability-benchmark&source=research-llm-observability-cost-benchmark).
@@ -97,7 +97,7 @@ Pages that take one product, rule or question from this research further.
 
 ### What is the cheapest LLM observability tool at production volume?
 
-At 600,000 agent runs a month with 10 people, Pydantic Logfire Team lists at about $174 a month and Langfuse Pro at about $705, in our Q1 2027 benchmark. The cheapest tool changes with volume and with how many spans each run creates.
+At 600,000 agent runs a month with 10 people, Pydantic Logfire Team lists at about $174 a month and Langfuse Pro at about $705, in the **lowob** Q1 2027 benchmark. The cheapest tool changes with volume and with how many spans each run creates.
 
 ### Why is Arize AX expensive at volume?
 
@@ -128,4 +128,4 @@ Using a chart or the data? Credit "Source: **lowob** RESEARCH" and link to this 
 
 Changelog
 
-* 9 Dec 2026: First edition (Q1 2027). Six tools, three workloads.
+* Dec 9, 2026: First edition (Q1 2027). Six tools, three workloads.

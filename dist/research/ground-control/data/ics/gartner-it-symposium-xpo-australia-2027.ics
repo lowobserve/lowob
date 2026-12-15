@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner IT Symposium/Xpo 2027 (Australia)
+BEGIN:VEVENT
+UID:gartner-it-symposium-xpo-australia-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Gartner IT Symposium/Xpo 2027 (Australia)
+LOCATION:Brisbane Convention & Exhibition Centre\, Brisbane\, Australia
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/apac/symposium-australia\nDetails: https://lowo
+ b.com/research/ground-control/events/gartner-it-symposium-xpo-australia-20
+ 27/
+URL:https://lowob.com/research/ground-control/events/gartner-it-symposium-x
+ po-australia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

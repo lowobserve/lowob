@@ -4,14 +4,14 @@ Source: https://lowob.com/research/40-000-members-and-nobody-does-anything/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-18
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Growth
 
-> Summary: A large, silent community was recruited for a payout and never given a job.
+> Summary: A large, silent community was recruited for a payout and never given a job. Pick one job, recruit thirty people by name and count who stays.
 
 <section id="answer">
 
-A large, silent community was recruited for a payout and never given a job. Pick one job, recruit thirty people by name, ask for judgment, close the loop, and count who stays when the incentives stop. Some silence is normal: most people in any online group read without posting. But a group of 40,000 where nobody acts has a design problem. More participation drives won't fix it.
+A large, silent community was recruited for a payout and never given a job. Pick one job, recruit thirty people by name and count who stays. Pick one job, recruit thirty people by name, ask for judgment, close the loop, and count who stays when the incentives stop. Some silence is normal: most people in any online group read without posting. But a group of 40,000 where nobody acts has a design problem. More participation drives won't fix it.
 
 </section>
 

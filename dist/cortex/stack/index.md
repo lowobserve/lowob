@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/cortex/stack/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: The 67 tools lowob picks for a personal OS in 2027, across assistants, email, money, notes, security, automation, family, health, home, pets, tasks and meeting notes.
+> Summary: The 67 tools lowob picks for a personal OS in 2027: assistants, email, money, notes, security, automation, family, health, home, pets, tasks and notetakers.
 
 **A personal OS is a core you own plus a few tools plugged in.** These are the 67 tools we'd plug in for 2027, in twelve parts of life. Every one passes the same scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward only with your approval.
 
@@ -30,7 +30,7 @@ Route app mail away from your inbox first, then use the AI already in it. One ca
 * [**Shortwave**](https://lowob.com/cortex/tools/shortwave/): also worth a look for AI search across mail.
 * [**SaneBox**](https://lowob.com/cortex/tools/sanebox/): also worth a look for filtering low-priority mail.
 * [**Reclaim.ai**](https://lowob.com/cortex/tools/reclaim-ai/): top pick for protected time.
-* [**Fantastical**](https://lowob.com/cortex/tools/fantastical/): also worth a look for natural-language calendar on Apple devices.
+* [**Fantastical**](https://lowob.com/cortex/tools/fantastical/): also worth a look for a natural-language calendar on Apple devices and Windows.
 * [**Cal.com**](https://lowob.com/cortex/tools/cal-com/): also worth a look for booking links.
 * [**Calendly**](https://lowob.com/cortex/tools/calendly/): also worth a look for booking links.
 
@@ -138,15 +138,13 @@ Choose how the audio is captured first (a bot on the call, your own device, or a
 * [**Plaud NotePin**](https://lowob.com/cortex/tools/plaud/): top pick for recording in-person conversations.
 * [**Fireflies.ai**](https://lowob.com/cortex/tools/fireflies/): also worth a look for a searchable archive of every call.
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=The%20Personal%20OS%20Stack&source=cortex-directory). Reviews are free and editorial; nobody pays for a pick.
+Every pick also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 
 **What is a personal OS?** A small set of files you own (your profile, rules, voice and decisions) that any AI assistant can read, plus a few tools connected to the parts of life you want help with. The core stays yours, so you can change tools without starting again.
 
 **Which tools does lowob recommend for a personal OS?** 67 tools across twelve parts of life. Start with one main assistant, a password manager and a folder of core files, then add tools only where something keeps slipping.
-
-**Does any vendor pay for a listing?** No. No vendor paid for a pick or a listing, and none of these links earn a commission.
 
 Want it built with you? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=cortex-stack). It starts with a free one-hour consultation.
 

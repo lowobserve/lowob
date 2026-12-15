@@ -5,151 +5,248 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in San Francisco\, 2027
 BEGIN:VEVENT
-UID:rsac-2027-conference@lowob.com
-DTSTAMP:20261213T000000Z
+UID:gdc-festival-of-gaming-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:GDC Festival of Gaming 2027
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://gdco
+ nf.com/\nDetails: https://lowob.com/research/ground-control/events/gdc-fes
+ tival-of-gaming-2027/
+URL:https://lowob.com/research/ground-control/events/gdc-festival-of-gaming
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bsides-san-francisco-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:BSidesSF 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bsid
+ essf.org/\nDetails: https://lowob.com/research/ground-control/events/bside
+ s-san-francisco-2027/
+URL:https://lowob.com/research/ground-control/events/bsides-san-francisco-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsac-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:RSAC 2027 Conference
-LOCATION:Moscone Center (747 Howard St) and Yerba Buena Center for the Ar
- ts\, San Francisco\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.rsaconference.com/usa\nDetails: https://lowob.com/research/ground-cont
- rol/events/rsac-conference-2027/
-URL:https://lowob.com/research/ground-control/events/rsac-conference-2027
- /
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ rsaconference.com/usa\nDetails: https://lowob.com/research/ground-control/
+ events/rsac-conference-2027/
+URL:https://lowob.com/research/ground-control/events/rsac-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:atlassian-team-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:Atlassian Team '27
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.atlassian.com/company/events/team\nDetails: https://lowob.com/research
- /ground-control/events/atlassian-team-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ atlassian.com/company/events/team\nDetails: https://lowob.com/research/gro
+ und-control/events/atlassian-team-2027/
 URL:https://lowob.com/research/ground-control/events/atlassian-team-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:naacl-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270606
-SUMMARY:NAACL 2027
-LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://20
- 27.naacl.org/\nDetails: https://lowob.com/research/ground-control/events
- /naacl-2027/
-URL:https://lowob.com/research/ground-control/events/naacl-2027/
+UID:agntcon-mcpcon-north-america-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:AGNTCon + MCPCon North America 2027
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntcon-mcpcon-north-america/\nDetails: https://low
+ ob.com/research/ground-control/events/agntcon-mcpcon-north-america-2027/
+URL:https://lowob.com/research/ground-control/events/agntcon-mcpcon-north-a
+ merica-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:snowflake-summit@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+UID:stripe-sessions-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Stripe Sessions 2027
+LOCATION:Moscone North & South\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://stri
+ pesessions.com/\nDetails: https://lowob.com/research/ground-control/events
+ /stripe-sessions-2027/
+URL:https://lowob.com/research/ground-control/events/stripe-sessions-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-earned-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:Ragan EARNED Conference 2027
+LOCATION:Grand Hyatt San Francisco\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/earned-conference/\nDetails: https://lowob.com/research/gr
+ ound-control/events/ragan-earned-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-earned-conferenc
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270606
+SUMMARY:NAACL 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
+ .naacl.org/\nDetails: https://lowob.com/research/ground-control/events/naa
+ cl-2027/
+URL:https://lowob.com/research/ground-control/events/naacl-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:snowflake-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270611
 SUMMARY:Snowflake Summit 27
 LOCATION:Moscone Center\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.snowflake.com/en/summit/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/snowflake-summit-2027/
-URL:https://lowob.com/research/ground-control/events/snowflake-summit-202
- 7/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ snowflake.com/en/summit/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/snowflake-summit-2027/
+URL:https://lowob.com/research/ground-control/events/snowflake-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:microsoft-build-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270611
 SUMMARY:Microsoft Build 2027
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://bu
- ild.microsoft.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/microsoft-build-2027/
-URL:https://lowob.com/research/ground-control/events/microsoft-build-2027
- /
-STATUS:CONFIRMED
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://buil
+ d.microsoft.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/microsoft-build-2027/
+URL:https://lowob.com/research/ground-control/events/microsoft-build-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:databricks-data-ai-summit@lowob.com
-DTSTAMP:20261213T000000Z
+UID:data-ai-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270625
 SUMMARY:Data + AI Summit 2027
-LOCATION:Moscone Center (North\, West and South)\, San Francisco\, United
-  States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.databricks.com/dataaisummit\nDetails: https://lowob.com/research/groun
- d-control/events/data-ai-summit-2027/
+LOCATION:Moscone Center\, San Francisco\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ databricks.com/dataaisummit\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/data-ai-summit-2027/
 URL:https://lowob.com/research/ground-control/events/data-ai-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ai-engineer-world-s-fair@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ai-engineer-worlds-fair-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:AI Engineer World's Fair 2027
 LOCATION:Moscone West\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ai.engineer/worldsfair/2027\nDetails: https://lowob.com/research/groun
- d-control/events/ai-engineer-worlds-fair-2027/
-URL:https://lowob.com/research/ground-control/events/ai-engineer-worlds-f
- air-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ai.engineer/worldsfair/2027\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/ai-engineer-worlds-fair-2027/
+URL:https://lowob.com/research/ground-control/events/ai-engineer-worlds-fai
+ r-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:solana-breakpoint-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 SUMMARY:Solana Breakpoint 2027
 LOCATION:Pier 48\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://so
- lana.com/breakpoint\nDetails: https://lowob.com/research/ground-control/
- events/solana-breakpoint-2027/
-URL:https://lowob.com/research/ground-control/events/solana-breakpoint-20
- 27/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sola
+ na.com/breakpoint\nDetails: https://lowob.com/research/ground-control/even
+ ts/solana-breakpoint-2027/
+URL:https://lowob.com/research/ground-control/events/solana-breakpoint-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dreamforce-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:Dreamforce 2027
 LOCATION:Moscone Center\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.salesforce.com/dreamforce/\nDetails: https://lowob.com/research/ground
- -control/events/dreamforce-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ salesforce.com/dreamforce/\nDetails: https://lowob.com/research/ground-con
+ trol/events/dreamforce-2027/
 URL:https://lowob.com/research/ground-control/events/dreamforce-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:odsc-west-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:ODSC West 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://odsc
+ .ai/\nDetails: https://lowob.com/research/ground-control/events/odsc-west-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/odsc-west-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qcon-san-francisco-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:QCon San Francisco 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://qcon
+ sf.com/\nDetails: https://lowob.com/research/ground-control/events/qcon-sa
+ n-francisco-2027/
+URL:https://lowob.com/research/ground-control/events/qcon-san-francisco-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:techcrunch-disrupt-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271209
 SUMMARY:TechCrunch Disrupt 2027
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://te
- chcrunch.com/events/techcrunch-disrupt/\nDetails: https://lowob.com/rese
- arch/ground-control/events/techcrunch-disrupt-2027/
-URL:https://lowob.com/research/ground-control/events/techcrunch-disrupt-2
- 027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://tech
+ crunch.com/events/techcrunch-disrupt/\nDetails: https://lowob.com/research
+ /ground-control/events/techcrunch-disrupt-2027/
+URL:https://lowob.com/research/ground-control/events/techcrunch-disrupt-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

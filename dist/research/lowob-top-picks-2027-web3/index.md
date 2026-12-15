@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-web3/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Top picks
 
 > Summary: Six web3 marketing picks for 2027 with December 2026 prices: Dune, DefiLlama, Layer3, Zealy, Discord and Luma. Galxe is off the list after its Quest closure.
@@ -110,7 +110,7 @@ Go where members already are. Asking people to join a new platform costs more th
 4. Tag repeat community questions and answer each one once, publicly.
 5. Hand warm, active members to partnerships or sales with context.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn **lowob** a commission. Any future work with a vendor named here will be disclosed on the pick. Prices are as published on December 13, 2026 and change often; check before you buy.*
+*Reviews are editorial. Any future work with a vendor named here will be disclosed on the pick. Prices are as published on December 13, 2026 and change often; check before you buy.*
 
 ## Common questions
 

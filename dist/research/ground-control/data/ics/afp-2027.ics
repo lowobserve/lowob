@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFP 2027
+BEGIN:VEVENT
+UID:afp-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271111
+SUMMARY:AFP 2027
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
+ erence.financialprofessionals.org/\nDetails: https://lowob.com/research/gr
+ ound-control/events/afp-2027/
+URL:https://lowob.com/research/ground-control/events/afp-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

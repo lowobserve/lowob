@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Web Conference 2027 (WWW 2027)
+BEGIN:VEVENT
+UID:the-web-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270515
+SUMMARY:The Web Conference 2027 (WWW 2027)
+LOCATION:Dublin Royal Convention Centre\, Dublin\, Ireland
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www2
+ 027.thewebconf.org/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/the-web-conference-2027/
+URL:https://lowob.com/research/ground-control/events/the-web-conference-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

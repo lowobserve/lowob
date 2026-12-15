@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Supply Chain Planning Summit 2027 (EMEA)
+BEGIN:VEVENT
+UID:gartner-supply-chain-planning-summit-emea-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271014
+SUMMARY:Gartner Supply Chain Planning Summit 2027 (EMEA)
+LOCATION:InterContinental London - The O2\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/emea/supply-chain-planning-uk\nDetails: https:/
+ /lowob.com/research/ground-control/events/gartner-supply-chain-planning-su
+ mmit-emea-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-p
+ lanning-summit-emea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

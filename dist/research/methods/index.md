@@ -6,15 +6,15 @@ Author: Chris Wells
 Published: 2026-12-13
 Function: Research
 
-> Summary: How lowob RESEARCH is made: primary sources first, four fact tags, dated price checks, an independent fact check, labeled examples, changelogs and corrections.
+> Summary: Primary sources first, four fact tags, a checked date on every price, an independent fact check and a dated changelog. How lowob RESEARCH is made.
 
 <section id="answer">
 
-**lowob** RESEARCH starts from primary sources and tags every fact by how it was sourced: CONFIRMED, REPORTED, THIRD-PARTY or NOT PUBLISHED. Every price carries the date it was checked. Before a page is published, an independent fact check compares its figures with their sources. Worked examples are labeled illustrative, each page keeps a dated changelog, corrections are fixed and logged, and no vendor pays for a pick, a listing or a place in the research.
+**lowob** RESEARCH starts from primary sources and tags every fact by how it was sourced: CONFIRMED, REPORTED, THIRD-PARTY or NOT PUBLISHED. Every price carries the date it was checked. Before a page is published, an independent fact check compares its figures with their sources. Worked examples are labeled illustrative, each page keeps a dated changelog, and corrections are fixed and logged.
 
 </section>
 
-**IN SHORT:** A reader should be able to see where each number came from, when it was last true, and what changed since. The rules below are the same for definitions, comparisons, lists, indexes and how-to guides. Tool picks follow one extra set of scorecards, published on [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+**IN SHORT:** A reader should be able to see where each number came from, when it was last true, and what changed since. The rules below are the same for definitions, comparisons, [lists and top picks](https://lowob.com/research/lists/), indexes and how-to guides. Tool picks follow one extra set of scorecards, published on [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## The rules at a glance
 
@@ -27,7 +27,7 @@ Function: Research
 | Illustrative examples | Worked examples are labeled, with every assumption stated |
 | Changelog | Each page lists its changes, dated, newest first |
 | Corrections | Errors are fixed, dated and noted in the changelog |
-| No paid placement | No vendor pays for a pick, a listing or a place in the research, directory or calendar |
+| Reviews | Editorial; prices are checked on the vendor's own page and dated |
 
 ## Where do the facts come from?
 
@@ -66,9 +66,9 @@ Each research page ends with a changelog: dated entries, newest first, saying wh
 
 Anyone can report an error or a price that has changed through the [corrections form](https://lowob.com/contact/?topic=correction&source=research-methods). A confirmed error is fixed on the page, and the changelog records the date, what was wrong and what replaced it.
 
-## Does anyone pay to appear in **lowob** research?
+## How are tool reviews kept editorial?
 
-No. There is no paid placement in **lowob** research, the directory or the calendar. No vendor has paid for a pick or a listing, and none of the links in **lowob** tool reviews earn a commission. If **lowob** works with a vendor named in a review, that page says so. When **lowob** recommends a partner it has a relationship with, it says so. [How **lowob** reviews tools](https://lowob.com/how-we-review/) sets out the same commitment for **lowob** SYNAPSE and **lowob** CORTEX picks.
+Reviews are editorial. Prices are checked on the vendor's own page and dated. None of the links in **lowob** tool reviews earn a commission. If **lowob** works with a vendor named in a review, that page says so. When **lowob** recommends a partner it has a relationship with, it says so. [How **lowob** reviews tools](https://lowob.com/how-we-review/) sets out the same commitment for **lowob** SYNAPSE and **lowob** CORTEX picks.
 
 ## How often is research updated?
 
@@ -88,9 +88,9 @@ Rebuilt pages such as [AI Credits Explained](https://lowob.com/research/ai-credi
 
 [Chris Wells](https://lowob.com/research/authors/chris-wells/), founder of **lowob**, writes and bylines the research.
 
-### Are vendors paid or consulted for picks?
+### Are vendors consulted for picks?
 
-No vendor pays for a pick or a listing. Vendors can suggest a tool or a correction through the [review form](https://lowob.com/contact/?offer=review&source=research-methods), and the review stays editorial.
+Vendors can suggest a tool or a correction through the [review form](https://lowob.com/contact/?offer=review&source=research-methods), and the review stays editorial.
 
 ### What does "checked" mean next to a price?
 

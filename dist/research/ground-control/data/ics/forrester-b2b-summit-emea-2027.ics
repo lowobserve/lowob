@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Forrester B2B Summit EMEA 2027
 BEGIN:VEVENT
 UID:forrester-b2b-summit-emea-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271002
 SUMMARY:Forrester B2B Summit EMEA 2027
 LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.forrester.com/event/b2b-summit-emea/\nDetails: https://lowob.com/resea
- rch/ground-control/events/forrester-b2b-summit-emea-2027/
-URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit
- -emea-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ forrester.com/event/b2b-summit-emea/\nDetails: https://lowob.com/research/
+ ground-control/events/forrester-b2b-summit-emea-2027/
+URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit-e
+ mea-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

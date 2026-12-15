@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/commercial-negotiations/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Know which terms to push for, what you can trade, and when to walk away.
+> Summary: Know which terms to push for, what you can trade, and when to walk away. Main deliverable: negotiation brief. Takes 2 to 4 weeks, after a lowob READ audit.
 
 [Revenue](https://lowob.com/revenue/)
 
-Know which terms to push for, what you can trade, and when to walk away.
+Know which terms to push for, what you can trade, and when to walk away. Main deliverable: negotiation brief. Takes 2 to 4 weeks, after a lowob READ audit.
 
 We do the work before the conversation starts, so you go in with priorities written down instead of improvised.
 

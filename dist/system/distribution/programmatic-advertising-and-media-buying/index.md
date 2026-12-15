@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/programmatic-advertising-and-media-buying/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Plan and coordinate media buys with clear rules for inventory, spend, and reporting.
+> Summary: Plan and coordinate media buys with clear rules for inventory, spend, and reporting. Main deliverable: buying brief, 2 to 4 weeks after a lowob READ.
 
 [Distribution](https://lowob.com/distribution/)
 
-Plan and coordinate media buys with clear rules for inventory, spend, and reporting.
+Plan and coordinate media buys with clear rules for inventory, spend, and reporting. Main deliverable: buying brief, 2 to 4 weeks after a lowob READ.
 
 Programmatic buying uses software to buy ad space across many sites at once. We set the rules for inventory, pacing and reporting before a partner starts, so you know where the money went.
 
@@ -111,6 +111,8 @@ Programmatic advertising and media buying
 Approve inventory and audience criteria; confirm buying partner and tracking; align pacing and reporting.
 
 The clock starts once the scope is agreed and we have access. Your approvals, partner replies and buying cycles can move the dates.
+
+Vendor reviews from **lowob** REACH. DSPs: [StackAdapt](https://lowob.com/reach/vendors/stackadapt/), [Amazon DSP](https://lowob.com/reach/vendors/amazon-dsp/), [AdRoll](https://lowob.com/reach/vendors/adroll/), [The Trade Desk](https://lowob.com/reach/vendors/the-trade-desk/) and [Google Display & Video 360](https://lowob.com/reach/vendors/google-display-and-video-360/). Verification: [DoubleVerify](https://lowob.com/reach/vendors/doubleverify/), [Integral Ad Science](https://lowob.com/reach/vendors/integral-ad-science/) and [CHEQ](https://lowob.com/reach/vendors/cheq/). All 18: [REACH vendor reviews (2027)](https://lowob.com/reach/vendors/).
 
 ## Common questions
 

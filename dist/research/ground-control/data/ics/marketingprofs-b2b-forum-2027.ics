@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:MarketingProfs B2B Forum 2027
 BEGIN:VEVENT
 UID:marketingprofs-b2b-forum-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271113
 SUMMARY:MarketingProfs B2B Forum 2027
 LOCATION:Omni Boston Hotel at the Seaport\, Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mp
- b2b.marketingprofs.com/\nDetails: https://lowob.com/research/ground-cont
- rol/events/marketingprofs-b2b-forum-2027/
-URL:https://lowob.com/research/ground-control/events/marketingprofs-b2b-f
- orum-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mpb2
+ b.marketingprofs.com/\nDetails: https://lowob.com/research/ground-control/
+ events/marketingprofs-b2b-forum-2027/
+URL:https://lowob.com/research/ground-control/events/marketingprofs-b2b-for
+ um-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

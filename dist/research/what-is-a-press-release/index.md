@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-press-release/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-03-02
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: A press release is the official record of an announcement. Copy the template, see what a wire costs ($149 to $850 and up) and what journalists want in 2026.
@@ -198,7 +198,7 @@ A wire service, or newswire, is a paid service that sends your release to news o
 | EIN Presswire Pro+ | $499 | 5 releases plus 2 free in a December offer ($71.29 each; $99.80 normally) |
 | EIN Presswire Corporate | $999 | 15 releases plus 5 free in a December offer ($49.95 each; $66.60 normally) |
 
-Sources: [PR Newswire pricing](https://www.prnewswire.com/account/pricing) (page undated), [EIN Presswire pricing](https://www.einpresswire.com/pricing). EIN says its releases stay valid for 365 days. Its pricing page also says releases reach AP News, USA TODAY Network, Nexstar, Bloomberg Terminals, Google News and "AI/LLM platforms"; that is the vendor's claim, and this page didn't test it. Business Wire, GlobeNewswire and PRWeb prices weren't checked for this update, so they're left out of the chart. The two wires also differ in reach, so the bars compare list prices, and the services behind them aren't equivalent.
+Sources: [PR Newswire pricing](https://www.prnewswire.com/account/pricing) (page undated), [EIN Presswire pricing](https://www.einpresswire.com/pricing). EIN says its releases stay valid for 365 days. Its pricing page also says releases reach AP News, USA TODAY Network, Nexstar, Bloomberg Terminals, Google News and "AI/LLM platforms"; that is the vendor's claim, and this page didn't test it. Business Wire, GlobeNewswire and PRWeb are left out of the chart. The two wires also differ in reach, so the bars compare list prices, and the services behind them aren't equivalent.
 
 **Worked example (illustrative).** A company expects four national announcements next year. On PR Newswire, four single National releases cost at least 4 × $850 = $3,400, plus the annual membership fee, which the page doesn't publish. The National bundle costs $3,895, or $3,895 ÷ 4 = $973.75 per release, with membership included. So the bundle is $3,895 − $3,400 = $495 more than four singles before membership. If the membership fee is above $495, the bundle is cheaper; ask for the fee in writing before choosing. On EIN Presswire the same four releases cost 4 × $149 = $596 on Basic, or $499 on Pro+ during the December offer, which leaves three releases spare.
 

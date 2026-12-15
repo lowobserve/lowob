@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-customer-service-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: AI support agents now cost about $1 to $2 per resolution, yet Gartner finds only 4% of service leaders hit their expected AI ROI. The 2027 outlook.
@@ -26,7 +26,7 @@ Function: Revenue
 | Fin's list price starts at $0.99 per outcome | Nov 2026 | [Featurebase](https://www.featurebase.app/blog/fin-ai-pricing) |
 | Sierra reports more than $400M in annualized revenue, with over $150M added in Q3 2026 | Oct 2026 | [FourWeekMBA](https://fourweekmba.com/ai-sierra-hits-400m-arr-after-adding-150m-in-one-quarter/) |
 | Agentforce lists $2 per conversation and about $0.10 per standard action via Flex Credits | Nov 2026 | [Salesforce](https://www.salesforce.com/agentforce/pricing/?bc=DB) |
-| Zendesk launched an Outcome AI Platform on November 11, 2026 where customers set an outcome budget instead of buying seats | Nov 2026 | [IT Brief Australia](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing) |
+| Zendesk announced an Outcome AI Platform on November 10, 2026 where customers set an outcome budget instead of buying seats | Nov 2026 | [IT Brief Australia](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing) |
 | Only 4% of customer service organizations have achieved the ROI they expected from AI | Nov 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives) |
 | 21% of service leaders have cut human agent headcount because of AI; 7% have already rehired | Nov 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai) |
 | 87% of customers say companies using GenAI for service must offer access to a human | Aug 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0) |
@@ -302,6 +302,8 @@ Sources are vendor announcements, vendor help pages, analyst press releases (Gar
 
 ## Changelog
 
+- Dec 14, 2026: Zendesk Outcome AI Platform date corrected to November 10, 2026.
+
 - December 13, 2026: Zendesk's $1.50 committed and $2.00 pay-as-you-go per automated resolution confirmed on Zendesk's pricing page, replacing third-party estimates; the chart drops an unconfirmed $1.00 volume tier. Fin pricing now lists what $0.99 per outcome covers, with $9.99 per qualification and $1.99 per Voice outcome. Fin's minimum for use with an existing help desk corrected to $49 a month including 50 outcomes, per Fin's pricing page.
 - Nov 30, 2026: First published.
 - **Next review, Mar 2027:** re-check list prices, Fin pricing under Salesforce, Gartner's 2027 service surveys, Sierra and Decagon funding and revenue.
@@ -310,6 +312,6 @@ Sources are vendor announcements, vendor help pages, analyst press releases (Gar
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

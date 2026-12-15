@@ -35,7 +35,7 @@ This page is the UK counterpart to the SR 26-2 pages. It reads the [SS1/23 PDF](
 
 ## What is SS1/23, and which firms does it apply to?
 
-SS1/23 is a supervisory statement from the Prudential Regulation Authority (PRA) at the Bank of England. It was first published May 17, 2023, took effect May 17, 2024, and the current version was published and took effect April 23, 2026, following the PRA's low impact amendments round LIAF01/26 ([Bank of England](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss), checked December 13, 2026). The PDF doesn't list what changed between the two versions, and **lowob** couldn't verify the differences.
+SS1/23 is a supervisory statement from the Prudential Regulation Authority (PRA) at the Bank of England. It was first published May 17, 2023, took effect May 17, 2024, and the current version was published and took effect April 23, 2026, following the PRA's low impact amendments round LIAF01/26 ([Bank of England](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss), checked December 13, 2026). The PDF doesn't list what changed between the two versions.
 
 Scope is narrow. Section 1.2 covers UK-incorporated banks, building societies and PRA-designated investment firms that hold internal model approval for at least one of three things:
 

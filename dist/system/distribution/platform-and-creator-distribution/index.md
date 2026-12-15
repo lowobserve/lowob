@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/platform-and-creator-distribution/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Get more reach from existing content by adapting it for the right platforms and creators.
+> Summary: Get more reach from existing content by adapting it for the right platforms and creators. Main deliverable: distribution plan, 3 to 5 weeks after a lowob READ.
 
 [Distribution](https://lowob.com/distribution/)
 
-Get more reach from existing content by adapting it for the right platforms and creators.
+Get more reach from existing content by adapting it for the right platforms and creators. Main deliverable: distribution plan, 3 to 5 weeks after a lowob READ.
 
 We adapt content you already have for the platforms and creators your audience follows, and agree rights and timing up front so nothing stalls on legal.
 

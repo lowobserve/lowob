@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:1 Billion Followers Summit 2027
 BEGIN:VEVENT
 UID:1-billion-followers-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:1 Billion Followers Summit 2027
-LOCATION:Jumeirah Emirates Towers\, DIFC and Museum of the Future\, Dubai
- \, United Arab Emirates
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.1billionsummit.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/1-billion-followers-summit-2027/
-URL:https://lowob.com/research/ground-control/events/1-billion-followers-
- summit-2027/
+LOCATION:Jumeirah Emirates Towers\, Dubai International Financial Centre (D
+ IFC) and Museum of the Future\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ 1billionsummit.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/1-billion-followers-summit-2027/
+URL:https://lowob.com/research/ground-control/events/1-billion-followers-su
+ mmit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -4,16 +4,16 @@ Source: https://lowob.com/research/community-is-a-job-not-a-number/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-02-25
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Growth
 
-> Summary: A community earns its keep by doing work the company would otherwise pay for.
+> Summary: A community earns its keep by doing work the company would otherwise pay for. Decide the job first, design around it and measure contribution, not size.
 
-A community earns its keep by doing work the company would otherwise pay for. Here's how to measure that.
+A community earns its keep by doing work the company would otherwise pay for. Decide the job first, design around it and measure contribution, not size. Here's how to measure that.
 
 <section id="answer">
 
-A community earns its keep by doing work the company would otherwise pay for. Decide the job first, design the community around it, and measure contribution instead of size. Member count is the most common health measure in the field, used by 84% of community teams in CMX's 2025 survey, and it is also the easiest number to inflate and the hardest for anyone outside to verify.
+A community earns its keep by doing work the company would otherwise pay for. Decide the job first, design around it and measure contribution, not size. Decide the job first, design the community around it, and measure contribution instead of size. Member count is the most common health measure in the field, used by 84% of community teams in CMX's 2025 survey, and it is also the easiest number to inflate and the hardest for anyone outside to verify.
 
 </section>
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/monday-file-2-fix-the-path-f
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Rework a maintenance guide so the reader knows what to do next, with the editorial evidence to publish it.
+> Summary: Rework a maintenance guide so the reader knows what to do next, with the source pack, a worked opening and the editorial evidence to publish it.
 
 The firm's guide brings in useful visitors. Some forward it to procurement. The company wants them to book a “free maintenance audit.” The operator says the visit is a 30-minute scoping conversation followed, if appropriate, by a quote for paid inspection. That disagreement is an editorial problem with an operational consequence. If the draft says “audit,” sales spends the first half of the call correcting the expectation.
 

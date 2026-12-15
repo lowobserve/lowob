@@ -4,14 +4,14 @@ Source: https://lowob.com/research/supersede-never-overwrite/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-31
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Finance already knows how to store what was true and when it was known. Apply the same discipline to beliefs.
+> Summary: Finance already stores what was true and when it was known. Apply the same discipline to beliefs: record what replaced what, and never edit in place.
 
 <section id="answer">
 
-Finance already knows how to store what was true and when it was known. Apply the same discipline to beliefs. A memory that edits itself in place cannot explain itself, and the change is the information. Judgment records should carry two dates (when a view was valid and when the organization held it), and a changed view should be a new record linked to the old one by an explicit supersession, with a date, an author, a reason and a trigger.
+Finance already stores what was true and when it was known. Apply the same discipline to beliefs: record what replaced what, and never edit in place. A memory that edits itself in place cannot explain itself, and the change is the information. Judgment records should carry two dates (when a view was valid and when the organization held it), and a changed view should be a new record linked to the old one by an explicit supersession, with a date, an author, a reason and a trigger.
 
 </section>
 

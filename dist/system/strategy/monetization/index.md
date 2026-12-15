@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/monetization/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Find out what customers will pay for and how to package it.
+> Summary: Find out what customers will pay for and how to package it. Main deliverable: price you can defend. Takes 3 to 5 weeks, after a lowob READ audit.
 
 [Strategy](https://lowob.com/strategy/)
 
-Find out what customers will pay for and how to package it.
+Find out what customers will pay for and how to package it. Main deliverable: price you can defend. Takes 3 to 5 weeks, after a lowob READ audit.
 
 We compare pricing models, test willingness to pay with real buyers, and give you a price you can defend.
 

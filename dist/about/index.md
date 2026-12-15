@@ -64,10 +64,9 @@ How we work
 * The first consultation is free: one hour, no obligation.
 * Fixed fee against a written scope. Never hourly.
 * Media fees are agreed in writing before any spend begins.
-* If we recommend a partner we have a relationship with, we say so.
+* If **lowob** recommends a partner it has a relationship with, it says so.
 * The people who set the strategy stay in the work.
 * Defined problem, defined output. The next step is priced in the same proposal.
-* No paid placement in our research, directory or calendar.
 * No client past 40% of our revenue.
 
 Ways to start

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/cortex/compare/things-3-vs-todoist/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
 > Summary: Things 3 vs Todoist compared side by side: who each one is best for, how each is priced, and what to watch out for, from lowob CORTEX reviews.
 
@@ -41,6 +41,6 @@ Before you switch, check the watch-outs in the table and the vendor's own pricin
 * [Todoist review 2027](https://lowob.com/cortex/tools/todoist/)
 * [The best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/)
 
-Reviews are free and editorial; nobody pays for a pick. [How we review tools](https://lowob.com/how-we-review/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How we review tools](https://lowob.com/how-we-review/).
 
 Want help setting up your personal OS? [Start a conversation](https://lowob.com/contact/?offer=cortex&source=cortex-compare-things-3-vs-todoist). It starts with a free one-hour consultation.

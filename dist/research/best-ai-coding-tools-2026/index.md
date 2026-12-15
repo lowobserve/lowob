@@ -4,7 +4,7 @@ Source: https://lowob.com/research/best-ai-coding-tools-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Claude Code leads with 39% of developers, then Copilot 21%, Codex 16% and Grok Build 12%. Eight tools with prices checked December 13, 2026 and team costs.
@@ -78,13 +78,13 @@ Stack Overflow's 2026 survey ranks the same two at the top: Claude Code at 66% a
 
 ### GitHub Copilot
 
-**Price, checked December 13, 2026.** Free plan with 2,000 completions a month. Pro is $10 a month with $15 of AI Credits ($10 base plus $5 flex), Pro+ is $39 with $70, and Max is $100 with $200. One credit is $0.01 ([GitHub](https://github.com/features/copilot/plans)). The plans page lists no Business or Enterprise price and links to sales. GitHub's April 27 announcement gave Business at $19 per user a month and Enterprise at $39 ([GitHub blog](https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)).
+**Price, checked December 13, 2026.** Free plan with 2,000 completions a month. Pro is $10 a month with $15 of AI Credits ($10 base plus $5 flex), Pro+ is $39 with $70, and Max is $100 with $200. One credit is $0.01 ([GitHub](https://github.com/features/copilot/plans)). Copilot Business is $19 per granted seat a month with 1,900 pooled AI Credits per user, and Copilot Enterprise is $39 with 3,900, on GitHub's plans page checked December 14, 2026; GitHub's April 27 announcement gave the same seat prices ([GitHub blog](https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)).
 
 **Best for.** Teams already on GitHub who want completions in the editor plus a coding agent in pull requests, with seat admin and procurement they already have.
 
 **Limits.** Agent mode, code review, the coding agent and chat draw on credits, and GitHub says flex allotments "may change over time." Code completions and Next Edit suggestions don't use credits. Copilot's share of developers at work fell from 29% to 21% in a year in the JetBrains data.
 
-**Where** lowob **reviews it.** [GitHub Copilot pricing 2027](https://lowob.com/research/github-copilot-pricing-2027/), with the plan math for light and heavy users.
+**Where **lowob** reviews it.** The [GitHub Copilot review](https://lowob.com/synapse/tools/github-copilot/), and [GitHub Copilot pricing 2027](https://lowob.com/research/github-copilot-pricing-2027/), with the plan math for light and heavy users.
 
 ### OpenAI Codex
 
@@ -94,7 +94,7 @@ Stack Overflow's 2026 survey ranks the same two at the top: Claude Code at 66% a
 
 **Limits.** Plus and standard Business seats cap local messages per five-hour window, with published estimates that vary by model (18 to 150 for the largest model listed). Usage past that runs on ChatGPT credits. Sessions run with an API key bill at API rates and don't use the plan allowance.
 
-**Where** lowob **reviews it.** No dedicated Codex review yet. ChatGPT's plans are reviewed in the [ChatGPT review](https://lowob.com/cortex/tools/chatgpt/).
+**Where **lowob** reviews it.** The [OpenAI Codex review](https://lowob.com/synapse/tools/openai-codex/). ChatGPT's plans are reviewed in the [ChatGPT review](https://lowob.com/cortex/tools/chatgpt/), and the four leading tools are compared side by side in [Claude Code vs Codex vs GitHub Copilot vs Cursor](https://lowob.com/synapse/compare/claude-code-vs-codex-vs-github-copilot-vs-cursor/).
 
 ### Grok Build (formerly Cursor)
 
@@ -114,7 +114,7 @@ Stack Overflow's 2026 survey ranks the same two at the top: Claude Code at 66% a
 
 **Limits.** Pro and Max quotas are described as "increased" and "significantly higher" with no published size. On Teams, every member's usage draws from shared credits, so the $80 is a floor and the real bill depends on credits bought. Cognition doesn't publish a price per credit on the pricing page.
 
-**Where** lowob **reviews it.** [Devin pricing for 2027](https://lowob.com/research/devin-pricing-2027/).
+**Where **lowob** reviews it.** The [Devin review](https://lowob.com/synapse/tools/devin/) and [Devin pricing for 2027](https://lowob.com/research/devin-pricing-2027/).
 
 ### JetBrains AI and Junie
 
@@ -276,6 +276,8 @@ Building a coding tool that belongs here? [Suggest it for review](https://lowob.
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
+
+- Dec 14, 2026: Copilot Business and Enterprise prices confirmed on GitHub's plans page; links to the Codex, Copilot and Devin reviews added.
 
 - December 13, 2026: Rebuilt as a best-of guide. Added one section per tool (price, best for, limits, where **lowob** reviews it), JetBrains AI, an at-a-glance table, a pick-by-situation table and a second chart. Rechecked every price. Corrected Devin Teams from $80 per user to a flat $80 per team plus credits, and the 20-seat cost line from $1,600 to $80 plus credits. Replaced the Grok Build Teams figure ("from $30") with "not published," as the Teams tab now shows no price. Added Copilot Business ($19) and Enterprise ($39) from GitHub's April 27 announcement, ChatGPT Pro's $100, $200 and $500 tiers, and monthly prices for Claude Team and ChatGPT Business. Moved the offer to **lowob** SYNAPSE.
 - December 9, 2026: Refocused for 2027 planning. Figures unchanged.

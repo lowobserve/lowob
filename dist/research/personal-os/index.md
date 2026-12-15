@@ -4,10 +4,10 @@ Source: https://lowob.com/research/personal-os/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: A 25-chapter guide to building a personal OS you own in 2027: every part of your life AI can touch, how it plugs in, a firewall from work, and the road to a digital twin.
+> Summary: A 25-chapter guide to building a personal OS you own in 2027: every part of life AI can touch, how it plugs in, a firewall from work and the digital twin.
 
 A step-by-step guide to an AI assistant that knows your life, works for you and stays yours.
 

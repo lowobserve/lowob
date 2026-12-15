@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/pipeline-and-outbound-strategy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Know which accounts to pursue, what to say, and what qualifies as a real opportunity.
+> Summary: Know which accounts to pursue, what to say, and what qualifies as a real opportunity. Main deliverable: qualification rules, 4 to 6 weeks after a lowob READ.
 
 [Revenue](https://lowob.com/revenue/)
 
-Know which accounts to pursue, what to say, and what qualifies as a real opportunity.
+Know which accounts to pursue, what to say, and what qualifies as a real opportunity. Main deliverable: qualification rules, 4 to 6 weeks after a lowob READ.
 
 Your CRM should show where deals stall, not how busy the team was. We get you there by deciding the accounts, the message and the bar for a real opportunity first.
 

@@ -4,14 +4,14 @@ Source: https://lowob.com/research/two-people-the-founders-ledger/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-07
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: At two people, the enterprise brain is a single document and a weekly habit.
+> Summary: At two people, the enterprise brain is one document and a weekly habit: a line per decision, with the reason, what was rejected and the disagreement.
 
 <section id="answer">
 
-At two people, the enterprise brain is a single document and a weekly habit. Its job is to stop two honest people remembering the same decision differently, and it is worth more than any tool you could buy at this stage. One append-only ledger, one line per material decision with its reason, what was rejected, what would prove it wrong and where the founders disagreed, reviewed for 30 minutes a week.
+At two people, the enterprise brain is one document and a weekly habit: a line per decision, with the reason, what was rejected and the disagreement. Its job is to stop two honest people remembering the same decision differently, and it is worth more than any tool you could buy at this stage. One append-only ledger, one line per material decision with its reason, what was rejected, what would prove it wrong and where the founders disagreed, reviewed for 30 minutes a week.
 
 </section>
 

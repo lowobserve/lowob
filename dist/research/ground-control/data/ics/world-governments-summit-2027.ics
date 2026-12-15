@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:World Governments Summit 2027
+BEGIN:VEVENT
+UID:world-governments-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:World Governments Summit 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ worldgovernmentssummit.org/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/world-governments-summit-2027/
+URL:https://lowob.com/research/ground-control/events/world-governments-summ
+ it-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Application Innovation & Business Solutions Summit 202
+ 7
+BEGIN:VEVENT
+UID:gartner-application-innovation-and-business-solutions-summit-2027@lowob
+ .com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Gartner Application Innovation & Business Solutions Summit 2027
+LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/applications-us\nDetails: https://lowob.com/
+ research/ground-control/events/gartner-application-innovation-and-business
+ -solutions-summit-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-application-in
+ novation-and-business-solutions-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

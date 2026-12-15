@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/icp-and-segmentation/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Identify the buyers most likely to need, pay for, and adopt your offer.
+> Summary: Identify the buyers most likely to need, pay for, and adopt your offer. Main deliverable: segment scorecard. Takes 2 to 4 weeks, after a lowob READ audit.
 
 [Strategy](https://lowob.com/strategy/)
 
-Identify the buyers most likely to need, pay for, and adopt your offer.
+Identify the buyers most likely to need, pay for, and adopt your offer. Main deliverable: segment scorecard. Takes 2 to 4 weeks, after a lowob READ audit.
 
 An ideal customer profile (ICP) describes the buyers most likely to need you, pay for you and stick around. Segmentation ranks those groups so a small team spends its time where deals close.
 

@@ -4,10 +4,10 @@ Source: https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-m
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-22
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
-> Summary: Customer service is the one place outcome pricing has taken hold, because a resolved ticket can be counted.
+> Summary: Five AI customer service agents ranked by pricing model. Outcome pricing has taken hold here, so the definition of "resolved" is the key contract line.
 
 <section id="answer">
 
@@ -36,7 +36,7 @@ Outcome-based pricing means paying per counted result rather than per seat or pe
 
 **Best for:** teams that want a published price and the largest customer base.
 
-**Why it ranks first:** $0.99 per outcome on a public price list, charged at most once per conversation even if Fin takes several actions. A resolution counts when the customer confirms the answer helped or leaves without asking for more, and "only when Fin provides an actual answer"; a greeting alone does not count. Salesforce agreed on June 15, 2026 to buy Fin for about $3.6 billion, citing more than 30,000 customer companies and examples of AI agents resolving on average 76% of support volume end to end.
+**Why it ranks first:** $0.99 per outcome on a public price list, charged at most once per conversation even if Fin takes several actions. A resolution counts when the customer confirms the answer helped or leaves without asking for more, and "only when Fin provides an actual answer"; a greeting alone does not count. Salesforce agreed on June 15, 2026 to buy Fin for about $3.6 billion and completed the purchase on September 10, 2026, citing more than 30,000 customer companies and examples of AI agents resolving on average 76% of support volume end to end.
 
 **Watch out for:** "outcome" is now broader than "resolution". A procedure handoff to a human or workflow, a disqualified prospect and a self-serve routing each cost $0.99, and a qualified prospect costs $9.99. Model your volume on the new definition. Last year's will mislead. Voice outcomes are $1.99; high-volume pricing goes through sales. The acquisition also raises roadmap questions for firms that do not run Salesforce; the June release did not say whether Fin stays available on other help desks.
 
@@ -86,7 +86,7 @@ Outcome-based pricing means paying per counted result rather than per seat or pe
 
 **Why it ranks here:** a $250 million Series D at a $4.5 billion valuation announced on January 27, 2026, which Decagon says tripled its valuation in under six months. It says it added more than 100 enterprise customers in its last fiscal year and names Avis Budget Group, Deutsche Telekom, Block, Affirm and Chime among them.
 
-**Watch out for:** no published rates and no disclosed revenue. Reports have described a choice of per-conversation or a higher per-resolution price on annual contracts, but Decagon's own announcement does not mention pricing, and **lowob** could not confirm it.
+**Watch out for:** no published rates and no disclosed revenue. Decagon's own pricing article describes a choice of per-conversation or per-resolution pricing, and publishes no rates.
 
 **Pricing:** through sales.
 
@@ -107,7 +107,7 @@ Outcome-based pricing means paying per counted result rather than per seat or pe
 
 ## Left out, and why
 
-**ServiceNow.** Strong for internal service desks, which is a different category; this list is about customer-facing agents, and **lowob** could not confirm a list price for its AI on its own pages this month.
+**ServiceNow.** Strong for internal service desks, which is a different category; this list is about customer-facing agents, and its AI list price is not published.
 
 ## Three questions for any vendor
 
@@ -159,7 +159,7 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## Sources and notes
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/which-ai-assistant-which-seats/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-07-12
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: How to choose between Copilot, ChatGPT, Claude and Gemini for business: suite fit, connectors, controls and logging matter more than benchmarks.
@@ -13,7 +13,7 @@ Function: Strategy
 
 <section id="answer">
 
-Most firms choose an AI assistant by comparing model benchmarks, then buy seats for everyone. Both choices are usually wrong. The model is the fastest-changing layer of the stack and the least sticky; what lasts is how well the assistant fits your suite, reaches your systems, respects your controls and records what it did. And seats bought ahead of a workflow go unused. Buy for the people in the first commercial workflow, and expand on evidence.
+Choose the AI assistant that fits your suite, reaches your systems, respects your controls and records what it did, and buy seats for the people in the first commercial workflow. Most firms do the opposite: they compare model benchmarks, then buy seats for everyone, and both choices are usually wrong. The model is the fastest-changing layer of the stack and the least sticky, and seats bought ahead of a workflow go unused. Expand on evidence.
 
 </section>
 
@@ -90,7 +90,7 @@ Gateway card
 
 ### Which AI assistant is best for business?
 
-It depends less on the model than on fit: the assistant that reads your suite natively, connects to your CRM and documents, meets your controls and logs its work is usually the right first choice. Many firms reasonably run two.
+Fit matters more than the model: the assistant that reads your suite natively, connects to your CRM and documents, meets your controls and logs its work is usually the right first choice. Many firms reasonably run two.
 
 ### Should we buy Microsoft 365 Copilot for everyone?
 

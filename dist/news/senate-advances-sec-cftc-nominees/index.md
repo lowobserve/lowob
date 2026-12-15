@@ -4,9 +4,9 @@ Source: https://lowob.com/news/senate-advances-sec-cftc-nominees/
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-08
 
-> Summary: The Senate advanced a package of 103 nominees including two each for the SEC and CFTC. A final vote is still needed.
+> Summary: The Senate voted 51 to 43 on December 7, 2026 to handle 103 nominees as one package, including two each for the SEC and CFTC. A final vote is still needed.
 
-**IN SHORT:** The Senate advanced a package of 103 nominees including two each for the SEC and CFTC. A final vote is still needed.
+**IN SHORT:** The Senate voted 51 to 43 on December 7, 2026 to handle 103 nominees as one package, including two each for the SEC and CFTC. A final vote is still needed.
 
 ![Steps: The Senate voted 51 to 43 on December 7 to handle 103 presidential nominees as one package, including two for the SEC and two for the CFTC.; The SEC's crypto custody proposal and the CFTC's prediction market rules are still open.; Leave slack in any launch plan that depends on a rule being finished in January.](https://lowob.com/assets/news/visuals/senate-advances-sec-cftc-nominees-at-a-glance.svg)
 

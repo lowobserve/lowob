@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/growth-strategy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Choose where to invest for growth and what evidence earns more budget.
+> Summary: Choose where to invest for growth and what evidence earns more budget. Main deliverable: experiment roadmap. Takes 3 to 4 weeks, after a lowob READ audit.
 
 [Growth](https://lowob.com/growth/)
 
-Choose where to invest for growth and what evidence earns more budget.
+Choose where to invest for growth and what evidence earns more budget. Main deliverable: experiment roadmap. Takes 3 to 4 weeks, after a lowob READ audit.
 
 We rank your ideas by upside and effort, then set rules for when to scale, revise or stop each one.
 

@@ -6,14 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:FinovateFall 2027
 BEGIN:VEVENT
 UID:finovatefall-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:FinovateFall 2027
-LOCATION:New York Marriott Marquis\, Times Square\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://in
- formaconnect.com/finovatefall/\nDetails: https://lowob.com/research/grou
- nd-control/events/finovatefall-2027/
+LOCATION:New York Marriott Marquis\, Times Square\, New York\, United State
+ s
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
+ rmaconnect.com/finovatefall/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/finovatefall-2027/
 URL:https://lowob.com/research/ground-control/events/finovatefall-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

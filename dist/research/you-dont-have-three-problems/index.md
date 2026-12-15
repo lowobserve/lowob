@@ -4,14 +4,14 @@ Source: https://lowob.com/research/you-dont-have-three-problems/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-02-02
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Fundraising, community and customer acquisition are three outputs of one commercial system.
+> Summary: Fundraising, community and customer acquisition are three outputs of one commercial system. Run them apart and you pay for the same work three times.
 
 <section id="answer">
 
-Fundraising, community and customer acquisition are three outputs of one commercial system. Teams that run them as separate projects pay for the same work three times and still end up with a story nobody believes. The three depend on each other in a fixed order: a named buyer, early evidence from that buyer, a community that produces more of that evidence cheaply, and a round that funds distribution. In 2026 the order matters more, because capital is concentrating and investors are spending their limited reading time on traction.
+Fundraising, community and customer acquisition are three outputs of one commercial system. Run them apart and you pay for the same work three times. Teams that run them as separate projects pay for the same work three times and still end up with a story nobody believes. The three depend on each other in a fixed order: a named buyer, early evidence from that buyer, a community that produces more of that evidence cheaply, and a round that funds distribution. In 2026 the order matters more, because capital is concentrating and investors are spending their limited reading time on traction.
 
 </section>
 

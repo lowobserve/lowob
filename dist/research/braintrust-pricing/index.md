@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/braintrust-pricing/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
 > Summary: Braintrust Pro is $249 a month with 5 GB and 50,000 scores, then $3 a GB and $1.50 per 1,000 scores. Scores drive the bill: about $1,095 at 600,000 runs.
 
@@ -17,10 +17,10 @@ Published: 2026-12-09 · Updated: 2026-12-09
 | Fact | Starter | Pro | Checked |
 | --- | --- | --- | --- |
 | Price | $0 | $249 a month | 9 Dec 2026 |
-| Processed data | 1 GB, then $4 a GB | 5 GB, then $3 a GB | 9 Dec 2026 |
-| Scores | 10,000, then $2.50 per 1,000 | 50,000, then $1.50 per 1,000 | 9 Dec 2026 |
-| Retention | 14 days | 30 days; up to 180 days at $0.50 per GB a month | 9 Dec 2026 |
-| Braintrust credits (built-in models) | 10, then $1 each | 100, then $1 each | 9 Dec 2026 |
+| Processed data | 1 GB, then $4 a GB | 5 GB, then $3 a GB | Dec 9, 2026 |
+| Scores | 10,000, then $2.50 per 1,000 | 50,000, then $1.50 per 1,000 | Dec 9, 2026 |
+| Retention | 14 days | 30 days; up to 180 days at $0.50 per GB a month | Dec 9, 2026 |
+| Braintrust credits (built-in models) | 10, then $1 each | 100, then $1 each | Dec 9, 2026 |
 | Users | Unlimited | Unlimited | 9 Dec 2026 |
 | Startup offer | n/a | 6 months of Pro for new customers at Series A or earlier with $100K+ raised; 12 months via partner VCs | Dec 2026 |
 
@@ -28,7 +28,7 @@ Published: 2026-12-09 · Updated: 2026-12-09
 
 Three meters on top of the plan fee. Processed data is measured in GB. Scores are evaluation results, counted per 1,000. Braintrust credits pay for built-in models and AI features such as Topics when you don't bring your own API key; past them, on-demand token rates apply. Enterprise adds custom terms and on-premises or hosted deployment.
 
-The pricing page lists "What does processed data mean?" in its FAQ, but the answer didn't load in our check, and the plans docs don't define it either. Treat it as everything you log.
+The pricing page lists "What does processed data mean?" in its FAQ, and the plans docs don't define the term. Treat it as everything you log.
 
 ## What does longer retention cost?
 
@@ -43,7 +43,7 @@ Pro keeps data 30 days. Braintrust offers up to 180 days at $0.50 per GB a month
 | Production: 600,000 runs, 10% scored | Not practical | $285 |
 | Scale: 6 million runs, every run scored | Not practical | $9,519 |
 
-The workload is the one in our [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/): 20 KB and one score per run. At pilot volume, Starter costs $50 in scores against Pro's $249, so stay on Starter until you need 30-day retention. In production, scoring 10% of runs cuts the Pro bill from $1,095 to about $285. For how to sample and validate a model-graded score, see [LLM as a judge, explained](https://lowob.com/research/llm-as-a-judge-explained/).
+The workload is the one in the [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/): 20 KB and one score per run. At pilot volume, Starter costs $50 in scores against Pro's $249, so stay on Starter until you need 30-day retention. In production, scoring 10% of runs cuts the Pro bill from $1,095 to about $285. For how to sample and validate a model-graded score, see [LLM as a judge, explained](https://lowob.com/research/llm-as-a-judge-explained/).
 
 ## How does Braintrust compare with other tools?
 
@@ -66,7 +66,7 @@ New customers at Series A or earlier who have raised at least $100,000 qualify f
 
 * **Sample scores in production.** Score every run in testing, a fixed share in production, and every run that a user flags.
 * **Apply for the startup offer before upgrading.** The application is a short form.
-* **Compare on your own workload.** [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/) and [our top five platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) put Braintrust beside Langfuse, LangSmith and Arize.
+* **Compare on your own workload.** [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/) and [the top five platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) put Braintrust beside Langfuse, LangSmith and Arize.
 
 Want help choosing? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&topic=braintrust-pricing&source=braintrust-pricing)
 

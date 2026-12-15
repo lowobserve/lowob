@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: Agents read your site like a parser. Give every fact a stable place, a date and a source in HTML, Markdown and JSON, to be read and cited correctly.
@@ -25,7 +25,7 @@ Function: Distribution
 | Structured data | JSON-LD by page type | Search features; unambiguous meaning for parsers | No measurable effect in a matched-control study |
 | Markdown | A `.md` copy of each page with front matter | Clean text without layout | Not measured; cheap |
 | Data | JSON files with stable IDs per dataset | Lets agents pull rows directly | Not measured; useful for tools that fetch data |
-| Discovery | llms.txt, sitemap with lastmod, feeds | Helps tools find the right page | llms.txt: 97% of files got zero requests |
+| Discovery | llms.txt, sitemap with lastmod, feeds | Helps tools find the right page | llms.txt: 97% of files got zero traffic |
 | Access | robots.txt allowing AI crawlers | Lets them in | Required: blocked pages can't be cited |
 
 ![Key numbers: Page; Structured data; Markdown; Data](https://lowob.com/assets/research/visuals/how-to-make-your-site-readable-by-ai-agents-at-a-glance.svg)
@@ -97,7 +97,7 @@ Not on current evidence. An Ahrefs study of 1,885 pages that added schema, again
 
 ### Does llms.txt get me cited?
 
-Not on current evidence. Ahrefs found 97% of llms.txt files on 137,210 domains received zero requests in May 2026. It's cheap to publish, so keep one, but don't spend more on it.
+Not on current evidence. Ahrefs found 97% of llms.txt files on 137,210 domains received zero traffic in May 2026. It's cheap to publish, so keep one, but don't spend more on it.
 
 ### What's the single highest-value change?
 

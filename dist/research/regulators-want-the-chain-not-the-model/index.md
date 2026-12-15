@@ -4,10 +4,10 @@ Source: https://lowob.com/research/regulators-want-the-chain-not-the-model/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-18
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Financial regulators are not asking to inspect your model. They want an AI audit trail: what it did, step by step, and who checked.
+> Summary: Financial regulators are not asking to inspect your model. They want an AI audit trail: what it did, step by step, and who checked, as FINRA and the FCA put it.
 
 Supervisors want to reconstruct what your AI did, step by step, and who checked it.
 
@@ -156,7 +156,7 @@ The ability to reconstruct what an AI system did and who checked it. FINRA asks 
 
 ### How long must AI decision records be kept in financial services?
 
-It depends on the regime. The EU AI Act sets a six-month minimum for high-risk system logs, FINRA Rule 4511 defaults to six years, SEA Rule 17a-4 sets three or six years by record type, and DORA leaves log retention to the firm's risk assessment.
+Each regime sets its own period. The EU AI Act sets a six-month minimum for high-risk system logs, FINRA Rule 4511 defaults to six years, SEA Rule 17a-4 sets three or six years by record type, and DORA leaves log retention to the firm's risk assessment.
 
 ### Does SR 26-2 apply to generative AI and AI agents?
 
@@ -168,9 +168,9 @@ A run ID, the request, inputs, retrieved context with versions, model and versio
 
 ## In the news
 
-- November 4, 2026 · OCC [OCC Bulletin 2026-54: The New AI Examiner Framework for Banks](https://lowob.com/news/occ-bulletin-2026-54/) OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.
-- October 24, 2026 · ComplexDiscovery [US bank regulators ask whether lenders can stop their AI agents](https://lowob.com/news/#2026-10-24-us-bank-regulators-ask-whether-lenders-can-stop-their-ai-ag) The question is shifting from whether a model is accurate to whether someone can halt it. The kill switch is becoming a control.
-- October 19, 2026 · FCA [FCA sets out good and poor practice for AI in financial services](https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser) Examples only, with no new rules. It is still the clearest public list of what the UK regulator wants to see.
+- November 4, 2026 · OCC[OCC Bulletin 2026-54: The New AI Examiner Framework for Banks](https://lowob.com/news/occ-bulletin-2026-54/)OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare.
+- October 24, 2026 · ComplexDiscovery[US bank regulators ask whether lenders can stop their AI agents](https://lowob.com/news/#2026-10-24-us-bank-regulators-ask-whether-lenders-can-stop-their-ai-ag)The question is shifting from whether a model is accurate to whether someone can halt it. The kill switch is becoming a control.
+- October 19, 2026 · FCA[FCA sets out good and poor practice for AI in financial services](https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser)Examples only, with no new rules. It is still the clearest public list of what the UK regulator wants to see.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 

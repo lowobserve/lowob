@@ -6,16 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Shoptalk Spring 2027
 BEGIN:VEVENT
 UID:shoptalk-spring-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:Shoptalk Spring 2027
 LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp
- ring.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/shoptalk-spring-2027/
-URL:https://lowob.com/research/ground-control/events/shoptalk-spring-2027
- /
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://spri
+ ng.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/shoptalk-spring-2027/
+URL:https://lowob.com/research/ground-control/events/shoptalk-spring-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

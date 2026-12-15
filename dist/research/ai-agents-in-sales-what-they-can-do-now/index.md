@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-21
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Seventeen sales tasks rated for how far an AI agent can take them today, the main risk, the control, where each plugs into the brain and where to start.
@@ -157,7 +157,7 @@ It should assemble the evidence: stage history, activity and slippage. The call 
 
 ## Sources and notes
 
-- [Gartner forecast on agentic AI cancellations, as reported by Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says), June 25, 2025. Analyst forecast reported second-hand; Gartner's own release could not be opened during this review.
+- [Gartner forecast on agentic AI cancellations, as reported by Reuters via The Star](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says), June 25, 2025. Analyst forecast reported second-hand; Gartner's own release is not linked.
 - [Salesforce State of Sales 2026, as reported by Dynamic Business](https://dynamicbusiness.com/topics/news/high-performing-sales-teams-are-1-7x-more-likely-to-use-ai-agents). Vendor-run survey of 4,000+ sellers; the 36% and 37% figures are Australian respondents' expectations, with no measured savings behind them.
 - [METR, Measuring AI Ability to Complete Long Software Tasks (arXiv:2503.14499)](https://arxiv.org/html/2503.14499v3). Measured on software and research tasks, with no sales work tested; used here for the relationship between task length and success.
 - [Federal Trade Commission, CAN-SPAM Act: A Compliance Guide for Business](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). US law only; the penalty figure is inflation-adjusted and changes annually.

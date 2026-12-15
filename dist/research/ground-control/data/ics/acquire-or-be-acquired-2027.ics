@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Acquire or Be Acquired 2027
+BEGIN:VEVENT
+UID:acquire-or-be-acquired-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270210
+SUMMARY:Acquire or Be Acquired 2027
+LOCATION:JW Marriott Phoenix Desert Ridge\, Phoenix\, AZ\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ bankdirector.com/event/acquire-or-be-acquired-2027/\nDetails: https://lowo
+ b.com/research/ground-control/events/acquire-or-be-acquired-2027/
+URL:https://lowob.com/research/ground-control/events/acquire-or-be-acquired
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -19,7 +19,7 @@ Featured
 
 [Series · 25 chapters**Build your company brain in 2027***The four layers, the tool audit, agents and governance, for any company.*](https://lowob.com/research/company-brain/)[Series**Renewal Season***One company, a year of software renewals, and what to keep, rent or build.*](https://lowob.com/research/renewal-season/)[Growth**Which part of your marketing made you money?***Channel reports claim more sales than you made. Find what extra spend really adds.*](https://lowob.com/research/which-part-of-your-marketing-made-you-money/)[Revenue**Why enterprise deals stall after the demo***End every demo with an owner, the evidence needed and a date.*](https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/)[Research · 5 chapters**What AI transformation means for your company***Why rollouts stall, and what the first year should look like.*](https://lowob.com/research/ai-transformation/)[Free tool**Renewal checker***List your software renewals and get a keep, rent or build call for each.*](https://lowob.com/synapse/renewal-checker/)[Guide**Building a community that lasts***Tell a community from an audience, give it a job, recruit the first hundred.*](https://lowob.com/research/building-a-community-that-lasts/)[Growth**The ads are working, so why is cash getting tighter?***Profitable orders can still squeeze cash. Map the cash calendar.*](https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/)[Strategy**A competitor map built from lost deals***Your toughest rival may be a spreadsheet, or doing nothing.*](https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/)[Free course**Running paid media***Budgets, tracking, the Monday spend meeting, creative and measurement.*](https://lowob.com/research/learn/paid-media/)[Revenue**Why your biggest customer might not renew***Watch for the new sponsor who decides they don't need you.*](https://lowob.com/research/why-your-biggest-customer-might-not-renew/)[Distribution**Buy a booth, buy media, or just show up?***Most event value comes from meetings booked before you arrive.*](https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/)[Series · 25 chapters**Build your personal OS in 2027***Every part of your life AI can touch, and how to own it.*](https://lowob.com/research/personal-os/)[Free tool**TAM, SAM and SOM calculator***Size your market bottom-up, segment by segment.*](https://lowob.com/research/tam-sam-som-calculator/)[2027 Outlook**What AI answers actually cite***What controlled studies show gets a page cited, and what to stop paying for.*](https://lowob.com/research/ai-search-citations-2027/)[Index · Q1 2027**AI Pricing Index***How 26 AI products charge, and where the meter price is missing.*](https://lowob.com/research/ai-pricing-index/)
 
-[groundcontrol by **lowob** BETA**Get ahead of 2027: the dates that move AI, applied AI, Web3 and fundraising***12 deadlines in the next 90 days · 89 events ahead · 296 organizations*](https://lowob.com/research/ground-control/)
+[groundcontrol by **lowob** BETA**Get ahead of 2027: the dates that move AI, applied AI, Web3 and fundraising***12 deadlines in the next 90 days · 89 events ahead · 292 organizations*](https://lowob.com/research/ground-control/)
 
 ## Start here
 
@@ -75,7 +75,7 @@ Three free datasets and all 17 free tools. No signup. [See them all in groundcon
 
 * [**lowob** CORTEX · Free tool**Personal OS builder***A personal AI setup not locked to one vendor*](https://lowob.com/cortex/builder/)
 * [**lowob** SYNAPSE · Free tool**AI stack builder for your company***Plan the shared layer your agents work from*](https://lowob.com/synapse/builder/)
-* [**lowob** SYNAPSE · Free tool**2027 stack builder and tool directory***A starter stack and 582 tools in 45 categories*](https://lowob.com/synapse/stack/)
+* [**lowob** SYNAPSE · Free tool**2027 stack builder and tool directory***A starter stack and 578 tools in 45 categories*](https://lowob.com/synapse/stack/)
 * [**lowob** SYNAPSE · Free tool**SaaS renewal checker***Exposure by contract, notice dates and build versus buy*](https://lowob.com/synapse/renewal-checker/)
 * [**lowob** SYNAPSE · Free tool**Community and CX benchmark***Cost per message and unwatched hours*](https://lowob.com/synapse/cx-benchmark/)
 * [Index**AI Pricing Index***How 26 AI products charge going into 2027.*](https://lowob.com/research/ai-pricing-index/)
@@ -180,7 +180,7 @@ Three free datasets and all 17 free tools. No signup. [See them all in groundcon
   AI, marketing, media, fintech, SaaS, retail, creators and Asia, with checked dates.](https://lowob.com/research/events/)
 * [→
 
-  groundcontrol by **lowob** BETA · 296 tools
+groundcontrol by **lowob** BETA · 292 organizations
 
   ### The tool directory
 
@@ -203,7 +203,7 @@ Three free datasets and all 17 free tools. No signup. [See them all in groundcon
 * [**62**2027 guides](https://lowob.com/research/2027/)
 * [**17**2027 events](https://lowob.com/research/events/)
 
-893 library entries, including series hubs.
+972 library entries, including series hubs.
 
 THE LIBRARY
 
@@ -1951,7 +1951,7 @@ First meetings measure activity. Pipeline starts later. Give a deal forecast wei
 
 Revenue · AI
 
-Enterprise AI adoption statistics to plan 2027 on, from McKinsey, Census, Ramp, Menlo, KPMG, Gallup and Zapier, each with sample and date. Refreshed monthly.](https://lowob.com/research/enterprise-ai-adoption-statistics-2026/)[ExplainerBy **Chris Wells** · 30 November 2026
+Enterprise AI adoption statistics to plan 2027 on, from McKinsey, Census, Ramp, Menlo Ventures, KPMG, Gallup and Zapier, each with sample and date. Refreshed monthly.
 
 ## What Is Lower-Funnel Marketing? Tactics, Metrics and Why It Stops Working Alone
 

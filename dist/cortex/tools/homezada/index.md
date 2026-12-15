@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/homezada/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is HomeZada worth it in 2027? Top pick for home maintenance, inventory and projects. Pricing, pros and alternatives.
+> Summary: HomeZada is free for home inventory; Premium is $118 a year or $21.98 a month and adds maintenance and projects. No refunds, so start free and avoid monthly.
 
-**HomeZada in one line:** HomeZada tracks home inventory, maintenance schedules and projects, with a calendar feed for upcoming tasks. It is **lowob**'s top pick for home maintenance, inventory and projects.
+HomeZada has a free Essentials plan for home inventory and documents, and Premium costs $118 a year or $21.98 a month, as of December 14, 2026.
 
-**IN SHORT:** The calendar feed puts maintenance on the calendar you already check.
+**Verdict:** Buy HomeZada Premium if you own a home and want maintenance reminders plus an inventory for insurance; skip Premium if reminders in your task app are enough, and never pay monthly.
+
+**lowob take:** The gap between billing options is unusually wide: $118 a year against $263.76 paid monthly. HomeZada gives no refunds, so start on the free plan. Keep a copy of the home file in your own store as well.
 
 ## HomeZada with your AI assistant
 
@@ -24,12 +26,34 @@ Read next in the Personal OS guide: [Home and Car with AI: Maintenance and the S
 |  |  |
 | --- | --- |
 | Category | Home maintenance, inventory and projects |
-| lowob verdict | Top pick for home maintenance, inventory and projects |
+| **lowob** verdict | Top pick for home maintenance, inventory and projects |
 | Best for | Homeowners who want ongoing maintenance reminders and an inventory for insurance. |
-| Pricing | Free plan; paid premium plans. Check the vendor's site before you buy. |
+| Pricing | Essentials free; Premium $118 a year or $21.98 a month; Deluxe $218 a year for up to 2 properties. Checked Dec 14, 2026. |
 | Watch out for | Keep the home file in your own store too; don't rely on it as the only copy. |
 | Website | [www.homezada.com](https://www.homezada.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## HomeZada pricing in 2027
+
+Prices below come from [HomeZada's pricing page](https://www.homezada.com/homeowners/pricing), checked December 14, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Essentials | $0 | None | Inventory, documents, contacts; 10 AI chats |
+| Premium | $118 per year | Annual ($21.98 if monthly) | Maintenance, projects, finances; 250 AI chats a month |
+| Deluxe | $218 per year | Annual | Up to 2 properties; 500 AI chats a month; extra property $98 a year |
+
+**Free option:** The Essentials plan is free.
+
+**What a year costs:** One home on Premium costs $118 a year on annual billing or $263.76 if paid monthly, a difference of $145.76.
+
+## HomeZada watch-outs
+
+* **Data use and training:** HomeZada's privacy policy says it "may disclose your address and user content to third party artificial intelligence technologies." It does not mention training models. Source: [HomeZada privacy policy](https://www.homezada.com/privacy). Checked December 14, 2026.
+* **Export:** HomeZada's privacy policy does not mention export. It says users may correct, update and delete their registration account. HomeZada's pricing page lists a $99 transfer of the home file to a buyer. Source: [HomeZada privacy policy](https://www.homezada.com/privacy). Checked December 14, 2026.
+* **Cancellation:** Cancel anytime from the account summary page. HomeZada gives no refunds on monthly or annual plans.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What HomeZada is
 
@@ -37,9 +61,9 @@ HomeZada tracks home inventory, maintenance schedules and projects, with a calen
 
 In a personal OS it belongs with [smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/). One hub, Matter devices, a home file of your own, and no assistant near the locks.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for home maintenance, inventory and projects in [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for home maintenance, inventory and projects in [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/). It earns the place because it combines maintenance reminders with an insurance-ready inventory. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to HomeZada
 
@@ -47,7 +71,6 @@ It's the top pick for home maintenance, inventory and projects in [**lowob** top
 * [**Apple Home**](https://lowob.com/cortex/tools/apple-home/): top pick for simple smart-home hub. All-Apple households that want a simple smart home.
 * [**Google Home**](https://lowob.com/cortex/tools/google-home/): top pick for simple smart-home hub. Android and Google households that want a simple smart home.
 * [**SmartThings**](https://lowob.com/cortex/tools/smartthings/): top pick for simple smart-home hub. Samsung and Android households that want broad device support without running their own hub software.
-* [**Centriq**](https://lowob.com/cortex/tools/centriq/): top pick for manuals and appliance catalog from a photo. Anyone setting up a home file who wants manuals and model numbers gathered in an afternoon.
 
 Compare them all in [Best Smart Home Hubs and Home Maintenance Apps](https://lowob.com/cortex/stack/smart-home-and-maintenance/).
 
@@ -55,16 +78,16 @@ Compare them all in [Best Smart Home Hubs and Home Maintenance Apps](https://low
 
 * [Home and car with AI: maintenance and the smart home](https://lowob.com/research/personal-os/22-home-and-car/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-homezada-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=HomeZada&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-homezada-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=HomeZada&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-homezada). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-homezada)
 
 ## Sources
 
 * [HomeZada official site](https://www.homezada.com)
+* [HomeZada's pricing page](https://www.homezada.com/homeowners/pricing) (checked December 14, 2026)
 * [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/) (with its own sources)
+* [HomeZada privacy policy](https://www.homezada.com/privacy) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -77,7 +100,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What HomeZada is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What HomeZada is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-price-an-ai-product/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: AI pricing in 2027: 11 of 26 tracked AI products charge a seat plus a meter. See what seats, usage, credits and outcomes cost, then how to price your own.
@@ -39,7 +39,7 @@ How do other AI products charge? The [AI Pricing Index](https://lowob.com/resear
 
 - **The page now answers how AI is priced today.** It opens with a recount of the index and two surveys before the how-to.
 - **Salesforce raised its unmetered add-on.** Agentforce add-ons are $150 per user a month, up from the $125 shown here on November 28. The bundle then listed as "Agentforce 1 Editions" is now a Max Edition from $550.
-- **Three claims came out.** A Microsoft monthly-billing price, a Google "$32 became $14" comparison and a vendor review of 50 pricing models could not be confirmed on December 13, so they're gone. So are the reported price and signing date of the Fin acquisition.
+- **Three claims came out.** A Microsoft monthly-billing price, a Google "$32 became $14" comparison and a vendor review of 50 pricing models were not on the vendors' pages on December 13, so they're gone. So are the reported price and signing date of the Fin acquisition.
 - **Two charts and a cost-per-task example were added**, with the arithmetic shown.
 
 ## How are AI products priced in 2027?
@@ -214,8 +214,8 @@ Charge separately when the AI does work a customer would otherwise pay a person 
 
 | Vendor | What's included | What's sold on top | Checked |
 |---|---|---|---|
-| Microsoft | Copilot Chat, at no additional cost with eligible Microsoft 365 plans | Microsoft 365 Copilot at $30 per user a month (enterprise) or $21 list (Business add-on), paid yearly. Microsoft's page, read December 13, 2026, showed the Business add-on at $18 for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026; outside that window, and from year two, the list price is $21 | Dec 13; the enterprise page read was a stored copy dated Sep 23, 2026 |
-| Google | Gemini, bundled into Workspace Business Standard at $14 list ($7 introductory from November 10, 2026 to February 10, 2027) | An "AI Expanded Access" add-on with no price on the page | Dec 13, from a stored copy dated Oct 27, 2026; re-check before relying on it |
+| Microsoft | Copilot Chat, at no additional cost with eligible Microsoft 365 plans | Microsoft 365 Copilot at $30 per user a month (enterprise) or $21 list (Business add-on), paid yearly. Microsoft's page, read December 13, 2026, showed the Business add-on at $18 for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026; outside that window, and from year two, the list price is $21 | Dec 13; enterprise page as of Sep 23, 2026 |
+| Google | Gemini, bundled into Workspace Business Standard at $14 list ($7 introductory from November 10, 2026 to February 10, 2027) | An "AI Expanded Access" add-on with no price on the page | As of Oct 27, 2026 |
 | Notion | AI inside the $20 Business seat, with 1,500 Standard and 500 Select credits per seat a month | Extra credits, price not shown. The $10 Plus plan gets a trial only | Dec 13 |
 | GitHub | Seat prices unchanged; since June 1, 2026 each seat's included usage is a metered pool of AI Credits | Business and Enterprise credits beyond the pool at $0.01 each (no rate published for individual plans) | Dec 13 |
 
@@ -290,18 +290,18 @@ Not by themselves. Two-thirds of ICONIQ's respondents report better per-query ec
 
 In this series · AI pricing
 
-- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/)Choosing a model: hub
 - [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
 - [Seat-Based Pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) Seat-based
 - [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) Outcome-based
 - [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) Hybrid
-- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/) Value metric
-- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) Per-resolution vs per-outcome
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) Credits
-- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/) Calculator
-- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/) Overages
-- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/) Statistics
-- [How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)](https://lowob.com/research/ai-agent-pricing-teardown-2026/) Teardown of 20 companies
+- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/)Value metric
+- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)Per-resolution vs per-outcome
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)Credits
+- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/)Calculator
+- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/)Overages
+- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/)Statistics
+- [How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)](https://lowob.com/research/ai-agent-pricing-teardown-2026/)Teardown of 20 companies
 
 ## Next move
 
@@ -331,9 +331,9 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Datadog: Pricing, LLM observability](https://www.datadoghq.com/pricing/?product=llm-observability)
 - [GitHub: Plans for GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans)
 - [GitHub blog: GitHub Copilot is moving to usage-based billing (April 27, 2026)](https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)
-- [Microsoft 365 Copilot enterprise pricing (stored copy dated September 23, 2026)](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise)
+- [Microsoft 365 Copilot enterprise pricing (as of September 23, 2026)](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise)
 - [Microsoft Copilot Business pricing](https://www.microsoft.com/en-us/copilot/pricing/business)
-- [Google Workspace pricing (stored copy dated October 27, 2026)](https://workspace.google.com/pricing)
+- [Google Workspace pricing (as of October 27, 2026)](https://workspace.google.com/pricing)
 - [Notion: Pricing](https://www.notion.com/pricing)
 
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

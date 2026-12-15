@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/funnel-21-25-read-and-launch
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Diagnose the leak, change one thing, credit organic carefully, add paid media and assign the first 30 days.
+> Summary: Five lessons to launch a paid media test: diagnose the leak, change one thing, credit organic content carefully, add paid media and assign the first 30 days.
 
 ## Lesson 21: Read the first report and diagnose the leak
 

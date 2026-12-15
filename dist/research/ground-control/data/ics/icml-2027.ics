@@ -6,14 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:ICML 2027 (International Conference on Machine Learning)
 BEGIN:VEVENT
 UID:icml-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270807
 SUMMARY:ICML 2027 (International Conference on Machine Learning)
 LOCATION:Riocentro\, Rio de Janeiro\, Brazil
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ic
- ml.cc/\nDetails: https://lowob.com/research/ground-control/events/icml-2
- 027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://icml
+ .cc/\nDetails: https://lowob.com/research/ground-control/events/icml-2027/
 URL:https://lowob.com/research/ground-control/events/icml-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

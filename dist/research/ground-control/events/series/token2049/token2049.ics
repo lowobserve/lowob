@@ -5,46 +5,44 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol: TOKEN2049 2027
 BEGIN:VEVENT
-UID:token2049-dubai@lowob.com
-DTSTAMP:20261213T000000Z
+UID:token-dubai-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270423
 SUMMARY:TOKEN2049 Dubai 2027
 LOCATION:Madinat Jumeirah\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://to
- ken2049.com/dubai\nDetails: https://lowob.com/research/ground-control/ev
- ents/token-dubai-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://toke
+ n2049.com/dubai\nDetails: https://lowob.com/research/ground-control/events
+ /token-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/token-dubai-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:token-new-york-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:TOKEN2049 New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.token2049.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/token-new-york-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ token2049.com/\nDetails: https://lowob.com/research/ground-control/events/
+ token-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/token-new-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:token2049-singapore@lowob.com
-DTSTAMP:20261213T000000Z
+UID:token-singapore-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271008
 SUMMARY:TOKEN2049 Singapore 2027
-LOCATION:Marina Bay Sands\, 10 Bayfront Avenue\, Singapore
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://to
- ken2049.com/singapore/faqs\nDetails: https://lowob.com/research/ground-c
- ontrol/events/token-singapore-2027/
-URL:https://lowob.com/research/ground-control/events/token-singapore-2027
- /
+LOCATION:Marina Bay Sands\, Singapore\, Singapore
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://toke
+ n2049.com/singapore/faqs\nDetails: https://lowob.com/research/ground-contr
+ ol/events/token-singapore-2027/
+URL:https://lowob.com/research/ground-control/events/token-singapore-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

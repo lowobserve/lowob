@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/todoist/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
-> Summary: Is Todoist worth it in 2027? Top pick for cross-platform tasks. Pricing, what to watch out for and alternatives.
+> Summary: Todoist is free for 5 projects; Pro is $60 a year ($5 a month billed yearly) or $7 monthly. The safe cross-platform task list for mixed-device households.
 
-**Todoist in one line:** Todoist is a task manager for every major platform, with quick natural-language entry, projects, filters and shared projects. It is **lowob**'s top pick for cross-platform tasks.
+Todoist is free for up to 5 personal projects, and Todoist Pro costs $5 a month billed yearly ($60 a year) or $7 month to month, as of December 14, 2026.
 
-**IN SHORT:** The safe default if your devices are mixed. Keep it as the one list every task lands in, and let your assistant read it rather than run it.
+**Verdict:** Use Todoist if your devices are mixed and you want one task list that works the same on iPhone, Android, Windows, Mac and the web; skip Pro until 5 projects stop being enough.
+
+**lowob take:** It is the safe default. Keep it as the one list every task lands in, and let an assistant read it instead of running it. Exports leave out completed tasks, so do not treat it as an archive.
 
 ## Todoist with your AI assistant
 
@@ -28,11 +30,33 @@ Read next in the Personal OS guide: [AI Scheduling Assistant for Calendar, Trave
 | Category | Cross-platform tasks |
 | **lowob** verdict | Top pick for cross-platform tasks |
 | Best for | People who want one task list that works the same on iPhone, Android, Windows, Mac and the web. |
-| Pricing | Free Beginner plan with 5 personal projects. Pro is $7 a month or $60 a year; Business is $10 per user a month, or $8 billed yearly. Prices rose in December 2025. Check the vendor's site before you buy. |
-| Watch out for | The free plan caps you at 5 projects. People you share a project with need their own Pro plan to use Pro features there. |
+| Pricing | Beginner free (5 projects); Pro $5 a month billed yearly ($60) or $7 monthly; Business $8 a user billed yearly ($10 monthly). Checked Dec 14, 2026. |
+| Watch out for | The free plan caps you at 5 personal projects. People you share a project with need their own Pro plan to use Pro features there. |
 | Notes | Free tier |
 | Website | [todoist.com](https://www.todoist.com) |
-| Last reviewed | 10 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Todoist pricing in 2027
+
+Prices below come from [Todoist's pricing page](https://www.todoist.com/pricing), checked December 14, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Beginner | $0 | None | 5 personal projects; 3 filter views; 5 MB uploads |
+| Pro | $5 per month | Annual ($60 a year); $7 monthly | 300 personal projects |
+| Business | $8 per user per month | Annual ($96 a year); $10 monthly | Up to 500 team projects; plus local tax |
+
+**Free option:** Beginner is free with no time limit.
+
+**What a year costs:** One person on Pro pays $60 a year on yearly billing or $84 month to month, so yearly saves $24.
+
+## Todoist watch-outs
+
+* **Data use and training:** Doist's privacy policy says "we do not use information we collect from you" to train generalized AI or machine-learning models. Source: [Doist privacy policy](https://doist.com/privacy). Checked December 14, 2026.
+* **Export:** Todoist exports each project to CSV, and Pro and Business keep up to 21 downloadable backups. Completed tasks are not included in exports.
+* **Cancellation:** Not published on the pricing page.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Todoist is
 
@@ -40,9 +64,9 @@ Todoist is a task manager for every major platform, with quick natural-language 
 
 In a personal OS it belongs with [tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/). Pick one list that holds every task, then decide how much of your day you want an app to plan.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for cross-platform tasks in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for cross-platform tasks in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). It earns the place because it works the same on every platform. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Todoist
 
@@ -56,16 +80,15 @@ It's the top pick for cross-platform tasks in [The Best Task and Planning Apps f
 
 Compare them all in [Best Task and Planning Apps](https://lowob.com/cortex/stack/tasks-and-planning/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Todoist&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Todoist&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-todoist). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-todoist)
 
 ## Sources
 
 * [Todoist official site](https://www.todoist.com)
-* [Todoist pricing and plan details](https://www.todoist.com/help/account-and-billing/plans/todoist-plans-pricing-and-billing-faq-Vq2z0HWL6) (checked December 2026)
+* [Todoist's pricing page](https://www.todoist.com/pricing) (checked December 14, 2026)
+* [Doist privacy policy](https://doist.com/privacy) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -78,7 +101,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Todoist is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Sources](#sources)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Todoist is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Sources](#sources)

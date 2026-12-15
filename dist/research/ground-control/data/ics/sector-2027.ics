@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:SecTor 2027
 BEGIN:VEVENT
 UID:sector-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271029
 SUMMARY:SecTor 2027
-LOCATION:Metro Toronto Convention Centre (MTCC)\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
- -control/events/sector-2027/
+LOCATION:Metro Toronto Convention Centre (MTCC)\, Toronto\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
+ trol/events/sector-2027/
 URL:https://lowob.com/research/ground-control/events/sector-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

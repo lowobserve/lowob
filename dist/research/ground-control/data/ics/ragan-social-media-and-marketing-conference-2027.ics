@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ragan Social Media & Marketing Conference 2027
+BEGIN:VEVENT
+UID:ragan-social-media-and-marketing-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ragan Social Media & Marketing Conference 2027
+LOCATION:Walt Disney World Swan & Dolphin Resort\, Orlando\, FL\, United St
+ ates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/social-media-marketing-conference/\nDetails: https://lowob
+ .com/research/ground-control/events/ragan-social-media-and-marketing-confe
+ rence-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-social-media-and
+ -marketing-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

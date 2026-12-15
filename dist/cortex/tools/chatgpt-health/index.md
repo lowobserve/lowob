@@ -2,15 +2,17 @@
 
 Source: https://lowob.com/cortex/tools/chatgpt-health/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is ChatGPT Health worth it in 2027? Top pick for completeness. Best for people who want help organizing health data and preparing questions for appointments.
+> Summary: ChatGPT Health is free on US ChatGPT plans and is not HIPAA-eligible. Good for organizing records and appointment questions; turn off model improvement first.
+
+ChatGPT Health is included at no extra charge for US users on ChatGPT Free, Go, Plus and Pro, and OpenAI says it is not HIPAA-eligible, as of December 14, 2026.
 
 *This page is about organizing health information. For anything about your health, talk to a qualified clinician.*
 
-**ChatGPT Health in one line:** ChatGPT Health is a separate area in ChatGPT that connects Apple Health, Health Connect, supported US provider portals, One Medical and Function Health. It is **lowob**'s top pick for completeness.
+**Verdict:** Use ChatGPT Health to organize records and prepare questions for an appointment; skip it if you need HIPAA protection or want an answer about your own health, which belongs with a clinician.
 
-**IN SHORT:** Use it read-only with selected data types, and take anything that matters to a clinician.
+**lowob take:** It connects the most sources: Apple Health, Health Connect, provider portals and labs. Synced data is not used to train foundation models, but chats that refer to it can be unless you switch that off. Use it read-only, with selected data types.
 
 ## ChatGPT Health with your AI assistant
 
@@ -26,12 +28,32 @@ Read next in the Personal OS guide: [Your Health Data with AI: Organizing, Not D
 |  |  |
 | --- | --- |
 | Category | Assistant connection for health records |
-| lowob verdict | Top pick for completeness |
+| **lowob** verdict | Top pick for completeness |
 | Best for | People who want help organizing health data and preparing questions for appointments. |
-| Pricing | Included with ChatGPT plans in the US, including free. Check the vendor's site before you buy. |
+| Pricing | No separate charge; included with ChatGPT Free, Go, Plus and Pro in the US. Checked Dec 14, 2026. |
 | Watch out for | Not covered by HIPAA once connected. Early tests of assistants reading years of wearable data were not encouraging. It organizes information; decisions belong with a clinician. |
 | Website | [chatgpt.com](https://chatgpt.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## ChatGPT Health pricing in 2027
+
+ChatGPT Health has no separate price. [OpenAI's Health help article](https://help.openai.com/en/articles/20001036-what-is-chatgpt-health) lists it for eligible US users of Free, Go, Plus and Pro (checked December 14, 2026).
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Health in ChatGPT | $0 | None | US only; usage limits follow your ChatGPT plan (Go $8, Plus $20 a month) |
+
+**Free option:** Included on the free ChatGPT plan in the US.
+
+**What a year costs:** $0 a year on top of whatever ChatGPT plan you hold. On Plus that is $240 a year for the assistant as a whole.
+
+## ChatGPT Health watch-outs
+
+* **Data use and training:** Data synced through Health is not used to train foundation models. Conversations that reference it can be, unless you turn off "Improve the model for everyone" in Settings, Data controls.
+* **Export:** Not published for Health data specifically. Disconnecting a source deletes its synced data from OpenAI's systems within 30 days; chats stay until you delete them.
+* **Cancellation:** Nothing separate to cancel. OpenAI offers no Business Associate Agreement for it, so it sits outside HIPAA.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What ChatGPT Health is
 
@@ -39,9 +61,9 @@ ChatGPT Health is a separate area in ChatGPT that connects Apple Health, Health 
 
 In a personal OS it belongs with [health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/). One hub, one assistant connection if you want it, and wearables that write to the hub.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for completeness in [**lowob** top picks for 2027: health data and wearables](https://lowob.com/research/lowob-top-picks-2027-health/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for completeness in [**lowob** top picks for 2027: health data and wearables](https://lowob.com/research/lowob-top-picks-2027-health/). It earns the place because it connects the widest set of health sources of any assistant. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to ChatGPT Health
 
@@ -59,16 +81,16 @@ Compare them all in [Best Health Hubs and Wearables](https://lowob.com/cortex/st
 * [Your health data with AI: organized and private](https://lowob.com/research/personal-os/21-health-and-body/)
 * [One home for your life admin](https://lowob.com/research/personal-os/09-the-record/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-chatgpt-health-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=ChatGPT%20Health&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-chatgpt-health-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=ChatGPT%20Health&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-chatgpt-health). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-chatgpt-health)
 
 ## Sources
 
 * [ChatGPT Health official site](https://chatgpt.com)
+* [OpenAI's Health help article](https://help.openai.com/en/articles/20001036-what-is-chatgpt-health) (checked December 14, 2026)
 * [**lowob** top picks for 2027: health data and wearables](https://lowob.com/research/lowob-top-picks-2027-health/) (with its own sources)
+* [OpenAI's ChatGPT pricing page](https://learn.chatgpt.com/docs/pricing) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -81,7 +103,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What ChatGPT Health is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What ChatGPT Health is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)

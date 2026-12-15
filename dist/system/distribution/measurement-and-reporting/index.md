@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/measurement-and-reporting/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Make results comparable across channels so the team can make the next spending decision.
+> Summary: Make results comparable across channels so the team can make the next spending decision. Main deliverable: KPI framework, 2 to 4 weeks after a lowob READ.
 
 [Distribution](https://lowob.com/distribution/)
 
-Make results comparable across channels so the team can make the next spending decision.
+Make results comparable across channels so the team can make the next spending decision. Main deliverable: KPI framework, 2 to 4 weeks after a lowob READ.
 
 We agree common metrics, write down what attribution can and can’t tell you, and set one source for each key number.
 

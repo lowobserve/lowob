@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/comparisons/
 Publisher: lowob (https://lowob.com)
 
-> Summary: 96 comparisons from lowob RESEARCH. Tools, methods and terms side by side, with a verdict for each.
+> Summary: 100 side-by-side comparisons from lowob RESEARCH: LLM observability, CDPs, AI pricing models, billing platforms and more. Each one ends with a verdict.
 
 **lowob** / SITE MENU
 
@@ -13,7 +13,7 @@ Commercial systems, research, deadlines and the news that moves markets.
 
 **lowob** RESEARCH · Comparisons
 
-Tools, methods and terms side by side, with a verdict for each.
+Tools, methods and terms side by side, with a verdict for each. Tool pages grouped by stack category are in AI and GTM tool comparisons; ranked lists and top picks have their own index.
 
 ## Other formats
 
@@ -25,7 +25,7 @@ Tools, methods and terms side by side, with a verdict for each.
 * [**17**2027 events](https://lowob.com/research/events/)
 * [**875**Everything](https://lowob.com/research/#all)
 
-96 pieces.
+100 pieces.
 
 THE LIBRARY
 
@@ -35,7 +35,7 @@ Search lowob RESEARCH
 
 Topic
 
-Showing 20 of 96 research articles.
+Showing 20 of 100 research articles.
 
 [ResearchBy **Chris Wells** · 3 December 2026
 

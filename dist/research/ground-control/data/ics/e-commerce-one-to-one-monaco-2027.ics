@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:One to One Retail E-Commerce Monaco 2027
+BEGIN:VEVENT
+UID:e-commerce-one-to-one-monaco-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:One to One Retail E-Commerce Monaco 2027
+LOCATION:Monaco\, Monaco
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ 1to1-retail-ecommerce.com/fr-FR\nDetails: https://lowob.com/research/groun
+ d-control/events/e-commerce-one-to-one-monaco-2027/
+URL:https://lowob.com/research/ground-control/events/e-commerce-one-to-one-
+ monaco-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

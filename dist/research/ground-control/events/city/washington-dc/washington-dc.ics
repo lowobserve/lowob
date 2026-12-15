@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Washington\, DC\, 2027
+BEGIN:VEVENT
+UID:state-of-the-net-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:State of the Net 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ stateofthenet.org/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/state-of-the-net-2027/
+URL:https://lowob.com/research/ground-control/events/state-of-the-net-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iapp-global-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:IAPP Global Summit 2027
+LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-global-summit\nDetails: https://lowob.com/research/gr
+ ound-control/events/iapp-global-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-global-summit-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iab-public-policy-and-legal-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:IAB Public Policy & Legal Summit 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/iab-public-policy-and-legal-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iab-public-policy-and-
+ legal-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innovative-payments-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Innovative Payments Conference 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ipa.org/ipc.html\nDetails: https://lowob.com/research/ground-control/event
+ s/innovative-payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/innovative-payments-co
+ nference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc-blockchain-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:DC Blockchain Summit 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dcbl
+ ockchainsummit.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/dc-blockchain-summit-2027/
+URL:https://lowob.com/research/ground-control/events/dc-blockchain-summit-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:compliance-week-national-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Compliance Week National Conference 2027
+LOCATION:The Mayflower Hotel\, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ complianceweek.com/events\nDetails: https://lowob.com/research/ground-cont
+ rol/events/compliance-week-national-conference-2027/
+URL:https://lowob.com/research/ground-control/events/compliance-week-nation
+ al-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:privacy-security-forum-spring-academy-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Privacy + Security Forum Spring Academy 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ privacysecurityacademy.com/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/privacy-security-forum-spring-academy-2027/
+URL:https://lowob.com/research/ground-control/events/privacy-security-forum
+ -spring-academy-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-expo-for-national-competitiveness-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:AI+ Expo 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://expo
+ .scsp.ai\nDetails: https://lowob.com/research/ground-control/events/ai-exp
+ o-for-national-competitiveness-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-for-national-c
+ ompetitiveness-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stablecon-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Stablecon 2027 (US)
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ stablecon.com\nDetails: https://lowob.com/research/ground-control/events/s
+ tablecon-2027/
+URL:https://lowob.com/research/ground-control/events/stablecon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afp-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271111
+SUMMARY:AFP 2027
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
+ erence.financialprofessionals.org/\nDetails: https://lowob.com/research/gr
+ ound-control/events/afp-2027/
+URL:https://lowob.com/research/ground-control/events/afp-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forrester-security-and-risk-forum-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:Forrester Security & Risk Forum 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ forrester.com/event/security-risk/\nDetails: https://lowob.com/research/gr
+ ound-control/events/forrester-security-and-risk-forum-2027/
+URL:https://lowob.com/research/ground-control/events/forrester-security-and
+ -risk-forum-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

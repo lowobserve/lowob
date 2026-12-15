@@ -4,7 +4,7 @@ Source: https://lowob.com/research/content-licensing-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: The largest disclosed AI licensing deals pay about $50M a year, while small publishers lost 60% of search referrals. Who pays for content in 2027.
@@ -139,7 +139,7 @@ Empire Flippers switched to annual multiples on September 8, 2026. Its 2026 aver
 
 Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
 
-Flippa's H1 2026 report has been cited at a 2.32x average multiple for content sites and 4.68x for the top quartile, but the report could not be opened to confirm those figures, so treat them as unconfirmed.
+Flippa's H1 2026 report has been cited at a 2.32x average multiple for content sites and 4.68x for the top quartile, and those are secondhand figures, not read in the report itself.
 
 To value your own archive, see [what is your content library worth](https://lowob.com/research/what-is-your-content-library-worth/) and [valuing content before it earns](https://lowob.com/research/valuing-content-before-it-earns/).
 
@@ -260,6 +260,6 @@ Sources: deal and lawsuit trackers (Press Gazette, Media and the Machine), court
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

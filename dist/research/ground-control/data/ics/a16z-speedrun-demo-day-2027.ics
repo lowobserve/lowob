@@ -6,15 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:a16z speedrun Demo Day (April 2027)
 BEGIN:VEVENT
 UID:a16z-speedrun-demo-day-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:a16z speedrun Demo Day (April 2027)
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp
- eedrun.a16z.com/demo-day\nDetails: https://lowob.com/research/ground-con
- trol/events/a16z-speedrun-demo-day-2027/
-URL:https://lowob.com/research/ground-control/events/a16z-speedrun-demo-d
- ay-2027/
+LOCATION:United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://spee
+ drun.a16z.com/demo-day\nDetails: https://lowob.com/research/ground-control
+ /events/a16z-speedrun-demo-day-2027/
+URL:https://lowob.com/research/ground-control/events/a16z-speedrun-demo-day
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

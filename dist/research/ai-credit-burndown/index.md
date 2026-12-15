@@ -118,7 +118,7 @@ Run the same pool at three growth rates and the year ends three different ways.
 | 8% | 1,138,628 | 61,372 | about $307 expired | No |
 | 10% | 1,283,057 | 83,057 over | about $415 overage at list rate | Month 12 |
 
-The asymmetry is the useful part. At flat use, $2,400 of a $6,000 purchase expires, because unused Flex Credits don't carry into later terms. At 10% growth, the overage costs about $415, billed at the contracted rate with no penalty. Under list pricing, buying too much is the costlier mistake with Salesforce, by a wide margin. Negotiated Flex Credit prices go through Salesforce sales and couldn't be checked for this guide, so confirm your own contracted rate before you rely on that.
+The asymmetry is the useful part. At flat use, $2,400 of a $6,000 purchase expires, because unused Flex Credits don't carry into later terms. At 10% growth, the overage costs about $415, billed at the contracted rate with no penalty. Under list pricing, buying too much is the costlier mistake with Salesforce, by a wide margin. Negotiated Flex Credit prices go through Salesforce sales , so confirm your own contracted rate before you rely on that.
 
 Two Salesforce rules shape the choice of model. Flex Credits and the $2 per conversation meter can't both be used in the same org. And conversation pricing, add-ons and Agentforce 1 Editions aren't available with PayGo or Pre-Commit. Salesforce's [pricing page](https://www.salesforce.com/agentforce/pricing/) says its pricing is subject to change. For the full price list, see [Salesforce Agentforce pricing](https://lowob.com/research/salesforce-agentforce-pricing/).
 

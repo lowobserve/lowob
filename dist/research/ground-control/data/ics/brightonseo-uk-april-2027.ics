@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:brightonSEO UK April 2027
 BEGIN:VEVENT
 UID:brightonseo-uk-april-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417
 SUMMARY:brightonSEO UK April 2027
 LOCATION:Brighton\, United Kingdom
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://br
- ightonseo.com/\nDetails: https://lowob.com/research/ground-control/event
- s/brightonseo-uk-april-2027/
-URL:https://lowob.com/research/ground-control/events/brightonseo-uk-april
- -2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://brig
+ htonseo.com/\nDetails: https://lowob.com/research/ground-control/events/br
+ ightonseo-uk-april-2027/
+URL:https://lowob.com/research/ground-control/events/brightonseo-uk-april-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

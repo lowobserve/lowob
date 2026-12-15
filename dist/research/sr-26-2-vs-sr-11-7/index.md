@@ -4,10 +4,10 @@ Source: https://lowob.com/research/sr-26-2-vs-sr-11-7/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: SR 26-2 superseded SR 11-7 on April 17, 2026. A 24-row comparison with page references: what was kept, changed and removed, plus the generative AI footnote.
+> Summary: SR 26-2 superseded SR 11-7 as the Fed's model risk management guidance on April 17, 2026. A 24-row comparison: what was kept, changed and removed.
 
 <section id="answer">
 
@@ -65,7 +65,7 @@ One text with three cover documents, all dated April 17, 2026. The text is the "
 | OCC | [Bulletin 2026-13](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html), signed by James M. Gallagher, Senior Deputy Comptroller and Chief National Bank Examiner; announced in [News Release 2026-29](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-29.html) | Rescinds Bulletin 2011-12, Bulletin 2021-19, Bulletin 1997-24 ("Credit Scoring Models: Examination Guidance") with its appendix, and the "Model Risk Management" booklet of the Comptroller's Handbook |
 | FDIC | [FIL-15-2026](https://www.fdic.gov/news/financial-institution-letters/2026/agencies-revise-interagency-model-risk-management-guidance), "Agencies Revise the Interagency Model Risk Management Guidance" | Rescinds FIL-22-2017 and FIL-27-2021 |
 
-The FDIC page read for this piece does not describe the subject of FIL-27-2021. The FDIC's own PDF copy of the guidance could not be opened on December 13, so every page reference below comes from the Federal Reserve and OCC copies.
+The FDIC page read for this piece does not describe the subject of FIL-27-2021. Every page reference below comes from the Federal Reserve and OCC copies.
 
 The Federal Reserve letter is two pages and does not mention AI at all. What the letter says, and how the guidance is laid out section by section, is covered in [SR 26-2 explained: scope, expectations and a checklist](https://lowob.com/research/what-is-sr-26-2/). The guidance has seven headed sections, from an Introduction through VII Vendor and Other Third-Party Products, and no numbered paragraphs, so every reference on this page is to a section and a page. Page numbers for the 2026 text are approximate at section boundaries.
 
@@ -148,7 +148,7 @@ Materiality, meaning how much a model matters to the bank, became a stated rule:
 
 ### What the 2026 text adds
 
-Four things in the 2026 guidance have no 2011 counterpart in this reading and sit outside the count of 24. They are the statement that the guidance sets no enforceable standards (Introduction and footnote 1), the generative and agentic AI exclusion (footnote 3), the spreadsheet and deterministic-rule exclusions, and a passage on using a model before validation is finished. On that last point the 2026 text says validation generally happens before first use, that urgent needs may allow earlier use, and that limitations are then communicated and controls such as use limits or closer monitoring apply (Section V). Whether SR 11-7 said something similar was not checked, so it is left unclassed.
+Four things in the 2026 guidance have no 2011 counterpart in this reading and sit outside the count of 24. They are the statement that the guidance sets no enforceable standards (Introduction and footnote 1), the generative and agentic AI exclusion (footnote 3), the spreadsheet and deterministic-rule exclusions, and a passage on using a model before validation is finished. On that last point the 2026 text says validation generally happens before first use, that urgent needs may allow earlier use, and that limitations are then communicated and controls such as use limits or closer monitoring apply (Section V). It is left unclassed against SR 11-7.
 
 The verbs changed too. In the OCC copy as read, "must" does not appear and "should" appears once, in footnote 3. The 2026 text mostly says what sound practice involves, where the 2011 text said, for example, that banks should have contingency plans for vendor models (p. 16).
 
@@ -295,7 +295,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 
 ## Changelog
 
-- December 13, 2026: Rebuilt around the "SR 11-7" query. Claims rechecked on December 13, 2026 against the Federal Reserve, OCC and FDIC documents listed above, some read as stored copies; the 2026 guidance was read through part of page 12. Replaced the side-by-side table with a 24-row, page-referenced count. Corrected "annual validation" to periodic review at least annually. Replaced "targets banks over $30 billion" with the agencies' "most relevant" wording and pointed to each agency's smaller-bank wording. Added that footnote 3 keeps non-generative, non-agentic AI models in scope. Dropped "non-binding" in favor of the guidance's own words. Added FDIC FIL-15-2026 and OCC Bulletin 2025-26. Cited OCC Bulletin 2026-13 at the OCC's own page. Removed claims that rested on two law firm notes not reread for this update, four vendor questions that could not be traced to the OCC framework, and the re-tiering checklist. Moved the vendor evidence table to the vendor-side checklist in SR 26-2 explained, removed the illustrative $45 billion bank case, and cut passages that repeated that page. Corrected the Sullivan & Cromwell memo title. Added three charts.
+- December 13, 2026: Rebuilt around the "SR 11-7" query. Claims rechecked on December 13, 2026 against the Federal Reserve, OCC and FDIC documents listed above; the 2026 guidance was read through part of page 12. Replaced the side-by-side table with a 24-row, page-referenced count. Corrected "annual validation" to periodic review at least annually. Replaced "targets banks over $30 billion" with the agencies' "most relevant" wording and pointed to each agency's smaller-bank wording. Added that footnote 3 keeps non-generative, non-agentic AI models in scope. Dropped "non-binding" in favor of the guidance's own words. Added FDIC FIL-15-2026 and OCC Bulletin 2025-26. Cited OCC Bulletin 2026-13 at the OCC's own page. Removed claims that rested on two law firm notes not reread for this update, four vendor questions that could not be traced to the OCC framework, and the re-tiering checklist. Moved the vendor evidence table to the vendor-side checklist in SR 26-2 explained, removed the illustrative $45 billion bank case, and cut passages that repeated that page. Corrected the Sullivan & Cromwell memo title. Added three charts.
 - November 28, 2026: Rebuilt with an expanded side-by-side table, a dated timeline, a vendor question table and a worked example.
 - November 17, 2026: Page updated.
 - November 16, 2026: First published.

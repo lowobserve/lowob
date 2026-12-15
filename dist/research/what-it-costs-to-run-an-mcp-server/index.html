@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="What it costs to run an MCP server: a worked monthly bill"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/14"/><meta name="citation_online_date" content="2026/12/14"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-it-costs-to-run-an-mcp-server/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>What it costs to run an MCP server: a worked monthly bill</title><link href="https://lowob.com/research/what-it-costs-to-run-an-mcp-server/" rel="canonical"/><link href="/research/what-it-costs-to-run-an-mcp-server/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Hosting a remote MCP server for 2,000 users costs about $5.48 a month on Cloudflare Workers. Enterprise sign-in adds $474. Four cost lines, published prices."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="What it costs to run an MCP server: a worked monthly bill" property="og:title"/><meta content="Hosting a remote MCP server for 2,000 users costs about $5.48 a month on Cloudflare Workers. Enterprise sign-in adds $474. Four cost lines, published prices." property="og:description"/><meta content="https://lowob.com/research/what-it-costs-to-run-an-mcp-server/" property="og:url"/><meta property="og:image" content="https://lowob.com/assets/og/research-what-it-costs-to-run-an-mcp-server.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:type" content="image/png"/><meta content="What it costs to run an MCP server: a worked monthly bill" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-14" property="article:published_time"/><meta content="2026-12-14" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="What it costs to run an MCP server: a worked monthly bill" name="twitter:title"/><meta content="Hosting a remote MCP server for 2,000 users costs about $5.48 a month on Cloudflare Workers. Enterprise sign-in adds $474. Four cost lines, published prices." name="twitter:description"/><meta name="twitter:image" content="https://lowob.com/assets/og/research-what-it-costs-to-run-an-mcp-server.png"/><style>#article-body .article-table-scroll table{table-layout:auto!important}#article-body .article-table-scroll th,#article-body .article-table-scroll td{overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What it costs to run an MCP server: a worked monthly bill", "description": "Hosting a remote MCP server for 2,000 users costs about $5.48 a month on Cloudflare Workers. Enterprise sign-in adds $474. Four cost lines, published prices.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-it-costs-to-run-an-mcp-server/", "url": "https://lowob.com/research/what-it-costs-to-run-an-mcp-server/", "citation": ["https://developers.cloudflare.com/workers/platform/pricing/", "https://developers.cloudflare.com/durable-objects/platform/pricing/", "https://developers.cloudflare.com/agents/guides/remote-mcp-server/", "https://aws.amazon.com/lambda/pricing/", "https://vercel.com/pricing", "https://workos.com/pricing", "https://auth0.com/pricing", "https://stytch.com/pricing", "https://modelcontextprotocol.io/specification/latest/basic/authorization", "https://docs.stripe.com/mcp", "https://developers.intercom.com/docs/guides/mcp"], "datePublished": "2026-12-14", "dateModified": "2026-12-14", "image": "https://lowob.com/assets/og/research-what-it-costs-to-run-an-mcp-server.png", "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What it costs to run an MCP server: a worked monthly bill", "item": "https://lowob.com/research/what-it-costs-to-run-an-mcp-server/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can an MCP server be hosted for free?", "acceptedAnswer": {"@type": "Answer", "text": "At low volume, yes. Cloudflare's Workers Free plan allows 100,000 requests a day with 10 milliseconds of CPU per request, and AWS Lambda's free tier includes 1 million requests and 400,000 GB-seconds a month. Sign-in is free up to 1 million monthly users on WorkOS AuthKit and 25,000 on Auth0's free plan."}}, {"@type": "Question", "name": "What is the biggest cost of running an MCP server?", "acceptedAnswer": {"@type": "Answer", "text": "For a server sold to companies, sign-in. Hosting 3.6 million requests a month is under $7 on Cloudflare Workers or AWS Lambda and $20 on Vercel Pro, while WorkOS lists single sign-on at $125 per connection a month. Staff time to keep the server current has no list price and is usually larger again."}}, {"@type": "Question", "name": "Does the MCP protocol itself cost anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. The protocol is an open standard with no license fee. The bill comes from where the server runs, how users sign in, and whatever paid API the server calls on their behalf."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-it-costs-to-run-an-mcp-server" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-it-costs-to-run-an-mcp-server" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-it-costs-to-run-an-mcp-server.svg" alt="" width="420" height="201" decoding="async"/><h1>What it costs to run an MCP server: a worked monthly bill</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-14">Dec 14, 2026</time> · 8-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-it-costs-to-run-an-mcp-server" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Running a remote MCP server for 2,000 users costs about $5.48 a month to host on Cloudflare Workers at December 2026 prices, and $0 for sign-in on a free identity tier. The bill changes when the server is sold to companies: three single sign-on connections and a custom sign-in domain on WorkOS add $474, taking the month to $479.48. Hosting is 1.1% of that.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> An MCP server has four cost lines: hosting, sign-in, usage of whatever it calls, and upkeep. Hosting is the one people ask about and the smallest. Sign-in is free until a customer wants single sign-on. Usage depends on the API behind the server. Upkeep is staff time, has no list price and, in <b>lowob</b>'s view, is the largest.</p>
+<p>Every price below is a third party's published price, with the date it was read. None is a <b>lowob</b> price. For whether to host a server at all or use a vendor's, see <a href="/research/remote-vs-local-mcp-servers/">remote vs local MCP servers</a>.</p>
+<h2 id="the-four-cost-lines">The four cost lines</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Line</th>
+<th scope="col">What sets it</th>
+<th scope="col">Typical unit</th>
+<th scope="col">Where it starts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hosting</td>
+<td>Requests and compute time</td>
+<td>Per million requests; CPU milliseconds or GB-seconds</td>
+<td>$0 on free tiers</td>
+</tr>
+<tr>
+<td>Sign-in</td>
+<td>Users and enterprise connections</td>
+<td>Monthly active users; SSO connections</td>
+<td>$0 on free tiers</td>
+</tr>
+<tr>
+<td>Usage</td>
+<td>The API or database the server calls</td>
+<td>That vendor's unit: credits, calls, rows</td>
+<td>Depends on the API</td>
+</tr>
+<tr>
+<td>Upkeep</td>
+<td>Protocol revisions, client changes, security review</td>
+<td>Staff hours</td>
+<td>Not published; no vendor prices it</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="hosting-three-published-price-lists">Hosting: three published price lists</h2>
+<p>A remote MCP server is a small web service. Under the protocol's Streamable HTTP transport each message is an HTTP request, so the hosting meter is the same one any API runs on.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Host</th>
+<th scope="col">Free allowance</th>
+<th scope="col">Paid base</th>
+<th scope="col">Per-request price</th>
+<th scope="col">Compute price</th>
+<th scope="col">Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloudflare Workers</td>
+<td>100,000 requests a day, 10 ms CPU per request</td>
+<td>$5 a month, including 10 million requests and 30 million CPU ms</td>
+<td>$0.30 per million after that</td>
+<td>$0.02 per million CPU ms</td>
+<td>Dec 14, 2026</td>
+</tr>
+<tr>
+<td>AWS Lambda</td>
+<td>1 million requests and 400,000 GB-seconds a month</td>
+<td>None</td>
+<td>$0.20 per million</td>
+<td>$0.0000166667 per GB-second (x86, US East)</td>
+<td>Dec 14, 2026</td>
+</tr>
+<tr>
+<td>Vercel</td>
+<td>Hobby: capped usage, 1 developer</td>
+<td>Pro: $20 per developer seat a month, with a $20 usage credit</td>
+<td>From $0.60 per million invocations</td>
+<td>From $0.128 per CPU hour</td>
+<td>Dec 13, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two notes on those rows. Cloudflare bills CPU time, not waiting time, which suits a server that spends most of each call waiting on another API. Lambda bills wall-clock duration times memory, so the same waiting is paid for. A public address for the function (a function URL or an API gateway) and data transfer were not priced for this piece. Not covered.</p>
+<p>Cloudflare's guide for a remote MCP server says the basic handler is stateless and needs no Durable Object. A server that keeps per-user state there adds a second meter: on the paid plan, 1 million Durable Object requests a month are included, then $0.15 per million, with duration at $12.50 per million GB-seconds past 400,000.</p>
+<h2 id="sign-in-free-until-a-customer-asks-for-sso">Sign-in: free until a customer asks for SSO</h2>
+<p>The MCP specification makes authorization optional, and Cloudflare's guide is blunt about what that means: without it, anyone can connect. A server that touches private data needs sign-in, and the specification's HTTP flow is built on OAuth 2.1.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Provider</th>
+<th scope="col">Free tier</th>
+<th scope="col">Past the free tier</th>
+<th scope="col">Enterprise add-ons</th>
+<th scope="col">Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WorkOS</td>
+<td>AuthKit free to 1 million monthly active users</td>
+<td>$2,500 a month per additional 1 million users</td>
+<td>SSO $125 per connection a month (first 15); custom domain $99 a month</td>
+<td>Dec 14, 2026</td>
+</tr>
+<tr>
+<td>Auth0</td>
+<td>Free to 25,000 monthly active users; lists "Auth for MCP" as included</td>
+<td>Essentials $35 a month and Professional $240 a month, each shown with 500 monthly active users</td>
+<td>Enterprise: custom</td>
+<td>Dec 14, 2026</td>
+</tr>
+<tr>
+<td>Stytch</td>
+<td>10,000 monthly active users and AI agents, 5 SSO or SCIM connections</td>
+<td>Per-user price: Not published on the pricing page</td>
+<td>$125 per SSO or SCIM connection past 5</td>
+<td>Dec 14, 2026</td>
+</tr>
+<tr>
+<td>Cloudflare Workers OAuth Provider</td>
+<td>A library used in Cloudflare's guide, with GitHub, Google or Cloudflare Access as the sign-in</td>
+<td>No separate price stated</td>
+<td>None stated</td>
+<td>Dec 14, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<p>WorkOS lists MCP auth as a feature and gives no separate price for it.</p>
+<h2 id="worked-example-one-month-2-000-users">Worked example: one month, 2,000 users</h2>
+<p><em>Illustrative product, real published prices.</em> A software company runs one remote MCP server for its customers.</p>
+<p><strong>Assumptions (illustrative):</strong> 2,000 connected users; 30 tool calls per user per day; 30 days; 2 HTTP requests per tool call; 15 ms of CPU per request; 200 ms wall-clock at 512 MB on Lambda.</p>
+<p><strong>Volume</strong></p>
+<ul>
+<li>Tool calls: 2,000 × 30 × 30 = 1,800,000.</li>
+<li>Requests: 1,800,000 × 2 = 3,600,000.</li>
+<li>CPU time: 3,600,000 × 15 ms = 54,000,000 ms.</li>
+</ul>
+<p><strong>Hosting, three ways</strong></p>
+<ul>
+<li><strong>Cloudflare Workers Paid.</strong> Base $5.00. Requests: 3.6 million is inside the 10 million included, $0. CPU: 54 million − 30 million included = 24 million ms × $0.02 per million = $0.48. Total <strong>$5.48</strong>.</li>
+<li><strong>AWS Lambda.</strong> Each request uses 0.2 s × 0.5 GB = 0.1 GB-second, so 3,600,000 × 0.1 = 360,000 GB-seconds. At list: requests 3.6 × $0.20 = $0.72, compute 360,000 × $0.0000166667 = $6.00, total <strong>$6.72</strong>. With the monthly free tier: requests (3.6 − 1.0) × $0.20 = $0.52, compute inside the 400,000 allowance, total <strong>$0.52</strong>, before data transfer.</li>
+<li><strong>Vercel Pro, one developer seat.</strong> Invocations 3.6 × $0.60 = $2.16. CPU 54,000,000 ms = 54,000 s = 15 hours × $0.128 = $1.92. Usage $2.16 + $1.92 = $4.08, inside the $20 credit. Total <strong>$20.00</strong>.</li>
+</ul>
+<p><strong>Sign-in</strong></p>
+<ul>
+<li>2,000 users is inside every free tier in the table: <strong>$0</strong>.</li>
+<li>Then three enterprise customers ask for single sign-on and the company wants sign-in on its own domain. On WorkOS: 3 × $125 = $375, plus $99 for the custom domain = <strong>$474</strong>.</li>
+</ul>
+<p><strong>The bill</strong></p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Line</th>
+<th scope="col">Self-serve product</th>
+<th scope="col">With three enterprise customers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hosting (Cloudflare Workers Paid)</td>
+<td>$5.48</td>
+<td>$5.48</td>
+</tr>
+<tr>
+<td>Sign-in (WorkOS)</td>
+<td>$0.00</td>
+<td>$474.00</td>
+</tr>
+<tr>
+<td>Usage of the API behind it</td>
+<td>Not counted here</td>
+<td>Not counted here</td>
+</tr>
+<tr>
+<td>Upkeep</td>
+<td>Staff time</td>
+<td>Staff time</td>
+</tr>
+<tr>
+<td><strong>Monthly total, priced lines</strong></td>
+<td><strong>$5.48</strong></td>
+<td><strong>$479.48</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>$5.48 + $474.00 = $479.48. Hosting's share: $5.48 ÷ $479.48 = 1.1%.</p>
+<p>The lesson in the arithmetic is that tenfold growth barely moves hosting. At 36 million requests and 540 million CPU ms on Cloudflare: $5 + (26 million × $0.30 per million = $7.80) + (510 million × $0.02 per million = $10.20) = $23.00. Three more SSO customers move the bill by $375.</p>
+<h2 id="usage-the-line-this-page-cannot-price">Usage: the line this page cannot price</h2>
+<p>An MCP server is a front for something else: a product's own database, or a paid API. That cost belongs to whatever is behind the server and scales with tool calls. Two published examples from data vendors <b>lowob</b> reviews show the range: DefiLlama's API plan lists $0.60 per 1,000 calls past 1 million a month, and Nansen lists pay-per-call access from $0.01 a call (both checked December 14, 2026, in the <a href="/research/mcp-servers-for-crypto-and-onchain-data/">crypto MCP register</a>). At 1.8 million tool calls a month, a pass-through cost of $0.01 a call would be $18,000, which is why the usage line is the one to model before launch. A server in front of a company's own database has no such line; one that resells a metered API is mostly that line.</p>
+<h2 id="upkeep-what-changes-and-how-often">Upkeep: what changes, and how often</h2>
+<p>No vendor publishes a price for keeping an MCP server current. What can be dated is the rate of change that creates the work:</p>
+<ul>
+<li>The specification's current revision is dated July 28, 2026. It marks Dynamic Client Registration as deprecated and kept for backward compatibility.</li>
+<li>Stripe's server stops accepting full-access secret keys on January 11, 2027, a change every client of that server has to absorb.</li>
+<li>Vendors are retiring older SSE addresses; Intercom lists its legacy one as deprecated.</li>
+</ul>
+<p>By <b>lowob</b>'s estimate each is a few hours to a few days of engineering for someone, and assistants change how they connect on their own schedules. A reasonable planning question is not what the server costs to host but who owns it a year from now.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Can an MCP server be hosted for free?</h3><p>At low volume, yes. Cloudflare's Workers Free plan allows 100,000 requests a day with 10 milliseconds of CPU per request, and AWS Lambda's free tier includes 1 million requests and 400,000 GB-seconds a month. Sign-in is free up to 1 million monthly users on WorkOS AuthKit and 25,000 on Auth0's free plan.</p><h3>What is the biggest cost of running an MCP server?</h3><p>For a server sold to companies, sign-in. Hosting 3.6 million requests a month is under $7 on Cloudflare Workers or AWS Lambda and $20 on Vercel Pro, while WorkOS lists single sign-on at $125 per connection a month. Staff time to keep the server current has no list price and is usually larger again.</p><h3>Does the MCP protocol itself cost anything?</h3><p>No. The protocol is an open standard with no license fee. The bill comes from where the server runs, how users sign in, and whatever paid API the server calls on their behalf.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Before building, fill in four numbers: expected tool calls a month, requests per call, the per-call price of the API behind the server, and how many customers will ask for SSO in year one. The first two size hosting, the third sizes usage, and the fourth is usually the bill.</p><p>Whether to build a server, use a vendor's or skip it is a stack decision. A <b>lowob</b> SYNAPSE audit maps what a team's assistants already connect to, what each connection costs and which gaps are worth building for. <b>lowob</b> SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/synapse/"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Starts with a free one-hour consultation.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://developers.cloudflare.com/workers/platform/pricing/" rel="noopener noreferrer" target="_blank">Cloudflare Workers pricing</a>, as recorded in the <b>lowob</b> <a href="/synapse/tools/cloudflare/">Cloudflare review</a>, checked December 14, 2026</li>
+<li><a href="https://developers.cloudflare.com/durable-objects/platform/pricing/" rel="noopener noreferrer" target="_blank">Cloudflare Docs: Durable Objects pricing</a> (last updated December 11, 2026), accessed December 14, 2026</li>
+<li><a href="https://developers.cloudflare.com/agents/guides/remote-mcp-server/" rel="noopener noreferrer" target="_blank">Cloudflare Docs: Build a remote MCP server</a> (last updated December 1, 2026), accessed December 14, 2026</li>
+<li><a href="https://aws.amazon.com/lambda/pricing/" rel="noopener noreferrer" target="_blank">AWS Lambda pricing</a>, accessed December 14, 2026</li>
+<li><a href="https://vercel.com/pricing" rel="noopener noreferrer" target="_blank">Vercel pricing</a>, as recorded in the <b>lowob</b> <a href="/synapse/tools/vercel/">Vercel review</a>, checked December 13, 2026</li>
+<li><a href="https://workos.com/pricing" rel="noopener noreferrer" target="_blank">WorkOS pricing</a>, accessed December 14, 2026</li>
+<li><a href="https://auth0.com/pricing" rel="noopener noreferrer" target="_blank">Auth0 pricing</a>, accessed December 14, 2026</li>
+<li><a href="https://stytch.com/pricing" rel="noopener noreferrer" target="_blank">Stytch pricing</a>, accessed December 14, 2026</li>
+<li><a href="https://modelcontextprotocol.io/specification/latest/basic/authorization" rel="noopener noreferrer" target="_blank">Model Context Protocol specification: Authorization</a> (revision 2026-07-28), accessed December 14, 2026</li>
+<li><a href="https://docs.stripe.com/mcp" rel="noopener noreferrer" target="_blank">Stripe Docs: Model Context Protocol (MCP)</a>, accessed December 14, 2026</li>
+<li><a href="https://developers.intercom.com/docs/guides/mcp" rel="noopener noreferrer" target="_blank">Intercom Developers: MCP</a>, accessed December 14, 2026</li>
+</ul><p>Prices exclude tax. Vendor pages win where they differ from this page.</p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>What it costs to run an MCP server: a worked monthly bill</cite>. <b>lowob</b> RESEARCH. Published December 14, 2026. <a href="/research/what-it-costs-to-run-an-mcp-server/">https://lowob.com/research/what-it-costs-to-run-an-mcp-server/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/remote-vs-local-mcp-servers/">Remote vs local MCP servers: which to use, with a table</a></li>
+<li><a href="/research/mcp-security-checklist/">MCP Security Checklist: The Real Risks and 12 Controls (2027)</a></li>
+<li><a href="/synapse/tools/cloudflare/">Cloudflare Review (2027)</a></li>
+<li><a href="/synapse/tools/vercel/">Vercel Review (2027)</a></li>
+<li><a href="/research/what-is-the-model-context-protocol/">What Is the Model Context Protocol (MCP)?</a></li>
+<li><a href="/research/mcp-vs-api-integrations/">MCP vs API Integrations: What Changes and What Does Not</a></li>
+<li><a href="/research/personal-os/13-build-your-own-connectors/">When an app has no AI connector, build one</a></li>
+<li><a href="/research/best-mcp-servers-for-small-business/">The best MCP servers for small business (2027), by job</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#the-four-cost-lines">The four cost lines</a></li><li><a href="#hosting-three-published-price-lists">Hosting: three published price lists</a></li><li><a href="#sign-in-free-until-a-customer-asks-for-sso">Sign-in: free until a customer asks for SSO</a></li><li><a href="#worked-example-one-month-2-000-users">Worked example: one month, 2,000 users</a></li><li><a href="#usage-the-line-this-page-cannot-price">Usage: the line this page cannot price</a></li><li><a href="#upkeep-what-changes-and-how-often">Upkeep: what changes, and how often</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/remote-vs-local-mcp-servers/" style="--next-signal:#39FF14"><div><h2>Remote vs local MCP servers: which to use, with a table</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-it-costs-to-run-an-mcp-server">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

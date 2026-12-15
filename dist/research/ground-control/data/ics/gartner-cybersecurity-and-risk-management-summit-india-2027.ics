@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Cybersecurity & Risk Management Summit 2027 (India)
+BEGIN:VEVENT
+UID:gartner-cybersecurity-and-risk-management-summit-india-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (India)
+LOCATION:Grand Hyatt Mumbai\, Mumbai\, India
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/apac/security-risk-management-india\nDetails: h
+ ttps://lowob.com/research/ground-control/events/gartner-cybersecurity-and-
+ risk-management-summit-india-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-india-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

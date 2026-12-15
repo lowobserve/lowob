@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-customer-support/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: The 2027 picks for AI support agents, help desks and voice agents, with the price per resolution checked December 13, 2026, the 2026 deals and a rollout plan.
@@ -47,7 +47,7 @@ Customer service AI consolidated, and every large vendor moved toward paying per
 - **June 15 to September 10:** Salesforce agreed on June 15 to buy Fin for about $3.6 billion ([Salesforce](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/)) and completed the deal on September 10 ([Salesforce](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)).
 - **October:** Automation Anywhere signed a definitive agreement to acquire Boost.ai for an undisclosed value, as reported by [YourStory](https://yourstory.com/enterprise-story/2026/10/automation-anywhere-to-acquire-norways-conversational-ai-company-boostai).
 - **November 4:** Dialpad and Ada announced they are combining, with terms not disclosed and closing expected on or about November 12 ([Dialpad](https://www.dialpad.com/press/dialpad-and-ada/)).
-- **November 11:** Zendesk launched its Outcome AI Platform and Zendesk Unlimited, where customers set an outcome budget and get unlimited seats, according to [IT Brief](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing). No dollar rates were given.
+- **November 10:** Zendesk announced its Outcome AI Platform and Zendesk Unlimited, where customers set an outcome budget and get unlimited seats, according to [IT Brief](https://itbrief.com.au/story/zendesk-launches-outcome-ai-platform-with-new-pricing). No dollar rates were given.
 - **November 23:** Sierra raised $1.75 billion at a $30 billion valuation and said its annual recurring revenue passed $400 million in October, as reported by [TNW](https://thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents).
 
 If you run Fin, Ada or Boost.ai, check your contract terms and export options before your next renewal. Ownership changes tend to show up in packaging a year later.
@@ -96,7 +96,7 @@ Vapi if developers will build it; ElevenLabs Agents if voice quality and bundled
 
 [**ElevenLabs Agents**](https://lowob.com/synapse/tools/elevenlabs-agents/) (top pick for voice quality). The product is now branded ElevenAgents. Plans bundle call minutes: free with 15 a month, Starter $6 for 75, Creator $22 for 275, Pro $99 for 1,238 and Business $990 for 12,375. Model costs are billed separately and telephony at cost ([ElevenLabs](https://elevenlabs.io/pricing/agents)). Both the Starter plan ($6 ÷ 75) and the Business plan ($990 ÷ 12,375) work out to $0.08 a bundled minute before model costs.
 
-Also considered: Retell AI, listed in the [Top 100 AI GTM tools](https://lowob.com/research/top-100-ai-gtm-tools-2027/); its price wasn't rechecked for this update.
+Also considered: Retell AI, listed in the [Top 100 AI GTM tools](https://lowob.com/research/top-100-ai-gtm-tools-2027/); it itemizes its price at $0.055 a minute for voice infrastructure plus model, voice and telephony, about $0.12 a minute on its own stack ([review](https://lowob.com/synapse/tools/retell-ai/), checked December 14, 2026).
 
 ## At a glance
 
@@ -128,7 +128,7 @@ Also considered: Retell AI, listed in the [Top 100 AI GTM tools](https://lowob.c
 4. Score drafts against what your team actually sent for two weeks.
 5. Let it answer alone only on topics where it scores well, with a written handoff rule for the rest and a person on refunds above a set amount.
 
-Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
+Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
 
 ## Common questions
 
@@ -195,6 +195,8 @@ Price your own volume in the free [community and CX benchmark](https://lowob.com
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
+
+- December 14, 2026: Zendesk Outcome AI Platform date corrected to November 10, 2026.
 
 - December 13, 2026: Rebuilt on the top picks template. Added key facts, prices per resolution checked December 13 on vendor pages, an at-a-glance table with price, exit test and in-depth links, two charts (one an illustrative worked example) and ten-minute steps. Top agent pick changed from Decagon to Fin, to agree with the AI customer-service agents ranking. Added Zendesk, Agentforce and HubSpot's Customer Agent. Corrected the Fin deal: Salesforce completed it on September 10, 2026, where this page had said closing was expected between November 2026 and January 2027. Added Zendesk's November 11 Outcome AI Platform, the Dialpad and Ada closing date and Sierra's November round.
 - December 8, 2026: Facts rechecked.

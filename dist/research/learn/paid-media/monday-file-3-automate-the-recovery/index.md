@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/monday-file-3-automate-the-r
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Design lead routing that catches a vanished request without sending it twice, with acceptance tests.
+> Summary: Design lead routing that catches a vanished request without sending it twice: route by event, keep the evidence and pass the acceptance tests.
 
 Imagine the firm restores the connector. Sales asks the operator to replay every Friday failure. An earlier response timed out because the connector couldn't see the CRM reply. The write might already exist under a partly populated record. A replay that creates another record can send two reps after the same buyer. Establish the intended retry behavior before enabling replays.
 

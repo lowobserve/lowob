@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Liquidity 2027 (LTP Liquidity Summit)
 BEGIN:VEVENT
 UID:liquidity-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Liquidity 2027 (LTP Liquidity Summit)
-LOCATION:JW Marriott Hotel Hong Kong\, Admiralty\, Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://lu
- ma.com/4pzt6bkv\nDetails: https://lowob.com/research/ground-control/even
- ts/liquidity-2027/
+LOCATION:JW Marriott Hotel Hong Kong\, Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://luma
+ .com/4pzt6bkv\nDetails: https://lowob.com/research/ground-control/events/l
+ iquidity-2027/
 URL:https://lowob.com/research/ground-control/events/liquidity-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

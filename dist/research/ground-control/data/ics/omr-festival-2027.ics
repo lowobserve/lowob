@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:OMR Festival 2027
 BEGIN:VEVENT
 UID:omr-festival-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:OMR Festival 2027
-LOCATION:Hamburg Messe\, Germany
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://om
- r.com/en/events/festival\nDetails: https://lowob.com/research/ground-con
- trol/events/omr-festival-2027/
+LOCATION:Hamburg Messe\, Hamburg\, Germany
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://omr.
+ com/en/events/festival\nDetails: https://lowob.com/research/ground-control
+ /events/omr-festival-2027/
 URL:https://lowob.com/research/ground-control/events/omr-festival-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

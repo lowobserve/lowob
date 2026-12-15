@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Supply Chain Planning Summit 2027 (Americas)
+BEGIN:VEVENT
+UID:gartner-supply-chain-planning-summit-americas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271202
+SUMMARY:Gartner Supply Chain Planning Summit 2027 (Americas)
+LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/supply-chain-planning-us\nDetails: https://l
+ owob.com/research/ground-control/events/gartner-supply-chain-planning-summ
+ it-americas-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-p
+ lanning-summit-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/publisher-and-media-partnerships/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Find publishers whose audiences care about the problem you solve.
+> Summary: Find publishers whose audiences care about the problem you solve. Main deliverable: publisher shortlist, 3 to 5 weeks for planning after a lowob READ.
 
 [Distribution](https://lowob.com/distribution/)
 
-Find publishers whose audiences care about the problem you solve.
+Find publishers whose audiences care about the problem you solve. Main deliverable: publisher shortlist, 3 to 5 weeks for planning after a lowob READ.
 
 We find publishers with real editorial and audience fit, decide who to approach first, and shape a deal that works for both sides.
 

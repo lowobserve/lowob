@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:IBC2027
 BEGIN:VEVENT
-UID:ibc2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ibc-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270914
 SUMMARY:IBC2027
 LOCATION:Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sh
- ow.ibc.org/\nDetails: https://lowob.com/research/ground-control/events/i
- bc-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://show
+ .ibc.org/\nDetails: https://lowob.com/research/ground-control/events/ibc-2
+ 027/
 URL:https://lowob.com/research/ground-control/events/ibc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

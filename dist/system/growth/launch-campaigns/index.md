@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/launch-campaigns/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Get product, marketing, partners, and sales working toward the same launch.
+> Summary: Get product, marketing, partners, and sales working toward the same launch. Main deliverable: phased launch calendar, 4 to 6 weeks after a lowob READ.
 
 [Growth](https://lowob.com/growth/)
 
-Get product, marketing, partners, and sales working toward the same launch.
+Get product, marketing, partners, and sales working toward the same launch. Main deliverable: phased launch calendar, 4 to 6 weeks after a lowob READ.
 
 We plan before, during and after the launch, so interest turns into follow-up instead of a spike that fades.
 

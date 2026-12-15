@@ -4,10 +4,10 @@ Source: https://lowob.com/research/top-100-crypto-voices-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
-> Summary: 100 crypto and web3 voices for 2027 in 8 groups, from builders to regulators. 2026 role changes checked, and a KOL disclosure warning.
+> Summary: 100 crypto and web3 voices to follow in 2027, in 8 groups from builders to regulators. Role changes in 2026 are checked, and there is a KOL disclosure warning.
 
 *Updated December 8, 2026 · Next review: March 2027*
 
@@ -699,8 +699,6 @@ To hear several of them in one room, check the speaker lists of the [crypto even
 **Who are the best crypto voices to follow in 2027?** **lowob** would start with Vitalik Buterin for Ethereum, ZachXBT for security, Paul Atkins and Michael Selig for US rules, Laura Shin or Eleanor Terrett for news, and Molly White for the critical view.
 
 **Is this list ranked?** No. It's grouped by role and alphabetical inside each group; the numbers are just for reference.
-
-**Did anyone pay to be included?** No. Nobody paid or asked to be on it, and paid promoters were left off.
 
 **How do I tell if a crypto influencer is paid?** Look for clear "ad" or "sponsored" labels and a statement of token holdings, and if you can't find them, ask. In the UK the FCA treats unapproved crypto promotions as a possible criminal offense, so a reputable creator should be able to explain how they comply.
 

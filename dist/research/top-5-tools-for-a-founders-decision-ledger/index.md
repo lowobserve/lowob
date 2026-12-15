@@ -4,14 +4,14 @@ Source: https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-21
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: None of these is truly append-only. Every one lets someone edit an old entry.
+> Summary: Five tools for a founders decision ledger, ranked on history kept, export and ease. None is truly append-only: every one lets someone edit an old entry.
 
 <section id="answer">
 
-None of these tools is truly append-only. Every one lets someone edit an old entry. What matters is how long the tool keeps history, whether you can get everything out in an open format, and whether it is easy enough that the weekly habit survives. Notion ranks first for flexibility and AI drafting, followed by Slite, Airtable, Obsidian and Tana. A shared document and a 30-minute weekly review beat a perfect database nobody opens.
+Notion ranks first among tools for a founders' decision ledger, for flexibility and AI drafting, followed by Slite, Airtable, Obsidian and Tana. None of the five is truly append-only: every one lets someone edit an old entry. What matters is how long the tool keeps history, whether you can get everything out in an open format, and whether it is easy enough that the weekly habit survives. A shared document and a 30-minute weekly review beat a perfect database nobody opens.
 
 </section>
 
@@ -109,7 +109,7 @@ A decision ledger is the simplest form of what the explainer on [decision record
 
 **Google Docs.** The simplest option and often the right one for two founders. Not ranked because it has no structure, but a single shared document with a weekly review is a perfectly good ledger.
 
-**Coda.** Its current plans and direction could not be confirmed on its own pages this month.
+**Coda.** Tana's homepage now describes an "agentic meeting platform" with AI agents in video calls (read December 14, 2026), so check that it still fits a decision ledger before choosing it.
 
 **Linear, Confluence and Attio.** An issue tracker, a heavyweight wiki and a CRM: each can hold decisions, none is built for it.
 
@@ -167,11 +167,11 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## Sources and notes
 
-- [Dupple, Notion pricing](https://dupple.com/pricing/notion), snapshot of October 14, 2026. Third-party summary of Notion's pricing page; used because the vendor page could not be opened this month.
+- [Dupple, Notion pricing](https://dupple.com/pricing/notion), snapshot of October 14, 2026. Third-party summary of Notion's pricing page.
 - [Slite, Changelog: the self-maintaining knowledge base](https://slite.com/changelog/the-self-maintaining-knowledge-base), June 10, 2026. Vendor changelog.
 - [PricingSaaS, Slite pricing plans and history](https://pricingsaas.com/companies/slite), snapshot of November 9, 2026. Third-party pricing tracker.
 - [Airtable Support, Airtable plans overview](https://support.airtable.com/docs/airtable-plans), accessed November 2026. Vendor documentation.

@@ -24,7 +24,7 @@ This page stays on one decision: the vendor's managed service versus running the
 |---|---|
 | StackAdapt plans | Five: Basic and Grow (self-serve only), then Scale, Accelerate and Enterprise (self-serve or managed). No minimum spend to start; self-serve access needs approval; most teams "hit their stride around $5k a month." No prices listed ([StackAdapt](https://www.stackadapt.com/plans-and-packages), checked December 13, 2026) |
 | Amazon | Page says Amazon DSP is now part of Amazon Ads Agent, with programmatic buying through DVA+; self-service and managed-service options continue within DVA+. No minimum or fee percentage published; its pricing transparency guide names a managed services fee as a percent of media without a figure ([Amazon Ads](https://advertising.amazon.com/solutions/products/amazon-dsp), checked December 13, 2026) |
-| Amazon managed service | For advertisers wanting consultative service or with limited programmatic experience; "budget minimums apply," amount not stated ([Amazon Ads](https://advertising.amazon.com/apps-premium), checked December 13, 2026) |
+| Amazon managed service | For advertisers wanting consultative service or with limited programmatic experience; managed service typically requires a minimum spend of $50,000 in the US, per the Amazon Ads FAQ ([Amazon Ads](https://advertising.amazon.com/apps-premium), checked December 13, 2026) |
 | AdRoll | Self-Service Ads and Managed Services Ads, both pay-as-you-go; managed "with qualifying ad spend"; no minimum spend for an Ads package campaign; no prices ([AdRoll](https://www.adroll.com/pricing), checked December 13, 2026) |
 | The Trade Desk | Two Trading Modes; access reported to need a $20,000 to $30,000 minimum commitment ([Digiday](https://digiday.com/marketing/the-trade-desk-is-changing-how-advertisers-buy-and-what-they-can-see/), April 6, 2026); effective fees reported at often 15% to 20% ([eMarketer](https://www.emarketer.com/content/trade-desk-loosens-fees-amazon-dsp-pressure-intensifies), December 3, 2025) |
 | Vibe (streaming TV) | Says no platform fee, subscription or seat charge, no annual contract; lists "Campaign Management (On Demand)" with no price ([Vibe](https://www.vibe.co/pricing), checked December 13, 2026) |
@@ -180,6 +180,8 @@ Read the fee basis line twice. A percentage of gross spend and a percentage of m
 4. Buy a managed team for inventory control. Judge it on the share of spend that reaches qualified impressions, since that's where the ANA found a 19.4-point gap.
 5. Insist on itemized costs and a domain report in any mode. If the vendor only offers a bundled CPM, count that against it.
 6. Keep the seat, pixels and audiences in your company's name from the first day.
+
+Full **lowob** REACH reviews: [StackAdapt](https://lowob.com/reach/vendors/stackadapt/), [Amazon DSP](https://lowob.com/reach/vendors/amazon-dsp/), [AdRoll](https://lowob.com/reach/vendors/adroll/) and [The Trade Desk](https://lowob.com/reach/vendors/the-trade-desk/). More [REACH comparisons →](https://lowob.com/reach/compare/)
 
 ## Common questions
 

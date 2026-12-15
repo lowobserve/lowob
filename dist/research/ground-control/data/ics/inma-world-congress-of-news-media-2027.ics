@@ -6,18 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:INMA World Congress of News Media 2027 (97th)
 BEGIN:VEVENT
 UID:inma-world-congress-of-news-media-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270501
 SUMMARY:INMA World Congress of News Media 2027 (97th)
-LOCATION:The TimesCenter (conference sessions)\; seminars at Lincoln Cent
- er\; study tours at New York media and technology companies\, New York\,
-  NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.inma.org/modules/event/2027WorldCongress/\nDetails: https://lowob.com/
- research/ground-control/events/inma-world-congress-of-news-media-2027/
-URL:https://lowob.com/research/ground-control/events/inma-world-congress-
- of-news-media-2027/
+LOCATION:The TimesCenter and Lincoln Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ inma.org/modules/event/2027WorldCongress/\nDetails: https://lowob.com/rese
+ arch/ground-control/events/inma-world-congress-of-news-media-2027/
+URL:https://lowob.com/research/ground-control/events/inma-world-congress-of
+ -news-media-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/news/uk-fca-defi-crypto-regime/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-12-09
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: The FCA is finishing DeFi guidance for its crypto regime, with final perimeter guidance due January 2027.
+> Summary: The FCA is finishing DeFi guidance for its crypto regime: final perimeter guidance is due January 2027 and the authorization window closes Feb 28, 2027.
 
 **IN SHORT:** The FCA is finishing guidance on how its crypto regime treats DeFi, with final perimeter guidance due in January 2027. The authorization window closes Feb 28, 2027 and the regime starts Oct 25, 2027.
 

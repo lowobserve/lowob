@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Deep Learning Indaba 2027
 BEGIN:VEVENT
 UID:deep-learning-indaba-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270717
 SUMMARY:Deep Learning Indaba 2027
 LOCATION:University of the Witwatersrand\, Johannesburg\, South Africa
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://de
- eplearningindaba.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/deep-learning-indaba-2027/
-URL:https://lowob.com/research/ground-control/events/deep-learning-indaba
- -2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://deep
+ learningindaba.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/deep-learning-indaba-2027/
+URL:https://lowob.com/research/ground-control/events/deep-learning-indaba-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

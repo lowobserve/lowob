@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fintech-gtm-trust-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-07-14
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: In fintech, people must trust you with their money before they try you. Why trust is the product and distribution runs through whoever already holds it.
@@ -71,7 +71,7 @@ An approved set may record which products can be advertised in each market, what
 
 ## Judge channels by customers, beyond leads
 
-Start with a small number of suitable channels and decide how each will be measured before it launches. A newsletter might produce visits, a partner may introduce qualified businesses and a creator may generate sign-ups. Those actions sit at different distances from revenue.
+Start with a small number of suitable channels and decide how each will be measured before it launches. A newsletter produces visits, a partner introduces qualified businesses and a creator generates sign-ups. Those actions sit at different distances from revenue.
 
 | Channel output | What it proves | Distance from revenue | Measure that matters |
 |---|---|---|---|
@@ -111,9 +111,9 @@ Usually the one whose audience already trusts the source and fits the product, o
 
 ## In the news
 
-- November 27, 2026 · Bank of Japan keynote [Bank of Japan Puts Redemption at Face Value at the Center of Stablecoin Policy](https://lowob.com/news/japan-stablecoin-redemption/) A Bank of Japan executive said stablecoins need reserve rules and links to central bank money. For payments teams, the test is what the receiver gets in the bank.
-- November 26, 2026 · Cointelegraph on the completed recovery [Binance Says Withdrawal Recovery Is Complete After Its $6.3 Billion Theft. What Treasury Should Check](https://lowob.com/news/binance-withdrawal-recovery-treasury/) Binance says withdrawal recovery from its October incident is complete. Treasury teams should check their own route. The exchange-wide status can hide it.
-- November 24, 2026 · The Block [Neuberger's Tokenized High-Yield Fund Goes Live as Collateral on Aave Horizon](https://lowob.com/news/aave-horizon-hinc-collateral/) The Securitize-issued HINC fund can now back stablecoin loans on Aave Horizon. Issuers gain a reason to hold the token; borrowers need an unwind plan.
+- November 27, 2026 · Bank of Japan keynote[Bank of Japan Puts Redemption at Face Value at the Center of Stablecoin Policy](https://lowob.com/news/japan-stablecoin-redemption/)A Bank of Japan executive said stablecoins need reserve rules and links to central bank money. For payments teams, the test is what the receiver gets in the bank.
+- November 26, 2026 · Cointelegraph on the completed recovery[Binance Says Withdrawal Recovery Is Complete After Its $6.3 Billion Theft. What Treasury Should Check](https://lowob.com/news/binance-withdrawal-recovery-treasury/)Binance says withdrawal recovery from its October incident is complete. Treasury teams should check their own route. The exchange-wide status can hide it.
+- November 24, 2026 · The Block[Neuberger's Tokenized High-Yield Fund Goes Live as Collateral on Aave Horizon](https://lowob.com/news/aave-horizon-hinc-collateral/)The Securitize-issued HINC fund can now back stablecoin loans on Aave Horizon. Issuers gain a reason to hold the token; borrowers need an unwind plan.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
@@ -141,6 +141,8 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [The Build Order for Financial Services and Fintech](https://lowob.com/research/the-build-order-for-financial-services-and-fintech/)
 - [Distribute Through Whoever Already Holds the Customer](https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/)
 - [App Store Optimization for Fintech Apps: Trust Signals, Compliance Limits and What to Test](https://lowob.com/research/app-store-optimization-for-fintech-apps/)
+- [Fintech Ad Compliance Checklist (2027): UK and US Basics](https://lowob.com/research/fintech-ad-compliance-checklist/)
+- [Meta's Crypto and Financial Services Ad Rules Explained (2027)](https://lowob.com/research/meta-crypto-and-financial-services-ad-rules/)
 
 ## Next move
 

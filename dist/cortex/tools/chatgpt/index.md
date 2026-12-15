@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/chatgpt/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is ChatGPT worth it in 2027? Top pick for breadth. Pricing, pros and alternatives.
+> Summary: ChatGPT costs $8 a month for Go, $20 for Plus and $100 to $500 for Pro. The broadest personal assistant; review its memory monthly and keep your own core files.
 
-**ChatGPT in one line:** ChatGPT is OpenAI's AI assistant and the most used in the US. It is **lowob**'s top pick for breadth.
+ChatGPT Plus costs $20 a month in the US, with Go at $8 and Pro at $100, $200 or $500 a month, as of December 14, 2026.
 
-**IN SHORT:** Finances are read-only (OpenAI says it can't make transactions) and Health has its own area. The trade-off is memory you have to check, so keep your own core files alongside it.
+**Verdict:** Buy ChatGPT Plus if you want one assistant connected to as much of your life as possible, including money and health; choose Claude instead if owning your core files and a memory you can read matters more.
+
+**lowob take:** ChatGPT reaches further than any rival, and that is also the risk. Its background memory builds up quietly, so read and prune it monthly and keep your own core files alongside. For personal use Plus at $240 a year is the ceiling; Pro is for people who hit limits daily.
 
 ## ChatGPT with your AI assistant
 
@@ -26,12 +28,37 @@ Read next in the Personal OS guide: [Teach Any AI Assistant Who You Are](https:/
 |  |  |
 | --- | --- |
 | Category | Breadth of connections |
-| lowob verdict | Top pick for breadth |
+| **lowob** verdict | Top pick for breadth |
 | Best for | People who want one assistant connected to as much of their life as possible, including money and health, and who will review its memory regularly. |
-| Pricing | Free plan; Go is $8 a month and Plus about $20 a month. Pro costs more. Check the vendor's site before you buy. |
+| Pricing | Free; Go $8; Plus $20; Pro $100, $200 or $500 a month; Business $20 a user billed annually ($25 monthly). Checked Dec 14, 2026. |
 | Watch out for | Its background memory builds up quietly, so read and tune it monthly. Health data connected to a consumer tool falls outside HIPAA. |
 | Website | [chatgpt.com](https://chatgpt.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## ChatGPT pricing in 2027
+
+Prices below come from [OpenAI's ChatGPT pricing page](https://learn.chatgpt.com/docs/pricing), checked December 14, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Free | $0 | None | Everyday use with limits; message limits not published |
+| Go | $8 per month | Monthly | Message limits not published |
+| Plus | $20 per month | Monthly | Usage limits on a rolling 5-hour window; weekly limits may also apply |
+| Pro | $100, $200 or $500 per month | Monthly | Three tiers; no five-hour limit at present |
+| Business | $20 per user per month | Annual ($25 monthly) | 2 or more users; no training on business data by default |
+| Enterprise | Custom | Through sales | Contact sales |
+
+**Free option:** A free plan with usage limits.
+
+**What a year costs:** One person on Plus pays $240 a year. Go is $96 a year, and the lowest Pro tier is $1,200 a year.
+
+## ChatGPT watch-outs
+
+* **Data use and training:** Consumer chats can be used to improve models unless you turn off "Improve the model for everyone" in Settings, Data controls. Business data is not used for training by default.
+* **Export:** ChatGPT exports from Settings, Data controls, as a ZIP with conversations in JSON; it can take up to 7 days and the link lasts 24 hours.
+* **Cancellation:** Not published on OpenAI's pricing page. Health data connected here falls outside HIPAA.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What ChatGPT is
 
@@ -39,9 +66,9 @@ ChatGPT is OpenAI's AI assistant and the most used in the US. It has the widest 
 
 In a personal OS it belongs with [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/). Pick one main assistant and keep your core in files you own, so you can switch later.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for breadth in [**lowob** top picks for 2027: personal AI assistants](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for breadth in [**lowob** top picks for 2027: personal AI assistants](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/). It earns the place because it connects to more of a person's accounts than any other assistant. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to ChatGPT
 
@@ -61,16 +88,16 @@ Compare them all in [Best AI Personal Assistants](https://lowob.com/cortex/stack
 * [AI Search Statistics for 2027 Planning: Traffic, Citations and Clicks](https://lowob.com/research/ai-search-statistics-2026/)
 * [AI Assistant Pricing Compared for 2027: Copilot, ChatGPT, Claude and Gemini for Business](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-chatgpt-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=ChatGPT&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-chatgpt-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=ChatGPT&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-chatgpt). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-chatgpt)
 
 ## Sources
 
 * [ChatGPT official site](https://chatgpt.com)
+* [OpenAI's ChatGPT pricing page](https://learn.chatgpt.com/docs/pricing) (checked December 14, 2026)
 * [**lowob** top picks for 2027: personal AI assistants](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/) (with its own sources)
+* [OpenAI's Health help article](https://help.openai.com/en/articles/20001036-what-is-chatgpt-health) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -83,7 +110,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What ChatGPT is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What ChatGPT is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)

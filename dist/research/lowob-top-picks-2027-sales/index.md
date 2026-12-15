@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-sales/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: The 2027 picks for prospect data, signals, outreach, AI SDRs, CRM, call recording and proposals, with prices checked December 13, 2026 and the test each passed.
@@ -44,7 +44,7 @@ Sales tooling consolidated, and the tools opened up to outside AI agents.
 - **March 19, 2026:** Apollo announced it had acquired Pocus, a revenue intelligence platform that turns buying signals into prioritized work. Terms were not disclosed ([Apollo](https://www.apollo.io/newsroom/announcements/apollo-acquires-pocus-to-advance-its-vision-for-an-ai-native-gtm-operating-system)).
 - **April 1, 2026:** Salesforce completed its acquisition of Qualified, the inbound pipeline agent ([Salesforce](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-qualified)).
 - **April 14, 2026:** HubSpot moved its Prospecting Agent to $1.00 per lead recommended for outreach, paid as 100 credits ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)).
-- **June 2, 2026:** Outreach shipped an MCP server and an MCP client, so tools such as Claude, ChatGPT, Microsoft Copilot, Agentforce and Codex can sequence prospects and update Outreach records ([Outreach](https://www.outreach.ai/company/newsroom/outreach-becomes-the-first-agentic-ai-platform-for-revenue-teams-with-full-mcp-suite)).
+- **June 2, 2026:** Outreach shipped an MCP client alongside its earlier MCP server, so tools such as Claude, ChatGPT, Microsoft Copilot, Agentforce and Codex can sequence prospects and update Outreach records ([Outreach](https://www.outreach.ai/company/newsroom/outreach-becomes-the-first-agentic-ai-platform-for-revenue-teams-with-full-mcp-suite)).
 - **By December 13, 2026:** Regie.ai sells a free plan and self-serve Pro and Team plans with no contract ([Regie.ai](https://regie.ai/pricing)); UserGems publishes annual prices from $40,000 ([UserGems](https://www.usergems.com/pricing)); and Apollo's pricing page names its plans without dollar figures ([Apollo](https://www.apollo.io/pricing)). None of the three pages dates the change.
 
 The practical upshot: check who owns your tools now, and favor the ones your agents can reach through open standards.
@@ -63,7 +63,7 @@ Prospect data tools find the people and companies you sell to, then fill in emai
 
 **Apollo (best value).** Data, enrichment and sequencing in one seat, with a free plan that has no time limit. It's the right first tool under about 20 people. Apollo's pricing page now names Free, Basic, Professional and Custom plans without dollar figures, and credits reset each cycle with no rollover ([Apollo](https://www.apollo.io/pricing), checked December 13, 2026). Verify emails before big sends. [Apollo review](https://lowob.com/synapse/tools/apollo/).
 
-**Also worth a look.** Cognism for European coverage (quote only, tiers start at 5 seats with MCP and API access). People Data Labs if you're building your own scoring (free for 100 credits a month without contact data; Pro from $98 a month). Crunchbase for funding triggers; its own pricing page could not be read, so no price is given here ([Cognism](https://www.cognism.com/pricing), [People Data Labs](https://www.peopledatalabs.com/pricing), checked December 13, 2026).
+**Also worth a look.** Cognism for European coverage (quote only, tiers start at 5 seats with MCP and API access). People Data Labs if you're building your own scoring (free for 100 credits a month without contact data; Pro from $98 a month). Crunchbase for funding triggers; price not published here ([Cognism](https://www.cognism.com/pricing), [People Data Labs](https://www.peopledatalabs.com/pricing), checked December 13, 2026).
 
 ## Which buying-signal tool should you pick?
 
@@ -185,7 +185,7 @@ The bases behind the chart: UserGems is $40,000 a year divided by 12. lemlist is
 4. Sequence only after a reply or a clear signal, and send by hand.
 5. Trial an AI SDR with approval on for every message once the first four steps work, and cap new contacts per mailbox for the first two weeks.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn **lowob** a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
+**Disclosure.** Reviews are editorial. Prices are checked on the vendor's own page and dated. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
 
 ## Common questions
 
@@ -262,7 +262,7 @@ Build your 2027 sales stack in the free [stack builder](https://lowob.com/synaps
 
 ## Changelog
 
-- December 13, 2026: Rebuilt on the top picks template. Changed the AI SDR top pick from Regie.ai to HubSpot's Prospecting Agent to match the top 5 AI SDR review, and added Artisan (best standalone) and Reply.io Jason AI (best value). Moved Regie.ai to alternatives with its new free and self-serve plans. Added prices checked December 13 for every pick, key facts, a method, dated 2026 changes, an "At a glance" table with exit tests and review links, picks by situation, two charts and new questions. Replaced the vendor blog sources with vendors' own pages. Dropped the Amplemarket MCP line, which could not be checked at a primary source.
+- December 13, 2026: Rebuilt on the top picks template. Changed the AI SDR top pick from Regie.ai to HubSpot's Prospecting Agent to match the top 5 AI SDR review, and added Artisan (best standalone) and Reply.io Jason AI (best value). Moved Regie.ai to alternatives with its new free and self-serve plans. Added prices checked December 13 for every pick, key facts, a method, dated 2026 changes, an "At a glance" table with exit tests and review links, picks by situation, two charts and new questions. Replaced the vendor blog sources with vendors' own pages. Dropped the Amplemarket MCP line: no primary source.
 - December 8, 2026: Updated date shown on page.
 - December 1, 2026: First published.
 

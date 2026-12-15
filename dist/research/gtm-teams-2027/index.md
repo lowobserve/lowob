@@ -4,7 +4,7 @@ Source: https://lowob.com/research/gtm-teams-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Marketing budgets sit at 7.8% of revenue and 72% of B2B teams are no bigger than two years ago. How go-to-market teams will be built in 2027.
@@ -278,6 +278,6 @@ Sources are Gartner's 2025 and 2026 CMO Spend Surveys, The CMO Survey, Spencer S
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

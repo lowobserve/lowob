@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Privacy + Security Forum Spring Academy 2027
+BEGIN:VEVENT
+UID:privacy-security-forum-spring-academy-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Privacy + Security Forum Spring Academy 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ privacysecurityacademy.com/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/privacy-security-forum-spring-academy-2027/
+URL:https://lowob.com/research/ground-control/events/privacy-security-forum
+ -spring-academy-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

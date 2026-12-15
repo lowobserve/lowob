@@ -4,14 +4,14 @@ Source: https://lowob.com/research/what-is-llms-txt/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: llms.txt is a Markdown file telling AI tools what your site covers and where clean text lives. What goes in it, what the evidence says, and an example.
 
 <section id="answer">
 
-**llms.txt is a Markdown file at your site's root that tells AI tools what your site covers and links to clean, text-only versions of your pages.** Jeremy Howard of Answer.AI proposed it in September 2024. It doesn't control access the way robots.txt does, and it's rarely requested: Ahrefs found 97% of llms.txt files got zero requests in May 2026. Keep one because it's cheap. It won't get you cited.
+**llms.txt is a Markdown file at your site's root that tells AI tools what your site covers and links to clean, text-only versions of your pages.** Jeremy Howard of Answer.AI proposed it in September 2024. It doesn't control access the way robots.txt does, and it's rarely requested: Ahrefs found 97% of llms.txt files got zero traffic in May 2026. Keep one because it's cheap. It won't get you cited.
 
 </section>
 
@@ -25,12 +25,12 @@ Function: Distribution
 | Proposed by | Jeremy Howard (Answer.AI), September 3, 2024 |
 | Current version | v2.1 of the proposal on llmstxt.org, last modified November 28, 2026 |
 | Adoption | 28% of 137,210 domains with traffic publish one (Ahrefs, May 2026) |
-| Usage | 97% of those files received zero requests that month |
+| Usage | 97% of those files received zero traffic that month |
 | Companion files | Markdown copies of pages; an optional `llms-full.txt` is common practice |
 | Link relations | `rel="alternate" type="text/markdown"` for a page's Markdown copy; `rel="describedby"` for the llms.txt covering it |
 | Effort | Under an hour by hand for a small site; generated automatically for a large one |
 
-![Key numbers: 28% 28% of 137,210 domains with traffic publish one (Ahrefs, May 2026); 97% 97% of those files received zero requests that month](https://lowob.com/assets/research/visuals/what-is-llms-txt-at-a-glance.svg)
+![Key numbers: 28% 28% of 137,210 domains with traffic publish one (Ahrefs, May 2026); 97% 97% of those files received zero traffic that month](https://lowob.com/assets/research/visuals/what-is-llms-txt-at-a-glance.svg)
 
 *Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
 
@@ -95,7 +95,7 @@ lowob.com already publishes an llms.txt and a Markdown copy of every research ar
 
 ### Does llms.txt help Google rankings or AI citations?
 
-Not on current evidence. Ahrefs found that 97% of llms.txt files on 137,210 domains received zero requests in May 2026. Treat it as a cheap way to be read correctly by tools that do fetch it. It does nothing for SEO or citations.
+Not on current evidence. Ahrefs found that 97% of llms.txt files on 137,210 domains received zero traffic in May 2026. Treat it as a cheap way to be read correctly by tools that do fetch it. It does nothing for SEO or citations.
 
 ### Where does llms.txt go?
 

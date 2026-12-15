@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-family/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The lowob 2027 picks for running family logistics: shared calendars, AI tools that read school emails and flyers, wall displays, and how to keep kids' data minimal.
+> Summary: The lowob 2027 picks for family logistics: shared calendars, AI tools that read school emails and flyers, wall displays, and how to keep kids' data minimal.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
@@ -79,21 +79,37 @@ A wave of AI family assistants launched to read school emails, newsletters and g
 3. Pick one shared calendar (Cozi or Google) and give both parents the same evening brief.
 4. Add an AI importer or display only if the routing alone isn't enough.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission for **lowob**. Any future work with a vendor named here will be disclosed on the pick. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. Any future work with a vendor named here will be disclosed on the pick. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**What's the best app for family organization?** Cozi for a free shared organizer; Cozi Max or Fambot if school email is the problem; Skylight if you want a screen everyone sees.
+### What's the best app for family organization?
 
-**Is it safe to let an AI app read school emails?** Route only family streams to it, check that it doesn't train on your data, and make sure replies, forms and payments wait for a parent.
+Cozi for a free shared organizer with a color-coded calendar, lists and meal planning; Google Family calendar is enough for all-Google families. Add Cozi Max or Fambot if school email is the problem, and Skylight if you want a screen everyone sees. Whatever you choose, keep it to logistics and keep profiles minimal.
 
-**Do we need a wall display?** No. It helps families where not everyone checks a phone calendar. A shared calendar and one daily brief do most of the work.
+### Is it safe to let an AI app read school emails?
+
+It can be, within limits. Route only family streams to it, not your whole inbox. Check that it doesn't train on your data, keep data about children to the minimum, and make sure replies, forms and payments wait for a parent. The picks on this page favor tools that work that way.
+
+### Do we need a wall display?
+
+No. A shared calendar and one daily brief do most of the work. A display helps families where not everyone checks a phone calendar. Skylight Calendar syncs Google, Outlook, Apple, Yahoo and Cozi calendars onto a touchscreen, but its AI import, meal planning and Sidekick assistant need the Skylight Plus subscription.
+
+### What is Fambot?
+
+An AI family assistant that launched in September 2026 with more than 1,000 families. It reads the school emails, newsletters and chats you route to it and sends one daily plan by text. It is the pick for parents drowning in school email, provided you give it only the family streams and check its data and training settings.
+
+### How should two parents share one family system?
+
+Agree the rules with the other parent before wiring anything; the five boundary rules from Chapter 19 of the series are a starting point. Then create one family-streams email address, make one shared calendar both parents can edit, and send the evening brief to both at once. Add an AI importer or display only if routing alone isn't enough.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

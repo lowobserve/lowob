@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-llm-gateway/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-14
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: An LLM gateway sits between your apps and AI model providers, adding keys, budgets, rate limits, fallbacks and logs in one place. When a firm needs one.
@@ -21,7 +21,7 @@ An LLM gateway is a proxy that sits between a company's applications and the AI 
 
 Without a gateway, each application or agent holds its own API key for each model provider. Spend appears on several invoices, logs live in several places, and switching models means changing code in several systems. A gateway puts one layer in the middle.
 
-LiteLLM's documentation describes its gateway as "one OpenAI-compatible endpoint for 100+ LLM providers, MCP tools, and A2A agents". Cloudflare's AI Gateway offers a hosted equivalent. Both sit in the request path, which is what makes their controls enforceable rather than advisory.
+LiteLLM's documentation describes its gateway as "one OpenAI-compatible endpoint for 100+ LLM providers, MCP tools, and A2A agents". [Cloudflare's AI Gateway](https://lowob.com/synapse/tools/cloudflare-ai-gateway/) is a hosted alternative, though Cloudflare now marks its own OpenAI-compatible Unified API as deprecated. Both sit in the request path, which is what makes their controls enforceable rather than advisory.
 
 | An LLM gateway is | An LLM gateway is not |
 |---|---|
@@ -34,13 +34,13 @@ LiteLLM's documentation describes its gateway as "one OpenAI-compatible endpoint
 
 ### Identity and spend
 
-LiteLLM lets an administrator give "each user, team, and project a virtual key". Each key carries its own allowed models, budget and rate limit, and the gateway records the cost of every request by key, team and tag. Cloudflare offers spend limits, in beta at the time of writing, that track cumulative dollar spend by model, provider or user, and custom costs so negotiated rates show correctly.
+LiteLLM lets an administrator give "each user, team, and project a virtual key". Each key carries its own allowed models, budget and rate limit, and the gateway records the cost of every request by key, team and tag. Cloudflare's features page, checked December 14, 2026, marks its earlier spend limits as deprecated and replaced by Policies, which are in beta; rate limiting is available and not labeled beta, and custom costs let negotiated rates show correctly.
 
 For agents this matters more than for people. If each agent has its own key, its spend, volume and errors can be seen separately, and its access can be cut without affecting anything else. That is the practical form of agent identity.
 
 ### Routing and resilience
 
-Both products route requests between models. LiteLLM describes load balancing, fallbacks and retries that "move traffic between deployments when a provider has a problem". Cloudflare offers routing that changes models without changing application code, fallbacks when a model is unavailable and caching that serves identical requests from its cache.
+Both products route requests between models. LiteLLM describes load balancing, fallbacks and retries that "move traffic between deployments when a provider has a problem". Cloudflare offers dynamic routes (beta) that change models without changing application code and carry fallbacks when a model is unavailable, plus exact-match caching that serves identical requests from its cache.
 
 ### Filtering and logs
 
@@ -99,12 +99,14 @@ Yes. LiteLLM's proxy server is an open-source, self-hosted gateway offering one 
 ## Sources and notes
 
 - [LiteLLM Docs, LiteLLM AI Gateway](https://docs.litellm.ai/docs/simple_proxy/). Open-source project documentation; feature list changes with releases.
-- [Cloudflare Docs, AI Gateway features](https://developers.cloudflare.com/ai-gateway/features/). Vendor documentation; several features marked beta.
+- [Cloudflare Docs, AI Gateway features](https://developers.cloudflare.com/ai-gateway/features/). Vendor documentation, checked December 14, 2026; several features marked beta, and spend limits and the OpenAI-compatible Unified API marked deprecated.
 - [OWASP Gen AI Security Project, LLM10:2025 Unbounded Consumption](https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/), 2025. Community standard; mitigations are recommendations.
 
 ## Changelog
 
 - Oct 14, 2026: First published.
+
+Dec 14, 2026: Cloudflare AI Gateway details updated: spend limits and the OpenAI-compatible Unified API are now marked deprecated.
 
 ## Related research
 

@@ -2,18 +2,29 @@
 
 Source: https://lowob.com/synapse/stack/warehouses-pipelines-and-cdps/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: 14 warehouses, pipelines and CDPs tools compared for 2027, with lowob's picks: Supabase, dbt. What each is best for.
+> Summary: Compare 14 data warehouses, pipelines and CDPs for 2027, from Supabase to Snowflake and dbt, with advice on which layer you need first and what it will cost.
 
-**14 tools compared.** Our picks: Supabase (top pick); dbt (top pick for definitions).
+**14 tools compared.** **lowob** picks: Supabase (top pick); dbt (top pick for definitions).
 
-## Our picks
+## lowob picks
 
-* [**Supabase**](https://lowob.com/synapse/tools/supabase/) (top pick). Postgres, auth and vectors: the default stage 2 memory store. [Read the review](https://lowob.com/synapse/tools/supabase/).
+* [**Supabase**](https://lowob.com/synapse/tools/supabase/) (top pick). Postgres, auth and vectors in one managed service. [Read the review](https://lowob.com/synapse/tools/supabase/).
 * [**dbt**](https://lowob.com/synapse/tools/dbt/) (top pick for definitions). Version-controlled transforms and a shared metrics layer. [Read the review](https://lowob.com/synapse/tools/dbt/).
 
-## All 14 warehouses, pipelines and CDPs tools
+## How to choose
+
+* Work out which layer you are missing. Snowflake, BigQuery and Databricks store and query, Fivetran and Airbyte move data in, dbt transforms it, and Hightouch syncs it back out to business tools.
+* Small teams can begin with Postgres. Supabase bundles Postgres with auth, storage and vector search in one managed service, which is why it is the top pick here.
+* Usage-based billing is the common trap. Snowflake costs follow usage and Fivetran billing can climb quickly as volumes grow, so watch the meter from the first month.
+* Ownership has shifted. Fivetran merged with dbt Labs and sells the former Census as Fivetran Activations, Neon belongs to Databricks, and Segment and mParticle sit under Twilio and Rokt. Airbyte remains an open-source pipeline you can host.
+
+**What to check:** In the first week, load one real source end to end, check the row counts against the source system and look at what that week cost.
+
+**Who can skip it:** A company whose reporting still fits in its CRM and a spreadsheet does not need a warehouse yet.
+
+## All 14 warehouses, pipelines and CDPs
 
 | Tool | What it is | Best for |
 | --- | --- | --- |
@@ -21,30 +32,32 @@ Published: 2026-12-08 · Updated: 2026-12-08
 | **Databricks** Sales-led [databricks.com](https://databricks.com) | Lakehouse; bought Neon (2025) | Data and AI teams on a lakehouse with ML and agents. Engineering-heavy. |
 | **BigQuery** Free tier [cloud.google.com/bigquery](https://cloud.google.com/bigquery) | Google's serverless warehouse | Google Cloud teams that want serverless analytics. Free tier for small use. |
 | **ClickHouse** Free tier, Open source [clickhouse.com](https://clickhouse.com) | Fast analytics database; bought Langfuse (2026) | Very fast analytics on large event data. Open source; now owns Langfuse. |
-| **[Supabase](https://lowob.com/synapse/tools/supabase/)** Free tier, Open source [supabase.com](https://supabase.com) | Postgres with auth, storage and pgvector | Postgres with auth, storage and vector search in one managed service. The default stage 2 memory store. |
-| **Neon** Changed hands, Free tier [neon.com](https://neon.com) | Serverless Postgres|Databricks (2025) | Serverless Postgres with branching. Now owned by Databricks. |
-| **Fivetran** Changed hands, Sales-led [fivetran.com](https://fivetran.com) | Managed data pipelines; owns Census|Merger with dbt Labs (announced Oct 2025) | Managed pipelines from hundreds of sources into your warehouse. Merging with dbt Labs. |
-| **[dbt](https://lowob.com/synapse/tools/dbt/)** Free tier, Open source [getdbt.com](https://getdbt.com) | Transformations and the dbt Semantic Layer | Transforming warehouse data with version control, plus a semantic layer for shared metrics. The analytics standard. |
+| **[Supabase](https://lowob.com/synapse/tools/supabase/)** Free tier, Open source [supabase.com](https://supabase.com) | Postgres with auth, storage and pgvector | Postgres with auth, storage and vector search in one managed service. |
+| **Neon** Changed hands: Databricks (2025) Free tier [neon.com](https://neon.com) | Serverless Postgres | Serverless Postgres with branching. Now owned by Databricks. |
+| **Fivetran** Changed hands: Merged with dbt Labs (Jun 2026) Sales-led [fivetran.com](https://fivetran.com) | Managed data pipelines into your warehouse; merged with dbt Labs in 2026 | Teams that want managed pipelines from many sources into a warehouse. Usage-based billing can climb quickly as volumes grow. |
+| **[dbt](https://lowob.com/synapse/tools/dbt/)** Changed hands: Merged with Fivetran (Jun 2026) Free tier, Open source [getdbt.com](https://getdbt.com) | Transformations and the dbt Semantic Layer | Transforming warehouse data with version control, plus a semantic layer for shared metrics. The analytics standard. |
 | **Airbyte** Free tier, Open source [airbyte.com](https://airbyte.com) | Open-source data pipelines | Open-source data pipelines you can host. Many connectors. |
-| **Segment** Free tier [segment.com](https://segment.com) | Customer data platform (Twilio) | Collecting customer events once and sending them everywhere. Owned by Twilio. |
-| **RudderStack** Free tier, Open source [rudderstack.com](https://rudderstack.com) | Warehouse-native CDP | A warehouse-native customer data platform. Open source. |
-| **Hightouch** Free tier [hightouch.com](https://hightouch.com) | Reverse ETL and AI decisioning | Syncing warehouse data into business tools. Strong for activation. |
-| **Census** Changed hands, Free tier [getcensus.com](https://getcensus.com) | Reverse ETL|Fivetran (2025) | Reverse ETL from warehouse to tools. Owned by Fivetran. |
-| **mParticle** Sales-led [mparticle.com](https://mparticle.com) | Customer data platform (Rokt) | Enterprise mobile and app customer data. Owned by Rokt. |
+| **[Segment](https://lowob.com/synapse/tools/segment/)** Changed hands: Twilio Free tier [segment.com](https://segment.com) | Customer data platform (Twilio) | Collecting customer events once and sending them everywhere. Owned by Twilio. |
+| **[RudderStack](https://lowob.com/synapse/tools/rudderstack/)** Free tier, Source-available [rudderstack.com](https://rudderstack.com) | Warehouse-native CDP | A warehouse-native customer data platform. Source-available under the Elastic License 2.0. |
+| **[Hightouch](https://lowob.com/synapse/tools/hightouch/)** Free tier [hightouch.com](https://hightouch.com) | Reverse ETL and AI decisioning | Syncing warehouse data into business tools. Strong for activation. |
+| **Fivetran Activations (formerly Census)** Changed hands: Fivetran (2025) Free tier [fivetran.com/docs/activations](https://fivetran.com/docs/activations) | Reverse ETL from warehouse to business tools, now Fivetran Activations | Fivetran customers who want warehouse data pushed into sales and marketing tools. No longer a standalone product, so it is bought through Fivetran. |
+| **mParticle** Changed hands: Rokt Sales-led [mparticle.com](https://mparticle.com) | Customer data platform (Rokt) | Enterprise mobile and app customer data. Owned by Rokt. |
 
 ## More of the 2027 stack
 
 Also in data, memory and context: [semantic and context layer](https://lowob.com/synapse/stack/semantic-and-context-layer/), [vector and search databases](https://lowob.com/synapse/stack/vector-and-search-databases/), [agent memory](https://lowob.com/synapse/stack/agent-memory/), [parsing, crawling and web data](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/), [enterprise search and brain products](https://lowob.com/synapse/stack/enterprise-search-and-brain-products/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Data%20Warehouses%2C%20Pipelines%20and%20CDPs&source=synapse-directory). Reviews are free and editorial; nobody pays for a pick.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Data%20Warehouses%2C%20Pipelines%20and%20CDPs&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 
-**Which warehouses, pipelines and CDPs tools have a free tier?** BigQuery, ClickHouse, Supabase, Neon, dbt, Airbyte, Segment, RudderStack.
+**Where should I start with data warehouses, pipelines and CDPs?** List the questions you cannot answer today and the systems that hold the data. If you need one place to keep application and customer data, begin with Supabase. Add dbt when two people disagree about how a metric is defined, since it keeps transforms under version control with a shared metrics layer.
 
-**Which warehouses, pipelines and CDPs tools are open source?** ClickHouse, Supabase, dbt, Airbyte, RudderStack.
+**Which warehouses, pipelines and CDPs have a free tier?** BigQuery, ClickHouse, Supabase, Neon, dbt, Airbyte, Segment, RudderStack, Hightouch, Fivetran Activations.
 
-**How does lowob choose its picks?** Every pick needs a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap. No vendor pays for a listing. [How we review tools](https://lowob.com/how-we-review/).
+**Which warehouses, pipelines and CDPs are open source?** ClickHouse, Supabase, dbt, Airbyte.
+
+**How does lowob choose its picks?** Every pick needs a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want help choosing and connecting these? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=stack-warehouses-pipelines-and-cdps). It starts with a free one-hour consultation.
 
@@ -52,7 +65,7 @@ Want help choosing and connecting these? [Book **lowob** SYNAPSE](https://lowob.
 
 ### Build your 2027 stack.
 
-Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)
 
@@ -60,7 +73,8 @@ Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **low
 
 ## Content List
 
-1. [Our picks](#our-picks)
-2. [All tools](#all-tools)
-3. [More of the stack](#related)
-4. [Common questions](#common-questions)
+1. [lowob picks](#our-picks)
+2. [How to choose](#how-to-choose)
+3. [All tools](#all-tools)
+4. [More of the stack](#related)
+5. [Common questions](#common-questions)

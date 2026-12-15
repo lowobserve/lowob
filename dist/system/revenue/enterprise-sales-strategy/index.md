@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/enterprise-sales-strategy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Build a sales process around how enterprise buyers evaluate, approve, and buy.
+> Summary: Build a sales process around how enterprise buyers evaluate, approve, and buy. Main deliverable: stage definitions, 3 to 5 weeks after a lowob READ.
 
 [Revenue](https://lowob.com/revenue/)
 
-Build a sales process around how enterprise buyers evaluate, approve, and buy.
+Build a sales process around how enterprise buyers evaluate, approve, and buy. Main deliverable: stage definitions, 3 to 5 weeks after a lowob READ.
 
 Each deal stage asks for evidence, so your forecast reflects the buyer’s progress, not your hopes.
 

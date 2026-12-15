@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-customer-health-scoring/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-18
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: A customer health score is a weighted average of 0 to 100 measures. See the formula, a real set of weights, a fully scored account and how to test your own.
@@ -123,7 +123,7 @@ That company is GitLab, which runs its score on Gainsight and documents it in a 
 
 Half the score is product data and a quarter is one human judgment. The measures have written thresholds. Support tickets per month are Green at 1 to 5, Yellow at 5 to 15 and Red above 15, and an open emergency ticket turns the measure Red. Meeting cadence for top-priority accounts is Green within 35 days, Yellow at 36 to 60 and Red beyond 60.
 
-Usage is scored against tenure. In GitLab's [usage scoring page](https://handbook.gitlab.com/handbook/customer-success/product-usage-data/use-case-adoption/) (page modified August 27, 2026; read from a stored copy dated September 24, 2026), license utilization is billable users divided by licensed users. Above 75% is Green at any age and below 10% is Red. The middle tightens as the customer ages, so 51% to 75% is Green at two to six months, Yellow at six to nine and Red after nine. User engagement is unique active users over 28 days divided by billable users, with Red under 50%, Yellow from 50% to under 80% and Green at 80% or more.
+Usage is scored against tenure. In GitLab's [usage scoring page](https://handbook.gitlab.com/handbook/customer-success/product-usage-data/use-case-adoption/) (page modified August 27, 2026; as of September 24, 2026), license utilization is billable users divided by licensed users. Above 75% is Green at any age and below 10% is Red. The middle tightens as the customer ages, so 51% to 75% is Green at two to six months, Yellow at six to nine and Red after nine. User engagement is unique active users over 28 days divided by billable users, with Red under 50%, Yellow from 50% to under 80% and Green at 80% or more.
 
 Other documented signals, for comparison:
 

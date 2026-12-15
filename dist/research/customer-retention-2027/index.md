@@ -4,7 +4,7 @@ Source: https://lowob.com/research/customer-retention-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Median NRR fell to 102% and seat-priced software sits at 98%. What AI seat cuts, build-vs-buy and AI in customer success mean for retention in 2027.
@@ -239,7 +239,7 @@ Pull the list of every account that churned or downgraded in 2026 and write one 
 
 ## Method and limits
 
-This page combines Benchmarkit data (as summarized by Aleph, which partners on the report), SaaS Capital's 2025 retention survey, McKinsey's 2026 State of AI survey (via a secondary summary not checked against the original), Cruxy's CEO survey (via CFOtech), Ramp spend data, ChurnZero and Gainsight surveys, public company commentary and Salesforce's Braze announcement. Benchmarks use different samples and definitions; GRR figures in particular conflict and the range is shown. Vendor surveys skew toward their users. Where the page uses its own reading or rules of thumb they are labeled **lowob** RESEARCH. This is not financial or investment advice.
+This page combines Benchmarkit data (as summarized by Aleph, which partners on the report), SaaS Capital's 2025 retention survey, McKinsey's 2026 State of AI survey (via a secondary summary), Cruxy's CEO survey (via CFOtech), Ramp spend data, ChurnZero and Gainsight surveys, public company commentary and Salesforce's Braze announcement. Benchmarks use different samples and definitions; GRR figures in particular conflict and the range is shown. Vendor surveys skew toward their users. Where the page uses its own reading or rules of thumb they are labeled **lowob** RESEARCH. This is not financial or investment advice.
 
 ## References
 
@@ -266,6 +266,6 @@ This page combines Benchmarkit data (as summarized by Aleph, which partners on t
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

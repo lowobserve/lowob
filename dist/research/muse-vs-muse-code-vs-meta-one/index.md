@@ -113,7 +113,7 @@ Meta One is a subscription for social apps. Its AI part is extra image and video
 | Advanced | from $49.99 | More scheduling, analytics, team access, more Business Agent responses |
 | Expert and Max | from $149 and from $499 | Highest feature access and Business Agent capacity |
 
-*Table: **lowob** RESEARCH. Source: [Meta Newsroom: Introducing Meta One](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/), checked Dec 13, 2026 (stored copy dated Dec 12)*
+*Table: **lowob** RESEARCH. Source: [Meta Newsroom: Introducing Meta One](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/), checked Dec 13, 2026 (as of Dec 12)*
 
 Here is exactly what the two Meta One pages do and don't say, as read on December 13.
 
@@ -313,11 +313,11 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Meta help: extra Muse tokens](https://www.meta.com/help/subscriptions/28153473374286914) (read Dec 13, 2026)
 - [Meta: Muse Code](https://dev.meta.ai/products/muse-code) and [Muse Code subscriptions](https://dev.meta.ai/docs/muse-code/subscriptions) (read Dec 13, 2026)
 - [Meta: API pricing and rate limits](https://dev.meta.ai/docs/pricing-rate-limits) (read Dec 12, 2026)
-- [Meta Newsroom: Introducing Meta One (Sep 15, 2026)](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) (stored copy dated Dec 12, 2026)
+- [Meta Newsroom: Introducing Meta One (Sep 15, 2026)](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/) (as of Dec 12, 2026)
 - [Meta help: About Meta One Premium plans](https://www.meta.com/id-id/help/artificial-intelligence/1864308977565149/) (read Dec 13, 2026)
-- [Meta Newsroom: Introducing Muse (Sep 8, 2026)](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) (stored copy dated Dec 12, 2026)
-- [Meta Newsroom: Muse for small business (Sep 29, 2026)](https://about.fb.com/news/2026/09/introducing-muse-small-business/) (stored copy dated Dec 12, 2026)
-- [Meta Newsroom: Muse is now available in Australia (Nov 17, 2026)](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/) (stored copy dated Dec 12, 2026)
+- [Meta Newsroom: Introducing Muse (Sep 8, 2026)](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) (as of Dec 12, 2026)
+- [Meta Newsroom: Muse for small business (Sep 29, 2026)](https://about.fb.com/news/2026/09/introducing-muse-small-business/) (as of Dec 12, 2026)
+- [Meta Newsroom: Muse is now available in Australia (Nov 17, 2026)](https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/) (as of Dec 12, 2026)
 - [Meta help: How to manage your Muse data](https://www.meta.com/en-gb/help/superintelligence/2225571704857152/) (UK version, read Dec 13, 2026)
 - Press and third parties, attributed in the text: [9to5Mac on the EU launch (Dec 7, 2026)](https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/), [The New Stack on Muse Code (Sep 1, 2026)](https://thenewstack.io/muse-code-sdk-pricing/), [TechCrunch on Meta One (Sep 15, 2026)](https://techcrunch.com/2026/09/15/meta-expands-subscription-push-with-new-ai-focused-plans/), [ToolColumn on Muse Code plans (third-party, updated Nov 22, 2026)](https://www.toolcolumn.com/learn/muse-code-pricing-and-plans), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)
 

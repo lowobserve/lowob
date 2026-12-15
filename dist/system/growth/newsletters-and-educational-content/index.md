@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/newsletters-and-educational-content/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Build a publication people return to when they need to make a decision.
+> Summary: Build a publication people return to when they need to make a decision. Main deliverable: format and calendar, 3 to 5 weeks for setup after a lowob READ.
 
 [Growth](https://lowob.com/growth/)
 
-Build a publication people return to when they need to make a decision.
+Build a publication people return to when they need to make a decision. Main deliverable: format and calendar, 3 to 5 weeks for setup after a lowob READ.
 
 We define the promise to the reader first, then the format, cadence and numbers that justify the work.
 

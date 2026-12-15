@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Singapore International Cyber Week (SICW) 2027
 BEGIN:VEVENT
 UID:singapore-international-cyber-week-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271028
 SUMMARY:Singapore International Cyber Week (SICW) 2027
-LOCATION:Singapore
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://si
- cw.gov.sg/\nDetails: https://lowob.com/research/ground-control/events/si
- ngapore-international-cyber-week-2027/
-URL:https://lowob.com/research/ground-control/events/singapore-internatio
- nal-cyber-week-2027/
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sicw
+ .gov.sg/\nDetails: https://lowob.com/research/ground-control/events/singap
+ ore-international-cyber-week-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-internationa
+ l-cyber-week-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

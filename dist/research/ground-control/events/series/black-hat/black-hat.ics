@@ -6,43 +6,44 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol: Black Hat 2027
 BEGIN:VEVENT
 UID:black-hat-asia-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270304
 SUMMARY:Black Hat Asia 2027
-LOCATION:Marina Bay Sands\, Singapore
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
- -control/events/black-hat-asia-2027/
+LOCATION:Marina Bay Sands\, Singapore\, Singapore
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
+ trol/events/black-hat-asia-2027/
 URL:https://lowob.com/research/ground-control/events/black-hat-asia-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:black-hat-middle-east-and-africa-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270603
 SUMMARY:Black Hat Middle East & Africa 2027
-LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Saudi Arabia
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://bl
- ackhatmea.com/\nDetails: https://lowob.com/research/ground-control/event
- s/black-hat-middle-east-and-africa-2027/
-URL:https://lowob.com/research/ground-control/events/black-hat-middle-eas
- t-and-africa-2027/
+LOCATION:Riyadh Exhibition & Convention Center\, Malham\, Riyadh\, Saudi Ar
+ abia
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://blac
+ khatmea.com/\nDetails: https://lowob.com/research/ground-control/events/bl
+ ack-hat-middle-east-and-africa-2027/
+URL:https://lowob.com/research/ground-control/events/black-hat-middle-east-
+ and-africa-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:black-hat-usa-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270806
 SUMMARY:Black Hat USA 2027
 LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
- -control/events/black-hat-usa-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
+ trol/events/black-hat-usa-2027/
 URL:https://lowob.com/research/ground-control/events/black-hat-usa-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

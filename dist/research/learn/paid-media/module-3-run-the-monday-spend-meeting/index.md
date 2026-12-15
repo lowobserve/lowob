@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/module-3-run-the-monday-spen
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Run a weekly paid media review that turns mixed signals into one dated decision: pace, pause, fix or hold.
+> Summary: Run a weekly paid media review that turns mixed signals into one dated decision: pace, pause, fix or hold. With a worked example and common mistakes.
 
 **Outcome.** Make a pacing decision using spend, lead status and change history.
 

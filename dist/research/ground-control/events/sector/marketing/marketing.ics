@@ -6,348 +6,766 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol Marketing events 2027
 BEGIN:VEVENT
 UID:ces-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:CES 2027
-LOCATION:Multiple Las Vegas venues\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ces.tech/\nDetails: https://lowob.com/research/ground-control/events/c
- es-2027/
+LOCATION:Las Vegas Convention Center\, Venetian and C Space campuses\, Las 
+ Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ces.tech/\nDetails: https://lowob.com/research/ground-control/events/ces-2
+ 027/
 URL:https://lowob.com/research/ground-control/events/ces-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:affiliate-summit-west-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:Affiliate Summit West 2027
 LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.affiliatesummit.com/west\nDetails: https://lowob.com/research/ground-c
- ontrol/events/affiliate-summit-west-2027/
-URL:https://lowob.com/research/ground-control/events/affiliate-summit-wes
- t-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ affiliatesummit.com/west\nDetails: https://lowob.com/research/ground-contr
+ ol/events/affiliate-summit-west-2027/
+URL:https://lowob.com/research/ground-control/events/affiliate-summit-west-
+ 2027/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:creator-economy-live-west-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Creator Economy Live West 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/creator-economy-live-west-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-w
+ est-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-annual-leadership-meeting-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:IAB Annual Leadership Meeting (ALM) 2027
-LOCATION:JW Marriott San Antonio Hill Country Resort & Spa\, 23808 Resort
-  Pkwy\, San Antonio\, TX 78261\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.iab.com/alm\nDetails: https://lowob.com/research/ground-control/events
- /iab-annual-leadership-meeting-2027/
-URL:https://lowob.com/research/ground-control/events/iab-annual-leadershi
- p-meeting-2027/
+LOCATION:JW Marriott San Antonio Hill Country Resort & Spa\, San Antonio\, 
+ TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/alm\nDetails: https://lowob.com/research/ground-control/events/iab
+ -annual-leadership-meeting-2027/
+URL:https://lowob.com/research/ground-control/events/iab-annual-leadership-
+ meeting-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:digiday-media-buying-summit-march-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ana-creator-marketing-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:ANA Creator Marketing Conference 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/INFL-MAR27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-creator-marketing-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-creator-marketing-
+ conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digiday-media-buying-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Digiday Media Buying Summit (March 2027)
-LOCATION:Wild Dunes Resort\, 5757 Palm Blvd\, Isle of Palms\, Isle of Pal
- ms (Charleston area)\, SC\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://di
- giday.com/events/digiday-media-buying-summit-mar-2027/\nDetails: https:/
- /lowob.com/research/ground-control/events/digiday-media-buying-summit-20
- 27/
-URL:https://lowob.com/research/ground-control/events/digiday-media-buying
- -summit-2027/
+LOCATION:Wild Dunes Resort\, Isle of Palms (Charleston area)\, SC\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-media-buying-summit-mar-2027/\nDetails: https://low
+ ob.com/research/ground-control/events/digiday-media-buying-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-media-buying-s
+ ummit-2027/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-social-media-and-marketing-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ragan Social Media & Marketing Conference 2027
+LOCATION:Walt Disney World Swan & Dolphin Resort\, Orlando\, FL\, United St
+ ates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/social-media-marketing-conference/\nDetails: https://lowob
+ .com/research/ground-control/events/ragan-social-media-and-marketing-confe
+ rence-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-social-media-and
+ -marketing-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3con-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:d3con 2027
+LOCATION:Hamburg\, Germany
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ d3con.de/\nDetails: https://lowob.com/research/ground-control/events/d3con
+ -2027/
+URL:https://lowob.com/research/ground-control/events/d3con-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adfest-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270321
 SUMMARY:ADFEST 2027
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.adfest.com/\nDetails: https://lowob.com/research/ground-control/events
- /adfest-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adfest.com/\nDetails: https://lowob.com/research/ground-control/events/adf
+ est-2027/
 URL:https://lowob.com/research/ground-control/events/adfest-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:adobe-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:Adobe Summit 2027
+LOCATION:The Venetian Convention and Expo Center\, Las Vegas\, NV\, United 
+ States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://busi
+ ness.adobe.com/summit/adobe-summit.html\nDetails: https://lowob.com/resear
+ ch/ground-control/events/adobe-summit-2027/
+URL:https://lowob.com/research/ground-control/events/adobe-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:advertising-week-europe-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:Advertising Week Europe 2027
 LOCATION:180 Studios\, The Strand\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ad
- vertisingweek.com/aweurope-2027/home/\nDetails: https://lowob.com/resear
- ch/ground-control/events/advertising-week-europe-2027/
-URL:https://lowob.com/research/ground-control/events/advertising-week-eur
- ope-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://adve
+ rtisingweek.com/aweurope-2027/home/\nDetails: https://lowob.com/research/g
+ round-control/events/advertising-week-europe-2027/
+URL:https://lowob.com/research/ground-control/events/advertising-week-europ
+ e-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-public-policy-and-legal-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:IAB Public Policy & Legal Summit 2027
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:These dates come from an organizer announcement. They are not
-  yet on the event's own page.\nOrganizer: https://www.iab.com/news/iab-a
- nnounces-2027-events/\nDetails: https://lowob.com/research/ground-contro
- l/events/iab-public-policy-and-legal-summit-2027/
-URL:https://lowob.com/research/ground-control/events/iab-public-policy-an
- d-legal-summit-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/iab-public-policy-and-legal-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iab-public-policy-and-
+ legal-summit-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:possible-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ctv-world-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270401
+SUMMARY:CTV World 2027
+LOCATION:The Times Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adexchanger.com/go/ctv-world-2027/\nDetails: https://lowob.com/research/gr
+ ound-control/events/ctv-world-2027/
+URL:https://lowob.com/research/ground-control/events/ctv-world-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:possible-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270408
 SUMMARY:POSSIBLE 2027 (Miami)
-LOCATION:Fontainebleau Miami Beach and Eden Roc\, Miami Beach\, FL\, Unit
- ed States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://po
- ssibleevent.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/possible-2027/
+LOCATION:Fontainebleau Miami Beach and Eden Roc\, Miami Beach\, FL\, United
+  States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://poss
+ ibleevent.com/\nDetails: https://lowob.com/research/ground-control/events/
+ possible-2027/
 URL:https://lowob.com/research/ground-control/events/possible-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:brightonseo-uk-april-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270417
-SUMMARY:brightonSEO UK April 2027
-LOCATION:Brighton\, United Kingdom
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://br
- ightonseo.com/\nDetails: https://lowob.com/research/ground-control/event
- s/brightonseo-uk-april-2027/
-URL:https://lowob.com/research/ground-control/events/brightonseo-uk-april
- -2027/
+UID:smx-munich-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:SMX Munich 2027
+LOCATION:ICM – International Congress Center Messe München\, Munich\, Ge
+ rmany
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://smxm
+ uenchen.de/en/\nDetails: https://lowob.com/research/ground-control/events/
+ smx-munich-2027/
+URL:https://lowob.com/research/ground-control/events/smx-munich-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:brightonseo-uk-april-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270417
+SUMMARY:brightonSEO UK April 2027
+LOCATION:Brighton\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://brig
+ htonseo.com/\nDetails: https://lowob.com/research/ground-control/events/br
+ ightonseo-uk-april-2027/
+URL:https://lowob.com/research/ground-control/events/brightonseo-uk-april-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:modern-retail-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:Modern Retail Marketing Summit 2027
+LOCATION:Palm Springs\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/modern-retail-marketing-summit-april-2027/\nDetails: https:
+ //lowob.com/research/ground-control/events/modern-retail-marketing-summit-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/modern-retail-marketin
+ g-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:experiential-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Experiential Marketing Summit 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ eventmarketer.com/experiential-marketing-summit/\nDetails: https://lowob.c
+ om/research/ground-control/events/experiential-marketing-summit-2027/
+URL:https://lowob.com/research/ground-control/events/experiential-marketing
+ -summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mau-vegas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:MAU Vegas 2027
+LOCATION:Bellagio Resort & Casino\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mauv
+ egas.com/\nDetails: https://lowob.com/research/ground-control/events/mau-v
+ egas-2027/
+URL:https://lowob.com/research/ground-control/events/mau-vegas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digiday-programmatic-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Digiday Programmatic Marketing Summit 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-programmatic-marketing-summit-may-2027/\nDetails: h
+ ttps://lowob.com/research/ground-control/events/digiday-programmatic-marke
+ ting-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-programmatic-m
+ arketing-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mumbrella360-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270507
 SUMMARY:Mumbrella360 2027
 LOCATION:Carriageworks\, Eveleigh\, Sydney\, Australia
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mu
- mbrella.com.au/mumbrella360\nDetails: https://lowob.com/research/ground-
- control/events/mumbrella360-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mumb
+ rella.com.au/mumbrella360\nDetails: https://lowob.com/research/ground-cont
+ rol/events/mumbrella360-2027/
 URL:https://lowob.com/research/ground-control/events/mumbrella360-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:offf-barcelona-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:OFFF Barcelona 2027
+LOCATION:Disseny Hub Barcelona\, Barcelona\, Spain
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ offf.barcelona/\nDetails: https://lowob.com/research/ground-control/events
+ /offf-barcelona-2027/
+URL:https://lowob.com/research/ground-control/events/offf-barcelona-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:campaign360-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
 SUMMARY:Campaign360 2027
-LOCATION:Singapore
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.campaignasia.com/events\nDetails: https://lowob.com/research/ground-co
- ntrol/events/campaign360-2027/
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ campaignasia.com/events\nDetails: https://lowob.com/research/ground-contro
+ l/events/campaign360-2027/
 URL:https://lowob.com/research/ground-control/events/campaign360-2027/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:social-media-week-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:Social Media Week 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.adweek.com/events/\nDetails: https://lowob.com/research/ground-control
- /events/social-media-week-2027/
-URL:https://lowob.com/research/ground-control/events/social-media-week-20
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adweek.com/events/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/social-media-week-2027/
+URL:https://lowob.com/research/ground-control/events/social-media-week-2027
+ /
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-impact-brasil-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:MMA IMPACT Brasil 2027
+LOCATION:Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mmag
+ lobal.com/events\nDetails: https://lowob.com/research/ground-control/event
+ s/mma-impact-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-2027
+ /
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-brand-masters-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:ANA Brand Masters Conference 2027
+LOCATION:San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research/g
+ round-control/events/ana-brand-masters-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-brand-masters-conf
+ erence-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adexchanger-connect-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:AdExchanger Connect 2027
+LOCATION:Park MGM\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://acce
+ ssintel.swoogo.com/adexchangerconnect27\nDetails: https://lowob.com/resear
+ ch/ground-control/events/adexchanger-connect-2027/
+URL:https://lowob.com/research/ground-control/events/adexchanger-connect-20
  27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-impact-brasil-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270513
-DTEND;VALUE=DATE:20270515
-SUMMARY:MMA IMPACT Brasil 2027
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mm
- aglobal.com/events\nDetails: https://lowob.com/research/ground-control/e
- vents/mma-impact-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-20
- 27/
+UID:ragan-earned-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:Ragan EARNED Conference 2027
+LOCATION:Grand Hyatt San Francisco\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/earned-conference/\nDetails: https://lowob.com/research/gr
+ ound-control/events/ragan-earned-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-earned-conferenc
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-masters-of-b2b-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:ANA Masters of B2B Conference 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/B2BANC-MAY27\nDetails: https://lowob.com/researc
+ h/ground-control/events/ana-masters-of-b2b-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-b2b-con
+ ference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brand-licensing-expo-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brand Licensing Expo 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ brandlicensingexpo.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/brand-licensing-expo-2027/
+URL:https://lowob.com/research/ground-control/events/brand-licensing-expo-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-marketing-symposium-xpo-emea-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270528
 SUMMARY:Gartner Marketing Symposium/Xpo 2027 (EMEA)
 LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gartner.com/en/conferences/hub/marketing-conferences\nDetails: https:/
- /lowob.com/research/ground-control/events/gartner-marketing-symposium-xp
- o-emea-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-marketing-sy
- mposium-xpo-emea-2027/
-STATUS:CONFIRMED
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/hub/marketing-conferences\nDetails: https://low
+ ob.com/research/ground-control/events/gartner-marketing-symposium-xpo-emea
+ -2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-symp
+ osium-xpo-emea-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-ai-and-technology-for-marketers-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:ANA AI and Technology for Marketers Conference 2027
+LOCATION:Phoenix\, AZ\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/MFM-OCT27\nDetails: https://lowob.com/research/g
+ round-control/events/ana-ai-and-technology-for-marketers-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-ai-and-technology-
+ for-marketers-conference-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-marketing-symposium-xpo-americas-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:Gartner Marketing Symposium/Xpo 2027 (Americas)
 LOCATION:Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gartner.com/en/conferences/hub/marketing-conferences\nDetails: https:/
- /lowob.com/research/ground-control/events/gartner-marketing-symposium-xp
- o-americas-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-marketing-sy
- mposium-xpo-americas-2027/
-STATUS:CONFIRMED
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/hub/marketing-conferences\nDetails: https://low
+ ob.com/research/ground-control/events/gartner-marketing-symposium-xpo-amer
+ icas-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-symp
+ osium-xpo-americas-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cannes-lions-2027-lions-creators-program@lowob.com
-DTSTAMP:20261213T000000Z
+UID:iabc-world-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270616
+SUMMARY:IABC World Conference 2027
+LOCATION:Calgary\, AB\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wc.i
+ abc.com/\nDetails: https://lowob.com/research/ground-control/events/iabc-w
+ orld-conference-2027/
+URL:https://lowob.com/research/ground-control/events/iabc-world-conference-
+ 2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cannes-lions-international-festival-of-creativity-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270626
-SUMMARY:Cannes Lions International Festival of Creativity 2027 (incl. LIO
- NS Creators program)
+SUMMARY:Cannes Lions International Festival of Creativity 2027 (incl. LIONS
+  Creators program)
 LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.canneslions.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/cannes-lions-international-festival-of-creativity-2027/
-URL:https://lowob.com/research/ground-control/events/cannes-lions-interna
- tional-festival-of-creativity-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ canneslions.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/cannes-lions-international-festival-of-creativity-2027/
+URL:https://lowob.com/research/ground-control/events/cannes-lions-internati
+ onal-festival-of-creativity-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mad-fest-london-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270709
-SUMMARY:MAD//Fest London 2027
-LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.madfestlondon.com/\nDetails: https://lowob.com/research/ground-control
- /events/mad-fest-london-2027/
-URL:https://lowob.com/research/ground-control/events/mad-fest-london-2027
+UID:d-and-ad-festival-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:D&AD Alive 2027 (D&AD Festival)
+LOCATION:Tobacco Dock\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ dandad.org/festival/\nDetails: https://lowob.com/research/ground-control/e
+ vents/d-and-ad-festival-2027/
+URL:https://lowob.com/research/ground-control/events/d-and-ad-festival-2027
  /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:brightonseo-san-diego-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270909
-DTEND;VALUE=DATE:20270911
-SUMMARY:brightonSEO San Diego 2027
-LOCATION:San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://br
- ightonseo.com/\nDetails: https://lowob.com/research/ground-control/event
- s/brightonseo-san-diego-2027/
-URL:https://lowob.com/research/ground-control/events/brightonseo-san-dieg
- o-2027/
+UID:mad-fest-london-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:MAD//Fest London 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ madfestlondon.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/mad-fest-london-2027/
+URL:https://lowob.com/research/ground-control/events/mad-fest-london-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:affiliate-summit-east-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270728
+SUMMARY:Affiliate Summit East 2027
+LOCATION:New York Marriott Marquis\, Times Square\, New York\, NY\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ affiliatesummit.com/east\nDetails: https://lowob.com/research/ground-contr
+ ol/events/affiliate-summit-east-2027/
+URL:https://lowob.com/research/ground-control/events/affiliate-summit-east-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:creator-economy-live-east-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Creator Economy Live East 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/creator-economy-live-east-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-e
+ ast-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brightonseo-san-diego-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
+SUMMARY:brightonSEO San Diego 2027
+LOCATION:San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://brig
+ htonseo.com/\nDetails: https://lowob.com/research/ground-control/events/br
+ ightonseo-san-diego-2027/
+URL:https://lowob.com/research/ground-control/events/brightonseo-san-diego-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-measurement-and-analytics-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:ANA Measurement & Analytics Conference 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/ROI-SEP27\nDetails: https://lowob.com/research/g
+ round-control/events/ana-measurement-and-analytics-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-measurement-and-an
+ alytics-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dmexco-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270924
 SUMMARY:DMEXCO 2027
-LOCATION:Koelnmesse\, Messeplatz 1\, Cologne\, Germany
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://dm
- exco.com/\nDetails: https://lowob.com/research/ground-control/events/dme
- xco-2027/
+LOCATION:Koelnmesse\, Cologne\, Germany
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dmex
+ co.com/\nDetails: https://lowob.com/research/ground-control/events/dmexco-
+ 2027/
 URL:https://lowob.com/research/ground-control/events/dmexco-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:adexchanger-next-programmatic-io-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270929
+SUMMARY:AdExchanger Next: Programmatic I/O 2027
+LOCATION:Marriott Marquis\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adexchanger.com/events-calendar/list\nDetails: https://lowob.com/research/
+ ground-control/events/adexchanger-next-programmatic-io-2027/
+URL:https://lowob.com/research/ground-control/events/adexchanger-next-progr
+ ammatic-io-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brand-licensing-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Brand Licensing Europe 2027
+LOCATION:Excel London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ brandlicensing.eu/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/brand-licensing-europe-2027/
+URL:https://lowob.com/research/ground-control/events/brand-licensing-europe
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:maicon-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271008
 SUMMARY:MAICON 2027 (Marketing AI Conference)
-LOCATION:Huntington Convention Center of Cleveland\, Cleveland\, OH\, Uni
- ted States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.marketingaiinstitute.com/events/marketing-artificial-intelligence-conf
- erence\nDetails: https://lowob.com/research/ground-control/events/maicon
- -2027/
+LOCATION:Huntington Convention Center of Cleveland\, Cleveland\, OH\, Unite
+ d States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ marketingaiinstitute.com/events/marketing-artificial-intelligence-conferen
+ ce\nDetails: https://lowob.com/research/ground-control/events/maicon-2027/
 URL:https://lowob.com/research/ground-control/events/maicon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-media-conference-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:ANA Media Conference 2027
 LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ana.net/conference/index\nDetails: https://lowob.com/research/ground-c
- ontrol/events/ana-media-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-media-conference
- -2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/index\nDetails: https://lowob.com/research/ground-contr
+ ol/events/ana-media-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-media-conference-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prsa-icon-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271027
+SUMMARY:PRSA ICON 2027
+LOCATION:Chicago Hilton\, Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/rese
+ arch/ground-control/events/prsa-icon-2027/
+URL:https://lowob.com/research/ground-control/events/prsa-icon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-masters-of-marketing-conference-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271030
 SUMMARY:ANA Masters of Marketing Conference 2027
-LOCATION:Rosen Shingle Creek\, 9939 Universal Boulevard\, Orlando\, FL\, 
- United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ana.net/conference/show/id/ANC-OCT27\nDetails: https://lowob.com/resea
- rch/ground-control/events/ana-masters-of-marketing-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-masters-of-marke
- ting-conference-2027/
+LOCATION:Rosen Shingle Creek\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/ANC-OCT27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-masters-of-marketing-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-marketi
+ ng-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brandweek-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271111
 SUMMARY:Brandweek 2027
-LOCATION:Omni Frisco Hotel at The Star\, Frisco\, Dallas area (Frisco)\, 
- TX\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
- ent.adweek.com/brandweek\nDetails: https://lowob.com/research/ground-con
- trol/events/brandweek-2027/
+LOCATION:Omni Frisco Hotel at The Star\, Dallas area (Frisco)\, TX\, United
+  States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ t.adweek.com/brandweek\nDetails: https://lowob.com/research/ground-control
+ /events/brandweek-2027/
 URL:https://lowob.com/research/ground-control/events/brandweek-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-masters-of-advertising-law-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271118
+SUMMARY:ANA Masters of Advertising Law Conference 2027
+LOCATION:Omni Nashville Hotel\, Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/BAALAW-NOV27\nDetails: https://lowob.com/resear
+ ch/ground-control/events/ana-masters-of-advertising-law-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-adverti
+ sing-law-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-future-of-communications-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Ragan Future of Communications Conference 2027
+LOCATION:Hyatt Regency Austin\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/future-of-communications-conference-2027/\nDetails: https:
+ //lowob.com/research/ground-control/events/ragan-future-of-communications-
+ conference-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-future-of-commun
+ ications-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

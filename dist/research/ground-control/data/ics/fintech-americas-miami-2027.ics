@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Fintech Americas Miami 2027
 BEGIN:VEVENT
 UID:fintech-americas-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:Fintech Americas Miami 2027
 LOCATION:Miami Beach Convention Center\, Miami Beach\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.fintechamericas.co/\nDetails: https://lowob.com/research/ground-contro
- l/events/fintech-americas-miami-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-americas-mia
- mi-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ fintechamericas.co/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/fintech-americas-miami-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-americas-miami
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/n8n/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is n8n worth it in 2027? Top pick to self-host. Pricing, pros and alternatives.
+> Summary: n8n is free to self-host; n8n Cloud starts at €20 a month billed annually for 2,500 executions. Best for people who will maintain it; Zapier is easier.
 
-**n8n in one line:** n8n is a workflow automation tool you can run on your own computer or server. It is **lowob**'s top pick to self-host.
+n8n's Community Edition is free to self-host, and its cloud plans start at €20 a month billed annually for 2,500 workflow executions, as of December 14, 2026.
 
-**IN SHORT:** You get the same app-to-app automations as Zapier with data that stays home, in exchange for looking after it yourself.
+**Verdict:** Use n8n if you are comfortable running software at home and want automations that never leave your own server; skip it if you will not maintain it, and pay Zapier instead.
+
+**lowob take:** Self-hosted n8n gives the same app-to-app automations as Zapier with the data staying home. The trade is upkeep: updates, backups and fixing flows when an app changes. Cloud prices are in euros and counted in executions.
 
 ## n8n with your AI assistant
 
@@ -26,12 +28,36 @@ Read next in the Personal OS guide: [Connecting Your AI Assistant to the Rest of
 |  |  |
 | --- | --- |
 | Category | Self-hosted connectors |
-| lowob verdict | Top pick to self-host |
+| **lowob** verdict | Top pick to self-host |
 | Best for | People comfortable running software at home who want automations without sending data to another company's cloud. |
-| Pricing | Free to self-host under its license; paid cloud plans if you'd rather not run it. Check the vendor's site before you buy. |
+| Pricing | Community Edition free to self-host. Cloud: Starter €20 and Pro €50 a month, billed annually. Prices in euros. Checked Dec 14, 2026. |
 | Watch out for | You maintain it: updates, backups and fixing flows when an app changes. A Level 3 choice. |
 | Website | [n8n.io](https://n8n.io) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## n8n pricing in 2027
+
+Prices below come from [n8n's pricing page](https://n8n.io/pricing/), checked December 14, 2026. n8n lists its prices in euros, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Community Edition | $0 | None | Self-hosted; you run and maintain it |
+| Starter (cloud) | €20 per month | Annual | 2,500 executions a month |
+| Pro (cloud) | €50 per month | Annual | 10,000 executions a month |
+| Business | €667 per month | Annual | 40,000 executions a month; self-hosted |
+| Enterprise | Custom | Through sales | Custom volume |
+
+**Free option:** Community Edition is free to self-host. The cloud trial is free with no card.
+
+**What a year costs:** $0 a year self-hosted, plus the cost of the machine it runs on. Starter in the cloud is €240 a year. Annual billing saves 17% against monthly.
+
+## n8n watch-outs
+
+* **Data use and training:** n8n's privacy policy says it does not use personal data for the "development, training or improvement of any artificial intelligence or machine-learning models." It also lists the GDPR right to data portability. Self-hosted, workflow data stays on your own server. Source: [n8n privacy policy](https://n8n.io/legal/privacy/). Checked December 14, 2026.
+* **Export:** Workflows export as files. n8n's docs warn exported files "include credential names and IDs", so clean them before sharing.
+* **Cancellation:** Business: no pro-rata refunds; monthly plans cancel at cycle end and annual at term end. Starter and Pro: Not published.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What n8n is
 
@@ -39,9 +65,9 @@ n8n is a workflow automation tool you can run on your own computer or server. It
 
 In a personal OS it belongs with [personal automation tools](https://lowob.com/cortex/stack/personal-automation/). Built-in connectors and email forwarding first, then phone automations, then a few well-kept connectors.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick to self-host in [**lowob** top picks for 2027: connectors and automation for one person](https://lowob.com/research/lowob-top-picks-2027-personal-automation/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick to self-host in [**lowob** top picks for 2027: connectors and automation for one person](https://lowob.com/research/lowob-top-picks-2027-personal-automation/). It earns the place because it keeps automation data on a machine you control. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to n8n
 
@@ -58,16 +84,16 @@ Compare them all in [Best Personal Automation Tools](https://lowob.com/cortex/st
 * [The Top 100 AI Tools for Go-to-Market Teams in 2027](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
 * [When an app has no AI connector, build one](https://lowob.com/research/personal-os/13-build-your-own-connectors/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-n8n-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=n8n&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-n8n-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=n8n&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-n8n). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-n8n)
 
 ## Sources
 
 * [n8n official site](https://n8n.io)
+* [N8n's pricing page](https://n8n.io/pricing/) (checked December 14, 2026)
 * [**lowob** top picks for 2027: connectors and automation for one person](https://lowob.com/research/lowob-top-picks-2027-personal-automation/) (with its own sources)
+* [n8n privacy policy](https://n8n.io/legal/privacy/) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -80,7 +106,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What n8n is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What n8n is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)

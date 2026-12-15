@@ -4,7 +4,7 @@ Source: https://lowob.com/research/best-llm-gateways/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Eight LLM gateways compared for 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone, with fees, owners and ZDR controls.
@@ -205,7 +205,7 @@ Microsoft's announcement contradicts itself on the free allowance: the intro say
 
 It made provider pinning the first setting to check. On November 22, 2026, OpenRouter said security researchers, crediting a Dragos report, found that some inference providers had been compromised or weren't upholding their data policies. OpenRouter off-boarded three providers it didn't name and removed 125 endpoints from zero data retention eligibility, some as a precaution. It said the findings showed no breach of OpenRouter itself. Its post lists security notices from Atlas Cloud, GMI Cloud, MiniMax, Novita, Phala, Prime Intellect, StreamLake and Together, and keeps that list live.
 
-Press reporting filled in detail. [TechRepublic](https://www.techrepublic.com/article/news-openrouter-ai-prompt-leaks-zero-data-retention/) reports Dragos sent nearly 2 million test prompts between July and November 2026. [BleepingComputer](https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/) names Together AI, Phala and Novita as the removed providers; OpenRouter itself hasn't named the three.
+Press reporting filled in detail. [TechRepublic](https://www.techrepublic.com/article/news-openrouter-ai-prompt-leaks-zero-data-retention/) reports Dragos sent nearly 2 million test prompts between July and November 2026. OpenRouter hasn't named the three it off-boarded.
 
 A ZDR label is a policy a provider promises. A router that spreads traffic across many providers multiplies the number of promises you depend on, so fewer providers, chosen on purpose, is the safer default. For the underlying term, see [what zero data retention means](https://lowob.com/research/what-is-zero-data-retention/).
 
@@ -291,7 +291,7 @@ The fee is rarely the deciding number. If a 20% cache hit rate saves $4,000 a mo
 
 ### What is the best LLM gateway in 2027?
 
-It depends on who should hold your prompts. LiteLLM for running the gateway in your own cloud, OpenRouter (pinned) for many models on one bill, Cloudflare AI Gateway for the best value, Vercel if you're already on it, Kong if you already run Kong, TrueFoundry for VPC or air-gapped installs, and Prisma AIRS (formerly Portkey) for Palo Alto Networks security buyers.
+Choose by who should hold your prompts. LiteLLM for running the gateway in your own cloud, OpenRouter (pinned) for many models on one bill, Cloudflare AI Gateway for the best value, Vercel if you're already on it, Kong if you already run Kong, TrueFoundry for VPC or air-gapped installs, and Prisma AIRS (formerly Portkey) for Palo Alto Networks security buyers.
 
 ### What is the cheapest LLM gateway?
 
@@ -343,7 +343,6 @@ Open your gateway config today and search for "fallback". If sensitive calls can
 - [OpenRouter: Data processing incidents on inference providers (November 22, 2026)](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
 - [OpenRouter docs: Provider selection](https://openrouter.ai/docs/guides/routing/provider-selection.md)
 - [OpenRouter docs: Zero Data Retention](https://openrouter.ai/docs/guides/features/zdr.md)
-- [BleepingComputer: OpenRouter drops AI providers over leaked prompts and secrets](https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/)
 - [TechRepublic: OpenRouter pulls zero data retention from 125 AI endpoints](https://www.techrepublic.com/article/news-openrouter-ai-prompt-leaks-zero-data-retention/)
 - [LiteLLM: license](https://raw.githubusercontent.com/BerriAI/litellm/main/LICENSE)
 - [LiteLLM: Security update, March 2026](https://docs.litellm.ai/blog/security-update-march-2026)

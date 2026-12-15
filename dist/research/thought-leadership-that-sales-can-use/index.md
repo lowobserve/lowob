@@ -4,7 +4,7 @@ Source: https://lowob.com/research/thought-leadership-that-sales-can-use/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-18
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: Most B2B thought leadership never reaches a sales call. How to turn one position into discovery questions, a diagnostic, a business case and objection answers.
@@ -131,7 +131,7 @@ Sales supplies the questions, objections and buyer language that choose and shap
 
 ## In the news
 
-- November 9, 2026 · Edelman [Edelman and LinkedIn on What Executives Do With Thought Leadership](https://lowob.com/news/edelman-linkedin-thought-leadership-2026/) The 2026 Edelman-LinkedIn B2B thought leadership report: 1,135 executives, 84% summarize it with AI, 89% share it privately. What B2B teams should change.
+- November 9, 2026 · Edelman[Edelman and LinkedIn on What Executives Do With Thought Leadership](https://lowob.com/news/edelman-linkedin-thought-leadership-2026/)The 2026 Edelman-LinkedIn B2B thought leadership report: 1,135 executives, 84% summarize it with AI, 89% share it privately. What B2B teams should change.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
@@ -144,7 +144,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [6sense via Business Wire, 2024 Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends), October 9, 2024. Vendor research; 6sense sells account-based marketing software.
 - [Edelman and LinkedIn, 2025 B2B Thought Leadership Impact Report](https://www.edelman.com/expertise/business-marketing/2025-b2b-thought-leadership-report), 2025. Survey of nearly 2,000 global professionals; commissioned by LinkedIn, which sells B2B advertising; fielding dates not stated on the page.
 - [Edelman, The Rise of the Hidden Buyer](https://www.edelman.com/index.php/insights/hidden-buyer-b2b), June 26, 2025. Agency summary of the same study; source of the hidden-buyer percentages; self-reported attitudes, with no observed behavior.
-- [Showpad, What buyer win-loss interviews reveal about the sales execution gap](https://www.showpad.com/blog/what-buyer-win-loss-interviews-reveal-about-the-sales-execution-gap), August 21, 2026. Vendor interview with a win-loss vendor; figures are Clozd's proprietary research and not independently verified.
+- [Showpad, What buyer win-loss interviews reveal about the sales execution gap](https://www.showpad.com/blog/what-buyer-win-loss-interviews-reveal-about-the-sales-execution-gap), August 21, 2026. Vendor interview with a win-loss vendor; figures are Clozd's proprietary research.
 - [Forrester, The Great Sales Content Disconnect](https://www.forrester.com/blogs/the-great-sales-content-disconnect), April 20, 2022. Analyst blog; underlying sample not stated.
 - [Forrester, The State Of Business Buying, 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), December 4, 2024. Press release; sample size not stated.
 - The five-tool table, the feedback table, the worked position and the example are **lowob**'s framework and illustration.

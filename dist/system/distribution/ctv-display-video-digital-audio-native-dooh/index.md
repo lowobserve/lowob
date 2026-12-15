@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Choose the media formats that fit your audience, creative, and budget.
+> Summary: Choose the media formats that fit your audience, creative, and budget. Main deliverable: format mix. Takes 2 to 3 weeks, after a lowob READ audit.
 
 [Distribution](https://lowob.com/distribution/)
 
-Choose the media formats that fit your audience, creative, and budget.
+Choose the media formats that fit your audience, creative, and budget. Main deliverable: format mix. Takes 2 to 3 weeks, after a lowob READ audit.
 
 CTV (streaming TV ads), display, video, audio, native and digital outdoor each need different assets and measures. We match them to your audience, creative and budget, and plan the assets before you buy.
 

@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/research/company-brain/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-05
+Published: 2026-12-02 · Updated: 2026-12-14
 
 > Summary: A 25-chapter guide to building a company brain you own in 2027: the four layers, the tool audit, shared definitions, agents, governance and earned autonomy.
 
 *Updated 8 December 2026*
 
-*Destination: a company that runs its routine work on its own judgment. We're not there yet. Here's how to build toward it.*
+*Destination: a company that runs its routine work on its own judgment. Nobody is there yet. This is how to build toward it.*
 
 **IN SHORT:** In 2026 nearly every software company you pay told you it was your company brain. The workspace suite, the CRM, the help desk and the data cloud each offered to hold your company's memory and run its agents, on its own terms. None of them fits, because no two companies decide things the same way. What a company knows about its clients, why it priced the last deal the way it did, and what it would never let an agent send: that's yours, and it's the part no platform can sell you. This essay argues for building a **company brain** around a core you own (your definitions, rules, reasoning, permissions and records) and renting the platforms, models and agents as replaceable parts. The destination is a company that runs its routine work on its own judgment. Nobody is there yet. This is how you start, and the 25 chapters that follow show every step.
 
@@ -80,7 +80,7 @@ When a better model comes along, you point it at your core and it knows your com
 
 ## Destination: a company that runs its routine work on its own judgment
 
-The promise behind every company-brain pitch is autonomy: agents that do the work the way your best people would. We think that's the right destination. We also think almost everything sold as autonomous today is overselling.
+The promise behind every company-brain pitch is autonomy: agents that do the work the way your best people would. **lowob** thinks that's the right destination, and also that almost everything sold as autonomous today is overselling.
 
 Here's the honest picture, in three levels:
 
@@ -179,22 +179,22 @@ Twenty-five chapters in six parts. Each opens with a company and a problem, and 
 ## Common questions
 
 **Who is this series for?**
-Owners and operators of companies with 5 to 50 people, especially consultancies, agencies, B2B software, community-led products and service businesses, who want AI to work on their own data without losing control of it.
+**Who is this series for?** Owners and operators of companies with 5 to 50 people, especially consultancies, agencies, B2B software, community-led products and service businesses, who want AI to work on their own data without losing control of it.
 
 **Do I need to read it in order?**
-No. Each chapter stands alone, but the order is the order we'd build in. Use the "Where should you start?" table above.
+**Do I need to read it in order?** No. Each chapter stands alone, but the order is the order to build in. Use the "Where should you start?" table above.
 
 **Can a company brain run my company on its own?**
-Not yet, and nobody honest is claiming it can. It can draft in your company's voice now. It can earn routine workflows one at a time, if you measure it against scored tasks. Judgment calls like pricing, hiring and strategy stay with people.
+**Can a company brain run my company on its own?** Not yet, and nobody honest is claiming it can. It can draft in your company's voice now. It can earn routine workflows one at a time, if you measure it against scored tasks. Judgment calls like pricing, hiring and strategy stay with people.
 
 **Is it vendor-neutral?**
-Yes. Chapters recommend no vendors in the body. Where we have picks, they're linked separately and nobody pays for a place.
+**Is it vendor-neutral?** Yes. Chapters recommend no vendors in the body. Where there are picks, they're linked separately and reviewed editorially.
 
 **How long does it take to put into practice?**
 About 90 days for a first module, part-time, for a team of 10 to 50 people ([Chapter 25](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/)).
 
 **Can I get help?**
-Yes. **lowob** SYNAPSE is our service for auditing, building and running a company brain on your own tools. It starts with a free one-hour consultation.
+**Can I get help?** Yes. **lowob** SYNAPSE is the service for auditing, building and running a company brain on your own tools. It starts with a free one-hour consultation.
 
 More on the method in [Building the Stack in 2027](https://lowob.com/research/building-the-stack-2027/).
 

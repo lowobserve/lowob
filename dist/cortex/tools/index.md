@@ -2,11 +2,11 @@
 
 Source: https://lowob.com/cortex/tools/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Reviews of the 67 tools lowob picks for a personal OS in 2027: AI assistants, budgeting apps, password managers, family organizers, task apps, meeting notetakers and more.
+> Summary: Reviews of the 67 tools lowob picks for a personal OS in 2027: AI assistants, budgeting apps, password managers, family organizers, task apps and notetakers.
 
-**56 personal tools we'd actually use in 2027,** each with a short review: what it is, who it suits, what to watch, pricing and alternatives.
+**67 personal tools lowob would actually use in 2027,** each with a short review: what it is, who it suits, what to watch, pricing and alternatives.
 
 ## AI personal assistants
 
@@ -41,7 +41,7 @@ Published: 2026-12-08 · Updated: 2026-12-08
 
 * [**Obsidian**](https://lowob.com/cortex/tools/obsidian/): top pick for core personal files in plain Markdown. Your personal OS core: Profile, Rules, Voice, Decisions and the files you want to keep and read for years.
 * [**Notion**](https://lowob.com/cortex/tools/notion/): top pick for shared household spaces. Shared household spaces: family lists, trip plans, a home wiki, anything you edit with others.
-* [**NotebookLM**](https://lowob.com/cortex/tools/notebooklm/): top pick for research over your own sources. Anyone who needs to understand a long document before reading it twice.
+* [**Gemini Notebook**](https://lowob.com/cortex/tools/notebooklm/): top pick for research over your own sources. Anyone who needs to understand a long document before reading it twice.
 
 ## Password managers and data removal
 
@@ -112,13 +112,11 @@ Published: 2026-12-08 · Updated: 2026-12-08
 * [**Plaud NotePin**](https://lowob.com/cortex/tools/plaud/): top pick for recording in-person conversations. People whose important conversations happen in person (doctors' visits, site walks, interviews) and who want a small wearable recorder.
 * [**Fireflies.ai**](https://lowob.com/cortex/tools/fireflies/): also worth a look for a searchable archive of every call. People with many video calls who want every one recorded, transcribed and searchable in one place.
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=The%20lowob%20CORTEX%20Tool%20Reviews&source=cortex-directory). Reviews are free and editorial; nobody pays for a pick.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=The%20lowob%20CORTEX%20Tool%20Reviews&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 
 **Which personal AI tools does lowob recommend?** 67 tools across assistants, email and calendar, money, notes, security, automation, family, health, home, pets, tasks and meeting notes.
-
-**Does any vendor pay for a listing?** No. No vendor paid for a pick or a listing, and none of these links earn a commission.
 
 **How often are the reviews updated?** Twice a year, next in June 2027. Each review shows when it was last checked.
 

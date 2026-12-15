@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/monday-file-4-make-the-budge
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Decide whether the evidence justifies releasing the $1,000 reserve or only a repair, and write the decision memo.
+> Summary: Decide whether the evidence justifies releasing the $1,000 reserve or only a repair, then write the budget decision memo from the results of the first flight.
 
 It's two weeks later. The route works, the revised offer is live, and sales has finished reviewing the initial intake. The owner wants to know whether to spend the reserve. The measurement problem has changed. Before, the first job was to recover leads. Now the job is to decide whether buying more traffic is likely to meet the business's ceiling.
 

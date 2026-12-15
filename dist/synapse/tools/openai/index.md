@@ -2,43 +2,70 @@
 
 Source: https://lowob.com/synapse/tools/openai/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: OpenAI makes the GPT models and ChatGPT, with an API covering text, images, audio, realtime voice and agent tooling.
+> Summary: OpenAI's API costs $0.10 to $8 per million input tokens and $0.50 to $40 per million output tokens across its four GPT-6 models, on prices checked December 14, 2026.
 
-**OpenAI in one line:** OpenAI makes the GPT models and ChatGPT, with an API covering text, images, audio, realtime voice and agent tooling. It is **lowob**'s top pick for models with the broadest ecosystem.
+**Verdict:** Build on it when the product needs the widest range of models, tools and integrations; skip the API if finance needs a fixed monthly bill, because every request is metered. It is **lowob**'s top pick for models with the broadest ecosystem.
+
+**lowob take:** The ladder is steep: the flagship gpt-6.3-astra costs 80 times gpt-6-luna on input and output alike. The bill is decided by which rung carries most of the traffic, so route by task and keep the flagship for the hard cases. Cached input is billed at a tenth or less of list, and batch halves everything.
 
 ## Key facts
 
-|  |  |
+|   |   |
 | --- | --- |
 | Category | Models with the broadest ecosystem |
-| lowob verdict | Top pick for models with the broadest ecosystem |
+| **lowob** verdict | Top pick for models with the broadest ecosystem |
 | Best for | Teams that want the broadest ecosystem of models, tools and integrations. |
-| Pricing | API priced per token; ChatGPT plans per seat. Check the vendor's pricing page before you buy. |
+| Not for | Buyers who need a flat per-seat bill, and teams that cannot re-test when model versions retire. |
+| Pricing | $0.10 to $8 per 1M input tokens, $0.50 to $40 per 1M output tokens; no free API tier listed. Checked Dec 14, 2026. |
+| The bill is set by | Tokens in and out, by model. Tool calls and containers are billed on top. |
 | Watch out for | Model names and retirements change often. Pin versions and test before switching. |
 | Website | [openai.com](https://openai.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## OpenAI pricing in 2027
+
+Prices come from [OpenAI's API pricing page](https://developers.openai.com/api/docs/pricing), checked December 14, 2026, and exclude tax. ChatGPT seat plans are priced separately.
+
+| Plan | Price | Unit that sets the bill | What it includes |
+| --- | --- | --- | --- |
+| gpt-6.3-astra | $8 in / $40 out | per 1M tokens | Flagship. Cached input $0.40; batch $4 / $20; Fast mode $16 / $80 |
+| gpt-6.2-sol | $2 in / $10 out | per 1M tokens | Cached input $0.10; batch $1 / $5; Fast mode $4 / $20 |
+| gpt-6.1-terra | $1 in / $5 out | per 1M tokens | Cached input $0.05; batch $0.50 / $2.50; Fast mode $2 / $10 |
+| gpt-6-luna | $0.10 in / $0.50 out | per 1M tokens | Cached input $0.01; batch $0.05 / $0.25; Fast mode $0.20 / $1 |
+| Web search tool | $10 | per 1,000 calls | Plus search content tokens at the model's rate |
+| File search tool | $2.50 | per 1,000 calls | Storage $0.10 per GB a day after 1 GB free |
+
+**Worked cost:** An agent that runs 10,000 tasks a month at 20,000 input and 2,000 output tokens each uses 200M input and 20M output tokens. On gpt-6.2-sol that is 200 × $2 + 20 × $10 = $600 a month; on gpt-6.3-astra it is $2,400, and on gpt-6-luna $30.
+
+**Costs to watch:** Fast mode doubles list price; containers cost $0.03 to $1.92 per 20-minute session by memory size.
+
+## Watch-outs from OpenAI's own terms
+
+* Fast mode, the name for priority processing since July 30, 2026, is twice list price: gpt-6.3-astra becomes $16 in and $80 out.
+* Ultrafast is on promotional pricing until February 28, 2027, after which it costs six times Standard.
+* gpt-6.3-astra and gpt-6.2-sol do not support Flex processing, so the cheapest tier is closed to the two top models.
+* Web search costs $10 per 1,000 calls plus content tokens; code containers bill per session with a 5-minute minimum on eligible sessions.
+* Model names and retirements change often. Pin versions and re-run tests before switching.
 
 ## What OpenAI is
 
 OpenAI makes the GPT models and ChatGPT, with an API covering text, images, audio, realtime voice and agent tooling.
 
-In **lowob**'s stack map it sits under [model providers](https://lowob.com/synapse/stack/model-providers/), part of the plumbing layer. The labs. Keep models swappable behind a gateway; switching should mean re-running your tests while your context stays put.
+In **lowob**'s stack map it sits under [model providers](https://lowob.com/synapse/stack/model-providers/), part of the plumbing layer. The labs. Keep models swappable behind a gateway; switching should mean re-running tests while the context stays put.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for models with the broadest ecosystem in [**lowob** top picks for 2027: agents and AI providers](https://lowob.com/research/lowob-top-picks-2027-ai-agents/). Every pick passes the same test: a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap.
+It's the top pick for models with the broadest ecosystem in [**lowob** top picks for 2027: agents and AI providers](https://lowob.com/research/lowob-top-picks-2027-ai-agents/).
 
 ## Alternatives to OpenAI
 
 * [**Anthropic**](https://lowob.com/synapse/tools/anthropic/): top pick for models for long documents, reasoning and agentic work. Work that involves long documents, careful reasoning, coding and agentic tasks.
 * [**Qwen**](https://lowob.com/synapse/tools/qwen/): open-source pick for open-weights models. Teams that need open weights for private deployment or fine-tuning.
-* **Google Gemini API**: Best for long-context and multimodal work at competitive prices. Free tier for testing.
-* **Meta Llama**: Best for open-weight models you can run and fine-tune yourself. Check the license terms.
-* **Mistral AI**: Best for European hosting and a mix of open and commercial models. EU-friendly.
-* **xAI**: Best for Grok models via API, with live X data. Evaluate on your own tasks.
-* **DeepSeek**: Best for low-cost, open-weight reasoning models. Consider data residency before using hosted versions.
+* [**Mistral AI**](https://lowob.com/synapse/tools/mistral/): Best for European hosting and a mix of open and commercial models. EU-friendly.
+
+Also in the category, without a **lowob** review yet: Google Gemini API, Meta Muse (formerly Llama), SpaceXSI (SpaceX Super Intelligence, formerly xAI) and DeepSeek.
 
 See every option in [model providers](https://lowob.com/synapse/stack/model-providers/).
 
@@ -50,31 +77,22 @@ See every option in [model providers](https://lowob.com/synapse/stack/model-prov
 * [LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK](https://lowob.com/research/agent-sdks-compared/)
 * [AI Startup Valuations Going Into 2027: The Top 30, Revenue Multiples and What the Numbers Mean](https://lowob.com/research/ai-startup-valuations-2026/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-openai-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=OpenAI&source=synapse-review). Reviews are free and editorial; nobody pays for a pick.
+## Common questions
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page. [How we review tools](https://lowob.com/how-we-review/).
+**How does OpenAI charge for the API?** Per token, by model. On prices checked December 14, 2026, input runs from $0.10 per 1M tokens on gpt-6-luna to $8 on gpt-6.3-astra, and output from $0.50 to $40. Tools such as web search are billed per call on top.
 
-Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=tool-openai). It starts with a free one-hour consultation.
+**What is the cheapest OpenAI model?** gpt-6-luna, at $0.10 per 1M input tokens and $0.50 per 1M output tokens. Batch processing halves that to $0.05 and $0.25.
+
+**What breaks most often when building on OpenAI?** Model versions. Names and retirements change often, so production systems should pin a version and re-test before moving.
+
+**OpenAI or Anthropic?** Both are **lowob** top picks. OpenAI is the pick for range of models, tools and integrations; Anthropic for long documents, careful reasoning, coding and agentic work. Keeping models swappable behind a gateway removes the need to choose once.
+
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-openai-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=OpenAI&source=synapse-review).
+
+Connecting OpenAI to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-openai)
 
 ## Sources
 
+* [OpenAI's API pricing page](https://developers.openai.com/api/docs/pricing), checked December 14, 2026
 * [OpenAI official site](https://openai.com)
 * [**lowob** top picks for 2027: agents and AI providers](https://lowob.com/research/lowob-top-picks-2027-ai-agents/)
-
-**lowob** SYNAPSE · free tool
-
-### Build your 2027 stack.
-
-Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **lowob** picks. Free, and nothing you type leaves your browser.
-
-[Build my stack →](https://lowob.com/synapse/stack/)
-
-[The 2027 stack](https://lowob.com/synapse/stack/)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What OpenAI is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)

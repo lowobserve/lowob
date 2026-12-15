@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-search-for-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Glean vs Microsoft 365 Copilot, Gemini Enterprise, Amazon Quick, Atlassian Rovo, Coveo and Onyx: connectors, permissions, agent APIs and pricing, Nov 2026.
@@ -27,7 +27,7 @@ Function: Strategy
 |---|---|
 | Glean seat price | Not published; per user per month, plus a Model Hub usage commit (pricing table updated Nov 24, 2026) |
 | Microsoft 365 Copilot Business add-on | $18 per user per month, down from $21, annual, promo runs July 1 to Dec 31, 2026 (first year only) |
-| Gemini Enterprise Business | From $21 per seat per month, teams up to 300 |
+| Gemini Enterprise | Enterprise $30 per seat per month billed yearly ($35 monthly), unlimited seats; Team Standard $20 per seat, up to 200 seats (Google, checked December 14, 2026) |
 | Amazon Quick Professional | $20 per user per month plus a $250 per-account fee, 8 agent hours per user |
 | Atlassian Rovo | Included in Standard, Premium and Enterprise Cloud plans; extra credits $0.01 each; usage billing starts Dec 3, 2026 |
 | Onyx Business | $20 per user per month, annual billing, 40+ connectors |
@@ -61,7 +61,7 @@ Microsoft's Retrieval API enforces existing Microsoft 365 access controls, and G
 |---|---|---|---|---|
 | **Glean** | Native connector catalog plus custom connectors; no count given on the docs page | Mirrors source permissions at crawl and incremental update; some connectors need per-user auth | Search, Indexing and Tools APIs in the seat; Chat and Agents APIs use Model Hub; MCP server (usage-based) | Per user per month, with no published price; Model Hub commit at model API rates |
 | **Microsoft 365 Copilot** | Copilot connectors for external data, included in all three business plans | Enforces Microsoft 365 permissions; Retrieval API needs Files.Read.All and Sites.Read.All | Retrieval API over SharePoint, OneDrive and Copilot connectors; free with a Copilot license, pay-as-you-go preview without | Copilot Business add-on $18 promo ($21 list); Business Standard with Copilot $23.50; Enterprise not listed |
-| **Gemini Enterprise** | 100+ integrations including Microsoft 365, Slack, Salesforce, ServiceNow, GitHub | Runs under each user's existing permissions; audit trail | Agents built inside the product; listed as an MCP host by Glean | Business from $21 per seat; Standard and Plus via sales |
+| **Gemini Enterprise** | 100+ integrations including Microsoft 365, Slack, Salesforce, ServiceNow, GitHub | Runs under each user's existing permissions; audit trail | Agents built inside the product; listed as an MCP host by Glean | Enterprise $30 per seat yearly; Team Standard $20, Team Premium $100 |
 | **Amazon Quick** | Admin-managed knowledge bases (SharePoint ACLs documented) | Indexed ACLs plus a live check at query time (SharePoint) | Agents in product, metered in agent hours; $3 per extra hour | $3 / $20 / $40 per user plus $250 per account; index storage over allowance $5 per GB |
 | **Atlassian Rovo** | Teamwork Graph connectors; indexing uses no credits | Not stated on the pricing page; ask | Atlassian MCP server free to connect; enriched calls cost 1 to 10 credits | Included in paid Cloud plans; $0.01 per credit over allowance |
 | **Coveo** | Native connectors (Salesforce, SAP, ServiceNow, others) plus universal connectors | Document-level security on Service, Website and Workplace | Passage Retrieval API as an add-on | On request; each unit includes 100,000 queries a month |
@@ -199,3 +199,4 @@ This week, run the permission test on whatever search you already have: restrict
 ## Changelog
 
 - Nov 29, 2026: First published.
+- Dec 14, 2026: Gemini Enterprise prices updated to Google's published seat prices.

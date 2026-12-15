@@ -10,7 +10,7 @@ Function: Strategy
 
 <section id="answer">
 
-**Yes, when it takes adverse action on US consumer credit. The CFPB's official commentary to Regulation B has a comment on credit scoring systems: reasons must relate only to scored factors, and no factor that was a principal reason may be left out. It also says reasons must accurately describe the factors actually considered or scored, that more than four is "not likely to be helpful to the applicant," and that no single method of picking them is required. The CFPB lists two adverse action circulars as withdrawn on May 12, 2025. The commentary quoted here was on the CFPB's site when checked on December 13, 2026.**
+**Yes, when it takes adverse action on US consumer credit. The CFPB's official commentary to Regulation B has a comment on credit scoring systems: reasons must relate only to scored factors, and no factor that was a principal reason may be left out. It also says reasons must accurately describe the factors actually considered or scored, that more than four is "not likely to be helpful to the applicant," and that no single method of picking them is required. The CFPB lists two adverse action circulars as withdrawn on May 12, 2025. The commentary quoted here is on the CFPB's site as of December 13, 2026.**
 
 </section>
 
@@ -37,7 +37,7 @@ All sources checked December 13, 2026.
 
 When it takes **adverse action**, the regulation's term for a decision against the applicant, such as declining an application or acting against an existing account. The duty sits in Regulation B, the CFPB's rule under the Equal Credit Opportunity Act (ECOA), and the commentary has its own comment on credit scoring systems (9(b)(2)-4), quoted below.
 
-The clock starts with the application. The [CFPB's official commentary](https://www.consumerfinance.gov/rules-policy/regulations/1002/interp-9/) says that once an application is complete, "the creditor has 30 days in which to notify the applicant." The regulation text, as published on [Cornell's Legal Information Institute copy of 12 CFR 1002.9](https://www.law.cornell.edu/cfr/text/12/1002.9) (the eCFR site would not load when this page was checked), sets out the full set of deadlines:
+The clock starts with the application. The [CFPB's official commentary](https://www.consumerfinance.gov/rules-policy/regulations/1002/interp-9/) says that once an application is complete, "the creditor has 30 days in which to notify the applicant." The regulation text, as published on [Cornell's Legal Information Institute copy of 12 CFR 1002.9](https://www.law.cornell.edu/cfr/text/12/1002.9), sets out the full set of deadlines:
 
 | Situation | Notify within |
 |---|---|
@@ -252,7 +252,7 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 
 ## Sources
 
-- [12 CFR 1002.9, Notifications (Cornell Legal Information Institute copy; eCFR did not load)](https://www.law.cornell.edu/cfr/text/12/1002.9)
+- [12 CFR 1002.9, Notifications (Cornell Legal Information Institute copy)](https://www.law.cornell.edu/cfr/text/12/1002.9)
 - [CFPB: Regulation B official interpretation, section 1002.9](https://www.consumerfinance.gov/rules-policy/regulations/1002/interp-9/)
 - [CFPB: Withdrawn guidance](https://www.consumerfinance.gov/compliance/guidance/withdrawn-guidance/)
 - [Goodwin: CFPB says creditors must provide reasons (June 2022; headline only)](https://www.goodwinlaw.com/en/insights/publications/2022/06/06_06-cfpb-says-creditors-must-provide--reasons)

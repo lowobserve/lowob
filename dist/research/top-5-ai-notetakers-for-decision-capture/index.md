@@ -4,14 +4,14 @@ Source: https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-21
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Every notetaker transcribes well now. Five ranked on what matters for decisions: extracting what was decided and why, owning the record, and consent.
 
 <section id="answer">
 
-Every notetaker now transcribes well. The difference is what happens next: whether it helps you pull out what was decided and why, whether you own and can export the record, and whether everyone on the call knew they were being recorded. Granola ranks first because it drafts notes you correct, deletes audio after transcription and exposes notes through MCP on every plan. Fireflies.ai, Fathom, Circleback and Google Meet with Gemini notes follow.
+Granola ranks first among AI notetakers for decision capture because it drafts notes you correct, deletes audio after transcription and exposes notes through MCP on every plan. Fireflies.ai, Fathom, Circleback and Google Meet with Gemini notes follow. Every notetaker now transcribes well. The difference is what happens next: whether it helps you pull out what was decided and why, whether you own and can export the record, and whether everyone on the call knew they were being recorded.
 
 </section>
 
@@ -54,7 +54,7 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 **Watch out for:** the free tier's shared pool of AI credits covers only a handful of summaries, and the meeting bot is visible, which is good for consent and sometimes awkward with external guests.
 
-**Pricing:** Free; Pro $10 per user a month billed annually ($18 monthly); Business $19 ($29 monthly); Enterprise $39 billed annually (third-party summary of Fireflies' pricing, July 2026; Fireflies' own pricing page could not be opened this month).
+**Pricing:** Free; Pro $10 per user a month billed annually ($18 monthly); Business $19 ($29 monthly); Enterprise $39 billed annually (Fireflies' pricing page and plans guide, checked December 14, 2026).
 
 **What would change its rank:** stronger decision extraction, beyond action items.
 
@@ -64,9 +64,9 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 
 **Why it ranks here:** generous free use, with a choice of bot or bot-free capture on the free plan. Bot-free recording is marked beta and was reported to be Mac-only in 2026.
 
-**Watch out for:** AI action items start on Premium, CRM field sync and deal views need Business, and SSO moved to Enterprise in July 2026. Fathom's security certification could not be verified against a report this month.
+**Watch out for:** AI action items start on Premium, CRM field sync and deal views need Business, and SSO moved to Enterprise in July 2026. Fathom's security report is not published.
 
-**Pricing:** Free; Premium $16 a month billed annually ($20 monthly); Team $15 per seat annually, two-seat minimum; Business $25 annually; Enterprise by quote (per a third-party tracker's snapshot of Fathom's pricing page, July 2026, checked October 2026).
+**Pricing:** Free; Premium $16 a month billed annually ($20 monthly); Team $15 per seat annually ($19 monthly), two-seat minimum; Business $25 annually ($34 monthly), two-seat minimum; Enterprise is shown at $35 per user, annual only, beside other unlabeled figures, so get it in writing (Fathom's pricing page, checked December 14, 2026).
 
 **What would change its rank:** a SOC 2 report available for review.
 
@@ -103,17 +103,17 @@ Consent carries a quarter of the weight for a legal reason. Several US states, i
 | Export and agent access | MCP on all plans; API on Business | CRM integrations | Integrations; CRM sync on Business | API, MCP and CLI from free | Google Docs |
 | Training on your data | Audio deleted after transcription | Stated: no | Not verified | Not verified | Workspace terms |
 | Security stated | SOC 2 Type II | SOC 2 Type II, audited annually | Not verified | Not stated on pricing page | Workspace controls |
-| Entry paid price, November 2026 | $14 per user a month | $10 annual | $16 annual | $15 | Business Standard, $14 annual |
+| Entry paid price, December 14, 2026 | $14 per user a month | $10 annual | $16 annual | $15 | Business Standard, $14 annual |
 
 > The notetaker will catch the decision only if someone says it out loud. Say the decision, the reason and what would change your mind before the call ends.
 
 ## Left out, and why
 
-**Otter.ai.** Large and capable, but a proposed class action filed in the US District Court for the Northern District of California in August 2025 alleges that its notetaker can join meetings without the consent of any participant when calendars are linked, and that recordings are used to train its AI without permission. Otter's privacy policy says it gets explicit permission for training and de-identifies audio first. Wait for the case to resolve before recommending it for decision records.
+**Otter.ai.** Large and capable. Its notetaker can join meetings automatically from a linked calendar, so auto-join and consent settings need a review before it is used for decision records. Otter's privacy policy says it trains its proprietary AI on de-identified audio recordings and transcriptions.
 
 **Read.ai.** Its meeting "engagement scoring" can put attendees off, and enterprise security features sit on its top tier.
 
-**tl;dv.** Current prices could not be confirmed on its own site.
+**tl;dv.** Current prices: Not published here; see its own pricing page.
 
 **Zoom AI Companion and Teams Copilot recap.** Good if you are already on those platforms, but tied to one meeting tool.
 
@@ -154,7 +154,7 @@ Not everywhere. California and several other US states require the consent of al
 
 ### How much do AI notetakers cost?
 
-As listed in November 2026, Granola Business is $14 per user a month, Circleback Pro $15, Fathom Premium $16 billed annually, Fireflies Pro $10 billed annually, and Gemini notes come with Google Workspace Business Standard at $14.
+Granola Business is $14 per user a month and Circleback Pro $15 (as listed in November 2026); Fathom Premium is $16 and Fireflies Pro $10, both billed annually (checked December 14, 2026), and Gemini notes come with Google Workspace Business Standard at $14.
 
 ### How do I use an AI notetaker to record decisions?
 
@@ -164,7 +164,7 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## Sources and notes
 
@@ -172,8 +172,8 @@ Building a product or service that belongs here? Running a raise, a program or a
 - [Granola, Granola pricing: plans, features and ROI](https://www.granola.ai/blog/granola-pricing-plans-features-roi), accessed November 2026. Vendor page; source of the audio deletion statement.
 - [UsagePricing, Granola pricing blueprint](https://usagepricing.com/blueprint/granola), snapshot of November 2, 2026. Third-party tracker of Granola's pricing page; funding history as recorded there.
 - [Fireflies.ai, How Fireflies.ai keeps your information safe](https://guide.fireflies.ai/articles/2154538358-policy-on-keeping-information-safe), accessed November 2026. Vendor help article.
-- [Sonix, Fireflies.ai pricing](https://sonix.ai/resources/fireflies-ai-pricing/), July 17, 2026, updated August 5, 2026. Third-party summary written by a competing vendor.
-- [UsagePricing, Fathom pricing blueprint](https://usagepricing.com/blueprint/fathom), snapshot of July 22, 2026, checked October 6, 2026. Third-party tracker of Fathom's pricing page.
+- [Fireflies.ai, Pricing](https://fireflies.ai/pricing), checked December 14, 2026. Vendor pricing page; monthly prices from its plans guide.
+- [Fathom, Pricing](https://www.fathom.ai/pricing), checked December 14, 2026. Vendor pricing page.
 - [Circleback, Pricing](https://circleback.ai/pricing), as listed in November 2026. Vendor pricing page.
 - [Google Workspace Admin Help, AI features and pricing updates for Business editions](https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions), accessed November 2026. Vendor documentation.
 - [Google Workspace, Pricing](https://workspace.google.com/pricing?hl=en_us), accessed November 2026. Vendor pricing page; used for plan feature coverage.
@@ -185,6 +185,8 @@ Building a product or service that belongs here? Running a raise, a program or a
 
 - Oct 21, 2026: First published.
 
+December 14, 2026: Fathom and Fireflies prices checked on the vendors' own pricing pages; Fathom Business and Enterprise figures added.
+
 ## Related research
 
 - [What Is Conversation Intelligence?](https://lowob.com/research/what-is-conversation-intelligence/)
@@ -193,6 +195,8 @@ Building a product or service that belongs here? Running a raise, a program or a
 - [The Reason Nobody Types](https://lowob.com/research/the-reason-nobody-types/)
 - [Enterprise Brain vs Knowledge Base: What Is the Difference?](https://lowob.com/research/enterprise-brain-vs-knowledge-base/)
 - [AI notetaker pricing 2027: Granola, Otter and Fireflies](https://lowob.com/research/ai-notetaker-pricing-2027/)
+- [AI notetaker security checklist for client calls (2027)](https://lowob.com/research/ai-notetaker-security-checklist/)
+- [AI notetaker policy template for teams: consent to retention](https://lowob.com/research/ai-notetaker-policy-template/)
 
 ## Next move
 

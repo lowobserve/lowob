@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Money20/20 Asia 2027
 BEGIN:VEVENT
-UID:money20-20-asia@lowob.com
-DTSTAMP:20261213T000000Z
+UID:money20-20-asia-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:Money20/20 Asia 2027
-LOCATION:Bangkok\, Thailand
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
- ia.money2020.com/attend/thailand-bkk\nDetails: https://lowob.com/researc
- h/ground-control/events/money20-20-asia-2027/
-URL:https://lowob.com/research/ground-control/events/money20-20-asia-2027
- /
+LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thail
+ and
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://asia
+ .money2020.com/attend/thailand-bkk\nDetails: https://lowob.com/research/gr
+ ound-control/events/money20-20-asia-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-asia-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
