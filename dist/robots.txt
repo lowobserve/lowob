@@ -22,4 +22,5 @@ User-agent: MistralAI-User
 User-agent: CCBot
 Allow: /
 
+# groundcontrol for agents: https://lowob.com/research/ground-control/llms.txt (data: https://lowob.com/research/ground-control/data/)
 Sitemap: https://lowob.com/sitemap.xml
