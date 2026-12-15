@@ -26,6 +26,11 @@ https://:version.:subdomain.workers.dev/*
 
 /research/ground-control/data/*
   X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+
+/research/ground-control/data/changes.xml
+  Content-Type: application/rss+xml; charset=utf-8
 /data/*
   X-Robots-Tag: noindex
 /news/feed.xml

@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:VidCon 2027
 BEGIN:VEVENT
-UID:vidcon-x-lions-creators-at-insight-to-impact@lowob.com
-DTSTAMP:20261213T000000Z
+UID:vidcon-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271105
 SUMMARY:VidCon 2027
 LOCATION:Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.vidcon.com/\nDetails: https://lowob.com/research/ground-control/events
- /vidcon-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ vidcon.com/\nDetails: https://lowob.com/research/ground-control/events/vid
+ con-2027/
 URL:https://lowob.com/research/ground-control/events/vidcon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/opentelemetry-genai-migration-checklist/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
 > Summary: A checklist for moving to OpenTelemetry semantic-conventions-genai v0.1.0: 20 breaking changes, the renames that matter, migration order, and what is new.
 
@@ -24,11 +24,11 @@ Moving to semantic-conventions-genai v0.1.0 means handling **20 breaking changes
 | Content capture default | OTEL\_INSTRUMENTATION\_GENAI\_CAPTURE\_CONTENT = NO\_CONTENT |
 | Checked | December 9, 2026, on the GitHub repository |
 
-Background on the conventions is in our [GenAI semantic conventions explainer](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) (verified November 28, 2026).
+Background on the conventions is in the [GenAI semantic conventions explainer](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/) (verified November 28, 2026).
 
 ## What changed since November 28?
 
-Nothing released. On December 9 the repository's changelog still listed v0.1.0 as the only release, its Unreleased section was empty, the GenAI index was marked Development and the README's schema URL still read "TODO." The migration target is the same one we described in November.
+Nothing released. On December 9 the repository's changelog still listed v0.1.0 as the only release, its Unreleased section was empty, the GenAI index was marked Development and the README's schema URL still read "TODO." The migration target is the same one described here in November.
 
 ## What's on the migration checklist?
 
@@ -56,7 +56,7 @@ Two deprecations also matter: gen\_ai.output.messages[].finish\_reason gives way
 1. **Pin.** Write down the conventions version and instrumentation package versions you emit today.
 2. **Inventory.** Search your code, dashboards, alerts and saved queries for every name in the table above.
 3. **Centralize.** Move hand-set attribute names into one constants file.
-4. **Upgrade instrumentation,** then check the content switch each package actually reads. The OpenAI package's README used OTEL\_INSTRUMENTATION\_GENAI\_CAPTURE\_MESSAGE\_CONTENT when we checked in November, not the spec's variable.
+4. **Upgrade instrumentation,** then check the content switch each package actually reads. The OpenAI package's README used OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT as of November 2026, not the spec's variable.
 5. **Dual-run dashboards.** Keep old and new metric names side by side for one release cycle.
 6. **Check each backend.** Datadog reads the conventions from v1.37 on; Langfuse's docs listed older message attribute names in November. Send one run to two backends and compare field by field.
 7. **Cost check.** New per-run metrics can change billable volume on tools that bill metrics as records.

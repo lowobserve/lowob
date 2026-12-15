@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-ai-companies-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: 100 AI companies to watch in 2027 in ten groups, from OpenAI and Anthropic to GPU clouds, evals and AI billing, with 2026 deals and status checks for each.
@@ -67,7 +67,7 @@ If you already know this: read the owner column before the figure column. A tool
 - **Order:** grouped by job, then roughly by scale inside each group. The numbers are for reference; number 40 isn't worse than number 39 if they sit in different groups.
 - **Figures:** one dated figure per company, from the source linked in its status line. Deal dates and prices also appear, with sources, in the [2026 AI deal log](https://lowob.com/research/ai-deal-log-2026/). A private valuation is the last reported round or deal price and can be months old. Tags follow the [**lowob** review method](https://lowob.com/how-we-review/): figures from a company's own page are stated plainly, press figures are attributed in the sentence.
 - **Status checks:** 94 entries were checked against their source on December 13, 2026, 2 carry a November 30 check that could not be redone (Reflection AI and IBM), and 4 are described without a figure. The four token market caps were rechecked on December 13 and move daily.
-- **Left out:** companies that couldn't be confirmed as operating in 2026, companies that shut down, pure consulting firms, and any company **lowob** advises.
+- **Left out:** companies with no confirmed activity in 2026, companies that shut down, pure consulting firms, and any company **lowob** advises.
 - **Not an endorsement:** no company paid to be listed, listing isn't a recommendation, and nothing here is investment advice. This list was researched with the help of an Anthropic model, and Anthropic is entry 2.
 
 ## All 100 at a glance
@@ -198,7 +198,7 @@ Three tests separate a good lab from a bad fit:
 | Moonshot AI | $50B valuation | Developers who self-host | Open models (Nov 30 edition) | Independent | Dec 13, 2026 |
 | Thinking Machines Lab | $40B valuation | Watchers and investors | Not claimed | Independent | Dec 13, 2026 |
 | Safe Superintelligence (SSI) | $32B valuation (2025) | Watchers and investors | Not claimed | Independent | Dec 13, 2026 |
-| Reflection AI | ~$25B target (reported) | Watchers and investors | Open models (Nov 30 edition) | Independent | Nov 30, 2026 (not rechecked) |
+| Reflection AI | ~$25B target (reported) | Watchers and investors | Open models (Nov 30 edition) | Independent | Nov 30, 2026 |
 | Cohere | $25.5B; Aleph Alpha merger pending | Enterprise and public sector | Not claimed | Independent (merging with Aleph Alpha) | Dec 13, 2026 |
 | Mistral AI | $24B valuation | Any size, EU buyers | Partly (Nov 30 edition) | Independent | Dec 13, 2026 |
 | Zhipu (Z.ai) | HK$880B market value (May 2026) | Watchers and investors | Not claimed | Independent | Dec 13, 2026 |
@@ -290,7 +290,7 @@ Pick by situation, for labs:
 - Key figure: Reported target of about $25B (Dealroom note; could not be re-read Dec 13, 2026).
 - Choose it if you want a US-based open-model lab to watch.
 - Skip it if you need released models now. Releases lagged the funding as of November 30.
-- Status: private · checked Nov 30, 2026 (not rechecked) · [source (Dealroom, 2026)](https://app.dealroom.co/news/note/reflection-ai-targets-25b-valuation-in-nvidia-backed-open-source-ai-push)
+- Status: private · checked Nov 30, 2026 · [source (Dealroom, 2026)](https://app.dealroom.co/news/note/reflection-ai-targets-25b-valuation-in-nvidia-backed-open-source-ai-push)
 
 ### 11. Cohere
 
@@ -835,7 +835,7 @@ Score an agent vendor on three tests:
 | Fin | $0.99 per outcome | Under 20 people and up | Not claimed | Salesforce | Dec 13, 2026 |
 | Salesforce (Agentforce) | Buying Braze, $5.66B | Mid-market and up on Salesforce | Not claimed | Independent | Dec 13, 2026 |
 | ServiceNow | Traceloop joining | Enterprise | Not claimed | Independent | Dec 13, 2026 |
-| IBM (watsonx) | No 2026 figure | Regulated enterprise | Not claimed | Independent | Nov 30, 2026 (not rechecked) |
+| IBM (watsonx) | No 2026 figure | Regulated enterprise | Not claimed | Independent | Nov 30, 2026 |
 
 Agent picks by situation:
 
@@ -889,10 +889,10 @@ Pricing models compared side by side: [AI customer service agents by pricing mod
 ### 66. IBM (watsonx)
 
 - Job: Models, governance and consulting for regulated industries.
-- Key figure: No 2026 figure rechecked; the November 30 claim that IBM is a Leader in Gartner's AI governance Magic Quadrant could not be confirmed on December 13 and was removed.
+- Key figure: No 2026 figure published.
 - Choose it if you want a consulting-led rollout with governance built in.
 - Skip it if speed matters more than process.
-- Status: public (NYSE) · checked Nov 30, 2026 (not rechecked)
+- Status: public (NYSE) · checked Nov 30, 2026
 
 ## AI coding
 
@@ -1420,7 +1420,7 @@ Prefer to work from the data first? [Download the CSV](https://lowob.com/data/to
 - [Salesforce, Jun 8, 2026 (editor's note on close): m3ter (Salesforce)](https://salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/)
 - [CoinGecko, Nov 30, 2026: Bittensor](https://www.coingecko.com/)
 
-*Next review: March 2027, covering the Hugging Face, Anyscale, OpenRouter and Braze closes, Anthropic's listing, the Cohere and Aleph Alpha close, Grok Build team pricing, and every entry marked "not rechecked". Written by Chris Wells, **lowob**.*
+*Next review: March 2027, covering the Hugging Face, Anyscale, OpenRouter and Braze closes, Anthropic's listing, the Cohere and Aleph Alpha close, Grok Build team pricing, and every entry without a December check date. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 

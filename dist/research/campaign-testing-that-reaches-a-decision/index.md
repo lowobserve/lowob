@@ -4,7 +4,7 @@ Source: https://lowob.com/research/campaign-testing-that-reaches-a-decision/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-14
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: Most B2B campaign tests are too small to decide anything. Sample sizes at B2B volumes, choosing the metric, holdouts, and writing the decision before the test.
@@ -124,7 +124,7 @@ Gateway card
 
 ### How big a sample do you need for a B2B A/B test?
 
-It depends on the baseline and the lift. At a 3% conversion rate, detecting a rise to 3.6% needs about 14,000 visitors per version; detecting a rise to 4.5% needs about 2,500.
+The baseline and the lift set it. At a 3% conversion rate, detecting a rise to 3.6% needs about 14,000 visitors per version; detecting a rise to 4.5% needs about 2,500.
 
 ### What should you measure in a B2B marketing test?
 

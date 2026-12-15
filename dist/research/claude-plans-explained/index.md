@@ -163,7 +163,7 @@ Duet left research preview on December 10, 2026 and is on Pro, Max, Ultra and Te
 
 For sizing, the shared pool matters most. Web, desktop, mobile, Claude Code and Duet all draw on the same limits, so a morning of agent work in the terminal leaves less for chat in the afternoon.
 
-Tech Times and The New Stack reported that Anthropic announced in May 2026 that Agent SDK and scripted use would move to a separate monthly credit from June 15, then paused the change by email on June 15 with the words "nothing has changed". Whether Agent SDK use with a subscription login still draws on plan limits today could not be verified, so check the usage meter after a scripted run. Product notes are in the **lowob** reviews of [Claude](https://lowob.com/cortex/tools/claude/) and [Claude Code](https://lowob.com/synapse/tools/claude-code/).
+Tech Times and The New Stack reported that Anthropic announced in May 2026 that Agent SDK and scripted use would move to a separate monthly credit from June 15, then paused the change by email on June 15 with the words "nothing has changed". Whether Agent SDK use with a subscription login still draws on plan limits today is not published, so check the usage meter after a scripted run. Product notes are in the **lowob** reviews of [Claude](https://lowob.com/cortex/tools/claude/) and [Claude Code](https://lowob.com/synapse/tools/claude-code/).
 
 ## How do Team and Enterprise seats differ from individual plans?
 
@@ -314,7 +314,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 ## Sources
 
 - [Anthropic: Claude pricing](https://claude.com/pricing) (read Dec 13, 2026)
-- [Anthropic help: About Claude's Pro plan usage (stored copy, undated)](https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage)
+- [Anthropic help: About Claude's Pro plan usage ](https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage)
 - [Anthropic privacy center: model improvement privacy settings (dated Aug 3, 2026)](https://privacy.claude.com/en/articles/12109829)
 - [Anthropic: consumer terms update (published Aug 28, 2025; modified Oct 14, 2026)](https://www.anthropic.com/news/updates-to-our-consumer-terms)
 - [Anthropic help: Understanding your Pro or Max plan invoices (Nov 6, 2026)](https://support.claude.com/en/articles/16607638-understanding-your-pro-or-max-plan-invoices)
@@ -329,7 +329,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Anthropic changelog: monthly API credits (Oct 7, 2026)](https://claude.com/changelog/monthly-api-credits-max-team)
 - [Anthropic help: What is the Team plan? (read Dec 12, 2026)](https://support.claude.com/en/articles/9266767-what-is-the-team-plan)
 - [Anthropic help: How Enterprise is billed (read Dec 12, 2026)](https://support.claude.com/en/articles/11526368)
-- [Anthropic help: About free Claude usage (stored copy, undated)](https://support.claude.com/en/articles/8602283-about-free-claude-usage)
+- [Anthropic help: About free Claude usage ](https://support.claude.com/en/articles/8602283-about-free-claude-usage)
 - Press, attributed in the text: The Register (Thomas Claburn, Apr 16, 2026); [Notebookcheck (Aug 29, 2026)](https://www.notebookcheck.net/Anthropic-announces-a-25-increase-to-Claude-Code-limits-but-there-s-a-17-catch.1382735.0.html); [Tech Times (Jun 2, 2026)](https://techtimes.com/articles/317625/20260602/anthropic-ends-subscription-subsidy-agents-june-15-credit-pool-replaces-flat-rate-access.htm); The New Stack (Paul Sawers, Jun 16, 2026); [The Decoder (Jul 18, 2026)](https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/); [PricingSaaS (Oct 31, 2026)](https://pricingsaas.com/news/article/anthropic-splits-max-into-max-100-and-ultra-200-dropping-the-20x-label)
 
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

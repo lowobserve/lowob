@@ -4,14 +4,14 @@ Source: https://lowob.com/research/build-it-to-run-without-you/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-03-27
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons.
+> Summary: A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons. A ten-question self-score to check.
 
 <section id="answer">
 
-A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons. Most firms lose the last two first. A Panopto survey estimated 42% of institutional knowledge is unique to the individual in the role, so it leaves when they do. Build for handover from day one, write handover into any outside scope, then score yourself across all ten parts of this series and fix the weakest link first.
+A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons. A ten-question self-score to check. Most firms lose the last two first. A Panopto survey estimated 42% of institutional knowledge is unique to the individual in the role, so it leaves when they do. Build for handover from day one, write handover into any outside scope, then score yourself across all ten parts of this series and fix the weakest link first.
 
 </section>
 

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANA AI and Technology for Marketers Conference 2027
+BEGIN:VEVENT
+UID:ana-ai-and-technology-for-marketers-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:ANA AI and Technology for Marketers Conference 2027
+LOCATION:Phoenix\, AZ\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/MFM-OCT27\nDetails: https://lowob.com/research/g
+ round-control/events/ana-ai-and-technology-for-marketers-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-ai-and-technology-
+ for-marketers-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

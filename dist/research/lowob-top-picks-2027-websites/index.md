@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-websites/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Top picks
 
 > Summary: Seven site picks for 2027 with December 2026 prices: Framer, Webflow, Lovable, Replit, Sanity, Vercel and Cloudflare, plus who edits each one and how to leave.
@@ -120,7 +120,7 @@ The chart covers the three picks that publish a self-serve price for 20 people. 
 4. Use an app builder for one useful tool that earns links and leads.
 5. Decide which AI crawlers you allow, on purpose.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn **lowob** a commission. Any future work with a vendor named here will be disclosed on the pick. Prices are as published on December 13, 2026 and change often; check before you buy.*
+*Reviews are editorial. Any future work with a vendor named here will be disclosed on the pick. Prices are as published on December 13, 2026 and change often; check before you buy.*
 
 ## Common questions
 

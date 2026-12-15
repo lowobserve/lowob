@@ -29,7 +29,7 @@ This page is part of the **lowob** RESEARCH cluster on [LLM observability](https
 | Anthropic cost report | USD by workspace and description, daily buckets only, excludes Priority Tier ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/usage-cost-api)) |
 | LiteLLM gateway | Logs spend per key, user, team, end user and request tags ([LiteLLM docs](https://docs.litellm.ai/docs/proxy/cost_tracking)) |
 | Langfuse | Cost is ingested or inferred from usage; it's only calculated if usage is ingested ([Langfuse docs](https://langfuse.com/docs/observability/features/token-and-cost-tracking)) |
-| Amazon Bedrock | Up to 16 request metadata entries per call; cost allocation tags take up to 24 hours to appear and are not retroactive ([AWS docs](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html), stored copy dated December 10, 2026) |
+| Amazon Bedrock | Up to 16 request metadata entries per call; cost allocation tags take up to 24 hours to appear and are not retroactive ([AWS docs](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html), as of December 10, 2026) |
 
 ## What goes into the cost of one agent run?
 
@@ -98,7 +98,7 @@ You'll usually need two: a per-run source for attribution and the provider's own
 
 ![Neither Anthropic report splits cost by run; the other three can. Matrix of five cost data sources by whether their docs list per-run, key, team or user, and custom-tag splits, plus the smallest time grain each reports.](https://lowob.com/assets/research/batch-d/ai-agent-cost-per-run-3.svg)
 
-*Chart: **lowob** RESEARCH. Source: Anthropic usage and cost API docs, LiteLLM cost tracking docs, Langfuse token and cost tracking docs (December 13, 2026); AWS Bedrock cost best practices (stored copy December 10, 2026)* [Link to this chart](#figure-1)
+*Chart: **lowob** RESEARCH. Source: Anthropic usage and cost API docs, LiteLLM cost tracking docs, Langfuse token and cost tracking docs (December 13, 2026); AWS Bedrock cost best practices (as of December 10, 2026)* [Link to this chart](#figure-1)
 
 | Source | Splits spend by | Smallest time grain | Per run? |
 |---|---|---|---|
@@ -108,7 +108,7 @@ You'll usually need two: a per-run source for attribution and the provider's own
 | Langfuse | Model, tags, users, per trace and observation | Per observation | Yes |
 | Amazon Bedrock | Inference profile tags, IAM principal and session tags, request metadata | Per request in invocation logs; billing via CUR | Yes, via request metadata in logs |
 
-**Provider reports.** Anthropic's Usage and Cost Admin API has a usage endpoint that reports uncached input, cached input, cache creation and output tokens plus server tool use, and a cost endpoint that returns dollars in daily buckets ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/usage-cost-api)). It needs an Admin API key; workspace-scoped keys don't work. Both endpoints are marked legacy, and Anthropic points new integrations to a Usage and Cost Analytics API. Reading the listed dimensions, nothing in them identifies a single run. Use these reports for reconciliation. OpenAI's usage API reference couldn't be read for this piece, so its dimensions aren't described here.
+**Provider reports.** Anthropic's Usage and Cost Admin API has a usage endpoint that reports uncached input, cached input, cache creation and output tokens plus server tool use, and a cost endpoint that returns dollars in daily buckets ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/usage-cost-api)). It needs an Admin API key; workspace-scoped keys don't work. Both endpoints are marked legacy, and Anthropic points new integrations to a Usage and Cost Analytics API. Reading the listed dimensions, nothing in them identifies a single run. Use these reports for reconciliation. OpenAI's usage API dimensions aren't described here.
 
 **Gateways.** An [LLM gateway](https://lowob.com/research/what-is-an-llm-gateway/) is a proxy that every model call passes through, which makes it the natural place to stamp a run ID. [LiteLLM](https://lowob.com/synapse/tools/litellm/) logs spend per API key, `user_id`, `team_id`, the legacy `user` field and `request_tags` ([LiteLLM docs](https://docs.litellm.ai/docs/proxy/cost_tracking)). Tags go in `metadata.tags`, which the docs mark as enterprise, or in the `x-litellm-tags` header; custom fields go in `metadata.spend_logs_metadata` or the `x-litellm-spend-logs-metadata` header. Two cautions from the same page. End users can send their own `user` value and shift cost, so issue per-user keys for backend calls. And `/spend/logs` returns at most 10,000 rows per request, so export on a schedule. For other options, see [best LLM gateways](https://lowob.com/research/best-llm-gateways/).
 
@@ -250,7 +250,7 @@ Pick your highest-volume agent, add a run ID and an outcome field this week, and
 - [OpenAI: API pricing](https://developers.openai.com/api/docs/pricing) (checked December 13, 2026)
 - [LiteLLM: Cost tracking](https://docs.litellm.ai/docs/proxy/cost_tracking) (checked December 13, 2026)
 - [Langfuse: Token and cost tracking](https://langfuse.com/docs/observability/features/token-and-cost-tracking) (checked December 13, 2026)
-- [AWS: Amazon Bedrock cost management best practices](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html) (stored copy dated December 10, 2026)
+- [AWS: Amazon Bedrock cost management best practices](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html) (as of December 10, 2026)
 - [OpenTelemetry: GenAI metrics page](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/) (states it has moved to the semantic-conventions-genai repository; checked December 13, 2026)
 
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*

@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/research/selling-ai-agents-who-buys/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
-> Summary: Who buys AI agents in 2027: the operator, the budget owner, security, legal, finance and risk.
+> Summary: Who buys AI agents in 2027: the operator, the budget owner, security, legal, finance and risk. What each needs, and why to sell to the operator first.
 
 **An AI agent is bought by a buying group, often around 11 people, where the line-of-business leader funds it, the operator who owns the queue champions it, and security, legal, finance and risk can each veto it.** Buyers do most of their research alone (67% prefer a rep-free experience and 82% pick their pre-contact favorite), so sellers win by arming the operator with a case they can carry into every room.
 

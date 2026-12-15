@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NRF Nexus 2027
+BEGIN:VEVENT
+UID:nrf-nexus-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:NRF Nexus 2027
+LOCATION:LaPlaya Resort\, Naples\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nrf.
+ com/events\nDetails: https://lowob.com/research/ground-control/events/nrf-
+ nexus-2027/
+URL:https://lowob.com/research/ground-control/events/nrf-nexus-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

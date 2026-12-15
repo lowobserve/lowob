@@ -4,10 +4,10 @@ Source: https://lowob.com/research/agent-observability-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Only 18% of organizations use AI eval tools; Gartner expects 60% by 2028. How agent observability, evals and OpenTelemetry change in 2027.
+> Summary: Only 18% of organizations use AI evaluation tools; Gartner expects 60% by 2028. How agent observability, evals and OpenTelemetry tracing change in 2027.
 
 *Updated December 13, 2026 · Next review: March 2027*
 
@@ -304,6 +304,6 @@ This piece combines vendor announcements, the Gartner AEOP findings as reported 
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

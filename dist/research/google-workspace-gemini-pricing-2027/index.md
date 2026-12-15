@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/google-workspace-gemini-pricing-2027/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
 > Summary: Gemini comes bundled in every Google Workspace Business plan, but Starter ($7) gets it in Gmail only and Standard ($14) across the apps. Add-on limits inside.
 
@@ -16,13 +16,13 @@ Published: 2026-12-09 · Updated: 2026-12-09
 
 | Fact | Value | Checked |
 | --- | --- | --- |
-| Business Starter | $7 a user a month; Gemini in Gmail and the Gemini app | Dec 2026 |
-| Business Standard | $14 a user a month; Gemini in Gmail, Docs, Sheets, Slides, Drive, Meet, Chat and Vids | Dec 2026 |
-| Business Plus | $22 a user a month; same Gemini features as Standard | Dec 2026 |
-| Enterprise | Contact sales; adds AI Classification for Drive | Dec 2026 |
-| Business plan cap | 300 users | Dec 2026 |
-| AI Expanded Access | Add-on for Business Standard, Business Plus, Enterprise Standard and Enterprise Plus; price not published | 9 Dec 2026 |
-| Promotion | Up to 50% off for new customers, ending 9 February 2027; introductory price for the first 20 users | 9 Dec 2026 (index check) |
+| Business Starter | $7 a user a month; Gemini in Gmail and the Gemini app | Dec 14, 2026 |
+| Business Standard | $14 a user a month; Gemini in Gmail, Docs, Sheets, Slides, Drive, Meet, Chat and Vids | Dec 14, 2026 |
+| Business Plus | $22 a user a month; same Gemini features as Standard | Dec 14, 2026 |
+| Enterprise | Contact sales; adds AI Classification for Drive | Dec 14, 2026 |
+| Business plan cap | 300 users | Dec 14, 2026 |
+| AI Expanded Access | Add-on for Business Standard, Business Plus, Enterprise Standard and Enterprise Plus; price not published | Dec 14, 2026 |
+| Promotion | Up to 50% off for new customers, ending February 9, 2027; introductory price for the first 20 users | Dec 14, 2026 |
 
 ## Which Workspace plan gets which Gemini features?
 
@@ -41,17 +41,21 @@ Higher limits, not new apps. Google's admin help lists the add-on for Business S
 | Match writing style (Docs) | 30 a month | 150 a month |
 | Generate videos (Vids) | 500 seconds a month | 2,000 seconds a month |
 | Nano Banana Pro images | 30 a month | 300 a month |
-| Gemini app, Thinking | Up to 300 prompts a day | Up to 600 prompts a day |
+| Gemini app, Gemini 4 Carbon | Up to 10 prompts per 5 hours | Up to 20 prompts per 5 hours |
 
-It also adds up to 200 prompts a day on a model Google lists as Argon, and raises Workspace Studio agent limits without giving numbers. Google's page was last updated on 9 December 2026, and some promotional limits run through 31 January 2027, so check it before buying.
+| Gemini app, Gemini 4 Neon | Up to 30 prompts per 5 hours | Up to 50 prompts per 5 hours |
+
+| Gemini app, Gemini 4 Hydrogen | Up to 100 prompts per 5 hours | Up to 200 prompts per 5 hours |
+
+It also raises Workspace Studio agent limits; the numbers are not published. Google updated the page on December 10, 2026 (checked December 14, 2026), and that version lists Gemini app limits by model per 5 hours, as in the table. Workspace Studio's promotional agent limits run through January 31, 2027. Google's page also says an account with no payment history with Google may be asked for an early payment of $30.
 
 ## What is the current promotion?
 
-Our 9 December index check recorded up to 50% off Business plans for new customers, ending 9 February 2027. The footnote limits the introductory price to the first 20 users added, and the copies of Google's pricing page we read disagree on the detail: the banner says three months, the footnote says 12, and one copy showed 30% off Starter and Standard with 50% off Plus. Google says the final price is shown before sign-up completes, and we couldn't load a fresh copy of the page on 10 December, so confirm it there before you count on it.
+Up to 50% off Business plans for new customers, ending February 9, 2027, on the introductory price for the first 20 users added. On Business Standard that takes 20 seats from $280 a month to $140 during the offer. The length of the introductory period is stated two ways on Google's pricing page (three months in the banner, 12 in the footnote), and Google says the final price is shown before sign-up completes. The standard price applies after the offer period.
 
 ## Worked example: 25 users, Starter or Standard
 
-At list price, 25 users on Starter cost $175 a month and 25 on Standard cost $350. The extra $175 a month ($2,100 a year) puts Gemini into Docs, Sheets, Slides, Drive and Meet for everyone, adds Google's stronger models and moves storage from 30 GB to 2 TB per user. Compare that with an add-on assistant: the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/) lists Microsoft 365 Copilot Business at $21 a user a month on annual billing. Workspace teams planning agents should also read our note on [Google's February 2027 MCP rule](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/).
+At list price, 25 users on Starter cost $175 a month and 25 on Standard cost $350. The extra $175 a month ($2,100 a year) puts Gemini into Docs, Sheets, Slides, Drive and Meet for everyone, adds Google's stronger models and moves storage from 30 GB to 2 TB per user. Compare that with an add-on assistant: the Microsoft 365 Copilot Business is $21 a user a month paid yearly on top of a Microsoft 365 plan (see [Microsoft 365 Copilot pricing](https://lowob.com/research/microsoft-copilot-pricing-2026/) and the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/)). The full [Gemini review](https://lowob.com/synapse/tools/gemini/) covers the personal plans. Workspace teams planning agents should also read the note on [Google's February 2027 MCP rule](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/).
 
 ## What we'd do
 
@@ -81,13 +85,15 @@ Not as a meter. Workspace plans have usage limits per feature, and AI Expanded A
 
 ## Sources
 
-* [Google Workspace: pricing (US)](https://workspace.google.com/pricing?hl=en_us)
-* [Google Workspace Admin Help: AI Expanded Access, updated 9 Dec 2026](https://knowledge.workspace.google.com/admin/gemini/ai-expanded-access)
-* [Google Workspace Admin Help: Compare Google AI expansion add-ons (checked 9 Dec 2026)](https://knowledge.workspace.google.com/admin/getting-started/editions/compare-google-ai-expansion-add-ons?hl=en)
-* [Microsoft: Microsoft 365 Copilot pricing (via lowob AI Pricing Index, checked 28 Nov 2026)](https://www.microsoft.com/en-us/microsoft-365/copilot/pricing)
+* [Google Workspace: pricing (US), checked December 14, 2026](https://workspace.google.com/pricing?hl=en_us)
+* [Google Workspace Admin Help: AI Expanded Access, updated December 10, 2026](https://knowledge.workspace.google.com/admin/gemini/ai-expanded-access)
+* [Google Workspace Admin Help: Compare Google AI expansion add-ons (checked Dec 9, 2026)](https://knowledge.workspace.google.com/admin/getting-started/editions/compare-google-ai-expansion-add-ons?hl=en)
+* [Microsoft: Microsoft 365 Copilot Business pricing (checked December 14, 2026)](https://www.microsoft.com/en-us/copilot/pricing/business)
 
 Using a chart or the data? Credit "Source: **lowob** RESEARCH" and link to this page.
 
 Changelog
+
+- Dec 14, 2026: AI Expanded Access limits updated to Google's December 10 version (Gemini 4 Hydrogen, prompts per 5 hours); prices rechecked.
 
 * 9 Dec 2026: Published.

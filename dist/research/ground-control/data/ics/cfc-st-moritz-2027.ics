@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:CfC St. Moritz 2027
 BEGIN:VEVENT
 UID:cfc-st-moritz-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270116
 SUMMARY:CfC St. Moritz 2027
 LOCATION:Suvretta House and other locations\, St. Moritz\, Switzerland
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://cf
- c-stmoritz.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/cfc-st-moritz-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://cfc-
+ stmoritz.com/\nDetails: https://lowob.com/research/ground-control/events/c
+ fc-st-moritz-2027/
 URL:https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

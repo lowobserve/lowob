@@ -4,10 +4,10 @@ Source: https://lowob.com/research/what-is-a-vector-database/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-06-18
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: A vector database stores data as embeddings and finds items by similarity of meaning, beyond exact words.
+> Summary: A vector database stores data as embeddings and finds items by similarity of meaning. How it works, whether you need one and how to evaluate the options.
 
 *[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
 

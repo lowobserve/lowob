@@ -46,7 +46,7 @@ The minimum version has five views. A report that stops at the first can't tell 
 
 The fourth row is the easiest to skip, and it's the one that keeps the others honest. A loss count tells you nothing about a win rate until you add the deals you won against the same rival. The [competitor map page](https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/) makes the same point about denominators.
 
-This page covers Salesforce and HubSpot only. Other CRMs weren't checked for it.
+This page covers Salesforce and HubSpot only. Other CRMs aren't covered here.
 
 ## How should you design the reason picklist?
 

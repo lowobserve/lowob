@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-marketing-teams-use-ai/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-06-11
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: Past the demos, AI tools have settled into specific jobs in marketing teams. What they are used for, where they create risk, and how a small team sets them up.
@@ -105,7 +105,7 @@ Build a maintained source of approved facts and customer language, pick two or t
 - [Content Marketing Institute, B2B content and marketing trends research](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research), November 2026. CMI and MarketingProfs survey; 861 B2B marketers, fielded June to August 2026; mostly North American, self-reported.
 - [McKinsey, The state of AI in 2025: Agents, innovation, and transformation](https://www.mckinsey.com/featured-insights/artificial-intelligence/the-state-of-ai-2025), November 5, 2025. 1,993 respondents in 105 countries; self-reported; consultancy research.
 - [Kirsten et al., Decoding Complexity: Exploring Human-AI Concordance in Qualitative Coding](https://arxiv.org/html/2403.06607v1), March 2024. Preliminary workshop paper; 47 German interview transcripts; GPT-3.5 and GPT-4.
-- [DEPT, How AI agents are solving marketing's quality control crisis](https://www.deptagency.com/insight/how-ai-agents-are-solving-marketings-quality-control-crisis/), April 22, 2025. Agency publication; client figures are DEPT's own and not independently verified.
+- [DEPT, How AI agents are solving marketing's quality control crisis](https://www.deptagency.com/insight/how-ai-agents-are-solving-marketings-quality-control-crisis/), April 22, 2025. Agency publication; client figures are DEPT's own.
 - [Anthropic, What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills), help center article, accessed November 2026. Vendor documentation; no update date shown.
 - The job table is **lowob**'s framework.
 

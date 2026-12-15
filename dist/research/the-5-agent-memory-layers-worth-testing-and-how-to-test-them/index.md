@@ -4,10 +4,10 @@ Source: https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-h
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-19
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Mem0, Zep, Letta, Cognee and Supermemory compared on changing facts, independent test results and price, plus a two-week test plan.
+> Summary: Mem0, Zep, Letta, Cognee and Supermemory compared on handling facts that change, independent test results and price, plus a two-week plan to test them yourself.
 
 <section id="answer">
 
@@ -172,11 +172,11 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## In the news
 
-- October 9, 2026 · Futurum Group [Google folds enterprise AI into a single Gemini agent](https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent) Suite vendors are bundling memory and context into the agent. The open question is whether your decisions stay readable outside it.
+- October 9, 2026 · Futurum Group[Google folds enterprise AI into a single Gemini agent](https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent)Suite vendors are bundling memory and context into the agent. The open question is whether your decisions stay readable outside it.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 

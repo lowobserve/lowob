@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Adobe Summit 2027
+BEGIN:VEVENT
+UID:adobe-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:Adobe Summit 2027
+LOCATION:The Venetian Convention and Expo Center\, Las Vegas\, NV\, United 
+ States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://busi
+ ness.adobe.com/summit/adobe-summit.html\nDetails: https://lowob.com/resear
+ ch/ground-control/events/adobe-summit-2027/
+URL:https://lowob.com/research/ground-control/events/adobe-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Lisbon\, 2027
+BEGIN:VEVENT
+UID:stablecon-emea-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:Stablecon EMEA 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://stab
+ lecon.com/emea/\nDetails: https://lowob.com/research/ground-control/events
+ /stablecon-emea-2027/
+URL:https://lowob.com/research/ground-control/events/stablecon-emea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:content-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Content Europe 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ c21media.net/news/content-europe-announces-2027-dates-with-international-f
+ ormat-awards-gala-final-to-take-place-during-event/\nDetails: https://lowo
+ b.com/research/ground-control/events/content-europe-2027/
+URL:https://lowob.com/research/ground-control/events/content-europe-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nfc-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270530
+SUMMARY:NFC Summit 2027 (Non Fungible Conference)
+LOCATION:Unicorn Factory\, Beato\, Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ nfcsummit.com/\nDetails: https://lowob.com/research/ground-control/events/
+ nfc-summit-2027/
+URL:https://lowob.com/research/ground-control/events/nfc-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:devcon-9-lisbon-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:Devcon 9 (Devcon IX) Lisbon 2027
+LOCATION:CCL\, Lisbon Congress Centre\, Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://devc
+ on.org/\nDetails: https://lowob.com/research/ground-control/events/devcon-
+ 9-lisbon-2027/
+URL:https://lowob.com/research/ground-control/events/devcon-9-lisbon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:productized-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:Productized Conference 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://prod
+ uctized.co/\nDetails: https://lowob.com/research/ground-control/events/pro
+ ductized-conference-2027/
+URL:https://lowob.com/research/ground-control/events/productized-conference
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027
+LOCATION:MEO Arena\, Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://webs
+ ummit.com\nDetails: https://lowob.com/research/ground-control/events/web-s
+ ummit-2027/
+URL:https://lowob.com/research/ground-control/events/web-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

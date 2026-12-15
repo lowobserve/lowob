@@ -4,10 +4,10 @@ Source: https://lowob.com/research/nist-ai-rmf-vs-iso-42001/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-18
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The NIST AI RMF is free, voluntary guidance on AI risk. ISO/IEC 42001 is a management system standard organizations can have audited. Most firms use NIST to plan and ISO to prove.
+> Summary: NIST AI RMF is free, voluntary guidance on AI risk. ISO/IEC 42001 is a management system standard you can have audited. Use NIST to plan and ISO to prove.
 
 *[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
 

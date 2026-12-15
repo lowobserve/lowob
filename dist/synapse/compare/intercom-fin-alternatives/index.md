@@ -1,0 +1,133 @@
+# Intercom Fin Alternatives (2027): 6 AI Support Agents Priced at 2,000 Resolutions a Month
+
+Source: https://lowob.com/synapse/compare/intercom-fin-alternatives/
+Publisher: lowob (https://lowob.com)
+Published: 2026-12-14 · Updated: 2026-12-14
+
+> Summary: Six AI support agents to price against Fin, at one stated volume, checked against each vendor's own pricing page.
+
+## The short answer
+
+Most teams looking for an Intercom Fin alternative should first price the agent built into the help desk they already pay for. On Zendesk, [Zendesk AI agents](https://lowob.com/synapse/tools/zendesk-ai-agents/) are included in every plan, with a few automated resolutions per agent each month and then $1.50 each on a commitment. On HubSpot, [Customer Agent](https://lowob.com/synapse/tools/hubspot/) costs $0.50 per resolved conversation, paid as 50 HubSpot Credits, for Professional and Enterprise customers: the lowest published rate here. On a small team, [Help Scout](https://lowob.com/synapse/tools/help-scout/)'s AI agent, Envoy, costs $0.75 per resolution. For a large enterprise that wants a negotiated contract, [Decagon](https://lowob.com/synapse/tools/decagon/) prices through sales.
+
+[Fin](https://lowob.com/synapse/tools/fin/) itself is the **lowob** top pick for AI support agents, and at 2,000 resolutions a month it costs $1,980 on another help desk, which only agents tied to their own platforms beat on published prices. 
+
+## Why people look for an Intercom Fin alternative
+
+Fin's pricing page, Intercom's pricing page and Salesforce's own announcement explain most of the searches. Checked December 14, 2026:
+
+- **The bill grows with success.** Fin charges $0.99 per outcome, so 2,000 a month is $1,980, and every point of resolution rate you gain adds to it. Fin Voice is $1.99 per voice outcome.
+- **An outcome is more than a resolution.** Intercom's help center lists five billable outcomes for chat and email: a resolution, a procedure handoff, a disqualification and a self-serve routing at $0.99, and a qualification at $9.99. A Procedure that ends in a handoff to a person bills the same as a resolution. Requests for a human, escalations, failed Procedures, spam and abandoned conversations aren't charged.
+- **The Intercom help desk adds seats.** Fin's page lists Intercom seats from $19 a seat a month, with a one full-seat minimum. Intercom shows Essential at $19 against a struck-through $29 and says new customers save 35%, so plan for the higher price at renewal. Advanced is $85 and Expert $132 a seat a month on annual billing.
+- **Human-agent AI is separate.** Copilot for teammates is $29 per teammate a month.
+- **On another help desk there is a minimum.** $49 a month, which includes 50 outcomes.
+- **The owner changed.** Salesforce announced on September 10, 2026 that it had completed its acquisition of Fin, formerly Intercom. Salesforce also sells Agentforce at $2 per conversation, so ask how the two price lists will relate before signing a multi-year term.
+
+None of this makes Fin a bad choice. It has the clearest public price in the category and charges at most once per conversation. Teams usually look elsewhere when their help desk already includes an agent, when they want a fixed price, or when the ownership change makes them want a second quote.
+
+## Intercom Fin alternatives compared
+
+| Tool | Best for | Starting price | Free option | Watch out for |
+|---|---|---|---|---|
+| [Zendesk AI agents](https://lowob.com/synapse/tools/zendesk-ai-agents/) | Zendesk customers adding an agent to existing ticket flows. **lowob** top pick for Zendesk shops. | Included in every plan: 5 automated resolutions per agent a month (10 on Suite Professional), then $1.50 committed or $2.00 pay as you go | 14-day trial | Needs Zendesk seats, from $19 per agent a month on annual billing. Pay as you go is 33% more than committed. |
+| [HubSpot Customer Agent](https://lowob.com/synapse/tools/hubspot/) | HubSpot customers who want the agent on the same record as sales and marketing. | $0.50 per resolved conversation (50 HubSpot Credits); Professional and Enterprise customers | Free for 14 days with at least one paid seat | Paid in HubSpot Credits ($0.010 each), which reset monthly and don't roll over. Service Hub Professional has a $1,500 onboarding fee. |
+| [Help Scout](https://lowob.com/synapse/tools/help-scout/) (Envoy) | Small support teams that want a simple help desk with an AI agent. **lowob** top pick for small teams. | $0.75 per resolution | New accounts get 3 months of unlimited Envoy resolutions free | Works inside Help Scout, so add seats from $25 a user a month on annual billing. |
+| [Salesforce Agentforce](https://lowob.com/synapse/tools/salesforce-agentforce/) | Salesforce customers who want agents on CRM data. Same owner as Fin. | $2 per conversation, or Flex Credits at $500 per 100,000 | Salesforce Foundations, $0 | Per-conversation pricing bills unresolved conversations too. Conversations and Flex Credits can't be mixed in one org. |
+| Freshdesk (Freddy AI Agent) | Small and mid-size teams that want a low-cost help desk with an AI agent. | 500 sessions included on every plan, then $49 per 100 sessions | 14-day trial | Priced by sessions, not resolutions. Copilot is $29 an agent a month on Pro and Enterprise only. |
+| [Decagon](https://lowob.com/synapse/tools/decagon/) | Large support teams with high volume and strict controls. **lowob** enterprise pick. | Pricing on request | No | No public rate card. Ask whether you'd pay per conversation or per resolution. |
+
+## The best Intercom Fin alternative for...
+
+**Teams on Zendesk: Zendesk AI agents.** Every Suite and Support plan includes AI agents, priced by automated resolutions: 5 per agent a month on Suite Team and Support Team, 10 on Suite Professional, then $1.50 each committed or $2.00 pay as you go. With 10 Suite Professional agents, the first 100 are included. Fin also runs on Zendesk at $0.99, so price both: at 2,000 resolutions, Fin is $1,980 and Zendesk $2,850 committed. Compare the three main options in [Fin vs Zendesk AI vs Decagon](https://lowob.com/synapse/compare/fin-vs-zendesk-ai-vs-decagon/).
+
+**Teams on HubSpot: Customer Agent.** HubSpot charges $0.50 per resolved conversation, paid in HubSpot Credits at 50 credits a resolution, and makes Customer Agent available to Professional and Enterprise customers. Credits cost $0.010 each beyond the monthly allowance (3,000 on Service Hub Professional), reset monthly and don't roll over. Service Hub Professional is $90 a seat a month for new customers ($100 list), commits annually and has a one-time $1,500 onboarding fee.
+
+**Small teams: Help Scout.** Envoy costs $0.75 per resolution, is billed monthly, charges once per conversation and lets you set a monthly spending cap. Help Scout counts a resolution only when the customer gets an AI answer and doesn't escalate or ask for more help. New accounts get three months of unlimited resolutions free. Seats are $25 a user a month on Standard with annual billing.
+
+**Salesforce shops: Agentforce.** Customer-facing agents cost $2 per conversation, or you can buy Flex Credits at $500 per 100,000, where an action uses 20 credits. Salesforce's own example puts a two-action use case at 40 credits, or $0.20. Flex Credits are cheaper if your conversations are short; per-conversation pricing is simpler but bills conversations that don't resolve.
+
+**A low-cost help desk with AI: Freshdesk.** Freddy AI Agent comes with the first 500 sessions on every plan, then $49 per 100 sessions. Seats start at $19 an agent a month on annual billing (Growth). Freshdesk prices by session, so confirm with sales how a session is counted against your traffic.
+
+**Enterprises: Decagon.** Decagon is the **lowob** enterprise pick and sells through sales. Decagon's own pricing article describes a per-conversation rate and a higher per-resolution rate, and says "the majority of our customers gravitate towards per-conversation pricing"; it publishes no dollar rates. See also [per-resolution pricing benchmarks](https://lowob.com/research/per-resolution-pricing-benchmarks/). Get a written quote at your volume and put Fin's $0.99 beside it.
+
+## Fin vs each alternative
+
+**Fin vs Zendesk AI agents.** Fin is cheaper per unit ($0.99 against $1.50 committed), but Zendesk includes a few resolutions per agent in the seat price and keeps everything on one bill. Since May 18, 2026, Zendesk bills only verified resolutions, which a large language model confirms after the conversation ends; Fin also bills procedure handoffs and some routings as outcomes. On Zendesk, price both.
+
+**Fin vs HubSpot Customer Agent.** Customer Agent is about half Fin's price per resolution ($0.50 against $0.99) and keeps the conversation on the HubSpot record. It needs a HubSpot Professional or Enterprise subscription; Fin runs on any help desk, including HubSpot.
+
+**Fin vs Help Scout.** Envoy costs less per resolution ($0.75 against $0.99) but only inside Help Scout, which suits small teams with a simple inbox. Fin works on any help desk and covers voice.
+
+**Fin vs Salesforce Agentforce.** Same owner, different meters. Agentforce charges $2 for every conversation, resolved or not, or $0.10 an action on Flex Credits; Fin charges $0.99 only for an outcome. Agentforce makes sense when your service data already lives in Salesforce.
+
+**Fin vs Freshdesk.** Freshdesk's 500 included sessions make it cheap at low volume, and $49 per 100 extra sessions works out to $0.49 a session. Sessions aren't resolutions, so compare against your resolution rate.
+
+**Fin vs Decagon.** Fin publishes its price; Decagon doesn't. Decagon is built for large teams that want deep controls and a negotiated contract.
+
+## What 2,000 resolutions a month costs
+
+Prices are each vendor's published list prices for the AI agent alone, checked December 14, 2026, before tax. Help desk seats are extra, except Fin on another help desk. Where a vendor bills conversations or sessions rather than resolutions, the figure is a floor: it assumes every billed conversation resolves.
+
+| Tool and meter | Monthly | Per year | The arithmetic |
+|---|---|---|---|
+| Fin on another help desk | $1,980 | $23,760 | 2,000 × $0.99. Above the $49 minimum. No seats. |
+| Fin on Intercom Essential, 10 seats | $2,170 | $26,040 | $1,980 + (10 × $19 new-customer seat price, annual). At the $29 list seat price: $2,270 a month. |
+| Zendesk AI agents, 10 Suite Professional agents | $2,850 committed; $3,800 pay as you go | $34,200 committed | (2,000 − 100 included) × $1.50 = $2,850; × $2.00 = $3,800. Seats extra: 10 × $115 = $1,150 a month on annual billing. |
+| HubSpot Customer Agent | $1,000 | $12,000 | 2,000 × 50 credits = 100,000 credits × $0.010 = $1,000. Service Hub Professional's 3,000 included credits cut it to $970 if nothing else uses them. Seats extra: 10 × $90 to $100 a month, plus $1,500 onboarding. |
+| Help Scout Envoy | $1,500 | $18,000 | 2,000 × $0.75. Free for a new account's first three months. Seats extra: 10 × $25 = $250 a month on Standard, annual. |
+| Salesforce Agentforce, Conversations | $4,000 or more | $48,000 or more | At least 2,000 conversations × $2. Unresolved conversations add to it. |
+| Salesforce Agentforce, Flex Credits (2 actions each) | $400 or more | $4,800 or more | 2,000 conversations × 40 credits = 80,000 credits; 80,000 ÷ 100,000 × $500 = $400. Longer conversations use more. Needs Salesforce licenses. |
+| Freshdesk Freddy AI Agent | $735 or more | $8,820 or more | At least 2,000 sessions: (2,000 − 500 included) ÷ 100 × $49 = $735. Seats extra: 10 × $19 = $190 on Growth, annual. |
+| Decagon | Pricing on request | Pricing on request | No published rate. |
+
+On published prices, HubSpot Customer Agent ($12,000 a year), Help Scout ($18,000) and Fin on another help desk ($23,760) are the cheapest per-resolution options at this volume, and Zendesk committed ($34,200) costs more before seats. Agentforce's Flex Credits and Freshdesk's sessions look cheaper still, but only if your conversations are short and most of them resolve. Put your own resolution rate into the arithmetic before you compare.
+
+## Read the full reviews
+
+- [Fin AI Agent review 2027](https://lowob.com/synapse/tools/fin/)
+- [Zendesk AI agents review 2027](https://lowob.com/synapse/tools/zendesk-ai-agents/)
+- [HubSpot review 2027](https://lowob.com/synapse/tools/hubspot/)
+- [Help Scout review 2027](https://lowob.com/synapse/tools/help-scout/)
+- [Salesforce Agentforce review 2027](https://lowob.com/synapse/tools/salesforce-agentforce/)
+- [Decagon review 2027](https://lowob.com/synapse/tools/decagon/)
+- [Fin vs Zendesk AI vs Decagon](https://lowob.com/synapse/compare/fin-vs-zendesk-ai-vs-decagon/)
+- [Zendesk alternatives](https://lowob.com/synapse/compare/zendesk-alternatives/)
+- [Per-resolution pricing benchmarks](https://lowob.com/research/per-resolution-pricing-benchmarks/)
+- [Per-resolution vs per-seat pricing at 2,000 tickets a month](https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/)
+- [The Best AI Customer Support Agents and Help Desks for 2027](https://lowob.com/synapse/stack/support-agents-and-help-desks/)
+
+## Common questions
+
+**What is the best Intercom Fin alternative?** It depends on your help desk. On Zendesk, Zendesk AI agents, the **lowob** top pick for Zendesk shops, at $1.50 per automated resolution committed. On HubSpot, Customer Agent, at $0.50 per resolved conversation, paid in HubSpot Credits. On a small team, Help Scout's Envoy at $0.75 per resolution. For a large enterprise with room to negotiate, Decagon, which doesn't publish prices.
+
+**How much does Fin cost at 2,000 resolutions a month?** 2,000 × $0.99 = $1,980 a month, or $23,760 a year, on another help desk, above the $49 monthly minimum. On the Intercom help desk you also pay for seats, from $19 a seat a month on annual billing for new customers on Essential. Checked December 14, 2026.
+
+**Is there a cheaper alternative to Fin?** On published prices, HubSpot Customer Agent at $0.50 per resolved conversation ($1,000 at 2,000 a month), Help Scout's Envoy at $0.75 per resolution ($1,500 at 2,000 a month) and Freshdesk's Freddy AI Agent, which includes 500 sessions and charges $49 per 100 more. All three only work inside their own platforms, so add their seat prices.
+
+**Who owns Fin now?** Salesforce. It announced the completion of its acquisition of Fin, formerly Intercom, on September 10, 2026. Fin still publishes its own price list, separate from Agentforce.
+
+**Does Fin work without the Intercom help desk?** Yes. Fin's pricing page says it works with existing help desks such as Salesforce and Zendesk, with no seat costs or setup fees and a $49 monthly minimum that includes 50 outcomes.
+
+**Is per-conversation pricing cheaper than per-resolution pricing?** Only when nearly every conversation is resolved. Agentforce's $2 per conversation bills conversations the agent doesn't resolve; Fin, Zendesk and Help Scout bill only successful outcomes or resolutions.
+
+## Sources
+
+All accessed December 14, 2026.
+
+- [Fin: pricing](https://fin.ai/pricing)
+- [Intercom: pricing](https://www.intercom.com/pricing)
+- [Intercom Help: Fin AI Agent resolutions and outcomes](https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions)
+- [Salesforce: Salesforce completes acquisition of Fin (September 10, 2026)](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)
+- [Zendesk pricing page](https://www.zendesk.com/pricing/)
+- [Help Scout pricing page](https://www.helpscout.com/pricing/)
+- [Salesforce Agentforce pricing](https://www.salesforce.com/agentforce/pricing/)
+- [Freshdesk pricing page](https://www.freshworks.com/freshdesk/pricing/)
+- [HubSpot Service Hub pricing](https://www.hubspot.com/pricing/service)
+- [HubSpot: Customer Agent and Prospecting Agent, now you pay when the task is complete](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)
+- [Decagon: How to price AI agents](https://decagon.ai/resources/pricing-ai-agents)
+- [Zendesk Help: About automated resolution tiers](https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers)
+- [**lowob** SYNAPSE: The Best AI Customer Support Agents and Help Desks for 2027](https://lowob.com/synapse/stack/support-agents-and-help-desks/)
+
+Reviews are editorial. Prices are checked on the vendor's own page and dated. List prices before tax, checked December 14, 2026. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=synapse-compare-intercom-fin-alternatives) Starting from $1,000, set by scope on a free one-hour consultation.

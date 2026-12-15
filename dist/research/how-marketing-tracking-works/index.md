@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-marketing-tracking-works/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-04-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: Pixels, cookies, first-party data, server-side tracking and consent, explained plainly, and what a company should own whoever runs its media.
@@ -114,7 +114,7 @@ The analytics account, tag manager, server-side tracking configuration, consent 
 - [Google Privacy Sandbox, Update on plans for Privacy Sandbox technologies](https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies), Anthony Chavez, October 17, 2025. Google's own announcement; retirement timelines are on Google's status page and may change.
 - [PPC Land, Chrome kills most Privacy Sandbox technologies after adoption fails](https://ppc.land/chrome-kills-most-privacy-sandbox-technologies-after-adoption-fails/), October 2025. Trade press; source for the April 2025 decision to keep third-party cookies.
 - [Meta for Developers, Handling duplicate Pixel and Conversions API events](https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events). Platform documentation; describes Meta's own deduplication rules.
-- [Google Ads Help, Your guide to conversion modeling](https://support.google.com/google-ads/answer/12284070). Platform documentation; the recovery figure is Google's own average and is not independently verified.
+- [Google Ads Help, Your guide to conversion modeling](https://support.google.com/google-ads/answer/12284070). Platform documentation; the recovery figure is Google's own average.
 - The timeline and ownership tables are **lowob**'s synthesis.
 
 ## Changelog

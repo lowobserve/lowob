@@ -2,49 +2,66 @@
 
 Source: https://lowob.com/synapse/stack/crm/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: 14 CRM tools compared for 2027, with lowob's picks: HubSpot, Attio. What each is best for.
+> Summary: Compare 14 CRMs for 2027, from HubSpot and Salesforce to Attio and open-source Twenty, with plain advice on which fits your team size and what to test first.
 
-**14 tools compared.** Our picks: HubSpot (top pick); Attio (best for relationship-led teams).
+**14 tools compared.** **lowob** picks: HubSpot (top pick); Attio (best for relationship-led teams).
 
-## Our picks
+## lowob picks
 
 * [**HubSpot**](https://lowob.com/synapse/tools/hubspot/) (top pick). Fastest path to one clean record for most teams under 200. [Read the review](https://lowob.com/synapse/tools/hubspot/).
 * [**Attio**](https://lowob.com/synapse/tools/attio/) (best for relationship-led teams). Shapes itself around your data model. [Read the review](https://lowob.com/synapse/tools/attio/).
+
+## How to choose
+
+* Count who needs the record. Pipedrive and Close serve a small sales team well, but when marketing and service need the same data, HubSpot keeps all three on one platform.
+* Follow the suite you already run. Copper is built for Google Workspace, Dynamics 365 Sales for the Microsoft estate and monday CRM for teams on monday.com.
+* Price the second year before the first. HubSpot costs climb with contacts and seats, and Salesforce is costly to configure and maintain, so plan for an admin.
+* Relationship work has a different shape from pipeline work. folk and Affinity track networks and introductions, and Attio lets you shape the CRM around your own data model.
+
+**What to check:** In week one, import a few hundred real contacts, connect email and calendar, and run a full export to confirm the data comes back out in a usable format.
+
+**Who can skip it:** A solo operator with a dozen active deals can run them from a spreadsheet until follow-ups start slipping.
 
 ## All 14 CRM tools
 
 | Tool | What it is | Best for |
 | --- | --- | --- |
-| **Salesforce** Sales-led [salesforce.com](https://salesforce.com) | Enterprise CRM with Agentforce and Data Cloud | Complex, multi-team sales orgs that need customization and an ecosystem around the CRM. Powerful but costly to configure and maintain; plan for an admin. |
-| **[HubSpot](https://lowob.com/synapse/tools/hubspot/)** Free tier [hubspot.com](https://hubspot.com) | All-in-one CRM with Breeze agents | Small and mid-size companies that want CRM, marketing and service on one platform with a gentle start. Costs climb with contacts and seats, so model the upgrade path. |
+| **[Salesforce](https://lowob.com/synapse/tools/salesforce-sales-cloud/)** Sales-led [salesforce.com](https://salesforce.com) | Enterprise CRM with Agentforce and Data Cloud | Complex, multi-team sales orgs that need customization and many add-ons around the CRM. Powerful but costly to configure and maintain; plan for an admin. |
+| **[HubSpot](https://lowob.com/synapse/tools/hubspot/)** Free tier [hubspot.com](https://hubspot.com) | All-in-one CRM with Agent Hub agents | Small and mid-size companies that want CRM, marketing and service on one platform with a gentle start. Costs climb with contacts and seats, so model the upgrade path. |
 | **[Attio](https://lowob.com/synapse/tools/attio/)** Free tier [attio.com](https://attio.com) | Flexible, data-model-first CRM | Startups and relationship-driven teams that want a flexible, modern CRM shaped around their own data model. Lighter on enterprise reporting than Salesforce. |
-| **Pipedrive** Free tier [pipedrive.com](https://pipedrive.com) | Pipeline-first CRM for small sales teams | Small sales teams that want a simple, visual pipeline. Easy to adopt; limited if marketing and service need the same record. |
-| **Zoho CRM** Free tier [zoho.com/crm](https://zoho.com/crm) | Low-cost suite CRM | Budget-conscious teams that want CRM plus a wide suite of business apps. Broad but uneven; check the specific modules you need. |
+| **[Pipedrive](https://lowob.com/synapse/tools/pipedrive/)** Free tier [pipedrive.com](https://pipedrive.com) | Pipeline-first CRM for small sales teams | Small sales teams that want a simple, visual pipeline. Easy to adopt; limited if marketing and service need the same record. |
+| **[Zoho CRM](https://lowob.com/synapse/tools/zoho-crm/)** Free tier [zoho.com/crm](https://zoho.com/crm) | Low-cost suite CRM | Budget-conscious teams that want CRM plus a wide suite of business apps. Broad but uneven; check the specific modules you need. |
 | **Dynamics 365 Sales** Sales-led [dynamics.microsoft.com](https://dynamics.microsoft.com) | CRM inside the Microsoft estate | Organizations standardized on Microsoft 365 and Azure. Integrates deeply with Copilot; implementation usually needs a partner. |
 | **Close** Free tier [close.com](https://close.com) | Calling-heavy CRM for small teams | Small, calling-heavy sales teams that want calling, email and SMS built into the CRM. Not built for complex marketing. |
 | **folk** Free tier [folk.app](https://folk.app) | Relationship CRM for networks | Founders, agencies and investors managing relationships and networks rather than big pipelines. Lightweight and quick to adopt. |
 | **Affinity** Sales-led [affinity.co](https://affinity.co) | Relationship intelligence for dealmakers | Venture, private equity and advisory firms that run on relationships and introductions. It builds the graph of who knows whom automatically. |
 | **Twenty** Free tier, Open source [twenty.com](https://twenty.com) | Open-source CRM | Teams that want an open-source CRM they can host and extend. You own the data and the maintenance. |
-| **monday CRM** Free tier [monday.com/crm](https://monday.com/crm) | CRM on monday's work OS | Teams already on monday.com that want sales on the same work platform. Flexible boards; less depth than dedicated CRMs. |
+| **monday CRM** Free tier [mondaycrm.ai](https://mondaycrm.ai) | CRM on monday's work OS | Teams already on monday.com that want sales on the same work platform. Flexible boards; less depth than dedicated CRMs. |
 | **Copper** Free tier [copper.com](https://copper.com) | CRM built for Google Workspace | Small teams that live in Gmail and Google Workspace. Simple and Google-native. |
 | **Clarify** Free tier [clarify.ai](https://clarify.ai) | AI-native CRM that updates itself | Early teams that want an AI-native CRM that records activity and updates itself. Young product, so confirm export and integrations. |
 | **Day.ai** Free tier [day.ai](https://day.ai) | AI-native CRM built from meetings and email | Founders and small teams that want a CRM assembled from meetings and email. New category; check how it handles permissions and privacy. |
+
+* [**HubSpot Alternatives (2027): 5 CRM and Marketing Platforms Priced for a 20-Person Team**](https://lowob.com/synapse/compare/hubspot-alternatives/): Stay on HubSpot if sales, marketing and service share one record; pick Salesforce Starter Suite or Zoho One for a lower bill, and Pipedrive or Attio for sales only.
+* [**HubSpot vs Salesforce vs Pipedrive for a growing team (2027)**](https://lowob.com/synapse/compare/hubspot-vs-salesforce-vs-pipedrive/): HubSpot for most growing teams that want sales, marketing and service on one record; Pipedrive for a sales-only team on a budget; Salesforce when complexity and an admin are already there.
+* [**Salesforce Alternatives (2027): 6 CRMs Priced for a 20-User Sales Team**](https://lowob.com/synapse/compare/salesforce-alternatives/): Pick HubSpot when marketing and service share the record, Dynamics 365 on Microsoft, Pipedrive for a simple pipeline, and Attio for relationship-led teams.
 
 ## More of the 2027 stack
 
 Also in sales: [prospect data and enrichment](https://lowob.com/synapse/stack/prospect-data-and-enrichment/), [intent and buying signals](https://lowob.com/synapse/stack/intent-and-buying-signals/), [outreach and sequencing](https://lowob.com/synapse/stack/outreach-and-sequencing/), [AI SDRs and sales agents](https://lowob.com/synapse/stack/ai-sdrs-and-sales-agents/), [revenue intelligence and enablement](https://lowob.com/synapse/stack/revenue-intelligence-and-enablement/), [meeting capture and notetakers](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/), [scheduling, proposals and signatures](https://lowob.com/synapse/stack/scheduling-proposals-and-signatures/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=CRMs&source=synapse-directory). Reviews are free and editorial; nobody pays for a pick.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=CRMs&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 
-**Which CRM tools have a free tier?** HubSpot, Attio, Pipedrive, Zoho CRM, Close, folk, Twenty, monday CRM.
+**Where should I start with a CRM?** List the fields and pipeline stages you cannot work without, then load real contacts into one free tier and use it for two weeks. The **lowob** top pick for most teams under 200 is HubSpot, because it is the fastest path to one clean record. Relationship-led teams should try Attio first.
+
+**Which CRM tools have a free tier?** HubSpot, Attio, Pipedrive, Zoho CRM, Close, folk, Twenty, monday CRM, Copper, Clarify, Day.ai.
 
 **Which CRM tools are open source?** Twenty.
 
-**How does lowob choose its picks?** Every pick needs a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap. No vendor pays for a listing. [How we review tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick needs a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want help choosing and connecting these? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=stack-crm). It starts with a free one-hour consultation.
 
@@ -52,7 +69,7 @@ Want help choosing and connecting these? [Book **lowob** SYNAPSE](https://lowob.
 
 ### Build your 2027 stack.
 
-Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)
 
@@ -60,7 +77,8 @@ Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **low
 
 ## Content List
 
-1. [Our picks](#our-picks)
-2. [All tools](#all-tools)
-3. [More of the stack](#related)
-4. [Common questions](#common-questions)
+1. [lowob picks](#our-picks)
+2. [How to choose](#how-to-choose)
+3. [All tools](#all-tools)
+4. [More of the stack](#related)
+5. [Common questions](#common-questions)

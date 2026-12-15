@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/campaign-development/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Turn one clear campaign idea into creative, placements, and a measurable next step.
+> Summary: Turn one clear campaign idea into creative, placements, and a measurable next step. Main deliverable: campaign brief, 3 to 5 weeks after a lowob READ.
 
 [Growth](https://lowob.com/growth/)
 
-Turn one clear campaign idea into creative, placements, and a measurable next step.
+Turn one clear campaign idea into creative, placements, and a measurable next step. Main deliverable: campaign brief, 3 to 5 weeks after a lowob READ.
 
 Every campaign starts from a single buyer problem, with an owner and a deadline for each piece.
 

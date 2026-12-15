@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:HumanX 2027
 BEGIN:VEVENT
-UID:humanx@lowob.com
-DTSTAMP:20261213T000000Z
+UID:humanx-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:HumanX 2027
-LOCATION:Mandalay Bay\, Las Vegas\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.humanx.co/\nDetails: https://lowob.com/research/ground-control/events/
- humanx-2027/
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ humanx.co/\nDetails: https://lowob.com/research/ground-control/events/huma
+ nx-2027/
 URL:https://lowob.com/research/ground-control/events/humanx-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -4,14 +4,14 @@ Source: https://lowob.com/research/two-hundred-people-reasoning-that-travels-wit
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-14
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: At a few hundred people, founders make a small fraction of the decisions.
+> Summary: At a few hundred people, founders make a small fraction of the decisions. The enterprise brain now has to let good reasoning travel without its author.
 
 <section id="answer">
 
-At a few hundred people, founders make a small fraction of the decisions. Managers make most of them, many managers have never met the people whose decisions they inherit, and turnover becomes constant. The enterprise brain's job becomes delegation: letting good reasoning travel. Four things do that: formal decision classes, a precedent slot before each decision, a standard handover pack, and a first calibration in one high-volume class. The trap is compliance theater.
+At a few hundred people, founders make a small fraction of the decisions. The enterprise brain now has to let good reasoning travel without its author. Managers make most of them, many managers have never met the people whose decisions they inherit, and turnover becomes constant. The enterprise brain's job becomes delegation: letting good reasoning travel. Four things do that: formal decision classes, a precedent slot before each decision, a standard handover pack, and a first calibration in one high-volume class. The trap is compliance theater.
 
 </section>
 

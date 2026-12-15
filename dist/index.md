@@ -3,7 +3,7 @@
 Source: https://lowob.com/
 Publisher: lowob (https://lowob.com)
 
-> Summary: Senior commercial and marketing advisory, built on years of work across traditional markets, digital assets and AI.
+> Summary: Senior commercial and marketing advisory for complex markets, built on work across traditional markets, digital assets and AI. Free one-hour consultation.
 
 When the business is stuck
 

@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:GITEX AI Mediterranean / Italy 2027
 BEGIN:VEVENT
 UID:gitex-ai-mediterranean-italy-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270423
 SUMMARY:GITEX AI Mediterranean / Italy 2027
 LOCATION:Roma Convention Center La Nuvola\, Rome\, Italy
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gitexitaly.com/\nDetails: https://lowob.com/research/ground-control/ev
- ents/gitex-ai-mediterranean-italy-2027/
-URL:https://lowob.com/research/ground-control/events/gitex-ai-mediterrane
- an-italy-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gitexitaly.com/\nDetails: https://lowob.com/research/ground-control/events
+ /gitex-ai-mediterranean-italy-2027/
+URL:https://lowob.com/research/ground-control/events/gitex-ai-mediterranean
+ -italy-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

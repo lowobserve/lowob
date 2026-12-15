@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-restricted-category/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-04-14
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: A restricted category is a group of products an ad platform runs only with conditions. Why legitimate companies get caught and where to build instead.
@@ -88,6 +88,8 @@ Google's circumventing systems policy names cloaking, new accounts after a suspe
 - **Map, then build in the open band.** File restricted paperwork with nothing forecast against it.
 - **Never disguise the category.** Cloaking and new accounts after suspension end in permanent bans.
 
+How DSPs handle restricted categories: [StackAdapt](https://lowob.com/reach/vendors/stackadapt/), [The Trade Desk](https://lowob.com/reach/vendors/the-trade-desk/), [AdRoll](https://lowob.com/reach/vendors/adroll/) and [Google Display & Video 360](https://lowob.com/reach/vendors/google-display-and-video-360/) each have a section on crypto, fintech, health and AI.
+
 ## Common questions
 
 ### What is a restricted category in advertising?
@@ -114,7 +116,7 @@ No. Disguised accounts, landing pages that show reviewers something different, a
 - [Google Ads, Introducing new verification requirements for certain financial services advertisers (June 2026)](https://support.google.com/adspolicy/answer/17127726?hl=en), posted June 23, 2026. Covers 24 EEA markets.
 - [Google Ads, Updates to Cryptocurrencies and related products policy (February 2026)](https://support.google.com/adspolicy/answer/16885619?hl=en-IE), February 2026. Indonesia-specific update.
 - [Google Ads, Circumventing systems policy](https://support.google.com/adspolicy/answer/15938075?hl=en), checked November 16, 2026. Platform policy.
-- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked November 16, 2026. Developer documentation; Meta's advertising standards pages for crypto and financial services did not render for review, so the Meta crypto cell rests on the report below.
+- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked November 16, 2026. Developer documentation; the Meta crypto cell rests on the report below.
 - [Search Engine Journal, Meta makes it easier to run cryptocurrency ads](https://searchenginejournal.com/meta-makes-it-easier-to-run-cryptocurrency-ads/428957), December 1, 2021. Trade press report of a Meta announcement; older than the other sources and the license list may have changed since.
 - [TikTok for Business, Financial services ad policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services), checked November 16, 2026. Platform policy; varies by market.
 - [Apple, App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), checked November 16, 2026. Sections 3.1.5 and 5.1.1(ix); Apple calls it "a living document".
@@ -131,6 +133,10 @@ No. Disguised accounts, landing pages that show reviewers something different, a
 - [Partner Channel Design](https://lowob.com/research/partner-channel-design/)
 - [Referral Partners Without Leakage](https://lowob.com/research/referral-partners-without-leakage/)
 - [What Is Programmatic Advertising? A Plain-English Guide](https://lowob.com/research/what-is-programmatic-advertising/)
+- [Can You Advertise Crypto on Google in 2027? Rules by Country](https://lowob.com/research/can-you-advertise-crypto-on-google-2027/)
+- [Meta's Crypto and Financial Services Ad Rules Explained (2027)](https://lowob.com/research/meta-crypto-and-financial-services-ad-rules/)
+- [Crypto Ad Rules on X and Reddit in 2027: Each Policy Page](https://lowob.com/research/crypto-ad-rules-on-x-and-reddit/)
+- [Fintech Ad Compliance Checklist (2027): UK and US Basics](https://lowob.com/research/fintech-ad-compliance-checklist/)
 
 ## Next move
 

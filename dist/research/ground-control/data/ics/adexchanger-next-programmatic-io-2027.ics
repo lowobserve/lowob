@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AdExchanger Next: Programmatic I/O 2027
+BEGIN:VEVENT
+UID:adexchanger-next-programmatic-io-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270929
+SUMMARY:AdExchanger Next: Programmatic I/O 2027
+LOCATION:Marriott Marquis\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adexchanger.com/events-calendar/list\nDetails: https://lowob.com/research/
+ ground-control/events/adexchanger-next-programmatic-io-2027/
+URL:https://lowob.com/research/ground-control/events/adexchanger-next-progr
+ ammatic-io-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

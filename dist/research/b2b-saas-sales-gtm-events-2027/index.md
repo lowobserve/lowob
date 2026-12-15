@@ -4,7 +4,7 @@ Source: https://lowob.com/research/b2b-saas-sales-gtm-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-08
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Ten B2B SaaS, sales and GTM events for 2027 by kind, from SaaStr and Dreamforce to Gartner and Forrester, with dates and pass prices checked December 13, 2026.
@@ -257,7 +257,7 @@ Choose your two events, then add the dates from the [groundcontrol events calend
 
 [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batche-be-ev4) to sponsor one of these events or buy the event media around it. To get on stage or into the press around the event, see [**lowob** VOICE](https://lowob.com/voice/). Starts with a free one-hour consultation.
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev4). Every claim is checked at the source, and listings are never paid for.
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev4). Every claim is checked at the source.
 
 ## Sources
 

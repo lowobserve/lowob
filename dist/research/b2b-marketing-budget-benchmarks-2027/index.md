@@ -151,7 +151,7 @@ For US B2B specifically, EMARKETER [forecasts](https://www.emarketer.com/content
 
 Gartner's data points to agencies as the source of that money. Its 2026 article says paid media's rise was "funded by cuts to agencies." A year earlier, 39% of CMOs in Gartner's 2025 survey planned to cut agency budgets, and 39% planned to cut labor.
 
-What share of the budget agencies get is harder to pin down from these sources. Gartner's agency and martech shares appear only in images in its releases and weren't read. The CMO Survey publishes a share of digital marketing done by external agencies, but the chart's labels couldn't be read reliably, so that figure is left out until it's re-checked. For what agencies actually charge, by model and agency type, see [marketing agency fees for 2027](https://lowob.com/research/marketing-agency-fees-2026/).
+What share of the budget agencies get is harder to pin down from these sources. Gartner's agency and martech shares appear only in images in its releases and weren't read. The CMO Survey publishes a share of digital marketing done by external agencies, and that figure is not quoted here. For what agencies actually charge, by model and agency type, see [marketing agency fees for 2027](https://lowob.com/research/marketing-agency-fees-2026/).
 
 ## Are budgets growing in 2027?
 

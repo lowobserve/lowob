@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/strategic-and-channel-partnerships/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Give both sides a clear reason to invest in a partnership and a way to test it.
+> Summary: Give both sides a clear reason to invest in a partnership and a way to test it. Main deliverable: pilot plan, 4 to 6 weeks for planning after a lowob READ.
 
 [Revenue](https://lowob.com/revenue/)
 
-Give both sides a clear reason to invest in a partnership and a way to test it.
+Give both sides a clear reason to invest in a partnership and a way to test it. Main deliverable: pilot plan, 4 to 6 weeks for planning after a lowob READ.
 
 We check what each side gets out of it, define the joint offer, and set a first test with milestones, so neither side invests before the test says it’s worth it.
 

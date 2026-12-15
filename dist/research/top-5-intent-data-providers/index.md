@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-5-intent-data-providers/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: Bombora, 6sense, Demandbase, G2 and Informa TechTarget compared on signal source, match method, refresh and price, plus a 30-day test to score lift.
@@ -160,7 +160,7 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## Sources
 

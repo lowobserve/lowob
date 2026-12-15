@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/research/company-brain/24-running-it/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Published: 2026-12-02 · Updated: 2026-12-14
 
-> Summary: AI operations for small teams: the owner's role, a 15-minute weekly triage, a monthly review, a runbook, handovers and a yearly re-audit.
+> Summary: AI operations for small teams: the owner's role, a 15-minute weekly triage, a monthly review, a runbook, handovers and a yearly re-audit of the company brain.
 
 *Updated 8 December 2026 · Next review: June 2027*
 
@@ -151,7 +151,7 @@ None of these needed new software. All of them would have quietly degraded the s
 | Outside support | Retainer or as-needed |
 | Licenses and usage | Under caps, reviewed monthly |
 
-[Chapter 25](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/) puts numbers around the whole thing. If you'd rather not staff it yourself, the run step of **lowob** SYNAPSE covers it, from $6,000 a month.
+[Chapter 25](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/) puts numbers around the whole thing. If you'd rather not staff it yourself, the run step of **lowob** SYNAPSE covers it, scoped to fit.
 
 ## How does this change by type of business?
 

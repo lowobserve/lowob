@@ -24,7 +24,8 @@
 .evd-sec h3{margin:22px 0 10px;font:500 17px/1.3 Arial,Helvetica,sans-serif;color:#929290}
 .evd-sec p,.evd-sec li{margin:0 0 10px;color:#c9c9c5;font-size:17px;line-height:1.6;max-width:72ch}
 .evd-sec ul.evd-list{margin:0;padding:0 0 0 20px}
-.evd-sec a{color:#f3f3ef;text-underline-offset:3px;overflow-wrap:anywhere}
+.evd-sec a{color:#f3f3ef;text-decoration:underline;text-decoration-color:#6b6b68;text-underline-offset:3px;overflow-wrap:anywhere}
+.evd-facts dd a,.evd-intro p a{text-decoration:underline;text-decoration-color:#6b6b68;text-underline-offset:3px}
 .evd-sec a:hover{text-decoration-color:var(--lime)}
 .evd-facts{margin:0;display:grid;grid-template-columns:170px minmax(0,1fr);font-size:17px;line-height:1.5}
 .evd-facts dt{padding:13px 0;border-top:1px solid #232323;color:#929290;font-size:15px}
@@ -107,7 +108,8 @@
  .evd-facts dt{font-size:14px}
  .evd-sec p,.evd-sec li{font-size:16px}
  /* tap targets: 44px or more */
- .evd .gc-tabs a,.evd .gc-filter a,.evd .gc-side a,.evd-crumbs a,.evd-sibs a,.evd .evd-more,.evd .gc-main h3 a,.evd .cxd-card h3 a,.evd-sec p a,.evd-sec li a,.evd-facts dd a,.evd-intro a,.evd .gc-banner-cta,.evd .gc-downloads p a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+ .evd .gc-tabs a,.evd .gc-filter a,.evd .gc-side a,.evd-crumbs a,.evd-sibs a,.evd .evd-more,.evd .gc-main h3 a,.evd .cxd-card h3 a,.evd .gc-banner-cta{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+ .evd-sec p a,.evd-sec li a,.evd-facts dd a,.evd-intro a,.evd .gc-downloads p a{display:inline;min-height:0;padding:6px 0}
  .evd .gc-filter a{padding:0 13px}
  .evd .gc-side a{padding-bottom:0}
  .evd .gc-main h3{margin:0}

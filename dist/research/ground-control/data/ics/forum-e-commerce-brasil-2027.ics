@@ -6,16 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Fórum E-Commerce Brasil 2027
 BEGIN:VEVENT
 UID:forum-e-commerce-brasil-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 SUMMARY:Fórum E-Commerce Brasil 2027
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-co
- ntrol/events/forum-e-commerce-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/forum-e-commerce-bra
- sil-2027/
-STATUS:CONFIRMED
+LOCATION:Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contro
+ l/events/forum-e-commerce-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/forum-e-commerce-brasi
+ l-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

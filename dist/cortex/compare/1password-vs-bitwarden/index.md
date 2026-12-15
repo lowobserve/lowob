@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/cortex/compare/1password-vs-bitwarden/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
 > Summary: 1Password vs Bitwarden compared side by side: who each one is best for, how each is priced, and what to watch out for, from lowob CORTEX reviews.
 
@@ -40,6 +40,6 @@ Before you switch, check the watch-outs in the table and the vendor's own pricin
 * [Bitwarden review 2027](https://lowob.com/cortex/tools/bitwarden/)
 * [The best Password Managers and Data Removal Services for 2027](https://lowob.com/cortex/stack/passwords-and-privacy/)
 
-Reviews are free and editorial; nobody pays for a pick. [How we review tools](https://lowob.com/how-we-review/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How we review tools](https://lowob.com/how-we-review/).
 
 Want help setting up your personal OS? [Start a conversation](https://lowob.com/contact/?offer=cortex&source=cortex-compare-1password-vs-bitwarden). It starts with a free one-hour consultation.

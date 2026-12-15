@@ -4,7 +4,7 @@ Source: https://lowob.com/research/per-resolution-vs-per-outcome-pricing/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
-Updated: 2026-12-09
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Per-resolution pricing bills when an AI agent solves an issue; per-outcome pricing bills a wider set of results. What Intercom and Zendesk changed in 2026.
@@ -23,7 +23,7 @@ For the full pricing playbook for agent companies, see [Pricing an agent the buy
 
 ## What is the difference between per-resolution and per-outcome pricing?
 
-A resolution is one kind of result: the customer's problem is solved. An outcome, in Intercom's 2026 definition, is any of several results Fin completes, including passing a case to a person through a configured procedure. Per-outcome pricing therefore bills more events than per-resolution pricing, at the same or a higher unit price. Intercom renamed itself Fin in May 2026, and on June 15, 2026 Salesforce signed a definitive agreement to acquire it for about $3.6 billion.
+A resolution is one kind of result: the customer's problem is solved. An outcome, in Intercom's 2026 definition, is any of several results Fin completes, including passing a case to a person through a configured procedure. Per-outcome pricing therefore bills more events than per-resolution pricing, at the same or a higher unit price. Intercom renamed itself Fin on May 12, 2026. Salesforce signed a definitive agreement to acquire it for about $3.6 billion on June 15, 2026 and completed the acquisition on September 10, 2026.
 
 | | Intercom Fin (outcomes) | Zendesk AI agents (resolution tiers) | Sierra (resolutions) |
 |---|---|---|---|
@@ -112,6 +112,8 @@ Not necessarily. Outcome pricing usually bills more events, so the total can ris
 
 ## Sources and notes
 
+- [Salesforce, Salesforce completes acquisition of Fin](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/), September 10, 2026. Vendor press release.
+
 - [Salesforce, Salesforce signs definitive agreement to acquire Fin](https://www.salesforce.com/news/press-releases/2026/06/15/salesforce-signs-definitive-agreement-to-acquire-fin/), June 15, 2026. Vendor press release; Fin is the former Intercom.
 - [Intercom Help Center, Understanding Fin outcomes](https://www.intercom.com/help/en/articles/13513868-understanding-fin-outcomes), accessed November 16, 2026. Vendor documentation; effective date, outcome types and exclusions.
 - [Intercom Help Center, Fin AI Agent outcomes](https://www.intercom.com/help/en/articles/8205718), accessed November 16, 2026. Vendor documentation; per-type prices.
@@ -126,6 +128,8 @@ Not necessarily. Outcome pricing usually bills more events, so the total can ris
 ## Changelog
 
 - Nov 16, 2026: First published.
+
+Dec 14, 2026: Added Salesforce's completion of the Fin acquisition on September 10, 2026.
 
 ## Related research
 

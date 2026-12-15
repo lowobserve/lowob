@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-pets/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The lowob 2027 picks for pets in a personal OS: GPS and health collars, records you own, and what changed after Whistle shut down.
+> Summary: The lowob 2027 picks for pets in a personal OS: Tractive for GPS tracking, Fi Series 3+ for dogs, PetPace for health, records you own, and life after Whistle.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
@@ -77,21 +77,37 @@ The category shrank and consolidated. Whistle trackers were shut down on August 
 3. Share collar access with sitters per trip, then revoke it.
 4. Export device data you'd want to keep, a few times a year.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission for **lowob**. Any future work with a vendor named here will be disclosed on the pick. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. Any future work with a vendor named here will be disclosed on the pick. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**What's the best pet GPS tracker in 2027?** Tractive for most dogs and cats; Fi Series 3+ for dogs if you prefer a collar with long battery life.
+### What's the best pet GPS tracker in 2027?
 
-**What happened to Whistle?** Whistle trackers were shut down on August 31, 2025 after Tractive acquired the brand. Owners were offered Tractive replacements.
+Tractive is the **lowob** top pick for most dogs and cats: the most widely tested cellular tracker, with dog and cat versions and international coverage, and it absorbed Whistle's users. Fi Series 3+ is the pick for dogs if you want GPS in the collar with long battery life, AI behavior monitoring and an app that reads uploaded vet records.
 
-**Should I use a pet health collar?** For older pets or chronic conditions, with your vet's input, it can help. Treat the data as something to show your vet. Diagnosis is the vet's job.
+### What happened to Whistle?
+
+Whistle trackers were shut down on August 31, 2025 after Tractive acquired the brand, and owners were offered replacement Tractive trackers. The lesson carries into 2027: a device whose maker leaves takes your pet's history with it unless you keep your own records. That is why the pet file comes before any device.
+
+### Should I use a pet health collar?
+
+For older pets or pets with chronic conditions, a health-monitoring collar such as PetPace can help, because it lets you share collar data with your veterinarian. Agree with your vet on what to watch before you start. Treat the data as trends to show the vet; diagnosis is the vet's job.
+
+### What should go in a pet file?
+
+One file per animal, kept in your own store: records, medications and vaccines, plus activity summaries you export or screenshot from the tracker each month. Forward vet emails to the address your personal OS reads, and add device access to the sitter sheet. The file survives every app change, so write it before buying any device.
+
+### Should lost-pet alerts go through my AI assistant?
+
+No. In the **lowob** setup, the tracker alerts you directly and the assistant handles records: monthly activity exports into the pet file and forwarded vet emails. For sitters, share collar access per trip, then revoke it. A few times a year, export any device data you'd want to keep, in case the maker changes course.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

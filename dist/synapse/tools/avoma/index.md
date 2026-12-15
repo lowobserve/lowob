@@ -2,24 +2,47 @@
 
 Source: https://lowob.com/synapse/tools/avoma/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Avoma records and summarizes meetings and adds coaching, conversation analysis and deal tracking.
+> Summary: Avoma is a meeting recorder with coaching and deal tracking that costs $29 a recorder seat a month on Startup ($19 on annual billing) and has no free plan, checked December 14, 2026.
 
-**Avoma in one line:** Avoma records and summarizes meetings and adds coaching, conversation analysis and deal tracking. It is **lowob**'s best value for revenue intelligence.
+**Verdict:** Buy Avoma if a sales team of 5 to 100 wants recording, notes and optional conversation intelligence without an enterprise contract; skip it if you need forecasting across many reps, where Gong goes deeper.
+
+**lowob take:** Avoma is **lowob**'s best-value pick for revenue intelligence because only people who record pay, and viewers are free. The headline seat price is half the story: Conversation Intelligence and Revenue Intelligence are separate add-ons that each roughly double it. There is no free plan, only a 14-day trial that drops to view-only.
 
 ## Key facts
 
 |  |  |
 | --- | --- |
 | Category | Revenue intelligence |
-| lowob verdict | Best value for revenue intelligence |
+| **lowob** verdict | Best value for revenue intelligence |
 | Best for | Small and mid-size teams that want revenue intelligence features without enterprise pricing. |
-| Pricing | Free plan; paid plans per seat. Check the vendor's pricing page before you buy. |
+| Not for | Teams that need forecasting across many reps out of the box. |
+| Pricing | No free plan; 14-day trial, then view-only. Startup $29 a recorder seat a month ($19 annual); Organization $39 ($29 annual); Enterprise $39, annual only. Checked Dec 14, 2026. |
+| What sets the bill | Recorder seats; viewers are free. Add-ons are charged per recorder seat. |
 | Watch out for | Analysis depth is lighter than enterprise platforms. |
-| Notes | Free tier |
 | Website | [www.avoma.com](https://www.avoma.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Avoma pricing in 2027
+
+Prices below come from [Avoma's pricing page](https://www.avoma.com/pricing), checked December 14, 2026. Prices exclude tax unless noted.
+
+| Plan | Price | Billing | What it includes |
+| --- | --- | --- | --- |
+| Startup | $29 per recorder seat per month | Monthly ($19 on annual) | Up to 25 paid seats; recording, transcription, AI notes |
+| Organization | $39 per recorder seat per month | Monthly ($29 on annual) | Up to 100 paid seats; custom AI templates, API |
+| Enterprise | $39 per recorder seat per month | Annual only | Minimum 10 paid seats; SSO, HIPAA |
+
+**Worked cost:** 20 recorders on Startup, annual billing: 20 x $19 = $380 a month. Add Conversation Intelligence at $29 a seat and it is 20 x $48 = $960 a month, or $11,520 a year. On monthly billing the same setup is 20 x ($29 + $35) = $1,280 a month.
+
+**Free option:** No free plan. A 14-day trial of Organization with every add-on needs no card; afterward the account becomes view-only and past recordings stay available.
+
+**Minimum:** Enterprise requires 10 paid seats.
+
+**Costs to watch:** Conversation Intelligence and Revenue Intelligence $35 a seat each on monthly billing ($29 annual); Lead Router $25 ($19 annual); optional onboarding $1,000 one-time.
+
+**From the vendor's terms:** All recording users must be on the same plan. Added seats are prorated and billed at once; removed seats take effect at the next cycle. Credits or refunds are generally not offered for mid-term cancellations or unused licenses.
 
 ## What Avoma is
 
@@ -27,18 +50,18 @@ Avoma records and summarizes meetings and adds coaching, conversation analysis a
 
 In **lowob**'s stack map it sits under [revenue intelligence and enablement](https://lowob.com/synapse/stack/revenue-intelligence-and-enablement/), part of the reasoning layer. Why deals move or stall: call analysis, forecasting, coaching and content.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the best value for revenue intelligence in [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/). Every pick passes the same test: a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap.
+It's the best value for revenue intelligence in [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/).
 
 ## Alternatives to Avoma
 
 * [**Gong**](https://lowob.com/synapse/tools/gong/): top pick for revenue intelligence. Sales teams large enough to use call data for forecasting and coaching across many reps.
-* **Clari**: Best for revenue leaders who need forecasting and pipeline inspection. Now merged with Salesloft, so check the bundle before buying separately.
-* **People.ai**: Best for enterprises that want rep activity captured into the CRM automatically. Most valuable where CRM hygiene is poor and teams are large.
-* **Momentum**: Best for teams that want call insights pushed straight into CRM fields and Slack. A strong add-on to an existing call recorder.
-* **Sybill**: Best for small teams that want AI deal summaries, follow-up emails and CRM updates after each call. Quick to adopt.
-* **Highspot**: Best for enterprises that need sales content, training and coaching in one place. Requires content ops to stay useful.
+* [**Fathom**](https://lowob.com/synapse/tools/fathom/): Meeting recorder for teams that want notes and summaries first.
+* [**Granola**](https://lowob.com/synapse/tools/granola/): Notes taken from device audio, with no bot joining the call.
+* [**Fireflies**](https://lowob.com/synapse/tools/fireflies/): Meeting recorder and notetaker across the main call platforms.
+
+Side by side: [Granola vs Fathom vs Avoma](https://lowob.com/synapse/compare/granola-vs-fathom-vs-avoma/) and [Gong alternatives](https://lowob.com/synapse/compare/gong-alternatives/).
 
 See every option in [revenue intelligence and enablement](https://lowob.com/synapse/stack/revenue-intelligence-and-enablement/).
 
@@ -47,31 +70,22 @@ See every option in [revenue intelligence and enablement](https://lowob.com/syna
 * [Revenue Intelligence Platforms Compared: Gong, Clari and the Rest](https://lowob.com/research/revenue-intelligence-platforms-compared/)
 * [The Top 100 AI Tools for Go-to-Market Teams in 2027](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-avoma-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Avoma&source=synapse-review). Reviews are free and editorial; nobody pays for a pick.
+## Common questions
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page. [How we review tools](https://lowob.com/how-we-review/).
+**What does Avoma cost?** $29 a recorder seat a month on Startup and $39 on Organization, or $19 and $29 on annual billing. Enterprise is $39 a seat, annual only, with a 10-seat minimum.
 
-Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=tool-avoma). It starts with a free one-hour consultation.
+**Does Avoma have a free plan?** No. There is a 14-day trial of the Organization plan with all add-ons and no card. After it the account becomes view-only until you pay; viewers and collaborators are always free.
+
+**What do Avoma's add-ons cost?** Conversation Intelligence and Revenue Intelligence are $35 a seat a month each on monthly billing, or $29 on annual. Lead Router is $25 monthly or $19 annual.
+
+**Avoma vs Gong: which fits a smaller team?** Avoma, in most cases. It gives small and mid-size teams recording and coaching at a published seat price. Gong is the pick for sales teams large enough to use call data for forecasting across many reps.
+
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-avoma-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Avoma&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+
+Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-avoma) It starts with a free one-hour consultation.
 
 ## Sources
 
+* [Avoma's pricing page](https://www.avoma.com/pricing), checked December 14, 2026
 * [Avoma official site](https://www.avoma.com)
 * [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/)
-
-**lowob** SYNAPSE · free tool
-
-### Build your 2027 stack.
-
-Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **lowob** picks. Free, and nothing you type leaves your browser.
-
-[Build my stack →](https://lowob.com/synapse/stack/)
-
-[The 2027 stack](https://lowob.com/synapse/stack/)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What Avoma is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)

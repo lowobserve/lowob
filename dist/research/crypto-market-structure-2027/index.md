@@ -4,7 +4,7 @@ Source: https://lowob.com/research/crypto-market-structure-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The CLARITY Act failed in the Senate, so US crypto rules in 2027 come from the SEC and CFTC instead. What that means for token projects, exchanges and builders.
@@ -60,7 +60,7 @@ Family offices remain light on crypto. J.P. Morgan found 89% had no exposure ([C
 
 ![Bar chart for Q3 2026: Bitcoin price up about 43%, crypto venture capital invested down about 20%, crypto venture deal count down 24%.](https://lowob.com/assets/research/2027/crypto-market-structure-2027-1.svg)
 
-*Chart: lowob RESEARCH. Source: Galaxy Research via Crypto Briefing; Tiger Research.* [Link to this chart](#figure-1)
+*Chart: lowob RESEARCH. Source: Galaxy Research via Crypto Briefing; Tiger Research.*[Link to this chart](#figure-1)
 
 ## 4. The midterms changed the math
 
@@ -90,7 +90,7 @@ While the US argues, Europe and the UK have fixed timelines.
 
 ![Bar chart of MiCA crypto-asset service provider authorizations by country in late June 2026: Germany 55, Netherlands 26, France 19, Malta 15, Ireland 12, Cyprus 12, Austria 9, Czech Republic 7, Luxembourg 7, Spain 7.](https://lowob.com/assets/research/2027/crypto-market-structure-2027-2.svg)
 
-*Chart: lowob RESEARCH. Source: ESMA interim MiCA register via Elliptic.* [Link to this chart](#figure-2)
+*Chart: lowob RESEARCH. Source: ESMA interim MiCA register via Elliptic.*[Link to this chart](#figure-2)
 
 ## 6. What to expect in 2027
 
@@ -183,7 +183,7 @@ October 25, 2027. The FCA published final rules on June 30, 2026, and firms that
 
 ### Where should a crypto company get licensed first in 2027?
 
-It depends on customers, but the EU (MiCA) and UK now offer fixed, final rules, while US rules remain agency-driven and politically contested. Many firms anchor in the EU or UK and build US compliance in parallel.
+Where the customers are decides it, but the EU (MiCA) and UK now offer fixed, final rules, while US rules remain agency-driven and politically contested. Many firms anchor in the EU or UK and build US compliance in parallel.
 
 ### Will a US crypto market-structure law pass in 2027?
 

@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-health/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The lowob 2027 picks for organizing health data in a personal OS: the hub, the assistants that connect to it, wearables that feed it, and the privacy trade-offs.
+> Summary: The lowob 2027 picks for health data in a personal OS: the hub, the assistants that connect to it, the wearables that feed it, and the privacy trade-offs.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 *This piece is about organizing your information. It isn't medical advice. For anything about your health, talk to a qualified clinician.*
 
@@ -86,21 +86,37 @@ Whichever you use: read-only, selected data types, training off, and a clinician
 3. Connect an assistant only if it helps you organize; read-only, selected types.
 4. Bring anything worrying to a clinician.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission for **lowob**. Any future work with a vendor named here will be disclosed on the pick. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. Any future work with a vendor named here will be disclosed on the pick. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**Should I connect my health data to ChatGPT or Claude?** If it helps you organize and prepare for appointments, connect selected data types read-only through your hub. Treat responses as organization. Diagnosis belongs with your doctor.
+### Should I connect my health data to ChatGPT or Claude?
 
-**Is ChatGPT Health covered by HIPAA?** No. HIPAA covers providers, health plans and their business associates. Data you connect to a consumer AI tool is governed by the company's policy and any applicable state law.
+If it helps you organize and prepare for appointments, connect selected data types read-only through your hub, with training off, using the assistant's dedicated health area. Treat responses as organization. Early tests of assistants reading years of wearable data were not encouraging, and diagnosis belongs with your doctor. This is not medical advice.
 
-**Which wearable is best for AI?** The one you'll actually wear. Connect it through Apple Health or Health Connect.
+### Is ChatGPT Health covered by HIPAA?
+
+No. HIPAA covers providers, health plans and their business associates. Once you connect records to a consumer AI tool, the data falls outside HIPAA and is governed by the company's policy and any applicable state law. OpenAI says memories aren't created directly from data synced in Health, but read the policy before connecting.
+
+### Which wearable is best for AI?
+
+The one you'll actually wear. Apple Watch, Oura, WHOOP and Garmin all write to the hubs, so pick for comfort and battery life, then connect through Apple Health on iPhone or Health Connect on Android. The assistant reads from the hub rather than from six separate apps, so you choose data types in one place.
+
+### Can Claude connect to Apple Health?
+
+Yes, in beta, for US Pro and Max subscribers, with health-record connectors also in beta. ChatGPT Health is the more complete connection today, covering Apple Health, Health Connect, supported US provider portals, One Medical and Function Health. Either way, connect read-only, choose data types one by one, and keep health out of your general brief except appointment times.
+
+### What health records should I keep myself?
+
+A restricted Health folder and one medication table. File downloaded visit summaries and results there; they matter more than any app. Before an appointment, let your personal OS prepare a page of questions, then take those questions to a qualified clinician. The folder stays yours whichever assistant or wearable you use.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

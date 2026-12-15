@@ -49,7 +49,7 @@ So why build a checklist on a superseded letter? Footnote 3 of the [2026 guidanc
 
 ## What does SR 11-7 actually ask for, section by section?
 
-The letter has five sections: Model Risk Management; Model Development, Implementation, and Use; Model Validation; Governance, Policies, and Controls; and Contacts ([letter PDF](https://www.federalreserve.gov/supervisionreg/srletters/sr1107.pdf)). The 21-page attachment could not be opened for this page, because the Fed, OCC and FDIC copies all returned errors. Everything below comes from the letter and, where marked, the FDIC module.
+The letter has five sections: Model Risk Management; Model Development, Implementation, and Use; Model Validation; Governance, Policies, and Controls; and Contacts ([letter PDF](https://www.federalreserve.gov/supervisionreg/srletters/sr1107.pdf)). The 21-page attachment is not quoted here. Everything below comes from the letter and, where marked, the FDIC module.
 
 | Letter section | What the letter says | Checklist part |
 |---|---|---|

@@ -2,15 +2,17 @@
 
 Source: https://lowob.com/cortex/tools/empower/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is Empower worth it in 2027? Top free pick for a net-worth view. Best for people who want a free, long-running view of net worth and investments.
+> Summary: Empower's Personal Dashboard tracks net worth and investments at no listed price; advisory starts above $250,000 invested. A solid free view; ignore the upsell.
+
+Empower's Personal Dashboard tracks net worth and investments at no listed price, and Empower offers paid advisory to people who invest more than $250,000, as of December 14, 2026.
 
 *This page is about systems for organizing money. For investments, taxes or debt, talk to a licensed professional.*
 
-**Empower in one line:** Empower offers free net-worth and investment tracking across your accounts, formerly known as Personal Capital's dashboard. It is **lowob**'s top free pick for a net-worth view.
+**Verdict:** Use Empower if you want a free, read-only view of net worth and investments over years; skip it if sales contact from an advisory firm would bother you, and pay for Monarch instead.
 
-**IN SHORT:** Read-only and long-running, which is what a personal OS needs from it.
+**lowob take:** The dashboard is free because the business is wealth management. Use the read-only views and ignore the rest unless you want an advisor. It reads and reports; it does not move money, which is what a personal OS needs.
 
 ## Empower with your AI assistant
 
@@ -26,12 +28,34 @@ Read next in the Personal OS guide: [Everyday Money with AI: Bills and Spending]
 |  |  |
 | --- | --- |
 | Category | Free net-worth view |
-| lowob verdict | Top free pick for a net-worth view |
+| **lowob** verdict | Top free pick for a net-worth view |
 | Best for | People who want a free, long-running view of net worth and investments. |
-| Pricing | Free tracking tools. Check the vendor's site before you buy. |
+| Pricing | Personal Dashboard: no listed price. Advisory is offered above $250,000 invested; fees are based on assets. Checked Dec 14, 2026. |
 | Watch out for | Expect offers for its paid advisory services. Use the read-only views and skip the rest unless you want them. |
 | Website | [www.empower.com](https://www.empower.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Empower pricing in 2027
+
+Empower lists no price for its tracking tools. [Empower's tools page](https://www.empower.com/tools) shows no fee for the Personal Dashboard (checked December 14, 2026); its paid product is advice.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Personal Dashboard | $0 | None | Net worth, budgeting and investment tools |
+| Personal Strategy advisory | Asset-based fee | Ongoing | For more than $250,000 invested; fee schedule is in Empower's Form ADV |
+| Private Client | Asset-based fee | Ongoing | For $1 million or more invested |
+
+**Free option:** The Personal Dashboard tools.
+
+**What a year costs:** $0 a year for the dashboard. Advisory fees are a percentage of assets and are not shown on the tools page.
+
+## Empower watch-outs
+
+* **Data use and training:** Empower's privacy notice does not mention AI training. It describes opt-outs for the sale and sharing of personal information. Source: [Empower privacy notice](https://www.empower.com/privacy). Checked December 14, 2026.
+* **Export:** Empower's privacy notice does not mention export. It says Empower honors requests to access or delete personal information, made by form, email, mail or phone. Source: [Empower privacy notice](https://www.empower.com/privacy). Checked December 14, 2026.
+* **Cancellation:** Nothing to cancel for the dashboard. Expect offers for the advisory service.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Empower is
 
@@ -39,9 +63,9 @@ Empower offers free net-worth and investment tracking across your accounts, form
 
 In a personal OS it belongs with [budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/). The money layer should read, flag and file. Nothing here should move money without you.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top free pick for a net-worth view in [**lowob** top picks for 2027: money apps for bills, subscriptions and spending](https://lowob.com/research/lowob-top-picks-2027-personal-money/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top free pick for a net-worth view in [**lowob** top picks for 2027: money apps for bills, subscriptions and spending](https://lowob.com/research/lowob-top-picks-2027-personal-money/). It earns the place because it is the longest-running free net-worth view and it is read-only. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Empower
 
@@ -57,16 +81,16 @@ Compare them all in [Best Budgeting and Money Apps](https://lowob.com/cortex/sta
 
 * [Long-term money with AI: goals, net worth and taxes](https://lowob.com/research/personal-os/18-goals-and-tax-season/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-empower-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Empower&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-empower-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Empower&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-empower). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-empower)
 
 ## Sources
 
 * [Empower official site](https://www.empower.com)
+* [Empower's tools page](https://www.empower.com/tools) (checked December 14, 2026)
 * [**lowob** top picks for 2027: money apps for bills, subscriptions and spending](https://lowob.com/research/lowob-top-picks-2027-personal-money/) (with its own sources)
+* [Empower privacy notice](https://www.empower.com/privacy) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -79,7 +103,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Empower is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Empower is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Related research](#related-research)

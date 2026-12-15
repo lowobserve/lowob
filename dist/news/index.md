@@ -13,13 +13,13 @@ Commercial systems, research, deadlines and the news that moves markets.
 
 **lowob** NEWSDESK
 
-Checked 29 Nov 2026
+Checked Dec 13, 2026
 
 Have news we should cover? [Pitch us your story →](https://lowob.com/contact/?offer=featured&source=newsdesk) Coverage is editorial and free.
 
-[The weekly →](https://lowob.com/news/weekly/)
+[Monday Morning Brief archive](https://lowob.com/news/monday-brief/) · [The weekly →](https://lowob.com/news/weekly/) Past issues: [Issue 02, week of November 27, 2026](https://lowob.com/news/weekly/2026-11-27/); [Issue 01, week of November 20, 2026](https://lowob.com/news/weekly/2026-11-20/).
 
-Regulation, platform and market news we track for AI, fintech, crypto and media. Each story links to the research that explains what to do about it. Updated 29 November 2026.
+Regulation, platform and market news **lowob** tracks for AI, fintech, crypto and media. Each story links to the research that explains what to do about it. Updated December 13, 2026.
 
 [From **lowob**16 Nov 2026**The research library now has 401 pieces**
 

@@ -5,18 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Digiday Publishing Summit (March 2027)
 BEGIN:VEVENT
-UID:digiday-publishing-summit-march-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:digiday-publishing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:Digiday Publishing Summit (March 2027)
-LOCATION:The Hythe Vail\, 715 W Lionshead Cir\, Vail\, CO\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://di
- giday.com/events/digiday-publishing-summit-march-2027/\nDetails: https:/
- /lowob.com/research/ground-control/events/digiday-publishing-summit-2027
- /
-URL:https://lowob.com/research/ground-control/events/digiday-publishing-s
- ummit-2027/
+LOCATION:The Hythe Vail\, Vail\, CO\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-publishing-summit-march-2027/\nDetails: https://low
+ ob.com/research/ground-control/events/digiday-publishing-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-publishing-sum
+ mit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

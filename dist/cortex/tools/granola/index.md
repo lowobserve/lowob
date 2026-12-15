@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/granola/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
-> Summary: Is Granola worth it in 2027? Top pick for meeting notes without a bot on the call. Pricing, what to watch out for and alternatives.
+> Summary: Granola is free with 30 days of history; Business is $14 a user a month. No bot joins calls. Its page says it trains on anonymized data unless you opt out.
 
-**Granola in one line:** Granola is an AI notepad that captures audio from your own computer or phone, so no bot joins the call. It is **lowob**'s top pick for meeting notes without a bot on the call.
+Granola is free with 30 days of meeting history, and its Business plan costs $14 a user a month for unlimited history, as of December 14, 2026.
 
-**IN SHORT:** The pick for your own calls. Write the outline yourself, let it fill the detail, and tell the room you are recording.
+**Verdict:** Buy Granola if you take your own notes in calls and want AI to fill in the detail with no bot joining; skip it if you need HIPAA on a small team, which Granola offers on Enterprise only.
+
+**lowob take:** Granola captures audio from your own device, so no bot joins the call. That makes it your job to tell the room, though Granola can post a chat message and show an on-video watermark. Its pricing page says it trains on anonymized user data unless you opt out in Settings.
 
 ## Granola with your AI assistant
 
@@ -27,12 +29,34 @@ Read next in the Personal OS guide: [Build a Second Brain for Your Life: The Rec
 | --- | --- |
 | Category | Meeting notes without a bot |
 | **lowob** verdict | Top pick for meeting notes without a bot on the call |
-| Best for | People who take their own notes in calls and want AI to fill in the detail afterwards, with nothing joining the meeting. |
-| Pricing | Free Basic plan with 30 days of note history and no integrations. Business is $14 per user a month; Enterprise starts at $35 per user a month. Check the vendor's site before you buy. |
-| Watch out for | Nothing visible joins the call, so tell people you are transcribing. The free plan keeps only 30 days of history. Not HIPAA compliant. |
+| Best for | People who take their own notes in calls and want AI to fill in the detail afterwards, with no bot joining the meeting. |
+| Pricing | Basic free (30-day history); Business $14 a user a month, billed monthly; Enterprise from $35 a user a month. Checked Dec 14, 2026. |
+| Watch out for | No bot joins the call, so tell people you are transcribing; a chat message and on-video watermark are optional. Granola says it trains on anonymized data unless you opt out. HIPAA is on Enterprise only. |
 | Notes | Free tier, MCP |
 | Website | [granola.ai](https://www.granola.ai) |
-| Last reviewed | 10 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Granola pricing in 2027
+
+Prices below come from [Granola's pricing page](https://www.granola.ai/pricing), checked December 14, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Basic | $0 | None | Meeting history limited to 30 days |
+| Business | $14 per user per month | Monthly | Unlimited meeting history; integrations, API, MCP |
+| Enterprise | From $35 per user per month | Annual | SSO for 50 or more seats; HIPAA; training off by default |
+
+**Free option:** Basic is free with no stated time limit. Accepted startups and students get 12 months of Business free.
+
+**What a year costs:** One person on Business pays $168 a year at $14 a month. Every active workspace member is a paid seat.
+
+## Granola watch-outs
+
+* **Data use and training:** Granola trains on anonymized user data unless you opt out in Settings. On Enterprise training is off by default. Granola says OpenAI and Anthropic may not train on customer data.
+* **Export:** Not published on the pricing page. Copy notes you need into your own record.
+* **Cancellation:** Cancel in Settings, Billing. The plan runs to the end of the billing period, then the workspace moves to Basic, where history older than 30 days is out of reach.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Granola is
 
@@ -40,9 +64,9 @@ Granola is an AI notepad that captures audio from your own computer or phone, so
 
 In a personal OS it belongs with [meeting notes and voice recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/). Choose how the audio is captured first (a bot on the call, your own device, or a recorder you wear), then check where the recordings live.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for meeting notes without a bot on the call in [The Best AI Meeting Notes Apps and Voice Recorders for 2027](https://lowob.com/cortex/stack/meeting-notes-and-voice/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for meeting notes without a bot on the call in [The Best AI Meeting Notes Apps and Voice Recorders for 2027](https://lowob.com/cortex/stack/meeting-notes-and-voice/). It earns the place because it writes better notes from your own outline than a bot-based recorder and no bot joins the call. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Granola
 
@@ -52,16 +76,14 @@ It's the top pick for meeting notes without a bot on the call in [The Best AI Me
 
 Compare them all in [Best AI Meeting Notes Apps and Voice Recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Granola&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Granola&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-granola). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-granola)
 
 ## Sources
 
 * [Granola official site](https://www.granola.ai)
-* [Granola pricing and plan details](https://www.granola.ai/blog/granola-pricing-plans-features-roi) (checked December 2026)
+* [Granola's pricing page](https://www.granola.ai/pricing) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -74,7 +96,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Granola is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Sources](#sources)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Granola is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Sources](#sources)

@@ -8,7 +8,7 @@ Published: 2026-11-27
 
 <section id="answer">
 
-What changed in AI, crypto and fintech, what it means for commercial teams, and the dates coming up, checked by hand. Every issue is free to read here.
+What changed in AI, crypto and fintech, what it means for commercial teams, and the dates coming up, checked by hand. Every issue is free to read here. The weekly continues as the Monday Morning Brief archive.
 
 </section>
 

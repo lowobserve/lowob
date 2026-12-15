@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:NAB Show 2027
 BEGIN:VEVENT
 UID:nab-show-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270408
 SUMMARY:NAB Show 2027
-LOCATION:Las Vegas Convention Center\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://na
- bshow.com/\nDetails: https://lowob.com/research/ground-control/events/na
- b-show-2027/
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nabs
+ how.com/\nDetails: https://lowob.com/research/ground-control/events/nab-sh
+ ow-2027/
 URL:https://lowob.com/research/ground-control/events/nab-show-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

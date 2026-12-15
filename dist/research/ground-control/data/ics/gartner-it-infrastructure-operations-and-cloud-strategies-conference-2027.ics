@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner IT Infrastructure\, Operations & Cloud Strategies Conf
+ erence 2027 (London)
+BEGIN:VEVENT
+UID:gartner-it-infrastructure-operations-and-cloud-strategies-conference-20
+ 27@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271117
+SUMMARY:Gartner IT Infrastructure\, Operations & Cloud Strategies Conferenc
+ e 2027 (London)
+LOCATION:ExCeL London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/emea/infrastructure-operations-cloud-uk\nDetail
+ s: https://lowob.com/research/ground-control/events/gartner-it-infrastruct
+ ure-operations-and-cloud-strategies-conference-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-it-infrastruct
+ ure-operations-and-cloud-strategies-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

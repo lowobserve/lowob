@@ -4,14 +4,14 @@ Source: https://lowob.com/research/the-trade-must-clear-on-the-spot/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-20
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: People share what they know when they get something back in the same moment.
+> Summary: People share what they know when they get something back in the same moment. Four returns that clear on the spot, and a check for every capture prompt.
 
 <section id="answer">
 
-People share what they know when they get something back in the same moment. A promise of future collective value is a public-goods problem, and public goods are under-supplied: organizational researchers have described knowledge sharing as a social dilemma since at least 2002. The smartest capture designs are two-way. The system gives the person something useful at the moment of work and takes their knowledge in return, and both halves land in the same interaction. Make the return private, immediate and visible.
+People share what they know when they get something back in the same moment. Four returns that clear on the spot, and a check for every capture prompt. A promise of future collective value is a public-goods problem, and public goods are under-supplied: organizational researchers have described knowledge sharing as a social dilemma since at least 2002. The smartest capture designs are two-way. The system gives the person something useful at the moment of work and takes their knowledge in return, and both halves land in the same interaction. Make the return private, immediate and visible.
 
 </section>
 

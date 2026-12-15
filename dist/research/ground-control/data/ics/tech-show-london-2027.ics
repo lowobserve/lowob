@@ -3,21 +3,20 @@ VERSION:2.0
 PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Tech Show London 2027 (incl. Big Data & AI World\, Cloud & C
- yber Security Expo)
+X-WR-CALNAME:Tech Show London 2027 (incl. Big Data & AI World\, Cloud & Cyb
+ er Security Expo)
 BEGIN:VEVENT
 UID:tech-show-london-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270312
-SUMMARY:Tech Show London 2027 (incl. Big Data & AI World\, Cloud & Cyber 
- Security Expo)
-LOCATION:Excel London\, United Kingdom
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://te
- chshowlondon.co.uk\nDetails: https://lowob.com/research/ground-control/e
- vents/tech-show-london-2027/
-URL:https://lowob.com/research/ground-control/events/tech-show-london-202
- 7/
+SUMMARY:Tech Show London 2027 (incl. Big Data & AI World\, Cloud & Cyber Se
+ curity Expo)
+LOCATION:Excel London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://tech
+ showlondon.co.uk\nDetails: https://lowob.com/research/ground-control/event
+ s/tech-show-london-2027/
+URL:https://lowob.com/research/ground-control/events/tech-show-london-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

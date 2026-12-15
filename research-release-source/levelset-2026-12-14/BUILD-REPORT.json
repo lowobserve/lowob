@@ -1,0 +1,265 @@
+{
+ "built": "2026-12-14",
+ "counts": {
+  "events": 535,
+  "ics": 497,
+  "directory": 385,
+  "deadlines": 93,
+  "regulatory": 18,
+  "newest": "2026-12-14",
+  "example": "wacv-2027",
+  "example_name": "WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision)",
+  "llms_bytes": 4744
+ },
+ "events": {
+  "original": 285,
+  "verified_rows": 538,
+  "verified_applied": 538,
+  "added": 253,
+  "removed": 3,
+  "final": 535
+ },
+ "directory": {
+  "original": 296,
+  "verified_rows": 389,
+  "verified_applied": 389,
+  "added": 93,
+  "additions_held_back": 0,
+  "removed": 4,
+  "final": 385
+ },
+ "deadlines": {
+  "original_csv": 86,
+  "json_only_undated": 7,
+  "verified_rows": 86,
+  "verified_applied": 86,
+  "added": 0,
+  "removed": 0,
+  "final": 93
+ },
+ "regulatory": {
+  "original": 17,
+  "verified_rows": 18,
+  "verified_applied": 18,
+  "added": 1,
+  "removed": 0,
+  "final": 18
+ },
+ "event_confidence": {
+  "confirmed": 425,
+  "announced": 70,
+  "expected": 27,
+  "not announced": 13
+ },
+ "event_status": {
+  "scheduled": 502,
+  "rescheduled": 2,
+  "postponed": 1,
+  "cancelled": 0,
+  "dates not announced": 30
+ },
+ "event_fields_filled": {
+  "start": 497,
+  "venue": 347,
+  "organizer": 510,
+  "price_low": 124,
+  "earlybird_deadline": 70,
+  "source_url": 535,
+  "checked": 534
+ },
+ "event_page_sources": {
+  "out": 282,
+  "crawl/out": 0,
+  "html": 257,
+  "cache (live fetch)": 0,
+  "none": 0
+ },
+ "changes": {
+  "total": 871,
+  "fact_changes": 563,
+  "by_dataset": {
+   "events": 425,
+   "directory": 389,
+   "deadlines": 47,
+   "regulatory": 10
+  }
+ },
+ "twins": {
+  "written": 535,
+  "from_record_only": [],
+  "skipped_non_event_pages": []
+ },
+ "page_data_date_mismatch": [],
+ "data_page_template": "/home/claude/audit/out/research/ground-control/regulation/index.html",
+ "validation": {
+  "json_files_parsed": 6,
+  "row_counts": {
+   "events-2027": {
+    "json": 535,
+    "csv": 535
+   },
+   "directory": {
+    "json": 385,
+    "csv": 385
+   },
+   "regulatory": {
+    "json": 18,
+    "csv": 18
+   },
+   "deadlines": {
+    "json": 93,
+    "csv": 93
+   }
+  },
+  "ics_events": 497,
+  "rss_items": 563,
+  "llms_bytes": 4744,
+  "llms_mode": "by month, lines in llms-events.txt",
+  "llms_events_txt": {
+   "bytes": 85088,
+   "event_lines": 535
+  },
+  "llms_urls_checked": 572,
+  "llms_external_urls": [
+   "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "twins": 535,
+  "client_name_hits": {},
+  "client_name_hit_count": 0,
+  "data_page": {
+   "title_chars": 57,
+   "description_chars": 150,
+   "h1": 1
+  }
+ },
+ "notes": [],
+ "problems": [],
+ "event_summary": {
+  "total_events": 535,
+  "target": 500,
+  "by_sector": {
+   "AI": 99,
+   "Web3": 52,
+   "Media": 50,
+   "Fintech": 44,
+   "Funding": 44,
+   "Marketing": 44,
+   "Commerce": 42,
+   "Cybersecurity": 42,
+   "SaaS": 25,
+   "AI;Business": 13,
+   "GTM": 13,
+   "Business;AI": 6,
+   "Business": 5,
+   "Fintech;Commerce": 5,
+   "AI;Funding": 4,
+   "AI;SaaS": 3,
+   "Fintech;Business": 3,
+   "Fintech;Funding": 3,
+   "Funding;AI": 3,
+   "Marketing;Commerce": 3,
+   "Marketing;Media": 3,
+   "Web3;AI": 3,
+   "Web3;Fintech": 3,
+   "AI;Commerce": 2,
+   "Business;Funding": 2,
+   "Cybersecurity;Business": 2,
+   "Funding;Business": 2,
+   "Web3;Funding": 2,
+   "AI;Cybersecurity": 1,
+   "AI;Media": 1,
+   "Business;Fintech": 1,
+   "Commerce;Business": 1,
+   "Commerce;Cybersecurity": 1,
+   "Commerce;Funding": 1,
+   "Commerce;Marketing": 1,
+   "Fintech;Marketing": 1,
+   "Funding;Fintech": 1,
+   "Marketing;AI": 1,
+   "Marketing;Business": 1,
+   "Marketing;GTM": 1,
+   "Marketing;SaaS": 1
+  },
+  "by_country": {
+   "United States": 218,
+   "United Kingdom": 52,
+   "Germany": 26,
+   "United Arab Emirates": 19,
+   "France": 17,
+   "Brazil": 16,
+   "Japan": 15,
+   "Netherlands": 13,
+   "Canada": 12,
+   "Singapore": 11,
+   "South Africa": 10,
+   "Spain": 10,
+   "Switzerland": 10,
+   "(empty)": 9,
+   "Hong Kong SAR, China": 9,
+   "India": 9,
+   "Portugal": 7,
+   "Australia": 6,
+   "Italy": 6,
+   "Saudi Arabia": 6,
+   "South Korea": 4,
+   "Sweden": 4,
+   "Belgium": 3,
+   "Mexico": 3,
+   "China": 2,
+   "Colombia": 2,
+   "Czechia": 2,
+   "Côte d'Ivoire": 2,
+   "Finland": 2,
+   "Monaco": 2,
+   "Poland": 2,
+   "Qatar": 2,
+   "Romania": 2,
+   "Thailand": 2,
+   "Argentina": 1,
+   "Austria": 1,
+   "Barbados": 1,
+   "Croatia": 1,
+   "Denmark": 1,
+   "El Salvador": 1,
+   "Estonia": 1,
+   "Greece": 1,
+   "Hungary": 1,
+   "Indonesia": 1,
+   "Ireland": 1,
+   "Israel": 1,
+   "Kenya": 1,
+   "Latvia": 1,
+   "Lithuania": 1,
+   "Malaysia": 1,
+   "Malta": 1,
+   "Morocco": 1,
+   "Nigeria": 1,
+   "Taiwan": 1
+  },
+  "by_month": {
+   "2027-01": 24,
+   "2027-02": 45,
+   "2027-03": 62,
+   "2027-04": 66,
+   "2027-05": 80,
+   "2027-06": 63,
+   "2027-07": 15,
+   "2027-08": 21,
+   "2027-09": 44,
+   "2027-10": 42,
+   "2027-11": 30,
+   "2027-12": 5,
+   "not announced": 38
+  },
+  "by_confidence": {
+   "confirmed": 425,
+   "announced": 70,
+   "expected": 27,
+   "not announced": 13
+  },
+  "checked_on_build_date": 489,
+  "checked_2026_12_14": 489,
+  "sponsored_true": 0,
+  "duplicates_dropped": []
+ }
+}

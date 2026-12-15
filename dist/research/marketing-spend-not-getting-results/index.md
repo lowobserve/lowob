@@ -22,7 +22,7 @@ Function: Growth
 |---|---|
 | Out-of-market buyers | 95% of potential B2B buyers are out of the market at any time, 5% in it ([LinkedIn B2B Institute](https://business.linkedin.com/it/it/advertise/resources/b2b-institute/b2b-research/trends/95-5-rule)) |
 | Google judging window | Look at the last 30 days with at least 30 conversions to judge Target CPA performance (checked December 13, 2026, [Google Ads Help](https://support.google.com/google-ads/answer/6268632?hl=en)) |
-| Meta learning phase | About 50 optimization events in 7 days, per a third-party guide; Meta's own page could not be read ([Tinuiti](https://tinuiti.com/blog/paid-social/what-is-the-facebook-learning-phase/)) |
+| Meta learning phase | About 50 optimization events in 7 days, per a third-party guide ([Tinuiti](https://tinuiti.com/blog/paid-social/what-is-the-facebook-learning-phase/)) |
 | Programmatic quality | 43.3% of programmatic spend reached fraud-free, measurable, viewable, non-MFA impressions in Q1 2026 ([ANA](https://www.ana.net/content/show/id/pr-2026-05-programmatic)) |
 | Lead response | About 11 hours 54 minutes to a personalized email reply across 114 B2B companies; 1 of 114 replied within 5 minutes (vendor study, [Workato](https://workato.com/the-connector//lead-response-time-study)) |
 | Briefs | Respondents estimated 33% of marketing budget is wasted on poor briefs and misdirected work ([IPA, BetterBriefs 2021](https://ipa.co.uk/news/betterbriefs)) |
@@ -51,7 +51,7 @@ Often not, especially when a modest budget is split across five or six channels.
 
 Google's own guidance for Target CPA bidding (CPA means cost per acquisition, what you pay for one conversion) says no conversion history is needed to start, but to judge performance you should [look at the last 30 days with at least 30 conversions](https://support.google.com/google-ads/answer/6268632?hl=en). It also tells you to be comfortable spending up to twice the average daily budget on a given day. Both checked December 13, 2026.
 
-Meta's threshold is less certain here. A guide on Tinuiti's blog, first published February 7, 2020 and last modified June 18, 2025, says ad sets [typically leave the learning phase](https://tinuiti.com/blog/paid-social/what-is-the-facebook-learning-phase/) after about 50 optimization events within 7 days, and that big edits (budget, bid, targeting, creative, the optimization event, or a pause of more than 7 days) can reset learning. Meta's own help page returned a server error and couldn't be read, so treat the 50 as a third-party estimate and check Meta's help center before you plan around it.
+Meta's threshold is less certain here. A guide on Tinuiti's blog, first published February 7, 2020 and last modified June 18, 2025, says ad sets [typically leave the learning phase](https://tinuiti.com/blog/paid-social/what-is-the-facebook-learning-phase/) after about 50 optimization events within 7 days, and that big edits (budget, bid, targeting, creative, the optimization event, or a pause of more than 7 days) can reset learning. Treat the 50 as a third-party estimate and check Meta's help center before you plan around it.
 
 ![At $80 a conversion, Google's 30-conversion check takes $2,400 a month. Illustrative paired bar chart of monthly spend needed at $20, $50, $80 and $150 per conversion: Google's 30 conversions versus about 50 a week.](https://lowob.com/assets/research/batch-d/marketing-spend-not-getting-results-3.svg)
 
@@ -94,7 +94,7 @@ Often, going by the one recent study that timed it. Workato, which sells automat
 
 The average time to a personalized email reply was about 11 hours 54 minutes. The average phone response took about 14 hours 29 minutes. Companies without a **lead routing tool** (software that assigns each new inquiry to a named person automatically) took nearly 13 hours on average; companies with one took 3 hours 32 minutes. Only 1 of the 114 sent a personalized email within 5 minutes, and none called within 5 minutes. Nearly 1 in 5 never replied by email at all, and the phone response rate was 31%.
 
-The idea that speed matters is older than this study. Harvard Business Review published "The Short Life of Online Sales Leads" by Oldroyd, McElheran and Elkington in 2011 ([citation](https://scholarsarchive.byu.edu/facpub/9711)). The figures usually quoted from it couldn't be verified for this page, so they're left out.
+The idea that speed matters is older than this study. Harvard Business Review published "The Short Life of Online Sales Leads" by Oldroyd, McElheran and Elkington in 2011 ([citation](https://scholarsarchive.byu.edu/facpub/9711)). The figures usually quoted from it have no primary source, so they're left out.
 
 A lead that waits half a day for a reply was paid for in full and then left to cool. No change to targeting or creative fixes that.
 

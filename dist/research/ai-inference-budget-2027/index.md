@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-inference-budget-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Token prices keep falling while inference spend keeps rising. A task-based 2027 budget model with scenarios, a model retirement buffer and GPU supply risk.
@@ -21,10 +21,10 @@ Function: Revenue
 
 | | |
 |---|---|
-| Enterprise AI deployment spend | $177B by September 2026, up 5.4x from $33B in 2025 (Arial,Helvetica,sans-serif Ventures) |
-| Blended closed-model token price | Down 24% to $0.70 per million tokens (Arial,Helvetica,sans-serif Ventures, 2026) |
-| Average open-source token price | Down 3.3x to $0.13 per million tokens (Arial,Helvetica,sans-serif Ventures, 2026) |
-| Frontier models' share of tokens | 18% in Q3 2025 to 42% in Q3 2026 (Arial,Helvetica,sans-serif Ventures) |
+| Enterprise AI deployment spend | $177B by September 2026, up 5.4x from $33B in 2025 (Menlo Ventures) |
+| Blended closed-model token price | Down 24% to $0.70 per million tokens (Menlo Ventures, 2026) |
+| Average open-source token price | Down 3.3x to $0.13 per million tokens (Menlo Ventures, 2026) |
+| Frontier models' share of tokens | 18% in Q3 2025 to 42% in Q3 2026 (Menlo Ventures) |
 | Price decline at fixed capability | 9x to 900x a year depending on benchmark (Epoch AI, Mar 2025) |
 | Anthropic retirement notice | At least 60 days for publicly released models |
 | OpenAI tier pricing | Batch about 50% below Standard; Fast 2x Standard |

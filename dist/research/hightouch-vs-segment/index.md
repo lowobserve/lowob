@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/hightouch-vs-segment/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
 > Summary: Hightouch vs Segment: Segment Team from $120 a month for 10,000 tracked users, Hightouch priced on active syncs by demo. Meters, a worked example and a verdict.
 
@@ -17,14 +17,14 @@ Published: 2026-12-09 · Updated: 2026-12-09
 |  | Twilio Segment | Hightouch |
 | --- | --- | --- |
 | Free tier | Up to 1,000 monthly tracked users (MTUs), 2 sources, 1 warehouse, 500,000 reverse ETL records a month | Basic Reverse ETL: up to 2 active syncs, unlimited destinations and seats |
-| Entry paid plan | Team from $120 a month with 10,000 MTUs | Self-serve: 10 active syncs a month, no price on the page |
+| Entry paid plan | Team from $120 a month with 10,000 MTUs | No self-serve plan on the pricing page; Hightouch's docs still describe Self-serve at 10 active syncs. Paid plans by demo |
 | Overage | $12, $11 then $10 per 1,000 MTUs by band (the FAQ says $10) | Business tier: platform fee, may include consumption on active syncs |
 | Billing unit | Monthly tracked users | Active syncs and usage; "no MTU limits" |
 | Top plans | Business, and Pipeline or CDP plans, all custom priced on MTUs | Composable CDP and Agentic Marketing Platform, by demo |
-| Destinations (vendor count) | 700+ | 300+ |
-| Checked | December 9, 2026 | December 9, 2026 |
+| Destinations (vendor count) | 550+ destinations in the pricing page header (700+ integrations elsewhere on the page) | 300+ |
+| Checked | December 14, 2026 | December 14, 2026 |
 
-This page goes deeper on two of the three tools in [Segment vs Hightouch vs RudderStack](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/). Based on vendor pricing pages and docs; we didn't test either tool hands-on.
+This page goes deeper on two of the three tools in [Segment vs Hightouch vs RudderStack](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/). Based on vendor pricing pages and docs; neither tool was tested hands-on.
 
 ## What's the core difference?
 
@@ -42,7 +42,7 @@ A SaaS company tracks 40,000 users and wants four warehouse-to-tool syncs (CRM a
 
 |  | Segment Team | Hightouch |
 | --- | --- | --- |
-| Base | $120, 10,000 MTUs | Free covers 2 syncs; 4 needs Self-serve (10) or Business |
+| Base | $120, 10,000 MTUs | Free covers 2 syncs; 4 needs a paid plan (Self-serve per the docs, or Business), by quote |
 | Extra usage | 15,000 MTUs at $12 and 15,000 at $11 per 1,000 = $345 | Priced on active syncs; rate not published |
 | Monthly list price | $465 by the plan table ($420 by the FAQ's $10 rate) | Quote needed |
 | Reverse ETL included | 1,000,000 records a month | Core product |
@@ -64,7 +64,7 @@ Yes, and many teams do: Segment collects events into the warehouse and Hightouch
 
 ## What we'd do
 
-Write down where the profile lives, count MTUs and planned syncs, and price both meters with the figures above. Then prove one sync on Hightouch's free tier and one source on Segment Free in the same week. For background, read [what reverse ETL is](https://lowob.com/research/what-is-reverse-etl/) and [CRM vs CDP vs data warehouse](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/).
+Write down where the profile lives, count MTUs and planned syncs, and price both meters with the figures above. Then prove one sync on Hightouch's free tier and one source on Segment Free in the same week. For background, read [what reverse ETL is](https://lowob.com/research/what-is-reverse-etl/), the full reviews of [Hightouch](https://lowob.com/synapse/tools/hightouch/) and [Segment](https://lowob.com/synapse/tools/segment/), and [CRM vs CDP vs data warehouse](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/).
 
 Want help choosing? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&topic=hightouch-vs-segment&source=hightouch-vs-segment)
 
@@ -72,11 +72,11 @@ Want help choosing? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offe
 
 ### Is Hightouch cheaper than Segment?
 
-It depends on your shape. Segment bills monthly tracked users and starts at $120 a month for 10,000; Hightouch bills active syncs and publishes no paid prices. Few syncs and many users favor Hightouch; few users and many destinations favor Segment.
+Hightouch is cheaper with few syncs and many users; Segment is cheaper with few users and many destinations. Segment bills monthly tracked users and starts at $120 a month for 10,000; Hightouch bills active syncs and publishes no paid prices. Price both meters at your own counts before choosing.
 
 ### How much does Hightouch cost?
 
-Basic Reverse ETL is free for up to 2 active syncs. Self-serve allows 10 active syncs a month, and Business, Composable CDP and Agentic Marketing Platform plans are quoted after a demo. No dollar prices are on the pricing page.
+Basic Reverse ETL is free for up to 2 active syncs. Hightouch's docs describe a Self-serve plan with 10 active syncs a month, but the pricing page no longer lists it: it shows Basic Reverse ETL, Composable CDP and Agentic Marketing Platform, with paid plans quoted after a demo. No dollar prices are published. Checked December 14, 2026.
 
 ### What is an active sync in Hightouch?
 
@@ -98,5 +98,7 @@ The plan table lists $12 per 1,000 MTUs from 10,000 to 25,000, $11 to 100,000 an
 Using a chart or the data? Credit "Source: **lowob** RESEARCH" and link to this page.
 
 Changelog
+
+- Dec 14, 2026: Hightouch Self-serve plan and Segment destination count corrected; prices rechecked.
 
 * 9 Dec 2026: Published.

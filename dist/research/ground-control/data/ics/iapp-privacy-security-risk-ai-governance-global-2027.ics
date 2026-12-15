@@ -3,22 +3,22 @@ VERSION:2.0
 PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:IAPP Privacy. Security. Risk. + AI Governance Global 2027: V
- ancouver
+X-WR-CALNAME:IAPP Privacy. Security. Risk. + AI Governance Global 2027: Van
+ couver
 BEGIN:VEVENT
 UID:iapp-privacy-security-risk-ai-governance-global-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270918
-SUMMARY:IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancou
- ver
+SUMMARY:IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancouve
+ r
 LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
- pp.org/conference/iapp-ai-governance-global-north-america\nDetails: http
- s://lowob.com/research/ground-control/events/iapp-privacy-security-risk-
- ai-governance-global-2027/
-URL:https://lowob.com/research/ground-control/events/iapp-privacy-securit
- y-risk-ai-governance-global-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-ai-governance-global-north-america\nDetails: https://
+ lowob.com/research/ground-control/events/iapp-privacy-security-risk-ai-gov
+ ernance-global-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-privacy-security-
+ risk-ai-governance-global-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

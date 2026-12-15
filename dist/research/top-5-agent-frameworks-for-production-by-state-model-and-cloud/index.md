@@ -4,14 +4,14 @@ Source: https://lowob.com/research/top-5-agent-frameworks-for-production-by-stat
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-19
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Going into 2027, framework choice is mostly a cloud and vendor decision. The technical differences are smaller.
+> Summary: Five agent frameworks ranked for production. Going into 2027 the choice is mostly a cloud and vendor decision; the technical differences are smaller.
 
 <section id="answer">
 
-Going into 2027, framework choice is mostly a cloud and vendor decision. The technical differences are smaller. The serious options all connect to tools through the same protocol, MCP, so what separates them for a regulated team is narrower: whether a run can pause at a named step for a person, resume after a crash without losing state, and run on more than one model. On those tests LangGraph ranks first, followed by Microsoft Agent Framework, the Claude Agent SDK, Google's Agent Development Kit and the OpenAI Agents SDK.
+LangGraph ranks first among agent frameworks for production going into 2027, followed by Microsoft Agent Framework, the Claude Agent SDK, Google's Agent Development Kit and the OpenAI Agents SDK. Framework choice is mostly a cloud and vendor decision; the technical differences are smaller. The serious options all connect to tools through the same protocol, MCP, so the tests that separate them for a regulated team are narrower: whether a run can pause at a named step for a person, resume after a crash without losing state, and run on more than one model.
 
 </section>
 
@@ -104,7 +104,7 @@ Tool connection is not on the list because it no longer separates the field. The
 | A2A | Not covered in the pages reviewed | "Coming soon" at 1.0 | Not covered in the pages reviewed | Native | Not covered in the pages reviewed |
 | Paid layer, as listed in November 2026 | LangSmith Plus $39 per seat per month | None listed | Model usage | Model and hosting | Model usage |
 
-"Not covered in the pages reviewed" means what it says. It is not a claim that the feature is missing, only that it could not be confirmed on the vendor's own pages this month.
+"Not covered in the pages reviewed" means what it says. It is not a claim that the feature is missing, only that the vendor's own pages do not state it.
 
 > The question for a regulated team is not which framework is cleverest. It is which one can show you the step, the state and the person who released it.
 
@@ -164,7 +164,7 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## Sources and notes
 

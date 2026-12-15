@@ -5,16 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:EthCC[10] (Ethereum Community Conference 2027)
 BEGIN:VEVENT
-UID:ethcc-10@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ethcc-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270416
 SUMMARY:EthCC[10] (Ethereum Community Conference 2027)
-LOCATION:Palais des Festivals et des Congrès\, 1 Boulevard de la Croiset
- te\, Cannes\, France
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://et
- hcc.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc
- -2027/
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ethc
+ c.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc-202
+ 7/
 URL:https://lowob.com/research/ground-control/events/ethcc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

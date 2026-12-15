@@ -37,8 +37,6 @@ Illustrative, not a client[Open the full sample READ (PDF) →](https://lowob.co
 
 **2 to 3**weeks
 
-**39**capabilities to choose from
-
 **1**walk-through call
 
 Who it's for
@@ -76,10 +74,10 @@ Not the right fit if
 What we need from you
 
 Access
-:   Read-only access to analytics, ad accounts, CRM, email and your store or billing
+Read-only access to analytics, ad accounts, CRM, email and your store or billing
 
 People
-:   Three to five conversations with the people who sell and decide
+Three to five conversations with the people who sell and decide
 
 Material
 :   Decks, pricing, past campaigns and what you've already tried
@@ -91,7 +89,7 @@ What we can look at
 
 ## Choose the scope.
 
-Four functions, 39 capabilities from the **lowob** SYSTEM. Pick one or all four. Open a function to see what it covers.
+Four functions from the **lowob** SYSTEM. Pick one or all four. Open a function to see what it covers.
 
 StrategyUnderstand the market.Market reality → Clear commercial direction10
 
@@ -141,9 +139,9 @@ RevenueTurn attention into business.Audience reach → Commercial traction10
 * [Sponsorship and commercial integrations](https://lowob.com/system/revenue/sponsorship-and-commercial-integrations/)
 * [Strategic and channel partnerships](https://lowob.com/system/revenue/strategic-and-channel-partnerships/)
 
-****lowob** SYNAPSE**
+**lowob SYNAPSE**
 
-AI, tools and workflows under all four. A review is included free with every READ booked for 2027 (normally from $1,000).
+AI, tools and workflows under all four. A review is included free with READs booked by March 31, 2027 (normally from $1,000).
 
 2027 bonus[Explore **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
@@ -151,7 +149,7 @@ How it runs
 
 ## 2 to 3 weeks. Start to answer.
 
-It begins with a free one-hour consultation, where we agree the scope and the price. The clock starts when the first half is paid and access is in. If something's missing, we say so that day.
+It begins with a free one-hour consultation, where you and **lowob** agree the scope and the price. The clock starts when the first half is paid and access is in. If something's missing, **lowob** says so that day.
 
 Week0
 
@@ -169,7 +167,7 @@ Week2
 
 ### The market
 
-Competitors, buyers, channels and AI answers, checked against our research. A midpoint check-in.
+Competitors, buyers, channels and AI answers, checked against **lowob** research. A midpoint check-in.
 
 Week3
 
@@ -207,15 +205,17 @@ Every number traceable to where it came from.
 
 Not included: running ads, building pages, producing content or managing vendors. Ad spend and tools stay yours.
 
+See what a READ finds: [a sample **lowob** READ report](https://lowob.com/research/what-a-lowob-read-finds-sample-report/), and [how a **lowob** engagement works](https://lowob.com/research/how-a-lowob-engagement-works/).
+
 Price, from
 
 $2,000
 
-The final fee depends on what we look at. Agreed before we start, and it doesn't change.
+The final fee depends on what **lowob** looks at. Agreed before the work starts, and it doesn't change.
 
 * How many functionsOne function is where $2,000 starts. All four is the full READ.
 * Products, brands or marketsEach brings its own buyers, channels and numbers.
-* Channels and ad accountsWe read the spend as well as the plan.
+* Channels and ad accounts**lowob** reads the spend as well as the plan.
 * SpeedNeed it in 1 to 2 weeks? Ask about timing.
 
 How we handle money
@@ -223,15 +223,14 @@ How we handle money
 * The first consultation is free: one hour, no obligation.
 * Fees are flat and agreed before the work starts.
 * Media fees are agreed in writing before any spend begins.
-* No paid placement in our research, directory or calendar.
-* If we recommend a partner we have a relationship with, we say so.
+* If **lowob** recommends a partner it has a relationship with, it says so.
 * The clock starts when the first half is paid and access is in.
 
 2027 bonus
 
 ### **lowob** SYNAPSE review included
 
-READs booked by 31 March 2027 include **lowob** SYNAPSE as a bonus.
+READs booked by March 31, 2027 include **lowob** SYNAPSE as a bonus.
 
 From $2,000, set by scope.
 
@@ -263,7 +262,7 @@ Monthly · priced from what the READ finds
 
 Senior commercial support across strategy, growth, distribution, partnerships or revenue. An extension of the internal team.
 
-Everything after **lowob** READ is priced in the READ itself, from what we find, and agreed before any work starts. Plenty of teams take the plan and run it themselves. You keep the READ either way.
+Everything after **lowob** READ is priced in the READ itself, from what **lowob** finds, and agreed before any work starts. Plenty of teams take the plan and run it themselves. You keep the READ either way.
 
 ## Free tools
 
@@ -279,7 +278,7 @@ An hour on where the business is getting stuck and what you want looked at. You 
 
 Why does the price vary?
 
-Because the work does. One function for one product is a smaller job than all four across three markets. The quote is fixed before we start and it doesn't move.
+Because the work does. One function for one product is a smaller job than all four across three markets. The quote is fixed before the work starts and it doesn't move.
 
 Why isn't **lowob** READ free?
 
@@ -287,11 +286,11 @@ The consultation is. The READ isn't, because the diagnosis is the work. A free v
 
 Can it look at just one area?
 
-Yes, and that's where the $2,000 starts. Tell us on the first call. If the problem is narrow, we'll say so and keep the READ focused on it.
+Yes, and that's where the $2,000 starts. Say so on the first call. If the problem is narrow, **lowob** will say so and keep the READ focused on it.
 
 Is **lowob** SYNAPSE included?
 
-READs booked by 31 March 2027 include **lowob** SYNAPSE as a bonus. We review your tools, data and workflows alongside everything else at no extra cost. On its own, a **lowob** SYNAPSE audit starts at $1,000.
+READs booked by March 31, 2027 include **lowob** SYNAPSE as a bonus. **lowob** reviews your tools, data and workflows alongside everything else at no extra cost. On its own, a **lowob** SYNAPSE audit starts at $1,000.
 
 Who does the work?
 
@@ -299,18 +298,18 @@ Who does the work?
 
 What if the problem isn't marketing?
 
-We'll say so. Sometimes it's the product, the price or the team, and the READ is more useful if it tells you that.
+**lowob** will say so. Sometimes it's the product, the price or the team, and the READ is more useful if it tells you that.
 
 Do you do the work afterwards?
 
-If you want us to. The plan is written so your own team can run it, and many do.
+If you want **lowob** to. The plan is written so your own team can run it, and many do.
 
 What if we can't share everything?
 
-Share what you can. Access is read-only and ends when the READ is delivered. Anything we couldn't see is listed in the report, so you know what the findings rest on.
+Share what you can. Access is read-only and ends when the READ is delivered. Anything **lowob** couldn't see is listed in the report, so you know what the findings rest on.
 
 ## Bring us the commercial problem.
 
-Not sure which service you need? Tell us where the business is getting stuck. The first hour is on us.
+Not sure which service you need? Tell **lowob** where the business is getting stuck. The first hour is free.
 
 [Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=read-close)Starts with a free one-hour consultation.[Need your tools connected first? Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=read-close)Starts with a free one-hour consultation.

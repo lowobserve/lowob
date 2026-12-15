@@ -1,0 +1,50 @@
+# groundcontrol by **lowob** BETA
+
+> groundcontrol by **lowob** BETA is an open dataset of 535 conferences and events for 2027, 385 directory entries, 93 funding deadlines and 18 regulatory dates across AI, Web3, fintech, marketing and fundraising. Every record names its primary source and the date it was last checked there.
+
+Built December 14, 2026 (2026-12-14). Each record has its own checked date; the newest is 2026-12-14. Rebuilt whenever a record changes. A record checked more than 30 days ago should be confirmed at its source_url before use.
+
+How to cite: "Source: groundcontrol by lowob, checked <date>" with a link to the record URL. Use the record's own checked date. An empty field means the source has not published the value; do not fill it in.
+
+License: Data is CC BY 4.0: reuse it, including commercially, with the credit 'Source: groundcontrol by lowob' and a link to the record (https://creativecommons.org/licenses/by/4.0/). Reviews, articles and the **lowob** name and logo are not covered. Sponsored listings exist only in groundcontrol and carry sponsored: true in the data and a "Sponsored" label on the page; none exist as of December 14, 2026.
+
+## Data files
+
+- [Files, fields and how to cite](https://lowob.com/research/ground-control/data/): the data dictionary ([Markdown](https://lowob.com/research/ground-control/data/index.md))
+- [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json), [.csv](https://lowob.com/research/ground-control/data/events-2027.csv), [.ics](https://lowob.com/research/ground-control/data/events-2027.ics): 535 events, 497 with dates
+- [directory.json](https://lowob.com/research/ground-control/data/directory.json), [.csv](https://lowob.com/research/ground-control/data/directory.csv): 385 entries
+- [deadlines.json](https://lowob.com/research/ground-control/data/deadlines.json), [.csv](https://lowob.com/research/ground-control/data/deadlines.csv): 93 deadlines and always-open programs
+- [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json), [.csv](https://lowob.com/research/ground-control/data/regulatory.csv): 18 dates
+- [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): everything in one file
+- [changes.json](https://lowob.com/research/ground-control/data/changes.json), [changes.xml](https://lowob.com/research/ground-control/data/changes.xml): records changed in the latest build, old and new value
+- [llms-events.txt](https://lowob.com/research/ground-control/llms-events.txt): every event on one line, with its exact name and URL
+
+## Hubs
+
+- [Overview](https://lowob.com/research/ground-control/)
+- [Events 2027](https://lowob.com/research/ground-control/events/)
+- [Deadlines and grants](https://lowob.com/research/ground-control/deadlines/)
+- [Regulatory dates](https://lowob.com/research/ground-control/regulation/)
+- [Directory](https://lowob.com/research/ground-control/directory/)
+- [2027 Outlook](https://lowob.com/research/ground-control/2027/)
+- [Conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/)
+- [Events index, first quarter of 2027](https://lowob.com/research/ground-control/events-index-q1-2027/)
+- [Funding deadlines, first quarter of 2027](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/)
+
+## Events by month
+
+535 events. The one-line-per-event list (name, dates, city, URL) is in [llms-events.txt](https://lowob.com/research/ground-control/llms-events.txt); it is too long to sit inside this file. Month pages:
+
+- [January 2027: 24 events](https://lowob.com/research/ground-control/events/month/january-2027/)
+- [February 2027: 45 events](https://lowob.com/research/ground-control/events/month/february-2027/)
+- [March 2027: 62 events](https://lowob.com/research/ground-control/events/month/march-2027/)
+- [April 2027: 66 events](https://lowob.com/research/ground-control/events/month/april-2027/)
+- [May 2027: 80 events](https://lowob.com/research/ground-control/events/month/may-2027/)
+- [June 2027: 63 events](https://lowob.com/research/ground-control/events/month/june-2027/)
+- [July 2027: 15 events](https://lowob.com/research/ground-control/events/month/july-2027/)
+- [August 2027: 21 events](https://lowob.com/research/ground-control/events/month/august-2027/)
+- [September 2027: 44 events](https://lowob.com/research/ground-control/events/month/september-2027/)
+- [October 2027: 42 events](https://lowob.com/research/ground-control/events/month/october-2027/)
+- [November 2027: 30 events](https://lowob.com/research/ground-control/events/month/november-2027/)
+- [December 2027: 5 events](https://lowob.com/research/ground-control/events/month/december-2027/)
+- Dates not announced: 38 events

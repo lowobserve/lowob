@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-the-nist-ai-risk-management-framework
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-13
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The NIST AI RMF has 4 functions and 72 subcategories. NIST's December 9, 2026 successor draft, SI RMF 2.0, keeps them; comments are due February 8, 2027.
@@ -134,7 +134,7 @@ One category dominates. Measure 2 has 13 subcategories, which is 59% of Measure'
 | Measure | MS1: 3, MS2: 13, MS3: 3, MS4: 3 |
 | Manage | MG1: 4, MG2: 4, MG3: 2, MG4: 3 |
 
-These per-category counts are for 1.0. The draft's function totals match, but its category-level counts weren't checked for this page.
+These per-category counts are for 1.0. The draft's function totals match, but its category-level counts are not compared here.
 
 ### Did any subcategories change in the 2.0 draft?
 
@@ -182,7 +182,7 @@ NIST AI 600-1, the Generative AI Profile, applies the framework to generative AI
 | 11 | Obscene, degrading and/or abusive content | Including non-consensual imagery |
 | 12 | Value chain and component integration | Risk from third-party models, data and tools you don't control |
 
-What happens to it under 2.0 is unclear. The draft doesn't mention AI 600-1 ([draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)). No NIST page read for this update says AI 600-1 is withdrawn, and NIST's SI RMF page lists a "generative SI profile" in its resource center. Whether that's AI 600-1 under a new name couldn't be confirmed. As of December 13, 2026, AI 600-1 is still the generative AI profile NIST has published.
+What happens to it under 2.0 is unclear. The draft doesn't mention AI 600-1 ([draft PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf)). No NIST page read for this update says AI 600-1 is withdrawn, and NIST's SI RMF page lists a "generative SI profile" in its resource center. NIST has not said whether that is AI 600-1 under a new name. As of December 13, 2026, AI 600-1 is still the generative AI profile NIST has published.
 
 For a company buying AI tools rather than building models, **lowob** sees risks 2, 4, 7, 9, 10 and 12 come up in daily work most often.
 

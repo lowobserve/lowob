@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-search-citations-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: Most AEO and GEO advice isn't backed by evidence. What controlled studies show actually gets a page cited by AI answers, and what to stop spending on in 2027.
@@ -70,7 +70,7 @@ If you already know this: this cuts against how most content teams work. Long, u
 
 ## 3. What the evidence says doesn't work
 
-- **llms.txt.** Ahrefs studied 137,210 domains in May 2026: 28% publish an llms.txt file (a text file meant to guide AI crawlers), and 97% of those files received zero requests of any kind ([Ahrefs](https://ahrefs.com/blog/llmstxt-study/)).
+- **llms.txt.** Ahrefs studied 137,210 domains in May 2026: 28% publish an llms.txt file (a text file meant to guide AI crawlers), and 97% of those files received zero traffic ([Ahrefs](https://ahrefs.com/blog/llmstxt-study/)).
 - **Adding schema markup for AI.** Ahrefs tracked 1,885 pages that added JSON-LD (structured data) between August 2025 and March 2026 against 4,000 matched control pages, measuring citations 30 days before and after. Changes in AI Mode and ChatGPT were close enough to zero to count as noise. In Google AI Overviews there was a statistically significant decline, but both the treated and control pages were already on a steep downward trend ([Stan Ventures, on the Ahrefs study](https://www.stanventures.com/news/schema-markup-has-no-meaningful-impact-on-ai-citations-7231/)). So the fair reading is "no measurable benefit," not "schema hurts." Schema still has uses for search features; just don't buy it as an AI citation fix.
 - **The "+40% from GEO" claim.** It comes from a 2024 paper (Aggarwal et al.) and mainly measures a rise in position-adjusted word count, from 19.3 to 27.2, for one strategy (adding quotations) in a simulator where the source was already among five documents in context. It doesn't measure whether a page gets retrieved, clicked or visited. Olivier Martinez's July 2026 critical survey of GEO research lists it as "rejected as a general claim" ([arXiv 2607.14035](https://arxiv.org/html/2607.14035v1)).
 - **Generic GEO tactics in general.** The same survey points to the C-SEO Bench study (Puerto et al., 2025), where only three of 54 method and domain combinations were significantly positive, and none in question answering. In another benchmark (SAGEO Arena), body-only rewrites reduced a page's top-20 retrieval presence by about 9%, its top-10 presence after reranking by about 16%, and its final citation rate by about 6%. In other words, a rewrite can look good once it's in front of the model while making the page less likely to be found at all. Relevance and position were the most reproducible levers; keyword stuffing showed null or negative effects.
@@ -188,7 +188,7 @@ In a controlled 2026 study of 252,000 trials across six models, the biggest fact
 
 ### Does llms.txt help with AI search?
 
-The evidence says no. Ahrefs found 97% of llms.txt files on 137,210 domains received zero requests of any kind.
+The evidence says no. Ahrefs found 97% of llms.txt files on 137,210 domains received zero traffic.
 
 ### Does schema markup help AI citations?
 

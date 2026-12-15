@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-personal-notes/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The lowob 2027 picks for where your personal OS core and records live: local-first notes, shared workspaces, cloud drives, grounded research and scanning.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
@@ -81,21 +81,37 @@ AI agents started working directly on personal notes. A local-first vault of Mar
 3. Use Notion only for things you share.
 4. Ask Gemini Notebook about long documents before you read them twice.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**Obsidian or Notion for a second brain?** Obsidian for your personal core and records you want to own and keep for years; Notion for anything you share with family or others.
+### Obsidian or Notion for a second brain?
 
-**Where should I store personal documents?** In a cloud drive you already own, with a short folder structure, restricted folders for health and identity, and a date-first naming rule.
+Obsidian for your personal core and the records you want to own for years: it is local-first, stores plain Markdown files in a folder you choose and is free for personal use. Notion for anything you share with family or others, because its databases, sharing and permissions make shared lists, trip plans and household wikis easy.
 
-**Can AI read my Obsidian notes?** Yes. They're plain text files in a folder, so any assistant with file access can read them, with no plugin needed.
+### Where should I store personal documents?
+
+In the cloud drive you already pay for, such as Google Drive, iCloud Drive or OneDrive. Use a short folder structure, keep the Health and Identity folders restricted, and name files date-first. Scan paper with your phone's built-in document scanner into an Inbox folder the day it arrives, so no extra app is needed.
+
+### Can AI read my Obsidian notes?
+
+Yes. Obsidian notes are plain text files in a folder, so any assistant with file access can read them, with no plugin or interface needed. Point your main assistant at the core folder read-only to start. The same files open in any editor, so nothing is locked to one app or one assistant.
+
+### What is Gemini Notebook good for?
+
+Gemini Notebook, formerly NotebookLM, answers only from the sources you give it. That makes it useful for long personal documents such as a lease, an insurance policy, a school handbook or a pile of statements. Ask it about a long document before you read it twice, and keep the originals in your own drive.
+
+### What files belong in a Personal OS folder?
+
+Profile, Rules, Voice, Decisions, People, Accounts, Devices, Connectors and Permissions. Keep each file short, plain and dated at the top, then add the domain folders for your records, with Health restricted. Export everything once at the start, so you know you can leave with your data if a tool changes.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

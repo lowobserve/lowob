@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Money20/20 Middle East 2027
 BEGIN:VEVENT
 UID:money20-20-middle-east-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 SUMMARY:Money20/20 Middle East 2027
-LOCATION:Riyadh Exhibition and Convention Center (RECC)\, Malham\, Riyadh
-  (Malham)\, Saudi Arabia
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mo
- ney2020middleeast.com/\nDetails: https://lowob.com/research/ground-contr
- ol/events/money20-20-middle-east-2027/
-URL:https://lowob.com/research/ground-control/events/money20-20-middle-ea
- st-2027/
+LOCATION:Riyadh Exhibition and Convention Center (RECC)\, Malham\, Riyadh (
+ Malham)\, Saudi Arabia
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mone
+ y2020middleeast.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/money20-20-middle-east-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-middle-east
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

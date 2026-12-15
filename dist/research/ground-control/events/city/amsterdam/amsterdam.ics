@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Amsterdam\, 2027
+BEGIN:VEVENT
+UID:0100-amsterdam-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:0100 Amsterdam 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ 0100conferences.com/conferences/0100-amsterdam\nDetails: https://lowob.com
+ /research/ground-control/events/0100-amsterdam-2027/
+URL:https://lowob.com/research/ground-control/events/0100-amsterdam-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-conference-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+SUMMARY:PyTorch Conference Europe 2027
+LOCATION:Beurs van Berlage\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/pytorch-conference-europe/\nDetails: https://lowob.
+ com/research/ground-control/events/pytorch-conference-europe-2027/
+URL:https://lowob.com/research/ground-control/events/pytorch-conference-eur
+ ope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dutch-blockchain-week-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270524
+SUMMARY:Dutch Blockchain Week 2027 (DBW27)
+LOCATION:Johan Cruijff ArenA (main summit)\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dutc
+ hblockchainweek.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/dutch-blockchain-week-2027/
+URL:https://lowob.com/research/ground-control/events/dutch-blockchain-week-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deliver-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:DELIVER Europe 2027
+LOCATION:TAETS Event Park\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://deli
+ ver.events/europe/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/deliver-europe-2027/
+URL:https://lowob.com/research/ground-control/events/deliver-europe-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hello-tomorrow-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:Hello Tomorrow Summit 2027
+LOCATION:NDSM\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://hell
+ o-tomorrow.org/global-summit/\nDetails: https://lowob.com/research/ground-
+ control/events/hello-tomorrow-summit-2027/
+URL:https://lowob.com/research/ground-control/events/hello-tomorrow-summit-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money20-20-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Money20/20 Europe 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://euro
+ pe.money2020.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/money20-20-europe-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-europe-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibc-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270914
+SUMMARY:IBC2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://show
+ .ibc.org/\nDetails: https://lowob.com/research/ground-control/events/ibc-2
+ 027/
+URL:https://lowob.com/research/ground-control/events/ibc-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurofinance-international-treasury-management-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+SUMMARY:EuroFinance International Treasury Management 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ eurofinance.com/international/\nDetails: https://lowob.com/research/ground
+ -control/events/eurofinance-international-treasury-management-2027/
+URL:https://lowob.com/research/ground-control/events/eurofinance-internatio
+ nal-treasury-management-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-summit-ai-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:World Summit AI 2027 (Amsterdam)
+LOCATION:Taets Art & Event Park\, Amsterdam (Zaandam)\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://worl
+ dsummit.ai/\nDetails: https://lowob.com/research/ground-control/events/wor
+ ld-summit-ai-2027/
+URL:https://lowob.com/research/ground-control/events/world-summit-ai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:invest-europe-venture-capital-forum-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:Invest Europe Venture Capital Forum 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ investeurope.eu/events/all-events/2027/venture-capital-forum-2027/\nDetail
+ s: https://lowob.com/research/ground-control/events/invest-europe-venture-
+ capital-forum-2027/
+URL:https://lowob.com/research/ground-control/events/invest-europe-venture-
+ capital-forum-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-and-big-data-expo-europe-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:AI & Big Data Expo Europe 2027
+LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ai-expo.net/europe/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/ai-and-big-data-expo-europe-2027/
+URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo-e
+ urope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

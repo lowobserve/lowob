@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Agencies execute, fractional CMOs run the team, advisors fix the plan. Costs, scope, a decision tree and the questions to ask before you hire any of them.
@@ -21,8 +21,8 @@ Function: Strategy
 
 | | |
 |---|---|
-| Fractional CMO average rate | $176 per hour; middle half $125 to $200 (Go Fractional marketplace, mid-2026) |
-| Fractional CMO average scope | 27 hours a week per role (Go Fractional) |
+| Fractional CMO average rate | $178 per hour on average, median $175; middle half $150 to $200 (Go Fractional benchmark, updated December 14, 2026) |
+| Fractional CMO average scope | 17 hours a week as the typical scope (Go Fractional benchmark, updated December 14, 2026) |
 | US agency hourly rates | $100 to $149 for SEO, paid search, social, content and email (Clutch, updated September 2026) |
 | Typical reviewed agency project | $10,000 to $49,999, excluding ad spend (Clutch) |
 | Advisor equity guide | 0.25% at seed for monthly meetings; 0.75% for expert involvement (FAST v3, July 2026) |
@@ -40,12 +40,12 @@ Each sells something different, and the way they charge tells you what.
 | **Owns** | Nothing day to day | Strategy, budget, team, results | Deliverables in the brief |
 | **Typical time** | A few hours a month | 10 to 30 hours a week | Whatever the scope needs |
 | **How they charge** | Monthly fee, project fee or equity | Retainer or hourly | Retainer, project or hourly; ad spend separate |
-| **Indicative cost** | Varies widely; equity guide 0.25% to 1% at early stages | About $176 an hour on Go Fractional; illustrative 10 hours a week is roughly $7,600 a month | $100 to $149 an hour in the US; projects often $10,000 to $49,999 |
+| **Indicative cost** | Varies widely; equity guide 0.25% to 1% at early stages | About $178 an hour on Go Fractional; illustrative 10 hours a week is roughly $7,700 a month | $100 to $149 an hour in the US; projects often $10,000 to $49,999 |
 | **Best when** | You don't know what to do | You know what to do, but nobody owns it | You know what to do, and someone owns it |
 | **Worst when** | You need work done | You have no budget to deploy | You don't yet know your audience or message |
 | **Who manages them** | The CEO | The CEO | Your marketing lead |
 
-A few honest caveats on the numbers. Go Fractional's rates are from its own marketplace and a 213-person survey, so they're a good signal, short of a census. Clutch gives ranges, with no medians. And there's no reliable public data on advisor cash fees, so none is quoted here.
+A few honest caveats on the numbers. Go Fractional's rates are from its own marketplace, and its client-count figures from a 213-person survey, so they're a good signal, short of a census. Clutch gives ranges, with no medians. And there's no reliable public data on advisor cash fees, so none is quoted here.
 
 ## Why does the plan come first?
 
@@ -133,6 +133,8 @@ Gartner's 2025 CMO Spend Survey shows the pressure on agencies: 22% of CMOs said
 4. Ask two candidates for that one job the questions above, and ask for a 30-day scoped first step rather than an open retainer.
 5. Set a review date 90 days out with one number to judge it by.
 
+Related research: [How much does a fractional CMO cost in 2027?](https://lowob.com/research/how-much-does-a-fractional-cmo-cost/).
+
 ## Common questions
 
 ### What's the difference between a fractional CMO and an agency?
@@ -145,7 +147,7 @@ When you have a plan worth running, budget to spend, and people or vendors who n
 
 ### How much does a fractional CMO cost?
 
-On Go Fractional's marketplace, fractional CMOs averaged $176 an hour in mid-2026, with the middle half between $125 and $200, and worked an average of 27 hours a week per role. Many charge a monthly retainer instead; agree hours and outcomes either way.
+About $178 an hour on average, with the middle half between $150 and $200, on Go Fractional's benchmark updated December 14, 2026. Its typical scope is 17 hours a week, which works out to about $10,200 to $13,600 a month. Many charge a monthly retainer instead; agree hours and outcomes either way.
 
 ### How much does a marketing agency cost?
 
@@ -177,6 +179,8 @@ Answer step 1 of the decision tree in writing this week. For the wider set of op
 
 ## Sources
 
+- [Go Fractional: fractional CMO rates benchmark (updated December 14, 2026)](https://gofractional.com/insights/rates/cmo)
+
 - [Go Fractional: 2026 State of Fractional Work (updated Jun 9, 2026)](https://www.gofractional.com/docs/2026_State_of_Fractional_Work-Go_Fractional.pdf)
 - [Lightcast: The rise of fractional leadership (Aug 20, 2026)](https://lightcast.io/blog/rise-of-fractional-leadership)
 - [Gartner: 2025 CMO Spend Survey (May 12, 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue)
@@ -184,9 +188,10 @@ Answer step 1 of the decision tree in writing this week. For the wider set of op
 - [Clutch: digital marketing pricing guide (updated September 2026)](https://clutch.co/agencies/digital-marketing/pricing)
 - [Founder Institute: FAST Agreement, Version 3 (July 2026)](https://fi.co/fast)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Rates checked December 14, 2026; other details November 28, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
 - Nov 29, 2026: First published.
 - Nov 29, 2026: First published.
+- Dec 14, 2026: Fractional CMO rates updated to Go Fractional's December 2026 benchmark ($178 an hour average, 17 hours a week).

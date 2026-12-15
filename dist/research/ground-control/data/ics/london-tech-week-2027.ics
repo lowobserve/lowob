@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:London Tech Week 2027
+BEGIN:VEVENT
+UID:london-tech-week-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:London Tech Week 2027
+LOCATION:Olympia London (expo and stages\, June 7 to 9\, 2027)\; fringe eve
+ nts across London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://lond
+ ontechweek.com/\nDetails: https://lowob.com/research/ground-control/events
+ /london-tech-week-2027/
+URL:https://lowob.com/research/ground-control/events/london-tech-week-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

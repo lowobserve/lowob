@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:IAB CreatorFronts 2027
 BEGIN:VEVENT
 UID:iab-creatorfronts-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
 SUMMARY:IAB CreatorFronts 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.iab.com/events/2027-iab-creatorfronts/\nDetails: https://lowob.com/res
- earch/ground-control/events/iab-creatorfronts-2027/
-URL:https://lowob.com/research/ground-control/events/iab-creatorfronts-20
- 27/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/events/2027-iab-creatorfronts/\nDetails: https://lowob.com/researc
+ h/ground-control/events/iab-creatorfronts-2027/
+URL:https://lowob.com/research/ground-control/events/iab-creatorfronts-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

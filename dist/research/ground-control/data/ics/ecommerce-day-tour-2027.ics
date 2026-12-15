@@ -6,18 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:eCommerce Day Tour 2027
 BEGIN:VEVENT
 UID:ecommerce-day-tour-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:eCommerce Day Tour 2027
-LOCATION:Varies by country\, Madrid (opening stop)\, then 10 Latin Americ
- an countries\, Multiple
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ecommerceday.org\nDetails: https://lowob.com/research/ground-control/e
- vents/ecommerce-day-tour-2027/
-URL:https://lowob.com/research/ground-control/events/ecommerce-day-tour-2
- 027/
+LOCATION:Madrid (opening stop)\, then 10 Latin American countries
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ecommerceday.org\nDetails: https://lowob.com/research/ground-control/event
+ s/ecommerce-day-tour-2027/
+URL:https://lowob.com/research/ground-control/events/ecommerce-day-tour-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

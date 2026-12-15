@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="Remote vs local MCP servers: which to use, with a table"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/14"/><meta name="citation_online_date" content="2026/12/14"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/remote-vs-local-mcp-servers/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Remote vs local MCP servers: which to use, with a table</title><link href="https://lowob.com/research/remote-vs-local-mcp-servers/" rel="canonical"/><link href="/research/remote-vs-local-mcp-servers/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Use the vendor&#x27;s remote MCP server when one exists; run a local one only for data on the machine. The rule, a seven-row decision table and nine vendor examples."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Remote vs local MCP servers: which to use, with a table" property="og:title"/><meta content="Use the vendor&#x27;s remote MCP server when one exists; run a local one only for data on the machine. The rule, a seven-row decision table and nine vendor examples." property="og:description"/><meta content="https://lowob.com/research/remote-vs-local-mcp-servers/" property="og:url"/><meta property="og:image" content="https://lowob.com/assets/og/research-remote-vs-local-mcp-servers.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:type" content="image/png"/><meta content="Remote vs local MCP servers: which to use, with a table" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-14" property="article:published_time"/><meta content="2026-12-14" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Remote vs local MCP servers: which to use, with a table" name="twitter:title"/><meta content="Use the vendor&#x27;s remote MCP server when one exists; run a local one only for data on the machine. The rule, a seven-row decision table and nine vendor examples." name="twitter:description"/><meta name="twitter:image" content="https://lowob.com/assets/og/research-remote-vs-local-mcp-servers.png"/><style>#article-body .article-table-scroll table{table-layout:auto!important}#article-body .article-table-scroll th,#article-body .article-table-scroll td{overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Remote vs local MCP servers: which to use, with a table", "description": "Use the vendor's remote MCP server when one exists; run a local one only for data on the machine. The rule, a seven-row decision table and nine vendor examples.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/remote-vs-local-mcp-servers/", "url": "https://lowob.com/research/remote-vs-local-mcp-servers/", "citation": ["https://modelcontextprotocol.io/specification/latest/basic/transports", "https://modelcontextprotocol.io/specification/latest/basic/authorization", "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities", "https://developers.hubspot.com/mcp", "https://docs.stripe.com/mcp", "https://docs.coingecko.com/docs/mcp-server", "https://docs.dune.com/api-reference/agents/mcp", "https://help.dropbox.com/integrations/set-up-MCP-server", "https://developers.intercom.com/docs/guides/mcp", "https://developers.cloudflare.com/agents/guides/remote-mcp-server/", "https://github.com/XeroAPI/xero-mcp-server", "https://github.com/intuit/quickbooks-online-mcp-server", "https://developers.google.com/workspace/guides/configure-mcp-servers"], "datePublished": "2026-12-14", "dateModified": "2026-12-14", "image": "https://lowob.com/assets/og/research-remote-vs-local-mcp-servers.png", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "Remote vs local MCP servers: which to use, with a table", "item": "https://lowob.com/research/remote-vs-local-mcp-servers/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can ChatGPT or Claude on the web use a local MCP server?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Claude's help center says custom connectors added by URL run from Anthropic's cloud, not from the user's device, so the server has to be reachable on the internet. Local servers work with desktop apps and coding tools that can start a program on the same machine."}}, {"@type": "Question", "name": "Is a local MCP server more private?", "acceptedAnswer": {"@type": "Answer", "text": "The server's own traffic stays on the machine, but whatever it returns still goes to the assistant's model. A local server keeps the vendor's hosted endpoint out of the path; it does not keep the data away from the AI provider."}}, {"@type": "Question", "name": "Does the MCP specification prefer one over the other?", "acceptedAnswer": {"@type": "Answer", "text": "No. The July 28, 2026 revision defines two standard transports, stdio and Streamable HTTP, and says protocol behavior is identical on both. It sets different expectations for sign-in: HTTP servers follow its OAuth-based authorization, and stdio servers take credentials from the environment."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-remote-vs-local-mcp-servers" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-remote-vs-local-mcp-servers" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--remote-vs-local-mcp-servers.svg" alt="" width="420" height="201" decoding="async"/><h1>Remote vs local MCP servers: which to use, with a table</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-14">Dec 14, 2026</time> · 7-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="remote-vs-local-mcp-servers" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Use the vendor's remote MCP server whenever one exists, and run a local server only when the data lives on the machine itself or the vendor publishes nothing else. A remote server is a web address the assistant signs in to with OAuth; a local server is a program the assistant starts on the user's computer, holding its credentials in that computer's environment.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Remote is the default for business software, because the vendor patches it, the sign-in can be revoked in one place and nothing is installed. Local is for files, databases and developer tools on the machine, and for the vendors that only ship a package. The trade is control for upkeep: a local server does exactly what the installed version does until someone updates it.</p>
+<p>For what MCP is, see <a href="/research/what-is-the-model-context-protocol/">the MCP explainer</a>. This piece covers one choice inside it.</p>
+<h2 id="the-rule-and-the-three-exceptions">The rule, and the three exceptions</h2>
+<p><strong>Rule:</strong> if the vendor hosts a server, use that.</p>
+<p><strong>Exceptions:</strong></p>
+<ol>
+<li><strong>The data is on the machine.</strong> Local files, a local database, a code repository. A remote server cannot reach them.</li>
+<li><strong>The vendor only ships a local server.</strong> Xero and Intuit publish accounting servers as packages that run on the user's computer.</li>
+<li><strong>The assistant cannot reach a remote one, or the network forbids it.</strong> Stripe's documentation notes that an IT administrator on a managed device might block connections to external MCP servers.</li>
+</ol>
+<h2 id="what-the-specification-says">What the specification says</h2>
+<p>The Model Context Protocol specification, revision dated July 28, 2026, defines two standard transports and says protocol behavior is the same on both.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">stdio (local)</th>
+<th scope="col">Streamable HTTP (remote)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How the spec describes it</td>
+<td>Messages over the standard streams of a subprocess the client launches</td>
+<td>Each message is an HTTP POST to a single MCP endpoint</td>
+</tr>
+<tr>
+<td>Who starts it</td>
+<td>The assistant's app, on the same machine</td>
+<td>Nobody on the user's side; it is already running at an address</td>
+</tr>
+<tr>
+<td>Sign-in</td>
+<td>Authorization is optional in the spec; a stdio server is expected to take credentials from the environment</td>
+<td>An HTTP server that supports authorization follows the spec's OAuth 2.1-based flow</td>
+</tr>
+<tr>
+<td>Older variant</td>
+<td>None</td>
+<td>Intercom marks its legacy SSE address deprecated in favor of Streamable HTTP</td>
+</tr>
+</tbody>
+</table></div>
+<p>The spec's own summary of stdio is "newline-delimited messages over the standard streams of a client-launched subprocess." That sentence is the whole security story of a local server: it is a program on the computer, started with the user's privileges.</p>
+<h2 id="decision-table">Decision table</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Question</th>
+<th scope="col">If yes</th>
+<th scope="col">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Does the vendor host a server?</td>
+<td>Remote</td>
+<td>Vendor patches it; sign-in is OAuth; nothing installed</td>
+</tr>
+<tr>
+<td>Will people use it from a web or mobile assistant?</td>
+<td>Remote</td>
+<td>Claude's help center says custom connectors run from Anthropic's cloud, "not from your local device"</td>
+</tr>
+<tr>
+<td>Does an admin need one place to switch access off?</td>
+<td>Remote</td>
+<td>Hosted servers put the control in the vendor's admin console</td>
+</tr>
+<tr>
+<td>Is the data on the user's own disk?</td>
+<td>Local</td>
+<td>A hosted server cannot see it</td>
+</tr>
+<tr>
+<td>Does the vendor publish only a package?</td>
+<td>Local</td>
+<td>No other official route</td>
+</tr>
+<tr>
+<td>Is the task unattended, with no person to sign in?</td>
+<td>Either, with a key</td>
+<td>Stripe documents agent API keys for clients that cannot use OAuth</td>
+</tr>
+<tr>
+<td>Is there a compliance reason the data cannot pass through another host?</td>
+<td>Local, after review</td>
+<td>The server's traffic stays on the machine; the model provider still sees results</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="nine-vendors-and-what-each-ships">Nine vendors, and what each ships</h2>
+<p>All read on the vendor's own page on December 14, 2026, except the two repositories, whose pages were captured in November 2026.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Vendor</th>
+<th scope="col">Remote</th>
+<th scope="col">Local</th>
+<th scope="col">Vendor's own steer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Workspace</td>
+<td>Nine servers at Google-hosted addresses</td>
+<td>None; a separate CLI exists</td>
+<td>Remote</td>
+</tr>
+<tr>
+<td>HubSpot</td>
+<td>mcp.hubspot.com, OAuth with PKCE</td>
+<td>A developer server set up through the HubSpot CLI, for coding agents</td>
+<td>Remote for CRM data; local for building on HubSpot</td>
+</tr>
+<tr>
+<td>Stripe</td>
+<td>mcp.stripe.com, OAuth or agent API key</td>
+<td>Setup through the Stripe CLI points clients at the hosted server</td>
+<td>Remote</td>
+</tr>
+<tr>
+<td>Intercom</td>
+<td>US and EU hosted addresses</td>
+<td>None listed</td>
+<td>Remote</td>
+</tr>
+<tr>
+<td>Dropbox</td>
+<td>mcp.dropbox.com/dash</td>
+<td>A server on GitHub</td>
+<td>Remote: Dropbox says the local one is updated less often</td>
+</tr>
+<tr>
+<td>CoinGecko</td>
+<td>A keyless address and a Pro address</td>
+<td>An npm package that needs Node.js</td>
+<td>Both offered</td>
+</tr>
+<tr>
+<td>Dune</td>
+<td>api.dune.com/mcp/v1</td>
+<td>None; the docs say there is nothing to install</td>
+<td>Remote</td>
+</tr>
+<tr>
+<td>Xero</td>
+<td>None on the repository page</td>
+<td>An npm package run with a client ID and secret</td>
+<td>Local only</td>
+</tr>
+<tr>
+<td>QuickBooks Online</td>
+<td>None on the repository page</td>
+<td>A stdio server run with OAuth client credentials and a refresh token</td>
+<td>Local only</td>
+</tr>
+</tbody>
+</table></div>
+<p>The pattern is plain. Vendors with a hosted product host the server. The two that ship local only are both accounting systems, and both store long-lived credentials in the machine's environment.</p>
+<h2 id="worked-example-the-same-job-both-ways">Worked example: the same job both ways</h2>
+<p><em>Illustrative setup, drawn from the vendors' documented steps.</em> A four-person firm wants its assistant to read invoices.</p>
+<p><strong>Remote, with Stripe.</strong> One address, mcp.stripe.com. Each person signs in through Stripe's OAuth page. Stripe's documentation says OAuth sessions end 14 days after the first authorization, and an administrator can view and revoke any team member's sessions in the Dashboard. Things installed: 0. Secrets stored on laptops: 0. Places to switch it off: 1.</p>
+<p><strong>Local, with Xero.</strong> Each of the four laptops needs Node.js, the package, and a client ID and client secret in a configuration file. Things installed: 4. Secrets stored on laptops: 4 × 2 = 8. Places to switch it off: the Xero developer portal, plus each laptop where the secret still sits.</p>
+<p>Neither is wrong. The local route is the only official one Xero offers. But the count of 8 stored secrets against 0 is what "upkeep" means in practice, and it grows by two with every person added.</p>
+<h2 id="what-changes-over-time">What changes over time</h2>
+<p>Hosted addresses and sign-in rules move, and the vendor moves them:</p>
+<ul>
+<li>Stripe's MCP server stops accepting full-access secret keys and non-agent restricted keys on January 11, 2027; clients move to an agent API key or OAuth.</li>
+<li>Intercom has deprecated its legacy SSE address in favor of Streamable HTTP.</li>
+<li>The specification itself marks Dynamic Client Registration as deprecated and kept for backward compatibility.</li>
+</ul>
+<p>With a remote server the vendor carries most of that work. With a local one, the installed version stays as it is until someone updates it, which is how a server ends up two revisions behind without anyone deciding that.</p>
+<h2 id="building-one">Building one</h2>
+<p>A team that writes its own server faces the same choice. Local is quicker to start, since there is no hosting and no sign-in to build. Remote is what other people can use: Cloudflare's guide deploys a server at a workers.dev address ending in /mcp over Streamable HTTP, and notes that without authentication anyone can connect. <a href="/research/what-it-costs-to-run-an-mcp-server/">What it costs to run an MCP server</a> prices the hosted route line by line, and the <a href="/research/mcp-security-checklist/">MCP security checklist</a> covers what to review before either goes live.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Can ChatGPT or Claude on the web use a local MCP server?</h3><p>Not directly. Claude's help center says custom connectors added by URL run from Anthropic's cloud, not from the user's device, so the server has to be reachable on the internet. Local servers work with desktop apps and coding tools that can start a program on the same machine.</p><h3>Is a local MCP server more private?</h3><p>The server's own traffic stays on the machine, but whatever it returns still goes to the assistant's model. A local server keeps the vendor's hosted endpoint out of the path; it does not keep the data away from the AI provider.</p><h3>Does the MCP specification prefer one over the other?</h3><p>No. The July 28, 2026 revision defines two standard transports, stdio and Streamable HTTP, and says protocol behavior is identical on both. It sets different expectations for sign-in: HTTP servers follow its OAuth-based authorization, and stdio servers take credentials from the environment.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>List every MCP server already connected to the team's assistants and write "remote" or "local" beside each. For each local one, note which laptop it runs on, which secret it holds and when it was last updated. Any with a hosted equivalent is a candidate to switch.</p><p>That list is the start of an inventory. A <b>lowob</b> SYNAPSE audit builds the full one: every assistant, connector and server a team runs, where each lives, what it can change and who can switch it off. <b>lowob</b> SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/synapse/"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Starts with a free one-hour consultation.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://modelcontextprotocol.io/specification/latest/basic/transports" rel="noopener noreferrer" target="_blank">Model Context Protocol specification: Transports</a> (revision 2026-07-28), accessed December 14, 2026</li>
+<li><a href="https://modelcontextprotocol.io/specification/latest/basic/authorization" rel="noopener noreferrer" target="_blank">Model Context Protocol specification: Authorization</a> (revision 2026-07-28), accessed December 14, 2026</li>
+<li><a href="https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" rel="noopener noreferrer" target="_blank">Claude Help Center: Use connectors to extend Claude's capabilities</a>, accessed December 14, 2026</li>
+<li><a href="https://developers.hubspot.com/mcp" rel="noopener noreferrer" target="_blank">HubSpot Developers: MCP</a>, accessed December 14, 2026</li>
+<li><a href="https://docs.stripe.com/mcp" rel="noopener noreferrer" target="_blank">Stripe Docs: Model Context Protocol (MCP)</a>, accessed December 14, 2026</li>
+<li><a href="https://docs.coingecko.com/docs/mcp-server" rel="noopener noreferrer" target="_blank">CoinGecko API Docs: MCP server</a>, accessed December 14, 2026</li>
+<li><a href="https://docs.dune.com/api-reference/agents/mcp" rel="noopener noreferrer" target="_blank">Dune Docs: MCP</a>, accessed December 14, 2026</li>
+<li><a href="https://help.dropbox.com/integrations/set-up-MCP-server" rel="noopener noreferrer" target="_blank">Dropbox Help: Set up the MCP server</a>, accessed December 14, 2026</li>
+<li><a href="https://developers.intercom.com/docs/guides/mcp" rel="noopener noreferrer" target="_blank">Intercom Developers: MCP</a>, accessed December 14, 2026</li>
+<li><a href="https://developers.cloudflare.com/agents/guides/remote-mcp-server/" rel="noopener noreferrer" target="_blank">Cloudflare Docs: Build a remote MCP server</a> (last updated December 1, 2026), accessed December 14, 2026</li>
+<li><a href="https://github.com/XeroAPI/xero-mcp-server" rel="noopener noreferrer" target="_blank">GitHub: XeroAPI/xero-mcp-server</a>, page as captured November 10, 2026, read December 14, 2026</li>
+<li><a href="https://github.com/intuit/quickbooks-online-mcp-server" rel="noopener noreferrer" target="_blank">GitHub: intuit/quickbooks-online-mcp-server</a>, page as captured November 3, 2026, read December 14, 2026</li>
+<li><a href="https://developers.google.com/workspace/guides/configure-mcp-servers" rel="noopener noreferrer" target="_blank">Google for Developers: Configure the Google Workspace MCP servers</a> (last updated December 12, 2026), accessed December 14, 2026</li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>Remote vs local MCP servers: which to use, with a table</cite>. <b>lowob</b> RESEARCH. Published December 14, 2026. <a href="/research/remote-vs-local-mcp-servers/">https://lowob.com/research/remote-vs-local-mcp-servers/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-the-model-context-protocol/">What Is the Model Context Protocol (MCP)?</a></li>
+<li><a href="/research/mcp-security-checklist/">MCP Security Checklist: The Real Risks and 12 Controls (2027)</a></li>
+<li><a href="/research/what-it-costs-to-run-an-mcp-server/">What it costs to run an MCP server: a worked monthly bill</a></li>
+<li><a href="/research/best-mcp-servers-for-small-business/">The best MCP servers for small business (2027), by job</a></li>
+<li><a href="/research/mcp-servers-for-crypto-and-onchain-data/">MCP servers for crypto and onchain data (2027): the register</a></li>
+<li><a href="/research/mcp-vs-api-integrations/">MCP vs API Integrations: What Changes and What Does Not</a></li>
+<li><a href="/research/personal-os/13-build-your-own-connectors/">When an app has no AI connector, build one</a></li>
+<li><a href="/synapse/tools/model-context-protocol/">Model Context Protocol Review (2027)</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#the-rule-and-the-three-exceptions">The rule, and the three exceptions</a></li><li><a href="#what-the-specification-says">What the specification says</a></li><li><a href="#decision-table">Decision table</a></li><li><a href="#nine-vendors-and-what-each-ships">Nine vendors, and what each ships</a></li><li><a href="#worked-example-the-same-job-both-ways">Worked example: the same job both ways</a></li><li><a href="#what-changes-over-time">What changes over time</a></li><li><a href="#building-one">Building one</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-the-model-context-protocol/" style="--next-signal:#39FF14"><div><h2>What Is the Model Context Protocol (MCP)?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-remote-vs-local-mcp-servers">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

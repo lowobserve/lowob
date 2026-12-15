@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-home-and-car/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The lowob 2027 picks for the home and car layer of a personal OS: smart-home hubs and Matter, home maintenance and warranty apps, and keeping the car's data in check.
+> Summary: The lowob 2027 picks for the home and car layer of a personal OS: smart-home hubs and Matter, maintenance and warranty apps, and the data your car keeps.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
@@ -84,21 +84,37 @@ Either way, keep the home file in your own store too ([Chapter 22](https://lowob
 3. Catalog appliances in an afternoon: photograph each label and file the manual in your home file.
 4. Check your car's data settings this week.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn **lowob** a commission. If **lowob** ever works with a vendor named here, it will say so on the pick. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. If **lowob** ever works with a vendor named here, it will say so on the pick. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**What's the best smart home hub for AI?** Home Assistant if you want an open, local hub your assistant can reach through MCP. Apple Home, Google Home or SmartThings if you want simple.
+### What's the best smart home hub for AI?
 
-**What is Matter, and should I buy Matter devices?** A standard backed by the major smart-home platforms that lets devices work across hubs. Yes: it keeps your options open.
+Home Assistant if you want an open, local hub your assistant can reach through MCP: it connects most brands, runs on a small home computer and keeps smart-home data on your network, but you maintain it. Apple Home, Google Home or SmartThings if you want simple; pick the one that matches your phone.
 
-**What's the best home maintenance app?** HomeZada for ongoing schedules and inventory. Keep your own home file too.
+### What is Matter, and should I buy Matter devices?
+
+Matter is a standard backed by the major smart-home platforms that lets devices from different makers work across hubs. Yes: buy Matter-certified plugs, lights, sensors and thermostats from now on, so they work with whichever hub you choose. Matter 1.5 added camera support, and IKEA's range is a budget way in.
+
+### What's the best home maintenance app?
+
+HomeZada for ongoing upkeep: home inventory, a maintenance calendar and project tracking, with a calendar feed. Keep your own home file in your store too, so the app never holds your only copy. A good first afternoon is photographing each appliance label and filing its manual in the home file.
+
+### Should my AI assistant control locks, alarms or the garage?
+
+No. In **lowob** setups, no pick gets control of locks, alarms or garage doors, whatever it supports. Write that never-list into your Rules file, covering locks, alarms, the garage and safety devices, before you connect the assistant to the hub. Water-leak sensors near the water heater and washing machine are a better first purchase.
+
+### How do I stop my car sharing driving data?
+
+Start with your car's own app and privacy settings. Turn off driving-score or data-sharing programs you didn't choose, request a copy of your data, and put service, registration and insurance dates on your calendar. Regulators are pressing automakers: the FTC's order against GM requires consent before collecting or sharing connected-vehicle data, for 20 years.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To build it, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

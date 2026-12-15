@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-seo-is-now/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-06-19
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: SEO has changed more in three years than in the previous ten. How ranking works today, what still matters, what stopped, and how AI answers change the job.
@@ -71,7 +71,7 @@ The click evidence is consistent across independent and vendor sources:
 
 The direction matters more than any single figure. Seer's own numbers are internally inconsistent in places, and both vendor studies show correlation, which falls short of cause. But no credible study shows clicks rising on informational queries.
 
-Both shifts reward the same things: pages that state a clear answer early, make specific checkable claims, are structured so a machine can extract them, and are corroborated by other trusted sources. Both punish content that exists to rank rather than to answer. Google says its AI features need "no additional requirements" beyond ordinary eligibility for Search. The **lowob** pieces on [how AI answer engines choose sources](https://lowob.com/research/how-llms-choose-sources/) and the [LLM optimization checklist](https://lowob.com/research/llm-optimization-checklist/) cover the mechanics.
+Both shifts reward the same things: pages that state a clear answer early, make specific checkable claims, are structured so a machine can extract them, and are corroborated by other trusted sources. Both punish content that exists to rank rather than to answer. Google says a page must be "indexed and eligible to be shown in Google Search with a snippet" to appear in its generative AI features, and that structured data isn't required for them. The **lowob** pieces on [how AI answer engines choose sources](https://lowob.com/research/how-llms-choose-sources/) and the [LLM optimization checklist](https://lowob.com/research/llm-optimization-checklist/) cover the mechanics.
 
 > Everything that has changed in SEO is the engine getting better at measuring searcher satisfaction and worse at being fooled.
 
@@ -127,7 +127,7 @@ A fast, crawlable site with accurate titles and descriptions, consistent busines
 - [Google, How results are automatically generated](https://google.com/intl/en/search/howsearchworks/how-search-works/ranking-results/), accessed November 2026. Google's own description; signals are listed with no weights.
 - [Google Search Central, Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), last updated October 5, 2026. Google's own guidance.
 - [Google Search Central, Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), last updated July 10, 2026. Google's own guidance.
-- [Google Search Central, AI features and your website](https://developers.google.com/search/docs/appearance/ai-features), last updated December 10, 2025. Google's own documentation.
+- [Google Search Central, Google's guide to optimizing for generative AI features on Google Search](https://developers.google.com/search/docs/appearance/ai-features), last updated December 2, 2026, accessed December 14, 2026. Google's own documentation.
 - [Pew Research Center, Google users are less likely to click on links when an AI summary appears](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/), July 22, 2025. 900 US adults; consumer searches.
 - [Ahrefs, Update: AI Overviews Reduce Clicks by 58%](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update), February 4, 2026. Vendor research; desktop CTR from aggregated Search Console data; correlation.
 - [Seer Interactive, AIO impact on Google CTR: September 2025 update](https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update), November 4, 2025. Agency research on its own clients; some figures in the report are inconsistent.
@@ -137,6 +137,8 @@ A fast, crawlable site with accurate titles and descriptions, consistent busines
 ## Changelog
 
 - Jun 19, 2026: First published.
+
+Dec 14, 2026: Google quote updated to its December 2, 2026 guide.
 
 ## Related research
 

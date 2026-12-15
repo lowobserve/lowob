@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Invest Europe Investors' Forum 2027
+BEGIN:VEVENT
+UID:invest-europe-investors-forum-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Invest Europe Investors' Forum 2027
+LOCATION:Geneva\, Switzerland
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://if.i
+ nvesteurope.eu/\nDetails: https://lowob.com/research/ground-control/events
+ /invest-europe-investors-forum-2027/
+URL:https://lowob.com/research/ground-control/events/invest-europe-investor
+ s-forum-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

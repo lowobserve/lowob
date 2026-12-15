@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-seat-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-18
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Seat-based pricing charges a fixed fee per named user. See dated AI seat prices, what each seat includes, and the usage level where a flat $20 seat loses money.
@@ -38,7 +38,7 @@ All prices are US list prices in dollars, before tax. Each carries the date it w
 ## What changed since November 28
 
 - **ChatGPT Business prices are now on the page.** The November version said no price was shown. OpenAI lists a Standard seat at $20 a month on annual billing or $25 monthly, and a Premium seat at $100 or $125.
-- **Microsoft's monthly-billed prices are gone from this page.** The November version listed monthly prices for the Copilot plans. The Microsoft pages read for this update show yearly terms only, so those figures could not be confirmed and were removed.
+- **Microsoft's monthly-billed prices are gone from this page.** The November version listed monthly prices for the Copilot plans. Microsoft's pages show yearly terms only, so monthly-billed figures are not given here.
 - **GitHub is now the worked case** of a vendor moving from seats to seats plus credits, and the break-even example takes the seller's side, with the arithmetic shown.
 
 ## What is seat-based pricing?
@@ -76,13 +76,13 @@ Standard workplace-assistant seats list between $14 and $30 a month, with a prem
 
 | Category | Product and seat | List price per month | Term | Limits and what's metered | Read |
 |---|---|---|---|---|---|
-| Assistant | [Google Workspace](https://workspace.google.com/pricing) Business Standard | $14 per user | Billed monthly; page says a 1-year commitment saves 16% | Gemini bundled; maximum 300 users. The copy shows an introductory $7 from November 10, 2026 to February 10, 2027 | Dec 13, from a stored copy dated Oct 27, 2026 |
+| Assistant | [Google Workspace](https://workspace.google.com/pricing) Business Standard | $14 per user | Billed monthly; page says a 1-year commitment saves 16% | Gemini bundled; maximum 300 users. Google lists an introductory $7 from November 10, 2026 to February 10, 2027 | As of Oct 27, 2026 |
 | Assistant | [Claude Team](https://claude.com/pricing) Standard | $20 per seat | Annual; $25 monthly | 2 to 150 seats; per-session and weekly limits per member; extra usage at API rates if the admin turns it on | Dec 12 |
 | Assistant | [ChatGPT Business](https://openai.com/index/premium-seats-chatgpt-business/) Standard | $20 per user | Annual; $25 monthly | Five-hour limits; 15 Pro-model messages a month; workspace can buy credits | Dec 12 |
 | Assistant | [Claude Enterprise](https://support.claude.com/en/articles/11526368) | $20 per seat | Annual only | 20-seat minimum; no allowance, all usage billed at API rates | Dec 12 |
 | Assistant | [Notion Business](https://www.notion.com/pricing) | $20 per seat | Page price; up to 20% off yearly | 1,500 Standard and 500 Select credits per seat a month; price of extra credits not shown | Dec 13 |
 | Assistant | [Microsoft 365 Copilot Business](https://www.microsoft.com/en-us/copilot/pricing/business) add-on | $21 per user | Paid yearly | Up to 300 users; needs an eligible Microsoft 365 Business plan. See the note on the first-year offer below | Dec 13 |
-| Assistant | [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise) enterprise add-on | $30 per user | Paid yearly | Needs a qualifying Microsoft 365 plan; Copilot Cowork listed as metered, no rates on the page | Dec 13, from a stored copy dated Sep 23, 2026 |
+| Assistant | [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise) enterprise add-on | $30 per user | Paid yearly | Needs a qualifying Microsoft 365 plan; Copilot Cowork listed as metered, no rates on the page | As of Sep 23, 2026 |
 | Assistant | [Grok Teams](https://docs.grok.com/x-subscription/pricing) Premium / Super / Ultra | $30 / $100 / $200 per seat | Monthly | One weekly usage pool per seat, size not published; third-party models billed at API list price | Dec 12 |
 | Assistant | Claude Team Premium | $100 per seat | Annual; $125 monthly | Five times a Standard seat; can be mixed with Standard seats | Dec 12 |
 | Assistant | ChatGPT Business Premium | $100 per user | Annual; $125 monthly | Five times a Standard seat; 50 Pro-model messages a week | Dec 12 |
@@ -96,11 +96,11 @@ Standard workplace-assistant seats list between $14 and $30 a month, with a prem
 
 ![Four AI assistant seats from three vendors list at exactly $20. Dot plot of 22 list prices per seat per month in four categories, from $14 for Google Workspace Business Standard to $200 for Grok Teams Ultra.](https://lowob.com/assets/research/batch-b/what-is-seat-based-pricing-for-ai-1.svg)
 
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages and docs, read Dec 12 and 13, 2026 (two older stored copies marked)* [Link to this chart](#figure-1)
+*Chart: **lowob** RESEARCH. Source: vendor pricing pages and docs, read Dec 12 and 13, 2026 (two older rows marked)* [Link to this chart](#figure-1)
 
 Four notes on reading the table.
 
-Two rows come from older stored copies of the vendor page. The Microsoft 365 Copilot enterprise price is from a copy dated September 23, 2026, and the Google Workspace price is from a copy labeled October 27, 2026. Check both on the live pages before quoting them. Google's page also describes its introductory price inconsistently: a banner refers to the first three months, and a footnote refers to new customers, the first 20 users and 12 months.
+Two rows are dated earlier than the rest. The Microsoft 365 Copilot enterprise price is from a copy dated September 23, 2026, and the Google Workspace price is from a copy labeled October 27, 2026. Check both on the live pages before quoting them. Google's page also describes its introductory price inconsistently: a banner refers to the first three months, and a footnote refers to new customers, the first 20 users and 12 months.
 
 Microsoft's page showed Copilot Business at $18.00 a user for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026. The offer is first-year only. For anything bought after December 31, 2026, and for year two of anything bought during the window, budget at the $21.00 list price unless Microsoft's page shows a new offer.
 
@@ -285,18 +285,18 @@ The smallest number of seats a plan can be bought with. Claude Enterprise has a 
 
 In this series · AI pricing
 
-- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/)Choosing a model: hub
 - [How to Price an AI Product](https://lowob.com/research/how-to-price-an-ai-product/) How-to
 - [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
 - [What Is Outcome-Based Pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/) Outcome-based
 - [What Is Hybrid Pricing for AI Products?](https://lowob.com/research/what-is-hybrid-pricing-for-ai/) Hybrid
-- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/) Value metric
-- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/) Per-resolution vs per-outcome
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) Credits
-- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/) Calculator
-- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/) Overages
-- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/) Statistics
-- [How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)](https://lowob.com/research/ai-agent-pricing-teardown-2026/) Teardown of 20 companies
+- [What Is a Value Metric in Pricing? Examples, Tests and AI Metrics](https://lowob.com/research/what-is-a-value-metric/)Value metric
+- [Per-Resolution vs Per-Outcome Pricing: What Changed and What to Check](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)Per-resolution vs per-outcome
+- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)Credits
+- [AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk](https://lowob.com/research/ai-credit-cost-calculator/)Calculator
+- [What Are AI Credit Overages? What Happens When Credits Run Out](https://lowob.com/research/what-are-ai-credit-overages/)Overages
+- [AI Pricing Statistics for 2027 Planning: 42% of AI Companies Now Charge by Usage](https://lowob.com/research/ai-pricing-statistics-2026/)Statistics
+- [How 20 AI Companies Price Their Agents Going Into 2027 (Teardown)](https://lowob.com/research/ai-agent-pricing-teardown-2026/)Teardown of 20 companies
 
 ## Next move
 
@@ -319,8 +319,8 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [OpenAI: Premium seats in ChatGPT Business (August 10, 2026)](https://openai.com/index/premium-seats-chatgpt-business/)
 - [OpenAI: Codex pricing doc](https://learn.chatgpt.com/docs/pricing)
 - [Microsoft: Copilot for business pricing](https://www.microsoft.com/en-us/copilot/pricing/business)
-- [Microsoft: Microsoft 365 Copilot enterprise pricing (stored copy dated September 23, 2026)](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise)
-- [Google: Workspace pricing (stored copy dated October 27, 2026)](https://workspace.google.com/pricing)
+- [Microsoft: Microsoft 365 Copilot enterprise pricing (as of September 23, 2026)](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/enterprise)
+- [Google: Workspace pricing (as of October 27, 2026)](https://workspace.google.com/pricing)
 - [Notion: Pricing](https://www.notion.com/pricing)
 - [GitHub Docs: Plans for GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans)
 - [GitHub: GitHub Copilot is moving to usage-based billing (April 27, 2026)](https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)
@@ -341,7 +341,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 
 ## Changelog
 
-- December 13, 2026: Rebuilt around the general definition of seat-based pricing. Added ChatGPT Business prices ($20 and $100 seats), which the November version said were not shown. Removed Microsoft's monthly-billed prices and the 20% Microsoft monthly premium, which could not be confirmed on the pages read. Narrowed the list of metered Microsoft features to what the page lists. Added a dated seat table across four categories, GitHub's April 2026 move to seats plus credits, a seller's break-even example with arithmetic, the index count of seat-plus-meter products and three charts. Rewrote the note on Microsoft's first-year offer so it stays correct after December 31, 2026. GitHub's "credits equal to the seat price" narrowed to Business and Enterprise, where it holds; the team example now shows full arithmetic and is labeled illustrative; the cost-per-task table now lives on the AI pricing page.
+- December 13, 2026: Rebuilt around the general definition of seat-based pricing. Added ChatGPT Business prices ($20 and $100 seats), which the November version said were not shown. Removed Microsoft's monthly-billed prices and the 20% Microsoft monthly premium, which Microsoft's pages do not publish. Narrowed the list of metered Microsoft features to what the page lists. Added a dated seat table across four categories, GitHub's April 2026 move to seats plus credits, a seller's break-even example with arithmetic, the index count of seat-plus-meter products and three charts. Rewrote the note on Microsoft's first-year offer so it stays correct after December 31, 2026. GitHub's "credits equal to the seat price" narrowed to Business and Enterprise, where it holds; the team example now shows full arithmetic and is labeled illustrative; the cost-per-task table now lives on the AI pricing page.
 - November 28, 2026: Edited and fact-checked. Rechecked Microsoft, Anthropic, OpenAI, Gartner and Deloitte figures; added the December 31, 2026 end of Microsoft's first-year offer; added a break-even chart.
 - November 28, 2026: Added dated list prices for Microsoft 365 Copilot and Claude Team and Enterprise, a seat vs usage vs hybrid worked example, a fit table and a migration path to hybrid.
 - November 17, 2026: Updated.

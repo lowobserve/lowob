@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-5-ai-sdr-tools/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Five AI SDR tools ranked on approval gates, deliverability controls and pricing, from vendor docs as of November 2026. With a scoring rubric and red flags.
@@ -211,7 +211,7 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## Sources
 

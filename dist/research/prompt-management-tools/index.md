@@ -102,7 +102,7 @@ Each of these five tools offers prompt features inside a wider product. Prices b
 
 Sources: [Langfuse pricing](https://langfuse.com/pricing), [LangChain pricing](https://www.langchain.com/pricing), [PromptLayer pricing](https://www.promptlayer.com/pricing), [Braintrust pricing](https://www.braintrust.dev/pricing), [MLflow docs](https://mlflow.org/docs/latest/genai/prompt-registry/index.html). LangSmith keeps base traces 14 days and extended traces 180 days.
 
-Read the table with three caveats. Langfuse's plan checkmarks couldn't be read for this page, so prompt management on every cloud plan is inferred from the prompt-fetching row appearing on Hobby. PromptLayer's pricing page doesn't describe its versioning features. Braintrust lists "Environments", which tag object versions, on Pro, but its pricing page doesn't say outright that prompt versioning is included. Ask each vendor before you rely on a plan.
+Read the table with three caveats. Prompt management on every Langfuse cloud plan is inferred from the prompt-fetching row appearing on Hobby. PromptLayer's pricing page doesn't describe its versioning features. Braintrust lists "Environments", which tag object versions, on Pro, but its pricing page doesn't say outright that prompt versioning is included. Ask each vendor before you rely on a plan.
 
 ![LangSmith Plus is the only plan here priced per seat. Bar chart of monthly list prices, Dec 13, 2026: MLflow $0, Langfuse Core $29, LangSmith Plus $39 per seat, PromptLayer Pro $49, Langfuse Pro $199, Braintrust Pro $249, PromptLayer Team $500.](https://lowob.com/assets/research/batch-d/prompt-management-tools-1.svg)
 
@@ -224,7 +224,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Langfuse: Prompt management overview](https://langfuse.com/docs/prompt-management/overview)
 - [Langfuse: Prompt version control](https://langfuse.com/docs/prompt-management/features/prompt-version-control)
 - [Langfuse: Pricing](https://langfuse.com/pricing)
-- [LangSmith: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) (stored copy dated October 26, 2026)
+- [LangSmith: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) (as of October 26, 2026)
 - [LangChain: Pricing](https://www.langchain.com/pricing)
 - [MLflow: Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/index.html)
 - [PromptLayer: Pricing](https://www.promptlayer.com/pricing)

@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/research/company-brain/25-cost-and-90-day-plan/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Published: 2026-12-02 · Updated: 2026-12-14
 
-> Summary: AI implementation cost for a 5 to 50 person team, how to price your work once it saves hours, what to measure, and a 90-day plan.
+> Summary: What AI implementation costs a 5 to 50 person team, how to price your work once it saves hours, what to measure, and a 90-day plan for the first module.
 
 *Updated 8 December 2026 · Next review: June 2027*
 
@@ -52,13 +52,13 @@ Use this to build your own estimate. Fill in your numbers; the shape matters mor
 | Outside support |  | Retainer or as needed |
 | Stage 2 (if triggered) | Migration, 2 to 4 weeks | Managed database, gateway, small app |
 
-Two rules from 2026's overspends: set the run budget **before** go-live, and put a **cap with an 80% alert** on every usage-priced component. Nearly half of enterprises went over their AI budgets in late 2026, and in the builds we see, the overrun is almost always in the run.
+Two rules from 2026's overspends: set the run budget **before** go-live, and put a **cap with an 80% alert** on every usage-priced component. Nearly half of enterprises went over their AI budgets in late 2026, and in the builds **lowob** sees, the overrun is almost always in the run.
 
 ### What outside help costs
 
 Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 
-If you bring someone in, here's how we price it. **lowob** SYNAPSE is a ladder, so you can stop at any step:
+If you bring someone in, this is the pricing. **lowob** SYNAPSE is a ladder, so you can stop at any step:
 
 | Step | What | Price |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ If you bring someone in, here's how we price it. **lowob** SYNAPSE is a ladder, 
 | **Stack audit and advice** | The seven passes, scorecard and recommendations | From $1,000, set by stack size |
 | **Pilot** | One workflow built and measured over 2 to 4 weeks | Quoted after the audit |
 | **Build** | The full layer on your own stack | An 8-week project, quoted |
-| **Run** | Owner-as-a-service: rituals, monitoring, changes | From $6,000 a month |
+| **Run** | Owner-as-a-service: rituals, monitoring, changes | Scoped to fit |
 
 Tools, seats and model usage are paid by you directly. Whoever you use, insist on fixed quotes, your accounts, and everything exportable as plain files.
 
@@ -103,7 +103,7 @@ If you bill by the hour, every hour the system saves is revenue lost. A firm tha
 | **Retainer plus outcome** | Shares upside on agreed results | Work with measurable outcomes |
 | **Productized offer** | A packaged result at a set price | Repeatable playbooks, once proven |
 
-Stanford's Digital Economy Lab expects hybrid retainer-plus-outcome contracts to win out over pure outcome pricing for AI-enabled services, partly because it's hard for both sides to agree on what caused a result. Our piece on [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/) covers pricing models in more depth. The practical sequence for most service firms: move scoped work to fixed fees first, keep retainers for ongoing work, and productize only playbooks your decision log shows are working ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
+Stanford's Digital Economy Lab expects hybrid retainer-plus-outcome contracts to win out over pure outcome pricing for AI-enabled services, partly because it's hard for both sides to agree on what caused a result. The piece on [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/) covers pricing models in more depth. The practical sequence for most service firms: move scoped work to fixed fees first, keep retainers for ongoing work, and productize only playbooks your decision log shows are working ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
 
 ## Your 90-day plan
 
@@ -162,7 +162,7 @@ This pulls the whole series into one sequence.
 | **Service business** | Missed-call capture and booking replies | Review replies and repeat-customer reminders |
 | **Ecommerce** | Order and returns questions | Review replies and creator relationships |
 
-Our [connected stack for service businesses](https://lowob.com/research/connected-stack-for-service-businesses/) covers the service-business version in more detail.
+The [connected stack for service businesses](https://lowob.com/research/connected-stack-for-service-businesses/) covers the service-business version in more detail.
 
 ## Budget worksheet
 
@@ -259,8 +259,8 @@ Report the conservative number alongside one outcome measure. It's more credible
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Billing](https://lowob.com/synapse/stack/#dir-bill), [Model gateways](https://lowob.com/synapse/stack/#dir-gate) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch25-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Billing](https://lowob.com/synapse/stack/#dir-bill), [Model gateways](https://lowob.com/synapse/stack/#dir-gate) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
+| **Done with you** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch25-ways) |
 
 Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
 
@@ -287,23 +287,23 @@ Price the run before the build, cap every usage-priced component, and measure co
 ## Common questions
 
 **How much does it cost to implement AI in a small business?**
-Mostly owner time and configuration of tools you already pay for, plus capped model usage and optional outside help. Price the monthly run, not just the build: owner hours, usage, support and any new licenses.
+**How much does it cost to implement AI in a small business?** Mostly owner time and configuration of tools you already pay for, plus capped model usage and optional outside help. Price the monthly run as well as the build: owner hours, usage, support and any new licenses.
 
 **How do you measure AI ROI?**
-Pick two or three outcomes tied to the workflow (follow-up time, replies, response times), measure a baseline first, compare after 90 days, and track cost per useful output monthly.
+**How do you measure AI ROI?** Pick two or three outcomes tied to the workflow (follow-up time, replies, response times), measure a baseline first, compare after 90 days, and track cost per useful output monthly.
 
 **Should we change our pricing because of AI?**
-If you bill hourly, yes: efficiency otherwise becomes lost revenue. Fixed fees, retainers and retainer-plus-outcome models keep it as margin or capacity.
+**Should we change our pricing because of AI?** If you bill hourly, yes: efficiency otherwise becomes lost revenue. Fixed fees, retainers and retainer-plus-outcome models keep it as margin or capacity.
 
 **What's a realistic AI implementation timeline?**
 About 90 days to audit, set foundations, pilot one module and decide, for a team of 10 to 50 people working part time on it.
 
 **What if it doesn't work?**
-Stop, record why, fix the record and definitions or choose a better first workflow, and re-run. A clear stop at day 90 is better than drifting for a year.
+**What if it doesn't work?** Stop, record why, fix the record and definitions or choose a better first workflow, and re-run. A clear stop at day 90 is better than drifting for a year.
 
 ## Where to go from here
 
-That's the series. If you've read this far, you have everything you need to start on your own: the [free 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) has every table, and the [2027 stack builder](https://lowob.com/synapse/stack/) gives you a starting stack by layer. If you'd rather do it with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch25)Starts with a free one-hour consultation.. It starts with a free one-hour consultation. And if the bigger question is how you find, win and keep customers, start with [**lowob** READ](https://lowob.com/the-read/).
+That's the series. If you've read this far, you have everything you need to start on your own: the [free 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) has every table, and the [2027 stack builder](https://lowob.com/synapse/stack/) gives you a starting stack by layer. If you'd rather have help, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch25)Starts with a free one-hour consultation.. It starts with a free one-hour consultation. And if the bigger question is how you find, win and keep customers, start with [**lowob** READ](https://lowob.com/the-read/).
 
 Previous: [Chapter 24: Running it](https://lowob.com/research/company-brain/24-running-it/) · Back to: [The Company Brain series](https://lowob.com/research/company-brain/)
 

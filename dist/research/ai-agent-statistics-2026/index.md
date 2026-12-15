@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agent-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
-Updated: 2026-12-09
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Sourced, dated AI agent statistics to plan 2027 on: how many firms run agents, what they spend, how reliable agents are and how many projects may fail.
@@ -114,7 +114,7 @@ The [AI Agent Task Directory](https://lowob.com/research/what-ai-agents-can-do-t
 
 ### How many companies use AI agents in 2026?
 
-It depends on the survey. Zapier's September 2026 survey of US firms with 1,000 or more employees found 71% with agents in production. KPMG found 62% of US leaders at $1 billion-plus firms building, deploying or developing agents. McKinsey found about two in ten respondents scaling agents across the enterprise, which is the better measure of real depth.
+Most large companies, with the share varying by survey. Zapier's September 2026 survey of US firms with 1,000 or more employees found 71% with agents in production. KPMG found 62% of US leaders at $1 billion-plus firms building, deploying or developing agents. McKinsey found about two in ten respondents scaling agents across the enterprise, which is the better measure of real depth.
 
 ### How much will companies spend on AI agents in 2026?
 
@@ -134,8 +134,8 @@ Use them with labels. Vendor and investor surveys often sample firms already int
 
 ## In the news
 
-- November 9, 2026 · Zapier [Zapier Survey: How 513 US Leaders Use AI Agents](https://lowob.com/news/zapier-ai-agents-survey-2026/) Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.
-- September 24, 2026 · KPMG [KPMG Q3 2026 AI Pulse survey](https://lowob.com/news/#2026-09-24-kpmg-q3-2026-ai-pulse-survey) Large-company leaders on agent deployment. Useful as a benchmark for how far peers have actually got.
+- November 9, 2026 · Zapier[Zapier Survey: How 513 US Leaders Use AI Agents](https://lowob.com/news/zapier-ai-agents-survey-2026/)Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.
+- September 24, 2026 · KPMG[KPMG Q3 2026 AI Pulse survey](https://lowob.com/news/#2026-09-24-kpmg-q3-2026-ai-pulse-survey)Large-company leaders on agent deployment. Useful as a benchmark for how far peers have actually got.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 

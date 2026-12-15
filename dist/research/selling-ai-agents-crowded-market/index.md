@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/research/selling-ai-agents-crowded-market/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
-> Summary: Why there are thousands of AI agent vendors in 2027: venture money, AI costs falling 13x a year, MCP and marketplaces.
+> Summary: Why there are thousands of AI agent vendors in 2027: venture money, AI costs falling 13x a year, MCP and marketplaces. Who the real competition is.
 
 **The AI agent market is crowded because money, cheap inference, open protocols and marketplaces all lowered the cost of showing up: AI took 80% of global venture funding in Q1 2026, Crunchbase tags 2,161 organizations as agentic AI, and AWS's agent marketplace passed 3,400 listings in a year.** The real competition is often the incumbent's bundled agent or the buyer's own build, so sellers stand out by selling one job with proof, not the category.
 

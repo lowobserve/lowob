@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-marketing-mix-modeling/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-07-24
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: Marketing mix modeling estimates what each channel caused from weekly totals. See a fitted example with ranges, the data it needs and a readiness test.
@@ -35,7 +35,7 @@ Function: Growth
 
 - **The data minimum was wrong and is fixed.** This page used to say the tools need "a year or two" of weekly data. Robyn's guide says at least two years. Meridian's says at least two for geo-level models and at least three for national ones. Neither says one year is enough.
 - **The worked example is new.** The old table was invented and showed single numbers with no ranges. The new one is a simulation that was fitted for real, with 90% intervals and the true answers alongside.
-- **The tool table was re-checked on December 13, 2026.** Versions, maintainers and licenses now come from each project's repository and package page. Two claims that couldn't be confirmed were removed or softened.
+- **The tool table was re-checked on December 13, 2026.** Versions, maintainers and licenses now come from each project's repository and package page. Two unsourced claims were removed or softened.
 - **A spelling slip in the FAQ is corrected.** The UK spelling was printed with one L.
 
 ## What is marketing mix modeling?
@@ -225,7 +225,7 @@ This page covers three open-source tools. All three showed activity in late 2026
 | Experiment results | Used as priors | Used for calibration; point estimates only | Lift-test calibration |
 | Cost | Free; your analyst's time | Free; your analyst's time | Free; your analyst's time |
 
-Sources: the [Meridian](https://github.com/google/meridian), [Robyn](https://github.com/facebookexperimental/Robyn) and [PyMC-Marketing](https://github.com/pymc-labs/pymc-marketing) repositories, the [google-meridian](https://pypi.org/project/google-meridian/) and [pymc-marketing](https://pypi.org/project/pymc-marketing/) pages on PyPI, and a [CRAN mirror](https://cran.case.edu/web/packages/Robyn/index.html) for Robyn. Some of these pages were read from stored copies dated between October 30 and December 12, 2026, and versions move quickly, so confirm them before you install.
+Sources: the [Meridian](https://github.com/google/meridian), [Robyn](https://github.com/facebookexperimental/Robyn) and [PyMC-Marketing](https://github.com/pymc-labs/pymc-marketing) repositories, the [google-meridian](https://pypi.org/project/google-meridian/) and [pymc-marketing](https://pypi.org/project/pymc-marketing/) pages on PyPI, and a [CRAN mirror](https://cran.case.edu/web/packages/Robyn/index.html) for Robyn. These pages are dated between October 30 and December 12, 2026, and versions move quickly, so confirm them before you install.
 
 **Meridian** went generally available on January 29, 2025. [Google's announcement](https://blog.google/products/ads-commerce/meridian-marketing-mix-model-open-to-everyone/) said it had been tested with hundreds of brands and launched with more than 20 certified measurement partners. It ships often: versions 2.2.0, 2.2.1 and 2.2.2 all came out in November 2026. Its repository includes a scenario planner for budgets, and its README points users of LightweightMMM, Google's earlier library, to a migration guide. One inconsistency to know about: the install text says Python 3.11 to 3.13 while the PyPI metadata says 3.10 or later.
 

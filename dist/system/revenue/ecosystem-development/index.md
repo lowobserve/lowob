@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/ecosystem-development/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Recruit partners that fill gaps and give people more reasons to use the ecosystem.
+> Summary: Recruit partners that fill gaps and give people more reasons to use the ecosystem. Main deliverable: ecosystem map, 4 to 6 weeks after a lowob READ.
 
 [Revenue](https://lowob.com/revenue/)
 
-Recruit partners that fill gaps and give people more reasons to use the ecosystem.
+Recruit partners that fill gaps and give people more reasons to use the ecosystem. Main deliverable: ecosystem map, 4 to 6 weeks after a lowob READ.
 
 We rank which partner categories matter most and set up onboarding that gets partners live, rather than signed and idle.
 

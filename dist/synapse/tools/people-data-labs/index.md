@@ -2,24 +2,52 @@
 
 Source: https://lowob.com/synapse/tools/people-data-labs/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: People Data Labs sells person and company data through APIs and bulk datasets, for teams that want to build their own enrichment, matching and scoring.
+> Summary: People Data Labs sells person and company data by API and bulk dataset, from $98 a month for 350 credits on Pro, with a free tier of 100 credits a month, on prices checked December 14, 2026. **lowob** lists it as also worth a look for teams building their own scoring.
 
-**People Data Labs in one line:** People Data Labs sells person and company data through APIs and bulk datasets, for teams that want to build their own enrichment, matching and scoring. It is **lowob**'s also worth a look for building your own scoring.
+**Verdict:** Buy it if engineers are building enrichment, matching or scoring in-house and want raw records; skip it if reps need a prospecting screen, because there is no sales interface.
+
+**lowob take:** PDL is a data supply priced by records retrieved. The $98 entry works out to $0.28 a credit, fine for testing and expensive at volume, so real usage ends up on an annual Enterprise contract. Budget engineering time and a lawful-basis review alongside the data.
 
 ## Key facts
 
-|  |  |
+|   |   |
 | --- | --- |
-| Category | Building your own scoring |
-| lowob verdict | Also worth a look for building your own scoring |
+| Category | Building in-house scoring |
+| **lowob** verdict | Also worth a look for building in-house scoring |
 | Best for | Technical teams building their own scoring or data products who want raw data with no app on top. |
-| Pricing | Free API tier; paid plans by records and calls. Check the vendor's pricing page before you buy. |
-| Watch out for | It's a data supply with no sales interface. You need engineering time to use it, and a lawful basis for the personal data you process. |
-| Notes | Free tier |
+| Not for | Sales teams that want a rep-facing prospecting tool. |
+| Pricing | Free: 100 credits a month without contact data. Pro from $98 a month for 350 credits; Enterprise by annual contract. Checked Dec 14, 2026. |
+| The bill is set by | Credits, one per record retrieved. |
+| Watch out for | It's a data supply with no sales interface. It takes engineering time to use, and a lawful basis for the personal data processed. |
 | Website | [www.peopledatalabs.com](https://www.peopledatalabs.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## People Data Labs pricing in 2027
+
+Prices come from [People Data Labs' pricing page](https://www.peopledatalabs.com/pricing), checked December 14, 2026, and exclude tax.
+
+| Plan | Price | Unit that sets the bill | What it includes |
+| --- | --- | --- | --- |
+| Free | $0 | credits a month | Up to 100 credits a month; emails, phones and addresses obfuscated |
+| Pro | From $98 a month | credits a month | From 350 credits a month, contact data, CSV enrichment, email support; annual commitment saves 20% |
+| Enterprise | Custom, annual contract | record volume | All APIs, data license feeds, extra field bundles, SSO/SAML |
+
+**Free option:** 100 credits a month at $0, with contact data obfuscated.
+
+**Worked cost:** At the Pro entry point, $98 buys 350 credits, or $0.28 a record. Enriching 5,000 records a month at that rate would cost about $1,400, which is the volume at which to ask for Enterprise pricing; per-credit rates above the entry tier are not published.
+
+**Costs to watch:** Per-credit prices above the entry tier and the annual Pro price are not published.
+
+## Watch-outs from People Data Labs's own terms
+
+* The free tier obfuscates emails, phone numbers and addresses; contact data starts at Pro.
+* Premium fields appear as included in Pro in one place and as an add-on in another on the same page. Get the field list in writing.
+* Enterprise means an annual contract.
+* The buyer needs a lawful basis for the personal data it processes; PDL supplies the records, not the compliance.
+
+The [renewal checker](https://lowob.com/synapse/renewal-checker/) turns these into questions to settle in writing before signing.
 
 ## What People Data Labs is
 
@@ -27,9 +55,9 @@ People Data Labs sells person and company data through APIs and bulk datasets, f
 
 In **lowob**'s stack map it sits under [prospect data and enrichment](https://lowob.com/synapse/stack/prospect-data-and-enrichment/), part of the connections layer. Who to contact and how to reach them. Commodity data: buy it, and own the ranking of who matters.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the also worth a look for building your own scoring in [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/). Every pick passes the same test: a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap.
+People Data Labs is listed as also worth a look, for teams building their own scoring, in [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/). The top pick for prospect data and enrichment is [Clay](https://lowob.com/synapse/tools/clay/), and [Apollo](https://lowob.com/synapse/tools/apollo/) is the best value.
 
 ## Alternatives to People Data Labs
 
@@ -37,38 +65,32 @@ It's the also worth a look for building your own scoring in [**lowob** top picks
 * [**Apollo**](https://lowob.com/synapse/tools/apollo/): best value for prospect data and enrichment. Teams under about 20 people that want data, enrichment and outreach in one seat.
 * [**Cognism**](https://lowob.com/synapse/tools/cognism/): also worth a look for Europe prospect data. Teams selling into Europe and the UK who need compliant contact data and direct dials.
 * [**Crunchbase**](https://lowob.com/synapse/tools/crunchbase/): also worth a look for funding triggers. Teams that sell to startups and want funding events as a trigger for outreach.
-* **ZoomInfo**: Best for larger sales orgs that need deep company hierarchies, direct dials and intent in one contract. Annual commitments are the norm, so negotiate seats and credits up front.
-* **Lusha**: Best for individual reps who need a quick email or phone from a LinkedIn profile. Fine as a lookup tool; light as a system of record.
-* **Seamless.AI**: Best for high-volume prospecting where list size matters more than precision. Expect to spend time cleaning bounces.
-* **LinkedIn Sales Navigator**: Best for account mapping and spotting job changes on the network where your buyers already are. It doesn't export contact data, so pair it with an enrichment tool.
-* **Hunter**: Best for finding and verifying business emails by domain at low cost. A single-purpose tool that does one job well.
+* [**ZoomInfo**](https://lowob.com/synapse/tools/zoominfo/): Best for larger sales orgs that need deep company hierarchies, direct dials and intent in one contract. Annual commitments are the norm, so negotiate seats and credits up front.
+
+Side by side: [Clay alternatives](https://lowob.com/synapse/compare/clay-alternatives/), [Apollo alternatives](https://lowob.com/synapse/compare/apollo-alternatives/).
+
+Also in the category, without a **lowob** review yet: Lusha, Seamless.AI, LinkedIn Sales Navigator and Hunter.
 
 See every option in [prospect data and enrichment](https://lowob.com/synapse/stack/prospect-data-and-enrichment/).
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-people-data-labs-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=People%20Data%20Labs&source=synapse-review). Reviews are free and editorial; nobody pays for a pick.
+## Where **lowob** RESEARCH covers People Data Labs
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page. [How we review tools](https://lowob.com/how-we-review/).
+* [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/)
+* [Prospect data and enrichment in the 2027 stack](https://lowob.com/synapse/stack/prospect-data-and-enrichment/)
 
-Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=tool-people-data-labs). It starts with a free one-hour consultation.
+## Common questions
+
+**How is People Data Labs priced?** By credits, one per record retrieved. Free includes 100 credits a month, Pro starts at $98 a month for 350 credits, and Enterprise is an annual contract at custom volume. Prices were checked December 14, 2026.
+
+**Is People Data Labs a sales tool?** No. It is a data supply sold through APIs and bulk datasets, with no prospecting interface for reps.
+
+**What does a team need to use People Data Labs?** Engineering time to build on the API, and a lawful basis for the personal data it processes.
+
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-people-data-labs-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=People%20Data%20Labs&source=synapse-review).
+
+Connecting People Data Labs to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-people-data-labs)
 
 ## Sources
 
-* [People Data Labs official site](https://www.peopledatalabs.com)
+* [People Data Labs' pricing page](https://www.peopledatalabs.com/pricing), checked December 14, 2026
 * [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/)
-
-**lowob** SYNAPSE · free tool
-
-### Build your 2027 stack.
-
-Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **lowob** picks. Free, and nothing you type leaves your browser.
-
-[Build my stack →](https://lowob.com/synapse/stack/)
-
-[The 2027 stack](https://lowob.com/synapse/stack/)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What People Data Labs is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)

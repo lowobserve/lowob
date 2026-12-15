@@ -1,0 +1,26 @@
+number,field,verdict,why_it_earns_its_place,privacy_reasoning
+1,"Run ID, and parent and child step IDs",Always,"Joins every step, score and complaint to one run",Random identifiers; nothing personal
+2,Start and end time of each step,Always,"Latency, ordering, incident timelines",None alone
+3,"Agent, prompt and tool-set version",Always,Ties a change in results to a change in the system,None
+4,"Provider, model name and exact version",Always,Model changes are the most common silent cause of drift,None
+5,"Request settings (temperature, output limit)",Always,Reproducing a run,None
+6,"Input, output and cached token counts, and cost",Always,"The bill, and runaway loops",None
+7,Finish reason and error type,Always,"Truncation, refusals, timeouts","Error messages can echo input; log the type, not the message text"
+8,"Tool name, duration and success or failure",Always,Which step failed,The name only; arguments are field 16
+9,IDs and versions of retrieved documents,Always,Shows what the answer was based on,"IDs, not text"
+10,"Scores and user feedback (thumbs, flags)",Always,Quality over time,A free-text comment is content; treat it as field 14
+11,"Human approval or override: who, when, what changed",Always,The record that a person checked,"Staff are people too: a role or staff ID, not a name, is enough"
+12,User or account identifier,Pseudonymous,Finding one customer's runs; carrying out a deletion request,"An internal ID, with the name and email left in the customer system. Still personal data where it can be linked back"
+13,Session or conversation ID,Pseudonymous,Reading a multi-turn exchange in order,As field 12
+14,User input text,Masked,The only way to see what was asked,"The field most likely to hold personal data, typed freely"
+15,Model output text,Masked,The only way to see what was answered,Repeats what was in the input and the tools
+16,Tool call arguments,Masked,Shows what the agent tried to do,"Often a customer record in miniature: email, order, address"
+17,Tool results,By reference,Shows what the agent was told,The source system already holds the record; a second copy doubles what has to be secured and deleted
+18,System prompt text,By reference,Needed to reproduce a run,The version in field 3 points to it; the text lives in version control
+19,Retrieved document text,By reference,Needed to check groundedness,Field 9 points to it; copying documents into traces spreads them beyond their access controls
+20,"Attachments, images and audio",By reference,Rarely needed for debugging,"Large, hard to mask, and often the most sensitive item in the run"
+21,"API keys, access tokens, passwords, session cookies",Never,,A trace viewer is read by more people than a secrets manager
+22,Full payment card numbers and security codes,Never,,Nothing in debugging an agent needs them
+23,Government ID numbers,Never,,As 22
+24,"Special-category data: health, biometrics, religion, political opinions and the rest of the GDPR's Article 9 list",Never,,"Free text cannot be guaranteed clean, so the control is masking plus short retention, and the decision belongs to the security lead and counsel"
+25,Raw request headers and full IP addresses,Never,,Headers carry tokens; a coarse region answers most questions an IP would

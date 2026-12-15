@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:FIPP World Media Congress 2027
 BEGIN:VEVENT
 UID:fipp-world-media-congress-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271022
 SUMMARY:FIPP World Media Congress 2027
 LOCATION:Cape Town\, South Africa
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
- ppcongress.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/fipp-world-media-congress-2027/
-URL:https://lowob.com/research/ground-control/events/fipp-world-media-con
- gress-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fipp
+ congress.com/\nDetails: https://lowob.com/research/ground-control/events/f
+ ipp-world-media-congress-2027/
+URL:https://lowob.com/research/ground-control/events/fipp-world-media-congr
+ ess-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

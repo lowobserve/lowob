@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-ai-governance/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The 2027 picks for LLM gateways, evals, AI security, compliance and usage billing, each matched to a deeper review, with prices checked December 13, 2026.
@@ -102,7 +102,7 @@ Two different buyers land here. A software company facing customer security revi
 
 If you charge for AI by tokens, credits, tasks or outcomes, you need software that meters usage in real time and turns it into invoices. The [billing tools comparison](https://lowob.com/research/ai-pricing-and-billing-tools/) says to pick by where payments and CRM already live.
 
-**Stripe Billing with Metronome (top pick).** Payments, subscriptions and usage metering from one provider; Metronome is now Stripe's recommended platform for credits and commits. *Price, checked December 13, 2026:* Billing 0.7% of billing volume, or from $620 a month on a one-year contract; Metronome usage billing $0.04 per 1,000 events or 0.8%; card payments 2.9% plus $0.30 ([Stripe](https://stripe.com/pricing)). *Skip it if* you want billing and payments with separate providers. Reviewed in depth: [**lowob** SYNAPSE review of Stripe](https://lowob.com/synapse/tools/stripe/).
+**Stripe Billing with Metronome (top pick).** Payments, subscriptions and usage metering from one provider; Metronome is now Stripe's recommended platform for credits and commits. *Price, checked December 13, 2026:* Billing 0.7% of billing volume, or from $620 a month on a one-year contract; Metronome usage billing $0.04 per 1,000 events plus 0.8% of billing volume; card payments 2.9% plus $0.30 ([Stripe](https://stripe.com/pricing)). *Skip it if* you want billing and payments with separate providers. Reviewed in depth: [**lowob** SYNAPSE review of Stripe](https://lowob.com/synapse/tools/stripe/).
 
 **Lago (open-source pick).** Usage metering and billing you can self-host, and the main open-source option still independent. *Price, checked December 13, 2026:* self-hosted under AGPLv3 for free; hosted Launch free for the first $100,000 of billings and 5 million events, then 0.7% of billings and $20 per million events; Scale from 0.6% with a $12,000 yearly minimum ([Lago](https://getlago.com/pricing)). Reviewed in depth: [**lowob** SYNAPSE review of Lago](https://lowob.com/synapse/tools/lago/).
 
@@ -153,7 +153,7 @@ If you charge for AI by tokens, credits, tasks or outcomes, you need software th
 4. Log who approved every agent action that sends, prices or routes, which also starts the audit trail the EU AI Act will expect from December 2, 2027.
 5. Move any new build off Helicone, and check the owner of every observability and billing vendor in the stack.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn **lowob** a commission. Any future work with a vendor named here will be disclosed on the pick. Prices change often; check before you buy.
+**Disclosure.** Reviews are editorial. Prices are checked on the vendor's own page and dated. Any future work with a vendor named here will be disclosed on the pick. Prices change often; check before you buy.
 
 ## Common questions
 

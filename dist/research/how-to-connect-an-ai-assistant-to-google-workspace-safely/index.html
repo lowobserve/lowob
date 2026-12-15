@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="How to connect an AI assistant to Google Workspace safely"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/14"/><meta name="citation_online_date" content="2026/12/14"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>How to connect an AI assistant to Google Workspace safely</title><link href="https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/" rel="canonical"/><link href="/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Google gives Workspace admins four agent approval policies, and its nine MCP servers use 27 distinct scopes. A 12-point starting checklist, dated Dec 14, 2026."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="How to connect an AI assistant to Google Workspace safely" property="og:title"/><meta content="Google gives Workspace admins four agent approval policies, and its nine MCP servers use 27 distinct scopes. A 12-point starting checklist, dated Dec 14, 2026." property="og:description"/><meta content="https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/" property="og:url"/><meta property="og:image" content="https://lowob.com/assets/og/research-how-to-connect-an-ai-assistant-to-google-workspace-safely.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:type" content="image/png"/><meta content="How to connect an AI assistant to Google Workspace safely" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-14" property="article:published_time"/><meta content="2026-12-14" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="How to connect an AI assistant to Google Workspace safely" name="twitter:title"/><meta content="Google gives Workspace admins four agent approval policies, and its nine MCP servers use 27 distinct scopes. A 12-point starting checklist, dated Dec 14, 2026." name="twitter:description"/><meta name="twitter:image" content="https://lowob.com/assets/og/research-how-to-connect-an-ai-assistant-to-google-workspace-safely.png"/><style>#article-body .article-table-scroll table{table-layout:auto!important}#article-body .article-table-scroll th,#article-body .article-table-scroll td{overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to connect an AI assistant to Google Workspace safely", "description": "Google gives Workspace admins four agent approval policies, and its nine MCP servers use 27 distinct scopes. A 12-point starting checklist, dated Dec 14, 2026.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/", "url": "https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/", "citation": ["https://developers.google.com/workspace/guides/configure-mcp-servers", "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data", "https://developers.google.com/workspace/guides/quota-usage-tiers", "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html", "https://lowob.com/news/google-workspace-mcp-servers-feb-2027/"], "datePublished": "2026-12-14", "dateModified": "2026-12-14", "image": "https://lowob.com/assets/og/research-how-to-connect-an-ai-assistant-to-google-workspace-safely.png", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How to connect an AI assistant to Google Workspace safely", "item": "https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can an AI agent delete files in Google Drive?", "acceptedAnswer": {"@type": "Answer", "text": "Google's admin help page says moving items to trash always requires confirmation and that external agents cannot permanently delete."}}, {"@type": "Question", "name": "Do users or admins control saved approvals?", "acceptedAnswer": {"@type": "Answer", "text": "Users can save an approval for a tool, and Google's developer page says saved approvals expire after 90 days and that users cannot view or revoke them themselves. An administrator policy block always wins over a user approval."}}, {"@type": "Question", "name": "Does a small Workspace account need the Scaled Tier?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. The Standard Tier is free and allows 5,000 requests a day per project per product on the generally available MCP servers. The Scaled Tier needs a Google Cloud Billing account and bills Gmail, Calendar and Drive MCP use from the first request once billing starts on April 1, 2027."}}]}</script></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-to-connect-an-ai-assistant-to-google-workspace-safely" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-to-connect-an-ai-assistant-to-google-workspace-safely" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--how-to-connect-an-ai-assistant-to-google-workspace-safely.svg" alt="" width="420" height="201" decoding="async"/><h1>How to connect an AI assistant to Google Workspace safely</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-14">Dec 14, 2026</time> · 7-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="how-to-connect-an-ai-assistant-to-google-workspace-safely" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Connecting an AI assistant to Google Workspace safely comes down to three settings Google documents: the trust level an admin gives the assistant's OAuth app, the scopes the assistant is granted, and the user-approval rules for agents, which default to asking before an agent reads or shares data outside the organization. Google's own MCP servers are the supported route from February 1, 2027.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Use Google's Workspace MCP servers, grant read-only scopes first, and leave the approval defaults on. Google's admin console has an Agents section with four policies, each set to allow, require user approval or block. Three of the four ship as "Require user approval." The safest setup is mostly a matter of not loosening what Google already switched on.</p>
+<p>This is a starting point for a company's own Workspace administrator or security lead, built from Google's admin and developer documentation as read on December 14, 2026. It is not legal or security advice, and Google's pages govern where they differ from this one.</p>
+<h2 id="what-changes-on-february-1-2027">What changes on February 1, 2027</h2>
+<p><b>lowob</b> NEWSDESK reported the change on November 29, 2026: from <a href="/news/google-workspace-mcp-servers-feb-2027/">February 1, 2027, AI tools that read Gmail, Calendar or Drive go through Google's MCP servers or its command-line tool</a>, with heavier use billed from April 1. The <a href="/research/google-workspace-mcp-rule-feb-2027/">research note on the rule</a> covers what software vendors have to rebuild. This page is the other side: what the customer's admin controls.</p>
+<p>Three details in Google's documentation have moved since that item ran:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Point</th>
+<th scope="col">NEWSDESK item (November 29, 2026)</th>
+<th scope="col">Google's pages (read December 14, 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generally available servers</td>
+<td>Eight</td>
+<td>Nine: Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks and People. Classroom and Universal Search are in developer preview</td>
+</tr>
+<tr>
+<td>Who the requirement covers</td>
+<td>Agents and similar tools</td>
+<td>External AI agents. Google's tiers page says internal agentic use cases are not required to use MCP</td>
+</tr>
+<tr>
+<td>Agents still calling REST directly</td>
+<td>Reports disagreed on the date</td>
+<td>Limited to Standard Tier quotas from February 1, 2027, whatever tier the project chose</td>
+</tr>
+</tbody>
+</table></div>
+<p>Google's wording for the requirement is that external agents "must use Google Workspace MCP servers or the Google Workspace command-line interface."</p>
+<h2 id="the-three-layers-of-control">The three layers of control</h2>
+<h3>1. App access: trusted, limited, specific or blocked</h3>
+<p>Google's admin help page puts this under Security, Access and data control, API controls, Manage App Access. Agents sign in with OAuth client IDs, so they are governed like any third-party app. Each app gets one of four levels:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Level</th>
+<th scope="col">What Google says it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trusted</td>
+<td>Access to all Workspace services, including restricted ones</td>
+</tr>
+<tr>
+<td>Limited</td>
+<td>Access only to unrestricted Google services</td>
+</tr>
+<tr>
+<td>Specific Google data</td>
+<td>Only the scopes the admin lists for that app</td>
+</tr>
+<tr>
+<td>Blocked</td>
+<td>No access to any Google service</td>
+</tr>
+</tbody>
+</table></div>
+<p>A separate setting covers apps nobody has configured. Its default is to allow users to access any third-party app. The other two choices are sign-in information only, or no third-party apps at all.</p>
+<h3>2. Scopes: what the assistant is allowed to ask for</h3>
+<p>Google's MCP configuration page lists the OAuth scopes each server uses. Counting them gives 33 entries across the nine servers and 27 distinct scopes. The read-only ones are the place to start:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Server</th>
+<th scope="col">Read-only scopes</th>
+<th scope="col">Scopes that write</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gmail</td>
+<td>gmail.readonly</td>
+<td>gmail.compose, gmail.modify, gmail.settings.basic (filters only)</td>
+</tr>
+<tr>
+<td>Calendar</td>
+<td>calendar.calendarlist.readonly, calendar.events.readonly, calendar.events.freebusy</td>
+<td>calendar.events</td>
+</tr>
+<tr>
+<td>Drive</td>
+<td>drive.readonly</td>
+<td>drive.file</td>
+</tr>
+<tr>
+<td>Docs, Sheets, Slides</td>
+<td>drive.readonly plus documents.readonly, spreadsheets.readonly or presentations.readonly</td>
+<td>drive.file plus documents, spreadsheets or presentations</td>
+</tr>
+<tr>
+<td>Chat</td>
+<td>chat.spaces.readonly, chat.memberships.readonly, chat.messages.readonly</td>
+<td>chat.messages.create and two user-setting scopes</td>
+</tr>
+<tr>
+<td>Tasks</td>
+<td>tasks.readonly</td>
+<td>tasks</td>
+</tr>
+<tr>
+<td>People</td>
+<td>directory.readonly, userinfo.profile, contacts.readonly</td>
+<td>None listed</td>
+</tr>
+</tbody>
+</table></div>
+<p>The count: Gmail 4, Drive 2, Docs 4, Sheets 4, Slides 4, Calendar 4, Chat 6, Tasks 2, People 3. 4 + 2 + 4 + 4 + 4 + 4 + 6 + 2 + 3 = 33. Google lists drive.readonly and drive.file again under Docs, Sheets and Slides, which is 3 × 2 = 6 repeats, so 33 − 6 = 27 distinct scopes.</p>
+<h3>3. User review: when the person is asked</h3>
+<p>Under Agents, Agent access management, Google lists four categories for external agents using the MCP servers or the CLI, each set to Allow, Require user approval or Block:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Category</th>
+<th scope="col">Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>External collaboration</td>
+<td>Require user approval</td>
+</tr>
+<tr>
+<td>Internal collaboration</td>
+<td>Require user approval</td>
+</tr>
+<tr>
+<td>External data access</td>
+<td>Require user approval</td>
+</tr>
+<tr>
+<td>Internal data access</td>
+<td>Allow</td>
+</tr>
+</tbody>
+</table></div>
+<p>Google's developer page says sensitive actions such as sending email, changing shared calendar events, updating or trashing files and reaching shared data trigger an approval prompt, and states: "A user approval never overrides an administrator or platform policy block." Users can save an approval for up to 90 days. Audit logs record that an action was taken by an agent, the agent's ID and whether the user approved.</p>
+<h2 id="a-12-point-starting-checklist">A 12-point starting checklist</h2>
+<p>For the reader's own administrator to adapt. Each line names the Google setting it relies on.</p>
+<p><strong>Before connecting</strong></p>
+<ol>
+<li>List who will use the assistant and which of the nine servers each person needs. Most roles need Gmail, Calendar and Drive.</li>
+<li>Confirm the assistant uses Google's MCP servers. Google names Claude.ai and Claude Desktop, its own Antigravity, and other hosts that support Streamable HTTP and OAuth 2.0.</li>
+<li>Decide the setting for unconfigured third-party apps. The default allows any.</li>
+<li>Set the assistant's app to Specific Google data and list read-only scopes only.</li>
+</ol>
+<p><strong>When connecting</strong></p>
+<ol start="5">
+<li>In the Google Cloud project, create the OAuth client with the option Google labels <em>Use this client for an AI-powered agent</em>.</li>
+<li>Choose Internal for the consent screen where the account allows it.</li>
+<li>Leave all four user review categories at their defaults.</li>
+<li>Turn on agent attribution under Agent access management, Settings, External agent access.</li>
+</ol>
+<p><strong>After connecting</strong></p>
+<ol start="9">
+<li>Run three read tasks with known answers and one write task on a test document. Confirm the prompt appears.</li>
+<li>Open the security investigation tool and find the OAuth log events and the agent's entries in the audit log.</li>
+<li>Add one write scope at a time, and repeat the test after each.</li>
+<li>Put a date in the calendar 90 days out, when saved approvals expire, to review which apps appear under Accessed apps.</li>
+</ol>
+<p>The <a href="/assets/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/workspace-assistant-checklist.md">checklist as a Markdown file</a> can be copied into a ticket or a policy document.</p>
+<h2 id="worked-example-a-12-person-firm">Worked example: a 12-person firm</h2>
+<p><em>Illustrative firm, Google's published limits.</em> Twelve people connect an assistant to Gmail, Calendar and Drive on one Google Cloud project. Each makes about 60 requests a day to each product.</p>
+<ul>
+<li>Gmail: 12 × 60 = 720 requests a day against a Standard Tier cap of 5,000 per project per product. 720 ÷ 5,000 = 14.4%.</li>
+<li>Calendar and Drive: the same 720 each, counted separately, because the cap is per product.</li>
+<li>Cost on the Standard Tier: $0. Google says usage on this tier never produces a charge; past the cap, requests are throttled until the window resets.</li>
+</ul>
+<p>The firm would need roughly seven times the usage, 5,000 ÷ 720 = 6.9, before Gmail alone reached the cap. For a company this size the bill is not the issue. The scopes are.</p>
+<h2 id="what-googles-documentation-does-not-settle">What Google's documentation does not settle</h2>
+<ul>
+<li><strong>Prompt injection.</strong> An assistant that reads email reads whatever strangers send. The approval prompts on sending and sharing are the control Google documents; the <a href="/research/what-is-prompt-injection/">prompt injection explainer</a> covers the problem.</li>
+<li><strong>What the assistant vendor keeps.</strong> Google's controls end at the API. Retention and training terms sit in the assistant vendor's agreement.</li>
+<li><strong>Editions.</strong> The admin help page read for this piece does not list which Workspace editions include the agent controls. Not published there.</li>
+<li><strong>Rollout.</strong> Google's developer page notes that some Workspace MCP tools are still rolling out and might be temporarily unavailable.</li>
+</ul>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Can an AI agent delete files in Google Drive?</h3><p>Google's admin help page says moving items to trash always requires confirmation and that external agents cannot permanently delete.</p><h3>Do users or admins control saved approvals?</h3><p>Users can save an approval for a tool, and Google's developer page says saved approvals expire after 90 days and that users cannot view or revoke them themselves. An administrator policy block always wins over a user approval.</p><h3>Does a small Workspace account need the Scaled Tier?</h3><p>Usually not. The Standard Tier is free and allows 5,000 requests a day per project per product on the generally available MCP servers. The Scaled Tier needs a Google Cloud Billing account and bills Gmail, Calendar and Drive MCP use from the first request once billing starts on April 1, 2027.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Open the admin console, go to API controls, and look at two lists: Configured apps and Accessed apps. Any assistant already on the second list and not on the first was connected by a user under the default. That is the first thing to settle.</p><p>Workspace is one system. A <b>lowob</b> SYNAPSE audit lists every assistant and connector a team has switched on across email, files, CRM and finance, what each can change, and who approved it. <b>lowob</b> SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/synapse/"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Starts with a free one-hour consultation.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://developers.google.com/workspace/guides/configure-mcp-servers" rel="noopener noreferrer" target="_blank">Google for Developers: Configure the Google Workspace MCP servers</a> (last updated December 12, 2026), accessed December 14, 2026</li>
+<li><a href="https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data" rel="noopener noreferrer" target="_blank">Google Workspace Help: Control which apps access Google Workspace data</a> (last updated December 10, 2026), accessed December 14, 2026</li>
+<li><a href="https://developers.google.com/workspace/guides/quota-usage-tiers" rel="noopener noreferrer" target="_blank">Google for Developers: Usage tiers and quotas for Google Workspace APIs and MCP servers</a> (last updated December 9, 2026), accessed December 14, 2026</li>
+<li><a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html" rel="noopener noreferrer" target="_blank">Google Workspace Updates: MCP servers, CLI, standardized usage tiers, and admin policies</a> (November 24, 2026), accessed December 14, 2026</li>
+<li><b>lowob</b> NEWSDESK: <a href="/news/google-workspace-mcp-servers-feb-2027/">Google moves AI agents onto its own Workspace connectors on February 1</a> (November 29, 2026)</li>
+</ul><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>How to connect an AI assistant to Google Workspace safely</cite>. <b>lowob</b> RESEARCH. Published December 14, 2026. <a href="/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/">https://lowob.com/research/how-to-connect-an-ai-assistant-to-google-workspace-safely/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/google-workspace-mcp-rule-feb-2027/">Google&#x27;s Feb 1 Workspace Rule: What AI Notetakers and Agents Must Change</a></li>
+<li><a href="/news/google-workspace-mcp-servers-feb-2027/">Google Moves AI Agents Onto Its Own Workspace Connectors on February 1</a></li>
+<li><a href="/research/best-mcp-servers-for-small-business/">The best MCP servers for small business (2027), by job</a></li>
+<li><a href="/research/mcp-security-checklist/">MCP Security Checklist: The Real Risks and 12 Controls (2027)</a></li>
+<li><a href="/research/how-to-connect-claude-or-chatgpt-to-hubspot/">How to connect Claude or ChatGPT to HubSpot, step by step</a></li>
+<li><a href="/research/remote-vs-local-mcp-servers/">Remote vs local MCP servers: which to use, with a table</a></li>
+<li><a href="/research/google-workspace-gemini-pricing-2027/">Google Workspace Gemini Pricing for 2027: Which Plan Gets What, the AI Expanded Access Add-on, and the Current Promotion</a></li>
+<li><a href="/research/what-is-prompt-injection/">What Is Prompt Injection?</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#what-changes-on-february-1-2027">What changes on February 1, 2027</a></li><li><a href="#the-three-layers-of-control">The three layers of control</a></li><li><a href="#a-12-point-starting-checklist">A 12-point starting checklist</a></li><li><a href="#worked-example-a-12-person-firm">Worked example: a 12-person firm</a></li><li><a href="#what-googles-documentation-does-not-settle">What Google's documentation does not settle</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/google-workspace-mcp-rule-feb-2027/" style="--next-signal:#39FF14"><div><h2>Google&#x27;s Feb 1 Workspace Rule: What AI Notetakers and Agents Must Change</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-to-connect-an-ai-assistant-to-google-workspace-safely">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

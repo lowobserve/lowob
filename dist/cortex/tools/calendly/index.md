@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/calendly/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is Calendly worth it in 2027? Also worth a look for booking links. Pricing, pros and alternatives.
+> Summary: Calendly is free for one event type; Standard is $10 a seat monthly billed yearly ($120 a year). The best-known booking link, though Cal.com is free for more.
 
-**Calendly in one line:** Calendly is a widely used scheduling tool that gives you a booking link tied to your calendar's availability. It is **lowob**'s also worth a look for booking links.
+Calendly has a free plan with one event type, and its Standard plan costs $10 a seat a month billed yearly, as of December 14, 2026.
 
-**IN SHORT:** Add it only if scheduling back-and-forth costs you real time.
+**Verdict:** Use Calendly if people book time with you often and you want the link most invitees already recognize; skip paying for it if Cal.com's free plan, which has no event-type cap, does the job.
+
+**lowob take:** The free plan's single event type and single calendar connection are the limits that push people to pay. Standard at $120 a year fixes both. Paid plans renew automatically, so put the date in a calendar.
 
 ## Calendly with your AI assistant
 
@@ -26,12 +28,35 @@ Read next in the Personal OS guide: [Email and Messages with AI: Triage, Drafts 
 |  |  |
 | --- | --- |
 | Category | Booking links |
-| lowob verdict | Also worth a look for booking links |
+| **lowob** verdict | Also worth a look for booking links |
 | Best for | People who are scheduled often and want the booking link most others already recognize. |
-| Pricing | Free plan; paid plans for more event types and features. Check the vendor's site before you buy. |
+| Pricing | Free plan (1 event type, 1 calendar); Standard $10 and Teams $16 a seat a month, billed yearly; Enterprise from $15,000 a year. Checked Dec 14, 2026. |
 | Watch out for | Free plan limits event types. It reads your calendar to show availability. |
 | Website | [calendly.com](https://calendly.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Calendly pricing in 2027
+
+Prices below come from [Calendly's pricing page](https://calendly.com/pricing), checked December 14, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Free | $0 | None | 1 event type, 1 calendar connection |
+| Standard | $10 per seat per month | Annual ($120 a year) | Unlimited event types, 6 calendar connections; annual saves 17% against monthly |
+| Teams | $16 per seat per month | Annual ($192 a year) | Round-robin, routing, Salesforce; annual saves 20% against monthly |
+| Enterprise | From $15,000 per year | Annual | 50-seat minimum; SSO, audit log |
+
+**Free option:** Free plan with no time limit. A 14-day trial of paid features drops to Free at the end.
+
+**What a year costs:** One person on Standard pays $120 a year on annual billing. The month-to-month rate is higher; Calendly shows the annual plan saving 17%.
+
+## Calendly watch-outs
+
+* **Data use and training:** Calendly's customer terms do not say whether customer content is used to train AI models. They grant Calendly a license to use Customer Data for product improvement and development and to provide AI features. Source: [Calendly customer terms](https://calendly.com/legal/customer-terms-conditions). Checked October 26, 2026.
+* **Export:** Calendly exports meeting data as a CSV on Standard and higher plans.
+* **Cancellation:** Calendly's customer terms say "all Fees are non-cancellable and non-refundable." Downgrades take effect at the end of the current term, and renewals are automatic for the same term length. Source: [Calendly customer terms](https://calendly.com/legal/customer-terms-conditions). Checked October 26, 2026.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Calendly is
 
@@ -39,9 +64,9 @@ Calendly is a widely used scheduling tool that gives you a booking link tied to 
 
 In a personal OS it belongs with [email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/). Route app mail away from your inbox first, then use the AI already in it. One calendar of record decides.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the also worth a look for booking links in [**lowob** top picks for 2027: email, messages and calendar](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the also worth a look for booking links in [**lowob** top picks for 2027: email, messages and calendar](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/). It earns the place because it is the booking link most invitees already know. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Calendly
 
@@ -50,21 +75,21 @@ It's the also worth a look for booking links in [**lowob** top picks for 2027: e
 * [**Shortwave**](https://lowob.com/cortex/tools/shortwave/): also worth a look for AI search across mail. Gmail users who often need to find things buried in years of email.
 * [**SaneBox**](https://lowob.com/cortex/tools/sanebox/): also worth a look for filtering low-priority mail. People whose inbox is buried in newsletters and notifications and who want it cleared without changing email apps.
 * [**Reclaim.ai**](https://lowob.com/cortex/tools/reclaim-ai/): top pick for protected time. People whose protected time keeps getting eaten by meetings.
-* [**Fantastical**](https://lowob.com/cortex/tools/fantastical/): also worth a look for natural-language calendar on Apple devices. Apple users who add many events and want the fastest way to enter them.
+* [**Fantastical**](https://lowob.com/cortex/tools/fantastical/): also worth a look for a natural-language calendar on Apple devices and Windows. People on Apple devices and Windows who add many events and want the fastest way to enter them. Android phones and tablets are not supported yet; they are expected in 2027.
 * [**Cal.com**](https://lowob.com/cortex/tools/cal-com/): also worth a look for booking links. People who are scheduled often and want an open-source option they could self-host.
 
 Compare them all in [Best AI Email and Calendar Apps](https://lowob.com/cortex/stack/email-and-calendar/).
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-calendly-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Calendly&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-calendly-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Calendly&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-calendly). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-calendly)
 
 ## Sources
 
 * [Calendly official site](https://calendly.com)
+* [Calendly's pricing page](https://calendly.com/pricing) (checked December 14, 2026)
 * [**lowob** top picks for 2027: email, messages and calendar](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/) (with its own sources)
+* [Calendly customer terms](https://calendly.com/legal/customer-terms-conditions) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -77,6 +102,8 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Calendly is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Calendly is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)

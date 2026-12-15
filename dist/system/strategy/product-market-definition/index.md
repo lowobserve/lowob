@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/product-market-definition/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Choose the first customer problem worth building around.
+> Summary: Choose the first customer problem worth building around. Main deliverable: use-case brief, 3 to 5 weeks after a lowob READ. Free one-hour consultation first.
 
 [Strategy](https://lowob.com/strategy/)
 
-Choose the first customer problem worth building around.
+Choose the first customer problem worth building around. Main deliverable: use-case brief, 3 to 5 weeks after a lowob READ. Free one-hour consultation first.
 
 We look at how buyers work today and what they’d replace, then narrow your offer to one use case you can test.
 

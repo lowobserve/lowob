@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Seamless Digital Commerce Middle East 2027
 BEGIN:VEVENT
 UID:seamless-digital-commerce-middle-east-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270527
 SUMMARY:Seamless Digital Commerce Middle East 2027
-LOCATION:Dubai World Trade Centre\, United Arab Emirates
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.terrapinn.com/exhibition/seamless-middle-east/index.stm\nDetails: http
- s://lowob.com/research/ground-control/events/seamless-digital-commerce-m
- iddle-east-2027/
-URL:https://lowob.com/research/ground-control/events/seamless-digital-com
- merce-middle-east-2027/
+LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ terrapinn.com/exhibition/seamless-middle-east/index.stm\nDetails: https://
+ lowob.com/research/ground-control/events/seamless-digital-commerce-middle-
+ east-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-digital-comme
+ rce-middle-east-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

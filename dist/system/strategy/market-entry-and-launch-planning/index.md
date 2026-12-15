@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/market-entry-and-launch-planning/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Decide whether a new market is worth entering and what your first launch should prove.
+> Summary: Decide whether a new market is worth entering and what the first launch should prove. Deliverable: a go, pilot or wait call, 4 to 6 weeks after a lowob READ.
 
 [Strategy](https://lowob.com/strategy/)
 
-Decide whether a new market is worth entering and what your first launch should prove.
+Decide whether a new market is worth entering and what the first launch should prove. Deliverable: a go, pilot or wait call, 4 to 6 weeks after a lowob READ.
 
 Before you enter a new geography, segment or category, we work out whether it’s worth it and what the first launch has to prove. You go in with a test, not a bet.
 

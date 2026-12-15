@@ -4,7 +4,7 @@ Source: https://lowob.com/research/market-maps-that-sales-actually-uses/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-07-20
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: A market map sales uses is a list of named accounts in the CRM, tiered, with triggers, owners and status. How to build one and keep it current.
@@ -160,7 +160,7 @@ Status weekly, triggers monthly, tiers quarterly and the segment choice annually
 - Gartner key-account research, as reported by [CRM Magazine](https://www.destinationcrm.com/Articles/CRM-News/CRM-Featured-Articles/Heres-Why-58-Percent-of-B2B-Sales-Organizations-Miss-Quota-on-Key-Accounts-150646.aspx), December 2021, and [Gartner, account growth](https://www.gartner.com/en/sales/trends/account-growth). Secondary report and undated Gartner page.
 - [Ebsta and Pavilion, 2024 B2B Sales Benchmarks](https://www.ebsta.com/ebsta-pavilion-b2b-sales-benchmarks-2024/). Vendor analysis of 4.2 million opportunities, 2023 data.
 - [Gartner, 61% of B2B buyers prefer a rep-free buying experience](https://gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience), June 2025. Survey of 632 buyers.
-- [McKinsey, B2B commercial analytics: What outperformers do](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/b2b-commercial-analytics-what-outperformers-do), December 2021. Case figures from McKinsey work; not independently verified.
+- [McKinsey, B2B commercial analytics: What outperformers do](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/b2b-commercial-analytics-what-outperformers-do), December 2021. Case figures are McKinsey's own.
 - [Validity, The State of CRM Data Management in 2025](https://validity.com/resource-center/the-state-of-crm-data-management-in-2025). Vendor-run survey of 602 CRM users.
 - Tier shares, trigger decay periods and the whitespace table are **lowob**'s illustration.
 

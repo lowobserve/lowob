@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-conferences-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: 100 AI, crypto, fintech, GTM and security conferences for 2027, grouped by category in date order, with clash weeks flagged and every date checked at source.
@@ -593,7 +593,7 @@ Moves to early December in 2027. It last ran November 18 to 19, 2026. Still one 
 
 **2027 dates TBC · San Francisco** · [Official site](https://techcrunch.com/events/techcrunch-disrupt/)
 
-**lowob** couldn't load an official 2027 page. Per the EFF's event listing, Disrupt 2026 ran October 13 to 15 at Moscone West.
+No official 2027 page published. Per the EFF's event listing, Disrupt 2026 ran October 13 to 15 at Moscone West.
 
 ## Security
 

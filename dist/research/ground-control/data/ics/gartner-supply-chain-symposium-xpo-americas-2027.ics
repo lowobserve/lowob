@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gartner Supply Chain Symposium/Xpo 2027 (Americas)
+BEGIN:VEVENT
+UID:gartner-supply-chain-symposium-xpo-americas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (Americas)
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/supply-chain-us\nDetails: https://lowob.com/
+ research/ground-control/events/gartner-supply-chain-symposium-xpo-americas
+ -2027/
+URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-s
+ ymposium-xpo-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

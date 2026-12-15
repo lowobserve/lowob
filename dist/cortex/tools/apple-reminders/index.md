@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/apple-reminders/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
-> Summary: Is Apple Reminders worth it in 2027? Top pick for free tasks on Apple devices. Pricing, what to watch out for and alternatives.
+> Summary: Apple Reminders is free on iPhone, iPad and Mac with shared lists and Siri capture. Start here on Apple devices; mixed-device families should choose Todoist.
 
-**Apple Reminders in one line:** Apple Reminders is the task app built into iPhone, iPad, Mac and Apple Watch. It is **lowob**'s top pick for free tasks on Apple devices.
+Apple Reminders is the free task app built into iPhone, iPad and Mac, with shared lists for a household, as of December 14, 2026.
 
-**IN SHORT:** Start here on Apple devices. It is free, shared lists work for the household, and you can move to a paid app later if it runs out.
+**Verdict:** Start with Apple Reminders if the household is on Apple devices; skip it for mixed-device families, who should use Todoist so everyone sees the same list.
+
+**lowob take:** Most people looking at a paid task app have not run out of Reminders yet. Shared lists handle groceries and chores, and Siri already understands it. Move to a paid app only when a specific missing feature costs you time.
 
 ## Apple Reminders with your AI assistant
 
@@ -26,11 +28,31 @@ Read next in the Personal OS guide: [AI Scheduling Assistant for Calendar, Trave
 | Category | Free tasks on Apple devices |
 | **lowob** verdict | Top pick for free tasks on Apple devices |
 | Best for | Apple households who want a free shared list that Siri and the rest of the iPhone already understand. |
-| Pricing | Free with iPhone, iPad and Mac. The newer AI features need a device that supports Apple Intelligence. Check the vendor's site before you buy. |
+| Pricing | Free with iPhone, iPad and Mac; Apple lists no price or paid plan. Checked Dec 14, 2026. |
 | Watch out for | AI features such as auto-sorting lists need iPhone 15 Pro or later. It works poorly for anyone in the house without Apple devices. |
 | Notes | Free, built in |
 | Website | [apple.com](https://support.apple.com/guide/iphone/intro-to-reminders-iph9a1c2e9c4/ios) |
-| Last reviewed | 10 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Apple Reminders pricing in 2027
+
+Apple Reminders has no price: [Apple's Reminders guide](https://support.apple.com/guide/iphone/intro-to-reminders-iph9a1c2e9c4/ios) lists no plan or fee (checked December 14, 2026).
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Reminders app | $0 | None | Apple devices only; AI features such as auto-sorted lists need an Apple Intelligence device (iPhone 15 Pro or later) |
+
+**Free option:** The whole app is free.
+
+**What a year costs:** $0 a year, against $60 for Todoist Pro or $49.99 for TickTick Premium.
+
+## Apple Reminders watch-outs
+
+* **Data use and training:** Not addressed in Apple's Reminders guide.
+* **Export:** Apple's guide covers printing a list; it does not describe an export. Moving out means re-entering tasks or using a third-party importer.
+* **Cancellation:** Nothing to cancel.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Apple Reminders is
 
@@ -38,9 +60,9 @@ Apple Reminders is the task app built into iPhone, iPad, Mac and Apple Watch. In
 
 In a personal OS it belongs with [tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/). Pick one list that holds every task, then decide how much of your day you want an app to plan.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for free tasks on Apple devices in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for free tasks on Apple devices in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). It earns the place because it is free, shared lists work for a household and Siri already understands it. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Apple Reminders
 
@@ -54,16 +76,13 @@ It's the top pick for free tasks on Apple devices in [The Best Task and Planning
 
 Compare them all in [Best Task and Planning Apps](https://lowob.com/cortex/stack/tasks-and-planning/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Apple Reminders&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Apple Reminders&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-apple-reminders). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-apple-reminders)
 
 ## Sources
 
-* [Apple Reminders official site](https://support.apple.com/guide/iphone/intro-to-reminders-iph9a1c2e9c4/ios)
-* [Apple Reminders pricing and plan details](https://www.macrumors.com/guide/ios-26-notes-app-reminders-app/) (checked December 2026)
+* [Apple's Reminders guide](https://support.apple.com/guide/iphone/intro-to-reminders-iph9a1c2e9c4/ios) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -76,7 +95,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Apple Reminders is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Sources](#sources)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Apple Reminders is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Sources](#sources)

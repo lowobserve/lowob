@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Mind The Sec 2027 (a Black Hat event)
 BEGIN:VEVENT
 UID:mind-the-sec-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 SUMMARY:Mind The Sec 2027 (a Black Hat event)
 LOCATION:Transamerica Expo Center\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.mindthesec.com.br/\nDetails: https://lowob.com/research/ground-control
- /events/mind-the-sec-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ mindthesec.com.br/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/mind-the-sec-2027/
 URL:https://lowob.com/research/ground-control/events/mind-the-sec-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

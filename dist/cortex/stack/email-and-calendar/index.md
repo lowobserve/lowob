@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/cortex/stack/email-and-calendar/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
 > Summary: 8 email and calendar apps compared for 2027: Gmail with AI Inbox, Superhuman Mail, Shortwave and more. What each is best for and what to watch.
 
@@ -13,8 +13,8 @@ Published: 2026-12-08 · Updated: 2026-12-08
 | Tool | Verdict | Best for | Price |
 | --- | --- | --- | --- |
 | **[Gmail with AI Inbox](https://lowob.com/cortex/tools/gmail-with-ai-inbox/)** | Top pick for Google users | Anyone whose personal email is in Gmail and who wants AI help without adding another app. | Basic features in Gmail; more with paid Google AI or Workspace plans. |
-| **[Superhuman Mail](https://lowob.com/cortex/tools/superhuman-mail/)** | Top pick for heavy email | Heavy email users on Gmail or Microsoft accounts who will pay for speed. | Paid subscription only; check current plans. |
-| **[Shortwave](https://lowob.com/cortex/tools/shortwave/)** | Also worth a look for AI search across mail | Gmail users who often need to find things buried in years of email. | Free plan; paid plans for more AI features. |
+| **[Superhuman Mail](https://lowob.com/cortex/tools/superhuman-mail/)** | Top pick for heavy email | Heavy email users on Gmail or Microsoft accounts who will pay for speed. | Mail is on the Business plan: $33 a month billed annually, $40 monthly. |
+| **[Shortwave](https://lowob.com/cortex/tools/shortwave/)** | Also worth a look for AI search across mail | Gmail users who often need to find things buried in years of email. | 14-day trial; plans from $30 a seat. |
 | **[SaneBox](https://lowob.com/cortex/tools/sanebox/)** | Also worth a look for filtering low-priority mail | People whose inbox is buried in newsletters and notifications and who want it cleared without changing email apps. | Paid subscription after a free trial. |
 | **[Reclaim.ai](https://lowob.com/cortex/tools/reclaim-ai/)** | Top pick for protected time | People whose protected time keeps getting eaten by meetings. | Free plan; paid plans for more features. |
 | **[Fantastical](https://lowob.com/cortex/tools/fantastical/)** | Also worth a look for natural-language calendar on Apple devices | Apple users who add many events and want the fastest way to enter them. | Free basic version; premium subscription. |
@@ -33,7 +33,7 @@ For most Google users, the best email AI is the one already in the inbox. Route 
 
 If you live in email, it's the fastest way through. For lighter personal email, the AI already in Gmail or Outlook is usually enough.
 
-**Watch out:** Paid with no free plan, and no generic IMAP support. As a mail client it sees everything in your inbox, so check its scopes. [Read the Superhuman Mail review](https://lowob.com/cortex/tools/superhuman-mail/).
+**Watch out:** Mail needs the Business plan, and there is no generic IMAP support. As a mail client it sees everything in your inbox, so check its scopes. [Read the Superhuman Mail review](https://lowob.com/cortex/tools/superhuman-mail/).
 
 ### Shortwave: also worth a look for AI search across mail
 
@@ -79,15 +79,18 @@ Start from what you already use and the job that slips most. Then check the pers
 
 [Tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/), [Meeting notes and voice recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Family organizer apps](https://lowob.com/cortex/stack/family-organizers/), [Health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=AI%20Email%20and%20Calendar%20Apps&source=cortex-directory). Reviews are free and editorial; nobody pays for a pick.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=AI%20Email%20and%20Calendar%20Apps&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Head to head
 
 * [Calendly vs Cal.com](https://lowob.com/cortex/compare/calendly-vs-cal-com/)
+* [Fantastical vs Google Calendar](https://lowob.com/cortex/compare/fantastical-vs-google-calendar/)
+* [Reclaim.ai vs Motion](https://lowob.com/cortex/compare/reclaim-ai-vs-motion/)
+* [Superhuman Mail vs Shortwave](https://lowob.com/cortex/compare/superhuman-mail-vs-shortwave/)
 
 ## Common questions
 
-**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. No vendor pays for a listing. [How we review tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval.  [How we review tools](https://lowob.com/how-we-review/).
 
 **How often are these picks updated?** Twice a year. The next review is June 2027, and each review page shows when it was last checked.
 

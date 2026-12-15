@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-measure-ai-search-visibility/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: Measure AI search visibility with a fixed prompt set run monthly across engines, plus GA4, Search Console and Bing citation data. Templates included.
@@ -209,15 +209,16 @@ Write and run your 40-prompt baseline this week. To turn it into a single number
 - [Google Analytics Help: default channel group, including AI Assistant (accessed November 2026)](https://support.google.com/analytics/answer/9756891?hl=en)
 - [Search Engine Journal: GA4's AI Assistant channel undercounts your AI traffic (Jul 15, 2026)](https://searchenginejournal.com/ga4s-ai-assistant-channel-undercounts-your-ai-traffic-how-to-build-one-that-doesnt/580133)
 - [MarTech: GA4 now tracks AI chatbot traffic automatically (May 19, 2026)](https://martech.org/ga4-now-tracks-ai-chatbot-traffic-automatically/)
-- [Google Search Central: AI features and your website (updated Dec 10, 2025)](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central: Google's guide to optimizing for generative AI features on Google Search (updated December 2, 2026; accessed December 14, 2026)](https://developers.google.com/search/docs/appearance/ai-features)
 - [Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools (Feb 10, 2026)](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)
 - [Bing Search Blog: New AI visibility insights, including Citation Share (Jun 16, 2026)](https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare)
 - [OpenAI: overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots)
 - [Ahrefs: How to track and analyze AI traffic (updated May 31, 2026)](https://ahrefs.com/blog/track-analyze-ai-traffic)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Google guide citation updated December 14, 2026; other details last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
 - Nov 29, 2026: First published.
 - Nov 29, 2026: First published.
+- Dec 14, 2026: Google source updated to its December 2, 2026 guide.

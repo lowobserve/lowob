@@ -4,14 +4,14 @@ Source: https://lowob.com/research/the-round-has-stalled/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-11
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: A stalled round is a process fault or an evidence gap, and the pass reasons tell you which.
+> Summary: A stalled round is a process fault or an evidence gap, and the pass reasons tell you which. Read them, fix the gap or pause, then compress into two weeks.
 
 <section id="answer">
 
-A stalled round is a process fault or an evidence gap, and the pass reasons tell you which. Read them, fix the gap or pause, then compress what is left into two weeks. Stalls are more common in 2026 than the headline numbers suggest: deals under $100 million took only 12.5% of US venture dollars in the first half of the year, and seed capital on Carta's platform fell by 42%, so many companies are competing for a smaller pool.
+A stalled round is a process fault or an evidence gap, and the pass reasons tell you which. Read them, fix the gap or pause, then compress into two weeks. Read them, fix the gap or pause, then compress what is left into two weeks. Stalls are more common in 2026 than the headline numbers suggest: deals under $100 million took only 12.5% of US venture dollars in the first half of the year, and seed capital on Carta's platform fell by 42%, so many companies are competing for a smaller pool.
 
 </section>
 

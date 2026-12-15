@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-model-drift/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-15
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Systems
 
 > Summary: Model drift is a live model's results changing after launch. Learn the six types, how to detect drift, what PSI value means drift, and which tools watch for it.
@@ -167,7 +167,7 @@ Pick tools by what you run. This table is based on vendor documentation checked 
 
 A few details matter when choosing. NannyML's CBPE (confidence-based performance estimation) estimates classification performance from the model's predicted probabilities, and its documentation lists the assumptions: well-calibrated probabilities (it can calibrate them on reference data), no concept drift, no shift into input regions never seen in training, and a large enough sample. The no-concept-drift assumption is the big one, since concept drift is the type that hurts most. DLE (direct loss estimation) trains a LightGBM "nanny model" to predict the monitored model's loss on each row, with similar assumptions.
 
-AWS's SageMaker page carries an undated notice that Model Monitor is no longer open to new customers. Existing customers can keep using it, and AWS says it keeps investing in security and availability but plans no new features. Google's documentation of its specific drift methods and default thresholds wasn't checked for this piece.
+AWS's SageMaker page carries an undated notice that Model Monitor is no longer open to new customers. Existing customers can keep using it, and AWS says it keeps investing in security and availability but plans no new features. Google's specific drift methods and default thresholds aren't covered here.
 
 For open-source options on the LLM side, see [open-source LLM observability tools](https://lowob.com/research/open-source-llm-observability-tools/). For what they cost on the same workload, see the [LLM observability cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/). If you score production answers with a second model, [LLM as a judge](https://lowob.com/research/llm-as-a-judge-explained/) covers how that works.
 

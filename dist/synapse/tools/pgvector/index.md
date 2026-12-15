@@ -2,45 +2,69 @@
 
 Source: https://lowob.com/synapse/tools/pgvector/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: pgvector is an open-source Postgres extension that stores embeddings and runs similarity search inside the Postgres database you already have.
+> Summary: pgvector is a free, open-source Postgres extension for vector search, released under the PostgreSQL License, so its only cost is the Postgres instance it runs on.
 
-**pgvector in one line:** pgvector is an open-source Postgres extension that stores embeddings and runs similarity search inside the Postgres database you already have. It is **lowob**'s top pick for vector search.
+**Verdict:** Use it if the team already runs Postgres and is adding vector search for the first time; move to a dedicated vector database only when measurements show one Postgres instance can no longer hold the index or the latency target. It is **lowob**'s top pick for vector search.
 
-**IN SHORT:** It's the simplest path for most teams.
+**lowob take:** There is no pgvector bill, but there is a Postgres bill, and vectors are hungry: on Supabase's sizing, 1 million 1,536-dimension vectors lands on a 2XL instance at $410 a month. That is still usually cheaper than a second system to run and keep in sync. Start here and leave when the numbers say so.
 
 ## Key facts
 
-|  |  |
+|   |   |
 | --- | --- |
 | Category | Vector search |
-| lowob verdict | Top pick for vector search |
+| **lowob** verdict | Top pick for vector search |
 | Best for | Most teams adding vector search for the first time. |
-| Pricing | Free and open source. Check the vendor's pricing page before you buy. |
+| Not for | Very large or latency-critical vector workloads that justify a dedicated database. |
+| Pricing | $0. Open source; the cost is Postgres hosting. Checked Dec 13, 2026. |
+| The bill is set by | The Postgres instance: memory, CPU and disk. |
+| Ownership | Open-source project under the PostgreSQL License. No vendor sells it and there is no SLA. |
 | Watch out for | At very large scale, a dedicated vector database may perform better. |
-| Notes | Open source |
 | Website | [github.com/pgvector/pgvector](https://github.com/pgvector/pgvector) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## pgvector pricing in 2027
+
+pgvector has no price list. The license and limits below come from [pgvector's GitHub repository](https://github.com/pgvector/pgvector), checked December 13, 2026; hosting prices come from [Supabase's pricing page](https://supabase.com/pricing), checked December 14, 2026.
+
+| Plan | Price | Unit that sets the bill | What it includes |
+| --- | --- | --- | --- |
+| Open source | $0 | Postgres compute, memory and disk | HNSW and IVFFlat indexes; vectors up to 2,000 dimensions indexed, 4,000 as half-precision |
+
+**Free option:** The extension is free. Self-host it, or switch it on at a hosted Postgres provider.
+
+**Worked cost:** On [Supabase](https://lowob.com/synapse/tools/supabase/), a small project runs pgvector inside the $25 a month Pro plan. At 1 million 1,536-dimension vectors, Supabase's sizing points to a 2XL instance (32 GB of memory) at $410 a month.
+
+**Costs to watch:** Memory is the cost driver: an HNSW index has to fit in RAM to stay fast.
+
+## Watch-outs from pgvector's own terms
+
+* Indexed vectors are capped at 2,000 dimensions for the standard type, so 3,072-dimension embeddings need half-precision or dimension reduction.
+* There is no vendor, so no SLA and no support contract beyond what the Postgres host provides.
+* At 1 million 1,536-dimension vectors it is not near-free: plan for an instance in the hundreds of dollars a month.
+* At very large scale a dedicated vector database may perform better.
 
 ## What pgvector is
 
-pgvector is an open-source Postgres extension that stores embeddings and runs similarity search inside the Postgres database you already have.
+pgvector is an open-source Postgres extension that stores embeddings and runs similarity search inside an existing Postgres database.
 
-In **lowob**'s stack map it sits under [vector and search databases](https://lowob.com/synapse/stack/vector-and-search-databases/), part of the plumbing layer. Retrieval infrastructure. Use a managed service unless you have engineers.
+In **lowob**'s stack map it sits under [vector and search databases](https://lowob.com/synapse/stack/vector-and-search-databases/), part of the plumbing layer. Retrieval infrastructure. Use a managed service unless the team has engineers.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for vector search in [**lowob** top picks for 2027: data, memory and context](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/). Every pick passes the same test: a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap.
+It's the top pick for vector search in [**lowob** top picks for 2027: data, memory and context](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/).
 
 ## Alternatives to pgvector
 
 * [**Qdrant**](https://lowob.com/synapse/tools/qdrant/): open-source pick for self-hosted vector search. Teams that have outgrown vector search in Postgres.
-* **Pinecone**: Best for a fully managed vector database with minimal operations. Easy start.
-* **Weaviate**: Best for open-source vector search with hybrid search built in. Self-host or cloud.
-* **Chroma**: Best for simple embedding storage for prototypes and small apps. Open source.
-* **Milvus (Zilliz)**: Best for very large vector workloads. Open source with a managed cloud.
-* **turbopuffer**: Best for cheap vector search at large scale on object storage. Cost-efficient.
+* [**Pinecone**](https://lowob.com/synapse/tools/pinecone/): Best for a fully managed vector database with minimal operations. Easy start.
+* [**Weaviate**](https://lowob.com/synapse/tools/weaviate/): Best for open-source vector search with hybrid search built in. Self-host or cloud.
+
+Side by side: [Pinecone vs Qdrant vs pgvector](https://lowob.com/synapse/compare/pinecone-vs-qdrant-vs-pgvector/).
+
+Also in the category, without a **lowob** review yet: Chroma, Milvus (Zilliz) and turbopuffer.
 
 See every option in [vector and search databases](https://lowob.com/synapse/stack/vector-and-search-databases/).
 
@@ -52,31 +76,19 @@ See every option in [vector and search databases](https://lowob.com/synapse/stac
 * [The Top 100 AI Agent Infrastructure Tools for 2027](https://lowob.com/research/top-100-ai-agent-infrastructure-2027/)
 * [How to build your own AI personal assistant](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-pgvector-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=pgvector&source=synapse-review). Reviews are free and editorial; nobody pays for a pick.
+## Common questions
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page. [How we review tools](https://lowob.com/how-we-review/).
+**What does pgvector cost?** Nothing for the extension, which is open source under the PostgreSQL License. The cost is the Postgres instance: from $25 a month on a small managed plan to about $410 a month for 1 million 1,536-dimension vectors on Supabase.
 
-Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=tool-pgvector). It starts with a free one-hour consultation.
+**Does a team need a separate vector database?** Usually not at first. pgvector stores embeddings and runs similarity search inside the Postgres database already in use, which removes a second system to sync.
+
+**When does pgvector stop being enough?** When the index no longer fits in one instance's memory or misses the latency target. Qdrant is **lowob**'s open-source pick for teams at that point.
+
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-pgvector-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=pgvector&source=synapse-review).
+
+Connecting pgvector to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-pgvector)
 
 ## Sources
 
-* [pgvector official site](https://github.com/pgvector/pgvector)
+* [pgvector's GitHub repository](https://github.com/pgvector/pgvector), checked December 13, 2026
 * [**lowob** top picks for 2027: data, memory and context](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/)
-
-**lowob** SYNAPSE · free tool
-
-### Build your 2027 stack.
-
-Seven questions, a starting stack and a 30-day plan, plus 582 tools and 90 **lowob** picks. Free, and nothing you type leaves your browser.
-
-[Build my stack →](https://lowob.com/synapse/stack/)
-
-[The 2027 stack](https://lowob.com/synapse/stack/)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What pgvector is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Related research](#related-research)

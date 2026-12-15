@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/research/ai-pricing-index/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
-> Summary: How 26 AI products price going into 2027: 11 charge a seat plus a meter, 4 publish no price, and 7 hide the meter rate.
+> Summary: How 26 AI products price going into 2027: 11 charge a seat plus a meter, 4 publish no price, and 7 of the 19 metered products hide the meter rate.
 
 **The lowob AI Pricing Index tracks the public pricing of 26 AI products. Going into 2027, 19 of them meter usage in some way, and the most common model is a seat plus a meter (11 of 26).** 4 publish no price at all, and 7 of the 19 metered products don't say what the meter costs.
 
@@ -16,7 +16,7 @@ Pricing your own agent? See [Pricing an agent the buyer can model](https://lowob
 
 ## Key facts
 
-Counts are from the 26 products in this edition. Each product's row in the index below links to the page we checked.
+Counts are from the 26 products in this edition. Each product's row in the index below links to the page checked.
 
 | Finding | Value | Basis |
 | --- | --- | --- |
@@ -27,13 +27,13 @@ Counts are from the 26 products in this edition. Each product's row in the index
 | Publish no price | 4 of 26 | All four sell agents or revenue tools |
 | Meter price not published | 7 of 19 metered products | The rate for the meter is missing from the pricing page |
 | Say unused credits expire | 3 of 26 | HubSpot (two agents) and Salesforce; most pages don't say |
-| Edition | Q1 2027 | Checked 28 November to 9 December 2026, for Q1 2027 planning; Q2 2027 edition due in March |
+| Edition | Q1 2027 | Checked November 28 to December 9, 2026, for Q1 2027 planning; Q2 2027 edition due in March |
 
 ## How do AI products price going into 2027?
 
 Most of these products still sell a seat or a plan, then put a meter beside it. ChatGPT Business, Claude Team, Notion Business, GitHub Copilot and Replit all work this way: a monthly price per person, an included allowance, and credits or API-rate billing beyond it. Pure seats now show up mostly in meeting notes and in Google Workspace, where Gemini comes bundled into the suite price.
 
-Customer service is the one category where outcome pricing is published and simple: Fin charges $0.99 per outcome, at most one per conversation, with a $49 monthly minimum that covers 50 outcomes. Zendesk sells seats with automated resolutions on top, at $1.50 committed or $2.00 pay as you go. Salesforce offers three ways to pay for the same agents: Flex Credits, $2 per conversation, or a $125 flat fee per user.
+Customer service is the one category where outcome pricing is published and simple: Fin charges $0.99 per outcome, at most one per conversation, with a $49 monthly minimum that covers 50 outcomes. Zendesk sells seats with automated resolutions on top, at $1.50 committed or $2.00 pay as you go. Salesforce offers three ways to pay for the same agents: Flex Credits, $2 per conversation, or a $150 per-user add-on with unmetered employee use.
 
 ## The index
 
@@ -43,67 +43,67 @@ Entry price is the lowest paid price per month that buys the AI product, in US d
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
-| [ChatGPT Business](https://learn.chatgpt.com/docs/pricing) | Seat plus meter | $20 per user, billed annually ($25 monthly); 2+ users | Credits beyond included limits Not published ("depends on your plan or agreement") | 9 Dec |
-| [Claude Team (standard seat)](https://claude.com/pricing) | Seat plus meter | $20 per seat, billed annually ($25 monthly); 2 to 150 seats | Usage credits at API rates, if turned on API list rates | 9 Dec |
-| [Claude Enterprise](https://claude.com/pricing) | Seat plus meter | $20 per seat, annual only; 20-seat minimum | All usage billed at API rates API list rates | 9 Dec |
-| [Microsoft 365 Copilot Business](https://www.microsoft.com/en-us/microsoft-365/copilot/pricing) | Seat plus meter | $21 per user, billed annually ($25.20 monthly; $18 first-year offer) | Copilot Credits for agents and some features $200 per 25,000-credit pack (about $0.008 a credit) | 28 Nov |
-| [Google Workspace Business Standard](https://workspace.google.com/pricing?hl=en_us) | Seat (AI bundled) | $14 per user; 50% off until Feb 9, 2027 | None for core Gemini; "AI Expanded Access" add-on Add-on price not shown | 9 Dec |
-| [Notion Business](https://www.notion.com/pricing) | Seat plus meter | $20 per seat, billed monthly (up to 20% off yearly) | Notion credits for extra AI use Not published | 9 Dec |
+| [ChatGPT Business](https://learn.chatgpt.com/docs/pricing) | Seat plus meter | $20 per user, billed annually ($25 monthly); 2+ users | Credits beyond included limits Not published ("depends on your plan or agreement") | Dec 9 |
+| [Claude Team (standard seat)](https://claude.com/pricing) | Seat plus meter | $20 per seat, billed annually ($25 monthly); 2 to 150 seats | Usage credits at API rates, if turned on API list rates | Dec 9 |
+| [Claude Enterprise](https://claude.com/pricing) | Seat plus meter | $20 per seat, annual only; 20-seat minimum | All usage billed at API rates API list rates | Dec 9 |
+| [Microsoft 365 Copilot Business](https://www.microsoft.com/en-us/microsoft-365/copilot/pricing) | Seat plus meter | $21 per user, billed annually ($25.20 monthly; $18 first-year offer) | Copilot Credits for agents and some features $200 per 25,000-credit pack (about $0.008 a credit) | Nov 28 |
+| [Google Workspace Business Standard](https://workspace.google.com/pricing?hl=en_us) | Seat (AI bundled) | $14 per user; 50% off until Feb 9, 2027 | None for core Gemini; "AI Expanded Access" add-on Add-on price not shown | Dec 9 |
+| [Notion Business](https://www.notion.com/pricing) | Seat plus meter | $20 per seat, billed monthly (up to 20% off yearly) | Notion credits for extra AI use Not published | Dec 9 |
 
 ### Customer service agents
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
-| [Fin AI Agent](https://fin.ai/pricing) | Outcome | $49 monthly minimum, includes 50 outcomes | Outcomes (at most one per conversation) $0.99 per outcome; $1.99 per voice outcome | 9 Dec |
-| [Zendesk AI agents (Suite Team)](https://www.zendesk.com/pricing/) | Seat plus outcome | $55 per agent, billed annually ($69 monthly) | Automated resolutions $1.50 committed; $2.00 pay as you go | 9 Dec |
-| [Salesforce Agentforce](https://www.salesforce.com/agentforce/pricing/) | Credits | $500 per 100,000 Flex Credits; or $2 per conversation; or $125/user flat | Flex Credits (20 per action, 30 per voice action) $0.005 a credit, about $0.10 an action | 9 Dec |
-| [HubSpot Customer Agent](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing) | Seat plus meter | No standalone price needs a paid HubSpot subscription | HubSpot Credits (50 per resolved conversation) $0.010 a credit overage | 9 Dec |
-| [Sierra](https://sierra.ai/pricing) | Not published | No standalone price per contract | Outcomes, set per contract Not published | 28 Nov |
-| [Decagon](https://decagon.ai/resources/pricing-ai-agent) | Not published | No standalone price per contract | Not published Not published | 28 Nov |
+| [Fin AI Agent](https://fin.ai/pricing) | Outcome | $49 monthly minimum, includes 50 outcomes | Outcomes (at most one per conversation) $0.99 per outcome; $1.99 per voice outcome | Dec 9 |
+| [Zendesk AI agents (Suite Team)](https://www.zendesk.com/pricing/) | Seat plus outcome | $55 per agent, billed annually ($69 monthly) | Automated resolutions $1.50 committed; $2.00 pay as you go | Dec 9 |
+| [Salesforce Agentforce](https://www.salesforce.com/agentforce/pricing/) | Credits | $500 per 100,000 Flex Credits; or $2 per conversation; or $150/user add-on | Flex Credits (20 per action, 30 per voice action) $0.005 a credit, about $0.10 an action | Dec 13 |
+| [HubSpot Customer Agent](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing) | Seat plus meter | No standalone price needs a paid HubSpot subscription | HubSpot Credits (50 per resolved conversation) $0.010 a credit overage | Dec 9 |
+| [Sierra](https://sierra.ai/pricing) | Not published | No standalone price per contract | Outcomes, set per contract Not published | Nov 28 |
+| [Decagon](https://decagon.ai/resources/pricing-ai-agent) | Not published | No standalone price per contract | Not published Not published | Nov 28 |
 
 ### Sales agents
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
-| [HubSpot Prospecting Agent](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing) | Seat plus meter | No standalone price needs a paid HubSpot subscription | HubSpot Credits (100 per lead) $0.010 a credit, about $1.00 a lead | 28 Nov |
-| [AiSDR (pay as you go)](https://aisdr.com/pricing/) | Usage | No standalone price no monthly fee; billed daily | People prospected $1.50 per person | 9 Dec |
-| [Reply.io Jason AI](https://reply.io/pricing/) | Tiered by volume | $500 per month, billed annually, for 1,000 active contacts | Active contacts $500 to $3,000 a month for 1,000 to 10,000 contacts (annual) | 9 Dec |
-| [Artisan (Ava)](https://www.artisan.co/pricing) | Not published | No standalone price talk to sales | Not published Not published | 9 Dec |
+| [HubSpot Prospecting Agent](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing) | Seat plus meter | No standalone price needs a paid HubSpot subscription | HubSpot Credits (100 per lead) $0.010 a credit, about $1.00 a lead | Nov 28 |
+| [AiSDR (pay as you go)](https://aisdr.com/pricing/) | Usage | No standalone price no monthly fee; billed daily | People prospected $1.50 per person | Dec 9 |
+| [Reply.io Jason AI](https://reply.io/pricing/) | Tiered by volume | $500 per month for 1,000 active contacts ($400 billed annually) | Active contacts $500 to $3,000 a month for 1,000 to 10,000 contacts ($400 to $2,400 billed annually) | Dec 9 |
+| [Artisan (Ava)](https://www.artisan.co/pricing) | Not published | No standalone price talk to sales | Not published Not published | Dec 9 |
 
 ### Sales data and agents
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
-| [Clay (Launch)](https://www.clay.com/pricing) | Tiered credits | $167 per month (pricing FAQ says from $185); 10% off annual | Actions and data credits Data credits from $0.05; actions under $0.01; top-ups at a 30% premium | 9 Dec |
+| [Clay (Launch)](https://www.clay.com/pricing) | Tiered credits | $167 per month (pricing FAQ says from $185); 10% off annual | Actions and data credits Data credits from $0.05; actions under $0.01; top-ups at a 30% premium | Dec 9 |
 
 ### Revenue intelligence
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
-| [Gong](https://www.gong.io/pricing/) | Not published | No standalone price per user plus a platform fee | Not published Not published | 9 Dec |
+| [Gong](https://www.gong.io/pricing/) | Not published | No standalone price per user plus a platform fee | Not published Not published | Dec 9 |
 
 ### Coding agents
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
 | [GitHub Copilot Pro](https://github.com/features/copilot/plans) | Seat plus meter | $10 per user | GitHub AI Credits $0.01 a credit | 9 Dec |
-| [Grok Build Premium (formerly Cursor)](https://grok.com/pricing) | Tiered usage | $30 per month; Plus $8, Super $100, Ultra $200 | Shared usage pool; third-party models billed separately Not published on the pricing page | 9 Dec |
-| [Devin Pro](https://devin.ai/pricing) | Tiered usage | $20 per month; Teams $80 flat with shared credits | Usage allowance and on-demand credits Not published on the pricing page | 9 Dec |
+| [Grok Build Premium (formerly Cursor)](https://grok.com/pricing) | Tiered usage | $30 per month; Plus $8, Super $100, Ultra $200 | Shared usage pool; third-party models billed separately Not published on the pricing page | Dec 9 |
+| [Devin Pro](https://devin.ai/pricing) | Tiered usage | $20 per month; Teams $80 flat with shared credits | Usage allowance and on-demand credits Not published on the pricing page | Dec 9 |
 
 ### App builders
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
-| [Replit Core](https://replit.com/pricing) | Seat plus meter | $20 per month ($18 billed annually) | Model usage beyond included credit Not stated on the pricing page | 9 Dec |
-| [Lovable Pro](https://lovable.dev/pricing) | Tiered credits | $25 per month (2 months free yearly) | Credits per prompt (0.5 to 1.7 shown) Top-up price not shown | 9 Dec |
+| [Replit Core](https://replit.com/pricing) | Seat plus meter | $20 per month ($18 billed annually) | Model usage beyond included credit Not stated on the pricing page | Dec 9 |
+| [Lovable Pro](https://lovable.dev/pricing) | Tiered credits | $25 per month (2 months free yearly) | Credits per prompt (0.5 to 1.7 shown) Top-up price not shown | Dec 9 |
 
 ### Meeting notes
 
 | Product | Model | Entry price | Meter and its price | Checked |
 | --- | --- | --- | --- | --- |
-| [Granola Business](https://www.granola.ai/pricing) | Seat | $14 per user, monthly only | None Not applicable | 9 Dec |
-| [Otter Business](https://otter.ai/pricing) | Seat | $19.99 per user, billed annually ($30 monthly list) | None (AI Chat capped at 200 queries) Not applicable | 9 Dec |
-| [Fireflies Business](https://fireflies.ai/pricing) | Seat plus meter | $19 per seat, billed annually ($29 monthly) | AI credits Not published | 9 Dec |
+| [Granola Business](https://www.granola.ai/pricing) | Seat | $14 per user, monthly only | None Not applicable | Dec 9 |
+| [Otter Business](https://otter.ai/pricing) | Seat | $19.99 per user, billed annually ($30 monthly list) | None (AI Chat capped at 200 queries) Not applicable | Dec 9 |
+| [Fireflies Business](https://fireflies.ai/pricing) | Seat plus meter | $19 per seat, billed annually ($29 monthly) | AI credits Not published | Dec 9 |
 
 [Download the index as CSV](https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.csv) or [JSON](https://lowob.com/research/ai-pricing-index/data/ai-pricing-index-2027-q1.json). Free to use with a link back.
 
@@ -131,10 +131,10 @@ Each product's public pricing page is read directly, and every field comes from 
 * **Scope.** 26 AI products across workplace assistants, customer service agents, sales tools, coding and app builders, and meeting notes. Products were chosen because buyers compare them and because **lowob** RESEARCH already covers them.
 * **Pricing model.** Seat: a price per person with no AI meter. Seat plus a meter: a seat with credits, outcomes or API-rate usage beyond an allowance. Tiered: plans defined by usage pools or volume. Credits, usage or outcome: you pay per unit.
 * **Published.** Yes means a buyer can work out the full monthly bill from the vendor's pages. Partly means the seat or plan price is public but the meter rate is not.
-* **Dates.** Most pages were checked on December 9, 2026. Microsoft, Sierra, Decagon and two HubSpot details carry the November 28 date of our earlier check, because their pages couldn't be read this time.
+* **Dates.** Most pages were checked on December 9, 2026. Microsoft, Sierra, Decagon and two HubSpot details carry the November 28 date of the earlier check.
 * **Cadence.** Quarterly, published ahead of each quarter. The Q2 2027 edition is due in March 2027 and will add a column for what changed.
 
-Spotted an error, or a price that has changed? [Send a correction](https://lowob.com/contact/?topic=pricing-index&source=research-ai-pricing-index) and we'll fix the row and note it in the changelog.
+Spotted an error, or a price that has changed? [Send a correction](https://lowob.com/contact/?topic=pricing-index&source=research-ai-pricing-index) and the row will be fixed and noted in the changelog.
 
 ## What we'd do
 
@@ -217,4 +217,4 @@ Using a chart or the data? Credit "Source: **lowob** RESEARCH" and link to this 
 
 Changelog
 
-* 9 Dec 2026: First edition (Q1 2027). 26 products, checked 28 November to 9 December 2026.
+* Dec 9, 2026: First edition (Q1 2027). 26 products, checked November 28 to December 9, 2026.

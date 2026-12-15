@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-golden-record/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-02
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: A golden record is one trusted version of a customer or account. How entity resolution matches records, how survivorship picks values, and what tools cost.
@@ -164,7 +164,7 @@ The choice depends on where your data lives and how much of it there is. This ta
 
 | Tool | Type | How it matches | Price (checked Dec 13, 2026) | Fits | Watch for |
 |---|---|---|---|---|---|
-| Salesforce Duplicate Management | Built into CRM | Matching rules with exact and fuzzy methods; block or warn | Part of Salesforce; edition limits not checked | Stopping duplicates at entry | 5 active matching rules per object; little help linking outside systems |
+| Salesforce Duplicate Management | Built into CRM | Matching rules with exact and fuzzy methods; block or warn | Part of Salesforce; edition limits not listed here | Stopping duplicates at entry | 5 active matching rules per object; little help linking outside systems |
 | HubSpot deduplication | Built into CRM | Contacts by email; companies by primary domain | Automatic deduplication built in; the page doesn't say which plans include the duplicate management tool | Small teams on HubSpot | Companies from the API or installed third-party sync apps aren't deduplicated by domain |
 | AWS Entity Resolution | Managed cloud service | Rule-based, ML or data-provider matching | $0.25 per 1,000 records (rules or ML); $0.10 per 1,000 plus provider subscription | Teams already on AWS | Every record processed is billed, matched or not; no free tier |
 | Splink | Open source Python library (MIT) | Fellegi-Sunter probabilistic scoring | No license fee | Data teams on DuckDB, Spark, PostgreSQL or SQLite | You own setup, tuning and the review queue |

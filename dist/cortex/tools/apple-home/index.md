@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/apple-home/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is Apple Home worth it in 2027? Top pick for simple smart-home hub. Best for all-Apple households that want a simple smart home.
+> Summary: Apple Home is free on Apple devices, but automations and camera video need an Apple TV or HomePod hub. Best for all-iPhone homes; Android homes should skip it.
 
-**Apple Home in one line:** Apple Home is the smart-home app on Apple devices, supporting Matter devices and using an Apple TV or HomePod as the home hub. It is **lowob**'s top pick for simple smart-home hub.
+Apple Home is the free smart-home app on iPhone, iPad and Mac, and it needs an Apple TV or HomePod as a home hub for features such as HomeKit Secure Video, as of December 13, 2026.
 
-**IN SHORT:** Buy Matter devices so you keep the option to switch hubs later.
+**Verdict:** Use Apple Home if every phone in the house is an iPhone and you want a smart home that needs no upkeep; skip it if anyone uses Android or you want the control Home Assistant gives.
+
+**lowob take:** It is the least work of any hub, and Apple says Home data is stored so Apple cannot read it. The catch is the hub: plan on an Apple TV or HomePod. Buy Matter devices so the house can move to another hub later.
 
 ## Apple Home with your AI assistant
 
@@ -24,12 +26,34 @@ Read next in the Personal OS guide: [Home and Car with AI: Maintenance and the S
 |  |  |
 | --- | --- |
 | Category | Simple smart-home hub |
-| lowob verdict | Top pick for simple smart-home hub |
+| **lowob** verdict | Top pick for simple smart-home hub |
 | Best for | All-Apple households that want a simple smart home. |
-| Pricing | Free app; hub hardware needed. Check the vendor's site before you buy. |
+| Pricing | Free app. A home hub (Apple TV or HomePod) and, for camera video, an iCloud+ plan cost extra. Checked Dec 13, 2026. |
 | Watch out for | Needs a home hub device for automations and remote access. Less flexible than Home Assistant. |
 | Website | [www.apple.com/home-app](https://www.apple.com/home-app/) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Apple Home pricing in 2027
+
+Apple Home has no price: [Apple's Home app page](https://www.apple.com/home-app/) lists no plan or fee (checked December 13, 2026). The costs sit around it.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Home app | $0 | None | Supports Matter accessories, sold separately |
+| Home hub | Hardware | One-time | Apple TV or HomePod; required for Adaptive Temperature, robot vacuum automations and HomeKit Secure Video |
+| HomeKit Secure Video | iCloud+ plan | Monthly | Needs a supported iCloud+ plan plus a home hub; price not shown on the Home page |
+
+**Free option:** The app is free on Apple devices.
+
+**What a year costs:** $0 a year for the app. A household adds the one-time cost of an Apple TV or HomePod, and an iCloud+ plan only if it wants recorded camera video.
+
+## Apple Home watch-outs
+
+* **Data use and training:** Apple says Home data is "stored in a way that Apple can't read it" and encrypted end to end. Keep locks and alarms away from any assistant.
+* **Export:** Not published on Apple's Home page. Matter devices can be added to another hub, which is the practical exit.
+* **Cancellation:** Nothing to cancel for the app. iCloud+ is managed in Apple account settings.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Apple Home is
 
@@ -37,29 +61,26 @@ Apple Home is the smart-home app on Apple devices, supporting Matter devices and
 
 In a personal OS it belongs with [smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/). One hub, Matter devices, a home file of your own, and no assistant near the locks.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for simple smart-home hub in [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for simple smart-home hub in [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/). It earns the place because it is the lowest-effort hub for an all-Apple home. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Apple Home
 
 * [**Home Assistant**](https://lowob.com/cortex/tools/home-assistant/): top pick for open, local smart-home hub. People who want an open, local smart-home hub their assistant can reach.
 * [**Google Home**](https://lowob.com/cortex/tools/google-home/): top pick for simple smart-home hub. Android and Google households that want a simple smart home.
 * [**SmartThings**](https://lowob.com/cortex/tools/smartthings/): top pick for simple smart-home hub. Samsung and Android households that want broad device support without running their own hub software.
-* [**Centriq**](https://lowob.com/cortex/tools/centriq/): top pick for manuals and appliance catalog from a photo. Anyone setting up a home file who wants manuals and model numbers gathered in an afternoon.
 * [**HomeZada**](https://lowob.com/cortex/tools/homezada/): top pick for home maintenance, inventory and projects. Homeowners who want ongoing maintenance reminders and an inventory for insurance.
 
 Compare them all in [Best Smart Home Hubs and Home Maintenance Apps](https://lowob.com/cortex/stack/smart-home-and-maintenance/).
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-apple-home-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Apple%20Home&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-apple-home-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Apple%20Home&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-apple-home). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-apple-home)
 
 ## Sources
 
-* [Apple Home official site](https://www.apple.com/home-app/)
+* [Apple's Home app page](https://www.apple.com/home-app/) (checked December 13, 2026)
 * [**lowob** top picks for 2027: home, smart home and car](https://lowob.com/research/lowob-top-picks-2027-home-and-car/) (with its own sources)
 
 **lowob** CORTEX · Personal OS builder
@@ -73,6 +94,8 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Apple Home is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Apple Home is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/outbound-sales-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: 67% of B2B buyers prefer a rep-free experience and cold email replies sit near 3.4%. What outbound sales looks like in 2027 and what to do now.
@@ -242,7 +242,7 @@ Pull last quarter's outbound meetings and tag each with the reason the prospect 
 
 ## Method and limits
 
-This page combines Gartner buyer surveys and predictions (one via destinationCRM because Gartner's page didn't load), mailbox provider sender rules from Google, Yahoo and Microsoft, vendor cold email benchmarks from Instantly and Belkins, a Belkins survey of AI lead-gen users (small sample, skewed to small companies), Bridge Group SDR benchmarks (2024 to 2025 data), TechCrunch reporting on 11x, and trade reporting on LinkedIn limits. Vendor benchmarks measure their own customers and define reply rate differently. LinkedIn limits are community estimates; LinkedIn doesn't publish them. Where the page uses rules of thumb they are labeled **lowob** RESEARCH.
+This page combines Gartner buyer surveys and predictions (one via destinationCRM), mailbox provider sender rules from Google, Yahoo and Microsoft, vendor cold email benchmarks from Instantly and Belkins, a Belkins survey of AI lead-gen users (small sample, skewed to small companies), Bridge Group SDR benchmarks (2024 to 2025 data), TechCrunch reporting on 11x, and trade reporting on LinkedIn limits. Vendor benchmarks measure their own customers and define reply rate differently. LinkedIn limits are community estimates; LinkedIn doesn't publish them. Where the page uses rules of thumb they are labeled **lowob** RESEARCH.
 
 ## References
 
@@ -269,6 +269,6 @@ This page combines Gartner buyer surveys and predictions (one via destinationCRM
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

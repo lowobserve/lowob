@@ -4,14 +4,14 @@ Source: https://lowob.com/research/the-reason-nobody-types/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-08-26
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The operative reason for many decisions is political, personal, embarrassing or legally sensitive.
+> Summary: The operative reason for many decisions is political, personal, embarrassing or legally sensitive. Records that hold only the sayable reason mislead.
 
 <section id="answer">
 
-The operative reason for many decisions is political, personal, embarrassing or legally sensitive. A system that only records the sayable reason produces clean, coherent and quietly false records, and precedent built on them misleads. Research on organizational silence and psychological safety explains why people withhold, and Gary Klein's premortem shows that changing the frame of a question changes what people will say. No design fully fixes this, but a completeness flag, scoped visibility, a cynic's question and outcome write-back make it much better.
+The operative reason for many decisions is political, personal, embarrassing or legally sensitive. Records that hold only the sayable reason mislead. A system that only records the sayable reason produces clean, coherent and quietly false records, and precedent built on them misleads. Research on organizational silence and psychological safety explains why people withhold, and Gary Klein's premortem shows that changing the frame of a question changes what people will say. No design fully fixes this, but a completeness flag, scoped visibility, a cynic's question and outcome write-back make it much better.
 
 </section>
 

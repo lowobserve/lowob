@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/tool-map/
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Which tool answers which question when a campaign, form or CRM handoff goes wrong.
+> Summary: Which tool answers which question when a campaign, form or CRM handoff goes wrong, and how to translate the same workflow to another channel.
 
 Use the category you already have and trace the work end to end. Products in this guide are examples. Check access, supported integrations and account eligibility before building around one.
 

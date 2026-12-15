@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/things-3/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
-> Summary: Is Things 3 worth it in 2027? Top pick for personal tasks on Apple devices. Pricing, what to watch out for and alternatives.
+> Summary: Things 3 is a one-time purchase: $49.99 for Mac, $19.99 for iPad and $9.99 for iPhone, $79.97 for all three. Best for solo Apple users; no shared lists.
 
-**Things 3 in one line:** Things 3 is a personal task manager from Cultured Code for Mac, iPhone, iPad, Apple Watch and Vision Pro. It is **lowob**'s top pick for personal tasks on Apple devices.
+Things 3 is a one-time purchase on the US App Store: $49.99 for Mac, $19.99 for iPad and $9.99 for iPhone and Apple Watch, as of December 14, 2026.
 
-**IN SHORT:** The best-made list if you live on Apple devices and work alone. Pick something else if you share tasks with anyone.
+**Verdict:** Buy Things 3 if you live on Apple devices, manage your own tasks and want to pay once; skip it if you share lists with anyone or use Android or Windows, because it does neither.
+
+**lowob take:** It is the best-made task list reviewed, and $79.97 for all three apps is less than two years of most subscriptions. There are no shared lists and no task assignment. A future major version may be a new purchase.
 
 ## Things 3 with your AI assistant
 
@@ -28,11 +30,33 @@ Read next in the Personal OS guide: [AI Scheduling Assistant for Calendar, Trave
 | Category | Apple-only personal tasks |
 | **lowob** verdict | Top pick for personal tasks on Apple devices |
 | Best for | Apple users who manage their own tasks and want a calm, well-made app they pay for once. |
-| Pricing | One-time purchase per device: $49.99 for Mac, $19.99 for iPad, $9.99 for iPhone with the Watch app. Free 15-day trial on Mac. No subscription. Check the vendor's site before you buy. |
+| Pricing | One-time: $49.99 Mac, $19.99 iPad, $9.99 iPhone and Apple Watch. No subscription. Checked Dec 14, 2026. |
 | Watch out for | Apple devices only, with no shared lists or task assignment. A future major version may be a new purchase. |
 | Notes | One-time purchase |
 | Website | [culturedcode.com](https://culturedcode.com/things/) |
-| Last reviewed | 10 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Things 3 pricing in 2027
+
+Cultured Code's [pricing page](https://culturedcode.com/things/pricing/) shows no figures and points to the App Store. The US prices below are from the [Things 3 App Store listings](https://apps.apple.com/app/things-3/id904280696), checked December 14, 2026. Before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Things 3 for Mac | $49.99 | One-time | Bought separately from the other apps |
+| Things 3 for iPad | $19.99 | One-time | Bought separately |
+| Things 3 for iPhone and Apple Watch | $9.99 | One-time | Bought separately |
+
+**Free option:** No free plan. A free trial is offered on Mac.
+
+**What a year costs:** All three apps cost $79.97 once and $0 a year after. Sync between them is included.
+
+## Things 3 watch-outs
+
+* **Data use and training:** Not published on Cultured Code's pricing page.
+* **Export:** Cultured Code's guide covers importing into Things; it does not describe an export, so leaving means rebuilding lists elsewhere.
+* **Cancellation:** Nothing to cancel. Refunds go through Apple. Each device type is a separate purchase.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Things 3 is
 
@@ -40,9 +64,9 @@ Things 3 is a personal task manager from Cultured Code for Mac, iPhone, iPad, Ap
 
 In a personal OS it belongs with [tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/). Pick one list that holds every task, then decide how much of your day you want an app to plan.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for personal tasks on Apple devices in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for personal tasks on Apple devices in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). It earns the place because it is the calmest, best-made task app on Apple devices and has no subscription. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Things 3
 
@@ -56,16 +80,15 @@ It's the top pick for personal tasks on Apple devices in [The Best Task and Plan
 
 Compare them all in [Best Task and Planning Apps](https://lowob.com/cortex/stack/tasks-and-planning/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Things 3&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Things 3&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-things-3). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-things-3)
 
 ## Sources
 
 * [Things 3 official site](https://culturedcode.com/things/)
-* [Things 3 pricing and plan details](https://apps.apple.com/app/things-3/id904280696) (checked December 2026)
+* [The Things 3 App Store listings](https://apps.apple.com/app/things-3/id904280696) (checked December 14, 2026)
+* [Cultured Code pricing page](https://culturedcode.com/things/pricing/) (checked December 14, 2026; shows no figures)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -78,7 +101,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Things 3 is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Sources](#sources)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Things 3 is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Sources](#sources)

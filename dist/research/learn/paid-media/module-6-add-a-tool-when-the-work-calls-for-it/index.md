@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/module-6-add-a-tool-when-the
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Decide which paid media tools earn a place, what to automate and what a managed service should cover.
+> Summary: Decide which paid media tools earn a place, what to automate and what a managed service should cover, starting from three hours of real work.
 
 **Outcome.** Choose the next stack investment and define what a managed team would own.
 

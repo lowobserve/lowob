@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Dubai Future Week 2027
 BEGIN:VEVENT
 UID:dubai-future-week-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271122
 SUMMARY:Dubai Future Week 2027
-LOCATION:Emirates Towers and the Museum of the Future\, Dubai\, United Ar
- ab Emirates
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.dubaifutureweek.com/en\nDetails: https://lowob.com/research/ground-con
- trol/events/dubai-future-week-2027/
-URL:https://lowob.com/research/ground-control/events/dubai-future-week-20
- 27/
+LOCATION:Emirates Towers and the Museum of the Future\, Dubai\, United Arab
+  Emirates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ dubaifutureweek.com/en\nDetails: https://lowob.com/research/ground-control
+ /events/dubai-future-week-2027/
+URL:https://lowob.com/research/ground-control/events/dubai-future-week-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

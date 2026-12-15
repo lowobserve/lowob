@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/positioning-and-messaging/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Give buyers a clear reason to choose you and give sales the proof to back it up.
+> Summary: Give buyers a clear reason to choose you and give sales the proof to back it up. Main deliverable: messaging hierarchy, 2 to 4 weeks after a lowob READ.
 
 [Strategy](https://lowob.com/strategy/)
 
-Give buyers a clear reason to choose you and give sales the proof to back it up.
+Give buyers a clear reason to choose you and give sales the proof to back it up. Main deliverable: messaging hierarchy, 2 to 4 weeks after a lowob READ.
 
 Positioning is the reason a buyer should choose you over the alternatives; messaging is how you say it. We build both from customer language and real objections, then give sales the proof to back them up.
 

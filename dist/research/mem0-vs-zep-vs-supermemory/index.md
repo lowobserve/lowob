@@ -4,7 +4,7 @@ Source: https://lowob.com/research/mem0-vs-zep-vs-supermemory/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Mem0, Zep and Supermemory compared on storage model, pricing, vendor-reported latency and cost per 1,000 memories, with a verdict for coding and GTM agents.
@@ -30,7 +30,7 @@ This comparison is based on vendor documentation, public pricing and the vendors
 | Graphiti (Zep) license | Apache 2.0 |
 | Supermemory plans | Free, Pro $19, Max $100, Scale $399 a month, Enterprise custom |
 | Supermemory memory rate | $5 per million tokens, plain text |
-| Last checked | November 28, 2026 |
+| Last checked | Supermemory December 14, 2026; Mem0 and Zep November 28, 2026 |
 
 ![Key numbers: 10,000 10,000 adds and 1,000 retrievals in the first 30 days; then 50,000 adds and 10,000 retrievals a month on your; $125 Flex $125 a month (50,000 credits); Flex Plus $375 (200,000); $19, M Free, Pro $19, Max $100, Scale $399 a month, Enterprise custom; $5 $5 per million tokens, plain text](https://lowob.com/assets/research/visuals/mem0-vs-zep-vs-supermemory-at-a-glance.svg)
 
@@ -42,7 +42,7 @@ This comparison is based on vendor documentation, public pricing and the vendors
 
 **Mem0 stores memory at three levels: user, session and agent state**, with entity linking across memories. Its pricing page reserves graph memory (entity linking) for the custom plan. The README doesn't name a storage model, so this page doesn't guess one.
 
-**Supermemory extracts facts, entities and relationships** from what you send, updates them automatically, and builds a per-user profile. It also offers managed retrieval it calls SuperRAG (chunking, indexing and search over documents) and connectors for Google Drive, Gmail, Notion, OneDrive, S3, Granola, GitHub and a web crawler. Tenants are separated with a container tag.
+**Supermemory extracts facts, entities and relationships** from what you send, updates them automatically, and builds a per-user profile. It also offers managed retrieval it calls SuperRAG (chunking, indexing and search over documents) and connectors for Google Drive, Gmail, Notion, S3, Slack, GitHub and a web crawler. Read the full [Supermemory review](https://lowob.com/synapse/tools/supermemory/), alongside the reviews of [Mem0](https://lowob.com/synapse/tools/mem0/) and [Zep](https://lowob.com/synapse/tools/zep/). Tenants are separated with a container tag.
 
 For the background on why storage shape matters, see the guide to [vector databases vs knowledge graphs](https://lowob.com/research/vector-database-vs-knowledge-graph/).
 
@@ -53,9 +53,9 @@ For the background on why storage shape matters, see the guide to [vector databa
 | **Core model** | User, session and agent memory; entity linking | Temporal knowledge graph (Graphiti) | Facts, entities, relationships; user profiles; managed RAG |
 | **Graph** | Graph memory on Custom plan only | Native; bi-temporal | Relationships extracted; no graph engine named |
 | **Retrieval** | Not specified on pages reviewed | Semantic, BM25 and graph traversal | Search, profiles, SuperRAG |
-| **Open source** | Apache 2.0 repo | Graphiti Apache 2.0; Zep service is managed | Repo, MCP server and plugins MIT; SDKs Apache 2.0; memory engine closed |
+| **Open source** | Apache 2.0 repo | Graphiti Apache 2.0; Zep service is managed | Main repository MIT; MCP server and plugins open source, per Supermemory; license for the hosted memory engine: Not published |
 | **Self-host** | Open-source SDK; on-prem on Custom plan | Bring your own cloud on Enterprise only | Free local version up to 10,000 documents; own cloud on Scale and up |
-| **Connectors** | Not listed | Context MCP Server seats per plan | Drive, Gmail (Max), Notion, OneDrive, S3 (Scale), GitHub, crawler |
+| **Connectors** | Not listed | Context MCP Server seats per plan | Drive, Gmail (Max), Notion, Slack, GitHub, S3 and web crawler (both Scale) |
 | **Pricing** | Free; Custom by quote | Free, $125, $375, Enterprise | Free, $19, $100, $399, Enterprise |
 | **Compliance** | SSO and audit logs on Custom | SOC 2 Type II; HIPAA BAA on Enterprise only | Says SOC 2, HIPAA and GDPR on all plans; HIPAA BAA listed on Scale |
 
@@ -157,7 +157,7 @@ For facts about entities that change, usually yes, because a graph stores relati
 
 ### Can I self-host these tools?
 
-Mem0's open-source code is Apache 2.0. Zep's Graphiti graph framework is Apache 2.0, and Zep itself runs in your cloud only on Enterprise. Supermemory has a free local version up to 10,000 documents, but its memory engine isn't open source.
+Mem0's open-source code is Apache 2.0. Zep's Graphiti graph framework is Apache 2.0, and Zep itself runs in your cloud only on Enterprise. Supermemory's main repository is MIT-licensed and it has a free local version up to 10,000 documents; a license for its hosted memory engine is not published.
 
 ### Are the vendor benchmarks for these tools reliable?
 
@@ -184,8 +184,9 @@ Pick the one question your agent most often gets wrong, and test it on the match
 - [Supermemory pricing](https://supermemory.ai/pricing)
 - [Zhu et al.: SWE Context Bench, arXiv 2602.08316 (Feb 2026)](https://arxiv.org/abs/2602.08316)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Supermemory checked December 14, 2026; Mem0 and Zep November 28, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
 
 - Nov 29, 2026: First published.
+- Dec 14, 2026: Supermemory connectors and license details corrected against its pricing page and repository.

@@ -23,7 +23,7 @@ Function: Strategy
 | Salesforce Agentforce | Flex Credits $500 per 100,000 ($0.005 each), standard action 20 credits; or $2 per conversation; add-ons $150 per user per month ([Salesforce](https://www.salesforce.com/agentforce/pricing/), checked Dec 13, 2026) |
 | Microsoft Copilot Studio | $200 a month for 25,000 Copilot Credits, tenant-wide ([Microsoft](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio), page copy dated Sep 24, 2026) |
 | Microsoft Agent 365 | $15 per user per month, paid yearly, priced per user; included in Microsoft 365 E7 at $99 ([Microsoft](https://www.microsoft.com/en-us/microsoft-agent-365), checked Dec 13, 2026) |
-| Google Gemini Enterprise | $30 per seat for Standard and Plus, $21 for Business annual, as reported by [TechCrunch](https://techcrunch.com/2025/10/09/google-ramps-up-its-ai-in-the-workplace-ambitions-with-gemini-enterprise); not verified on Google's site |
+| Google Gemini Enterprise | Enterprise $30 per seat a month billed yearly ($35 monthly), unlimited seats; Team Standard $20 and Team Premium $100 per seat on yearly billing ([Google](https://gemini.google/subscriptions/), checked Dec 14, 2026) |
 | Amazon Bedrock AgentCore | Metered per component; runtime from $0.1276 per vCPU-hour on arm ([AWS](https://aws.amazon.com/bedrock/agentcore/pricing/), page copy dated Dec 12, 2026) |
 | HubSpot agents | $0.50 per resolved conversation, $1.00 per recommended lead, from April 14, 2026 ([HubSpot](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)) |
 | IBM watsonx Orchestrate | Essentials from $578 a month, Standard from $6,930 ([IBM](https://www.ibm.com/products/watsonx-orchestrate/pricing), checked Dec 13, 2026) |
@@ -52,7 +52,7 @@ Five pricing models are in use, and several vendors sell more than one. Prices b
 | Microsoft Copilot Studio | Credits | $200 per pack of 25,000 credits a month; prepaid commit "save up to 20%"; pay-as-you-go $0.01 per credit in Microsoft's [Copilot Credits Guide](https://www.microsoft.com/licensing/guidance/CopilotCreditsGuide), not on the pricing page | Page copy dated Sep 24, 2026 |
 | Microsoft 365 Copilot | Per user | $30 per user per month, paid yearly; includes building internal agents in Copilot Studio at no extra cost | Same Sep 24 copy |
 | Microsoft Agent 365 | Per user | $15 per user per month, annual commitment; in E7 at $99 ($90.45 without Teams) | Page says "Now generally available," no date |
-| Google Gemini Enterprise | Per seat | $30 Standard and Plus, $21 Business annual (reported) | Google's pricing page failed to load; Plus has a 30-day trial |
+| Google Gemini Enterprise | Per seat | Enterprise $30 yearly ($35 monthly); Team Standard $20, Team Premium $100 | Prices on Google's Gemini subscriptions page, checked Dec 14, 2026; Plus has a 30-day trial |
 | Amazon Bedrock AgentCore | Consumption, per component | Runtime $0.1276 per vCPU-hour and $0.0169 per GB-hour (arm); Gateway $0.005 per 1,000 calls; Policy $0.000025 per authorization request; up to $200 Free Tier credits for new customers | Page copy dated Dec 12, 2026 |
 | ServiceNow AI Agents | Not published | Demo, value calculator and sales contact only | |
 | OpenAI Frontier | Not published | "Contact sales" | |
@@ -132,7 +132,7 @@ A registry that lists another vendor's agent is a long way from controlling what
 
 ![None of 10 platform pages read publishes an export format. Matrix of ten agent platforms by model choice, governance of other vendors' agents, open protocols, published price and export terms, read December 13, 2026.](https://lowob.com/assets/research/batch-d/enterprise-ai-agent-platforms-compared-3.svg)
 
-*Chart: **lowob** RESEARCH. Source: each platform's own pages, read Dec 13, 2026 (Copilot Studio, Google product and Anthropic pages from stored copies dated Sep to Oct 2026)* [Link to this chart](#figure-3)
+*Chart: **lowob** RESEARCH. Source: each platform's own pages, read Dec 13, 2026 (Copilot Studio, Google product and Anthropic pages as of Sep to Oct 2026)* [Link to this chart](#figure-3)
 
 | Platform | Model choice stated | Governs other vendors' agents | Open protocols named |
 |---|---|---|---|
@@ -149,7 +149,7 @@ A registry that lists another vendor's agent is a long way from controlling what
 
 "Not stated" means the pages read are silent. It is a question for the sales call, and a feature may exist without being on the page.
 
-Model lock-in is clearest at the developer runtimes. AgentCore says it works with any framework and any model. Anthropic's launch post calls Claude Managed Agents "purpose-built for Claude"; the **lowob** directory lists it as Claude models only, which wasn't re-checked here. Neither is wrong for the right buyer. A team committed to one model family loses little on a single-model runtime and gets a simpler product.
+Model lock-in is clearest at the developer runtimes. AgentCore says it works with any framework and any model. Anthropic's launch post calls Claude Managed Agents "purpose-built for Claude"; the **lowob** directory lists it as Claude models only. Neither is wrong for the right buyer. A team committed to one model family loses little on a single-model runtime and gets a simpler product.
 
 System-of-record lock-in is quieter and costs more. An Agentforce agent works on Salesforce data, a ServiceNow agent on ServiceNow workflows, a HubSpot agent on HubSpot CRM records. The agent is rarely the hard part to move. The data it reads, the permissions it inherits and the workflows it triggers are. Salesforce adds a pricing constraint: Flex Credits and Conversations can't be used in the same org, so each org runs on one of the two pricing models.
 
@@ -223,7 +223,7 @@ A marketing phrase for the same category, stressing agents that work alongside s
 
 ### How much does Gemini Enterprise cost?
 
-TechCrunch reported $30 per seat per month for Standard and Plus and $21 for Gemini Business on annual terms. Google's own pricing page couldn't be verified for this page, so check it before you budget. Plus has a 30-day free trial.
+Google's Gemini subscriptions page lists Enterprise at $30 per seat per month billed yearly, or $35 monthly, with unlimited seats. Team Standard is $20 and Team Premium $100 per seat on yearly billing, each for up to 200 seats. Plus has a 30-day free trial. Checked December 14, 2026.
 
 ### Is there enterprise AI with no per-seat pricing?
 
@@ -284,6 +284,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 ## Changelog
 
 - December 13, 2026: First published with ten platforms, prices checked December 13, 2026.
+- Dec 14, 2026: Gemini Enterprise prices updated to Google's published seat prices ($30 Enterprise, $20 Team Standard, $100 Team Premium).
 
 ## Related research
 

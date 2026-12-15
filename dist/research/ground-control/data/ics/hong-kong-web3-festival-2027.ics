@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Hong Kong Web3 Festival 2027
 BEGIN:VEVENT
 UID:hong-kong-web3-festival-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270422
 SUMMARY:Hong Kong Web3 Festival 2027
-LOCATION:Hong Kong Convention and Exhibition Centre (HKCEC)\, Hong Kong S
- AR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.web3festival.org/\nDetails: https://lowob.com/research/ground-control/
- events/hong-kong-web3-festival-2027/
-URL:https://lowob.com/research/ground-control/events/hong-kong-web3-festi
- val-2027/
+LOCATION:Hong Kong Convention and Exhibition Centre (HKCEC)\, Hong Kong\, H
+ ong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ web3festival.org/\nDetails: https://lowob.com/research/ground-control/even
+ ts/hong-kong-web3-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-web3-festiva
+ l-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

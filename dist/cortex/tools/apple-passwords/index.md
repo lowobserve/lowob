@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/apple-passwords/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is Apple Passwords worth it in 2027? Top pick for password manager for all-Apple households. Best for households where every device is Apple.
+> Summary: Apple Passwords is free and built into iPhone, iPad and Mac, with passkeys and shared groups. The right pick for all-Apple homes; mixed households need another.
 
-**Apple Passwords in one line:** Apple Passwords is the free password manager built into Apple devices, handling passwords, passkeys and two-factor codes. It is **lowob**'s top pick for password manager for all-Apple households.
+Apple Passwords is the free password manager built into iPhone, iPad and Mac, with shared groups and password import and export, as of December 14, 2026.
 
-**IN SHORT:** It's already there, it handles passkeys, and it costs nothing.
+**Verdict:** Use Apple Passwords if every device in the household is Apple; skip it the moment someone uses Android or Windows daily, and pay for 1Password or use free Bitwarden instead.
+
+**lowob take:** It is already installed, it handles passkeys and it costs nothing, which beats a paid manager nobody sets up. Shared groups cover a couple or a family. The limit is the ecosystem, so decide based on the least-Apple person in the house.
 
 ## Apple Passwords with your AI assistant
 
@@ -24,12 +26,32 @@ Read next in the Personal OS guide: [Find Every Account and Subscription You Hav
 |  |  |
 | --- | --- |
 | Category | Password manager for all-Apple households |
-| lowob verdict | Top pick for password manager for all-Apple households |
+| **lowob** verdict | Top pick for password manager for all-Apple households |
 | Best for | Households where every device is Apple. |
-| Pricing | Free and built in. Check the vendor's site before you buy. |
+| Pricing | Free, built into Apple devices; Apple lists no price or paid plan. Checked Dec 14, 2026. |
 | Watch out for | Less flexible if anyone uses Android or Windows. |
 | Website | [support.apple.com/guide/passwords/welcome/mac](https://support.apple.com/guide/passwords/welcome/mac) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Apple Passwords pricing in 2027
+
+Apple Passwords has no price: [Apple's Passwords guide](https://support.apple.com/guide/passwords/welcome/mac) lists no plan or fee (checked December 14, 2026).
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Passwords app | $0 | None | Apple devices; sharing works through groups you create |
+
+**Free option:** The whole app is free.
+
+**What a year costs:** $0 a year, against $47.88 for 1Password Individual or $19.80 for Bitwarden Premium.
+
+## Apple Passwords watch-outs
+
+* **Data use and training:** Not addressed in Apple's Passwords guide. Never connect a password store to an assistant.
+* **Export:** Apple's guide has both "Import passwords" and "Export passwords" sections, so you can move to another manager.
+* **Cancellation:** Nothing to cancel.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Apple Passwords is
 
@@ -37,9 +59,9 @@ Apple Passwords is the free password manager built into Apple devices, handling 
 
 In a personal OS it belongs with [password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/). Do this before you connect anything to an assistant: one password manager, passkeys, and fewer broker listings about you.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for password manager for all-Apple households in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for password manager for all-Apple households in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). It earns the place because it is free, already installed and handles passkeys for all-Apple households. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Apple Passwords
 
@@ -53,15 +75,13 @@ It's the top pick for password manager for all-Apple households in [**lowob** to
 
 Compare them all in [Best Password Managers and Data Removal Services](https://lowob.com/cortex/stack/passwords-and-privacy/).
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-apple-passwords-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Apple%20Passwords&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-apple-passwords-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Apple%20Passwords&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-apple-passwords). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-apple-passwords)
 
 ## Sources
 
-* [Apple Passwords official site](https://support.apple.com/guide/passwords/welcome/mac)
+* [Apple's Passwords guide](https://support.apple.com/guide/passwords/welcome/mac) (checked December 14, 2026)
 * [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/) (with its own sources)
 
 **lowob** CORTEX · Personal OS builder
@@ -75,6 +95,8 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Apple Passwords is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Apple Passwords is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)

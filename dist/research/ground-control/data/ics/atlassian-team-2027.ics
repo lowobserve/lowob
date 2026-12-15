@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Atlassian Team '27
 BEGIN:VEVENT
 UID:atlassian-team-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:Atlassian Team '27
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.atlassian.com/company/events/team\nDetails: https://lowob.com/research
- /ground-control/events/atlassian-team-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ atlassian.com/company/events/team\nDetails: https://lowob.com/research/gro
+ und-control/events/atlassian-team-2027/
 URL:https://lowob.com/research/ground-control/events/atlassian-team-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

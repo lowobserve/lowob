@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-agentic-commerce/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change.
@@ -22,7 +22,7 @@ Function: Revenue
 | | |
 |---|---|
 | What it is | AI agents discovering, comparing and buying on a person's behalf |
-| First mainstream checkout | ChatGPT Instant Checkout with US Etsy sellers, announced September 29, 2025 |
+| First mainstream checkout | ChatGPT Instant Checkout with US Etsy sellers, announced September 29, 2025; OpenAI deprioritized it as a stand-alone feature in March 2026 and lets merchants use their own checkout |
 | Main protocols | ACP (Stripe, OpenAI), AP2 (Google), UCP (Google), Visa Trusted Agent Protocol, Mastercard Agent Pay, x402 |
 | AP2 collaborators | More than 60 organizations at launch, September 16, 2025 |
 | How payment usually works | A scoped token limited to a merchant and amount, which keeps the raw card number hidden |
@@ -48,7 +48,7 @@ The second mode is where the hard legal questions sit.
 
 ## How do payment flows work?
 
-Most designs avoid giving the agent your card number. Here's the ACP flow used for ChatGPT Instant Checkout, based on Stripe's description:
+Most designs avoid giving the agent your card number. Here's the ACP flow as Stripe described it for ChatGPT Instant Checkout at launch in September 2025. OpenAI deprioritized Instant Checkout as a stand-alone feature in March 2026 and now lets merchants use their own checkout, so read this as how the protocol works, not as the checkout ChatGPT leads with today:
 
 1. You tell the agent what you want. It searches merchants' product feeds.
 2. The agent starts a checkout session through the merchant's ACP endpoint.
@@ -122,7 +122,7 @@ This is an illustration of a made-up merchant. A UK online retailer sells 40,000
 
 | Decision | Choice | Why |
 |---|---|---|
-| Channel | ACP first | Its customers already use ChatGPT |
+| Channel | ACP first | Its customers already use ChatGPT for product discovery |
 | Limit | Decline agent orders over £150 | Limits exposure while liability is unsettled |
 | Returns | Same policy as web, but logged by agent | Lets it see if agent orders return more often |
 | Review | After 90 days | Compare agent return and dispute rates with web |
@@ -145,7 +145,7 @@ Shopping where an AI agent does the finding, comparing and paying for a person, 
 
 ### How does an AI agent pay for something?
 
-Usually with a scoped token rather than your card number. In ChatGPT's Instant Checkout, Stripe issues a Shared Payment Token limited to one merchant and one cart total, and the merchant charges it.
+Usually with a scoped token rather than your card number. In the ACP flow Stripe described for ChatGPT's Instant Checkout, Stripe issues a Shared Payment Token limited to one merchant and one cart total, and the merchant charges it. OpenAI deprioritized Instant Checkout as a stand-alone feature in March 2026 and now lets merchants use their own checkout.
 
 ### Who is liable if an AI agent buys the wrong thing?
 
@@ -165,7 +165,7 @@ Yes, if they want agent sales. Expect to publish a clean product feed, expose an
 
 ### Is agentic commerce live today?
 
-In parts. ChatGPT launched Instant Checkout with US Etsy sellers in September 2025, and Google says UCP-powered checkout is live in AI Mode in Search and on Gemini web. Coverage is still narrow.
+In parts. ChatGPT launched Instant Checkout with US Etsy sellers in September 2025, then in March 2026 deprioritized it as a stand-alone feature, letting merchants use their own checkout while ChatGPT focuses on product discovery. Google says UCP-powered checkout is live in AI Mode in Search and on Gemini web. Coverage is still narrow.
 
 ## Next move
 
@@ -176,6 +176,9 @@ Open your product feed this week and check that price, stock, shipping and retur
 [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
+
+- [TechCrunch: OpenAI moves away from Instant Checkout (Mar 24, 2026)](https://techcrunch.com/2026/03/24/openais-plans-to-make-chatgpt-more-like-amazon-arent-going-so-well)
+- [MacRumors: ChatGPT revamps shopping features (Mar 25, 2026)](https://www.macrumors.com/2026/03/25/chatgpt-revamps-shopping-features/)
 
 - [FCA: Our approach to agentic AI (updated Nov 24, 2026)](https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai)
 - [FCA: Using AI agents (consumer guidance, Nov 24, 2026)](https://www.fca.org.uk/consumers/using-ai-agents)
@@ -189,8 +192,12 @@ Open your product feed this week and check that price, stock, shipping and retur
 - [Coinbase Developer Platform: x402](https://docs.cdp.coinbase.com/x402/welcome)
 - [Pinsent Masons Out-Law: what new rules for agentic AI payments could look like (Jul 8, 2026)](https://www.pinsentmasons.com/out-law/analysis/what-new-rules-agentic-ai-payments-look-like)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Instant Checkout status updated December 14, 2026; other details last checked November 28, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
+
+Dec 14, 2026: Key facts and the payment-flow section updated to say OpenAI deprioritized Instant Checkout in March 2026.
+
+Dec 14, 2026: Common questions updated to note that OpenAI deprioritized Instant Checkout as a stand-alone feature in March 2026; FAQ structured data added.
 
 - Nov 29, 2026: First published.

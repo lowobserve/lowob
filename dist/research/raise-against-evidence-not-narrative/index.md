@@ -4,16 +4,16 @@ Source: https://lowob.com/research/raise-against-evidence-not-narrative/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-02-12
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Investors price risk. Narrative asks them to imagine the risk away; evidence removes some of it.
+> Summary: Investors price risk. Narrative asks them to imagine it away; evidence removes some of it. What counts as evidence at each stage and how to log it.
 
 Investors price risk. A story asks them to imagine it away. Evidence removes some of it.
 
 <section id="answer">
 
-Investors price risk. Narrative asks them to imagine the risk away; evidence removes some of it. Even a small amount of real evidence changes which investors take the call, how fast they move and what they ask for. That matters more in 2026 than it did two years ago, because venture money is concentrating: rounds of $100 million or more took 87.5% of US venture dollars in the first half of the year, and seed capital on Carta's platform fell by almost half.
+Investors price risk. Narrative asks them to imagine it away; evidence removes some of it. What counts as evidence at each stage and how to log it. Even a small amount of real evidence changes which investors take the call, how fast they move and what they ask for. That matters more in 2026 than it did two years ago, because venture money is concentrating: rounds of $100 million or more took 87.5% of US venture dollars in the first half of the year, and seed capital on Carta's platform fell by almost half.
 
 </section>
 

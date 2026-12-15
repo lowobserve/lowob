@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/market-intelligence/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Track the market changes that could alter your next commercial decision.
+> Summary: Track the market changes that could alter your next commercial decision. Main deliverable: decision watchlist, 2 to 3 weeks for setup after a lowob READ.
 
 [Strategy](https://lowob.com/strategy/)
 
-Track the market changes that could alter your next commercial decision.
+Track the market changes that could alter your next commercial decision. Main deliverable: decision watchlist, 2 to 3 weeks for setup after a lowob READ.
 
 We track only the changes that could alter a decision you’re about to make. Each signal goes to a decision and an owner, so updates turn into action instead of reading.
 

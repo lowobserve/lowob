@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The 2027 picks for AI models, agent platforms, no-code builders, frameworks, coding agents and automation, with prices checked December 13, 2026 and exit tests.
@@ -71,7 +71,7 @@ Choose by where your records live. The [enterprise agent platforms directory](ht
 
 [**Copilot Studio and Agent 365**](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/) (top pick on Microsoft 365). Copilot Studio sells 25,000 Copilot Credits for $200 a month ([Microsoft](https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio)). Agent 365, the registry that governs Microsoft and non-Microsoft agents, is $15 per user a month on a yearly commitment ([Microsoft](https://www.microsoft.com/en-us/microsoft-agent-365)). Companies outside Microsoft 365 should skip it.
 
-[**Gemini Enterprise**](https://lowob.com/synapse/tools/gemini-enterprise/) (top pick on Google Workspace). Agents across Gmail, Drive and business data, with a 30-day trial of the Plus edition. Google's own page shows no prices; a third-party read of Google's subscription page reports Business from $21 per seat a month and Standard or Plus from $30, which is unconfirmed on Google's site.
+[**Gemini Enterprise**](https://lowob.com/synapse/tools/gemini-enterprise/) (top pick on Google Workspace). Agents across Gmail, Drive and business data, with a 30-day trial of the Plus edition. Google's Gemini subscriptions page lists Enterprise at $30 a seat a month billed yearly ($35 monthly) with unlimited seats, and Team Standard at $20 a seat (checked December 14, 2026).
 
 **Salesforce Agentforce** (top pick for Salesforce shops). Customer-facing agents cost $2 per conversation, or Flex Credits at $500 per 100,000, where a standard action uses 20 credits; the two models can't be mixed in one org. Employee add-ons are $150 per user a month with unmetered use ([Salesforce](https://www.salesforce.com/agentforce/pricing/)). If your data lives outside Salesforce, look elsewhere. The pricing detail is in [Salesforce Agentforce pricing](https://lowob.com/research/salesforce-agentforce-pricing/).
 
@@ -119,7 +119,7 @@ n8n for technical teams, Zapier for everyone else, plus two tools that give agen
 
 [**n8n**](https://lowob.com/synapse/tools/n8n/) (top pick). Workflows and agents you can self-host. Cloud Starter is €20 a month on annual billing for 2,500 executions and Pro €50 for 10,000; the Community edition runs on your own servers ([n8n](https://n8n.io/pricing/)). Prices are published in euros only.
 
-[**Zapier**](https://lowob.com/synapse/tools/zapier/) (top pick for non-technical teams). The free plan includes 100 tasks a month; Professional starts at $19.99 and Team at $69 for 2,000 tasks and 25 users. MCP tool calls are free until January 5, 2027, then cost one task each ([Zapier](https://zapier.com/pricing)). Budget for that change now if agents call Zapier often.
+[**Zapier**](https://lowob.com/synapse/tools/zapier/) (top pick for non-technical teams). The free plan includes 100 tasks a month; Professional starts at $19.99 a month billed annually ($29.99 monthly) and Team at $69 billed annually ($103.50 monthly) for 2,000 tasks and 25 users. MCP tool calls are free until January 5, 2027, then cost one task each ([Zapier](https://zapier.com/pricing)). Budget for that change now if agents call Zapier often.
 
 [**Composio**](https://lowob.com/synapse/tools/composio/) (pick for authenticated tools). Gives agents logged-in access to many apps without building each integration. The free plan covers up to 3 members and 10,000 tool calls a month; the $18 per seat Standard plan was marked "coming soon" on December 13, and overage is $0.005 per tool call ([Composio](https://composio.dev/pricing)).
 
@@ -134,7 +134,7 @@ n8n for technical teams, Zapier for everyone else, plus two tools that give agen
 | Qwen | Low cost, open weights | qwen3.8-max $2 / $6 per 1M tokens | Residency rules allow it | [SYNAPSE review](https://lowob.com/synapse/tools/qwen/) |
 | Claude Enterprise | Knowledge work, 20+ seats | $20 per seat annual plus API usage | Export projects and connector settings | [SYNAPSE review](https://lowob.com/synapse/tools/claude-enterprise/) |
 | Copilot Studio and Agent 365 | Microsoft 365 shops | $200 per 25,000 credits; Agent 365 $15 per user | Agent definitions outside Microsoft | [SYNAPSE review](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/) |
-| Gemini Enterprise | Google Workspace shops | Not on Google's page; reported from $21 per seat | Same as above, for Google | [SYNAPSE review](https://lowob.com/synapse/tools/gemini-enterprise/) |
+| Gemini Enterprise | Google Workspace shops | $30 per seat a month billed yearly; Team Standard $20 | Same as above, for Google | [SYNAPSE review](https://lowob.com/synapse/tools/gemini-enterprise/) |
 | Salesforce Agentforce | Salesforce shops | $2 per conversation or $500 per 100,000 credits | Data lives outside Salesforce too | [Pricing guide](https://lowob.com/research/salesforce-agentforce-pricing/) |
 | Relevance AI | Agents without engineers | Sales-led, not published | Export agent configs and logs | [SYNAPSE review](https://lowob.com/synapse/tools/relevance-ai/) |
 | Dify | Self-hosting, published price | Free; Professional $590 a year | Run the Community edition yourself | [SYNAPSE review](https://lowob.com/synapse/tools/dify/) |
@@ -144,7 +144,7 @@ n8n for technical teams, Zapier for everyone else, plus two tools that give agen
 | Claude Code | Agent-first coding | Pro $17 to $20; Team Standard $20 to $25 | Code lives in your own repo | [SYNAPSE review](https://lowob.com/synapse/tools/claude-code/) |
 | GitHub Copilot | Editor-first teams | Pro $10; Business $19 per user | Cap pooled credits | [Coding tools comparison](https://lowob.com/research/best-ai-coding-tools-2026/) |
 | n8n | Technical teams, self-hosting | Starter €20 a month (annual) | Export one workflow and re-import it | [SYNAPSE review](https://lowob.com/synapse/tools/n8n/) |
-| Zapier | Non-technical teams | Free; Professional from $19.99 | Price the MCP change on January 5, 2027 | [SYNAPSE review](https://lowob.com/synapse/tools/zapier/) |
+| Zapier | Non-technical teams | Free; Professional from $19.99 a month, billed annually | Price the MCP change on January 5, 2027 | [SYNAPSE review](https://lowob.com/synapse/tools/zapier/) |
 
 ## How to choose in ten minutes
 
@@ -162,7 +162,7 @@ n8n for technical teams, Zapier for everyone else, plus two tools that give agen
 4. Require MCP support and a data export from every new tool.
 5. Put a person on anything that sends, prices or routes. [Nothing sends without a person](https://lowob.com/research/nothing-sends-without-a-person/) sets out where that line usually sits.
 
-Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
+Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
 
 ## Common questions
 
@@ -238,6 +238,8 @@ Map these picks against the tools you already pay for in the free [stack builder
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
+
+- December 14, 2026: Gemini Enterprise prices updated to Google's published seat prices.
 
 - December 13, 2026: Rebuilt on the top picks template. Added key facts, prices checked December 13 on vendor pages, an at-a-glance table with price, exit test and in-depth links, two charts and ten-minute steps. Framework pick changed to LangGraph and editor pick changed to GitHub Copilot, to agree with the frameworks review and the coding tools comparison. Added Agentforce for Salesforce shops. Noted Relevance AI's move to sales-led pricing, Claude Enterprise's seat-plus-usage pricing and Zapier's MCP change on January 5, 2027. Dropped Devin Desktop (formerly Windsurf) as the editor pick, because the coding tools comparison lists GitHub Copilot, Grok Build and JetBrains AI as its editor tools.
 - December 8, 2026: Facts rechecked.

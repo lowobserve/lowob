@@ -4,14 +4,14 @@ Source: https://lowob.com/research/one-truth-three-audiences/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-02-06
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Write one product truth, then one belief statement per audience, then a claims register that says what you can prove.
+> Summary: Write one product truth, then one belief statement per audience, then a claims register of what you can prove. The deck and homepage derive from those.
 
 <section id="answer">
 
-Write one product truth, then one belief statement per audience, then a claims register that says what you can prove. Everything else (the deck, the homepage, the community announcements) is derived from those three. The product truth is one sentence: what it is, who buys it, and what changed that makes it necessary now. The claims register is a short table of every public claim with its evidence and approver; regulators in the US and UK already expect that evidence to exist before the claim is made.
+Write one product truth, then one belief statement per audience, then a claims register of what you can prove. The deck and homepage derive from those. Everything else (the deck, the homepage, the community announcements) is derived from those three. The product truth is one sentence: what it is, who buys it, and what changed that makes it necessary now. The claims register is a short table of every public claim with its evidence and approver; regulators in the US and UK already expect that evidence to exist before the claim is made.
 
 </section>
 

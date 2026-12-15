@@ -5,140 +5,125 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Hong Kong\, 2027
 BEGIN:VEVENT
-UID:liquidity-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Liquidity 2027 (LTP Liquidity Summit)
-LOCATION:JW Marriott Hotel Hong Kong\, Admiralty\, Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://lu
- ma.com/4pzt6bkv\nDetails: https://lowob.com/research/ground-control/even
- ts/liquidity-2027/
-URL:https://lowob.com/research/ground-control/events/liquidity-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:consensus-hong-kong@lowob.com
-DTSTAMP:20261213T000000Z
+UID:consensus-hong-kong-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:Consensus Hong Kong 2027
-LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong SAR\, Chi
- na
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://co
- nsensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/grou
- nd-control/events/consensus-hong-kong-2027/
-URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-
- 2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:digital-assets-week-asia-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
-SUMMARY:Digital Assets Week Asia 2027 (Hong Kong)
-LOCATION:Hong Kong\, Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://da
- week.org/\nDetails: https://lowob.com/research/ground-control/events/dig
- ital-assets-week-asia-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-week-
- asia-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hong-kong-crypto-festival-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270319
-SUMMARY:Hong Kong Crypto Festival 2027
-LOCATION:Hong Kong\, Hong Kong SAR\, China
-DESCRIPTION:The organizer's event listing gives March 17 to 18\, 2027 and
-  marks the dates as to be confirmed. The venue is to be announced.\nOrga
- nizer: https://luma.com/1m4fxhgq\nDetails: https://lowob.com/research/gr
- ound-control/events/hong-kong-crypto-festival-2027/
-URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-fes
- tival-2027/
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:milken-institute-global-investors-symposium-hong-kong-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-SUMMARY:Milken Institute Global Investors' Symposium Hong Kong 2027
-LOCATION:Hong Kong\, Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mi
- lkeninstitute.org/events\nDetails: https://lowob.com/research/ground-con
- trol/events/milken-institute-global-investors-symposium-hong-kong-2027/
-URL:https://lowob.com/research/ground-control/events/milken-institute-glo
- bal-investors-symposium-hong-kong-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hong-kong-web3-festival-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270422
-SUMMARY:Hong Kong Web3 Festival 2027
-LOCATION:Hong Kong Convention and Exhibition Centre (HKCEC)\, Hong Kong S
- AR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.web3festival.org/\nDetails: https://lowob.com/research/ground-control/
- events/hong-kong-web3-festival-2027/
-URL:https://lowob.com/research/ground-control/events/hong-kong-web3-festi
- val-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bitcoin-hong-kong-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270826
-DTEND;VALUE=DATE:20270828
-SUMMARY:Bitcoin Hong Kong 2027
-LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong SAR\, Chi
- na
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://as
- ia.b.tc/\nDetails: https://lowob.com/research/ground-control/events/bitc
- oin-hong-kong-2027/
-URL:https://lowob.com/research/ground-control/events/bitcoin-hong-kong-20
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kong
+  SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://cons
+ ensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/consensus-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-20
  27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:iccv-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20271002
-DTEND;VALUE=DATE:20271009
-SUMMARY:ICCV 2027 (International Conference on Computer Vision)
-LOCATION:Hong Kong\, China (Hong Kong SAR)
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ic
- cv.thecvf.com/\nDetails: https://lowob.com/research/ground-control/event
- s/iccv-2027/
-URL:https://lowob.com/research/ground-control/events/iccv-2027/
+UID:liquidity-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Liquidity 2027 (LTP Liquidity Summit)
+LOCATION:JW Marriott Hotel Hong Kong\, Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://luma
+ .com/4pzt6bkv\nDetails: https://lowob.com/research/ground-control/events/l
+ iquidity-2027/
+URL:https://lowob.com/research/ground-control/events/liquidity-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hong-kong-fintech-week-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:digital-assets-week-asia-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Digital Assets Week Asia 2027 (Hong Kong)
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dawe
+ ek.org/\nDetails: https://lowob.com/research/ground-control/events/digital
+ -assets-week-asia-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-as
+ ia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-crypto-festival-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Hong Kong Crypto Festival 2027
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://luma
+ .com/1m4fxhgq\nDetails: https://lowob.com/research/ground-control/events/h
+ ong-kong-crypto-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-festi
+ val-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:milken-institute-global-investors-symposium-hong-kong-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Milken Institute Global Investors' Symposium Hong Kong 2027
+LOCATION:Hong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://milk
+ eninstitute.org/events\nDetails: https://lowob.com/research/ground-control
+ /events/milken-institute-global-investors-symposium-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/milken-institute-globa
+ l-investors-symposium-hong-kong-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-web3-festival-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:Hong Kong Web3 Festival 2027
+LOCATION:Hong Kong Convention and Exhibition Centre (HKCEC)\, Hong Kong\, H
+ ong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ web3festival.org/\nDetails: https://lowob.com/research/ground-control/even
+ ts/hong-kong-web3-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-web3-festiva
+ l-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bitcoin-hong-kong-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270828
+SUMMARY:Bitcoin Hong Kong 2027
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kong
+  SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://asia
+ .b.tc/\nDetails: https://lowob.com/research/ground-control/events/bitcoin-
+ hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/bitcoin-hong-kong-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-fintech-week-x-startmeuphk-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271106
 SUMMARY:Hong Kong FinTech Week x StartmeupHK 2027
-LOCATION:Hong Kong Convention and Exhibition Centre and multiple venues\,
-  Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.fintechweek.hk/\nDetails: https://lowob.com/research/ground-control/ev
- ents/hong-kong-fintech-week-x-startmeuphk-2027/
-URL:https://lowob.com/research/ground-control/events/hong-kong-fintech-we
- ek-x-startmeuphk-2027/
+LOCATION:Hong Kong Convention and Exhibition Centre and multiple venues\, H
+ ong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ fintechweek.hk/\nDetails: https://lowob.com/research/ground-control/events
+ /hong-kong-fintech-week-x-startmeuphk-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-fintech-week
+ -x-startmeuphk-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

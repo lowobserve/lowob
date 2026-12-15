@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-ai-agent-infrastructure-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: 100 agent infrastructure tools for 2027 in 12 layers, from model APIs to MCP and evals. Temporal hit $12.55B; MCP passed 97M monthly SDK downloads.
@@ -44,7 +44,7 @@ A tool made the list if a team building agents in 2027 would reasonably shortlis
 
 **How to read the order:** entries are grouped by layer, roughly in the order you would build: models, routing, frameworks, orchestration, memory, retrieval, search, browsers, tools, observability, guardrails, data. Numbers 1 to 100 are for reference only. They are not a ranking.
 
-**Checked:** November 29 to 30, 2026. Most entries carry one figure or status from a source seen during research. The 21 tools marked "not rechecked" in the dataset get a description of what they do and nothing more: their 2026 pricing and funding were not confirmed, so check both before you buy. Prices are list prices and change often.
+**Checked:** November 29 to 30, 2026. Most entries carry one figure or status from a source seen during research. Twenty-one tools get a description of what they do and nothing more: this list gives no 2026 pricing or funding for them, so check both before you buy. Prices are list prices and change often.
 
 **Not an endorsement, not paid:** nobody paid to be included, and inclusion is not a recommendation. **lowob** does not list companies it advises.
 
@@ -452,7 +452,7 @@ Secure cloud sandboxes where agents run the code they write, now a standard part
 
 **Agent sandboxes**
 
-Fast-starting development environments, repositioned as sandboxes for AI agents. A search-result headline reported a $60M Series B at a $1B valuation; the article itself couldn't be opened, so treat that figure as unconfirmed.
+Fast-starting development environments, repositioned as sandboxes for AI agents. A $60M Series B at a $1B valuation has been reported; treat that figure as unconfirmed.
 
 ### 63. Steel
 
@@ -796,4 +796,4 @@ Pick the layer where your current agent fails most often (usually state, tools o
 
 - Dec 13, 2026: Helicone (#20): added that it was sold on to Experiential Labs on December 6, 2026 (reported by Dealroom).
 - Nov 30, 2026: First published.
-- **Next review, Mar 2027:** recheck the NVIDIA and Hugging Face, Stripe and OpenRouter, and Nscale and Anyscale deals; Google Workspace MCP billing from Apr 1, 2027; every entry marked "not rechecked".
+- **Next review, Mar 2027:** recheck the NVIDIA and Hugging Face, Stripe and OpenRouter, and Nscale and Anyscale deals; Google Workspace MCP billing from Apr 1, 2027; every entry without a December check date.

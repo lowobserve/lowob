@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real World Crypto 2027
+BEGIN:VEVENT
+UID:real-world-crypto-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Real World Crypto 2027
+LOCATION:Seattle\, WA\, United States
+DESCRIPTION:Dates last checked Not published.\nOrganizer: https://rwc.iacr.
+ org/2027/\nDetails: https://lowob.com/research/ground-control/events/real-
+ world-crypto-2027/
+URL:https://lowob.com/research/ground-control/events/real-world-crypto-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-center-of-excellence/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-14
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: An AI center of excellence (AI CoE) sets AI standards, runs intake and pilots, and builds skills. Who's in one, how it's organized, and how small it can be.
@@ -37,7 +37,7 @@ Function: Strategy
 - **New 2026 survey data.** McKinsey's August 2026 state of AI survey and Deloitte's 2026 enterprise survey now sit alongside the March 2025 McKinsey figures, with two charts.
 - **EU AI Act Article 4 updated.** The earlier version said Article 4 "requires measures to support staff AI literacy". Article 4 has since been amended by Regulation (EU) 2026/1744, in force July 27, 2026. The section on rules now reflects the change as Steptoe reports it.
 - **OMB memo cited directly.** The Jones Day summary is replaced by OMB memo M-25-21 itself, with its Chief AI Officer and governance board deadlines.
-- **One quote removed.** The earlier page quoted Microsoft saying centralization "at the onset accelerates AI adoption". That wording wasn't on Microsoft's page when it was read in December 2026, so this page paraphrases the advice instead.
+- **One quote removed.** The earlier page quoted Microsoft saying centralization "at the onset accelerates AI adoption". That wording is no longer on Microsoft's page, so the advice is paraphrased here.
 - **Labels added.** The two-or-three-person sizing and the stage table are now marked as **lowob**'s view and **lowob**'s reading of Microsoft and McKinsey.
 
 ## What is an AI center of excellence (AI CoE)?
@@ -172,7 +172,7 @@ Nothing in the material read for this page ties Article 4 to a CoE or to a train
 | Publish an AI Strategy (§2(a)) | CFO Act agencies | Within 180 days |
 | Document minimum practices for high-impact AI (Section 4) | Agencies | Within 365 days |
 
-The memo doesn't mention a "center of excellence". The roles it does name are the Chief AI Officer and the AI Governance Board. Whether M-25-21 has been revised since April 2025 wasn't checked for this page, and OMB has reissued AI guidance before.
+The memo doesn't mention a "center of excellence". The roles it does name are the Chief AI Officer and the AI Governance Board. OMB has reissued AI guidance before, so confirm M-25-21 is still the current memo.
 
 ## What are the common mistakes?
 

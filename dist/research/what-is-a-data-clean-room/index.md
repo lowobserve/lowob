@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-data-clean-room/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: A data clean room lets two companies match customer data and get aggregate answers without sharing raw data. How it works, vendors, uses, FTC warnings.
@@ -72,7 +72,7 @@ Clean rooms come in three shapes: general cloud platforms, ad platform clean roo
 | Google Ads Data Hub | Ad platform clean room | Google's ad data | Not covered here | Aggregation thresholds of roughly 10, 20 or 50 users per row by mode |
 | Amazon Marketing Cloud | Ad platform clean room, built on AWS Clean Rooms | Amazon Ads signals | No cost for eligible advertisers | Advertiser data stays in a dedicated instance Amazon can't access; outputs aggregated and anonymous |
 
-Specialist clean room vendors and identity companies also sell cross-platform clean rooms. They're left out of the table because their current pricing pages couldn't be opened for this update.
+Specialist clean room vendors and identity companies also sell cross-platform clean rooms. They're left out of the table; their current pricing is not listed here.
 
 ## What are clean rooms used for?
 

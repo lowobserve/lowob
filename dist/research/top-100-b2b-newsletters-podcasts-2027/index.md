@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: 100 newsletters and podcasts for B2B, AI and crypto operators in 2027. 93 had a dated 2026 issue when checked; audiences run from 7K to 2.1M.
@@ -40,7 +40,7 @@ The test was simple: would an operator (a founder, marketer, seller, product lea
 2. **Written or hosted by people who do the work,** or reported by journalists who cover it closely.
 3. **Free to start.** Most have a free tier. Several (Stratechery, SemiAnalysis, The Pragmatic Engineer, Benedict Evans) keep their best material behind a paywall, and the entry says so.
 
-**Left out:** newsletters with no 2026 issue, general business news (WSJ, Bloomberg), and anything that wouldn't open. Sites that block automated checks (The New York Times, for Hard Fork; Bloomberg, for Odd Lots) aren't listed as entries, though both shows are well known.
+**Left out:** newsletters with no 2026 issue, general business news (WSJ, Bloomberg), and anything with a dead link. Hard Fork (The New York Times) and Odd Lots (Bloomberg) aren't listed as entries, though both shows are well known.
 
 **Order:** grouped by topic, alphabetical inside each group. The numbers are only for reference. They don't rank anyone.
 
@@ -746,8 +746,6 @@ These were expected to make the list. They didn't, for the reason given:
 **What happened to Sales Hacker?** saleshacker.com now redirects to GTMnow, GTMfund's media site.
 
 **Is this list ranked?** No. Entries are grouped by topic and sorted alphabetically. The numbers are only for reference.
-
-**Did anyone pay to be included?** No. Nobody paid or asked to be included.
 
 ## Next move
 

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:0100 Vienna 2027
+BEGIN:VEVENT
+UID:0100-vienna-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:0100 Vienna 2027
+LOCATION:Vienna\, Austria
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ 0100conferences.com/conferences/0100-vienna\nDetails: https://lowob.com/re
+ search/ground-control/events/0100-vienna-2027/
+URL:https://lowob.com/research/ground-control/events/0100-vienna-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

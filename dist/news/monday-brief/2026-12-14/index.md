@@ -2,129 +2,254 @@
 
 Source: https://lowob.com/news/monday-brief/2026-12-14/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-13 · Updated: 2026-12-13
+Published: 2026-12-13 · Updated: 2026-12-14
 
 > Summary: Issue 1: the FDIC GENIUS Act rule, the Supreme Court VPPA ruling and Anthropic's delayed frontier run. One action: OpenAI fine-tuning ends December 15, 2026.
 
-**lowob** NEWSDESK · Issue 1 · Monday, December 14, 2026 · By Chris Wells
+**lowob** NEWSDESK · Issue 1 · Monday, December 14, 2026 · By Chris Wells · 9-minute read
 
-Last week turned open questions into dates: the FDIC finished its GENIUS Act rule five weeks before the January 18, 2027 effective date, the Supreme Court brought newsletter subscribers under video privacy law, and Anthropic moved its next frontier training run to January 2027 at the earliest. The most urgent action is narrower: teams that fine-tune on OpenAI have until Tuesday, December 15, 2026, to submit self-serve jobs, three weeks earlier than the old January 6, 2027 date.
+**Three open questions became dates last week. One of them can't wait past December 15.**
+
+In the week of December 7, 2026, a regulator, a court and an AI lab all moved within two days. The FDIC finished its GENIUS Act rule five weeks before the law applies, the Supreme Court brought free newsletter subscribers under video privacy law, and Anthropic pushed its next frontier training run into 2027. The most urgent item is the smallest: OpenAI's self-serve fine-tuning closes on Tuesday, December 15, 2026, three weeks earlier than planned.
+
+## What falls due, and when
+
+- **December 15, 2026:** OpenAI's self-serve fine-tuning API closes, and job status and history go with it.
+- **In force since December 9, 2026:** the Supreme Court's VPPA ruling covers newsletter subscribers on sites that play video.
+- **January 18, 2027:** the GENIUS Act and the FDIC's final rule take effect. The rule's redemption standard is generally two business days.
+- **March 8, 2027:** the date Salesforce set for outside agents already using its data to be registered.
+- **Later in 2027 and beyond:** digital euro acceptance rules for merchants, and Anthropic's next frontier training run.
+
+![Signal map: the issue's six lead items placed by how soon they bite and how many companies they reach. Only the Supreme Court VPPA ruling is both in force and wide.](https://lowob.com/news/visuals/brief-2026-12-14-signal-map.svg)
+
+*Chart: **lowob** RESEARCH. Source: dates from the stories in this issue; reach placement is the **lowob** NEWSDESK editorial judgment.*
+
+The map ranks by reach, so the VPPA ruling sits alone in the top-left corner: it touches the most companies and is already in force. The one item with a hard date this week reaches fewer teams and comes first for them.
+
+---
 
 ## The one thing to do this week
 
-Finish OpenAI fine-tuning work by Tuesday, December 15, 2026. OpenAI's deprecations page says self-serve fine-tuning shuts down that day, moved up from January 6, 2027. New jobs stop, the Fine-tuning tab leaves the dashboard, and the fine-tuning endpoints for jobs, checkpoint permissions, graders and model limits close. Existing fine-tuned models keep serving until their base model retires, but job status and history disappear. Submit any last jobs and save job IDs, file IDs and checkpoint details before Tuesday. The [AI model retirement calendar](https://lowob.com/research/ai-model-retirement-calendar/) lists the date with every other retirement through 2027.
+### December 15, 2026 is the last day to fine-tune on OpenAI
+
+OpenAI moved its self-serve fine-tuning shutdown up by three weeks, from January 6, 2027 to December 15, 2026. Models already trained keep serving until their base model retires. The record of how they were trained does not survive.
+
+- **What stops:** new jobs, the dashboard Fine-tuning tab, and the endpoints for jobs, checkpoint permissions, graders and model limits.
+- **What keeps working:** existing fine-tuned models, until their base model retires.
+- **What disappears:** job status and job history, so save job IDs, file IDs and checkpoint details first.
+- **Who should care:** ML engineers and product teams that train on OpenAI, and anyone who has to show an auditor how a model was built.
+
+**The lowob take:** The real loss on December 15 is the paper trail, not the models, so the export matters more than one last training run.
+
+![AI model retirements from December 15, 2026 to February 26, 2027, in three vendor lanes. OpenAI's fine-tuning shutdown on December 15 is the first of ten.](https://lowob.com/news/visuals/brief-2026-12-14-retirements.svg)
+
+*Chart: **lowob** RESEARCH. Source: **lowob** RESEARCH AI model retirement calendar, checked December 13, 2026, from vendor deprecation pages.*
+
+> **[AI model retirement calendar](https://lowob.com/research/ai-model-retirement-calendar/)**
+> Every announced retirement date through May 2028, with the replacement each vendor names, plus a JSON feed and a calendar file to subscribe to.
+> **lowob** RESEARCH · Statistics · 2-minute read
+
+Official notice: [OpenAI's deprecations page](https://developers.openai.com/api/docs/deprecations), the vendor's own list of what shuts down and what keeps running, and the source to cite to an auditor.
+
+Record: event date 2026-12-15 · groundcontrol model retirements · openai-self-serve-fine-tuning-api-2026-12-15 (moved from 2027-01-06)
+
+---
 
 ## Last week in five
 
-1. **Crypto: [the FDIC finalizes its GENIUS Act rule](https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/).** The FDIC board approved its final rule for stablecoin subsidiaries of the banks it supervises on December 10, 2026, as reported by American Banker, and it takes effect January 18, 2027 with the Act. Plan for redemption within two business days, at least $5 million in capital and no pass-through deposit insurance for holders.
-2. **AI: [Anthropic delays its next frontier run](https://lowob.com/news/anthropic-risk-report-december-2026/).** Anthropic rated misalignment risk "low" but higher than in August, rated automated AI R&D risk "uncertain," and moved its next frontier pretraining run from November 2026 to January 2027 at the earliest. It also says it has not publicly deployed its internal Model 7 and does not plan to, so 2027 plans should rest on current Claude models.
-3. **GTM: [newsletter subscribers count under the VPPA](https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/).** The Supreme Court ruled 9-0 on December 9, 2026, in Salazar v. Paramount Global that subscribing to any good or service from a video provider, including a free newsletter, makes someone a consumer under the Video Privacy Protection Act. Any site that fires ad pixels on video pages and collects sign-ups should compare those two lists this month.
-4. **Fintech: [the EU agrees the digital euro](https://lowob.com/news/eu-digital-euro-political-deal/).** The Council and Parliament reached political agreement on December 10, 2026: basic use is free for consumers, and merchants get 18 months from launch to accept it at physical tills at capped fees. A pilot is expected in 2027, which puts acceptance on acquirer and POS roadmaps for 2028 to 2029.
-5. **GTM and AI: [Salesforce meters outside agents](https://lowob.com/news/salesforce-outside-agent-data-pricing/).** Salesforce will charge enterprise agents that reach its data through MCP or APIs $0.01 per standard action and $0.10 per advanced action, with a pooled allowance for personal agents. Agents already in use must register by March 8, 2027.
+### Crypto · December 10, 2026
 
-Also new tonight: [Affirm wins FDIC approval for a Nevada bank](https://lowob.com/news/affirm-fdic-industrial-bank-approval/), [a Washington judge rules Coinbase staking is not a security](https://lowob.com/news/coinbase-staking-washington-ruling/), [Rocket Money's $27.5 million FTC settlement](https://lowob.com/news/ftc-rocket-money-cancel-flow-settlement/), [Bing's split AI opt-outs](https://lowob.com/news/bing-ai-training-answers-opt-out/) and [the Gemini agent in Workspace](https://lowob.com/news/gemini-workspace-agent-claude-openai-models/).
+#### Five weeks early, banks get their stablecoin rulebook
+
+On December 10, 2026, the FDIC board approved its final GENIUS Act rule for stablecoin subsidiaries of the banks it supervises, as reported by American Banker. It takes effect January 18, 2027, the same day as the Act, which gives product and treasury leads at FDIC-supervised banks, and the vendors selling them redemption and reserve reporting, a fixed rulebook with five weeks to spare.
+
+- **Redemption:** generally within two business days of a verified request.
+- **Capital:** at least $5 million or a higher risk-based amount, plus a backstop equal to 12 months of expenses.
+- **Insurance:** none passes through to holders. Reserves held at banks are insured as the issuer's deposits, up to $250,000.
+
+**The lowob take:** Five weeks is enough time to test a two-day redemption path, not to build one. The banks that launch on day one will be the ones that already had it running.
+
+The [full FDIC story](https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/) has the capital, reserve and reporting details (2-minute read). The [GENIUS Act checklist](https://lowob.com/research/genius-act-checklist/) is the working document: what fintechs and crypto firms need in place before January 18, 2027 (12-minute read).
+
+Record: event date 2026-12-10 · [groundcontrol regulation](https://lowob.com/research/ground-control/regulation/) · 18-january-2027-fdic-genius-act-final-rule-takes-effect (effective 2027-01-18)
+
+### GTM · December 9, 2026
+
+#### Your newsletter list is now a video privacy list
+
+A sports newsletter subscriber watched free clips on the same site, and a Meta pixel reported what he watched. On December 9, 2026, the Supreme Court ruled 9-0 in Salazar v. Paramount Global that subscribing to any good or service from a video provider, a free newsletter included, makes someone a consumer under the Video Privacy Protection Act.
+
+- **The exposure:** $2,500 in liquidated damages per violation, plus possible punitive damages, according to the opinion.
+- **Still open on remand:** whether short clips count as "similar" to video tapes, and whether pixel data shows what a person watched.
+- **Where it shows up:** on pages that play video and also fire ad-platform tags, for visitors who are on a sign-up list.
+- **Who should care:** growth and lifecycle marketers, web and analytics teams, and privacy counsel at any company that plays video and collects sign-ups.
+
+**The lowob take:** The exposure sits in what the page sends, not in the list itself: video titles and URLs passed to ad platforms on pages where subscribers watch. That makes it a question for counsel and the analytics team together.
+
+This is not legal advice; counsel should confirm what the ruling means for a given site.
+
+Read on: [the full VPPA story](https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/), with the two routes the Court named for staying compliant (2-minute read). Or see [how marketing tracking works](https://lowob.com/research/how-marketing-tracking-works/): what a pixel sends, and where server-side tracking changes the picture (7-minute read).
+
+Record: event date 2026-12-09 · no groundcontrol record (in force; no future date to track)
+
+### AI · December 10, 2026
+
+#### Anthropic pushes its next frontier run into 2027
+
+Anthropic's December 10, 2026 risk update rated misalignment risk "low" but higher than in August 2026, and pushed pretraining of its next frontier model from November 2026 to January 2027 at the earliest. CIOs, AI platform owners and procurement teams whose 2027 plans assume a new top-tier Claude model are the readers this changes most.
+
+- **What moved:** the next frontier pretraining run, by at least six weeks, and possibly longer.
+- **What didn't:** none of the documents gives a date for customer releases, API access or pricing.
+- **Also in the update:** the internal Model 7 hasn't been publicly deployed, and Anthropic doesn't plan to deploy it.
+
+**The lowob take:** The safest 2027 AI plan is one that still works if no new frontier model ships all year.
+
+What changed in each of the three documents is in [the full Anthropic story](https://lowob.com/news/anthropic-risk-report-december-2026/) (2-minute read). For the hedge, the comparison of [the best LLM gateways for 2027](https://lowob.com/research/best-llm-gateways/) covers eight gateways, the layer that keeps a second model vendor one switch away (18-minute read).
+
+Record: event date 2026-12-10 · no groundcontrol record (no release date published)
+
+### Fintech · December 10, 2026
+
+#### The digital euro gets a law, and merchants get an 18-month clock
+
+Early on December 10, 2026, the Council and Parliament reached political agreement on the digital euro. Businesses get 18 months from its first public introduction to accept it at physical points of sale, at capped fees, which puts acceptance on the 2028 to 2029 roadmaps of acquirers, payment service providers and POS vendors in the euro area.
+
+- **Fees:** capped during a transition at levels based on comparable digital payments, then on actual costs.
+- **For consumers:** basic use is free. Shops must also keep accepting euro cash, with few exceptions.
+- **Still open:** the holding limit. The agreed text sets no figure, the texts still need formal endorsement, and the ECB decides when first issuance happens.
+
+**The lowob take:** For acquirers this reads as a required cost at a capped price. The margin will be in the paid services built on top.
+
+[The full digital euro story](https://lowob.com/news/eu-digital-euro-political-deal/) lists the fee caps and what stays undecided, which is the part to reread once the texts are formally endorsed (2-minute read).
+
+Record: event date 2026-12-10 · no groundcontrol record (first issuance not dated)
+
+### GTM and AI · December 2, 2026
+
+#### $0.01 an action: Salesforce puts a meter on outside agents
+
+Salesforce published pricing on December 2, 2026 for AI agents that reach its data through MCP or APIs. Enterprise agents pay $0.01 for a standard action and $0.10 for an advanced one, and personal agents draw on a pooled allowance. Every agent has to register, and agents already in use have until March 8, 2027.
+
+- **Standard action:** one create, read, update or delete on one object, at 2 Flex Credits ($0.01).
+- **Advanced action:** everything else, including any call that triggers a Flow or Apex, at 20 credits ($0.10).
+- **Pooled allowance:** 500 to 12,500 actions per licensed user a month, by edition. Metering starts only after 30 days' written notice.
+- **Who should care:** Salesforce admins, RevOps leads, and vendors of AI assistants, enrichment and meeting-note tools that write to the CRM.
+
+**The lowob take:** The registration deadline matters more than the price, because most orgs don't yet know how many of their tools already act as agents on their data.
+
+Read on: [the full Salesforce story](https://lowob.com/news/salesforce-outside-agent-data-pricing/), with the allowance tiers and what to inventory before March 8, 2027 (2-minute read). Or work through [Agentforce pricing explained](https://lowob.com/research/salesforce-agentforce-pricing/): Flex Credits, per-conversation and per-user add-ons, with the math (9-minute read).
+
+Record: event date 2026-12-02 · [groundcontrol regulation](https://lowob.com/research/ground-control/regulation/) · 8-march-2027-salesforce-deadline-to-register-personal-agents (deadline 2027-03-08)
+
+
+---
 
 ## This week, day by day
 
-**Monday, December 14**
-- Entrepreneur First Bangalore AI Infra cohort applications close. Affects founders building AI infrastructure in India. [groundcontrol deadlines](https://lowob.com/research/ground-control/deadlines/)
-- Salesforce in Claude is targeted for general availability. Affects Salesforce admins and Claude users. [Salesforce agent pricing](https://lowob.com/news/salesforce-outside-agent-data-pricing/)
-- This week (no day given): OpenAI models enter preview inside Google's Gemini agent for Workspace, per Google. Affects Workspace admins setting model policy. [Gemini agent in Workspace](https://lowob.com/news/gemini-workspace-agent-claude-openai-models/)
+![Seven rows, one per day from December 14 to 20, 2026, with a dot for each dated item. Tuesday has seven, three of which close that day.](https://lowob.com/news/visuals/brief-2026-12-14-week.svg)
 
-**Tuesday, December 15**
-- OpenAI self-serve fine-tuning shuts down (no time given). Affects teams training on OpenAI. [AI model retirement calendar](https://lowob.com/research/ai-model-retirement-calendar/)
-- Temporary AI grounding preferences open in Bing Webmaster Tools for sites using NoArchive or NoCache; Microsoft honors the new settings from February 1, 2027. Affects publishers and SEO teams. [Bing AI opt-outs](https://lowob.com/news/bing-ai-training-answers-opt-out/)
-- 10:00 a.m. ET: Senate Banking Committee hearing on oversight of prudential regulators, with Fed Vice Chair for Supervision Bowman testifying, per the Fed calendar. Affects banks and fintechs watching supervision.
-- 11:00 a.m. ET: Consensus Hong Kong 2027 sale prices end (Pro $699, list $1,299). Affects teams going to Hong Kong in February. [Consensus Hong Kong 2027](https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/)
-- 11:30 a.m. to 12:00 p.m. ET: NIST webinar on the SI RMF 2.0 draft; comments are due February 8, 2027. Affects AI governance teams and vendors to regulated buyers. [NIST AI RMF explained](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)
-- 1:00 to 4:00 p.m. ET: CFTC public roundtable on 24/7 derivatives trading, livestreamed. Affects venues, clearing houses and crypto perps teams. [CFTC on crypto capital and onchain venues](https://lowob.com/news/cftc-crypto-capital-and-onchain-venues/)
-- Galxe reward claims close and the site goes read-only, as reported by Blockchain Reporter and crypto.news. Affects projects with unclaimed Galxe rewards.
+*Chart: **lowob** RESEARCH. Source: dates in this issue, from groundcontrol by **lowob** BETA and the primary sources listed below.*
 
-**Wednesday, December 16**
-- Google Ads opens crypto exchange and wallet ads in Brazil for certified advertisers. Affects crypto marketers. [Google Ads Brazil](https://lowob.com/news/google-ads-crypto-brazil-dec-16/)
-- Etsy's updated Terms of Use take effect, including AI training rights over seller content. Affects marketplace sellers. [Etsy AI terms](https://lowob.com/news/etsy-ai-training-terms-dec-16/)
+The strip counts every dated item for December 14 to 20, 2026. Beyond the OpenAI shutdown, five are worth a calendar entry:
 
-**Thursday, December 17**
-- 8:00 a.m. ET: Accenture Q1 FY2027 earnings call; watch gen AI bookings. Affects AI services buyers and sellers.
-- 11:00 a.m. PT: Anthropic's live webinar on Claude Duet, which left research preview December 10, 2026. Affects Team-plan admins.
-- 2:30 p.m. MT: Micron fiscal Q1 2027 results (company release republished by Finviz); memory prices feed AI server costs.
-- 11:59 p.m. ET: Canada AI Compute Access Fund statements of interest due; the current call targets health and life sciences. [December AI funding deadlines](https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/)
-- 23:59 UTC: GSMA Innovation Fund for AI-enabled financial health closes. Affects fintech and AI startups serving Africa, South Asia and Southeast Asia. [December AI funding deadlines](https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/)
+- **2026-12-15, 11:00 a.m. ET:** Consensus Hong Kong 2027 sale prices end (Pro $699, list $1,299). Pass prices and dates are on the event record, [Consensus Hong Kong 2027 on groundcontrol](https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/).
+- **2026-12-15:** temporary AI grounding preferences open in Bing Webmaster Tools for sites using NoArchive or NoCache (record 15-december-2026-bing-temporary-grounding-preferences-open). How the split works: [the Bing opt-out story](https://lowob.com/news/bing-ai-training-answers-opt-out/).
+- **2026-12-16:** Google Ads opens crypto exchange and wallet ads in Brazil for certified advertisers. Who qualifies: [the Google Ads Brazil story](https://lowob.com/news/google-ads-crypto-brazil-dec-16/).
+- **2026-12-16:** Etsy's updated Terms of Use take effect, including AI training rights over seller content. What the terms allow: [the Etsy terms story](https://lowob.com/news/etsy-ai-training-terms-dec-16/).
+- **2026-12-17:** Canada's AI Compute Access Fund statements of interest are due at 11:59 p.m. ET, and the GSMA Innovation Fund for AI-enabled financial health closes at 23:59 UTC (records 2026-12-17-canada-ai-compute-access-fund-statement-of-interest and 2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes). Who each one fits: [December AI funding deadlines](https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/).
 
-**Friday, December 18**
-- Meta's deadline to hide UK teens from Facebook and Instagram connection lists, the first step of its commitments to Ofcom; turning off friend suggestions for teens follows by mid-February 2027, as reported by PPC Land. Affects social teams targeting UK audiences.
+Every other open call is on [groundcontrol deadlines](https://lowob.com/research/ground-control/deadlines/), the list of grants, programs and applications by closing date.
 
-**Sunday, December 20**
-- 11:59 p.m. anywhere on earth: Cooperative AI PhD Fellowship 2027 applications close. Affects PhD researchers working on multi-agent and cooperative AI. [groundcontrol deadlines](https://lowob.com/research/ground-control/deadlines/)
+---
 
-## Deadlines in the next five weeks
+## The next five weeks
 
-December 21, 2026 to January 18, 2027. Full lists: [groundcontrol deadlines](https://lowob.com/research/ground-control/deadlines/) and [groundcontrol regulation](https://lowob.com/research/ground-control/regulation/).
+![A day strip and list of every deadline from December 21, 2026 to January 18, 2027. Dates cluster from December 28 to January 6, then from January 14 to 18.](https://lowob.com/news/visuals/brief-2026-12-14-countdown.svg)
 
-- **December 28, 2026:** Inception's Mercury API stops after this date; export logs and invoices first.
-- **December 29, 2026:** Prezenti (Celo) Season 3 grants close.
-- **December 31, 2026:** White House AI task force asks frontier labs to hire outside safety auditors, as reported by Semafor via GazeWire; voluntary, with no White House document.
-- **January 1, 2027:** Colorado's ADMT Act and Chatbot Safety Act take effect, and Azure AI Gateway paid billing begins. California AB 1609 takes effect, per a law firm summary. South Korea crypto trade reporting starts, as reported by CryptoSlate.
-- **January 4, 2027:** Canada AI Compute Access Fund full applications due (by invitation).
-- **January 6, 2027:** OpenAI retires tts-1, tts-1-hd and gpt-4o-mini-tts.
-- **January 14, 2027:** OpenAI retires gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini.
-- **January 15, 2027:** FDIC comments on IT examinations due; Google for Startups Sovereign AI (Europe and Israel) and HumanX 2027 pitch applications close.
-- **January 18, 2027:** The GENIUS Act, the OCC's final rule and the FDIC's final rule take effect.
+*Chart: **lowob** RESEARCH. Source: groundcontrol by **lowob** BETA deadlines and regulation calendars, and the sources listed below.*
 
-Events in the window: [CES](https://lowob.com/research/ground-control/events/ces-2027/) January 6 to 9, 2027, [NRF](https://lowob.com/research/ground-control/events/nrf-2027/) January 10 to 12, and [Davos](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/) January 18 to 22.
+The calendar bunches into two stretches: New Year's week, when state AI laws and a vendor shutdown land together, and January 14 to 18, 2027, when OpenAI's dated GPT-4o and GPT-4.1 versions retire four days before the GENIUS Act applies.
 
-## One number
+- **2026-12-28:** Inception's Mercury API stops after this date. Export logs and invoices first.
+- **2027-01-01:** Colorado's ADMT Act and Chatbot Safety Act take effect.
+- **2027-01-06 and 2027-01-14:** OpenAI retires tts-1, tts-1-hd and gpt-4o-mini-tts, then its dated GPT-4o and GPT-4.1 versions.
+- **2027-01-15:** FDIC comments on IT examinations are due, and HumanX 2027 pitch applications close.
+- **2027-01-18:** the GENIUS Act, the OCC's final rule and the FDIC's final rule take effect.
 
-**$2,500.** That is the liquidated damages figure per violation under the Video Privacy Protection Act, according to the Supreme Court's opinion, and after December 9, 2026, a newsletter subscriber who watched video on a provider's site can count as a consumer who may seek it.
+Each date is a groundcontrol record, and the chart shows the rest: [groundcontrol deadlines](https://lowob.com/research/ground-control/deadlines/) for grants and applications, [groundcontrol regulation](https://lowob.com/research/ground-control/regulation/) for effective dates and comment periods, and the [AI model retirement calendar](https://lowob.com/research/ai-model-retirement-calendar/) for vendor shutdowns. [CES](https://lowob.com/research/ground-control/events/ces-2027/) (January 6 to 9, 2027) and [NRF](https://lowob.com/research/ground-control/events/nrf-2027/) (January 10 to 12, 2027) fall inside the window.
 
-## From **lowob** this week
+---
 
-- [2026 AI Deal Log](https://lowob.com/research/ai-deal-log-2026/): 42 AI tool and GTM software deals from 2026 with dates, prices and sources; 18 had no announced close as of December 13, 2026.
-- [AI Credit Cost Index, Q1 2027](https://lowob.com/research/ai-credit-cost-benchmarks-2027/): one business-app AI credit lists at $0.005 to $0.010, and a resolved support chat at $0.50 to $2.00, with a free CSV.
-- [How to budget a conference trip in 2027](https://lowob.com/research/conference-trip-budget/): in an illustrative two-person ETHDenver trip, staff time is $6,000 of $11,250.
+## Number of the week
 
-## More from NEWSDESK
+![$2,500 per violation under the Video Privacy Protection Act, with three area-proportional squares showing illustrative totals for 100, 1,000 and 10,000 subscriber-viewers.](https://lowob.com/news/visuals/brief-2026-12-14-number.svg)
 
-- [The full **lowob** NEWSDESK](https://lowob.com/news/)
-- [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/) for deadlines, events and regulatory dates
-- [Get the groundcontrol by **lowob** BETA weekly email](https://lowob.com/news/weekly/), free
+*Chart: **lowob** RESEARCH. Source: Supreme Court of the United States, Salazar v. Paramount Global, No. 25-459 (December 9, 2026). Totals are illustrative **lowob** arithmetic.*
+
+**$2,500** is the liquidated damages figure per violation under the Video Privacy Protection Act, according to the Supreme Court's opinion. Since December 9, 2026, a newsletter subscriber who watched video on a provider's site can count as a consumer who may seek it.
+
+**The lowob take:** At $2,500 a violation, the size of the list sets the exposure. That makes it an analytics question as much as a legal one.
+
+---
+
+## New from lowob this week
+
+> **[The 2026 AI Deal Log](https://lowob.com/research/ai-deal-log-2026/)**
+> 42 AI tool and GTM software deals from 2026, each with a date, price where published and source. 18 had no announced close as of December 13, 2026. Includes a free CSV.
+> **lowob** RESEARCH · Dataset · 12-minute read
+
+> **[AI Credit Cost Index, Q1 2027](https://lowob.com/research/ai-credit-cost-benchmarks-2027/)**
+> What one AI credit and one AI action cost across 12 vendors: a business-app credit lists at $0.005 to $0.010, and a resolved support chat at $0.50 to $2.00. Free CSV.
+> **lowob** RESEARCH · Quarterly index · 10-minute read
+
+---
+
+## Get the next issue
+
+The Monday Morning Brief goes out Sunday night, through [the groundcontrol by **lowob** BETA weekly](https://lowob.com/news/weekly/): what changed in AI, crypto and fintech, and the dates coming up, by email and free. Every tracked date lives in [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/).
+
+---
 
 ## Sources
 
-Tags: CONFIRMED = primary source; REPORTED = named press. All read December 13, 2026.
+All read December 13, 2026.
 
-- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations), fine-tuning shutdown and January retirements. CONFIRMED.
-- [Anthropic Risk Report updates](https://www.anthropic.com/news/risk-report-updates). CONFIRMED.
-- [Supreme Court, Salazar v. Paramount Global](https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf). CONFIRMED.
-- [American Banker on the FDIC GENIUS Act rule](https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules). REPORTED.
-- [Council of the EU on the digital euro](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards). CONFIRMED.
-- [Salesforce agents pricing update](https://salesforce.com/news/stories/agents-pricing-packaging-update). CONFIRMED.
-- [Google, Gemini agent expansion](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion). CONFIRMED.
-- [Microsoft Advertising, Bing grounding preferences](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works). CONFIRMED.
-- [Federal Reserve December 2026 calendar](https://www.federalreserve.gov/newsevents/2026-december.htm) (Senate Banking hearing). CONFIRMED.
-- [Consensus Hong Kong registration](https://consensus-hongkong.coindesk.com/register/). CONFIRMED.
-- [NIST SI RMF webinar](https://www.nist.gov/news-events/events/2027/01/nist-informational-webinar-draft-updates-si-risk-management-framework-si). CONFIRMED.
-- [CFTC roundtable on 24/7 trading](https://www.cftc.gov/PressRoom/Events/opaeventroundtable121526). CONFIRMED.
-- [Blockchain Reporter on Galxe](https://blockchainreporter.net/galxe-shutdown-quest-passport/). REPORTED.
-- [crypto.news on Galxe](https://crypto.news/galxe-shuts-down-quest-id-passport-gravity-l1/). REPORTED.
-- [Google Ads policy, Brazil crypto](https://support.google.com/adspolicy/answer/18990224). CONFIRMED.
-- [Etsy Terms of Use](https://www.etsy.com/legal/terms-of-use). CONFIRMED.
-- [Accenture Q1 FY2027 results notice](https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results). CONFIRMED.
-- [Claude Duet announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted). CONFIRMED.
-- [Micron release via Finviz](https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026). REPORTED.
-- [ISED AI Compute Access Fund](https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund). CONFIRMED.
-- [GSMA Innovation Fund](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/). CONFIRMED.
-- [PPC Land on Meta UK teen changes](https://ppc.land/meta-hides-up-to-4-million-uk-teens-from-friend-lists-and-suggestions/). REPORTED.
-- [Inception wind-down notice](https://docs.inceptionlabs.ai/support/wind-down). CONFIRMED.
-- [Celo forum, Prezenti Season 3](https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714). CONFIRMED.
-- [GazeWire on the White House AI task force](https://gazewire.com/technology-innovation/ai-and-automation/white-house-ai-task-force-sets-first-compliance-deadlines-for-frontier-labs). REPORTED.
-- [Colorado Attorney General, AI laws](https://coag.gov/ai/). CONFIRMED.
-- [Law firm summary of California AB 1609 (hlc.com)](https://hlc.com/en/publications/california-enacts-new-human-requirements-for-ai-customer-service). THIRD-PARTY.
-- [Microsoft, Azure AI Gateway GA](https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644). CONFIRMED.
-- [CryptoSlate on South Korea crypto reporting](https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/). REPORTED.
-- [Federal Register, FDIC IT examinations RFI](https://www.federalregister.gov/d/2026-24372). CONFIRMED.
-- [Google for Startups Accelerator: Sovereign AI](https://startup.google.com/programs/accelerator/sovereign-ai/europe-israel/). CONFIRMED.
-- [HumanX pitch competitions](https://www.humanx.co/us/pitch-competitions). CONFIRMED.
-- [OCC news release 2026-92](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html). CONFIRMED.
+**Regulators, courts and government**
+- [Supreme Court, Salazar v. Paramount Global](https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf): the Court's opinion, including the $2,500 damages figure.
+- [Council of the EU on the digital euro](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards): the Council's own press release on the political agreement.
+- [OCC news release 2026-92](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html): the regulator's own release, cited for the January 18 effective date.
+- [Federal Register, FDIC IT examinations request for information](https://www.federalregister.gov/d/2026-24372): the official notice and its January 15 comment deadline.
+- [Colorado Attorney General, AI laws](https://coag.gov/ai/): the state's own page on its AI laws.
+- [ISED, AI Compute Access Fund](https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund): the Canadian government's program page.
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+**Company and program pages**
+- [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations): the vendor's shutdown and retirement dates.
+- [Anthropic, Risk Report updates](https://www.anthropic.com/news/risk-report-updates): the lab's own update.
+- [Salesforce, agents pricing update](https://salesforce.com/news/stories/agents-pricing-packaging-update): the company's pricing announcement.
+- [Microsoft Advertising, Bing grounding preferences](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works): Microsoft's post on the new opt-outs.
+- [Google Ads policy, Brazil crypto](https://support.google.com/adspolicy/answer/18990224): the policy page.
+- [Etsy Terms of Use](https://www.etsy.com/legal/terms-of-use): the updated terms.
+- [Inception wind-down notice](https://docs.inceptionlabs.ai/support/wind-down): the vendor's shutdown notice.
+- [Consensus Hong Kong registration](https://consensus-hongkong.coindesk.com/register/): pass prices and the sale deadline.
+- [GSMA Innovation Fund](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/): the fund's call page.
+- [HumanX pitch competitions](https://www.humanx.co/us/pitch-competitions): the application page.
+
+**Press reports**
+- [American Banker on the FDIC GENIUS Act rule](https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules): trade press report of the board vote.
+
+**Dates shown in the calendar charts**
+- [Federal Reserve December 2026 calendar](https://www.federalreserve.gov/newsevents/2026-december.htm): the Board's calendar.
+- [CFTC roundtable on 24/7 trading](https://www.cftc.gov/PressRoom/Events/opaeventroundtable121526): the agency's event notice.
+- [Accenture Q1 FY2027 results notice](https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results): the company's notice.
+- [Micron release via Finviz](https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026): the company's release, as republished.
+- [PPC Land on Meta UK teen changes](https://ppc.land/meta-hides-up-to-4-million-uk-teens-from-friend-lists-and-suggestions/): press report.
+- [Celo forum, Prezenti Season 3](https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714): the program's own post.
+- [GazeWire on the White House AI task force](https://gazewire.com/technology-innovation/ai-and-automation/white-house-ai-task-force-sets-first-compliance-deadlines-for-frontier-labs): press report.
+- [Law firm summary of California AB 1609 (hlc.com)](https://hlc.com/en/publications/california-enacts-new-human-requirements-for-ai-customer-service): law firm summary.
+- [Microsoft, Azure AI Gateway GA](https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644): the company's post.
+- [CryptoSlate on South Korea crypto reporting](https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/): press report.
+- [Google for Startups Accelerator: Sovereign AI](https://startup.google.com/programs/accelerator/sovereign-ai/europe-israel/): the program page.
+
+Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.
+
+The **lowob** NEWSDESK is commentary on public sources. It is not legal, financial, tax or investment advice, and "The **lowob** take" is opinion.

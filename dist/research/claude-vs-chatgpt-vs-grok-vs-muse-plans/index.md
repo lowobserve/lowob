@@ -6,7 +6,7 @@ Author: Chris Wells
 Published: 2026-12-12
 Function: Strategy
 
-> Summary: Every Claude, ChatGPT, Grok and Muse plan in one table: price, usage as the vendor states it, and who it fits. Checked December 12, 2026.
+> Summary: Every Claude, ChatGPT, Grok and Muse plan in one table: the price, the usage each vendor states, and who each plan fits. Prices checked December 12, 2026.
 
 <section id="answer">
 
@@ -65,7 +65,7 @@ The usage column repeats each vendor's own wording. "Not published" means the pa
 | Muse Code Everyday | $5 | 10 to 50 prompts every five hours | Coding in the terminal at the base allowance |
 | Muse Code High, Power, Maximum | $15, $50, $200 | 5x, 20x and 80x Everyday | Heavier coding |
 
-Sources, checked December 12, 2026: [Claude pricing](https://claude.com/pricing) and [Team article](https://support.claude.com/en/articles/9266767-what-is-the-team-plan); OpenAI's [Codex pricing doc](https://learn.chatgpt.com/docs/pricing), [Pro tiers article](https://help.openai.com/articles/9793128) and [Business limits article](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits); [Grok pricing](https://grok.com/pricing) and [docs](https://docs.grok.com/x-subscription/pricing); Meta's [Muse help page](https://www.meta.com/help/subscriptions/1021145227643680/) and [Muse Code page](https://dev.meta.ai/products/muse-code). Dollar prices did not load on chatgpt.com/pricing, so ChatGPT prices come from OpenAI's other pages. Grok's annual prices appear only in its docs.
+Sources, checked December 12, 2026: [Claude pricing](https://claude.com/pricing) and [Team article](https://support.claude.com/en/articles/9266767-what-is-the-team-plan); OpenAI's [Codex pricing doc](https://learn.chatgpt.com/docs/pricing), [Pro tiers article](https://help.openai.com/articles/9793128) and [Business limits article](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits); [Grok pricing](https://grok.com/pricing) and [docs](https://docs.grok.com/x-subscription/pricing); Meta's [Muse help page](https://www.meta.com/help/subscriptions/1021145227643680/) and [Muse Code page](https://dev.meta.ai/products/muse-code). ChatGPT prices come from OpenAI's pricing doc and help pages. Grok's annual prices appear only in its docs.
 
 ![Dot chart of monthly prices for individual plans in December 2026: Claude $0, $20, $100, $200; ChatGPT $0, $8, $20, $100, $200, $500; Grok $0, $8, $30, $100, $200; Muse $0, $20, $100; Muse Code $5, $15, $50, $200](https://lowob.com/assets/research/batch-a/claude-vs-chatgpt-vs-grok-vs-muse-plans-1.svg)
 

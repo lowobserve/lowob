@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-time-horizon/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-06-07
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: An AI time horizon is the length of task, in human expert time, that a model completes at a given success rate. What METR's measure shows and where it stops.
@@ -48,7 +48,7 @@ The measure answers a research question. Operating decisions need other measures
 |---|---|
 | Discount for reliability | Client work needs far more than 50% success; METR notes that measuring 99% would need many more, very short tasks |
 | Discount for domain | Commercial work involves screens, documents and judgment, often closer to computer-use tasks than to code |
-| Separate capability from speed-up | In a separate METR trial, 16 experienced developers took 19% longer with AI tools while believing they were about 20% faster |
+| Separate capability from speed-up | In a separate early-2025 METR trial, 16 experienced developers took 19% longer with AI tools while believing they were about 20% faster; METR's February 2026 update calls that speed result out of date and points to a likely speedup with newer tools |
 | Keep a person at the gate | Longer horizons mean longer unsupervised chains, so errors compound before anyone looks |
 
 The practical reading is that agents will take on longer chains of work each year, and that the share of a workflow an agent can draft will grow. It argues for building the context layer, the decision record and the approval gate now, so that when an agent can handle a two-day task, the firm has the evidence to decide whether to let it.
@@ -85,10 +85,13 @@ The 80% horizon is the task length an agent completes four times in five. It is 
 - [METR, Task-completion time horizons of frontier AI models](https://metr.org/time-horizons/), last updated September 8, 2026. Methodology page; no longer actively updated.
 - [METR, How does time horizon vary across domains?](https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains), July 14, 2025. Cross-benchmark analysis; METR calls many estimates noisy.
 - [The Decoder, AI coding can make developers slower even if they feel faster](https://the-decoder.com/ai-coding-can-make-developers-slower-even-if-they-feel-faster/), July 11, 2025. Press report of METR's randomized trial.
+- [METR, uplift update](https://metr.org/blog/2026-02-24-uplift-update/), February 24, 2026. METR says its early-2025 result is out of date and points to a likely speedup with newer tools, while calling its new data unreliable.
 
 ## Changelog
 
 - Jun 7, 2026: First published.
+
+Dec 14, 2026: Added METR's February 2026 note that its early-2025 slowdown result is out of date.
 
 ## Related research
 

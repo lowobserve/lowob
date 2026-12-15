@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-ai-adoption-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-16
-Updated: 2026-12-09
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: The Census counts 19.8% of US firms using AI; big-company surveys say 57% to 94%. McKinsey finds 44% scaling and 6% profiting. Every stat dated.
@@ -28,8 +28,8 @@ Function: Revenue
 | Saying AI is scaling across the enterprise | 44% (up from 38%) | McKinsey, August 2026 |
 | Attributing any EBIT impact to AI | 37% (barely changed) | McKinsey, August 2026 |
 | US businesses paying for AI | 56.8% (up 13.3 points in a year) | Ramp AI Index, October 2026 |
-| US enterprise adoption | 65% (up from 55%) | Arial,Helvetica,sans-serif Ventures, fielded September 2026 |
-| US enterprise AI spend, 2026 | $176.8 billion as of September (5.4x 2025's $33 billion) | Arial,Helvetica,sans-serif Ventures, November 3, 2026 |
+| US enterprise adoption | 65% (up from 55%) | Menlo Ventures, fielded September 2026 |
+| US enterprise AI spend, 2026 | $176.8 billion as of September (5.4x 2025's $33 billion) | Menlo Ventures, November 3, 2026 |
 | US workers using AI a few times a week or more | 32% | Gallup, August 2026 |
 | Large-firm leaders with agents in production | 71% (up from 40%) | Zapier, fielded September 2026 |
 | Last checked | November 28, 2026 | Refreshed monthly |

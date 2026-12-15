@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PRSA ICON 2027
+BEGIN:VEVENT
+UID:prsa-icon-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271027
+SUMMARY:PRSA ICON 2027
+LOCATION:Chicago Hilton\, Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/rese
+ arch/ground-control/events/prsa-icon-2027/
+URL:https://lowob.com/research/ground-control/events/prsa-icon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

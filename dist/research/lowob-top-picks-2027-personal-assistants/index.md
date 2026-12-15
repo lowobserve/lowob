@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-personal-assistants/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The lowob 2027 picks for the main assistant in a personal OS: which to choose, what each does best, the budget tiers, and how to keep your core portable.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
@@ -86,21 +86,37 @@ Memory and connections became the battleground. ChatGPT rebuilt its memory in Ju
 3. Turn off training on your data; review memory monthly.
 4. Run the swap test every quarter with a second assistant.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**What's the best AI personal assistant for 2027?** Claude if you want to own and move your core easily; ChatGPT for the most personal connections (money, health); Gemini if you live in Google. All three standard plans cost about $20 a month.
+### What's the best AI personal assistant for 2027?
 
-**Is the free tier enough?** To start, yes. Pay when you use it daily and need longer memory, projects or connections.
+Claude if you want to own and move your core easily, through projects that read your files and memory you can import and export. ChatGPT for the broadest personal connections, including money and health. Gemini if your life already runs on a Google account. All three standard plans cost about $20 a month, and cheaper tiers exist.
 
-**Should I use two assistants?** One main assistant, plus a second for the swap test. Three in daily use means three partial memories of you.
+### Is the free tier enough?
+
+To start, yes. Pay when you use it daily and need longer memory, projects or connections. Between free and the standard plans sit cheaper tiers, ChatGPT Go and Google AI Plus, which are fine for Level 1: a daily brief, drafts and reminders, with your core files pasted into standing instructions.
+
+### Should I use two assistants?
+
+One main assistant, plus a second for the swap test. Three in daily use means three partial memories of you. Run the swap test at setup and then every quarter: open the second assistant, load the same Profile and Rules files, and run the same brief. If it works, your core is portable.
+
+### How do I choose between ChatGPT, Claude and Gemini?
+
+Start with where your life already lives: if it's Google, start with Gemini; otherwise compare Claude and ChatGPT. Open memory settings and check you can read and edit what it remembers. Run an export and check you get your conversations and memory. Then give it your Profile and Rules files and run the five-task test from Chapter 10.
+
+### Can I move my AI memory to another assistant?
+
+Claude supports importing memory from other assistants and exporting it to them, which makes switching easier. Whichever assistant you use, keep your core (profile, rules, voice and reasoning) in files you own, so a move means loading the same files rather than rebuilding. Turn off training on your data and review memory monthly.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

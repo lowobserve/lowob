@@ -4,14 +4,14 @@ Source: https://lowob.com/research/ai-companies-distribution-problem/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-06-15
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
-> Summary: Strong AI demos still struggle to find buyers. Why distribution is the constraint for AI companies, more than the model, and where the first customers come from.
+> Summary: Strong AI demos still struggle to find buyers. Why distribution, more than the model, is the constraint for AI companies, and where first customers come from.
 
 <section id="answer">
 
-A company can build an impressive AI product, show a great demo, and still struggle to find paying customers. Often the problem is not that the model needs another improvement. It is that the company has not worked out who needs the product, why they should trust it, or how they will discover it. The market evidence points the same way: enterprise AI spend reached about $177 billion in 2026 by Arial,Helvetica,sans-serif Ventures' estimate, yet buyers increasingly say the models perform well enough, and they now judge AI products on security, cost, integration and proof.
+A company can build an impressive AI product, show a great demo, and still struggle to find paying customers. Often the problem is not that the model needs another improvement. It is that the company has not worked out who needs the product, why they should trust it, or how they will discover it. The market evidence points the same way: enterprise AI spend reached about $177 billion in 2026 by Menlo Ventures' estimate, yet buyers increasingly say the models perform well enough, and they now judge AI products on security, cost, integration and proof.
 
 </section>
 

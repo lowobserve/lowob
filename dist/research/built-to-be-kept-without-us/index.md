@@ -4,14 +4,14 @@ Source: https://lowob.com/research/built-to-be-kept-without-us/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-02
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The honest test of any judgment system, and of anyone who installs one, is whether it keeps working after they leave.
+> Summary: The honest test of a judgment system, and of anyone who installs one, is whether it keeps working after they leave. What that requires in practice.
 
 <section id="answer">
 
-The honest test of any judgment system, and of anyone who installs one, is whether it keeps working after they leave. A system whose operators cannot be removed without the record degrading has the same flaw it was built to fix. Regulators now treat switching barriers as a market failure: the EU Data Act bans cloud switching charges from January 2027, and the UK's competition authority found egress fees and interoperability barriers limit customer choice. Those rules help you leave a vendor. They do not make a record readable without the people who built it, which is the harder test.
+The honest test of a judgment system, and of anyone who installs one, is whether it keeps working after they leave. What that requires in practice. A system whose operators cannot be removed without the record degrading has the same flaw it was built to fix. Regulators now treat switching barriers as a market failure: the EU Data Act bans cloud switching charges from January 2027, and the UK's competition authority found egress fees and interoperability barriers limit customer choice. Those rules help you leave a vendor. They do not make a record readable without the people who built it, which is the harder test.
 
 </section>
 

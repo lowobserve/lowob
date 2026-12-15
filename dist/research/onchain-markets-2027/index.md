@@ -4,7 +4,7 @@ Source: https://lowob.com/research/onchain-markets-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Hyperliquid earns $681M a year and prediction markets trade $4.1B a day. What 2027 holds for perps, stock perps, HYPE ETFs and event contracts.
@@ -265,7 +265,7 @@ Bookmark the DefiLlama revenue pages for Hyperliquid and Pump.fun and the monthl
 
 ## Method and limits
 
-Revenue and volume come from DefiLlama protocol pages pulled November 14 to 25, 2026 and from The Block's Q3 analysis. Prediction market figures come from a Jefferies client note relayed by Gambling.com; the note isn't public and its components don't sum. Open interest figures differ by source and date. This pass could not verify the current CFTC position on event contracts, state lawsuits, Kalshi's standalone October volume, or a weekend volume figure for individual stock perps such as NVDA. Scenarios are judgment calls.
+Revenue and volume come from DefiLlama protocol pages pulled November 14 to 25, 2026 and from The Block's Q3 analysis. Prediction market figures come from a Jefferies client note relayed by Gambling.com; the note isn't public and its components don't sum. Open interest figures differ by source and date. Not covered here: the current CFTC position on event contracts, state lawsuits, Kalshi's standalone October volume, and a weekend volume figure for individual stock perps such as NVDA. Scenarios are judgment calls.
 
 ## References
 
@@ -293,6 +293,6 @@ Revenue and volume come from DefiLlama protocol pages pulled November 14 to 25, 
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

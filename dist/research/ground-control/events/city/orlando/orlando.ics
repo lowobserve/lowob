@@ -1,0 +1,281 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Orlando\, 2027
+BEGIN:VEVENT
+UID:wacv-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270109
+SUMMARY:WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer V
+ ision)
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ thecvf.com/?cat=2\nDetails: https://lowob.com/research/ground-control/even
+ ts/wacv-2027/
+URL:https://lowob.com/research/ground-control/events/wacv-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icr-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
+SUMMARY:ICR Conference 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://icrc
+ onference.com/\nDetails: https://lowob.com/research/ground-control/events/
+ icr-conference-2027/
+URL:https://lowob.com/research/ground-control/events/icr-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:podfest-expo-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Podfest Expo 2027
+LOCATION:Renaissance Orlando at SeaWorld\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ podfestexpo.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/podfest-expo-2027/
+URL:https://lowob.com/research/ground-control/events/podfest-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-contact-week-orlando-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Customer Contact Week Orlando 2027
+LOCATION:Hyatt Regency Orlando\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ customermanagementpractice.com/cmp-events/ccw/orlando/\nDetails: https://l
+ owob.com/research/ground-control/events/customer-contact-week-orlando-2027/
+URL:https://lowob.com/research/ground-control/events/customer-contact-week-
+ orlando-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zero-trust-world-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Zero Trust World 2027
+LOCATION:Loews Meeting Complex at Universal Orlando\, Orlando\, FL\, United
+  States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ztw.
+ com/\nDetails: https://lowob.com/research/ground-control/events/zero-trust
+ -world-2027/
+URL:https://lowob.com/research/ground-control/events/zero-trust-world-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rila-link-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:RILA LINK 2027: The Retail Supply Chain Conference
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ rila.org/conferences/retail-supply-chain-conference\nDetails: https://lowo
+ b.com/research/ground-control/events/rila-link-2027/
+URL:https://lowob.com/research/ground-control/events/rila-link-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-social-media-and-marketing-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ragan Social Media & Marketing Conference 2027
+LOCATION:Walt Disney World Swan & Dolphin Resort\, Orlando\, FL\, United St
+ ates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/social-media-marketing-conference/\nDetails: https://lowob
+ .com/research/ground-control/events/ragan-social-media-and-marketing-confe
+ rence-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-social-media-and
+ -marketing-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-data-and-analytics-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:Gartner Data & Analytics Summit 2027
+LOCATION:Gaylord Palms Resort & Convention Center\, Orlando\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/data-analytics-us\nDetails: https://lowob.co
+ m/research/ground-control/events/gartner-data-and-analytics-summit-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-data-and-analy
+ tics-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cba-live-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:CBA LIVE 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/c
+ ba-live-2027/
+URL:https://lowob.com/research/ground-control/events/cba-live-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strategy-world-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270402
+SUMMARY:Strategy World 2027 (with Bitcoin for Corporations 2027)
+LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\,
+  United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://soft
+ ware.strategy.com/world27\nDetails: https://lowob.com/research/ground-cont
+ rol/events/strategy-world-2027/
+URL:https://lowob.com/research/ground-control/events/strategy-world-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sandler-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:Sandler Summit 2027
+LOCATION:Orlando World Center Marriott\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sand
+ ler.com/sandler-summit/\nDetails: https://lowob.com/research/ground-contro
+ l/events/sandler-summit-2027/
+URL:https://lowob.com/research/ground-control/events/sandler-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:women-in-retail-leadership-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:Women in Retail Leadership Summit 2027
+LOCATION:JW Marriott Orlando\, Grande Lakes\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ womeninretailsummit.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/women-in-retail-leadership-summit-2027/
+URL:https://lowob.com/research/ground-control/events/women-in-retail-leader
+ ship-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-supply-chain-symposium-xpo-americas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (Americas)
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/supply-chain-us\nDetails: https://lowob.com/
+ research/ground-control/events/gartner-supply-chain-symposium-xpo-americas
+ -2027/
+URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-s
+ ymposium-xpo-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digiday-programmatic-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Digiday Programmatic Marketing Summit 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-programmatic-marketing-summit-may-2027/\nDetails: h
+ ttps://lowob.com/research/ground-control/events/digiday-programmatic-marke
+ ting-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-programmatic-m
+ arketing-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nice-interactions-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:NiCE Interactions 2027
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ nice.com/interactions\nDetails: https://lowob.com/research/ground-control/
+ events/nice-interactions-2027/
+URL:https://lowob.com/research/ground-control/events/nice-interactions-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mag-payments-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:MAG Payments Conference 2027
+LOCATION:Hilton Orlando\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ merchantadvisorygroup.org/mag-calendar/2027/09/19/default-calendar/mag-pay
+ ments-conference-2027\nDetails: https://lowob.com/research/ground-control/
+ events/mag-payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/mag-payments-conferenc
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-it-symposium-xpo-orlando-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Gartner IT Symposium/Xpo 2027 (Orlando)
+LOCATION:Walt Disney World Swan & Dolphin Resorts\, Orlando\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/symposium-us\nDetails: https://lowob.com/res
+ earch/ground-control/events/gartner-it-symposium-xpo-orlando-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-it-symposium-x
+ po-orlando-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-masters-of-marketing-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271030
+SUMMARY:ANA Masters of Marketing Conference 2027
+LOCATION:Rosen Shingle Creek\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/ANC-OCT27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-masters-of-marketing-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-marketi
+ ng-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

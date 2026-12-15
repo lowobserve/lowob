@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-model-routing/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Model routing sends each AI request to the cheapest model that can handle it. How routers work, a cost example, and the evals that keep quality honest.
@@ -129,7 +129,7 @@ The component that makes the routing decision. It can be a set of rules you writ
 
 ### How much can model routing save?
 
-It depends on your traffic mix. The RouteLLM paper reports costs cut by more than 2x in some cases at the same quality. AWS and Microsoft don't publish a savings percentage and tell you to measure on your own prompts.
+More than 2x in some cases at the same quality, per the RouteLLM paper; the saving grows with the share of simple requests in your traffic. AWS and Microsoft don't publish a savings percentage and tell you to measure on your own prompts.
 
 ### What's the difference between rule-based and learned routing?
 

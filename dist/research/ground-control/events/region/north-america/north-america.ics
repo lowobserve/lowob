@@ -6,1502 +6,3241 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in North America\, 2027
 BEGIN:VEVENT
 UID:wacv-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270109
-SUMMARY:WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer
-  Vision)
+SUMMARY:WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer V
+ ision)
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.thecvf.com/?cat=2\nDetails: https://lowob.com/research/ground-control/
- events/wacv-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ thecvf.com/?cat=2\nDetails: https://lowob.com/research/ground-control/even
+ ts/wacv-2027/
 URL:https://lowob.com/research/ground-control/events/wacv-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:CES 2027
-LOCATION:Multiple Las Vegas venues\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ces.tech/\nDetails: https://lowob.com/research/ground-control/events/c
- es-2027/
+LOCATION:Las Vegas Convention Center\, Venetian and C Space campuses\, Las 
+ Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ces.tech/\nDetails: https://lowob.com/research/ground-control/events/ces-2
+ 027/
 URL:https://lowob.com/research/ground-control/events/ces-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nrf-2027-retail-s-big-show@lowob.com
-DTSTAMP:20261213T000000Z
+UID:nrf-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270113
 SUMMARY:NRF 2027: Retail's Big Show
 LOCATION:Jacob K. Javits Convention Center\, New York\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://nr
- fbigshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/ev
- ents/nrf-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nrfb
+ igshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/events
+ /nrf-2027/
 URL:https://lowob.com/research/ground-control/events/nrf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:icr-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270114
+SUMMARY:ICR Conference 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://icrc
+ onference.com/\nDetails: https://lowob.com/research/ground-control/events/
+ icr-conference-2027/
+URL:https://lowob.com/research/ground-control/events/icr-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:podfest-expo-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+SUMMARY:Podfest Expo 2027
+LOCATION:Renaissance Orlando at SeaWorld\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ podfestexpo.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/podfest-expo-2027/
+URL:https://lowob.com/research/ground-control/events/podfest-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:content-americas-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270122
 SUMMARY:Content Americas 2027
 LOCATION:Hilton Miami Downtown\, Miami\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.c21media.net/department/marketing/content-americas-2027-confirms-dates
- -and-opens-for-registrations-with-54-off-super-earlybird-rate/XXX/\nDeta
- ils: https://lowob.com/research/ground-control/events/content-americas-2
- 027/
-URL:https://lowob.com/research/ground-control/events/content-americas-202
- 7/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ c21media.net/department/marketing/content-americas-2027-confirms-dates-and
+ -opens-for-registrations-with-54-off-super-earlybird-rate/XXX/\nDetails: h
+ ttps://lowob.com/research/ground-control/events/content-americas-2027/
+URL:https://lowob.com/research/ground-control/events/content-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:customer-contact-week-orlando-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Customer Contact Week Orlando 2027
+LOCATION:Hyatt Regency Orlando\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ customermanagementpractice.com/cmp-events/ccw/orlando/\nDetails: https://l
+ owob.com/research/ground-control/events/customer-contact-week-orlando-2027/
+URL:https://lowob.com/research/ground-control/events/customer-contact-week-
+ orlando-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:affiliate-summit-west-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:Affiliate Summit West 2027
 LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.affiliatesummit.com/west\nDetails: https://lowob.com/research/ground-c
- ontrol/events/affiliate-summit-west-2027/
-URL:https://lowob.com/research/ground-control/events/affiliate-summit-wes
- t-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ affiliatesummit.com/west\nDetails: https://lowob.com/research/ground-contr
+ ol/events/affiliate-summit-west-2027/
+URL:https://lowob.com/research/ground-control/events/affiliate-summit-west-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:creator-economy-live-west-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Creator Economy Live West 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/creator-economy-live-west-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-w
+ est-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iab-annual-leadership-meeting-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:IAB Annual Leadership Meeting (ALM) 2027
-LOCATION:JW Marriott San Antonio Hill Country Resort & Spa\, 23808 Resort
-  Pkwy\, San Antonio\, TX 78261\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.iab.com/alm\nDetails: https://lowob.com/research/ground-control/events
- /iab-annual-leadership-meeting-2027/
-URL:https://lowob.com/research/ground-control/events/iab-annual-leadershi
- p-meeting-2027/
+LOCATION:JW Marriott San Antonio Hill Country Resort & Spa\, San Antonio\, 
+ TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/alm\nDetails: https://lowob.com/research/ground-control/events/iab
+ -annual-leadership-meeting-2027/
+URL:https://lowob.com/research/ground-control/events/iab-annual-leadership-
+ meeting-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superreturn-north-america-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:SuperReturn North America 2027
+LOCATION:Signia by Hilton Diplomat Beach Resort\, Hollywood\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
+ rmaconnect.com/superreturn-north-america/\nDetails: https://lowob.com/rese
+ arch/ground-control/events/superreturn-north-america-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-north-amer
+ ica-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acquire-or-be-acquired-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270210
+SUMMARY:Acquire or Be Acquired 2027
+LOCATION:JW Marriott Phoenix Desert Ridge\, Phoenix\, AZ\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ bankdirector.com/event/acquire-or-be-acquired-2027/\nDetails: https://lowo
+ b.com/research/ground-control/events/acquire-or-be-acquired-2027/
+URL:https://lowob.com/research/ground-control/events/acquire-or-be-acquired
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:manifest-vegas-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270211
 SUMMARY:Manifest Vegas 2027
 LOCATION:The Venetian\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.manife.st/\nDetails: https://lowob.com/research/ground-control/events/
- manifest-vegas-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ manife.st/\nDetails: https://lowob.com/research/ground-control/events/mani
+ fest-vegas-2027/
 URL:https://lowob.com/research/ground-control/events/manifest-vegas-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:s4x27-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:S4x27
+LOCATION:Tampa\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://s4xe
+ vents.com/\nDetails: https://lowob.com/research/ground-control/events/s4x2
+ 7-2027/
+URL:https://lowob.com/research/ground-control/events/s4x27-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:developerweek-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:DeveloperWeek 2027
+LOCATION:Santa Clara Convention Center\, Santa Clara\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ developerweek.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/developerweek-2027/
+URL:https://lowob.com/research/ground-control/events/developerweek-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:medallia-experience-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:Medallia Experience 2027
+LOCATION:Wynn Las Vegas\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ medallia.com/experience/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/medallia-experience-2027/
+URL:https://lowob.com/research/ground-control/events/medallia-experience-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:state-of-the-net-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:State of the Net 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ stateofthenet.org/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/state-of-the-net-2027/
+URL:https://lowob.com/research/ground-control/events/state-of-the-net-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aba-conference-for-community-bankers-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270217
+SUMMARY:ABA Conference for Community Bankers 2027
+LOCATION:Gaylord Pacific Resort & Convention Center\, Chula Vista\, CA\, Un
+ ited States
+DESCRIPTION:Dates last checked October 27\, 2026.\nOrganizer: https://www.a
+ ba.com/training-events/conferences/conference-for-community-bankers/progra
+ m\nDetails: https://lowob.com/research/ground-control/events/aba-conferenc
+ e-for-community-bankers-2027/
+URL:https://lowob.com/research/ground-control/events/aba-conference-for-com
+ munity-bankers-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aaai-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270224
 SUMMARY:AAAI-27 (41st AAAI Conference on Artificial Intelligence)
 LOCATION:Montréal\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://aa
- ai.org/conference/aaai/aaai-27/\nDetails: https://lowob.com/research/gro
- und-control/events/aaai-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://aaai
+ .org/conference/aaai/aaai-27/\nDetails: https://lowob.com/research/ground-
+ control/events/aaai-2027/
 URL:https://lowob.com/research/ground-control/events/aaai-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b2b-marketing-exchange-b2bmx-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:zero-trust-world-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Zero Trust World 2027
+LOCATION:Loews Meeting Complex at Universal Orlando\, Orlando\, FL\, United
+  States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ztw.
+ com/\nDetails: https://lowob.com/research/ground-control/events/zero-trust
+ -world-2027/
+URL:https://lowob.com/research/ground-control/events/zero-trust-world-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ondo-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Ondo Summit 2027
+LOCATION:New York\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://summ
+ it.ondo.finance/\nDetails: https://lowob.com/research/ground-control/event
+ s/ondo-summit-2027/
+URL:https://lowob.com/research/ground-control/events/ondo-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rila-link-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:RILA LINK 2027: The Retail Supply Chain Conference
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ rila.org/conferences/retail-supply-chain-conference\nDetails: https://lowo
+ b.com/research/ground-control/events/rila-link-2027/
+URL:https://lowob.com/research/ground-control/events/rila-link-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-x-bitcoin-investor-week-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+SUMMARY:AI x Bitcoin Investor Week 2027
+LOCATION:Pier Sixty\, Chelsea Piers\, New York\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://aibi
+ tcoinweek.com/\nDetails: https://lowob.com/research/ground-control/events/
+ ai-x-bitcoin-investor-week-2027/
+URL:https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-
+ week-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b-marketing-exchange-west-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270225
 SUMMARY:B2B Marketing Exchange (B2BMX) West 2027
 LOCATION:Omni La Costa Resort & Spa\, Carlsbad\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://b2
- bmarketing.exchange/\nDetails: https://lowob.com/research/ground-control
- /events/b2b-marketing-exchange-west-2027/
-URL:https://lowob.com/research/ground-control/events/b2b-marketing-exchan
- ge-west-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://b2bm
+ arketing.exchange/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/b2b-marketing-exchange-west-2027/
+URL:https://lowob.com/research/ground-control/events/b2b-marketing-exchange
+ -west-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-meetup-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270225
 SUMMARY:Fintech Meetup 2027
 LOCATION:The Venetian Resort\, Las Vegas\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
- ntechmeetup.com/overview\nDetails: https://lowob.com/research/ground-con
- trol/events/fintech-meetup-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
+ echmeetup.com/overview\nDetails: https://lowob.com/research/ground-control
+ /events/fintech-meetup-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-meetup-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iconnections-global-alts-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270226
 SUMMARY:iConnections Global Alts Miami 2027
 LOCATION:Miami Beach Convention Center\, Miami Beach\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ic
- onnections.io/events/\nDetails: https://lowob.com/research/ground-contro
- l/events/iconnections-global-alts-miami-2027/
-URL:https://lowob.com/research/ground-control/events/iconnections-global-
- alts-miami-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://icon
+ nections.io/events/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/iconnections-global-alts-miami-2027/
+URL:https://lowob.com/research/ground-control/events/iconnections-global-al
+ ts-miami-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:digiday-media-buying-summit-march-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:payments-magnified-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270226
+SUMMARY:Payments MAGnified 27
+LOCATION:Hyatt Regency Dallas\, Dallas\, TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ merchantadvisorygroup.org/mag-calendar/2027/02/22/default-calendar/payment
+ s-magnified-2027\nDetails: https://lowob.com/research/ground-control/event
+ s/payments-magnified-2027/
+URL:https://lowob.com/research/ground-control/events/payments-magnified-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baft-international-trade-and-payments-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:BAFT International Trade and Payments Conference 2027
+LOCATION:New York Marriott at the Brooklyn Bridge\, 333 Adams Street\, Broo
+ klyn\, New York\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://baft
+ .org/event/2027-international-trade-and-payments-conference/\nDetails: htt
+ ps://lowob.com/research/ground-control/events/baft-international-trade-and
+ -payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/baft-international-tra
+ de-and-payments-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:on-air-fest-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:On Air Fest 2027
+LOCATION:Wythe Hotel and Arlo Williamsburg\, Brooklyn\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ onairpresents.com/events/on-air-fest-2027\nDetails: https://lowob.com/rese
+ arch/ground-control/events/on-air-fest-2027/
+URL:https://lowob.com/research/ground-control/events/on-air-fest-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-creator-marketing-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:ANA Creator Marketing Conference 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/INFL-MAR27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-creator-marketing-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-creator-marketing-
+ conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digiday-media-buying-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:Digiday Media Buying Summit (March 2027)
-LOCATION:Wild Dunes Resort\, 5757 Palm Blvd\, Isle of Palms\, Isle of Pal
- ms (Charleston area)\, SC\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://di
- giday.com/events/digiday-media-buying-summit-mar-2027/\nDetails: https:/
- /lowob.com/research/ground-control/events/digiday-media-buying-summit-20
- 27/
-URL:https://lowob.com/research/ground-control/events/digiday-media-buying
- -summit-2027/
+LOCATION:Wild Dunes Resort\, Isle of Palms (Charleston area)\, SC\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-media-buying-summit-mar-2027/\nDetails: https://low
+ ob.com/research/ground-control/events/digiday-media-buying-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-media-buying-s
+ ummit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gartner-data-analytics-summit@lowob.com
-DTSTAMP:20261213T000000Z
+UID:gdc-festival-of-gaming-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:GDC Festival of Gaming 2027
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://gdco
+ nf.com/\nDetails: https://lowob.com/research/ground-control/events/gdc-fes
+ tival-of-gaming-2027/
+URL:https://lowob.com/research/ground-control/events/gdc-festival-of-gaming
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icba-live-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:ICBA LIVE 2027
+LOCATION:Fontainebleau Las Vegas\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ icba.org/events/icba-live\nDetails: https://lowob.com/research/ground-cont
+ rol/events/icba-live-2027/
+URL:https://lowob.com/research/ground-control/events/icba-live-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:legalweek-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Legalweek 2027
+LOCATION:North Javits Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ event.law.com/legalweek\nDetails: https://lowob.com/research/ground-contro
+ l/events/legalweek-2027/
+URL:https://lowob.com/research/ground-control/events/legalweek-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emerge-americas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:eMerge Americas 2027
+LOCATION:Miami\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://emer
+ geamericas.com/\nDetails: https://lowob.com/research/ground-control/events
+ /emerge-americas-2027/
+URL:https://lowob.com/research/ground-control/events/emerge-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-social-media-and-marketing-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ragan Social Media & Marketing Conference 2027
+LOCATION:Walt Disney World Swan & Dolphin Resort\, Orlando\, FL\, United St
+ ates
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/social-media-marketing-conference/\nDetails: https://lowob
+ .com/research/ground-control/events/ragan-social-media-and-marketing-confe
+ rence-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-social-media-and
+ -marketing-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fia-boca-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270311
+SUMMARY:FIA Boca 2027 (International Futures Industry Conference)
+LOCATION:The Boca Raton\, Boca Raton\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ fia.org/fia/events/international-futures-industry-conference\nDetails: htt
+ ps://lowob.com/research/ground-control/events/fia-boca-2027/
+URL:https://lowob.com/research/ground-control/events/fia-boca-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-fabric-community-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:FabCon and SQLCon 2027 (Microsoft Fabric Community Conference)
+LOCATION:Atlanta\, GA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ fabriccon.com/\nDetails: https://lowob.com/research/ground-control/events/
+ microsoft-fabric-community-conference-2027/
+URL:https://lowob.com/research/ground-control/events/microsoft-fabric-commu
+ nity-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-data-and-analytics-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:Gartner Data & Analytics Summit 2027
-LOCATION:Gaylord Palms Resort & Convention Center\, Orlando\, FL\, United
-  States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gartner.com/en/conferences/na/data-analytics-us\nDetails: https://lowo
- b.com/research/ground-control/events/gartner-data-and-analytics-summit-2
- 027/
-URL:https://lowob.com/research/ground-control/events/gartner-data-and-ana
- lytics-summit-2027/
+LOCATION:Gaylord Palms Resort & Convention Center\, Orlando\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/data-analytics-us\nDetails: https://lowob.co
+ m/research/ground-control/events/gartner-data-and-analytics-summit-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-data-and-analy
+ tics-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:humanx@lowob.com
-DTSTAMP:20261213T000000Z
+UID:gartner-product-leadership-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:Gartner Product Leadership Conference 2027
+LOCATION:Gaylord Texan Resort & Convention Center\, Grapevine\, TX\, United
+  States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/product-leadership-us\nDetails: https://lowo
+ b.com/research/ground-control/events/gartner-product-leadership-conference
+ -2027/
+URL:https://lowob.com/research/ground-control/events/gartner-product-leader
+ ship-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:humanx-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:HumanX 2027
-LOCATION:Mandalay Bay\, Las Vegas\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.humanx.co/\nDetails: https://lowob.com/research/ground-control/events/
- humanx-2027/
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ humanx.co/\nDetails: https://lowob.com/research/ground-control/events/huma
+ nx-2027/
 URL:https://lowob.com/research/ground-control/events/humanx-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nvidia-gtc@lowob.com
-DTSTAMP:20261213T000000Z
+UID:open-banking-expo-canada-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Open Banking Expo Canada 2027
+LOCATION:Toronto\, ON\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/open-banking-expo-canada-2027/
+URL:https://lowob.com/research/ground-control/events/open-banking-expo-cana
+ da-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cba-live-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:CBA LIVE 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/c
+ ba-live-2027/
+URL:https://lowob.com/research/ground-control/events/cba-live-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:channel-partners-conference-and-expo-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Channel Partners Conference & Expo 2027
+LOCATION:The Venetian\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://chan
+ nelpartnersconference.com/\nDetails: https://lowob.com/research/ground-con
+ trol/events/channel-partners-conference-and-expo-2027/
+URL:https://lowob.com/research/ground-control/events/channel-partners-confe
+ rence-and-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mrc-vegas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:MRC Vegas 2027
+LOCATION:ARIA Resort & Casino\, 3730 S. Las Vegas Blvd\, Las Vegas\, NV\, U
+ nited States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://merc
+ hantriskcouncil.org/events/2027/mrc-vegas-2027\nDetails: https://lowob.com
+ /research/ground-control/events/mrc-vegas-2027/
+URL:https://lowob.com/research/ground-control/events/mrc-vegas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia-gtc-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027
-LOCATION:San Jose McEnery Convention Center and other venues around downt
- own San Jose\, San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.nvidia.com/gtc/\nDetails: https://lowob.com/research/ground-control/ev
- ents/nvidia-gtc-2027/
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ nvidia.com/gtc/\nDetails: https://lowob.com/research/ground-control/events
+ /nvidia-gtc-2027/
 URL:https://lowob.com/research/ground-control/events/nvidia-gtc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:sxsw-2027-podcast-festival-with-podcast-movement-evolutions@lowob.com
-DTSTAMP:20261213T000000Z
+UID:sxsw-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270322
 SUMMARY:SXSW 2027
 LOCATION:Austin\, TX\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sx
- sw.com/\nDetails: https://lowob.com/research/ground-control/events/sxsw-
- 2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sxsw
+ .com/\nDetails: https://lowob.com/research/ground-control/events/sxsw-2027/
 URL:https://lowob.com/research/ground-control/events/sxsw-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-americas-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:Fintech Americas Miami 2027
 LOCATION:Miami Beach Convention Center\, Miami Beach\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.fintechamericas.co/\nDetails: https://lowob.com/research/ground-contro
- l/events/fintech-americas-miami-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-americas-mia
- mi-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ fintechamericas.co/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/fintech-americas-miami-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-americas-miami
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iapp-global-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270325
 SUMMARY:IAPP Global Summit 2027
-LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, Unite
- d States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
- pp.org/conference/iapp-global-summit\nDetails: https://lowob.com/researc
- h/ground-control/events/iapp-global-summit-2027/
-URL:https://lowob.com/research/ground-control/events/iapp-global-summit-2
- 027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:digiday-publishing-summit-march-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270325
-SUMMARY:Digiday Publishing Summit (March 2027)
-LOCATION:The Hythe Vail\, 715 W Lionshead Cir\, Vail\, CO\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://di
- giday.com/events/digiday-publishing-summit-march-2027/\nDetails: https:/
- /lowob.com/research/ground-control/events/digiday-publishing-summit-2027
- /
-URL:https://lowob.com/research/ground-control/events/digiday-publishing-s
- ummit-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:shoptalk-spring-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270325
-SUMMARY:Shoptalk Spring 2027
-LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp
- ring.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/shoptalk-spring-2027/
-URL:https://lowob.com/research/ground-control/events/shoptalk-spring-2027
- /
+LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-global-summit\nDetails: https://lowob.com/research/gr
+ ound-control/events/iapp-global-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-global-summit-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-newfronts-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270326
 SUMMARY:2027 IAB NewFronts
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.iab.com/events/2027-iab-newfronts/\nDetails: https://lowob.com/researc
- h/ground-control/events/iab-newfronts-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/events/2027-iab-newfronts/\nDetails: https://lowob.com/research/gr
+ ound-control/events/iab-newfronts-2027/
 URL:https://lowob.com/research/ground-control/events/iab-newfronts-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:adobe-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:Adobe Summit 2027
+LOCATION:The Venetian Convention and Expo Center\, Las Vegas\, NV\, United 
+ States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://busi
+ ness.adobe.com/summit/adobe-summit.html\nDetails: https://lowob.com/resear
+ ch/ground-control/events/adobe-summit-2027/
+URL:https://lowob.com/research/ground-control/events/adobe-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digiday-publishing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Digiday Publishing Summit (March 2027)
+LOCATION:The Hythe Vail\, Vail\, CO\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-publishing-summit-march-2027/\nDetails: https://low
+ ob.com/research/ground-control/events/digiday-publishing-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-publishing-sum
+ mit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mining-disrupt-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Mining Disrupt 2027
+LOCATION:Irving Convention Center\, Irving\, TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mini
+ ngdisrupt.com/\nDetails: https://lowob.com/research/ground-control/events/
+ mining-disrupt-2027/
+URL:https://lowob.com/research/ground-control/events/mining-disrupt-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shoptalk-spring-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Shoptalk Spring 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://spri
+ ng.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/shoptalk-spring-2027/
+URL:https://lowob.com/research/ground-control/events/shoptalk-spring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iab-public-policy-and-legal-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:IAB Public Policy & Legal Summit 2027
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:These dates come from an organizer announcement. They are not
-  yet on the event's own page.\nOrganizer: https://www.iab.com/news/iab-a
- nnounces-2027-events/\nDetails: https://lowob.com/research/ground-contro
- l/events/iab-public-policy-and-legal-summit-2027/
-URL:https://lowob.com/research/ground-control/events/iab-public-policy-an
- d-legal-summit-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/iab-public-policy-and-legal-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iab-public-policy-and-
+ legal-summit-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethdenver-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270326
 SUMMARY:ETHDenver 2027
 LOCATION:Colorado Convention Center\, Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ethdenver.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/ethdenver-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ethdenver.com/\nDetails: https://lowob.com/research/ground-control/events/
+ ethdenver-2027/
 URL:https://lowob.com/research/ground-control/events/ethdenver-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nutanix-next-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270402
+SUMMARY:Nutanix .NEXT 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ nutanix.com/next\nDetails: https://lowob.com/research/ground-control/event
+ s/nutanix-next-2027/
+URL:https://lowob.com/research/ground-control/events/nutanix-next-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:strategy-world-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270402
 SUMMARY:Strategy World 2027 (with Bitcoin for Corporations 2027)
-LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL
- \, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://so
- ftware.strategy.com/world27\nDetails: https://lowob.com/research/ground-
- control/events/strategy-world-2027/
+LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\,
+  United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://soft
+ ware.strategy.com/world27\nDetails: https://lowob.com/research/ground-cont
+ rol/events/strategy-world-2027/
 URL:https://lowob.com/research/ground-control/events/strategy-world-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:das-nyc-blockworks@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ctv-world-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270401
+SUMMARY:CTV World 2027
+LOCATION:The Times Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adexchanger.com/go/ctv-world-2027/\nDetails: https://lowob.com/research/gr
+ ound-control/events/ctv-world-2027/
+URL:https://lowob.com/research/ground-control/events/ctv-world-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-asset-summit-nyc-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270402
 SUMMARY:Digital Asset Summit (DAS) NYC 2027
 LOCATION:Javits North (Javits Center)\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://bl
- ockworks.com/event/digital-asset-summit-nyc-2027\nDetails: https://lowob
- .com/research/ground-control/events/digital-asset-summit-nyc-2027/
-URL:https://lowob.com/research/ground-control/events/digital-asset-summit
- -nyc-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bloc
+ kworks.com/event/digital-asset-summit-nyc-2027\nDetails: https://lowob.com
+ /research/ground-control/events/digital-asset-summit-nyc-2027/
+URL:https://lowob.com/research/ground-control/events/digital-asset-summit-n
+ yc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fii-priority-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270403
 SUMMARY:FII PRIORITY Miami 2027
-LOCATION:Faena Hotel Miami Beach\, Miami Beach\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fi
- i-institute.org/\nDetails: https://lowob.com/research/ground-control/eve
- nts/fii-priority-miami-2027/
-URL:https://lowob.com/research/ground-control/events/fii-priority-miami-2
- 027/
+LOCATION:Faena Hotel & Forum\, Miami Beach\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fii-
+ institute.org/conference/fii-priority-miami-2027/\nDetails: https://lowob.
+ com/research/ground-control/events/fii-priority-miami-2027/
+URL:https://lowob.com/research/ground-control/events/fii-priority-miami-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:social-media-marketing-world-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270404
 SUMMARY:Social Media Marketing World 2027
-LOCATION:Anaheim Convention Center\, Anaheim\, CA (official hotel: Hilton
-  Anaheim\, next door)\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.socialmediaexaminer.com/smmworld/\nDetails: https://lowob.com/research
- /ground-control/events/social-media-marketing-world-2027/
-URL:https://lowob.com/research/ground-control/events/social-media-marketi
- ng-world-2027/
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ socialmediaexaminer.com/smmworld/\nDetails: https://lowob.com/research/gro
+ und-control/events/social-media-marketing-world-2027/
+URL:https://lowob.com/research/ground-control/events/social-media-marketing
+ -world-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bsides-san-francisco-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:BSidesSF 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bsid
+ essf.org/\nDetails: https://lowob.com/research/ground-control/events/bside
+ s-san-francisco-2027/
+URL:https://lowob.com/research/ground-control/events/bsides-san-francisco-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nab-show-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270408
 SUMMARY:NAB Show 2027
-LOCATION:Las Vegas Convention Center\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://na
- bshow.com/\nDetails: https://lowob.com/research/ground-control/events/na
- b-show-2027/
+LOCATION:Las Vegas Convention Center\, Las Vegas\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nabs
+ how.com/\nDetails: https://lowob.com/research/ground-control/events/nab-sh
+ ow-2027/
 URL:https://lowob.com/research/ground-control/events/nab-show-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:possible-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:innovative-payments-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Innovative Payments Conference 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ipa.org/ipc.html\nDetails: https://lowob.com/research/ground-control/event
+ s/innovative-payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/innovative-payments-co
+ nference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:insurtech-ny-spring-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270407
+SUMMARY:InsurTech NY Spring Conference 2027
+LOCATION:Pier 60\, Chelsea Piers\, New York\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://insu
+ rtechny.com/events/insurtech-spring-conference-2027/\nDetails: https://low
+ ob.com/research/ground-control/events/insurtech-ny-spring-conference-2027/
+URL:https://lowob.com/research/ground-control/events/insurtech-ny-spring-co
+ nference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:possible-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270408
 SUMMARY:POSSIBLE 2027 (Miami)
-LOCATION:Fontainebleau Miami Beach and Eden Roc\, Miami Beach\, FL\, Unit
- ed States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://po
- ssibleevent.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/possible-2027/
+LOCATION:Fontainebleau Miami Beach and Eden Roc\, Miami Beach\, FL\, United
+  States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://poss
+ ibleevent.com/\nDetails: https://lowob.com/research/ground-control/events/
+ possible-2027/
 URL:https://lowob.com/research/ground-control/events/possible-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:rsac-2027-conference@lowob.com
-DTSTAMP:20261213T000000Z
+UID:real-world-crypto-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Real World Crypto 2027
+LOCATION:Seattle\, WA\, United States
+DESCRIPTION:Dates last checked Not published.\nOrganizer: https://rwc.iacr.
+ org/2027/\nDetails: https://lowob.com/research/ground-control/events/real-
+ world-crypto-2027/
+URL:https://lowob.com/research/ground-control/events/real-world-crypto-2027
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsac-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:RSAC 2027 Conference
-LOCATION:Moscone Center (747 Howard St) and Yerba Buena Center for the Ar
- ts\, San Francisco\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.rsaconference.com/usa\nDetails: https://lowob.com/research/ground-cont
- rol/events/rsac-conference-2027/
-URL:https://lowob.com/research/ground-control/events/rsac-conference-2027
- /
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ rsaconference.com/usa\nDetails: https://lowob.com/research/ground-control/
+ events/rsac-conference-2027/
+URL:https://lowob.com/research/ground-control/events/rsac-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-financial-brand-forum-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:The Financial Brand Forum 2027
+LOCATION:Aria Hotel & Resort\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fina
+ ncialbrandforum.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/the-financial-brand-forum-2027/
+URL:https://lowob.com/research/ground-control/events/the-financial-brand-fo
+ rum-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc-blockchain-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270408
 SUMMARY:DC Blockchain Summit 2027
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://dc
- blockchainsummit.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/dc-blockchain-summit-2027/
-URL:https://lowob.com/research/ground-control/events/dc-blockchain-summit
- -2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dcbl
+ ockchainsummit.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/dc-blockchain-summit-2027/
+URL:https://lowob.com/research/ground-control/events/dc-blockchain-summit-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-summit-ai-americas-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270409
 SUMMARY:World Summit AI Americas 2027
 LOCATION:Montréal\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://wo
- rldsummit.ai/\nDetails: https://lowob.com/research/ground-control/events
- /world-summit-ai-americas-2027/
-URL:https://lowob.com/research/ground-control/events/world-summit-ai-amer
- icas-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://worl
+ dsummit.ai/\nDetails: https://lowob.com/research/ground-control/events/wor
+ ld-summit-ai-americas-2027/
+URL:https://lowob.com/research/ground-control/events/world-summit-ai-americ
+ as-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smarter-faster-payments-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270415
 SUMMARY:Smarter Faster Payments 2027
-LOCATION:Gaylord National Harbor Resort & Convention Center\, National Ha
- rbor\, MD (Washington\, DC area)\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://pa
- yments.nacha.org/\nDetails: https://lowob.com/research/ground-control/ev
- ents/smarter-faster-payments-2027/
-URL:https://lowob.com/research/ground-control/events/smarter-faster-payme
- nts-2027/
+LOCATION:Gaylord National Harbor Resort & Convention Center\, National Harb
+ or\, MD (Washington\, DC area)\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://paym
+ ents.nacha.org/\nDetails: https://lowob.com/research/ground-control/events
+ /smarter-faster-payments-2027/
+URL:https://lowob.com/research/ground-control/events/smarter-faster-payment
+ s-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sandler-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:Sandler Summit 2027
+LOCATION:Orlando World Center Marriott\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sand
+ ler.com/sandler-summit/\nDetails: https://lowob.com/research/ground-contro
+ l/events/sandler-summit-2027/
+URL:https://lowob.com/research/ground-control/events/sandler-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a16z-speedrun-demo-day-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:a16z speedrun Demo Day (April 2027)
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp
- eedrun.a16z.com/demo-day\nDetails: https://lowob.com/research/ground-con
- trol/events/a16z-speedrun-demo-day-2027/
-URL:https://lowob.com/research/ground-control/events/a16z-speedrun-demo-d
- ay-2027/
+LOCATION:United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://spee
+ drun.a16z.com/demo-day\nDetails: https://lowob.com/research/ground-control
+ /events/a16z-speedrun-demo-day-2027/
+URL:https://lowob.com/research/ground-control/events/a16z-speedrun-demo-day
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:google-cloud-next@lowob.com
-DTSTAMP:20261213T000000Z
+UID:google-cloud-next-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 SUMMARY:Google Cloud Next '27
 LOCATION:Mandalay Bay Convention Center\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://cl
- oud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-regist
- ration-is-open\nDetails: https://lowob.com/research/ground-control/event
- s/google-cloud-next-2027/
-URL:https://lowob.com/research/ground-control/events/google-cloud-next-20
- 27/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://clou
+ d.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registrati
+ on-is-open\nDetails: https://lowob.com/research/ground-control/events/goog
+ le-cloud-next-2027/
+URL:https://lowob.com/research/ground-control/events/google-cloud-next-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:iab-connected-commerce-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270420
+UID:microconf-us-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270421
-SUMMARY:IAB Connected Commerce Summit 2027
-LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.iab.com/events/2027-iab-connected-commerce-summit/\nDetails: https://l
- owob.com/research/ground-control/events/iab-connected-commerce-summit-20
- 27/
-URL:https://lowob.com/research/ground-control/events/iab-connected-commer
- ce-summit-2027/
+SUMMARY:MicroConf US 2027
+LOCATION:Hotel Van Zandt\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://micr
+ oconf.com/us\nDetails: https://lowob.com/research/ground-control/events/mi
+ croconf-us-2027/
+URL:https://lowob.com/research/ground-control/events/microconf-us-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:modern-retail-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:Modern Retail Marketing Summit 2027
+LOCATION:Palm Springs\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/modern-retail-marketing-summit-april-2027/\nDetails: https:
+ //lowob.com/research/ground-control/events/modern-retail-marketing-summit-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/modern-retail-marketin
+ g-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:promat-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:ProMat 2027
+LOCATION:McCormick Place\, Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ promatshow.com/\nDetails: https://lowob.com/research/ground-control/events
+ /promat-2027/
+URL:https://lowob.com/research/ground-control/events/promat-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qualtrics-x4-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:Qualtrics X4 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ qualtrics.com/x4summit/\nDetails: https://lowob.com/research/ground-contro
+ l/events/qualtrics-x4-2027/
+URL:https://lowob.com/research/ground-control/events/qualtrics-x4-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:transact-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:TRANSACT 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://tran
+ sactshow.com/\nDetails: https://lowob.com/research/ground-control/events/t
+ ransact-2027/
+URL:https://lowob.com/research/ground-control/events/transact-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:atlassian-team-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:Atlassian Team '27
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.atlassian.com/company/events/team\nDetails: https://lowob.com/research
- /ground-control/events/atlassian-team-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ atlassian.com/company/events/team\nDetails: https://lowob.com/research/gro
+ und-control/events/atlassian-team-2027/
 URL:https://lowob.com/research/ground-control/events/atlassian-team-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:inma-world-congress-of-news-media-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270426
-DTEND;VALUE=DATE:20270501
-SUMMARY:INMA World Congress of News Media 2027 (97th)
-LOCATION:The TimesCenter (conference sessions)\; seminars at Lincoln Cent
- er\; study tours at New York media and technology companies\, New York\,
-  NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.inma.org/modules/event/2027WorldCongress/\nDetails: https://lowob.com/
- research/ground-control/events/inma-world-congress-of-news-media-2027/
-URL:https://lowob.com/research/ground-control/events/inma-world-congress-
- of-news-media-2027/
+UID:iab-connected-commerce-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:IAB Connected Commerce Summit 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/events/2027-iab-connected-commerce-summit/\nDetails: https://lowob
+ .com/research/ground-control/events/iab-connected-commerce-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iab-connected-commerce
+ -summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270501
-SUMMARY:ICLR 2027 (Fifteenth International Conference on Learning Represe
- ntations)
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ic
- lr.cc/Conferences/2027/Dates\nDetails: https://lowob.com/research/ground
- -control/events/iclr-2027/
+SUMMARY:ICLR 2027 (Fifteenth International Conference on Learning Represent
+ ations)
+LOCATION:United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://iclr
+ .cc/Conferences/2027/Dates\nDetails: https://lowob.com/research/ground-con
+ trol/events/iclr-2027/
 URL:https://lowob.com/research/ground-control/events/iclr-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:inma-world-congress-of-news-media-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:INMA World Congress of News Media 2027 (97th)
+LOCATION:The TimesCenter and Lincoln Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ inma.org/modules/event/2027WorldCongress/\nDetails: https://lowob.com/rese
+ arch/ground-control/events/inma-world-congress-of-news-media-2027/
+URL:https://lowob.com/research/ground-control/events/inma-world-congress-of
+ -news-media-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:women-in-retail-leadership-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270429
+SUMMARY:Women in Retail Leadership Summit 2027
+LOCATION:JW Marriott Orlando\, Grande Lakes\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ womeninretailsummit.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/women-in-retail-leadership-summit-2027/
+URL:https://lowob.com/research/ground-control/events/women-in-retail-leader
+ ship-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:experiential-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Experiential Marketing Summit 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ eventmarketer.com/experiential-marketing-summit/\nDetails: https://lowob.c
+ om/research/ground-control/events/experiential-marketing-summit-2027/
+URL:https://lowob.com/research/ground-control/events/experiential-marketing
+ -summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startup-grind-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Startup Grind Conference 2027
+LOCATION:Fox Theatre\, Redwood City\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ startupgrind.tech/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/startup-grind-conference-2027/
+URL:https://lowob.com/research/ground-control/events/startup-grind-conferen
+ ce-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntcon-mcpcon-north-america-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:AGNTCon + MCPCon North America 2027
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntcon-mcpcon-north-america/\nDetails: https://low
+ ob.com/research/ground-control/events/agntcon-mcpcon-north-america-2027/
+URL:https://lowob.com/research/ground-control/events/agntcon-mcpcon-north-a
+ merica-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:forrester-b2b-summit-north-america-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270505
 SUMMARY:Forrester B2B Summit North America 2027
-LOCATION:Phoenix Convention Center\, 100 North Third Street\, Phoenix\, A
- Z 85004\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.forrester.com/event/b2b-summit-north-america/\nDetails: https://lowob.
- com/research/ground-control/events/forrester-b2b-summit-north-america-20
- 27/
-URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit
- -north-america-2027/
+LOCATION:Phoenix Convention Center\, Phoenix\, AZ\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ forrester.com/event/b2b-summit-north-america/\nDetails: https://lowob.com/
+ research/ground-control/events/forrester-b2b-summit-north-america-2027/
+URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit-n
+ orth-america-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:milken-institute-global-conference-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270506
 SUMMARY:Milken Institute Global Conference 2027
 LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mi
- lkeninstitute.org/events\nDetails: https://lowob.com/research/ground-con
- trol/events/milken-institute-global-conference-2027/
-URL:https://lowob.com/research/ground-control/events/milken-institute-glo
- bal-conference-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://milk
+ eninstitute.org/events\nDetails: https://lowob.com/research/ground-control
+ /events/milken-institute-global-conference-2027/
+URL:https://lowob.com/research/ground-control/events/milken-institute-globa
+ l-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:compliance-week-national-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Compliance Week National Conference 2027
+LOCATION:The Mayflower Hotel\, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ complianceweek.com/events\nDetails: https://lowob.com/research/ground-cont
+ rol/events/compliance-week-national-conference-2027/
+URL:https://lowob.com/research/ground-control/events/compliance-week-nation
+ al-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finovatespring-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:FinovateSpring 2027
-LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, 
- United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://in
- formaconnect.com/finovatespring/\nDetails: https://lowob.com/research/gr
- ound-control/events/finovatespring-2027/
+LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, Un
+ ited States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
+ rmaconnect.com/finovatespring/\nDetails: https://lowob.com/research/ground
+ -control/events/finovatespring-2027/
 URL:https://lowob.com/research/ground-control/events/finovatespring-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:consensus-miami@lowob.com
-DTSTAMP:20261213T000000Z
+UID:gartner-supply-chain-symposium-xpo-americas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (Americas)
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/supply-chain-us\nDetails: https://lowob.com/
+ research/ground-control/events/gartner-supply-chain-symposium-xpo-americas
+ -2027/
+URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-s
+ ymposium-xpo-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pendomonium-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Pendomonium 2027
+LOCATION:Raleigh\, NC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ pendo.io/pendomonium/\nDetails: https://lowob.com/research/ground-control/
+ events/pendomonium-2027/
+URL:https://lowob.com/research/ground-control/events/pendomonium-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:consensus-miami-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:Consensus Miami 2027
-LOCATION:Miami Beach Convention Center\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://co
- nsensus.coindesk.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/consensus-miami-2027/
-URL:https://lowob.com/research/ground-control/events/consensus-miami-2027
- /
+LOCATION:Miami Beach Convention Center\, Miami Beach\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://cons
+ ensus.coindesk.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/consensus-miami-2027/
+URL:https://lowob.com/research/ground-control/events/consensus-miami-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mau-vegas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:MAU Vegas 2027
+LOCATION:Bellagio Resort & Casino\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mauv
+ egas.com/\nDetails: https://lowob.com/research/ground-control/events/mau-v
+ egas-2027/
+URL:https://lowob.com/research/ground-control/events/mau-vegas-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:servicenow-knowledge-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:ServiceNow Knowledge 2027
 LOCATION:Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.servicenow.com/knowledge\nDetails: https://lowob.com/research/ground-c
- ontrol/events/servicenow-knowledge-2027/
-URL:https://lowob.com/research/ground-control/events/servicenow-knowledge
- -2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ servicenow.com/knowledge\nDetails: https://lowob.com/research/ground-contr
+ ol/events/servicenow-knowledge-2027/
+URL:https://lowob.com/research/ground-control/events/servicenow-knowledge-2
+ 027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stripe-sessions-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Stripe Sessions 2027
+LOCATION:Moscone North & South\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://stri
+ pesessions.com/\nDetails: https://lowob.com/research/ground-control/events
+ /stripe-sessions-2027/
+URL:https://lowob.com/research/ground-control/events/stripe-sessions-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:saastr-ai-annual@lowob.com
-DTSTAMP:20261213T000000Z
+UID:payments-canada-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:The Payments Canada SUMMIT 2027
+LOCATION:Toronto\, ON\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ payments.ca/summit\nDetails: https://lowob.com/research/ground-control/eve
+ nts/payments-canada-summit-2027/
+URL:https://lowob.com/research/ground-control/events/payments-canada-summit
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digiday-programmatic-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Digiday Programmatic Marketing Summit 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-programmatic-marketing-summit-may-2027/\nDetails: h
+ ttps://lowob.com/research/ground-control/events/digiday-programmatic-marke
+ ting-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-programmatic-m
+ arketing-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:privacy-security-forum-spring-academy-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Privacy + Security Forum Spring Academy 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ privacysecurityacademy.com/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/privacy-security-forum-spring-academy-2027/
+URL:https://lowob.com/research/ground-control/events/privacy-security-forum
+ -spring-academy-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-nexus-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:NRF Nexus 2027
+LOCATION:LaPlaya Resort\, Naples\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nrf.
+ com/events\nDetails: https://lowob.com/research/ground-control/events/nrf-
+ nexus-2027/
+URL:https://lowob.com/research/ground-control/events/nrf-nexus-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:odsc-east-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:ODSC East 2027
+LOCATION:Boston\, MA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://odsc
+ .ai/\nDetails: https://lowob.com/research/ground-control/events/odsc-east-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/odsc-east-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uxdx-usa-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:UXDX USA 2027
+LOCATION:August Hall\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://uxdx
+ .com/usa/2027/\nDetails: https://lowob.com/research/ground-control/events/
+ uxdx-usa-2027/
+URL:https://lowob.com/research/ground-control/events/uxdx-usa-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vmware-explore-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:VMware Explore 2027
+LOCATION:Resorts World Las Vegas\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ vmware.com/explore\nDetails: https://lowob.com/research/ground-control/eve
+ nts/vmware-explore-2027/
+URL:https://lowob.com/research/ground-control/events/vmware-explore-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:saastr-ai-annual-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
 SUMMARY:SaaStr AI Annual 2027
-LOCATION:San Mateo County Event Center\, San Mateo\, CA (SF Bay Area)\, U
- nited States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.saastr.com/2027aievents/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/saastr-ai-annual-2027/
-URL:https://lowob.com/research/ground-control/events/saastr-ai-annual-202
- 7/
+LOCATION:San Mateo County Event Center\, San Mateo\, CA (SF Bay Area)\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ saastr.com/2027aievents/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/saastr-ai-annual-2027/
+URL:https://lowob.com/research/ground-control/events/saastr-ai-annual-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:social-media-week-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:Social Media Week 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.adweek.com/events/\nDetails: https://lowob.com/research/ground-control
- /events/social-media-week-2027/
-URL:https://lowob.com/research/ground-control/events/social-media-week-20
- 27/
-STATUS:CONFIRMED
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adweek.com/events/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/social-media-week-2027/
+URL:https://lowob.com/research/ground-control/events/social-media-week-2027
+ /
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ekoparty-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270516
 SUMMARY:Ekoparty Miami 2027
-LOCATION:Broward County Convention Center\, Fort Lauderdale\, FL\, United
-  States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ek
- oparty.org/miami/\nDetails: https://lowob.com/research/ground-control/ev
- ents/ekoparty-miami-2027/
+LOCATION:Broward County Convention Center\, Fort Lauderdale\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ekop
+ arty.org/miami/\nDetails: https://lowob.com/research/ground-control/events
+ /ekoparty-miami-2027/
 URL:https://lowob.com/research/ground-control/events/ekoparty-miami-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gartner-cso-sales-leader-conference-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:pycon-us-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:PyCon US 2027
+LOCATION:Long Beach Convention and Entertainment Center\, Long Beach\, CA\,
+  United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://us.p
+ ycon.org/2027/\nDetails: https://lowob.com/research/ground-control/events/
+ pycon-us-2027/
+URL:https://lowob.com/research/ground-control/events/pycon-us-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-brand-masters-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:ANA Brand Masters Conference 2027
+LOCATION:San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research/g
+ round-control/events/ana-brand-masters-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-brand-masters-conf
+ erence-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-symposium-on-security-and-privacy-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:IEEE Symposium on Security and Privacy 2027
+LOCATION:Le Centre Sheraton Montreal Hotel\, Montreal\, Canada
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp20
+ 27.ieee-security.org/\nDetails: https://lowob.com/research/ground-control/
+ events/ieee-symposium-on-security-and-privacy-2027/
+URL:https://lowob.com/research/ground-control/events/ieee-symposium-on-secu
+ rity-and-privacy-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:music-biz-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:Music Biz 2027
+LOCATION:Hilton Bayfront San Diego\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://musi
+ cbiz.org/events/\nDetails: https://lowob.com/research/ground-control/event
+ s/music-biz-2027/
+URL:https://lowob.com/research/ground-control/events/music-biz-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-summit-north-america-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:Open Source Summit North America 2027
+LOCATION:Vancouver\, BC\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-north-america/\nDetails: https:/
+ /lowob.com/research/ground-control/events/open-source-summit-north-america
+ -2027/
+URL:https://lowob.com/research/ground-control/events/open-source-summit-nor
+ th-america-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aba-risk-and-compliance-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:ABA Risk and Compliance Conference 2027
+LOCATION:Baltimore Convention Center\, Baltimore\, MD\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ aba.com/training-events/conferences/risk-and-compliance-conference\nDetail
+ s: https://lowob.com/research/ground-control/events/aba-risk-and-complianc
+ e-conference-2027/
+URL:https://lowob.com/research/ground-control/events/aba-risk-and-complianc
+ e-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adexchanger-connect-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:AdExchanger Connect 2027
+LOCATION:Park MGM\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://acce
+ ssintel.swoogo.com/adexchangerconnect27\nDetails: https://lowob.com/resear
+ ch/ground-control/events/adexchanger-connect-2027/
+URL:https://lowob.com/research/ground-control/events/adexchanger-connect-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-cso-and-sales-leader-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270520
 SUMMARY:Gartner CSO & Sales Leader Conference 2027
 LOCATION:Caesars Palace\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gartner.com/en/conferences/na/sales-us\nDetails: https://lowob.com/res
- earch/ground-control/events/gartner-cso-and-sales-leader-conference-2027
- /
-URL:https://lowob.com/research/ground-control/events/gartner-cso-and-sale
- s-leader-conference-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/sales-us\nDetails: https://lowob.com/researc
+ h/ground-control/events/gartner-cso-and-sales-leader-conference-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cso-and-sales-
+ leader-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-earned-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:Ragan EARNED Conference 2027
+LOCATION:Grand Hyatt San Francisco\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/earned-conference/\nDetails: https://lowob.com/research/gr
+ ound-control/events/ragan-earned-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-earned-conferenc
+ e-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salesforce-connections-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Salesforce Connections 2027
 LOCATION:Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.salesforce.com/connections/\nDetails: https://lowob.com/research/groun
- d-control/events/salesforce-connections-2027/
-URL:https://lowob.com/research/ground-control/events/salesforce-connectio
- ns-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sap-sapphire-orlando-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270527
-SUMMARY:SAP Sapphire 2027 (Orlando)
-LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.sap.com/events.html\nDetails: https://lowob.com/research/ground-contro
- l/events/sap-sapphire-orlando-2027/
-URL:https://lowob.com/research/ground-control/events/sap-sapphire-orlando
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ salesforce.com/connections/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/salesforce-connections-2027/
+URL:https://lowob.com/research/ground-control/events/salesforce-connections
  -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-expo-for-national-competitiveness-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:AI+ Expo 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://expo
+ .scsp.ai\nDetails: https://lowob.com/research/ground-control/events/ai-exp
+ o-for-national-competitiveness-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-for-national-c
+ ompetitiveness-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:zendesk-relate-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ana-masters-of-b2b-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270527
-SUMMARY:Zendesk Relate 2027
-LOCATION:Seattle Convention Center - Summit\, Seattle\, WA\, United State
- s
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.zendesk.com/relate/\nDetails: https://lowob.com/research/ground-contro
- l/events/zendesk-relate-2027/
-URL:https://lowob.com/research/ground-control/events/zendesk-relate-2027/
-STATUS:CONFIRMED
+SUMMARY:ANA Masters of B2B Conference 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/B2BANC-MAY27\nDetails: https://lowob.com/researc
+ h/ground-control/events/ana-masters-of-b2b-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-b2b-con
+ ference-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dell-technologies-world-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270528
 SUMMARY:Dell Technologies World 2027
 LOCATION:The Venetian Expo\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.dell.com/en-us/learn/events/lp/dell-technologies-world/faq\nDetails: h
- ttps://lowob.com/research/ground-control/events/dell-technologies-world-
- 2027/
-URL:https://lowob.com/research/ground-control/events/dell-technologies-wo
- rld-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ dell.com/en-us/learn/events/lp/dell-technologies-world/faq\nDetails: https
+ ://lowob.com/research/ground-control/events/dell-technologies-world-2027/
+URL:https://lowob.com/research/ground-control/events/dell-technologies-worl
+ d-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:web-summit-vancouver@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270529
-SUMMARY:Web Summit Vancouver 2027
-LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://va
- ncouver.websummit.com/web-summit-vancouver-2027/\nDetails: https://lowob
- .com/research/ground-control/events/web-summit-vancouver-2027/
-URL:https://lowob.com/research/ground-control/events/web-summit-vancouver
- -2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:naacl-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270606
-SUMMARY:NAACL 2027
-LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://20
- 27.naacl.org/\nDetails: https://lowob.com/research/ground-control/events
- /naacl-2027/
-URL:https://lowob.com/research/ground-control/events/naacl-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cisco-live-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270611
-SUMMARY:Cisco Live 2027
-LOCATION:Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ciscolive.com/global/cisco-live-2027.html\nDetails: https://lowob.com/
- research/ground-control/events/cisco-live-2027/
-URL:https://lowob.com/research/ground-control/events/cisco-live-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:gartner-marketing-symposium-xpo-americas-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270610
-SUMMARY:Gartner Marketing Symposium/Xpo 2027 (Americas)
-LOCATION:Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gartner.com/en/conferences/hub/marketing-conferences\nDetails: https:/
- /lowob.com/research/ground-control/events/gartner-marketing-symposium-xp
- o-americas-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-marketing-sy
- mposium-xpo-americas-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:snowflake-summit@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270607
-DTEND;VALUE=DATE:20270611
-SUMMARY:Snowflake Summit 27
-LOCATION:Moscone Center\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.snowflake.com/en/summit/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/snowflake-summit-2027/
-URL:https://lowob.com/research/ground-control/events/snowflake-summit-202
- 7/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:commercenext-growth-show-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270610
-SUMMARY:CommerceNext Growth Show 2027
-LOCATION:Javits Center (North Javits)\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://gr
- owthshow.commercenext.com/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/commercenext-growth-show-2027/
-URL:https://lowob.com/research/ground-control/events/commercenext-growth-
- show-2027/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:microsoft-build-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270611
-SUMMARY:Microsoft Build 2027
-LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://bu
- ild.microsoft.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/microsoft-build-2027/
-URL:https://lowob.com/research/ground-control/events/microsoft-build-2027
+UID:nice-interactions-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:NiCE Interactions 2027
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ nice.com/interactions\nDetails: https://lowob.com/research/ground-control/
+ events/nice-interactions-2027/
+URL:https://lowob.com/research/ground-control/events/nice-interactions-2027
  /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:red-hat-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:Red Hat Summit 2027
+LOCATION:Thomas M. Menino Convention & Exhibition Center\, Boston\, MA\, Un
+ ited States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ redhat.com/en/summit\nDetails: https://lowob.com/research/ground-control/e
+ vents/red-hat-summit-2027/
+URL:https://lowob.com/research/ground-control/events/red-hat-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:zendesk-relate-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:Zendesk Relate 2027
+LOCATION:Seattle Convention Center - Summit\, Seattle\, WA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ zendesk.com/relate/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/zendesk-relate-2027/
+URL:https://lowob.com/research/ground-control/events/zendesk-relate-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brand-licensing-expo-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brand Licensing Expo 2027
+LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ brandlicensingexpo.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/brand-licensing-expo-2027/
+URL:https://lowob.com/research/ground-control/events/brand-licensing-expo-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-vancouver-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:Web Summit Vancouver 2027
+LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://vanc
+ ouver.websummit.com/web-summit-vancouver-2027/\nDetails: https://lowob.com
+ /research/ground-control/events/web-summit-vancouver-2027/
+URL:https://lowob.com/research/ground-control/events/web-summit-vancouver-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270606
+SUMMARY:NAACL 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
+ .naacl.org/\nDetails: https://lowob.com/research/ground-control/events/naa
+ cl-2027/
+URL:https://lowob.com/research/ground-control/events/naacl-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cisco-live-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270611
+SUMMARY:Cisco Live 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ciscolive.com/global/cisco-live-2027.html\nDetails: https://lowob.com/rese
+ arch/ground-control/events/cisco-live-2027/
+URL:https://lowob.com/research/ground-control/events/cisco-live-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-ai-and-technology-for-marketers-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:ANA AI and Technology for Marketers Conference 2027
+LOCATION:Phoenix\, AZ\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/MFM-OCT27\nDetails: https://lowob.com/research/g
+ round-control/events/ana-ai-and-technology-for-marketers-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-ai-and-technology-
+ for-marketers-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-marketing-symposium-xpo-americas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:Gartner Marketing Symposium/Xpo 2027 (Americas)
+LOCATION:Denver\, CO\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/hub/marketing-conferences\nDetails: https://low
+ ob.com/research/ground-control/events/gartner-marketing-symposium-xpo-amer
+ icas-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-symp
+ osium-xpo-americas-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibm-think-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:IBM Think 2027
+LOCATION:Boston\, MA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ibm.com/events/think\nDetails: https://lowob.com/research/ground-control/e
+ vents/ibm-think-2027/
+URL:https://lowob.com/research/ground-control/events/ibm-think-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:snowflake-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:Snowflake Summit 27
+LOCATION:Moscone Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ snowflake.com/en/summit/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/snowflake-summit-2027/
+URL:https://lowob.com/research/ground-control/events/snowflake-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:commercenext-growth-show-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:CommerceNext Growth Show 2027
+LOCATION:Javits Center (North Javits)\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://grow
+ thshow.commercenext.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/commercenext-growth-show-2027/
+URL:https://lowob.com/research/ground-control/events/commercenext-growth-sh
+ ow-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-application-innovation-and-business-solutions-summit-2027@lowob
+ .com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Gartner Application Innovation & Business Solutions Summit 2027
+LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/applications-us\nDetails: https://lowob.com/
+ research/ground-control/events/gartner-application-innovation-and-business
+ -solutions-summit-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-application-in
+ novation-and-business-solutions-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:insurtech-insights-usa-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:Insurtech Insights USA 2027
+LOCATION:Javits Center\, Manhattan\, New York\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ insurtechinsights.com/america/\nDetails: https://lowob.com/research/ground
+ -control/events/insurtech-insights-usa-2027/
+URL:https://lowob.com/research/ground-control/events/insurtech-insights-usa
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-build-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:Microsoft Build 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://buil
+ d.microsoft.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/microsoft-build-2027/
+URL:https://lowob.com/research/ground-control/events/microsoft-build-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:banff-world-media-festival-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270617
 SUMMARY:Banff World Media Festival 2027
 LOCATION:Banff\, Alberta\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ba
- nffmediafestival.playbackonline.ca/2027/\nDetails: https://lowob.com/res
- earch/ground-control/events/banff-world-media-festival-2027/
-URL:https://lowob.com/research/ground-control/events/banff-world-media-fe
- stival-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://banf
+ fmediafestival.playbackonline.ca/2027/\nDetails: https://lowob.com/researc
+ h/ground-control/events/banff-world-media-festival-2027/
+URL:https://lowob.com/research/ground-control/events/banff-world-media-fest
+ ival-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iabc-world-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270616
+SUMMARY:IABC World Conference 2027
+LOCATION:Calgary\, AB\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wc.i
+ abc.com/\nDetails: https://lowob.com/research/ground-control/events/iabc-w
+ orld-conference-2027/
+URL:https://lowob.com/research/ground-control/events/iabc-world-conference-
+ 2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270619
+SUMMARY:SIGMOD/PODS 2027
+LOCATION:Huntington Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://2027
+ .sigmod.org/\nDetails: https://lowob.com/research/ground-control/events/si
+ gmod-2027/
+URL:https://lowob.com/research/ground-control/events/sigmod-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethconf-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 SUMMARY:ETHConf 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://lu
- ma.com/ethconf2027\nDetails: https://lowob.com/research/ground-control/e
- vents/ethconf-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://luma
+ .com/ethconf2027\nDetails: https://lowob.com/research/ground-control/event
+ s/ethconf-2027/
 URL:https://lowob.com/research/ground-control/events/ethconf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gartner-cybersecurity-risk-management-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+UID:gartner-cybersecurity-and-risk-management-summit-us-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (US)
-LOCATION:Gaylord National Resort & Convention Center\, National Harbor\, 
- MD\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.gartner.com/en/conferences/na/security-risk-management-us\nDetails: ht
- tps://lowob.com/research/ground-control/events/gartner-cybersecurity-and
- -risk-management-summit-us-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-cybersecurit
- y-and-risk-management-summit-us-2027/
+LOCATION:Gaylord National Resort & Convention Center\, National Harbor\, MD
+ \, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/security-risk-management-us\nDetails: https:
+ //lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-
+ management-summit-us-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-us-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nrf-protect-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:NRF PROTECT 2027
+LOCATION:Tampa Convention Center\, Tampa\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nrf.
+ com/events\nDetails: https://lowob.com/research/ground-control/events/nrf-
+ protect-2027/
+URL:https://lowob.com/research/ground-control/events/nrf-protect-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pegaworld-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270616
+SUMMARY:PegaWorld 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ pega.com/events/pegaworld\nDetails: https://lowob.com/research/ground-cont
+ rol/events/pegaworld-2027/
+URL:https://lowob.com/research/ground-control/events/pegaworld-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:datadog-dash-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270617
+SUMMARY:Datadog DASH 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://dash
+ .datadoghq.com/\nDetails: https://lowob.com/research/ground-control/events
+ /datadog-dash-2027/
+URL:https://lowob.com/research/ground-control/events/datadog-dash-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-and-big-data-expo-north-america-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:AI & Big Data Expo North America 2027
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ai-expo.net/northamerica/\nDetails: https://lowob.com/research/ground-cont
+ rol/events/ai-and-big-data-expo-north-america-2027/
+URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo-n
+ orth-america-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:token-new-york-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:TOKEN2049 New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.token2049.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/token-new-york-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ token2049.com/\nDetails: https://lowob.com/research/ground-control/events/
+ token-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/token-new-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270625
-SUMMARY:CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Rec
- ognition)
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://cv
- pr.thecvf.com/Conferences/2027/Dates\nDetails: https://lowob.com/researc
- h/ground-control/events/cvpr-2027/
+SUMMARY:CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recog
+ nition)
+LOCATION:United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://cvpr
+ .thecvf.com/Conferences/2027/Dates\nDetails: https://lowob.com/research/gr
+ ound-control/events/cvpr-2027/
 URL:https://lowob.com/research/ground-control/events/cvpr-2027/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:databricks-data-ai-summit@lowob.com
-DTSTAMP:20261213T000000Z
+UID:data-ai-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270625
 SUMMARY:Data + AI Summit 2027
-LOCATION:Moscone Center (North\, West and South)\, San Francisco\, United
-  States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.databricks.com/dataaisummit\nDetails: https://lowob.com/research/groun
- d-control/events/data-ai-summit-2027/
+LOCATION:Moscone Center\, San Francisco\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ databricks.com/dataaisummit\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/data-ai-summit-2027/
 URL:https://lowob.com/research/ground-control/events/data-ai-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hpe-discover-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:HPE Discover Las Vegas 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ hpe.com/us/en/discover.html\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/hpe-discover-2027/
+URL:https://lowob.com/research/ground-control/events/hpe-discover-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:subsummit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270624
+SUMMARY:SubSummit 2027
+LOCATION:Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://subs
+ ummit.com/\nDetails: https://lowob.com/research/ground-control/events/subs
+ ummit-2027/
+URL:https://lowob.com/research/ground-control/events/subsummit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:identiverse-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270702
 SUMMARY:Identiverse 2027
 LOCATION:Mandalay Bay Resort & Casino\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
- ents.identiverse.com/2027\nDetails: https://lowob.com/research/ground-co
- ntrol/events/identiverse-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.identiverse.com/2027\nDetails: https://lowob.com/research/ground-contro
+ l/events/identiverse-2027/
 URL:https://lowob.com/research/ground-control/events/identiverse-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ai-engineer-world-s-fair@lowob.com
-DTSTAMP:20261213T000000Z
+UID:ai-engineer-worlds-fair-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:AI Engineer World's Fair 2027
 LOCATION:Moscone West\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ai.engineer/worldsfair/2027\nDetails: https://lowob.com/research/groun
- d-control/events/ai-engineer-worlds-fair-2027/
-URL:https://lowob.com/research/ground-control/events/ai-engineer-worlds-f
- air-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ai.engineer/worldsfair/2027\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/ai-engineer-worlds-fair-2027/
+URL:https://lowob.com/research/ground-control/events/ai-engineer-worlds-fai
+ r-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startupfest-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:Startupfest 2027
+LOCATION:Grand Quay\, Montreal\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ startupfest.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/startupfest-2027/
+URL:https://lowob.com/research/ground-control/events/startupfest-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-ai-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:IAB AI Summit 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:These dates come from an organizer announcement. They are not
-  yet on the event's own page.\nOrganizer: https://www.iab.com/news/iab-a
- nnounces-2027-events/\nDetails: https://lowob.com/research/ground-contro
- l/events/iab-ai-summit-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/iab-ai-summit-2027/
 URL:https://lowob.com/research/ground-control/events/iab-ai-summit-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitcoin-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270718
 SUMMARY:Bitcoin 2027
-LOCATION:Music City Center\, 201 Rep. John Lewis Way S\, Nashville\, TN 3
- 7203\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://co
- nference.b.tc/\nDetails: https://lowob.com/research/ground-control/event
- s/bitcoin-2027/
+LOCATION:Music City Center\, Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
+ erence.b.tc/\nDetails: https://lowob.com/research/ground-control/events/bi
+ tcoin-2027/
 URL:https://lowob.com/research/ground-control/events/bitcoin-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:affiliate-summit-east-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270728
+SUMMARY:Affiliate Summit East 2027
+LOCATION:New York Marriott Marquis\, Times Square\, New York\, NY\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ affiliatesummit.com/east\nDetails: https://lowob.com/research/ground-contr
+ ol/events/affiliate-summit-east-2027/
+URL:https://lowob.com/research/ground-control/events/affiliate-summit-east-
+ 2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:creator-economy-live-east-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Creator Economy Live East 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/creator-economy-live-east-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-e
+ ast-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:black-hat-usa-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270806
 SUMMARY:Black Hat USA 2027
 LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
- -control/events/black-hat-usa-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
+ trol/events/black-hat-usa-2027/
 URL:https://lowob.com/research/ground-control/events/black-hat-usa-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kdd-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270806
+SUMMARY:KDD 2027
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://kdd2
+ 027.kdd.org/\nDetails: https://lowob.com/research/ground-control/events/kd
+ d-2027/
+URL:https://lowob.com/research/ground-control/events/kdd-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ai4-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270806
 SUMMARY:Ai4 2027
 LOCATION:The Venetian\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ai
- 4.com/register/\nDetails: https://lowob.com/research/ground-control/even
- ts/ai4-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ai4.
+ com/register/\nDetails: https://lowob.com/research/ground-control/events/a
+ i4-2027/
 URL:https://lowob.com/research/ground-control/events/ai4-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:def-con-35@lowob.com
-DTSTAMP:20261213T000000Z
+UID:fintech-devcon-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270805
+SUMMARY:fintech_devcon 2027
+LOCATION:Limelight Boulder\, Boulder\, CO\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
+ echdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/f
+ intech-devcon-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-devcon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:streamtv-show-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270807
+SUMMARY:StreamTV Show 2027
+LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ streamtvshow.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/streamtv-show-2027/
+URL:https://lowob.com/research/ground-control/events/streamtv-show-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:def-con-35-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270809
 SUMMARY:DEF CON 35
 LOCATION:Las Vegas Convention Center\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://de
- fcon.org\nDetails: https://lowob.com/research/ground-control/events/def-
- con-35-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://defc
+ on.org\nDetails: https://lowob.com/research/ground-control/events/def-con-
+ 35-2027/
 URL:https://lowob.com/research/ground-control/events/def-con-35-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:siggraph-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270813
+SUMMARY:SIGGRAPH 2027
+LOCATION:Anaheim Convention Center\, 800 West Katella Avenue\, Anaheim\, CA
+  92802\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://s202
+ 7.siggraph.org/\nDetails: https://lowob.com/research/ground-control/events
+ /siggraph-2027/
+URL:https://lowob.com/research/ground-control/events/siggraph-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:usenix-security-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270814
 SUMMARY:USENIX Security '27 (36th USENIX Security Symposium)
-LOCATION:Hyatt Regency Denver at Colorado Convention Center\, Denver\, CO
- \, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.usenix.org/conference/usenixsecurity27/call-for-papers\nDetails: https
- ://lowob.com/research/ground-control/events/usenix-security-2027/
-URL:https://lowob.com/research/ground-control/events/usenix-security-2027
- /
+LOCATION:Hyatt Regency Denver at Colorado Convention Center\, Denver\, CO\,
+  United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ usenix.org/conference/usenixsecurity27/call-for-papers\nDetails: https://l
+ owob.com/research/ground-control/events/usenix-security-2027/
+URL:https://lowob.com/research/ground-control/events/usenix-security-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:recsys-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270828
+SUMMARY:ACM RecSys 2027
+LOCATION:Hilton Hawaiian Village Waikiki Beach Resort\, Honolulu\, HI\, Uni
+ ted States
+DESCRIPTION:Dates last checked October 26\, 2026.\nOrganizer: https://recsy
+ s.acm.org/recsys27/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/recsys-2027/
+URL:https://lowob.com/research/ground-control/events/recsys-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-infra-summit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270903
 SUMMARY:AI Infra Summit 2027
-LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United Stat
- es
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ai
- -infra-summit.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/ai-infra-summit-2027/
-URL:https://lowob.com/research/ground-control/events/ai-infra-summit-2027
+LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ai-i
+ nfra-summit.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/ai-infra-summit-2027/
+URL:https://lowob.com/research/ground-control/events/ai-infra-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genesys-xperience-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270902
+SUMMARY:Genesys Xperience 2027
+LOCATION:Wynn Las Vegas\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ genesys.com/xperience\nDetails: https://lowob.com/research/ground-control/
+ events/genesys-xperience-2027/
+URL:https://lowob.com/research/ground-control/events/genesys-xperience-2027
  /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:solana-breakpoint-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 SUMMARY:Solana Breakpoint 2027
 LOCATION:Pier 48\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://so
- lana.com/breakpoint\nDetails: https://lowob.com/research/ground-control/
- events/solana-breakpoint-2027/
-URL:https://lowob.com/research/ground-control/events/solana-breakpoint-20
- 27/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sola
+ na.com/breakpoint\nDetails: https://lowob.com/research/ground-control/even
+ ts/solana-breakpoint-2027/
+URL:https://lowob.com/research/ground-control/events/solana-breakpoint-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hubspot-unbound-2027-formerly-inbound@lowob.com
-DTSTAMP:20261213T000000Z
+UID:unbound-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 SUMMARY:UNBOUND 2027 (HubSpot\; formerly INBOUND)
 LOCATION:Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://un
- bound.hubspot.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/unbound-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://unbo
+ und.hubspot.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/unbound-2027/
 URL:https://lowob.com/research/ground-control/events/unbound-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brightonseo-san-diego-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270911
 SUMMARY:brightonSEO San Diego 2027
 LOCATION:San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://br
- ightonseo.com/\nDetails: https://lowob.com/research/ground-control/event
- s/brightonseo-san-diego-2027/
-URL:https://lowob.com/research/ground-control/events/brightonseo-san-dieg
- o-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://brig
+ htonseo.com/\nDetails: https://lowob.com/research/ground-control/events/br
+ ightonseo-san-diego-2027/
+URL:https://lowob.com/research/ground-control/events/brightonseo-san-diego-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ana-measurement-and-analytics-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:ANA Measurement & Analytics Conference 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
+ na.net/conference/show/id/ROI-SEP27\nDetails: https://lowob.com/research/g
+ round-control/events/ana-measurement-and-analytics-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-measurement-and-an
+ alytics-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:finovatefall-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:FinovateFall 2027
-LOCATION:New York Marriott Marquis\, Times Square\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://in
- formaconnect.com/finovatefall/\nDetails: https://lowob.com/research/grou
- nd-control/events/finovatefall-2027/
+LOCATION:New York Marriott Marquis\, Times Square\, New York\, United State
+ s
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
+ rmaconnect.com/finovatefall/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/finovatefall-2027/
 URL:https://lowob.com/research/ground-control/events/finovatefall-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:groceryshop-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:Groceryshop 2027
 LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://gr
- oceryshop.com/\nDetails: https://lowob.com/research/ground-control/event
- s/groceryshop-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://groc
+ eryshop.com/\nDetails: https://lowob.com/research/ground-control/events/gr
+ oceryshop-2027/
 URL:https://lowob.com/research/ground-control/events/groceryshop-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gartner-customer-service-and-support-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:Gartner Customer Service & Support Conference 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/customer-service-support-us\nDetails: https:
+ //lowob.com/research/ground-control/events/gartner-customer-service-and-su
+ pport-conference-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-customer-servi
+ ce-and-support-conference-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iab-creatorfronts-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
 SUMMARY:IAB CreatorFronts 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.iab.com/events/2027-iab-creatorfronts/\nDetails: https://lowob.com/res
- earch/ground-control/events/iab-creatorfronts-2027/
-URL:https://lowob.com/research/ground-control/events/iab-creatorfronts-20
- 27/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ iab.com/events/2027-iab-creatorfronts/\nDetails: https://lowob.com/researc
+ h/ground-control/events/iab-creatorfronts-2027/
+URL:https://lowob.com/research/ground-control/events/iab-creatorfronts-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iapp-privacy-security-risk-ai-governance-global-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270918
-SUMMARY:IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancou
- ver
+SUMMARY:IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancouve
+ r
 LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ia
- pp.org/conference/iapp-ai-governance-global-north-america\nDetails: http
- s://lowob.com/research/ground-control/events/iapp-privacy-security-risk-
- ai-governance-global-2027/
-URL:https://lowob.com/research/ground-control/events/iapp-privacy-securit
- y-risk-ai-governance-global-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-ai-governance-global-north-america\nDetails: https://
+ lowob.com/research/ground-control/events/iapp-privacy-security-risk-ai-gov
+ ernance-global-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-privacy-security-
+ risk-ai-governance-global-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:amazon-accelerate-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270924
-SUMMARY:Amazon Accelerate 2027
-LOCATION:Seattle\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://se
- ll.amazon.com/events\nDetails: https://lowob.com/research/ground-control
- /events/amazon-accelerate-2027/
-URL:https://lowob.com/research/ground-control/events/amazon-accelerate-20
- 27/
+UID:mag-payments-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270923
+SUMMARY:MAG Payments Conference 2027
+LOCATION:Hilton Orlando\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ merchantadvisorygroup.org/mag-calendar/2027/09/19/default-calendar/mag-pay
+ ments-conference-2027\nDetails: https://lowob.com/research/ground-control/
+ events/mag-payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/mag-payments-conferenc
+ e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:infosec-world-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270923
+SUMMARY:InfoSec World 2027
+LOCATION:Gaylord Rockies Resort & Convention Center\, Aurora\, CO\, United 
+ States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ infosecworldusa.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/infosec-world-2027/
+URL:https://lowob.com/research/ground-control/events/infosec-world-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dreamforce-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:Dreamforce 2027
 LOCATION:Moscone Center\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.salesforce.com/dreamforce/\nDetails: https://lowob.com/research/ground
- -control/events/dreamforce-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ salesforce.com/dreamforce/\nDetails: https://lowob.com/research/ground-con
+ trol/events/dreamforce-2027/
 URL:https://lowob.com/research/ground-control/events/dreamforce-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:itc-vegas-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:ITC Vegas 2027
 LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://it
- c-vegas.helpscoutdocs.com/article/97-upcoming-events\nDetails: https://l
- owob.com/research/ground-control/events/itc-vegas-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://itc-
+ vegas.helpscoutdocs.com/article/97-upcoming-events\nDetails: https://lowob
+ .com/research/ground-control/events/itc-vegas-2027/
 URL:https://lowob.com/research/ground-control/events/itc-vegas-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:white-label-world-expo-new-york-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:White Label World Expo New York 2027
+LOCATION:Javits Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ whitelabelexpo.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/white-label-world-expo-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/white-label-world-expo
+ -new-york-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adexchanger-next-programmatic-io-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270929
+SUMMARY:AdExchanger Next: Programmatic I/O 2027
+LOCATION:Marriott Marquis\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ adexchanger.com/events-calendar/list\nDetails: https://lowob.com/research/
+ ground-control/events/adexchanger-next-programmatic-io-2027/
+URL:https://lowob.com/research/ground-control/events/adexchanger-next-progr
+ ammatic-io-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prosper-show-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Prosper Show 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ prospershow.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/prosper-show-2027/
+URL:https://lowob.com/research/ground-control/events/prosper-show-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ripple-swell-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20271001
 SUMMARY:Ripple Swell 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sw
- ell.ripple.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/ripple-swell-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://swel
+ l.ripple.com/\nDetails: https://lowob.com/research/ground-control/events/r
+ ipple-swell-2027/
 URL:https://lowob.com/research/ground-control/events/ripple-swell-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vidsummit-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20271001
 SUMMARY:VidSummit 2027
 LOCATION:Dallas\, TX\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://vi
- dsummit.com/\nDetails: https://lowob.com/research/ground-control/events/
- vidsummit-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://vids
+ ummit.com/\nDetails: https://lowob.com/research/ground-control/events/vids
+ ummit-2027/
 URL:https://lowob.com/research/ground-control/events/vidsummit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nab-show-new-york-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271001
 SUMMARY:NAB Show New York 2027
 LOCATION:Javits Center\, New York\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://na
- bshow.com/\nDetails: https://lowob.com/research/ground-control/events/na
- b-show-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/nab-show-new-york-20
- 27/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nabs
+ how.com/\nDetails: https://lowob.com/research/ground-control/events/nab-sh
+ ow-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/nab-show-new-york-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stablecon-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271001
 SUMMARY:Stablecon 2027 (US)
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.stablecon.com\nDetails: https://lowob.com/research/ground-control/even
- ts/stablecon-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ stablecon.com\nDetails: https://lowob.com/research/ground-control/events/s
+ tablecon-2027/
 URL:https://lowob.com/research/ground-control/events/stablecon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:maicon-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271008
 SUMMARY:MAICON 2027 (Marketing AI Conference)
-LOCATION:Huntington Convention Center of Cleveland\, Cleveland\, OH\, Uni
- ted States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.marketingaiinstitute.com/events/marketing-artificial-intelligence-conf
- erence\nDetails: https://lowob.com/research/ground-control/events/maicon
- -2027/
+LOCATION:Huntington Convention Center of Cleveland\, Cleveland\, OH\, Unite
+ d States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ marketingaiinstitute.com/events/marketing-artificial-intelligence-conferen
+ ce\nDetails: https://lowob.com/research/ground-control/events/maicon-2027/
 URL:https://lowob.com/research/ground-control/events/maicon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shoptalk-fall-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:Shoptalk Fall 2027
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fa
- ll.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/shoptalk-fall-2027/
+LOCATION:Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fall
+ .shoptalk.com/\nDetails: https://lowob.com/research/ground-control/events/
+ shoptalk-fall-2027/
 URL:https://lowob.com/research/ground-control/events/shoptalk-fall-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-media-conference-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:ANA Media Conference 2027
 LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ana.net/conference/index\nDetails: https://lowob.com/research/ground-c
- ontrol/events/ana-media-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-media-conference
- -2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/index\nDetails: https://lowob.com/research/ground-contr
+ ol/events/ana-media-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-media-conference-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271008
+SUMMARY:PyTorch Conference 2027
+LOCATION:San Jose\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/pytorch-conference/\nDetails: https://lowob.com/res
+ earch/ground-control/events/pytorch-conference-2027/
+URL:https://lowob.com/research/ground-control/events/pytorch-conference-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:twitchcon-san-diego-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:TwitchCon San Diego 2027
 LOCATION:San Diego Convention Center\, San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://tw
- itchcon.com/\nDetails: https://lowob.com/research/ground-control/events/
- twitchcon-san-diego-2027/
-URL:https://lowob.com/research/ground-control/events/twitchcon-san-diego-
- 2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://twit
+ chcon.com/\nDetails: https://lowob.com/research/ground-control/events/twit
+ chcon-san-diego-2027/
+URL:https://lowob.com/research/ground-control/events/twitchcon-san-diego-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isc2-security-congress-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:ISC2 Security Congress 2027
+LOCATION:Gaylord National Resort\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ isc2.org/congress\nDetails: https://lowob.com/research/ground-control/even
+ ts/isc2-security-congress-2027/
+URL:https://lowob.com/research/ground-control/events/isc2-security-congress
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-ccs-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271016
+SUMMARY:ACM CCS 2027
+LOCATION:Atlanta\, GA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ sigsac.org/ccs/CCS2027/\nDetails: https://lowob.com/research/ground-contro
+ l/events/acm-ccs-2027/
+URL:https://lowob.com/research/ground-control/events/acm-ccs-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:venture-atlanta-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271015
+SUMMARY:Venture Atlanta 2027
+LOCATION:Atlanta\, GA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ventureatlanta.org/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/venture-atlanta-2027/
+URL:https://lowob.com/research/ground-control/events/venture-atlanta-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-it-symposium-xpo-orlando-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Gartner IT Symposium/Xpo 2027 (Orlando)
+LOCATION:Walt Disney World Swan & Dolphin Resorts\, Orlando\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/symposium-us\nDetails: https://lowob.com/res
+ earch/ground-control/events/gartner-it-symposium-xpo-orlando-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-it-symposium-x
+ po-orlando-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oracle-ai-world-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Oracle AI World 2027
+LOCATION:Mandalay Bay Convention Center\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ oracle.com/ai-world/\nDetails: https://lowob.com/research/ground-control/e
+ vents/oracle-ai-world-2027/
+URL:https://lowob.com/research/ground-control/events/oracle-ai-world-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:money20-20-usa-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271022
 SUMMARY:Money20/20 USA 2027
-LOCATION:Las Vegas Convention Center and Resorts World\, Las Vegas\, NV\,
-  United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://us
- .money2020.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/money20-20-usa-2027/
+LOCATION:Las Vegas Convention Center and Resorts World\, Las Vegas\, NV\, U
+ nited States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://us.m
+ oney2020.com/\nDetails: https://lowob.com/research/ground-control/events/m
+ oney20-20-usa-2027/
 URL:https://lowob.com/research/ground-control/events/money20-20-usa-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:sector-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20271026
-DTEND;VALUE=DATE:20271029
-SUMMARY:SecTor 2027
-LOCATION:Metro Toronto Convention Centre (MTCC)\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground
- -control/events/sector-2027/
-URL:https://lowob.com/research/ground-control/events/sector-2027/
+UID:customer-contact-week-nashville-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:Customer Contact Week Nashville 2027
+LOCATION:Music City Center\, Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ customermanagementpractice.com/cmp-events/ccw/nashville/\nDetails: https:/
+ /lowob.com/research/ground-control/events/customer-contact-week-nashville-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/customer-contact-week-
+ nashville-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:prsa-icon-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271027
+SUMMARY:PRSA ICON 2027
+LOCATION:Chicago Hilton\, Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/rese
+ arch/ground-control/events/prsa-icon-2027/
+URL:https://lowob.com/research/ground-control/events/prsa-icon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-masters-of-marketing-conference-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271030
 SUMMARY:ANA Masters of Marketing Conference 2027
-LOCATION:Rosen Shingle Creek\, 9939 Universal Boulevard\, Orlando\, FL\, 
- United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ana.net/conference/show/id/ANC-OCT27\nDetails: https://lowob.com/resea
- rch/ground-control/events/ana-masters-of-marketing-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-masters-of-marke
- ting-conference-2027/
+LOCATION:Rosen Shingle Creek\, Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/ANC-OCT27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-masters-of-marketing-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-marketi
+ ng-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:vidcon-x-lions-creators-at-insight-to-impact@lowob.com
-DTSTAMP:20261213T000000Z
+UID:odsc-west-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:ODSC West 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://odsc
+ .ai/\nDetails: https://lowob.com/research/ground-control/events/odsc-west-
+ 2027/
+URL:https://lowob.com/research/ground-control/events/odsc-west-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sector-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:SecTor 2027
+LOCATION:Metro Toronto Convention Centre (MTCC)\, Toronto\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
+ trol/events/sector-2027/
+URL:https://lowob.com/research/ground-control/events/sector-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vidcon-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271105
 SUMMARY:VidCon 2027
 LOCATION:Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.vidcon.com/\nDetails: https://lowob.com/research/ground-control/events
- /vidcon-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ vidcon.com/\nDetails: https://lowob.com/research/ground-control/events/vid
+ con-2027/
 URL:https://lowob.com/research/ground-control/events/vidcon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:afp-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271111
+SUMMARY:AFP 2027
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
+ erence.financialprofessionals.org/\nDetails: https://lowob.com/research/gr
+ ound-control/events/afp-2027/
+URL:https://lowob.com/research/ground-control/events/afp-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:brandweek-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271111
 SUMMARY:Brandweek 2027
-LOCATION:Omni Frisco Hotel at The Star\, Frisco\, Dallas area (Frisco)\, 
- TX\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
- ent.adweek.com/brandweek\nDetails: https://lowob.com/research/ground-con
- trol/events/brandweek-2027/
+LOCATION:Omni Frisco Hotel at The Star\, Dallas area (Frisco)\, TX\, United
+  States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ t.adweek.com/brandweek\nDetails: https://lowob.com/research/ground-control
+ /events/brandweek-2027/
 URL:https://lowob.com/research/ground-control/events/brandweek-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kubecon-cloudnativecon-north-america-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:KubeCon + CloudNativeCon North America 2027
 LOCATION:New Orleans\, LA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
- ents.linuxfoundation.org/kubecon-cloudnativecon-north-america/\nDetails:
-  https://lowob.com/research/ground-control/events/kubecon-cloudnativecon
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/kubecon-cloudnativecon-north-america/\nDetails: htt
+ ps://lowob.com/research/ground-control/events/kubecon-cloudnativecon-north
+ -america-2027/
+URL:https://lowob.com/research/ground-control/events/kubecon-cloudnativecon
  -north-america-2027/
-URL:https://lowob.com/research/ground-control/events/kubecon-cloudnativec
- on-north-america-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:marketingprofs-b2b-forum-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271113
 SUMMARY:MarketingProfs B2B Forum 2027
 LOCATION:Omni Boston Hotel at the Seaport\, Boston\, MA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://mp
- b2b.marketingprofs.com/\nDetails: https://lowob.com/research/ground-cont
- rol/events/marketingprofs-b2b-forum-2027/
-URL:https://lowob.com/research/ground-control/events/marketingprofs-b2b-f
- orum-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mpb2
+ b.marketingprofs.com/\nDetails: https://lowob.com/research/ground-control/
+ events/marketingprofs-b2b-forum-2027/
+URL:https://lowob.com/research/ground-control/events/marketingprofs-b2b-for
+ um-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-masters-of-advertising-law-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271118
+SUMMARY:ANA Masters of Advertising Law Conference 2027
+LOCATION:Omni Nashville Hotel\, Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/BAALAW-NOV27\nDetails: https://lowob.com/resear
+ ch/ground-control/events/ana-masters-of-advertising-law-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-masters-of-adverti
+ sing-law-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qcon-san-francisco-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:QCon San Francisco 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://qcon
+ sf.com/\nDetails: https://lowob.com/research/ground-control/events/qcon-sa
+ n-francisco-2027/
+URL:https://lowob.com/research/ground-control/events/qcon-san-francisco-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forrester-security-and-risk-forum-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:Forrester Security & Risk Forum 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ forrester.com/event/security-risk/\nDetails: https://lowob.com/research/gr
+ ound-control/events/forrester-security-and-risk-forum-2027/
+URL:https://lowob.com/research/ground-control/events/forrester-security-and
+ -risk-forum-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-future-of-communications-conference-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Ragan Future of Communications Conference 2027
+LOCATION:Hyatt Regency Austin\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/future-of-communications-conference-2027/\nDetails: https:
+ //lowob.com/research/ground-control/events/ragan-future-of-communications-
+ conference-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-future-of-commun
+ ications-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-business-forum-new-york-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:World Business Forum New York 2027
+LOCATION:Javits Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wobi
+ .us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/wo
+ rld-business-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/world-business-forum-n
+ ew-york-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-assets-forum-new-york-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Digital Assets Forum New York 2027
+LOCATION:New York\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://digi
+ talassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/digital-assets-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-forum-n
+ ew-york-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-supply-chain-planning-summit-americas-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271202
+SUMMARY:Gartner Supply Chain Planning Summit 2027 (Americas)
+LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
+ States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/supply-chain-planning-us\nDetails: https://l
+ owob.com/research/ground-control/events/gartner-supply-chain-planning-summ
+ it-americas-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-p
+ lanning-summit-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-identity-and-access-management-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Gartner Identity & Access Management Summit 2027
+LOCATION:Caesars Forum\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/identity-access-management-us\nDetails: http
+ s://lowob.com/research/ground-control/events/gartner-identity-and-access-m
+ anagement-summit-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-identity-and-a
+ ccess-management-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:techcrunch-disrupt-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271209
 SUMMARY:TechCrunch Disrupt 2027
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://te
- chcrunch.com/events/techcrunch-disrupt/\nDetails: https://lowob.com/rese
- arch/ground-control/events/techcrunch-disrupt-2027/
-URL:https://lowob.com/research/ground-control/events/techcrunch-disrupt-2
- 027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://tech
+ crunch.com/events/techcrunch-disrupt/\nDetails: https://lowob.com/research
+ /ground-control/events/techcrunch-disrupt-2027/
+URL:https://lowob.com/research/ground-control/events/techcrunch-disrupt-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

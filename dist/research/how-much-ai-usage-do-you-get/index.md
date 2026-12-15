@@ -256,7 +256,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Anthropic Help: Claude Fable models on your plan](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan)
 - [Anthropic Help: usage credits](https://support.claude.com/en/articles/12429409)
 - [Anthropic Help: monthly API credits for Max, Ultra and Team plans](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)
-- [Anthropic Help: about Claude's Pro plan usage (stored copy, undated)](https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage)
+- [Anthropic Help: about Claude's Pro plan usage ](https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage)
 - [OpenAI: Codex pricing](https://learn.chatgpt.com/docs/pricing)
 - [OpenAI: ChatGPT pricing](https://chatgpt.com/pricing)
 - [OpenAI Help: about ChatGPT Pro tiers](https://help.openai.com/articles/9793128)

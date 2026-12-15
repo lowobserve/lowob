@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/commercial-strategy/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
 > Summary: Decide which markets, buyers, and offers deserve the team's time and budget.
 
 [Strategy](https://lowob.com/strategy/)
 
-Decide which markets, buyers, and offers deserve the team’s time and budget.
+Decide which markets, buyers and offers deserve the team's time and budget. Deliverable: ranked priorities and a 90-day plan, 3 to 5 weeks after a lowob READ.
 
 We compare your options on the evidence you already have, including the ones to drop, then leave you with owners and a 90-day plan.
 

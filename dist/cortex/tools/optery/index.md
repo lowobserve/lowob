@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/optery/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-08
+Published: 2026-12-08 · Updated: 2026-12-14
 
-> Summary: Is Optery worth it in 2027? Top pick for data broker removal with proof. Pricing, pros and alternatives.
+> Summary: Optery has a free exposure scan; removal plans cost $39, $149 or $249 a year for 375+, 550+ or 625+ sites. The pick if you want proof that removals happened.
 
-**Optery in one line:** Optery is a data-removal service with a free scan that shows what's exposed before you pay, and removals backed by screenshot proof. It is **lowob**'s top pick for data broker removal with proof.
+Optery has a free plan with exposure reports, and its paid removal plans cost $39, $149 or $249 a year in the US, as of December 14, 2026.
 
-**IN SHORT:** Start with the free scan; pay only if the exposure is worth it.
+**Verdict:** Start with Optery's free scan to see what is out there, and pay if the exposure is worth it; skip it if California DROP covers you, or pick Incogni if you want more brokers for the middle price.
+
+**lowob take:** Optery shows you the evidence before and after, which most removal services do not. Core at $39 a year is the cheapest paid plan reviewed, though it covers the fewest sites. The 30-day money-back guarantee applies to individual accounts.
 
 ## Optery with your AI assistant
 
@@ -24,12 +26,35 @@ Read next in the Personal OS guide: [Find Every Account and Subscription You Hav
 |  |  |
 | --- | --- |
 | Category | Data broker removal with proof |
-| lowob verdict | Top pick for data broker removal with proof |
+| **lowob** verdict | Top pick for data broker removal with proof |
 | Best for | People who want to see what's out there first and want proof that removals happened. |
-| Pricing | Free scan; paid removal plans. Check the vendor's site before you buy. |
+| Pricing | Free Basic; Core $39, Extended $149, Ultimate $249 a year ($3.99, $14.99, $24.99 if monthly). Checked Dec 14, 2026. |
 | Watch out for | Paid plans are needed for removals. Same trade-off as any removal service: another company holds your details. |
 | Website | [www.optery.com](https://www.optery.com) |
-| Last reviewed | 8 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+## Optery pricing in 2027
+
+Prices below come from [Optery's pricing page](https://www.optery.com/pricing/), checked December 14, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Free Basic | $0 | None | Exposure reports and self-service removals |
+| Core | $39 per year | Annual ($3.99 if monthly) | 375+ sites |
+| Extended | $149 per year | Annual ($14.99 if monthly) | 550+ sites |
+| Ultimate | $249 per year | Annual ($24.99 if monthly) | 625+ sites |
+
+**Free option:** Free Basic, with exposure reports and do-it-yourself opt-outs.
+
+**What a year costs:** One person on Core pays $39 a year, or $47.88 if billed monthly. Extended is $149 a year against $179.88 monthly.
+
+## Optery watch-outs
+
+* **Data use and training:** Optery's privacy policy does not mention AI training. It says you can ask for a copy of your personal data in a machine-readable format. Source: [Optery privacy policy](https://www.optery.com/privacy-policy/). Checked December 14, 2026.
+* **Export:** Removal reports with proof are the record; keep copies.
+* **Cancellation:** "Cancel any time", with a 30-day money-back guarantee that refunds 100% on individual accounts.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Optery is
 
@@ -37,9 +62,9 @@ Optery is a data-removal service with a free scan that shows what's exposed befo
 
 In a personal OS it belongs with [password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/). Do this before you connect anything to an assistant: one password manager, passkeys, and fewer broker listings about you.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the top pick for data broker removal with proof in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the top pick for data broker removal with proof in [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/). It earns the place because it shows proof of each removal and lets you see exposure before paying. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Optery
 
@@ -53,16 +78,16 @@ It's the top pick for data broker removal with proof in [**lowob** top picks for
 
 Compare them all in [Best Password Managers and Data Removal Services](https://lowob.com/cortex/stack/passwords-and-privacy/).
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-optery-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Optery&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-optery-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Optery&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-optery). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-optery)
 
 ## Sources
 
 * [Optery official site](https://www.optery.com)
+* [Optery's pricing page](https://www.optery.com/pricing/) (checked December 14, 2026)
 * [**lowob** top picks for 2027: passwords, security and privacy](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/) (with its own sources)
+* [Optery privacy policy](https://www.optery.com/privacy-policy/) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -75,6 +100,8 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Optery is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Optery is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)

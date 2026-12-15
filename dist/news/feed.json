@@ -1,0 +1,1196 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "lowob News Desk",
+ "home_page_url": "https://lowob.com/news/",
+ "feed_url": "https://lowob.com/news/feed.json",
+ "description": "Dated regulation, platform and market news for AI, fintech, crypto and media, each tied to the lowob research that explains what it means.",
+ "language": "en-US",
+ "authors": [
+  {
+   "name": "Chris Wells",
+   "url": "https://lowob.com/about/#chris"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://lowob.com/news/monday-brief/2026-12-14/",
+   "url": "https://lowob.com/news/monday-brief/2026-12-14/",
+   "title": "Monday Morning Brief: December 14, 2026",
+   "summary": "Issue 1: the FDIC GENIUS Act rule, the Supreme Court VPPA ruling and Anthropic's delayed frontier run. One action: OpenAI fine-tuning ends December 15, 2026.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "kind": "monday-brief",
+    "items": [
+     {
+      "id": "openai-fine-tuning-shutdown",
+      "event_date": "2026-12-15",
+      "groundcontrol_record": "openai-self-serve-fine-tuning-api-2026-12-15",
+      "groundcontrol_dataset": "model-retirements",
+      "change": "retires moved from 2027-01-06 to 2026-12-15",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "confidence": "confirmed"
+     },
+     {
+      "id": "fdic-genius-act-final-rule",
+      "event_date": "2026-12-10",
+      "groundcontrol_record": "18-january-2027-fdic-genius-act-final-rule-takes-effect",
+      "groundcontrol_dataset": "regulatory",
+      "effective_date": "2027-01-18",
+      "source_url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+      "confidence": "announced"
+     },
+     {
+      "id": "supreme-court-vppa-newsletter-subscribers",
+      "event_date": "2026-12-09",
+      "groundcontrol_record": null,
+      "source_url": "https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf",
+      "confidence": "confirmed"
+     },
+     {
+      "id": "anthropic-risk-report-december-2026",
+      "event_date": "2026-12-10",
+      "groundcontrol_record": null,
+      "source_url": "https://www.anthropic.com/news/risk-report-updates",
+      "confidence": "confirmed"
+     },
+     {
+      "id": "eu-digital-euro-political-deal",
+      "event_date": "2026-12-10",
+      "groundcontrol_record": null,
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards",
+      "confidence": "announced"
+     },
+     {
+      "id": "salesforce-outside-agent-data-pricing",
+      "event_date": "2026-12-02",
+      "groundcontrol_record": "8-march-2027-salesforce-deadline-to-register-personal-agents",
+      "groundcontrol_dataset": "regulatory",
+      "deadline_date": "2027-03-08",
+      "source_url": "https://salesforce.com/news/stories/agents-pricing-packaging-update",
+      "confidence": "confirmed"
+     }
+    ],
+    "guid": "2026-12-13-monday-brief-2026-12-14"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/",
+   "url": "https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/",
+   "title": "FDIC Finalizes Its GENIUS Act Rule for Bank Stablecoin Subsidiaries",
+   "summary": "The FDIC approved its final GENIUS Act rule for bank stablecoin subsidiaries on December 10, 2026, press reports say. It takes effect January 18, 2027.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "event_date": "2026-12-10",
+    "groundcontrol_record": "18-january-2027-fdic-genius-act-final-rule-takes-effect",
+    "groundcontrol_dataset": "regulatory",
+    "effective_date": "2027-01-18",
+    "source_url": "https://www.americanbanker.com/news/fdic-finalizes-genius-act-stablecoin-rules",
+    "confidence": "announced",
+    "brief": "https://lowob.com/news/monday-brief/2026-12-14/",
+    "guid": "2026-12-13-fdic-genius-act-final-rule-bank-stablecoin-subsidiaries"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/affirm-fdic-industrial-bank-approval/",
+   "url": "https://lowob.com/news/affirm-fdic-industrial-bank-approval/",
+   "title": "Affirm Wins FDIC Approval for Its Own Nevada Bank",
+   "summary": "The FDIC approved deposit insurance for Affirm Bank, a proposed Nevada industrial loan company, on December 10, 2026. Nevada approval is still needed.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-13-affirm-fdic-industrial-bank-approval"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/eu-digital-euro-political-deal/",
+   "url": "https://lowob.com/news/eu-digital-euro-political-deal/",
+   "title": "EU Agrees Digital Euro Law: Free for Consumers, Required at Shop Tills",
+   "summary": "EU lawmakers agreed the digital euro law on December 10, 2026: free basic use for consumers, merchant acceptance within 18 months and capped fees.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "event_date": "2026-12-10",
+    "groundcontrol_record": null,
+    "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards",
+    "confidence": "announced",
+    "brief": "https://lowob.com/news/monday-brief/2026-12-14/",
+    "guid": "2026-12-13-eu-digital-euro-political-deal"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/coinbase-staking-washington-ruling/",
+   "url": "https://lowob.com/news/coinbase-staking-washington-ruling/",
+   "title": "Washington Judge Rules Coinbase Staking Is Not a Security",
+   "summary": "A Washington judge ruled on December 10, 2026, that Coinbase staking is not a security, Fortune and The Block report. The order is not yet public or final.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-13-coinbase-staking-washington-ruling"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/",
+   "url": "https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/",
+   "title": "Supreme Court Rules 9-0 That a Newsletter Sign-Up Can Make a Site Visitor a VPPA Consumer",
+   "summary": "The Supreme Court ruled 9-0 on December 9, 2026, that a free newsletter subscriber can be a consumer under the Video Privacy Protection Act.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "event_date": "2026-12-09",
+    "groundcontrol_record": null,
+    "source_url": "https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf",
+    "confidence": "confirmed",
+    "brief": "https://lowob.com/news/monday-brief/2026-12-14/",
+    "guid": "2026-12-13-supreme-court-vppa-newsletter-subscribers"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/ftc-rocket-money-cancel-flow-settlement/",
+   "url": "https://lowob.com/news/ftc-rocket-money-cancel-flow-settlement/",
+   "title": "Rocket Money to Pay $27.5 Million to Settle FTC and State Claims Over Savings Ads and Cancellation",
+   "summary": "Rocket Money will pay $27.5 million to settle FTC and state claims over savings ads and a cancel flow of up to fifteen screens, announced December 10, 2026.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-13-ftc-rocket-money-cancel-flow-settlement"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/bing-ai-training-answers-opt-out/",
+   "url": "https://lowob.com/news/bing-ai-training-answers-opt-out/",
+   "title": "Bing Splits AI Training and AI Answer Opt-Outs, Honored From February 1, 2027",
+   "summary": "Bing will honor separate AI training and AI grounding opt-outs from February 1, 2027. Temporary Webmaster Tools settings open December 15, 2026.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-13-bing-ai-training-answers-opt-out"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/salesforce-outside-agent-data-pricing/",
+   "url": "https://lowob.com/news/salesforce-outside-agent-data-pricing/",
+   "title": "Salesforce Will Meter Outside AI Agents That Touch Its Data; Registration Due March 8, 2027",
+   "summary": "Salesforce will meter enterprise AI agents on its data via MCP or APIs at $0.01 to $0.10 per action. Existing personal agents must register by March 8, 2027.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "event_date": "2026-12-02",
+    "groundcontrol_record": "8-march-2027-salesforce-deadline-to-register-personal-agents",
+    "groundcontrol_dataset": "regulatory",
+    "deadline_date": "2027-03-08",
+    "source_url": "https://salesforce.com/news/stories/agents-pricing-packaging-update",
+    "confidence": "confirmed",
+    "brief": "https://lowob.com/news/monday-brief/2026-12-14/",
+    "guid": "2026-12-13-salesforce-outside-agent-data-pricing"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/anthropic-risk-report-december-2026/",
+   "url": "https://lowob.com/news/anthropic-risk-report-december-2026/",
+   "title": "Anthropic Delays Its Next Frontier Pretraining Run to January and Updates Two Risk Assessments",
+   "summary": "Anthropic updated two risk assessments on December 10, 2026, and delayed pretraining its next frontier model to January 2027 at the earliest.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "event_date": "2026-12-10",
+    "groundcontrol_record": null,
+    "source_url": "https://www.anthropic.com/news/risk-report-updates",
+    "confidence": "confirmed",
+    "brief": "https://lowob.com/news/monday-brief/2026-12-14/",
+    "guid": "2026-12-13-anthropic-risk-report-december-2026"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/gemini-workspace-agent-claude-openai-models/",
+   "url": "https://lowob.com/news/gemini-workspace-agent-claude-openai-models/",
+   "title": "Google's Gemini Agent Reaches Workspace With Claude Models Now and OpenAI Models in Preview This Week",
+   "summary": "Google began rolling out the Gemini agent in Workspace on December 9, 2026. Admins can opt in to Claude models now; OpenAI models enter preview next.",
+   "date_published": "2026-12-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-13-gemini-workspace-agent-claude-openai-models"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/google-ads-crypto-brazil-dec-16/",
+   "url": "https://lowob.com/news/google-ads-crypto-brazil-dec-16/",
+   "title": "Google Ads Will Allow Crypto Exchange and Wallet Ads in Brazil From December 16",
+   "summary": "From December 16, crypto exchanges and software wallets authorized by Brazil's central bank and certified with Google can advertise to people in Brazil.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-08-google-ads-crypto-brazil-dec-16"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/microsoft-frontier-ai-safety-law-proposal/",
+   "url": "https://lowob.com/news/microsoft-frontier-ai-safety-law-proposal/",
+   "title": "Microsoft Asks Congress for a Frontier AI Safety Law, Including Power to Halt Dangerous Releases",
+   "summary": "Microsoft wants a bipartisan federal AI safety law in the first half of 2027 that would let the government delay or halt the release of a model it judges.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-08-microsoft-frontier-ai-safety-law-proposal"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/taiwan-fsc-2027-crypto-exchange-inspections/",
+   "url": "https://lowob.com/news/taiwan-fsc-2027-crypto-exchange-inspections/",
+   "title": "Taiwan Says What It Will Check at Crypto Exchanges in 2027",
+   "summary": "Taiwan's Financial Supervisory Commission published its 2027 inspection plan, with five focus areas for crypto exchanges and other virtual asset service.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-08-taiwan-fsc-2027-crypto-exchange-inspections"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/austria-fma-bars-kucoin-eu/",
+   "url": "https://lowob.com/news/austria-fma-bars-kucoin-eu/",
+   "title": "Austria's Regulator Bars KuCoin EU From Doing Business Over Its Sanctions Controls",
+   "summary": "Austria's FMA ordered MiCA-licensed KuCoin EU to stop doing business, citing its sanctions controls. KuCoin EU is challenging the order.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-08-austria-fma-bars-kucoin-eu"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/senate-advances-sec-cftc-nominees/",
+   "url": "https://lowob.com/news/senate-advances-sec-cftc-nominees/",
+   "title": "Senate Moves SEC and CFTC Nominees Closer to Confirmation",
+   "summary": "The Senate voted 51 to 43 on December 7, 2026 to handle 103 nominees as one package, including two each for the SEC and CFTC. A final vote is still needed.",
+   "date_published": "2026-12-08T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-08-senate-advances-sec-cftc-nominees"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/etsy-ai-training-terms-dec-16/",
+   "url": "https://lowob.com/news/etsy-ai-training-terms-dec-16/",
+   "title": "Etsy's New Terms Let It Train AI on Seller Content From December 16",
+   "summary": "Etsy's revised terms, effective December 16, let it and its partners train AI on seller content. US sellers have no clear way to opt out and keep their.",
+   "date_published": "2026-12-07T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-07-etsy-ai-training-terms-dec-16"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/uk-rules-out-new-ai-law/",
+   "url": "https://lowob.com/news/uk-rules-out-new-ai-law/",
+   "title": "UK Business Secretary Rules Out a New AI Law",
+   "summary": "The UK government won't bring in new AI legislation for now, its business secretary told the BBC. Oversight stays with existing regulators.",
+   "date_published": "2026-12-07T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-07-uk-rules-out-new-ai-law"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/youtube-ai-music-royalties/",
+   "url": "https://lowob.com/news/youtube-ai-music-royalties/",
+   "title": "YouTube Stops Paying Subscription Royalties on Fully AI-Generated Music",
+   "summary": "YouTube is cutting tracks made entirely by AI out of subscription royalties. Songs where a human writes or produces still qualify.",
+   "date_published": "2026-12-07T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-07-youtube-ai-music-royalties"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/ireland-dpc-ai-training-private-messages/",
+   "url": "https://lowob.com/news/ireland-dpc-ai-training-private-messages/",
+   "title": "Ireland's Data Regulator Says Training AI on Private Messages Breaks GDPR",
+   "summary": "Ireland's Data Protection Commission called training AI on private communications a serious intrusion that doesn't comply with GDPR, and says several.",
+   "date_published": "2026-12-07T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-07-ireland-dpc-ai-training-private-messages"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/eu-meta-scam-ads-dsa-preliminary-finding/",
+   "url": "https://lowob.com/news/eu-meta-scam-ads-dsa-preliminary-finding/",
+   "title": "EU Says Meta Broke the Digital Services Act by Failing to Stop Scam Ads",
+   "summary": "In a preliminary finding, the European Commission said Meta didn't properly assess or reduce the risk of scam ads on Facebook and Instagram. Financial.",
+   "date_published": "2026-12-07T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-07-eu-meta-scam-ads-dsa-preliminary-finding"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/google-for-startups-sovereign-ai-accelerator/",
+   "url": "https://lowob.com/news/google-for-startups-sovereign-ai-accelerator/",
+   "title": "Google for Startups Accelerator: Sovereign AI Opens for Europe and Israel, Closing January 15",
+   "summary": "Google's equity-free accelerator for European and Israeli AI startups selling into government, health, finance or cybersecurity closes applications on.",
+   "date_published": "2026-12-06T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-06-google-for-startups-sovereign-ai-accelerator"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/california-ab-1609-human-customer-service/",
+   "url": "https://lowob.com/news/california-ab-1609-human-customer-service/",
+   "title": "California's Right-to-a-Human Customer Service Law Takes Effect January 1, 2027",
+   "summary": "From January 1, large companies running support chatbots for Californians must disclose the bot is AI and offer a way to reach a person within 15 minutes.",
+   "date_published": "2026-12-06T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-06-california-ab-1609-human-customer-service"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/openai-anthropic-encryption-weakness-statement/",
+   "url": "https://lowob.com/news/openai-anthropic-encryption-weakness-statement/",
+   "title": "OpenAI and Anthropic Say Unreleased Models Found Weaknesses in Widely Used Internet Encryption",
+   "summary": "Both labs say their own unreleased models found weaknesses in the math behind some internet encryption, and both moved their post-quantum migration to the.",
+   "date_published": "2026-12-06T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-06-openai-anthropic-encryption-weakness-statement"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/data-centers-crypto-miners-grid-cost-law/",
+   "url": "https://lowob.com/news/data-centers-crypto-miners-grid-cost-law/",
+   "title": "New Federal Law Makes AI Data Centers and Crypto Miners Pay the Grid Costs of Serving Them",
+   "summary": "A law signed December 3 makes AI data centers and crypto miners pay for the grid upgrades built to serve them. FERC has about 90 days to propose rules, so.",
+   "date_published": "2026-12-06T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-06-data-centers-crypto-miners-grid-cost-law"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/south-korea-crypto-tax-2029-reporting-2027/",
+   "url": "https://lowob.com/news/south-korea-crypto-tax-2029-reporting-2027/",
+   "title": "South Korea Delays Its Crypto Tax to 2029, but Exchanges Start Reporting Trades in 2027",
+   "summary": "South Korea pushed its crypto gains tax to 2029, but exchanges must start sending pseudonymized trade records to the tax service from January 1, 2027.",
+   "date_published": "2026-12-05T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-05-south-korea-crypto-tax-2029-reporting-2027"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/white-house-ai-task-force-lab-deadlines/",
+   "url": "https://lowob.com/news/white-house-ai-task-force-lab-deadlines/",
+   "title": "White House AI Task Force Reportedly Gives Six Frontier Labs Until December 31 to Hire Outside Safety Auditors",
+   "summary": "According to Semafor, six frontier labs have until December 31 to hire outside safety auditors and set up internal safety teams, and until January 31 to.",
+   "date_published": "2026-12-05T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-05-white-house-ai-task-force-lab-deadlines"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/deepseek-open-weight-release-policy/",
+   "url": "https://lowob.com/news/deepseek-open-weight-release-policy/",
+   "title": "DeepSeek Publishes a Policy That Can Hold Back Its Most Capable Models From Open-Weight Release",
+   "summary": "DeepSeek now sorts each new model into three tiers, and its most capable models may reach you only through its API. If you self-host DeepSeek, plan for an.",
+   "date_published": "2026-12-05T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-05-deepseek-open-weight-release-policy"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/cftc-prediction-market-marketing-incentive-rules/",
+   "url": "https://lowob.com/news/cftc-prediction-market-marketing-incentive-rules/",
+   "title": "CFTC Proposes Rules on Marketing and Sign-Up Incentives at Prediction Markets and Other Exchanges",
+   "summary": "The CFTC proposed retail protections covering marketing, sign-up bonuses and direct retail clearing at the exchanges it oversees. Prediction market growth.",
+   "date_published": "2026-12-05T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-05-cftc-prediction-market-marketing-incentive-rules"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/character-ai-sale-excludes-minor-accounts/",
+   "url": "https://lowob.com/news/character-ai-sale-excludes-minor-accounts/",
+   "title": "Character.AI Agrees to Sell Its Remaining Business, Leaving Out Under-18 Accounts and Their Data",
+   "summary": "In bankruptcy, Character.AI has a deal to sell what's left of its business for about $32 million, with accounts of users under 18 and their data excluded.",
+   "date_published": "2026-12-04T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-04-character-ai-sale-excludes-minor-accounts"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/aws-anthropic-claude-on-premises/",
+   "url": "https://lowob.com/news/aws-anthropic-claude-on-premises/",
+   "title": "AWS and Anthropic Let Enterprises Run Claude in Their Own Data Centers",
+   "summary": "Companies can now run Claude models on premises through AWS AI Factories. For banks, governments and anyone under strict data laws, that removes a reason.",
+   "date_published": "2026-12-04T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-04-aws-anthropic-claude-on-premises"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/instagram-facebook-unlabeled-ai-content-reach/",
+   "url": "https://lowob.com/news/instagram-facebook-unlabeled-ai-content-reach/",
+   "title": "Instagram and Facebook Stop Recommending Realistic AI Content That Isn't Labeled",
+   "summary": "Realistic AI images and video on Instagram now need an AI disclosure to be recommended to non-followers, and Facebook Pages with AI-generated people get a.",
+   "date_published": "2026-12-04T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-04-instagram-facebook-unlabeled-ai-content-reach"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/fdic-it-exam-rfi-ai-agents-post-quantum/",
+   "url": "https://lowob.com/news/fdic-it-exam-rfi-ai-agents-post-quantum/",
+   "title": "The FDIC Asks How Its Bank IT Exams Should Handle AI Agents and Post-Quantum Risk",
+   "summary": "The FDIC wants comments on how it examines banks' technology, including AI agents, frontier models and the move to post-quantum encryption. Comments are.",
+   "date_published": "2026-12-04T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-04-fdic-it-exam-rfi-ai-agents-post-quantum"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/azure-ai-gateway-ga-billing-jan-2027/",
+   "url": "https://lowob.com/news/azure-ai-gateway-ga-billing-jan-2027/",
+   "title": "Azure AI Gateway Is Now Its Own Product. Paid Billing Starts January 1",
+   "summary": "Microsoft's AI gateway left preview and becomes a paid product on January 1. If you tested it, know your request count before then. If you don't run a.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-azure-ai-gateway-ga-billing-jan-2027"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/sec-crypto-custody-comments-dec-7/",
+   "url": "https://lowob.com/news/sec-crypto-custody-comments-dec-7/",
+   "title": "Comments on the SEC's Crypto Custody Proposal for Funds and Advisers Close December 7",
+   "summary": "The SEC wants to set rules for how funds and investment advisers hold crypto for clients, and comments closed December 7. If advisers are your buyers, the.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-sec-crypto-custody-comments-dec-7"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/nsa-post-quantum-guidance-crypto-selloff/",
+   "url": "https://lowob.com/news/nsa-post-quantum-guidance-crypto-selloff/",
+   "title": "NSA Tells National Security Systems to Move to Post-Quantum Encryption Now. Bitcoin Fell 15%",
+   "summary": "The NSA told US national security systems to speed up the switch to post-quantum encryption after AI companies reported findings that affect some.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-nsa-post-quantum-guidance-crypto-selloff"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/eu-ai-act-nudification-ban-dec-2026/",
+   "url": "https://lowob.com/news/eu-ai-act-nudification-ban-dec-2026/",
+   "title": "The EU's Ban on AI Nudification Apps Applies From December 2. General Image Tools Are in Scope Too",
+   "summary": "Since December 2, an AI system that can produce realistic intimate imagery of an identifiable person without consent can only be sold in the EU if it has.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-eu-ai-act-nudification-ban-dec-2026"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/kalshi-new-york-age-limit-california-lawsuit/",
+   "url": "https://lowob.com/news/kalshi-new-york-age-limit-california-lawsuit/",
+   "title": "Kalshi Gets an Age Limit in New York and a Lawsuit in California in Two Days",
+   "summary": "States are regulating prediction markets one courtroom at a time. If you run or build on one, plan for different rules in different states while the.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-kalshi-new-york-age-limit-california-lawsuit"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/openai-dots-chatgpt-plus-wallet/",
+   "url": "https://lowob.com/news/openai-dots-chatgpt-plus-wallet/",
+   "title": "OpenAI's Dots Agent Reaches ChatGPT Plus, and US Users Can Let It Shop",
+   "summary": "A shopping agent is now part of a $20-a-month plan. If you sell online, some of your customers will soon arrive as an agent, and your checkout has to work.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-openai-dots-chatgpt-plus-wallet"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/gemini-carbon-price-doubles-amazon-ergo/",
+   "url": "https://lowob.com/news/gemini-carbon-price-doubles-amazon-ergo/",
+   "title": "Gemini 4 Carbon Doubled in Price on December 1. Amazon's Ergo Launched at $1 In and $3 Out",
+   "summary": "Google's strongest model now costs twice what it did last week, while Amazon's new open-weight model costs a fraction of either. The gap between the top.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-gemini-carbon-price-doubles-amazon-ergo"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/fdic-uninsured-stablecoin-bank-no-backstop/",
+   "url": "https://lowob.com/news/fdic-uninsured-stablecoin-bank-no-backstop/",
+   "title": "FDIC Chair: The Deposit Insurance Fund Shouldn't Pay to Wind Down Uninsured Stablecoin Banks",
+   "summary": "If a stablecoin is issued by an uninsured national bank and that bank fails, the head of the FDIC says the deposit insurance fund shouldn't cover the.",
+   "date_published": "2026-12-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-03-fdic-uninsured-stablecoin-bank-no-backstop"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/docker-sandboxes-ai-api-key-flaw/",
+   "url": "https://lowob.com/news/docker-sandboxes-ai-api-key-flaw/",
+   "title": "Docker Fixes a Sandboxes Flaw That Could Send Developers' AI API Keys to an Attacker",
+   "summary": "A bug in Docker Sandboxes let an updated third-party agent kit route your real Anthropic, OpenAI or GitHub keys to an attacker's server. Upgrade to 0.55.0.",
+   "date_published": "2026-12-02T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-02-docker-sandboxes-ai-api-key-flaw"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/uk-ai-security-institute-letter-standards/",
+   "url": "https://lowob.com/news/uk-ai-security-institute-letter-standards/",
+   "title": "UK AI Security Institute Says Safety Methods Lag AI Progress and Promises Draft Voluntary Standards",
+   "summary": "In a letter to the prime minister, the UK's AI Security Institute said there's no reliable evidence today's safety techniques will hold for much stronger.",
+   "date_published": "2026-12-02T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-02-uk-ai-security-institute-letter-standards"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/weekly/2026-11-27/",
+   "url": "https://lowob.com/news/weekly/2026-11-27/",
+   "title": "Google Sets the Date AI Agents Must Change How They Read Gmail",
+   "summary": "Week of 27 Nov 2026: Google's Feb 1 Workspace rule, the FCA on agents that move money, OpenAI API shutdowns, and South Korea's crypto draft.",
+   "date_published": "2026-11-27T12:00:00Z",
+   "_lowob": {
+    "guid": "https://lowob.com/news/weekly/2026-11-27/"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/weekly/2026-11-20/",
+   "url": "https://lowob.com/news/weekly/2026-11-20/",
+   "title": "Banks Just Made Your AI Agent Your Customer's Problem",
+   "summary": "Week of 20 Nov 2026: banks put AI agent risk on customers, two model price cuts, and January 18 becomes the US stablecoin date to plan around.",
+   "date_published": "2026-11-20T12:00:00Z",
+   "_lowob": {
+    "guid": "https://lowob.com/news/weekly/2026-11-20/"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/eu-ai-act-ai-content-marking-dec-2026/",
+   "url": "https://lowob.com/news/eu-ai-act-ai-content-marking-dec-2026/",
+   "title": "EU AI Act: AI-Generated Content Must Be Marked From December",
+   "summary": "From December 2, 2026, generative AI systems already on the EU market must mark outputs as AI-made in a machine-readable way. Who it covers and how to comply. Source: ai-act-service-desk.ec.europa.eu.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-12-02-eu-ai-act-ai-content-marking-dec-2026"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/ai-model-retirements-nov-2026-jan-2027/",
+   "url": "https://lowob.com/news/ai-model-retirements-nov-2026-jan-2027/",
+   "title": "Model Retirements Hit Between Nov 30 and Jan 22: OpenAI, Anthropic and Inception",
+   "summary": "OpenAI retires Agent Builder Nov 30 and GPT-5 and o3 Dec 11; Anthropic retires Claude Sonnet 4.5 Nov 30 and Opus 4.5 Jan 22; Inception's API stops Dec 28. Source: developers.openai.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-28-ai-model-retirements-nov-2026-jan-2027"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/japan-draft-ai-rules-harm-reporting/",
+   "url": "https://lowob.com/news/japan-draft-ai-rules-harm-reporting/",
+   "title": "Japan Drafts AI Rules That Would Require Harm Reporting From Foreign Providers Too",
+   "summary": "A Japanese working group draft would require covered AI services to block certain outputs and report serious harm, with a ladder from recommendation to order to fine. Source: startupfortune.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-28-japan-draft-ai-rules-harm-reporting"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/",
+   "url": "https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/",
+   "title": "Three December Deadlines for AI Founders: Canada's Compute Fund, GSMA and INSEAD",
+   "summary": "Canada added $700 million to its AI Compute Access Fund (statement of interest Dec 17); GSMA's AI financial health fund closes Dec 17; INSEAD's free sprint closes Dec 1. Source: ised-isde.canada.ca.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-27-december-ai-funding-deadlines-canada-gsma-insead"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/google-workspace-mcp-servers-feb-2027/",
+   "url": "https://lowob.com/news/google-workspace-mcp-servers-feb-2027/",
+   "title": "Google Moves AI Agents Onto Its Own Workspace Connectors on February 1",
+   "summary": "From February 1, 2027, AI tools that read Gmail, Calendar or Drive must go through Google's MCP servers or its CLI. Heavier use is billed from April 1. Source: developers.google.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-27-google-workspace-mcp-servers-feb-2027"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/uk-fca-defi-crypto-regime/",
+   "url": "https://lowob.com/news/uk-fca-defi-crypto-regime/",
+   "title": "UK May Pull DeFi Front Ends Into Its Crypto Regime. The Authorization Window Closes Feb 28",
+   "summary": "Press reports say the FCA plans to require DeFi platforms to be authorized and bar regulated firms from routing retail trades to DeFi. The regime starts Oct 25, 2027. Source: startupfortune.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-27-uk-fca-defi-crypto-regime"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/amazon-chatgpt-ads-retail-media-measurement/",
+   "url": "https://lowob.com/news/amazon-chatgpt-ads-retail-media-measurement/",
+   "title": "Amazon Ran ChatGPT Ads While Blocking OpenAI's Crawler. The Measurement Question Is Who Gets Credit",
+   "summary": "Digiday reports Amazon bought Black Friday placements in ChatGPT while restricting crawler access. Brands paying for AI discovery and marketplace ads face double credit. Source: Digiday.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-27-amazon-chatgpt-ads-retail-media-measurement"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/japan-stablecoin-redemption/",
+   "url": "https://lowob.com/news/japan-stablecoin-redemption/",
+   "title": "Bank of Japan Puts Redemption at Face Value at the Center of Stablecoin Policy",
+   "summary": "A Bank of Japan executive said stablecoins need reserve rules and links to central bank money. For payments teams, the test is what the receiver gets in the bank. Source: Bank of Japan keynote.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-27-japan-stablecoin-redemption"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/hkma-cmu-digital-asset-platform/",
+   "url": "https://lowob.com/news/hkma-cmu-digital-asset-platform/",
+   "title": "Hong Kong's Central Bank Launches 24/7 Tokenized Bond Settlement",
+   "summary": "The HKMA's CMU Digital Asset Platform issues and settles tokenized bonds around the clock with cash tokens. Stablecoins and tokenized deposits aren't connected yet. Source: leaprate.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-26-hkma-cmu-digital-asset-platform"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/nvidia-southeast-asia-shipment-pause/",
+   "url": "https://lowob.com/news/nvidia-southeast-asia-shipment-pause/",
+   "title": "Nvidia Reportedly Pauses Server Shipments to Four Southeast Asian Countries",
+   "summary": "Nvidia reportedly told server makers to hold shipments to Malaysia, Singapore, Thailand and Indonesia while it checks partners' US export compliance. Source: techcrunch.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-26-nvidia-southeast-asia-shipment-pause"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/binance-withdrawal-recovery-treasury/",
+   "url": "https://lowob.com/news/binance-withdrawal-recovery-treasury/",
+   "title": "Binance Says Withdrawal Recovery Is Complete After Its $6.3 Billion Theft. What Treasury Should Check",
+   "summary": "Binance says withdrawal recovery from its October incident is complete. Treasury teams should check their own route, not the exchange-wide status. Source: Cointelegraph on the completed recovery.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-26-binance-withdrawal-recovery-treasury"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/amazon-decart-acquisition/",
+   "url": "https://lowob.com/news/amazon-decart-acquisition/",
+   "title": "Amazon Agrees to Buy Decart, the AI Model Optimization Startup",
+   "summary": "Amazon is acquiring the technology and team of Decart, whose software helps models run efficiently across NVIDIA, Amazon and Google chips. Price undisclosed; reports say about $7.5 billion. Source: analyticsinsight.net.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-25-amazon-decart-acquisition"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/eba-stablecoins-defi-report/",
+   "url": "https://lowob.com/news/eba-stablecoins-defi-report/",
+   "title": "EU Banking Regulator Floats Rules for DeFi Lending Built on Unauthorized Stablecoins",
+   "summary": "The EBA found stablecoins are DeFi's main source of cash and collateral and listed options including a ban on DeFi lending in non-MiCA stablecoins. Source: regulationtomorrow.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-25-eba-stablecoins-defi-report"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/governors-un-ai-oversight-calls/",
+   "url": "https://lowob.com/news/governors-un-ai-oversight-calls/",
+   "title": "US Governors and the UN Both Call for AI Frameworks. Neither Changes Your Plan Yet",
+   "summary": "The National Governors Association published six bipartisan AI principles asking Congress for a shared framework; the UN Secretary-General asked for a global one within a year. Source: nga.org.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-25-governors-un-ai-oversight-calls"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/sec-molecule-no-action-research-tokens/",
+   "url": "https://lowob.com/news/sec-molecule-no-action-research-tokens/",
+   "title": "SEC Staff Clear Molecule's Research Tokens. What the Structure Teaches Token Designers",
+   "summary": "SEC staff issued a no-action letter for Molecule's Project Tokens: advisory votes for holders, with equity behind a separate identity-checked, board-approved gate. Source: theblock.co.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-25-sec-molecule-no-action-research-tokens"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/cftc-crypto-capital-and-onchain-venues/",
+   "url": "https://lowob.com/news/cftc-crypto-capital-and-onchain-venues/",
+   "title": "The CFTC Lets Derivatives Venues Count Crypto as Capital, and Sets Out How Onchain Venues Get In",
+   "summary": "CFTC staff let registered venues count bitcoin, ether and payment stablecoins toward 12 months of operating costs, with haircuts. The chair says onchain venues must register or partner. Source: CFTC.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-24-cftc-crypto-capital-and-onchain-venues"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/fca-agentic-ai-approach/",
+   "url": "https://lowob.com/news/fca-agentic-ai-approach/",
+   "title": "The FCA's Agentic AI Paper: Calling Yourself a Tech Provider Won't Get You Out of a License",
+   "summary": "The UK regulator says agents that make payments, promote financial products or give advice may need authorization, whoever builds them. Source: FCA.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-24-fca-agentic-ai-approach"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/south-korea-crypto-bill-icos-stablecoins/",
+   "url": "https://lowob.com/news/south-korea-crypto-bill-icos-stablecoins/",
+   "title": "South Korea's Crypto Bill Would Bring Back Token Sales and Route Won Stablecoins Through Banks",
+   "summary": "The FSC's draft lifts the 2017 ICO ban with a public white paper and lets bank-majority groups issue won stablecoins with 100% reserves and no interest. Source: Cointelegraph.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-24-south-korea-crypto-bill-icos-stablecoins"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/aave-horizon-hinc-collateral/",
+   "url": "https://lowob.com/news/aave-horizon-hinc-collateral/",
+   "title": "Neuberger's Tokenized High-Yield Fund Goes Live as Collateral on Aave Horizon",
+   "summary": "The Securitize-issued HINC fund can now back stablecoin loans on Aave Horizon. The token gains a use as collateral, and the open questions move to the borrower. Source: The Block.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-24-aave-horizon-hinc-collateral"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/blackrock-hong-kong-tokenized-fund-distribution/",
+   "url": "https://lowob.com/news/blackrock-hong-kong-tokenized-fund-distribution/",
+   "title": "BlackRock's Tokenized Hong Kong Dollar Fund Gives Distributors Two Routes to Price",
+   "summary": "BlackRock's HKD Digital Liquidity Fund has conventional and onchain classes. Distributors need to know which customers each route helps, including the exit. Source: BlackRock conventional class.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-24-blackrock-hong-kong-tokenized-fund-distribution"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/agent-payment-rails-visa-solana/",
+   "url": "https://lowob.com/news/agent-payment-rails-visa-solana/",
+   "title": "Visa and Solana Ship Agent Payment Tools in the Same Week",
+   "summary": "Visa is testing an agent wallet that ties agents to a verified card holder; Solana launched solana.ai with pay.sh and capped payment channels for USDC. Source: theblock.co.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-23-agent-payment-rails-visa-solana"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/banks-shift-ai-agent-liability-to-customers/",
+   "url": "https://lowob.com/news/banks-shift-ai-agent-liability-to-customers/",
+   "title": "Banks Are Putting AI Agent Risk on Their Customers. Here's What That Means for Agent Builders",
+   "summary": "Citi, PNC, Citizens and Wells Fargo changed their terms so customers are liable for what third-party AI agents do in their accounts. Source: techcrunch.com.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-23-banks-shift-ai-agent-liability-to-customers"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/jensen-huang-nvidia-return-ai-buyers/",
+   "url": "https://lowob.com/news/jensen-huang-nvidia-return-ai-buyers/",
+   "title": "Nvidia Reinstates Jensen Huang 11 Days After His Resignation. What AI Buyers Should Change",
+   "summary": "Nvidia's board accepted Jensen Huang's resignation on November 11 and reinstated him on November 22. Buyers should test vendor dependencies, not forecast GPU supply. Source: NVIDIA departure filing.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-23-jensen-huang-nvidia-return-ai-buyers"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/marlowe-inference-workload-economics/",
+   "url": "https://lowob.com/news/marlowe-inference-workload-economics/",
+   "title": "Marlowe Raises $277 Million Seed Round for Multi-Chip Inference Infrastructure",
+   "summary": "Accel led a $277 million seed round in Marlowe, which matches chip types to inference workloads. Buyers should price cost per accepted output, not chip-hours. Source: Accel.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-23-marlowe-inference-workload-economics"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/openrouter-zero-data-retention-incident/",
+   "url": "https://lowob.com/news/openrouter-zero-data-retention-incident/",
+   "title": "OpenRouter Drops Three Providers After Prompts Labeled 'Not Stored' Were Kept",
+   "summary": "OpenRouter removed three inference providers and 125 endpoints from its zero data retention list after researchers found compromised or non-compliant hosts. Source: OpenRouter.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-22-openrouter-zero-data-retention-incident"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/aws-marketplace-agents-x402/",
+   "url": "https://lowob.com/news/aws-marketplace-agents-x402/",
+   "title": "AWS Lets AI Agents Buy From Its Marketplace and Pay on the AWS Bill",
+   "summary": "Agents can now buy some AWS Marketplace products per request using x402, with spending limits, approvals and logs, billed on the normal AWS invoice. Source: AWS.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-21-aws-marketplace-agents-x402"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/hong-kong-crypto-services-bill/",
+   "url": "https://lowob.com/news/hong-kong-crypto-services-bill/",
+   "title": "Hong Kong's Bill Would License Crypto Dealing, Advice, Asset Management and Custody",
+   "summary": "The Virtual Asset Services Legislation (Amendment) Bill 2026 adds four licensed activities and requires HKMA-supervised banks to register with the SFC. First reading Dec 2. Source: info.gov.hk.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-21-hong-kong-crypto-services-bill"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/gemini-4-neon-pricing/",
+   "url": "https://lowob.com/news/gemini-4-neon-pricing/",
+   "title": "Gemini 4 Neon Launches at $3 In and $15 Out, Well Under OpenAI's Top Tier",
+   "summary": "Google's new model costs $3 per million input tokens and $15 per million output tokens with a 1 million token context window and $0.15 cached input. Source: blog.google.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-20-gemini-4-neon-pricing"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/maybank-tokenized-bond-custody/",
+   "url": "https://lowob.com/news/maybank-tokenized-bond-custody/",
+   "title": "Maybank and Etiqa Complete Tokenized Malaysian Government Securities Pilot",
+   "summary": "Maybank and Etiqa ran a pilot trade in tokenized Malaysian Government Securities with delivery versus payment. The next test is an outside institution. Source: Bernama.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-20-maybank-tokenized-bond-custody"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/ant-whale-treasury-settlement/",
+   "url": "https://lowob.com/news/ant-whale-treasury-settlement/",
+   "title": "Ant International Launches Settlement Protocol Linking Tokenized Deposits and Money Market Funds",
+   "summary": "Ant's Whale Orchestration Protocol, built under MAS BLOOM, settles tokenized deposits against tokenized money market funds. Pilots ran with DBS and Franklin Templeton. Source: Ant International announcement via The Asian Banker.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-19-ant-whale-treasury-settlement"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/anthropic-ipo-ai-vendor-diligence/",
+   "url": "https://lowob.com/news/anthropic-ipo-ai-vendor-diligence/",
+   "title": "Anthropic Goes Public at $83 a Share. What AI Buyers Should Check Now",
+   "summary": "Anthropic priced its IPO at $83 and began trading on Nasdaq as ANT. Filings help diligence; buyers still need capacity, pricing and switching terms. Source: NBC Bay Area on the first day of trading.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-19-anthropic-ipo-ai-vendor-diligence"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/microsoft-ignite-agent-governance-rollout/",
+   "url": "https://lowob.com/news/microsoft-ignite-agent-governance-rollout/",
+   "title": "Microsoft Expands Agent Governance at Ignite 2026. Test Revocation Before You Scale",
+   "summary": "Microsoft announced agent governance updates across Agent 365, Entra, Intune, Defender and Purview at Ignite. Buyers should test who can see and stop an agent. Source: Microsoft Ignite Book of News.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-18-microsoft-ignite-agent-governance-rollout"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/mastercard-accept-issuer-distribution/",
+   "url": "https://lowob.com/news/mastercard-accept-issuer-distribution/",
+   "title": "Mastercard Accept Lets Debit Cardholders Take Payments in Their Banking App",
+   "summary": "Mastercard Accept lets participating issuers give debit and prepaid cardholders payment acceptance in apps they already use. Banks should measure repeat use. Source: Mastercard.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-17-mastercard-accept-issuer-distribution"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/gemini-4-hydrogen-routine-agent-workflows/",
+   "url": "https://lowob.com/news/gemini-4-hydrogen-routine-agent-workflows/",
+   "title": "Google Releases Gemini 4 Hydrogen for Everyday and Agentic Work",
+   "summary": "Google introduced Gemini 4 Hydrogen for everyday and agentic workflows. Test it on a high-volume task with exceptions before making it the default. Source: Google's introduction to Gemini 4 Hydrogen.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-12-gemini-4-hydrogen-routine-agent-workflows"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-11-11-law-firms-read-the-occs-new-ai-examiner-framework",
+   "url": "https://lowob.com/news/#2026-11-11-law-firms-read-the-occs-new-ai-examiner-framework",
+   "title": "Law firms read the OCC's new AI examiner framework",
+   "summary": "Outside counsel are already telling banks what examiners will ask for. Expect the questions to land on vendors before they land on policy. Source: Arnold & Porter.",
+   "date_published": "2026-11-11T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-11-law-firms-read-the-occs-new-ai-examiner-framework"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/zapier-ai-agents-survey-2026/",
+   "url": "https://lowob.com/news/zapier-ai-agents-survey-2026/",
+   "title": "Zapier Survey: How 513 US Leaders Use AI Agents",
+   "summary": "Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM. Source: Zapier.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-09-zapier-surveys-513-us-leaders-on-ai-agents"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/edelman-linkedin-thought-leadership-2026/",
+   "url": "https://lowob.com/news/edelman-linkedin-thought-leadership-2026/",
+   "title": "Edelman and LinkedIn on What Executives Do With Thought Leadership",
+   "summary": "The 2026 Edelman-LinkedIn B2B thought leadership report: 1,135 executives, 84% summarize it with AI, 89% share it privately. What B2B teams should change. Source: Edelman.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-09-edelman-and-linkedin-on-what-executives-do-with-thought-lea"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/claude-fable-5-2-escalation-budget/",
+   "url": "https://lowob.com/news/claude-fable-5-2-escalation-budget/",
+   "title": "Anthropic Releases Claude Fable 5.2 at $8 In and $40 Out. Budget Escalation as Its Own Line",
+   "summary": "Anthropic launched Claude Fable 5.2 and Mythos 5.2 with $8 input and $40 output per million tokens. Use premium models for hard cases and price the escalation. Source: Anthropic.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-09-claude-fable-5-2-escalation-budget"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/coinbase-national-trust-custody-diligence/",
+   "url": "https://lowob.com/news/coinbase-national-trust-custody-diligence/",
+   "title": "Coinbase Opens a National Trust Company After OCC Approval",
+   "summary": "Coinbase National Trust Company opened November 9 after OCC conditional approval. Custody buyers should map which entity holds assets and which signs. Source: OCC decision.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-09-coinbase-national-trust-custody-diligence"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/pnc-coinbase-usdc-treasury/",
+   "url": "https://lowob.com/news/pnc-coinbase-usdc-treasury/",
+   "title": "PNC Lets Corporate Clients Receive USDC as Dollars in Their Bank Account",
+   "summary": "PNC clients can now receive USDC on Ethereum via Coinbase, converted one-to-one into dollars in a designated PNC account. Treasury teams should test reconciliation. Source: PNC announcement.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-09-pnc-coinbase-usdc-treasury"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/amazon-shopping-text-ads-measurement/",
+   "url": "https://lowob.com/news/amazon-shopping-text-ads-measurement/",
+   "title": "Amazon's Shopping Agent Now Takes Orders by Text, With Sponsored Products in Replies",
+   "summary": "Amazon began invite-only texting for Alexa for Shopping, with Sponsored Products in replies, free to advertisers for now. Agent-completed purchases stay ad-free. Source: Digiday.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-06-amazon-shopping-text-ads-measurement"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/occ-bulletin-2026-54/",
+   "url": "https://lowob.com/news/occ-bulletin-2026-54/",
+   "title": "OCC Bulletin 2026-54: The New AI Examiner Framework for Banks",
+   "summary": "OCC Bulletin 2026-54 gives bank examiners a framework for AI (now called Super Intelligence). What it says, what examiners look at, and what vendors should prepare. Source: OCC.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-04-occ-publishes-bulletin-2026-54-an-examiner-framework-for-ba"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/cmi-b2b-content-trends-2026/",
+   "url": "https://lowob.com/news/cmi-b2b-content-trends-2026/",
+   "title": "CMI and MarketingProfs B2B Content Trends Report",
+   "summary": "CMI and MarketingProfs' B2B trends survey, released November 2026: 88% use AI, 60% call their content effective, 31% saw traffic fall. What to change. Source: Content Marketing Institute.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-04-cmi-and-marketingprofs-publish-the-2026-b2b-content-trends"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-11-03-menlo-ventures-publishes-its-2026-state-of-enterprise-ai",
+   "url": "https://lowob.com/news/#2026-11-03-menlo-ventures-publishes-its-2026-state-of-enterprise-ai",
+   "title": "Menlo Ventures publishes its 2026 State of Enterprise AI",
+   "summary": "Nearly 400 enterprise buyers on where AI spend is going. Menlo invests in AI companies, so weigh it against buyer-side data. Source: Menlo Ventures.",
+   "date_published": "2026-11-03T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-03-menlo-ventures-publishes-its-2026-state-of-enterprise-ai"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/eu-ai-retrieval-press-publisher-rights/",
+   "url": "https://lowob.com/news/eu-ai-retrieval-press-publisher-rights/",
+   "title": "EU Court Adviser Says AI Chatbots' Real-Time Use of Press Content May Infringe Publishers' Rights",
+   "summary": "An EU Advocate General says real-time AI retrieval of press content may infringe press publishers' rights (Like Company, C-250/25). It's advisory, not a ruling. Source: Court of Justice summary.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-03-eu-ai-retrieval-press-publisher-rights"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/people-inc-publisher-api-licensing/",
+   "url": "https://lowob.com/news/people-inc-publisher-api-licensing/",
+   "title": "People Inc. Is Building Custom APIs to Deliver Its Journalism to AI Agents",
+   "summary": "People Inc. is moving from crawling and cloud storage to custom APIs that serve article text in Markdown with author and date metadata. The API is an operating offer. Source: Digiday.",
+   "date_published": "2026-11-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-11-02-people-inc-publisher-api-licensing"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-29-ahrefs-measures-how-stable-ai-citations-are",
+   "url": "https://lowob.com/news/#2026-10-29-ahrefs-measures-how-stable-ai-citations-are",
+   "title": "Ahrefs measures how stable AI citations are",
+   "summary": "About 37,500 citations tracked over 20 days. Being cited once is not the same as being cited next week, so track it. Source: Ahrefs.",
+   "date_published": "2026-10-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-29-ahrefs-measures-how-stable-ai-citations-are"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-28-aicpa-proposes-updated-soc-2-trust-services-criteria",
+   "url": "https://lowob.com/news/#2026-10-28-aicpa-proposes-updated-soc-2-trust-services-criteria",
+   "title": "AICPA proposes updated SOC 2 trust services criteria",
+   "summary": "An exposure draft, so the criteria can still change. AI vendors in security review should know it is coming. Source: AICPA and CIMA.",
+   "date_published": "2026-10-28T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-28-aicpa-proposes-updated-soc-2-trust-services-criteria"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-27-first-harmonised-standard-published-under-the-eu-ai-act",
+   "url": "https://lowob.com/news/#2026-10-27-first-harmonised-standard-published-under-the-eu-ai-act",
+   "title": "First harmonised standard published under the EU AI Act",
+   "summary": "EN 18286 turns parts of the Act into something an auditor can check. Firms working towards ISO 42001 should map the overlap. Source: Orrick.",
+   "date_published": "2026-10-27T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-27-first-harmonised-standard-published-under-the-eu-ai-act"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-24-us-bank-regulators-ask-whether-lenders-can-stop-their-ai-ag",
+   "url": "https://lowob.com/news/#2026-10-24-us-bank-regulators-ask-whether-lenders-can-stop-their-ai-ag",
+   "title": "US bank regulators ask whether lenders can stop their AI agents",
+   "summary": "The question is shifting from whether a model is accurate to whether someone can halt it. The kill switch is becoming a control. Source: ComplexDiscovery.",
+   "date_published": "2026-10-24T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-24-us-bank-regulators-ask-whether-lenders-can-stop-their-ai-ag"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-21-meta-reports-third-quarter-2026-results",
+   "url": "https://lowob.com/news/#2026-10-21-meta-reports-third-quarter-2026-results",
+   "title": "Meta reports third-quarter 2026 results",
+   "summary": "Price per ad reflects performance and mix as well as competition. Read the change carefully before blaming the auction. Source: Meta.",
+   "date_published": "2026-10-21T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-21-meta-reports-third-quarter-2026-results"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-21-google-to-require-licence-proof-from-us-and-canadian-financ",
+   "url": "https://lowob.com/news/#2026-10-21-google-to-require-licence-proof-from-us-and-canadian-financ",
+   "title": "Google to require licence proof from US and Canadian financial advertisers in 2027",
+   "summary": "Exact dates and scope are not yet published. Fintechs that rely on paid search should start gathering licence evidence now. Source: PPC Land.",
+   "date_published": "2026-10-21T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-21-google-to-require-licence-proof-from-us-and-canadian-financ"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-20-european-commission-updates-its-ai-literacy-questions-and-a",
+   "url": "https://lowob.com/news/#2026-10-20-european-commission-updates-its-ai-literacy-questions-and-a",
+   "title": "European Commission updates its AI literacy questions and answers",
+   "summary": "Official guidance, not law, but it sets the date supervision starts. An acceptable use policy plus training records is the practical answer. Source: European Commission.",
+   "date_published": "2026-10-20T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-20-european-commission-updates-its-ai-literacy-questions-and-a"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser",
+   "url": "https://lowob.com/news/#2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser",
+   "title": "FCA sets out good and poor practice for AI in financial services",
+   "summary": "Examples only, with no new rules. It is still the clearest public list of what the UK regulator wants to see. Source: FCA.",
+   "date_published": "2026-10-19T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-19-fca-sets-out-good-and-poor-practice-for-ai-in-financial-ser"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-13-q3-2026-venture-data-billion-dollar-rounds-mask-a-narrowing",
+   "url": "https://lowob.com/news/#2026-10-13-q3-2026-venture-data-billion-dollar-rounds-mask-a-narrowing",
+   "title": "Q3 2026 venture data: billion-dollar rounds mask a narrowing market",
+   "summary": "Headline totals are carried by a few very large rounds. Most companies are raising in a tighter market than the totals suggest. Source: Foley & Lardner.",
+   "date_published": "2026-10-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-13-q3-2026-venture-data-billion-dollar-rounds-mask-a-narrowing"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-13-bloomberg-launches-enterprise-mcp-for-ai-data-access",
+   "url": "https://lowob.com/news/#2026-10-13-bloomberg-launches-enterprise-mcp-for-ai-data-access",
+   "title": "Bloomberg launches Enterprise MCP for AI data access",
+   "summary": "Licensed market data is now reachable by agents through a standard connector. Check the licence before you check the latency. Source: IT Brief UK.",
+   "date_published": "2026-10-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-13-bloomberg-launches-enterprise-mcp-for-ai-data-access"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-13-reuters-banking-watchdogs-step-up-ai-scrutiny",
+   "url": "https://lowob.com/news/#2026-10-13-reuters-banking-watchdogs-step-up-ai-scrutiny",
+   "title": "Reuters: banking watchdogs step up AI scrutiny",
+   "summary": "Based on unnamed sources, so treat it as a signal. It fits the run of examiner guidance that followed in November. Source: Reuters via Khaleej Times.",
+   "date_published": "2026-10-13T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-13-reuters-banking-watchdogs-step-up-ai-scrutiny"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent",
+   "url": "https://lowob.com/news/#2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent",
+   "title": "Google folds enterprise AI into a single Gemini agent",
+   "summary": "Suite vendors are bundling memory and context into the agent. The open question is whether your decisions stay readable outside it. Source: Futurum Group.",
+   "date_published": "2026-10-09T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-09-google-folds-enterprise-ai-into-a-single-gemini-agent"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-07-aws-on-access-control-for-retrieval-with-amazon-quick-and-b",
+   "url": "https://lowob.com/news/#2026-10-07-aws-on-access-control-for-retrieval-with-amazon-quick-and-b",
+   "title": "AWS on access control for retrieval with Amazon Quick and Bedrock",
+   "summary": "Vendor-written, but a useful pattern: the retriever should only see what the person asking is allowed to see. Source: AWS Machine Learning Blog.",
+   "date_published": "2026-10-07T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-07-aws-on-access-control-for-retrieval-with-amazon-quick-and-b"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-02-the-clarity-act-stalls-in-the-senate",
+   "url": "https://lowob.com/news/#2026-10-02-the-clarity-act-stalls-in-the-senate",
+   "title": "The CLARITY Act stalls in the Senate",
+   "summary": "US market structure stays unsettled into 2027. Token decisions should work without counting on it passing. Source: Orrick.",
+   "date_published": "2026-10-02T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-02-the-clarity-act-stalls-in-the-senate"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-10-01-wfa-study-global-brands-move-away-from-paying-agencies-for-",
+   "url": "https://lowob.com/news/#2026-10-01-wfa-study-global-brands-move-away-from-paying-agencies-for-",
+   "title": "WFA study: global brands move away from paying agencies for time",
+   "summary": "Fees tied to outputs and outcomes are replacing hours. Ask any agency what the fee is tied to before you sign. Source: VideoWeek.",
+   "date_published": "2026-10-01T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-10-01-wfa-study-global-brands-move-away-from-paying-agencies-for-"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-09-29-iab-tech-lab-finalises-podcast-measurement-v2-3-now-coverin",
+   "url": "https://lowob.com/news/#2026-09-29-iab-tech-lab-finalises-podcast-measurement-v2-3-now-coverin",
+   "title": "IAB Tech Lab finalises podcast measurement v2.3, now covering video",
+   "summary": "Video podcasts finally have a shared counting rule. Ask sponsors which version their numbers follow. Source: PPC Land.",
+   "date_published": "2026-09-29T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-09-29-iab-tech-lab-finalises-podcast-measurement-v2-3-now-coverin"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-09-24-kpmg-q3-2026-ai-pulse-survey",
+   "url": "https://lowob.com/news/#2026-09-24-kpmg-q3-2026-ai-pulse-survey",
+   "title": "KPMG Q3 2026 AI Pulse survey",
+   "summary": "Large-company leaders on agent deployment. Useful as a benchmark for how far peers have actually got. Source: KPMG.",
+   "date_published": "2026-09-24T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-09-24-kpmg-q3-2026-ai-pulse-survey"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-09-24-bls-publishes-employee-tenure-in-2026",
+   "url": "https://lowob.com/news/#2026-09-24-bls-publishes-employee-tenure-in-2026",
+   "title": "BLS publishes Employee Tenure in 2026",
+   "summary": "People move on faster than decisions expire. That is the case for writing down why, not just what. Source: US Bureau of Labor Statistics.",
+   "date_published": "2026-09-24T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-09-24-bls-publishes-employee-tenure-in-2026"
+   }
+  },
+  {
+   "id": "https://lowob.com/news/#2026-09-24-iab-europe-agentic-ad-buying-gains-ground",
+   "url": "https://lowob.com/news/#2026-09-24-iab-europe-agentic-ad-buying-gains-ground",
+   "title": "IAB Europe: agentic ad buying gains ground",
+   "summary": "An industry survey summary without a stated sample size. A signal of direction for publishers, not a measure. Source: ExchangeWire.",
+   "date_published": "2026-09-24T12:00:00Z",
+   "_lowob": {
+    "guid": "2026-09-24-iab-europe-agentic-ad-buying-gains-ground"
+   }
+  }
+ ]
+}

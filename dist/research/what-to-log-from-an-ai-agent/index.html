@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=article-footer-canonical-20261112" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261210-font" rel="stylesheet"/><link href="/assets/build-order.css?v=20261209" rel="stylesheet"/><link href="/assets/handoff-review.css?v=citation-wrap-20261129" rel="stylesheet"/><meta name="citation_title" content="What to log from an AI agent, and what to leave out"/><meta name="citation_author" content="Wells, Chris"/><meta name="citation_publication_date" content="2026/12/14"/><meta name="citation_online_date" content="2026/12/14"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-to-log-from-an-ai-agent/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>What to log from an AI agent, and what to leave out</title><link href="https://lowob.com/research/what-to-log-from-an-ai-agent/" rel="canonical"/><link href="/research/what-to-log-from-an-ai-agent/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="A 25-field list for AI agent logs: 11 to always keep, 2 as pseudonymous IDs, 7 masked or by reference and 5 never, with what vendor docs and the GDPR say."/><meta content="Chris Wells" name="author"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="What to log from an AI agent, and what to leave out" property="og:title"/><meta content="A 25-field list for AI agent logs: 11 to always keep, 2 as pseudonymous IDs, 7 masked or by reference and 5 never, with what vendor docs and the GDPR say." property="og:description"/><meta content="https://lowob.com/research/what-to-log-from-an-ai-agent/" property="og:url"/><meta property="og:image" content="https://lowob.com/assets/og/research-what-to-log-from-an-ai-agent.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:type" content="image/png"/><meta content="What to log from an AI agent, and what to leave out" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-14" property="article:published_time"/><meta content="2026-12-14" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="What to log from an AI agent, and what to leave out" name="twitter:title"/><meta content="A 25-field list for AI agent logs: 11 to always keep, 2 as pseudonymous IDs, 7 masked or by reference and 5 never, with what vendor docs and the GDPR say." name="twitter:description"/><meta name="twitter:image" content="https://lowob.com/assets/og/research-what-to-log-from-an-ai-agent.png"/><style>.research-article-body .article-table-scroll th,.research-article-body .article-table-scroll td{overflow-wrap:normal;word-break:normal}</style><style>.research-article-body blockquote{margin:24px 0;padding:18px 22px;border:1px solid #2a312a;border-radius:8px;background:#0f120f}.research-article-body blockquote p,.research-article-body blockquote ol,.research-article-body blockquote ul{margin-top:0;margin-bottom:12px}.research-article-body blockquote>:last-child{margin-bottom:0}</style><style>body.research-live .research-article-body table.mb-id.mb-id.mb-id :is(th,td){width:auto!important}body.research-live .research-article-body table.mb-id.mb-id.mb-id :is(th,td):first-child{width:58px!important}@media (max-width:760px){body.research-live .research-article-body table.mb-wide{min-width:900px!important}}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What to log from an AI agent, and what to leave out", "description": "A 25-field list for AI agent logs: 11 to always keep, 2 as pseudonymous IDs, 7 masked or by reference and 5 never, with what vendor docs and the GDPR say.", "author": {"@type": "Person", "@id": "https://lowob.com/about/#chris", "name": "Chris Wells", "url": "https://lowob.com/about/#chris"}, "publisher": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "mainEntityOfPage": "https://lowob.com/research/what-to-log-from-an-ai-agent/", "url": "https://lowob.com/research/what-to-log-from-an-ai-agent/", "citation": ["https://langfuse.com/docs/observability/features/masking", "https://langfuse.com/docs/administration/data-retention", "https://docs.langchain.com/langsmith/mask-inputs-outputs", "https://docs.braintrust.dev/instrument/advanced-tracing", "https://docs.datadoghq.com/llm_observability/", "https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md", "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679", "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-19", "https://lowob.com/research/eu-ai-act-logging-requirements/", "https://www.datadoghq.com/pricing/list/", "https://posthog.com/pricing"], "datePublished": "2026-12-14", "dateModified": "2026-12-14", "image": "https://lowob.com/assets/og/research-what-to-log-from-an-ai-agent.png", "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "What to log from an AI agent, and what to leave out", "item": "https://lowob.com/research/what-to-log-from-an-ai-agent/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does an AI agent need to log the full prompt and response?", "acceptedAnswer": {"@type": "Answer", "text": "The OpenTelemetry GenAI conventions treat message content as opt-in, not default, and note it is likely to contain sensitive information. lowob's starting point is to log content only after masking it inside the application, and to keep it for a shorter period than the metadata."}}, {"@type": "Question", "name": "Where does masking happen: in the app or at the vendor?", "acceptedAnswer": {"@type": "Answer", "text": "Both exist, and they are not the same. Langfuse and LangSmith document masking in the SDK before data is sent. Braintrust documents both: masking before upload, and redaction at ingestion after it receives the logs and before it stores them. Only the first keeps the data from leaving the application."}}, {"@type": "Question", "name": "How long are AI agent logs kept?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the plan. On list plans checked December 14, 2026, defaults range from 7 days on Helicone Hobby and 14 days on LangSmith and Braintrust Starter to 3 years on Langfuse Pro. The EU AI Act sets a floor of at least six months for logs of high-risk systems, and the GDPR limits how long identifiable data is kept."}}, {"@type": "Question", "name": "Is a user ID personal data in a log?", "acceptedAnswer": {"@type": "Answer", "text": "Under the GDPR a pseudonymous ID that can be linked back to a person is still personal data. It is still worth using in place of a name or email: it keeps the identity in one system and lets a deletion request be carried out by ID."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style></head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-to-log-from-an-ai-agent" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-to-log-from-an-ai-agent" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero lsn-has-cover"><img class="lsn-cover" src="/assets/article-art/research--what-to-log-from-an-ai-agent.svg" alt="" width="420" height="201" decoding="async"/><h1>What to log from an AI agent, and what to leave out</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><a href="/research/"><b>lowob</b> RESEARCH</a></p><span class="byline-by">By <a href="/about/#chris"><strong>Chris Wells</strong></a></span><span class="byline-from">Published <time datetime="2026-12-14">Dec 14, 2026</time> · 10-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-to-log-from-an-ai-agent" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>An AI agent's log needs 11 fields on every run that carry no customer content (IDs, versions, model, tokens, cost, timing, errors, tool names, scores and approvals), 2 identifiers kept as pseudonymous IDs, 7 content fields kept only masked or by reference, and 5 kinds of data kept out entirely: credentials, card numbers, government IDs, special-category data and raw headers. The split follows one rule: metadata answers most debugging questions, and content is where the privacy risk sits.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Log the shape of every run in full and the words of a run sparingly. Mask content inside the application, before it is sent anywhere. Keep content for a shorter time than metadata. The observability vendors' own docs treat content capture as something to switch on deliberately, and the GDPR's minimization and storage rules point the same way.</p>
+<p><strong>Download:</strong> <a href="/assets/research/what-to-log-from-an-ai-agent/agent-log-fields.csv">the 25-field list as a CSV</a>. Free to use and adapt with credit.</p>
+<p>This list is a starting point for a team's own security lead, not a finished policy. It reports what vendor documentation and two EU regulations say, as read on the dates shown, and it is not legal advice.</p>
+<h2 id="the-field-list">The field list</h2>
+<p>Verdicts: <strong>Always</strong> (every run, as is). <strong>Pseudonymous</strong> (an internal ID in place of a name or email). <strong>Masked</strong> (content with personal data replaced before it leaves the application). <strong>By reference</strong> (an ID and version pointing at the system that already holds the data). <strong>Never</strong>.</p>
+<h3>Always: 11 fields with no customer content</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table class="mb-id">
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Field</th>
+<th scope="col">Why it earns its place</th>
+<th scope="col">Privacy reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Run ID, and parent and child step IDs</td>
+<td>Joins every step, score and complaint to one run</td>
+<td>Random identifiers; nothing personal</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Start and end time of each step</td>
+<td>Latency, ordering, incident timelines</td>
+<td>None alone</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Agent, prompt and tool-set version</td>
+<td>Ties a change in results to a change in the system</td>
+<td>None</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Provider, model name and exact version</td>
+<td>Model changes are the most common silent cause of drift</td>
+<td>None</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Request settings (temperature, output limit)</td>
+<td>Reproducing a run</td>
+<td>None</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Input, output and cached token counts, and cost</td>
+<td>The bill, and runaway loops</td>
+<td>None</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Finish reason and error type</td>
+<td>Truncation, refusals, timeouts</td>
+<td>Error messages can echo input; log the type, not the message text</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Tool name, duration and success or failure</td>
+<td>Which step failed</td>
+<td>The name only; arguments are field 16</td>
+</tr>
+<tr>
+<td>9</td>
+<td>IDs and versions of retrieved documents</td>
+<td>Shows what the answer was based on</td>
+<td>IDs, not text</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Scores and user feedback (thumbs, flags)</td>
+<td>Quality over time</td>
+<td>A free-text comment is content; treat it as field 14</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Human approval or override: who, when, what changed</td>
+<td>The record that a person checked</td>
+<td>Staff are people too: a role or staff ID, not a name, is enough</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Pseudonymous: 2 identifiers</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table class="mb-id">
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Field</th>
+<th scope="col">Why it earns its place</th>
+<th scope="col">Privacy reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12</td>
+<td>User or account identifier</td>
+<td>Finding one customer's runs; carrying out a deletion request</td>
+<td>An internal ID, with the name and email left in the customer system. Still personal data where it can be linked back</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Session or conversation ID</td>
+<td>Reading a multi-turn exchange in order</td>
+<td>As field 12</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Masked or by reference: 7 content fields</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table class="mb-id">
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Field</th>
+<th scope="col">Verdict</th>
+<th scope="col">Why it earns its place</th>
+<th scope="col">Privacy reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14</td>
+<td>User input text</td>
+<td>Masked</td>
+<td>The only way to see what was asked</td>
+<td>The field most likely to hold personal data, typed freely</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Model output text</td>
+<td>Masked</td>
+<td>The only way to see what was answered</td>
+<td>Repeats what was in the input and the tools</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Tool call arguments</td>
+<td>Masked</td>
+<td>Shows what the agent tried to do</td>
+<td>Often a customer record in miniature: email, order, address</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Tool results</td>
+<td>By reference</td>
+<td>Shows what the agent was told</td>
+<td>The source system already holds the record; a second copy doubles what has to be secured and deleted</td>
+</tr>
+<tr>
+<td>18</td>
+<td>System prompt text</td>
+<td>By reference</td>
+<td>Needed to reproduce a run</td>
+<td>The version in field 3 points to it; the text lives in version control</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Retrieved document text</td>
+<td>By reference</td>
+<td>Needed to check groundedness</td>
+<td>Field 9 points to it; copying documents into traces spreads them beyond their access controls</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Attachments, images and audio</td>
+<td>By reference</td>
+<td>Rarely needed for debugging</td>
+<td>Large, hard to mask, and often the most sensitive item in the run</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Never: 5 kinds of data</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table class="mb-id">
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">Data</th>
+<th scope="col">Why it stays out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21</td>
+<td>API keys, access tokens, passwords, session cookies</td>
+<td>A trace viewer is read by more people than a secrets manager</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Full payment card numbers and security codes</td>
+<td>Nothing in debugging an agent needs them</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Government ID numbers</td>
+<td>As 22</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Special-category data: health, biometrics, religion, political opinions and the rest of the GDPR's Article 9 list</td>
+<td>Free text cannot be guaranteed clean, so the control is masking plus short retention, and the decision belongs to the security lead and counsel</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Raw request headers and full IP addresses</td>
+<td>Headers carry tokens; a coarse region answers most questions an IP would</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-do-the-vendors-own-docs-say-about-redaction">What do the vendors' own docs say about redaction?</h2>
+<p>Read December 14, 2026; the OpenTelemetry page from a copy captured November 9, 2026.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">What it says</th>
+<th scope="col">Where masking runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenTelemetry GenAI conventions</td>
+<td>The attributes for output messages and system instructions are marked Opt-In. Output messages are "likely to contain sensitive information including user/PII data"</td>
+<td>Not captured unless switched on</td>
+</tr>
+<tr>
+<td>Langfuse</td>
+<td>Masking functions "redact sensitive information before trace data leaves your application", applied to inputs, outputs and metadata. Its examples mask card numbers, emails and phone numbers by pattern</td>
+<td>In the application</td>
+</tr>
+<tr>
+<td>LangSmith</td>
+<td>Two environment variables hide all inputs and all outputs. An anonymizer applies patterns or a function to redact strings. All of it runs in the SDK before data is sent</td>
+<td>In the application</td>
+</tr>
+<tr>
+<td>Braintrust</td>
+<td>Two routes: SDK masking before upload, "so what they remove never reaches Braintrust", or redaction at ingestion, after Braintrust receives the logs and before it stores them</td>
+<td>In the application, or at the vendor</td>
+</tr>
+<tr>
+<td>Datadog</td>
+<td>Agent Observability can "Automatically scan and redact any sensitive data in your AI applications"</td>
+<td>Not stated on the page read</td>
+</tr>
+</tbody>
+</table></div>
+<p>The column on the right is the one to read. Masking in the application means the data never leaves. Redaction at the vendor means it was sent and then removed. Both reduce what is stored; only the first reduces what is transmitted.</p>
+<p>Pattern masking has a known limit: it catches what has a shape (card numbers, emails, phone numbers) and misses what doesn't (a name, a diagnosis, an address written as a sentence). That limit is the reason content also gets a short retention period.</p>
+<h2 id="how-long-do-the-tools-keep-logs">How long do the tools keep logs?</h2>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">Published retention by plan</th>
+<th scope="col">Source and date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Langfuse</td>
+<td>Data access: Hobby 30 days, Core 90 days, Pro and Enterprise 3 years. A deleting retention policy, minimum 3 days, is on Pro and Enterprise</td>
+<td>Langfuse pricing page via the <b>lowob</b> review; Langfuse docs, December 14, 2026</td>
+</tr>
+<tr>
+<td>LangSmith</td>
+<td>Base traces 14 days; extended 180 days at extra cost</td>
+<td>LangChain pricing page via the <b>lowob</b> review, December 14, 2026</td>
+</tr>
+<tr>
+<td>Braintrust</td>
+<td>Starter 14 days, Pro 30 days, longer at $0.50 per GB a month; custom on Enterprise</td>
+<td>Braintrust pricing page via the <b>lowob</b> review, December 14, 2026</td>
+</tr>
+<tr>
+<td>Arize AX</td>
+<td>Free 15 days, Pro 30 days; custom on Enterprise</td>
+<td>Arize pricing page via the <b>lowob</b> review, December 14, 2026</td>
+</tr>
+<tr>
+<td>Datadog</td>
+<td>15 days by default; 30, 60 and 90 days at higher per-span rates</td>
+<td>Datadog pricing list, December 14, 2026</td>
+</tr>
+<tr>
+<td>Helicone</td>
+<td>Hobby 7 days, Pro 1 month, Team 3 months</td>
+<td>Helicone pricing page via the <b>lowob</b> review, December 14, 2026</td>
+</tr>
+<tr>
+<td>PostHog</td>
+<td>Free 1 year, pay as you go 2 years</td>
+<td>PostHog pricing page, December 14, 2026</td>
+</tr>
+</tbody>
+</table></div>
+<p>One detail in Langfuse's docs is easy to miss. The plan's access window limits what can be viewed; without a retention policy, Langfuse does not delete event data automatically. Where a policy is set, the docs say: "Deleted assets cannot be recovered." Audit logs and dataset items are not covered by it. A team that copies production runs into a test dataset has made a second copy with its own lifetime.</p>
+<h2 id="what-do-the-regulations-say">What do the regulations say?</h2>
+<p>Two EU texts, quoted from the official sources.</p>
+<p><strong>GDPR, Article 5.</strong> Personal data is to be "adequate, relevant and limited to what is necessary" for the purposes it is processed for (data minimization), and kept in a form that identifies people for no longer than those purposes need (storage limitation). Article 9 sets out the special categories in row 24.</p>
+<p><strong>EU AI Act, Articles 12, 19 and 26.</strong> High-risk AI systems, as the Act defines them, have to allow automatic recording of events. Providers and deployers keep the logs under their control for a period appropriate to the system's purpose, "of at least six months", unless other EU or national law, in particular data protection law, provides otherwise. For the Annex III uses the duties apply from December 2, 2027, as set out in <a href="/research/eu-ai-act-logging-requirements/">EU AI Act logging requirements</a>.</p>
+<p>The two pull in different directions, one toward keeping less and one toward keeping a record, and the field list above is built to serve both: the metadata is the record, and the content is what gets minimized. Several default retention periods in the table above are shorter than six months. Whether a given agent is a high-risk system, and which period applies to it, is a question for the team's counsel.</p>
+<h2 id="worked-example-one-run-logged-this-way">Worked example: one run, logged this way</h2>
+<blockquote>
+<p><strong>The run is illustrative.</strong> The customer, the values and the retention periods are invented.</p>
+</blockquote>
+<p>A customer writes: "I was charged twice. My card ends 4242 and my email is pat@customer.example." The agent looks up the invoice and replies.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Field</th>
+<th scope="col">What is stored</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Run ID</td>
+<td>run_7f3a…</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>2026-12-14 10:02:11 to 10:02:19 (8 seconds)</td>
+</tr>
+<tr>
+<td>Versions</td>
+<td>agent 3.2, prompt 41, tools 7</td>
+</tr>
+<tr>
+<td>Model</td>
+<td>Provider, model name and version string</td>
+</tr>
+<tr>
+<td>Tokens and cost</td>
+<td>3,120 in, 410 out, $0.0103</td>
+</tr>
+<tr>
+<td>Finish and errors</td>
+<td>stop; none</td>
+</tr>
+<tr>
+<td>Tools</td>
+<td>lookup_invoice, 1.2 seconds, success</td>
+</tr>
+<tr>
+<td>Tool result</td>
+<td>invoice ID and version only</td>
+</tr>
+<tr>
+<td>Account</td>
+<td>acct_58213</td>
+</tr>
+<tr>
+<td>Input, masked</td>
+<td>"I was charged twice. My card ends [CARD] and my email is [EMAIL]."</td>
+</tr>
+<tr>
+<td>Output, masked</td>
+<td>"I can see two charges on the 3rd. One has been refunded and will appear in 5 to 7 business days."</td>
+</tr>
+<tr>
+<td>Score</td>
+<td>pass (judge, 10% sample)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The cost line is 3,120 × $2 + 410 × $10 per million tokens = $0.00624 + $0.0041 = $0.01034, at Anthropic's list prices for Claude Sonnet 5.5, read December 14, 2026.</p>
+<p><b>lowob</b>'s starting point for retention on a run like this: masked content for 30 days, metadata for 12 months. Thirty days covers a billing cycle of complaints; twelve months covers a year-on-year comparison of cost and quality. Both figures are opinion, to be set by the security lead against the team's own obligations.</p>
+<section class="bo-faq" aria-labelledby="common-questions"><h2 id="common-questions">Common questions</h2><h3>Does an AI agent need to log the full prompt and response?</h3><p>The OpenTelemetry GenAI conventions treat message content as opt-in, not default, and note it is likely to contain sensitive information. <b>lowob</b>'s starting point is to log content only after masking it inside the application, and to keep it for a shorter period than the metadata.</p><h3>Where does masking happen: in the app or at the vendor?</h3><p>Both exist, and they are not the same. Langfuse and LangSmith document masking in the SDK before data is sent. Braintrust documents both: masking before upload, and redaction at ingestion after it receives the logs and before it stores them. Only the first keeps the data from leaving the application.</p><h3>How long are AI agent logs kept?</h3><p>It depends on the plan. On list plans checked December 14, 2026, defaults range from 7 days on Helicone Hobby and 14 days on LangSmith and Braintrust Starter to 3 years on Langfuse Pro. The EU AI Act sets a floor of at least six months for logs of high-risk systems, and the GDPR limits how long identifiable data is kept.</p><h3>Is a user ID personal data in a log?</h3><p>Under the GDPR a pseudonymous ID that can be linked back to a person is still personal data. It is still worth using in place of a name or email: it keeps the identity in one system and lets a deletion request be carried out by ID.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Open one trace from last week and go down the 25 rows: which fields are there, which are missing, and which of the five in the last table turn up in the input text. That one trace usually sets the agenda for the conversation with the security lead.</p><p>Setting up tracing with masking in the application, retention by field and an export path is <b>lowob</b> SYNAPSE work. <b>lowob</b> SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/synapse/"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a></span></div><p>Starts with a free one-hour consultation.</p></aside></section>
+<section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://langfuse.com/docs/observability/features/masking" rel="noopener noreferrer" target="_blank">Masking of sensitive data</a>, Langfuse documentation, read December 14, 2026. Vendor documentation.</li>
+<li><a href="https://langfuse.com/docs/administration/data-retention" rel="noopener noreferrer" target="_blank">Data retention</a>, Langfuse documentation, read December 14, 2026. Vendor documentation; source of the access-window and deletion details.</li>
+<li><a href="https://docs.langchain.com/langsmith/mask-inputs-outputs" rel="noopener noreferrer" target="_blank">Prevent logging of sensitive data in traces</a>, LangSmith documentation, read December 14, 2026. Vendor documentation.</li>
+<li><a href="https://docs.braintrust.dev/instrument/advanced-tracing" rel="noopener noreferrer" target="_blank">Advanced tracing</a>, Braintrust documentation, redaction section, read December 14, 2026. Vendor documentation.</li>
+<li><a href="https://docs.datadoghq.com/llm_observability/" rel="noopener noreferrer" target="_blank">Agent Observability</a>, Datadog documentation, read December 14, 2026. Vendor documentation.</li>
+<li><a href="https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md" rel="noopener noreferrer" target="_blank">Semantic conventions for generative AI spans</a>, OpenTelemetry, read December 14, 2026 from a copy of the page captured November 9, 2026. Open standard; the conventions are still in development.</li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679" rel="noopener noreferrer" target="_blank">Regulation (EU) 2016/679 (GDPR)</a>, Articles 5 and 9, EUR-Lex, read December 14, 2026. Primary legal text.</li>
+<li><a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-19" rel="noopener noreferrer" target="_blank">EU AI Act, Article 19</a>, European Commission AI Act Service Desk, consolidated text as at July 27, 2026, read December 14, 2026. Primary legal text.</li>
+<li><a href="/research/eu-ai-act-logging-requirements/">EU AI Act Logging Requirements: Articles 12, 19 and 26 Explained</a>, <b>lowob</b> RESEARCH, November 16, 2026. Source of the Article 12 and 26 summaries and the December 2, 2027 date.</li>
+<li><a href="https://www.datadoghq.com/pricing/list/" rel="noopener noreferrer" target="_blank">Datadog pricing list</a> and <a href="https://posthog.com/pricing" rel="noopener noreferrer" target="_blank">PostHog pricing</a>, read December 14, 2026. Vendor pricing pages; source of those two retention rows.</li>
+<li><b>lowob</b> SYNAPSE reviews of <a href="/synapse/tools/langfuse/">Langfuse</a>, <a href="/synapse/tools/langsmith/">LangSmith</a>, <a href="/synapse/tools/braintrust/">Braintrust</a>, <a href="/synapse/tools/arize-ax/">Arize AX</a> and <a href="/synapse/tools/helicone/">Helicone</a>, each checked on the vendor's pricing page on December 14, 2026. Source of the other retention rows.</li>
+</ul><p>The field list, the verdicts and the retention starting point are <b>lowob</b>'s. The worked example is invented.</p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> Wells, C. (2026). <cite>What to log from an AI agent, and what to leave out</cite>. <b>lowob</b> RESEARCH. Published December 14, 2026. <a href="/research/what-to-log-from-an-ai-agent/">https://lowob.com/research/what-to-log-from-an-ai-agent/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <b>lowob</b> RESEARCH" and link to this page.</p>
+</section><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/llm-observability-for-a-three-person-team/">LLM observability for a three-person team: setup and cost</a></li>
+<li><a href="/research/eu-ai-act-logging-requirements/">EU AI Act Logging Requirements: Articles 12, 19 and 26 Explained</a></li>
+<li><a href="/research/what-is-zero-data-retention/">What Is Zero Data Retention (ZDR)? Vendor Policies Compared and How to Verify a Claim</a></li>
+<li><a href="/research/what-is-llm-observability/">What Is LLM Observability?</a></li>
+<li><a href="/research/llm-observability-pricing-compared/">LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust</a></li>
+<li><a href="/research/what-is-an-ai-acceptable-use-policy/">What Is an AI Acceptable Use Policy?</a></li>
+<li><a href="/synapse/">Make your tools work together.</a></li>
+</ul></nav></section>
+</div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all">All Research</a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#the-field-list">The field list</a></li><li><a href="#what-do-the-vendors-own-docs-say-about-redaction">What do the vendors' own docs say about redaction?</a></li><li><a href="#how-long-do-the-tools-keep-logs">How long do the tools keep logs?</a></li><li><a href="#what-do-the-regulations-say">What do the regulations say?</a></li><li><a href="#worked-example-one-run-logged-this-way">Worked example: one run, logged this way</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/llm-observability-for-a-three-person-team/" style="--next-signal:#39FF14"><div><h2>LLM observability for a three-person team: setup and cost</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-to-log-from-an-ai-agent">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/contact/?offer=featured&amp;source=footer">Get featured</a><a href="/contact/?offer=review&amp;source=footer">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

@@ -7,7 +7,7 @@ Published: 2026-11-16
 Updated: 2026-12-13
 Function: Revenue
 
-> Summary: An AI credit costs $0.005 to $0.010 at Salesforce, Microsoft and HubSpot. A resolved support chat runs $0.07 to $2.00. Compare cost per task, not per credit.
+> Summary: An AI credit costs $0.005 to $0.010 at Salesforce, Microsoft and HubSpot. What overages cost, how fast credits burn, and how to compare cost per task.
 
 <section id="answer">
 
@@ -200,6 +200,10 @@ It's easier to budget against a business result, but it depends on the vendor's 
 In this series · AI pricing
 
 - [Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product](https://lowob.com/research/seats-usage-or-outcomes/) Choosing a model: hub
+- [Salesforce vs Microsoft vs HubSpot AI credits, priced (2027)](https://lowob.com/research/salesforce-vs-microsoft-vs-hubspot-credits/)
+- [What is a true-up in an AI contract?](https://lowob.com/research/what-is-a-true-up-in-an-ai-contract/)
+- [Prepaid commits and drawdown, explained](https://lowob.com/research/prepaid-commits-and-drawdown-explained/)
+- [How to budget AI credits for a 20-person team: template](https://lowob.com/research/how-to-budget-ai-credits-for-a-20-person-team/)
 - [How to Price an AI Product](https://lowob.com/research/how-to-price-an-ai-product/) How-to
 - [Usage-Based Pricing for AI](https://lowob.com/research/what-is-usage-based-pricing-for-ai/) Usage-based
 - [Seat-Based Pricing for AI](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) Seat-based

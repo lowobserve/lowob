@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/go-to-market/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Pick the first buyer, shape the offer, and choose a route to market you can test.
+> Summary: Pick the first buyer, shape the offer, and choose a route to market you can test. Main deliverable: launch plan. Takes 3 to 4 weeks, after a lowob READ audit.
 
 [Strategy](https://lowob.com/strategy/)
 
-Pick the first buyer, shape the offer, and choose a route to market you can test.
+Pick the first buyer, shape the offer, and choose a route to market you can test. Main deliverable: launch plan. Takes 3 to 4 weeks, after a lowob READ audit.
 
 We set up the first buyer, offer, price and route together, so you learn within weeks whether to expand, change or stop.
 

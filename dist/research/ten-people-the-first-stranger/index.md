@@ -4,14 +4,14 @@ Source: https://lowob.com/research/ten-people-the-first-stranger/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-09
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: Somewhere between the third and the tenth hire, the company gains people who were not there when anything was decided.
+> Summary: Between the third and the tenth hire, the company gains people who were not there when anything was decided. What the founders ledger needs to add.
 
 <section id="answer">
 
-Somewhere between the third and the tenth hire, the company gains people who were not there when anything was decided. The enterprise brain's job becomes answering "why do we do it this way?" without a founder in the room. The founders' ledger stays, rewritten so strangers can read it, with three additions: short "why we do it this way" pages, a handful of first definitions with owners, and onboarding through the record. The trap is a topic wiki.
+Between the third and the tenth hire, the company gains people who were not there when anything was decided. What the founders ledger needs to add. The enterprise brain's job becomes answering "why do we do it this way?" without a founder in the room. The founders' ledger stays, rewritten so strangers can read it, with three additions: short "why we do it this way" pages, a handful of first definitions with owners, and onboarding through the record. The trap is a topic wiki.
 
 </section>
 

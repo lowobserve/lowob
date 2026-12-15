@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-ai-voices-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: 100 applied AI voices for 2027 in 8 groups: lab leaders, researchers, builders, analysts, policy, investors, educators. Roles checked Nov 2026.
@@ -44,7 +44,7 @@ The list favors people whose public work helps you **apply** AI, meaning decide 
 
 **The order:** grouped by what each person mainly does, then **alphabetical by surname** inside each group. The numbers 1 to 100 are there so you can refer to an entry. They don't rank anyone.
 
-**Checked:** November 29, 2026. If a source confirmed a 2026 role change, the entry says so and links it. If someone's current title wasn't rechecked, the entry says what they're known for instead. Titles change often in AI, so check before you reach out.
+**Checked:** November 29, 2026. If a source confirmed a 2026 role change, the entry says so and links it. Where an entry gives no current title, it says what the person is known for instead. Titles change often in AI, so check before you reach out.
 
 **Not paid, not an endorsement:** nobody paid or asked to be on this list, and being on it doesn't mean **lowob** agrees with anyone's views or products.
 
@@ -696,7 +696,7 @@ Simple, step-by-step videos on statistics and machine learning. Great for analys
 
 **Did anyone pay to be on the list?** No. Nobody paid or asked to be on it, and being listed isn't an endorsement.
 
-**How did you check current roles?** For every role change reported, 2026 coverage was found and linked. Where a title wasn't rechecked, the entry says what the person is known for, and the dataset's status column tells you which is which.
+**How did you check current roles?** For every role change reported, 2026 coverage was found and linked. Where an entry gives no current title, it says what the person is known for, and the dataset's status column tells you which is which.
 
 **Which AI leaders changed jobs in 2026?** Among those on this list: Andrej Karpathy joined Anthropic (May 2026), Fei-Fei Li became AMD's chief scientist after AMD bought World Labs (November 2026), Yann LeCun's AMI Labs raised $1.03B (March 2026) and Mustafa Suleyman shifted to model building at Microsoft (March 2026).
 

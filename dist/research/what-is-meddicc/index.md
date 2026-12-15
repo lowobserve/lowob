@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-meddicc/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-02
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: MEDDICC is a B2B sales qualification framework: Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion and Competition.
@@ -86,7 +86,7 @@ For complex deals with buying groups, MEDDICC asks for more of the evidence that
 
 ## Sources and notes
 
-- [MEDDICC, Who Created MEDDIC?](https://meddicc.com/resources/who-created-meddic), November 2026. Published by the framework's training firm; origin story and growth claims are not independently verified.
+- [MEDDICC, Who Created MEDDIC?](https://meddicc.com/resources/who-created-meddic), November 2026. Published by the framework's training firm; origin story and growth claims are the firm's own.
 - [MEDDICC, MEDDPICC](https://www.meddicc.com/meddpicc), undated. Training firm's definitions of each element.
 - [Forrester, The State Of Business Buying: Companies Still Struggle To Meet Buyer Expectations](https://www.forrester.com/blogs/state-of-business-buying-2024/), December 2024. Analyst survey of more than 16,000 business buyers.
 - [Forrester, To Master B2B Buying Mayhem, Providers Must Prioritize Buyers' Needs](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024), December 2024. Press release; source of the 89% and 86% figures.

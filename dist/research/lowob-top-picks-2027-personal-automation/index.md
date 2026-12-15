@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-personal-automation/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The 2027 picks for connecting apps to a personal OS: Apple Shortcuts, Zapier, n8n, Home Assistant, carefully chosen MCP servers and free doors like email.
 
-*Updated December 13, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
@@ -89,21 +89,37 @@ How to choose any MCP server: who maintains it, updated since July 2026, narrowe
 3. Add Zapier or n8n only when two cloud apps truly need to talk.
 4. Keep MCP servers to five to ten, each in your Connectors file.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission for **lowob**. Any future work with a vendor named here will be disclosed on the pick. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. Any future work with a vendor named here will be disclosed on the pick. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**What's the best way to connect apps to my AI assistant?** Use the built-in connectors first, forward app emails to one address, then add phone automations. Add MCP servers or no-code tools only where those don't reach.
+### What's the best way to connect apps to my AI assistant?
 
-**Zapier or n8n?** Zapier for no-code and no maintenance; n8n if you want it on your own machine and don't mind looking after it.
+Use four doors, in order. Start with the assistant's built-in connectors for email, calendar and files, read-only. Forward app emails to one Streams address, which is free and covers most apps that will never ship a connector. Then add phone automations. Add MCP servers or no-code tools only where those don't reach.
 
-**Are MCP servers safe?** Maintained ones with narrow scopes, run locally for sensitive data, can be. Avoid random servers you can't trace to a maintainer.
+### Zapier or n8n?
+
+Zapier for no-code and no maintenance: it connects thousands of apps, now offers agents and MCP, and suits one or two personal flows, though task limits apply. n8n if you want it on your own machine or server so data stays with you, and you don't mind looking after it. Add either only when two cloud apps truly need to talk.
+
+### Are MCP servers safe?
+
+Maintained ones with narrow scopes, run locally for sensitive data, can be. Before adding one, check who maintains it, that it has been updated since the July 2026 change to the protocol's auth and transport rules, that its scope is the narrowest available, and that you can revoke it in one place. Avoid servers you can't trace to a maintainer.
+
+### How many MCP servers should I use?
+
+Five to ten, each recorded in your Connectors file with what it can read and when you added it. The official MCP Registry listed 52,042 servers in an October 2026 count, and most entries are tiny or abandoned, so more is not better. For the house, Home Assistant's MCP server is the pick; never give it locks, alarms or the garage.
+
+### Can Apple Shortcuts build automations from a description?
+
+Yes. iOS 27 lets Apple Intelligence build Shortcuts from a plain-language description and adds a trigger for notifications from a chosen app. Check every step it builds. Good uses are capturing notifications from apps with no other door, filing receipts from photos and writing a daily brief note. Keep automations inward, never outward without a confirmation step.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

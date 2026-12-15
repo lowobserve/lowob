@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Digiday Programmatic Marketing Summit 2027
+BEGIN:VEVENT
+UID:digiday-programmatic-marketing-summit-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270508
+SUMMARY:Digiday Programmatic Marketing Summit 2027
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
+ day.com/events/digiday-programmatic-marketing-summit-may-2027/\nDetails: h
+ ttps://lowob.com/research/ground-control/events/digiday-programmatic-marke
+ ting-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-programmatic-m
+ arketing-summit-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

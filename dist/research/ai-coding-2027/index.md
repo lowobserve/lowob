@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-coding-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: 32% of firms dropped a software purchase because AI could build it. Cursor, Claude Code, Lovable and what 2027 means for SaaS vendors and buyers.
@@ -123,7 +123,7 @@ By late March, the IGV software ETF had fallen more than 14% in its worst stretc
 
 Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
 
-Prices partly recovered. On 24 February Anthropic announced integrations with Docusign, FactSet, Intuit and Salesforce, and SaaS stocks jumped without regaining their losses ([DeepLearning.AI](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound)). Six months on, one analysis said the stocks "came back" because multiples recovered faster than seat counts fell ([DEV Community](https://dev.to/promptway/six-months-after-the-saaspocalypse-the-stocks-came-back-the-operator-story-did-not-3a01)). An index-level recovery figure could not be verified, so none is given here.
+Prices partly recovered. On 24 February Anthropic announced integrations with Docusign, FactSet, Intuit and Salesforce, and SaaS stocks jumped without regaining their losses ([DeepLearning.AI](https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound)). Six months on, one analysis said the stocks "came back" because multiples recovered faster than seat counts fell ([DEV Community](https://dev.to/promptway/six-months-after-the-saaspocalypse-the-stocks-came-back-the-operator-story-did-not-3a01)). No index-level recovery figure is given here.
 
 Investors now price AI agents as a risk to the seat model. Every SaaS vendor you buy from will spend 2027 trying to prove it's on the right side of that line, often by changing its pricing.
 
@@ -278,6 +278,6 @@ Revenue figures come from different months and different sources. Cursor and Rep
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

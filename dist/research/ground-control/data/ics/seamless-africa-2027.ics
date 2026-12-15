@@ -6,16 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Seamless Africa 2027
 BEGIN:VEVENT
 UID:seamless-africa-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271027
 SUMMARY:Seamless Africa 2027
 LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.terrapinn.com/exhibition/seamless-africa/index.stm\nDetails: https://l
- owob.com/research/ground-control/events/seamless-africa-2027/
-URL:https://lowob.com/research/ground-control/events/seamless-africa-2027
- /
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ terrapinn.com/exhibition/seamless-africa/index.stm\nDetails: https://lowob
+ .com/research/ground-control/events/seamless-africa-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-africa-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

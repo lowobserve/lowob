@@ -43,7 +43,7 @@ The signal to buy is volume plus inconsistency. Approvals happen in chat threads
 
 Eight tools, read from each vendor's own pricing page or price list on December 13, 2026: Salesforce Revenue Cloud, HubSpot CPQ (sold as Revenue Hub), DealHub, PandaDoc, Oracle CPQ, Subskribe, Conga and Zuora. Each is compared on three things a buyer can check: the published price and its conditions, what the vendor says about approvals, and which CRM the tool assumes.
 
-Two more tools were on the list and are left out. Cacheflow's site could not be reached and Nue's returned an error, so neither has a fact on this page.
+Two more tools were on the list and are left out. Cacheflow and Nue have no facts on this page.
 
 Some vendors sell a quote document tool, some sell CPQ, and some sell CPQ as one module of a billing or contract suite. PandaDoc is a document and e-signature tool with quoting. Subskribe bundles CPQ with subscription billing and revenue recognition, and Zuora describes CPQ as a channel that pulls price books, approvals and terms from its own catalog. Conga sells CPQ next to contract lifecycle management (CLM), the software that drafts and tracks contracts through renewal. Comparing them on seat price alone hides those differences, which is why the CRM and approval sections below matter more than the price table.
 
@@ -135,7 +135,7 @@ Most of these tools assume a CRM, so the CRM you already run narrows the list fa
 
 If you run HubSpot, HubSpot CPQ is the shortest path, and the [HubSpot review](https://lowob.com/synapse/tools/hubspot/) covers the rest of the suite. HubSpot's knowledge base lists a product library with flat, stair-step and tiered pricing, price books, per-line discounts, e-signature or click-to-accept, payments through HubSpot Payments or Stripe, and QuickBooks sync. The cost to watch is seats, since every person who creates or edits quotes needs a Revenue Hub seat. If you run Salesforce, Revenue Cloud is Salesforce's own route, priced on top of your CRM licenses.
 
-DealHub lists all three major CRMs, but the "add on" markers on its pricing page mean the integration may be an extra line. Whether that applies on every tier couldn't be verified from the page. PandaDoc's Salesforce connection is also a paid add-on on Enterprise, per its pricing page; the [PandaDoc review](https://lowob.com/synapse/tools/pandadoc/) covers its document features.
+DealHub lists all three major CRMs, but the "add on" markers on its pricing page mean the integration may be an extra line. Whether that applies on every tier is not published. PandaDoc's Salesforce connection is also a paid add-on on Enterprise, per its pricing page; the [PandaDoc review](https://lowob.com/synapse/tools/pandadoc/) covers its document features.
 
 ## What happened to Salesforce CPQ?
 

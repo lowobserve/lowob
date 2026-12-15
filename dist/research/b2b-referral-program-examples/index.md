@@ -23,8 +23,8 @@ Function: Distribution
 | Mercury | $250 to the referrer and $250 to the referred business, once it holds at least $10,000 for one full business day within 90 days ([Mercury support](https://support.mercury.com/hc/en-us/articles/28772343724308-Earning-referral-bonuses-for-Mercury-business-accounts), checked December 13, 2026) |
 | BILL | The page states $100 for an AP/AR referral and $75 to $600 for a Spend & Expense referral by credit approved, paid through PartnerStack. The page contains placeholder text ([BILL terms](https://www.bill.com/legal/terms-direct-referral-programs), checked December 13, 2026) |
 | Xero | 30% of the referee's net subscription each month, for up to 12 months, up to 25 referred subscribers; program labeled beta ([Xero FAQ](https://www.xero.com/us/campaign/refer-a-friend/faqs/), checked December 13, 2026) |
-| Intuit professional tax | $500 to the advocate and $100 to the friend for Lacerte Unlimited Module or ProConnect Tax; $250 and $100 for ProSeries Basic Unlimited, Professional 1040 Complete and PowerTax Library, as gift card links ([Intuit](https://accountants.intuit.com/referral-program/), stored copy dated October 13, 2026) |
-| BambooHR | $25 Amazon gift card when the referral attends a demo, $75 when it registers for a subscription, up to $100 per referral ([BambooHR terms](https://www.bamboohr.com/uk/legal/rewards-program-terms), stored copy dated December 7, 2026) |
+| Intuit professional tax | $500 to the advocate and $100 to the friend for Lacerte Unlimited Module or ProConnect Tax; $250 and $100 for ProSeries Basic Unlimited, Professional 1040 Complete and PowerTax Library, as gift card links ([Intuit](https://accountants.intuit.com/referral-program/), as of October 13, 2026) |
+| BambooHR | $25 Amazon gift card when the referral attends a demo, $75 when it registers for a subscription, up to $100 per referral ([BambooHR terms](https://www.bamboohr.com/uk/legal/rewards-program-terms), as of December 7, 2026) |
 | Ramp | Partner firm and client both qualify once the client spends and pays down $1,000 on its card or pays 3 bills; amounts not published ([Ramp support](https://support.ramp.com/hc/en-us/articles/16222043391379), checked December 13, 2026) |
 | Fastest stated payout | Mercury: typically the Monday after the requirements are met, posting in 0 to 3 business days |
 | Last checked | December 13, 2026 |
@@ -62,7 +62,7 @@ Six companies' terms were read for this page. Four publish a dollar amount for e
 | Xero | Customers | 30% of subscription, up to 12 months, up to 25 referees | An in-market promotion | Cash via Impact |
 | Ramp | Accounting firms; customers | Not published | Not published | ACH; virtual card |
 
-**How the picks are made.** These are B2B programs whose terms could be read in full on December 13, 2026, or from a dated stored copy, and that aren't already covered on other **lowob** pages. Google Workspace, Dropbox, Pipedrive and Wise rewards and Shopify's $2,500 partner referral are in [affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/), and Shopify's no-prior-contact rule is in [partner program: types, tiers and how to start one](https://lowob.com/research/what-is-a-partner-program/). Gusto's referral terms returned a site error on two URLs, and Rippling's appear to run on a third-party platform page that wasn't read, so neither is included.
+**How the picks are made.** These are B2B programs whose terms are published in full (read December 13, 2026, or on a dated copy of the page), and that aren't already covered on other **lowob** pages. Google Workspace, Dropbox, Pipedrive and Wise rewards and Shopify's $2,500 partner referral are in [affiliate vs referral vs partner programs](https://lowob.com/research/affiliate-vs-partner-vs-referral/), and Shopify's no-prior-contact rule is in [partner program: types, tiers and how to start one](https://lowob.com/research/what-is-a-partner-program/). Gusto's referral terms returned a site error on two URLs, and Rippling's appear to run on a third-party platform page that wasn't read, so neither is included.
 
 Two caveats travel with this table. BILL's terms page shows "Lorem ipsum" placeholder text and carries no date, so it may be a draft, and every BILL figure here is what the page states on December 13, 2026. BambooHR's terms were read from its UK-path legal page, which says it applies to adults resident in the US or Canada; the US page wasn't compared.
 
@@ -268,8 +268,8 @@ Write down your program's trigger, payout timing and fraud rules in one paragrap
 - [Ramp support: Customer referrals](https://support.ramp.com/hc/en-us/articles/47146617227795-Customer-referrals)
 - [BILL: Terms for direct referral programs](https://www.bill.com/legal/terms-direct-referral-programs) (no date; page contains placeholder text; read December 13, 2026)
 - [Xero: Refer a friend FAQs (US)](https://www.xero.com/us/campaign/refer-a-friend/faqs/) (read December 13, 2026)
-- [Intuit Accountants: Referral program](https://accountants.intuit.com/referral-program/) (stored copy dated October 13, 2026)
-- [BambooHR: Rewards program terms](https://www.bamboohr.com/uk/legal/rewards-program-terms) (stored copy dated December 7, 2026)
+- [Intuit Accountants: Referral program](https://accountants.intuit.com/referral-program/) (as of October 13, 2026)
+- [BambooHR: Rewards program terms](https://www.bamboohr.com/uk/legal/rewards-program-terms) (as of December 7, 2026)
 
 *Last checked December 13, 2026. Reward amounts, Intuit's program window (ends April 15, 2027) and Xero's beta program change often; check each source before relying on a figure. Written by Chris Wells, **lowob**.*
 

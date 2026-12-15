@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/funnel-1-5-plan-the-funnel/
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Define the conversion, map where buyers enter, work backward from a sales target and interview people before you build.
+> Summary: Five lessons to plan a funnel: define the conversion, map where buyers enter, work backward from a sales target and interview people before you build.
 
 ## Lesson 1: What a conversion funnel measures
 

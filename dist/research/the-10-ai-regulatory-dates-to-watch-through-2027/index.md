@@ -4,14 +4,14 @@ Source: https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-22
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: The AI-specific rules keep slipping. The record-keeping, supervision and resilience rules that already apply do not.
+> Summary: Ten AI regulatory dates through 2027. The AI-specific rules keep slipping; the record-keeping, supervision and resilience rules that already apply do not.
 
 <section id="answer">
 
-The AI-specific rules keep slipping. The record-keeping, supervision and resilience rules that already apply do not. Most of what binds a bank's AI in 2027 is old law, newly read to cover agents. This list, refreshed on November 16, 2026, sets out the ten dates that change what a financial firm in the US, UK or EU must do or show, and what happened to the dates that have passed since it was first published.
+Ten AI regulatory dates through 2027. The AI-specific rules keep slipping; the record-keeping, supervision and resilience rules that already apply do not. Most of what binds a bank's AI in 2027 is old law, newly read to cover agents. This list, refreshed on November 16, 2026, sets out the ten dates that change what a financial firm in the US, UK or EU must do or show, and what happened to the dates that have passed since it was first published.
 
 </section>
 

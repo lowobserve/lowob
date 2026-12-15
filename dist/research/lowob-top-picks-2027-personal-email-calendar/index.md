@@ -4,12 +4,12 @@ Source: https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-03
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: The lowob 2027 picks for running personal email, messages and your calendar with AI: inbox apps, filters, scheduling assistants and booking links.
 
-*Updated December 8, 2026 · Next review: June 2027*
+*Updated December 14, 2026 · Next review: June 2027*
 
 <section id="answer">
 
@@ -82,21 +82,37 @@ Gmail brought Gemini 3 into the inbox in January with AI Overviews and a separat
 3. Keep one calendar of record; add Reclaim only if protected time keeps getting eaten.
 4. Keep every send and accept with you.
 
-*Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission for **lowob**. Any future work with a vendor named here will be disclosed on the pick. Prices are as published at the time of writing and change often; check before you buy.*
+*Reviews are editorial. Any future work with a vendor named here will be disclosed on the pick. Prices are dated and change often; check the vendor's page before you buy.*
 
 ## Common questions
 
-**What's the best AI email app?** For most people, the AI already in Gmail or Outlook. Superhuman Mail if you live in email and want speed. Route app mail away from your main inbox first.
+### What's the best AI email app?
 
-**Is Superhuman worth it for personal email?** Usually only if your personal and business email are heavy and on Gmail or Microsoft accounts. Keep work and personal in separate accounts either way.
+For most people, the AI already in Gmail or Outlook. Gmail's AI Inbox answers questions about your mail, summarizes threads and builds a prioritized to-do view. Superhuman Mail suits people who live in email and want speed. Before any app, route newsletters, receipts and notifications to a Streams address; it does more than any AI.
 
-**What's the best AI calendar app?** Your existing calendar as the record, plus Reclaim.ai if you need protected time defended.
+### Is Superhuman worth it for personal email?
+
+Usually only if your personal and business email are heavy and on Gmail or Microsoft accounts. Superhuman Mail is paid, with no free plan and no generic IMAP. It is a mail client, so it sees everything; check its scopes before connecting. Keep work and personal in separate accounts either way.
+
+### What's the best AI calendar app?
+
+Your existing Google, Apple or Outlook calendar as the calendar of record, with shared and family calendars subscribed as overlays. Add Reclaim.ai, owned by Dropbox since 2024, if protected time keeps getting eaten: it defends focus blocks and habits around meetings. Let any scheduling tool move only the holds it created.
+
+### What is a Streams address?
+
+A separate address, fed by email filters, that collects app mail such as newsletters, receipts and notifications. Your assistant then reads one predictable stream instead of your whole inbox. Set it up before choosing any app. It is free, works with any provider, and does more to tame a personal inbox than any AI feature.
+
+### Should an AI assistant read my texts and security codes?
+
+Not your security codes: before anything else, filter codes and alerts into a folder no assistant reads. For texts and group chats, use your phone's on-device summaries and capture logistics from notifications rather than giving a third-party tool your messaging account. Never let anything auto-reply into a group, and keep every send and accept with you.
 
 ## Next move
 
 Picks are parts. You assemble the system. Start with [Build Your Personal OS in 2027](https://lowob.com/research/personal-os/), build the core you own, then plug these in. To have it built with you, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=picks). It starts with a free one-hour consultation.
 
 ## Changelog
+
+- **Dec 14, 2026:** Common questions expanded to five, answered from this page, with FAQ structured data.
 
 - **Dec 3, 2026:** Added key facts, an at-a-glance table, a setup guide and a chart; facts rechecked.
 - **Dec 3, 2026:** First published.

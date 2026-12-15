@@ -2,13 +2,15 @@
 
 Source: https://lowob.com/cortex/tools/motion/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
-> Summary: Is Motion worth it in 2027? Also worth a look for letting AI schedule your day. Pricing, what to watch out for and alternatives.
+> Summary: Motion lists Pro AI at $19 a seat a month with 7,500 AI credits and Business AI at $29. Worth it only if you let it schedule your whole day; no free plan.
 
-**Motion in one line:** Motion schedules your tasks onto your calendar automatically and moves them when priorities or meetings change. It is **lowob**'s also worth a look for letting AI schedule your day.
+Motion's Pro AI plan is listed at $19 a seat a month with 7,500 AI credits, and Business AI at $29 with 15,000 credits, as of December 14, 2026.
 
-**IN SHORT:** Worth trying only if you want the app to decide when you work on what. Check exactly what it may move, and keep your real events under your control.
+**Verdict:** Buy Motion only if you have many deadlines and are willing to let an app place and reshuffle tasks on your calendar; skip it if you want a light planner or a free plan, because it has neither.
+
+**lowob take:** Motion works when you hand it your whole calendar and task list, and not otherwise. It now bundles docs and a notetaker, so check you are not paying for things you already have. Decide exactly what it may move, and keep real events under your control.
 
 ## Motion with your AI assistant
 
@@ -26,11 +28,34 @@ Read next in the Personal OS guide: [AI Scheduling Assistant for Calendar, Trave
 | Category | Auto-scheduling your day |
 | **lowob** verdict | Also worth a look for letting AI schedule your day |
 | Best for | People with many deadlines who are willing to let an app place tasks on their calendar and keep reshuffling them. |
-| Pricing | No free plan; a 7-day trial that needs a card. Individual plans run about $29 a month billed yearly or $49 month to month. Advanced AI features draw on monthly AI credits. Check the vendor's site before you buy. |
+| Pricing | Pro AI $19 and Business AI $29 a seat a month. No free plan; trial length not published. Checked Dec 14, 2026. |
 | Watch out for | One of the most expensive planners, and it only works if you hand it your whole calendar and task list. It now bundles docs, notetakers and more you may not need. |
 | Notes | No free plan |
 | Website | [usemotion.com](https://www.usemotion.com) |
-| Last reviewed | 10 Dec 2026 |
+| Last reviewed | Dec 14, 2026 |
+
+Looking for Motion the creative analytics tool for ad teams? That is a different product, reviewed in [**lowob** SYNAPSE](https://lowob.com/synapse/tools/motion/).
+
+## Motion pricing in 2027
+
+Prices below come from [Motion's pricing page](https://www.usemotion.com/pricing), checked December 14, 2026. US prices, before tax.
+
+| Plan | Price | Billing | The limit that matters |
+| --- | --- | --- | --- |
+| Pro AI | $19 per seat per month | Monthly | 7,500 AI credits per seat a month; extra credits $0.25 per 100 |
+| Business AI | $29 per seat per month | Monthly | 15,000 AI credits per seat a month; extra credits $0.19 per 100 |
+
+**Free option:** No free plan. A free trial is offered; its length is not published.
+
+**What a year costs:** One person on Pro AI pays $228 a year at the listed $19 a month. Motion advertises a 33% saving for annual billing without showing the annual price.
+
+## Motion watch-outs
+
+* **Data use and training:** Motion's privacy policy lists "Training and developing machine learning algorithms" among its uses of customer information. It does not describe an opt-out for that use. Source: [Motion privacy policy](https://www.usemotion.com/privacy). Checked December 14, 2026.
+* **Export:** Motion's privacy policy and terms do not describe an export. The privacy policy says data can be modified or deleted by emailing Motion's privacy address. Source: [Motion privacy policy](https://www.usemotion.com/privacy). Checked December 14, 2026.
+* **Cancellation:** Motion's terms say the subscription renews automatically unless cancelled before the next term starts, with access to the end of the current term. They state: "Purchases are non-refundable; Motion is not obligated to refund any payments." Source: [Motion terms](https://www.usemotion.com/terms). Checked December 14, 2026.
+
+This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
 ## What Motion is
 
@@ -38,9 +63,9 @@ Motion schedules your tasks onto your calendar automatically and moves them when
 
 In a personal OS it belongs with [tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/). Pick one list that holds every task, then decide how much of your day you want an app to plan.
 
-## Where it sits in our picks
+## Where it sits in **lowob**'s picks
 
-It's the also worth a look for letting AI schedule your day in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How we review tools](https://lowob.com/how-we-review/).
+It's the also worth a look for letting AI schedule your day in [The Best Task and Planning Apps for 2027](https://lowob.com/cortex/stack/tasks-and-planning/). It earns the place because it is the most complete tool for letting software schedule the day. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Motion
 
@@ -54,16 +79,16 @@ It's the also worth a look for letting AI schedule your day in [The Best Task an
 
 Compare them all in [Best Task and Planning Apps](https://lowob.com/cortex/stack/tasks-and-planning/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Motion&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Motion&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-**Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
-
-Want this set up as part of a personal OS you own? [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=tool-motion). It starts with a free one-hour consultation.
+Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-motion)
 
 ## Sources
 
 * [Motion official site](https://www.usemotion.com)
-* [Motion pricing and plan details](https://www.usemotion.com/pricing) (checked December 2026)
+* [Motion's pricing page](https://www.usemotion.com/pricing) (checked December 14, 2026)
+* [Motion privacy policy](https://www.usemotion.com/privacy) (checked December 14, 2026)
+* [Motion terms](https://www.usemotion.com/terms) (checked December 14, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -76,7 +101,9 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 ## Content List
 
 1. [Key facts](#key-facts)
-2. [What Motion is](#what-it-is)
-3. [Where it sits in our picks](#our-take)
-4. [Alternatives](#alternatives)
-5. [Sources](#sources)
+2. [Pricing](#pricing)
+3. [Watch-outs](#watch-outs)
+4. [What Motion is](#what-it-is)
+5. [Where it sits in **lowob**'s picks](#our-take)
+6. [Alternatives](#alternatives)
+7. [Sources](#sources)

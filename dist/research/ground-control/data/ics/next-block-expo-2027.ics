@@ -6,16 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Next Block Expo 2027 (NBX\, Finance Special Edition)
 BEGIN:VEVENT
 UID:next-block-expo-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270520
 SUMMARY:Next Block Expo 2027 (NBX\, Finance Special Edition)
-LOCATION:Multikino Zlote Tarasy\, Warsaw\, Poland
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ne
- xtblockexpo.com/agenda\nDetails: https://lowob.com/research/ground-contr
- ol/events/next-block-expo-2027/
-URL:https://lowob.com/research/ground-control/events/next-block-expo-2027
- /
+LOCATION:Multikino Złote Tarasy\, Warsaw\, Poland
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://next
+ blockexpo.com/agenda\nDetails: https://lowob.com/research/ground-control/e
+ vents/next-block-expo-2027/
+URL:https://lowob.com/research/ground-control/events/next-block-expo-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

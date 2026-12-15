@@ -4,7 +4,7 @@ Source: https://lowob.com/research/approval-rate-measures-fatigue-too/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-11
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Approval rate rises when AI improves and when reviewers get tired. Cheap measures that tell the two apart, and how to report human-in-the-loop quality honestly.
@@ -13,7 +13,7 @@ Function: Strategy
 
 <section id="answer">
 
-"Accepted without edit" rises when an AI system improves. It also rises when reviewers get tired, trust fluent text, stop seeing hard cases, or ask for less. Read alone, the number cannot tell these apart, and the people producing it cannot either: experienced developers in a 2025 randomized trial were 19% slower with AI and believed they were 20% faster. A few cheap measures can separate improvement from fatigue. Report approval rate beside them or not at all.
+"Accepted without edit" rises when an AI system improves. It also rises when reviewers get tired, trust fluent text, stop seeing hard cases, or ask for less. Read alone, the number cannot tell these apart, and the people producing it cannot either: experienced developers in an early-2025 randomized trial were 19% slower with AI and believed they were 20% faster. A few cheap measures can separate improvement from fatigue. Report approval rate beside them or not at all.
 
 </section>
 
@@ -40,7 +40,7 @@ It is the most popular metric in human-in-the-loop AI: the share of outputs appr
 
 Asking reviewers whether they are still paying attention does not work, because people misjudge their own performance with AI. METR's randomized trial in early 2025 followed 16 experienced open-source developers across 246 real tasks in codebases they knew well. Before starting, they predicted AI tools would make them 24% faster. Measured completion time rose by 19%. Afterwards, they estimated AI had made them 20% faster.
 
-If experienced professionals misjudge their own speed by that margin, reviewers will misjudge their own vigilance. Self-report cannot rescue this metric. Only independent measurement can.
+METR said in its [February 2026 update](https://metr.org/blog/2026-02-24-uplift-update/) that the speed result is out of date and that newer tools likely give a speedup; the gap between felt and measured speed is the part that carries over. If experienced professionals misjudge their own speed by that margin, reviewers will misjudge their own vigilance. Self-report cannot rescue this metric. Only independent measurement can.
 
 > A rising approval rate with flat or falling error detection is a warning sign.
 
@@ -106,12 +106,15 @@ Alert fatigue is the habit of dismissing frequent prompts without reading them; 
 - [van der Sijs, Aarts, Vulto and Berg, Overriding of drug safety alerts in computerized physician order entry](https://repub.eur.nl/pub/60465), *Journal of the American Medical Informatics Association* 13(2), 2006. Peer-reviewed review of 17 studies; clinical setting, and many overrides were judged appropriate.
 - [Parasuraman and Manzey, Complacency and Bias in Human Use of Automation: An Attentional Integration](https://trid.trb.org/View/1085175), *Human Factors* 52(3), June 2010. Peer-reviewed review; predates generative AI.
 - [The Register, AI coding tools make developers slower but they think they're faster, study finds](https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/), July 11, 2025. Trade press report of METR's randomized trial; 16 developers, one task type, early-2025 tools.
+- [METR, uplift update](https://metr.org/blog/2026-02-24-uplift-update/), February 24, 2026. METR says its early-2025 result is out of date and points to a likely speedup with newer tools, while calling its new data unreliable.
 - [US GAO, GAO-16-704: TSA should ensure testing data are complete and fully used](https://www.gao.gov/assets/gao-16-704.pdf), September 2016. Government audit of airport screening tests; used here for the seeded-test method only, with no AI evidence.
 - The four-force, measures and reading tables are **lowob**'s framework.
 
 ## Changelog
 
 - Sep 11, 2026: First published.
+
+Dec 14, 2026: Added METR's February 2026 note that its early-2025 slowdown result is out of date.
 
 ## Related research
 

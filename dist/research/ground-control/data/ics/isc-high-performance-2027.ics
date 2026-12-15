@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ISC High Performance 2027
+BEGIN:VEVENT
+UID:isc-high-performance-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:ISC High Performance 2027
+LOCATION:CCH - Congress Center Hamburg\, Congressplatz 1\, 20355 Hamburg\, 
+ Hamburg\, Germany
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ isc-hpc.com/\nDetails: https://lowob.com/research/ground-control/events/is
+ c-high-performance-2027/
+URL:https://lowob.com/research/ground-control/events/isc-high-performance-2
+ 027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

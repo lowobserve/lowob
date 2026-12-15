@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-regulation-tracker/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: One table of AI rules by jurisdiction: EU, US federal, California, Colorado, New York, Texas, Korea and China, with status, effective date, scope and source.
@@ -141,7 +141,7 @@ Here is the shape of one row in the feed:
 
 ## What's not on the tracker yet
 
-The tracker leaves out rules that are only proposals, and dates that couldn't be confirmed from a source. That includes any federal preemption bill in Congress, which hasn't passed, and the federal framework Executive Order 14365 asked advisers to propose. The Commission's high-risk classification guidelines, due by August 2027, will be added once they're published.
+The tracker leaves out rules that are only proposals, and dates without a source. That includes any federal preemption bill in Congress, which hasn't passed, and the federal framework Executive Order 14365 asked advisers to propose. The Commission's high-risk classification guidelines, due by August 2027, will be added once they're published.
 
 ## What **lowob** would do
 
@@ -188,14 +188,14 @@ Two things took effect. Generative AI systems placed on the EU market before Aug
 In this series · EU AI Act
 
 - [The EU AI Act for Commercial Teams: What Applies and When](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/) Hub
-- [The EU AI Act After the Omnibus: What Commercial Teams Do Now](https://lowob.com/research/eu-ai-act-after-the-omnibus/) After the Omnibus
-- [EU AI Act Logging Requirements: Articles 12, 19 and 26 Explained](https://lowob.com/research/eu-ai-act-logging-requirements/) Logging rules
-- [What Is AI Literacy, and What Does the EU AI Act Require?](https://lowob.com/research/what-is-ai-literacy/) AI literacy duty
+- [The EU AI Act After the Omnibus: What Commercial Teams Do Now](https://lowob.com/research/eu-ai-act-after-the-omnibus/)After the Omnibus
+- [EU AI Act Logging Requirements: Articles 12, 19 and 26 Explained](https://lowob.com/research/eu-ai-act-logging-requirements/)Logging rules
+- [What Is AI Literacy, and What Does the EU AI Act Require?](https://lowob.com/research/what-is-ai-literacy/)AI literacy duty
 
 On the calendar · **groundcontrol**
 
-- Dec 2, 2026 [EU AI Act: new prohibitions and synthetic-content marking apply](https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article) Rule
-- Jan 1, 2027 [Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec) Rule
+- Dec 2, 2026[EU AI Act: new prohibitions and synthetic-content marking apply](https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article)Rule
+- Jan 1, 2027[Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec)Rule
 
 [See every date →](https://lowob.com/research/ground-control/)
 
@@ -209,9 +209,9 @@ Pick the one row dated January 1, 2027 that touches your product, and name an ow
 
 ## In the news
 
-- November 28, 2026 · cao.go.jp [Japan Drafts AI Rules That Would Require Harm Reporting From Widely Used AI Services](https://lowob.com/news/japan-draft-ai-rules-harm-reporting/) A Cabinet Office working group draft would require providers of high-performance AI services used widely in Japan to take safety measures and report serious harm, with recommendations, orders and penalties behind it.
-- November 27, 2026 · fca.org.uk [UK May Pull DeFi Front Ends Into Its Crypto Regime. The Authorization Window Closes Feb 28](https://lowob.com/news/uk-fca-defi-crypto-regime/) The FCA is finishing guidance on how its crypto regime treats DeFi, with final perimeter guidance due in January 2027. The authorization window closes Feb 28, 2027 and the regime starts Oct 25, 2027.
-- November 25, 2026 · regulationtomorrow.com [EU Banking Regulator Floats Rules for DeFi Lending Built on Unauthorized Stablecoins](https://lowob.com/news/eba-stablecoins-defi-report/) The EBA found stablecoins are DeFi's main source of cash and collateral and listed options including a ban on DeFi lending in non-MiCA stablecoins.
+- November 28, 2026 · cao.go.jp[Japan Drafts AI Rules That Would Require Harm Reporting From Widely Used AI Services](https://lowob.com/news/japan-draft-ai-rules-harm-reporting/)A Cabinet Office working group draft would require providers of high-performance AI services used widely in Japan to take safety measures and report serious harm, with recommendations, orders and penalties behind it.
+- November 27, 2026 · fca.org.uk[UK May Pull DeFi Front Ends Into Its Crypto Regime. The Authorization Window Closes Feb 28](https://lowob.com/news/uk-fca-defi-crypto-regime/)The FCA is finishing guidance on how its crypto regime treats DeFi, with final perimeter guidance due in January 2027. The authorization window closes Feb 28, 2027 and the regime starts Oct 25, 2027.
+- November 25, 2026 · regulationtomorrow.com[EU Banking Regulator Floats Rules for DeFi Lending Built on Unauthorized Stablecoins](https://lowob.com/news/eba-stablecoins-defi-report/)The EBA found stablecoins are DeFi's main source of cash and collateral and listed options including a ban on DeFi lending in non-MiCA stablecoins.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 

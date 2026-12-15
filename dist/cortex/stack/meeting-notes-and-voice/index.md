@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/cortex/stack/meeting-notes-and-voice/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
 > Summary: The best meeting notes and voice recorders for 2027, compared: Granola, Otter, Plaud NotePin, Fireflies.ai. Who each suits, pricing and what to watch out for.
 
@@ -12,7 +12,7 @@ Published: 2026-12-10 · Updated: 2026-12-10
 
 | Tool | Verdict | Best for | Price |
 | --- | --- | --- | --- |
-| **[Granola](https://lowob.com/cortex/tools/granola/)** | Top pick for meeting notes without a bot on the call | People who take their own notes in calls and want AI to fill in the detail afterwards, with nothing joining the meeting. | Free plan; Business $14 a month. |
+| **[Granola](https://lowob.com/cortex/tools/granola/)** | Top pick for meeting notes without a bot on the call | People who take their own notes in calls and want AI to fill in the detail afterwards, with no bot joining the meeting. | Free plan; Business $14 a month. |
 | **[Otter](https://lowob.com/cortex/tools/otter/)** | Top pick for live transcription on a free plan | Students and professionals who want live captions and searchable transcripts of calls and lectures, starting free. | Free plan; Pro $8.33 a month billed yearly. |
 | **[Plaud NotePin](https://lowob.com/cortex/tools/plaud/)** | Top pick for recording in-person conversations | People whose important conversations happen in person (doctors' visits, site walks, interviews) and who want a small wearable recorder. | $159 device; free 300 minutes a month. |
 | **[Fireflies.ai](https://lowob.com/cortex/tools/fireflies/)** | Also worth a look for a searchable archive of every call | People with many video calls who want every one recorded, transcribed and searchable in one place. | Free plan; Pro $10 a month billed yearly. |
@@ -25,7 +25,7 @@ Prices checked December 2026. Check the vendor's site before you buy.
 
 The pick for your own calls. Write the outline yourself, let it fill the detail, and tell the room you are recording.
 
-**Watch out:** Nothing visible joins the call, so tell people you are transcribing. The free plan keeps only 30 days of history. Not HIPAA compliant. [Read the Granola review](https://lowob.com/cortex/tools/granola/).
+**Watch out:** No bot joins the call; a chat message and an on-video watermark are optional, so tell people you are transcribing. The free plan keeps only 30 days of history. HIPAA workspaces are on Enterprise only, and it trains on anonymized data unless you opt out. [Read the Granola review](https://lowob.com/cortex/tools/granola/).
 
 ### Otter: top pick for live transcription on a free plan
 
@@ -53,15 +53,17 @@ Decide how the audio is captured. A bot that joins the call (Otter, Fireflies) i
 
 [AI email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/), [Tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Family organizer apps](https://lowob.com/cortex/stack/family-organizers/), [Health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Meeting notes and voice recorders&source=cortex-directory). Reviews are free and editorial; nobody pays for a pick.
+Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Meeting notes and voice recorders&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Head to head
 
 * [Otter vs Granola](https://lowob.com/cortex/compare/otter-vs-granola/)
+* [Fireflies vs Otter](https://lowob.com/cortex/compare/fireflies-vs-otter/)
+* [Plaud NotePin vs Granola](https://lowob.com/cortex/compare/plaud-vs-granola/)
 
 ## Common questions
 
-**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. No vendor pays for a listing. [How we review tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval.  [How we review tools](https://lowob.com/how-we-review/).
 
 **How often are these picks updated?** Twice a year. The next review is June 2027, and each review page shows when it was last checked.
 

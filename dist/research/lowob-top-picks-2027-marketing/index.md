@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-01
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Growth
 
 > Summary: The 2027 picks for SEO, AI search visibility, email, social, paid media and analytics, with prices checked December 13, 2026 and an exit test for each tool.
@@ -106,7 +106,7 @@ If you run Braze, watch the Salesforce deal: the companies expect it to close in
 
 Typefully for founders who write, Metricool to schedule and report across many brands, and Discord or Luma where your community already gathers.
 
-[**Typefully**](https://lowob.com/synapse/tools/typefully/) (top pick for founders). A focused place to write for X and LinkedIn. Its pricing page didn't render prices when checked; a third-party listing (Findstack) shows a free plan with 10 posts a month, Creator at $99 a year and Business at $20 per social set a month. Confirm on the vendor's page before you buy.
+[**Typefully**](https://lowob.com/synapse/tools/typefully/) (top pick for founders). A focused place to write for X and LinkedIn. Its page shows no prices in plain text; a third-party listing (Findstack) shows a free plan with 10 posts a month, Creator at $99 a year and Business at $20 per social set a month. Confirm on the vendor's page before you buy.
 
 [**Metricool**](https://lowob.com/synapse/tools/metricool/) (best value). Scheduling, analytics and ad reporting together. Free covers 1 brand and 20 scheduled posts a month; Starter is from $25 a month for 5 brands ($20 annual), and connecting X costs $12 per account a month on top ([Metricool](https://metricool.com/pricing/)).
 
@@ -168,7 +168,7 @@ PostHog for product and site analytics; Clarity, already set up above, for free 
 4. Set one conversion goal and make sure every tool reports against it.
 5. Add paid media last, to amplify what already converts.
 
-Disclosure: no vendor paid for a pick or a listing, and none of these links earn a commission. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
+Reviews are editorial. If **lowob** ever works with a vendor named here, the pick will say so. Prices are as published on December 13, 2026 and change often; check before you buy.
 
 ## Common questions
 
@@ -245,6 +245,6 @@ List every marketing tool you pay for against the categories above in the free [
 
 ## Changelog
 
-- December 13, 2026: Rebuilt on the top picks template. Added key facts, prices checked December 13 on vendor pages, an at-a-glance table with price, exit test and in-depth links, two charts and ten-minute steps. Added HubSpot AEO as the budget AI visibility pick and Seobility as the budget SEO pick. Noted Profound's move to Enterprise-only pricing, Motion's move to sales-led pricing and Salesforce's agreement to buy Braze. Removed an unsourced claim about Bing data and Microsoft Copilot. Typefully's price is labeled third-party because its pricing page didn't render prices.
+- December 13, 2026: Rebuilt on the top picks template. Added key facts, prices checked December 13 on vendor pages, an at-a-glance table with price, exit test and in-depth links, two charts and ten-minute steps. Added HubSpot AEO as the budget AI visibility pick and Seobility as the budget SEO pick. Noted Profound's move to Enterprise-only pricing, Motion's move to sales-led pricing and Salesforce's agreement to buy Braze. Removed an unsourced claim about Bing data and Microsoft Copilot. Typefully's price is labeled third-party because its own page shows no prices in plain text.
 - December 8, 2026: Facts rechecked.
 - December 1, 2026: First published.

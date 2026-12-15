@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-to/
 Publisher: lowob (https://lowob.com)
 
-> Summary: 79 how-to guides from lowob RESEARCH. Step-by-step guides with worked examples.
+> Summary: 87 how-to guides from lowob RESEARCH: step-by-step methods with worked examples for pricing, paid media, AI agents, partnerships and renewals.
 
 **lowob** / SITE MENU
 
@@ -25,7 +25,7 @@ Step-by-step guides with worked examples.
 * [**17**2027 events](https://lowob.com/research/events/)
 * [**875**Everything](https://lowob.com/research/#all)
 
-79 pieces.
+87 pieces.
 
 THE LIBRARY
 
@@ -35,7 +35,7 @@ Search lowob RESEARCH
 
 Topic
 
-Showing 20 of 79 research articles.
+Showing 20 of 87 research articles.
 
 [ResearchBy **Chris Wells** · 8 December 2026
 

@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hong Kong FinTech Week x StartmeupHK 2027
 BEGIN:VEVENT
-UID:hong-kong-fintech-week-2027@lowob.com
-DTSTAMP:20261213T000000Z
+UID:hong-kong-fintech-week-x-startmeuphk-2027@lowob.com
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271106
 SUMMARY:Hong Kong FinTech Week x StartmeupHK 2027
-LOCATION:Hong Kong Convention and Exhibition Centre and multiple venues\,
-  Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.fintechweek.hk/\nDetails: https://lowob.com/research/ground-control/ev
- ents/hong-kong-fintech-week-x-startmeuphk-2027/
-URL:https://lowob.com/research/ground-control/events/hong-kong-fintech-we
- ek-x-startmeuphk-2027/
+LOCATION:Hong Kong Convention and Exhibition Centre and multiple venues\, H
+ ong Kong\, Hong Kong SAR\, China
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ fintechweek.hk/\nDetails: https://lowob.com/research/ground-control/events
+ /hong-kong-fintech-week-x-startmeuphk-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-fintech-week
+ -x-startmeuphk-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

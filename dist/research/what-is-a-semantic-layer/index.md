@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-semantic-layer/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-05-21
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Intelligence
 
 > Summary: A semantic layer defines each metric once for every dashboard and AI agent. dbt and Cube examples, MCP access for agents, Apache Ossie, and where to start.
@@ -200,7 +200,7 @@ Through an MCP server that the semantic layer vendor runs. MCP, the [Model Conte
 | `query_metrics` | Runs a metric query with filters and grouping |
 | `get_metrics_compiled_sql` | Shows the SQL without running it |
 
-dbt's docs say access to the Semantic Layer API depends on your plan. This page couldn't confirm which plans include it, so check with dbt before you design around it. The server's other tool groups split by location: dbt commands and Codegen run on the local server only, while SQL, Discovery, Admin API, dbt LSP, Product Docs and server metadata tools are on both.
+dbt's docs say access to the Semantic Layer API depends on your plan. Which plans include it is not published, so check with dbt before you design around it. The server's other tool groups split by location: dbt commands and Codegen run on the local server only, while SQL, Discovery, Admin API, dbt LSP, Product Docs and server metadata tools are on both.
 
 **Cube.** Cube runs a hosted MCP endpoint at `https://cubecloud.dev/mcp` ([Cube](https://docs.cube.dev/docs/integrations/mcp-server), checked December 13, 2026). People sign in with OAuth (Authorization Code with PKCE), and backends can use an API key. Cube's docs list Claude, ChatGPT, Codex and Cursor (through mcp-remote), plus Microsoft 365 Copilot in preview, where you contact Cube support. It's available on all plans for users with the Viewer role or higher. Workbooks need Explorer, and the tools that edit the data model are limited to Admin and Developer roles by default.
 
@@ -268,7 +268,7 @@ A tool asks for a metric by name, with dimensions and filters. The layer's engin
 
 ### What is the best tool for building a semantic layer?
 
-It depends on where your data work already lives. The dbt Semantic Layer fits teams already modeling in dbt; Cube fits teams serving many apps and agents through views. The full comparison is in [semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/).
+Pick by where your data work already lives. The dbt Semantic Layer fits teams already modeling in dbt; Cube fits teams serving many apps and agents through views. The full comparison is in [semantic layer tools compared](https://lowob.com/research/semantic-layer-tools-compared/).
 
 ### What is a semantic layer for AI and BI?
 

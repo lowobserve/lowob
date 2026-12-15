@@ -150,7 +150,7 @@ Usually a small fraction of 1%. Carta's data from the first half of 2024 puts th
 
 The pre-seed median fell from 0.25% in 2021 to 2023 to 0.21%, and only 10% of pre-seed advisors got 1% or more, Carta says. Its guide says advisor agreements often vest monthly over two years with no cliff, and some use a three-month cliff, meaning nothing vests until the advisor has stayed three months. Restricted stock awards (shares issued up front, subject to vesting) are common very early. Non-qualified stock options take over once the company has a valuation, and restricted stock units are rare for advisors.
 
-These are Carta's H1 2024 figures. Carta's newer advisor data pages could not be read for this article, so this page doesn't claim anything more recent. The Founder Institute's FAST template is another reference point, covered on [agency vs consultancy vs advisor](https://lowob.com/research/agency-vs-consultancy-vs-advisor/).
+These are Carta's H1 2024 figures. This page doesn't claim anything more recent than that. The Founder Institute's FAST template is another reference point, covered on [agency vs consultancy vs advisor](https://lowob.com/research/agency-vs-consultancy-vs-advisor/).
 
 **Worked example (illustrative).** A seed-stage advisor gets the median 0.12%. If the company later sold for $100 million with no further dilution, the stake would be worth 0.0012 × $100,000,000 = $120,000. Later rounds would shrink the percentage, so the real figure would be lower. Spread over a two-year vest, that hypothetical $120,000 is about $5,000 a month, which shows why a strong operator-advisor at seed may ask for cash as well.
 

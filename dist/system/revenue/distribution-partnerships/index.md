@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/distribution-partnerships/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Structure deals that get your product or content in front of more of the right people.
+> Summary: Structure deals that get your product or content in front of more of the right people. Main deliverable: deal framework, 4 to 6 weeks after a lowob READ.
 
 [Revenue](https://lowob.com/revenue/)
 
-Structure deals that get your product or content in front of more of the right people.
+Structure deals that get your product or content in front of more of the right people. Main deliverable: deal framework, 4 to 6 weeks after a lowob READ.
 
 A partner can carry, resell or syndicate your product or content to people you can’t reach alone. We settle scope, rights, economics and performance measures before deal talks start.
 

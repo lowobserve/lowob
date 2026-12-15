@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/events/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Turn an event into the right meetings, useful feedback, and clear follow-up.
+> Summary: Turn an event into the right meetings, useful feedback, and clear follow-up. Main deliverable: meeting targets. Takes 4 to 8 weeks, after a lowob READ audit.
 
 [Growth](https://lowob.com/growth/)
 
-Turn an event into the right meetings, useful feedback, and clear follow-up.
+Turn an event into the right meetings, useful feedback, and clear follow-up. Main deliverable: meeting targets. Takes 4 to 8 weeks, after a lowob READ audit.
 
 A conference, dinner or workshop pays off in the meetings it produces. We start from the outcome you need, then choose the format and plan the meetings before you arrive.
 

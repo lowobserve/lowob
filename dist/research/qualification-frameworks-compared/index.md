@@ -4,7 +4,7 @@ Source: https://lowob.com/research/qualification-frameworks-compared/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-25
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: BANT, CHAMP, MEDDICC and SPICED test different things. What each one checks, what the evidence says, and how to pick one that fits the deals you sell.
@@ -136,7 +136,7 @@ Turn each element into a CRM field with an evidence note, make named elements a 
 - [Forrester, Saying Goodbye to MQLs](https://www.forrester.com/blogs/saying-goodbye-to-mqls-sweet-and-no-sorrow), November 2023, by Simon Daniels. Analyst blog; client conversion figures are not independently audited.
 - [Gartner, Gartner Sales Survey Finds 67% of B2B Buyers Prefer a Rep-Free Experience](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience), March 2026. Survey of 646 B2B buyers, August to September 2025.
 - [Ebsta and Pavilion, 2024 B2B Sales Benchmarks](https://www.ebsta.com/ebsta-pavilion-b2b-sales-benchmarks-2024/), 2024. Vendor dataset of 4.2 million opportunities; relative figures without published baselines.
-- [MEDDICC, Who Created MEDDIC?](https://meddicc.com/resources/who-created-meddic). Published by a training firm that sells the method; origin claims not independently verified.
+- [MEDDICC, Who Created MEDDIC?](https://meddicc.com/resources/who-created-meddic). Published by a training firm that sells the method; origin claims are the firm's own.
 - [MEDDICC, MEDDPICC](https://www.meddicc.com/meddpicc). Training firm's definitions of each element.
 - [Challenger, How to Overcome Customer Indecision Using the JOLT Effect Approach](https://challengerinc.com/losing-to-customer-indecision/), February 2024. Summary of Dixon and McKenna's research on about 2.5 million sales conversations; published by a training firm.
 

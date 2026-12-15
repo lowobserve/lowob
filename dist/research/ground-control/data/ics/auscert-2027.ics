@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AusCERT2027 Cyber Security Conference
+BEGIN:VEVENT
+UID:auscert-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:AusCERT2027 Cyber Security Conference
+LOCATION:RACV Royal Pines Resort\, Ross Street\, Benowa QLD 4217\, Gold Coa
+ st\, Australia
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
+ erence.auscert.org.au/\nDetails: https://lowob.com/research/ground-control
+ /events/auscert-2027/
+URL:https://lowob.com/research/ground-control/events/auscert-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

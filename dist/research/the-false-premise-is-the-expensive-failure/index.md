@@ -4,16 +4,16 @@ Source: https://lowob.com/research/the-false-premise-is-the-expensive-failure/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-02
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
-> Summary: AI systems have become good at saying "I don't know". They remain bad at saying "that's not right any more".
+> Summary: AI systems have become good at saying "I don't know". They remain bad at saying "that's not right any more". How to test for the false premise.
 
 *[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
 
 <section id="answer">
 
-AI systems have become good at saying "I don't know". They remain bad at saying "that's not right any more". In one 2026 benchmark, a widely used memory layer declined to answer 99.3% of questions about facts it had never seen, but resolved only 14.6% of prompts whose premise contradicted what it remembered. The second failure is the one that costs money. The fix is a premise check against the record, run on questions tied to live decisions and tested on your own reversed views.
+AI systems have become good at saying "I don't know". They remain bad at saying "that's not right any more". How to test for the false premise. In one 2026 benchmark, a widely used memory layer declined to answer 99.3% of questions about facts it had never seen, but resolved only 14.6% of prompts whose premise contradicted what it remembered. The second failure is the one that costs money. The fix is a premise check against the record, run on questions tied to live decisions and tested on your own reversed views.
 
 </section>
 

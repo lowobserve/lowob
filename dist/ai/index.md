@@ -21,7 +21,7 @@ Find the right tool for your stack, the research behind a decision, or the grant
 
 ### Find the best tools
 
-The reviews and category pages that fit, from 150 reviewed tools.
+The reviews and category pages that fit, from 173 reviewed tools.
 
 ### Put together a plan
 
@@ -41,9 +41,9 @@ What's coming, checked at the source, with the date.
 
 For each question it finds the closest matches across six parts of lowob.com and links them. Open a section to see what it searches. The examples are illustrative.
 
-Tool reviews and directories150 reviews · 582 tools
+## Tool reviews and directories173 reviews · 578 tools
 
-Every **lowob** SYNAPSE and **lowob** CORTEX review, the 55 category pages and the 582-tool stack directory. It brings back the reviews and category pages closest to your question.
+Every **lowob** SYNAPSE and **lowob** CORTEX review, the 92 category pages and the 578-tool stack directory. It brings back the reviews and category pages closest to your question.
 
 Try asking
 
@@ -85,7 +85,7 @@ What it pulls
 * [NVIDIA GTC](https://lowob.com/research/ground-control/events/)15 to 18 March 2027, San Jose.
 * [EU AI Act: high-risk obligations](https://lowob.com/research/ground-control/regulation/)From 2 December 2027.
 
-The groundcontrol directory296 organizations
+## The groundcontrol directory385 organizations
 
 Funders, accelerators, events, vendors and reviewed tools across AI, Web3 and fintech, including public funding listings marked “Not yet checked”.
 
@@ -115,7 +115,7 @@ Pass your question to the team from any search, or book a free one-hour consulta
 
 ### Get your tool reviewed
 
-Built a tool that belongs in the directory? Suggest it. Reviews are free and editorial; nobody pays for a listing or a pick.
+Built a tool that belongs in the directory? Suggest it. Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 [Suggest a tool →](https://lowob.com/contact/?offer=review&source=lowob-ai)
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/raising-in-a-regulated-category/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-06-11
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Fintech investors underwrite trust and durability as well as growth. Show the license as an asset, economics per funded account, and the losses in the model.
@@ -60,7 +60,7 @@ Losses are fraud, chargebacks, credit losses if you lend, and operational errors
 
 If you run on a partner bank or a BaaS provider, every experienced fintech investor will ask the same question. What happens if they give notice?
 
-The question has a recent history. Synapse Financial Technologies, a banking-as-a-service intermediary, went bankrupt in April 2024. In September 2024 the FDIC proposed recordkeeping and reconciliation requirements for banks holding custodial deposit accounts with transactional features, which Sullivan & Cromwell described as a response to that bankruptcy and as requiring significant changes to the account structures many banks and fintechs use. Whether a final rule has been issued could not be confirmed. Separately, the 2023 interagency guidance from the OCC, the Federal Reserve and the FDIC sets out how banks must manage third-party relationships across their life cycle, scaled to how critical the activity is. Your partner bank is applying that guidance to you.
+The question has a recent history. Synapse Financial Technologies, a banking-as-a-service intermediary, went bankrupt in April 2024. In September 2024 the FDIC proposed recordkeeping and reconciliation requirements for banks holding custodial deposit accounts with transactional features, which Sullivan & Cromwell described as a response to that bankruptcy and as requiring significant changes to the account structures many banks and fintechs use. A final rule is not cited here. Separately, the 2023 interagency guidance from the OCC, the Federal Reserve and the FDIC sets out how banks must manage third-party relationships across their life cycle, scaled to how critical the activity is. Your partner bank is applying that guidance to you.
 
 They are not asking whether you have a dependency. Almost everyone does. They are asking whether you understand it. The answers they want:
 

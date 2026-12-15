@@ -2,9 +2,9 @@
 
 Source: https://lowob.com/cortex/stack/tasks-and-planning/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-10 · Updated: 2026-12-10
+Published: 2026-12-10 · Updated: 2026-12-14
 
-> Summary: The best tasks and planning apps for 2027: who each pick suits, how it is priced and what to watch out for, from 7 lowob CORTEX reviews.
+> Summary: The best tasks and planning apps for 2027, from 7 lowob CORTEX reviews: who each pick suits, how it is priced and what to watch out for before you switch.
 
 **Our picks:** Todoist (top pick for cross-platform tasks); TickTick (top pick for tasks with a calendar and habits built in); Things 3 (top pick for personal tasks on Apple devices); Apple Reminders (top pick for free tasks on Apple devices); Sunsama (top pick for a daily planning ritual); Motion (also worth a look for letting AI schedule your day); Akiflow (also worth a look for pulling tasks from many apps into one place).
 
@@ -81,16 +81,17 @@ Start with where your devices live and how much planning you want help with. A p
 
 [AI email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/), [Meeting notes and voice recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Family organizer apps](https://lowob.com/cortex/stack/family-organizers/), [Health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Tasks and planning apps&source=cortex-directory). Reviews are free and editorial; nobody pays for a pick.
+Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Tasks and planning apps&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Head to head
 
 * [Todoist vs TickTick](https://lowob.com/cortex/compare/todoist-vs-ticktick/)
 * [Things 3 vs Todoist](https://lowob.com/cortex/compare/things-3-vs-todoist/)
+* [Sunsama vs Akiflow](https://lowob.com/cortex/compare/sunsama-vs-akiflow/)
 
 ## Common questions
 
-**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. No vendor pays for a listing. [How we review tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval.  [How we review tools](https://lowob.com/how-we-review/).
 
 **How often are these picks updated?** Twice a year. The next review is June 2027, and each review page shows when it was last checked.
 

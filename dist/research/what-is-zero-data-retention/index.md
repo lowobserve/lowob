@@ -15,7 +15,7 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** ZDR removes the stored copy of your prompts, which is different from (and stronger than) a promise not to train on them. Every major provider offers some version, and every version has exclusions: stateful features, flagged content, caches. The OpenRouter incident in November 2026 showed the other catch: a ZDR label is only as good as the least careful server in the chain.
+**IN SHORT:** ZDR removes the stored copy of your prompts, which is different from (and stronger than) a promise not to train on them. Every major provider offers some version, and every version has exclusions: stateful features, flagged content, caches. OpenRouter's [notice of November 22, 2026](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/) showed the other catch: a ZDR label is only as good as the least careful server in the chain.
 
 ## Key facts
 

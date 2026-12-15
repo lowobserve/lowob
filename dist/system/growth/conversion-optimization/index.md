@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/conversion-optimization/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Find where buyers drop off and test what gets more qualified people through.
+> Summary: Find where buyers drop off and test what gets more qualified people through. Main deliverable: ranked test list. Takes 4 to 6 weeks, after a lowob READ audit.
 
 [Growth](https://lowob.com/growth/)
 
-Find where buyers drop off and test what gets more qualified people through.
+Find where buyers drop off and test what gets more qualified people through. Main deliverable: ranked test list. Takes 4 to 6 weeks, after a lowob READ audit.
 
 We judge tests on qualified outcomes, so more of the wrong leads doesn’t count as a win.
 

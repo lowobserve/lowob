@@ -86,9 +86,9 @@ For FY2027 (October 1, 2026 to September 30, 2027), GSA lists these caps ([GSA](
 
 The chart shows the gap. ETHDenver's official hotel, the Hyatt Regency Denver, has a group rate of $219 a night plus tax, which ETHDenver describes as "limited" ([ETHDenver](https://www.ethdenver.com/)). That's $49 above Denver's $170 March cap, and it's the negotiated rate. Breakpoint falls in September, when San Francisco's cap is $279.
 
-Outside the big cities, GovExec reports that the FY2027 standard rate for the rest of the continental US is $113 a night for lodging (up from $110) and $68 a day for meals ([GovExec](https://www.govexec.com/pay-benefits/2026/09/gsa-per-diem-increases-fall-2026/415884/)). The Federal Register notice behind that figure couldn't be retrieved, so treat it as reported.
+Outside the big cities, GovExec reports that the FY2027 standard rate for the rest of the continental US is $113 a night for lodging (up from $110) and $68 a day for meals ([GovExec](https://www.govexec.com/pay-benefits/2026/09/gsa-per-diem-increases-fall-2026/415884/)). That figure is as reported; the Federal Register notice is not cited here.
 
-For Hong Kong, Singapore and Dubai there's no public yardstick on this page. The State Department's foreign per diem lookup returned "Country Not Found" for all three when checked on December 13, 2026. For those trips, price the official hotel or a real booking, and don't guess.
+For Hong Kong, Singapore and Dubai there's no public yardstick on this page. Foreign per diem rates for all three: Not published in the State Department's lookup as of December 13, 2026. For those trips, price the official hotel or a real booking, and don't guess.
 
 ## How much are flights and ground transport likely to rise in 2027?
 

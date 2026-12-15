@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-26
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Events
 
 > Summary: The 10 AI conferences worth the trip in 2027 for banks and insurers, with dates checked December 13, 2026, published pass prices and who each one suits.
@@ -201,12 +201,12 @@ Attendance did not count toward rank. Organizers count it differently, and a 5,0
 - **LEAP:** April 12 to 15, Malham near Riyadh; general pass free in advance, VIP $3,150 ([groundcontrol](https://lowob.com/research/ground-control/events/leap-2027/)).
 - **RAISE Summit:** July 6 to 8, Palais des Congrès de Paris; 15,000+ expected ([groundcontrol](https://lowob.com/research/ground-control/events/raise-summit-2027/)).
 - **ITC Vegas:** September 21 to 23, Mandalay Bay, for insurers and insurtech ([groundcontrol](https://lowob.com/research/ground-control/events/itc-vegas-2027/)).
-- **HumanX Europe:** September 20 to 22, RAI Amsterdam. Dates come from press coverage and are not yet on the organizer's page ([groundcontrol](https://lowob.com/research/ground-control/events/humanx-europe-2027/)).
+- **HumanX Europe:** September 20 to 22, RAI Amsterdam. Dates come from press coverage and are not yet on the organizer's page.
 
 ## Left out, and why
 
 - **Evident AI Symposium, New York.** A close fit for AI leaders at banks. The [organizer page](https://evidentinsights.com/events/the-evident-ai-symposium/) read on December 13, 2026 describes only the November 2024 edition, an invitation-only gathering of 200 senior leaders, and gives no 2027 date. It goes on the list when one is posted.
-- **SIFMA Ops.** Not rechecked for this update.
+- **SIFMA Ops.** 2027 dates: Not published here.
 
 ## What a trip costs, and how to judge it
 
@@ -268,7 +268,7 @@ Pick your two events this week and register before the next price step. Every da
 
 [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batche-be-ev1) to sponsor one of these events or buy the event media around it. To speak on a stage or get press at the event instead, see [**lowob** VOICE](https://lowob.com/voice/). Starts with a free one-hour consultation.
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev1). Every claim is checked at the source, and listings are never paid for.
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev1). Every claim is checked at the source.
 
 ## Sources
 

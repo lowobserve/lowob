@@ -4,7 +4,7 @@ Source: https://lowob.com/research/physical-ai-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Physical AI startups raised $47.4B in H1 2026 and Waymo hit 500,000 paid rides a week. What robots, robotaxis and defense AI look like in 2027.
@@ -259,6 +259,6 @@ This piece combines funding data (Crunchbase News), company announcements and pr
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

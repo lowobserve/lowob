@@ -4,10 +4,10 @@ Source: https://lowob.com/research/distribution-when-ad-platforms-restrict-you/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-04-21
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
-> Summary: A rejected ad account is a decision about your category. Your product may be fine. How to map open, restricted and closed channels and build distribution anyway.
+> Summary: A rejected ad account is a decision about your category, not always your product. How to map open, restricted and closed channels and build distribution anyway.
 
 A rejected ad account is a decision about your category. How to map open, restricted and closed channels and keep growing.
 
@@ -127,7 +127,7 @@ Google does not publish a fixed timeline. Its June 2026 European wave gave in-sc
 - [Google Ads, Introducing new verification requirements for certain financial services advertisers (June 2026)](https://support.google.com/adspolicy/answer/17127726?hl=en), posted June 23, 2026. Platform announcement; covers 24 EEA markets only.
 - [Google Ads, Cryptocurrencies and related products policy](https://support.google.com/adspolicy/answer/14009787?hl=en), checked November 16, 2026. Platform policy; approved markets change through dated updates.
 - [Google Ads, Updates to Cryptocurrencies and related products policy (September 2025)](https://support.google.com/adspolicy/answer/16560115?hl=en), posted September 10, 2025. One of several country-by-country updates; Argentina only.
-- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked November 16, 2026. Developer documentation rather than Meta's advertising standards page, which did not render for review; describes US scope.
+- [Meta for Developers, Special Ad Categories](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category), checked November 16, 2026. Developer documentation, not Meta's advertising standards page; describes US scope.
 - [TikTok for Business, Financial services ad policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-financial-services), checked November 16, 2026. Platform policy; rules vary market by market.
 - [Google Ads, Circumventing systems policy](https://support.google.com/adspolicy/answer/15938075?hl=en), checked November 16, 2026. Platform policy.
 - [US Federal Trade Commission, Disclosures 101 for social media influencers](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers), current guidance. US only; other jurisdictions apply their own rules.

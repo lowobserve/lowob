@@ -4,7 +4,7 @@ Source: https://lowob.com/research/partnerships-ecosystems-2027/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
 > Summary: Cloud marketplace sales could reach $85B by 2028 and nearly 60% of Forrester respondents get 40%+ of revenue via partners. What partnerships look like in 2027.
@@ -325,6 +325,6 @@ This combines analyst forecasts (Canalys, Omdia, Futurum, McKinsey, Morgan Stanl
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

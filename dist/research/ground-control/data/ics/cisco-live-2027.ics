@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cisco Live 2027
 BEGIN:VEVENT
 UID:cisco-live-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270611
 SUMMARY:Cisco Live 2027
 LOCATION:Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.ciscolive.com/global/cisco-live-2027.html\nDetails: https://lowob.com/
- research/ground-control/events/cisco-live-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ciscolive.com/global/cisco-live-2027.html\nDetails: https://lowob.com/rese
+ arch/ground-control/events/cisco-live-2027/
 URL:https://lowob.com/research/ground-control/events/cisco-live-2027/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

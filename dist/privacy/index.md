@@ -3,7 +3,7 @@
 Source: https://lowob.com/privacy/
 Publisher: lowob (https://lowob.com)
 
-> Summary: What we collect when you send a brief or read the site; why; who sees it; and how to ask us to stop.
+> Summary: What lowob collects when you send a brief or read the site, why it collects it, who sees it, and how to ask lowob to stop. The privacy policy in plain language.
 
 **lowob** / SITE MENU
 
@@ -13,35 +13,35 @@ Commercial systems, research, deadlines and the news that moves markets.
 
 LEGAL / **lowob**
 
-What we collect when you send a brief or read the site; why; who sees it; and how to ask us to stop.
+What **lowob** collects when you send a brief or read the site; why; who sees it; and how to ask **lowob** to stop.
 
-Effective 9 December 2026 · Chris Wells, trading as **lowob** · Los Angeles · chris@**lowob**.com
+Effective December 9, 2026 · Chris Wells, trading as **lowob** · Los Angeles · chris@**lowob**.com
 
 01
 
 ## Who is responsible
 
-Chris Wells, trading as **lowob**, Los Angeles, California, is the controller of the personal data described here. **lowob** is not yet incorporated; when it is, this policy will name the entity and the commitments below carry over unchanged. Contact for anything in this policy: chris@**lowob**.com.
+Chris Wells, trading as **lowob**, Los Angeles, California, is the controller of the personal data described here. **lowob** is not yet incorporated; when it is, this policy will name the entity and the commitments below carry over unchanged. In this policy, “**lowob**” means Chris Wells, a sole proprietor trading as **lowob**. Contact for anything in this policy: chris@**lowob**.com.
 
 02
 
 ## What we collect
 
-When you send a brief we receive your name, email address, company, the problem and budget band you selected, and whatever you write in the form. We may also receive aggregate site-usage information and correspondence or notes connected to a conversation or engagement. We do not buy data about you and do not collect payment-card details on the site; engagements are invoiced.
+When you send a brief **lowob** receives your name, email address, company, the problem and budget band you selected, and whatever you write in the form. **lowob** may also receive aggregate site-usage information and correspondence or notes connected to a conversation or engagement. **lowob** does not buy data about you and does not collect payment-card details on the site; engagements are invoiced.
 
-When you search with **lowob** AI, the search runs in your browser and your question is not sent to us. If you choose “Pass this to the team” and tick the consent box, we receive your name, email and question, as with a brief.
+When you search with **lowob** AI, the search runs in your browser and your question is not sent to **lowob**. If you choose “Pass this to the team” and tick the consent box, **lowob** receives your name, email and question, as with a brief.
 
 03
 
 ## Why we use it
 
-We use information to reply to your brief and hold the conversation it starts, understand which pages are read, keep the site working, and meet legal, accounting and tax obligations. We do not use your data for automated decisions that have a legal or similarly significant effect on you.
+**lowob** uses information to reply to your brief and hold the conversation it starts, understand which pages are read, keep the site working, and meet legal, accounting and tax obligations. **lowob** does not use your data for automated decisions that have a legal or similarly significant effect on you.
 
 04
 
 ## Who sees it
 
-The people at **lowob** who need it to reply or do the work; specialists brought into an engagement under confidentiality; service providers that process information on our instructions; and authorities where the law requires. We do not sell personal data and do not share it for cross-context behavioral advertising.
+The people at **lowob** who need it to reply or do the work; specialists brought into an engagement under confidentiality; service providers that process information on **lowob** instructions; and authorities where the law requires. **lowob** does not sell personal data and does not share it for cross-context behavioral advertising.
 
 05
 
@@ -53,37 +53,37 @@ The site sets no advertising or tracking cookies. Analytics, if used, runs witho
 
 ## Where it goes
 
-Data may be stored in the United States and accessed from the EU. Where information about people in the EU, UK or Switzerland is transferred to the US, we rely on recognized contractual safeguards or the provider’s applicable certification.
+Data may be stored in the United States and accessed from the EU. Where information about people in the EU, UK or Switzerland is transferred to the US, **lowob** relies on recognized contractual safeguards or the provider’s applicable certification.
 
 07
 
 ## How long we keep it
 
-A brief that does not become an engagement is kept for twenty-four months from our last exchange. A brief that does is kept for the life of the engagement and seven years after. Aggregate analytics may be kept for twenty-six months. Email and call notes are kept as long as the conversation or engagement they belong to.
+A brief that does not become an engagement is kept for twenty-four months from the last exchange with **lowob**. A brief that does is kept for the life of the engagement and seven years after. Aggregate analytics may be kept for twenty-six months. Email and call notes are kept as long as the conversation or engagement they belong to.
 
 08
 
 ## Your rights
 
-You can ask what personal data we hold about you, ask us to correct or delete it, ask for a usable copy, object to certain uses, and withdraw consent where consent is the basis. Write to chris@**lowob**.com. We do not sell or share personal information, so there is nothing to opt out of.
+You can ask what personal data **lowob** holds about you, ask **lowob** to correct or delete it, ask for a usable copy, object to certain uses, and withdraw consent where consent is the basis. Write to chris@**lowob**.com. **lowob** does not sell or share personal information, so there is nothing to opt out of.
 
 09
 
 ## Security
 
-Data is held with providers that encrypt it in transit and at rest, behind accounts with two-factor authentication, and is accessible only to the people who need it. No system is perfectly secure; if a breach affects your data we will tell you and the relevant authority as the law requires.
+Data is held with providers that encrypt it in transit and at rest, behind accounts with two-factor authentication, and is accessible only to the people who need it. No system is perfectly secure; if a breach affects your data **lowob** will tell you and the relevant authority as the law requires.
 
 10
 
 ## Children
 
-The site is for businesses. We do not knowingly collect data from anyone under eighteen, and we delete it if we learn we have.
+The site is for businesses. **lowob** does not knowingly collect data from anyone under eighteen, and deletes it if it learns it has.
 
 11
 
 ## Changes
 
-When this policy changes, the effective date changes. If a change materially affects how we use data you already gave us, we will contact you first. Questions go to chris@**lowob**.com.
+When this policy changes, the effective date changes. If a change materially affects how **lowob** uses data you already gave **lowob**, **lowob** will contact you first. Questions go to chris@**lowob**.com.
 
 [**lowob**](https://lowob.com/)
 

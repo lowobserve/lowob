@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in São Paulo\, 2027
+BEGIN:VEVENT
+UID:gitex-ai-latam-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:GITEX AI LATAM 2027
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gitex.com/media/gitex-expands-to-latin-america-propelling-us950-billion-di
+ gital-future\nDetails: https://lowob.com/research/ground-control/events/gi
+ tex-ai-latam-2027/
+URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apas-show-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:APAS Show 2027
+LOCATION:Expo Center Norte\, Rua José Bernardo Pinto\, 333\, Vila Guilherm
+ e\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://apas
+ show.com/\nDetails: https://lowob.com/research/ground-control/events/apas-
+ show-2027/
+URL:https://lowob.com/research/ground-control/events/apas-show-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vtex-day-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270604
+SUMMARY:VTEX DAY 2027
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ vtex.com/pt-br/vtexday\nDetails: https://lowob.com/research/ground-control
+ /events/vtex-day-2027/
+URL:https://lowob.com/research/ground-control/events/vtex-day-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-cybersecurity-and-risk-management-summit-brazil-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270805
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:/
+ /lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-m
+ anagement-summit-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-brazil-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:febraban-tech-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Febraban Tech 2027
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://febr
+ abantech.febraban.org.br/\nDetails: https://lowob.com/research/ground-cont
+ rol/events/febraban-tech-2027/
+URL:https://lowob.com/research/ground-control/events/febraban-tech-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mind-the-sec-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Mind The Sec 2027 (a Black Hat event)
+LOCATION:Transamerica Expo Center\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ mindthesec.com.br/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/mind-the-sec-2027/
+URL:https://lowob.com/research/ground-control/events/mind-the-sec-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-it-symposium-xpo-brazil-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Gartner IT Symposium/Xpo 2027 (Brazil)
+LOCATION:Sheraton São Paulo WTC Hotel\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/la/symposium-brazil\nDetails: https://lowob.com
+ /research/ground-control/events/gartner-it-symposium-xpo-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-it-symposium-x
+ po-brazil-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:futurecom-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Futurecom 2027
+LOCATION:São Paulo Expo\, Rodovia dos Imigrantes\, km 1.5\, São Paulo\, B
+ razil
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ futurecom.com.br/\nDetails: https://lowob.com/research/ground-control/even
+ ts/futurecom-2027/
+URL:https://lowob.com/research/ground-control/events/futurecom-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

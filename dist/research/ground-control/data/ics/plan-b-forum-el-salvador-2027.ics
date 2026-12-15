@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Plan B Forum El Salvador 2027
 BEGIN:VEVENT
 UID:plan-b-forum-el-salvador-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Plan B Forum El Salvador 2027
 LOCATION:Museo Marte\, San Salvador\, El Salvador
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.tickettailor.com/events/planbelsalvador/2043475\nDetails: https://lowo
- b.com/research/ground-control/events/plan-b-forum-el-salvador-2027/
-URL:https://lowob.com/research/ground-control/events/plan-b-forum-el-salv
- ador-2027/
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ tickettailor.com/events/planbelsalvador/2043475\nDetails: https://lowob.co
+ m/research/ground-control/events/plan-b-forum-el-salvador-2027/
+URL:https://lowob.com/research/ground-control/events/plan-b-forum-el-salvad
+ or-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

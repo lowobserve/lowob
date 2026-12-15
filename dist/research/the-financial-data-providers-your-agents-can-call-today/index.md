@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-financial-data-providers-your-agents-can-
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-10-20
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Financial data providers with MCP servers for AI agents: FactSet, LSEG and Bloomberg ranked, plus self-serve APIs such as Alpha Vantage with prices.
@@ -143,7 +143,7 @@ Most adoption figures come from earnings calls and releases. They're statements 
 | MSCI | Index data: performance, exposures, constituents, methodology | ChatGPT app and Claude connector since February 24, 2026 |
 | Verisk | Insurance underwriting and restoration estimating data | Two MCP connectors in Claude, announced May 5, 2026 |
 
-Current terms for Nasdaq's and ICE's agent offerings couldn't be confirmed on their own pages, so they aren't listed. Fitch is left out because it supplies content into a third-party platform rather than running its own; Morningstar's assistant lives inside its own adviser workflow and isn't yet a service other agents can call.
+Nasdaq's and ICE's agent offerings aren't listed; current terms: Not published. Fitch is left out because it supplies content into a third-party platform rather than running its own; Morningstar's assistant lives inside its own adviser workflow and isn't yet a service other agents can call.
 
 ## Self-serve: developer data APIs with official MCP servers
 
@@ -228,7 +228,7 @@ On the calendar · **groundcontrol**
 
 - Nov 30, 2026 [Filecoin Kernel FY27, intake closes](https://lowob.com/research/ground-control/deadlines/#2026-11-30-filecoin-kernel-fy27-intake-closes) Deadline
 - Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
-- Dec 1, 2026 [INSEAD AI Founder Sprint 2027 applications close](https://lowob.com/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close) Deadline
+- Dec 1, 2026[INSEAD AI Founder Sprint 2027 applications close](https://lowob.com/research/ground-control/deadlines/#2026-12-01-insead-ai-founder-sprint-2027-applications-close)Deadline
 
 [See every date →](https://lowob.com/research/ground-control/)
 
@@ -244,11 +244,11 @@ LISTED HERE, OR SHOULD BE?
 
 ## Tell **lowob** what is new.
 
-Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source, and listings are never paid for.
+Building a product or service that belongs here? Running a raise, a program or a deadline founders should know about? Changed your pricing, terms or dates? Send a brief and it will be reviewed for the next update. Every claim is checked at the source.
 
 ## In the news
 
-- October 13, 2026 · IT Brief UK [Bloomberg launches Enterprise MCP for AI data access](https://lowob.com/news/#2026-10-13-bloomberg-launches-enterprise-mcp-for-ai-data-access) Licensed market data is now reachable by agents through a standard connector. Check the license before you check the latency.
+- October 13, 2026 · IT Brief UK[Bloomberg launches Enterprise MCP for AI data access](https://lowob.com/news/#2026-10-13-bloomberg-launches-enterprise-mcp-for-ai-data-access)Licensed market data is now reachable by agents through a standard connector. Check the license before you check the latency.
 
 Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 

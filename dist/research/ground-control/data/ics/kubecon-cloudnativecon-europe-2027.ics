@@ -6,18 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:KubeCon + CloudNativeCon Europe 2027
 BEGIN:VEVENT
 UID:kubecon-cloudnativecon-europe-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:KubeCon + CloudNativeCon Europe 2027
-LOCATION:Fira Gran Via (North Access)\, Carrer del Foc\, 37\, 08038 Barce
- lona\, Spain
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ev
- ents.linuxfoundation.org/kubecon-cloudnativecon-europe/\nDetails: https:
- //lowob.com/research/ground-control/events/kubecon-cloudnativecon-europe
- -2027/
-URL:https://lowob.com/research/ground-control/events/kubecon-cloudnativec
- on-europe-2027/
+LOCATION:Fira Gran Via\, Barcelona\, Spain
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/kubecon-cloudnativecon-europe/\nDetails: https://lo
+ wob.com/research/ground-control/events/kubecon-cloudnativecon-europe-2027/
+URL:https://lowob.com/research/ground-control/events/kubecon-cloudnativecon
+ -europe-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

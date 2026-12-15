@@ -4,14 +4,14 @@ Source: https://lowob.com/research/developers-marketplaces-and-the-answer-engine
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-04-16
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Distribution
 
-> Summary: AI distribution runs through the platforms you plug into, the assistants buyers ask, and the people who build on you.
+> Summary: AI distribution runs through the platforms you plug into, the assistants buyers ask and the people who build on you. Pick one lead motion; spend on paid last.
 
 <section id="answer">
 
-AI distribution runs through the platforms you plug into, the assistants buyers ask, and the people who build on you. Pick one lead motion, layer the compounding channels, and spend on paid last. The evidence for each channel is now concrete: 45% of B2B buyers in Gartner's 2026 survey had used generative AI during a purchase, cloud marketplaces let buyers spend committed cloud budgets on your product, and product-led adoption carried 27% of AI application spend in Arial,Helvetica,sans-serif Ventures' 2025 survey.
+AI distribution runs through the platforms you plug into, the assistants buyers ask and the people who build on you. Pick one lead motion; spend on paid last. Pick one lead motion, layer the compounding channels, and spend on paid last. The evidence for each channel is now concrete: 45% of B2B buyers in Gartner's 2026 survey had used generative AI during a purchase, cloud marketplaces let buyers spend committed cloud budgets on your product, and product-led adoption carried 27% of AI application spend in Menlo Ventures' 2025 survey.
 
 </section>
 

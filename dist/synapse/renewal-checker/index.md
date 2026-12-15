@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/synapse/renewal-checker/
 Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Published: 2026-12-09 · Updated: 2026-12-14
 
 > Summary: Sort every software contract into high, moderate or low exposure before renewal, get notice dates and a 90-day calendar, and test build versus buy.
 
@@ -54,7 +54,7 @@ In 2026, 32% of organizations decided against buying at least one software produ
 
 ## Where to go next
 
-[**Renewal Season**The 25-chapter series on what nimble software is replacing](https://lowob.com/research/renewal-season/)[**2027 stack builder and tool directory**582 tools in 45 categories, with keep, buy, configure or build tags](https://lowob.com/synapse/stack/)[**Tool reviews**94 reviews, editorial, nobody pays to be listed](https://lowob.com/synapse/tools/)[**The 2027 Stack Audit**The seven-pass method and free worksheets](https://lowob.com/research/the-2027-stack-audit/)[**groundcontrol**The 2027 calls and the tool directory](https://lowob.com/research/ground-control/)
+[**Renewal Season**The 25-chapter series on what nimble software is replacing](https://lowob.com/research/renewal-season/)[**2027 stack builder and tool directory**578 tools in 45 categories, with keep, buy, configure or build tags](https://lowob.com/synapse/stack/)[**Tool reviews**Editorial reviews with dated prices](https://lowob.com/synapse/tools/)[**The 2027 Stack Audit**The seven-pass method and free worksheets](https://lowob.com/research/the-2027-stack-audit/)[**groundcontrol**The 2027 calls and the tool directory](https://lowob.com/research/ground-control/)[**Six AI renewal emails that get a better price**Six copyable AI renewal emails: a price cap, a seat true-down, the overage rate in writing, credit.](https://lowob.com/research/ai-renewal-emails-that-get-a-better-price/)
 
 ## Want a second pair of eyes on your results?
 

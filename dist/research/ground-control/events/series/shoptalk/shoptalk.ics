@@ -6,43 +6,42 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol: Shoptalk 2027
 BEGIN:VEVENT
 UID:shoptalk-spring-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:Shoptalk Spring 2027
 LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp
- ring.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/shoptalk-spring-2027/
-URL:https://lowob.com/research/ground-control/events/shoptalk-spring-2027
- /
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://spri
+ ng.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/shoptalk-spring-2027/
+URL:https://lowob.com/research/ground-control/events/shoptalk-spring-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shoptalk-europe-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270604
 SUMMARY:Shoptalk Europe 2027
 LOCATION:Fira Gran Via\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://eu
- rope.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/shoptalk-europe-2027/
-URL:https://lowob.com/research/ground-control/events/shoptalk-europe-2027
- /
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://euro
+ pe.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/shoptalk-europe-2027/
+URL:https://lowob.com/research/ground-control/events/shoptalk-europe-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shoptalk-fall-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:Shoptalk Fall 2027
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://fa
- ll.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/shoptalk-fall-2027/
+LOCATION:Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fall
+ .shoptalk.com/\nDetails: https://lowob.com/research/ground-control/events/
+ shoptalk-fall-2027/
 URL:https://lowob.com/research/ground-control/events/shoptalk-fall-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

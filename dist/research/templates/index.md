@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/templates/
 Publisher: lowob (https://lowob.com)
 
-> Summary: 27 templates and checklists from lowob RESEARCH. Templates, checklists, scorecards and calculators to copy.
+> Summary: 35 templates and checklists from lowob RESEARCH: scorecards, calculators, contract clauses and worksheets to copy as a table, Markdown or CSV.
 
 **lowob** / SITE MENU
 
@@ -25,7 +25,7 @@ Templates, checklists, scorecards and calculators to copy.
 * [**17**2027 events](https://lowob.com/research/events/)
 * [**875**Everything](https://lowob.com/research/#all)
 
-27 pieces.
+35 pieces.
 
 THE LIBRARY
 
@@ -35,7 +35,7 @@ Search lowob RESEARCH
 
 Topic
 
-Showing 20 of 27 research articles.
+Showing 20 of 35 research articles.
 
 [GuideBy **Chris Wells** · 3 December 2026
 

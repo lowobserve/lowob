@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Cannes\, 2027
+BEGIN:VEVENT
+UID:midem-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:MIDEM 2027
+LOCATION:Palais des Festivals et des Congrès de Cannes\, Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ midem.com/\nDetails: https://lowob.com/research/ground-control/events/mide
+ m-2027/
+URL:https://lowob.com/research/ground-control/events/midem-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ipem-wealth-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:IPEM Wealth 2027
+LOCATION:Palais des Festivals\, Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ipem-market.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/ipem-wealth-2027/
+URL:https://lowob.com/research/ground-control/events/ipem-wealth-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-ai-cannes-festival-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:World AI Cannes Festival (WAICF) 2027
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://waic
+ f.com/\nDetails: https://lowob.com/research/ground-control/events/world-ai
+ -cannes-festival-2027/
+URL:https://lowob.com/research/ground-control/events/world-ai-cannes-festiv
+ al-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethcc-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:EthCC[10] (Ethereum Community Conference 2027)
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ethc
+ c.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc-202
+ 7/
+URL:https://lowob.com/research/ground-control/events/ethcc-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marche-du-film-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270520
+SUMMARY:Marché du Film 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ marchedufilm.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/marche-du-film-2027/
+URL:https://lowob.com/research/ground-control/events/marche-du-film-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cannes-lions-international-festival-of-creativity-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:Cannes Lions International Festival of Creativity 2027 (incl. LIONS
+  Creators program)
+LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ canneslions.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/cannes-lions-international-festival-of-creativity-2027/
+URL:https://lowob.com/research/ground-control/events/cannes-lions-internati
+ onal-festival-of-creativity-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mipcom-cannes-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:MIPCOM Cannes 2027
+LOCATION:Palais des Festivals\, Cannes\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mipc
+ om.com/\nDetails: https://lowob.com/research/ground-control/events/mipcom-
+ cannes-2027/
+URL:https://lowob.com/research/ground-control/events/mipcom-cannes-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

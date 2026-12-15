@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/revenue/sponsorship-and-commercial-integrations/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Package sponsor inventory and product integrations around an outcome buyers value.
+> Summary: Package sponsor inventory and product integrations around an outcome buyers value. Main deliverable: packages and pricing, 3 to 5 weeks after a lowob READ.
 
 [Revenue](https://lowob.com/revenue/)
 
-Package sponsor inventory and product integrations around an outcome buyers value.
+Package sponsor inventory and product integrations around an outcome buyers value. Main deliverable: packages and pricing, 3 to 5 weeks after a lowob READ.
 
 We price your audience, events or product placements on what you can deliver and report, not on what a rate card says.
 

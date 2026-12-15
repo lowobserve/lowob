@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/growth/audience-development-and-acquisition/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Find acquisition channels that bring in people who come back.
+> Summary: Find acquisition channels that bring in people who come back. Main deliverable: cost per engaged reader, 4 to 6 weeks for initial tests after a lowob READ.
 
 [Growth](https://lowob.com/growth/)
 
-Find acquisition channels that bring in people who come back.
+Find acquisition channels that bring in people who come back. Main deliverable: cost per engaged reader, 4 to 6 weeks for initial tests after a lowob READ.
 
 We judge every source on the readers or users who stay, and what each one costs.
 

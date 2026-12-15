@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IPEM Global 2027
+BEGIN:VEVENT
+UID:ipem-global-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:IPEM Global 2027
+LOCATION:Palais des Congres\, Paris\, France
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ipem-market.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/ipem-global-2027/
+URL:https://lowob.com/research/ground-control/events/ipem-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

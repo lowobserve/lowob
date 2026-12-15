@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/system/strategy/competitive-analysis/
 Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-11-29
+Published: 2026-11-29 · Updated: 2026-12-14
 
-> Summary: Find out what buyers compare you with and where you can win.
+> Summary: Find out what buyers compare you with and where you can win. Main deliverable: competitor map. Takes 2 to 3 weeks, after a lowob READ audit.
 
 [Strategy](https://lowob.com/strategy/)
 
-Find out what buyers compare you with and where you can win.
+Find out what buyers compare you with and where you can win. Main deliverable: competitor map. Takes 2 to 3 weeks, after a lowob READ audit.
 
 Buyers compare you with more than competitors: spreadsheets, internal builds and doing nothing. We find where you win or lose against each, and turn it into proof your sellers can use in the next call.
 

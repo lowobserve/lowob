@@ -4,7 +4,7 @@ Source: https://lowob.com/research/learn/paid-media/monday-file-5-hire-for-the-w
 Publisher: lowob (https://lowob.com)
 Published: 2026-12-01
 
-> Summary: Choose the operating model that removes the bottleneck and scope a partner around the work you can describe.
+> Summary: Choose the operating model that removes the bottleneck, scope a partner around work you can describe, and set what goes into a 30-day pilot.
 
 The owner receives two offers. A specialist will rebuild tracking and train the CRM operator for $1,800 once. An agency quotes $1,600 per month for search management and reporting, with tracking repairs separately scoped. Both could be useful. Their value depends on which failure the business needs to remove.
 

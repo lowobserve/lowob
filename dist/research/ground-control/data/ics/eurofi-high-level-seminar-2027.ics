@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eurofi High Level Seminar 2027
+BEGIN:VEVENT
+UID:eurofi-high-level-seminar-2027@lowob.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Eurofi High Level Seminar 2027
+LOCATION:Vilnius\, Lithuania
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ eurofi.net/\nDetails: https://lowob.com/research/ground-control/events/eur
+ ofi-high-level-seminar-2027/
+URL:https://lowob.com/research/ground-control/events/eurofi-high-level-semi
+ nar-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

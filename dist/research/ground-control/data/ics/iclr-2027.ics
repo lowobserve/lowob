@@ -3,18 +3,19 @@ VERSION:2.0
 PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ICLR 2027 (Fifteenth International Conference on Learning Re
- presentations)
+X-WR-CALNAME:ICLR 2027 (Fifteenth International Conference on Learning Repr
+ esentations)
 BEGIN:VEVENT
 UID:iclr-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270501
-SUMMARY:ICLR 2027 (Fifteenth International Conference on Learning Represe
- ntations)
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ic
- lr.cc/Conferences/2027/Dates\nDetails: https://lowob.com/research/ground
- -control/events/iclr-2027/
+SUMMARY:ICLR 2027 (Fifteenth International Conference on Learning Represent
+ ations)
+LOCATION:United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://iclr
+ .cc/Conferences/2027/Dates\nDetails: https://lowob.com/research/ground-con
+ trol/events/iclr-2027/
 URL:https://lowob.com/research/ground-control/events/iclr-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

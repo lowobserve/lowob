@@ -4,7 +4,7 @@ Source: https://lowob.com/research/reviewer-minutes-per-useful-decision/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-09-28
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: Token costs get the attention. The number that decides whether a judgment system pays for itself is human review time per decision that actually helped.
@@ -58,7 +58,7 @@ It counts only useful decisions, so a system producing volume nobody values scor
 
 It cannot be gamed by fatigue. Tired reviewers approve faster, but they do not judge more decisions useful; if anything, fewer. [Approval rate measures fatigue too](https://lowob.com/research/approval-rate-measures-fatigue-too/) sets out why speed-based measures mislead.
 
-The "did it help?" question has to be asked at the moment of decision. A survey later gets memory. People misjudge their own productivity with AI by wide margins: in METR's 2025 trial, experienced developers were measured 19% slower with AI tools and still believed they had been 20% faster. A judgment captured in the moment is noisy but honest. A retrospective one measures belief.
+The "did it help?" question has to be asked at the moment of decision. A survey later gets memory. People misjudge their own productivity with AI by wide margins: in METR's early-2025 trial, experienced developers were measured 19% slower with AI tools and still believed they had been 20% faster. METR's [February 2026 update](https://metr.org/blog/2026-02-24-uplift-update/) calls the speed result out of date and points to a likely speedup with newer tools; the misjudgment is the finding that matters here. A judgment captured in the moment is noisy but honest. A retrospective one measures belief.
 
 ## Expect a J-curve
 
@@ -117,11 +117,14 @@ Treat the miss as a decision point: change the design, narrow the scope, or repr
 - [Subscription Insider, Trend Micro AI growth highlights rising subscription costs](https://www.subscriptioninsider.com/blog/trend-micro-ai-growth-highlights-rising-subscription-costs), August 17, 2026. Trade press; the company also cited a review of other costs, so tokens were not the only factor.
 - [Brynjolfsson, Rock and Syverson, The Productivity J-Curve: How Intangibles Complement General Purpose Technologies](https://www.nber.org/papers/w25148), NBER Working Paper 25148, 2018, revised 2020. Peer-reviewed version in *AEJ: Macroeconomics*, 2021; economy-wide data, with no firm-level deployment detail.
 - [The Register, AI coding tools make developers slower but they think they're faster, study finds](https://www.theregister.com/2025/07/11/ai_code_tools_slow_down/), July 11, 2025. Trade press report of METR's randomized trial with 16 developers.
+- [METR, uplift update](https://metr.org/blog/2026-02-24-uplift-update/), February 24, 2026. METR says its early-2025 result is out of date and points to a likely speedup with newer tools, while calling its new data unreliable.
 - The cost table is illustrative arithmetic; the metric, the J-curve plan and the desk threshold are **lowob**'s own method and modeling.
 
 ## Changelog
 
 - Sep 28, 2026: First published.
+
+Dec 14, 2026: Added METR's February 2026 note that its early-2025 slowdown result is out of date.
 
 ## Related research
 

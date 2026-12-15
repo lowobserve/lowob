@@ -4,7 +4,7 @@ Source: https://lowob.com/research/usage-based-billing-platforms/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-12-14
 Function: Revenue
 
 > Summary: Stripe Billing, Metronome, Orb, m3ter, Lago and Chargebee compared on prepaid credits, real-time metering, price changes, list cost and who owns each one now.
@@ -15,7 +15,7 @@ Function: Revenue
 
 </section>
 
-**IN SHORT:** Shortlist on three questions before price. Does the credit balance drop as usage arrives, or only when the invoice closes? Can you see usage in real time? Can you change a price mid-cycle without a rebuild? Documentation read on December 13, 2026 answers those for Stripe Billing, Metronome, Orb and Lago. Too little of m3ter's and Chargebee's documentation was read to answer for them, so this page marks them "not checked" and gives no platform a score. Nothing here was tested hands-on.
+**IN SHORT:** Shortlist on three questions before price. Does the credit balance drop as usage arrives, or only when the invoice closes? Can you see usage in real time? Can you change a price mid-cycle without a rebuild? Vendor documentation, as of December 13, 2026, answers those for Stripe Billing, Metronome, Orb and Lago. m3ter and Chargebee are only partly covered, with gaps marked "Not covered", so no platform gets a score. Nothing here was tested hands-on.
 
 For list prices across 26 AI products, see the [AI Pricing Index](https://lowob.com/research/ai-pricing-index/), updated quarterly with a free CSV.
 
@@ -74,7 +74,7 @@ Six, for different reasons: Stripe Billing, Metronome, Orb, m3ter, Lago and Char
 | Orb | Adyen, since July 1, 2026 | Yes, with its own site and pricing page | Business $6.00 per credit plus unpriced event ingestion; Enterprise by quote |
 | m3ter | Salesforce, completed July 1, 2026 | Yes. Its site says "m3ter is now part of Salesforce" | By quote only |
 | Lago | No ownership statement on its pricing page; no acquisition found | Yes | Free self-hosted; Launch 0.7% plus events; Scale from $12,000 a year; Enterprise by quote |
-| Chargebee | Not checked | Yes | "$0 + 0.80%" or "$99 + 0.65%" of monthly invoicing volume; Enterprise by quote |
+| Chargebee | Not covered | Yes | "$0 + 0.80%" or "$99 + 0.65%" of monthly invoicing volume; Enterprise by quote |
 
 **Metronome** sits inside Stripe. Stripe now calls it its primary usage-based billing platform and the recommended starting point for all new integrations, and says existing basic integrations stay fully supported and need not migrate ([Stripe Docs](https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome)). Stripe stated no purchase price.
 
@@ -90,18 +90,18 @@ Who this shortlist is not for: a company with one flat subscription and no meter
 
 ## How do they compare on credits, commits and metering?
 
-On the three things AI pricing needs most, the documentation read gives answers for four platforms and too little for two. Orb documents all three as supported. Metronome and Lago each document two and part of the third. Stripe's own comparison table marks real-time credit burn-down and real-time usage visibility as not supported in basic Stripe Billing. m3ter and Chargebee are not checked.
+On the three things AI pricing needs most, vendor documentation gives answers for four platforms, and two are only partly covered here. Orb documents all three as supported. Metronome and Lago each document two and part of the third. Stripe's own comparison table marks real-time credit burn-down and real-time usage visibility as not supported in basic Stripe Billing. m3ter documents prepayments and overage but not when the drawdown happens; Chargebee is only partly covered.
 
-"Not checked" is a statement about this research. For m3ter only two documentation pages were read, and for Chargebee only the pricing page. Neither label says a feature is missing.
+"Not covered" marks a point this page doesn't assess. It doesn't say a feature is missing.
 
 | Platform | Prepaid credits with real-time burn-down | Real-time metering | Mid-cycle price changes |
 |---|---|---|---|
-| Stripe Billing (basic usage-based billing) | Partial. Credit grants exist, but they apply to invoices only at finalization. Stripe's table marks real-time credit burndown as not supported | Stripe says no. Meter events are processed asynchronously, so recent events may not show at once | Not checked |
+| Stripe Billing (basic usage-based billing) | Partial. Credit grants exist, but they apply to invoices only at finalization. Stripe's table marks real-time credit burndown as not supported | Stripe says no. Meter events are processed asynchronously, so recent events may not show at once | Not covered |
 | Metronome | Supported, in real time, per Stripe's comparison table | Supported | Partial. Rate changes can be scheduled for all customers from a start time on the rate card, and per-customer overrides exist. The page read doesn't cover mid-period or retroactive changes |
 | Orb | Supported. Credits are deducted as usage is ingested and recorded in an append-only ledger ([Orb Docs](https://docs.withorb.com/product-catalog/prepurchase)) | Supported, with real-time usage and spend alerts | Supported. A plan change can take effect immediately, on a future date or at end of term. Orb invoices usage accrued on the old plan and prorates unused in-advance fees by day ([Orb Docs](https://docs.withorb.com/product-catalog/subscription-plan-change)) |
-| m3ter | Not checked. The pages read describe balances drawn down against bills, with optional rollover or a grace period, and don't say when the drawdown happens | Not checked | Not checked |
+| m3ter | Partial. m3ter's docs describe Prepayments drawn down by usage and other charges, with optional rollover or a grace period; when the drawdown happens is not published (checked December 14, 2026) | Not covered | Not covered |
 | Lago | Supported, with a condition. The balance that counts current usage typically refreshes in under a second, and Lago marks it a premium feature ([Lago Docs](https://getlago.com/docs/guide/wallet-and-prepaid-credits/overview)) | Supported, per the pricing FAQ | Partial. Prices on a plan with active subscriptions can be edited, and some edits may trigger invoices for every subscription on the plan. The page doesn't say whether an edit reprices usage already recorded ([Lago Docs](https://getlago.com/docs/guide/plans/overview)) |
-| Chargebee | Not checked. The pricing page mentions credits and prepaid models without detail | Not checked. The pricing page lists "near real-time aggregation" | Not checked |
+| Chargebee | The pricing page mentions credits and prepaid models; detail not published there | The pricing page lists "near real-time aggregation" | Not covered |
 
 Two details in that table change designs. On Orb, hitting zero doesn't stop usage by default: excess usage is charged as overage on the end-of-month invoice unless your own application blocks it when Orb's depletion webhook fires. On Lago, the real-time balance needs a premium license, and which plan includes it was not confirmed.
 
@@ -109,12 +109,12 @@ Commits matter once you sign enterprise deals. A commit is an amount the custome
 
 | Platform | Commits, minimums and ramps | Balance alerts and automatic top-ups | Revenue recognition data and tax |
 |---|---|---|---|
-| Stripe Billing (basic) | Stripe's table says no to all three | Usage alerts and thresholds supported. Top-ups not checked | Stripe Revenue Recognition, a separately priced product; Stripe Automatic Tax |
+| Stripe Billing (basic) | Stripe's table says no to all three | Usage alerts and thresholds supported. Top-ups not covered | Stripe Revenue Recognition, a separately priced product; Stripe Automatic Tax |
 | Metronome | Prepaid and post-paid commits, minimums and ramp schedules, per Stripe's table. Whether Starter includes commits was not confirmed | Real-time alerting on the pricing page. Auto-recharge appears only in a customer story | Stores deferred, accrued and recognized revenue data daily but creates no journal entries. Tax through Stripe Automatic Tax, per Stripe's table |
 | Orb | Enterprise plan only | Webhooks at zero or below a custom threshold. Top-ups add a fixed amount below a threshold and have no maximum | Recognized and deferred revenue reports and period locks on Enterprise. "Tax integrations" on both plans |
-| m3ter | Documented: commitments paid in advance and payable regardless of usage, with definable overage rates | Not checked | Not checked |
+| m3ter | Documented: Prepayments paid up front, under a plan or on a schedule; overage billed with an optional surcharge percentage; a recurring minimum spend charge (checked December 14, 2026) | Not covered | Not covered |
 | Lago | Partial. Minimum commitments can be set per customer subscription. Ramps not seen | Low-balance alerts. Recurring top-up rules per wallet with minimum and maximum limits | Not confirmed from the pages read |
-| Chargebee | "Contract terms" listed on Enterprise | Usage limits and alerts listed on the pricing page. Top-ups not checked | RevRec is a separate product priced by demo or quote |
+| Chargebee | "Contract terms" listed on Enterprise | Usage limits and alerts listed on the pricing page. Top-ups not covered | RevRec is a separate product priced by demo or quote |
 
 One more thing to read before you configure anything is burn order, meaning which credit gets spent first when a customer holds several. Every platform has a default. Stripe applies grants by priority, then earlier expiry, then promotional before paid ([Stripe Docs](https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits)). Metronome burns rollover commits first, then prepaid commits and credits, then post-paid commits, and the commit type outranks the priority field. Orb starts with license allocations, then blocks scoped to specific items, then the blocks soonest to expire. m3ter draws down the balance with the earlier end date first, and its documentation says balances with identical end dates draw down in an unpredictable order. Lago runs wallet priority from 1 to 50. For how buyers experience these rules, see [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
@@ -231,11 +231,11 @@ No. Adyen closed its acquisition on July 1, 2026. Orb says it continues as a sta
 
 ### Metronome vs Orb vs m3ter: what's the difference?
 
-Metronome and Orb both document real-time credit burn-down and publish a self-serve price. Orb keeps commitments and revenue reports on Enterprise. m3ter publishes no prices and says its pricing is designed for mid-size and large B2B SaaS. Too little m3ter documentation was read to compare its credit features.
+Metronome and Orb both document real-time credit burn-down and publish a self-serve price. Orb keeps commitments and revenue reports on Enterprise. m3ter publishes no prices and says its pricing is designed for mid-size and large B2B SaaS. m3ter documents prepayments drawn down by usage, with an optional overage surcharge; its docs don't say when the drawdown happens.
 
 ### Stripe Billing with Metronome vs m3ter vs Orb: which fits a growing AI company?
 
-If payments already run on Stripe and you need prepaid credits, Metronome is Stripe's recommended starting point for new integrations. Orb fits a self-serve start at $6.00 per credit once you know its event rate. m3ter is quote-only. All prices here are US list prices in USD; local tax and currency terms were not checked.
+If payments already run on Stripe and you need prepaid credits, Metronome is Stripe's recommended starting point for new integrations. Orb fits a self-serve start at $6.00 per credit once you know its event rate. m3ter is quote-only. All prices here are US list prices in USD; local tax and currency terms aren't covered.
 
 ### Can Stripe Billing handle prepaid AI credits?
 
@@ -303,6 +303,8 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 *Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
 
 ## Changelog
+
+- Dec 14, 2026: m3ter prepayment, overage and minimum-spend details added from its documentation.
 
 - December 13, 2026: Rebuilt. Corrected Orb's ownership (Adyen, since July 1, 2026) and removed every "independent" label. Added m3ter (Salesforce). Removed the five-point score, the Stripe "100 million events included" line, the "from $620" Stripe plan price and an unsourced accounting sentence. Costs restated as annual, with Orb shown as partial. Implementation times moved to a table labeled vendor-reported. Folded in the ownership notes from the AI pricing and billing tools page. The cost chart is retitled to the spread of fully published list costs, with no vendor highlighted; the capability grid is now a table instead of a picture.
 - November 29, 2026: First published.

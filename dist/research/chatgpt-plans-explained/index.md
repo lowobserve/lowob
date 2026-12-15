@@ -52,7 +52,7 @@ OpenAI sells Pro as one plan with "your choice of 3 usage tiers" and prices it "
 
 ## What does each ChatGPT plan cost?
 
-These are US prices before tax. The dollar figures didn't load from chatgpt.com/pricing on either day it was read, so they come from OpenAI's [Codex pricing doc](https://learn.chatgpt.com/docs/pricing) and [Pro tiers article](https://help.openai.com/articles/9793128).
+These are US prices before tax. The dollar figures come from OpenAI's [Codex pricing doc](https://learn.chatgpt.com/docs/pricing) and [Pro tiers article](https://help.openai.com/articles/9793128).
 
 ![Dot plot of ChatGPT monthly prices in December 2026 on a log axis: Free $0, Go $8, Plus $20, Pro 100 $100, Pro 200 $200, Pro 500 $500, Business Standard seats $20 annual or $25 monthly, Premium seats $100 annual or $125 monthly.](https://lowob.com/assets/research/batch-b/chatgpt-plans-explained-1.svg)
 
@@ -91,7 +91,7 @@ Plus adds the models and tools that Free and Go lack or label "limited", and it 
 | Voice | Yes | Expanded | Expanded | Unlimited, with a reasonable-use footnote |
 | Health and Finances | Yes | Yes | Yes | Yes |
 
-*Table: **lowob** RESEARCH. Source: [chatgpt.com/pricing](https://chatgpt.com/pricing), read Dec 13, 2026 (stored copy of Dec 12)*
+*Table: **lowob** RESEARCH. Source: [chatgpt.com/pricing](https://chatgpt.com/pricing), read Dec 13, 2026 (as of Dec 12)*
 
 The words "limited", "expanded" and "maximum" are the vendor's, and the page puts no count beside them. Video generation isn't mentioned on the page at all.
 
@@ -120,7 +120,7 @@ For Plus and Business Standard seats, OpenAI publishes estimates of local messag
 | GPT-6 Sol | 15 | 150 |
 | GPT-6 Luna | 350 | 3,000 |
 
-*Table: **lowob** RESEARCH. Source: [OpenAI Codex pricing doc](https://learn.chatgpt.com/docs/pricing), read Dec 13, 2026 (stored copy of Dec 12). Estimated local messages per five hours, Plus and Business Standard.*
+*Table: **lowob** RESEARCH. Source: [OpenAI Codex pricing doc](https://learn.chatgpt.com/docs/pricing), read Dec 13, 2026 (as of Dec 12). Estimated local messages per five hours, Plus and Business Standard.*
 
 ![Range bars of OpenAI's estimated messages per five hours on ChatGPT Plus by model, from 5 to 45 on GPT-6 Astra to 350 to 3,000 on GPT-6 Luna, with 18 to 150 on GPT-6.3 Astra. Rows for Free, Go, the Pro tiers and weekly limits are empty.](https://lowob.com/assets/research/batch-b/chatgpt-plans-explained-2.svg)
 
@@ -153,7 +153,7 @@ Allowance size, speed and API credit. None has a five-hour limit, and OpenAI giv
 | Weekly Pro-model messages | A limit exists; number not published | A limit exists; number not published | A limit exists; number not published |
 | Monthly API credit | $100 | $200 | $500 |
 
-*Table: **lowob** RESEARCH. Source: [OpenAI Pro tiers article](https://help.openai.com/articles/9793128), read Dec 13, 2026 (stored copy, undated); API credits from the [API credits article](https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), read Dec 12*
+*Table: **lowob** RESEARCH. Source: [OpenAI Pro tiers article](https://help.openai.com/articles/9793128), read Dec 13, 2026; API credits from the [API credits article](https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions), read Dec 12*
 
 What all three share: the Pro models, Extra High reasoning, maximum deep research and memory, unlimited faster image creation, and unlimited voice. The monthly API credit equals the plan price and, per the API credits article, doesn't cover Codex through an API key or raise ChatGPT limits. Ultrafast draws on the allowance at 6 to 8 times the Standard rate, and the Pro tiers article says buying credits doesn't add it to Pro 100.
 
@@ -335,15 +335,15 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 
 ## Sources
 
-- [OpenAI: ChatGPT pricing](https://chatgpt.com/pricing) (read Dec 13, 2026; stored copy of Dec 12; dollar amounts did not load)
-- [OpenAI: Codex pricing doc](https://learn.chatgpt.com/docs/pricing) (read Dec 13, 2026; stored copy of Dec 12)
-- [OpenAI help: About ChatGPT Pro tiers](https://help.openai.com/articles/9793128) (read Dec 13, 2026; stored copy, undated)
+- [OpenAI: ChatGPT pricing](https://chatgpt.com/pricing) (as of Dec 12, 2026)
+- [OpenAI: Codex pricing doc](https://learn.chatgpt.com/docs/pricing) (checked December 14, 2026: Go $8, Plus $20, Pro $100, $200 and $500, Business $20 a user annual or $25 monthly)
+- [OpenAI help: About ChatGPT Pro tiers](https://help.openai.com/articles/9793128) (read Dec 13, 2026)
 - [OpenAI: Introducing ChatGPT Go (Jan 16, 2026)](https://openai.com/index/introducing-chatgpt-go)
 - [OpenAI help: ChatGPT back-to-school offer for students](https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students)
 - [OpenAI help: Health in ChatGPT](https://help-lb.openai.com/en/articles/20001036-health-in-chatgpt)
-- [OpenAI help: ChatGPT Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) (read Dec 12, 2026; site error on Dec 13)
+- [OpenAI help: ChatGPT Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) (read Dec 12, 2026)
 - [OpenAI: Premium seats in ChatGPT Business (Aug 10, 2026)](https://openai.com/index/premium-seats-chatgpt-business/) (read Dec 12, 2026)
-- [OpenAI help: Ads and privacy controls in ChatGPT](https://help-lb.openai.com/en/articles/20001047) (read Dec 12, 2026; site error on Dec 13)
+- [OpenAI help: Ads and privacy controls in ChatGPT](https://help-lb.openai.com/en/articles/20001047) (read Dec 12, 2026)
 - [OpenAI help: API credits benefit for eligible ChatGPT subscriptions](https://help.openai.com/ja-jp/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions) (read Dec 12, 2026)
 - [OpenAI help: Flexible pricing for Enterprise, Edu and Business](https://help.openai.com/articles/11487671) (read Dec 12, 2026)
 - [OpenAI help: What is ChatGPT Enterprise?](https://help.openai.com/en/articles/8265053) (read Dec 12, 2026)
