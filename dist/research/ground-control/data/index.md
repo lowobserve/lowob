@@ -44,7 +44,10 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 - [deadlines.csv](https://lowob.com/research/ground-control/data/deadlines.csv): Deadlines as a spreadsheet
 - [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json): 18 regulatory dates
 - [regulatory.csv](https://lowob.com/research/ground-control/data/regulatory.csv): Regulatory dates as a spreadsheet
-- [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): Everything in one file
+- [investors.json](https://lowob.com/research/ground-control/data/investors.json): 256 venture firms, one record each
+- [investors.csv](https://lowob.com/research/ground-control/data/investors.csv): The same firms as a spreadsheet
+- [investors.md](https://lowob.com/research/ground-control/data/investors.md): The same firms as Markdown
+- [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): Events, deadlines, regulatory dates and directory in one file. Investors stay in their own files.
 - [changes.json](https://lowob.com/research/ground-control/data/changes.json): Records changed in the latest build, with old and new values
 - [changes.xml](https://lowob.com/research/ground-control/data/changes.xml): The same changes as an RSS feed
 
@@ -143,6 +146,36 @@ One record per rule, deadline or regulator milestone. Files: regulatory.json, re
 | source | URL or path | The groundcontrol or research page that explains the item. |
 | source_url | URL | The primary source. |
 | checked | date | The day the record was last checked, YYYY-MM-DD. Empty when not checked. |
+| sponsored | boolean | true for a paid listing, false otherwise. false for every record today. |
+
+## Fields: Investors
+
+One record per venture firm on the [investors hub](https://lowob.com/research/investors/). Files: investors.json, investors.csv, investors.md. Each record reports what the firm publishes about itself. It is not investment advice and not a rating of any firm. In the CSV, lists are joined with "; " and latest_fund is split into latest_fund_name, latest_fund_size, latest_fund_currency, latest_fund_announced and latest_fund_source.
+
+| Field | Type | Meaning and allowed values |
+| --- | --- | --- |
+| id | string | Stable slug; also the anchor on the investors hub and the profile address where one exists. |
+| name | string | The firm name as the firm writes it. |
+| type | string | One of: independent, multi-strategy, corporate, accelerator. |
+| status | string | One of: active, renamed. Firms that have stopped investing or could not be verified are left out. |
+| renamed_to | string | The new name when status is renamed. Empty otherwise. |
+| website | URL | The firm's own site. |
+| hq_city, hq_country | string | Head office as the firm or press states it. Country in English. Empty when sources disagree or say nothing. |
+| founded | string | Year founded. Empty when not published. |
+| markets | list | Any of: ai, web3, fintech, media-commerce-consumer. |
+| stages | list | Stages the firm says it backs. Any of: pre-seed, seed, series-a, series-b, growth. |
+| check_size | string | Check size as published. Empty when not published. |
+| latest_fund | object | name, size, currency (ISO 4217), announced (YYYY-MM or YYYY-MM-DD) and source_url. Null when no size could be sourced. |
+| portfolio_notable, portfolio_url | list, URL | A short list of companies from the firm's own portfolio page, and that page. |
+| recent_investments | list | Dated deals, each with company, date, round and source_url. |
+| thesis, thesis_source_url | string, URL | The firm's own description of where it invests, shortened, and its source. |
+| how_they_work | string | How the firm says it works with founders. |
+| founders, leadership | list | Names, and for leadership the title as the firm's team page gives it, with source_url. |
+| history | list | Dated milestones from the firm or press, each with source_url. |
+| current_read, current_read_sources | string, list | A short **lowob** read of what the firm is doing now, from the listed sources. |
+| checked | date | The day the record was last checked, YYYY-MM-DD. |
+| confidence | string | confirmed when every core field was found at a source; partial when at least one field is not published or could not be sourced. |
+| lowob_url | URL | The record URL to cite: the profile or the hub row. |
 | sponsored | boolean | true for a paid listing, false otherwise. false for every record today. |
 
 ## The combined file
