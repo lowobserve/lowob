@@ -21,11 +21,31 @@ https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
   Content-Security-Policy: form-action 'none'; connect-src 'self'
 
-/research/ground-control/data/*.csv
-  X-Robots-Tag: noindex
-
 /research/ground-control/data/*
   X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+
+# The data page itself is an ordinary page and should be indexed; the files under it stay noindex.
+/research/ground-control/data/
+  ! X-Robots-Tag
+/research/ground-control/data/index.html
+  ! X-Robots-Tag
+
+# Agent-readable text: open to browser-based agents.
+/llms.txt
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+/research/ground-control/llms.txt
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+/research/ground-control/llms-events.txt
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+/index.md
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+/*/index.md
   Access-Control-Allow-Origin: *
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
 

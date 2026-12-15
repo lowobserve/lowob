@@ -8,6 +8,7 @@ issue (nested slug) and `type: collection` is an archive page.
 Usage: python3 tools/build_news.py --src research-release-source/update-17/news [--dist dist]
 """
 import argparse
+import datetime
 import html
 import json
 import re
@@ -261,7 +262,9 @@ def update_feed(dist, items):
             continue
         new.append(
             f'<item><title>{esc(fm["title"])}</title><link>{fm["url"]}</link>'
-            f'<guid isPermaLink="false">{guid}</guid><description>{esc(fm["summary"])}</description></item>'
+            f'<guid isPermaLink="false">{guid}</guid>'
+            f'<pubDate>{datetime.date.fromisoformat(str(fm["published"])[:10]).strftime("%a, %d %b %Y")} 12:00:00 +0000</pubDate>'
+            f'<description>{esc(fm["summary"])}</description></item>'
         )
     if new:
         i = t.index("<item>")

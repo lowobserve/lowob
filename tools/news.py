@@ -95,7 +95,7 @@ def main():
     rss = ['<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>lowob News Desk</title><link>https://lowob.com/news/</link><description>' + E(desc) + '</description>']
     for it in items:
         y, m, d = map(int, it['date'].split('-'))
-        pub = '' if it.get('article') else f'<pubDate>{date(y, m, d).strftime("%a, %d %b %Y")} 12:00:00 +0000</pubDate>'
+        pub = f'<pubDate>{date(y, m, d).strftime("%a, %d %b %Y")} 12:00:00 +0000</pubDate>'
         rss.append(f'<item><title>{E(it["headline"])}</title><link>https://lowob.com{story_href(it)}</link><guid isPermaLink="false">{it["id"]}</guid>{pub}<description>{E(it["why"])} Source: {E(it["source"])}.</description></item>')
     rss.append('</channel></rss>'); (dist / 'news' / 'feed.xml').write_text(''.join(rss))
 
