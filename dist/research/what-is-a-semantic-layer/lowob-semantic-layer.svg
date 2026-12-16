@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="IBM Plex Mono, monospace">
-  <rect width="960" height="460" fill="#0e0f0e"/>
-  <text x="40" y="48" fill="#f2f2ee" font-size="20" font-weight="600">One definition, every consumer</text>
-  <text x="40" y="74" fill="#9a9a94" font-size="13">How a semantic layer sits between your data and the tools that ask questions of it</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lbbd06a2g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lbbd06a2g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.3"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.12"/></linearGradient><radialGradient id="lbbd06a2bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#39ff14" stop-opacity=".17"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient><pattern id="lbbd06a2dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lbbd06a2shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lbbd06a2glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lbbd06a2soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="460" fill="#080a08" class="lb-bg"/><rect width="960" height="460" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="460" fill="url(#lbbd06a2bg)" class="lb-bg"/><text x="40" y="48" fill="#f3f3ef" font-size="20" font-weight="600">One definition, every consumer</text>
+  <text x="40" y="74" fill="#a9b1a7" font-size="13">How a semantic layer sits between your data and the tools that ask questions of it</text>
   <!-- column headers -->
-  <text x="40" y="118" fill="#9a9a94" font-size="12" letter-spacing="1">DATA SOURCES</text>
-  <text x="340" y="118" fill="#3dff1f" font-size="12" letter-spacing="1">SEMANTIC LAYER</text>
-  <text x="700" y="118" fill="#9a9a94" font-size="12" letter-spacing="1">CONSUMERS</text>
+  <text x="40" y="118" fill="#a9b1a7" font-size="12">Data sources</text>
+  <text x="340" y="118" fill="#39ff14" font-size="12">Semantic layer</text>
+  <text x="700" y="118" fill="#a9b1a7" font-size="12">Consumers</text>
   <!-- sources -->
   <g fill="none" stroke="#9a9a94" stroke-width="1">
-    <rect x="40" y="134" width="220" height="44"/>
-    <rect x="40" y="190" width="220" height="44"/>
-    <rect x="40" y="246" width="220" height="44"/>
-    <rect x="40" y="302" width="220" height="44"/>
+    <g class="lb-depth"><path d="M46.0,134.0 l5.6,-4.5 H259.6 Q265.6,129.5 265.6,135.5 V167.5 l-5.6,4.5 V140.0 Q260.0,134.0 254.0,134.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="134" width="220" height="44" rx="6" fill="url(#lbbd06a2g0)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <g class="lb-depth"><path d="M46.0,190.0 l5.6,-4.5 H259.6 Q265.6,185.5 265.6,191.5 V223.5 l-5.6,4.5 V196.0 Q260.0,190.0 254.0,190.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="190" width="220" height="44" rx="6" fill="url(#lbbd06a2g0)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <g class="lb-depth"><path d="M46.0,246.0 l5.6,-4.5 H259.6 Q265.6,241.5 265.6,247.5 V279.5 l-5.6,4.5 V252.0 Q260.0,246.0 254.0,246.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="246" width="220" height="44" rx="6" fill="url(#lbbd06a2g0)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <g class="lb-depth"><path d="M46.0,302.0 l5.6,-4.5 H259.6 Q265.6,297.5 265.6,303.5 V335.5 l-5.6,4.5 V308.0 Q260.0,302.0 254.0,302.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="302" width="220" height="44" rx="6" fill="url(#lbbd06a2g0)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
   </g>
   <g fill="#f2f2ee" font-size="14">
-    <text x="58" y="161">CRM</text>
-    <text x="58" y="217">Billing</text>
-    <text x="58" y="273">Product data</text>
-    <text x="58" y="329">Support</text>
+    <text x="58" y="161" fill="#f3f3ef">CRM</text>
+    <text x="58" y="217" fill="#f3f3ef">Billing</text>
+    <text x="58" y="273" fill="#f3f3ef">Product data</text>
+    <text x="58" y="329" fill="#f3f3ef">Support</text>
   </g>
-  <text x="40" y="372" fill="#9a9a94" font-size="12">loaded into a warehouse</text>
+  <text x="40" y="372" fill="#a9b1a7" font-size="12">loaded into a warehouse</text>
   <!-- layer -->
-  <rect x="340" y="134" width="280" height="212" fill="none" stroke="#3dff1f" stroke-width="2"/>
+  <rect x="340" y="134" width="280" height="212" fill="none" stroke="#39ff14" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lbbd06a2soft)"/><g class="lb-depth"><path d="M346.0,134.0 l5.6,-4.5 H619.6 Q625.6,129.5 625.6,135.5 V335.5 l-5.6,4.5 V140.0 Q620.0,134.0 614.0,134.0 Z" fill="rgba(57,255,20,0.2)" stroke="#39ff14" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="340" y="134" width="280" height="212" fill="url(#lbbd06a2g1)" stroke="#39ff14" stroke-width="1.8" rx="6" stroke-opacity="1"/>
   <g font-size="14" fill="#f2f2ee">
-    <text x="360" y="166"><tspan fill="#3dff1f">Entities</tspan>  account, deal</text>
-    <text x="360" y="202"><tspan fill="#3dff1f">Dimensions</tspan>  region, month</text>
-    <text x="360" y="238"><tspan fill="#3dff1f">Metrics</tspan>  revenue, NRR,</text>
-    <text x="360" y="258">qualified pipeline</text>
-    <text x="360" y="294"><tspan fill="#3dff1f">Owners</tspan>  and definitions</text>
+    <text x="360" y="166" fill="#f3f3ef"><tspan fill="#39ff14">Entities</tspan>  account, deal</text>
+    <text x="360" y="202" fill="#f3f3ef"><tspan fill="#39ff14">Dimensions</tspan>  region, month</text>
+    <text x="360" y="238" fill="#f3f3ef"><tspan fill="#39ff14">Metrics</tspan>  revenue, NRR,</text>
+    <text x="360" y="258" fill="#f3f3ef">qualified pipeline</text>
+    <text x="360" y="294" fill="#f3f3ef"><tspan fill="#39ff14">Owners</tspan>  and definitions</text>
   </g>
-  <text x="360" y="330" fill="#9a9a94" font-size="12">dbt MetricFlow, Cube, or a doc</text>
+  <text x="360" y="330" fill="#c3cac0" font-size="12">dbt MetricFlow, Cube, or a doc</text>
   <!-- consumers -->
   <g fill="none" stroke="#9a9a94" stroke-width="1">
-    <rect x="700" y="134" width="220" height="44"/>
-    <rect x="700" y="190" width="220" height="44"/>
-    <rect x="700" y="246" width="220" height="44" stroke="#3dff1f"/>
-    <rect x="700" y="302" width="220" height="44"/>
+    <g class="lb-depth"><path d="M706.0,134.0 l5.6,-4.5 H919.6 Q925.6,129.5 925.6,135.5 V167.5 l-5.6,4.5 V140.0 Q920.0,134.0 914.0,134.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="700" y="134" width="220" height="44" rx="6" fill="url(#lbbd06a2g0)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <g class="lb-depth"><path d="M706.0,190.0 l5.6,-4.5 H919.6 Q925.6,185.5 925.6,191.5 V223.5 l-5.6,4.5 V196.0 Q920.0,190.0 914.0,190.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="700" y="190" width="220" height="44" rx="6" fill="url(#lbbd06a2g0)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <rect x="700" y="246" width="220" height="44" stroke="#39ff14" rx="6" fill="none" stroke-opacity="1" stroke-width="5" class="lb-g" opacity=".45" filter="url(#lbbd06a2soft)"/><g class="lb-depth"><path d="M706.0,246.0 l5.6,-4.5 H919.6 Q925.6,241.5 925.6,247.5 V279.5 l-5.6,4.5 V252.0 Q920.0,246.0 914.0,246.0 Z" fill="rgba(57,255,20,0.2)" stroke="#39ff14" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="700" y="246" width="220" height="44" stroke="#39ff14" rx="6" fill="url(#lbbd06a2g1)" stroke-opacity="1" stroke-width="1.8"/>
+    <g class="lb-depth"><path d="M706.0,302.0 l5.6,-4.5 H919.6 Q925.6,297.5 925.6,303.5 V335.5 l-5.6,4.5 V308.0 Q920.0,302.0 914.0,302.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="700" y="302" width="220" height="44" rx="6" fill="url(#lbbd06a2g0)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
   </g>
   <g fill="#f2f2ee" font-size="14">
-    <text x="718" y="161">BI dashboards</text>
-    <text x="718" y="217">Spreadsheets</text>
-    <text x="718" y="273">AI agents (MCP)</text>
-    <text x="718" y="329">Embedded apps</text>
+    <text x="718" y="161" fill="#f3f3ef">BI dashboards</text>
+    <text x="718" y="217" fill="#f3f3ef">Spreadsheets</text>
+    <text x="718" y="273" fill="#f3f3ef">AI agents (MCP)</text>
+    <text x="718" y="329" fill="#f3f3ef">Embedded apps</text>
   </g>
   <!-- arrows -->
   <g stroke="#f2f2ee" stroke-width="1.5" fill="none">
@@ -52,7 +52,7 @@
     <polygon points="330,234 340,240 330,246"/>
     <polygon points="690,234 700,240 690,246"/>
   </g>
-  <text x="340" y="400" fill="#f2f2ee" font-size="14">"Revenue" is defined once here.</text>
-  <text x="340" y="422" fill="#9a9a94" font-size="13">Every consumer asks for it by name, so every answer matches.</text>
-  <text x="920" y="440" fill="#9a9a94" font-size="13" text-anchor="end">lowob</text>
+  <text x="340" y="400" fill="#f3f3ef" font-size="14">"Revenue" is defined once here.</text>
+  <text x="340" y="422" fill="#a9b1a7" font-size="13">Every consumer asks for it by name, so every answer matches.</text>
+  <text x="920" y="440" fill="#a9b1a7" font-size="13" text-anchor="end">lowob</text>
 </svg>

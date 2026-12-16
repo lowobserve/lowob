@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Pick a data tool by how custom your list needs to be: standard filters and a small budget point to Apollo; standard filters at scale with procurement point to ZoomInfo; custom signals and multi-source lookups point to Clay.">
-  <rect width="960" height="540" fill="#0e0f0e"/>
-  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
-    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">PICK BY HOW CUSTOM THE LIST IS</text>
-    <text x="48" y="92" fill="#f2f2ee" font-size="24">Database, bigger database, or workbench</text>
-    <line x1="80" y1="420" x2="900" y2="420" stroke="#9a9a94" stroke-width="2"/>
-    <polygon points="900,413 914,420 900,427" fill="#9a9a94"/>
-    <text x="80" y="450" fill="#9a9a94" font-size="13">Standard filters: title, industry, headcount</text>
-    <text x="900" y="450" fill="#9a9a94" font-size="13" text-anchor="end">Custom signals, many sources</text>
-    <line x1="80" y1="400" x2="80" y2="150" stroke="#9a9a94" stroke-width="2"/>
-    <polygon points="73,150 80,136 87,150" fill="#9a9a94"/>
-    <text x="96" y="146" fill="#9a9a94" font-size="13">Volume and procurement weight</text>
-    <rect x="140" y="300" width="230" height="84" fill="none" stroke="#f2f2ee" stroke-width="2"/>
-    <text x="158" y="332" fill="#f2f2ee" font-size="18">Apollo</text>
-    <text x="158" y="356" fill="#9a9a94" font-size="12">one database + sequencer</text>
-    <text x="158" y="374" fill="#9a9a94" font-size="12">self-serve, per seat</text>
-    <rect x="300" y="172" width="270" height="84" fill="#f2f2ee"/>
-    <text x="318" y="204" fill="#0e0f0e" font-size="18">ZoomInfo</text>
-    <text x="318" y="228" fill="#0e0f0e" font-size="12">bigger database + intent</text>
-    <text x="318" y="246" fill="#0e0f0e" font-size="12">sales-led, quote only</text>
-    <rect x="620" y="236" width="250" height="84" fill="#3dff1f"/>
-    <text x="638" y="268" fill="#0e0f0e" font-size="18">Clay</text>
-    <text x="638" y="292" fill="#0e0f0e" font-size="12">workbench over 150+ sources</text>
-    <text x="638" y="310" fill="#0e0f0e" font-size="12">pay per credit and action</text>
-    <text x="48" y="510" fill="#9a9a94" font-size="12" letter-spacing="1">POSITIONS ARE OUR JUDGMENT, NOT MEASURED</text>
-    <text x="912" y="510" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Pick a data tool by how custom your list needs to be: standard filters and a small budget point to Apollo; standard filters at scale with procurement point to ZoomInfo; custom signals and multi-source lookups point to Clay." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb4b4afdg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb4b4afdg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.14"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.05"/></linearGradient><linearGradient id="lb4b4afdg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.3"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.12"/></linearGradient><radialGradient id="lb4b4afdbg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff6b35" stop-opacity=".17"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient><pattern id="lb4b4afddots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb4b4afdshine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb4b4afdglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb4b4afdsoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="540" fill="#080a08" class="lb-bg"/><rect width="960" height="540" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="540" fill="url(#lb4b4afdbg)" class="lb-bg"/><g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <text x="48" y="56" fill="#ff6b35" font-size="14">Pick by how custom the list is</text>
+    <text x="48" y="92" fill="#f3f3ef" font-size="24">Database, bigger database, or workbench</text>
+    <line x1="80" y1="420" x2="900" y2="420" stroke="#98a195" stroke-width="2"/>
+    <polygon points="900,413 914,420 900,427" fill="#9aa398"/>
+    <text x="80" y="450" fill="#a9b1a7" font-size="13">Standard filters: title, industry, headcount</text>
+    <text x="900" y="450" fill="#a9b1a7" font-size="13" text-anchor="end">Custom signals, many sources</text>
+    <line x1="80" y1="400" x2="80" y2="150" stroke="#98a195" stroke-width="2"/>
+    <polygon points="73,150 80,136 87,150" fill="#9aa398"/>
+    <text x="96" y="146" fill="#a9b1a7" font-size="13">Volume and procurement weight</text>
+    <g class="lb-depth"><path d="M146.0,300.0 l5.6,-4.5 H369.6 Q375.6,295.5 375.6,301.5 V373.5 l-5.6,4.5 V306.0 Q370.0,300.0 364.0,300.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="140" y="300" width="230" height="84" fill="url(#lb4b4afdg0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+    <text x="158" y="332" fill="#f3f3ef" font-size="18">Apollo</text>
+    <text x="158" y="356" fill="#c3cac0" font-size="12">one database + sequencer</text>
+    <text x="158" y="374" fill="#c3cac0" font-size="12">self-serve, per seat</text>
+    <g class="lb-depth"><path d="M306.0,172.0 l5.6,-4.5 H569.6 Q575.6,167.5 575.6,173.5 V245.5 l-5.6,4.5 V178.0 Q570.0,172.0 564.0,172.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="300" y="172" width="270" height="84" fill="url(#lb4b4afdg1)" rx="6" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="318" y="204" fill="#f3f3ef" font-size="18">ZoomInfo</text>
+    <text x="318" y="228" fill="#f3f3ef" font-size="12">bigger database + intent</text>
+    <text x="318" y="246" fill="#f3f3ef" font-size="12">sales-led, quote only</text>
+    <rect x="620" y="236" width="250" height="84" fill="none" rx="6" stroke="#ff6b35" stroke-opacity="1" stroke-width="5" class="lb-g" opacity=".45" filter="url(#lb4b4afdsoft)"/><g class="lb-depth"><path d="M626.0,236.0 l5.6,-4.5 H869.6 Q875.6,231.5 875.6,237.5 V309.5 l-5.6,4.5 V242.0 Q870.0,236.0 864.0,236.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="620" y="236" width="250" height="84" fill="url(#lb4b4afdg2)" rx="6" stroke="#ff6b35" stroke-opacity="1" stroke-width="1.8"/>
+    <text x="638" y="268" fill="#f3f3ef" font-size="18">Clay</text>
+    <text x="638" y="292" fill="#f3f3ef" font-size="12">workbench over 150+ sources</text>
+    <text x="638" y="310" fill="#f3f3ef" font-size="12">pay per credit and action</text>
+    <text x="48" y="510" fill="#a9b1a7" font-size="12">Positions are our judgment, not measured</text>
+    <text x="912" y="510" fill="#f3f3ef" font-size="16" text-anchor="end">lowob</text>
   </g>
 </svg>

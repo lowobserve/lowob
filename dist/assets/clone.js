@@ -405,3 +405,19 @@ if (document.querySelector('footer.architecture-footer') &&
     });
   }, true);
 })();
+
+/* lowob page pictures: loads the moving 3D scene at the top of the page once everything else is ready. */
+(() => {
+  const go = () => { const s = document.createElement("script"); s.src = "/assets/pictures/page-pictures.js?v=20261217"; s.async = true; document.head.append(s); };
+  const idle = () => (window.requestIdleCallback ? requestIdleCallback(go, { timeout: 1500 }) : setTimeout(go, 200));
+  document.readyState === "complete" ? idle() : addEventListener("load", idle, { once: true });
+})();
+
+/* lowob list pictures: a small picture on each list card. Still until someone points at it. */
+(() => { const s = document.createElement("script"); s.src = "/assets/pictures/list-pictures.js?v=20261217"; s.async = true; document.head.append(s); })();
+/* lowob article tables: styles first, then number columns and thin bars. */
+(() => {
+  if (!document.querySelector(".research-article-body table")) return;
+  const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/assets/pictures/tables.css?v=20261217"; document.head.append(l);
+  const s = document.createElement("script"); s.src = "/assets/pictures/tables.js?v=20261217"; s.async = true; document.head.append(s);
+})();

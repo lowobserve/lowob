@@ -50,6 +50,7 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 - [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): Events, deadlines, regulatory dates and directory in one file. Investors stay in their own files.
 - [changes.json](https://lowob.com/research/ground-control/data/changes.json): Records changed in the latest build, with old and new values
 - [changes.xml](https://lowob.com/research/ground-control/data/changes.xml): The same changes as an RSS feed
+- [offers.json](https://lowob.com/offers.json): 11 **lowob** offers: what each one is, who it's for, what you get, how long, what it starts from and the first step. Published by **lowob**; separate from the events, deadlines and directory records
 
 Also: [llms.txt](https://lowob.com/research/ground-control/llms.txt) and [llms-events.txt](https://lowob.com/research/ground-control/llms-events.txt) list every event with its page, and every event page has a Markdown twin at its own URL plus index.md.
 

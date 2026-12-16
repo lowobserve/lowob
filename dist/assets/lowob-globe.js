@@ -245,7 +245,7 @@ class Component extends DCLogic {
     const L = this.lrLock, fc = (L && this.lrPicked()) ? LC_FNC[this.lrFn(L)] : '57,255,20', litS = this.lrFilter != null ? this.lrFilter : (L ? L.sector : -1);
     ctx.beginPath(); ctx.arc(cx, cy, SR, 0, Math.PI * 2); ctx.strokeStyle = 'rgba(255,255,255,0.4)'; ctx.stroke();
     this.lrLoops(ctx, false);
-    this.lrFib.forEach((q) => { const p = this.lrP(q.v[0] * SR, q.v[1] * SR, q.v[2] * SR); if (p[2] < 0) return; const dz = p[2] / SR, pb = this.lrBoost(p[0], p[1], t); ctx.fillStyle = pb > 0.06 ? 'rgba(' + fc + ',' + Math.min(0.75, 0.3 + 0.45 * pb) + ')' : q.k === litS ? 'rgba(' + fc + ',' + (0.25 + 0.5 * dz) + ')' : 'rgba(255,255,255,' + (0.3 + 0.6 * dz) + ')'; const sz = (1.55 + pb * 1.4) * p[3]; ctx.fillRect(p[0] - sz / 2, p[1] - sz / 2, sz, sz); });
+    this.lrFib.forEach((q) => { const p = this.lrP(q.v[0] * SR, q.v[1] * SR, q.v[2] * SR); if (p[2] < 0) return; const dz = p[2] / SR, pb = this.lrBoost(p[0], p[1], t); ctx.fillStyle = pb > 0.06 ? 'rgba(' + fc + ',' + Math.min(0.75, 0.3 + 0.3 * pb) + ')' : q.k === litS ? 'rgba(' + fc + ',' + (0.25 + 0.5 * dz) + ')' : 'rgba(255,255,255,' + (0.3 + 0.6 * dz) + ')'; const sz = (1.55 + pb * 1.4) * p[3]; ctx.fillRect(p[0] - sz / 2, p[1] - sz / 2, sz, sz); });
     for (let k = 0; k < 8; k++) this.lrPath(ctx, this.lrSpoke(-Math.PI / 2 + k * step + step / 2), '255,255,255', 0.3);
     if (litS >= 0) this.lrPath(ctx, this.lrSpoke(-Math.PI / 2 + litS * step), fc, 0.85, 1.4);
     ctx.font = '10px Arial,Helvetica,sans-serif'; ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
@@ -360,12 +360,12 @@ class Component extends DCLogic {
       const fade = Math.min(1, age / 1500);
       const pickBeat = Math.exp(-pickPhase / 1050);
       paintGradient(px, py, 0, 320, [
-        [0, color, (0.06 + 0.11 * pickBeat) * fade],
-        [0.45, color, (0.025 + 0.04 * pickBeat) * fade], [1, color, 0],
+        [0, color, (0.042 + 0.077 * pickBeat) * fade],
+        [0.45, color, (0.0175 + 0.028 * pickBeat) * fade], [1, color, 0],
       ]);
       const ripple = 60 + pickPhase * 0.15;
       const spread = 120 + ripple * 0.45;
-      const alpha = 0.1 * Math.exp(-pickPhase / 1600) * fade;
+      const alpha = 0.07 * Math.exp(-pickPhase / 1600) * fade;
       if (alpha >= 0.004) {
         paintGradient(px, py, Math.max(0, ripple - spread), ripple + spread * 0.25, [
           [0, color, 0], [0.55, color, alpha * 0.45], [0.8, color, alpha], [1, color, 0],
@@ -382,7 +382,7 @@ class Component extends DCLogic {
       const inner = Math.max(0, ring - spread), outer = ring + spread * 0.35;
       if (inner > far) break;
       if (outer < near) continue;
-      const alpha = 0.13 * Math.min(1, ring / 400) * (0.5 + 0.5 * Math.exp(-ring / 2600));
+      const alpha = 0.091 * Math.min(1, ring / 400) * (0.5 + 0.5 * Math.exp(-ring / 2600));
       paintGradient(x, y, inner, outer, [
         [0, green, 0], [0.45, green, alpha * 0.35], [0.72, green, alpha],
         [0.88, green, alpha * 0.4], [1, green, 0],

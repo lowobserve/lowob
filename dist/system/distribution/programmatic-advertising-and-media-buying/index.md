@@ -141,4 +141,4 @@ Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Up
 
 [Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/) [Platform and creator distribution](https://lowob.com/system/distribution/platform-and-creator-distribution/)
 
-[Previous: Audience targeting](https://lowob.com/system/distribution/audience-targeting/)[Next: Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/)
+[Previous: Press and earned media](https://lowob.com/system/distribution/press-and-earned-media/)[Next: Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/)

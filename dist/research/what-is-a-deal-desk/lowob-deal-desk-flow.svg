@@ -1,65 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="'IBM Plex Mono', monospace">
-  <rect width="960" height="500" fill="#0e0f0e"/>
-  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">DEAL DESK PROCESS FLOW</text>
-  <text x="40" y="78" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">Most deals should stop at the matrix check</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb9d74b6g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb9d74b6g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.3"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.12"/></linearGradient><radialGradient id="lb9d74b6bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff6b35" stop-opacity=".17"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient><pattern id="lb9d74b6dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb9d74b6shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb9d74b6glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb9d74b6soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="500" fill="#080a08" class="lb-bg"/><rect width="960" height="500" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="500" fill="url(#lb9d74b6bg)" class="lb-bg"/><text x="40" y="48" fill="#ff6b35" font-size="13">Deal desk process flow</text>
+  <text x="40" y="78" fill="#f3f3ef" font-size="22" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="600">Most deals should stop at the matrix check</text>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#f2f2ee"/></marker>
-    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3dff1f"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ff6b35"/></marker>
   </defs>
 
   <!-- Row 1 -->
-  <rect x="40" y="130" width="150" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="115" y="158" fill="#f2f2ee" font-size="13" text-anchor="middle">1. REQUEST</text>
-  <text x="115" y="177" fill="#9a9a94" font-size="11" text-anchor="middle">ask + reason</text>
+  <g class="lb-depth"><path d="M46.0,130.0 l5.6,-4.5 H189.6 Q195.6,125.5 195.6,131.5 V183.5 l-5.6,4.5 V136.0 Q190.0,130.0 184.0,130.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="130" width="150" height="64" rx="6" fill="url(#lb9d74b6g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="115" y="158" fill="#f3f3ef" font-size="13" text-anchor="middle">1. Request</text>
+  <text x="115" y="177" fill="#c3cac0" font-size="11" text-anchor="middle">ask + reason</text>
   <line x1="190" y1="162" x2="236" y2="162" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
 
-  <rect x="240" y="130" width="170" height="64" rx="6" fill="#1a1c1a" stroke="#3dff1f" stroke-width="1.5"/>
-  <text x="325" y="158" fill="#f2f2ee" font-size="13" text-anchor="middle">2. MATRIX CHECK</text>
-  <text x="325" y="177" fill="#9a9a94" font-size="11" text-anchor="middle">within authority?</text>
+  <rect x="240" y="130" width="170" height="64" rx="6" fill="none" stroke="#ff6b35" stroke-width="5" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb9d74b6soft)"/><g class="lb-depth"><path d="M246.0,130.0 l5.6,-4.5 H409.6 Q415.6,125.5 415.6,131.5 V183.5 l-5.6,4.5 V136.0 Q410.0,130.0 404.0,130.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="240" y="130" width="170" height="64" rx="6" fill="url(#lb9d74b6g1)" stroke="#ff6b35" stroke-width="1.8" stroke-opacity="1"/>
+  <text x="325" y="158" fill="#f3f3ef" font-size="13" text-anchor="middle">2. Matrix check</text>
+  <text x="325" y="177" fill="#c3cac0" font-size="11" text-anchor="middle">within authority?</text>
 
   <!-- yes branch -->
-  <line x1="410" y1="150" x2="696" y2="150" stroke="#3dff1f" stroke-width="2" marker-end="url(#g)"/>
-  <text x="550" y="140" fill="#3dff1f" font-size="11" text-anchor="middle">YES: pass straight through</text>
-  <rect x="700" y="122" width="220" height="56" rx="6" fill="#3dff1f"/>
-  <text x="810" y="147" fill="#0e0f0e" font-size="13" text-anchor="middle" font-weight="600">QUOTE GOES OUT</text>
-  <text x="810" y="165" fill="#0e0f0e" font-size="11" text-anchor="middle">minutes, not days</text>
+  <line x1="410" y1="150" x2="696" y2="150" stroke="#ff6b35" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="410" y1="150" x2="696" y2="150" stroke="#ff6b35" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="410" y1="150" x2="696" y2="150" stroke="#ff6b35" stroke-width="2" marker-end="url(#g)"/>
+  <text x="550" y="140" fill="#ff6b35" font-size="11" text-anchor="middle">YES: pass straight through</text>
+  <rect x="700" y="122" width="220" height="56" rx="6" fill="none" stroke="#ff6b35" stroke-opacity="1" stroke-width="5" class="lb-g" opacity=".45" filter="url(#lb9d74b6soft)"/><g class="lb-depth"><path d="M706.0,122.0 l5.6,-4.5 H919.6 Q925.6,117.5 925.6,123.5 V167.5 l-5.6,4.5 V128.0 Q920.0,122.0 914.0,122.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="700" y="122" width="220" height="56" rx="6" fill="url(#lb9d74b6g1)" stroke="#ff6b35" stroke-opacity="1" stroke-width="1.8"/>
+  <text x="810" y="147" fill="#f3f3ef" font-size="13" text-anchor="middle" font-weight="600">Quote goes out</text>
+  <text x="810" y="165" fill="#f3f3ef" font-size="11" text-anchor="middle">minutes, not days</text>
 
   <!-- no branch down -->
   <line x1="325" y1="194" x2="325" y2="262" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
-  <text x="335" y="234" fill="#9a9a94" font-size="11">NO</text>
+  <text x="335" y="234" fill="#a9b1a7" font-size="11">NO</text>
 
   <!-- Row 2 -->
-  <rect x="240" y="266" width="170" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="325" y="294" fill="#f2f2ee" font-size="13" text-anchor="middle">3. ROUTE</text>
-  <text x="325" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">named approver</text>
+  <g class="lb-depth"><path d="M246.0,266.0 l5.6,-4.5 H409.6 Q415.6,261.5 415.6,267.5 V319.5 l-5.6,4.5 V272.0 Q410.0,266.0 404.0,266.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="240" y="266" width="170" height="64" rx="6" fill="url(#lb9d74b6g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="325" y="294" fill="#f3f3ef" font-size="13" text-anchor="middle">3. Route</text>
+  <text x="325" y="313" fill="#c3cac0" font-size="11" text-anchor="middle">named approver</text>
   <line x1="410" y1="298" x2="456" y2="298" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
 
-  <rect x="460" y="266" width="170" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="545" y="294" fill="#f2f2ee" font-size="13" text-anchor="middle">4. STRUCTURE</text>
-  <text x="545" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">trade, don't just cut</text>
+  <g class="lb-depth"><path d="M466.0,266.0 l5.6,-4.5 H629.6 Q635.6,261.5 635.6,267.5 V319.5 l-5.6,4.5 V272.0 Q630.0,266.0 624.0,266.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="460" y="266" width="170" height="64" rx="6" fill="url(#lb9d74b6g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="545" y="294" fill="#f3f3ef" font-size="13" text-anchor="middle">4. Structure</text>
+  <text x="545" y="313" fill="#c3cac0" font-size="11" text-anchor="middle">trade, don't just cut</text>
   <line x1="630" y1="298" x2="696" y2="298" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#a)"/>
 
-  <rect x="700" y="266" width="220" height="64" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="810" y="294" fill="#f2f2ee" font-size="13" text-anchor="middle">6. DECIDE + LOG</text>
-  <text x="810" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">terms, reason, approver</text>
-  <line x1="810" y1="266" x2="810" y2="182" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
+  <g class="lb-depth"><path d="M706.0,266.0 l5.6,-4.5 H919.6 Q925.6,261.5 925.6,267.5 V319.5 l-5.6,4.5 V272.0 Q920.0,266.0 914.0,266.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="700" y="266" width="220" height="64" rx="6" fill="url(#lb9d74b6g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="810" y="294" fill="#f3f3ef" font-size="13" text-anchor="middle">6. Decide + log</text>
+  <text x="810" y="313" fill="#c3cac0" font-size="11" text-anchor="middle">terms, reason, approver</text>
+  <line x1="810" y1="266" x2="810" y2="182" stroke="#ff6b35" stroke-width="6.3" class="lb-g" opacity="0.13" fill="none"/><line x1="810" y1="266" x2="810" y2="182" stroke="#ff6b35" stroke-width="3.6" class="lb-g" opacity="0.2" fill="none"/><line x1="810" y1="266" x2="810" y2="182" stroke="#ff6b35" stroke-width="1.5" marker-end="url(#g)"/>
 
   <!-- escalation loop -->
-  <rect x="460" y="372" width="170" height="56" rx="6" fill="none" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <text x="545" y="397" fill="#f2f2ee" font-size="13" text-anchor="middle">5. ESCALATE</text>
-  <text x="545" y="415" fill="#9a9a94" font-size="11" text-anchor="middle">if silent at deadline</text>
-  <path d="M325 330 L325 400 L456 400" fill="none" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
-  <path d="M630 400 L760 400 L760 334" fill="none" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <rect x="460" y="372" width="170" height="56" rx="6" fill="url(#lb9d74b6g0)" stroke="#23d8ff" stroke-width="1.2" stroke-dasharray="5 4" stroke-opacity=".8"/>
+  <text x="545" y="397" fill="#f3f3ef" font-size="13" text-anchor="middle">5. Escalate</text>
+  <text x="545" y="415" fill="#c3cac0" font-size="11" text-anchor="middle">if silent at deadline</text>
+  <path d="M325 330 L325 400 L456 400" fill="none" stroke="#98a195" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <path d="M630 400 L760 400 L760 334" fill="none" stroke="#98a195" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
 
   <!-- quarterly review -->
-  <rect x="40" y="266" width="150" height="64" rx="6" fill="none" stroke="#3dff1f" stroke-width="1.5"/>
-  <text x="115" y="294" fill="#3dff1f" font-size="13" text-anchor="middle">7. REVIEW</text>
-  <text x="115" y="313" fill="#9a9a94" font-size="11" text-anchor="middle">log, quarterly</text>
-  <path d="M860 330 L860 455 L115 455 L115 334" fill="none" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
-  <text x="480" y="448" fill="#9a9a94" font-size="11" text-anchor="middle">repeated exceptions become pricing fixes</text>
-  <path d="M190 298 L215 298 L215 180 L236 180" fill="none" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
-  <text x="208" y="240" fill="#9a9a94" font-size="11" text-anchor="end">update</text>
-  <text x="208" y="254" fill="#9a9a94" font-size="11" text-anchor="end">matrix</text>
+  <rect x="40" y="266" width="150" height="64" rx="6" fill="none" stroke="#ff6b35" stroke-width="5" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb9d74b6soft)"/><g class="lb-depth"><path d="M46.0,266.0 l5.6,-4.5 H189.6 Q195.6,261.5 195.6,267.5 V319.5 l-5.6,4.5 V272.0 Q190.0,266.0 184.0,266.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="266" width="150" height="64" rx="6" fill="url(#lb9d74b6g1)" stroke="#ff6b35" stroke-width="1.8" stroke-opacity="1"/>
+  <text x="115" y="294" fill="#f3f3ef" font-size="13" text-anchor="middle">7. Review</text>
+  <text x="115" y="313" fill="#c3cac0" font-size="11" text-anchor="middle">log, quarterly</text>
+  <path d="M860 330 L860 455 L115 455 L115 334" fill="none" stroke="#ff6b35" stroke-width="6.3" class="lb-g" opacity="0.13"/><path d="M860 330 L860 455 L115 455 L115 334" fill="none" stroke="#ff6b35" stroke-width="3.6" class="lb-g" opacity="0.2"/><path d="M860 330 L860 455 L115 455 L115 334" fill="none" stroke="#ff6b35" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="480" y="448" fill="#a9b1a7" font-size="11" text-anchor="middle">repeated exceptions become pricing fixes</text>
+  <path d="M190 298 L215 298 L215 180 L236 180" fill="none" stroke="#ff6b35" stroke-width="6.3" class="lb-g" opacity="0.13"/><path d="M190 298 L215 298 L215 180 L236 180" fill="none" stroke="#ff6b35" stroke-width="3.6" class="lb-g" opacity="0.2"/><path d="M190 298 L215 298 L215 180 L236 180" fill="none" stroke="#ff6b35" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="208" y="240" fill="#a9b1a7" font-size="11" text-anchor="end">update</text>
+  <text x="208" y="254" fill="#a9b1a7" font-size="11" text-anchor="end">matrix</text>
 
-  <text x="920" y="485" fill="#f2f2ee" font-size="13" text-anchor="end" font-weight="600">lowob</text>
+  <text x="920" y="485" fill="#f3f3ef" font-size="13" text-anchor="end" font-weight="600">lowob</text>
 </svg>

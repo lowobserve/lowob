@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="'IBM Plex Mono', monospace">
-  <rect width="960" height="560" fill="#0e0f0e"/>
-  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">MODEL RISK MANAGEMENT: WHO DOES WHAT</text>
-  <text x="40" y="80" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">Three lines, one model inventory, and the vendor inside it</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb2b9715g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb2b9715g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.14"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.05"/></linearGradient><linearGradient id="lb2b9715g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f3ef" stop-opacity="0.18"/><stop offset="1" stop-color="#f3f3ef" stop-opacity="0.072"/></linearGradient><radialGradient id="lb2b9715bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#f3f3ef" stop-opacity=".09"/><stop offset="1" stop-color="#f3f3ef" stop-opacity="0"/></radialGradient><pattern id="lb2b9715dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb2b9715shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb2b9715glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb2b9715soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="560" fill="#080a08" class="lb-bg"/><rect width="960" height="560" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="560" fill="url(#lb2b9715bg)" class="lb-bg"/><text x="40" y="48" fill="#23d8ff" font-size="13">Model risk management: who does what</text>
+  <text x="40" y="80" fill="#f3f3ef" font-size="22" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="600">Three lines, one model inventory, and the vendor inside it</text>
 
-  <rect x="40" y="108" width="880" height="54" fill="#1a1c1a" stroke="#9a9a94" stroke-width="1.5"/>
-  <text x="60" y="131" fill="#f2f2ee" font-size="14">BOARD AND SENIOR MANAGEMENT</text>
-  <text x="60" y="150" fill="#9a9a94" font-size="11">Sets risk appetite, names accountable executives, receives reporting on material models and AI use</text>
+  <g class="lb-depth"><path d="M46.0,108.0 l5.6,-4.5 H919.6 Q925.6,103.5 925.6,109.5 V151.5 l-5.6,4.5 V114.0 Q920.0,108.0 914.0,108.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="108" width="880" height="54" fill="url(#lb2b9715g0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+  <text x="60" y="131" fill="#f3f3ef" font-size="14">Board and senior management</text>
+  <text x="60" y="150" fill="#c3cac0" font-size="11">Sets risk appetite, names accountable executives, receives reporting on material models and AI use</text>
 
-  <rect x="40" y="182" width="280" height="172" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="56" y="208" fill="#f2f2ee" font-size="14">1ST LINE: OWNERS</text>
-  <text x="56" y="228" fill="#9a9a94" font-size="11">Developers, owners, users</text>
-  <text x="56" y="256" fill="#f2f2ee" font-size="11">- Purpose and permitted use</text>
-  <text x="56" y="276" fill="#f2f2ee" font-size="11">- Build and document</text>
-  <text x="56" y="296" fill="#f2f2ee" font-size="11">- Keep the inventory entry</text>
-  <text x="56" y="316" fill="#f2f2ee" font-size="11">- Monitor drift, log overrides</text>
-  <text x="56" y="336" fill="#f2f2ee" font-size="11">- Record expected vs actual</text>
+  <g class="lb-depth"><path d="M46.0,182.0 l5.6,-4.5 H319.6 Q325.6,177.5 325.6,183.5 V343.5 l-5.6,4.5 V188.0 Q320.0,182.0 314.0,182.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="182" width="280" height="172" fill="url(#lb2b9715g1)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+  <text x="56" y="208" fill="#f3f3ef" font-size="14">1st line: owners</text>
+  <text x="56" y="228" fill="#c3cac0" font-size="11">Developers, owners, users</text>
+  <text x="56" y="256" fill="#f3f3ef" font-size="11">- Purpose and permitted use</text>
+  <text x="56" y="276" fill="#f3f3ef" font-size="11">- Build and document</text>
+  <text x="56" y="296" fill="#f3f3ef" font-size="11">- Keep the inventory entry</text>
+  <text x="56" y="316" fill="#f3f3ef" font-size="11">- Monitor drift, log overrides</text>
+  <text x="56" y="336" fill="#f3f3ef" font-size="11">- Record expected vs actual</text>
 
-  <rect x="340" y="182" width="280" height="172" fill="#1a1c1a" stroke="#3dff1f" stroke-width="2"/>
-  <text x="356" y="208" fill="#3dff1f" font-size="14">2ND LINE: CHALLENGE</text>
-  <text x="356" y="228" fill="#9a9a94" font-size="11">Model risk, validation</text>
-  <text x="356" y="256" fill="#f2f2ee" font-size="11">- Tier by inherent risk</text>
-  <text x="370" y="276" fill="#f2f2ee" font-size="11">and materiality</text>
-  <text x="356" y="296" fill="#f2f2ee" font-size="11">- Validate: soundness,</text>
-  <text x="370" y="316" fill="#f2f2ee" font-size="11">outcomes, monitoring</text>
-  <text x="356" y="336" fill="#f2f2ee" font-size="11">- Standing to stop a model</text>
+  <rect x="340" y="182" width="280" height="172" fill="none" stroke="#f3f3ef" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb2b9715soft)"/><g class="lb-depth"><path d="M346.0,182.0 l5.6,-4.5 H619.6 Q625.6,177.5 625.6,183.5 V343.5 l-5.6,4.5 V188.0 Q620.0,182.0 614.0,182.0 Z" fill="rgba(243,243,239,0.2)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="340" y="182" width="280" height="172" fill="url(#lb2b9715g2)" stroke="#f3f3ef" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+  <text x="356" y="208" fill="#f3f3ef" font-size="14">2nd line: challenge</text>
+  <text x="356" y="228" fill="#c3cac0" font-size="11">Model risk, validation</text>
+  <text x="356" y="256" fill="#f3f3ef" font-size="11">- Tier by inherent risk</text>
+  <text x="370" y="276" fill="#f3f3ef" font-size="11">and materiality</text>
+  <text x="356" y="296" fill="#f3f3ef" font-size="11">- Validate: soundness,</text>
+  <text x="370" y="316" fill="#f3f3ef" font-size="11">outcomes, monitoring</text>
+  <text x="356" y="336" fill="#f3f3ef" font-size="11">- Standing to stop a model</text>
 
-  <rect x="640" y="182" width="280" height="172" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="656" y="208" fill="#f2f2ee" font-size="14">3RD LINE: AUDIT</text>
-  <text x="656" y="228" fill="#9a9a94" font-size="11">Internal audit</text>
-  <text x="656" y="256" fill="#f2f2ee" font-size="11">- Independent of builders</text>
-  <text x="670" y="276" fill="#f2f2ee" font-size="11">and validators</text>
-  <text x="656" y="296" fill="#f2f2ee" font-size="11">- Tests that the program</text>
-  <text x="670" y="316" fill="#f2f2ee" font-size="11">works, not each model</text>
-  <text x="656" y="336" fill="#f2f2ee" font-size="11">- Reports to audit committee</text>
+  <g class="lb-depth"><path d="M646.0,182.0 l5.6,-4.5 H919.6 Q925.6,177.5 925.6,183.5 V343.5 l-5.6,4.5 V188.0 Q920.0,182.0 914.0,182.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="640" y="182" width="280" height="172" fill="url(#lb2b9715g1)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+  <text x="656" y="208" fill="#f3f3ef" font-size="14">3rd line: audit</text>
+  <text x="656" y="228" fill="#c3cac0" font-size="11">Internal audit</text>
+  <text x="656" y="256" fill="#f3f3ef" font-size="11">- Independent of builders</text>
+  <text x="670" y="276" fill="#f3f3ef" font-size="11">and validators</text>
+  <text x="656" y="296" fill="#f3f3ef" font-size="11">- Tests that the program</text>
+  <text x="670" y="316" fill="#f3f3ef" font-size="11">works, not each model</text>
+  <text x="656" y="336" fill="#f3f3ef" font-size="11">- Reports to audit committee</text>
 
-  <rect x="40" y="374" width="880" height="80" fill="none" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <text x="60" y="400" fill="#f2f2ee" font-size="14">VENDOR AND THIRD-PARTY MODELS</text>
-  <text x="60" y="422" fill="#9a9a94" font-size="11">Same principles even without code or data. Validate outputs, document customizations, contract for</text>
-  <text x="60" y="440" fill="#9a9a94" font-size="11">agent limits, AI incident notice, liability, and notice of new AI features. Accountability stays with you.</text>
+  <rect x="40" y="374" width="880" height="80" fill="url(#lb2b9715g0)" stroke="#23d8ff" stroke-width="1.2" stroke-dasharray="6 5" rx="6" stroke-opacity=".8"/>
+  <text x="60" y="400" fill="#f3f3ef" font-size="14">Vendor and third-party models</text>
+  <text x="60" y="422" fill="#c3cac0" font-size="11">Same principles even without code or data. Validate outputs, document customizations, contract for</text>
+  <text x="60" y="440" fill="#c3cac0" font-size="11">agent limits, AI incident notice, liability, and notice of new AI features. Accountability stays with you.</text>
 
-  <line x1="40" y1="490" x2="920" y2="490" stroke="#2a2c2a"/>
-  <text x="40" y="514" fill="#9a9a94" font-size="11">SR 26-2 and OCC Bulletin 2026-54 don't use the words "three lines"; this is the common way firms map</text>
-  <text x="40" y="530" fill="#9a9a94" font-size="11">their duties (IIA Three Lines Model). Sources on the page.</text>
-  <text x="920" y="530" fill="#f2f2ee" font-size="12" text-anchor="end" font-weight="700">lowob</text>
+  <line x1="40" y1="490" x2="920" y2="490" stroke="#2d332b"/>
+  <text x="40" y="514" fill="#a9b1a7" font-size="11">SR 26-2 and OCC Bulletin 2026-54 don't use the words "three lines"; this is the common way firms map</text>
+  <text x="40" y="530" fill="#a9b1a7" font-size="11">their duties (IIA Three Lines Model). Sources on the page.</text>
+  <text x="920" y="530" fill="#f3f3ef" font-size="12" text-anchor="end" font-weight="700">lowob</text>
 </svg>

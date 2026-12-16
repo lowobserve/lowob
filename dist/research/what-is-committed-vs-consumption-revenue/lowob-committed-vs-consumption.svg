@@ -1,35 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Illustrative: a $10 million headline made of $3M committed recurring, $4M committed consumption and $3M usage run-rate becomes about $7 million forward: $2.7M, $2.8M and $1.5M.">
-  <rect width="960" height="540" fill="#0e0f0e"/>
-  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
-    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">SPLIT THE HEADLINE · ILLUSTRATIVE</text>
-    <text x="48" y="92" fill="#f2f2ee" font-size="24">"$10M ARR" is closer to $7M once you split it</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Illustrative: a $10 million headline made of $3M committed recurring, $4M committed consumption and $3M usage run-rate becomes about $7 million forward: $2.7M, $2.8M and $1.5M." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><radialGradient id="lba7f181bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#f3f3ef" stop-opacity=".09"/><stop offset="1" stop-color="#f3f3ef" stop-opacity="0"/></radialGradient><pattern id="lba7f181dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lba7f181shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lba7f181glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lba7f181soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="540" fill="#080a08" class="lb-bg"/><rect width="960" height="540" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="540" fill="url(#lba7f181bg)" class="lb-bg"/><g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <text x="48" y="56" fill="#f3f3ef" font-size="14">Split the headline · Illustrative</text>
+    <text x="48" y="92" fill="#f3f3ef" font-size="24">"$10M ARR" is closer to $7M once you split it</text>
     <g font-size="14">
-      <text x="48" y="168" fill="#f2f2ee">Headline</text>
-      <rect x="220" y="140" width="195" height="44" fill="#3dff1f"/>
-      <rect x="415" y="140" width="260" height="44" fill="#f2f2ee"/>
-      <rect x="675" y="140" width="195" height="44" fill="#9a9a94"/>
-      <text x="317" y="167" fill="#0e0f0e" text-anchor="middle">$3.0M</text>
-      <text x="545" y="167" fill="#0e0f0e" text-anchor="middle">$4.0M</text>
-      <text x="772" y="167" fill="#0e0f0e" text-anchor="middle">$3.0M</text>
-      <text x="880" y="167" fill="#f2f2ee">$10M</text>
-      <text x="48" y="268" fill="#f2f2ee">Forward view</text>
-      <rect x="220" y="240" width="175.5" height="44" fill="#3dff1f"/>
-      <rect x="395.5" y="240" width="182" height="44" fill="#f2f2ee"/>
-      <rect x="577.5" y="240" width="97.5" height="44" fill="#9a9a94"/>
-      <text x="307" y="267" fill="#0e0f0e" text-anchor="middle">$2.7M</text>
-      <text x="486" y="267" fill="#0e0f0e" text-anchor="middle">$2.8M</text>
-      <text x="626" y="267" fill="#0e0f0e" text-anchor="middle">$1.5M</text>
-      <text x="685" y="267" fill="#f2f2ee">~$7M</text>
+      <text x="48" y="168" fill="#f3f3ef">Headline</text>
+      <g class="lb-bar"><rect x="220" y="140" width="195" height="44" fill="#f3f3ef" opacity=".1" filter="url(#lba7f181glow)" class="lb-g"/><path d="M220.00,140.00 l7.00,-5.60 h195.00 l-7.00,5.60 z" fill="rgba(243,243,239,0.5)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="220" y="140" width="195" height="44" fill="rgba(243,243,239,0.3)" stroke="#f3f3ef" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M221.00,141.10 h193.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <g class="lb-bar"><path d="M415.00,140.00 l7.00,-5.60 h260.00 l-7.00,5.60 z" fill="rgba(35,216,255,0.34)" stroke="#23d8ff" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="415" y="140" width="260" height="44" fill="rgba(35,216,255,0.3)" stroke="#23d8ff" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M416.00,141.10 h258.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <g class="lb-bar"><path d="M675.00,140.00 l7.00,-5.60 h195.00 l-7.00,5.60 z" fill="rgba(255,66,208,0.34)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M870.00,140.00 l7.00,-5.60 v44.00 l-7.00,5.60 z" fill="rgba(255,66,208,0.15)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="675" y="140" width="195" height="44" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M676.00,141.10 h193.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <text x="317" y="167" fill="#f3f3ef" text-anchor="middle">$3.0M</text>
+      <text x="545" y="167" fill="#f3f3ef" text-anchor="middle">$4.0M</text>
+      <text x="772" y="167" fill="#f3f3ef" text-anchor="middle">$3.0M</text>
+      <text x="880" y="167" fill="#f3f3ef">$10M</text>
+      <text x="48" y="268" fill="#f3f3ef">Forward view</text>
+      <g class="lb-bar"><rect x="220" y="240" width="175.5" height="44" fill="#f3f3ef" opacity=".1" filter="url(#lba7f181glow)" class="lb-g"/><path d="M220.00,240.00 l7.00,-5.60 h175.50 l-7.00,5.60 z" fill="rgba(243,243,239,0.5)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="220" y="240" width="175.5" height="44" fill="rgba(243,243,239,0.3)" stroke="#f3f3ef" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M221.00,241.10 h173.50" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <g class="lb-bar"><path d="M395.50,240.00 l7.00,-5.60 h182.00 l-7.00,5.60 z" fill="rgba(35,216,255,0.34)" stroke="#23d8ff" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="395.5" y="240" width="182" height="44" fill="rgba(35,216,255,0.3)" stroke="#23d8ff" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M396.50,241.10 h180.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <g class="lb-bar"><path d="M577.50,240.00 l7.00,-5.60 h97.50 l-7.00,5.60 z" fill="rgba(255,66,208,0.34)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M675.00,240.00 l7.00,-5.60 v44.00 l-7.00,5.60 z" fill="rgba(255,66,208,0.15)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="577.5" y="240" width="97.5" height="44" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M578.50,241.10 h95.50" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <text x="307" y="267" fill="#f3f3ef" text-anchor="middle">$2.7M</text>
+      <text x="486" y="267" fill="#f3f3ef" text-anchor="middle">$2.8M</text>
+      <text x="626" y="267" fill="#f3f3ef" text-anchor="middle">$1.5M</text>
+      <text x="685" y="267" fill="#f3f3ef">~$7M</text>
     </g>
     <g font-size="13">
-      <rect x="48" y="340" width="14" height="14" fill="#3dff1f"/>
-      <text x="72" y="352" fill="#f2f2ee">Committed recurring: renews at 90% gross retention</text>
-      <rect x="48" y="376" width="14" height="14" fill="#f2f2ee"/>
-      <text x="72" y="388" fill="#f2f2ee">Committed consumption: burning at 70% of pro-rata pace</text>
-      <rect x="48" y="412" width="14" height="14" fill="#9a9a94"/>
-      <text x="72" y="424" fill="#f2f2ee">Usage run-rate: half is three pilots, so at most half persists</text>
+      <rect x="48" y="340" width="14" height="14" fill="#f3f3ef" rx="2.5" class="lb-g" filter="url(#lba7f181soft)" opacity=".6"/><rect x="48" y="340" width="14" height="14" fill="#f3f3ef" rx="2.5"/>
+      <text x="72" y="352" fill="#f3f3ef">Committed recurring: renews at 90% gross retention</text>
+      <rect x="48" y="376" width="14" height="14" fill="#23d8ff" rx="2.5" class="lb-g" filter="url(#lba7f181soft)" opacity=".6"/><rect x="48" y="376" width="14" height="14" fill="#23d8ff" rx="2.5"/>
+      <text x="72" y="388" fill="#f3f3ef">Committed consumption: burning at 70% of pro-rata pace</text>
+      <rect x="48" y="412" width="14" height="14" fill="#ff42d0" rx="2.5" class="lb-g" filter="url(#lba7f181soft)" opacity=".6"/><rect x="48" y="412" width="14" height="14" fill="#ff42d0" rx="2.5"/>
+      <text x="72" y="424" fill="#f3f3ef">Usage run-rate: half is three pilots, so at most half persists</text>
     </g>
-    <text x="48" y="510" fill="#9a9a94" font-size="12" letter-spacing="1">ILLUSTRATIVE NUMBERS, NOT A REAL COMPANY</text>
-    <text x="912" y="510" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+    <text x="48" y="510" fill="#a9b1a7" font-size="12">Illustrative numbers, not a real company</text>
+    <text x="912" y="510" fill="#f3f3ef" font-size="16" text-anchor="end">lowob</text>
   </g>
 </svg>

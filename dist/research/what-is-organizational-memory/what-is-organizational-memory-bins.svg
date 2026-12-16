@@ -1,45 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="IBM Plex Mono, monospace">
-  <rect width="960" height="540" fill="#0e0f0e"/>
-  <text x="40" y="52" fill="#f2f2ee" font-size="22" font-weight="600">Where organizational memory lives</text>
-  <text x="40" y="80" fill="#9a9a94" font-size="14">Walsh and Ungson's six retention bins (1991), plus agent memory</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lbb0af7ag0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.1"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.05"/></linearGradient><linearGradient id="lbb0af7ag1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lbb0af7ag2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.3"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.12"/></linearGradient><radialGradient id="lbb0af7abg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#39ff14" stop-opacity=".17"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient><pattern id="lbb0af7adots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lbb0af7ashine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lbb0af7aglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lbb0af7asoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="540" fill="#080a08" class="lb-bg"/><rect width="960" height="540" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="540" fill="url(#lbb0af7abg)" class="lb-bg"/><text x="40" y="52" fill="#f3f3ef" font-size="22" font-weight="600">Where organizational memory lives</text>
+  <text x="40" y="80" fill="#a9b1a7" font-size="14">Walsh and Ungson's six retention bins (1991), plus agent memory</text>
   <!-- company boundary -->
-  <rect x="40" y="108" width="600" height="300" rx="10" fill="none" stroke="#3dff1f" stroke-width="2"/>
-  <text x="58" y="134" fill="#3dff1f" font-size="13">INSIDE THE COMPANY</text>
+  <rect x="40" y="108" width="600" height="300" rx="10" fill="url(#lbb0af7ag0)" stroke="#39ff14" stroke-width="1.8" stroke-opacity="1"/>
+  <text x="58" y="134" fill="#39ff14" font-size="13">Inside the company</text>
   <g font-size="15" fill="#f2f2ee">
-    <rect x="64" y="152" width="172" height="96" rx="6" fill="#1a1c1a" stroke="#9a9a94"/>
-    <text x="80" y="186">Individuals</text>
-    <text x="80" y="212" fill="#9a9a94" font-size="12">know-how, judgment</text>
-    <rect x="254" y="152" width="172" height="96" rx="6" fill="#1a1c1a" stroke="#9a9a94"/>
-    <text x="270" y="186">Culture</text>
-    <text x="270" y="212" fill="#9a9a94" font-size="12">norms, stories</text>
-    <rect x="444" y="152" width="172" height="96" rx="6" fill="#1a1c1a" stroke="#9a9a94"/>
-    <text x="460" y="186">Transformations</text>
-    <text x="460" y="212" fill="#9a9a94" font-size="12">procedures</text>
-    <rect x="159" y="276" width="172" height="96" rx="6" fill="#1a1c1a" stroke="#9a9a94"/>
-    <text x="175" y="310">Structures</text>
-    <text x="175" y="336" fill="#9a9a94" font-size="12">roles, sign-offs</text>
-    <rect x="349" y="276" width="172" height="96" rx="6" fill="#1a1c1a" stroke="#9a9a94"/>
-    <text x="365" y="310">Ecology</text>
-    <text x="365" y="336" fill="#9a9a94" font-size="12">the workplace, tools</text>
+    <g class="lb-depth"><path d="M70.0,152.0 l5.6,-4.5 H235.6 Q241.6,147.5 241.6,153.5 V237.5 l-5.6,4.5 V158.0 Q236.0,152.0 230.0,152.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="64" y="152" width="172" height="96" rx="6" fill="url(#lbb0af7ag1)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="80" y="186" fill="#f3f3ef">Individuals</text>
+    <text x="80" y="212" fill="#c3cac0" font-size="12">know-how, judgment</text>
+    <g class="lb-depth"><path d="M260.0,152.0 l5.6,-4.5 H425.6 Q431.6,147.5 431.6,153.5 V237.5 l-5.6,4.5 V158.0 Q426.0,152.0 420.0,152.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="254" y="152" width="172" height="96" rx="6" fill="url(#lbb0af7ag1)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="270" y="186" fill="#f3f3ef">Culture</text>
+    <text x="270" y="212" fill="#c3cac0" font-size="12">norms, stories</text>
+    <g class="lb-depth"><path d="M450.0,152.0 l5.6,-4.5 H615.6 Q621.6,147.5 621.6,153.5 V237.5 l-5.6,4.5 V158.0 Q616.0,152.0 610.0,152.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="444" y="152" width="172" height="96" rx="6" fill="url(#lbb0af7ag1)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="460" y="186" fill="#f3f3ef">Transformations</text>
+    <text x="460" y="212" fill="#c3cac0" font-size="12">procedures</text>
+    <g class="lb-depth"><path d="M165.0,276.0 l5.6,-4.5 H330.6 Q336.6,271.5 336.6,277.5 V361.5 l-5.6,4.5 V282.0 Q331.0,276.0 325.0,276.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="159" y="276" width="172" height="96" rx="6" fill="url(#lbb0af7ag1)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="175" y="310" fill="#f3f3ef">Structures</text>
+    <text x="175" y="336" fill="#c3cac0" font-size="12">roles, sign-offs</text>
+    <g class="lb-depth"><path d="M355.0,276.0 l5.6,-4.5 H520.6 Q526.6,271.5 526.6,277.5 V361.5 l-5.6,4.5 V282.0 Q521.0,276.0 515.0,276.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="349" y="276" width="172" height="96" rx="6" fill="url(#lbb0af7ag1)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="365" y="310" fill="#f3f3ef">Ecology</text>
+    <text x="365" y="336" fill="#c3cac0" font-size="12">the workplace, tools</text>
   </g>
   <!-- external -->
-  <rect x="690" y="152" width="230" height="96" rx="6" fill="#1a1c1a" stroke="#9a9a94"/>
-  <text x="706" y="186" fill="#f2f2ee" font-size="15">External archives</text>
-  <text x="706" y="212" fill="#9a9a94" font-size="12">clients' contracts, filings</text>
-  <text x="690" y="134" fill="#9a9a94" font-size="13">OUTSIDE</text>
+  <g class="lb-depth"><path d="M696.0,152.0 l5.6,-4.5 H919.6 Q925.6,147.5 925.6,153.5 V237.5 l-5.6,4.5 V158.0 Q920.0,152.0 914.0,152.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="690" y="152" width="230" height="96" rx="6" fill="url(#lbb0af7ag1)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="706" y="186" fill="#f3f3ef" font-size="15">External archives</text>
+  <text x="706" y="212" fill="#c3cac0" font-size="12">clients' contracts, filings</text>
+  <text x="690" y="134" fill="#a9b1a7" font-size="13">Outside</text>
   <!-- agent memory -->
-  <rect x="690" y="296" width="230" height="112" rx="6" fill="none" stroke="#3dff1f" stroke-width="2" stroke-dasharray="8 6"/>
-  <text x="706" y="330" fill="#3dff1f" font-size="15">Agent memory</text>
-  <text x="706" y="356" fill="#9a9a94" font-size="12">a seventh bin (our view):</text>
-  <text x="706" y="376" fill="#9a9a94" font-size="12">summaries of the other six,</text>
-  <text x="706" y="396" fill="#9a9a94" font-size="12">which can drift from source</text>
+  <rect x="690" y="296" width="230" height="112" rx="6" fill="url(#lbb0af7ag2)" stroke="#39ff14" stroke-width="1.8" stroke-dasharray="8 6" stroke-opacity="1"/>
+  <text x="706" y="330" fill="#39ff14" font-size="15">Agent memory</text>
+  <text x="706" y="356" fill="#c3cac0" font-size="12">a seventh bin (our view):</text>
+  <text x="706" y="376" fill="#c3cac0" font-size="12">summaries of the other six,</text>
+  <text x="706" y="396" fill="#c3cac0" font-size="12">which can drift from source</text>
   <g stroke="#3dff1f" stroke-width="1.5" fill="none">
     <path d="M640 330 L684 340"/>
     <path d="M805 248 L805 290"/>
   </g>
-  <polygon points="684,340 674,333 673,344" fill="#3dff1f"/>
-  <polygon points="805,292 799,282 811,282" fill="#3dff1f"/>
-  <text x="40" y="456" fill="#9a9a94" font-size="13">Only some bins are written down. AI makes the written ones cheap to search;</text>
-  <text x="40" y="478" fill="#9a9a94" font-size="13">it can't recover a reason nobody recorded.</text>
-  <text x="920" y="516" fill="#f2f2ee" font-size="16" font-weight="600" text-anchor="end">lowob</text>
+  <polygon points="684,340 674,333 673,344" fill="#39ff14"/>
+  <polygon points="805,292 799,282 811,282" fill="#39ff14"/>
+  <text x="40" y="456" fill="#a9b1a7" font-size="13">Only some bins are written down. AI makes the written ones cheap to search;</text>
+  <text x="40" y="478" fill="#a9b1a7" font-size="13">it can't recover a reason nobody recorded.</text>
+  <text x="920" y="516" fill="#f3f3ef" font-size="16" font-weight="600" text-anchor="end">lowob</text>
 </svg>

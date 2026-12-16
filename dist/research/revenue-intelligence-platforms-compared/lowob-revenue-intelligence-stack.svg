@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
-  <rect width="960" height="560" fill="#0e0f0e"/>
-  <g font-family="IBM Plex Mono, monospace">
-    <text x="48" y="58" fill="#f2f2ee" font-size="22" font-weight="600">What a revenue intelligence platform is made of</text>
-    <text x="48" y="86" fill="#9a9a94" font-size="14">Vendors sell the top layer. The value sits in the bottom two.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lbc79b2dg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.14"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.05"/></linearGradient><linearGradient id="lbc79b2dg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.3"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.12"/></linearGradient><radialGradient id="lbc79b2dbg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff6b35" stop-opacity=".17"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient><pattern id="lbc79b2ddots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lbc79b2dshine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lbc79b2dglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lbc79b2dsoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="560" fill="#080a08" class="lb-bg"/><rect width="960" height="560" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="560" fill="url(#lbc79b2dbg)" class="lb-bg"/><g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <text x="48" y="58" fill="#f3f3ef" font-size="22" font-weight="600">What a revenue intelligence platform is made of</text>
+    <text x="48" y="86" fill="#a9b1a7" font-size="14">Vendors sell the top layer. The value sits in the bottom two.</text>
 
     <!-- Layer 3: outputs -->
-    <rect x="48" y="118" width="640" height="104" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
-    <text x="68" y="150" fill="#f2f2ee" font-size="16" font-weight="600">3  OUTPUTS</text>
-    <text x="68" y="178" fill="#9a9a94" font-size="14">Forecast roll-ups, deal risk scores, coaching,</text>
-    <text x="68" y="200" fill="#9a9a94" font-size="14">AI agents that draft, alert and update</text>
+    <g class="lb-depth"><path d="M54.0,118.0 l5.6,-4.5 H687.6 Q693.6,113.5 693.6,119.5 V211.5 l-5.6,4.5 V124.0 Q688.0,118.0 682.0,118.0 Z" fill="rgba(255,107,53,0.1)" stroke="#ff6b35" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="118" width="640" height="104" fill="url(#lbc79b2dg0)" stroke="#ff6b35" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+    <text x="68" y="150" fill="#ff6b35" font-size="16" font-weight="600">3  Outputs</text>
+    <text x="68" y="178" fill="#c3cac0" font-size="14">Forecast roll-ups, deal risk scores, coaching,</text>
+    <text x="68" y="200" fill="#c3cac0" font-size="14">AI agents that draft, alert and update</text>
 
     <!-- Layer 2: data -->
-    <rect x="48" y="240" width="640" height="104" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
-    <text x="68" y="272" fill="#3dff1f" font-size="16" font-weight="600">2  THE DATA LAYER</text>
-    <text x="68" y="300" fill="#f2f2ee" font-size="14">Transcripts, email and meeting history matched to</text>
-    <text x="68" y="322" fill="#f2f2ee" font-size="14">accounts and deals, plus CRM field changes over time</text>
+    <rect x="48" y="240" width="640" height="104" fill="none" stroke="#ff6b35" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lbc79b2dsoft)"/><g class="lb-depth"><path d="M54.0,240.0 l5.6,-4.5 H687.6 Q693.6,235.5 693.6,241.5 V333.5 l-5.6,4.5 V246.0 Q688.0,240.0 682.0,240.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="240" width="640" height="104" fill="url(#lbc79b2dg1)" stroke="#ff6b35" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+    <text x="68" y="272" fill="#f3f3ef" font-size="16" font-weight="600">2  The data layer</text>
+    <text x="68" y="300" fill="#f3f3ef" font-size="14">Transcripts, email and meeting history matched to</text>
+    <text x="68" y="322" fill="#f3f3ef" font-size="14">accounts and deals, plus CRM field changes over time</text>
 
     <!-- Layer 1: capture -->
-    <rect x="48" y="362" width="640" height="104" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
-    <text x="68" y="394" fill="#3dff1f" font-size="16" font-weight="600">1  CAPTURE</text>
-    <text x="68" y="422" fill="#f2f2ee" font-size="14">Call and video recording, email and calendar sync,</text>
-    <text x="68" y="444" fill="#f2f2ee" font-size="14">CRM read and write-back</text>
+    <rect x="48" y="362" width="640" height="104" fill="none" stroke="#ff6b35" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lbc79b2dsoft)"/><g class="lb-depth"><path d="M54.0,362.0 l5.6,-4.5 H687.6 Q693.6,357.5 693.6,363.5 V455.5 l-5.6,4.5 V368.0 Q688.0,362.0 682.0,362.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="362" width="640" height="104" fill="url(#lbc79b2dg1)" stroke="#ff6b35" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+    <text x="68" y="394" fill="#f3f3ef" font-size="16" font-weight="600">1  Capture</text>
+    <text x="68" y="422" fill="#f3f3ef" font-size="14">Call and video recording, email and calendar sync,</text>
+    <text x="68" y="444" fill="#f3f3ef" font-size="14">CRM read and write-back</text>
 
     <!-- right annotations -->
-    <line x1="700" y1="170" x2="728" y2="170" stroke="#9a9a94" stroke-width="1.5"/>
-    <text x="740" y="164" fill="#9a9a94" font-size="13">What the demo</text>
-    <text x="740" y="182" fill="#9a9a94" font-size="13">shows you</text>
+    <line x1="700" y1="170" x2="728" y2="170" stroke="#98a195" stroke-width="1.5"/>
+    <text x="740" y="164" fill="#a9b1a7" font-size="13">What the demo</text>
+    <text x="740" y="182" fill="#a9b1a7" font-size="13">shows you</text>
 
-    <line x1="700" y1="353" x2="728" y2="353" stroke="#3dff1f" stroke-width="1.5"/>
-    <line x1="728" y1="250" x2="728" y2="456" stroke="#3dff1f" stroke-width="1.5"/>
-    <text x="740" y="330" fill="#3dff1f" font-size="13">What you should</text>
-    <text x="740" y="348" fill="#3dff1f" font-size="13">ask about: coverage,</text>
-    <text x="740" y="366" fill="#3dff1f" font-size="13">accuracy, export,</text>
-    <text x="740" y="384" fill="#3dff1f" font-size="13">who owns it</text>
+    <line x1="700" y1="353" x2="728" y2="353" stroke="#ff6b35" stroke-width="6.3" class="lb-g" opacity="0.13" fill="none"/><line x1="700" y1="353" x2="728" y2="353" stroke="#ff6b35" stroke-width="3.6" class="lb-g" opacity="0.2" fill="none"/><line x1="700" y1="353" x2="728" y2="353" stroke="#ff6b35" stroke-width="1.5"/>
+    <line x1="728" y1="250" x2="728" y2="456" stroke="#ff6b35" stroke-width="6.3" class="lb-g" opacity="0.13" fill="none"/><line x1="728" y1="250" x2="728" y2="456" stroke="#ff6b35" stroke-width="3.6" class="lb-g" opacity="0.2" fill="none"/><line x1="728" y1="250" x2="728" y2="456" stroke="#ff6b35" stroke-width="1.5"/>
+    <text x="740" y="330" fill="#ff6b35" font-size="13">What you should</text>
+    <text x="740" y="348" fill="#ff6b35" font-size="13">ask about: coverage,</text>
+    <text x="740" y="366" fill="#ff6b35" font-size="13">accuracy, export,</text>
+    <text x="740" y="384" fill="#ff6b35" font-size="13">who owns it</text>
 
-    <text x="48" y="512" fill="#9a9a94" font-size="12">A forecast is only as good as the share of calls and emails captured underneath it.</text>
-    <text x="912" y="536" fill="#f2f2ee" font-size="14" font-weight="600" text-anchor="end">lowob</text>
+    <text x="48" y="512" fill="#a9b1a7" font-size="12">A forecast is only as good as the share of calls and emails captured underneath it.</text>
+    <text x="912" y="536" fill="#f3f3ef" font-size="14" font-weight="600" text-anchor="end">lowob</text>
   </g>
 </svg>

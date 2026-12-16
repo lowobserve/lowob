@@ -1,52 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'IBM Plex Mono', monospace">
-  <rect width="960" height="520" fill="#0e0f0e"/>
-  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">THE BUYING COMMITTEE IN 2026</text>
-  <text x="40" y="78" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">AI now sits between your content and the people who decide</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb2da6fcg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb2da6fcg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.3"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.12"/></linearGradient><linearGradient id="lb2da6fcg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.05"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.02"/></linearGradient><linearGradient id="lb2da6fcg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd21f" stop-opacity="0.14"/><stop offset="1" stop-color="#ffd21f" stop-opacity="0.05"/></linearGradient><linearGradient id="lb2da6fcg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.14"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.05"/></linearGradient><linearGradient id="lb2da6fcg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.14"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.05"/></linearGradient><linearGradient id="lb2da6fcg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a879ff" stop-opacity="0.14"/><stop offset="1" stop-color="#a879ff" stop-opacity="0.05"/></linearGradient><linearGradient id="lb2da6fcg7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff42d0" stop-opacity="0.14"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0.05"/></linearGradient><radialGradient id="lb2da6fcbg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff6b35" stop-opacity=".17"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient><pattern id="lb2da6fcdots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb2da6fcshine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb2da6fcglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb2da6fcsoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="520" fill="#080a08" class="lb-bg"/><rect width="960" height="520" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="520" fill="url(#lb2da6fcbg)" class="lb-bg"/><text x="40" y="48" fill="#ff6b35" font-size="13">The buying committee in 2026</text>
+  <text x="40" y="78" fill="#f3f3ef" font-size="22" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="600">AI now sits between your content and the people who decide</text>
 
   <!-- vendor -->
-  <rect x="40" y="190" width="180" height="110" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="130" y="222" fill="#f2f2ee" font-size="14" text-anchor="middle">YOUR COMPANY</text>
-  <text x="130" y="246" fill="#9a9a94" font-size="11" text-anchor="middle">site, docs, pricing,</text>
-  <text x="130" y="262" fill="#9a9a94" font-size="11" text-anchor="middle">reviews, case studies,</text>
-  <text x="130" y="278" fill="#9a9a94" font-size="11" text-anchor="middle">sales reps</text>
+  <g class="lb-depth"><path d="M46.0,190.0 l5.6,-4.5 H219.6 Q225.6,185.5 225.6,191.5 V289.5 l-5.6,4.5 V196.0 Q220.0,190.0 214.0,190.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="40" y="190" width="180" height="110" rx="6" fill="url(#lb2da6fcg0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="130" y="222" fill="#f3f3ef" font-size="14" text-anchor="middle">Your company</text>
+  <text x="130" y="246" fill="#c3cac0" font-size="11" text-anchor="middle">site, docs, pricing,</text>
+  <text x="130" y="262" fill="#c3cac0" font-size="11" text-anchor="middle">reviews, case studies,</text>
+  <text x="130" y="278" fill="#c3cac0" font-size="11" text-anchor="middle">sales reps</text>
 
   <!-- AI layer -->
-  <line x1="220" y1="230" x2="290" y2="230" stroke="#3dff1f" stroke-width="2"/>
-  <rect x="290" y="150" width="200" height="190" rx="6" fill="#1a1c1a" stroke="#3dff1f" stroke-width="1.5"/>
-  <text x="390" y="180" fill="#3dff1f" font-size="14" text-anchor="middle">AI ASSISTANTS</text>
-  <text x="390" y="206" fill="#f2f2ee" font-size="11" text-anchor="middle">summarize reviews,</text>
-  <text x="390" y="222" fill="#f2f2ee" font-size="11" text-anchor="middle">compare vendors,</text>
-  <text x="390" y="238" fill="#f2f2ee" font-size="11" text-anchor="middle">build the shortlist</text>
-  <text x="390" y="270" fill="#9a9a94" font-size="11" text-anchor="middle">45% used GenAI on a</text>
-  <text x="390" y="286" fill="#9a9a94" font-size="11" text-anchor="middle">recent purchase</text>
-  <text x="390" y="302" fill="#9a9a94" font-size="11" text-anchor="middle">(Gartner, 2026)</text>
-  <line x1="490" y1="230" x2="560" y2="230" stroke="#3dff1f" stroke-width="2"/>
+  <line x1="220" y1="230" x2="290" y2="230" stroke="#ff6b35" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="220" y1="230" x2="290" y2="230" stroke="#ff6b35" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="220" y1="230" x2="290" y2="230" stroke="#ff6b35" stroke-width="2"/>
+  <rect x="290" y="150" width="200" height="190" rx="6" fill="none" stroke="#ff6b35" stroke-width="5" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb2da6fcsoft)"/><g class="lb-depth"><path d="M296.0,150.0 l5.6,-4.5 H489.6 Q495.6,145.5 495.6,151.5 V329.5 l-5.6,4.5 V156.0 Q490.0,150.0 484.0,150.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="290" y="150" width="200" height="190" rx="6" fill="url(#lb2da6fcg1)" stroke="#ff6b35" stroke-width="1.8" stroke-opacity="1"/>
+  <text x="390" y="180" fill="#f3f3ef" font-size="14" text-anchor="middle">AI assistants</text>
+  <text x="390" y="206" fill="#f3f3ef" font-size="11" text-anchor="middle">summarize reviews,</text>
+  <text x="390" y="222" fill="#f3f3ef" font-size="11" text-anchor="middle">compare vendors,</text>
+  <text x="390" y="238" fill="#f3f3ef" font-size="11" text-anchor="middle">build the shortlist</text>
+  <text x="390" y="270" fill="#c3cac0" font-size="11" text-anchor="middle">45% used GenAI on a</text>
+  <text x="390" y="286" fill="#c3cac0" font-size="11" text-anchor="middle">recent purchase</text>
+  <text x="390" y="302" fill="#c3cac0" font-size="11" text-anchor="middle">(Gartner, 2026)</text>
+  <line x1="490" y1="230" x2="560" y2="230" stroke="#ff6b35" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="490" y1="230" x2="560" y2="230" stroke="#ff6b35" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="490" y1="230" x2="560" y2="230" stroke="#ff6b35" stroke-width="2"/>
 
   <!-- rep validation path -->
   <path d="M130 300 L130 400 L700 400 L700 372" fill="none" stroke="#f2f2ee" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <text x="415" y="390" fill="#f2f2ee" font-size="11" text-anchor="middle">69% prefer to check AI answers with a sales rep (Gartner, 2026)</text>
+  <text x="415" y="390" fill="#f3f3ef" font-size="11" text-anchor="middle">69% prefer to check AI answers with a sales rep (Gartner, 2026)</text>
 
   <!-- committee -->
-  <rect x="560" y="110" width="360" height="262" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="740" y="138" fill="#f2f2ee" font-size="14" text-anchor="middle">BUYING COMMITTEE</text>
-  <text x="740" y="156" fill="#9a9a94" font-size="11" text-anchor="middle">13 internal + 9 external (Forrester, 2026)</text>
+  <rect x="560" y="110" width="360" height="262" rx="6" fill="url(#lb2da6fcg2)" stroke="#ff6b35" stroke-width="1.2" stroke-opacity=".42"/>
+  <text x="740" y="138" fill="#f3f3ef" font-size="14" text-anchor="middle">Buying committee</text>
+  <text x="740" y="156" fill="#c3cac0" font-size="11" text-anchor="middle">13 internal + 9 external (Forrester, 2026)</text>
 
-  <rect x="580" y="172" width="155" height="36" rx="4" fill="#3dff1f"/>
-  <text x="657" y="195" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Economic buyer</text>
-  <rect x="745" y="172" width="155" height="36" rx="4" fill="#1a1c1a" stroke="#9a9a94"/>
-  <text x="822" y="195" fill="#f2f2ee" font-size="12" text-anchor="middle">Champion</text>
-  <rect x="580" y="218" width="155" height="36" rx="4" fill="#1a1c1a" stroke="#9a9a94"/>
-  <text x="657" y="241" fill="#f2f2ee" font-size="12" text-anchor="middle">Users</text>
-  <rect x="745" y="218" width="155" height="36" rx="4" fill="#1a1c1a" stroke="#9a9a94"/>
-  <text x="822" y="241" fill="#f2f2ee" font-size="12" text-anchor="middle">IT and security</text>
-  <rect x="580" y="264" width="155" height="36" rx="4" fill="#1a1c1a" stroke="#9a9a94"/>
-  <text x="657" y="287" fill="#f2f2ee" font-size="12" text-anchor="middle">Procurement</text>
-  <rect x="745" y="264" width="155" height="36" rx="4" fill="#1a1c1a" stroke="#9a9a94"/>
-  <text x="822" y="287" fill="#f2f2ee" font-size="12" text-anchor="middle">Legal</text>
-  <text x="740" y="330" fill="#9a9a94" font-size="11" text-anchor="middle">Plus people outside the</text>
-  <text x="740" y="346" fill="#9a9a94" font-size="11" text-anchor="middle">company who influence the deal</text>
+  <rect x="580" y="172" width="155" height="36" rx="4" fill="none" stroke="#ff6b35" stroke-opacity="1" stroke-width="5" class="lb-g" opacity=".45" filter="url(#lb2da6fcsoft)"/><g class="lb-depth"><path d="M584.0,172.0 l5.6,-4.5 H736.6 Q740.6,167.5 740.6,171.5 V199.5 l-5.6,4.5 V176.0 Q735.0,172.0 731.0,172.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="580" y="172" width="155" height="36" rx="4" fill="url(#lb2da6fcg1)" stroke="#ff6b35" stroke-opacity="1" stroke-width="1.8"/>
+  <text x="657" y="195" fill="#f3f3ef" font-size="12" text-anchor="middle" font-weight="600">Economic buyer</text>
+  <g class="lb-depth"><path d="M749.0,172.0 l5.6,-4.5 H901.6 Q905.6,167.5 905.6,171.5 V199.5 l-5.6,4.5 V176.0 Q900.0,172.0 896.0,172.0 Z" fill="rgba(255,210,31,0.1)" stroke="#ffd21f" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="745" y="172" width="155" height="36" rx="4" fill="url(#lb2da6fcg3)" stroke="#ffd21f" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="822" y="195" fill="#f3f3ef" font-size="12" text-anchor="middle">Champion</text>
+  <g class="lb-depth"><path d="M584.0,218.0 l5.6,-4.5 H736.6 Q740.6,213.5 740.6,217.5 V245.5 l-5.6,4.5 V222.0 Q735.0,218.0 731.0,218.0 Z" fill="rgba(57,255,20,0.1)" stroke="#39ff14" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="580" y="218" width="155" height="36" rx="4" fill="url(#lb2da6fcg4)" stroke="#39ff14" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="657" y="241" fill="#f3f3ef" font-size="12" text-anchor="middle">Users</text>
+  <g class="lb-depth"><path d="M749.0,218.0 l5.6,-4.5 H901.6 Q905.6,213.5 905.6,217.5 V245.5 l-5.6,4.5 V222.0 Q900.0,218.0 896.0,218.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="745" y="218" width="155" height="36" rx="4" fill="url(#lb2da6fcg5)" stroke="#23d8ff" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="822" y="241" fill="#f3f3ef" font-size="12" text-anchor="middle">IT and security</text>
+  <g class="lb-depth"><path d="M584.0,264.0 l5.6,-4.5 H736.6 Q740.6,259.5 740.6,263.5 V291.5 l-5.6,4.5 V268.0 Q735.0,264.0 731.0,264.0 Z" fill="rgba(168,121,255,0.1)" stroke="#a879ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="580" y="264" width="155" height="36" rx="4" fill="url(#lb2da6fcg6)" stroke="#a879ff" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="657" y="287" fill="#f3f3ef" font-size="12" text-anchor="middle">Procurement</text>
+  <g class="lb-depth"><path d="M749.0,264.0 l5.6,-4.5 H901.6 Q905.6,259.5 905.6,263.5 V291.5 l-5.6,4.5 V268.0 Q900.0,264.0 896.0,264.0 Z" fill="rgba(255,66,208,0.1)" stroke="#ff42d0" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="745" y="264" width="155" height="36" rx="4" fill="url(#lb2da6fcg7)" stroke="#ff42d0" stroke-opacity=".8" stroke-width="1.2"/>
+  <text x="822" y="287" fill="#f3f3ef" font-size="12" text-anchor="middle">Legal</text>
+  <text x="740" y="330" fill="#c3cac0" font-size="11" text-anchor="middle">Plus people outside the</text>
+  <text x="740" y="346" fill="#c3cac0" font-size="11" text-anchor="middle">company who influence the deal</text>
 
-  <line x1="40" y1="445" x2="920" y2="445" stroke="#2a2c2a" stroke-width="1"/>
-  <text x="40" y="472" fill="#9a9a94" font-size="11">Sources: Forrester State of Business Buying 2026; Gartner buyer surveys, Mar and May 2026.</text>
-  <text x="920" y="472" fill="#f2f2ee" font-size="12" text-anchor="end" font-weight="700">lowob</text>
+  <line x1="40" y1="445" x2="920" y2="445" stroke="#2d332b" stroke-width="1"/>
+  <text x="40" y="472" fill="#a9b1a7" font-size="11">Sources: Forrester State of Business Buying 2026; Gartner buyer surveys, Mar and May 2026.</text>
+  <text x="920" y="472" fill="#f3f3ef" font-size="12" text-anchor="end" font-weight="700">lowob</text>
 </svg>

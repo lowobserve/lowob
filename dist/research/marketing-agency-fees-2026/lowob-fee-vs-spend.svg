@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Line chart of monthly agency fee against monthly ad spend from $10,000 to $100,000 under four models: 15% of spend, 10% of spend, a flat $4,000 fee, and the greater of $4,500 or 12%. A 10% fee passes the flat fee at $40,000 of spend. Illustrative numbers.">
-  <rect width="960" height="560" fill="#0e0f0e"/>
-  <text x="48" y="56" fill="#3dff1f" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="2">FIG. 1 · WHAT YOU PAY AS SPEND GROWS</text>
-  <text x="48" y="94" fill="#f2f2ee" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="500">Percent-of-spend fees keep climbing. Flat fees don't.</text>
-  <g font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" fill="#9a9a94">
-    <line x1="110" y1="450" x2="740" y2="450" stroke="#9a9a94" stroke-width="1"/>
-    <line x1="110" y1="375" x2="740" y2="375" stroke="#2a2c2a" stroke-width="1"/>
-    <line x1="110" y1="300" x2="740" y2="300" stroke="#2a2c2a" stroke-width="1"/>
-    <line x1="110" y1="225" x2="740" y2="225" stroke="#2a2c2a" stroke-width="1"/>
-    <line x1="110" y1="150" x2="740" y2="150" stroke="#2a2c2a" stroke-width="1"/>
-    <text x="98" y="454" text-anchor="end">$0</text>
-    <text x="98" y="379" text-anchor="end">$4K</text>
-    <text x="98" y="304" text-anchor="end">$8K</text>
-    <text x="98" y="229" text-anchor="end">$12K</text>
-    <text x="98" y="154" text-anchor="end">$16K</text>
-    <text x="110" y="472" text-anchor="middle">$0</text>
-    <text x="267.5" y="472" text-anchor="middle">$25K</text>
-    <text x="425" y="472" text-anchor="middle">$50K</text>
-    <text x="582.5" y="472" text-anchor="middle">$75K</text>
-    <text x="740" y="472" text-anchor="middle">$100K</text>
-    <text x="425" y="496" text-anchor="middle">MONTHLY AD SPEND</text>
-    <text x="48" y="132">MONTHLY FEE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Line chart of monthly agency fee against monthly ad spend from $10,000 to $100,000 under four models: 15% of spend, 10% of spend, a flat $4,000 fee, and the greater of $4,500 or 12%. A 10% fee passes the flat fee at $40,000 of spend. Illustrative numbers." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><radialGradient id="lbf2adeah0"><stop offset="0" stop-color="#ff42d0" stop-opacity="0.6"/><stop offset="0.42" stop-color="#ff42d0" stop-opacity="0.42"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0"/></radialGradient><radialGradient id="lbf2adeabg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff42d0" stop-opacity=".17"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0"/></radialGradient><pattern id="lbf2adeadots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lbf2adeashine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lbf2adeaglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lbf2adeasoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="560" fill="#080a08" class="lb-bg"/><rect width="960" height="560" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="560" fill="url(#lbf2adeabg)" class="lb-bg"/><text x="48" y="56" fill="#ff42d0" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14">Fig. 1 · What you pay as spend grows</text>
+  <text x="48" y="94" fill="#f3f3ef" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="28" font-weight="500">Percent-of-spend fees keep climbing. Flat fees don't.</text>
+  <g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12" fill="#9a9a94">
+    <line x1="110" y1="450" x2="740" y2="450" stroke="#98a195" stroke-width="1"/>
+    <line x1="110" y1="375" x2="740" y2="375" stroke="#2d332b" stroke-width="1"/>
+    <line x1="110" y1="300" x2="740" y2="300" stroke="#2d332b" stroke-width="1"/>
+    <line x1="110" y1="225" x2="740" y2="225" stroke="#2d332b" stroke-width="1"/>
+    <line x1="110" y1="150" x2="740" y2="150" stroke="#2d332b" stroke-width="1"/>
+    <text x="98" y="454" text-anchor="end" fill="#a9b1a7">$0</text>
+    <text x="98" y="379" text-anchor="end" fill="#a9b1a7">$4K</text>
+    <text x="98" y="304" text-anchor="end" fill="#a9b1a7">$8K</text>
+    <text x="98" y="229" text-anchor="end" fill="#a9b1a7">$12K</text>
+    <text x="98" y="154" text-anchor="end" fill="#a9b1a7">$16K</text>
+    <text x="110" y="472" text-anchor="middle" fill="#a9b1a7">$0</text>
+    <text x="267.5" y="472" text-anchor="middle" fill="#a9b1a7">$25K</text>
+    <text x="425" y="472" text-anchor="middle" fill="#a9b1a7">$50K</text>
+    <text x="582.5" y="472" text-anchor="middle" fill="#a9b1a7">$75K</text>
+    <text x="740" y="472" text-anchor="middle" fill="#a9b1a7">$100K</text>
+    <text x="425" y="496" text-anchor="middle" fill="#a9b1a7">Monthly ad spend</text>
+    <text x="48" y="132" fill="#a9b1a7">Monthly fee</text>
   </g>
-  <polyline points="173,421.9 740,168.75" fill="none" stroke="#f2f2ee" stroke-width="3"/>
-  <polyline points="173,431.25 740,262.5" fill="none" stroke="#9a9a94" stroke-width="3"/>
-  <polyline points="173,375 740,375" fill="none" stroke="#3dff1f" stroke-width="3"/>
-  <polyline points="173,365.6 346.25,365.6 740,225" fill="none" stroke="#f2f2ee" stroke-width="2" stroke-dasharray="7 5"/>
-  <circle cx="362" cy="375" r="6" fill="#0e0f0e" stroke="#3dff1f" stroke-width="2"/>
-  <g font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13">
-    <text x="752" y="173" fill="#f2f2ee">15% OF SPEND</text>
-    <text x="752" y="229" fill="#f2f2ee">$4.5K OR 12%,</text>
-    <text x="752" y="245" fill="#f2f2ee">WHICHEVER IS MORE</text>
-    <text x="752" y="267" fill="#9a9a94">10% OF SPEND</text>
-    <text x="752" y="379" fill="#3dff1f">FLAT $4K</text>
-    <text x="372" y="404" fill="#3dff1f">10% PASSES THE FLAT FEE AT $40K</text>
+  <polyline points="173,421.9 740,168.75" fill="none" stroke="#ff6b35" stroke-width="13" stroke-linejoin="round" class="lb-g" opacity="0.12" stroke-linecap="round"/><polyline points="173,421.9 740,168.75" fill="none" stroke="#ff6b35" stroke-width="7.8" stroke-linejoin="round" class="lb-g" opacity="0.22" stroke-linecap="round"/><polyline points="173,421.9 740,168.75" fill="none" stroke="#512210" stroke-width="3" stroke-linejoin="round" class="lb-g" opacity="0.75" stroke-linecap="round" transform="translate(0,4.5)"/><polyline points="173,421.9 740,168.75" fill="none" stroke="#ff6b35" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="173,431.25 740,262.5" fill="none" stroke="#ffd21f" stroke-width="13" stroke-linejoin="round" class="lb-g" opacity="0.12" stroke-linecap="round"/><polyline points="173,431.25 740,262.5" fill="none" stroke="#ffd21f" stroke-width="7.8" stroke-linejoin="round" class="lb-g" opacity="0.22" stroke-linecap="round"/><polyline points="173,431.25 740,262.5" fill="none" stroke="#514309" stroke-width="3" stroke-linejoin="round" class="lb-g" opacity="0.75" stroke-linecap="round" transform="translate(0,4.5)"/><polyline points="173,431.25 740,262.5" fill="none" stroke="#ffd21f" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="173,375 740,375" fill="none" stroke="#ff42d0" stroke-width="13" stroke-linejoin="round" class="lb-g" opacity="0.12" stroke-linecap="round"/><polyline points="173,375 740,375" fill="none" stroke="#ff42d0" stroke-width="7.8" stroke-linejoin="round" class="lb-g" opacity="0.22" stroke-linecap="round"/><polyline points="173,375 740,375" fill="none" stroke="#511542" stroke-width="3" stroke-linejoin="round" class="lb-g" opacity="0.75" stroke-linecap="round" transform="translate(0,4.5)"/><polyline points="173,375 740,375" fill="none" stroke="#ff42d0" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="173,365.6 346.25,365.6 740,225" fill="none" stroke="#39ff14" stroke-width="11" stroke-linejoin="round" class="lb-g" opacity="0.12" stroke-linecap="round"/><polyline points="173,365.6 346.25,365.6 740,225" fill="none" stroke="#39ff14" stroke-width="5.72" stroke-linejoin="round" class="lb-g" opacity="0.22" stroke-linecap="round"/><polyline points="173,365.6 346.25,365.6 740,225" fill="none" stroke="#125106" stroke-width="2.2" stroke-linejoin="round" class="lb-g" opacity="0.75" stroke-linecap="round" transform="translate(0,3.3)"/><polyline points="173,365.6 346.25,365.6 740,225" fill="none" stroke="#39ff14" stroke-width="2.2" stroke-dasharray="7 5" stroke-linejoin="round"/>
+  <circle cx="362" cy="375" r="13.8" fill="url(#lbf2adeah0)" class="lb-g"/><circle cx="362" cy="375" r="6" fill="#080a08" stroke="#ff42d0" stroke-width="2"/>
+  <g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="13">
+    <text x="752" y="173" fill="#ff6b35">15% of spend</text>
+    <text x="752" y="229" fill="#39ff14">$4.5K or 12%,</text>
+    <text x="752" y="245" fill="#39ff14">Whichever is more</text>
+    <text x="752" y="267" fill="#ffd21f">10% of spend</text>
+    <text x="752" y="379" fill="#ff42d0">Flat $4K</text>
+    <text x="372" y="404" fill="#ff42d0">10% passes the flat fee at $40K</text>
   </g>
-  <text x="48" y="532" fill="#9a9a94" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1">ILLUSTRATIVE NUMBERS · lowob RESEARCH</text>
-  <text x="912" y="532" fill="#f2f2ee" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" font-weight="600" text-anchor="end">lowob</text>
+  <text x="48" y="532" fill="#a9b1a7" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12">Illustrative numbers · lowob RESEARCH</text>
+  <text x="912" y="532" fill="#f3f3ef" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="end">lowob</text>
 </svg>

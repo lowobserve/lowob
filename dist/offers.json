@@ -1,0 +1,333 @@
+{
+  "name": "lowob offers",
+  "description": "Every lowob offering in one file: what it is, who it is for, what you get, how long it takes, what it starts from and the first step. The same facts are on each offering page.",
+  "publisher": "lowob",
+  "url": "https://lowob.com/offers.json",
+  "built": "2026-12-16",
+  "count": 11,
+  "cite_as": "Source: lowob, with a link to the offer url and its updated date",
+  "offers": [
+    {
+      "name": "lowob READ",
+      "id": "https://lowob.com/the-read/#service",
+      "type": "product",
+      "url": "https://lowob.com/the-read/",
+      "markdown_url": "https://lowob.com/the-read/index.md",
+      "summary": "lowob READ is a written, priced audit of how a company finds, wins and keeps customers. It takes 2 to 3 weeks and covers strategy, growth, distribution, revenue and the tools underneath.",
+      "what_it_is": "A written, priced audit of how your company finds, wins and keeps customers",
+      "who_its_for": "Companies with a real problem where the next move isn’t clear",
+      "what_you_get": "The written READ, a 90-day plan, a budget view, a fix list and a walk-through call",
+      "how_long": "2 to 3 weeks",
+      "starts_from": "$2,000, set by scope",
+      "first_step": "A free one-hour consultation",
+      "first_step_url": "https://lowob.com/contact/?offer=read&source=read-glance",
+      "prices_from": [
+        {
+          "name": "One-hour consultation",
+          "amount": 0,
+          "currency": "USD",
+          "per": null
+        },
+        {
+          "name": "lowob READ",
+          "amount": 2000,
+          "currency": "USD",
+          "per": null
+        }
+      ],
+      "related_offers": [
+        "https://lowob.com/synapse/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "lowob SYNAPSE",
+      "id": "https://lowob.com/synapse/#service",
+      "type": "product",
+      "url": "https://lowob.com/synapse/",
+      "markdown_url": "https://lowob.com/synapse/index.md",
+      "summary": "lowob SYNAPSE is one shared layer under your CRM, analytics, AI tools and automations. It lets your team and your agents work from the same live data.",
+      "what_it_is": "One shared layer under your CRM, analytics, AI tools and automations",
+      "who_its_for": "Companies whose tools each hold part of the story",
+      "what_you_get": "A stack audit, one pilot workflow, then the full layer on your own stack",
+      "how_long": "Pilot in 2 to 4 weeks, full build in 8 weeks",
+      "starts_from": "$1,000 for the stack audit",
+      "first_step": "A free one-hour consultation",
+      "first_step_url": "https://lowob.com/contact/?offer=synapse&source=synapse-glance",
+      "prices_from": [
+        {
+          "name": "One-hour consultation",
+          "amount": 0,
+          "currency": "USD",
+          "per": null
+        },
+        {
+          "name": "Stack audit and advice",
+          "amount": 1000,
+          "currency": "USD",
+          "per": null
+        }
+      ],
+      "related_offers": [
+        "https://lowob.com/the-read/",
+        "https://lowob.com/cortex/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "lowob REACH",
+      "id": "https://lowob.com/reach/#service",
+      "type": "product",
+      "url": "https://lowob.com/reach/",
+      "markdown_url": "https://lowob.com/reach/index.md",
+      "summary": "lowob REACH runs your ad platforms and media buying against goals you set together. The budget moves each month toward what works.",
+      "what_it_is": "Your ad platforms and media buying, run for you against agreed goals",
+      "who_its_for": "Companies that can’t tell what their ad budget bought",
+      "what_you_get": "A goals audit, managed platforms, ad spend strategy, tracking and a monthly report",
+      "how_long": "Monthly, with first campaigns live in weeks 3 and 4",
+      "starts_from": "$1,000 a month; ad spend is paid by you, directly",
+      "first_step": "A free one-hour consultation",
+      "first_step_url": "https://lowob.com/contact/?offer=reach&source=reach-glance",
+      "prices_from": [
+        {
+          "name": "One-hour consultation",
+          "amount": 0,
+          "currency": "USD",
+          "per": null
+        },
+        {
+          "name": "lowob REACH",
+          "amount": 1000,
+          "currency": "USD",
+          "per": "month"
+        }
+      ],
+      "related_offers": [
+        "https://lowob.com/voice/",
+        "https://lowob.com/distribution/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "lowob VOICE",
+      "id": "https://lowob.com/voice/#service",
+      "type": "product",
+      "url": "https://lowob.com/voice/",
+      "markdown_url": "https://lowob.com/voice/index.md",
+      "summary": "lowob VOICE earns press coverage, builds founder voice and gets you into the right rooms. It is for companies whose buyers look for proof from someone other than you.",
+      "what_it_is": "Press, visibility in AI search, founder voice, KOLs and events",
+      "who_its_for": "AI, Web3, fintech and media companies",
+      "what_you_get": "Coverage agreed in writing, posts in the founder’s voice, KOL introductions and a monthly report",
+      "how_long": "A twelve-week first quarter",
+      "starts_from": "$2,000 a month for Placements, $5,000 a month for the Retainer",
+      "first_step": "A free one-hour consultation",
+      "first_step_url": "https://lowob.com/contact/?offer=voice&source=voice-glance",
+      "prices_from": [
+        {
+          "name": "One-hour consultation",
+          "amount": 0,
+          "currency": "USD",
+          "per": null
+        },
+        {
+          "name": "lowob VOICE Placements",
+          "amount": 2000,
+          "currency": "USD",
+          "per": "month"
+        },
+        {
+          "name": "lowob VOICE Retainer",
+          "amount": 5000,
+          "currency": "USD",
+          "per": "month"
+        }
+      ],
+      "related_offers": [
+        "https://lowob.com/reach/",
+        "https://lowob.com/growth/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "lowob CORTEX",
+      "id": "https://lowob.com/cortex/#service",
+      "type": "product",
+      "url": "https://lowob.com/cortex/",
+      "markdown_url": "https://lowob.com/cortex/index.md",
+      "summary": "lowob CORTEX is a Personal OS you own: one core for your email, calendar, money, family, health and home. Your AI assistant works from it, and you approve anything that goes out.",
+      "what_it_is": "A Personal OS: one core for the parts of your life, owned by you",
+      "who_its_for": "Anyone who wants their life in one place; you don’t need to be technical",
+      "what_you_get": "A life audit, your core files, a firewall from work and the first areas connected",
+      "how_long": "30 days for a typical build",
+      "starts_from": "$500, set by how many areas it covers",
+      "first_step": "A free one-hour consultation",
+      "first_step_url": "https://lowob.com/contact/?offer=cortex&source=cortex-glance",
+      "prices_from": [
+        {
+          "name": "One-hour consultation",
+          "amount": 0,
+          "currency": "USD",
+          "per": null
+        },
+        {
+          "name": "Personal OS build",
+          "amount": 500,
+          "currency": "USD",
+          "per": null
+        }
+      ],
+      "related_offers": [
+        "https://lowob.com/synapse/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "lowob MATCH",
+      "id": "https://lowob.com/match/#service",
+      "type": "product",
+      "url": "https://lowob.com/match/",
+      "markdown_url": "https://lowob.com/match/index.md",
+      "summary": "lowob MATCH is a free matchmaker for tools, investors, grants and programs, places to advertise, events and datasets. You say what you need done, and it shows what fits, what it costs and why.",
+      "what_it_is": "A free matchmaker for tools, investors, grants, places to advertise, events and datasets",
+      "who_its_for": "People choosing, and companies that want to be matched",
+      "what_you_get": "What fits, what it costs for your team and the reason for each match",
+      "how_long": "Matches show from the first answer",
+      "starts_from": "Free, with no sign-up",
+      "first_step": "Say what you need done",
+      "first_step_url": "https://lowob.com/research/ground-control/match/",
+      "prices_from": [
+        {
+          "name": "lowob MATCH",
+          "amount": 0,
+          "currency": "USD",
+          "per": null
+        }
+      ],
+      "related_offers": [
+        "https://lowob.com/the-read/",
+        "https://lowob.com/synapse/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "lowob SYSTEM",
+      "id": "https://lowob.com/system/#service",
+      "type": "system",
+      "url": "https://lowob.com/system/",
+      "markdown_url": "https://lowob.com/system/index.md",
+      "summary": "The lowob SYSTEM is how lowob runs commercial work: strategy, growth, distribution and revenue as four connected functions. Each one hands the next what it needs.",
+      "what_it_is": "Four connected functions: strategy, growth, distribution and revenue",
+      "who_its_for": "Companies that arrive with a commercial problem",
+      "what_you_get": "Work shaped to that problem, from plan to build to run",
+      "how_long": "2 to 6 weeks for most pieces of work",
+      "starts_from": "lowob READ, from $2,000; later work is set by the scope",
+      "first_step": "A free one-hour conversation",
+      "first_step_url": "https://lowob.com/contact/?source=system-glance#needs",
+      "prices_from": [],
+      "related_offers": [
+        "https://lowob.com/the-read/",
+        "https://lowob.com/synapse/",
+        "https://lowob.com/strategy/",
+        "https://lowob.com/growth/",
+        "https://lowob.com/distribution/",
+        "https://lowob.com/revenue/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "Strategy",
+      "id": "https://lowob.com/strategy/#service",
+      "type": "function",
+      "url": "https://lowob.com/strategy/",
+      "markdown_url": "https://lowob.com/strategy/index.md",
+      "summary": "Strategy is the first of four functions in the lowob SYSTEM. It finds who the first customers are, what they’ll pay for and how to get in, then hands Growth clear commercial direction.",
+      "what_it_is": "Work on who buys first, what they pay for and how to get in",
+      "who_its_for": "Teams splitting time across several promising opportunities",
+      "what_you_get": "Clear commercial direction, usually starting with ranked priorities and a 90-day plan",
+      "how_long": "2 to 6 weeks for most strategy work",
+      "starts_from": "Set after lowob READ, which is from $2,000",
+      "first_step": "A free one-hour conversation",
+      "first_step_url": "https://lowob.com/contact/?source=strategy-glance",
+      "prices_from": [],
+      "related_offers": [
+        "https://lowob.com/growth/",
+        "https://lowob.com/the-read/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "Growth",
+      "id": "https://lowob.com/growth/#service",
+      "type": "function",
+      "url": "https://lowob.com/growth/",
+      "markdown_url": "https://lowob.com/growth/index.md",
+      "summary": "Growth is the function in the lowob SYSTEM that creates demand. It turns your positioning into content, campaigns, community and events, then hands Distribution visible demand.",
+      "what_it_is": "Content, campaigns, community and events built on your positioning",
+      "who_its_for": "Teams with a growth target and competing ideas for reaching it",
+      "what_you_get": "Visible demand, usually starting with an experiment roadmap",
+      "how_long": "2 to 8 weeks for most growth work",
+      "starts_from": "Set after lowob READ, which is from $2,000",
+      "first_step": "A free one-hour conversation",
+      "first_step_url": "https://lowob.com/contact/?source=growth-glance",
+      "prices_from": [],
+      "related_offers": [
+        "https://lowob.com/distribution/",
+        "https://lowob.com/voice/",
+        "https://lowob.com/the-read/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "Distribution",
+      "id": "https://lowob.com/distribution/#service",
+      "type": "function",
+      "url": "https://lowob.com/distribution/",
+      "markdown_url": "https://lowob.com/distribution/index.md",
+      "summary": "Distribution is how a new company or product gets found and talked about by the people who would buy it. lowob runs search, AI answers, press, publishers, partners, community and paid media as one plan, then hands Revenue audience reach.",
+      "what_it_is": "Getting a company or product found and talked about by the people who would buy it",
+      "who_its_for": "AI companies and new projects few buyers know yet, and teams whose channels run separately",
+      "what_you_get": "One plan for which channels to use, in what order and on what budget",
+      "how_long": "2 to 5 weeks for most distribution work",
+      "starts_from": "Set after lowob READ, which is from $2,000",
+      "first_step": "A free one-hour conversation",
+      "first_step_url": "https://lowob.com/contact/?source=distribution-glance",
+      "prices_from": [],
+      "related_offers": [
+        "https://lowob.com/revenue/",
+        "https://lowob.com/voice/",
+        "https://lowob.com/reach/",
+        "https://lowob.com/the-read/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "name": "Revenue",
+      "id": "https://lowob.com/revenue/#service",
+      "type": "function",
+      "url": "https://lowob.com/revenue/",
+      "markdown_url": "https://lowob.com/revenue/index.md",
+      "summary": "Revenue is the function in the lowob SYSTEM that turns interest into business. It builds pipeline, partnerships and signed deals, then hands Strategy commercial traction.",
+      "what_it_is": "Work that turns interest into pipeline, partnerships and signed deals",
+      "who_its_for": "Teams with a defined offer and few commercial conversations",
+      "what_you_get": "Commercial traction, usually starting with a ranked target list",
+      "how_long": "2 to 6 weeks for most revenue work",
+      "starts_from": "Set after lowob READ, which is from $2,000",
+      "first_step": "A free one-hour conversation",
+      "first_step_url": "https://lowob.com/contact/?source=revenue-glance",
+      "prices_from": [],
+      "related_offers": [
+        "https://lowob.com/strategy/",
+        "https://lowob.com/the-read/",
+        "https://lowob.com/system/"
+      ],
+      "updated": "2026-12-16"
+    }
+  ]
+}

@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Four levels of AI SDR autonomy, from drafts only, to approving the first touch, to approving every message, to full auto-send. lowob recommends starting at 'approve every message' and moving down only when edit rates are low.">
-  <rect width="960" height="540" fill="#0e0f0e"/>
-  <text x="48" y="64" fill="#3dff1f" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="2">FIG. 1 · THE APPROVAL LADDER</text>
-  <text x="48" y="102" fill="#f2f2ee" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="500">Who presses send decides the risk</text>
-  <g font-family="Inter, Helvetica, Arial, sans-serif">
-    <rect x="48" y="140" width="600" height="72" fill="#1c1d1c" stroke="#2f312f"/>
-    <text x="72" y="172" fill="#f2f2ee" font-size="20" font-weight="500">0 · Drafts only</text>
-    <text x="72" y="198" fill="#9a9a94" font-size="15">Agent researches and writes; a person sends</text>
-    <rect x="48" y="226" width="600" height="72" fill="#1c1d1c" stroke="#3dff1f" stroke-width="2"/>
-    <text x="72" y="258" fill="#f2f2ee" font-size="20" font-weight="500">1 · Approve every message</text>
-    <text x="72" y="284" fill="#9a9a94" font-size="15">Nothing leaves until a named person approves it</text>
-    <rect x="48" y="312" width="600" height="72" fill="#1c1d1c" stroke="#2f312f"/>
-    <text x="72" y="344" fill="#f2f2ee" font-size="20" font-weight="500">2 · Approve the first touch</text>
-    <text x="72" y="370" fill="#9a9a94" font-size="15">Openers reviewed; follow-ups send on schedule</text>
-    <rect x="48" y="398" width="600" height="72" fill="#1c1d1c" stroke="#2f312f"/>
-    <text x="72" y="430" fill="#f2f2ee" font-size="20" font-weight="500">3 · Auto-send</text>
-    <text x="72" y="456" fill="#9a9a94" font-size="15">Agent sends within caps; you can cancel what's scheduled</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Four levels of AI SDR autonomy, from drafts only, to approving the first touch, to approving every message, to full auto-send. lowob recommends starting at 'approve every message' and moving down only when edit rates are low." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lbee9c7ag0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.14"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.05"/></linearGradient><linearGradient id="lbee9c7ag1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.3"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.12"/></linearGradient><radialGradient id="lbee9c7abg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff6b35" stop-opacity=".17"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient><pattern id="lbee9c7adots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lbee9c7ashine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lbee9c7aglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lbee9c7asoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="540" fill="#080a08" class="lb-bg"/><rect width="960" height="540" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="540" fill="url(#lbee9c7abg)" class="lb-bg"/><text x="48" y="64" fill="#ff6b35" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14">Fig. 1 · The approval ladder</text>
+  <text x="48" y="102" fill="#f3f3ef" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="30" font-weight="500">Who presses send decides the risk</text>
+  <g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <g class="lb-depth"><path d="M54.0,140.0 l5.6,-4.5 H647.6 Q653.6,135.5 653.6,141.5 V201.5 l-5.6,4.5 V146.0 Q648.0,140.0 642.0,140.0 Z" fill="rgba(255,107,53,0.1)" stroke="#ff6b35" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="140" width="600" height="72" fill="url(#lbee9c7ag0)" stroke="#ff6b35" rx="6" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="72" y="172" fill="#f3f3ef" font-size="20" font-weight="500">0 · Drafts only</text>
+    <text x="72" y="198" fill="#c3cac0" font-size="15">Agent researches and writes; a person sends</text>
+    <rect x="48" y="226" width="600" height="72" fill="none" stroke="#ff6b35" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lbee9c7asoft)"/><g class="lb-depth"><path d="M54.0,226.0 l5.6,-4.5 H647.6 Q653.6,221.5 653.6,227.5 V287.5 l-5.6,4.5 V232.0 Q648.0,226.0 642.0,226.0 Z" fill="rgba(255,107,53,0.2)" stroke="#ff6b35" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="226" width="600" height="72" fill="url(#lbee9c7ag1)" stroke="#ff6b35" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+    <text x="72" y="258" fill="#f3f3ef" font-size="20" font-weight="500">1 · Approve every message</text>
+    <text x="72" y="284" fill="#c3cac0" font-size="15">Nothing leaves until a named person approves it</text>
+    <g class="lb-depth"><path d="M54.0,312.0 l5.6,-4.5 H647.6 Q653.6,307.5 653.6,313.5 V373.5 l-5.6,4.5 V318.0 Q648.0,312.0 642.0,312.0 Z" fill="rgba(255,107,53,0.1)" stroke="#ff6b35" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="312" width="600" height="72" fill="url(#lbee9c7ag0)" stroke="#ff6b35" rx="6" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="72" y="344" fill="#f3f3ef" font-size="20" font-weight="500">2 · Approve the first touch</text>
+    <text x="72" y="370" fill="#c3cac0" font-size="15">Openers reviewed; follow-ups send on schedule</text>
+    <g class="lb-depth"><path d="M54.0,398.0 l5.6,-4.5 H647.6 Q653.6,393.5 653.6,399.5 V459.5 l-5.6,4.5 V404.0 Q648.0,398.0 642.0,398.0 Z" fill="rgba(255,107,53,0.1)" stroke="#ff6b35" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="398" width="600" height="72" fill="url(#lbee9c7ag0)" stroke="#ff6b35" rx="6" stroke-opacity=".8" stroke-width="1.2"/>
+    <text x="72" y="430" fill="#f3f3ef" font-size="20" font-weight="500">3 · Auto-send</text>
+    <text x="72" y="456" fill="#c3cac0" font-size="15">Agent sends within caps; you can cancel what's scheduled</text>
   </g>
-  <g font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14">
-    <line x1="684" y1="262" x2="720" y2="262" stroke="#3dff1f" stroke-width="2"/>
-    <text x="732" y="258" fill="#3dff1f">START HERE</text>
-    <text x="732" y="280" fill="#9a9a94">every new campaign</text>
-    <text x="732" y="344" fill="#9a9a94">when edit rate</text>
-    <text x="732" y="364" fill="#9a9a94">is low for weeks</text>
-    <text x="732" y="430" fill="#9a9a94">proven segments only</text>
-    <line x1="696" y1="160" x2="696" y2="452" stroke="#9a9a94" stroke-width="1"/>
-    <path d="M690 444 L696 456 L702 444 Z" fill="#9a9a94"/>
-    <text x="710" y="164" fill="#9a9a94">MORE AUTONOMY</text>
+  <g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="14">
+    <line x1="684" y1="262" x2="720" y2="262" stroke="#ff6b35" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="684" y1="262" x2="720" y2="262" stroke="#ff6b35" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="684" y1="262" x2="720" y2="262" stroke="#ff6b35" stroke-width="2"/>
+    <text x="732" y="258" fill="#ff6b35">Start here</text>
+    <text x="732" y="280" fill="#a9b1a7">every new campaign</text>
+    <text x="732" y="344" fill="#a9b1a7">when edit rate</text>
+    <text x="732" y="364" fill="#a9b1a7">is low for weeks</text>
+    <text x="732" y="430" fill="#a9b1a7">proven segments only</text>
+    <line x1="696" y1="160" x2="696" y2="452" stroke="#98a195" stroke-width="1"/>
+    <path d="M690 444 L696 456 L702 444 Z" fill="#9aa398"/>
+    <text x="710" y="164" fill="#a9b1a7">More autonomy</text>
   </g>
-  <text x="48" y="508" fill="#9a9a94" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1">lowob RESEARCH · NOVEMBER 2026</text>
-  <text x="912" y="508" fill="#f2f2ee" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="16" text-anchor="end">lowob</text>
+  <text x="48" y="508" fill="#a9b1a7" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12">lowob RESEARCH · November 2026</text>
+  <text x="912" y="508" fill="#f3f3ef" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="16" text-anchor="end">lowob</text>
 </svg>

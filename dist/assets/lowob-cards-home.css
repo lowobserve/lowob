@@ -1,11 +1,11 @@
 .lcj{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.lcj li{margin:0;padding:0}.lcj a{display:block;height:100%;box-sizing:border-box;padding:6px 6px 12px;border-radius:11px;background:#161816;color:#f2f3ee;text-decoration:none}.lcj a:hover{background:#202220}.lcj a:focus-visible{outline:2px solid #39ff14;outline-offset:3px}.lcj img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;border-radius:7px;background:#080a08}.lcj b{display:block;margin:9px 6px 0;font:500 15px/1.25 Arial,sans-serif;letter-spacing:-.01em}
 @media(max-width:600px){.lcj{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* 3D pictures on the homepage cards. Space is reserved before each picture loads. */
-body.option-c-home .service-section .system-grid>a{--px:32px;display:flex!important;flex-direction:column;justify-content:flex-start!important;overflow:hidden;padding:0 var(--px) 32px!important}
+body.option-c-home .service-section .system-grid>a:has(>img.lc-top){--px:32px;display:flex!important;flex-direction:column;justify-content:flex-start!important;overflow:hidden;padding:0 var(--px) 32px!important}
 .system-grid>a>img.lc-top,.v2-offer>img.lc-top{display:block;flex:none;width:calc(100% + var(--px)*2);max-width:none;height:auto;aspect-ratio:16/8;margin:0 calc(var(--px)*-1) 26px;object-fit:contain;background:#080a08;border-radius:0}
-body.option-c-home .service-section .system-grid>a>h3{margin-top:0!important}
+body.option-c-home .service-section .system-grid>a>img.lc-top~h3{margin-top:0!important}
 .v2-home-offers .hx-pic img{object-fit:contain}
-@media(max-width:860px){body.option-c-home .service-section .system-grid>a{--px:22px;padding-bottom:26px!important}.system-grid>a>img.lc-top,.v2-offer>img.lc-top{margin-bottom:20px}}
+@media(max-width:860px){body.option-c-home .service-section .system-grid>a:has(>img.lc-top){--px:22px;padding-bottom:26px!important}.system-grid>a>img.lc-top,.v2-offer>img.lc-top{margin-bottom:20px}}
 .v2-gc-stories a:has(>img.lc-side){grid-template-columns:148px 1fr auto;column-gap:20px;position:relative;align-items:center}
 .v2-gc-stories a>img.lc-side{grid-area:1/1/3/2;width:148px;height:auto;aspect-ratio:16/10;border-radius:8px;object-fit:cover;background:#080a08}
 .v2-gc-stories a:has(>img.lc-side)>span{grid-area:1/2;align-self:end}.v2-gc-stories a:has(>img.lc-side)>strong{grid-area:2/2;align-self:start}.v2-gc-stories a:has(>img.lc-side)>i{grid-area:1/3/3/4}

@@ -25,6 +25,24 @@ For agents: start at https://lowob.com/research/ground-control/llms.txt. Machine
 - Every article shows a published date and a changelog. Quote the figure with its "as of" date from the Key facts table.
 - Corrections and citation questions: chris@lowob.com
 
+## Offers: what lowob does, what it costs and how to start
+
+All offers in one file, for agents: https://lowob.com/offers.json (what it is, who it's for, what you get, how long, starts from, first step). Each page below carries the same six facts in a block at #at-a-glance and in the front matter of its Markdown copy.
+
+- [lowob READ](https://lowob.com/the-read/): A written, priced audit of how your company finds, wins and keeps customers. How long: 2 to 3 weeks. Starts from: $2,000, set by scope. Markdown: https://lowob.com/the-read/index.md
+- [lowob SYNAPSE](https://lowob.com/synapse/): One shared layer under your CRM, analytics, AI tools and automations. How long: Pilot in 2 to 4 weeks, full build in 8 weeks. Starts from: $1,000 for the stack audit. Markdown: https://lowob.com/synapse/index.md
+- [lowob REACH](https://lowob.com/reach/): Your ad platforms and media buying, run for you against agreed goals. How long: Monthly, with first campaigns live in weeks 3 and 4. Starts from: $1,000 a month; ad spend is paid by you, directly. Markdown: https://lowob.com/reach/index.md
+- [lowob VOICE](https://lowob.com/voice/): Press, visibility in AI search, founder voice, KOLs and events. How long: A twelve-week first quarter. Starts from: $2,000 a month for Placements, $5,000 a month for the Retainer. Markdown: https://lowob.com/voice/index.md
+- [lowob CORTEX](https://lowob.com/cortex/): A Personal OS: one core for the parts of your life, owned by you. How long: 30 days for a typical build. Starts from: $500, set by how many areas it covers. Markdown: https://lowob.com/cortex/index.md
+- [lowob MATCH](https://lowob.com/match/): A free matchmaker for tools, investors, grants, places to advertise, events and datasets. How long: Matches show from the first answer. Starts from: Free, with no sign-up. Markdown: https://lowob.com/match/index.md
+- [lowob SYSTEM](https://lowob.com/system/): Four connected functions: strategy, growth, distribution and revenue. How long: 2 to 6 weeks for most pieces of work. Starts from: lowob READ, from $2,000; later work is set by the scope. Markdown: https://lowob.com/system/index.md
+- [Strategy in the lowob SYSTEM](https://lowob.com/strategy/): Work on who buys first, what they pay for and how to get in. How long: 2 to 6 weeks for most strategy work. Starts from: Set after lowob READ, which is from $2,000. Markdown: https://lowob.com/strategy/index.md
+- [Growth in the lowob SYSTEM](https://lowob.com/growth/): Content, campaigns, community and events built on your positioning. How long: 2 to 8 weeks for most growth work. Starts from: Set after lowob READ, which is from $2,000. Markdown: https://lowob.com/growth/index.md
+- [Distribution in the lowob SYSTEM](https://lowob.com/distribution/): Getting a company or product found and talked about by the people who would buy it. How long: 2 to 5 weeks for most distribution work. Starts from: Set after lowob READ, which is from $2,000. Markdown: https://lowob.com/distribution/index.md
+- [Search and AI answers](https://lowob.com/system/distribution/search-and-ai-answers/): Make your site easy to find in search and easy for AI answers to use as a source. You get: Buyer question map. How long: 3 to 5 weeks. Starts from: Set after lowob READ, which is from $2,000. Markdown: https://lowob.com/system/distribution/search-and-ai-answers/index.md
+- [Press and earned media](https://lowob.com/system/distribution/press-and-earned-media/): Give journalists, hosts and analysts a reason to talk about you, and a person worth talking to. You get: Story plan + media list. How long: 3 to 5 weeks to plan. Starts from: Set after lowob READ, which is from $2,000. Markdown: https://lowob.com/system/distribution/press-and-earned-media/index.md
+- [Revenue in the lowob SYSTEM](https://lowob.com/revenue/): Work that turns interest into pipeline, partnerships and signed deals. How long: 2 to 6 weeks for most revenue work. Starts from: Set after lowob READ, which is from $2,000. Markdown: https://lowob.com/revenue/index.md
+
 ## Core pages
 
 - [lowob | Commercial growth for complex markets](https://lowob.com/): Senior commercial and marketing advisory, built on years of work across traditional markets, digital assets and AI. Markdown: https://lowob.com/index.md

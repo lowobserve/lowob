@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="A 60-minute QBR agenda: 5 minutes on the goal agreed last quarter, 20 minutes on results and value, 10 minutes on what didn't work, 15 minutes agreeing next quarter's goal, 10 minutes on the plan and booking the next review.">
-  <rect width="960" height="540" fill="#0e0f0e"/>
-  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
-    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">THE 60-MINUTE QBR</text>
-    <text x="48" y="92" fill="#f2f2ee" font-size="24">Most of the hour goes to value and the next goal</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="A 60-minute QBR agenda: 5 minutes on the goal agreed last quarter, 20 minutes on results and value, 10 minutes on what didn't work, 15 minutes agreeing next quarter's goal, 10 minutes on the plan and booking the next review." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><radialGradient id="lb8e90e9bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff6b35" stop-opacity=".17"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0"/></radialGradient><pattern id="lb8e90e9dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb8e90e9shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb8e90e9glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb8e90e9soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="540" fill="#080a08" class="lb-bg"/><rect width="960" height="540" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="540" fill="url(#lb8e90e9bg)" class="lb-bg"/><g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <text x="48" y="56" fill="#ff6b35" font-size="14">The 60-minute QBR</text>
+    <text x="48" y="92" fill="#f3f3ef" font-size="24">Most of the hour goes to value and the next goal</text>
     <!-- scale: 60 min = 864px, 14.4px/min, start x=48 -->
-    <rect x="48" y="170" width="72" height="70" fill="#9a9a94"/>
-    <rect x="120" y="170" width="288" height="70" fill="#3dff1f"/>
-    <rect x="408" y="170" width="144" height="70" fill="#9a9a94"/>
-    <rect x="552" y="170" width="216" height="70" fill="#3dff1f"/>
-    <rect x="768" y="170" width="144" height="70" fill="#f2f2ee"/>
+    <g class="lb-bar"><path d="M48.00,170.00 l7.20,-5.76 h72.00 l-7.20,5.76 z" fill="rgba(255,210,31,0.34)" stroke="#ffd21f" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="48" y="170" width="72" height="70" fill="rgba(255,210,31,0.3)" stroke="#ffd21f" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M49.00,171.10 h70.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+    <g class="lb-bar"><rect x="120" y="170" width="288" height="70" fill="#ff6b35" opacity=".1" filter="url(#lb8e90e9glow)" class="lb-g"/><path d="M120.00,170.00 l7.20,-5.76 h288.00 l-7.20,5.76 z" fill="rgba(255,107,53,0.5)" stroke="#ff6b35" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="120" y="170" width="288" height="70" fill="rgba(255,107,53,0.3)" stroke="#ff6b35" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M121.00,171.10 h286.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+    <g class="lb-bar"><path d="M408.00,170.00 l7.20,-5.76 h144.00 l-7.20,5.76 z" fill="rgba(255,210,31,0.34)" stroke="#ffd21f" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="408" y="170" width="144" height="70" fill="rgba(255,210,31,0.3)" stroke="#ffd21f" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M409.00,171.10 h142.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+    <g class="lb-bar"><rect x="552" y="170" width="216" height="70" fill="#ff6b35" opacity=".1" filter="url(#lb8e90e9glow)" class="lb-g"/><path d="M552.00,170.00 l7.20,-5.76 h216.00 l-7.20,5.76 z" fill="rgba(255,107,53,0.5)" stroke="#ff6b35" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><rect x="552" y="170" width="216" height="70" fill="rgba(255,107,53,0.3)" stroke="#ff6b35" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M553.00,171.10 h214.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+    <g class="lb-bar"><path d="M768.00,170.00 l7.20,-5.76 h144.00 l-7.20,5.76 z" fill="rgba(57,255,20,0.34)" stroke="#39ff14" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M912.00,170.00 l7.20,-5.76 v70.00 l-7.20,5.76 z" fill="rgba(57,255,20,0.15)" stroke="#39ff14" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="768" y="170" width="144" height="70" fill="rgba(57,255,20,0.3)" stroke="#39ff14" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M769.00,171.10 h142.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
     <g stroke="#0e0f0e" stroke-width="2"><line x1="120" y1="170" x2="120" y2="240"/><line x1="408" y1="170" x2="408" y2="240"/><line x1="552" y1="170" x2="552" y2="240"/><line x1="768" y1="170" x2="768" y2="240"/></g>
     <g font-size="15" fill="#0e0f0e" text-anchor="middle">
-      <text x="84" y="211">5</text>
-      <text x="264" y="211">20 min</text>
-      <text x="480" y="211">10 min</text>
-      <text x="660" y="211">15 min</text>
-      <text x="840" y="211">10 min</text>
+      <text x="84" y="211" fill="#f3f3ef">5</text>
+      <text x="264" y="211" fill="#f3f3ef">20 min</text>
+      <text x="480" y="211" fill="#f3f3ef">10 min</text>
+      <text x="660" y="211" fill="#f3f3ef">15 min</text>
+      <text x="840" y="211" fill="#f3f3ef">10 min</text>
     </g>
     <g font-size="12" fill="#9a9a94">
-      <text x="48" y="262">0</text><text x="120" y="262">5</text><text x="408" y="262">25</text><text x="552" y="262">35</text><text x="768" y="262">50</text><text x="912" y="262" text-anchor="end">60</text>
+      <text x="48" y="262" fill="#a9b1a7">0</text><text x="120" y="262" fill="#a9b1a7">5</text><text x="408" y="262" fill="#a9b1a7">25</text><text x="552" y="262" fill="#a9b1a7">35</text><text x="768" y="262" fill="#a9b1a7">50</text><text x="912" y="262" text-anchor="end" fill="#a9b1a7">60</text>
     </g>
     <g font-size="14" fill="#f2f2ee">
-      <text x="48" y="320">1  The goal we agreed: read it back in their words</text>
-      <text x="48" y="350">2  Results and value: before, now, dollars or hours</text>
-      <text x="48" y="380">3  What didn't work: gaps and what you did about them</text>
-      <text x="48" y="410">4  Next quarter's goal: one goal, one metric, one number</text>
-      <text x="48" y="440">5  The plan: owners on both sides, dates, next QBR booked</text>
+      <text x="48" y="320" fill="#f3f3ef">1  The goal we agreed: read it back in their words</text>
+      <text x="48" y="350" fill="#f3f3ef">2  Results and value: before, now, dollars or hours</text>
+      <text x="48" y="380" fill="#f3f3ef">3  What didn't work: gaps and what you did about them</text>
+      <text x="48" y="410" fill="#f3f3ef">4  Next quarter's goal: one goal, one metric, one number</text>
+      <text x="48" y="440" fill="#f3f3ef">5  The plan: owners on both sides, dates, next QBR booked</text>
     </g>
-    <text x="48" y="510" fill="#9a9a94" font-size="12" letter-spacing="1">SEND A ONE-PAGE PRE-READ THREE DAYS BEFORE</text>
-    <text x="912" y="510" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+    <text x="48" y="510" fill="#a9b1a7" font-size="12">Send a one-page pre-read three days before</text>
+    <text x="912" y="510" fill="#f3f3ef" font-size="16" text-anchor="end">lowob</text>
   </g>
 </svg>

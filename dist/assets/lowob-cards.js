@@ -173,3 +173,36 @@ const LowobCards = (() => {
   if (still) { paint(40); window.addEventListener('resize', () => paint(40)); return; }
   const loop = n => { requestAnimationFrame(loop); if (!seen || document.hidden || n - last < 46) return; last = n; paint(40 + n / 1000); }; requestAnimationFrame(loop);
 })();
+/* lowob card scene "routes": how a new company gets found (Distribution page and homepage card, accent #ff42d0).
+   Loads after the engine and registers itself with LowobCards.add. It carries its own helpers, so it can't clash with any set. */
+(() => {
+  const TAU = Math.PI * 2, mix = (a, b, k) => a + (b - a) * k;
+  const at = (q, u) => { const f = Math.max(0, Math.min(.9999, u)) * (q.length - 1), i = Math.floor(f), k = f - i; return [mix(q[i][0], q[i + 1][0], k), mix(q[i][1], q[i + 1][1], k), mix(q[i][2], q[i + 1][2], k)]; };
+  const rr = (w, h, r, ox = 0, oy = 0, n = 5) => { const q = []; [[w - r, h - r, 0], [r - w, h - r, 1], [r - w, r - h, 2], [w - r, r - h, 3]].forEach(([x, y, k]) => { for (let i = 0; i <= n; i++) { const a = (k + i / n) * TAU / 4; q.push([ox + x + r * Math.cos(a), oy + y + r * Math.sin(a)]); } }); q.push(q[0]); return q; };
+  const ring = (cx, cy, r, n = 22) => { const q = []; for (let i = 0; i <= n; i++) { const a = i / n * TAU; q.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } return q; };
+  // Each thing is drawn flat, in its own small frame: L(points, alpha, white), D(x, y, mode, size), B(points, alpha) adds the thickness behind it.
+  const things = [
+    { top: .13, f(L, D, B, t) { const q = rr(.34, .105, .1); L(q, 1, 1); B(q, .5); L(ring(-.21, .012, .05), 1); L([[-.173, -.025], [-.13, -.068]], 1); const k = 4 + Math.floor((t * .5) % 5); for (let i = 0; i < k; i++) D(-.07 + i * .052, 0, 2, 2); L([[-.07 + k * .052, -.045], [-.07 + k * .052, .045]], 1); } }, // search bar with a magnifier, a query being typed
+    { top: .27, f(L, D, B) { for (const x of [-.22, .22]) { L([[x - .015, -.04], [x - .015, -.3]], .9, 1); L([[x + .015, -.04], [x + .015, -.3]], .9, 1); } const q = rr(.36, .16, .02, 0, .1); L(q, 1, 1); B(q, .5); L(rr(.32, .12, .01, 0, .1), .6); for (let i = 0; i < 11; i++) for (let j = 0; j < 4; j++) D(-.275 + i * .055, .025 + j * .05, (i + j) % 4 < 2 ? 1 : 3, (i + j) % 4 < 2 ? 1.9 : 1.2); for (const x of [-.2, 0, .2]) { L([[x, -.06], [x, -.1]], .8, 1); D(x, -.1, 2, 2.2); } } }, // billboard on two posts
+    { top: .27, f(L, D, B) { const q = rr(.145, .26, .035); L(q, 1, 1); B(q, .5); L([[-.04, .225], [.04, .225]], 1, 1); for (let j = 0; j < 4; j++) for (let i = 0; i < 3; i++) { const on = i === 1 && j === 1; if (on) L(rr(.036, .036, .01, -.08 + i * .08, .13 - j * .085, 2), 1); else for (const a of [-.014, .014]) for (const b of [-.014, .014]) D(-.08 + i * .08 + a, .13 - j * .085 + b, 0, 1.3); if (on) D(0, .045, 1, 3.4); } L([[-.05, -.215], [.05, -.215]], .8, 1); } }, // phone with one lit app
+    { top: .25, f(L, D, B) { [[-.2, .02, .8], [.2, .02, .8], [0, -.05, 1]].forEach(([x, y, s], k) => { const w = k < 2, q = []; for (let i = 0; i <= 14; i++) { const a = Math.PI * (1 - i / 14); q.push([x + .13 * s * Math.cos(a), y - .06 + .14 * s * Math.sin(a)]); } q.push([x + .13 * s, y - .17], [x - .13 * s, y - .17], q[0]); L(q, w ? .85 : 1, w); L(ring(x, y + .17 * s, .075 * s), w ? .85 : 1, w); for (let j = 0; j < 3; j++) for (let i = -1 - (j < 2 ? 1 : 0); i <= 1 + (j < 2 ? 1 : 0); i++) D(x + i * .042 * s, y - .13 + j * .05, w ? 0 : 1, 1.4); }); } }, // three people, the one in front lit
+    { top: .28, f(L, D, B) { const q = [[-.2, -.27], [.2, -.27], [.2, .27], [-.2, .27], [-.2, -.27]]; L(q, 1, 1); B(q, .5); L([[.2, .22], [.245, .22], [.245, -.27], [.2, -.27]], .8, 1); for (const y of [.225, .195]) for (let i = 0; i < 11; i++) D(-.155 + i * .031, y, 2, 1.9); L([[-.17, .155], [.17, .155]], .9, 1); L([[-.165, .12], [-.01, .12], [-.01, -.02], [-.165, -.02], [-.165, .12]], 1); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) D(-.14 + i * .035, .0 + j * .033, 1, 1.5); for (let j = 0; j < 5; j++) for (let i = 0; i < 5; i++) D(.03 + i * .033, .11 - j * .035, 0, 1.2); for (let j = 0; j < 5; j++) for (let i = 0; i < 11; i++) if (i !== 5) D(-.155 + i * .031, -.07 - j * .04, 0, 1.2); } }, // newspaper page
+    { top: .2, f(L, D, B) { const q = [...rr(.29, .17, .07, 0, .05).slice(0, 18), [-.1, -.12], [-.2, -.25], [-.2, -.115], ...rr(.29, .17, .07, 0, .05).slice(12, 18)]; const b = rr(.29, .17, .07, 0, .05), a = b.slice(0, 18), c = b.slice(18); L([...a, [-.2, -.12], [-.21, -.24], [-.08, -.12], ...c], 1, 1); B(b, .45); for (let i = 0; i < 9; i++) D(-.2 + i * .05, .14, 0, 1.6); for (let i = 0; i < 7; i++) D(-.2 + i * .05, .065, 0, 1.6); L([[-.2, -.035], [.1, -.035]], 1); for (let i = 0; i < 6; i++) D(-.195 + i * .055, -.01, 1, 1.9); L(ring(.175, -.015, .042, 16), 1); D(.175, -.015, 1, 3.1); } } // speech bubble, its last line underlined and tied to a source mark
+  ];
+  const routes = (p, l, t) => {
+    // the new product: a lit cube inside a turning ring
+    const g = t * .05, cg = Math.cos(g), sg = Math.sin(g), s = .125, V = (x, y, z) => [x * cg - z * sg, y, x * sg + z * cg];
+    for (const y of [-s, s]) l([V(-s, y, -s), V(s, y, -s), V(s, y, s), V(-s, y, s), V(-s, y, -s)], 1); for (const x of [-s, s]) for (const z of [-s, s]) l([V(x, -s, z), V(x, s, z)], 1);
+    for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) for (let c = -1; c <= 1; c++) if (a || b || c) p(...V(a * .083, b * .083, c * .083), 1, 1.6); p(0, 0, 0, 1, 7 + .5 * Math.sin(t * .6));
+    for (const [r, a] of [[.24, .8], [.29, .3]]) { const q = []; for (let i = 0; i <= 48; i++) q.push([r * Math.cos(i / 48 * TAU), 0, r * Math.sin(i / 48 * TAU)]); l(q, a); }
+    const RX = 1.1, RZ = .96, TILT = .56, ct = Math.cos(TILT), st = Math.sin(TILT); // things face the viewer, so they read from every point of the orbit
+    for (let i = 0; i < 96; i++) { const a = i / 96 * TAU; p(RX * Math.cos(a), 0, RZ * Math.sin(a), 3, 1); }
+    things.forEach((o, k) => { const a = k / 6 * TAU + .52 + (t - 40) * .014, X = RX * Math.cos(a), Z = RZ * Math.sin(a), yw = .18 * Math.sin(t * .06 + k * 1.3), cy = Math.cos(yw), sy = Math.sin(yw), Q = .84, lift = .03 * Math.sin(t * .18 + k * 2);
+      const F = (x0, y0, d = 0) => { const x = x0 * Q, y = y0 * Q, u = x * cy + d * sy, w = -x * sy + d * cy; return [X + u, lift + y * ct + w * st, Z - y * st + w * ct]; };
+      o.f((q, al, w) => l(q.map(v => F(v[0], v[1])), al, w), (x, y, m, r) => p(...F(x, y), m, r), (q, al) => { l(q.map(v => F(v[0], v[1], -.05)), al, 1); }, t);
+      // the route: out in the accent, back in white. It leaves the core ring and stops short of the thing
+      const n = Math.hypot(X, Z), c = [X / n * .25, .02, Z / n * .25], e = [X * .76, .06, Z * .76], q = []; for (let i = 0; i <= 22; i++) { const u = i / 22; q.push([mix(c[0], e[0], u), mix(c[1], e[1], u) + .42 * u * (1 - u), mix(c[2], e[2], u)]); }
+      l(q, .75); const h = t * .07 + k * .37; p(...at(q, h % 1), 1, 4); p(...at(q, 1 - (h + .5) % 1), 2, 3.3); });
+  };
+  LowobCards.add({ routes }, { routes: [0, .56, .92, 0, .07] });
+})();

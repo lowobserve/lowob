@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="IBM Plex Mono, monospace">
-<rect width="960" height="460" fill="#0e0f0e"/>
-<text x="48" y="60" fill="#f2f2ee" font-size="26" font-weight="600">How an agent reads company knowledge</text>
-<text x="48" y="90" fill="#9a9a94" font-size="15">Enterprise search as the retrieval layer, with the permission check in the middle</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<defs class="lb-defs"><linearGradient id="lbcf78ecg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lbcf78ecg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.3"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.12"/></linearGradient><radialGradient id="lbcf78ecbg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#39ff14" stop-opacity=".17"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient><pattern id="lbcf78ecdots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lbcf78ecshine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lbcf78ecglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lbcf78ecsoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="460" fill="#080a08" class="lb-bg"/><rect width="960" height="460" fill="#080a08"/>
+<rect x="0" y="0" width="960" height="460" fill="url(#lbcf78ecbg)" class="lb-bg"/><text x="48" y="60" fill="#f3f3ef" font-size="26" font-weight="600">How an agent reads company knowledge</text>
+<text x="48" y="90" fill="#a9b1a7" font-size="15">Enterprise search as the retrieval layer, with the permission check in the middle</text>
 <g font-size="15">
-<rect x="48" y="140" width="170" height="90" fill="none" stroke="#f2f2ee" stroke-width="2"/>
-<text x="133" y="178" fill="#f2f2ee" text-anchor="middle" font-weight="600">AI agent</text>
-<text x="133" y="202" fill="#9a9a94" text-anchor="middle" font-size="13">acting for one user</text>
-<rect x="268" y="140" width="190" height="90" fill="none" stroke="#f2f2ee" stroke-width="2"/>
-<text x="363" y="178" fill="#f2f2ee" text-anchor="middle" font-weight="600">Search API / MCP</text>
-<text x="363" y="202" fill="#9a9a94" text-anchor="middle" font-size="13">query as that user</text>
-<rect x="508" y="140" width="190" height="90" fill="#3dff1f"/>
-<text x="603" y="178" fill="#0e0f0e" text-anchor="middle" font-weight="600">Permission check</text>
-<text x="603" y="202" fill="#0e0f0e" text-anchor="middle" font-size="13">ACLs + live check</text>
-<rect x="748" y="140" width="164" height="90" fill="none" stroke="#f2f2ee" stroke-width="2"/>
-<text x="830" y="178" fill="#f2f2ee" text-anchor="middle" font-weight="600">Index</text>
-<text x="830" y="202" fill="#9a9a94" text-anchor="middle" font-size="13">via connectors</text>
+<g class="lb-depth"><path d="M54.0,140.0 l5.6,-4.5 H217.6 Q223.6,135.5 223.6,141.5 V219.5 l-5.6,4.5 V146.0 Q218.0,140.0 212.0,140.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="140" width="170" height="90" fill="url(#lbcf78ecg0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+<text x="133" y="178" fill="#f3f3ef" text-anchor="middle" font-weight="600">AI agent</text>
+<text x="133" y="202" fill="#c3cac0" text-anchor="middle" font-size="13">acting for one user</text>
+<g class="lb-depth"><path d="M274.0,140.0 l5.6,-4.5 H457.6 Q463.6,135.5 463.6,141.5 V219.5 l-5.6,4.5 V146.0 Q458.0,140.0 452.0,140.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="268" y="140" width="190" height="90" fill="url(#lbcf78ecg0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+<text x="363" y="178" fill="#f3f3ef" text-anchor="middle" font-weight="600">Search API / MCP</text>
+<text x="363" y="202" fill="#c3cac0" text-anchor="middle" font-size="13">query as that user</text>
+<rect x="508" y="140" width="190" height="90" fill="none" rx="6" stroke="#39ff14" stroke-opacity="1" stroke-width="5" class="lb-g" opacity=".45" filter="url(#lbcf78ecsoft)"/><g class="lb-depth"><path d="M514.0,140.0 l5.6,-4.5 H697.6 Q703.6,135.5 703.6,141.5 V219.5 l-5.6,4.5 V146.0 Q698.0,140.0 692.0,140.0 Z" fill="rgba(57,255,20,0.2)" stroke="#39ff14" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="508" y="140" width="190" height="90" fill="url(#lbcf78ecg1)" rx="6" stroke="#39ff14" stroke-opacity="1" stroke-width="1.8"/>
+<text x="603" y="178" fill="#f3f3ef" text-anchor="middle" font-weight="600">Permission check</text>
+<text x="603" y="202" fill="#f3f3ef" text-anchor="middle" font-size="13">ACLs + live check</text>
+<g class="lb-depth"><path d="M754.0,140.0 l5.6,-4.5 H911.6 Q917.6,135.5 917.6,141.5 V219.5 l-5.6,4.5 V146.0 Q912.0,140.0 906.0,140.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="748" y="140" width="164" height="90" fill="url(#lbcf78ecg0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+<text x="830" y="178" fill="#f3f3ef" text-anchor="middle" font-weight="600">Index</text>
+<text x="830" y="202" fill="#c3cac0" text-anchor="middle" font-size="13">via connectors</text>
 </g>
 <g stroke="#3dff1f" stroke-width="2" fill="#3dff1f">
 <line x1="218" y1="185" x2="258" y2="185"/><polygon points="258,179 268,185 258,191"/>
@@ -22,15 +22,15 @@
 <line x1="698" y1="185" x2="738" y2="185"/><polygon points="738,179 748,185 738,191"/>
 </g>
 <g font-size="13" fill="#9a9a94">
-<text x="760" y="262">CRM  docs  tickets</text>
-<text x="760" y="282">wiki  chat  code</text>
+<text x="760" y="262" fill="#a9b1a7">CRM  docs  tickets</text>
+<text x="760" y="282" fill="#a9b1a7">wiki  chat  code</text>
 </g>
-<line x1="830" y1="300" x2="830" y2="340" stroke="#9a9a94" stroke-width="2"/>
-<line x1="133" y1="340" x2="830" y2="340" stroke="#9a9a94" stroke-width="2" stroke-dasharray="6 5"/>
-<line x1="133" y1="340" x2="133" y2="240" stroke="#9a9a94" stroke-width="2" stroke-dasharray="6 5"/>
-<polygon points="127,240 133,230 139,240" fill="#9a9a94"/>
-<text x="300" y="330" fill="#f2f2ee" font-size="14">returns passages + source links the user can open</text>
-<text x="48" y="384" fill="#f2f2ee" font-size="14">Ask each vendor: how stale can the permission map get?</text>
-<text x="48" y="424" fill="#9a9a94" font-size="13">Source: vendor docs, checked Nov 28, 2026. No hands-on testing.</text>
-<text x="912" y="424" fill="#f2f2ee" font-size="18" font-weight="600" text-anchor="end">lowob</text>
+<line x1="830" y1="300" x2="830" y2="340" stroke="#98a195" stroke-width="2"/>
+<line x1="133" y1="340" x2="830" y2="340" stroke="#98a195" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="133" y1="340" x2="133" y2="240" stroke="#98a195" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="127,240 133,230 139,240" fill="#9aa398"/>
+<text x="300" y="330" fill="#f3f3ef" font-size="14">returns passages + source links the user can open</text>
+<text x="48" y="384" fill="#f3f3ef" font-size="14">Ask each vendor: how stale can the permission map get?</text>
+<text x="48" y="424" fill="#a9b1a7" font-size="13">Source: vendor docs, checked Nov 28, 2026. No hands-on testing.</text>
+<text x="912" y="424" fill="#f3f3ef" font-size="18" font-weight="600" text-anchor="end">lowob</text>
 </svg>
