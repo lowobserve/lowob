@@ -1,7 +1,7 @@
-<!-- All Tools: 978 for Work, Life and Ads | groundcontrol | https://lowob.com/research/ground-control/tools/ | updated 2026-12-15 -->
+<!-- All Tools: 978 for Work, Life and Ads | groundcontrol | https://lowob.com/research/ground-control/tools/ | updated 2026-12-16 -->
 # All tools
 
-978 tools and vendors for your company, your life and your ads, plus the ones lowob built.
+978 different tools and vendors for your company, your life and your ads, plus the ones lowob built. Some sit on more than one list, so the three lists add up to more than 978.
 
 ## Made by lowob
 
@@ -55,24 +55,24 @@ Showing 20 of 978 tools
 - Tool | What it is for | Lowest paid price | Free tier | Listed in
 - 11x | AI SDRs and sales agents | from $36,000 a year, billed annually | No | lowob SYNAPSE (https://lowob.com/synapse/tools/11x/)
 - 1Password | Password manager | $3.99 a month, billed annually ($47.88 a year) | No | lowob CORTEX (https://lowob.com/cortex/tools/1password/)
-- 2houses | Co-parenting | Not checked yet | Not checked | lowob CORTEX (https://www.2houses.com/en/)
-- 6sense | Intent and buying signals | Not checked yet | Not checked | lowob SYNAPSE (https://6sense.com)
-- A2A Protocol | Agent frameworks, SDKs and standards | Not checked yet | Not checked | lowob SYNAPSE (https://a2a-protocol.org)
+- 2houses | Co-parenting | $14.17 a month, billed $169.99 every 12 months | No | lowob CORTEX (https://www.2houses.com/en/)
+- 6sense | Intent and buying signals | Sold through sales; price not checked | Not checked | lowob SYNAPSE (https://6sense.com)
+- A2A Protocol | Agent frameworks, SDKs and standards | Open source; hosted prices not checked | Not checked | lowob SYNAPSE (https://a2a-protocol.org)
 - Acast | Audio and podcast advertising | minimum $500 (advertiser page) or $250 (help center and guide); CPM $15 to $30 pre-recorded, $25 to $40 host-read | No | lowob REACH (https://lowob.com/reach/vendors/acast/)
-- AccuRanker | SEO platforms and crawlers | Not checked yet | Yes | lowob SYNAPSE (https://accuranker.com)
-- ActiveCampaign | Email, lifecycle and newsletters | Not checked yet | Yes | lowob SYNAPSE, REACH (https://activecampaign.com)
-- Activepieces | Workflow automation | Not checked yet | Yes | lowob SYNAPSE (https://activepieces.com)
-- Ada | Support agents and help desks | Not checked yet | Not checked | lowob SYNAPSE (https://ada.cx)
-- AdButler | Ad servers | Not checked yet | Not checked | lowob REACH (https://lowob.com/reach/directory/ad-servers/#adbutler)
-- AdCreative.ai | Paid media and creative analytics | Not checked yet | Yes | lowob SYNAPSE, REACH (https://adcreative.ai)
-- Addressable | Quests, attention and onchain marketing | Not checked yet | Not checked | lowob SYNAPSE (https://addressable.io)
-- Adjust | Analytics and attribution | Not checked yet | Not checked | lowob REACH (https://lowob.com/reach/directory/analytics-and-attribution/#adjust)
-- Adobe Experience Manager | Website builders | Not checked yet | Not checked | lowob SYNAPSE (https://business.adobe.com/products/experience-manager)
-- Adobe Express | Ad creative tools | Not checked yet | Not checked | lowob REACH (https://lowob.com/reach/directory/ad-creative-tools/#adobe-express)
-- Adobe Firefly | Image and design | Not checked yet | Yes | lowob SYNAPSE (https://firefly.adobe.com)
-- Adobe Lightroom | Photography | Not checked yet | Not checked | lowob CORTEX (https://www.adobe.com/products/photoshop-lightroom.html)
-- Adobe Photoshop Express | Photography | Not checked yet | Not checked | lowob CORTEX (https://www.adobe.com/products/photoshop-express.html)
-- Adobe Podcast | Voice, music and podcast | Not checked yet | Yes | lowob SYNAPSE (https://podcast.adobe.com)
+- AccuRanker | SEO platforms and crawlers | Free plan; paid prices not checked | Yes | lowob SYNAPSE (https://accuranker.com)
+- ActiveCampaign | Email, lifecycle and newsletters | Free plan; paid prices not checked | Yes | lowob SYNAPSE, REACH (https://activecampaign.com)
+- Activepieces | Workflow automation | $20 a month flat (Plus, 10,000 credits, up to 5 users) | Yes | lowob SYNAPSE (https://activepieces.com)
+- Ada | Support agents and help desks | Sold through sales; price not checked | Not checked | lowob SYNAPSE (https://ada.cx)
+- AdButler | Ad servers | from $179 a month for 1M ad requests | No | lowob REACH (https://lowob.com/reach/directory/ad-servers/#adbutler)
+- AdCreative.ai | Paid media and creative analytics | Free plan; paid prices not checked | Yes | lowob SYNAPSE, REACH (https://adcreative.ai)
+- Addressable | Quests, attention and onchain marketing | Sold through sales; price not checked | Not checked | lowob SYNAPSE (https://addressable.io)
+- Adjust | Analytics and attribution | Free plan; paid prices not checked | Yes | lowob REACH (https://lowob.com/reach/directory/analytics-and-attribution/#adjust)
+- Adobe Experience Manager | Website builders | Sold through sales; price not checked | Not checked | lowob SYNAPSE (https://business.adobe.com/products/experience-manager)
+- Adobe Express | Ad creative tools | Free plan; paid prices not checked | Yes | lowob REACH (https://lowob.com/reach/directory/ad-creative-tools/#adobe-express)
+- Adobe Firefly | Image and design | Free plan; paid prices not checked | Yes | lowob SYNAPSE (https://firefly.adobe.com)
+- Adobe Lightroom | Photography | $11.99 a month, annual plan billed monthly | No | lowob CORTEX (https://www.adobe.com/products/photoshop-lightroom.html)
+- Adobe Photoshop Express | Photography | Free; optional Premium plan | Yes | lowob CORTEX (https://www.adobe.com/products/photoshop-express.html)
+- Adobe Podcast | Voice, music and podcast | Free plan; paid prices not checked | Yes | lowob SYNAPSE (https://podcast.adobe.com)
 
 ## We just launched in beta. What did we get wrong?
 

@@ -1,4 +1,4 @@
-<!-- Business in 2027: Sales, Partnerships, Funding | groundcontrol | https://lowob.com/research/ground-control/business/ | updated 2026-12-15 -->
+<!-- Business in 2027: Sales, Partnerships, Funding | groundcontrol | https://lowob.com/research/ground-control/business/ | updated 2026-12-16 -->
 ## B2B Buying in 2027: You’re Picked Before You’re Called
 
 Most buyers have a shortlist before they talk to sales. How to be on it.
@@ -17,11 +17,12 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 
 ## Coming up
 
-- [All 130 events](https://lowob.com/research/ground-control/calendar/)
+- [All 158 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 11 ICR Conference 2027 Orlando, FL](https://lowob.com/research/ground-control/events/icr-conference-2027/)
 - [Jan 18 The Hub Davos 2027 Davos](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
 - [Jan 18 World Economic Forum Annual Meeting 2027 Davos-Klosters](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/)
 - [Jan 25 Customer Contact Week Orlando 2027 Orlando, FL](https://lowob.com/research/ground-control/events/customer-contact-week-orlando-2027/)
+- [Jan 27 Product-Led Summit Washington 2027 Washington, DC](https://world.productledalliance.com/)
 - [Jan 30 Sharjah Entrepreneurship Festival 2027 Sharjah](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/)
 - [Jan 31 Web Summit Qatar 2027 Doha](https://lowob.com/research/ground-control/events/web-summit-qatar-2027/)
 - [Feb 1 SuperReturn North America 2027 Hollywood, FL](https://lowob.com/research/ground-control/events/superreturn-north-america-2027/)
@@ -37,6 +38,7 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 - [Feb 22 B2B Marketing Exchange (B2BMX) West 2027 Carlsbad, CA](https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/)
 - [Feb 22 iConnections Global Alts Miami 2027 Miami Beach, FL](https://lowob.com/research/ground-control/events/iconnections-global-alts-miami-2027/)
 - [Feb 23 ProductCon London 2027 London](https://lowob.com/research/ground-control/events/productcon-london-2027/)
+- [Feb 23 Product-Led Summit Austin 2027 Austin, TX](https://world.productledalliance.com/)
 - [Feb 24 PlatformCon Live Day: SF & Valley 2027 San Francisco, CA](https://platformcon.com)
 - [Feb 25 0100 Vienna 2027 Vienna](https://lowob.com/research/ground-control/events/0100-vienna-2027/)
 - [Mar 1 4YFN 2027 (at MWC Barcelona) Barcelona](https://lowob.com/research/ground-control/events/4yfn-2027/)
@@ -47,16 +49,20 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 - [Mar 16 SAVCA Private Capital Conference 2027 Cape Town](https://lowob.com/research/ground-control/events/savca-private-capital-conference-2027/)
 - [Mar 17 Invest Europe Investors' Forum 2027 Geneva](https://lowob.com/research/ground-control/events/invest-europe-investors-forum-2027/)
 - [Mar 17 TechChill Riga 2027 Riga](https://lowob.com/research/ground-control/events/techchill-riga-2027/)
+- [Mar 21 New York Startup Week 2027 New York, NY](https://www.nysw.org/)
 - [Mar 22 Adobe Summit 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/adobe-summit-2027/)
 - [Mar 22 Milken Institute Global Investors' Symposium Hong Kong 2027 Hong Kong](https://lowob.com/research/ground-control/events/milken-institute-global-investors-symposium-hong-kong-2027/)
 - [Mar 23 Convergence India 2027 New Delhi](https://lowob.com/research/ground-control/events/convergence-india-2027/)
 - [Mar 30 Investopia 2027 Abu Dhabi](https://lowob.com/research/ground-control/events/investopia-2027/)
 - [Mar 31 FII PRIORITY Miami 2027 Miami Beach, FL](https://lowob.com/research/ground-control/events/fii-priority-miami-2027/)
+- [Apr 6 Product-Led Summit Denver 2027 Denver, CO](https://world.productledalliance.com/)
 - [Apr 7 0100 Amsterdam 2027 Amsterdam](https://lowob.com/research/ground-control/events/0100-amsterdam-2027/)
 - [Apr 12 AIM Congress 2027 Dubai](https://lowob.com/research/ground-control/events/aim-congress-2027/)
 - [Apr 12 LEAP 2027 Riyadh (Malham)](https://lowob.com/research/ground-control/events/leap-2027/)
 - [Apr 12 Sandler Summit 2027 Orlando, FL](https://lowob.com/research/ground-control/events/sandler-summit-2027/)
-- [Apr 13 a16z speedrun Demo Day (April 2027) City to be confirmed](https://lowob.com/research/ground-control/events/a16z-speedrun-demo-day-2027/)
+- [Apr 13 a16z speedrun Demo Day (April 2027) ](https://lowob.com/research/ground-control/events/a16z-speedrun-demo-day-2027/)
+- [Apr 13 Twilio SIGNAL 2027 San Francisco, CA](https://signal.twilio.com/)
+- [Apr 13 KMWorld Europe 2027 London](https://www.kmworld.com/Europe/2027/Agenda.aspx)
 - [Apr 14 South Summit Brazil 2027 Porto Alegre](https://lowob.com/research/ground-control/events/south-summit-brazil-2027/)
 - [Apr 18 MicroConf US 2027 Austin, TX](https://lowob.com/research/ground-control/events/microconf-us-2027/)
 - [Apr 19 AVCA Annual Conference 2027 Abidjan](https://lowob.com/research/ground-control/events/avca-conference-2027/)
@@ -67,17 +73,11 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 - [Apr 27 Qatar Economic Forum 2027 Doha](https://lowob.com/research/ground-control/events/qatar-economic-forum-2027/)
 - [Apr 27 Startup Grind Conference 2027 Redwood City, CA](https://lowob.com/research/ground-control/events/startup-grind-conference-2027/)
 - [Apr 27 Talent Land México 2027 Mexico City](https://lowob.com/research/ground-control/events/talent-land-mexico-2027/)
+- [Apr 27 Linux Storage, Filesystem, MM and BPF Summit 2027 Porto](https://events.linuxfoundation.org/lsfmmbpf/)
+- [Apr 29 Small Business Expo New York Spring 2027 New York, NY](https://www.thesmallbusinessexpo.com/city/new-york-city/)
 - [May 2 Forrester B2B Summit North America 2027 Phoenix, AZ](https://lowob.com/research/ground-control/events/forrester-b2b-summit-north-america-2027/)
 - [May 2 Milken Institute Global Conference 2027 Los Angeles, CA](https://lowob.com/research/ground-control/events/milken-institute-global-conference-2027/)
 - [May 3 Africa CEO Forum 2027 Abidjan](https://lowob.com/research/ground-control/events/africa-ceo-forum-2027/)
-- [May 3 Compliance Week National Conference 2027 Washington, DC](https://lowob.com/research/ground-control/events/compliance-week-national-conference-2027/)
-- [May 3 OMR Festival 2027 Hamburg](https://lowob.com/research/ground-control/events/omr-festival-2027/)
-- [May 3 Pendomonium 2027 Raleigh, NC](https://lowob.com/research/ground-control/events/pendomonium-2027/)
-- [May 5 Gramado Summit 2027 Gramado, Rio Grande do Sul](https://lowob.com/research/ground-control/events/gramado-summit-2027/)
-- [May 5 Privacy + Security Forum Spring Academy 2027 Washington, DC](https://lowob.com/research/ground-control/events/privacy-security-forum-spring-academy-2027/)
-- [May 10 UXDX USA 2027 New York, NY](https://lowob.com/research/ground-control/events/uxdx-usa-2027/)
-- [May 11 SaaSiest 2027 Malmö](https://lowob.com/research/ground-control/events/saasiest-2027/)
-- [May 13 EU-Startups Summit 2027 Valletta](https://lowob.com/research/ground-control/events/eu-startups-summit-2027/)
 
 ## Tools
 

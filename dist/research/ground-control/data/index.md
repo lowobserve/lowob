@@ -8,7 +8,7 @@ schema_version: "2.0"
 
 # groundcontrol data: files, fields and how to cite
 
-groundcontrol by **lowob** BETA publishes 535 events for 2027, 385 directory entries, 93 funding deadlines and 18 regulatory dates as open data files, last built December 14, 2026.
+groundcontrol by **lowob** BETA publishes 783 events for 2027, 385 directory entries, 93 funding deadlines and 18 regulatory dates as open data files, last built December 14, 2026.
 
 ## How to cite
 
@@ -35,9 +35,9 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 
 ## Files
 
-- [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json): 535 events for 2027, one record each
+- [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json): 783 events for 2027, one record each
 - [events-2027.csv](https://lowob.com/research/ground-control/data/events-2027.csv): The same events as a spreadsheet
-- [events-2027.ics](https://lowob.com/research/ground-control/data/events-2027.ics): One calendar with the 497 dated events
+- [events-2027.ics](https://lowob.com/research/ground-control/data/events-2027.ics): One calendar with the 745 dated events
 - [directory.json](https://lowob.com/research/ground-control/data/directory.json): 385 directory entries
 - [directory.csv](https://lowob.com/research/ground-control/data/directory.csv): The directory as a spreadsheet
 - [deadlines.json](https://lowob.com/research/ground-control/data/deadlines.json): 93 deadlines and always-open programs

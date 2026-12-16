@@ -15,7 +15,7 @@ For agents: start at https://lowob.com/research/ground-control/llms.txt. Machine
 - [AI Regulatory Dates to Watch Through 2027](https://lowob.com/research/ground-control/regulation/): 18 AI and digital-asset regulatory dates from December 2026 to August 2028, each with status, source and check date, who it affects and what to do now. Markdown: https://lowob.com/research/ground-control/regulation/index.md
 - [Conference ROI Calculator: Which Trip Earns Its Keep in 2027?](https://lowob.com/research/ground-control/conference-roi/): Compare two 2027 conferences on expected contribution: trip cost, qualified meetings, win rate and gross profit per win. 497 dated events built in. Free, and it runs in your browser.
 - [The 2027 Outlook package | groundcontrol by lowob BETA](https://lowob.com/research/ground-control/2027/): All 16 pieces in the 2027 Outlook are free to read. Subscribers get the full-form edition, a deck for each piece and the complete research package. Markdown: https://lowob.com/research/ground-control/2027/index.md
-- [groundcontrol data: files, fields and how to cite](https://lowob.com/research/ground-control/data/): 535 events for 2027, 93 funding deadlines, 18 regulatory dates and 385 directory entries as JSON, CSV and ICS, with every field and the citation line. Markdown: https://lowob.com/research/ground-control/data/index.md
+- [groundcontrol data: files, fields and how to cite](https://lowob.com/research/ground-control/data/): 783 events for 2027, 93 funding deadlines, 18 regulatory dates and 385 directory entries as JSON, CSV and ICS, with every field and the citation line. Markdown: https://lowob.com/research/ground-control/data/index.md
 
 ## How to cite lowob
 
