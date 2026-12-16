@@ -1,0 +1,1744 @@
+id,investor_a,investor_b,rounds_together,companies_together,companies
+andreessen-horowitz-a16z--sequoia-capital,Andreessen Horowitz (a16z),Sequoia Capital,3,3,Tacit Labs; Valkai; Isomorphic Labs
+benchmark--sequoia-capital,Benchmark,Sequoia Capital,3,3,Sierra; LangChain; Instinct
+capitalg--sequoia-capital,CapitalG,Sequoia Capital,3,3,Mecka; Isomorphic Labs; LangChain
+greenoaks--sequoia-capital,Greenoaks,Sequoia Capital,3,3,Sierra; Isomorphic Labs; Edelbyte
+gv--sequoia-capital,GV,Sequoia Capital,3,3,Sierra; Isomorphic Labs; Flapping Airplanes
+468-capital--y-combinator,468 Capital,Y Combinator,2,2,Bayesline; Paradev
+andreessen-horowitz-a16z--thrive-capital,Andreessen Horowitz (a16z),Thrive Capital,2,2,Formal; Isomorphic Labs
+andreessen-horowitz-a16z--y-combinator,Andreessen Horowitz (a16z),Y Combinator,2,2,Formal; Jeeves
+benchmark--insight-partners,Benchmark,Insight Partners,2,2,LangChain; Numeral
+benchmark--salesforce-ventures,Benchmark,Salesforce Ventures,2,2,LangChain; Numeral
+benchmark--sapphire-ventures,Benchmark,Sapphire Ventures,2,2,LangChain; Mercor
+bessemer-venture-partners--eclipse,Bessemer Venture Partners,Eclipse,2,2,Marlowe; Bedrock Robotics
+broom-ventures--y-combinator,Broom Ventures,Y Combinator,2,2,Manicule; Paradev
+capitalg--temasek,CapitalG,Temasek,2,2,Isomorphic Labs; Bedrock Robotics
+coinbase-ventures--y-combinator,Coinbase Ventures,Y Combinator,2,2,Mochatrade; Jeeves
+coinfund--coinbase-ventures,CoinFund,Coinbase Ventures,2,2,Mochatrade; Jeeves
+coinfund--y-combinator,CoinFund,Y Combinator,2,2,Mochatrade; Jeeves
+forerunner-ventures--menlo-ventures,Forerunner Ventures,Menlo Ventures,2,2,Alta; Town
+founders-fund--lightspeed-venture-partners,Founders Fund,Lightspeed Venture Partners,2,2,Cognition; Fractile
+ft-partners--qed-investors,FT Partners,QED Investors,2,2,Model ML; Collective
+ft-partners--y-combinator,FT Partners,Y Combinator,2,2,Model ML; Jeeves
+general-catalyst--khosla-ventures,General Catalyst,Khosla Ventures,2,2,Rogo; Cognition
+general-catalyst--sapphire-ventures,General Catalyst,Sapphire Ventures,2,2,Rogo; Mercor
+general-catalyst--sequoia-capital,General Catalyst,Sequoia Capital,2,2,Rogo; Rox AI
+gic--iconiq,GIC,ICONIQ,2,2,Monzo; Wealthsimple
+greenoaks--lightspeed-venture-partners,Greenoaks,Lightspeed Venture Partners,2,2,Sierra; Payhawk
+gv--greenoaks,GV,Greenoaks,2,2,Sierra; Isomorphic Labs
+hedosophia--khosla-ventures,Hedosophia,Khosla Ventures,2,2,Rogo; Imprint
+hedosophia--lightspeed-venture-partners,Hedosophia,Lightspeed Venture Partners,2,2,Payhawk; Compute Desk
+hedosophia--thrive-capital,Hedosophia,Thrive Capital,2,2,Rogo; Imprint
+index-ventures--sequoia-capital,Index Ventures,Sequoia Capital,2,2,Valkai; Flapping Airplanes
+insight-partners--salesforce-ventures,Insight Partners,Salesforce Ventures,2,2,LangChain; Numeral
+khosla-ventures--thrive-capital,Khosla Ventures,Thrive Capital,2,2,Rogo; Imprint
+kindred-ventures--nvidia-including-nventures,Kindred Ventures,Nvidia (including NVentures),2,2,Noeri; Mecka
+kindred-ventures--sv-angel,Kindred Ventures,SV Angel,2,2,Mecka; Dream Labs
+kindred-ventures--wing-venture-capital,Kindred Ventures,Wing Venture Capital,2,2,Noeri; Dream Labs
+lightspeed-venture-partners--menlo-ventures,Lightspeed Venture Partners,Menlo Ventures,2,2,Compute Desk; Warp Sciences
+lightspeed-venture-partners--sequoia-capital,Lightspeed Venture Partners,Sequoia Capital,2,2,Mecka; Sierra
+menlo-ventures--nvidia-including-nventures,Menlo Ventures,Nvidia (including NVentures),2,2,Noeri; Warp Sciences
+orange-collective--y-combinator,Orange Collective,Y Combinator,2,2,Sava; Paradev
+pioneer-fund--y-combinator,Pioneer Fund,Y Combinator,2,2,Mochatrade; Paradev
+sapphire-ventures--sequoia-capital,Sapphire Ventures,Sequoia Capital,2,2,Rogo; LangChain
+sequoia-capital--thrive-capital,Sequoia Capital,Thrive Capital,2,2,Rogo; Isomorphic Labs
+thrive-capital--uk-sovereign-ai-fund,Thrive Capital,UK Sovereign AI Fund,2,2,Isomorphic Labs; Fractile
+framework-ventures--kindred-ventures,Framework Ventures,Kindred Ventures,2,1,Mecka
+framework-ventures--neo,Framework Ventures,Neo,2,1,Mecka
+framework-ventures--sequoia-capital,Framework Ventures,Sequoia Capital,2,1,Mecka
+kindred-ventures--neo,Kindred Ventures,Neo,2,1,Mecka
+kindred-ventures--sequoia-capital,Kindred Ventures,Sequoia Capital,2,1,Mecka
+neo--sequoia-capital,Neo,Sequoia Capital,2,1,Mecka
+13books-capital--airtree,13Books Capital,Airtree,1,1,Model ML
+13books-capital--evolution-equity-partners,13Books Capital,Evolution Equity Partners,1,1,Model ML
+13books-capital--forestay-capital,13Books Capital,Forestay Capital,1,1,Model ML
+13books-capital--ft-partners,13Books Capital,FT Partners,1,1,Model ML
+13books-capital--general-atlantic,13Books Capital,General Atlantic,1,1,Model ML
+13books-capital--inception-fund,13Books Capital,Inception Fund,1,1,Model ML
+13books-capital--latitude,13Books Capital,Latitude,1,1,Model ML
+13books-capital--qed-investors,13Books Capital,QED Investors,1,1,Model ML
+13books-capital--y-combinator,13Books Capital,Y Combinator,1,1,Model ML
+2square--4th-revolution-capital,2Square,4th Revolution Capital,1,1,infiniFi
+2square--electric-capital,2Square,Electric Capital,1,1,infiniFi
+2square--fasanara-capital,2Square,Fasanara Capital,1,1,infiniFi
+2square--generative-ventures,2Square,Generative Ventures,1,1,infiniFi
+2square--new-form-capital,2Square,New Form Capital,1,1,infiniFi
+2square--the-rollup,2Square,The Rollup,1,1,infiniFi
+468-capital--boxgroup,468 Capital,BoxGroup,1,1,Paradev
+468-capital--broom-ventures,468 Capital,Broom Ventures,1,1,Paradev
+468-capital--liquid-2-ventures,468 Capital,Liquid 2 Ventures,1,1,Paradev
+468-capital--nyca-partners,468 Capital,Nyca Partners,1,1,Bayesline
+468-capital--orange-collective,468 Capital,Orange Collective,1,1,Paradev
+468-capital--palm-drive-capital,468 Capital,Palm Drive Capital,1,1,Paradev
+468-capital--paul-graham,468 Capital,Paul Graham,1,1,Paradev
+468-capital--pioneer-fund,468 Capital,Pioneer Fund,1,1,Paradev
+468-capital--transpose-platform,468 Capital,Transpose Platform,1,1,Paradev
+468-capital--union-square-ventures,468 Capital,Union Square Ventures,1,1,Paradev
+4th-revolution-capital--electric-capital,4th Revolution Capital,Electric Capital,1,1,infiniFi
+4th-revolution-capital--fasanara-capital,4th Revolution Capital,Fasanara Capital,1,1,infiniFi
+4th-revolution-capital--generative-ventures,4th Revolution Capital,Generative Ventures,1,1,infiniFi
+4th-revolution-capital--new-form-capital,4th Revolution Capital,New Form Capital,1,1,infiniFi
+4th-revolution-capital--the-rollup,4th Revolution Capital,The Rollup,1,1,infiniFi
+50t-funds--bain-capital-crypto,50T Funds,Bain Capital Crypto,1,1,Variational
+50t-funds--dragonfly,50T Funds,Dragonfly,1,1,Variational
+50t-funds--hsg,50T Funds,HSG,1,1,Variational
+50t-funds--peak-xv,50T Funds,Peak XV,1,1,Variational
+8i-ventures--accel,8i Ventures,Accel,1,1,PowerUp Money
+8i-ventures--blume-ventures,8i Ventures,Blume Ventures,1,1,PowerUp Money
+8i-ventures--devc,8i Ventures,DeVC,1,1,PowerUp Money
+8i-ventures--flourish-ventures,8i Ventures,Flourish Ventures,1,1,PowerUp Money
+8i-ventures--kae-capital,8i Ventures,Kae Capital,1,1,PowerUp Money
+8i-ventures--peak-xv-partners,8i Ventures,Peak XV Partners,1,1,PowerUp Money
+8vc--ahren,8VC,Ahren,1,1,Coherence Neuro
+8vc--artesian,8VC,Artesian,1,1,Coherence Neuro
+8vc--bessemer-venture-partners,8VC,Bessemer Venture Partners,1,1,Bedrock Robotics
+8vc--blackbird,8VC,Blackbird,1,1,Coherence Neuro
+8vc--capitalg,8VC,CapitalG,1,1,Bedrock Robotics
+8vc--divergent,8VC,Divergent,1,1,Coherence Neuro
+8vc--eclipse,8VC,Eclipse,1,1,Bedrock Robotics
+8vc--emergence-capital,8VC,Emergence Capital,1,1,Bedrock Robotics
+8vc--founders-fund,8VC,Founders Fund,1,1,Coherence Neuro
+8vc--georgian,8VC,Georgian,1,1,Bedrock Robotics
+8vc--lux-capital,8VC,Lux Capital,1,1,Coherence Neuro
+8vc--nvidia-including-nventures,8VC,Nvidia (including NVentures),1,1,Bedrock Robotics
+8vc--olive-capital,8VC,Olive Capital,1,1,Coherence Neuro
+8vc--openai-startup-fund,8VC,OpenAI Startup Fund,1,1,Coherence Neuro
+8vc--perry-creek-capital,8VC,Perry Creek Capital,1,1,Bedrock Robotics
+8vc--possible,8VC,Possible,1,1,Coherence Neuro
+8vc--temasek,8VC,Temasek,1,1,Bedrock Robotics
+8vc--timeless,8VC,Timeless,1,1,Coherence Neuro
+8vc--topology,8VC,Topology,1,1,Coherence Neuro
+8vc--us-innovative-technology-fund,8VC,US Innovative Technology Fund,1,1,Bedrock Robotics
+8vc--valor-equity-partners,8VC,Valor Equity Partners,1,1,Bedrock Robotics
+8vc--xeia,8VC,XEIA,1,1,Coherence Neuro
+8vc--xora,8VC,Xora,1,1,Bedrock Robotics
+8vc--xtal,8VC,Xtal,1,1,Coherence Neuro
+a-capital--b-capital,A.Capital,B Capital,1,1,Dream Labs
+a-capital--kindred-ventures,A.Capital,Kindred Ventures,1,1,Dream Labs
+a-capital--scribble-vc,A.Capital,Scribble VC,1,1,Dream Labs
+a-capital--sv-angel,A.Capital,SV Angel,1,1,Dream Labs
+a-capital--unusual-ventures,A.Capital,Unusual Ventures,1,1,Dream Labs
+a-capital--wing-venture-capital,A.Capital,Wing Venture Capital,1,1,Dream Labs
+a16z-speedrun--e2vc,a16z speedrun,e2vc,1,1,Circle Games
+aaic--endeavor-catalyst,AAIC,Endeavor Catalyst,1,1,Chowdeck
+aaic--gfr-fund,AAIC,GFR Fund,1,1,Chowdeck
+aaic--monex-ventures,AAIC,Monex Ventures,1,1,Chowdeck
+aaic--norrsken22,AAIC,Norrsken22,1,1,Chowdeck
+aaic--novastar-ventures,AAIC,Novastar Ventures,1,1,Chowdeck
+aaic--resilience17,AAIC,Resilience17,1,1,Chowdeck
+aaic--tlcom-capital,AAIC,TLcom Capital,1,1,Chowdeck
+aaic--unpopular-ventures,AAIC,Unpopular Ventures,1,1,Chowdeck
+accel--altimeter,Accel,Altimeter,1,1,Marlowe
+accel--atreides,Accel,Atreides,1,1,Marlowe
+accel--bessemer-venture-partners,Accel,Bessemer Venture Partners,1,1,Marlowe
+accel--blume-ventures,Accel,Blume Ventures,1,1,PowerUp Money
+accel--dell-technologies-capital,Accel,Dell Technologies Capital,1,1,Mint Security
+accel--devc,Accel,DeVC,1,1,PowerUp Money
+accel--eclipse,Accel,Eclipse,1,1,Marlowe
+accel--flourish-ventures,Accel,Flourish Ventures,1,1,PowerUp Money
+accel--journey,Accel,Journey,1,1,Marlowe
+accel--kae-capital,Accel,Kae Capital,1,1,PowerUp Money
+accel--peak-xv-partners,Accel,Peak XV Partners,1,1,PowerUp Money
+accel--picture-capital,Accel,Picture Capital,1,1,Mint Security
+accel--premji-invest,Accel,Premji Invest,1,1,Dreamteam
+accel--together-fund,Accel,Together Fund,1,1,Dreamteam
+accel--valor,Accel,Valor,1,1,Marlowe
+acrew-capital--clocktower-ventures,Acrew Capital,Clocktower Ventures,1,1,Guava
+acrew-capital--commerce-ventures,Acrew Capital,Commerce Ventures,1,1,Guava
+acrew-capital--flourish-ventures,Acrew Capital,Flourish Ventures,1,1,Guava
+acrew-capital--willowtree-ventures,Acrew Capital,WillowTree Ventures,1,1,Guava
+adjacent--coinbase-ventures,Adjacent,Coinbase Ventures,1,1,Supertake
+adjacent--union-square-ventures,Adjacent,Union Square Ventures,1,1,Supertake
+aglae-ventures--forerunner-ventures,Aglae Ventures,Forerunner Ventures,1,1,Alta
+aglae-ventures--menlo-ventures,Aglae Ventures,Menlo Ventures,1,1,Alta
+ahren--artesian,Ahren,Artesian,1,1,Coherence Neuro
+ahren--blackbird,Ahren,Blackbird,1,1,Coherence Neuro
+ahren--divergent,Ahren,Divergent,1,1,Coherence Neuro
+ahren--founders-fund,Ahren,Founders Fund,1,1,Coherence Neuro
+ahren--lux-capital,Ahren,Lux Capital,1,1,Coherence Neuro
+ahren--olive-capital,Ahren,Olive Capital,1,1,Coherence Neuro
+ahren--openai-startup-fund,Ahren,OpenAI Startup Fund,1,1,Coherence Neuro
+ahren--possible,Ahren,Possible,1,1,Coherence Neuro
+ahren--timeless,Ahren,Timeless,1,1,Coherence Neuro
+ahren--topology,Ahren,Topology,1,1,Coherence Neuro
+ahren--xeia,Ahren,XEIA,1,1,Coherence Neuro
+ahren--xtal,Ahren,Xtal,1,1,Coherence Neuro
+airtree--evolution-equity-partners,Airtree,Evolution Equity Partners,1,1,Model ML
+airtree--forestay-capital,Airtree,Forestay Capital,1,1,Model ML
+airtree--ft-partners,Airtree,FT Partners,1,1,Model ML
+airtree--general-atlantic,Airtree,General Atlantic,1,1,Model ML
+airtree--inception-fund,Airtree,Inception Fund,1,1,Model ML
+airtree--latitude,Airtree,Latitude,1,1,Model ML
+airtree--qed-investors,Airtree,QED Investors,1,1,Model ML
+airtree--y-combinator,Airtree,Y Combinator,1,1,Model ML
+alibaba--draper-associates,Alibaba,Draper Associates,1,1,AIsa
+alibaba--hiven,Alibaba,HIVEN,1,1,AIsa
+alibaba--saison-capital,Alibaba,Saison Capital,1,1,AIsa
+alibaba--sumitomo-corporation,Alibaba,Sumitomo Corporation,1,1,AIsa
+alibaba--tether,Alibaba,Tether,1,1,AIsa
+alibaba--tribe-capital,Alibaba,Tribe Capital,1,1,AIsa
+alliancebernstein--andreessen-horowitz-a16z,AllianceBernstein,Andreessen Horowitz (a16z),1,1,Jeeves
+alliancebernstein--coinbase-ventures,AllianceBernstein,Coinbase Ventures,1,1,Jeeves
+alliancebernstein--coinfund,AllianceBernstein,CoinFund,1,1,Jeeves
+alliancebernstein--crv,AllianceBernstein,CRV,1,1,Jeeves
+alliancebernstein--ft-partners,AllianceBernstein,FT Partners,1,1,Jeeves
+alliancebernstein--gic,AllianceBernstein,GIC,1,1,Jeeves
+alliancebernstein--global-paytech-ventures,AllianceBernstein,Global PayTech Ventures,1,1,Jeeves
+alliancebernstein--parafi-capital,AllianceBernstein,ParaFi Capital,1,1,Jeeves
+alliancebernstein--squareone-capital,AllianceBernstein,SquareOne Capital,1,1,Jeeves
+alliancebernstein--vista,AllianceBernstein,Vista,1,1,Jeeves
+alliancebernstein--wintermute-ventures,AllianceBernstein,Wintermute Ventures,1,1,Jeeves
+alliancebernstein--y-combinator,AllianceBernstein,Y Combinator,1,1,Jeeves
+allison-pickens-ventures--friale,Allison Pickens Ventures,Friale,1,1,Nyquis
+allison-pickens-ventures--gigascale-capital,Allison Pickens Ventures,Gigascale Capital,1,1,Nyquis
+allison-pickens-ventures--lost-coast-ventures,Allison Pickens Ventures,Lost Coast Ventures,1,1,Nyquis
+allison-pickens-ventures--pioneer-fund,Allison Pickens Ventures,Pioneer Fund,1,1,Nyquis
+allison-pickens-ventures--script-capital,Allison Pickens Ventures,Script Capital,1,1,Nyquis
+allison-pickens-ventures--south-park-commons,Allison Pickens Ventures,South Park Commons,1,1,Nyquis
+allison-pickens-ventures--sovereign-s-capital,Allison Pickens Ventures,Sovereign's Capital,1,1,Nyquis
+alphabet--andreessen-horowitz-a16z,Alphabet,Andreessen Horowitz (a16z),1,1,Isomorphic Labs
+alphabet--capitalg,Alphabet,CapitalG,1,1,Isomorphic Labs
+alphabet--greenoaks,Alphabet,Greenoaks,1,1,Isomorphic Labs
+alphabet--gv,Alphabet,GV,1,1,Isomorphic Labs
+alphabet--mgx,Alphabet,MGX,1,1,Isomorphic Labs
+alphabet--sequoia-capital,Alphabet,Sequoia Capital,1,1,Isomorphic Labs
+alphabet--temasek,Alphabet,Temasek,1,1,Isomorphic Labs
+alphabet--thrive-capital,Alphabet,Thrive Capital,1,1,Isomorphic Labs
+alphabet--uk-sovereign-ai-fund,Alphabet,UK Sovereign AI Fund,1,1,Isomorphic Labs
+altimeter--atreides,Altimeter,Atreides,1,1,Marlowe
+altimeter--bessemer-venture-partners,Altimeter,Bessemer Venture Partners,1,1,Marlowe
+altimeter--eclipse,Altimeter,Eclipse,1,1,Marlowe
+altimeter--journey,Altimeter,Journey,1,1,Marlowe
+altimeter--valor,Altimeter,Valor,1,1,Marlowe
+alumni-ventures--animal-capital,Alumni Ventures,Animal Capital,1,1,Footprint
+alumni-ventures--boxgroup,Alumni Ventures,BoxGroup,1,1,Footprint
+alumni-ventures--commerce-ventures,Alumni Ventures,Commerce Ventures,1,1,Footprint
+alumni-ventures--index-ventures,Alumni Ventures,Index Ventures,1,1,Footprint
+alumni-ventures--lerer-hippeau,Alumni Ventures,Lerer Hippeau,1,1,Footprint
+alumni-ventures--lightbank,Alumni Ventures,Lightbank,1,1,Footprint
+alumni-ventures--mufg,Alumni Ventures,MUFG,1,1,Footprint
+alumni-ventures--operator-partners,Alumni Ventures,Operator Partners,1,1,Footprint
+alumni-ventures--qed-investors,Alumni Ventures,QED Investors,1,1,Footprint
+amd-ventures--applied-ventures,AMD Ventures,Applied Ventures,1,1,Salience Labs
+amd-ventures--british-business-bank,AMD Ventures,British Business Bank,1,1,Salience Labs
+amd-ventures--bullhound-capital,AMD Ventures,Bullhound Capital,1,1,Salience Labs
+amd-ventures--cambridge-innovation-capital,AMD Ventures,Cambridge Innovation Capital,1,1,Salience Labs
+amd-ventures--hudson-river-trading,AMD Ventures,Hudson River Trading,1,1,Salience Labs
+amd-ventures--intel-capital,AMD Ventures,Intel Capital,1,1,Salience Labs
+amd-ventures--oxford-science-enterprises,AMD Ventures,Oxford Science Enterprises,1,1,Salience Labs
+amd-ventures--sbi-group,AMD Ventures,SBI Group,1,1,Salience Labs
+amd-ventures--silicon-catalyst-ventures,AMD Ventures,Silicon Catalyst Ventures,1,1,Salience Labs
+amex-ventures--d-e-shaw-ventures,Amex Ventures,D. E. Shaw Ventures,1,1,Monzo
+amex-ventures--gic,Amex Ventures,GIC,1,1,Monzo
+amex-ventures--iconiq,Amex Ventures,ICONIQ,1,1,Monzo
+amplify--benchmark,Amplify,Benchmark,1,1,LangChain
+amplify--capitalg,Amplify,CapitalG,1,1,LangChain
+amplify--dfj-growth,Amplify,DFJ Growth,1,1,LangChain
+amplify--gic,Amplify,GIC,1,1,LangChain
+amplify--insight-partners,Amplify,Insight Partners,1,1,LangChain
+amplify--ivp,Amplify,IVP,1,1,LangChain
+amplify--mongodb-ventures,Amplify,MongoDB Ventures,1,1,LangChain
+amplify--quantumlight,Amplify,QuantumLight,1,1,LangChain
+amplify--salesforce-ventures,Amplify,Salesforce Ventures,1,1,LangChain
+amplify--sapphire-ventures,Amplify,Sapphire Ventures,1,1,LangChain
+amplify--sequoia-capital,Amplify,Sequoia Capital,1,1,LangChain
+amplify-partners--andreessen-horowitz-a16z,Amplify Partners,Andreessen Horowitz (a16z),1,1,Boltz
+amplify-partners--benchling,Amplify Partners,Benchling,1,1,Boltz
+amplify-partners--bessemer-venture-partners,Amplify Partners,Bessemer Venture Partners,1,1,Boltz
+amplify-partners--f-prime-capital,Amplify Partners,F-Prime Capital,1,1,Boltz
+amplify-partners--greycroft,Amplify Partners,Greycroft,1,1,Boltz
+amplify-partners--hummingbird,Amplify Partners,Hummingbird,1,1,Boltz
+amplify-partners--obvious-ventures,Amplify Partners,Obvious Ventures,1,1,Boltz
+amplify-partners--zetta-venture-partners,Amplify Partners,Zetta Venture Partners,1,1,Boltz
+anagram--coinbase-ventures,Anagram,Coinbase Ventures,1,1,Dataline
+anagram--dispersion-capital,Anagram,Dispersion Capital,1,1,Dataline
+anagram--lattice,Anagram,Lattice,1,1,Dataline
+anagram--symbolic-capital,Anagram,Symbolic Capital,1,1,Dataline
+andreessen-horowitz-a16z--athletic-ventures,Andreessen Horowitz (a16z),Athletic Ventures,1,1,Hercules
+andreessen-horowitz-a16z--benchling,Andreessen Horowitz (a16z),Benchling,1,1,Boltz
+andreessen-horowitz-a16z--bessemer-venture-partners,Andreessen Horowitz (a16z),Bessemer Venture Partners,1,1,Boltz
+andreessen-horowitz-a16z--better-tomorrow-ventures,Andreessen Horowitz (a16z),Better Tomorrow Ventures,1,1,Town
+andreessen-horowitz-a16z--capitalg,Andreessen Horowitz (a16z),CapitalG,1,1,Isomorphic Labs
+andreessen-horowitz-a16z--coinbase-ventures,Andreessen Horowitz (a16z),Coinbase Ventures,1,1,Jeeves
+andreessen-horowitz-a16z--coinfund,Andreessen Horowitz (a16z),CoinFund,1,1,Jeeves
+andreessen-horowitz-a16z--crv,Andreessen Horowitz (a16z),CRV,1,1,Jeeves
+andreessen-horowitz-a16z--definition-capital,Andreessen Horowitz (a16z),Definition Capital,1,1,Formal
+andreessen-horowitz-a16z--dst-global,Andreessen Horowitz (a16z),DST Global,1,1,Embo
+andreessen-horowitz-a16z--f-prime-capital,Andreessen Horowitz (a16z),F-Prime Capital,1,1,Boltz
+andreessen-horowitz-a16z--first-round-capital,Andreessen Horowitz (a16z),First Round Capital,1,1,Town
+andreessen-horowitz-a16z--forerunner-ventures,Andreessen Horowitz (a16z),Forerunner Ventures,1,1,Town
+andreessen-horowitz-a16z--ft-partners,Andreessen Horowitz (a16z),FT Partners,1,1,Jeeves
+andreessen-horowitz-a16z--general-catalyst,Andreessen Horowitz (a16z),General Catalyst,1,1,Hercules
+andreessen-horowitz-a16z--gic,Andreessen Horowitz (a16z),GIC,1,1,Jeeves
+andreessen-horowitz-a16z--global-paytech-ventures,Andreessen Horowitz (a16z),Global PayTech Ventures,1,1,Jeeves
+andreessen-horowitz-a16z--greenoaks,Andreessen Horowitz (a16z),Greenoaks,1,1,Isomorphic Labs
+andreessen-horowitz-a16z--greycroft,Andreessen Horowitz (a16z),Greycroft,1,1,Boltz
+andreessen-horowitz-a16z--gv,Andreessen Horowitz (a16z),GV,1,1,Isomorphic Labs
+andreessen-horowitz-a16z--hummingbird,Andreessen Horowitz (a16z),Hummingbird,1,1,Boltz
+andreessen-horowitz-a16z--index-ventures,Andreessen Horowitz (a16z),Index Ventures,1,1,Valkai
+andreessen-horowitz-a16z--khosla-ventures,Andreessen Horowitz (a16z),Khosla Ventures,1,1,Embo
+andreessen-horowitz-a16z--menlo-ventures,Andreessen Horowitz (a16z),Menlo Ventures,1,1,Town
+andreessen-horowitz-a16z--mgx,Andreessen Horowitz (a16z),MGX,1,1,Isomorphic Labs
+andreessen-horowitz-a16z--nvidia-including-nventures,Andreessen Horowitz (a16z),Nvidia (including NVentures),1,1,Embo
+andreessen-horowitz-a16z--obvious-ventures,Andreessen Horowitz (a16z),Obvious Ventures,1,1,Boltz
+andreessen-horowitz-a16z--parafi-capital,Andreessen Horowitz (a16z),ParaFi Capital,1,1,Jeeves
+andreessen-horowitz-a16z--precedent-vc,Andreessen Horowitz (a16z),Precedent.vc,1,1,Town
+andreessen-horowitz-a16z--scale-angels,Andreessen Horowitz (a16z),Scale Angels,1,1,Preference Model
+andreessen-horowitz-a16z--scribble-ventures,Andreessen Horowitz (a16z),Scribble Ventures,1,1,Town
+andreessen-horowitz-a16z--serena-ventures,Andreessen Horowitz (a16z),Serena Ventures,1,1,Town
+andreessen-horowitz-a16z--signalfire,Andreessen Horowitz (a16z),SignalFire,1,1,Preference Model
+andreessen-horowitz-a16z--skip-capital,Andreessen Horowitz (a16z),Skip Capital,1,1,Hercules
+andreessen-horowitz-a16z--south-park-commons,Andreessen Horowitz (a16z),South Park Commons,1,1,Preference Model
+andreessen-horowitz-a16z--sparked-ventures,Andreessen Horowitz (a16z),Sparked Ventures,1,1,Town
+andreessen-horowitz-a16z--square-peg,Andreessen Horowitz (a16z),Square Peg,1,1,Hercules
+andreessen-horowitz-a16z--squareone-capital,Andreessen Horowitz (a16z),SquareOne Capital,1,1,Jeeves
+andreessen-horowitz-a16z--temasek,Andreessen Horowitz (a16z),Temasek,1,1,Isomorphic Labs
+andreessen-horowitz-a16z--uk-sovereign-ai-fund,Andreessen Horowitz (a16z),UK Sovereign AI Fund,1,1,Isomorphic Labs
+andreessen-horowitz-a16z--vista,Andreessen Horowitz (a16z),Vista,1,1,Jeeves
+andreessen-horowitz-a16z--wintermute-ventures,Andreessen Horowitz (a16z),Wintermute Ventures,1,1,Jeeves
+andreessen-horowitz-a16z--zetta-venture-partners,Andreessen Horowitz (a16z),Zetta Venture Partners,1,1,Boltz
+animal-capital--boxgroup,Animal Capital,BoxGroup,1,1,Footprint
+animal-capital--commerce-ventures,Animal Capital,Commerce Ventures,1,1,Footprint
+animal-capital--index-ventures,Animal Capital,Index Ventures,1,1,Footprint
+animal-capital--lerer-hippeau,Animal Capital,Lerer Hippeau,1,1,Footprint
+animal-capital--lightbank,Animal Capital,Lightbank,1,1,Footprint
+animal-capital--mufg,Animal Capital,MUFG,1,1,Footprint
+animal-capital--operator-partners,Animal Capital,Operator Partners,1,1,Footprint
+animal-capital--qed-investors,Animal Capital,QED Investors,1,1,Footprint
+anthology-fund-menlo-ventures--anthropic,Anthology Fund (Menlo Ventures),Anthropic,1,1,Rocker
+anthology-fund-menlo-ventures--greycroft,Anthology Fund (Menlo Ventures),Greycroft,1,1,Rocker
+anthology-fund-menlo-ventures--matchstick,Anthology Fund (Menlo Ventures),Matchstick,1,1,Rocker
+anthology-fund-menlo-ventures--stripe,Anthology Fund (Menlo Ventures),Stripe,1,1,Rocker
+anthropic--blue-wire-capital,Anthropic,Blue Wire Capital,1,1,Compute Desk
+anthropic--crucible-capital,Anthropic,Crucible Capital,1,1,Compute Desk
+anthropic--drysdale-ventures,Anthropic,Drysdale Ventures,1,1,Compute Desk
+anthropic--greycroft,Anthropic,Greycroft,1,1,Rocker
+anthropic--hedosophia,Anthropic,Hedosophia,1,1,Compute Desk
+anthropic--inovia-capital,Anthropic,Inovia Capital,1,1,Compute Desk
+anthropic--lightspeed-venture-partners,Anthropic,Lightspeed Venture Partners,1,1,Compute Desk
+anthropic--matchstick,Anthropic,Matchstick,1,1,Rocker
+anthropic--menlo-ventures,Anthropic,Menlo Ventures,1,1,Compute Desk
+anthropic--motive-partners,Anthropic,Motive Partners,1,1,Compute Desk
+anthropic--mythos-ventures,Anthropic,Mythos Ventures,1,1,Compute Desk
+anthropic--soma-capital,Anthropic,Soma Capital,1,1,Compute Desk
+anthropic--stripe,Anthropic,Stripe,1,1,Rocker
+antler--hanabi-capital,Antler,Hanabi Capital,1,1,Coframe
+antler--khosla-ventures,Antler,Khosla Ventures,1,1,Coframe
+apeiron-investment-group--blockchain-capital,Apeiron Investment Group,Blockchain Capital,1,1,Uranium Digital
+apeiron-investment-group--framework-ventures,Apeiron Investment Group,Framework Ventures,1,1,Uranium Digital
+apeiron-investment-group--knollwood-investment-advisory,Apeiron Investment Group,Knollwood Investment Advisory,1,1,Uranium Digital
+apeiron-investment-group--mirana-ventures,Apeiron Investment Group,Mirana Ventures,1,1,Uranium Digital
+apeiron-investment-group--portal-ventures,Apeiron Investment Group,Portal Ventures,1,1,Uranium Digital
+apollo--bain-capital-crypto,Apollo,Bain Capital Crypto,1,1,Meanwhile
+apollo--framework-ventures,Apollo,Framework Ventures,1,1,Meanwhile
+apollo--haun-ventures,Apollo,Haun Ventures,1,1,Meanwhile
+apollo--morgan-creek-digital,Apollo,Morgan Creek Digital,1,1,Meanwhile
+apollo--northwestern-mutual-future-ventures,Apollo,Northwestern Mutual Future Ventures,1,1,Meanwhile
+apollo--pantera-capital,Apollo,Pantera Capital,1,1,Meanwhile
+applied-ventures--british-business-bank,Applied Ventures,British Business Bank,1,1,Salience Labs
+applied-ventures--bullhound-capital,Applied Ventures,Bullhound Capital,1,1,Salience Labs
+applied-ventures--cambridge-innovation-capital,Applied Ventures,Cambridge Innovation Capital,1,1,Salience Labs
+applied-ventures--hudson-river-trading,Applied Ventures,Hudson River Trading,1,1,Salience Labs
+applied-ventures--intel-capital,Applied Ventures,Intel Capital,1,1,Salience Labs
+applied-ventures--oxford-science-enterprises,Applied Ventures,Oxford Science Enterprises,1,1,Salience Labs
+applied-ventures--sbi-group,Applied Ventures,SBI Group,1,1,Salience Labs
+applied-ventures--silicon-catalyst-ventures,Applied Ventures,Silicon Catalyst Ventures,1,1,Salience Labs
+apy-ventures--a16z-speedrun,APY Ventures,a16z speedrun,1,1,Circle Games
+apy-ventures--bitkraft-ventures,APY Ventures,Bitkraft Ventures,1,1,Circle Games
+apy-ventures--e2vc,APY Ventures,e2vc,1,1,Circle Games
+apy-ventures--tencent,APY Ventures,Tencent,1,1,Circle Games
+artesian--blackbird,Artesian,Blackbird,1,1,Coherence Neuro
+artesian--divergent,Artesian,Divergent,1,1,Coherence Neuro
+artesian--founders-fund,Artesian,Founders Fund,1,1,Coherence Neuro
+artesian--lux-capital,Artesian,Lux Capital,1,1,Coherence Neuro
+artesian--olive-capital,Artesian,Olive Capital,1,1,Coherence Neuro
+artesian--openai-startup-fund,Artesian,OpenAI Startup Fund,1,1,Coherence Neuro
+artesian--possible,Artesian,Possible,1,1,Coherence Neuro
+artesian--timeless,Artesian,Timeless,1,1,Coherence Neuro
+artesian--topology,Artesian,Topology,1,1,Coherence Neuro
+artesian--xeia,Artesian,XEIA,1,1,Coherence Neuro
+artesian--xtal,Artesian,Xtal,1,1,Coherence Neuro
+athletic-ventures--general-catalyst,Athletic Ventures,General Catalyst,1,1,Hercules
+athletic-ventures--skip-capital,Athletic Ventures,Skip Capital,1,1,Hercules
+athletic-ventures--square-peg,Athletic Ventures,Square Peg,1,1,Hercules
+atreides--bessemer-venture-partners,Atreides,Bessemer Venture Partners,1,1,Marlowe
+atreides--eclipse,Atreides,Eclipse,1,1,Marlowe
+atreides--journey,Atreides,Journey,1,1,Marlowe
+atreides--valor,Atreides,Valor,1,1,Marlowe
+avenir--founders-fund,Avenir,Founders Fund,1,1,Cognition
+avenir--general-catalyst,Avenir,General Catalyst,1,1,Cognition
+avenir--khosla-ventures,Avenir,Khosla Ventures,1,1,Cognition
+avenir--lightspeed-venture-partners,Avenir,Lightspeed Venture Partners,1,1,Cognition
+b-capital--kindred-ventures,B Capital,Kindred Ventures,1,1,Dream Labs
+b-capital--scribble-vc,B Capital,Scribble VC,1,1,Dream Labs
+b-capital--sv-angel,B Capital,SV Angel,1,1,Dream Labs
+b-capital--unusual-ventures,B Capital,Unusual Ventures,1,1,Dream Labs
+b-capital--wing-venture-capital,B Capital,Wing Venture Capital,1,1,Dream Labs
+bain-capital-crypto--dragonfly,Bain Capital Crypto,Dragonfly,1,1,Variational
+bain-capital-crypto--framework-ventures,Bain Capital Crypto,Framework Ventures,1,1,Meanwhile
+bain-capital-crypto--haun-ventures,Bain Capital Crypto,Haun Ventures,1,1,Meanwhile
+bain-capital-crypto--hsg,Bain Capital Crypto,HSG,1,1,Variational
+bain-capital-crypto--morgan-creek-digital,Bain Capital Crypto,Morgan Creek Digital,1,1,Meanwhile
+bain-capital-crypto--northwestern-mutual-future-ventures,Bain Capital Crypto,Northwestern Mutual Future Ventures,1,1,Meanwhile
+bain-capital-crypto--pantera-capital,Bain Capital Crypto,Pantera Capital,1,1,Meanwhile
+bain-capital-crypto--peak-xv,Bain Capital Crypto,Peak XV,1,1,Variational
+balderton-capital--credo-ventures,Balderton Capital,Credo Ventures,1,1,Duvo
+balderton-capital--index-ventures,Balderton Capital,Index Ventures,1,1,Duvo
+balderton-capital--northzone,Balderton Capital,Northzone,1,1,Duvo
+base10-partners--bonfire-ventures,Base10 Partners,Bonfire Ventures,1,1,Destro AI
+base10-partners--borusan-ventures,Base10 Partners,Borusan Ventures,1,1,Causa Prima
+base10-partners--cofound-partners,Base10 Partners,CoFound Partners,1,1,Destro AI
+base10-partners--creandum,Base10 Partners,Creandum,1,1,Causa Prima
+base10-partners--emergence-capital,Base10 Partners,Emergence Capital,1,1,Casap
+base10-partners--experian,Base10 Partners,Experian,1,1,Casap
+base10-partners--fjlabs,Base10 Partners,FJLabs,1,1,Causa Prima
+base10-partners--kfund,Base10 Partners,Kfund,1,1,Causa Prima
+base10-partners--lightspeed-venture-partners,Base10 Partners,Lightspeed Venture Partners,1,1,Casap
+base10-partners--qed-investors,Base10 Partners,QED Investors,1,1,Causa Prima
+base10-partners--synchrony,Base10 Partners,Synchrony,1,1,Casap
+baseline--dcm,Baseline,DCM,1,1,Navra
+baseline--figure-technology-solutions,Baseline,Figure Technology Solutions,1,1,Navra
+baseline--jump-crypto,Baseline,Jump Crypto,1,1,Navra
+baseline--ribbit-capital,Baseline,Ribbit Capital,1,1,Navra
+bdc-capital-black-entrepreneurs-fund--bkr-capital,BDC Capital Black Entrepreneurs Fund,BKR Capital,1,1,Qvyon Technologies
+bdc-capital-black-entrepreneurs-fund--mac-venture-capital,BDC Capital Black Entrepreneurs Fund,MaC Venture Capital,1,1,Qvyon Technologies
+bdc-capital-black-entrepreneurs-fund--rbcx,BDC Capital Black Entrepreneurs Fund,RBCx,1,1,Qvyon Technologies
+bdc-capital-black-entrepreneurs-fund--spotlight-vp,BDC Capital Black Entrepreneurs Fund,Spotlight VP,1,1,Qvyon Technologies
+bek-ventures--cogito-capital,Bek Ventures,Cogito Capital,1,1,Payhawk
+bek-ventures--galdana-ventures,Bek Ventures,Galdana Ventures,1,1,Payhawk
+bek-ventures--goldman-sachs-alternatives,Bek Ventures,Goldman Sachs Alternatives,1,1,Payhawk
+bek-ventures--greenoaks,Bek Ventures,Greenoaks,1,1,Payhawk
+bek-ventures--hedosophia,Bek Ventures,Hedosophia,1,1,Payhawk
+bek-ventures--inveready,Bek Ventures,Inveready,1,1,Payhawk
+bek-ventures--invus,Bek Ventures,Invus,1,1,Payhawk
+bek-ventures--lightspeed-venture-partners,Bek Ventures,Lightspeed Venture Partners,1,1,Payhawk
+bek-ventures--qed-investors,Bek Ventures,QED Investors,1,1,Payhawk
+benchling--bessemer-venture-partners,Benchling,Bessemer Venture Partners,1,1,Boltz
+benchling--f-prime-capital,Benchling,F-Prime Capital,1,1,Boltz
+benchling--greycroft,Benchling,Greycroft,1,1,Boltz
+benchling--hummingbird,Benchling,Hummingbird,1,1,Boltz
+benchling--obvious-ventures,Benchling,Obvious Ventures,1,1,Boltz
+benchling--zetta-venture-partners,Benchling,Zetta Venture Partners,1,1,Boltz
+benchmark--capitalg,Benchmark,CapitalG,1,1,LangChain
+benchmark--coatue,Benchmark,Coatue,1,1,Instinct
+benchmark--dfj-growth,Benchmark,DFJ Growth,1,1,LangChain
+benchmark--fcvc,Benchmark,FCVC,1,1,Numeral
+benchmark--felicis,Benchmark,Felicis,1,1,Mercor
+benchmark--g-squared,Benchmark,G Squared,1,1,Mercor
+benchmark--general-catalyst,Benchmark,General Catalyst,1,1,Mercor
+benchmark--geodesic,Benchmark,Geodesic,1,1,Numeral
+benchmark--gic,Benchmark,GIC,1,1,LangChain
+benchmark--greenoaks,Benchmark,Greenoaks,1,1,Sierra
+benchmark--gv,Benchmark,GV,1,1,Sierra
+benchmark--ivp,Benchmark,IVP,1,1,LangChain
+benchmark--lightspeed-venture-partners,Benchmark,Lightspeed Venture Partners,1,1,Sierra
+benchmark--mayfield,Benchmark,Mayfield,1,1,Numeral
+benchmark--mongodb-ventures,Benchmark,MongoDB Ventures,1,1,LangChain
+benchmark--nvidia-including-nventures,Benchmark,Nvidia (including NVentures),1,1,Mercor
+benchmark--quantumlight,Benchmark,QuantumLight,1,1,LangChain
+benchmark--salesforce,Benchmark,Salesforce,1,1,Mercor
+benchmark--tiger-global,Benchmark,Tiger Global,1,1,Sierra
+benchmark--uncork,Benchmark,Uncork,1,1,Numeral
+benchmark--y-combinator,Benchmark,Y Combinator,1,1,Numeral
+benchmark--zoom,Benchmark,Zoom,1,1,Mercor
+berkeley-skydeck--digital-health-venture-partners,Berkeley SkyDeck,Digital Health Venture Partners,1,1,Roger Healthcare
+berkeley-skydeck--m13,Berkeley SkyDeck,M13,1,1,Roger Healthcare
+berkeley-skydeck--signalfire,Berkeley SkyDeck,SignalFire,1,1,Roger Healthcare
+berkeley-skydeck--underdog-labs,Berkeley SkyDeck,Underdog Labs,1,1,Roger Healthcare
+bessemer-venture-partners--capitalg,Bessemer Venture Partners,CapitalG,1,1,Bedrock Robotics
+bessemer-venture-partners--emergence-capital,Bessemer Venture Partners,Emergence Capital,1,1,Bedrock Robotics
+bessemer-venture-partners--f-prime-capital,Bessemer Venture Partners,F-Prime Capital,1,1,Boltz
+bessemer-venture-partners--general-catalyst,Bessemer Venture Partners,General Catalyst,1,1,Rogo
+bessemer-venture-partners--geodesic-capital,Bessemer Venture Partners,Geodesic Capital,1,1,Rogo
+bessemer-venture-partners--georgian,Bessemer Venture Partners,Georgian,1,1,Bedrock Robotics
+bessemer-venture-partners--greycroft,Bessemer Venture Partners,Greycroft,1,1,Boltz
+bessemer-venture-partners--hedosophia,Bessemer Venture Partners,Hedosophia,1,1,Rogo
+bessemer-venture-partners--hummingbird,Bessemer Venture Partners,Hummingbird,1,1,Boltz
+bessemer-venture-partners--j-p-morgan-equity-growth-partners,Bessemer Venture Partners,J.P. Morgan Equity Growth Partners,1,1,Rogo
+bessemer-venture-partners--journey,Bessemer Venture Partners,Journey,1,1,Marlowe
+bessemer-venture-partners--khosla-ventures,Bessemer Venture Partners,Khosla Ventures,1,1,Rogo
+bessemer-venture-partners--lightspeed-venture-partners,Bessemer Venture Partners,Lightspeed Venture Partners,1,1,Zenzap
+bessemer-venture-partners--nvidia-including-nventures,Bessemer Venture Partners,Nvidia (including NVentures),1,1,Bedrock Robotics
+bessemer-venture-partners--obvious-ventures,Bessemer Venture Partners,Obvious Ventures,1,1,Boltz
+bessemer-venture-partners--perry-creek-capital,Bessemer Venture Partners,Perry Creek Capital,1,1,Bedrock Robotics
+bessemer-venture-partners--pershing-square,Bessemer Venture Partners,Pershing Square,1,1,Rogo
+bessemer-venture-partners--sapphire-ventures,Bessemer Venture Partners,Sapphire Ventures,1,1,Rogo
+bessemer-venture-partners--sequoia-capital,Bessemer Venture Partners,Sequoia Capital,1,1,Rogo
+bessemer-venture-partners--temasek,Bessemer Venture Partners,Temasek,1,1,Bedrock Robotics
+bessemer-venture-partners--the-garage,Bessemer Venture Partners,The Garage,1,1,Zenzap
+bessemer-venture-partners--thrive-capital,Bessemer Venture Partners,Thrive Capital,1,1,Rogo
+bessemer-venture-partners--us-innovative-technology-fund,Bessemer Venture Partners,US Innovative Technology Fund,1,1,Bedrock Robotics
+bessemer-venture-partners--valor,Bessemer Venture Partners,Valor,1,1,Marlowe
+bessemer-venture-partners--valor-equity-partners,Bessemer Venture Partners,Valor Equity Partners,1,1,Bedrock Robotics
+bessemer-venture-partners--xora,Bessemer Venture Partners,Xora,1,1,Bedrock Robotics
+bessemer-venture-partners--zetta-venture-partners,Bessemer Venture Partners,Zetta Venture Partners,1,1,Boltz
+better-tomorrow-ventures--first-round-capital,Better Tomorrow Ventures,First Round Capital,1,1,Town
+better-tomorrow-ventures--forerunner-ventures,Better Tomorrow Ventures,Forerunner Ventures,1,1,Town
+better-tomorrow-ventures--menlo-ventures,Better Tomorrow Ventures,Menlo Ventures,1,1,Town
+better-tomorrow-ventures--precedent-vc,Better Tomorrow Ventures,Precedent.vc,1,1,Town
+better-tomorrow-ventures--scribble-ventures,Better Tomorrow Ventures,Scribble Ventures,1,1,Town
+better-tomorrow-ventures--serena-ventures,Better Tomorrow Ventures,Serena Ventures,1,1,Town
+better-tomorrow-ventures--sparked-ventures,Better Tomorrow Ventures,Sparked Ventures,1,1,Town
+bitkraft-ventures--a16z-speedrun,Bitkraft Ventures,a16z speedrun,1,1,Circle Games
+bitkraft-ventures--e2vc,Bitkraft Ventures,e2vc,1,1,Circle Games
+bitkraft-ventures--tencent,Bitkraft Ventures,Tencent,1,1,Circle Games
+bkr-capital--mac-venture-capital,BKR Capital,MaC Venture Capital,1,1,Qvyon Technologies
+bkr-capital--rbcx,BKR Capital,RBCx,1,1,Qvyon Technologies
+bkr-capital--spotlight-vp,BKR Capital,Spotlight VP,1,1,Qvyon Technologies
+blackbird--divergent,Blackbird,Divergent,1,1,Coherence Neuro
+blackbird--founders-fund,Blackbird,Founders Fund,1,1,Coherence Neuro
+blackbird--lux-capital,Blackbird,Lux Capital,1,1,Coherence Neuro
+blackbird--olive-capital,Blackbird,Olive Capital,1,1,Coherence Neuro
+blackbird--openai-startup-fund,Blackbird,OpenAI Startup Fund,1,1,Coherence Neuro
+blackbird--possible,Blackbird,Possible,1,1,Coherence Neuro
+blackbird--timeless,Blackbird,Timeless,1,1,Coherence Neuro
+blackbird--topology,Blackbird,Topology,1,1,Coherence Neuro
+blackbird--xeia,Blackbird,XEIA,1,1,Coherence Neuro
+blackbird--xtal,Blackbird,Xtal,1,1,Coherence Neuro
+blockchain-capital--framework-ventures,Blockchain Capital,Framework Ventures,1,1,Uranium Digital
+blockchain-capital--gl-ventures,Blockchain Capital,GL Ventures,1,1,PhotonPay
+blockchain-capital--idg-capital,Blockchain Capital,IDG Capital,1,1,PhotonPay
+blockchain-capital--knollwood-investment-advisory,Blockchain Capital,Knollwood Investment Advisory,1,1,Uranium Digital
+blockchain-capital--lightspeed-faction,Blockchain Capital,Lightspeed Faction,1,1,PhotonPay
+blockchain-capital--mirana-ventures,Blockchain Capital,Mirana Ventures,1,1,Uranium Digital
+blockchain-capital--portal-ventures,Blockchain Capital,Portal Ventures,1,1,Uranium Digital
+blockchain-capital--sbi-group,Blockchain Capital,SBI Group,1,1,PhotonPay
+blockwall--bpifrance,Blockwall,Bpifrance,1,1,Spiko
+blockwall--eqnx,Blockwall,EQNX,1,1,Spiko
+blockwall--flourish-ventures,Blockwall,Flourish Ventures,1,1,Spiko
+blockwall--frst,Blockwall,Frst,1,1,Spiko
+blockwall--index-ventures,Blockwall,Index Ventures,1,1,Spiko
+blockwall--mirana-ventures,Blockwall,Mirana Ventures,1,1,Spiko
+blockwall--nea,Blockwall,NEA,1,1,Spiko
+blockwall--shapers,Blockwall,Shapers,1,1,Spiko
+blockwall--speedinvest,Blockwall,Speedinvest,1,1,Spiko
+blockwall--white-star-capital,Blockwall,White Star Capital,1,1,Spiko
+blockwall--wintermute-ventures,Blockwall,Wintermute Ventures,1,1,Spiko
+blue-wire-capital--crucible-capital,Blue Wire Capital,Crucible Capital,1,1,Compute Desk
+blue-wire-capital--drysdale-ventures,Blue Wire Capital,Drysdale Ventures,1,1,Compute Desk
+blue-wire-capital--hedosophia,Blue Wire Capital,Hedosophia,1,1,Compute Desk
+blue-wire-capital--inovia-capital,Blue Wire Capital,Inovia Capital,1,1,Compute Desk
+blue-wire-capital--lightspeed-venture-partners,Blue Wire Capital,Lightspeed Venture Partners,1,1,Compute Desk
+blue-wire-capital--menlo-ventures,Blue Wire Capital,Menlo Ventures,1,1,Compute Desk
+blue-wire-capital--motive-partners,Blue Wire Capital,Motive Partners,1,1,Compute Desk
+blue-wire-capital--mythos-ventures,Blue Wire Capital,Mythos Ventures,1,1,Compute Desk
+blue-wire-capital--soma-capital,Blue Wire Capital,Soma Capital,1,1,Compute Desk
+blumberg-capital--portage,Blumberg Capital,Portage,1,1,Angle Health
+blumberg-capital--pruven-capital,Blumberg Capital,PruVen Capital,1,1,Angle Health
+blumberg-capital--town-hall-ventures,Blumberg Capital,Town Hall Ventures,1,1,Angle Health
+blumberg-capital--vitruvian-partners,Blumberg Capital,Vitruvian Partners,1,1,Angle Health
+blumberg-capital--y-combinator,Blumberg Capital,Y Combinator,1,1,Angle Health
+blume-ventures--devc,Blume Ventures,DeVC,1,1,PowerUp Money
+blume-ventures--flourish-ventures,Blume Ventures,Flourish Ventures,1,1,PowerUp Money
+blume-ventures--kae-capital,Blume Ventures,Kae Capital,1,1,PowerUp Money
+blume-ventures--peak-xv-partners,Blume Ventures,Peak XV Partners,1,1,PowerUp Money
+bonfire-ventures--cofound-partners,Bonfire Ventures,CoFound Partners,1,1,Destro AI
+borderless-capital--circle-ventures,Borderless Capital,Circle Ventures,1,1,Fission
+borderless-capital--gumi-cryptos-capital,Borderless Capital,gumi Cryptos Capital,1,1,Fission
+borderless-capital--new-form,Borderless Capital,New Form,1,1,Fission
+borderless-capital--pantera-capital,Borderless Capital,Pantera Capital,1,1,Fission
+borusan-ventures--creandum,Borusan Ventures,Creandum,1,1,Causa Prima
+borusan-ventures--fjlabs,Borusan Ventures,FJLabs,1,1,Causa Prima
+borusan-ventures--kfund,Borusan Ventures,Kfund,1,1,Causa Prima
+borusan-ventures--qed-investors,Borusan Ventures,QED Investors,1,1,Causa Prima
+boxgroup--broom-ventures,BoxGroup,Broom Ventures,1,1,Paradev
+boxgroup--commerce-ventures,BoxGroup,Commerce Ventures,1,1,Footprint
+boxgroup--index-ventures,BoxGroup,Index Ventures,1,1,Footprint
+boxgroup--lerer-hippeau,BoxGroup,Lerer Hippeau,1,1,Footprint
+boxgroup--lightbank,BoxGroup,Lightbank,1,1,Footprint
+boxgroup--liquid-2-ventures,BoxGroup,Liquid 2 Ventures,1,1,Paradev
+boxgroup--mufg,BoxGroup,MUFG,1,1,Footprint
+boxgroup--operator-partners,BoxGroup,Operator Partners,1,1,Footprint
+boxgroup--orange-collective,BoxGroup,Orange Collective,1,1,Paradev
+boxgroup--palm-drive-capital,BoxGroup,Palm Drive Capital,1,1,Paradev
+boxgroup--paul-graham,BoxGroup,Paul Graham,1,1,Paradev
+boxgroup--pioneer-fund,BoxGroup,Pioneer Fund,1,1,Paradev
+boxgroup--qed-investors,BoxGroup,QED Investors,1,1,Footprint
+boxgroup--transpose-platform,BoxGroup,Transpose Platform,1,1,Paradev
+boxgroup--union-square-ventures,BoxGroup,Union Square Ventures,1,1,Paradev
+boxgroup--y-combinator,BoxGroup,Y Combinator,1,1,Paradev
+bpifrance--eqnx,Bpifrance,EQNX,1,1,Spiko
+bpifrance--flourish-ventures,Bpifrance,Flourish Ventures,1,1,Spiko
+bpifrance--frst,Bpifrance,Frst,1,1,Spiko
+bpifrance--index-ventures,Bpifrance,Index Ventures,1,1,Spiko
+bpifrance--mirana-ventures,Bpifrance,Mirana Ventures,1,1,Spiko
+bpifrance--nea,Bpifrance,NEA,1,1,Spiko
+bpifrance--shapers,Bpifrance,Shapers,1,1,Spiko
+bpifrance--speedinvest,Bpifrance,Speedinvest,1,1,Spiko
+bpifrance--white-star-capital,Bpifrance,White Star Capital,1,1,Spiko
+bpifrance--wintermute-ventures,Bpifrance,Wintermute Ventures,1,1,Spiko
+british-business-bank--bullhound-capital,British Business Bank,Bullhound Capital,1,1,Salience Labs
+british-business-bank--cambridge-innovation-capital,British Business Bank,Cambridge Innovation Capital,1,1,Salience Labs
+british-business-bank--hudson-river-trading,British Business Bank,Hudson River Trading,1,1,Salience Labs
+british-business-bank--intel-capital,British Business Bank,Intel Capital,1,1,Salience Labs
+british-business-bank--oxford-science-enterprises,British Business Bank,Oxford Science Enterprises,1,1,Salience Labs
+british-business-bank--sbi-group,British Business Bank,SBI Group,1,1,Salience Labs
+british-business-bank--silicon-catalyst-ventures,British Business Bank,Silicon Catalyst Ventures,1,1,Salience Labs
+broom-ventures--liquid-2-ventures,Broom Ventures,Liquid 2 Ventures,1,1,Paradev
+broom-ventures--orange-collective,Broom Ventures,Orange Collective,1,1,Paradev
+broom-ventures--palm-drive-capital,Broom Ventures,Palm Drive Capital,1,1,Paradev
+broom-ventures--paul-graham,Broom Ventures,Paul Graham,1,1,Paradev
+broom-ventures--pioneer-fund,Broom Ventures,Pioneer Fund,1,1,Paradev
+broom-ventures--transpose-platform,Broom Ventures,Transpose Platform,1,1,Paradev
+broom-ventures--union-square-ventures,Broom Ventures,Union Square Ventures,1,1,Paradev
+bullhound-capital--cambridge-innovation-capital,Bullhound Capital,Cambridge Innovation Capital,1,1,Salience Labs
+bullhound-capital--hudson-river-trading,Bullhound Capital,Hudson River Trading,1,1,Salience Labs
+bullhound-capital--intel-capital,Bullhound Capital,Intel Capital,1,1,Salience Labs
+bullhound-capital--oxford-science-enterprises,Bullhound Capital,Oxford Science Enterprises,1,1,Salience Labs
+bullhound-capital--sbi-group,Bullhound Capital,SBI Group,1,1,Salience Labs
+bullhound-capital--silicon-catalyst-ventures,Bullhound Capital,Silicon Catalyst Ventures,1,1,Salience Labs
+cade--capitalg,Cade,CapitalG,1,1,Mecka
+cade--framework-ventures,Cade,Framework Ventures,1,1,Mecka
+cade--intel-capital,Cade,Intel Capital,1,1,Mecka
+cade--kindred-ventures,Cade,Kindred Ventures,1,1,Mecka
+cade--lightspeed-venture-partners,Cade,Lightspeed Venture Partners,1,1,Mecka
+cade--neo,Cade,Neo,1,1,Mecka
+cade--sbva,Cade,SBVA,1,1,Mecka
+cade--sequoia-capital,Cade,Sequoia Capital,1,1,Mecka
+cade--sv-angel,Cade,SV Angel,1,1,Mecka
+cade--timeless,Cade,Timeless,1,1,Mecka
+cambridge-innovation-capital--hudson-river-trading,Cambridge Innovation Capital,Hudson River Trading,1,1,Salience Labs
+cambridge-innovation-capital--intel-capital,Cambridge Innovation Capital,Intel Capital,1,1,Salience Labs
+cambridge-innovation-capital--oxford-science-enterprises,Cambridge Innovation Capital,Oxford Science Enterprises,1,1,Salience Labs
+cambridge-innovation-capital--sbi-group,Cambridge Innovation Capital,SBI Group,1,1,Salience Labs
+cambridge-innovation-capital--silicon-catalyst-ventures,Cambridge Innovation Capital,Silicon Catalyst Ventures,1,1,Salience Labs
+capitalg--dfj-growth,CapitalG,DFJ Growth,1,1,LangChain
+capitalg--eclipse,CapitalG,Eclipse,1,1,Bedrock Robotics
+capitalg--emergence-capital,CapitalG,Emergence Capital,1,1,Bedrock Robotics
+capitalg--framework-ventures,CapitalG,Framework Ventures,1,1,Mecka
+capitalg--georgian,CapitalG,Georgian,1,1,Bedrock Robotics
+capitalg--gic,CapitalG,GIC,1,1,LangChain
+capitalg--greenoaks,CapitalG,Greenoaks,1,1,Isomorphic Labs
+capitalg--gv,CapitalG,GV,1,1,Isomorphic Labs
+capitalg--insight-partners,CapitalG,Insight Partners,1,1,LangChain
+capitalg--intel-capital,CapitalG,Intel Capital,1,1,Mecka
+capitalg--ivp,CapitalG,IVP,1,1,LangChain
+capitalg--kindred-ventures,CapitalG,Kindred Ventures,1,1,Mecka
+capitalg--lightspeed-venture-partners,CapitalG,Lightspeed Venture Partners,1,1,Mecka
+capitalg--mgx,CapitalG,MGX,1,1,Isomorphic Labs
+capitalg--mongodb-ventures,CapitalG,MongoDB Ventures,1,1,LangChain
+capitalg--neo,CapitalG,Neo,1,1,Mecka
+capitalg--nvidia-including-nventures,CapitalG,Nvidia (including NVentures),1,1,Bedrock Robotics
+capitalg--perry-creek-capital,CapitalG,Perry Creek Capital,1,1,Bedrock Robotics
+capitalg--quantumlight,CapitalG,QuantumLight,1,1,LangChain
+capitalg--salesforce-ventures,CapitalG,Salesforce Ventures,1,1,LangChain
+capitalg--sapphire-ventures,CapitalG,Sapphire Ventures,1,1,LangChain
+capitalg--sbva,CapitalG,SBVA,1,1,Mecka
+capitalg--sv-angel,CapitalG,SV Angel,1,1,Mecka
+capitalg--thrive-capital,CapitalG,Thrive Capital,1,1,Isomorphic Labs
+capitalg--timeless,CapitalG,Timeless,1,1,Mecka
+capitalg--uk-sovereign-ai-fund,CapitalG,UK Sovereign AI Fund,1,1,Isomorphic Labs
+capitalg--us-innovative-technology-fund,CapitalG,US Innovative Technology Fund,1,1,Bedrock Robotics
+capitalg--valor-equity-partners,CapitalG,Valor Equity Partners,1,1,Bedrock Robotics
+capitalg--xora,CapitalG,Xora,1,1,Bedrock Robotics
+castle-island-ventures--coinbase-ventures,Castle Island Ventures,Coinbase Ventures,1,1,Q.security
+castle-island-ventures--fin-capital,Castle Island Ventures,Fin Capital,1,1,Q.security
+castle-island-ventures--ground-up-ventures,Castle Island Ventures,Ground Up Ventures,1,1,Q.security
+castle-island-ventures--new-york-life-ventures,Castle Island Ventures,New York Life Ventures,1,1,Q.security
+castle-island-ventures--sbi-us-gateway-fund,Castle Island Ventures,SBI US Gateway Fund,1,1,Q.security
+centre-court-capital--elevation-capital,Centre Court Capital,Elevation Capital,1,1,Spill Games
+centre-court-capital--peercapital,Centre Court Capital,PeerCapital,1,1,Spill Games
+cherry-ventures--seedcamp,Cherry Ventures,Seedcamp,1,1,Tano
+cherry-ventures--the-players-fund,Cherry Ventures,The Players Fund,1,1,Tano
+circle-ventures--generative-ventures,Circle Ventures,Generative Ventures,1,1,Multiliquid
+circle-ventures--gumi-cryptos-capital,Circle Ventures,gumi Cryptos Capital,1,1,Fission
+circle-ventures--metalayer-ventures,Circle Ventures,Metalayer Ventures,1,1,Multiliquid
+circle-ventures--new-form,Circle Ventures,New Form,1,1,Fission
+circle-ventures--pantera-capital,Circle Ventures,Pantera Capital,1,1,Fission
+circle-ventures--polychain-capital,Circle Ventures,Polychain Capital,1,1,Multiliquid
+circle-ventures--strobe-ventures,Circle Ventures,Strobe Ventures,1,1,Multiliquid
+cisco-investments--kindred-ventures,Cisco Investments,Kindred Ventures,1,1,Noeri
+cisco-investments--madrona-venture-group,Cisco Investments,Madrona Venture Group,1,1,Noeri
+cisco-investments--menlo-ventures,Cisco Investments,Menlo Ventures,1,1,Noeri
+cisco-investments--nea,Cisco Investments,NEA,1,1,Noeri
+cisco-investments--nvidia-including-nventures,Cisco Investments,Nvidia (including NVentures),1,1,Noeri
+cisco-investments--snowflake,Cisco Investments,Snowflake,1,1,Noeri
+cisco-investments--wing-venture-capital,Cisco Investments,Wing Venture Capital,1,1,Noeri
+civilization-ventures--drive-capital,Civilization Ventures,Drive Capital,1,1,Gamow Labs
+civilization-ventures--gradient-ventures,Civilization Ventures,Gradient Ventures,1,1,Gamow Labs
+civilization-ventures--matchstick-ventures,Civilization Ventures,Matchstick Ventures,1,1,Gamow Labs
+civilization-ventures--operator-collective,Civilization Ventures,Operator Collective,1,1,Gamow Labs
+civilization-ventures--scribble-ventures,Civilization Ventures,Scribble Ventures,1,1,Gamow Labs
+civilization-ventures--variant,Civilization Ventures,Variant,1,1,Gamow Labs
+clocktower-ventures--commerce-ventures,Clocktower Ventures,Commerce Ventures,1,1,Guava
+clocktower-ventures--flourish-ventures,Clocktower Ventures,Flourish Ventures,1,1,Guava
+clocktower-ventures--willowtree-ventures,Clocktower Ventures,WillowTree Ventures,1,1,Guava
+cmcc-global--coinbase-ventures,CMCC Global,Coinbase Ventures,1,1,Raven
+cmt-digital--circle-ventures,CMT Digital,Circle Ventures,1,1,Multiliquid
+cmt-digital--generative-ventures,CMT Digital,Generative Ventures,1,1,Multiliquid
+cmt-digital--metalayer-ventures,CMT Digital,Metalayer Ventures,1,1,Multiliquid
+cmt-digital--polychain-capital,CMT Digital,Polychain Capital,1,1,Multiliquid
+cmt-digital--strobe-ventures,CMT Digital,Strobe Ventures,1,1,Multiliquid
+coatue--sequoia-capital,Coatue,Sequoia Capital,1,1,Instinct
+cogito-capital--galdana-ventures,Cogito Capital,Galdana Ventures,1,1,Payhawk
+cogito-capital--goldman-sachs-alternatives,Cogito Capital,Goldman Sachs Alternatives,1,1,Payhawk
+cogito-capital--greenoaks,Cogito Capital,Greenoaks,1,1,Payhawk
+cogito-capital--hedosophia,Cogito Capital,Hedosophia,1,1,Payhawk
+cogito-capital--inveready,Cogito Capital,Inveready,1,1,Payhawk
+cogito-capital--invus,Cogito Capital,Invus,1,1,Payhawk
+cogito-capital--lightspeed-venture-partners,Cogito Capital,Lightspeed Venture Partners,1,1,Payhawk
+cogito-capital--qed-investors,Cogito Capital,QED Investors,1,1,Payhawk
+coinbase-ventures--dispersion-capital,Coinbase Ventures,Dispersion Capital,1,1,Dataline
+coinbase-ventures--dragonfly,Coinbase Ventures,Dragonfly,1,1,Codex
+coinbase-ventures--fin-capital,Coinbase Ventures,Fin Capital,1,1,Q.security
+coinbase-ventures--ft-partners,Coinbase Ventures,FT Partners,1,1,Jeeves
+coinbase-ventures--gic,Coinbase Ventures,GIC,1,1,Jeeves
+coinbase-ventures--global-paytech-ventures,Coinbase Ventures,Global PayTech Ventures,1,1,Jeeves
+coinbase-ventures--ground-up-ventures,Coinbase Ventures,Ground Up Ventures,1,1,Q.security
+coinbase-ventures--lattice,Coinbase Ventures,Lattice,1,1,Dataline
+coinbase-ventures--multicoin-capital,Coinbase Ventures,Multicoin Capital,1,1,Proto
+coinbase-ventures--new-york-life-ventures,Coinbase Ventures,New York Life Ventures,1,1,Q.security
+coinbase-ventures--pantera-capital,Coinbase Ventures,Pantera Capital,1,1,Codex
+coinbase-ventures--parafi-capital,Coinbase Ventures,ParaFi Capital,1,1,Jeeves
+coinbase-ventures--pioneer-fund,Coinbase Ventures,Pioneer Fund,1,1,Mochatrade
+coinbase-ventures--reverie,Coinbase Ventures,Reverie,1,1,Proto
+coinbase-ventures--sbi-us-gateway-fund,Coinbase Ventures,SBI US Gateway Fund,1,1,Q.security
+coinbase-ventures--squareone-capital,Coinbase Ventures,SquareOne Capital,1,1,Jeeves
+coinbase-ventures--symbolic-capital,Coinbase Ventures,Symbolic Capital,1,1,Dataline
+coinbase-ventures--union-square-ventures,Coinbase Ventures,Union Square Ventures,1,1,Supertake
+coinbase-ventures--vista,Coinbase Ventures,Vista,1,1,Jeeves
+coinbase-ventures--wintermute-ventures,Coinbase Ventures,Wintermute Ventures,1,1,Jeeves
+coinfund--ft-partners,CoinFund,FT Partners,1,1,Jeeves
+coinfund--gic,CoinFund,GIC,1,1,Jeeves
+coinfund--global-paytech-ventures,CoinFund,Global PayTech Ventures,1,1,Jeeves
+coinfund--parafi-capital,CoinFund,ParaFi Capital,1,1,Jeeves
+coinfund--pioneer-fund,CoinFund,Pioneer Fund,1,1,Mochatrade
+coinfund--squareone-capital,CoinFund,SquareOne Capital,1,1,Jeeves
+coinfund--vista,CoinFund,Vista,1,1,Jeeves
+coinfund--wintermute-ventures,CoinFund,Wintermute Ventures,1,1,Jeeves
+comcast-ventures--goldman-sachs-alternatives-growth-equity,Comcast Ventures,Goldman Sachs Alternatives Growth Equity,1,1,Solink
+comcast-ventures--golub-growth,Comcast Ventures,Golub Growth,1,1,Solink
+comcast-ventures--vertu-capital,Comcast Ventures,Vertu Capital,1,1,Solink
+commerce-ventures--flourish-ventures,Commerce Ventures,Flourish Ventures,1,1,Guava
+commerce-ventures--index-ventures,Commerce Ventures,Index Ventures,1,1,Footprint
+commerce-ventures--lerer-hippeau,Commerce Ventures,Lerer Hippeau,1,1,Footprint
+commerce-ventures--lightbank,Commerce Ventures,Lightbank,1,1,Footprint
+commerce-ventures--mufg,Commerce Ventures,MUFG,1,1,Footprint
+commerce-ventures--operator-partners,Commerce Ventures,Operator Partners,1,1,Footprint
+commerce-ventures--qed-investors,Commerce Ventures,QED Investors,1,1,Footprint
+commerce-ventures--willowtree-ventures,Commerce Ventures,WillowTree Ventures,1,1,Guava
+concept-ventures--creator-fund,Concept Ventures,Creator Fund,1,1,Arondite
+concept-ventures--hv-capital,Concept Ventures,HV Capital,1,1,Arondite
+concept-ventures--index-ventures,Concept Ventures,Index Ventures,1,1,Arondite
+concept-ventures--paladin-capital-group,Concept Ventures,Paladin Capital Group,1,1,Arondite
+concept-ventures--schroders-capital,Concept Ventures,Schroders Capital,1,1,Arondite
+contrary--eight-capital,Contrary,Eight Capital,1,1,Marble
+contrary--restive,Contrary,Restive,1,1,Marble
+contrary--robinhood-ventures,Contrary,Robinhood Ventures,1,1,Marble
+contrary--sentinel-global,Contrary,Sentinel Global,1,1,Marble
+contrary--y-combinator,Contrary,Y Combinator,1,1,Marble
+cpp-investments--gic,CPP Investments,GIC,1,1,Wealthsimple
+cpp-investments--iconiq,CPP Investments,ICONIQ,1,1,Wealthsimple
+cpp-investments--igm-financial,CPP Investments,IGM Financial,1,1,Wealthsimple
+cpp-investments--inovia-capital,CPP Investments,Inovia Capital,1,1,Wealthsimple
+cpp-investments--power-corporation-of-canada,CPP Investments,Power Corporation of Canada,1,1,Wealthsimple
+creandum--fjlabs,Creandum,FJLabs,1,1,Causa Prima
+creandum--kfund,Creandum,Kfund,1,1,Causa Prima
+creandum--qed-investors,Creandum,QED Investors,1,1,Causa Prima
+creandum--union-square-ventures,Creandum,Union Square Ventures,1,1,Machenta
+creator-fund--hv-capital,Creator Fund,HV Capital,1,1,Arondite
+creator-fund--index-ventures,Creator Fund,Index Ventures,1,1,Arondite
+creator-fund--paladin-capital-group,Creator Fund,Paladin Capital Group,1,1,Arondite
+creator-fund--schroders-capital,Creator Fund,Schroders Capital,1,1,Arondite
+credo-ventures--index-ventures,Credo Ventures,Index Ventures,1,1,Duvo
+credo-ventures--northzone,Credo Ventures,Northzone,1,1,Duvo
+crucible-capital--drysdale-ventures,Crucible Capital,Drysdale Ventures,1,1,Compute Desk
+crucible-capital--hedosophia,Crucible Capital,Hedosophia,1,1,Compute Desk
+crucible-capital--inovia-capital,Crucible Capital,Inovia Capital,1,1,Compute Desk
+crucible-capital--lightspeed-venture-partners,Crucible Capital,Lightspeed Venture Partners,1,1,Compute Desk
+crucible-capital--menlo-ventures,Crucible Capital,Menlo Ventures,1,1,Compute Desk
+crucible-capital--motive-partners,Crucible Capital,Motive Partners,1,1,Compute Desk
+crucible-capital--mythos-ventures,Crucible Capital,Mythos Ventures,1,1,Compute Desk
+crucible-capital--soma-capital,Crucible Capital,Soma Capital,1,1,Compute Desk
+crv--coinbase-ventures,CRV,Coinbase Ventures,1,1,Jeeves
+crv--coinfund,CRV,CoinFund,1,1,Jeeves
+crv--ft-partners,CRV,FT Partners,1,1,Jeeves
+crv--gic,CRV,GIC,1,1,Jeeves
+crv--global-paytech-ventures,CRV,Global PayTech Ventures,1,1,Jeeves
+crv--parafi-capital,CRV,ParaFi Capital,1,1,Jeeves
+crv--squareone-capital,CRV,SquareOne Capital,1,1,Jeeves
+crv--vista,CRV,Vista,1,1,Jeeves
+crv--wintermute-ventures,CRV,Wintermute Ventures,1,1,Jeeves
+crv--y-combinator,CRV,Y Combinator,1,1,Jeeves
+d-e-shaw-ventures--gic,D. E. Shaw Ventures,GIC,1,1,Monzo
+d-e-shaw-ventures--iconiq,D. E. Shaw Ventures,ICONIQ,1,1,Monzo
+dash-fund--fika-ventures,Dash Fund,Fika Ventures,1,1,Outmarket
+dash-fund--permanent-capital-ventures,Dash Fund,Permanent Capital Ventures,1,1,Outmarket
+dash-fund--signalfire,Dash Fund,SignalFire,1,1,Outmarket
+dash-fund--ttv-capital,Dash Fund,TTV Capital,1,1,Outmarket
+databricks-ventures--factory,Databricks Ventures,Factory,1,1,Rox AI
+databricks-ventures--general-catalyst,Databricks Ventures,General Catalyst,1,1,Rox AI
+databricks-ventures--march-capital,Databricks Ventures,March Capital,1,1,Rox AI
+databricks-ventures--prosperity7-ventures,Databricks Ventures,Prosperity7 Ventures,1,1,Rox AI
+databricks-ventures--sequoia-capital,Databricks Ventures,Sequoia Capital,1,1,Rox AI
+dcm--figure-technology-solutions,DCM,Figure Technology Solutions,1,1,Navra
+dcm--jump-crypto,DCM,Jump Crypto,1,1,Navra
+dcm--ribbit-capital,DCM,Ribbit Capital,1,1,Navra
+defined--geodesic-alliances-fund,Defined,Geodesic Alliances Fund,1,1,Mueon
+defined--intel-capital,Defined,Intel Capital,1,1,Mueon
+defined--iqt,Defined,IQT,1,1,Mueon
+defined--m-ventures,Defined,M-Ventures,1,1,Mueon
+defined--maverick-silicon,Defined,Maverick Silicon,1,1,Mueon
+defined--oregon-venture-fund,Defined,Oregon Venture Fund,1,1,Mueon
+defined--wellington-capital,Defined,Wellington Capital,1,1,Mueon
+definition-capital--thrive-capital,Definition Capital,Thrive Capital,1,1,Formal
+definition-capital--y-combinator,Definition Capital,Y Combinator,1,1,Formal
+dell-technologies-capital--picture-capital,Dell Technologies Capital,Picture Capital,1,1,Mint Security
+devc--flourish-ventures,DeVC,Flourish Ventures,1,1,PowerUp Money
+devc--kae-capital,DeVC,Kae Capital,1,1,PowerUp Money
+devc--peak-xv-partners,DeVC,Peak XV Partners,1,1,PowerUp Money
+dfj-growth--gic,DFJ Growth,GIC,1,1,LangChain
+dfj-growth--insight-partners,DFJ Growth,Insight Partners,1,1,LangChain
+dfj-growth--ivp,DFJ Growth,IVP,1,1,LangChain
+dfj-growth--mongodb-ventures,DFJ Growth,MongoDB Ventures,1,1,LangChain
+dfj-growth--quantumlight,DFJ Growth,QuantumLight,1,1,LangChain
+dfj-growth--salesforce-ventures,DFJ Growth,Salesforce Ventures,1,1,LangChain
+dfj-growth--sapphire-ventures,DFJ Growth,Sapphire Ventures,1,1,LangChain
+dfj-growth--sequoia-capital,DFJ Growth,Sequoia Capital,1,1,LangChain
+digital-health-venture-partners--m13,Digital Health Venture Partners,M13,1,1,Roger Healthcare
+digital-health-venture-partners--signalfire,Digital Health Venture Partners,SignalFire,1,1,Roger Healthcare
+digital-health-venture-partners--underdog-labs,Digital Health Venture Partners,Underdog Labs,1,1,Roger Healthcare
+dispersion-capital--lattice,Dispersion Capital,Lattice,1,1,Dataline
+dispersion-capital--symbolic-capital,Dispersion Capital,Symbolic Capital,1,1,Dataline
+divergent--founders-fund,Divergent,Founders Fund,1,1,Coherence Neuro
+divergent--lux-capital,Divergent,Lux Capital,1,1,Coherence Neuro
+divergent--olive-capital,Divergent,Olive Capital,1,1,Coherence Neuro
+divergent--openai-startup-fund,Divergent,OpenAI Startup Fund,1,1,Coherence Neuro
+divergent--possible,Divergent,Possible,1,1,Coherence Neuro
+divergent--timeless,Divergent,Timeless,1,1,Coherence Neuro
+divergent--topology,Divergent,Topology,1,1,Coherence Neuro
+divergent--xeia,Divergent,XEIA,1,1,Coherence Neuro
+divergent--xtal,Divergent,Xtal,1,1,Coherence Neuro
+dragonfly--hsg,Dragonfly,HSG,1,1,Variational
+dragonfly--pantera-capital,Dragonfly,Pantera Capital,1,1,Codex
+dragonfly--peak-xv,Dragonfly,Peak XV,1,1,Variational
+draper-associates--hiven,Draper Associates,HIVEN,1,1,AIsa
+draper-associates--saison-capital,Draper Associates,Saison Capital,1,1,AIsa
+draper-associates--sumitomo-corporation,Draper Associates,Sumitomo Corporation,1,1,AIsa
+draper-associates--tether,Draper Associates,Tether,1,1,AIsa
+draper-associates--tribe-capital,Draper Associates,Tribe Capital,1,1,AIsa
+drive-capital--gradient-ventures,Drive Capital,Gradient Ventures,1,1,Gamow Labs
+drive-capital--matchstick-ventures,Drive Capital,Matchstick Ventures,1,1,Gamow Labs
+drive-capital--operator-collective,Drive Capital,Operator Collective,1,1,Gamow Labs
+drive-capital--scribble-ventures,Drive Capital,Scribble Ventures,1,1,Gamow Labs
+drive-capital--variant,Drive Capital,Variant,1,1,Gamow Labs
+drysdale-ventures--hedosophia,Drysdale Ventures,Hedosophia,1,1,Compute Desk
+drysdale-ventures--inovia-capital,Drysdale Ventures,Inovia Capital,1,1,Compute Desk
+drysdale-ventures--lightspeed-venture-partners,Drysdale Ventures,Lightspeed Venture Partners,1,1,Compute Desk
+drysdale-ventures--menlo-ventures,Drysdale Ventures,Menlo Ventures,1,1,Compute Desk
+drysdale-ventures--motive-partners,Drysdale Ventures,Motive Partners,1,1,Compute Desk
+drysdale-ventures--mythos-ventures,Drysdale Ventures,Mythos Ventures,1,1,Compute Desk
+drysdale-ventures--soma-capital,Drysdale Ventures,Soma Capital,1,1,Compute Desk
+dst-global--khosla-ventures,DST Global,Khosla Ventures,1,1,Embo
+dst-global--nvidia-including-nventures,DST Global,Nvidia (including NVentures),1,1,Embo
+eclipse--emergence-capital,Eclipse,Emergence Capital,1,1,Bedrock Robotics
+eclipse--georgian,Eclipse,Georgian,1,1,Bedrock Robotics
+eclipse--journey,Eclipse,Journey,1,1,Marlowe
+eclipse--nvidia-including-nventures,Eclipse,Nvidia (including NVentures),1,1,Bedrock Robotics
+eclipse--perry-creek-capital,Eclipse,Perry Creek Capital,1,1,Bedrock Robotics
+eclipse--temasek,Eclipse,Temasek,1,1,Bedrock Robotics
+eclipse--us-innovative-technology-fund,Eclipse,US Innovative Technology Fund,1,1,Bedrock Robotics
+eclipse--valor,Eclipse,Valor,1,1,Marlowe
+eclipse--valor-equity-partners,Eclipse,Valor Equity Partners,1,1,Bedrock Robotics
+eclipse--xora,Eclipse,Xora,1,1,Bedrock Robotics
+eight-capital--restive,Eight Capital,Restive,1,1,Marble
+eight-capital--robinhood-ventures,Eight Capital,Robinhood Ventures,1,1,Marble
+eight-capital--sentinel-global,Eight Capital,Sentinel Global,1,1,Marble
+eight-capital--y-combinator,Eight Capital,Y Combinator,1,1,Marble
+electric-capital--fasanara-capital,Electric Capital,Fasanara Capital,1,1,infiniFi
+electric-capital--generative-ventures,Electric Capital,Generative Ventures,1,1,infiniFi
+electric-capital--new-form-capital,Electric Capital,New Form Capital,1,1,infiniFi
+electric-capital--the-rollup,Electric Capital,The Rollup,1,1,infiniFi
+eleonora-sharef--gradient-ventures,Eleonora Sharef,Gradient Ventures,1,1,Sava
+eleonora-sharef--max-mullen,Eleonora Sharef,Max Mullen,1,1,Sava
+eleonora-sharef--orange-collective,Eleonora Sharef,Orange Collective,1,1,Sava
+eleonora-sharef--surgepoint-capital,Eleonora Sharef,SurgePoint Capital,1,1,Sava
+eleonora-sharef--sv-angel,Eleonora Sharef,SV Angel,1,1,Sava
+eleonora-sharef--tomer-london,Eleonora Sharef,Tomer London,1,1,Sava
+eleonora-sharef--y-combinator,Eleonora Sharef,Y Combinator,1,1,Sava
+elevation-capital--foundation-capital,Elevation Capital,Foundation Capital,1,1,Dextr AI
+elevation-capital--peercapital,Elevation Capital,PeerCapital,1,1,Spill Games
+emergence-capital--experian,Emergence Capital,Experian,1,1,Casap
+emergence-capital--georgian,Emergence Capital,Georgian,1,1,Bedrock Robotics
+emergence-capital--lightspeed-venture-partners,Emergence Capital,Lightspeed Venture Partners,1,1,Casap
+emergence-capital--nvidia-including-nventures,Emergence Capital,Nvidia (including NVentures),1,1,Bedrock Robotics
+emergence-capital--perry-creek-capital,Emergence Capital,Perry Creek Capital,1,1,Bedrock Robotics
+emergence-capital--synchrony,Emergence Capital,Synchrony,1,1,Casap
+emergence-capital--temasek,Emergence Capital,Temasek,1,1,Bedrock Robotics
+emergence-capital--us-innovative-technology-fund,Emergence Capital,US Innovative Technology Fund,1,1,Bedrock Robotics
+emergence-capital--valor-equity-partners,Emergence Capital,Valor Equity Partners,1,1,Bedrock Robotics
+emergence-capital--xora,Emergence Capital,Xora,1,1,Bedrock Robotics
+endeavor-catalyst--gfr-fund,Endeavor Catalyst,GFR Fund,1,1,Chowdeck
+endeavor-catalyst--monex-ventures,Endeavor Catalyst,Monex Ventures,1,1,Chowdeck
+endeavor-catalyst--norrsken22,Endeavor Catalyst,Norrsken22,1,1,Chowdeck
+endeavor-catalyst--novastar-ventures,Endeavor Catalyst,Novastar Ventures,1,1,Chowdeck
+endeavor-catalyst--resilience17,Endeavor Catalyst,Resilience17,1,1,Chowdeck
+endeavor-catalyst--tlcom-capital,Endeavor Catalyst,TLcom Capital,1,1,Chowdeck
+endeavor-catalyst--unpopular-ventures,Endeavor Catalyst,Unpopular Ventures,1,1,Chowdeck
+eqnx--flourish-ventures,EQNX,Flourish Ventures,1,1,Spiko
+eqnx--frst,EQNX,Frst,1,1,Spiko
+eqnx--index-ventures,EQNX,Index Ventures,1,1,Spiko
+eqnx--mirana-ventures,EQNX,Mirana Ventures,1,1,Spiko
+eqnx--nea,EQNX,NEA,1,1,Spiko
+eqnx--shapers,EQNX,Shapers,1,1,Spiko
+eqnx--speedinvest,EQNX,Speedinvest,1,1,Spiko
+eqnx--white-star-capital,EQNX,White Star Capital,1,1,Spiko
+eqnx--wintermute-ventures,EQNX,Wintermute Ventures,1,1,Spiko
+evolution-equity-partners--forestay-capital,Evolution Equity Partners,Forestay Capital,1,1,Model ML
+evolution-equity-partners--ft-partners,Evolution Equity Partners,FT Partners,1,1,Model ML
+evolution-equity-partners--general-atlantic,Evolution Equity Partners,General Atlantic,1,1,Model ML
+evolution-equity-partners--inception-fund,Evolution Equity Partners,Inception Fund,1,1,Model ML
+evolution-equity-partners--latitude,Evolution Equity Partners,Latitude,1,1,Model ML
+evolution-equity-partners--qed-investors,Evolution Equity Partners,QED Investors,1,1,Model ML
+evolution-equity-partners--y-combinator,Evolution Equity Partners,Y Combinator,1,1,Model ML
+experian--lightspeed-venture-partners,Experian,Lightspeed Venture Partners,1,1,Casap
+experian--synchrony,Experian,Synchrony,1,1,Casap
+f-prime-capital--greycroft,F-Prime Capital,Greycroft,1,1,Boltz
+f-prime-capital--hummingbird,F-Prime Capital,Hummingbird,1,1,Boltz
+f-prime-capital--obvious-ventures,F-Prime Capital,Obvious Ventures,1,1,Boltz
+f-prime-capital--zetta-venture-partners,F-Prime Capital,Zetta Venture Partners,1,1,Boltz
+factory--general-catalyst,Factory,General Catalyst,1,1,Rox AI
+factory--march-capital,Factory,March Capital,1,1,Rox AI
+factory--prosperity7-ventures,Factory,Prosperity7 Ventures,1,1,Rox AI
+factory--sequoia-capital,Factory,Sequoia Capital,1,1,Rox AI
+fasanara-capital--generative-ventures,Fasanara Capital,Generative Ventures,1,1,infiniFi
+fasanara-capital--new-form-capital,Fasanara Capital,New Form Capital,1,1,infiniFi
+fasanara-capital--the-rollup,Fasanara Capital,The Rollup,1,1,infiniFi
+fcvc--geodesic,FCVC,Geodesic,1,1,Numeral
+fcvc--insight-partners,FCVC,Insight Partners,1,1,Numeral
+fcvc--mayfield,FCVC,Mayfield,1,1,Numeral
+fcvc--salesforce-ventures,FCVC,Salesforce Ventures,1,1,Numeral
+fcvc--uncork,FCVC,Uncork,1,1,Numeral
+fcvc--y-combinator,FCVC,Y Combinator,1,1,Numeral
+felicis--g-squared,Felicis,G Squared,1,1,Mercor
+felicis--general-catalyst,Felicis,General Catalyst,1,1,Mercor
+felicis--nvidia-including-nventures,Felicis,Nvidia (including NVentures),1,1,Mercor
+felicis--salesforce,Felicis,Salesforce,1,1,Mercor
+felicis--sapphire-ventures,Felicis,Sapphire Ventures,1,1,Mercor
+felicis--zoom,Felicis,Zoom,1,1,Mercor
+figure-technology-solutions--jump-crypto,Figure Technology Solutions,Jump Crypto,1,1,Navra
+figure-technology-solutions--ribbit-capital,Figure Technology Solutions,Ribbit Capital,1,1,Navra
+fika-ventures--permanent-capital-ventures,Fika Ventures,Permanent Capital Ventures,1,1,Outmarket
+fika-ventures--signalfire,Fika Ventures,SignalFire,1,1,Outmarket
+fika-ventures--ttv-capital,Fika Ventures,TTV Capital,1,1,Outmarket
+fin-capital--ground-up-ventures,Fin Capital,Ground Up Ventures,1,1,Q.security
+fin-capital--new-york-life-ventures,Fin Capital,New York Life Ventures,1,1,Q.security
+fin-capital--sbi-us-gateway-fund,Fin Capital,SBI US Gateway Fund,1,1,Q.security
+first-round-capital--forerunner-ventures,First Round Capital,Forerunner Ventures,1,1,Town
+first-round-capital--menlo-ventures,First Round Capital,Menlo Ventures,1,1,Town
+first-round-capital--precedent-vc,First Round Capital,Precedent.vc,1,1,Town
+first-round-capital--scribble-ventures,First Round Capital,Scribble Ventures,1,1,Town
+first-round-capital--serena-ventures,First Round Capital,Serena Ventures,1,1,Town
+first-round-capital--sparked-ventures,First Round Capital,Sparked Ventures,1,1,Town
+fjlabs--kfund,FJLabs,Kfund,1,1,Causa Prima
+fjlabs--qed-investors,FJLabs,QED Investors,1,1,Causa Prima
+flourish-ventures--frst,Flourish Ventures,Frst,1,1,Spiko
+flourish-ventures--index-ventures,Flourish Ventures,Index Ventures,1,1,Spiko
+flourish-ventures--kae-capital,Flourish Ventures,Kae Capital,1,1,PowerUp Money
+flourish-ventures--mirana-ventures,Flourish Ventures,Mirana Ventures,1,1,Spiko
+flourish-ventures--nea,Flourish Ventures,NEA,1,1,Spiko
+flourish-ventures--peak-xv-partners,Flourish Ventures,Peak XV Partners,1,1,PowerUp Money
+flourish-ventures--shapers,Flourish Ventures,Shapers,1,1,Spiko
+flourish-ventures--speedinvest,Flourish Ventures,Speedinvest,1,1,Spiko
+flourish-ventures--white-star-capital,Flourish Ventures,White Star Capital,1,1,Spiko
+flourish-ventures--willowtree-ventures,Flourish Ventures,WillowTree Ventures,1,1,Guava
+flourish-ventures--wintermute-ventures,Flourish Ventures,Wintermute Ventures,1,1,Spiko
+forerunner-ventures--greylock-partners,Forerunner Ventures,Greylock Partners,1,1,SuperMe
+forerunner-ventures--precedent-vc,Forerunner Ventures,Precedent.vc,1,1,Town
+forerunner-ventures--scribble-ventures,Forerunner Ventures,Scribble Ventures,1,1,Town
+forerunner-ventures--serena-ventures,Forerunner Ventures,Serena Ventures,1,1,Town
+forerunner-ventures--sparked-ventures,Forerunner Ventures,Sparked Ventures,1,1,Town
+forestay-capital--general-atlantic,Forestay Capital,General Atlantic,1,1,Model ML
+forestay-capital--inception-fund,Forestay Capital,Inception Fund,1,1,Model ML
+forestay-capital--latitude,Forestay Capital,Latitude,1,1,Model ML
+forestay-capital--qed-investors,Forestay Capital,QED Investors,1,1,Model ML
+forestay-capital--y-combinator,Forestay Capital,Y Combinator,1,1,Model ML
+founders-fund--general-catalyst,Founders Fund,General Catalyst,1,1,Cognition
+founders-fund--khosla-ventures,Founders Fund,Khosla Ventures,1,1,Cognition
+founders-fund--lux-capital,Founders Fund,Lux Capital,1,1,Coherence Neuro
+founders-fund--olive-capital,Founders Fund,Olive Capital,1,1,Coherence Neuro
+founders-fund--openai-startup-fund,Founders Fund,OpenAI Startup Fund,1,1,Coherence Neuro
+founders-fund--possible,Founders Fund,Possible,1,1,Coherence Neuro
+founders-fund--redpoint,Founders Fund,Redpoint,1,1,Fractile
+founders-fund--thrive-capital,Founders Fund,Thrive Capital,1,1,Fractile
+founders-fund--timeless,Founders Fund,Timeless,1,1,Coherence Neuro
+founders-fund--topology,Founders Fund,Topology,1,1,Coherence Neuro
+founders-fund--uk-sovereign-ai-fund,Founders Fund,UK Sovereign AI Fund,1,1,Fractile
+founders-fund--xeia,Founders Fund,XEIA,1,1,Coherence Neuro
+founders-fund--xtal,Founders Fund,Xtal,1,1,Coherence Neuro
+framework-ventures--haun-ventures,Framework Ventures,Haun Ventures,1,1,Meanwhile
+framework-ventures--intel-capital,Framework Ventures,Intel Capital,1,1,Mecka
+framework-ventures--knollwood-investment-advisory,Framework Ventures,Knollwood Investment Advisory,1,1,Uranium Digital
+framework-ventures--lightspeed-venture-partners,Framework Ventures,Lightspeed Venture Partners,1,1,Mecka
+framework-ventures--m12,Framework Ventures,M12,1,1,Mecka
+framework-ventures--mirana-ventures,Framework Ventures,Mirana Ventures,1,1,Uranium Digital
+framework-ventures--morgan-creek-digital,Framework Ventures,Morgan Creek Digital,1,1,Meanwhile
+framework-ventures--northwestern-mutual-future-ventures,Framework Ventures,Northwestern Mutual Future Ventures,1,1,Meanwhile
+framework-ventures--nvidia-including-nventures,Framework Ventures,Nvidia (including NVentures),1,1,Mecka
+framework-ventures--pantera-capital,Framework Ventures,Pantera Capital,1,1,Meanwhile
+framework-ventures--portal-ventures,Framework Ventures,Portal Ventures,1,1,Uranium Digital
+framework-ventures--qualcomm-ventures,Framework Ventures,Qualcomm Ventures,1,1,Mecka
+framework-ventures--samsung,Framework Ventures,Samsung,1,1,Mecka
+framework-ventures--sbva,Framework Ventures,SBVA,1,1,Mecka
+framework-ventures--sv-angel,Framework Ventures,SV Angel,1,1,Mecka
+framework-ventures--timeless,Framework Ventures,Timeless,1,1,Mecka
+friale--gigascale-capital,Friale,Gigascale Capital,1,1,Nyquis
+friale--lost-coast-ventures,Friale,Lost Coast Ventures,1,1,Nyquis
+friale--pioneer-fund,Friale,Pioneer Fund,1,1,Nyquis
+friale--script-capital,Friale,Script Capital,1,1,Nyquis
+friale--south-park-commons,Friale,South Park Commons,1,1,Nyquis
+friale--sovereign-s-capital,Friale,Sovereign's Capital,1,1,Nyquis
+frst--index-ventures,Frst,Index Ventures,1,1,Spiko
+frst--mirana-ventures,Frst,Mirana Ventures,1,1,Spiko
+frst--nea,Frst,NEA,1,1,Spiko
+frst--shapers,Frst,Shapers,1,1,Spiko
+frst--speedinvest,Frst,Speedinvest,1,1,Spiko
+frst--white-star-capital,Frst,White Star Capital,1,1,Spiko
+frst--wintermute-ventures,Frst,Wintermute Ventures,1,1,Spiko
+ft-partners--forestay-capital,FT Partners,Forestay Capital,1,1,Model ML
+ft-partners--general-atlantic,FT Partners,General Atlantic,1,1,Model ML
+ft-partners--general-catalyst,FT Partners,General Catalyst,1,1,Collective
+ft-partners--gic,FT Partners,GIC,1,1,Jeeves
+ft-partners--global-paytech-ventures,FT Partners,Global PayTech Ventures,1,1,Jeeves
+ft-partners--gradient-ventures,FT Partners,Gradient Ventures,1,1,Collective
+ft-partners--inception-fund,FT Partners,Inception Fund,1,1,Model ML
+ft-partners--intuit-ventures,FT Partners,Intuit Ventures,1,1,Collective
+ft-partners--latitude,FT Partners,Latitude,1,1,Model ML
+ft-partners--parafi-capital,FT Partners,ParaFi Capital,1,1,Jeeves
+ft-partners--sempervirens,FT Partners,SemperVirens,1,1,Collective
+ft-partners--squareone-capital,FT Partners,SquareOne Capital,1,1,Jeeves
+ft-partners--vista,FT Partners,Vista,1,1,Jeeves
+ft-partners--wintermute-ventures,FT Partners,Wintermute Ventures,1,1,Jeeves
+g-squared--general-catalyst,G Squared,General Catalyst,1,1,Mercor
+g-squared--nvidia-including-nventures,G Squared,Nvidia (including NVentures),1,1,Mercor
+g-squared--salesforce,G Squared,Salesforce,1,1,Mercor
+g-squared--sapphire-ventures,G Squared,Sapphire Ventures,1,1,Mercor
+g-squared--zoom,G Squared,Zoom,1,1,Mercor
+galaxy-ventures--lightspeed-venture-partners,Galaxy Ventures,Lightspeed Venture Partners,1,1,Index Industries
+galaxy-ventures--polychain-capital,Galaxy Ventures,Polychain Capital,1,1,Index Industries
+galaxy-ventures--wintermute-ventures,Galaxy Ventures,Wintermute Ventures,1,1,Index Industries
+galdana-ventures--goldman-sachs-alternatives,Galdana Ventures,Goldman Sachs Alternatives,1,1,Payhawk
+galdana-ventures--greenoaks,Galdana Ventures,Greenoaks,1,1,Payhawk
+galdana-ventures--hedosophia,Galdana Ventures,Hedosophia,1,1,Payhawk
+galdana-ventures--inveready,Galdana Ventures,Inveready,1,1,Payhawk
+galdana-ventures--invus,Galdana Ventures,Invus,1,1,Payhawk
+galdana-ventures--lightspeed-venture-partners,Galdana Ventures,Lightspeed Venture Partners,1,1,Payhawk
+galdana-ventures--qed-investors,Galdana Ventures,QED Investors,1,1,Payhawk
+garage-capital--lerer-hippeau,Garage Capital,Lerer Hippeau,1,1,Blackletter
+garage-capital--maple-vc,Garage Capital,Maple VC,1,1,Blackletter
+garage-capital--ripple-ventures,Garage Capital,Ripple Ventures,1,1,Blackletter
+garage-capital--seven-stars,Garage Capital,Seven Stars,1,1,Blackletter
+general-atlantic--inception-fund,General Atlantic,Inception Fund,1,1,Model ML
+general-atlantic--latitude,General Atlantic,Latitude,1,1,Model ML
+general-atlantic--qed-investors,General Atlantic,QED Investors,1,1,Model ML
+general-atlantic--summit-partners,General Atlantic,Summit Partners,1,1,Odoo
+general-atlantic--y-combinator,General Atlantic,Y Combinator,1,1,Model ML
+general-catalyst--geodesic-capital,General Catalyst,Geodesic Capital,1,1,Rogo
+general-catalyst--gradient-ventures,General Catalyst,Gradient Ventures,1,1,Collective
+general-catalyst--hedosophia,General Catalyst,Hedosophia,1,1,Rogo
+general-catalyst--intuit-ventures,General Catalyst,Intuit Ventures,1,1,Collective
+general-catalyst--j-p-morgan-equity-growth-partners,General Catalyst,J.P. Morgan Equity Growth Partners,1,1,Rogo
+general-catalyst--lightspeed-venture-partners,General Catalyst,Lightspeed Venture Partners,1,1,Cognition
+general-catalyst--march-capital,General Catalyst,March Capital,1,1,Rox AI
+general-catalyst--nvidia-including-nventures,General Catalyst,Nvidia (including NVentures),1,1,Mercor
+general-catalyst--pershing-square,General Catalyst,Pershing Square,1,1,Rogo
+general-catalyst--prosperity7-ventures,General Catalyst,Prosperity7 Ventures,1,1,Rox AI
+general-catalyst--qed-investors,General Catalyst,QED Investors,1,1,Collective
+general-catalyst--salesforce,General Catalyst,Salesforce,1,1,Mercor
+general-catalyst--sempervirens,General Catalyst,SemperVirens,1,1,Collective
+general-catalyst--skip-capital,General Catalyst,Skip Capital,1,1,Hercules
+general-catalyst--square-peg,General Catalyst,Square Peg,1,1,Hercules
+general-catalyst--thrive-capital,General Catalyst,Thrive Capital,1,1,Rogo
+general-catalyst--zoom,General Catalyst,Zoom,1,1,Mercor
+generative-ventures--metalayer-ventures,Generative Ventures,Metalayer Ventures,1,1,Multiliquid
+generative-ventures--new-form-capital,Generative Ventures,New Form Capital,1,1,infiniFi
+generative-ventures--polychain-capital,Generative Ventures,Polychain Capital,1,1,Multiliquid
+generative-ventures--strobe-ventures,Generative Ventures,Strobe Ventures,1,1,Multiliquid
+generative-ventures--the-rollup,Generative Ventures,The Rollup,1,1,infiniFi
+geodesic--insight-partners,Geodesic,Insight Partners,1,1,Numeral
+geodesic--mayfield,Geodesic,Mayfield,1,1,Numeral
+geodesic--salesforce-ventures,Geodesic,Salesforce Ventures,1,1,Numeral
+geodesic--uncork,Geodesic,Uncork,1,1,Numeral
+geodesic--y-combinator,Geodesic,Y Combinator,1,1,Numeral
+geodesic-alliances-fund--intel-capital,Geodesic Alliances Fund,Intel Capital,1,1,Mueon
+geodesic-alliances-fund--iqt,Geodesic Alliances Fund,IQT,1,1,Mueon
+geodesic-alliances-fund--m-ventures,Geodesic Alliances Fund,M-Ventures,1,1,Mueon
+geodesic-alliances-fund--maverick-silicon,Geodesic Alliances Fund,Maverick Silicon,1,1,Mueon
+geodesic-alliances-fund--oregon-venture-fund,Geodesic Alliances Fund,Oregon Venture Fund,1,1,Mueon
+geodesic-alliances-fund--wellington-capital,Geodesic Alliances Fund,Wellington Capital,1,1,Mueon
+geodesic-capital--hedosophia,Geodesic Capital,Hedosophia,1,1,Rogo
+geodesic-capital--j-p-morgan-equity-growth-partners,Geodesic Capital,J.P. Morgan Equity Growth Partners,1,1,Rogo
+geodesic-capital--khosla-ventures,Geodesic Capital,Khosla Ventures,1,1,Rogo
+geodesic-capital--pershing-square,Geodesic Capital,Pershing Square,1,1,Rogo
+geodesic-capital--sapphire-ventures,Geodesic Capital,Sapphire Ventures,1,1,Rogo
+geodesic-capital--sequoia-capital,Geodesic Capital,Sequoia Capital,1,1,Rogo
+geodesic-capital--thrive-capital,Geodesic Capital,Thrive Capital,1,1,Rogo
+georgian--nvidia-including-nventures,Georgian,Nvidia (including NVentures),1,1,Bedrock Robotics
+georgian--perry-creek-capital,Georgian,Perry Creek Capital,1,1,Bedrock Robotics
+georgian--temasek,Georgian,Temasek,1,1,Bedrock Robotics
+georgian--us-innovative-technology-fund,Georgian,US Innovative Technology Fund,1,1,Bedrock Robotics
+georgian--valor-equity-partners,Georgian,Valor Equity Partners,1,1,Bedrock Robotics
+georgian--xora,Georgian,Xora,1,1,Bedrock Robotics
+gfr-fund--monex-ventures,GFR Fund,Monex Ventures,1,1,Chowdeck
+gfr-fund--norrsken22,GFR Fund,Norrsken22,1,1,Chowdeck
+gfr-fund--novastar-ventures,GFR Fund,Novastar Ventures,1,1,Chowdeck
+gfr-fund--resilience17,GFR Fund,Resilience17,1,1,Chowdeck
+gfr-fund--tlcom-capital,GFR Fund,TLcom Capital,1,1,Chowdeck
+gfr-fund--unpopular-ventures,GFR Fund,Unpopular Ventures,1,1,Chowdeck
+gic--global-paytech-ventures,GIC,Global PayTech Ventures,1,1,Jeeves
+gic--igm-financial,GIC,IGM Financial,1,1,Wealthsimple
+gic--inovia-capital,GIC,Inovia Capital,1,1,Wealthsimple
+gic--insight-partners,GIC,Insight Partners,1,1,LangChain
+gic--ivp,GIC,IVP,1,1,LangChain
+gic--mongodb-ventures,GIC,MongoDB Ventures,1,1,LangChain
+gic--parafi-capital,GIC,ParaFi Capital,1,1,Jeeves
+gic--power-corporation-of-canada,GIC,Power Corporation of Canada,1,1,Wealthsimple
+gic--quantumlight,GIC,QuantumLight,1,1,LangChain
+gic--salesforce-ventures,GIC,Salesforce Ventures,1,1,LangChain
+gic--sapphire-ventures,GIC,Sapphire Ventures,1,1,LangChain
+gic--sequoia-capital,GIC,Sequoia Capital,1,1,LangChain
+gic--squareone-capital,GIC,SquareOne Capital,1,1,Jeeves
+gic--vista,GIC,Vista,1,1,Jeeves
+gic--wintermute-ventures,GIC,Wintermute Ventures,1,1,Jeeves
+gic--y-combinator,GIC,Y Combinator,1,1,Jeeves
+gigascale-capital--lost-coast-ventures,Gigascale Capital,Lost Coast Ventures,1,1,Nyquis
+gigascale-capital--pioneer-fund,Gigascale Capital,Pioneer Fund,1,1,Nyquis
+gigascale-capital--script-capital,Gigascale Capital,Script Capital,1,1,Nyquis
+gigascale-capital--south-park-commons,Gigascale Capital,South Park Commons,1,1,Nyquis
+gigascale-capital--sovereign-s-capital,Gigascale Capital,Sovereign's Capital,1,1,Nyquis
+gl-ventures--idg-capital,GL Ventures,IDG Capital,1,1,PhotonPay
+gl-ventures--lightspeed-faction,GL Ventures,Lightspeed Faction,1,1,PhotonPay
+gl-ventures--sbi-group,GL Ventures,SBI Group,1,1,PhotonPay
+global-founders-capital--lakestar,Global Founders Capital,Lakestar,1,1,Agon
+global-founders-capital--northzone,Global Founders Capital,Northzone,1,1,Agon
+global-founders-capital--nssif,Global Founders Capital,NSSIF,1,1,Agon
+global-founders-capital--speedinvest,Global Founders Capital,Speedinvest,1,1,Agon
+global-founders-capital--uk-sovereign-ai-fund,Global Founders Capital,UK Sovereign AI Fund,1,1,Agon
+global-founders-capital--xyz,Global Founders Capital,XYZ,1,1,Agon
+global-paytech-ventures--parafi-capital,Global PayTech Ventures,ParaFi Capital,1,1,Jeeves
+global-paytech-ventures--squareone-capital,Global PayTech Ventures,SquareOne Capital,1,1,Jeeves
+global-paytech-ventures--vista,Global PayTech Ventures,Vista,1,1,Jeeves
+global-paytech-ventures--wintermute-ventures,Global PayTech Ventures,Wintermute Ventures,1,1,Jeeves
+global-paytech-ventures--y-combinator,Global PayTech Ventures,Y Combinator,1,1,Jeeves
+goldman-sachs-alternatives--greenoaks,Goldman Sachs Alternatives,Greenoaks,1,1,Payhawk
+goldman-sachs-alternatives--hedosophia,Goldman Sachs Alternatives,Hedosophia,1,1,Payhawk
+goldman-sachs-alternatives--inveready,Goldman Sachs Alternatives,Inveready,1,1,Payhawk
+goldman-sachs-alternatives--invus,Goldman Sachs Alternatives,Invus,1,1,Payhawk
+goldman-sachs-alternatives--lightspeed-venture-partners,Goldman Sachs Alternatives,Lightspeed Venture Partners,1,1,Payhawk
+goldman-sachs-alternatives--qed-investors,Goldman Sachs Alternatives,QED Investors,1,1,Payhawk
+goldman-sachs-alternatives-growth-equity--golub-growth,Goldman Sachs Alternatives Growth Equity,Golub Growth,1,1,Solink
+goldman-sachs-alternatives-growth-equity--vertu-capital,Goldman Sachs Alternatives Growth Equity,Vertu Capital,1,1,Solink
+golub-growth--vertu-capital,Golub Growth,Vertu Capital,1,1,Solink
+gradient-ventures--intuit-ventures,Gradient Ventures,Intuit Ventures,1,1,Collective
+gradient-ventures--matchstick-ventures,Gradient Ventures,Matchstick Ventures,1,1,Gamow Labs
+gradient-ventures--max-mullen,Gradient Ventures,Max Mullen,1,1,Sava
+gradient-ventures--operator-collective,Gradient Ventures,Operator Collective,1,1,Gamow Labs
+gradient-ventures--orange-collective,Gradient Ventures,Orange Collective,1,1,Sava
+gradient-ventures--portage,Gradient Ventures,Portage,1,1,Pathfinder
+gradient-ventures--qed-investors,Gradient Ventures,QED Investors,1,1,Collective
+gradient-ventures--reach-capital,Gradient Ventures,Reach Capital,1,1,Pathfinder
+gradient-ventures--scribble-ventures,Gradient Ventures,Scribble Ventures,1,1,Gamow Labs
+gradient-ventures--sempervirens,Gradient Ventures,SemperVirens,1,1,Collective
+gradient-ventures--stand-together-ventures-lab,Gradient Ventures,Stand Together Ventures Lab,1,1,Pathfinder
+gradient-ventures--surgepoint-capital,Gradient Ventures,SurgePoint Capital,1,1,Sava
+gradient-ventures--sv-angel,Gradient Ventures,SV Angel,1,1,Sava
+gradient-ventures--tomer-london,Gradient Ventures,Tomer London,1,1,Sava
+gradient-ventures--variant,Gradient Ventures,Variant,1,1,Gamow Labs
+gradient-ventures--y-combinator,Gradient Ventures,Y Combinator,1,1,Sava
+greenoaks--hedosophia,Greenoaks,Hedosophia,1,1,Payhawk
+greenoaks--inveready,Greenoaks,Inveready,1,1,Payhawk
+greenoaks--invus,Greenoaks,Invus,1,1,Payhawk
+greenoaks--mgx,Greenoaks,MGX,1,1,Isomorphic Labs
+greenoaks--qed-investors,Greenoaks,QED Investors,1,1,Payhawk
+greenoaks--quiet-capital,Greenoaks,Quiet Capital,1,1,Edelbyte
+greenoaks--swish-ventures,Greenoaks,Swish Ventures,1,1,Edelbyte
+greenoaks--temasek,Greenoaks,Temasek,1,1,Isomorphic Labs
+greenoaks--thrive-capital,Greenoaks,Thrive Capital,1,1,Isomorphic Labs
+greenoaks--tiger-global,Greenoaks,Tiger Global,1,1,Sierra
+greenoaks--uk-sovereign-ai-fund,Greenoaks,UK Sovereign AI Fund,1,1,Isomorphic Labs
+greycroft--hummingbird,Greycroft,Hummingbird,1,1,Boltz
+greycroft--matchstick,Greycroft,Matchstick,1,1,Rocker
+greycroft--obvious-ventures,Greycroft,Obvious Ventures,1,1,Boltz
+greycroft--stripe,Greycroft,Stripe,1,1,Rocker
+greycroft--zetta-venture-partners,Greycroft,Zetta Venture Partners,1,1,Boltz
+griffin-gaming-partners--hornbill-capital,Griffin Gaming Partners,Hornbill Capital,1,1,EloElo Group
+griffin-gaming-partners--kalaari-capital,Griffin Gaming Partners,Kalaari Capital,1,1,EloElo Group
+griffin-gaming-partners--mit-investment-co,Griffin Gaming Partners,MIT Investment Co.,1,1,EloElo Group
+griffin-gaming-partners--nbcuniversal,Griffin Gaming Partners,NBCUniversal,1,1,EloElo Group
+griffin-gaming-partners--play-ventures,Griffin Gaming Partners,PLAY Ventures,1,1,EloElo Group
+griffin-gaming-partners--waterbridge-ventures,Griffin Gaming Partners,Waterbridge Ventures,1,1,EloElo Group
+ground-up-ventures--new-york-life-ventures,Ground Up Ventures,New York Life Ventures,1,1,Q.security
+ground-up-ventures--sbi-us-gateway-fund,Ground Up Ventures,SBI US Gateway Fund,1,1,Q.security
+gv--index-ventures,GV,Index Ventures,1,1,Flapping Airplanes
+gv--kleiner-perkins,GV,Kleiner Perkins,1,1,Flapping Airplanes
+gv--lightspeed-venture-partners,GV,Lightspeed Venture Partners,1,1,Sierra
+gv--lux-capital,GV,Lux Capital,1,1,Flapping Airplanes
+gv--mgx,GV,MGX,1,1,Isomorphic Labs
+gv--temasek,GV,Temasek,1,1,Isomorphic Labs
+gv--thrive-capital,GV,Thrive Capital,1,1,Isomorphic Labs
+gv--tiger-global,GV,Tiger Global,1,1,Sierra
+gv--uk-sovereign-ai-fund,GV,UK Sovereign AI Fund,1,1,Isomorphic Labs
+hanabi-capital--khosla-ventures,Hanabi Capital,Khosla Ventures,1,1,Coframe
+haun-ventures--morgan-creek-digital,Haun Ventures,Morgan Creek Digital,1,1,Meanwhile
+haun-ventures--northwestern-mutual-future-ventures,Haun Ventures,Northwestern Mutual Future Ventures,1,1,Meanwhile
+haun-ventures--pantera-capital,Haun Ventures,Pantera Capital,1,1,Meanwhile
+hedosophia--inovia-capital,Hedosophia,Inovia Capital,1,1,Compute Desk
+hedosophia--inveready,Hedosophia,Inveready,1,1,Payhawk
+hedosophia--invus,Hedosophia,Invus,1,1,Payhawk
+hedosophia--j-p-morgan-equity-growth-partners,Hedosophia,J.P. Morgan Equity Growth Partners,1,1,Rogo
+hedosophia--menlo-ventures,Hedosophia,Menlo Ventures,1,1,Compute Desk
+hedosophia--motive-partners,Hedosophia,Motive Partners,1,1,Compute Desk
+hedosophia--mythos-ventures,Hedosophia,Mythos Ventures,1,1,Compute Desk
+hedosophia--pershing-square,Hedosophia,Pershing Square,1,1,Rogo
+hedosophia--positive-sum,Hedosophia,Positive Sum,1,1,Imprint
+hedosophia--qed-investors,Hedosophia,QED Investors,1,1,Payhawk
+hedosophia--ribbit-capital,Hedosophia,Ribbit Capital,1,1,Imprint
+hedosophia--sapphire-ventures,Hedosophia,Sapphire Ventures,1,1,Rogo
+hedosophia--sequoia-capital,Hedosophia,Sequoia Capital,1,1,Rogo
+hedosophia--soma-capital,Hedosophia,Soma Capital,1,1,Compute Desk
+hedosophia--spice-capital,Hedosophia,Spice Capital,1,1,Imprint
+hiven--saison-capital,HIVEN,Saison Capital,1,1,AIsa
+hiven--sumitomo-corporation,HIVEN,Sumitomo Corporation,1,1,AIsa
+hiven--tether,HIVEN,Tether,1,1,AIsa
+hiven--tribe-capital,HIVEN,Tribe Capital,1,1,AIsa
+hornbill-capital--kalaari-capital,Hornbill Capital,Kalaari Capital,1,1,EloElo Group
+hornbill-capital--mit-investment-co,Hornbill Capital,MIT Investment Co.,1,1,EloElo Group
+hornbill-capital--nbcuniversal,Hornbill Capital,NBCUniversal,1,1,EloElo Group
+hornbill-capital--play-ventures,Hornbill Capital,PLAY Ventures,1,1,EloElo Group
+hornbill-capital--waterbridge-ventures,Hornbill Capital,Waterbridge Ventures,1,1,EloElo Group
+hsg--peak-xv,HSG,Peak XV,1,1,Variational
+hudson-river-trading--intel-capital,Hudson River Trading,Intel Capital,1,1,Salience Labs
+hudson-river-trading--oxford-science-enterprises,Hudson River Trading,Oxford Science Enterprises,1,1,Salience Labs
+hudson-river-trading--sbi-group,Hudson River Trading,SBI Group,1,1,Salience Labs
+hudson-river-trading--silicon-catalyst-ventures,Hudson River Trading,Silicon Catalyst Ventures,1,1,Salience Labs
+hummingbird--obvious-ventures,Hummingbird,Obvious Ventures,1,1,Boltz
+hummingbird--zetta-venture-partners,Hummingbird,Zetta Venture Partners,1,1,Boltz
+hv-capital--index-ventures,HV Capital,Index Ventures,1,1,Arondite
+hv-capital--paladin-capital-group,HV Capital,Paladin Capital Group,1,1,Arondite
+hv-capital--schroders-capital,HV Capital,Schroders Capital,1,1,Arondite
+iconiq--igm-financial,ICONIQ,IGM Financial,1,1,Wealthsimple
+iconiq--inovia-capital,ICONIQ,Inovia Capital,1,1,Wealthsimple
+iconiq--power-corporation-of-canada,ICONIQ,Power Corporation of Canada,1,1,Wealthsimple
+idg-capital--lightspeed-faction,IDG Capital,Lightspeed Faction,1,1,PhotonPay
+idg-capital--sbi-group,IDG Capital,SBI Group,1,1,PhotonPay
+igm-financial--inovia-capital,IGM Financial,Inovia Capital,1,1,Wealthsimple
+igm-financial--power-corporation-of-canada,IGM Financial,Power Corporation of Canada,1,1,Wealthsimple
+ignia--ms-ad,IGNIA,MS&AD,1,1,Kontempo
+ignia--portage,IGNIA,Portage,1,1,Kontempo
+ignia--tectonic,IGNIA,Tectonic,1,1,Kontempo
+inception-fund--latitude,Inception Fund,Latitude,1,1,Model ML
+inception-fund--qed-investors,Inception Fund,QED Investors,1,1,Model ML
+inception-fund--y-combinator,Inception Fund,Y Combinator,1,1,Model ML
+index-ventures--kleiner-perkins,Index Ventures,Kleiner Perkins,1,1,Flapping Airplanes
+index-ventures--lerer-hippeau,Index Ventures,Lerer Hippeau,1,1,Footprint
+index-ventures--lightbank,Index Ventures,Lightbank,1,1,Footprint
+index-ventures--lux-capital,Index Ventures,Lux Capital,1,1,Flapping Airplanes
+index-ventures--mirana-ventures,Index Ventures,Mirana Ventures,1,1,Spiko
+index-ventures--mufg,Index Ventures,MUFG,1,1,Footprint
+index-ventures--nea,Index Ventures,NEA,1,1,Spiko
+index-ventures--northzone,Index Ventures,Northzone,1,1,Duvo
+index-ventures--operator-partners,Index Ventures,Operator Partners,1,1,Footprint
+index-ventures--paladin-capital-group,Index Ventures,Paladin Capital Group,1,1,Arondite
+index-ventures--qed-investors,Index Ventures,QED Investors,1,1,Footprint
+index-ventures--schroders-capital,Index Ventures,Schroders Capital,1,1,Arondite
+index-ventures--shapers,Index Ventures,Shapers,1,1,Spiko
+index-ventures--speedinvest,Index Ventures,Speedinvest,1,1,Spiko
+index-ventures--white-star-capital,Index Ventures,White Star Capital,1,1,Spiko
+index-ventures--wintermute-ventures,Index Ventures,Wintermute Ventures,1,1,Spiko
+inovia-capital--lightspeed-venture-partners,Inovia Capital,Lightspeed Venture Partners,1,1,Compute Desk
+inovia-capital--menlo-ventures,Inovia Capital,Menlo Ventures,1,1,Compute Desk
+inovia-capital--motive-partners,Inovia Capital,Motive Partners,1,1,Compute Desk
+inovia-capital--mythos-ventures,Inovia Capital,Mythos Ventures,1,1,Compute Desk
+inovia-capital--portage,Inovia Capital,Portage,1,1,Sarwa
+inovia-capital--power-corporation-of-canada,Inovia Capital,Power Corporation of Canada,1,1,Wealthsimple
+inovia-capital--soma-capital,Inovia Capital,Soma Capital,1,1,Compute Desk
+inovia-capital--tencent,Inovia Capital,Tencent,1,1,Sarwa
+insight-partners--mayfield,Insight Partners,Mayfield,1,1,Numeral
+insight-partners--mongodb-ventures,Insight Partners,MongoDB Ventures,1,1,LangChain
+insight-partners--quantumlight,Insight Partners,QuantumLight,1,1,LangChain
+insight-partners--sapphire-ventures,Insight Partners,Sapphire Ventures,1,1,LangChain
+insight-partners--sequoia-capital,Insight Partners,Sequoia Capital,1,1,LangChain
+insight-partners--uncork,Insight Partners,Uncork,1,1,Numeral
+insight-partners--y-combinator,Insight Partners,Y Combinator,1,1,Numeral
+intel-capital--kindred-ventures,Intel Capital,Kindred Ventures,1,1,Mecka
+intel-capital--lightspeed-venture-partners,Intel Capital,Lightspeed Venture Partners,1,1,Mecka
+intel-capital--m-ventures,Intel Capital,M-Ventures,1,1,Mueon
+intel-capital--maverick-silicon,Intel Capital,Maverick Silicon,1,1,Mueon
+intel-capital--neo,Intel Capital,Neo,1,1,Mecka
+intel-capital--oregon-venture-fund,Intel Capital,Oregon Venture Fund,1,1,Mueon
+intel-capital--oxford-science-enterprises,Intel Capital,Oxford Science Enterprises,1,1,Salience Labs
+intel-capital--sbi-group,Intel Capital,SBI Group,1,1,Salience Labs
+intel-capital--sbva,Intel Capital,SBVA,1,1,Mecka
+intel-capital--sequoia-capital,Intel Capital,Sequoia Capital,1,1,Mecka
+intel-capital--silicon-catalyst-ventures,Intel Capital,Silicon Catalyst Ventures,1,1,Salience Labs
+intel-capital--sv-angel,Intel Capital,SV Angel,1,1,Mecka
+intel-capital--timeless,Intel Capital,Timeless,1,1,Mecka
+intel-capital--wellington-capital,Intel Capital,Wellington Capital,1,1,Mueon
+intuit-ventures--qed-investors,Intuit Ventures,QED Investors,1,1,Collective
+intuit-ventures--sempervirens,Intuit Ventures,SemperVirens,1,1,Collective
+inveready--invus,Inveready,Invus,1,1,Payhawk
+inveready--lightspeed-venture-partners,Inveready,Lightspeed Venture Partners,1,1,Payhawk
+inveready--qed-investors,Inveready,QED Investors,1,1,Payhawk
+invus--lightspeed-venture-partners,Invus,Lightspeed Venture Partners,1,1,Payhawk
+invus--qed-investors,Invus,QED Investors,1,1,Payhawk
+iqt--intel-capital,IQT,Intel Capital,1,1,Mueon
+iqt--m-ventures,IQT,M-Ventures,1,1,Mueon
+iqt--maverick-silicon,IQT,Maverick Silicon,1,1,Mueon
+iqt--oregon-venture-fund,IQT,Oregon Venture Fund,1,1,Mueon
+iqt--wellington-capital,IQT,Wellington Capital,1,1,Mueon
+ivp--insight-partners,IVP,Insight Partners,1,1,LangChain
+ivp--lightspeed-venture-partners,IVP,Lightspeed Venture Partners,1,1,Warp Sciences
+ivp--lux-capital,IVP,Lux Capital,1,1,Warp Sciences
+ivp--mayfield,IVP,Mayfield,1,1,Warp Sciences
+ivp--menlo-ventures,IVP,Menlo Ventures,1,1,Warp Sciences
+ivp--mongodb-ventures,IVP,MongoDB Ventures,1,1,LangChain
+ivp--nvidia-including-nventures,IVP,Nvidia (including NVentures),1,1,Warp Sciences
+ivp--premji-invest,IVP,Premji Invest,1,1,Warp Sciences
+ivp--quantumlight,IVP,QuantumLight,1,1,LangChain
+ivp--salesforce-ventures,IVP,Salesforce Ventures,1,1,LangChain
+ivp--sapphire-ventures,IVP,Sapphire Ventures,1,1,LangChain
+ivp--sequoia-capital,IVP,Sequoia Capital,1,1,LangChain
+ivp--signalfire,IVP,SignalFire,1,1,Warp Sciences
+j-p-morgan-equity-growth-partners--khosla-ventures,J.P. Morgan Equity Growth Partners,Khosla Ventures,1,1,Rogo
+j-p-morgan-equity-growth-partners--pershing-square,J.P. Morgan Equity Growth Partners,Pershing Square,1,1,Rogo
+j-p-morgan-equity-growth-partners--sapphire-ventures,J.P. Morgan Equity Growth Partners,Sapphire Ventures,1,1,Rogo
+j-p-morgan-equity-growth-partners--sequoia-capital,J.P. Morgan Equity Growth Partners,Sequoia Capital,1,1,Rogo
+j-p-morgan-equity-growth-partners--thrive-capital,J.P. Morgan Equity Growth Partners,Thrive Capital,1,1,Rogo
+journey--valor,Journey,Valor,1,1,Marlowe
+jump-crypto--ribbit-capital,Jump Crypto,Ribbit Capital,1,1,Navra
+kae-capital--peak-xv-partners,Kae Capital,Peak XV Partners,1,1,PowerUp Money
+kalaari-capital--mit-investment-co,Kalaari Capital,MIT Investment Co.,1,1,EloElo Group
+kalaari-capital--nbcuniversal,Kalaari Capital,NBCUniversal,1,1,EloElo Group
+kalaari-capital--play-ventures,Kalaari Capital,PLAY Ventures,1,1,EloElo Group
+kalaari-capital--waterbridge-ventures,Kalaari Capital,Waterbridge Ventures,1,1,EloElo Group
+kfund--qed-investors,Kfund,QED Investors,1,1,Causa Prima
+khosla-ventures--lightspeed-venture-partners,Khosla Ventures,Lightspeed Venture Partners,1,1,Cognition
+khosla-ventures--nvidia-including-nventures,Khosla Ventures,Nvidia (including NVentures),1,1,Embo
+khosla-ventures--pershing-square,Khosla Ventures,Pershing Square,1,1,Rogo
+khosla-ventures--positive-sum,Khosla Ventures,Positive Sum,1,1,Imprint
+khosla-ventures--ribbit-capital,Khosla Ventures,Ribbit Capital,1,1,Imprint
+khosla-ventures--sapphire-ventures,Khosla Ventures,Sapphire Ventures,1,1,Rogo
+khosla-ventures--sequoia-capital,Khosla Ventures,Sequoia Capital,1,1,Rogo
+khosla-ventures--spice-capital,Khosla Ventures,Spice Capital,1,1,Imprint
+kindred-ventures--lightspeed-venture-partners,Kindred Ventures,Lightspeed Venture Partners,1,1,Mecka
+kindred-ventures--m12,Kindred Ventures,M12,1,1,Mecka
+kindred-ventures--madrona-venture-group,Kindred Ventures,Madrona Venture Group,1,1,Noeri
+kindred-ventures--menlo-ventures,Kindred Ventures,Menlo Ventures,1,1,Noeri
+kindred-ventures--nea,Kindred Ventures,NEA,1,1,Noeri
+kindred-ventures--qualcomm-ventures,Kindred Ventures,Qualcomm Ventures,1,1,Mecka
+kindred-ventures--samsung,Kindred Ventures,Samsung,1,1,Mecka
+kindred-ventures--sbva,Kindred Ventures,SBVA,1,1,Mecka
+kindred-ventures--scribble-vc,Kindred Ventures,Scribble VC,1,1,Dream Labs
+kindred-ventures--snowflake,Kindred Ventures,Snowflake,1,1,Noeri
+kindred-ventures--timeless,Kindred Ventures,Timeless,1,1,Mecka
+kindred-ventures--unusual-ventures,Kindred Ventures,Unusual Ventures,1,1,Dream Labs
+kleiner-perkins--lux-capital,Kleiner Perkins,Lux Capital,1,1,Flapping Airplanes
+kleiner-perkins--sequoia-capital,Kleiner Perkins,Sequoia Capital,1,1,Flapping Airplanes
+knollwood-investment-advisory--mirana-ventures,Knollwood Investment Advisory,Mirana Ventures,1,1,Uranium Digital
+knollwood-investment-advisory--portal-ventures,Knollwood Investment Advisory,Portal Ventures,1,1,Uranium Digital
+lakestar--northzone,Lakestar,Northzone,1,1,Agon
+lakestar--nssif,Lakestar,NSSIF,1,1,Agon
+lakestar--speedinvest,Lakestar,Speedinvest,1,1,Agon
+lakestar--uk-sovereign-ai-fund,Lakestar,UK Sovereign AI Fund,1,1,Agon
+lakestar--xyz,Lakestar,XYZ,1,1,Agon
+latitude--qed-investors,Latitude,QED Investors,1,1,Model ML
+latitude--y-combinator,Latitude,Y Combinator,1,1,Model ML
+lattice--symbolic-capital,Lattice,Symbolic Capital,1,1,Dataline
+lerer-hippeau--lightbank,Lerer Hippeau,Lightbank,1,1,Footprint
+lerer-hippeau--maple-vc,Lerer Hippeau,Maple VC,1,1,Blackletter
+lerer-hippeau--mufg,Lerer Hippeau,MUFG,1,1,Footprint
+lerer-hippeau--operator-partners,Lerer Hippeau,Operator Partners,1,1,Footprint
+lerer-hippeau--qed-investors,Lerer Hippeau,QED Investors,1,1,Footprint
+lerer-hippeau--ripple-ventures,Lerer Hippeau,Ripple Ventures,1,1,Blackletter
+lerer-hippeau--seven-stars,Lerer Hippeau,Seven Stars,1,1,Blackletter
+lightbank--mufg,Lightbank,MUFG,1,1,Footprint
+lightbank--operator-partners,Lightbank,Operator Partners,1,1,Footprint
+lightbank--qed-investors,Lightbank,QED Investors,1,1,Footprint
+lightspeed-faction--sbi-group,Lightspeed Faction,SBI Group,1,1,PhotonPay
+lightspeed-venture-partners--lux-capital,Lightspeed Venture Partners,Lux Capital,1,1,Warp Sciences
+lightspeed-venture-partners--mayfield,Lightspeed Venture Partners,Mayfield,1,1,Warp Sciences
+lightspeed-venture-partners--motive-partners,Lightspeed Venture Partners,Motive Partners,1,1,Compute Desk
+lightspeed-venture-partners--mythos-ventures,Lightspeed Venture Partners,Mythos Ventures,1,1,Compute Desk
+lightspeed-venture-partners--neo,Lightspeed Venture Partners,Neo,1,1,Mecka
+lightspeed-venture-partners--nvidia-including-nventures,Lightspeed Venture Partners,Nvidia (including NVentures),1,1,Warp Sciences
+lightspeed-venture-partners--polychain-capital,Lightspeed Venture Partners,Polychain Capital,1,1,Index Industries
+lightspeed-venture-partners--premji-invest,Lightspeed Venture Partners,Premji Invest,1,1,Warp Sciences
+lightspeed-venture-partners--qed-investors,Lightspeed Venture Partners,QED Investors,1,1,Payhawk
+lightspeed-venture-partners--redpoint,Lightspeed Venture Partners,Redpoint,1,1,Fractile
+lightspeed-venture-partners--sbva,Lightspeed Venture Partners,SBVA,1,1,Mecka
+lightspeed-venture-partners--signalfire,Lightspeed Venture Partners,SignalFire,1,1,Warp Sciences
+lightspeed-venture-partners--soma-capital,Lightspeed Venture Partners,Soma Capital,1,1,Compute Desk
+lightspeed-venture-partners--sv-angel,Lightspeed Venture Partners,SV Angel,1,1,Mecka
+lightspeed-venture-partners--synchrony,Lightspeed Venture Partners,Synchrony,1,1,Casap
+lightspeed-venture-partners--the-garage,Lightspeed Venture Partners,The Garage,1,1,Zenzap
+lightspeed-venture-partners--thrive-capital,Lightspeed Venture Partners,Thrive Capital,1,1,Fractile
+lightspeed-venture-partners--tiger-global,Lightspeed Venture Partners,Tiger Global,1,1,Sierra
+lightspeed-venture-partners--timeless,Lightspeed Venture Partners,Timeless,1,1,Mecka
+lightspeed-venture-partners--uk-sovereign-ai-fund,Lightspeed Venture Partners,UK Sovereign AI Fund,1,1,Fractile
+lightspeed-venture-partners--wintermute-ventures,Lightspeed Venture Partners,Wintermute Ventures,1,1,Index Industries
+liquid-2-ventures--orange-collective,Liquid 2 Ventures,Orange Collective,1,1,Paradev
+liquid-2-ventures--palm-drive-capital,Liquid 2 Ventures,Palm Drive Capital,1,1,Paradev
+liquid-2-ventures--paul-graham,Liquid 2 Ventures,Paul Graham,1,1,Paradev
+liquid-2-ventures--pioneer-fund,Liquid 2 Ventures,Pioneer Fund,1,1,Paradev
+liquid-2-ventures--transpose-platform,Liquid 2 Ventures,Transpose Platform,1,1,Paradev
+liquid-2-ventures--union-square-ventures,Liquid 2 Ventures,Union Square Ventures,1,1,Paradev
+liquid-2-ventures--y-combinator,Liquid 2 Ventures,Y Combinator,1,1,Paradev
+lost-coast-ventures--pioneer-fund,Lost Coast Ventures,Pioneer Fund,1,1,Nyquis
+lost-coast-ventures--script-capital,Lost Coast Ventures,Script Capital,1,1,Nyquis
+lost-coast-ventures--south-park-commons,Lost Coast Ventures,South Park Commons,1,1,Nyquis
+lost-coast-ventures--sovereign-s-capital,Lost Coast Ventures,Sovereign's Capital,1,1,Nyquis
+lux-capital--mayfield,Lux Capital,Mayfield,1,1,Warp Sciences
+lux-capital--menlo-ventures,Lux Capital,Menlo Ventures,1,1,Warp Sciences
+lux-capital--nvidia-including-nventures,Lux Capital,Nvidia (including NVentures),1,1,Warp Sciences
+lux-capital--olive-capital,Lux Capital,Olive Capital,1,1,Coherence Neuro
+lux-capital--openai-startup-fund,Lux Capital,OpenAI Startup Fund,1,1,Coherence Neuro
+lux-capital--possible,Lux Capital,Possible,1,1,Coherence Neuro
+lux-capital--premji-invest,Lux Capital,Premji Invest,1,1,Warp Sciences
+lux-capital--sequoia-capital,Lux Capital,Sequoia Capital,1,1,Flapping Airplanes
+lux-capital--signalfire,Lux Capital,SignalFire,1,1,Warp Sciences
+lux-capital--timeless,Lux Capital,Timeless,1,1,Coherence Neuro
+lux-capital--topology,Lux Capital,Topology,1,1,Coherence Neuro
+lux-capital--xeia,Lux Capital,XEIA,1,1,Coherence Neuro
+lux-capital--xtal,Lux Capital,Xtal,1,1,Coherence Neuro
+m-ventures--maverick-silicon,M-Ventures,Maverick Silicon,1,1,Mueon
+m-ventures--oregon-venture-fund,M-Ventures,Oregon Venture Fund,1,1,Mueon
+m-ventures--wellington-capital,M-Ventures,Wellington Capital,1,1,Mueon
+m12--neo,M12,Neo,1,1,Mecka
+m12--nvidia-including-nventures,M12,Nvidia (including NVentures),1,1,Mecka
+m12--qualcomm-ventures,M12,Qualcomm Ventures,1,1,Mecka
+m12--samsung,M12,Samsung,1,1,Mecka
+m12--sequoia-capital,M12,Sequoia Capital,1,1,Mecka
+m13--signalfire,M13,SignalFire,1,1,Roger Healthcare
+m13--underdog-labs,M13,Underdog Labs,1,1,Roger Healthcare
+mac-venture-capital--rbcx,MaC Venture Capital,RBCx,1,1,Qvyon Technologies
+mac-venture-capital--spotlight-vp,MaC Venture Capital,Spotlight VP,1,1,Qvyon Technologies
+madrona-venture-group--menlo-ventures,Madrona Venture Group,Menlo Ventures,1,1,Noeri
+madrona-venture-group--nea,Madrona Venture Group,NEA,1,1,Noeri
+madrona-venture-group--nvidia-including-nventures,Madrona Venture Group,Nvidia (including NVentures),1,1,Noeri
+madrona-venture-group--overture-ventures,Madrona Venture Group,Overture Ventures,1,1,Aarden
+madrona-venture-group--propeller-ventures,Madrona Venture Group,Propeller Ventures,1,1,Aarden
+madrona-venture-group--snowflake,Madrona Venture Group,Snowflake,1,1,Noeri
+madrona-venture-group--wing-venture-capital,Madrona Venture Group,Wing Venture Capital,1,1,Noeri
+maple-vc--ripple-ventures,Maple VC,Ripple Ventures,1,1,Blackletter
+maple-vc--seven-stars,Maple VC,Seven Stars,1,1,Blackletter
+march-capital--prosperity7-ventures,March Capital,Prosperity7 Ventures,1,1,Rox AI
+march-capital--sequoia-capital,March Capital,Sequoia Capital,1,1,Rox AI
+matchstick--stripe,Matchstick,Stripe,1,1,Rocker
+matchstick-ventures--operator-collective,Matchstick Ventures,Operator Collective,1,1,Gamow Labs
+matchstick-ventures--scribble-ventures,Matchstick Ventures,Scribble Ventures,1,1,Gamow Labs
+matchstick-ventures--variant,Matchstick Ventures,Variant,1,1,Gamow Labs
+maverick-silicon--oregon-venture-fund,Maverick Silicon,Oregon Venture Fund,1,1,Mueon
+maverick-silicon--wellington-capital,Maverick Silicon,Wellington Capital,1,1,Mueon
+max-mullen--orange-collective,Max Mullen,Orange Collective,1,1,Sava
+max-mullen--surgepoint-capital,Max Mullen,SurgePoint Capital,1,1,Sava
+max-mullen--sv-angel,Max Mullen,SV Angel,1,1,Sava
+max-mullen--tomer-london,Max Mullen,Tomer London,1,1,Sava
+max-mullen--y-combinator,Max Mullen,Y Combinator,1,1,Sava
+mayfield--menlo-ventures,Mayfield,Menlo Ventures,1,1,Warp Sciences
+mayfield--nvidia-including-nventures,Mayfield,Nvidia (including NVentures),1,1,Warp Sciences
+mayfield--premji-invest,Mayfield,Premji Invest,1,1,Warp Sciences
+mayfield--salesforce-ventures,Mayfield,Salesforce Ventures,1,1,Numeral
+mayfield--signalfire,Mayfield,SignalFire,1,1,Warp Sciences
+mayfield--uncork,Mayfield,Uncork,1,1,Numeral
+mayfield--y-combinator,Mayfield,Y Combinator,1,1,Numeral
+menlo-ventures--motive-partners,Menlo Ventures,Motive Partners,1,1,Compute Desk
+menlo-ventures--mythos-ventures,Menlo Ventures,Mythos Ventures,1,1,Compute Desk
+menlo-ventures--nea,Menlo Ventures,NEA,1,1,Noeri
+menlo-ventures--precedent-vc,Menlo Ventures,Precedent.vc,1,1,Town
+menlo-ventures--premji-invest,Menlo Ventures,Premji Invest,1,1,Warp Sciences
+menlo-ventures--scribble-ventures,Menlo Ventures,Scribble Ventures,1,1,Town
+menlo-ventures--serena-ventures,Menlo Ventures,Serena Ventures,1,1,Town
+menlo-ventures--signalfire,Menlo Ventures,SignalFire,1,1,Warp Sciences
+menlo-ventures--snowflake,Menlo Ventures,Snowflake,1,1,Noeri
+menlo-ventures--soma-capital,Menlo Ventures,Soma Capital,1,1,Compute Desk
+menlo-ventures--sparked-ventures,Menlo Ventures,Sparked Ventures,1,1,Town
+menlo-ventures--wing-venture-capital,Menlo Ventures,Wing Venture Capital,1,1,Noeri
+metalayer-ventures--polychain-capital,Metalayer Ventures,Polychain Capital,1,1,Multiliquid
+metalayer-ventures--strobe-ventures,Metalayer Ventures,Strobe Ventures,1,1,Multiliquid
+mgx--sequoia-capital,MGX,Sequoia Capital,1,1,Isomorphic Labs
+mgx--temasek,MGX,Temasek,1,1,Isomorphic Labs
+mgx--thrive-capital,MGX,Thrive Capital,1,1,Isomorphic Labs
+mgx--uk-sovereign-ai-fund,MGX,UK Sovereign AI Fund,1,1,Isomorphic Labs
+mirana-ventures--nea,Mirana Ventures,NEA,1,1,Spiko
+mirana-ventures--portal-ventures,Mirana Ventures,Portal Ventures,1,1,Uranium Digital
+mirana-ventures--shapers,Mirana Ventures,Shapers,1,1,Spiko
+mirana-ventures--speedinvest,Mirana Ventures,Speedinvest,1,1,Spiko
+mirana-ventures--white-star-capital,Mirana Ventures,White Star Capital,1,1,Spiko
+mirana-ventures--wintermute-ventures,Mirana Ventures,Wintermute Ventures,1,1,Spiko
+mit-investment-co--nbcuniversal,MIT Investment Co.,NBCUniversal,1,1,EloElo Group
+mit-investment-co--play-ventures,MIT Investment Co.,PLAY Ventures,1,1,EloElo Group
+mit-investment-co--waterbridge-ventures,MIT Investment Co.,Waterbridge Ventures,1,1,EloElo Group
+monex-ventures--norrsken22,Monex Ventures,Norrsken22,1,1,Chowdeck
+monex-ventures--novastar-ventures,Monex Ventures,Novastar Ventures,1,1,Chowdeck
+monex-ventures--resilience17,Monex Ventures,Resilience17,1,1,Chowdeck
+monex-ventures--tlcom-capital,Monex Ventures,TLcom Capital,1,1,Chowdeck
+monex-ventures--unpopular-ventures,Monex Ventures,Unpopular Ventures,1,1,Chowdeck
+mongodb-ventures--quantumlight,MongoDB Ventures,QuantumLight,1,1,LangChain
+mongodb-ventures--salesforce-ventures,MongoDB Ventures,Salesforce Ventures,1,1,LangChain
+mongodb-ventures--sapphire-ventures,MongoDB Ventures,Sapphire Ventures,1,1,LangChain
+mongodb-ventures--sequoia-capital,MongoDB Ventures,Sequoia Capital,1,1,LangChain
+morgan-creek-digital--northwestern-mutual-future-ventures,Morgan Creek Digital,Northwestern Mutual Future Ventures,1,1,Meanwhile
+morgan-creek-digital--pantera-capital,Morgan Creek Digital,Pantera Capital,1,1,Meanwhile
+motive-partners--mythos-ventures,Motive Partners,Mythos Ventures,1,1,Compute Desk
+motive-partners--soma-capital,Motive Partners,Soma Capital,1,1,Compute Desk
+ms-ad--portage,MS&AD,Portage,1,1,Kontempo
+ms-ad--tectonic,MS&AD,Tectonic,1,1,Kontempo
+mufg--operator-partners,MUFG,Operator Partners,1,1,Footprint
+mufg--qed-investors,MUFG,QED Investors,1,1,Footprint
+multicoin-capital--reverie,Multicoin Capital,Reverie,1,1,Proto
+mvp-ventures--outliers-venture-capital,MVP Ventures,Outliers Venture Capital,1,1,Northstar Security
+mvp-ventures--wing-venture-capital,MVP Ventures,Wing Venture Capital,1,1,Northstar Security
+mythos-ventures--soma-capital,Mythos Ventures,Soma Capital,1,1,Compute Desk
+nbcuniversal--play-ventures,NBCUniversal,PLAY Ventures,1,1,EloElo Group
+nbcuniversal--waterbridge-ventures,NBCUniversal,Waterbridge Ventures,1,1,EloElo Group
+nea--nvidia-including-nventures,NEA,Nvidia (including NVentures),1,1,Noeri
+nea--shapers,NEA,Shapers,1,1,Spiko
+nea--snowflake,NEA,Snowflake,1,1,Noeri
+nea--speedinvest,NEA,Speedinvest,1,1,Spiko
+nea--white-star-capital,NEA,White Star Capital,1,1,Spiko
+nea--wing-venture-capital,NEA,Wing Venture Capital,1,1,Noeri
+nea--wintermute-ventures,NEA,Wintermute Ventures,1,1,Spiko
+neo--nvidia-including-nventures,Neo,Nvidia (including NVentures),1,1,Mecka
+neo--qualcomm-ventures,Neo,Qualcomm Ventures,1,1,Mecka
+neo--samsung,Neo,Samsung,1,1,Mecka
+neo--sbva,Neo,SBVA,1,1,Mecka
+neo--sv-angel,Neo,SV Angel,1,1,Mecka
+neo--timeless,Neo,Timeless,1,1,Mecka
+new-form--gumi-cryptos-capital,New Form,gumi Cryptos Capital,1,1,Fission
+new-form--pantera-capital,New Form,Pantera Capital,1,1,Fission
+new-form-capital--the-rollup,New Form Capital,The Rollup,1,1,infiniFi
+new-york-life-ventures--sbi-us-gateway-fund,New York Life Ventures,SBI US Gateway Fund,1,1,Q.security
+norrsken22--novastar-ventures,Norrsken22,Novastar Ventures,1,1,Chowdeck
+norrsken22--resilience17,Norrsken22,Resilience17,1,1,Chowdeck
+norrsken22--tlcom-capital,Norrsken22,TLcom Capital,1,1,Chowdeck
+norrsken22--unpopular-ventures,Norrsken22,Unpopular Ventures,1,1,Chowdeck
+north-island-ventures--tether,North Island Ventures,Tether,1,1,Mural
+northwestern-mutual-future-ventures--pantera-capital,Northwestern Mutual Future Ventures,Pantera Capital,1,1,Meanwhile
+northzone--speedinvest,Northzone,Speedinvest,1,1,Agon
+northzone--uk-sovereign-ai-fund,Northzone,UK Sovereign AI Fund,1,1,Agon
+northzone--xyz,Northzone,XYZ,1,1,Agon
+novastar-ventures--resilience17,Novastar Ventures,Resilience17,1,1,Chowdeck
+novastar-ventures--tlcom-capital,Novastar Ventures,TLcom Capital,1,1,Chowdeck
+novastar-ventures--unpopular-ventures,Novastar Ventures,Unpopular Ventures,1,1,Chowdeck
+nssif--northzone,NSSIF,Northzone,1,1,Agon
+nssif--speedinvest,NSSIF,Speedinvest,1,1,Agon
+nssif--uk-sovereign-ai-fund,NSSIF,UK Sovereign AI Fund,1,1,Agon
+nssif--xyz,NSSIF,XYZ,1,1,Agon
+nvidia-including-nventures--perry-creek-capital,Nvidia (including NVentures),Perry Creek Capital,1,1,Bedrock Robotics
+nvidia-including-nventures--premji-invest,Nvidia (including NVentures),Premji Invest,1,1,Warp Sciences
+nvidia-including-nventures--qualcomm-ventures,Nvidia (including NVentures),Qualcomm Ventures,1,1,Mecka
+nvidia-including-nventures--salesforce,Nvidia (including NVentures),Salesforce,1,1,Mercor
+nvidia-including-nventures--samsung,Nvidia (including NVentures),Samsung,1,1,Mecka
+nvidia-including-nventures--sapphire-ventures,Nvidia (including NVentures),Sapphire Ventures,1,1,Mercor
+nvidia-including-nventures--sequoia-capital,Nvidia (including NVentures),Sequoia Capital,1,1,Mecka
+nvidia-including-nventures--signalfire,Nvidia (including NVentures),SignalFire,1,1,Warp Sciences
+nvidia-including-nventures--snowflake,Nvidia (including NVentures),Snowflake,1,1,Noeri
+nvidia-including-nventures--temasek,Nvidia (including NVentures),Temasek,1,1,Bedrock Robotics
+nvidia-including-nventures--us-innovative-technology-fund,Nvidia (including NVentures),US Innovative Technology Fund,1,1,Bedrock Robotics
+nvidia-including-nventures--valor-equity-partners,Nvidia (including NVentures),Valor Equity Partners,1,1,Bedrock Robotics
+nvidia-including-nventures--wing-venture-capital,Nvidia (including NVentures),Wing Venture Capital,1,1,Noeri
+nvidia-including-nventures--xora,Nvidia (including NVentures),Xora,1,1,Bedrock Robotics
+nvidia-including-nventures--zoom,Nvidia (including NVentures),Zoom,1,1,Mercor
+nyca-partners--y-combinator,Nyca Partners,Y Combinator,1,1,Bayesline
+obvious-ventures--zetta-venture-partners,Obvious Ventures,Zetta Venture Partners,1,1,Boltz
+olive-capital--openai-startup-fund,Olive Capital,OpenAI Startup Fund,1,1,Coherence Neuro
+olive-capital--possible,Olive Capital,Possible,1,1,Coherence Neuro
+olive-capital--timeless,Olive Capital,Timeless,1,1,Coherence Neuro
+olive-capital--topology,Olive Capital,Topology,1,1,Coherence Neuro
+olive-capital--xeia,Olive Capital,XEIA,1,1,Coherence Neuro
+olive-capital--xtal,Olive Capital,Xtal,1,1,Coherence Neuro
+openai-startup-fund--possible,OpenAI Startup Fund,Possible,1,1,Coherence Neuro
+openai-startup-fund--timeless,OpenAI Startup Fund,Timeless,1,1,Coherence Neuro
+openai-startup-fund--topology,OpenAI Startup Fund,Topology,1,1,Coherence Neuro
+openai-startup-fund--xeia,OpenAI Startup Fund,XEIA,1,1,Coherence Neuro
+openai-startup-fund--xtal,OpenAI Startup Fund,Xtal,1,1,Coherence Neuro
+operator-collective--scribble-ventures,Operator Collective,Scribble Ventures,1,1,Gamow Labs
+operator-collective--variant,Operator Collective,Variant,1,1,Gamow Labs
+operator-partners--qed-investors,Operator Partners,QED Investors,1,1,Footprint
+orange-collective--palm-drive-capital,Orange Collective,Palm Drive Capital,1,1,Paradev
+orange-collective--paul-graham,Orange Collective,Paul Graham,1,1,Paradev
+orange-collective--pioneer-fund,Orange Collective,Pioneer Fund,1,1,Paradev
+orange-collective--surgepoint-capital,Orange Collective,SurgePoint Capital,1,1,Sava
+orange-collective--sv-angel,Orange Collective,SV Angel,1,1,Sava
+orange-collective--tomer-london,Orange Collective,Tomer London,1,1,Sava
+orange-collective--transpose-platform,Orange Collective,Transpose Platform,1,1,Paradev
+orange-collective--union-square-ventures,Orange Collective,Union Square Ventures,1,1,Paradev
+oregon-venture-fund--wellington-capital,Oregon Venture Fund,Wellington Capital,1,1,Mueon
+outliers-venture-capital--wing-venture-capital,Outliers Venture Capital,Wing Venture Capital,1,1,Northstar Security
+overture-ventures--propeller-ventures,Overture Ventures,Propeller Ventures,1,1,Aarden
+oxford-science-enterprises--sbi-group,Oxford Science Enterprises,SBI Group,1,1,Salience Labs
+oxford-science-enterprises--silicon-catalyst-ventures,Oxford Science Enterprises,Silicon Catalyst Ventures,1,1,Salience Labs
+paladin-capital-group--schroders-capital,Paladin Capital Group,Schroders Capital,1,1,Arondite
+palm-drive-capital--paul-graham,Palm Drive Capital,Paul Graham,1,1,Paradev
+palm-drive-capital--pioneer-fund,Palm Drive Capital,Pioneer Fund,1,1,Paradev
+palm-drive-capital--transpose-platform,Palm Drive Capital,Transpose Platform,1,1,Paradev
+palm-drive-capital--union-square-ventures,Palm Drive Capital,Union Square Ventures,1,1,Paradev
+palm-drive-capital--y-combinator,Palm Drive Capital,Y Combinator,1,1,Paradev
+pantera-capital--gumi-cryptos-capital,Pantera Capital,gumi Cryptos Capital,1,1,Fission
+parafi-capital--squareone-capital,ParaFi Capital,SquareOne Capital,1,1,Jeeves
+parafi-capital--vista,ParaFi Capital,Vista,1,1,Jeeves
+parafi-capital--wintermute-ventures,ParaFi Capital,Wintermute Ventures,1,1,Jeeves
+parafi-capital--y-combinator,ParaFi Capital,Y Combinator,1,1,Jeeves
+paul-graham--pioneer-fund,Paul Graham,Pioneer Fund,1,1,Paradev
+paul-graham--transpose-platform,Paul Graham,Transpose Platform,1,1,Paradev
+paul-graham--union-square-ventures,Paul Graham,Union Square Ventures,1,1,Paradev
+paul-graham--y-combinator,Paul Graham,Y Combinator,1,1,Paradev
+permanent-capital-ventures--signalfire,Permanent Capital Ventures,SignalFire,1,1,Outmarket
+permanent-capital-ventures--ttv-capital,Permanent Capital Ventures,TTV Capital,1,1,Outmarket
+perry-creek-capital--temasek,Perry Creek Capital,Temasek,1,1,Bedrock Robotics
+perry-creek-capital--us-innovative-technology-fund,Perry Creek Capital,US Innovative Technology Fund,1,1,Bedrock Robotics
+perry-creek-capital--valor-equity-partners,Perry Creek Capital,Valor Equity Partners,1,1,Bedrock Robotics
+perry-creek-capital--xora,Perry Creek Capital,Xora,1,1,Bedrock Robotics
+pershing-square--sapphire-ventures,Pershing Square,Sapphire Ventures,1,1,Rogo
+pershing-square--sequoia-capital,Pershing Square,Sequoia Capital,1,1,Rogo
+pershing-square--thrive-capital,Pershing Square,Thrive Capital,1,1,Rogo
+pioneer-fund--script-capital,Pioneer Fund,Script Capital,1,1,Nyquis
+pioneer-fund--south-park-commons,Pioneer Fund,South Park Commons,1,1,Nyquis
+pioneer-fund--sovereign-s-capital,Pioneer Fund,Sovereign's Capital,1,1,Nyquis
+pioneer-fund--transpose-platform,Pioneer Fund,Transpose Platform,1,1,Paradev
+pioneer-fund--union-square-ventures,Pioneer Fund,Union Square Ventures,1,1,Paradev
+play-ventures--waterbridge-ventures,PLAY Ventures,Waterbridge Ventures,1,1,EloElo Group
+polychain-capital--strobe-ventures,Polychain Capital,Strobe Ventures,1,1,Multiliquid
+polychain-capital--wintermute-ventures,Polychain Capital,Wintermute Ventures,1,1,Index Industries
+portage--pruven-capital,Portage,PruVen Capital,1,1,Angle Health
+portage--reach-capital,Portage,Reach Capital,1,1,Pathfinder
+portage--stand-together-ventures-lab,Portage,Stand Together Ventures Lab,1,1,Pathfinder
+portage--tectonic,Portage,Tectonic,1,1,Kontempo
+portage--tencent,Portage,Tencent,1,1,Sarwa
+portage--town-hall-ventures,Portage,Town Hall Ventures,1,1,Angle Health
+portage--vitruvian-partners,Portage,Vitruvian Partners,1,1,Angle Health
+portage--y-combinator,Portage,Y Combinator,1,1,Angle Health
+positive-sum--ribbit-capital,Positive Sum,Ribbit Capital,1,1,Imprint
+positive-sum--spice-capital,Positive Sum,Spice Capital,1,1,Imprint
+positive-sum--thrive-capital,Positive Sum,Thrive Capital,1,1,Imprint
+possible--timeless,Possible,Timeless,1,1,Coherence Neuro
+possible--topology,Possible,Topology,1,1,Coherence Neuro
+possible--xeia,Possible,XEIA,1,1,Coherence Neuro
+possible--xtal,Possible,Xtal,1,1,Coherence Neuro
+precedent-vc--scribble-ventures,Precedent.vc,Scribble Ventures,1,1,Town
+precedent-vc--serena-ventures,Precedent.vc,Serena Ventures,1,1,Town
+precedent-vc--sparked-ventures,Precedent.vc,Sparked Ventures,1,1,Town
+premji-invest--signalfire,Premji Invest,SignalFire,1,1,Warp Sciences
+premji-invest--together-fund,Premji Invest,Together Fund,1,1,Dreamteam
+prosperity7-ventures--sequoia-capital,Prosperity7 Ventures,Sequoia Capital,1,1,Rox AI
+pruven-capital--town-hall-ventures,PruVen Capital,Town Hall Ventures,1,1,Angle Health
+pruven-capital--vitruvian-partners,PruVen Capital,Vitruvian Partners,1,1,Angle Health
+pruven-capital--y-combinator,PruVen Capital,Y Combinator,1,1,Angle Health
+qed-investors--sempervirens,QED Investors,SemperVirens,1,1,Collective
+qed-investors--y-combinator,QED Investors,Y Combinator,1,1,Model ML
+qualcomm-ventures--samsung,Qualcomm Ventures,Samsung,1,1,Mecka
+qualcomm-ventures--sequoia-capital,Qualcomm Ventures,Sequoia Capital,1,1,Mecka
+quantumlight--salesforce-ventures,QuantumLight,Salesforce Ventures,1,1,LangChain
+quantumlight--sapphire-ventures,QuantumLight,Sapphire Ventures,1,1,LangChain
+quantumlight--sequoia-capital,QuantumLight,Sequoia Capital,1,1,LangChain
+quiet-capital--sequoia-capital,Quiet Capital,Sequoia Capital,1,1,Edelbyte
+quiet-capital--swish-ventures,Quiet Capital,Swish Ventures,1,1,Edelbyte
+rbcx--spotlight-vp,RBCx,Spotlight VP,1,1,Qvyon Technologies
+reach-capital--stand-together-ventures-lab,Reach Capital,Stand Together Ventures Lab,1,1,Pathfinder
+redpoint--thrive-capital,Redpoint,Thrive Capital,1,1,Fractile
+redpoint--uk-sovereign-ai-fund,Redpoint,UK Sovereign AI Fund,1,1,Fractile
+resilience17--tlcom-capital,Resilience17,TLcom Capital,1,1,Chowdeck
+resilience17--unpopular-ventures,Resilience17,Unpopular Ventures,1,1,Chowdeck
+restive--robinhood-ventures,Restive,Robinhood Ventures,1,1,Marble
+restive--sentinel-global,Restive,Sentinel Global,1,1,Marble
+restive--y-combinator,Restive,Y Combinator,1,1,Marble
+ribbit-capital--spice-capital,Ribbit Capital,Spice Capital,1,1,Imprint
+ribbit-capital--thrive-capital,Ribbit Capital,Thrive Capital,1,1,Imprint
+ripple-ventures--seven-stars,Ripple Ventures,Seven Stars,1,1,Blackletter
+robinhood-ventures--sentinel-global,Robinhood Ventures,Sentinel Global,1,1,Marble
+robinhood-ventures--y-combinator,Robinhood Ventures,Y Combinator,1,1,Marble
+saison-capital--sumitomo-corporation,Saison Capital,Sumitomo Corporation,1,1,AIsa
+saison-capital--tether,Saison Capital,Tether,1,1,AIsa
+saison-capital--tribe-capital,Saison Capital,Tribe Capital,1,1,AIsa
+salesforce--sapphire-ventures,Salesforce,Sapphire Ventures,1,1,Mercor
+salesforce--zoom,Salesforce,Zoom,1,1,Mercor
+salesforce-ventures--sapphire-ventures,Salesforce Ventures,Sapphire Ventures,1,1,LangChain
+salesforce-ventures--sequoia-capital,Salesforce Ventures,Sequoia Capital,1,1,LangChain
+salesforce-ventures--uncork,Salesforce Ventures,Uncork,1,1,Numeral
+salesforce-ventures--y-combinator,Salesforce Ventures,Y Combinator,1,1,Numeral
+samsung--sequoia-capital,Samsung,Sequoia Capital,1,1,Mecka
+sapphire-ventures--thrive-capital,Sapphire Ventures,Thrive Capital,1,1,Rogo
+sapphire-ventures--zoom,Sapphire Ventures,Zoom,1,1,Mercor
+sbi-group--silicon-catalyst-ventures,SBI Group,Silicon Catalyst Ventures,1,1,Salience Labs
+sbva--sequoia-capital,SBVA,Sequoia Capital,1,1,Mecka
+sbva--sv-angel,SBVA,SV Angel,1,1,Mecka
+sbva--timeless,SBVA,Timeless,1,1,Mecka
+scale-angels--signalfire,Scale Angels,SignalFire,1,1,Preference Model
+scale-angels--south-park-commons,Scale Angels,South Park Commons,1,1,Preference Model
+scribble-vc--unusual-ventures,Scribble VC,Unusual Ventures,1,1,Dream Labs
+scribble-vc--wing-venture-capital,Scribble VC,Wing Venture Capital,1,1,Dream Labs
+scribble-ventures--serena-ventures,Scribble Ventures,Serena Ventures,1,1,Town
+scribble-ventures--sparked-ventures,Scribble Ventures,Sparked Ventures,1,1,Town
+scribble-ventures--variant,Scribble Ventures,Variant,1,1,Gamow Labs
+script-capital--south-park-commons,Script Capital,South Park Commons,1,1,Nyquis
+script-capital--sovereign-s-capital,Script Capital,Sovereign's Capital,1,1,Nyquis
+seedcamp--the-players-fund,Seedcamp,The Players Fund,1,1,Tano
+sentinel-global--y-combinator,Sentinel Global,Y Combinator,1,1,Marble
+sequoia-capital--swish-ventures,Sequoia Capital,Swish Ventures,1,1,Edelbyte
+sequoia-capital--temasek,Sequoia Capital,Temasek,1,1,Isomorphic Labs
+sequoia-capital--tiger-global,Sequoia Capital,Tiger Global,1,1,Sierra
+sequoia-capital--timeless,Sequoia Capital,Timeless,1,1,Mecka
+sequoia-capital--uk-sovereign-ai-fund,Sequoia Capital,UK Sovereign AI Fund,1,1,Isomorphic Labs
+serena-ventures--sparked-ventures,Serena Ventures,Sparked Ventures,1,1,Town
+shapers--speedinvest,Shapers,Speedinvest,1,1,Spiko
+shapers--white-star-capital,Shapers,White Star Capital,1,1,Spiko
+shapers--wintermute-ventures,Shapers,Wintermute Ventures,1,1,Spiko
+signalfire--south-park-commons,SignalFire,South Park Commons,1,1,Preference Model
+signalfire--ttv-capital,SignalFire,TTV Capital,1,1,Outmarket
+signalfire--underdog-labs,SignalFire,Underdog Labs,1,1,Roger Healthcare
+skip-capital--square-peg,Skip Capital,Square Peg,1,1,Hercules
+snowflake--wing-venture-capital,Snowflake,Wing Venture Capital,1,1,Noeri
+south-park-commons--sovereign-s-capital,South Park Commons,Sovereign's Capital,1,1,Nyquis
+speedinvest--uk-sovereign-ai-fund,Speedinvest,UK Sovereign AI Fund,1,1,Agon
+speedinvest--white-star-capital,Speedinvest,White Star Capital,1,1,Spiko
+speedinvest--wintermute-ventures,Speedinvest,Wintermute Ventures,1,1,Spiko
+speedinvest--xyz,Speedinvest,XYZ,1,1,Agon
+spice-capital--thrive-capital,Spice Capital,Thrive Capital,1,1,Imprint
+squareone-capital--vista,SquareOne Capital,Vista,1,1,Jeeves
+squareone-capital--wintermute-ventures,SquareOne Capital,Wintermute Ventures,1,1,Jeeves
+squareone-capital--y-combinator,SquareOne Capital,Y Combinator,1,1,Jeeves
+sumitomo-corporation--tether,Sumitomo Corporation,Tether,1,1,AIsa
+sumitomo-corporation--tribe-capital,Sumitomo Corporation,Tribe Capital,1,1,AIsa
+surgepoint-capital--tomer-london,SurgePoint Capital,Tomer London,1,1,Sava
+surgepoint-capital--y-combinator,SurgePoint Capital,Y Combinator,1,1,Sava
+sv-angel--scribble-vc,SV Angel,Scribble VC,1,1,Dream Labs
+sv-angel--sequoia-capital,SV Angel,Sequoia Capital,1,1,Mecka
+sv-angel--surgepoint-capital,SV Angel,SurgePoint Capital,1,1,Sava
+sv-angel--timeless,SV Angel,Timeless,1,1,Mecka
+sv-angel--tomer-london,SV Angel,Tomer London,1,1,Sava
+sv-angel--unusual-ventures,SV Angel,Unusual Ventures,1,1,Dream Labs
+sv-angel--wing-venture-capital,SV Angel,Wing Venture Capital,1,1,Dream Labs
+sv-angel--y-combinator,SV Angel,Y Combinator,1,1,Sava
+temasek--thrive-capital,Temasek,Thrive Capital,1,1,Isomorphic Labs
+temasek--uk-sovereign-ai-fund,Temasek,UK Sovereign AI Fund,1,1,Isomorphic Labs
+temasek--us-innovative-technology-fund,Temasek,US Innovative Technology Fund,1,1,Bedrock Robotics
+temasek--valor-equity-partners,Temasek,Valor Equity Partners,1,1,Bedrock Robotics
+temasek--xora,Temasek,Xora,1,1,Bedrock Robotics
+tencent--a16z-speedrun,Tencent,a16z speedrun,1,1,Circle Games
+tencent--e2vc,Tencent,e2vc,1,1,Circle Games
+tether--tribe-capital,Tether,Tribe Capital,1,1,AIsa
+thrive-capital--y-combinator,Thrive Capital,Y Combinator,1,1,Formal
+timeless--topology,Timeless,Topology,1,1,Coherence Neuro
+timeless--xeia,Timeless,XEIA,1,1,Coherence Neuro
+timeless--xtal,Timeless,Xtal,1,1,Coherence Neuro
+tlcom-capital--unpopular-ventures,TLcom Capital,Unpopular Ventures,1,1,Chowdeck
+tomer-london--y-combinator,Tomer London,Y Combinator,1,1,Sava
+topology--xeia,Topology,XEIA,1,1,Coherence Neuro
+topology--xtal,Topology,Xtal,1,1,Coherence Neuro
+town-hall-ventures--vitruvian-partners,Town Hall Ventures,Vitruvian Partners,1,1,Angle Health
+town-hall-ventures--y-combinator,Town Hall Ventures,Y Combinator,1,1,Angle Health
+transpose-platform--union-square-ventures,Transpose Platform,Union Square Ventures,1,1,Paradev
+transpose-platform--y-combinator,Transpose Platform,Y Combinator,1,1,Paradev
+uk-sovereign-ai-fund--xyz,UK Sovereign AI Fund,XYZ,1,1,Agon
+uncork--y-combinator,Uncork,Y Combinator,1,1,Numeral
+union-square-ventures--y-combinator,Union Square Ventures,Y Combinator,1,1,Paradev
+unusual-ventures--wing-venture-capital,Unusual Ventures,Wing Venture Capital,1,1,Dream Labs
+us-innovative-technology-fund--valor-equity-partners,US Innovative Technology Fund,Valor Equity Partners,1,1,Bedrock Robotics
+us-innovative-technology-fund--xora,US Innovative Technology Fund,Xora,1,1,Bedrock Robotics
+valor-equity-partners--xora,Valor Equity Partners,Xora,1,1,Bedrock Robotics
+vista--wintermute-ventures,Vista,Wintermute Ventures,1,1,Jeeves
+vista--y-combinator,Vista,Y Combinator,1,1,Jeeves
+vitruvian-partners--y-combinator,Vitruvian Partners,Y Combinator,1,1,Angle Health
+white-star-capital--wintermute-ventures,White Star Capital,Wintermute Ventures,1,1,Spiko
+wintermute-ventures--y-combinator,Wintermute Ventures,Y Combinator,1,1,Jeeves
+xeia--xtal,XEIA,Xtal,1,1,Coherence Neuro

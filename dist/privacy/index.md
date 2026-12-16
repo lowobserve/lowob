@@ -15,7 +15,7 @@ LEGAL / **lowob**
 
 What **lowob** collects when you send a brief or read the site; why; who sees it; and how to ask **lowob** to stop.
 
-Effective December 9, 2026 · Chris Wells, trading as **lowob** · Los Angeles · chris@**lowob**.com
+Effective December 15, 2026 · Chris Wells, trading as **lowob** · Los Angeles · chris@**lowob**.com
 
 01
 
@@ -30,6 +30,8 @@ Chris Wells, trading as **lowob**, Los Angeles, California, is the controller of
 When you send a brief **lowob** receives your name, email address, company, the problem and budget band you selected, and whatever you write in the form. **lowob** may also receive aggregate site-usage information and correspondence or notes connected to a conversation or engagement. **lowob** does not buy data about you and does not collect payment-card details on the site; engagements are invoiced.
 
 When you search with **lowob** AI, the search runs in your browser and your question is not sent to **lowob**. If you choose “Pass this to the team” and tick the consent box, **lowob** receives your name, email and question, as with a brief.
+
+**lowob** MATCH. When you use **lowob** MATCH, your answers stay in your browser. If you fill in a form and press Send, we receive what you typed, including your name or company and your email address. We use it to reply to you, to look at your match and to check facts about a tool. We don’t pass it to a vendor without your permission.
 
 03
 

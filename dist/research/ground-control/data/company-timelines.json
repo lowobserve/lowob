@@ -1,0 +1,1247 @@
+{
+ "schema_version": "1.0",
+ "dataset": "groundcontrol company timelines",
+ "publisher": "lowob",
+ "built": "2026-12-15",
+ "checked": "2026-12-15",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: groundcontrol by lowob",
+ "documentation": "https://lowob.com/research/ground-control/data/",
+ "count": 137,
+ "note": "Dated rounds and milestones for the companies in funding-rounds.json, where a source states the date.",
+ "items": [
+  {
+   "company": "Aarden",
+   "date": "2025-06",
+   "type": "round",
+   "event": "$4M round led by Planeteer",
+   "source_url": "https://www.siliconreport.com/aarden-raises-8m-to-expand-ai-land-evaluation-platform",
+   "id": "aarden-2025-06-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Aarden",
+   "date": "2026-11-17",
+   "type": "round",
+   "event": "$8M funding round announced, led by Overture Ventures",
+   "source_url": "https://www.siliconreport.com/aarden-raises-8m-to-expand-ai-land-evaluation-platform",
+   "id": "aarden-2026-11-17-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Agon",
+   "date": "2026-11-23",
+   "type": "round",
+   "event": "$70M Series A announced, led by Northzone",
+   "source_url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+   "id": "agon-2026-11-23-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "AIsa",
+   "date": "2026-10-16",
+   "type": "round",
+   "event": "Seed extension announced",
+   "source_url": "https://cointelegraph.com/news/tether-backs-aisa-as-strategic-investor-completing-seed-extension-round",
+   "id": "aisa-2026-10-16-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Alta",
+   "date": "2026-10-22",
+   "type": "round",
+   "event": "$20M Series A announced, led by Forerunner Ventures",
+   "source_url": "https://fortune.com/2026/10/22/alta-ai-fashion-app-series-a-20-million-forerunner-rent-the-runway/",
+   "id": "alta-2026-10-22-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Angle Health",
+   "date": "2026-09-18",
+   "type": "round",
+   "event": "$600M Series C announced, led by Vitruvian Partners",
+   "source_url": "https://portageinvest.com/news/angle-health-raises-600-million-at-a-2-7-billion-valuation-to-continue-expanding-affordable-healthcare-access-for-small-businesses",
+   "id": "angle-health-2026-09-18-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Arondite",
+   "date": "2025-05",
+   "type": "round",
+   "event": "$12M seed",
+   "source_url": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+   "id": "arondite-2025-05-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Arondite",
+   "date": "2026-12-07",
+   "type": "round",
+   "event": "$30M Series A announced, led by HV Capital",
+   "source_url": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+   "id": "arondite-2026-12-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Atlas Bio",
+   "date": "2026-10-27",
+   "type": "round",
+   "event": "$11M Seed announced, led by Creandum",
+   "source_url": "https://creandum.com/stories/backing-atlas-bio",
+   "id": "atlas-bio-2026-10-27-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Bayesline",
+   "date": "2026-11-24",
+   "type": "round",
+   "event": "$4M funding round announced, led by Nyca Partners",
+   "source_url": "https://traded.co/vc/articles/bayesline-raises-4m-led-by-nyca-partners/",
+   "id": "bayesline-2026-11-24-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Bedrock Robotics",
+   "date": "2026-02",
+   "type": "round",
+   "event": "$270M round at a $1.75B valuation",
+   "source_url": "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation",
+   "id": "bedrock-robotics-2026-02-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Bedrock Robotics",
+   "date": "2026-10-26",
+   "type": "round",
+   "event": "$600M Series C announced, led by CapitalG, Emergence Capital",
+   "source_url": "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation",
+   "id": "bedrock-robotics-2026-10-26-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Birch Hill",
+   "date": "2026-10-28",
+   "type": "round",
+   "event": "$4M Seed announced, led by Multicoin Capital",
+   "source_url": "https://multicoin.capital/2026/10/28/rebundling-credit/",
+   "id": "birch-hill-2026-10-28-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Blackletter",
+   "date": "2026-06",
+   "type": "launch",
+   "event": "Emerged from stealth.",
+   "source_url": "https://pulse2.com/blackletter-6-million-seed-funding-led-by-lerer-hippeau-to-expand-ai-powered-law-firm",
+   "id": "blackletter-2026-06-launch",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Blackletter",
+   "date": "2026-11-09",
+   "type": "round",
+   "event": "$6M Seed announced, led by Lerer Hippeau",
+   "source_url": "https://pulse2.com/blackletter-6-million-seed-funding-led-by-lerer-hippeau-to-expand-ai-powered-law-firm",
+   "id": "blackletter-2026-11-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Boltz",
+   "date": "2026-11-18",
+   "type": "round",
+   "event": "$110M Series A announced, led by Bessemer Venture Partners",
+   "source_url": "https://www.greycroft.com/",
+   "id": "boltz-2026-11-18-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Casap",
+   "date": "2025-08-07",
+   "type": "round",
+   "event": "$25M Series A",
+   "source_url": "https://www.businesswire.com/news/home/20250807093922/en/Casap-Raises-%2425M-Series-A-to-Revolutionize-Payment-Disputes-with-AI-and-Eliminate-First-Party-Fraud-Losses",
+   "id": "casap-2025-08-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Casap",
+   "date": "2026-11-02",
+   "type": "round",
+   "event": "$56M Series B announced, led by Base10 Partners",
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/casap-bags-56m-series-b",
+   "id": "casap-2026-11-02-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Causa Prima",
+   "date": "2026-07",
+   "type": "round",
+   "event": "Earlier $10M pre-seed.",
+   "source_url": "https://www.merchantseye.com/news/for-newsletter-2x-unicorn-founder-20m-only-3-months-after-stealth-126d34fc",
+   "id": "causa-prima-2026-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Causa Prima",
+   "date": "2026-10-13",
+   "type": "round",
+   "event": "$20M Seed announced, led by Base10 Partners",
+   "source_url": "https://www.merchantseye.com/news/for-newsletter-2x-unicorn-founder-20m-only-3-months-after-stealth-126d34fc",
+   "id": "causa-prima-2026-10-13-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Chowdeck",
+   "date": "2024-04",
+   "type": "round",
+   "event": "$2.5M seed",
+   "source_url": "https://thecondia.com/chowdeck-raises-21m-series-b/",
+   "id": "chowdeck-2024-04-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Chowdeck",
+   "date": "2026-12-01",
+   "type": "round",
+   "event": "$21M Series B announced, led by Novastar Ventures, Norrsken22",
+   "source_url": "https://thecondia.com/chowdeck-raises-21m-series-b/",
+   "id": "chowdeck-2026-12-01-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Circle Games",
+   "date": "2025-07",
+   "type": "round",
+   "event": "Seed round of $7.25M completed.",
+   "source_url": "https://www.pocketgamer.biz/circle-games-raises-25m-in-series-a-led-by-tencent/",
+   "id": "circle-games-2025-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Circle Games",
+   "date": "2026-09-23",
+   "type": "round",
+   "event": "$25M Series A announced, led by Tencent",
+   "source_url": "https://www.bitkraft.vc/insights/why-we-invested-in-circle-games-2",
+   "id": "circle-games-2026-09-23-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Codex",
+   "date": "2026-11-17",
+   "type": "round",
+   "event": "$30M Series A announced, led by Pantera Capital",
+   "source_url": "https://cryptobriefing.com/codex-raises-30m-stablecoin-fx-asia/",
+   "id": "codex-2026-11-17-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Coframe",
+   "date": "2024",
+   "type": "round",
+   "event": "$9.3M seed led by Khosla Ventures.",
+   "source_url": "https://dealroom.co/news/170869-coframe-raises-25m-series-a-to-build-a-self-improving-living-internet/",
+   "id": "coframe-2024-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Coframe",
+   "date": "2026-11-09",
+   "type": "round",
+   "event": "$25M Series A announced, led by Khosla Ventures, Hanabi Capital",
+   "source_url": "https://runtimewire.com/article/coframe-raises-25m-series-a-khosla-hanabi",
+   "id": "coframe-2026-11-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Cognition",
+   "date": "2026-05",
+   "type": "round",
+   "event": "Raised $1B at $26B valuation.",
+   "source_url": "https://techfundingnews.com/cognition-raises-3b-at-78b-now-worth-18b-more-than-spacex-paid-for-cursor/",
+   "id": "cognition-2026-05-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Cognition",
+   "date": "2026-09-08",
+   "type": "round",
+   "event": "Raised over $2B at $48B valuation.",
+   "source_url": "https://techfundingnews.com/cognition-raises-3b-at-78b-now-worth-18b-more-than-spacex-paid-for-cursor/",
+   "id": "cognition-2026-09-08-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Cognition",
+   "date": "2026-12-04",
+   "type": "round",
+   "event": "More than $3B funding round announced, led by Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures, Avenir",
+   "source_url": "https://techfundingnews.com/cognition-raises-3b-at-78b-now-worth-18b-more-than-spacex-paid-for-cursor/",
+   "id": "cognition-2026-12-04-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Coherence Neuro",
+   "date": "2026-10-28",
+   "type": "round",
+   "event": "$45M Series A announced, led by Founders Fund, OpenAI Startup Fund",
+   "source_url": "https://pulse2.com/coherence-neuro-raises-45-million-series-a-co-led-by-founders-fund-and-the-openai-startup-fund",
+   "id": "coherence-neuro-2026-10-28-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Collective",
+   "date": "2026-11-02",
+   "type": "round",
+   "event": "$100M Series B announced, led by General Catalyst, QED Investors, Gradient Ventures",
+   "source_url": "https://ffnews.com/news/collective-secures-100m-in-funding-to-expand-ai-financial-platform-for-solo-busi-01570fdb",
+   "id": "collective-2026-11-02-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Compute Desk",
+   "date": "2026-11-17",
+   "type": "round",
+   "event": "$45M funding round announced, led by Lightspeed Venture Partners",
+   "source_url": "https://www.financialcontent.com/article/gnwcq-2026-11-17-compute-desk-raises-45m-led-by-lightspeed-to-build-infrastructure-for-hedging-compute",
+   "id": "compute-desk-2026-11-17-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Dataline",
+   "date": "2026-10-21",
+   "type": "round",
+   "event": "$10.6M Seed announced, led by Lattice, Dispersion Capital",
+   "source_url": "https://theblock.co/news/deals/2026-10-21-dataline-decentralized-data-network-ai-agents-funding-ico-421596",
+   "id": "dataline-2026-10-21-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Destro AI",
+   "date": "2026-09-29",
+   "type": "round",
+   "event": "$8M Seed announced, led by Base10 Partners, Bonfire Ventures",
+   "source_url": "https://www.robotics247.com/press-releases/destro-ai-raises-8m-to-give-warehouse-robots-a-shared-mind",
+   "id": "destro-ai-2026-09-29-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Dextr AI",
+   "date": "2026-09-25",
+   "type": "round",
+   "event": "$6.7M Seed announced, led by Elevation Capital",
+   "source_url": "https://inc42.com/buzz/dextr-ai-raises-6-7-mn-to-build-ai-agents-for-hospitality-industry/",
+   "id": "dextr-ai-2026-09-25-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Dream Labs",
+   "date": "2026-10-19",
+   "type": "round",
+   "event": "$90M Seed announced, led by B Capital",
+   "source_url": "https://kindredventures.com/announcement/dream-labs-building-the-brain-for-everyday-robots/",
+   "id": "dream-labs-2026-10-19-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Dreamteam",
+   "date": "2026-11-16",
+   "type": "round",
+   "event": "$53M funding round announced",
+   "source_url": "https://yourstory.com/2026/11/ex-freshworks-executives-founded-ai-native-crm-startup-dreamteam-raises-53-million-in-funding",
+   "id": "dreamteam-2026-11-16-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Duvo",
+   "date": "2025-12",
+   "type": "round",
+   "event": "$15M seed",
+   "source_url": "https://techfundingnews.com/rohlik-founder-duvo-raises-32m-series-a-balderton-enterprise-ai/",
+   "id": "duvo-2025-12-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Duvo",
+   "date": "2026-10-14",
+   "type": "round",
+   "event": "$32M Series A announced, led by Balderton Capital",
+   "source_url": "https://techfundingnews.com/rohlik-founder-duvo-raises-32m-series-a-balderton-enterprise-ai/",
+   "id": "duvo-2026-10-14-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Edelbyte",
+   "date": "2026-11-11",
+   "type": "round",
+   "event": "$70M Seed and Series A announced, led by Sequoia Capital, Quiet Capital",
+   "source_url": "https://www.crowdfundinsider.com/?p=322983",
+   "id": "edelbyte-2026-11-11-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "EloElo Group",
+   "date": "2025-04",
+   "type": "round",
+   "event": "Series B of about $13.5M led by Play Ventures",
+   "source_url": "https://india.entrepreneur.com/?p=4258",
+   "id": "eloelo-group-2025-04-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "EloElo Group",
+   "date": "2026-11-04",
+   "type": "round",
+   "event": "$80M Series C announced, led by Hornbill Capital, NBCUniversal",
+   "source_url": "https://yourstory.com/2026/11/eloelo-group-raises-80-million-series-c-led-by-hornbill-capital-nbcuniversal",
+   "id": "eloelo-group-2026-11-04-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Embo",
+   "date": "2026-11-23",
+   "type": "round",
+   "event": "$110M Seed announced, led by Andreessen Horowitz (a16z)",
+   "source_url": "https://a16z.com/announcement/investing-in-embo/",
+   "id": "embo-2026-11-23-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Fission",
+   "date": "2026-10-15",
+   "type": "round",
+   "event": "$10M Series A announced, led by Pantera Capital",
+   "source_url": "https://www.thesaasnews.com/news/fission-raises-10m-series-a/",
+   "id": "fission-2026-10-15-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Flapping Airplanes",
+   "date": "2026-01",
+   "type": "round",
+   "event": "$180M seed at $1.5B valuation",
+   "source_url": "https://techfundingnews.com/flapping-airplanes-raises-1b-at-6b-from-index-and-lux-to-make-every-ai-chip-work-harder/",
+   "id": "flapping-airplanes-2026-01-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Flapping Airplanes",
+   "date": "2026-10-21",
+   "type": "round",
+   "event": "$1B Series A announced, led by Index Ventures, Lux Capital",
+   "source_url": "https://techfundingnews.com/flapping-airplanes-raises-1b-at-6b-from-index-and-lux-to-make-every-ai-chip-work-harder/",
+   "id": "flapping-airplanes-2026-10-21-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Footprint",
+   "date": "2026-09-22",
+   "type": "round",
+   "event": "$25M Series B announced, led by QED Investors",
+   "source_url": "https://ffnews.com/news/footprint-s-series-b-the-race-for-time-and-memory-3e22d3fd",
+   "id": "footprint-2026-09-22-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Formal",
+   "date": "2026-12-08",
+   "type": "round",
+   "event": "$35M Series A announced, led by Andreessen Horowitz (a16z)",
+   "source_url": "https://a16z.com/announcement/investing-in-formal/",
+   "id": "formal-2026-12-08-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Fractile",
+   "date": "2026-11-11",
+   "type": "round",
+   "event": "$720M Series C announced, led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, Redpoint",
+   "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
+   "id": "fractile-2026-11-11-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Gamow Labs",
+   "date": "2026-12-09",
+   "type": "round",
+   "event": "$13.5M Pre-seed announced, led by Gradient Ventures",
+   "source_url": "https://variant.fund/articles/investing-gamow-labs/",
+   "id": "gamow-labs-2026-12-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Grass",
+   "date": "2026-09-29",
+   "type": "round",
+   "event": "funding round announced",
+   "source_url": "https://multicoin.capital/2026/09/29/the-read-layer-for-machine-intelligence/",
+   "id": "grass-2026-09-29-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Guava",
+   "date": "2026-11-04",
+   "type": "round",
+   "event": "$12.5M Seed announced, led by Acrew Capital",
+   "source_url": "https://fintech.global/2026/11/06/guava-secures-12-5m-for-high-stakes-voice-ai-calls/",
+   "id": "guava-2026-11-04-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Hercules",
+   "date": "2026-12-09",
+   "type": "round",
+   "event": "$41M Series A announced, led by General Catalyst",
+   "source_url": "https://hercules.app/blog/series-a",
+   "id": "hercules-2026-12-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Imprint",
+   "date": "2025-12",
+   "type": "round",
+   "event": "$150M Series D at $1.2B valuation.",
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/imprint-fintech-cards-130m-funding-round-1-9bn-valuation",
+   "id": "imprint-2025-12-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Imprint",
+   "date": "2026-11-13",
+   "type": "round",
+   "event": "$130M funding round announced, led by Khosla Ventures",
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/imprint-fintech-cards-130m-funding-round-1-9bn-valuation",
+   "id": "imprint-2026-11-13-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Index Industries",
+   "date": "2026-11-10",
+   "type": "round",
+   "event": "$50M Seed announced, led by Lightspeed Venture Partners",
+   "source_url": "https://crypto.news/crypto-vc-funding-project-faro-index-industries/",
+   "id": "index-industries-2026-11-10-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "infiniFi",
+   "date": "2026-09-23",
+   "type": "round",
+   "event": "More than $3M Seed announced, led by Electric Capital",
+   "source_url": "https://fundraiseinsider.com/blog/electric-capital-leads-infinifis-3m-seed-ahead-of-q4-tge/",
+   "id": "infinifi-2026-09-23-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Instinct",
+   "date": "2026-09-28",
+   "type": "round",
+   "event": "$1B Series C announced",
+   "source_url": "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation",
+   "id": "instinct-2026-09-28-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Isomorphic Labs",
+   "date": "2026-11-17",
+   "type": "round",
+   "event": "$5B Series C announced, led by Greenoaks, Sequoia Capital",
+   "source_url": "https://techfundingnews.com/deepmind-spinout-isomorphic-labs-lands-5b-series-c-to-take-ai-designed-medicines-into-the-clinic/",
+   "id": "isomorphic-labs-2026-11-17-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Jeeves",
+   "date": "2022",
+   "type": "round",
+   "event": "$180M Series C led by Tencent at $2.1B valuation",
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/jeeves-110m-series-c1-funding-round-stablecoins",
+   "id": "jeeves-2022-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Jeeves",
+   "date": "2026-10-01",
+   "type": "round",
+   "event": "$110M Series C-1 announced, led by CoinFund",
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/jeeves-110m-series-c1-funding-round-stablecoins",
+   "id": "jeeves-2026-10-01-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Kontempo",
+   "date": "2026-10-06",
+   "type": "round",
+   "event": "$10.5M Series A announced, led by Portage, IGNIA",
+   "source_url": "https://portageinvest.com/news/kontempo-raises-10-5-million-in-series-a-funding-to-build-the-ai-powered-operating-system-for-industrial-credit",
+   "id": "kontempo-2026-10-06-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "LangChain",
+   "date": "2025",
+   "type": "round",
+   "event": "$125M round led by IVP at a $1.25B valuation",
+   "source_url": "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+   "id": "langchain-2025-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "LangChain",
+   "date": "2026-11-13",
+   "type": "round",
+   "event": "$300M Series C announced, led by CapitalG",
+   "source_url": "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+   "id": "langchain-2026-11-13-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Lion Bio",
+   "date": "2026-11-05",
+   "type": "round",
+   "event": "$6M Pre-seed announced, led by South Park Commons",
+   "source_url": "https://www.southparkcommons.com/news/why-spc-invested-in-lion-bio",
+   "id": "lion-bio-2026-11-05-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Machenta",
+   "date": "2026-10-27",
+   "type": "round",
+   "event": "$40M Seed announced, led by Creandum, Union Square Ventures",
+   "source_url": "https://creandum.com/stories/backing-machenta",
+   "id": "machenta-2026-10-27-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Manicule",
+   "date": "2026-10-30",
+   "type": "round",
+   "event": "$1.3M Seed announced, led by Y Combinator, Broom Ventures",
+   "source_url": "https://americanbazaaronline.com/2026/10/30/two-indian-american-18-year-olds-skipped-indias-engineering-race-and-raise-1-3m-in-silicon-valley-491167/",
+   "id": "manicule-2026-10-30-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Marble",
+   "date": "2026-11-17",
+   "type": "round",
+   "event": "$5.5M Seed announced, led by Contrary",
+   "source_url": "https://www.restive.com/blog/why-we-invested-in-marble",
+   "id": "marble-2026-11-17-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Marble Imaging",
+   "date": "2024",
+   "type": "round",
+   "event": "€650K pre-seed",
+   "source_url": "https://runtimewire.com/article/marble-imaging-raises-6m-cherry-ventures-satellite-constellation",
+   "id": "marble-imaging-2024-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Marble Imaging",
+   "date": "2025-12",
+   "type": "round",
+   "event": "€5.3M seed led by High-Tech Gruenderfonds",
+   "source_url": "https://runtimewire.com/article/marble-imaging-raises-6m-cherry-ventures-satellite-constellation",
+   "id": "marble-imaging-2025-12-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Marble Imaging",
+   "date": "2026-11-09",
+   "type": "round",
+   "event": "Seed extension announced, led by Cherry Ventures",
+   "source_url": "https://runtimewire.com/article/marble-imaging-raises-6m-cherry-ventures-satellite-constellation",
+   "id": "marble-imaging-2026-11-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Marlowe",
+   "date": "2026-11-24",
+   "type": "round",
+   "event": "$277M Seed announced, led by Accel, Bessemer Venture Partners, Altimeter, Atreides, Eclipse, Journey, Valor",
+   "source_url": "https://www.datacenterdynamics.com/en/news/ai-cloud-startup-marlowe-secures-277m-in-seed-funding/",
+   "id": "marlowe-2026-11-24-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Meanwhile",
+   "date": "2026-10-08",
+   "type": "round",
+   "event": "$37.5M funding round announced, led by Bain Capital Crypto",
+   "source_url": "https://theblock.co/news/deals/2026-10-09-sam-altman-backed-bitcoin-life-insurer-meanwhile-raises-37-5-million-round-led-by-bain-capital-crypto-418131",
+   "id": "meanwhile-2026-10-08-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mecka",
+   "date": "2025-08",
+   "type": "round",
+   "event": "$8M seed",
+   "source_url": "https://cryptobriefing.com/mecka-raises-60m-series-b-sequoia/",
+   "id": "mecka-2025-08-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mecka",
+   "date": "2025-11",
+   "type": "round",
+   "event": "First part of a $60M Series A",
+   "source_url": "https://cryptobriefing.com/mecka-raises-60m-series-b-sequoia/",
+   "id": "mecka-2025-11-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mecka",
+   "date": "2026-10-07",
+   "type": "round",
+   "event": "$60M Series B announced, led by Sequoia Capital",
+   "source_url": "https://www.unite.ai/mecka-raises-60m-series-b-to-scale-robot-data-and-deployment/",
+   "id": "mecka-2026-10-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mecka",
+   "date": "2026-12-09",
+   "type": "round",
+   "event": "$126M Series C announced, led by Lightspeed Venture Partners",
+   "source_url": "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/",
+   "id": "mecka-2026-12-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mercor",
+   "date": "2026-11-10",
+   "type": "round",
+   "event": "$750M Series D announced",
+   "source_url": "https://techstartups.com/2026/11/11/mercor-raises-750m-at-20b-valuation-doubling-its-worth-in-just-over-a-year-with-backing-from-nvidia-salesforce",
+   "id": "mercor-2026-11-10-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mint Security",
+   "date": "2026-12-01",
+   "type": "round",
+   "event": "$35M Series A announced",
+   "source_url": "https://unite.ai/mint-security-announces-35m-in-funding-and-series-a-for-ai-agent-security",
+   "id": "mint-security-2026-12-01-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mochatrade",
+   "date": "2026-10-27",
+   "type": "round",
+   "event": "$6M Seed announced, led by CoinFund",
+   "source_url": "https://fintech.global/2026/10/27/mochatrade-raises-6m-to-open-us-stocks-to-indian-traders",
+   "id": "mochatrade-2026-10-27-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Model ML",
+   "date": "2026-11-17",
+   "type": "round",
+   "event": "$250M Series B announced, led by General Atlantic, QED Investors",
+   "source_url": "https://ffnews.com/news/model-ml-raises-250m-at-1-5bn-18-months-after-coming-out-of-stealth-8447a9c3",
+   "id": "model-ml-2026-11-17-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Monzo",
+   "date": "2026-12-14",
+   "type": "round",
+   "event": "$500M funding round announced, led by D. E. Shaw Ventures",
+   "source_url": "https://www.gic.com.sg/newsroom/all/monzo-announces-500m-funding-round-at-9-4bn-valuation-to-turbocharge-growth-across-the-uk-and-europe/",
+   "id": "monzo-2026-12-14-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mueon",
+   "date": "2026-10-15",
+   "type": "round",
+   "event": "$65M Series A announced, led by Maverick Silicon",
+   "source_url": "https://www.citybiz.co/article/919860/mueon-raises-65m-series-a-to-optimize-semiconductors-for-ai/",
+   "id": "mueon-2026-10-15-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Multiliquid",
+   "date": "2026-10-15",
+   "type": "round",
+   "event": "$8M Pre-seed and seed announced, led by Polychain Capital",
+   "source_url": "https://chainwire.org/2026/10/15/multiliquid-closes-seed-round-led-by-polychain-with-participation-from-strobe-ventures-cmt-digital-metalayer-ventures-generative-ventures-and-circle-ventures-bringing-total-funding-to-8-million/",
+   "id": "multiliquid-2026-10-15-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Mural",
+   "date": "2026-10-20",
+   "type": "round",
+   "event": "$15M Series A announced, led by Tether",
+   "source_url": "https://crypto.news/tether-leads-15m-mural-ai-payments-funding/",
+   "id": "mural-2026-10-20-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Navra",
+   "date": "2026-10-06",
+   "type": "round",
+   "event": "$19M Series A announced, led by Ribbit Capital",
+   "source_url": "https://cryptobriefing.com/navra-raises-19m-series-a-ribbit-capital/",
+   "id": "navra-2026-10-06-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Noeri",
+   "date": "2026-11-16",
+   "type": "round",
+   "event": "$110M funding round announced, led by Menlo Ventures",
+   "source_url": "https://geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri",
+   "id": "noeri-2026-11-16-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Northstar Security",
+   "date": "2026-10-28",
+   "type": "round",
+   "event": "$7M Seed announced, led by Wing Venture Capital",
+   "source_url": "https://pulse2.com/northstar-security-raises-7-million-seed-funding-led-by-wing-venture-capital/",
+   "id": "northstar-security-2026-10-28-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Numeral",
+   "date": "2026-09-23",
+   "type": "round",
+   "event": "$100M Series C announced, led by Insight Partners",
+   "source_url": "https://www.numeral.com/blog/series-c",
+   "id": "numeral-2026-09-23-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Nyquis",
+   "date": "2026-11-05",
+   "type": "round",
+   "event": "$6.3M Seed announced, led by Gigascale Capital, South Park Commons",
+   "source_url": "https://www.axios.com/2026/11/05/nyquis-seed-grid-monitoring",
+   "id": "nyquis-2026-11-05-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Odoo",
+   "date": "2026-12-09",
+   "type": "round",
+   "event": "Secondary announced",
+   "source_url": "https://www.generalatlantic.com/media-article/odoo-becomes-europes-latest-decacorn-with-e300m-follow-on-investment-from-general-atlantic-and-summit-partners/",
+   "id": "odoo-2026-12-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Outmarket",
+   "date": "2026-09-25",
+   "type": "round",
+   "event": "$34.5M Series B announced, led by SignalFire",
+   "source_url": "https://www.thesaasnews.com/news/outmarket-ai-raises-34-5m-series-b/",
+   "id": "outmarket-2026-09-25-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Paradev",
+   "date": "2026-10-26",
+   "type": "round",
+   "event": "$11.5M Seed announced, led by Union Square Ventures",
+   "source_url": "https://thebridge.jp/2026/10/paradev-superset-yc-parallel-coding-agents-seed-funding",
+   "id": "paradev-2026-10-26-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Pathfinder",
+   "date": "2026-11-02",
+   "type": "round",
+   "event": "$12M Series A announced, led by Portage",
+   "source_url": "https://portageinvest.com/news/pathfinder-raises-12-million-series-a-to-simplify-how-families-use-education-savings-account-funds",
+   "id": "pathfinder-2026-11-02-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Payhawk",
+   "date": "2026-11-18",
+   "type": "round",
+   "event": "$280M Series C announced, led by Goldman Sachs Alternatives",
+   "source_url": "https://www.merchantseye.com/news/goldman-sachs-leads-280m-series-c-investment-round-in-london-based-ai-fintech-pa-7d4dfc1f",
+   "id": "payhawk-2026-11-18-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "PhotonPay",
+   "date": "2026-10-29",
+   "type": "round",
+   "event": "$40M Series C announced, led by Blockchain Capital",
+   "source_url": "https://cointelegraph.com/press-releases/photonpay-raises-40m-series-c-to-scale-its-stablecoin-centric-financial-os",
+   "id": "photonpay-2026-10-29-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "PowerUp Money",
+   "date": "2026-11-03",
+   "type": "round",
+   "event": "$10M funding round announced, led by Flourish Ventures",
+   "source_url": "https://yourstory.com/2026/11/powerup-money-raises-10m-expand-ai-led-wealth-management-india",
+   "id": "powerup-money-2026-11-03-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Preference Model",
+   "date": "2026-10-07",
+   "type": "round",
+   "event": "$16M Seed announced, led by Andreessen Horowitz (a16z)",
+   "source_url": "https://dealroom.co/news/160734-a16z-leads-16m-seed-for-ai-data-startup-preference-model/",
+   "id": "preference-model-2026-10-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Prism",
+   "date": "2026-10-16",
+   "type": "round",
+   "event": "funding round announced",
+   "source_url": "https://variant.fund/articles/investing-in-prism/",
+   "id": "prism-2026-10-16-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Proto",
+   "date": "2026-12-08",
+   "type": "round",
+   "event": "$5M Seed announced, led by Multicoin Capital",
+   "source_url": "https://multicoin.capital/2026/12/08/real-world-metrics/",
+   "id": "proto-2026-12-08-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Q.security",
+   "date": "2026-11-23",
+   "type": "round",
+   "event": "$11.5M Seed announced, led by Castle Island Ventures",
+   "source_url": "https://pulse2.com/q-security-launches-with-11-5-million-to-help-enterprises-modernize-cryptography/",
+   "id": "q-security-2026-11-23-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Qvyon Technologies",
+   "date": "2026-11-12",
+   "type": "round",
+   "event": "$8M Seed announced",
+   "source_url": "https://betakit.com/qvyon-technologies-emerges-from-stealth-with-8-million-usd-to-prepare-physical-ai-for-dangerous-edge-cases/",
+   "id": "qvyon-technologies-2026-11-12-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Raven",
+   "date": "2024",
+   "type": "round",
+   "event": "Seed of $2.7M at a $25M valuation led by Hack VC, with Wintermute Ventures and angels.",
+   "source_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-backed-raven-raises-funding-152400207.html",
+   "id": "raven-2024-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Raven",
+   "date": "2026-09-29",
+   "type": "round",
+   "event": "Strategic round announced",
+   "source_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-backed-raven-raises-funding-152400207.html",
+   "id": "raven-2026-09-29-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Rocker",
+   "date": "2026-10-28",
+   "type": "round",
+   "event": "$12.85M funding round announced, led by Greycroft",
+   "source_url": "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant",
+   "id": "rocker-2026-10-28-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Roger Healthcare",
+   "date": "2026-12-03",
+   "type": "round",
+   "event": "$24.5M Series A announced, led by M13",
+   "source_url": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/",
+   "id": "roger-healthcare-2026-12-03-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Rogo",
+   "date": "2026-04",
+   "type": "round",
+   "event": "$160M Series D led by Kleiner Perkins, reportedly at $2B valuation.",
+   "source_url": "https://traded.co/vc/articles/rogo-raises-400m-series-e-at-a-3-75b-valuation-co-led-by-bessemer-and-general-catalyst/",
+   "id": "rogo-2026-04-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Rogo",
+   "date": "2026-12-10",
+   "type": "round",
+   "event": "$400M Series E announced, led by Bessemer Venture Partners, General Catalyst",
+   "source_url": "https://cryptobriefing.com/rogo-raises-400-million-series-e/",
+   "id": "rogo-2026-12-10-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Rox AI",
+   "date": "2026-11-12",
+   "type": "round",
+   "event": "$100M Series B announced, led by General Catalyst, March Capital",
+   "source_url": "https://www.finsmes.com/2026/11/rox-raises-100m-in-series-b-funding.html",
+   "id": "rox-ai-2026-11-12-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Salience Labs",
+   "date": "2026-10-14",
+   "type": "round",
+   "event": "$125M Series B announced, led by Bullhound Capital",
+   "source_url": "https://siliconangle.com/2026/10/14/salience-labs-raises-125m-in-funding-after-showcasing-worlds-most-advanced-fully-optical-circuit-switching-tech/",
+   "id": "salience-labs-2026-10-14-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Sarwa",
+   "date": "2026-05",
+   "type": "other",
+   "event": "Client assets passed $1B.",
+   "source_url": "https://portageinvest.com/news/sarwa-raises-us-40-million-in-portage-led-series-c-after-passing-us-1-billion-in-client-assets",
+   "id": "sarwa-2026-05-other",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Sarwa",
+   "date": "2026-12-07",
+   "type": "round",
+   "event": "$40M Series C announced, led by Portage",
+   "source_url": "https://portageinvest.com/news/sarwa-raises-us-40-million-in-portage-led-series-c-after-passing-us-1-billion-in-client-assets",
+   "id": "sarwa-2026-12-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Sava",
+   "date": "2026-10-29",
+   "type": "round",
+   "event": "$10M funding round announced, led by Gradient Ventures",
+   "source_url": "https://pulse2.com/sava-raises-10-million-and-launches-ai-native-nevada-chartered-trust-company",
+   "id": "sava-2026-10-29-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "SCRYPT",
+   "date": "2026-11-19",
+   "type": "round",
+   "event": "Strategic investment announced, led by Tether",
+   "source_url": "https://www.crowdfundinsider.com/2026/11/323807-tether-invests-in-stablecoin-trading-platform-scrypt/",
+   "id": "scrypt-2026-11-19-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Sierra",
+   "date": "2026-11-23",
+   "type": "round",
+   "event": "$1.75B Series F announced, led by Greenoaks, Lightspeed Venture Partners",
+   "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+   "id": "sierra-2026-11-23-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Solink",
+   "date": "2026-10-29",
+   "type": "round",
+   "event": "More than $100M funding round announced, led by Vertu Capital",
+   "source_url": "https://www.unite.ai/solink-secures-100m-plus-led-by-vertu-capital-for-ai-vision-growth/",
+   "id": "solink-2026-10-29-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Spiko",
+   "date": "2025-07",
+   "type": "round",
+   "event": "$22M Series A led by Index Ventures",
+   "source_url": "https://thenextweb.com/news/spiko-90m-series-b-nea-tokenised-cash-funds",
+   "id": "spiko-2025-07-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Spiko",
+   "date": "2026-10-06",
+   "type": "round",
+   "event": "$90M Series B announced, led by NEA",
+   "source_url": "https://thenextweb.com/news/spiko-90m-series-b-nea-tokenised-cash-funds",
+   "id": "spiko-2026-10-06-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Spill Games",
+   "date": "2026-10-14",
+   "type": "round",
+   "event": "$10.5M Series A announced, led by Elevation Capital",
+   "source_url": "https://inc42.com/buzz/spill-games-raises-10-5-mn-to-scale-ai-led-mobile-gaming-studio/",
+   "id": "spill-games-2026-10-14-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "SuperMe",
+   "date": "2024",
+   "type": "launch",
+   "event": "Founded by Casey Winters and Ludo Antonov.",
+   "source_url": "https://techcrunch.com/2026/10/29/superme-raises-20m-for-its-network-of-ai-expert-profiles/",
+   "id": "superme-2024-launch",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "SuperMe",
+   "date": "2026-10-29",
+   "type": "round",
+   "event": "$20M Series A announced, led by Forerunner Ventures",
+   "source_url": "https://techcrunch.com/2026/10/29/superme-raises-20m-for-its-network-of-ai-expert-profiles/",
+   "id": "superme-2026-10-29-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Supertake",
+   "date": "2026-11-24",
+   "type": "round",
+   "event": "$20M Seed announced, led by Adjacent",
+   "source_url": "https://ventureburn.com/supertake-raises-20-million-ai-agents-stock-portfolios/",
+   "id": "supertake-2026-11-24-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Tacit Labs",
+   "date": "2026-12-10",
+   "type": "round",
+   "event": "$48M Series A announced, led by Sequoia Capital, Andreessen Horowitz (a16z)",
+   "source_url": "https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier",
+   "id": "tacit-labs-2026-12-10-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Tano",
+   "date": "2026-11-11",
+   "type": "round",
+   "event": "$4M Seed announced, led by Cherry Ventures",
+   "source_url": "https://tech.eu/2026/11/11/cherry-ventures-backs-tano-with-4m-to-challenge-the-traditional-influencer-agency-model/",
+   "id": "tano-2026-11-11-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Town",
+   "date": "2026-06",
+   "type": "round",
+   "event": "$55M Series A at public launch",
+   "source_url": "https://thenextweb.com/news/town-108m-series-b-1b-valuation-ai-assistants",
+   "id": "town-2026-06-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Town",
+   "date": "2026-10-19",
+   "type": "round",
+   "event": "$108M Series B announced, led by Menlo Ventures, Forerunner Ventures",
+   "source_url": "https://thenextweb.com/news/town-108m-series-b-1b-valuation-ai-assistants",
+   "id": "town-2026-10-19-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Ultra Robotics",
+   "date": "2026-10-09",
+   "type": "round",
+   "event": "$62M Series A announced, led by Framework Ventures",
+   "source_url": "https://framework.ventures/writings/ultra-raises-62-million-for-fast-growing-robots-as-a-service-business-announces-tie-up-with-ai-research-firm-physical-intelligence",
+   "id": "ultra-robotics-2026-10-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Uranium Digital",
+   "date": "2024-12",
+   "type": "round",
+   "event": "$1.7M pre-seed",
+   "source_url": "https://cryptobriefing.com/uranium-digital-raises-series-a-tokenized-uranium/",
+   "id": "uranium-digital-2024-12-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Uranium Digital",
+   "date": "2025-03",
+   "type": "round",
+   "event": "$6.1M seed",
+   "source_url": "https://cryptobriefing.com/uranium-digital-raises-series-a-tokenized-uranium/",
+   "id": "uranium-digital-2025-03-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Uranium Digital",
+   "date": "2026-11-05",
+   "type": "round",
+   "event": "$16.5M Series A announced, led by Blockchain Capital",
+   "source_url": "https://cryptobriefing.com/uranium-digital-raises-series-a-tokenized-uranium/",
+   "id": "uranium-digital-2026-11-05-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Valkai",
+   "date": "2026-12-09",
+   "type": "round",
+   "event": "Series C announced, led by Andreessen Horowitz (a16z)",
+   "source_url": "https://sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients",
+   "id": "valkai-2026-12-09-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Variational",
+   "date": "2026-11-18",
+   "type": "round",
+   "event": "$110M Series B announced, led by Bain Capital Crypto",
+   "source_url": "https://cryptobriefing.com/variational-raises-110m-bain-capital-crypto/",
+   "id": "variational-2026-11-18-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Warp Sciences",
+   "date": "2026-10-22",
+   "type": "round",
+   "event": "$215M Series A announced, led by Lightspeed Venture Partners",
+   "source_url": "https://news.bgov.com/pharma-and-life-sciences/ex-openai-science-head-launches-startup-with-215-million",
+   "id": "warp-sciences-2026-10-22-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Wealthsimple",
+   "date": "2026-10-27",
+   "type": "round",
+   "event": "funding round announced, led by GIC",
+   "source_url": "https://www.gic.com.sg/newsroom/all/wealthsimple-raises-425-million-led-by-gic-at-13-8-billion-valuation-to-accelerate-growth/",
+   "id": "wealthsimple-2026-10-27-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "Zenzap",
+   "date": "2026-10-15",
+   "type": "round",
+   "event": "$33M Series A announced, led by Bessemer Venture Partners, Lightspeed Venture Partners",
+   "source_url": "https://www.thesaasnews.com/news/zenzap-raises-33m-series-a/",
+   "id": "zenzap-2026-10-15-round",
+   "checked": "2026-12-15"
+  },
+  {
+   "company": "ZFunds",
+   "date": "2026-12-12",
+   "type": "round",
+   "event": "Series A announced, led by Elevation Capital",
+   "source_url": "https://productgrowth.in/news/2026-12-12/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup/",
+   "id": "zfunds-2026-12-12-round",
+   "checked": "2026-12-15"
+  }
+ ]
+}

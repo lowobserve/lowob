@@ -21,16 +21,10 @@ https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
   Content-Security-Policy: form-action 'none'; connect-src 'self'
 
+# noindex for these files comes from the /research/:article/data/* rule below; setting it here too sends it twice.
 /research/ground-control/data/*
-  X-Robots-Tag: noindex
   Access-Control-Allow-Origin: *
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
-
-# The data page itself is an ordinary page and should be indexed; the files under it stay noindex.
-/research/ground-control/data/
-  ! X-Robots-Tag
-/research/ground-control/data/index.html
-  ! X-Robots-Tag
 
 # Agent-readable text: open to browser-based agents.
 /llms.txt
@@ -62,6 +56,17 @@ https://:version.:subdomain.workers.dev/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /research/:article/data/*
+  X-Robots-Tag: noindex
+
+# The data page itself is an ordinary page and should be indexed; the files under it stay noindex.
+# Must come after the rule above, or that rule puts the header back.
+/research/ground-control/data/
+  ! X-Robots-Tag
+/research/ground-control/data/index.html
+  ! X-Robots-Tag
+
+# Only there to power the groundcontrol search box.
+/research/ground-control/search-v2.json
   X-Robots-Tag: noindex
 
 # Text files: declare UTF-8 so browsers do not garble characters like · and —.
