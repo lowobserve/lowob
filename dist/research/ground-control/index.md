@@ -1,4 +1,4 @@
-<!-- groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools | https://lowob.com/research/ground-control/ | updated 2026-12-15 -->
+<!-- groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools | https://lowob.com/research/ground-control/ | updated 2026-12-16 -->
 # The front page for frontier technology.
 
 AI, software, SaaS, data, digital assets, fintech, media and commerce, across every industry. Dates, prices, tools and research for anyone choosing a tool or looking for resources.
@@ -7,8 +7,8 @@ AI, software, SaaS, data, digital assets, fintech, media and commerce, across ev
 
 ## Where 2027 happens
 
-- [All 516 events](https://lowob.com/research/ground-control/calendar/)
-516 events in 153 cities. Pick a city, or drag the globe.
+- [All 759 events](https://lowob.com/research/ground-control/calendar/)
+759 events in 187 cities. Pick a city, or drag the globe.
 
 ### Coming up everywhere
 
@@ -16,32 +16,32 @@ AI, software, SaaS, data, digital assets, fintech, media and commerce, across ev
 - [Jan 6–9 Media CES 2027 Las Vegas · From $350](https://lowob.com/research/ground-control/events/ces-2027/)
 - [Jan 6–10 General LA Art Show 2027 Los Angeles](https://www.laconventioncenter.com/events/detail/la-art-show-2027)
 - [Jan 8–10 Media 1 Billion Followers Summit 2027 Dubai](https://lowob.com/research/ground-control/events/1-billion-followers-summit-2027/)
-- [Jan 10–12 Ecommerce NRF 2027: Retail's Big Show New York](https://lowob.com/research/ground-control/events/nrf-2027/)
+- [Jan 10–12 Ecommerce NRF 2027: Retail's Big Show New York · Free to $3,800](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Jan 11–13 Ecommerce ICR Conference 2027 Orlando](https://lowob.com/research/ground-control/events/icr-conference-2027/)
+- [Jan 12 Media ADWEEK House: Retail Media Summit 2027 New York](https://event.adweek.com/retail-media-summit-2027)
 - [Jan 13–15 Digital assets / Web3 CfC St. Moritz 2027 St. Moritz](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
 - [Jan 14–17 Media Podfest Expo 2027 Orlando](https://lowob.com/research/ground-control/events/podfest-expo-2027/)
+- [Jan 16 Digital assets / Web3 BitcoinDay Naples 2027 Naples](https://bitcoinday.io/)
 - [Jan 18–21 Media Content Americas 2027 Miami](https://lowob.com/research/ground-control/events/content-americas-2027/)
 - [Jan 18–19 Media Pocket Gamer Connects London 2027 London](https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/)
-- [Jan 18–21 Digital assets / Web3 The Hub Davos 2027 Davos](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
-- [Jan 18–22 General World Economic Forum Annual Meeting 2027 Davos-Klosters](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/)
+- [Jan 18–21 Digital assets / Web3 The Hub Davos 2027 Davos · By invitation](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
+- [Jan 18–22 General World Economic Forum Annual Meeting 2027 Davos-Klosters · By invitation](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/)
 - [Jan 19–21 Media MIDEM 2027 Cannes](https://lowob.com/research/ground-control/events/midem-2027/)
+- [Jan 19–22 Ecommerce Commerce Roundtable Roadshow Los Angeles 2027 Los Angeles · From $100](https://commerceroundtable.com/roadshow)
+- [Jan 21–31 Media Sundance Film Festival 2027 Boulder](https://www.sundance.org/)
 - [Jan 25–27 General Customer Contact Week Orlando 2027 Orlando](https://lowob.com/research/ground-control/events/customer-contact-week-orlando-2027/)
-- [Jan 25–27 General Cybertech Global Tel Aviv 2027 Tel Aviv](https://lowob.com/research/ground-control/events/cybertech-global-tel-aviv-2027/)
+- [Jan 25–27 General Cybertech Global Tel Aviv 2027 Tel Aviv · Free to $1,400](https://lowob.com/research/ground-control/events/cybertech-global-tel-aviv-2027/)
 - [Jan 25–26 Fintech ITC London 2027 London](https://lowob.com/research/ground-control/events/itc-london-2027/)
 - [Jan 26–28 Media Affiliate Summit West 2027 Las Vegas · Free](https://lowob.com/research/ground-control/events/affiliate-summit-west-2027/)
 - [Jan 26–27 Digital assets / Web3 BlockDown Dubai 2027 Dubai](https://lowob.com/research/ground-control/events/blockdown-dubai-2027/)
-- [Jan 26 Digital assets / Web3 TOK27: Tokenisation, Stablecoins and the Future of Global Markets London](https://lowob.com/research/ground-control/events/tok27-2027/)
-- [Jan 26–28 Ecommerce WORLDEF Dubai 2027 Dubai](https://lowob.com/research/ground-control/events/worldef-dubai-2027/)
+- [Jan 26 Digital assets / Web3 TOK27: Tokenisation, Stablecoins and the Future of Global Markets London · From £345](https://lowob.com/research/ground-control/events/tok27-2027/)
+- [Jan 26–28 Ecommerce WORLDEF Dubai 2027 Dubai · Free to $1,299](https://lowob.com/research/ground-control/events/worldef-dubai-2027/)
 - [Jan 27–28 Media Creator Economy Live West 2027 Las Vegas](https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/)
+- [Jan 27 General Product-Led Summit Washington 2027 Washington](https://world.productledalliance.com/)
+- [Jan 27–29 Fintech FinTech Islands FiX27 2027 St. Philip · From $1,495](https://fintechislands.com)
 - [Jan 29–30 Digital assets / Web3 Plan B Forum El Salvador 2027 San Salvador](https://lowob.com/research/ground-control/events/plan-b-forum-el-salvador-2027/)
 - [Jan 30–31 AI FOSDEM 2027 Brussels](https://lowob.com/research/ground-control/events/fosdem-2027/)
-- [Jan 30–31 General Sharjah Entrepreneurship Festival 2027 Sharjah](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/)
-- [Jan 31–Feb 3 General Web Summit Qatar 2027 Doha](https://lowob.com/research/ground-control/events/web-summit-qatar-2027/)
-- [Feb 1–3 Digital assets / Web3 Consensus Hong Kong 2027 Hong Kong · From $699](https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/)
-- [Feb 1–2 Digital assets / Web3 Digital Assets Forum London 2027 (DAF4) London](https://lowob.com/research/ground-control/events/digital-assets-forum-london-2027/)
-- [Feb 1–3 Media IAB Annual Leadership Meeting (ALM) 2027 San Antonio · From $3,495](https://lowob.com/research/ground-control/events/iab-annual-leadership-meeting-2027/)
-- [Feb 1 Digital assets / Web3 Liquidity 2027 (LTP Liquidity Summit) Hong Kong](https://lowob.com/research/ground-control/events/liquidity-2027/)
-- [Feb 1–3 General SuperReturn North America 2027 Hollywood](https://lowob.com/research/ground-control/events/superreturn-north-america-2027/)
+- [Jan 30–31 General Sharjah Entrepreneurship Festival 2027 Sharjah · From AED 49](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/)
 Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All sources
 
 - [AI · 2027 Outlook · 14-minute read AI in 2027: The Money Moves From Building to Proving Where AI budgets go next, and what buyers will ask you to prove. Gartner forecasts about $4 trillion of AI spending in 2027, and 59% of it goes to infrastructure. Most companies now run AI agents in some form, but few run them without a human finishing the job. For: Founders and budget owners](https://lowob.com/research/ai-budgets-2027/)
@@ -175,7 +175,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 
 ## Happening
 
-- [All 516](https://lowob.com/research/ground-control/calendar/)
+- [All 759](https://lowob.com/research/ground-control/calendar/)
 - [Jan 6 CES 2027 Las Vegas, NV Marketing](https://lowob.com/research/ground-control/events/ces-2027/)
 - [Jan 10 NRF 2027: Retail's Big Show New York Commerce](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Jan 13 CfC St. Moritz 2027 St. Moritz Web3](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
@@ -234,9 +234,9 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 - [Enterprise systems The Enterprise Brain in 2027: Buyers Start Paying for Context Why buyers will pay for context as well as models.](https://lowob.com/research/enterprise-context-layer-2027/)
 - [Capital Raising in 2027: What VCs and Family Offices Want Fewer rounds, bigger checks, and a narrow set of funds.](https://lowob.com/research/fundraising-2027-vc-family-offices/)
 - [Marketing Marketing in 2027 for Ecommerce: What Deserves More Spend Where the next ecommerce dollar should go.](https://lowob.com/research/marketing-2027-ecommerce/)
-- [Go-to-market B2B Buying in 2027: You’re Picked Before You’re Called Buyers choose a favorite before contacting sales 82% of the time.](https://lowob.com/research/gtm-teams-2027/)
+- [Go-to-market B2B Buying in 2027: You’re Picked Before You’re Called Buyers choose a favorite before contacting sales 82% of the time.](https://lowob.com/research/b2b-buying-2027/)
 - [AI Marketing in 2027 for AI and B2B Software: Win the Shortlist Win the shortlist, then prove the price.](https://lowob.com/research/marketing-2027-ai-b2b-software/)
-- [Go-to-market Being Found in 2027: What AI Answers Actually Cite Most AEO and GEO advice isn’t backed by evidence.](https://lowob.com/research/gtm-teams-2027/)
+- [Go-to-market Being Found in 2027: What AI Answers Actually Cite Most AEO and GEO advice isn’t backed by evidence.](https://lowob.com/research/ai-search-citations-2027/)
 - [Digital assets Marketing in 2027 for Crypto and Web3 Licensed reach, accountable creators.](https://lowob.com/research/marketing-2027-crypto-web3/)
 - [Fintech Marketing in 2027 for Fintech: Trust Is the Channel Trust does the selling in financial services.](https://lowob.com/research/marketing-2027-fintech/)
 - [Local services Marketing in 2027 for Local Service Businesses Answer the phone, earn the recommendation.](https://lowob.com/research/marketing-2027-local-services/)

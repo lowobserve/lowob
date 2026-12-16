@@ -1,4 +1,4 @@
-<!-- groundcontrol Data and Sources | https://lowob.com/research/ground-control/sources/ | updated 2026-12-15 -->
+<!-- groundcontrol Data and Sources | https://lowob.com/research/ground-control/sources/ | updated 2026-12-16 -->
 # Data and sources
 
 What we track, and every source behind it.
@@ -7,7 +7,7 @@ What we track, and every source behind it.
 
 ### Events
 
-516 dated events, by city and field
+759 dated events, by city and field
 
 ### Deadlines
 
