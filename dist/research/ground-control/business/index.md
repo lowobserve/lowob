@@ -17,7 +17,7 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 
 ## Coming up
 
-- [All 128 events](https://lowob.com/research/ground-control/calendar/)
+- [All 130 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 11 ICR Conference 2027 Orlando, FL](https://lowob.com/research/ground-control/events/icr-conference-2027/)
 - [Jan 18 The Hub Davos 2027 Davos](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
 - [Jan 18 World Economic Forum Annual Meeting 2027 Davos-Klosters](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/)
@@ -37,6 +37,7 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 - [Feb 22 B2B Marketing Exchange (B2BMX) West 2027 Carlsbad, CA](https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/)
 - [Feb 22 iConnections Global Alts Miami 2027 Miami Beach, FL](https://lowob.com/research/ground-control/events/iconnections-global-alts-miami-2027/)
 - [Feb 23 ProductCon London 2027 London](https://lowob.com/research/ground-control/events/productcon-london-2027/)
+- [Feb 24 PlatformCon Live Day: SF & Valley 2027 San Francisco, CA](https://platformcon.com)
 - [Feb 25 0100 Vienna 2027 Vienna](https://lowob.com/research/ground-control/events/0100-vienna-2027/)
 - [Mar 1 4YFN 2027 (at MWC Barcelona) Barcelona](https://lowob.com/research/ground-control/events/4yfn-2027/)
 - [Mar 1 Legalweek 2027 New York, NY](https://lowob.com/research/ground-control/events/legalweek-2027/)
@@ -77,7 +78,6 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 - [May 10 UXDX USA 2027 New York, NY](https://lowob.com/research/ground-control/events/uxdx-usa-2027/)
 - [May 11 SaaSiest 2027 Malmö](https://lowob.com/research/ground-control/events/saasiest-2027/)
 - [May 13 EU-Startups Summit 2027 Valletta](https://lowob.com/research/ground-control/events/eu-startups-summit-2027/)
-- [May 18 ABA Risk and Compliance Conference 2027 Baltimore, MD](https://lowob.com/research/ground-control/events/aba-risk-and-compliance-conference-2027/)
 
 ## Tools
 
@@ -91,21 +91,24 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 
 ## Which tool fits the job?
 
-lowob MATCH pairs you with a tool or a dataset, and shows why.
+lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
-- [Answer community questions →](https://lowob.com/research/ground-control/match/)
-- [Start with one AI agent →](https://lowob.com/research/ground-control/match/)
-- [Follow up leads faster →](https://lowob.com/research/ground-control/match/)
-- [Find grants or investors →](https://lowob.com/research/ground-control/match/)
+- [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
+- [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
+- [Plan and create content →](https://lowob.com/research/ground-control/match/#job=write)
+- [Answer customer questions →](https://lowob.com/research/ground-control/match/#job=support)
+- [Connect your apps →](https://lowob.com/research/ground-control/match/#job=auto)
+- [Find an investor →](https://lowob.com/research/ground-control/match/#find=investors)
 - [Find a match](https://lowob.com/research/ground-control/match/)
 
 ## LA and New York
 
-- [All 6](https://lowob.com/research/ground-control/calendar/)
+- [All 7](https://lowob.com/research/ground-control/calendar/)
 - [Feb 22 AI x Bitcoin Investor Week NY](https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-week-2027/)
 - [Mar 1 Legalweek NY](https://lowob.com/research/ground-control/events/legalweek-2027/)
 - [May 2 Milken Institute Global Conference LA](https://lowob.com/research/ground-control/events/milken-institute-global-conference-2027/)
 - [May 10 UXDX USA NY](https://lowob.com/research/ground-control/events/uxdx-usa-2027/)
+- [Jun 24 PlatformCon Live Day New York NY](https://platformcon.com)
 - [Nov 17 World Business Forum New York NY](https://lowob.com/research/ground-control/events/world-business-forum-new-york-2027/)
 - [Dec 8 The AI Summit New York NY](https://lowob.com/research/ground-control/events/the-ai-summit-new-york-2027/)
 
@@ -113,7 +116,7 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 
 - [Front page](https://lowob.com/research/ground-control/)
 - [AI](https://lowob.com/research/ground-control/ai/)
-- [Web3](https://lowob.com/research/ground-control/web3/)
+- [Digital assets / Web3](https://lowob.com/research/ground-control/web3/)
 - [Fintech](https://lowob.com/research/ground-control/fintech/)
 - [Media](https://lowob.com/research/ground-control/media/)
 - [Ecommerce](https://lowob.com/research/ground-control/ecommerce/)

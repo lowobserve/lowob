@@ -34,7 +34,7 @@ if(!window.SSR)(()=>{const n=new Date(),iso=new Intl.DateTimeFormat("en-CA",{yea
  document.addEventListener("keydown",e=>{if(e.key==="Escape")for(const b of document.querySelectorAll('[data-open][aria-expanded="true"]')){document.getElementById(b.dataset.open).classList.remove("open");b.setAttribute("aria-expanded","false");b.focus()}});
  /* search */
  const f=document.getElementById("gcs");if(f){const q=f.querySelector("input"),o=document.getElementById("gcr");let D,at=-1,P;
-  const load=()=>P||(P=fetch("/research/ground-control/search-v2.json?v=20261215").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>D=d).catch(()=>{P=null;D=null}));
+  const load=()=>P||(P=fetch("/research/ground-control/search-v2.json?v=20261216").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>D=d).catch(()=>{P=null;D=null}));
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const hits=()=>{const w=q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);if(!w.length||!D)return[];return D.map(r=>{const n=r[0].toLowerCase(),h=n+" "+r[1].toLowerCase()+" "+(r[3]||"").toLowerCase();if(!w.every(x=>h.includes(x)))return 0;return[w.reduce((a,x)=>a+(n.startsWith(x)?4:(" "+n).includes(" "+x)?3:n.includes(x)?2:0),0)+(r[4]&&day(r[4])<0?-5:0),r]}).filter(Boolean).sort((a,b)=>b[0]-a[0]||a[1][0].length-b[1][0].length).slice(0,8).map(x=>x[1])};
   const draw=()=>{const v=q.value.trim();at=-1;if(!v){o.hidden=true;q.setAttribute("aria-expanded","false");return}

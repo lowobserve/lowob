@@ -1,0 +1,151 @@
+# Directory: F
+
+- [F-Prime Capital](https://lowob.com/research/investors/): Invests in healthcare and technology, with technology covering enterprise software, fintech, frontier tech and crypto.
+- [Fabric Ventures](https://lowob.com/research/investors/): Invests from pre-seed to growth in web3, AI, robotics and fintech, with a 2025 thesis on the machine economy and onchain payments for AI agents.
+- [Factory](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Droids across the software lifecycle.
+- [FactSet](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/): FactSet is a financial data company that provides market data, analytics and AI-assisted research tools to investment professionals.
+- [Faegre Drinker](https://lowob.com/news/eu-ai-act-ai-content-marking-dec-2026/)
+- [Fambot](https://lowob.com/cortex/tools/fambot/): Fambot is an AI assistant that turns school emails, newsletters and calendar updates into one daily plan for parents.
+- [FAME Week Africa](https://lowob.com/research/ground-control/events/fame-week-africa-2027/)
+- [Fantastical](https://lowob.com/cortex/tools/fantastical/): Fantastical is a calendar and tasks app from Flexibits for Apple devices and Windows that creates events from natural-language text.
+- [Fast Company](https://lowob.com/research/newsletter-sponsorship-rates/)
+- [Fastmail](https://lowob.com/cortex/stack/personal-email/): Combines personal email and calendar tools.
+- [Fathom](https://lowob.com/synapse/tools/fathom/): Fathom is an AI notetaker that records, transcribes and summarizes calls on Zoom, Google Meet and Microsoft Teams.
+- [Fathom Analytics](https://lowob.com/synapse/stack/analytics-and-attribution/): Simple privacy-first analytics.
+- [Fayr](https://lowob.com/cortex/stack/co-parenting/): Pairs a shared calendar with expense splitting and records of agreements.
+- [FBI](https://lowob.com/research/security-2027/): Public body
+- [FDA](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/): Public body
+- [FDIC](https://lowob.com/research/sr-26-2-vs-sr-11-7/): Public body
+- [FE International](https://lowob.com/research/content-licensing-2027/)
+- [Featurebase](https://lowob.com/research/ai-customer-service-2027/)
+- [Febraban](https://lowob.com/research/ground-control/events/global-fintech-fest-2027/): Event or organizer
+- [Federal Register](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/): Public body
+- [Federal Reserve](https://lowob.com/research/sr-26-2-vs-sr-11-7/): Public body
+- [FedScoop](https://lowob.com/news/fdic-it-exam-rfi-ai-agents-post-quantum/)
+- [Fei-Fei Li](https://lowob.com/research/top-100-ai-voices-2027/)
+- [Felicis](https://lowob.com/research/investors/): Backs companies starting at seed in AI, cybersecurity and defense, energy and resilience, and health and bio.
+- [Female Founders Fund](https://lowob.com/research/investors/female-founders-fund/): A seed fund that invests only in female-founded companies, from consumer brands and media to vertical AI software, digital health and deep tech.
+- [Fenbushi Capital](https://lowob.com/research/investors/): Backs blockchain startups across infrastructure, CeFi, DeFi and NFTs.
+- [Festival de Cannes](https://lowob.com/research/ground-control/events/marche-du-film-2027/): Event or organizer
+- [Fetch.ai Startup Accelerator](https://lowob.com/research/ground-control/directory/)
+- [FFF Voices](https://lowob.com/research/investors/female-founders-fund/)
+- [FFG](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/): Public body
+- [Fi Series 3+](https://lowob.com/cortex/tools/fi-series-3/): Fi Series 3+ is a GPS dog collar that tracks a dog's location, activity and behavior through the Fi app.
+- [FIA](https://lowob.com/research/ground-control/events/fia-boca-2027/): Event or organizer
+- [FIDO Alliance](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Fiducia](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)
+- [Fierce Biotech](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Fierce Healthcare](https://lowob.com/research/investors/general-catalyst/)
+- [Fifth Wall](https://lowob.com/research/investors/): Invests only in technology for the built environment: software, fintech and climate tools for owning, building and running real estate.
+- [Figma](https://lowob.com/research/credit-based-pricing/): Interface design and prototyping.
+- [Figma Make](https://lowob.com/synapse/stack/ai-app-builders/): Prompt-to-prototype inside Figma.
+- [Figment Capital](https://lowob.com/research/investors/): Backs teams building the rails, markets and consumer apps that would make blockchains the default infrastructure for moving value.
+- [Figure AI](https://lowob.com/news/cmi-b2b-content-trends-2026/): Figure AI is a robotics company developing general-purpose humanoid robots.
+- [FII Institute](https://lowob.com/research/ground-control/events/fii-priority-miami-2027/)
+- [Fika Ventures](https://lowob.com/research/investors/): Backs early B2B software companies run by founders with deep expertise in their industry.
+- [Filecoin](https://lowob.com/research/ground-control/deadlines/)
+- [Filecoin Foundation](https://lowob.com/research/ground-control/deadlines/)
+- [Fin](https://lowob.com/synapse/tools/fin/): An AI support agent with a public price per outcome, on any help desk.
+- [Fin AI Agent](https://lowob.com/synapse/tools/fin/): An AI support agent with a public price per outcome, on any help desk.
+- [Fin Capital](https://lowob.com/research/investors/): Backs B2B software sold to banks, insurers and asset managers, from pre-seed to pre-IPO.
+- [Finance Magnates](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [The Financial Brand](https://lowob.com/research/ground-control/events/the-financial-brand-forum-2027/): Event or organizer
+- [Financial Conduct Authority](https://lowob.com/research/selling-ai-agents-uk-financial-services/): Public body
+- [Financial Global](https://lowob.com/research/ground-control/events/tok27-2027/): Event or organizer
+- [Financial Modeling Prep](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
+- [Financial Services Agency of Japan](https://lowob.com/research/ground-control/events/japan-fintech-week-2027/): Public body
+- [Financial Times](https://lowob.com/research/ai-startup-valuations-2026/)
+- [The Finanser](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [FinCEN](https://lowob.com/research/restricted-category-ad-rules-by-platform-2027/): Public body
+- [Finextra](https://lowob.com/research/ground-control/events/ebaday-2027/)
+- [Finimize](https://lowob.com/research/ai-search-citations-2027/)
+- [FinovateSpring](https://lowob.com/research/ground-control/events/finovatespring-2027/)
+- [FINRA](https://lowob.com/research/finra-ai-guidance-2026/): Public body
+- [Fintech AI Innovation Grants](https://lowob.com/research/ground-control/directory/)
+- [Fintech Americas](https://lowob.com/research/ground-control/events/fintech-americas-miami-2027/): Event or organizer
+- [Fintech Collective](https://lowob.com/research/fintech-ad-compliance-checklist/): Backs fintech founders who want to change how money moves, at seed and Series A.
+- [Fintech Convergence Council](https://lowob.com/research/ground-control/events/global-fintech-fest-2027/)
+- [FinTech Futures](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [FinTech Global](https://lowob.com/research/investors/)
+- [FinTech Innovation Lab](https://lowob.com/research/ground-control/directory/)
+- [Fintech Meetup](https://lowob.com/research/fintech-events-2027/)
+- [The Fintech Times](https://lowob.com/research/from-funded-account-to-lifetime-value/)
+- [FinTop Capital](https://lowob.com/research/investors/): Backs B2B fintech companies that sell software and infrastructure to banks and other financial institutions.
+- [Finviz](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [FIPP](https://lowob.com/research/media-publishing-events-2027/): Event or organizer
+- [Firecrawl](https://lowob.com/synapse/tools/firecrawl/): Firecrawl is a web data API that lets AI agents search, crawl and scrape websites into clean markdown or structured data.
+- [Fireflies](https://lowob.com/synapse/tools/fireflies/): A searchable archive of every call, for teams.
+- [Fireflies.ai](https://lowob.com/cortex/tools/fireflies/): A searchable archive of every call, for teams.
+- [Firefly](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Moving out-of-home: digital screens on top of taxis and rideshare cars in major cities, targeted by area and time of day.
+- [Firefox](https://lowob.com/cortex/stack/web-browsers/): Blocks known trackers while you browse.
+- [Firelight](https://lowob.com/research/ground-control/directory/)
+- [Fireworks AI](https://lowob.com/research/top-100-ai-companies-2027/): Fast open-model inference.
+- [First Page Sage](https://lowob.com/research/what-is-a-marketing-funnel/)
+- [First Round Capital](https://lowob.com/research/investors/): Investor
+- [Fission](https://lowob.com/research/ground-control/funding/)
+- [FitNotes](https://lowob.com/cortex/stack/exercise-logs/): Keeps an Android workout log.
+- [Fiverr](https://lowob.com/research/affiliate-commission-rates/)
+- [Fivetran](https://lowob.com/research/what-is-a-semantic-layer/): Tool
+- [Fivetran Activations](https://lowob.com/synapse/stack/warehouses-pipelines-and-cdps/): Reverse ETL from warehouse to business tools, now Fivetran Activations.
+- [Flapping Airplanes](https://lowob.com/research/ground-control/funding/)
+- [Flatastic](https://lowob.com/cortex/stack/household-chores/): Helps housemates organize shared household tasks.
+- [Flippa](https://lowob.com/research/what-is-your-content-library-worth/)
+- [Floodgate](https://lowob.com/research/investors/): Backs founders at pre-seed and seed, before traction, metrics or product-market fit.
+- [Flourish Ventures](https://lowob.com/research/ground-control/funding/): Invests early in fintech founders, split evenly between the US and emerging markets in Africa, India, Latin America and Southeast Asia.
+- [flowkey](https://lowob.com/cortex/stack/music-practice/): Teaches piano songs and gives feedback on notes and chords.
+- [Fluint](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [FlutterFlow](https://lowob.com/synapse/stack/ai-app-builders/): Visual mobile app builder.
+- [FLUX](https://lowob.com/synapse/stack/image-and-design/): Tool
+- [Fly.io](https://lowob.com/synapse/stack/hosting-and-deploy/): Apps running close to users.
+- [FNN](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Focus Keeper](https://lowob.com/cortex/stack/focus-timers/): Tracks progress through timed focus sessions.
+- [Focus To-Do](https://lowob.com/cortex/stack/focus-timers/): Combines a task list with timed work intervals.
+- [Foley & Lardner](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)
+- [folk](https://lowob.com/synapse/stack/crm/): Relationship CRM for networks.
+- [For Entrepreneurs](https://lowob.com/research/ltv-cac-vs-cac-payback/)
+- [Forbes](https://lowob.com/reach/guides/finance-operations-software/)
+- [Forbes Connect](https://lowob.com/reach/guides/finance-operations-software/): Forbes Connect is the Forbes business site for advertisers and partners: display, newsletters, sponsored content, events and memberships aimed at business leaders.
+- [Forerunner Ventures](https://lowob.com/research/investors/forerunner/): Backs consumer companies at seed and Series A where AI changes how people handle health, money, learning and shopping.
+- [Foresight Ventures](https://lowob.com/research/investors/): Invests in Web3 and blockchain infrastructure, favoring layer-1 and layer-2 networks, and publishes research on AI and crypto.
+- [Forest](https://lowob.com/research/investors/): Offers a phone-based focus timer for time away from distracting apps.
+- [Forethought](https://lowob.com/synapse/tools/zendesk-ai-agents/): Support automation.
+- [Forge](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/): Event or organizer
+- [Forkast](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [Formo](https://lowob.com/synapse/stack/quests-attention-and-onchain-marketing/): Web3 product analytics.
+- [Forrester](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)
+- [Fortune](https://lowob.com/research/investors/)
+- [Forward Global](https://lowob.com/research/ground-control/events/incyber-forum-europe-2027/): Event or organizer
+- [FOSDEM](https://lowob.com/research/ground-control/events/fosdem-2027/): Event or organizer
+- [FouAnalytics](https://lowob.com/reach/guides/ad-verification-and-media-quality/): An independent analytics tag for auditing where ads really ran and whether humans saw them.
+- [Foundation Capital](https://lowob.com/research/what-is-a-context-graph/): An early-stage firm that aims to be a company's first institutional investor, often before revenue or code.
+- [Founder Institute](https://lowob.com/research/ground-control/deadlines/)
+- [Founderpath](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)
+- [Founders Factory](https://lowob.com/research/investors/): Investor
+- [Founders Fund](https://lowob.com/research/ground-control/funding/): San Francisco firm that backs companies building new technology.
+- [FoundersBoost pre-accelerator](https://lowob.com/research/ground-control/directory/)
+- [FoundryCRO](https://lowob.com/research/marketing-2027-fintech/)
+- [FourWeekMBA](https://lowob.com/research/ai-deal-log-2026/)
+- [FPF](https://lowob.com/research/ai-regulation-tracker/)
+- [Fractile](https://lowob.com/research/ground-control/funding/)
+- [Framer](https://lowob.com/synapse/tools/framer/): Tool
+- [Framework Ventures](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/): Leads early-stage rounds in AI, robotics, fintech, blockchain and energy.
+- [Frankfurt School Centre for Digital Economics / Frankfurt School Blockchain Center](https://lowob.com/research/ground-control/events/crypto-assets-conference-2027/): Event or organizer
+- [Frankfurter Buchmesse GmbH](https://lowob.com/research/ground-control/events/frankfurter-buchmesse-2027/): Event or organizer
+- [Franklin Templeton](https://lowob.com/news/ant-whale-treasury-settlement/): Franklin Templeton is a global asset manager that also offers tokenized funds and digital-asset products.
+- [Frase](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Briefs and optimization.
+- [FRBSF](https://lowob.com/research/sr-11-7-checklist-for-ai-models/): Public body
+- [Freshdesk](https://lowob.com/synapse/compare/zendesk-alternatives/): Help desk with Freddy AI.
+- [Freshfields](https://lowob.com/research/selling-ai-agents-uk-financial-services/)
+- [Front](https://lowob.com/synapse/compare/zendesk-alternatives/): Tool
+- [FT Partners](https://lowob.com/research/ground-control/funding/)
+- [FTI Consulting](https://lowob.com/research/what-is-a-quarterly-business-review/)
+- [Fuel Venture Capital](https://lowob.com/research/investors/): Invests in seed, early and growth-stage technology companies, with fintech as a long-running focus.
+- [Fuelly](https://lowob.com/cortex/stack/vehicle-ownership/): Calculates fuel economy from recorded fill-ups.
+- [Fullstory](https://lowob.com/reach/guides/mobile-acquisition-measurement/): Session replay and behavioral analytics that capture every interaction so you can search for friction after the fact.
+- [Funnel](https://lowob.com/research/what-is-a-marketing-funnel/): A marketing data hub that gathers spend and performance data from ad platforms, cleans it and feeds reports.
+- [Future Product Days](https://lowob.com/research/ground-control/events/future-product-days-2027/)
+- [Future Proof](https://lowob.com/research/ground-control/events/future-proof-citywide-2027/): Event or organizer
+- [Futurecom](https://lowob.com/research/ground-control/events/futurecom-2027/)
+- [FutureLearn](https://lowob.com/cortex/stack/courses/): Hosts online courses from universities and industry partners.
+- [Futurum](https://lowob.com/research/partnerships-ecosystems-2027/)
+- [FXC Intelligence](https://lowob.com/research/top-100-fintech-companies-2027/)

@@ -68,7 +68,14 @@
 
   function readHash(event) {
     const hash = location.hash.slice(1).toLowerCase();
-    if (hash === "all" || hash === "featured" || !hash) {
+    let subject = "";
+    if (hash.startsWith("subject=")) {
+      const wanted = hash.slice(8);
+      subject = [...(topic?.options || [])].map(option => option.value).find(value => value && token(value.replace("topic:", "")).replace(/,/g, "") === wanted) || "";
+      if (!subject) return;
+      commercialFunction = market = "";
+      view = "all";
+    } else if (hash === "all" || hash === "featured" || !hash) {
       view = hash === "all" || !canShowFeatured ? "all" : "featured";
       commercialFunction = market = "";
     } else {
@@ -79,10 +86,10 @@
       view = "all";
     }
     if (query) query.value = "";
-    if (topic) topic.value = "";
+    if (topic) topic.value = subject;
     limit = pageSize;
     render();
-    if (commercialFunction || market) scrollToLibrary(Boolean(event));
+    if (commercialFunction || market || subject) scrollToLibrary(Boolean(event));
   }
 
   function writeHash() {

@@ -88,3 +88,9 @@ https://:version.:subdomain.workers.dev/*
   Content-Type: text/markdown; charset=utf-8
 /research/ground-control/data/investors.md
   Content-Type: text/markdown; charset=utf-8
+
+# MATCH tool-fact files and the search index are data for the pages, not pages to index.
+/research/ground-control/match/m/*
+  X-Robots-Tag: noindex
+/research/ground-control/search-v2.json
+  X-Robots-Tag: noindex

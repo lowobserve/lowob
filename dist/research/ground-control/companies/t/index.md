@@ -1,0 +1,128 @@
+# Directory: T
+
+- [Tableau](https://lowob.com/research/semantic-layer-tools-compared/)
+- [Taboola](https://lowob.com/research/how-much-does-native-advertising-cost/)
+- [Taboola Realize](https://lowob.com/research/how-much-does-native-advertising-cost/): Taboola's performance advertising platform, covering its native placements and display inventory beyond the feed.
+- [Tacit Labs](https://lowob.com/research/investors/a16z/)
+- [Tackle](https://lowob.com/research/partnerships-ecosystems-2027/)
+- [Tahaluf](https://lowob.com/research/ground-control/events/money20-20-middle-east-2027/): Event or organizer
+- [Taiwan External Trade Development Council](https://lowob.com/research/ground-control/events/computex-2027/)
+- [Take Them A Meal](https://lowob.com/cortex/stack/care-coordination/): Coordinates meal drop-offs and offers meals for shipment.
+- [Talent Land](https://lowob.com/research/ground-control/events/talent-land-mexico-2027/): Event or organizer
+- [TalkingParents](https://lowob.com/cortex/stack/co-parenting/): Keeps records of communication between co-parents.
+- [Tana](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/): Tana is a meeting and notes product in which users bring AI agents such as Claude or ChatGPT into video calls to do work.
+- [Tano](https://lowob.com/research/ground-control/funding/)
+- [Tapfiliate](https://lowob.com/reach/guides/partner-referral-onboarding-stack/): Affiliate, referral and influencer tracking software with white-label partner pages and many store and billing integrations.
+- [Taplio](https://lowob.com/synapse/stack/social-publishing-and-listening/): LinkedIn content and growth.
+- [Taskade](https://lowob.com/research/company-brain/20-human-gates/)
+- [Tavily](https://lowob.com/research/top-100-ai-companies-2027/): Search API for agents.
+- [TaxAct](https://lowob.com/research/personal-os/18-goals-and-tax-season/)
+- [Taylor Wessing](https://lowob.com/research/tokenization-2027/)
+- [TCV](https://lowob.com/research/investors/): A growth equity firm that has backed technology companies since 1995.
+- [Teads](https://lowob.com/research/how-much-does-native-advertising-cost/): Video and display placements inside articles on premium publishers, now combined with Outbrain's recommendation network.
+- [Teal Job Tracker](https://lowob.com/cortex/stack/job-search/): Tracks job applications in a dedicated workspace.
+- [Tealium](https://lowob.com/reach/guides/marketing-data-and-reporting-pipelines/): An enterprise tag manager and customer data platform that collects, standardizes and distributes data in real time.
+- [Teams Copilot](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/): Recap and notes inside Microsoft 365 Copilot.
+- [TEAMZ](https://lowob.com/research/ground-control/events/teamz-summit-2027/): Event or organizer
+- [Tech Bytes](https://lowob.com/research/how-much-ai-usage-do-you-get/)
+- [Tech Insider](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/)
+- [Tech Times](https://lowob.com/research/claude-plans-explained/)
+- [Tech.eu](https://lowob.com/research/top-100-ai-companies-2027/)
+- [TechBBQ](https://lowob.com/research/ground-control/events/techbbq-2027/): Event or organizer
+- [TechChill](https://lowob.com/research/ground-control/events/techchill-riga-2027/): Event or organizer
+- [TechCrunch](https://lowob.com/research/top-100-ai-companies-2027/)
+- [TechEx Events](https://lowob.com/research/ground-control/events/ai-and-big-data-expo-global-2027/): Event or organizer
+- [TechFlow](https://lowob.com/research/crypto-market-structure-2027/)
+- [Techlicious](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)
+- [TechNode](https://lowob.com/research/settlement-pilot-launch-status/)
+- [Technology Network](https://lowob.com/research/ground-control/events/singapore-fintech-festival-2027/): Event or organizer
+- [TechRadar](https://lowob.com/research/top-100-ai-companies-2027/)
+- [TechRepublic](https://lowob.com/research/chatgpt-plans-explained/)
+- [Techsauce Global Summit](https://lowob.com/research/ground-control/events/techsauce-global-summit-2027/)
+- [Techstars](https://lowob.com/research/investors/): Techstars runs three-month, mentorship-driven accelerator programs for early-stage startups.
+- [TechTarget](https://lowob.com/research/top-5-intent-data-providers/)
+- [Tectonic](https://lowob.com/research/top-100-crypto-projects-2027/)
+- [Telegram](https://lowob.com/research/discord-telegram-community-strategy/): Tool
+- [Temasek](https://lowob.com/research/ground-control/funding/)
+- [Temporal](https://lowob.com/research/top-100-ai-agent-infrastructure-2027/)
+- [Tencent](https://lowob.com/research/ground-control/funding/)
+- [Tether](https://lowob.com/research/top-100-crypto-projects-2027/)
+- [TfL Go](https://lowob.com/cortex/stack/public-transit/): Plans journeys on Transport for London’s network.
+- [Theory Ventures](https://lowob.com/research/investors/): Writes theses about where software is going and invests against them.
+- [Things 3](https://lowob.com/cortex/tools/things-3/): Things 3 is a personal task manager from Cultured Code for Mac, iPhone, iPad, Apple Watch and Vision Pro.
+- [Thomson Reuters Institute](https://lowob.com/research/pricing-architecture-for-services-firms/)
+- [Thomvest Ventures](https://lowob.com/research/investors/): Invests in fintech, AI and data infrastructure, and cybersecurity companies.
+- [ThreatLocker](https://lowob.com/research/ground-control/events/zero-trust-world-2027/): Event or organizer
+- [Threema](https://lowob.com/cortex/stack/private-messaging/): Provides private messaging for individuals.
+- [Thrive Capital](https://lowob.com/research/investors/thrive-capital/): Builds and invests in internet, software and technology-enabled companies.
+- [TickTick](https://lowob.com/cortex/tools/ticktick/): TickTick is a task manager with calendar views, a habit tracker and a Pomodoro focus timer built in.
+- [TIG](https://lowob.com/research/ground-control/events/netcomm-forum-2027/): Event or organizer
+- [Tiger Global Management](https://lowob.com/research/investors/): Investor
+- [TIKR](https://lowob.com/research/top-100-crypto-projects-2027/)
+- [TikTok Ads](https://lowob.com/research/how-much-should-a-small-business-spend-on-ads/): Short-video ads with Symphony AI creative.
+- [TikTok Creative Center](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/): TikTok's free library of top-performing ads, trending sounds, hashtags and creators, filterable by industry and country, alongside its Symphony AI creative tools.
+- [TikTok for Business](https://lowob.com/reach/guides/apparel-basics/): Short video ads in the TikTok feed, with Spark Ads that promote creator posts and shopping formats.
+- [Tiller](https://lowob.com/cortex/tools/tiller/): Tiller is a subscription service that syncs bank transactions daily into Google Sheets or Excel spreadsheets the user owns.
+- [Time Stream](https://lowob.com/cortex/stack/focus-timers/): Offers fixed work intervals and an open-ended timer.
+- [Tinuiti](https://lowob.com/research/marketing-spend-not-getting-results/)
+- [Tioga Capital](https://lowob.com/research/investors/): Investor
+- [tl;dv](https://lowob.com/research/renewal-season/02-why-small-teams-win-now/): Recorder for Zoom, Meet and Teams.
+- [TLcom Capital](https://lowob.com/research/investors/): Backs technology companies across Africa from seed to Series C, with a separate small pre-seed strategy.
+- [TLDR](https://lowob.com/research/newsletter-sponsorship-rates/)
+- [Today's Veterinary Business](https://lowob.com/research/connected-stack-for-service-businesses/)
+- [Todoist](https://lowob.com/cortex/tools/todoist/): Todoist is a task manager for every major platform, with quick natural-language entry, projects, filters and shared projects.
+- [Tody](https://lowob.com/cortex/stack/household-chores/): Tracks cleaning frequency, task history and turns.
+- [Together AI](https://lowob.com/research/top-100-ai-companies-2027/): Inference for open models.
+- [Token Terminal](https://lowob.com/synapse/tools/token-terminal/): Protocol revenue and financials, standardized.
+- [TOKEN2049](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/): TOKEN2049 is a crypto conference series held in Dubai, New York and Singapore.
+- [TokenPost](https://lowob.com/news/taiwan-fsc-2027-crypto-exchange-inspections/)
+- [Tokyo Metropolitan Government](https://lowob.com/research/ground-control/events/sushi-tech-tokyo-2027/): Public body
+- [Tom's Hardware](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [ToneGym](https://lowob.com/cortex/stack/music-practice/): Provides ear training for musicians.
+- [ToolColumn](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
+- [Toolsurf](https://lowob.com/research/how-much-does-native-advertising-cost/)
+- [TopRank Marketing](https://lowob.com/research/creator-kol-marketing-2027/)
+- [Torch Capital](https://lowob.com/research/investors/): A New York early-stage firm backing tech-enabled consumer brands and platforms, and the infrastructure behind them, from seed to early growth.
+- [Totango](https://lowob.com/synapse/tools/totango/): Now sold as Odie: a customer knowledge engine and AI agents for post-sales teams.
+- [Towards AI](https://lowob.com/research/company-brain/08-ownership-and-exit/)
+- [Traackr](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/): Influencer marketing software with strong spend and performance benchmarking, used heavily in beauty.
+- [Tractive](https://lowob.com/cortex/tools/tractive/): Tractive sells GPS trackers for dogs and cats that require a subscription.
+- [The Trade Desk](https://lowob.com/reach/vendors/the-trade-desk/): The largest independent DSP, across the open internet, connected TV, audio and digital outdoor.
+- [Trade)](https://lowob.com/research/ground-control/events/baft-international-trade-and-payments-conference-2027/): Event or organizer
+- [Trailblazer Summits](https://lowob.com/research/ground-control/events/d3con-2027/): Event or organizer
+- [Transcend Fund](https://lowob.com/research/investors/): A seed fund for games and digital entertainment companies, with a distributed team led from San Francisco.
+- [Transit](https://lowob.com/cortex/stack/public-transit/): Displays nearby buses, trains and other local transport options.
+- [Tray.ai](https://lowob.com/synapse/stack/workflow-automation/): Enterprise integration platform.
+- [Trend Hunter](https://lowob.com/research/personal-os/20-pets/)
+- [TrendForce](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [TREW Marketing](https://lowob.com/research/how-much-does-a-marketing-audit-cost/)
+- [Tribe Capital](https://lowob.com/research/investors/): Invests at seed through growth stage and says it is sector agnostic.
+- [Tripadvisor](https://lowob.com/reach/guides/boutique-hotels/)
+- [Tripadvisor for Business](https://lowob.com/reach/guides/boutique-hotels/): Advertising and listing tools for hotels, attractions, restaurants and destinations on Tripadvisor.
+- [TripIt](https://lowob.com/cortex/stack/trip-planning/): Builds a trip itinerary from booking confirmations you forward.
+- [Triple Whale](https://lowob.com/research/marketing-2027-ecommerce/): Ecommerce attribution and AI analyst.
+- [TripleLift](https://lowob.com/reach/guides/supply-partners-and-exchanges/): An exchange specializing in native, display and CTV formats that match the look of the page or program.
+- [TRM Labs](https://lowob.com/research/security-2027/)
+- [TROOPERS27](https://lowob.com/research/ground-control/events/troopers-2027/)
+- [Troutman Pepper Locke](https://lowob.com/research/stablecoin-statistics-2026/)
+- [True Ventures](https://lowob.com/research/investors/): Writes first institutional checks at pre-seed and seed in consumer, enterprise, hardware, frontier tech and biology.
+- [TrueFoundry](https://lowob.com/research/best-llm-gateways/)
+- [TrustRadius](https://lowob.com/research/b2b-buying-2027/)
+- [Truyo](https://lowob.com/research/top-100-ai-companies-2027/)
+- [TTV Capital](https://lowob.com/research/ground-control/funding/): Invests in early-stage fintech and says it has done so for more than two decades.
+- [TUNE](https://lowob.com/reach/guides/affiliate-and-partnership-platforms/): A partner marketing platform for building and managing a private affiliate network with your own rules and payouts.
+- [turbopuffer](https://lowob.com/synapse/stack/vector-and-search-databases/): Low-cost vector search on object storage.
+- [Turing Post](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Tuta Mail](https://lowob.com/cortex/stack/personal-email/): Offers email, contacts and calendar functions.
+- [The TV Festival](https://lowob.com/research/ground-control/events/the-tv-festival-2027/)
+- [The TV Foundation](https://lowob.com/research/ground-control/events/the-tv-festival-2027/)
+- [tvScientific](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/): A performance platform for connected TV that buys streaming ads and reports outcomes such as visits and sales.
+- [Twenty](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/): Twenty is a manageable first panel for a small team.
+- [Twenty one million s.r.o.](https://lowob.com/research/ground-control/events/btc-prague-2027/): Event or organizer
+- [Twilio Messaging](https://lowob.com/reach/guides/event-registration-reminder-stack/): APIs for sending SMS, MMS and WhatsApp messages from your own software.
+- [Twilio Segment](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/): A customer data platform that collects events once and sends them to hundreds of tools, with identity resolution and audiences.
+- [Twilio SendGrid](https://lowob.com/reach/guides/transactional-email-operations-stack/): An email delivery API and marketing email tool that sends at very high volume.
+- [Twitch](https://lowob.com/research/ground-control/events/twitchcon-europe-2027/): Event or organizer
+- [Typeface](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
+- [Typefully](https://lowob.com/synapse/tools/typefully/): Typefully is a tool for writing, scheduling and publishing posts on X, LinkedIn, Bluesky, Threads and Mastodon, with analytics and AI writing help.
+- [TypeScript](https://lowob.com/research/top-100-ai-agent-infrastructure-2027/): Standard or open project

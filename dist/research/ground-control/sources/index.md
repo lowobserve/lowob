@@ -1,17 +1,25 @@
 <!-- groundcontrol Data and Sources | https://lowob.com/research/ground-control/sources/ | updated 2026-12-15 -->
 # Data and sources
 
-The datasets you can use, and every source behind them.
+What we track, and every source behind it.
 
-## Available now
+## What groundcontrol tracks
 
 ### Events
 
-509 dated events for 2027, by city and kind
+516 dated events, by city and field
 
 ### Deadlines
 
-102 grants, programs and early ticket prices
+102 programs, rounds and early ticket prices
+
+### Grants
+
+78 for companies, nonprofits, researchers and creators
+
+### Accelerators and programs
+
+49 accelerators, fellowships, credits and competitions
 
 ### Rules
 
@@ -19,43 +27,31 @@ The datasets you can use, and every source behind them.
 
 ### Directory
 
-385 companies, tools, funders and organizers
+2,872 names, each linked to the page that says the most about it
+
+### Tool profiles
+
+255 reviews with plans, prices, limits and who each tool suits
+
+### Ad and media vendors
+
+201, with how you buy and what to check first
 
 ### Investors
 
 256 firms, with what each one publishes about itself
 
-### Tools and vendors
-
-978 for your company, your life and your ads
-
-### Change log
-
-871 changes in the last build, with old and new values
-
 ### Funding rounds
 
 108 rounds, with amount and lead investors
-
-### Investor activity
-
-90 investors and what they backed
-
-### Company timelines
-
-137 dated events in company histories
 
 ### Who invests together
 
 1,743 pairs of firms named in the same round
 
-### AI model prices
+### AI prices
 
-20 models from six companies
-
-### AI price changes
-
-22 changes, before and after
+20 models, 256 tools and 22 price changes
 
 ## Coming next
 
@@ -118,20 +114,18 @@ Free to use, chosen for what they add.
 - EU open data portal | EU rules and datasets | CC BY 4.0 unless marked
 - GLEIF | Legal names and parent companies | CC0
 - OpenAlex | Research papers by topic, company and author | CC0, free key
-Our own datasets are free to reuse under CC BY 4.0. Credit them as “Source: groundcontrol by lowob ” with a link.
+Quote any fact with a link and “Source: groundcontrol by lowob ”. The events, deadlines and rules files are free to reuse under CC BY 4.0. Need something larger? Ask us.
 
 - Suggest a source
 
 ## For AI agents
 
-The same facts in plain files. Open to assistants and crawlers, free to reuse with credit.
+Plain pages and dated records, so assistants can find an answer here and cite it.
 
 - [Start here A short map of every file, written for agents](https://lowob.com/research/ground-control/llms.txt)
 - [Events One record per event, with its source and the day we checked it](https://lowob.com/research/ground-control/data/events-2027.json)
 - [Deadlines Grants, programs and pitch dates](https://lowob.com/research/ground-control/data/deadlines.json)
 - [Rules Dates when rules start or change](https://lowob.com/research/ground-control/data/regulatory.json)
-- [Directory Companies, tools, funders and organizers](https://lowob.com/research/ground-control/data/directory.json)
-- [What changed A feed of every changed record](https://lowob.com/research/ground-control/data/changes.xml)
 
 ## We just launched in beta. What did we get wrong?
 

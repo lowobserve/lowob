@@ -1,0 +1,27 @@
+# Directory: Z
+
+- [Z Fellows](https://lowob.com/research/ground-control/deadlines/)
+- [Zapier](https://lowob.com/cortex/tools/zapier/): Zapier is an automation platform that connects more than 10,000 apps with workflows and AI agents.
+- [Zeal Capital Partners](https://lowob.com/research/investors/): Investor
+- [Zealy](https://lowob.com/research/lowob-top-picks-2027-web3/): Community quests and leaderboards.
+- [Zed](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Fast editor with agent support.
+- [Zendesk](https://lowob.com/synapse/compare/zendesk-alternatives/)
+- [Zendesk AI Agents](https://lowob.com/synapse/tools/zendesk-ai-agents/): AI agents inside Zendesk, billed by verified resolution.
+- [Zenity](https://lowob.com/research/investors/): Security for agents and copilots.
+- [Zenzap](https://lowob.com/research/ground-control/funding/)
+- [Zep](https://lowob.com/synapse/tools/zep/): Zep is a context and memory layer for AI agents, built on its Graphiti knowledge graph and offered as managed cloud or in a VPC.
+- [ZeroBounce](https://lowob.com/research/what-is-crm-data-hygiene/)
+- [ZFunds](https://lowob.com/research/ground-control/)
+- [Zhipu](https://lowob.com/synapse/stack/model-providers/): Open-weight GLM models.
+- [Zingg](https://lowob.com/research/what-is-a-golden-record/)
+- [ZKsync](https://lowob.com/research/airdrops-points-community-incentives/)
+- [Zoho](https://lowob.com/synapse/tools/zoho-crm/)
+- [Zoho CRM](https://lowob.com/synapse/tools/zoho-crm/): A low-cost CRM inside a very wide suite.
+- [Zoho OneAuth](https://lowob.com/cortex/stack/authenticator-apps/): Supports multi-factor sign-in for personal and Zoho accounts.
+- [Zoho Scanner](https://lowob.com/cortex/stack/document-scanning/): Extracts printed text and supports adding signatures to scanned documents.
+- [Zoom](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/)
+- [Zoom AI Companion](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/): Tool
+- [ZoomInfo](https://lowob.com/synapse/tools/zoominfo/): The big database, now sold without seats.
+- [Zotero](https://lowob.com/cortex/stack/research-and-citations/): Organizes research sources, annotations and citations.
+- [Zuora](https://lowob.com/research/deal-desk-software-compared/): Enterprise subscription billing.
+- [Zylo](https://lowob.com/research/reduce-ai-seats-before-renewal/)

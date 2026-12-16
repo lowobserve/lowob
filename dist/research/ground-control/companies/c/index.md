@@ -1,0 +1,273 @@
+# Directory: C
+
+- [C21Media](https://lowob.com/research/ground-control/events/content-americas-2027/): Event or organizer
+- [C2PA](https://lowob.com/research/what-is-ai-watermarking/): Standard or open project
+- [Caixin](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Cal.com](https://lowob.com/cortex/tools/cal-com/): Cal.com is an open-source scheduling platform that gives people a booking link synced to their calendars.
+- [Calendly](https://lowob.com/cortex/tools/calendly/): Calendly is a meeting scheduling tool that gives people a booking link tied to their calendar availability.
+- [Caliber](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [California DROP](https://lowob.com/cortex/tools/california-drop/): DROP, the Delete Request and Opt-out Platform, is a free California state service that sends one deletion request to every registered data broker.
+- [Calm](https://lowob.com/cortex/stack/mindfulness/): Offers guided meditations, music and narrated sleep stories.
+- [Campaign Asia-Pacific](https://lowob.com/research/ground-control/events/campaign360-2027/): Event or organizer
+- [Campaign Manager 360](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/): Google's advertiser-side ad server.
+- [CamScanner](https://lowob.com/cortex/stack/document-scanning/): Combines PDF scanning with optical character recognition.
+- [Canalys](https://lowob.com/research/partnerships-ecosystems-2027/)
+- [Canary](https://lowob.com/research/investors/): An early-stage investor in Brazil and Latin America, from idea through Series A, across fintech, climate, health, consumer and B2B software.
+- [Cannes Lions](https://lowob.com/research/ground-control/events/cannes-lions-international-festival-of-creativity-2027/)
+- [Canva](https://lowob.com/synapse/tools/canva/): Canva is a design platform for making social posts, presentations, documents and videos, with templates, brand kits and AI tools.
+- [CapCut](https://lowob.com/synapse/stack/editing-clipping-and-presentations/): Editing with AI effects and models.
+- [Capital One](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [CapitalG](https://lowob.com/research/ground-control/funding/)
+- [Captions](https://lowob.com/synapse/stack/video-generation-and-avatars/): AI editing and avatars for talking video.
+- [Carbon Ads](https://lowob.com/reach/guides/data-engineering-platforms/): A small, curated ad network of developer and designer sites showing one unobtrusive ad per page.
+- [CareCalendar](https://lowob.com/cortex/stack/care-coordination/): Lets households list needs and helpers sign up to cover them.
+- [CARFAX Car Care](https://lowob.com/cortex/stack/vehicle-ownership/): Tracks vehicle maintenance and service reminders.
+- [Caring Village](https://lowob.com/cortex/stack/care-coordination/): Brings care tasks, visits and appointments into a shared schedule.
+- [Carly](https://lowob.com/research/lowob-top-picks-2027-family/)
+- [Carrd](https://lowob.com/synapse/stack/website-builders/): One-page sites.
+- [Carta](https://lowob.com/research/fundraising-2027-vc-family-offices/)
+- [Cartesia](https://lowob.com/synapse/stack/voice-music-and-podcast/): Low-latency text-to-speech.
+- [Casap](https://lowob.com/research/ground-control/funding/)
+- [Casey Accidental](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [CASP Tracker](https://lowob.com/research/how-to-check-a-mica-license/)
+- [Cassandra](https://lowob.com/research/marketing-mix-modeling-tools-compared/)
+- [Castle Island Ventures](https://lowob.com/research/investors/): Invests only in public blockchains, backing early-stage infrastructure and application companies where traditional finance meets crypto.
+- [Catalyst](https://lowob.com/research/customer-success-platforms-compared/)
+- [Causa Prima](https://lowob.com/research/ground-control/funding/)
+- [CAVU Consumer Partners](https://lowob.com/research/investors/): Investor
+- [CB Insights](https://lowob.com/research/ai-consolidation-2027/)
+- [CBS News](https://lowob.com/research/ai-transformation/)
+- [CData](https://lowob.com/research/enterprise-context-layer-2027/)
+- [CDP Institute](https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/)
+- [CEATEC](https://lowob.com/research/ground-control/events/ceatec-2027/)
+- [Celo Foundation / Prezenti](https://lowob.com/research/ground-control/deadlines/)
+- [Censys](https://lowob.com/research/mcp-security-checklist/)
+- [CES](https://lowob.com/research/ground-control/events/ces-2027/)
+- [CfC St. Moritz](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/): Event or organizer
+- [CFO Dive](https://lowob.com/news/zapier-ai-agents-survey-2026/)
+- [CFOtech](https://lowob.com/research/customer-retention-2027/)
+- [CFPB](https://lowob.com/research/ai-explainability-adverse-action/): Public body
+- [CFTC](https://lowob.com/research/crypto-market-structure-2027/): Public body
+- [Chain of Events](https://lowob.com/research/ground-control/events/raise-summit-2027/): Event or organizer
+- [Chainalysis](https://lowob.com/research/security-2027/)
+- [Channel Dive](https://lowob.com/research/channel-conflict-and-how-to-manage-it/)
+- [Channel Futures](https://lowob.com/research/channel-conflict-and-how-to-manage-it/)
+- [ChapsVision](https://lowob.com/research/what-is-an-ai-agent/)
+- [Chargebee](https://lowob.com/research/usage-based-billing-platforms/): Subscription billing.
+- [ChargePoint](https://lowob.com/cortex/stack/vehicle-ownership/): Helps drivers find EV charging stations and manage charging.
+- [ChartMogul](https://lowob.com/research/marketing-2027-ai-b2b-software/)
+- [Chatbase](https://lowob.com/synapse/stack/support-agents-and-help-desks/): Chat agent trained on your docs.
+- [ChatGPT](https://lowob.com/cortex/tools/chatgpt/): ChatGPT is OpenAI's AI assistant, offered on Free, Go, Plus and Pro consumer plans.
+- [ChatGPT Enterprise](https://lowob.com/research/what-is-data-residency-for-ai/): Shared Workspace Agents inside ChatGPT (Apr 2026).
+- [ChatGPT Go](https://lowob.com/cortex/tools/chatgpt-go/): ChatGPT Go is OpenAI's lower-cost paid ChatGPT plan, with expanded access over the Free plan.
+- [ChatGPT Health](https://lowob.com/cortex/tools/chatgpt-health/): Tool
+- [ChatGPT Images](https://lowob.com/synapse/stack/image-and-design/): OpenAI's image model inside ChatGPT.
+- [Check Point](https://lowob.com/synapse/tools/lakera/)
+- [CHEQ](https://lowob.com/reach/vendors/cheq/): Detects bots and fake users across paid traffic, forms and site visits, and can block them from being targeted again.
+- [Cherry Ventures](https://lowob.com/research/investors/): Backs European founders from seed, across AI, energy, robotics, space, security and fintech, without a single-sector rule.
+- [Chief Marketer](https://lowob.com/research/marketing-2027-commercial-systems/)
+- [Chili Piper](https://lowob.com/synapse/stack/scheduling-proposals-and-signatures/): Inbound form-to-meeting routing.
+- [ChinaTalk](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [ChoreMonster](https://lowob.com/cortex/stack/household-chores/): Builds printable chore charts as PDF files.
+- [Chorsee](https://lowob.com/cortex/stack/household-chores/): Tracks assigned chores alongside points or allowances.
+- [Chowdeck](https://lowob.com/research/ground-control/funding/)
+- [Chroma](https://lowob.com/research/what-is-context-engineering/): Open-source embedding store.
+- [Chrome](https://lowob.com/research/how-marketing-tracking-works/)
+- [Churnkey](https://lowob.com/research/churn-reasons/)
+- [ChurnZero](https://lowob.com/research/customer-success-platforms-compared/)
+- [CIENCE](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [CINTEL](https://lowob.com/research/ground-control/events/andicom-2027/): Event or organizer
+- [CIO Dive](https://lowob.com/research/the-first-two-fifths/)
+- [Circle](https://lowob.com/synapse/tools/circle/): A branded community with courses, events and paid memberships in one place.
+- [Circle Games](https://lowob.com/research/investors/bitkraft/)
+- [Circle Ventures](https://lowob.com/research/investors/): Investor
+- [Circleback](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/): Circleback is an AI meeting notetaker that records and transcribes meetings, then produces notes, action items and searchable company knowledge.
+- [Cirrus Insight](https://lowob.com/research/company-brain/07-trace-one-handoff/)
+- [Cisco](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Cision](https://lowob.com/research/what-is-a-press-release/)
+- [Citi](https://lowob.com/research/ground-control/events/series/money20-20/)
+- [Citi Ventures](https://lowob.com/research/investors/): Citi's venture arm invests in startups that touch financial services, from seed to Series F and later.
+- [CITIA](https://lowob.com/research/ground-control/events/mifa-2027/): Event or organizer
+- [Citymapper](https://lowob.com/cortex/stack/public-transit/): Plans journeys across supported urban transport networks.
+- [Civil Rights Litigation Clearinghouse](https://lowob.com/research/colorado-ai-act-2027/)
+- [CJ](https://lowob.com/reach/guides/affiliate-and-partnership-platforms/): One of the longest-running affiliate networks, with a large base of content, loyalty and coupon publishers and strong enterprise retail advertisers.
+- [Clari](https://lowob.com/research/revenue-intelligence-platforms-compared/): Forecasting and deal inspection, now sold as part of Salesloft after the two companies merged.
+- [Clarify](https://lowob.com/synapse/stack/crm/): AI-native CRM that updates itself.
+- [Clarion Events](https://lowob.com/research/ground-control/events/affiliate-summit-east-2027/): Event or organizer
+- [Claude](https://lowob.com/cortex/tools/claude/): Claude is Anthropic's AI assistant for writing, research, analysis and coding, sold on Free, Pro, Max, Ultra, Team and Enterprise plans.
+- [Claude Agent SDK](https://lowob.com/synapse/tools/claude-agent-sdk/): Tool
+- [Claude Code](https://lowob.com/synapse/tools/claude-code/): Claude Code is Anthropic's AI coding tool that works in the terminal and code editor, reading a codebase, editing files and running commands.
+- [Claude Enterprise](https://lowob.com/synapse/tools/claude-enterprise/): Claude Enterprise is Anthropic's plan for organizations, bundling Claude chat, coding and integrations under one set of admin and security controls.
+- [Claude Managed Agents](https://lowob.com/research/enterprise-ai-agent-platforms-compared/): Hosted agent runtime with sessions, tools and memory.
+- [Clay](https://lowob.com/synapse/tools/clay/): Clay is a go-to-market platform for enriching prospect data from many sources and running automated sales and marketing workflows.
+- [Clear Channel Outdoor](https://lowob.com/reach/guides/commercial-fleet-technology/): One of the largest US outdoor media owners, with billboards, airports and digital displays.
+- [Clearscope](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Content grading for search and AI.
+- [ClickCease](https://lowob.com/reach/vendors/cheq/)
+- [ClickHouse](https://lowob.com/research/top-100-ai-companies-2027/): Tool
+- [ClickMinded](https://lowob.com/research/community-owned-audience-2027/)
+- [ClickUp](https://lowob.com/synapse/compare/notion-alternatives/)
+- [Cline](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Open-source agent in VS Code.
+- [Clocktower Technology Ventures](https://lowob.com/research/investors/): Invests only in fintech, consumer and enterprise, with a focus on the US and Latin America.
+- [Close](https://lowob.com/synapse/compare/salesforce-alternatives/): Calling-heavy CRM for small teams.
+- [CloserStill Ai4](https://lowob.com/research/ground-control/events/ai4-2027/): Event or organizer
+- [CloserStill Media](https://lowob.com/research/ground-control/events/ecommerce-expo-2027/): Event or organizer
+- [Cloud Native Computing Foundation](https://lowob.com/research/ground-control/events/kubecon-cloudnativecon-europe-2027/)
+- [Cloud Security Alliance](https://lowob.com/research/ai-vendor-security-questionnaire/)
+- [Cloud Wars](https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/)
+- [Cloudflare](https://lowob.com/synapse/tools/cloudflare/): Cloudflare is a global network platform for hosting, securing and speeding up websites, apps and AI agents, with controls over AI crawlers.
+- [Cloudflare AI Gateway](https://lowob.com/synapse/tools/cloudflare-ai-gateway/): Caching, rate limits and logs in front of the model providers you already pay.
+- [CloudTalk](https://lowob.com/research/per-resolution-pricing-benchmarks/)
+- [Clozd](https://lowob.com/research/win-loss-interview-questions/)
+- [Clutch](https://lowob.com/research/marketing-agency-fees-2026/)
+- [CMO Council](https://lowob.com/research/what-is-gtm-for-founders/)
+- [CMS](https://lowob.com/synapse/compare/webflow-vs-framer-vs-wix/)
+- [CMSWire](https://lowob.com/research/gtm-teams-2027/)
+- [CMX](https://lowob.com/research/community-vs-social-media-management/)
+- [CNBC Select](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)
+- [CNN](https://lowob.com/research/two-people-the-founders-ledger/)
+- [Coatue](https://lowob.com/research/investors/): A technology investor that runs venture, growth, structured capital and public equity strategies side by side.
+- [CODE BLUE](https://lowob.com/research/ground-control/events/code-blue-2027/): Event or organizer
+- [Codecademy](https://lowob.com/cortex/stack/courses/): Provides courses in programming, data and AI.
+- [Codersera](https://lowob.com/research/grok-build-pricing/)
+- [Coefficient Giving](https://lowob.com/research/ground-control/directory/): Coefficient Giving is a grantmaker whose rolling funding program backs projects that build capacity to address risks from transformative AI.
+- [Coframe](https://lowob.com/research/ground-control/funding/)
+- [Coggle](https://lowob.com/cortex/stack/mind-maps/): Creates shared mind maps and flowcharts.
+- [Cognee](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/): Cognee is an open-source memory platform that gives AI agents persistent memory across sessions.
+- [Cognigy](https://lowob.com/synapse/stack/support-agents-and-help-desks/): Enterprise conversational AI.
+- [Cognism](https://lowob.com/synapse/tools/cognism/): Cognism is a sales intelligence platform that provides verified business contact and company data for sales, marketing and revenue teams.
+- [Cognitect](https://lowob.com/research/business-decision-records-vs-architecture-decision-records/)
+- [Cognition](https://lowob.com/research/investors/)
+- [Cohere](https://lowob.com/synapse/stack/model-providers/)
+- [Coherence Neuro](https://lowob.com/research/ground-control/funding/)
+- [Coinbase](https://lowob.com/research/investors/coinbase-ventures/)
+- [Coinbase Ventures](https://lowob.com/research/investors/coinbase-ventures/): Coinbase Ventures is the investor that runs the Base Ecosystem Fund with Base, backing pre-seed and seed teams building onchain businesses on Base.
+- [CoinCentral](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [CoinDesk](https://lowob.com/research/crypto-conference-side-events/): CoinDesk is a crypto media company that provides news, market indices and data, and runs the Consensus conferences in Miami and Hong Kong.
+- [Coinfest Asia](https://lowob.com/research/ground-control/events/coinfest-asia-2027/)
+- [CoinFund](https://lowob.com/research/ground-control/funding/): Invests early in companies across networks, financial markets and computing that make industries more efficient and open, including decentralized AI.
+- [CoinGape](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [CoinGecko](https://lowob.com/research/top-100-crypto-projects-2027/)
+- [CoinGecko API](https://lowob.com/synapse/stack/onchain-analytics-and-research/): Price and market data.
+- [CoinMarketCap](https://lowob.com/research/lowob-top-picks-2027-web3/)
+- [Coinotag](https://lowob.com/research/crypto-market-structure-2027/)
+- [CoinPaprika](https://lowob.com/research/hyperliquid-explained/)
+- [CoinPerps](https://lowob.com/research/hyperliquid-explained/)
+- [Cointelegraph](https://lowob.com/research/partnerships-ecosystems-2027/)
+- [Cointraffic](https://lowob.com/research/crypto-ad-networks-compared/)
+- [Coinzilla](https://lowob.com/research/crypto-ad-networks-compared/)
+- [Collab+Currency](https://lowob.com/research/investors/): Invests at seed in open networks, across finance, intelligence and consumer technology, with a long record in crypto art and culture.
+- [Collab.Land](https://lowob.com/research/web3-community-tools/)
+- [Collaborative Fund](https://lowob.com/research/investors/): Backs companies at the intersection of for-profit and for-good across AI, consumer, money, health and energy.
+- [Collective[i]](https://lowob.com/research/what-is-revenue-operations/)
+- [The College Investor](https://lowob.com/research/lowob-top-picks-2027-personal-money/)
+- [Collibra](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/): Data governance and catalog.
+- [Colorado Attorney General](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/): Public body
+- [Colorado General Assembly](https://lowob.com/research/colorado-ai-act-2027/): Public body
+- [Colosseum](https://lowob.com/research/ground-control/deadlines/)
+- [Comcast Ventures](https://lowob.com/research/investors/): Comcast's venture arm.
+- [Comexposium](https://lowob.com/research/ground-control/events/e-commerce-one-to-one-monaco-2027/): Event or organizer
+- [Comexposium Singapore in partnership](https://lowob.com/research/ground-control/events/nrf-asia-pacific-2027/): Event or organizer
+- [Commerce Ventures](https://lowob.com/research/ground-control/events/cv-summit-2027/): Backs companies building infrastructure for retail and financial services, grouped as shop, spend, secure and save.
+- [CommerceNext](https://lowob.com/research/ground-control/events/commercenext-growth-show-2027/): Event or organizer
+- [Common Room](https://lowob.com/synapse/tools/common-room/): Common Room is a sales intelligence platform that collects buying signals from many channels and gives revenue teams AI tools to act on them.
+- [Common Thread](https://lowob.com/research/marketing-2027-ecommerce/)
+- [Commoncog](https://lowob.com/research/what-is-a-quarterly-business-review/)
+- [Compare the Cloud](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)
+- [ComplexDiscovery](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
+- [Compliance Week](https://lowob.com/research/ground-control/events/compliance-week-national-conference-2027/): Event or organizer
+- [ComplyAdvantage](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Composio](https://lowob.com/synapse/tools/composio/): Composio is a platform that gives AI agents authenticated access to more than 2,000 apps so they can complete multi-step tasks.
+- [Compustat](https://lowob.com/research/discount-governance/)
+- [Compute Desk](https://lowob.com/research/ground-control/funding/)
+- [Computer Vision Foundation](https://lowob.com/research/ground-control/events/cvpr-2027/)
+- [Computer Weekly](https://lowob.com/research/what-is-a-customer-data-platform/)
+- [Computerworld](https://lowob.com/research/renewal-season/03-overlay-then-replace/)
+- [COMPUTEX](https://lowob.com/research/ground-control/events/computex-2027/)
+- [Computing](https://lowob.com/research/what-is-confidential-computing-for-ai/)
+- [Comscore](https://lowob.com/reach/guides/ad-verification-and-media-quality/): Audience measurement across digital, TV and film.
+- [Conductor](https://lowob.com/research/ai-search-statistics-2026/): Enterprise SEO and AEO with live monitoring.
+- [Confiant](https://lowob.com/reach/directory/): Scans ads as they render on a publisher's pages and blocks malicious, misleading or low-quality creative.
+- [Conga](https://lowob.com/research/deal-desk-software-compared/)
+- [Connect Ventures](https://lowob.com/research/ground-control/events/adexchanger-connect-2027/): A London pre-seed and seed firm that backs technical founders across Europe.
+- [Constellation Research](https://lowob.com/research/ai-consolidation-2027/)
+- [Consultancy.uk](https://lowob.com/research/agency-vs-consultancy-vs-advisor/)
+- [Consulting.us](https://lowob.com/research/ai-transformation/)
+- [Consumer Bankers Association](https://lowob.com/research/ground-control/events/cba-live-2027/)
+- [Consumer Finance Monitor](https://lowob.com/research/personal-os/08-permissions-and-scorecard/)
+- [Consumer Technology Association](https://lowob.com/research/ground-control/events/ces-2027/)
+- [Content Marketing Institute](https://lowob.com/research/judgment-is-the-moat/)
+- [Content Marketing World](https://lowob.com/research/top-100-conferences-2027/)
+- [Contentful](https://lowob.com/synapse/industries/furniture-home-goods/): Enterprise headless CMS.
+- [ContentGrip](https://lowob.com/research/creator-kol-marketing-2027/)
+- [Contently](https://lowob.com/research/community-owned-audience-2027/)
+- [Contentsquare](https://lowob.com/synapse/stack/analytics-and-attribution/): Heatmaps, session recordings and surveys, now inside the Contentsquare platform.
+- [Contra](https://lowob.com/research/how-much-does-a-marketing-audit-cost/)
+- [Contrary](https://lowob.com/research/renewal-season/08-ai-support-agents/)
+- [ConvertKit](https://lowob.com/synapse/tools/kit/)
+- [Conviction](https://lowob.com/research/investors/conviction/): Invests only in AI-native companies at seed and Series A, often as the first investor.
+- [Cookie3](https://lowob.com/synapse/stack/quests-attention-and-onchain-marketing/): Web3 marketing analytics.
+- [Cookiebot](https://lowob.com/reach/guides/privacy-and-consent-operations/): A consent banner and cookie scanner from Usercentrics that blocks tags until a visitor chooses.
+- [Cooley](https://lowob.com/research/renewals-and-expansion/)
+- [Cooperative AI Foundation](https://lowob.com/research/ground-control/deadlines/)
+- [Copilot Money](https://lowob.com/cortex/tools/copilot-money/): Copilot Money is a personal finance app for tracking spending, budgets, investments and net worth on web, iPhone, iPad and Mac.
+- [Copilot Studio](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/)
+- [Copilot Studio and Agent 365](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/): Tool
+- [Copper](https://lowob.com/synapse/stack/crm/): CRM built for Google Workspace.
+- [Copy.ai](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Go-to-market workflows and content (Fullcast).
+- [Corazon Capital](https://lowob.com/research/investors/): Investor
+- [CoreWeave](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Cornell Legal Information Institute](https://lowob.com/research/ai-explainability-adverse-action/)
+- [Corporate Compliance Insights](https://lowob.com/research/company-brain/20-human-gates/)
+- [Cosmoverse Hong Kong](https://lowob.com/research/ground-control/web3/)
+- [Costanoa Ventures](https://lowob.com/research/investors/): Backs seed and Series A founders in applied AI, security, fintech and national security, and describes taking a long-term view of each partnership.
+- [Cota Capital](https://lowob.com/research/investors/): Backs early-stage US enterprise technology companies solving problems that existing software has not addressed, which it calls net new.
+- [Coursera](https://lowob.com/research/affiliate-commission-rates/): Offers online courses, certificates and degree programs.
+- [Courtside Ventures](https://lowob.com/research/investors/): An early-stage fund for sports, lifestyle and gaming companies, from sports media and betting to wellness, collectibles and game infrastructure.
+- [Coveo](https://lowob.com/research/enterprise-search-for-ai-agents/): AI search and relevance.
+- [Covington](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/)
+- [Cowboy Ventures](https://lowob.com/research/investors/): Writes first checks at pre-seed and seed, most of them before the company has a product.
+- [Cozi](https://lowob.com/cortex/tools/cozi/): Cozi is a free family organizer app with a shared calendar, grocery lists, to-do lists and meal plans on iPhone, Android and web.
+- [CPA Practice Advisor](https://lowob.com/research/personal-os/18-goals-and-tax-season/)
+- [CPDP Conferences](https://lowob.com/research/ground-control/events/cpdp-20th-edition-2027/): Event or organizer
+- [CPP Investments](https://lowob.com/research/investors/)
+- [Craft Ventures](https://lowob.com/research/investors/): A San Francisco firm run by former founders that invests in seed, Series A and B rounds.
+- [Crain Currency](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [Crazy Egg](https://lowob.com/reach/guides/digital-course-enrollment-stack/): Heatmaps, scroll maps, recordings and simple A/B tests for web pages.
+- [Creandum](https://lowob.com/research/investors/): Backs early-stage founders in Europe and, increasingly, the US, at seed and Series A.
+- [Creatify](https://lowob.com/synapse/stack/video-generation-and-avatars/): URL-to-video ads for ecommerce.
+- [Creative Commons](https://lowob.com/research/ground-control/data/): Standard or open project
+- [Creator Economy Live West](https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/)
+- [Creator Fund](https://lowob.com/research/investors/slow-ventures/)
+- [CreatorIQ](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/): An enterprise creator marketing platform for discovery, vetting, campaign management, payments and measurement.
+- [Credo AI](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/): Credo AI is an AI governance platform for finding, governing and managing risk across a company's AI agents, models, applications and vendors.
+- [Crescendo](https://lowob.com/synapse/stack/support-agents-and-help-desks/): AI-native outsourced customer experience.
+- [CrewAI](https://lowob.com/research/agent-sdks-compared/): Role-based multi-agent crews.
+- [Criteo](https://lowob.com/reach/vendors/criteo/): Commerce media: retargeting across the open web, and the technology that many retailers use to sell sponsored product ads.
+- [CRM Switch](https://lowob.com/research/renewal-season/05-ai-native-crm/)
+- [CRN Asia](https://lowob.com/research/lowob-top-picks-2027-ai-governance/)
+- [Crossbeam](https://lowob.com/research/partner-ecosystem-platforms/)
+- [Crunchbase](https://lowob.com/synapse/tools/crunchbase/): Crunchbase is a database of private company information, including funding rounds, investors, acquisitions and leadership changes.
+- [Crusoe](https://lowob.com/research/investors/)
+- [CRV](https://lowob.com/research/investors/): Leads seed and Series A rounds in enterprise and consumer startups from a San Francisco office.
+- [Crypto Briefing](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [Crypto Valley Association](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/)
+- [Crypto.com Capital](https://lowob.com/research/investors/): Leads early-stage token and equity rounds in Web3 companies across chains, in infrastructure, DeFi, gaming and NFTs.
+- [crypto.news](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [CryptoRank](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [CryptoSlate](https://lowob.com/research/tokenization-2027/)
+- [CryptoTicker](https://lowob.com/research/binance-hack-2026-explained/)
+- [Cube](https://lowob.com/synapse/tools/cube/): Cube is an analytics platform built on a semantic layer that defines metrics once and serves them to business intelligence tools, apps and AI agents.
+- [Custody X Change](https://lowob.com/cortex/stack/co-parenting/): Builds calendars and calculates parenting time.
+- [Customer Management Practice](https://lowob.com/research/ground-control/events/customer-contact-week-nashville-2027/): Event or organizer
+- [Customer.io](https://lowob.com/synapse/tools/customer-io/): Messages triggered by what users do in your product.
+- [CustomerThink](https://lowob.com/research/b2b-buying-2027/)
+- [CV Labs](https://lowob.com/research/ground-control/events/the-hub-davos-2027/): Event or organizer
+- [CV VC](https://lowob.com/research/ground-control/events/the-hub-davos-2027/): Event or organizer
+- [Cvent](https://lowob.com/research/events-2027/)
+- [CVPR](https://lowob.com/research/ground-control/events/cvpr-2027/)
+- [CX Today](https://lowob.com/research/renewal-season/09-community-and-social-care/)
+- [Cyber Security Agency of Singapore](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/): Public body
+- [CyberRisk Alliance](https://lowob.com/research/ground-control/events/identiverse-2027/)
+- [Cybertech](https://lowob.com/research/ground-control/events/cybertech-global-tel-aviv-2027/): Event or organizer
+- [CycloneDX](https://lowob.com/research/what-is-an-ai-bill-of-materials/): Standard or open project
+- [Cyprus Mail](https://lowob.com/research/enterprise-ai-glossary/)

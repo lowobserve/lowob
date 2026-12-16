@@ -1,0 +1,24 @@
+# Directory: 0 to 9
+
+- [0100 Conferences](https://lowob.com/research/ground-control/events/0100-amsterdam-2027/): Event or organizer
+- [11x](https://lowob.com/synapse/tools/11x/): AI sales agents for outbound and the phone, sold by the year.
+- [1745 Ventures](https://lowob.com/research/investors/): Bertelsmann's venture fund, based in New York.
+- [1confirmation](https://lowob.com/research/investors/): Investor
+- [1kx](https://lowob.com/research/investors/): Research-led investor in DeFi, stablecoins and onchain infrastructure.
+- [1Password](https://lowob.com/cortex/tools/1password/): 1Password is a password manager for passwords, passkeys and two-factor codes, with plans for individuals, families and businesses.
+- [1Up Ventures](https://lowob.com/research/investors/): Invests only in independent game studios in North America and Europe, not tools, platforms or esports.
+- [21Shares](https://lowob.com/research/crypto-etfs-2026/)
+- [24/7 Wall St](https://lowob.com/research/physical-ai-2027/)
+- [2houses](https://lowob.com/cortex/stack/co-parenting/): Tracks expenses and schedules across two households.
+- [30MPC](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [359 Capital](https://lowob.com/research/investors/): Now 359 Capital.
+- [3686 Pitch Competition](https://lowob.com/research/ground-control/directory/)
+- [3Blue1Brown](https://lowob.com/research/learn/ai/where-to-keep-learning/)
+- [468 Capital](https://lowob.com/research/ground-control/funding/)
+- [4Di Capital](https://lowob.com/research/investors/): Backs early-stage technology founders based in Africa who build for regional and global markets.
+- [500 Global](https://lowob.com/research/investors/): 500 Global is a venture capital firm, formerly called 500 Startups, that invests in early-stage technology startups and runs a flagship accelerator.
+- [6sense](https://lowob.com/research/b2b-sales-statistics-2026/): 6sense is a platform that combines its own keyword signals, your web visits and partner data, including Bombora, into account scores and workflows.
+- [6th Man Ventures](https://lowob.com/research/investors/): Backs seed and Series A founders in intelligence, money and consumer, aiming for technology that widens what people can build and own.
+- [8VC](https://lowob.com/research/investors/): Investor
+- [9to5Google](https://lowob.com/research/ai-search-statistics-2026/)
+- [9to5Mac](https://lowob.com/research/spacex-xai-cursor-explained/)

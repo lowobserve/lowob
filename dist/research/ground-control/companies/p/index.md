@@ -1,0 +1,177 @@
+# Directory: P
+
+- [Paddle](https://lowob.com/research/what-is-a-value-metric/): Merchant of record for software.
+- [Palantir](https://lowob.com/research/top-100-ai-companies-2027/)
+- [PandaDoc](https://lowob.com/synapse/tools/pandadoc/): PandaDoc is software for creating, sending, e-signing and tracking proposals, quotes and contracts.
+- [Pantera Capital](https://lowob.com/research/investors/): Investor
+- [Paperpile](https://lowob.com/cortex/stack/research-and-citations/): Organizes references and supports citations in Word and Google Docs.
+- [Paprika Recipe Manager](https://lowob.com/cortex/stack/meal-planning/): Organizes recipes, meal plans and grocery lists.
+- [Paradev](https://lowob.com/research/ground-control/funding/)
+- [Paradigm](https://lowob.com/research/investors/paradigm/): Invests from first check through public markets in fields changing fastest: crypto, AI, robotics and other frontier technology.
+- [ParaFi Capital](https://lowob.com/research/investors/): Investor
+- [Parallel](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/): Web research APIs for agents.
+- [Paris Blockchain Week](https://lowob.com/research/ground-control/events/signal-week-2027/)
+- [ParkMobile](https://lowob.com/cortex/stack/parking/): Supports mobile parking payments and advance reservations.
+- [ParkWhiz](https://lowob.com/cortex/stack/parking/): Lists parking options for advance booking.
+- [Parloa](https://lowob.com/synapse/stack/voice-agents/): Voice AI for contact centers.
+- [Partech](https://lowob.com/research/investors/): Runs separate seed, venture, Africa and impact strategies from day one through Series C and beyond.
+- [Partnerize](https://lowob.com/reach/guides/affiliate-and-partnership-platforms/): An enterprise partnership platform covering discovery, recruitment, tracking, payment and brand protection.
+- [PartnerStack](https://lowob.com/research/partner-ecosystem-platforms/): A partner platform built for B2B software.
+- [Pathfinder](https://lowob.com/research/investors/portage/)
+- [Patron](https://lowob.com/research/investors/): An early-stage firm that treats games as the starting point for the next consumer internet.
+- [Patronus AI](https://lowob.com/research/the-first-two-fifths/): Research lab building simulated environments and training data to test and improve AI agents.
+- [Paubox](https://lowob.com/research/lowob-top-picks-2027-health/)
+- [Paul, Weiss](https://lowob.com/research/pricing-experiments-in-b2b/)
+- [Paved](https://lowob.com/reach/vendors/paved/): A marketplace for newsletter sponsorships.
+- [Pavilion](https://lowob.com/research/b2b-sales-statistics-2026/)
+- [Paxos](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [PayByPhone](https://lowob.com/cortex/stack/parking/): Lets drivers pay for parking from their phone.
+- [Payhawk](https://lowob.com/research/ground-control/funding/)
+- [Payload](https://lowob.com/synapse/stack/headless-cms/): Code-first open-source CMS.
+- [The Payments Association](https://lowob.com/research/ground-control/events/pay360-2027/)
+- [Payments Canada](https://lowob.com/research/ground-control/events/payments-canada-summit-2027/): Event or organizer
+- [Payments Council of India](https://lowob.com/research/ground-control/events/global-fintech-fest-2027/)
+- [Payments Dive](https://lowob.com/news/affirm-fdic-industrial-bank-approval/)
+- [PayPal](https://lowob.com/research/performance-marketing-way-of-paying/)
+- [The Paypers](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [PayTechLaw](https://lowob.com/research/dora-and-ai/)
+- [PC Gamer](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [Peak XV Partners](https://lowob.com/research/investors/): Invests from seed to growth in India, Southeast Asia and beyond, with separate seed, venture, APAC and growth funds.
+- [Pear VC](https://lowob.com/research/investors/): Investor
+- [Pearl Cohen](https://lowob.com/research/eu-ai-act-fundamental-rights-impact-assessment/)
+- [Peec AI](https://lowob.com/synapse/tools/peec-ai/): Peec AI tracks how AI assistants such as ChatGPT and Gemini mention a brand and which sources shape those answers.
+- [Pega](https://lowob.com/research/ground-control/events/pegaworld-2027/)
+- [Pegasystems](https://lowob.com/research/ground-control/events/pegaworld-2027/): Event or organizer
+- [Pendo](https://lowob.com/research/ground-control/events/pendomonium-2027/): Event or organizer
+- [The Penny Hoarder](https://lowob.com/research/lowob-top-picks-2027-personal-money/)
+- [People Data Labs](https://lowob.com/synapse/tools/people-data-labs/): People Data Labs sells person, company and job-posting data through APIs and data license feeds.
+- [Permutive](https://lowob.com/reach/directory/): An audience platform for publishers.
+- [Perplexity](https://lowob.com/synapse/tools/perplexity/): Cited web answers, for people and for agents.
+- [Perplexity Agent API](https://lowob.com/synapse/stack/model-providers/): Tool
+- [Persana](https://lowob.com/synapse/stack/prospect-data-and-enrichment/): AI prospecting and enrichment agents.
+- [PetPace](https://lowob.com/cortex/tools/petpace/): PetPace sells smart collars for dogs and cats that track vital signs, activity, sleep and GPS location.
+- [Pew Research Center](https://lowob.com/research/ai-search-statistics-2026/)
+- [pgvector](https://lowob.com/synapse/tools/pgvector/): Tool
+- [PGXN](https://lowob.com/research/vector-database-vs-knowledge-graph/): Standard or open project
+- [PharmTech](https://lowob.com/research/company-brain/20-human-gates/)
+- [PhocusWire](https://lowob.com/research/personal-os/15-time-travel-errands/)
+- [Phoronix](https://lowob.com/research/ai-deal-log-2026/)
+- [Photomath](https://lowob.com/cortex/stack/math-learning/): Explains math problems in a sequence of steps.
+- [Photomator](https://lowob.com/cortex/stack/photography/): Edits photos on Mac, iPhone, iPad and Apple Vision Pro.
+- [PhotonPay](https://lowob.com/research/investors/)
+- [Photoroom](https://lowob.com/reach/guides/ai-ad-creative-tools/): Product photos and backgrounds.
+- [Pika](https://lowob.com/synapse/stack/video-generation-and-avatars/): Fast, playful social clips.
+- [Pillow](https://lowob.com/cortex/stack/sleep-routines/): Tracks sleep on Apple devices and supports overnight audio recordings.
+- [Pinboard](https://lowob.com/cortex/stack/bookmarks/): Saves bookmarks from a browser to a web account.
+- [Pinecone](https://lowob.com/synapse/tools/pinecone/): Fully managed vector search, with no clusters to run.
+- [Pinsent Masons Out-Law](https://lowob.com/research/what-is-agentic-commerce/)
+- [Pioneer Fund](https://lowob.com/research/ground-control/funding/)
+- [Pipecat](https://lowob.com/synapse/stack/voice-agents/): Open-source voice agent framework.
+- [Pipedream](https://lowob.com/synapse/compare/zapier-alternatives/): Code-level workflows and Connect for agents.
+- [Pipedrive](https://lowob.com/synapse/tools/pipedrive/): A visual pipeline a small sales team can learn in a day.
+- [Pitch](https://lowob.com/research/b2b-pitch-treasury-tokenization/): Tool
+- [PitchBook](https://lowob.com/research/fundraising-2027-vc-family-offices/): Private market and investor data.
+- [Pixalate](https://lowob.com/reach/compare/ad-verification-vendors/): Fraud protection, privacy and compliance analytics with particular depth in connected TV and mobile apps.
+- [PJM](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [Placeholder](https://lowob.com/research/investors/): Invests early in decentralized information networks, both companies and the networks they run on.
+- [Plaid](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Plan B](https://lowob.com/research/ground-control/events/plan-b-forum-el-salvador-2027/): Event or organizer
+- [Plan to Eat](https://lowob.com/cortex/stack/meal-planning/): Saves recipes from different sources and generates a grocery list organized by aisle.
+- [Planable](https://lowob.com/synapse/stack/social-publishing-and-listening/): Content approvals for teams.
+- [Platformer](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Plaud NotePin](https://lowob.com/cortex/tools/plaud/): The Plaud NotePin is a small AI voice recorder you clip on or wear.
+- [Plausible](https://lowob.com/synapse/stack/analytics-and-attribution/): Privacy-first web analytics.
+- [Plausible Analytics](https://lowob.com/reach/directory/): Lightweight, cookieless web analytics with a single dashboard.
+- [PLAY Ventures](https://lowob.com/research/ground-control/funding/): Backs games studios, playable consumer apps and the infrastructure behind them, such as adtech, payments and AI tools.
+- [Plug and Play](https://lowob.com/research/investors/): Runs corporate-sponsored innovation programs across more than 25 industry verticals.
+- [PlugShare](https://lowob.com/cortex/stack/vehicle-ownership/): Maps electric vehicle charging locations.
+- [Plural](https://lowob.com/research/investors/): Leads early-stage rounds for European founders working on large problems in energy, AI infrastructure, defense and health.
+- [PMA](https://lowob.com/research/pra-ss1-23-ai-models/): PMA is a judgment for the firm and its validators.
+- [PMLR](https://lowob.com/research/what-is-function-calling/)
+- [PNC](https://lowob.com/news/pnc-coinbase-usdc-treasury/)
+- [Pocus](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
+- [Podbean](https://lowob.com/reach/vendors/podbean/)
+- [Podbean Ads Marketplace](https://lowob.com/reach/vendors/podbean/): A self-serve podcast ad marketplace where the advertiser sets a CPM bid.
+- [Podcast Movement](https://lowob.com/research/creator-podcast-community-events-2027/): Event or organizer
+- [The Podcast Show London](https://lowob.com/research/creator-podcast-community-events-2027/)
+- [PodcastOne](https://lowob.com/reach/guides/podcast-and-audio-media-stack/): A podcast network that sells sponsorships across its roster of personality-led shows.
+- [Podfest Multimedia Expo](https://lowob.com/research/ground-control/events/podfest-expo-2027/): Event or organizer
+- [Podscribe](https://lowob.com/reach/guides/ad-verification-and-media-quality/): Podcast ad verification and attribution.
+- [Point Nine](https://lowob.com/research/investors/): Investor
+- [Point72 Ventures](https://lowob.com/research/investors/): Backs companies from seed through pre-IPO in a few themes, now AI, consumer and defense tech.
+- [Polar](https://lowob.com/synapse/stack/billing-pricing-and-payments/): Open-source billing for developers.
+- [PolyAI](https://lowob.com/synapse/stack/voice-agents/): Enterprise voice assistants.
+- [Polychain Capital](https://lowob.com/research/ground-control/funding/): Runs actively managed portfolios of blockchain-based digital assets, which it treats as an asset class whose scarcity comes from math.
+- [Polymarket](https://lowob.com/research/prediction-markets-explained/)
+- [Pomelli](https://lowob.com/synapse/stack/image-and-design/): Google Labs: on-brand social assets from your site.
+- [Pomofocus](https://lowob.com/cortex/stack/focus-timers/): Runs customizable focus intervals in a desktop or mobile browser.
+- [Poolside](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Portage](https://lowob.com/research/investors/portage/): Invests in fintech across wealth, banking, insurance and payments, through venture, capital solutions and secondaries.
+- [POSSIBLE / Hyve Group](https://lowob.com/research/ground-control/events/possible-2027/): Event or organizer
+- [Postgres](https://lowob.com/synapse/compare/pinecone-vs-qdrant-vs-pgvector/): Standard or open project
+- [PostHog](https://lowob.com/synapse/tools/posthog/): PostHog is a product analytics platform with session replay, feature flags, experiments, surveys and error tracking.
+- [Postmark](https://lowob.com/reach/guides/transactional-email-operations-stack/): An email delivery service focused on fast, reliable transactional email, with separate streams for marketing mail.
+- [Postscript](https://lowob.com/reach/guides/restaurant-loyalty-stack/): SMS marketing built for Shopify stores, with compliance tools and revenue attribution.
+- [Power Automate](https://lowob.com/synapse/compare/zapier-alternatives/): Microsoft 365 automation.
+- [Powered by Search](https://lowob.com/research/what-is-a-marketing-funnel/)
+- [PowerUp Money](https://lowob.com/research/ground-control/funding/)
+- [Poynter](https://lowob.com/research/newsletter-sponsorship-rates/)
+- [PPC Land](https://lowob.com/research/newsletter-sponsorship-rates/)
+- [PR Newswire](https://lowob.com/research/what-is-a-press-release/)
+- [PRA](https://lowob.com/research/pra-ss1-23-ai-models/): Public body
+- [Practical AI](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [The Pragmatic Engineer](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Pragmatic Institute](https://lowob.com/research/what-is-a-customer-advisory-board/)
+- [Prebid](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/): The open-source header bidding standard most publishers run, maintained by an industry organization.
+- [Precursor Ventures](https://lowob.com/research/investors/): A San Francisco generalist that invests at pre-seed and seed and weighs the founder over the product.
+- [Preference Model](https://lowob.com/research/ground-control/funding/)
+- [Prescient AI](https://lowob.com/research/marketing-mix-modeling-tools-compared/)
+- [Press Gazette](https://lowob.com/research/content-licensing-2027/)
+- [Pretzels](https://lowob.com/research/ground-control/events/bits-and-pretzels-2027/): Event or organizer
+- [Prezenti](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/)
+- [PricingSaaS](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Primary Venture Partners](https://lowob.com/research/investors/): A seed-stage fund that invests from inception to seed across sector teams, including AI-native consumer products, fintech, vertical AI and healthcare.
+- [Princeton](https://lowob.com/research/top-100-ai-voices-2027/)
+- [Prism](https://lowob.com/research/investors/variant/)
+- [Prisma AIRS](https://lowob.com/research/best-llm-gateways/): AI model and agent security, built on Protect AI.
+- [Prisma AIRS AI Gateway](https://lowob.com/research/best-llm-gateways/): Tool
+- [Prismic](https://lowob.com/synapse/stack/headless-cms/): Slice-based headless CMS.
+- [Privacy + Security Academy](https://lowob.com/research/ground-control/events/privacy-security-forum-spring-academy-2027/): Event or organizer
+- [Private Equity Association](https://lowob.com/research/ground-control/events/savca-private-capital-conference-2027/)
+- [Private Equity Wire](https://lowob.com/research/fundraising-2027-vc-family-offices/)
+- [Product at Heart](https://lowob.com/research/ground-control/events/product-at-heart-2027/): Event or organizer
+- [Product Hunt](https://lowob.com/research/renewal-season/10-ai-site-builders/)
+- [Product School](https://lowob.com/research/ground-control/events/productcon-london-2027/): Event or organizer
+- [Product Talk](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [Profound](https://lowob.com/synapse/tools/profound/): Profound is a marketing platform that monitors how brands appear in AI answers and uses agents to draft content to improve that visibility.
+- [Project Gutenberg](https://lowob.com/cortex/stack/reading/): Maintains a searchable digital library of ebooks.
+- [Project Wizards](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/)
+- [Prompt Security](https://lowob.com/synapse/stack/ai-security-identity-and-governance/): Security for employee GenAI use.
+- [Promptfoo](https://lowob.com/research/openai-evals-alternatives/): Prompt tests and red-teaming.
+- [PromptLayer](https://lowob.com/research/prompt-management-tools/)
+- [Promptwatch](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/): Tracking bundled with AEO content.
+- [Proof of Talk](https://lowob.com/research/ground-control/events/proof-of-talk-paris-2027/): Event or organizer
+- [Propel Venture Partners](https://lowob.com/research/investors/): Backs pre-seed and seed companies in financial services, plus the AI, energy and compute infrastructure around them.
+- [Prosper Show](https://lowob.com/research/ground-control/events/prosper-show-2027/)
+- [Proto](https://lowob.com/research/investors/multicoin/)
+- [Proton Authenticator](https://lowob.com/cortex/stack/authenticator-apps/): Generates verification codes without requiring a Proton account.
+- [Proton Drive](https://lowob.com/cortex/stack/cloud-storage/): Provides cloud file storage and sharing.
+- [Proton Mail](https://lowob.com/cortex/compare/bitwarden-vs-proton-pass/): Provides a personal email service with encryption features.
+- [Proton Pass](https://lowob.com/cortex/tools/proton-pass/): Proton Pass is an end-to-end encrypted password manager made by Proton AG, with a free plan.
+- [Provoke.fm](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Psychological Science](https://lowob.com/research/calibration-is-the-honest-learning-signal/)
+- [PsyPost](https://lowob.com/research/company-brain/20-human-gates/)
+- [Publer](https://lowob.com/synapse/stack/social-publishing-and-listening/): Low-cost scheduling.
+- [Public Relations Society of America](https://lowob.com/research/ground-control/events/prsa-icon-2027/)
+- [PubMatic](https://lowob.com/reach/guides/supply-partners-and-exchanges/): An independent sell-side platform for web, app and CTV with tools for supply path optimization.
+- [Pulse 2.0](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [PulsePoint](https://lowob.com/reach/directory/): A healthcare-focused programmatic platform for reaching clinicians and health audiences across the web.
+- [PwC](https://lowob.com/research/gateway-two-a-dollar-figure-on-every-commercial-decision/)
+- [Pydantic](https://lowob.com/research/pydantic-logfire-pricing/): Standard or open project
+- [Pydantic AI](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): Type-safe Python agents.
+- [PyMC-Marketing](https://lowob.com/research/marketing-mix-modeling-tools-compared/)
+- [PYMNTS](https://lowob.com/research/stablecoin-yield-ban-explained/)
+- [PyPI](https://lowob.com/research/best-llm-gateways/): Standard or open project
+- [Python](https://lowob.com/research/marketing-mix-modeling-tools-compared/): Standard or open project
+- [Python Software Foundation](https://lowob.com/research/ground-control/events/pycon-us-2027/)
+- [PyTorch Foundation](https://lowob.com/research/ai-deal-log-2026/)

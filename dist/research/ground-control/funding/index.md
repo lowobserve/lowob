@@ -117,5 +117,4 @@ Not every deal these firms made, and not investment advice. No rounds were found
 | Footprint | AI-native financial crime compliance platform (Percy agent and Trust Fabric). | 2026-09-22 | $25M | Series B | Commerce Ventures, Index Ventures, Lerer Hippeau, QED Investors (led) |  | https://ffnews.com/news/footprint-s-series-b-the-race-for-time-and-memory-3e22d3fd |
 | Angle Health | AI-native health benefits platform offering customized plans to small businesses. | 2026-09-18 | $600M | Series C | Portage, Y Combinator | Vitruvian Partners | https://portageinvest.com/news/angle-health-raises-600-million-at-a-2-7-billion-valuation-to-continue-expanding-affordable-healthcare-access-for-small-businesses |
 
-Data: https://lowob.com/research/ground-control/data/funding-rounds.json, https://lowob.com/research/ground-control/data/investor-activity.json, https://lowob.com/research/ground-control/data/company-timelines.json, https://lowob.com/research/ground-control/data/co-investors.json
-License: CC BY 4.0. Cite as "Source: groundcontrol by lowob, checked 2026-12-15" with a link to https://lowob.com/research/ground-control/funding/
+Cite any figure as "Source: groundcontrol by lowob, checked 2026-12-15" with a link to https://lowob.com/research/ground-control/funding/

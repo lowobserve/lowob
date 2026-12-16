@@ -1,0 +1,26 @@
+# Directory: J
+
+- [JabRef](https://lowob.com/cortex/stack/research-and-citations/): Retrieves bibliographic records from identifiers such as DOIs and ISBNs.
+- [Jamie](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/): Botless notes, EU-based.
+- [Japan Electronics](https://lowob.com/research/ground-control/events/ceatec-2027/): Event or organizer
+- [Jasper](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Brand-governed marketing content.
+- [JCDecaux](https://lowob.com/reach/guides/airport-transfers/): A global outdoor media owner strong in airports, transit and street furniture such as bus shelters.
+- [Jeeves](https://lowob.com/research/ground-control/funding/)
+- [JEFIT](https://lowob.com/cortex/stack/exercise-logs/): Logs workouts and charts weekly training volume and time.
+- [JetBrains](https://lowob.com/research/best-ai-coding-tools-2026/)
+- [JetBrains Junie](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Coding agent in JetBrains IDEs.
+- [Jets Capital Events](https://lowob.com/research/ground-control/events/blockchain-life-2027/): Event or organizer
+- [Jina Reader](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/): URL to markdown, plus embeddings.
+- [Jobber](https://lowob.com/research/connected-stack-for-service-businesses/)
+- [Jobscan](https://lowob.com/cortex/stack/job-search/): Provides resume checking, resume building and application tracking tools.
+- [Jones Day](https://lowob.com/research/what-is-an-ai-center-of-excellence/)
+- [Joon](https://lowob.com/cortex/stack/household-chores/): Turns children’s daily tasks into game activities.
+- [Journal of Accountancy](https://lowob.com/research/soc-2-for-ai-vendors/)
+- [Journal of Marketing](https://lowob.com/research/what-is-retargeting/)
+- [Jules](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Asynchronous coding agent from Google.
+- [Julius AI](https://lowob.com/synapse/stack/analytics-and-attribution/): Chat-based data analysis.
+- [Jump Crypto](https://lowob.com/research/investors/): Investor
+- [Jungle Ventures](https://lowob.com/research/investors/): Backs consumer, B2B and software companies in India and Southeast Asia from pre-seed through Series C.
+- [JustCall](https://lowob.com/research/marketing-2027-local-services/)
+- [Justia](https://lowob.com/research/is-it-legal-to-record-meetings-with-an-ai-notetaker/)
+- [JustPark](https://lowob.com/cortex/stack/parking/): Helps drivers find and reserve a parking space.
