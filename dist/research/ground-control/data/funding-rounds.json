@@ -1,0 +1,4540 @@
+{
+ "schema_version": "1.0",
+ "dataset": "groundcontrol funding rounds",
+ "publisher": "lowob",
+ "built": "2026-12-15",
+ "checked": "2026-12-15",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: groundcontrol by lowob",
+ "documentation": "https://lowob.com/research/ground-control/data/",
+ "count": 108,
+ "note": "Publicly announced rounds involving 90 tracked investors, September 16 to December 15, 2026. Not a complete list of any firm's investments. Not investment advice.",
+ "items": [
+  {
+   "id": "monzo-2026-12-14",
+   "company": "Monzo",
+   "company_url": "https://monzo.com",
+   "what_it_does": "UK digital bank offering personal and business accounts, savings, investments, pensions and credit cards.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "United Kingdom",
+   "announced": "2026-12-14",
+   "stage": "",
+   "amount_usd": 500000000,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 9400000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "D. E. Shaw Ventures"
+   ],
+   "other_investors": [
+    "Amex Ventures",
+    "ICONIQ",
+    "GIC"
+   ],
+   "tracked_investor_ids": [
+    "gic"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.gic.com.sg/newsroom/all/monzo-announces-500m-funding-round-at-9-4bn-valuation-to-turbocharge-growth-across-the-uk-and-europe/",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "Nearly $500M, mixing new shares with purchases of existing ones. Split not given.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#monzo"
+  },
+  {
+   "id": "zfunds-2026-12-12",
+   "company": "ZFunds",
+   "company_url": "",
+   "what_it_does": "Indian wealth management platform with an AI tool and a training platform.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "India",
+   "announced": "2026-12-12",
+   "stage": "Series A",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": 500000000,
+   "currency_local": "INR",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Elevation Capital"
+   ],
+   "other_investors": [
+    "Yashish Dahiya"
+   ],
+   "tracked_investor_ids": [
+    "elevation-capital"
+   ],
+   "tracked_leads": [
+    "elevation-capital"
+   ],
+   "source_url": "https://productgrowth.in/news/2026-12-12/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Announced as Rs 50 crore.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#zfunds"
+  },
+  {
+   "id": "tacit-labs-2026-12-10",
+   "company": "Tacit Labs",
+   "company_url": "",
+   "what_it_does": "Frontier data lab that turns practicing scientists' research judgment into evals, training data and environments for AI models in life sciences.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-12-10",
+   "stage": "Series A",
+   "amount_usd": 48000000,
+   "equity_usd": 48000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Sequoia Capital",
+    "Andreessen Horowitz (a16z)"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "a16z",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "a16z",
+    "sequoia"
+   ],
+   "source_url": "https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier",
+   "second_source_url": "https://a16z.com/announcement/investing-in-tacit-labs/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#tacit-labs"
+  },
+  {
+   "id": "rogo-2026-12-10",
+   "company": "Rogo",
+   "company_url": "",
+   "what_it_does": "AI operating system for finance used by investment banks and other dealmakers.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-12-10",
+   "stage": "Series E",
+   "amount_usd": 400000000,
+   "equity_usd": 400000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 3750000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Bessemer Venture Partners",
+    "General Catalyst"
+   ],
+   "other_investors": [
+    "Sapphire Ventures",
+    "Pershing Square",
+    "Hedosophia",
+    "Geodesic Capital",
+    "Sequoia Capital",
+    "Khosla Ventures",
+    "Thrive Capital",
+    "J.P. Morgan Equity Growth Partners"
+   ],
+   "tracked_investor_ids": [
+    "bessemer",
+    "general-catalyst",
+    "hedosophia",
+    "khosla-ventures",
+    "sapphire-ventures",
+    "sequoia",
+    "thrive-capital"
+   ],
+   "tracked_leads": [
+    "bessemer",
+    "general-catalyst"
+   ],
+   "source_url": "https://cryptobriefing.com/rogo-raises-400-million-series-e/",
+   "second_source_url": "https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#rogo"
+  },
+  {
+   "id": "valkai-2026-12-09",
+   "company": "Valkai",
+   "company_url": "",
+   "what_it_does": "Builds agent systems linking life-sciences companies' public industry knowledge and private internal systems for regulatory, quality and medical-writing work.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-12-09",
+   "stage": "Series C",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Andreessen Horowitz (a16z)"
+   ],
+   "other_investors": [
+    "Sequoia Capital",
+    "Index Ventures"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "index-ventures",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "a16z"
+   ],
+   "source_url": "https://sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients",
+   "second_source_url": "https://ventureburn.com/valkai-raises-250m-ai-drug-development/",
+   "confidence": "confirmed",
+   "note": "More than $250M raised across several rounds; the size of this one is not given.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#valkai"
+  },
+  {
+   "id": "odoo-2026-12-09",
+   "company": "Odoo",
+   "company_url": "https://www.odoo.com",
+   "what_it_does": "Belgian maker of an open-source suite of business apps.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "Belgium",
+   "announced": "2026-12-09",
+   "stage": "Secondary",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": 300000000,
+   "currency_local": "EUR",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [],
+   "other_investors": [
+    "General Atlantic",
+    "Summit Partners"
+   ],
+   "tracked_investor_ids": [
+    "general-atlantic"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.generalatlantic.com/media-article/odoo-becomes-europes-latest-decacorn-with-e300m-follow-on-investment-from-general-atlantic-and-summit-partners/",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "Purchase of existing shares, so no new money for the company. Valued at €10B.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#odoo"
+  },
+  {
+   "id": "mecka-2026-12-09",
+   "company": "Mecka",
+   "company_url": "",
+   "what_it_does": "Robotics training-data company collecting human movement data and building a robot integration business.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-12-09",
+   "stage": "Series C",
+   "amount_usd": 126000000,
+   "equity_usd": 126000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 1400000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Lightspeed Venture Partners"
+   ],
+   "other_investors": [
+    "CapitalG",
+    "SBVA",
+    "Intel Capital",
+    "SV Angel",
+    "Sequoia Capital",
+    "Neo",
+    "Timeless",
+    "Cade",
+    "Kindred Ventures",
+    "Framework Ventures"
+   ],
+   "tracked_investor_ids": [
+    "capitalg",
+    "framework-ventures",
+    "intel-capital",
+    "kindred-ventures",
+    "lightspeed",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "lightspeed"
+   ],
+   "source_url": "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#mecka"
+  },
+  {
+   "id": "hercules-2026-12-09",
+   "company": "Hercules",
+   "company_url": "https://hercules.app",
+   "what_it_does": "AI platform for building, hosting and maintaining custom business software.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-12-09",
+   "stage": "Series A",
+   "amount_usd": 41000000,
+   "equity_usd": 41000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "General Catalyst"
+   ],
+   "other_investors": [
+    "Andreessen Horowitz (a16z)",
+    "Square Peg",
+    "Skip Capital",
+    "Athletic Ventures"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "general-catalyst"
+   ],
+   "tracked_leads": [
+    "general-catalyst"
+   ],
+   "source_url": "https://hercules.app/blog/series-a",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#hercules"
+  },
+  {
+   "id": "gamow-labs-2026-12-09",
+   "company": "Gamow Labs",
+   "company_url": "",
+   "what_it_does": "Builds an AI diagnostic agent that turns a patient's genome and symptoms into a diagnosis for clinicians, plus a functional lab.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-12-09",
+   "stage": "Pre-seed",
+   "amount_usd": 13500000,
+   "equity_usd": 13500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Gradient Ventures"
+   ],
+   "other_investors": [
+    "Variant",
+    "Matchstick Ventures",
+    "Operator Collective",
+    "Drive Capital",
+    "Scribble Ventures",
+    "Civilization Ventures"
+   ],
+   "tracked_investor_ids": [
+    "gradient-ventures",
+    "variant"
+   ],
+   "tracked_leads": [
+    "gradient-ventures"
+   ],
+   "source_url": "https://variant.fund/articles/investing-gamow-labs/",
+   "second_source_url": "https://aifundingtracker.com/gamow-labs-funding/",
+   "confidence": "confirmed",
+   "note": "Amount and lead as reported by Fortune.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#gamow-labs"
+  },
+  {
+   "id": "proto-2026-12-08",
+   "company": "Proto",
+   "company_url": "",
+   "what_it_does": "Prediction market on Solana where traders take positions on company metrics such as quarterly revenue.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-12-08",
+   "stage": "Seed",
+   "amount_usd": 5000000,
+   "equity_usd": 5000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Multicoin Capital"
+   ],
+   "other_investors": [
+    "Anatoly Yakovenko",
+    "Chris Kalani",
+    "Coinbase Ventures",
+    "Lucas Bruder",
+    "Pankaj Bengani",
+    "Raj Gokal",
+    "Reverie",
+    "TN Lee"
+   ],
+   "tracked_investor_ids": [
+    "coinbase-ventures",
+    "multicoin"
+   ],
+   "tracked_leads": [
+    "multicoin"
+   ],
+   "source_url": "https://multicoin.capital/2026/12/08/real-world-metrics/",
+   "second_source_url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+   "confidence": "confirmed",
+   "note": "Closed in summer 2026, announced in December. SAFE with a token warrant.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#proto"
+  },
+  {
+   "id": "formal-2026-12-08",
+   "company": "Formal",
+   "company_url": "https://formal.ai",
+   "what_it_does": "Puts a programmable proxy between people, services and AI agents and the systems they access, so requests to databases, APIs, SSH, Kubernetes and LLMs can be inspected and controlled.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-12-08",
+   "stage": "Series A",
+   "amount_usd": 35000000,
+   "equity_usd": 35000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Andreessen Horowitz (a16z)"
+   ],
+   "other_investors": [
+    "Thrive Capital",
+    "Y Combinator",
+    "Definition Capital"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "thrive-capital",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "a16z"
+   ],
+   "source_url": "https://a16z.com/announcement/investing-in-formal/",
+   "second_source_url": "https://ffnews.com/news/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-f60a17e8",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#formal"
+  },
+  {
+   "id": "sarwa-2026-12-07",
+   "company": "Sarwa",
+   "company_url": "",
+   "what_it_does": "Retail platform for trading US stocks, ETFs, options and crypto, plus managed portfolios and wealth management.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "United Arab Emirates",
+   "announced": "2026-12-07",
+   "stage": "Series C",
+   "amount_usd": 40000000,
+   "equity_usd": 40000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Portage"
+   ],
+   "other_investors": [
+    "Tencent",
+    "Inovia Capital"
+   ],
+   "tracked_investor_ids": [
+    "portage",
+    "tencent"
+   ],
+   "tracked_leads": [
+    "portage"
+   ],
+   "source_url": "https://portageinvest.com/news/sarwa-raises-us-40-million-in-portage-led-series-c-after-passing-us-1-billion-in-client-assets",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#sarwa"
+  },
+  {
+   "id": "arondite-2026-12-07",
+   "company": "Arondite",
+   "company_url": "",
+   "what_it_does": "Software that connects defense hardware, systems and data so operators can coordinate people and machines.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "UK",
+   "announced": "2026-12-07",
+   "stage": "Series A",
+   "amount_usd": 30000000,
+   "equity_usd": 30000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "HV Capital"
+   ],
+   "other_investors": [
+    "Schroders Capital",
+    "Paladin Capital Group",
+    "Index Ventures",
+    "Concept Ventures",
+    "Creator Fund"
+   ],
+   "tracked_investor_ids": [
+    "index-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#arondite"
+  },
+  {
+   "id": "cognition-2026-12-04",
+   "company": "Cognition",
+   "company_url": "",
+   "what_it_does": "Maker of Devin, an AI software-engineering agent, plus security and Devin Bots products.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-12-04",
+   "stage": "",
+   "amount_usd": 3000000000,
+   "equity_usd": 3000000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 78000000000,
+   "valuation_basis": "post",
+   "lead_investors": [
+    "Founders Fund",
+    "General Catalyst",
+    "Lightspeed Venture Partners",
+    "Khosla Ventures",
+    "Avenir"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "founders-fund",
+    "general-catalyst",
+    "khosla-ventures",
+    "lightspeed"
+   ],
+   "tracked_leads": [
+    "founders-fund",
+    "general-catalyst",
+    "khosla-ventures",
+    "lightspeed"
+   ],
+   "source_url": "https://techfundingnews.com/cognition-raises-3b-at-78b-now-worth-18b-more-than-spacex-paid-for-cursor/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Announced as more than $3B.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#cognition"
+  },
+  {
+   "id": "roger-healthcare-2026-12-03",
+   "company": "Roger Healthcare",
+   "company_url": "",
+   "what_it_does": "AI software that turns home health visits into completed EHR paperwork and clinical notes.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-12-03",
+   "stage": "Series A",
+   "amount_usd": 24500000,
+   "equity_usd": 24500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "M13"
+   ],
+   "other_investors": [
+    "SignalFire",
+    "Digital Health Venture Partners",
+    "Underdog Labs",
+    "Berkeley SkyDeck"
+   ],
+   "tracked_investor_ids": [
+    "signalfire"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/",
+   "second_source_url": "https://www.signalfire.com/blog/investor-roger-healthcare",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#roger-healthcare"
+  },
+  {
+   "id": "mint-security-2026-12-01",
+   "company": "Mint Security",
+   "company_url": "",
+   "what_it_does": "Discovers, monitors and secures AI agents across enterprise endpoints, SaaS and cloud.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "Israel",
+   "announced": "2026-12-01",
+   "stage": "Series A",
+   "amount_usd": 35000000,
+   "equity_usd": 35000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [],
+   "other_investors": [
+    "Accel",
+    "Dell Technologies Capital",
+    "Picture Capital"
+   ],
+   "tracked_investor_ids": [
+    "accel"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://unite.ai/mint-security-announces-35m-in-funding-and-series-a-for-ai-agent-security",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Seed and Series A announced together. No lead is named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#mint-security"
+  },
+  {
+   "id": "chowdeck-2026-12-01",
+   "company": "Chowdeck",
+   "company_url": "",
+   "what_it_does": "Lagos-based food delivery and quick-commerce platform with dark stores, operating across Nigerian cities and Ghana.",
+   "markets": [
+    "media-commerce-consumer"
+   ],
+   "hq_country": "Nigeria",
+   "announced": "2026-12-01",
+   "stage": "Series B",
+   "amount_usd": 21000000,
+   "equity_usd": 21000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Novastar Ventures",
+    "Norrsken22"
+   ],
+   "other_investors": [
+    "TLcom Capital",
+    "Endeavor Catalyst",
+    "GFR Fund",
+    "Unpopular Ventures",
+    "AAIC",
+    "Monex Ventures",
+    "Resilience17"
+   ],
+   "tracked_investor_ids": [
+    "tlcom-capital"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://thecondia.com/chowdeck-raises-21m-series-b/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#chowdeck"
+  },
+  {
+   "id": "supertake-2026-11-24",
+   "company": "Supertake",
+   "company_url": "",
+   "what_it_does": "AI platform that turns a user's market view into a stock portfolio ('take') that others can follow and invest alongside.",
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-24",
+   "stage": "Seed",
+   "amount_usd": 20000000,
+   "equity_usd": 20000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Adjacent"
+   ],
+   "other_investors": [
+    "Union Square Ventures",
+    "Coinbase Ventures",
+    "Nat Friedman",
+    "Scott Belsky",
+    "Nikita Bier",
+    "Guillermo Rauch",
+    "Nemil Dalal"
+   ],
+   "tracked_investor_ids": [
+    "coinbase-ventures",
+    "union-square-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://ventureburn.com/supertake-raises-20-million-ai-agents-stock-portfolios/",
+   "second_source_url": "https://www.fintechfutures.com/venture-capital-funding/supertake-bags-20m-seed-round-names-new-ceo-and-cto",
+   "confidence": "confirmed",
+   "note": "Other outlets date the news up to November 30.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#supertake"
+  },
+  {
+   "id": "marlowe-2026-11-24",
+   "company": "Marlowe",
+   "company_url": "",
+   "what_it_does": "Multi-silicon AI cloud co-designing compute for inference workloads on non-Nvidia chips.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-24",
+   "stage": "Seed",
+   "amount_usd": 277000000,
+   "equity_usd": 277000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Accel",
+    "Bessemer Venture Partners",
+    "Altimeter",
+    "Atreides",
+    "Eclipse",
+    "Journey",
+    "Valor"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "accel",
+    "bessemer"
+   ],
+   "tracked_leads": [
+    "accel",
+    "bessemer"
+   ],
+   "source_url": "https://www.datacenterdynamics.com/en/news/ai-cloud-startup-marlowe-secures-277m-in-seed-funding/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#marlowe"
+  },
+  {
+   "id": "bayesline-2026-11-24",
+   "company": "Bayesline",
+   "company_url": "",
+   "what_it_does": "GPU-powered risk modeling and analytics software for hedge funds and asset managers.",
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-24",
+   "stage": "",
+   "amount_usd": 4000000,
+   "equity_usd": 4000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Nyca Partners"
+   ],
+   "other_investors": [
+    "Y Combinator",
+    "468 Capital",
+    "Andrew Ang",
+    "Amandeep Dhaliwal"
+   ],
+   "tracked_investor_ids": [
+    "nyca-partners",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "nyca-partners"
+   ],
+   "source_url": "https://traded.co/vc/articles/bayesline-raises-4m-led-by-nyca-partners/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#bayesline"
+  },
+  {
+   "id": "sierra-2026-11-23",
+   "company": "Sierra",
+   "company_url": "https://sierra.ai",
+   "what_it_does": "Builds AI agents for customer service for large enterprises.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-23",
+   "stage": "Series F",
+   "amount_usd": 1750000000,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 30000000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Greenoaks",
+    "Lightspeed Venture Partners"
+   ],
+   "other_investors": [
+    "Benchmark",
+    "Sequoia Capital",
+    "GV",
+    "Tiger Global"
+   ],
+   "tracked_investor_ids": [
+    "benchmark",
+    "greenoaks",
+    "gv",
+    "lightspeed",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "greenoaks",
+    "lightspeed"
+   ],
+   "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Split between new and existing shares not stated.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#sierra"
+  },
+  {
+   "id": "q-security-2026-11-23",
+   "company": "Q.security",
+   "company_url": "",
+   "what_it_does": "Helps enterprises inventory cryptographic risk and migrate to post-quantum cryptography.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-23",
+   "stage": "Seed",
+   "amount_usd": 11500000,
+   "equity_usd": 11500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Castle Island Ventures"
+   ],
+   "other_investors": [
+    "New York Life Ventures",
+    "Coinbase Ventures",
+    "Fin Capital",
+    "SBI US Gateway Fund",
+    "Ground Up Ventures"
+   ],
+   "tracked_investor_ids": [
+    "coinbase-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://pulse2.com/q-security-launches-with-11-5-million-to-help-enterprises-modernize-cryptography/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#q-security"
+  },
+  {
+   "id": "embo-2026-11-23",
+   "company": "Embo",
+   "company_url": "",
+   "what_it_does": "Builds AI software that acts as the brain for humanoid robots, using world models that learn how the physical world works.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-23",
+   "stage": "Seed",
+   "amount_usd": 110000000,
+   "equity_usd": 110000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Andreessen Horowitz (a16z)"
+   ],
+   "other_investors": [
+    "Khosla Ventures",
+    "DST Global",
+    "Nvidia (including NVentures)"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "khosla-ventures",
+    "nventures"
+   ],
+   "tracked_leads": [
+    "a16z"
+   ],
+   "source_url": "https://a16z.com/announcement/investing-in-embo/",
+   "second_source_url": "https://unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#embo"
+  },
+  {
+   "id": "agon-2026-11-23",
+   "company": "Agon",
+   "company_url": "",
+   "what_it_does": "Builds simulated battlefields for training and testing autonomous defense systems.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United Kingdom",
+   "announced": "2026-11-23",
+   "stage": "Series A",
+   "amount_usd": 70000000,
+   "equity_usd": 70000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 450000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Northzone"
+   ],
+   "other_investors": [
+    "Lakestar",
+    "XYZ",
+    "Global Founders Capital",
+    "Speedinvest",
+    "UK Sovereign AI Fund",
+    "NSSIF"
+   ],
+   "tracked_investor_ids": [
+    "uk-sovereign-ai-fund"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+   "second_source_url": "https://tech.eu/2026/11/23/defence-startup-agon-raises-70m-with-uk-sovai-and-nssif-investing/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#agon"
+  },
+  {
+   "id": "scrypt-2026-11-19",
+   "company": "SCRYPT",
+   "company_url": "",
+   "what_it_does": "Runs a stablecoin trading and liquidity platform for institutions combining payments, trading, custody and asset management.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "Switzerland",
+   "announced": "2026-11-19",
+   "stage": "Strategic investment",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Tether"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "tether"
+   ],
+   "tracked_leads": [
+    "tether"
+   ],
+   "source_url": "https://www.crowdfundinsider.com/2026/11/323807-tether-invests-in-stablecoin-trading-platform-scrypt/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Amount and stage not published.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#scrypt"
+  },
+  {
+   "id": "variational-2026-11-18",
+   "company": "Variational",
+   "company_url": "",
+   "what_it_does": "Onchain derivatives trading protocol powering Omni, a platform for leveraged trading across 550+ crypto and traditional markets.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-18",
+   "stage": "Series B",
+   "amount_usd": 110000000,
+   "equity_usd": 110000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 1500000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Bain Capital Crypto"
+   ],
+   "other_investors": [
+    "Dragonfly",
+    "HSG",
+    "Peak XV",
+    "50T Funds"
+   ],
+   "tracked_investor_ids": [
+    "bain-capital-crypto",
+    "dragonfly"
+   ],
+   "tracked_leads": [
+    "bain-capital-crypto"
+   ],
+   "source_url": "https://cryptobriefing.com/variational-raises-110m-bain-capital-crypto/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#variational"
+  },
+  {
+   "id": "payhawk-2026-11-18",
+   "company": "Payhawk",
+   "company_url": "",
+   "what_it_does": "AI-native finance operating system for enterprises (spend management).",
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-18",
+   "stage": "Series C",
+   "amount_usd": 280000000,
+   "equity_usd": 280000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 2000000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Goldman Sachs Alternatives"
+   ],
+   "other_investors": [
+    "Greenoaks",
+    "Lightspeed Venture Partners",
+    "Hedosophia",
+    "Bek Ventures",
+    "QED Investors",
+    "Invus",
+    "Galdana Ventures",
+    "Cogito Capital",
+    "Inveready"
+   ],
+   "tracked_investor_ids": [
+    "greenoaks",
+    "hedosophia",
+    "lightspeed",
+    "qed-investors"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.merchantseye.com/news/goldman-sachs-leads-280m-series-c-investment-round-in-london-based-ai-fintech-pa-7d4dfc1f",
+   "second_source_url": "https://www.fintechfutures.com/venture-capital-funding/november-2026-top-five-fintech-funding-stories-of-the-month",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#payhawk"
+  },
+  {
+   "id": "boltz-2026-11-18",
+   "company": "Boltz",
+   "company_url": "",
+   "what_it_does": "AI molecular-design platform for finding small-molecule hits and designing protein binders in drug discovery.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-18",
+   "stage": "Series A",
+   "amount_usd": 110000000,
+   "equity_usd": 110000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Bessemer Venture Partners"
+   ],
+   "other_investors": [
+    "Andreessen Horowitz (a16z)",
+    "Amplify Partners",
+    "Zetta Venture Partners",
+    "Obvious Ventures",
+    "Greycroft",
+    "F-Prime Capital",
+    "Hummingbird",
+    "Benchling"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "bessemer",
+    "greycroft"
+   ],
+   "tracked_leads": [
+    "bessemer"
+   ],
+   "source_url": "https://www.greycroft.com/",
+   "second_source_url": "https://www.startupmag.co.uk/funding/boltz-2026-series-a-funding/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#boltz"
+  },
+  {
+   "id": "model-ml-2026-11-17",
+   "company": "Model ML",
+   "company_url": "",
+   "what_it_does": "Personal AI agents for bankers, consultants and investors that run inside the client's own infrastructure.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-17",
+   "stage": "Series B",
+   "amount_usd": 250000000,
+   "equity_usd": 250000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 1500000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "General Atlantic",
+    "QED Investors"
+   ],
+   "other_investors": [
+    "Evolution Equity Partners",
+    "Airtree",
+    "Forestay Capital",
+    "Y Combinator",
+    "FT Partners",
+    "Latitude",
+    "Inception Fund",
+    "13Books Capital"
+   ],
+   "tracked_investor_ids": [
+    "general-atlantic",
+    "qed-investors",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "general-atlantic",
+    "qed-investors"
+   ],
+   "source_url": "https://ffnews.com/news/model-ml-raises-250m-at-1-5bn-18-months-after-coming-out-of-stealth-8447a9c3",
+   "second_source_url": "https://www.fintechfutures.com/venture-capital-funding/november-2026-top-five-fintech-funding-stories-of-the-month",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#model-ml"
+  },
+  {
+   "id": "marble-2026-11-17",
+   "company": "Marble",
+   "company_url": "",
+   "what_it_does": "Software for restaurant kitchens covering inventory, ordering, prep and labor scheduling, built around AI.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-17",
+   "stage": "Seed",
+   "amount_usd": 5500000,
+   "equity_usd": 5500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Contrary"
+   ],
+   "other_investors": [
+    "Restive",
+    "Robinhood Ventures",
+    "Sentinel Global",
+    "Eight Capital",
+    "Y Combinator"
+   ],
+   "tracked_investor_ids": [
+    "restive",
+    "y-combinator"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.restive.com/blog/why-we-invested-in-marble",
+   "second_source_url": "https://unite.ai/marble-draws-5-5m-in-seed-funding-after-signing-150-plus-restaurants",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#marble"
+  },
+  {
+   "id": "isomorphic-labs-2026-11-17",
+   "company": "Isomorphic Labs",
+   "company_url": "",
+   "what_it_does": "Uses AI to design new medicines, working on its own programs and with pharma partners.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-17",
+   "stage": "Series C",
+   "amount_usd": 5000000000,
+   "equity_usd": 5000000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Greenoaks",
+    "Sequoia Capital"
+   ],
+   "other_investors": [
+    "Andreessen Horowitz (a16z)",
+    "Thrive Capital",
+    "MGX",
+    "GV",
+    "CapitalG",
+    "Temasek",
+    "UK Sovereign AI Fund",
+    "Alphabet"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "capitalg",
+    "greenoaks",
+    "gv",
+    "mgx",
+    "sequoia",
+    "temasek",
+    "thrive-capital",
+    "uk-sovereign-ai-fund"
+   ],
+   "tracked_leads": [
+    "greenoaks",
+    "sequoia"
+   ],
+   "source_url": "https://techfundingnews.com/deepmind-spinout-isomorphic-labs-lands-5b-series-c-to-take-ai-designed-medicines-into-the-clinic/",
+   "second_source_url": "https://sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#isomorphic-labs"
+  },
+  {
+   "id": "compute-desk-2026-11-17",
+   "company": "Compute Desk",
+   "company_url": "",
+   "what_it_does": "Builds pricing indexes, hedging tools and clearing infrastructure for trading AI compute.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-17",
+   "stage": "",
+   "amount_usd": 45000000,
+   "equity_usd": 45000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Lightspeed Venture Partners"
+   ],
+   "other_investors": [
+    "Anthropic",
+    "Menlo Ventures",
+    "Hedosophia",
+    "Motive Partners",
+    "Crucible Capital",
+    "Inovia Capital",
+    "Soma Capital",
+    "Mythos Ventures",
+    "Blue Wire Capital",
+    "Drysdale Ventures"
+   ],
+   "tracked_investor_ids": [
+    "anthropic",
+    "hedosophia",
+    "lightspeed",
+    "menlo-ventures"
+   ],
+   "tracked_leads": [
+    "lightspeed"
+   ],
+   "source_url": "https://www.financialcontent.com/article/gnwcq-2026-11-17-compute-desk-raises-45m-led-by-lightspeed-to-build-infrastructure-for-hedging-compute",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#compute-desk"
+  },
+  {
+   "id": "codex-2026-11-17",
+   "company": "Codex",
+   "company_url": "",
+   "what_it_does": "Stablecoin foreign-exchange service that lets businesses convert between fiat and stablecoins for cross-border payments without pre-funding.",
+   "markets": [
+    "fintech",
+    "web3"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-17",
+   "stage": "Series A",
+   "amount_usd": 30000000,
+   "equity_usd": 30000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 130000000,
+   "valuation_basis": "post",
+   "lead_investors": [
+    "Pantera Capital"
+   ],
+   "other_investors": [
+    "Dragonfly",
+    "Coinbase Ventures"
+   ],
+   "tracked_investor_ids": [
+    "coinbase-ventures",
+    "dragonfly",
+    "pantera"
+   ],
+   "tracked_leads": [
+    "pantera"
+   ],
+   "source_url": "https://cryptobriefing.com/codex-raises-30m-stablecoin-fx-asia/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#codex"
+  },
+  {
+   "id": "aarden-2026-11-17",
+   "company": "Aarden",
+   "company_url": "",
+   "what_it_does": "AI platform that evaluates land potential and value for data center, energy and housing developers.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-17",
+   "stage": "",
+   "amount_usd": 8000000,
+   "equity_usd": 8000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Overture Ventures"
+   ],
+   "other_investors": [
+    "Madrona Venture Group",
+    "Propeller Ventures"
+   ],
+   "tracked_investor_ids": [
+    "madrona"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.siliconreport.com/aarden-raises-8m-to-expand-ai-land-evaluation-platform",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#aarden"
+  },
+  {
+   "id": "noeri-2026-11-16",
+   "company": "Noeri",
+   "company_url": "",
+   "what_it_does": "Builds AI systems that keep learning from an organization's own work, starting with enterprise workflows.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-16",
+   "stage": "",
+   "amount_usd": 110000000,
+   "equity_usd": 110000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Menlo Ventures"
+   ],
+   "other_investors": [
+    "Madrona Venture Group",
+    "Kindred Ventures",
+    "Wing Venture Capital",
+    "NEA",
+    "Cisco Investments",
+    "Nvidia (including NVentures)",
+    "Snowflake"
+   ],
+   "tracked_investor_ids": [
+    "kindred-ventures",
+    "madrona",
+    "menlo-ventures",
+    "nea",
+    "nventures",
+    "wing-vc"
+   ],
+   "tracked_leads": [
+    "menlo-ventures"
+   ],
+   "source_url": "https://geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri",
+   "second_source_url": "https://kindredventures.com/announcement/noeri-intelligence-in-the-plural/",
+   "confidence": "confirmed",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#noeri"
+  },
+  {
+   "id": "dreamteam-2026-11-16",
+   "company": "Dreamteam",
+   "company_url": "",
+   "what_it_does": "AI-native CRM built around AI teammates.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-16",
+   "stage": "",
+   "amount_usd": 53000000,
+   "equity_usd": 53000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [],
+   "other_investors": [
+    "Together Fund",
+    "Accel",
+    "Premji Invest"
+   ],
+   "tracked_investor_ids": [
+    "accel"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://yourstory.com/2026/11/ex-freshworks-executives-founded-ai-native-crm-startup-dreamteam-raises-53-million-in-funding",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Stage and lead not stated.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#dreamteam"
+  },
+  {
+   "id": "langchain-2026-11-13",
+   "company": "LangChain",
+   "company_url": "https://www.langchain.com",
+   "what_it_does": "LangChain makes tools for building and running AI agents, including the LangSmith platform for testing and governing them.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-13",
+   "stage": "Series C",
+   "amount_usd": 300000000,
+   "equity_usd": 300000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 3000000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "CapitalG"
+   ],
+   "other_investors": [
+    "IVP",
+    "Sapphire Ventures",
+    "GIC",
+    "DFJ Growth",
+    "Salesforce Ventures",
+    "Insight Partners",
+    "QuantumLight",
+    "MongoDB Ventures",
+    "Sequoia Capital",
+    "Amplify",
+    "Benchmark"
+   ],
+   "tracked_investor_ids": [
+    "benchmark",
+    "capitalg",
+    "gic",
+    "insight-partners",
+    "salesforce-ventures",
+    "sapphire-ventures",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "capitalg"
+   ],
+   "source_url": "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+   "second_source_url": "https://www.capitalg.com/insights",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#langchain"
+  },
+  {
+   "id": "imprint-2026-11-13",
+   "company": "Imprint",
+   "company_url": "",
+   "what_it_does": "Runs co-branded credit cards, deposit accounts and installment loans for consumer brands.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-13",
+   "stage": "",
+   "amount_usd": 130000000,
+   "equity_usd": 130000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 1900000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Khosla Ventures"
+   ],
+   "other_investors": [
+    "Hedosophia",
+    "Ribbit Capital",
+    "Spice Capital",
+    "Thrive Capital",
+    "Positive Sum"
+   ],
+   "tracked_investor_ids": [
+    "hedosophia",
+    "khosla-ventures",
+    "ribbit-capital",
+    "thrive-capital"
+   ],
+   "tracked_leads": [
+    "khosla-ventures"
+   ],
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/imprint-fintech-cards-130m-funding-round-1-9bn-valuation",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Valuation is approximate. Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#imprint"
+  },
+  {
+   "id": "rox-ai-2026-11-12",
+   "company": "Rox AI",
+   "company_url": "",
+   "what_it_does": "AI agent platform for enterprise sales that runs on each customer's data warehouse.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-12",
+   "stage": "Series B",
+   "amount_usd": 100000000,
+   "equity_usd": 100000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 1300000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "General Catalyst",
+    "March Capital"
+   ],
+   "other_investors": [
+    "Sequoia Capital",
+    "Factory",
+    "Databricks Ventures",
+    "Prosperity7 Ventures"
+   ],
+   "tracked_investor_ids": [
+    "general-catalyst",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "general-catalyst"
+   ],
+   "source_url": "https://www.finsmes.com/2026/11/rox-raises-100m-in-series-b-funding.html",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#rox-ai"
+  },
+  {
+   "id": "qvyon-technologies-2026-11-12",
+   "company": "Qvyon Technologies",
+   "company_url": "",
+   "what_it_does": "Testing and validation tools that prepare physical AI systems for dangerous edge cases.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "CA",
+   "announced": "2026-11-12",
+   "stage": "Seed",
+   "amount_usd": 8000000,
+   "equity_usd": 6000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [],
+   "other_investors": [
+    "MaC Venture Capital",
+    "BDC Capital Black Entrepreneurs Fund",
+    "BKR Capital",
+    "Spotlight VP",
+    "RBCx"
+   ],
+   "tracked_investor_ids": [
+    "mac-venture-capital"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://betakit.com/qvyon-technologies-emerges-from-stealth-with-8-million-usd-to-prepare-physical-ai-for-dangerous-edge-cases/",
+   "second_source_url": "https://macventurecapital.com/exclusive-qvyon-raises-8m-for-physical-ai-testing/",
+   "confidence": "confirmed",
+   "note": "$6M equity plus $2M of venture debt. Closed in April, announced in November.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#qvyon-technologies"
+  },
+  {
+   "id": "tano-2026-11-11",
+   "company": "Tano",
+   "company_url": "",
+   "what_it_does": "AI creator-advertising platform that helps brands manage influencer partnerships.",
+   "markets": [
+    "ai",
+    "media-commerce-consumer"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-11",
+   "stage": "Seed",
+   "amount_usd": 4000000,
+   "equity_usd": 4000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Cherry Ventures"
+   ],
+   "other_investors": [
+    "Seedcamp",
+    "The Players Fund"
+   ],
+   "tracked_investor_ids": [
+    "cherry-ventures"
+   ],
+   "tracked_leads": [
+    "cherry-ventures"
+   ],
+   "source_url": "https://tech.eu/2026/11/11/cherry-ventures-backs-tano-with-4m-to-challenge-the-traditional-influencer-agency-model/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#tano"
+  },
+  {
+   "id": "fractile-2026-11-11",
+   "company": "Fractile",
+   "company_url": "",
+   "what_it_does": "Develops AI inference chips and a machine learning compiler for running large language models faster.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United Kingdom",
+   "announced": "2026-11-11",
+   "stage": "Series C",
+   "amount_usd": 720000000,
+   "equity_usd": 720000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Thrive Capital",
+    "Founders Fund",
+    "Lightspeed Venture Partners",
+    "Redpoint"
+   ],
+   "other_investors": [
+    "UK Sovereign AI Fund"
+   ],
+   "tracked_investor_ids": [
+    "founders-fund",
+    "lightspeed",
+    "thrive-capital",
+    "uk-sovereign-ai-fund"
+   ],
+   "tracked_leads": [
+    "founders-fund",
+    "lightspeed",
+    "thrive-capital"
+   ],
+   "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
+   "second_source_url": "https://www.lsvp.com/stories/accelerating-intelligence-our-investment-in-fractile.md",
+   "confidence": "confirmed",
+   "note": "The UK government puts the valuation above £5B.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#fractile"
+  },
+  {
+   "id": "edelbyte-2026-11-11",
+   "company": "Edelbyte",
+   "company_url": "",
+   "what_it_does": "Data platform that handles search, analytics, vector and graph work for AI agents in one system.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-11",
+   "stage": "Seed and Series A",
+   "amount_usd": 70000000,
+   "equity_usd": 70000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 500000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Sequoia Capital",
+    "Quiet Capital"
+   ],
+   "other_investors": [
+    "Greenoaks",
+    "Swish Ventures"
+   ],
+   "tracked_investor_ids": [
+    "greenoaks",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "sequoia"
+   ],
+   "source_url": "https://www.crowdfundinsider.com/?p=322983",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Seed and Series A announced together. Valuation is approximate.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#edelbyte"
+  },
+  {
+   "id": "mercor-2026-11-10",
+   "company": "Mercor",
+   "company_url": "",
+   "what_it_does": "Platform supplying trained professionals and simulated environments to help AI developers train and evaluate models.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-10",
+   "stage": "Series D",
+   "amount_usd": 750000000,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 20000000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [],
+   "other_investors": [
+    "Nvidia (including NVentures)",
+    "Salesforce",
+    "Benchmark",
+    "Felicis",
+    "General Catalyst",
+    "G Squared",
+    "Sapphire Ventures",
+    "Zoom"
+   ],
+   "tracked_investor_ids": [
+    "benchmark",
+    "general-catalyst",
+    "nventures",
+    "sapphire-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://techstartups.com/2026/11/11/mercor-raises-750m-at-20b-valuation-doubling-its-worth-in-just-over-a-year-with-backing-from-nvidia-salesforce",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Includes an employee share tender; the split is not stated. No lead is named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#mercor"
+  },
+  {
+   "id": "index-industries-2026-11-10",
+   "company": "Index Industries",
+   "company_url": "",
+   "what_it_does": "Builds housing-linked investment products, starting with the USHP Index, a daily US home price benchmark, using tokenization.",
+   "markets": [
+    "fintech",
+    "web3"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-10",
+   "stage": "Seed",
+   "amount_usd": 50000000,
+   "equity_usd": 50000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Lightspeed Venture Partners"
+   ],
+   "other_investors": [
+    "Polychain Capital",
+    "Galaxy Ventures",
+    "Wintermute Ventures"
+   ],
+   "tracked_investor_ids": [
+    "galaxy-ventures",
+    "lightspeed",
+    "polychain",
+    "wintermute-ventures"
+   ],
+   "tracked_leads": [
+    "lightspeed"
+   ],
+   "source_url": "https://crypto.news/crypto-vc-funding-project-faro-index-industries/",
+   "second_source_url": "https://pulse2.com/index-industries-50-million-seed-funding-to-launch-tokenized-u-s-housing-investment-platform/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#index-industries"
+  },
+  {
+   "id": "marble-imaging-2026-11-09",
+   "company": "Marble Imaging",
+   "company_url": "",
+   "what_it_does": "German startup building a commercial very-high-resolution Earth observation satellite constellation.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "Germany",
+   "announced": "2026-11-09",
+   "stage": "Seed extension",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": 6000000,
+   "currency_local": "EUR",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Cherry Ventures"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "cherry-ventures"
+   ],
+   "tracked_leads": [
+    "cherry-ventures"
+   ],
+   "source_url": "https://runtimewire.com/article/marble-imaging-raises-6m-cherry-ventures-satellite-constellation",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Announced in euros. Extends an earlier seed round.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#marble-imaging"
+  },
+  {
+   "id": "coframe-2026-11-09",
+   "company": "Coframe",
+   "company_url": "",
+   "what_it_does": "AI that generates, tests and personalizes websites, landing pages and ads.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-09",
+   "stage": "Series A",
+   "amount_usd": 25000000,
+   "equity_usd": 25000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Khosla Ventures",
+    "Hanabi Capital"
+   ],
+   "other_investors": [
+    "Nat Friedman",
+    "Antler"
+   ],
+   "tracked_investor_ids": [
+    "khosla-ventures"
+   ],
+   "tracked_leads": [
+    "khosla-ventures"
+   ],
+   "source_url": "https://runtimewire.com/article/coframe-raises-25m-series-a-khosla-hanabi",
+   "second_source_url": "https://dealroom.co/news/170869-coframe-raises-25m-series-a-to-build-a-self-improving-living-internet/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#coframe"
+  },
+  {
+   "id": "blackletter-2026-11-09",
+   "company": "Blackletter",
+   "company_url": "",
+   "what_it_does": "AI-enabled law firm that pairs attorneys with its own software and charges fixed fees.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-09",
+   "stage": "Seed",
+   "amount_usd": 6000000,
+   "equity_usd": 6000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Lerer Hippeau"
+   ],
+   "other_investors": [
+    "Seven Stars",
+    "Maple VC",
+    "Garage Capital",
+    "Ripple Ventures",
+    "Aidan Gomez",
+    "Ivan Zhang",
+    "Nick Frosst",
+    "Jae Lee",
+    "Sara Hooker"
+   ],
+   "tracked_investor_ids": [
+    "lerer-hippeau"
+   ],
+   "tracked_leads": [
+    "lerer-hippeau"
+   ],
+   "source_url": "https://pulse2.com/blackletter-6-million-seed-funding-led-by-lerer-hippeau-to-expand-ai-powered-law-firm",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#blackletter"
+  },
+  {
+   "id": "uranium-digital-2026-11-05",
+   "company": "Uranium Digital",
+   "company_url": "",
+   "what_it_does": "Runs an electronic marketplace for physically stored uranium with blockchain-based ownership records.",
+   "markets": [
+    "web3"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-05",
+   "stage": "Series A",
+   "amount_usd": 16500000,
+   "equity_usd": 16500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Blockchain Capital"
+   ],
+   "other_investors": [
+    "Portal Ventures",
+    "Apeiron Investment Group",
+    "Framework Ventures",
+    "Mirana Ventures",
+    "Knollwood Investment Advisory",
+    "Christian Angermayer"
+   ],
+   "tracked_investor_ids": [
+    "blockchain-capital",
+    "framework-ventures"
+   ],
+   "tracked_leads": [
+    "blockchain-capital"
+   ],
+   "source_url": "https://cryptobriefing.com/uranium-digital-raises-series-a-tokenized-uranium/",
+   "second_source_url": "https://dealroom.co/news/170033-uranium-digital-raises-16-5m-to-pull-uranium-trading-on-chain/",
+   "confidence": "confirmed",
+   "note": "Closed in October. Outlets list different participants; all named ones are included.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#uranium-digital"
+  },
+  {
+   "id": "nyquis-2026-11-05",
+   "company": "Nyquis",
+   "company_url": "",
+   "what_it_does": "Substation-mounted sensor that reads grid waveforms to catch faults and wildfire risk early.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-05",
+   "stage": "Seed",
+   "amount_usd": 6300000,
+   "equity_usd": 6300000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Gigascale Capital",
+    "South Park Commons"
+   ],
+   "other_investors": [
+    "Allison Pickens Ventures",
+    "Friale",
+    "Sovereign's Capital",
+    "Pioneer Fund",
+    "Script Capital",
+    "Lost Coast Ventures"
+   ],
+   "tracked_investor_ids": [
+    "south-park-commons"
+   ],
+   "tracked_leads": [
+    "south-park-commons"
+   ],
+   "source_url": "https://www.axios.com/2026/11/05/nyquis-seed-grid-monitoring",
+   "second_source_url": "https://www.southparkcommons.com/news/why-spc-invested-in-nyquis",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#nyquis"
+  },
+  {
+   "id": "lion-bio-2026-11-05",
+   "company": "Lion Bio",
+   "company_url": "",
+   "what_it_does": "Consumer biotech working on nanoparticle delivery of peptide medicines, mainly through the nose.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-11-05",
+   "stage": "Pre-seed",
+   "amount_usd": 6000000,
+   "equity_usd": 6000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "South Park Commons"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "south-park-commons"
+   ],
+   "tracked_leads": [
+    "south-park-commons"
+   ],
+   "source_url": "https://www.southparkcommons.com/news/why-spc-invested-in-lion-bio",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "Dated from the investor's post.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#lion-bio"
+  },
+  {
+   "id": "guava-2026-11-04",
+   "company": "Guava",
+   "company_url": "",
+   "what_it_does": "Builds enterprise voice AI agents on its own speech recognition, language and synthesis models.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "USA",
+   "announced": "2026-11-04",
+   "stage": "Seed",
+   "amount_usd": 12500000,
+   "equity_usd": 12500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Acrew Capital"
+   ],
+   "other_investors": [
+    "Flourish Ventures",
+    "WillowTree Ventures",
+    "Clocktower Ventures",
+    "Commerce Ventures"
+   ],
+   "tracked_investor_ids": [
+    "commerce-ventures",
+    "flourish-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://fintech.global/2026/11/06/guava-secures-12-5m-for-high-stakes-voice-ai-calls/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#guava"
+  },
+  {
+   "id": "eloelo-group-2026-11-04",
+   "company": "EloElo Group",
+   "company_url": "",
+   "what_it_does": "Consumer AI and entertainment company behind the Story TV micro-drama platform.",
+   "markets": [
+    "media-commerce-consumer"
+   ],
+   "hq_country": "IN",
+   "announced": "2026-11-04",
+   "stage": "Series C",
+   "amount_usd": 80000000,
+   "equity_usd": 80000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 500000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Hornbill Capital",
+    "NBCUniversal"
+   ],
+   "other_investors": [
+    "MIT Investment Co.",
+    "PLAY Ventures",
+    "Kalaari Capital",
+    "Waterbridge Ventures",
+    "Griffin Gaming Partners"
+   ],
+   "tracked_investor_ids": [
+    "play-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://yourstory.com/2026/11/eloelo-group-raises-80-million-series-c-led-by-hornbill-capital-nbcuniversal",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Announcement date taken from press headlines.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#eloelo-group"
+  },
+  {
+   "id": "powerup-money-2026-11-03",
+   "company": "PowerUp Money",
+   "company_url": "",
+   "what_it_does": "Wealthtech platform offering mutual fund advice and digital wealth management.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "India",
+   "announced": "2026-11-03",
+   "stage": "",
+   "amount_usd": 10000000,
+   "equity_usd": 10000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Flourish Ventures"
+   ],
+   "other_investors": [
+    "Peak XV Partners",
+    "Accel",
+    "Blume Ventures",
+    "Kae Capital",
+    "8i Ventures",
+    "DeVC"
+   ],
+   "tracked_investor_ids": [
+    "accel",
+    "flourish-ventures"
+   ],
+   "tracked_leads": [
+    "flourish-ventures"
+   ],
+   "source_url": "https://yourstory.com/2026/11/powerup-money-raises-10m-expand-ai-led-wealth-management-india",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#powerup-money"
+  },
+  {
+   "id": "pathfinder-2026-11-02",
+   "company": "Pathfinder",
+   "company_url": "",
+   "what_it_does": "Charge card and app that helps families spend Education Savings Account funds and file reimbursements.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-02",
+   "stage": "Series A",
+   "amount_usd": 12000000,
+   "equity_usd": 12000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Portage"
+   ],
+   "other_investors": [
+    "Reach Capital",
+    "Gradient Ventures",
+    "Stand Together Ventures Lab"
+   ],
+   "tracked_investor_ids": [
+    "gradient-ventures",
+    "portage"
+   ],
+   "tracked_leads": [
+    "portage"
+   ],
+   "source_url": "https://portageinvest.com/news/pathfinder-raises-12-million-series-a-to-simplify-how-families-use-education-savings-account-funds",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#pathfinder"
+  },
+  {
+   "id": "collective-2026-11-02",
+   "company": "Collective",
+   "company_url": "",
+   "what_it_does": "AI-native financial operating system for solo business owners (formation, accounting, payroll, tax, insurance).",
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-02",
+   "stage": "Series B",
+   "amount_usd": 100000000,
+   "equity_usd": 40000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "General Catalyst",
+    "QED Investors",
+    "Gradient Ventures"
+   ],
+   "other_investors": [
+    "Intuit Ventures",
+    "FT Partners",
+    "SemperVirens"
+   ],
+   "tracked_investor_ids": [
+    "general-catalyst",
+    "gradient-ventures",
+    "qed-investors"
+   ],
+   "tracked_leads": [
+    "general-catalyst",
+    "gradient-ventures",
+    "qed-investors"
+   ],
+   "source_url": "https://ffnews.com/news/collective-secures-100m-in-funding-to-expand-ai-financial-platform-for-solo-busi-01570fdb",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "$40M equity plus a $60M growth facility from General Catalyst.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#collective"
+  },
+  {
+   "id": "casap-2026-11-02",
+   "company": "Casap",
+   "company_url": "",
+   "what_it_does": "AI agents that automate payment disputes, chargebacks and first-party fraud for financial institutions.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-11-02",
+   "stage": "Series B",
+   "amount_usd": 56000000,
+   "equity_usd": 56000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Base10 Partners"
+   ],
+   "other_investors": [
+    "Experian",
+    "Synchrony",
+    "Emergence Capital",
+    "Lightspeed Venture Partners"
+   ],
+   "tracked_investor_ids": [
+    "base10",
+    "emergence-capital",
+    "lightspeed"
+   ],
+   "tracked_leads": [
+    "base10"
+   ],
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/casap-bags-56m-series-b",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#casap"
+  },
+  {
+   "id": "manicule-2026-10-30",
+   "company": "Manicule",
+   "company_url": "",
+   "what_it_does": "Helps software companies get recommended and used by AI agents such as ChatGPT and Claude (agent relations), starting with developer tools.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-30",
+   "stage": "Seed",
+   "amount_usd": 1300000,
+   "equity_usd": 1300000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Y Combinator",
+    "Broom Ventures"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "y-combinator"
+   ],
+   "source_url": "https://americanbazaaronline.com/2026/10/30/two-indian-american-18-year-olds-skipped-indias-engineering-race-and-raise-1-3m-in-silicon-valley-491167/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Raised on SAFEs.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#manicule"
+  },
+  {
+   "id": "superme-2026-10-29",
+   "company": "SuperMe",
+   "company_url": "",
+   "what_it_does": "Network of AI profiles built from real experts that joins them in group chats to answer user questions.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-29",
+   "stage": "Series A",
+   "amount_usd": 20000000,
+   "equity_usd": 20000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Forerunner Ventures"
+   ],
+   "other_investors": [
+    "Greylock Partners"
+   ],
+   "tracked_investor_ids": [
+    "forerunner"
+   ],
+   "tracked_leads": [
+    "forerunner"
+   ],
+   "source_url": "https://techcrunch.com/2026/10/29/superme-raises-20m-for-its-network-of-ai-expert-profiles/",
+   "second_source_url": "https://www.forerunnerventures.com/perspectives/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#superme"
+  },
+  {
+   "id": "solink-2026-10-29",
+   "company": "Solink",
+   "company_url": "",
+   "what_it_does": "Turns existing security cameras into real-time business intelligence for retail, restaurants and warehouses.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "Canada",
+   "announced": "2026-10-29",
+   "stage": "",
+   "amount_usd": 100000000,
+   "equity_usd": 100000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Vertu Capital"
+   ],
+   "other_investors": [
+    "Goldman Sachs Alternatives Growth Equity",
+    "Golub Growth",
+    "Comcast Ventures"
+   ],
+   "tracked_investor_ids": [
+    "comcast-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.unite.ai/solink-secures-100m-plus-led-by-vertu-capital-for-ai-vision-growth/",
+   "second_source_url": "https://comcastventures.com/news/",
+   "confidence": "confirmed",
+   "note": "Announced as more than $100M. Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#solink"
+  },
+  {
+   "id": "sava-2026-10-29",
+   "company": "Sava",
+   "company_url": "",
+   "what_it_does": "Runs AI-assisted trust administration through Sava Trust Company, a Nevada-chartered trust company, with human trust officers approving work.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-29",
+   "stage": "",
+   "amount_usd": 10000000,
+   "equity_usd": 10000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Gradient Ventures"
+   ],
+   "other_investors": [
+    "Y Combinator",
+    "SV Angel",
+    "Max Mullen",
+    "Orange Collective",
+    "SurgePoint Capital",
+    "Tomer London",
+    "Eleonora Sharef"
+   ],
+   "tracked_investor_ids": [
+    "gradient-ventures",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "gradient-ventures"
+   ],
+   "source_url": "https://pulse2.com/sava-raises-10-million-and-launches-ai-native-nevada-chartered-trust-company",
+   "second_source_url": "https://salestools.io/de/report/sava-raises-10m-seed-october-2026",
+   "confidence": "confirmed",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#sava"
+  },
+  {
+   "id": "photonpay-2026-10-29",
+   "company": "PhotonPay",
+   "company_url": "",
+   "what_it_does": "Hong Kong fintech offering stablecoin-based wallets, cross-border payments, foreign exchange and card issuing.",
+   "markets": [
+    "fintech",
+    "web3"
+   ],
+   "hq_country": "Hong Kong",
+   "announced": "2026-10-29",
+   "stage": "Series C",
+   "amount_usd": 40000000,
+   "equity_usd": 40000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Blockchain Capital"
+   ],
+   "other_investors": [
+    "SBI Group",
+    "IDG Capital",
+    "GL Ventures",
+    "Lightspeed Faction"
+   ],
+   "tracked_investor_ids": [
+    "blockchain-capital"
+   ],
+   "tracked_leads": [
+    "blockchain-capital"
+   ],
+   "source_url": "https://cointelegraph.com/press-releases/photonpay-raises-40m-series-c-to-scale-its-stablecoin-centric-financial-os",
+   "second_source_url": "https://www.blockchaincapital.com/blog/photonpay-stablecoins-at-the-heart-of-global-trade",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#photonpay"
+  },
+  {
+   "id": "rocker-2026-10-28",
+   "company": "Rocker",
+   "company_url": "",
+   "what_it_does": "Enterprise AI assistant that connects to work tools like Google Docs, Slack and email to track a user's top priorities and flag slipping items.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-28",
+   "stage": "",
+   "amount_usd": 12850000,
+   "equity_usd": 12850000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Greycroft"
+   ],
+   "other_investors": [
+    "Anthropic",
+    "Anthology Fund (Menlo Ventures)",
+    "Matchstick",
+    "Stripe"
+   ],
+   "tracked_investor_ids": [
+    "anthropic",
+    "greycroft",
+    "stripe"
+   ],
+   "tracked_leads": [
+    "greycroft"
+   ],
+   "source_url": "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#rocker"
+  },
+  {
+   "id": "northstar-security-2026-10-28",
+   "company": "Northstar Security",
+   "company_url": "",
+   "what_it_does": "Security platform whose AI agents flag risky combinations of weaknesses across a company's tools.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-28",
+   "stage": "Seed",
+   "amount_usd": 7000000,
+   "equity_usd": 7000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Wing Venture Capital"
+   ],
+   "other_investors": [
+    "MVP Ventures",
+    "Outliers Venture Capital",
+    "Gerhard Eschelbeck",
+    "Renaud Deraison",
+    "Justin Somaini"
+   ],
+   "tracked_investor_ids": [
+    "wing-vc"
+   ],
+   "tracked_leads": [
+    "wing-vc"
+   ],
+   "source_url": "https://pulse2.com/northstar-security-raises-7-million-seed-funding-led-by-wing-venture-capital/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#northstar-security"
+  },
+  {
+   "id": "coherence-neuro-2026-10-28",
+   "company": "Coherence Neuro",
+   "company_url": "",
+   "what_it_does": "Builds read/write devices that monitor and eventually treat cancer using electrical biomarkers.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-28",
+   "stage": "Series A",
+   "amount_usd": 45000000,
+   "equity_usd": 45000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Founders Fund",
+    "OpenAI Startup Fund"
+   ],
+   "other_investors": [
+    "Lux Capital",
+    "8VC",
+    "Timeless",
+    "Olive Capital",
+    "Ahren",
+    "Blackbird",
+    "Possible",
+    "Topology",
+    "Artesian",
+    "XEIA",
+    "Xtal",
+    "Divergent"
+   ],
+   "tracked_investor_ids": [
+    "8vc",
+    "founders-fund",
+    "lux-capital",
+    "openai-startup-fund"
+   ],
+   "tracked_leads": [
+    "founders-fund",
+    "openai-startup-fund"
+   ],
+   "source_url": "https://pulse2.com/coherence-neuro-raises-45-million-series-a-co-led-by-founders-fund-and-the-openai-startup-fund",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#coherence-neuro"
+  },
+  {
+   "id": "birch-hill-2026-10-28",
+   "company": "Birch Hill",
+   "company_url": "",
+   "what_it_does": "Onchain credit platform linking institutional credit supply with stablecoin borrowing demand, including lending markets for tokenized assets.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-28",
+   "stage": "Seed",
+   "amount_usd": 4000000,
+   "equity_usd": 4000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Multicoin Capital"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "multicoin"
+   ],
+   "tracked_leads": [
+    "multicoin"
+   ],
+   "source_url": "https://multicoin.capital/2026/10/28/rebundling-credit/",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#birch-hill"
+  },
+  {
+   "id": "wealthsimple-2026-10-27",
+   "company": "Wealthsimple",
+   "company_url": "https://www.wealthsimple.com",
+   "what_it_does": "Canadian platform for investing, trading, spending accounts and business accounts.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "Canada",
+   "announced": "2026-10-27",
+   "stage": "",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": 425000000,
+   "currency_local": "CAD",
+   "valuation_usd": null,
+   "valuation_basis": "post",
+   "lead_investors": [
+    "GIC"
+   ],
+   "other_investors": [
+    "Power Corporation of Canada",
+    "IGM Financial",
+    "ICONIQ",
+    "CPP Investments",
+    "Inovia Capital"
+   ],
+   "tracked_investor_ids": [
+    "gic"
+   ],
+   "tracked_leads": [
+    "gic"
+   ],
+   "source_url": "https://www.gic.com.sg/newsroom/all/wealthsimple-raises-425-million-led-by-gic-at-13-8-billion-valuation-to-accelerate-growth/",
+   "second_source_url": "https://technode.global/2026/10/28/canadas-wealthsimple-raises-302m-led-by-singapore-gic-at-9-8b-valuation/",
+   "confidence": "confirmed",
+   "note": "C$300M of new shares plus up to C$125M of existing shares. Valued at C$13.8B.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#wealthsimple"
+  },
+  {
+   "id": "mochatrade-2026-10-27",
+   "company": "Mochatrade",
+   "company_url": "",
+   "what_it_does": "Offers tokenized US stocks to traders in India, with leverage and rupee margin.",
+   "markets": [
+    "fintech",
+    "web3"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-27",
+   "stage": "Seed",
+   "amount_usd": 6000000,
+   "equity_usd": 6000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "CoinFund"
+   ],
+   "other_investors": [
+    "Coinbase Ventures",
+    "Pioneer Fund",
+    "Y Combinator",
+    "Nicky Montana"
+   ],
+   "tracked_investor_ids": [
+    "coinbase-ventures",
+    "coinfund",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "coinfund"
+   ],
+   "source_url": "https://fintech.global/2026/10/27/mochatrade-raises-6m-to-open-us-stocks-to-indian-traders",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Reported as closed; other outlets give $5.5M.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#mochatrade"
+  },
+  {
+   "id": "machenta-2026-10-27",
+   "company": "Machenta",
+   "company_url": "",
+   "what_it_does": "Builds robot AI models, trained in simulation, that can pick up a new task from one demonstration.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-27",
+   "stage": "Seed",
+   "amount_usd": 40000000,
+   "equity_usd": 40000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Creandum",
+    "Union Square Ventures"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "creandum",
+    "union-square-ventures"
+   ],
+   "tracked_leads": [
+    "creandum",
+    "union-square-ventures"
+   ],
+   "source_url": "https://creandum.com/stories/backing-machenta",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "Dated from the investor's post.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#machenta"
+  },
+  {
+   "id": "atlas-bio-2026-10-27",
+   "company": "Atlas Bio",
+   "company_url": "",
+   "what_it_does": "Uses AI trained on human tissue data to simulate how drugs would work in groups of virtual patients.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-27",
+   "stage": "Seed",
+   "amount_usd": 11000000,
+   "equity_usd": 11000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Creandum"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "creandum"
+   ],
+   "tracked_leads": [
+    "creandum"
+   ],
+   "source_url": "https://creandum.com/stories/backing-atlas-bio",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "Dated from the investor's post.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#atlas-bio"
+  },
+  {
+   "id": "paradev-2026-10-26",
+   "company": "Paradev",
+   "company_url": "",
+   "what_it_does": "Desktop app that runs many coding agents side by side on one machine, each in its own Git worktree.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-26",
+   "stage": "Seed",
+   "amount_usd": 11500000,
+   "equity_usd": 11500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Union Square Ventures"
+   ],
+   "other_investors": [
+    "Y Combinator",
+    "BoxGroup",
+    "468 Capital",
+    "Liquid 2 Ventures",
+    "Orange Collective",
+    "Palm Drive Capital",
+    "Pioneer Fund",
+    "Broom Ventures",
+    "Transpose Platform",
+    "Paul Graham"
+   ],
+   "tracked_investor_ids": [
+    "union-square-ventures",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "union-square-ventures"
+   ],
+   "source_url": "https://thebridge.jp/2026/10/paradev-superset-yc-parallel-coding-agents-seed-funding",
+   "second_source_url": "https://www.usv.com/",
+   "confidence": "confirmed",
+   "note": "Formerly Superset.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#paradev"
+  },
+  {
+   "id": "bedrock-robotics-2026-10-26",
+   "company": "Bedrock Robotics",
+   "company_url": "",
+   "what_it_does": "Bedrock retrofits existing heavy machines such as excavators with an autonomy system so they can work without an operator.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-26",
+   "stage": "Series C",
+   "amount_usd": 600000000,
+   "equity_usd": 600000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 4100000000,
+   "valuation_basis": "post",
+   "lead_investors": [
+    "CapitalG",
+    "Emergence Capital"
+   ],
+   "other_investors": [
+    "US Innovative Technology Fund",
+    "Bessemer Venture Partners",
+    "Temasek",
+    "8VC",
+    "Georgian",
+    "Valor Equity Partners",
+    "Xora",
+    "Eclipse",
+    "Perry Creek Capital",
+    "Nvidia (including NVentures)"
+   ],
+   "tracked_investor_ids": [
+    "8vc",
+    "bessemer",
+    "capitalg",
+    "emergence-capital",
+    "nventures",
+    "temasek"
+   ],
+   "tracked_leads": [
+    "capitalg",
+    "emergence-capital"
+   ],
+   "source_url": "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation",
+   "second_source_url": "https://www.capitalg.com/insights",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#bedrock-robotics"
+  },
+  {
+   "id": "warp-sciences-2026-10-22",
+   "company": "Warp Sciences",
+   "company_url": "",
+   "what_it_does": "Contract research organization running automated US chemistry labs, starting with analog synthesis for drug programs.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-22",
+   "stage": "Series A",
+   "amount_usd": 215000000,
+   "equity_usd": 215000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 865000000,
+   "valuation_basis": "post",
+   "lead_investors": [
+    "Lightspeed Venture Partners"
+   ],
+   "other_investors": [
+    "SignalFire",
+    "Nvidia (including NVentures)",
+    "IVP",
+    "Mayfield",
+    "Lux Capital",
+    "Menlo Ventures",
+    "Premji Invest"
+   ],
+   "tracked_investor_ids": [
+    "lightspeed",
+    "lux-capital",
+    "menlo-ventures",
+    "nventures",
+    "signalfire"
+   ],
+   "tracked_leads": [
+    "lightspeed"
+   ],
+   "source_url": "https://news.bgov.com/pharma-and-life-sciences/ex-openai-science-head-launches-startup-with-215-million",
+   "second_source_url": "https://www.signalfire.com/blog/warp-sciences-investor",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#warp-sciences"
+  },
+  {
+   "id": "alta-2026-10-22",
+   "company": "Alta",
+   "company_url": "",
+   "what_it_does": "AI styling app for mixing outfits with built-in shopping, plus enterprise AI services for fashion brands and retailers.",
+   "markets": [
+    "ai",
+    "media-commerce-consumer"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-22",
+   "stage": "Series A",
+   "amount_usd": 20000000,
+   "equity_usd": 20000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Forerunner Ventures"
+   ],
+   "other_investors": [
+    "Menlo Ventures",
+    "Aglae Ventures",
+    "Meredith Koop",
+    "Paris Johnson Jr.",
+    "Rylee Martell",
+    "Karlie Kloss"
+   ],
+   "tracked_investor_ids": [
+    "forerunner",
+    "menlo-ventures"
+   ],
+   "tracked_leads": [
+    "forerunner"
+   ],
+   "source_url": "https://fortune.com/2026/10/22/alta-ai-fashion-app-series-a-20-million-forerunner-rent-the-runway/",
+   "second_source_url": "https://www.forerunnerventures.com/perspectives/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#alta"
+  },
+  {
+   "id": "flapping-airplanes-2026-10-21",
+   "company": "Flapping Airplanes",
+   "company_url": "",
+   "what_it_does": "AI research lab working on training models with less data and compute.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "USA",
+   "announced": "2026-10-21",
+   "stage": "Series A",
+   "amount_usd": 1000000000,
+   "equity_usd": 1000000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 6000000000,
+   "valuation_basis": "post",
+   "lead_investors": [
+    "Index Ventures",
+    "Lux Capital"
+   ],
+   "other_investors": [
+    "Sequoia Capital",
+    "GV",
+    "Kleiner Perkins"
+   ],
+   "tracked_investor_ids": [
+    "gv",
+    "index-ventures",
+    "lux-capital",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "index-ventures",
+    "lux-capital"
+   ],
+   "source_url": "https://techfundingnews.com/flapping-airplanes-raises-1b-at-6b-from-index-and-lux-to-make-every-ai-chip-work-harder/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#flapping-airplanes"
+  },
+  {
+   "id": "dataline-2026-10-21",
+   "company": "Dataline",
+   "company_url": "",
+   "what_it_does": "Decentralized data network supplying onchain and offchain data to AI agents; token sale planned on Base.",
+   "markets": [
+    "ai",
+    "web3"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-21",
+   "stage": "Seed",
+   "amount_usd": 10600000,
+   "equity_usd": 10600000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Lattice",
+    "Dispersion Capital"
+   ],
+   "other_investors": [
+    "Symbolic Capital",
+    "Coinbase Ventures",
+    "Anagram",
+    "Vlad Tenev"
+   ],
+   "tracked_investor_ids": [
+    "coinbase-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://theblock.co/news/deals/2026-10-21-dataline-decentralized-data-network-ai-agents-funding-ico-421596",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Closed in April 2026, announced in October. SAFE with a token warrant.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#dataline"
+  },
+  {
+   "id": "mural-2026-10-20",
+   "company": "Mural",
+   "company_url": "",
+   "what_it_does": "Provides infrastructure for businesses to manage accounts, payment instructions, identity checks and compliance across banks and blockchains.",
+   "markets": [
+    "fintech",
+    "web3"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-20",
+   "stage": "Series A",
+   "amount_usd": 15000000,
+   "equity_usd": 15000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Tether"
+   ],
+   "other_investors": [
+    "North Island Ventures"
+   ],
+   "tracked_investor_ids": [
+    "tether"
+   ],
+   "tracked_leads": [
+    "tether"
+   ],
+   "source_url": "https://crypto.news/tether-leads-15m-mural-ai-payments-funding/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#mural"
+  },
+  {
+   "id": "town-2026-10-19",
+   "company": "Town",
+   "company_url": "",
+   "what_it_does": "Email-first AI work assistant that reads inboxes and calendars and drafts work for users.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-19",
+   "stage": "Series B",
+   "amount_usd": 108000000,
+   "equity_usd": 108000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 1000000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Menlo Ventures",
+    "Forerunner Ventures"
+   ],
+   "other_investors": [
+    "Andreessen Horowitz (a16z)",
+    "First Round Capital",
+    "Better Tomorrow Ventures",
+    "Precedent.vc",
+    "Scribble Ventures",
+    "Serena Ventures",
+    "Sparked Ventures"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "better-tomorrow-ventures",
+    "forerunner",
+    "menlo-ventures"
+   ],
+   "tracked_leads": [
+    "forerunner",
+    "menlo-ventures"
+   ],
+   "source_url": "https://thenextweb.com/news/town-108m-series-b-1b-valuation-ai-assistants",
+   "second_source_url": "https://menlovc.com/perspective/talk-of-the-town-menlo-is-co-leading-towns-108m-series-b/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#town"
+  },
+  {
+   "id": "dream-labs-2026-10-19",
+   "company": "Dream Labs",
+   "company_url": "",
+   "what_it_does": "Builds general-purpose AI software that acts as the brain for robots, sold through an API.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-19",
+   "stage": "Seed",
+   "amount_usd": 90000000,
+   "equity_usd": 90000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "B Capital"
+   ],
+   "other_investors": [
+    "Kindred Ventures",
+    "A.Capital",
+    "Unusual Ventures",
+    "SV Angel",
+    "Wing Venture Capital",
+    "Scribble VC",
+    "Thomas Wolf",
+    "Adrian Aoun"
+   ],
+   "tracked_investor_ids": [
+    "kindred-ventures",
+    "wing-vc"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://kindredventures.com/announcement/dream-labs-building-the-brain-for-everyday-robots/",
+   "second_source_url": "https://roboticsandautomationnews.com/2026/10/26/dream-labs-raises-90-million-seed-funding-to-build-the-brain-for-everyday-robots/106290/",
+   "confidence": "confirmed",
+   "note": "Dated from the investor's post.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#dream-labs"
+  },
+  {
+   "id": "prism-2026-10-16",
+   "company": "Prism",
+   "company_url": "",
+   "what_it_does": "Building an AI recruiting agent that companies can run internally, after starting as an AI-native recruiting agency.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-16",
+   "stage": "",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [],
+   "other_investors": [
+    "Variant"
+   ],
+   "tracked_investor_ids": [
+    "variant"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://variant.fund/articles/investing-in-prism/",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "Amount and stage not published.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#prism"
+  },
+  {
+   "id": "aisa-2026-10-16",
+   "company": "AIsa",
+   "company_url": "",
+   "what_it_does": "Builds infrastructure connecting enterprise AI agents to external data, search, models and APIs, with metering, billing and settlement.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-16",
+   "stage": "Seed extension",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [],
+   "other_investors": [
+    "Tether",
+    "HIVEN",
+    "Alibaba",
+    "Tribe Capital",
+    "Sumitomo Corporation",
+    "Draper Associates",
+    "Saison Capital"
+   ],
+   "tracked_investor_ids": [
+    "tether"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://cointelegraph.com/news/tether-backs-aisa-as-strategic-investor-completing-seed-extension-round",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Amount of this extension not published; total raised is more than $9M.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#aisa"
+  },
+  {
+   "id": "zenzap-2026-10-15",
+   "company": "Zenzap",
+   "company_url": "",
+   "what_it_does": "Workplace chat with AI agents embedded in team channels and connected to business apps.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "Israel",
+   "announced": "2026-10-15",
+   "stage": "Series A",
+   "amount_usd": 33000000,
+   "equity_usd": 33000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Bessemer Venture Partners",
+    "Lightspeed Venture Partners"
+   ],
+   "other_investors": [
+    "The Garage"
+   ],
+   "tracked_investor_ids": [
+    "bessemer",
+    "lightspeed"
+   ],
+   "tracked_leads": [
+    "bessemer",
+    "lightspeed"
+   ],
+   "source_url": "https://www.thesaasnews.com/news/zenzap-raises-33m-series-a/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#zenzap"
+  },
+  {
+   "id": "multiliquid-2026-10-15",
+   "company": "Multiliquid",
+   "company_url": "",
+   "what_it_does": "Settlement platform letting institutions swap tokenized assets for stablecoins and back in one transaction.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-15",
+   "stage": "Pre-seed and seed",
+   "amount_usd": 8000000,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Polychain Capital"
+   ],
+   "other_investors": [
+    "Strobe Ventures",
+    "CMT Digital",
+    "Metalayer Ventures",
+    "Generative Ventures",
+    "Circle Ventures"
+   ],
+   "tracked_investor_ids": [
+    "polychain"
+   ],
+   "tracked_leads": [
+    "polychain"
+   ],
+   "source_url": "https://chainwire.org/2026/10/15/multiliquid-closes-seed-round-led-by-polychain-with-participation-from-strobe-ventures-cmt-digital-metalayer-ventures-generative-ventures-and-circle-ventures-bringing-total-funding-to-8-million/",
+   "second_source_url": "https://theblock.co/news/deals/2026-10-15-multiliquid-tokenized-assets-funding-418693",
+   "confidence": "confirmed",
+   "note": "Total of a 2025 pre-seed and a seed that closed by June 2026.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#multiliquid"
+  },
+  {
+   "id": "mueon-2026-10-15",
+   "company": "Mueon",
+   "company_url": "",
+   "what_it_does": "Builds modular 3D compute-and-memory building blocks called Cubelets to cut power and cost of AI data center hardware.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-15",
+   "stage": "Series A",
+   "amount_usd": 65000000,
+   "equity_usd": 65000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Maverick Silicon"
+   ],
+   "other_investors": [
+    "Intel Capital",
+    "Geodesic Alliances Fund",
+    "Oregon Venture Fund",
+    "M-Ventures",
+    "Wellington Capital",
+    "IQT",
+    "Defined"
+   ],
+   "tracked_investor_ids": [
+    "intel-capital"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://www.citybiz.co/article/919860/mueon-raises-65m-series-a-to-optimize-semiconductors-for-ai/",
+   "second_source_url": "https://www.intelcapital.com/author/12038719/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#mueon"
+  },
+  {
+   "id": "fission-2026-10-15",
+   "company": "Fission",
+   "company_url": "",
+   "what_it_does": "Provides liquidity infrastructure letting holders of tokenized funds access capital without waiting for redemption cycles.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-15",
+   "stage": "Series A",
+   "amount_usd": 10000000,
+   "equity_usd": 10000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Pantera Capital"
+   ],
+   "other_investors": [
+    "Circle Ventures",
+    "New Form",
+    "gumi Cryptos Capital",
+    "Borderless Capital",
+    "Ari Rubenstein"
+   ],
+   "tracked_investor_ids": [
+    "pantera"
+   ],
+   "tracked_leads": [
+    "pantera"
+   ],
+   "source_url": "https://www.thesaasnews.com/news/fission-raises-10m-series-a/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#fission"
+  },
+  {
+   "id": "spill-games-2026-10-14",
+   "company": "Spill Games",
+   "company_url": "",
+   "what_it_does": "Bengaluru mobile gaming studio making casual and hybrid-casual games with an AI-led portfolio model.",
+   "markets": [
+    "media-commerce-consumer"
+   ],
+   "hq_country": "India",
+   "announced": "2026-10-14",
+   "stage": "Series A",
+   "amount_usd": 10500000,
+   "equity_usd": 10500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Elevation Capital"
+   ],
+   "other_investors": [
+    "Centre Court Capital",
+    "PeerCapital"
+   ],
+   "tracked_investor_ids": [
+    "elevation-capital"
+   ],
+   "tracked_leads": [
+    "elevation-capital"
+   ],
+   "source_url": "https://inc42.com/buzz/spill-games-raises-10-5-mn-to-scale-ai-led-mobile-gaming-studio/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#spill-games"
+  },
+  {
+   "id": "salience-labs-2026-10-14",
+   "company": "Salience Labs",
+   "company_url": "",
+   "what_it_does": "Develops all-optical circuit-switching silicon photonics networking for AI data centers.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-14",
+   "stage": "Series B",
+   "amount_usd": 125000000,
+   "equity_usd": 125000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Bullhound Capital"
+   ],
+   "other_investors": [
+    "Intel Capital",
+    "AMD Ventures",
+    "SBI Group",
+    "Hudson River Trading",
+    "British Business Bank",
+    "Applied Ventures",
+    "Oxford Science Enterprises",
+    "Cambridge Innovation Capital",
+    "Silicon Catalyst Ventures"
+   ],
+   "tracked_investor_ids": [
+    "intel-capital"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://siliconangle.com/2026/10/14/salience-labs-raises-125m-in-funding-after-showcasing-worlds-most-advanced-fully-optical-circuit-switching-tech/",
+   "second_source_url": "https://www.intelcapital.com/author/12038719/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#salience-labs"
+  },
+  {
+   "id": "duvo-2026-10-14",
+   "company": "Duvo",
+   "company_url": "",
+   "what_it_does": "Enterprise execution OS that automates business processes across ERPs, supplier portals and inboxes.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-14",
+   "stage": "Series A",
+   "amount_usd": 32000000,
+   "equity_usd": 32000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Balderton Capital"
+   ],
+   "other_investors": [
+    "Index Ventures",
+    "Northzone",
+    "Credo Ventures"
+   ],
+   "tracked_investor_ids": [
+    "balderton",
+    "index-ventures"
+   ],
+   "tracked_leads": [
+    "balderton"
+   ],
+   "source_url": "https://techfundingnews.com/rohlik-founder-duvo-raises-32m-series-a-balderton-enterprise-ai/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#duvo"
+  },
+  {
+   "id": "causa-prima-2026-10-13",
+   "company": "Causa Prima",
+   "company_url": "",
+   "what_it_does": "Agent-to-agent AI platform that automates B2B invoice settlement and dispute resolution.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-13",
+   "stage": "Seed",
+   "amount_usd": 20000000,
+   "equity_usd": 20000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Base10 Partners"
+   ],
+   "other_investors": [
+    "QED Investors",
+    "FJLabs",
+    "Creandum",
+    "Kfund",
+    "Borusan Ventures"
+   ],
+   "tracked_investor_ids": [
+    "base10",
+    "creandum",
+    "qed-investors"
+   ],
+   "tracked_leads": [
+    "base10"
+   ],
+   "source_url": "https://www.merchantseye.com/news/for-newsletter-2x-unicorn-founder-20m-only-3-months-after-stealth-126d34fc",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#causa-prima"
+  },
+  {
+   "id": "ultra-robotics-2026-10-09",
+   "company": "Ultra Robotics",
+   "company_url": "",
+   "what_it_does": "Leases warehouse packing robots to logistics sites on a monthly robots-as-a-service basis.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-09",
+   "stage": "Series A",
+   "amount_usd": 62000000,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Framework Ventures"
+   ],
+   "other_investors": [],
+   "tracked_investor_ids": [
+    "framework-ventures"
+   ],
+   "tracked_leads": [
+    "framework-ventures"
+   ],
+   "source_url": "https://framework.ventures/writings/ultra-raises-62-million-for-fast-growing-robots-as-a-service-business-announces-tie-up-with-ai-research-firm-physical-intelligence",
+   "second_source_url": "https://pulse2.com/ultra-raises-62-million-including-50-million-series-a-led-by-framework-ventures/",
+   "confidence": "confirmed",
+   "note": "Includes a $50M Series A. The other $12M is not explained.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#ultra-robotics"
+  },
+  {
+   "id": "meanwhile-2026-10-08",
+   "company": "Meanwhile",
+   "company_url": "",
+   "what_it_does": "Bermuda-based life insurer offering bitcoin-denominated life insurance policies.",
+   "markets": [
+    "fintech",
+    "web3"
+   ],
+   "hq_country": "Bermuda",
+   "announced": "2026-10-08",
+   "stage": "",
+   "amount_usd": 37500000,
+   "equity_usd": 37500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Bain Capital Crypto"
+   ],
+   "other_investors": [
+    "Haun Ventures",
+    "Framework Ventures",
+    "Pantera Capital",
+    "Apollo",
+    "Northwestern Mutual Future Ventures",
+    "Morgan Creek Digital"
+   ],
+   "tracked_investor_ids": [
+    "bain-capital-crypto",
+    "framework-ventures",
+    "haun-ventures",
+    "pantera"
+   ],
+   "tracked_leads": [
+    "bain-capital-crypto"
+   ],
+   "source_url": "https://theblock.co/news/deals/2026-10-09-sam-altman-backed-bitcoin-life-insurer-meanwhile-raises-37-5-million-round-led-by-bain-capital-crypto-418131",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Round stage not named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#meanwhile"
+  },
+  {
+   "id": "preference-model-2026-10-07",
+   "company": "Preference Model",
+   "company_url": "",
+   "what_it_does": "Data research company building reinforcement-learning environments for frontier AI labs, and open-sourcing a framework for reward-hack-resistant environments.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-07",
+   "stage": "Seed",
+   "amount_usd": 16000000,
+   "equity_usd": 16000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Andreessen Horowitz (a16z)"
+   ],
+   "other_investors": [
+    "SignalFire",
+    "South Park Commons",
+    "Scale Angels",
+    "Fei-Fei Li",
+    "Ian Goodfellow",
+    "Julian Schrittwieser"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "signalfire",
+    "south-park-commons"
+   ],
+   "tracked_leads": [
+    "a16z"
+   ],
+   "source_url": "https://dealroom.co/news/160734-a16z-leads-16m-seed-for-ai-data-startup-preference-model/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#preference-model"
+  },
+  {
+   "id": "mecka-2026-10-07",
+   "company": "Mecka",
+   "company_url": "",
+   "what_it_does": "Robotics training-data company collecting human movement data and building a robot integration business.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-10-07",
+   "stage": "Series B",
+   "amount_usd": 60000000,
+   "equity_usd": 60000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 500000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Sequoia Capital"
+   ],
+   "other_investors": [
+    "Nvidia (including NVentures)",
+    "M12",
+    "Qualcomm Ventures",
+    "Samsung",
+    "Kindred Ventures",
+    "Framework Ventures",
+    "Neo"
+   ],
+   "tracked_investor_ids": [
+    "framework-ventures",
+    "kindred-ventures",
+    "nventures",
+    "sequoia"
+   ],
+   "tracked_leads": [
+    "sequoia"
+   ],
+   "source_url": "https://www.unite.ai/mecka-raises-60m-series-b-to-scale-robot-data-and-deployment/",
+   "second_source_url": "https://cryptobriefing.com/mecka-raises-60m-series-b-sequoia/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#mecka-series-b"
+  },
+  {
+   "id": "spiko-2026-10-06",
+   "company": "Spiko",
+   "company_url": "",
+   "what_it_does": "Issues regulated tokenized cash funds in several currencies through an app and API.",
+   "markets": [
+    "fintech",
+    "web3"
+   ],
+   "hq_country": "France",
+   "announced": "2026-10-06",
+   "stage": "Series B",
+   "amount_usd": 90000000,
+   "equity_usd": 90000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "NEA"
+   ],
+   "other_investors": [
+    "Index Ventures",
+    "Bpifrance",
+    "Speedinvest",
+    "Flourish Ventures",
+    "Shapers",
+    "White Star Capital",
+    "Blockwall",
+    "Frst",
+    "EQNX",
+    "Mirana Ventures",
+    "Wintermute Ventures"
+   ],
+   "tracked_investor_ids": [
+    "flourish-ventures",
+    "index-ventures",
+    "nea",
+    "wintermute-ventures"
+   ],
+   "tracked_leads": [
+    "nea"
+   ],
+   "source_url": "https://thenextweb.com/news/spiko-90m-series-b-nea-tokenised-cash-funds",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#spiko"
+  },
+  {
+   "id": "navra-2026-10-06",
+   "company": "Navra",
+   "company_url": "",
+   "what_it_does": "Gives retail and institutional users one AI-driven interface to several blockchain trading and yield venues.",
+   "markets": [
+    "fintech",
+    "web3",
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-06",
+   "stage": "Series A",
+   "amount_usd": 19000000,
+   "equity_usd": 19000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Ribbit Capital"
+   ],
+   "other_investors": [
+    "Baseline",
+    "DCM",
+    "Jump Crypto",
+    "Figure Technology Solutions"
+   ],
+   "tracked_investor_ids": [
+    "ribbit-capital"
+   ],
+   "tracked_leads": [
+    "ribbit-capital"
+   ],
+   "source_url": "https://cryptobriefing.com/navra-raises-19m-series-a-ribbit-capital/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#navra"
+  },
+  {
+   "id": "kontempo-2026-10-06",
+   "company": "Kontempo",
+   "company_url": "",
+   "what_it_does": "AI software and financing tools that let industrial suppliers offer trade credit and automate collections.",
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "hq_country": "Mexico",
+   "announced": "2026-10-06",
+   "stage": "Series A",
+   "amount_usd": 10500000,
+   "equity_usd": 10500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Portage",
+    "IGNIA"
+   ],
+   "other_investors": [
+    "Tectonic",
+    "MS&AD"
+   ],
+   "tracked_investor_ids": [
+    "portage"
+   ],
+   "tracked_leads": [
+    "portage"
+   ],
+   "source_url": "https://portageinvest.com/news/kontempo-raises-10-5-million-in-series-a-funding-to-build-the-ai-powered-operating-system-for-industrial-credit",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#kontempo"
+  },
+  {
+   "id": "jeeves-2026-10-01",
+   "company": "Jeeves",
+   "company_url": "",
+   "what_it_does": "Expense-management and cross-border payments platform adding stablecoin wallets, cards and AI spend tools.",
+   "markets": [
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-10-01",
+   "stage": "Series C-1",
+   "amount_usd": 110000000,
+   "equity_usd": 110000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "CoinFund"
+   ],
+   "other_investors": [
+    "Coinbase Ventures",
+    "Andreessen Horowitz (a16z)",
+    "Y Combinator",
+    "AllianceBernstein",
+    "Global PayTech Ventures",
+    "ParaFi Capital",
+    "SquareOne Capital",
+    "FT Partners",
+    "Wintermute Ventures",
+    "CRV",
+    "Vista",
+    "GIC"
+   ],
+   "tracked_investor_ids": [
+    "a16z",
+    "coinbase-ventures",
+    "coinfund",
+    "gic",
+    "wintermute-ventures",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "coinfund"
+   ],
+   "source_url": "https://www.fintechfutures.com/venture-capital-funding/jeeves-110m-series-c1-funding-round-stablecoins",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#jeeves"
+  },
+  {
+   "id": "raven-2026-09-29",
+   "company": "Raven",
+   "company_url": "",
+   "what_it_does": "Crypto trading firm acting as an institutional market maker on prediction markets.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-09-29",
+   "stage": "Strategic round",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 90000000,
+   "valuation_basis": "pre",
+   "lead_investors": [],
+   "other_investors": [
+    "Coinbase Ventures",
+    "CMCC Global"
+   ],
+   "tracked_investor_ids": [
+    "coinbase-ventures"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-backed-raven-raises-funding-152400207.html",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "Amount not published. Valuation is pre-money.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#raven"
+  },
+  {
+   "id": "grass-2026-09-29",
+   "company": "Grass",
+   "company_url": "",
+   "what_it_does": "Network where users share spare home bandwidth to collect web data, supplying training data to AI labs.",
+   "markets": [
+    "ai",
+    "web3"
+   ],
+   "hq_country": "",
+   "announced": "2026-09-29",
+   "stage": "",
+   "amount_usd": null,
+   "equity_usd": null,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [],
+   "other_investors": [
+    "Multicoin Capital"
+   ],
+   "tracked_investor_ids": [
+    "multicoin"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://multicoin.capital/2026/09/29/the-read-layer-for-machine-intelligence/",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "Amount and stage not published.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#grass"
+  },
+  {
+   "id": "destro-ai-2026-09-29",
+   "company": "Destro AI",
+   "company_url": "https://destroai.com",
+   "what_it_does": "Builds a hardware-agnostic software layer that coordinates robots from different makers in warehouses.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-09-29",
+   "stage": "Seed",
+   "amount_usd": 8000000,
+   "equity_usd": 8000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Base10 Partners",
+    "Bonfire Ventures"
+   ],
+   "other_investors": [
+    "CoFound Partners"
+   ],
+   "tracked_investor_ids": [
+    "base10"
+   ],
+   "tracked_leads": [
+    "base10"
+   ],
+   "source_url": "https://www.robotics247.com/press-releases/destro-ai-raises-8m-to-give-warehouse-robots-a-shared-mind",
+   "second_source_url": "https://www.financialcontent.com/article/bizwire-2026-9-29-destro-ai-raises-8m-to-give-warehouse-robots-a-shared-mind",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#destro-ai"
+  },
+  {
+   "id": "instinct-2026-09-28",
+   "company": "Instinct",
+   "company_url": "",
+   "what_it_does": "Makes a personal AI assistant that completes everyday tasks such as booking travel, shopping and paying bills by text message.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-09-28",
+   "stage": "Series C",
+   "amount_usd": 1000000000,
+   "equity_usd": 1000000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 10000000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [],
+   "other_investors": [
+    "Sequoia Capital",
+    "Benchmark",
+    "Coatue"
+   ],
+   "tracked_investor_ids": [
+    "benchmark",
+    "sequoia"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation",
+   "second_source_url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-cyber-real-estate-instinct/",
+   "confidence": "confirmed",
+   "note": "No lead is named.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#instinct"
+  },
+  {
+   "id": "outmarket-2026-09-25",
+   "company": "Outmarket",
+   "company_url": "",
+   "what_it_does": "AI platform for insurance agencies that automates agency workflows across lines.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-09-25",
+   "stage": "Series B",
+   "amount_usd": 34500000,
+   "equity_usd": 34500000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "SignalFire"
+   ],
+   "other_investors": [
+    "Fika Ventures",
+    "Permanent Capital Ventures",
+    "TTV Capital",
+    "Dash Fund"
+   ],
+   "tracked_investor_ids": [
+    "signalfire",
+    "ttv-capital"
+   ],
+   "tracked_leads": [
+    "signalfire"
+   ],
+   "source_url": "https://www.thesaasnews.com/news/outmarket-ai-raises-34-5m-series-b/",
+   "second_source_url": "https://dealroom.co/news/157330-insurtech-outmarket-raises-34-5m-four-months-after-its-series-a/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#outmarket"
+  },
+  {
+   "id": "dextr-ai-2026-09-25",
+   "company": "Dextr AI",
+   "company_url": "",
+   "what_it_does": "Builds AI agents for hospitality businesses covering reservations, guest management and back office.",
+   "markets": [
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-09-25",
+   "stage": "Seed",
+   "amount_usd": 6700000,
+   "equity_usd": 6700000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Elevation Capital"
+   ],
+   "other_investors": [
+    "Foundation Capital"
+   ],
+   "tracked_investor_ids": [
+    "elevation-capital"
+   ],
+   "tracked_leads": [
+    "elevation-capital"
+   ],
+   "source_url": "https://inc42.com/buzz/dextr-ai-raises-6-7-mn-to-build-ai-agents-for-hospitality-industry/",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#dextr-ai"
+  },
+  {
+   "id": "infinifi-2026-09-23",
+   "company": "infiniFi",
+   "company_url": "",
+   "what_it_does": "DeFi protocol that allocates depositor funds across assets of different durations to pass more yield back to depositors.",
+   "markets": [
+    "web3",
+    "fintech"
+   ],
+   "hq_country": "",
+   "announced": "2026-09-23",
+   "stage": "Seed",
+   "amount_usd": 3000000,
+   "equity_usd": 3000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Electric Capital"
+   ],
+   "other_investors": [
+    "New Form Capital",
+    "Generative Ventures",
+    "Fasanara Capital",
+    "2Square",
+    "4th Revolution Capital",
+    "DCFGod",
+    "The Rollup"
+   ],
+   "tracked_investor_ids": [
+    "electric-capital"
+   ],
+   "tracked_leads": [
+    "electric-capital"
+   ],
+   "source_url": "https://fundraiseinsider.com/blog/electric-capital-leads-infinifis-3m-seed-ahead-of-q4-tge/",
+   "second_source_url": "https://pulse2.com/infinifi-raises-more-than-3-million-ahead-of-planned-q4-token-launch/",
+   "confidence": "confirmed",
+   "note": "Announced as more than $3M.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#infinifi"
+  },
+  {
+   "id": "numeral-2026-09-23",
+   "company": "Numeral",
+   "company_url": "https://www.numeral.com",
+   "what_it_does": "AI sales tax compliance platform covering nexus monitoring, registration, calculation, filing and remittance.",
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-09-23",
+   "stage": "Series C",
+   "amount_usd": 100000000,
+   "equity_usd": 100000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Insight Partners"
+   ],
+   "other_investors": [
+    "Salesforce Ventures",
+    "Geodesic",
+    "Benchmark",
+    "Mayfield",
+    "FCVC",
+    "Y Combinator",
+    "Uncork"
+   ],
+   "tracked_investor_ids": [
+    "benchmark",
+    "insight-partners",
+    "salesforce-ventures",
+    "y-combinator"
+   ],
+   "tracked_leads": [
+    "insight-partners"
+   ],
+   "source_url": "https://www.numeral.com/blog/series-c",
+   "second_source_url": "https://fintech.global/2026/09/25/400m-rounds-drive-this-weeks-fintech-funding/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#numeral"
+  },
+  {
+   "id": "circle-games-2026-09-23",
+   "company": "Circle Games",
+   "company_url": "",
+   "what_it_does": "Istanbul-based mobile game studio whose live title is the puzzle game Sort Express, with more games in soft launch or prototyping.",
+   "markets": [
+    "media-commerce-consumer"
+   ],
+   "hq_country": "Turkey",
+   "announced": "2026-09-23",
+   "stage": "Series A",
+   "amount_usd": 25000000,
+   "equity_usd": 25000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "Tencent"
+   ],
+   "other_investors": [
+    "Bitkraft Ventures",
+    "e2vc",
+    "APY Ventures",
+    "a16z speedrun"
+   ],
+   "tracked_investor_ids": [
+    "bitkraft",
+    "tencent"
+   ],
+   "tracked_leads": [
+    "tencent"
+   ],
+   "source_url": "https://www.bitkraft.vc/insights/why-we-invested-in-circle-games-2",
+   "second_source_url": "https://www.pocketgamer.biz/circle-games-raises-25m-in-series-a-led-by-tencent/",
+   "confidence": "confirmed",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#circle-games"
+  },
+  {
+   "id": "footprint-2026-09-22",
+   "company": "Footprint",
+   "company_url": "https://onefootprint.com",
+   "what_it_does": "AI-native financial crime compliance platform (Percy agent and Trust Fabric).",
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "hq_country": "",
+   "announced": "2026-09-22",
+   "stage": "Series B",
+   "amount_usd": 25000000,
+   "equity_usd": 25000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": null,
+   "valuation_basis": "",
+   "lead_investors": [
+    "QED Investors"
+   ],
+   "other_investors": [
+    "MUFG",
+    "Commerce Ventures",
+    "Lightbank",
+    "Alumni Ventures",
+    "Index Ventures",
+    "Lerer Hippeau",
+    "BoxGroup",
+    "Operator Partners",
+    "Animal Capital"
+   ],
+   "tracked_investor_ids": [
+    "commerce-ventures",
+    "index-ventures",
+    "lerer-hippeau",
+    "qed-investors"
+   ],
+   "tracked_leads": [
+    "qed-investors"
+   ],
+   "source_url": "https://ffnews.com/news/footprint-s-series-b-the-race-for-time-and-memory-3e22d3fd",
+   "second_source_url": "",
+   "confidence": "reported",
+   "note": "",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#footprint"
+  },
+  {
+   "id": "angle-health-2026-09-18",
+   "company": "Angle Health",
+   "company_url": "",
+   "what_it_does": "AI-native health benefits platform offering customized plans to small businesses.",
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "hq_country": "United States",
+   "announced": "2026-09-18",
+   "stage": "Series C",
+   "amount_usd": 600000000,
+   "equity_usd": 200000000,
+   "amount_local": null,
+   "currency_local": "",
+   "valuation_usd": 2700000000,
+   "valuation_basis": "not stated",
+   "lead_investors": [
+    "Vitruvian Partners"
+   ],
+   "other_investors": [
+    "Town Hall Ventures",
+    "Blumberg Capital",
+    "PruVen Capital",
+    "Y Combinator",
+    "Portage"
+   ],
+   "tracked_investor_ids": [
+    "portage",
+    "y-combinator"
+   ],
+   "tracked_leads": [],
+   "source_url": "https://portageinvest.com/news/angle-health-raises-600-million-at-a-2-7-billion-valuation-to-continue-expanding-affordable-healthcare-access-for-small-businesses",
+   "second_source_url": "",
+   "confidence": "confirmed",
+   "note": "$200M Series C plus a $400M tender offer for existing shares.",
+   "checked": "2026-12-15",
+   "sponsored": false,
+   "lowob_url": "https://lowob.com/research/ground-control/funding/#angle-health"
+  }
+ ]
+}

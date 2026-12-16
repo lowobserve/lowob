@@ -327,3 +327,81 @@ if (document.querySelector('footer.architecture-footer') &&
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
+
+/* 15 Dec 2026: conversion events for PostHog (update 19).
+   Sends only which form, which choices and which link: never names, emails or anything typed.
+   form_submit is sent when a valid form is submitted (an attempt; the brief form's thank-you shows success).
+   Runs only where PostHog is loaded (lowob.com), so previews send nothing. */
+(() => {
+  const ph = (name, props) => {
+    try { if (window.posthog && typeof window.posthog.capture === "function") window.posthog.capture(name, props); } catch (e) { /* never break the page */ }
+  };
+  const page = location.pathname;
+
+  /* Where the visit came from: an AI tool is marked on every event of this page view. */
+  const AI = /(^|\.)(chatgpt\.com|chat\.openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com|you\.com|phind\.com|meta\.ai|grok\.com|chat\.deepseek\.com|chat\.mistral\.ai)$/i;
+  let refHost = "";
+  try { refHost = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) { refHost = ""; }
+  let utm = "";
+  try { utm = new URLSearchParams(location.search).get("utm_source") || ""; } catch (e) { utm = ""; }
+  const aiSource = AI.test(refHost) ? refHost : (AI.test(utm) ? utm.toLowerCase() : "");
+  try {
+    if (window.posthog && typeof window.posthog.register === "function") {
+      const props = { site_section: page.split("/")[1] || "home" };
+      if (aiSource) props.ai_source = aiSource;
+      window.posthog.register(props);
+    }
+  } catch (e) { /* ignore */ }
+  if (aiSource) ph("ai_referral", { ai_source: aiSource, landing_page: page });
+
+  const OFFERS = ["/the-read/", "/synapse/", "/reach/", "/voice/", "/cortex/"];
+  const FILE = /\.(csv|xlsx|docx|pdf|md|ics|json|zip)$/i;
+  const own = host => host.replace(/^www\./, "") === "lowob.com" || host === location.hostname;
+
+  document.addEventListener("click", event => {
+    const target = event.target;
+    if (!target || typeof target.closest !== "function") return;
+    const link = target.closest("a[href]");
+    if (link) {
+      let url;
+      try { url = new URL(link.href, location.href); } catch (e) { return; }
+      const text = (link.textContent || "").trim().replace(/\s+/g, " ").slice(0, 80);
+      if (own(url.hostname)) {
+        const ext = (url.pathname.match(FILE) || ["", ""])[1].toLowerCase();
+        if (ext || link.hasAttribute("download")) ph("file_download", { file: url.pathname, ext, from_page: page });
+        else if (url.pathname.indexOf("/contact") === 0) ph("contact_click", { offer: url.searchParams.get("offer") || url.searchParams.get("topic") || "", link_text: text, from_page: page });
+        else if (OFFERS.indexOf(url.pathname) !== -1 && url.pathname !== page) ph("offer_click", { offer: url.pathname.replace(/\//g, ""), link_text: text, from_page: page });
+      } else if (url.protocol === "https:" || url.protocol === "http:") {
+        ph("outbound_click", { domain: url.hostname.replace(/^www\./, ""), from_page: page });
+      }
+      return;
+    }
+    const exportButton = target.closest("[data-dl]");
+    if (exportButton) ph("tool_export", { kind: exportButton.getAttribute("data-dl") || "", from_page: page });
+  }, true);
+
+  document.addEventListener("submit", event => {
+    const form = event.target;
+    if (!form || form.tagName !== "FORM") return;
+    if (typeof form.checkValidity === "function" && !form.checkValidity()) return;
+    /* Only fixed choices (selects, radios, hidden routing fields), never typed text. */
+    const pick = name => {
+      const field = form.elements.namedItem(name);
+      if (!field) return "";
+      if (typeof RadioNodeList !== "undefined" && field instanceof RadioNodeList) return field.value || "";
+      const kind = (field.type || "").toLowerCase();
+      if (field.tagName === "SELECT" || kind === "radio" || kind === "hidden") return field.value || "";
+      return "";
+    };
+    ph("form_submit", {
+      form: form.id || form.getAttribute("name") || "form",
+      from_page: page,
+      offer: pick("problem"),
+      first_step: pick("first_step"),
+      space: pick("space"),
+      found_us: pick("found_us"),
+      source: pick("source"),
+      needs: pick("sounds_familiar")
+    });
+  }, true);
+})();

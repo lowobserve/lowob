@@ -1,0 +1,168 @@
+{
+ "publisher": "lowob",
+ "status": "DRAFT",
+ "checked": "2026-12-15",
+ "unit": "USD per 1M tokens, standard rate",
+ "records": [
+  {
+   "vendor": "OpenAI",
+   "model": "GPT-6.3 Astra",
+   "input_usd_per_1m": 8,
+   "output_usd_per_1m": 40,
+   "note": "",
+   "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+   "vendor": "OpenAI",
+   "model": "GPT-6.2 Sol",
+   "input_usd_per_1m": 2,
+   "output_usd_per_1m": 10,
+   "note": "",
+   "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+   "vendor": "OpenAI",
+   "model": "GPT-6.1 Terra",
+   "input_usd_per_1m": 1,
+   "output_usd_per_1m": 5,
+   "note": "",
+   "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+   "vendor": "OpenAI",
+   "model": "GPT-6 Luna",
+   "input_usd_per_1m": 0.1,
+   "output_usd_per_1m": 0.5,
+   "note": "",
+   "source_url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+   "vendor": "Anthropic",
+   "model": "Claude Fable 5.2",
+   "input_usd_per_1m": 8,
+   "output_usd_per_1m": 40,
+   "note": "",
+   "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "vendor": "Anthropic",
+   "model": "Claude Opus 5.5",
+   "input_usd_per_1m": 4,
+   "output_usd_per_1m": 20,
+   "note": "",
+   "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "vendor": "Anthropic",
+   "model": "Claude Sonnet 5.5",
+   "input_usd_per_1m": 2,
+   "output_usd_per_1m": 10,
+   "note": "",
+   "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "vendor": "Anthropic",
+   "model": "Claude Haiku 5.5",
+   "input_usd_per_1m": 0.1,
+   "output_usd_per_1m": 0.5,
+   "note": "Prompts over 100,000 tokens cost $0.50 in and $2.50 out",
+   "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  {
+   "vendor": "Google",
+   "model": "Gemini 4 Carbon",
+   "input_usd_per_1m": 4,
+   "output_usd_per_1m": 20,
+   "note": "",
+   "source_url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "vendor": "Google",
+   "model": "Gemini 4 Neon",
+   "input_usd_per_1m": 3,
+   "output_usd_per_1m": 15,
+   "note": "",
+   "source_url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "vendor": "Google",
+   "model": "Gemini 4 Hydrogen",
+   "input_usd_per_1m": 1.5,
+   "output_usd_per_1m": 7.5,
+   "note": "",
+   "source_url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "vendor": "Google",
+   "model": "Gemini 3.8 Flash",
+   "input_usd_per_1m": 0.75,
+   "output_usd_per_1m": 3.75,
+   "note": "Doubles January 1, 2027",
+   "source_url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "vendor": "Google",
+   "model": "Gemini 3.6 Flash",
+   "input_usd_per_1m": 0.75,
+   "output_usd_per_1m": 3.75,
+   "note": "Doubles January 1, 2027",
+   "source_url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "vendor": "Google",
+   "model": "Gemini 3.5 Flash-Lite",
+   "input_usd_per_1m": 0.3,
+   "output_usd_per_1m": 2.5,
+   "note": "",
+   "source_url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "vendor": "Google",
+   "model": "Gemini 3.1 Flash-Lite",
+   "input_usd_per_1m": 0.25,
+   "output_usd_per_1m": 1.5,
+   "note": "Audio input is $0.50",
+   "source_url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "vendor": "xAI",
+   "model": "Grok 4.7",
+   "input_usd_per_1m": 2,
+   "output_usd_per_1m": 6,
+   "note": "",
+   "source_url": "https://docs.grok.com/developers/models"
+  },
+  {
+   "vendor": "DeepSeek",
+   "model": "DeepSeek V4 Pro",
+   "input_usd_per_1m": 1.32,
+   "output_usd_per_1m": 3.96,
+   "note": "Peak rate; off-peak is half",
+   "source_url": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  {
+   "vendor": "DeepSeek",
+   "model": "DeepSeek Flash (V4.1)",
+   "input_usd_per_1m": 0.3,
+   "output_usd_per_1m": 1.2,
+   "note": "Peak rate; off-peak is half",
+   "source_url": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  {
+   "vendor": "Mistral",
+   "model": "Mistral Large 4",
+   "input_usd_per_1m": 0.7,
+   "output_usd_per_1m": 2.1,
+   "note": "",
+   "source_url": "https://docs.mistral.ai/inference/pricing"
+  },
+  {
+   "vendor": "Mistral",
+   "model": "Mistral Small 4",
+   "input_usd_per_1m": 0.15,
+   "output_usd_per_1m": 0.6,
+   "note": "",
+   "source_url": "https://docs.mistral.ai/inference/pricing"
+  }
+ ]
+}

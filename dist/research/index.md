@@ -71,7 +71,7 @@ The library follows the four parts of a commercial system. Pick one.
 
 ## Data and tools
 
-Three free datasets and all 17 free tools. No signup. [See them all in groundcontrol →](https://lowob.com/research/ground-control/#tools)
+Three free datasets and all 17 free tools. No signup. [See them all in groundcontrol →](https://lowob.com/research/ground-control/tools/)
 
 * [**lowob** CORTEX · Free tool**Personal OS builder***A personal AI setup not locked to one vendor*](https://lowob.com/cortex/builder/)
 * [**lowob** SYNAPSE · Free tool**AI stack builder for your company***Plan the shared layer your agents work from*](https://lowob.com/synapse/builder/)

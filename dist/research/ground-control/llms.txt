@@ -48,3 +48,22 @@ License: Data is CC BY 4.0: reuse it, including commercially, with the credit 'S
 - [November 2027: 30 events](https://lowob.com/research/ground-control/events/month/november-2027/)
 - [December 2027: 5 events](https://lowob.com/research/ground-control/events/month/december-2027/)
 - Dates not announced: 38 events
+
+## groundcontrol v2 pages
+- [groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools](https://lowob.com/research/ground-control/index.md): Dates, prices, tools and research across AI, software, SaaS, data, Web3, fintech, media and commerce. 509 dated 2027 events and 978 tools, in one place.
+- [AI in 2027: Stories, Events and Tools](https://lowob.com/research/ground-control/ai/index.md): What to build with AI, what to buy and what it costs to run. Dated 2027 events, the latest lowob research and tools, updated by groundcontrol.
+- [Web3 in 2027: Crypto Events, Rules and Tools](https://lowob.com/research/ground-control/web3/index.md): Crypto and token events for 2027, local Ethereum groups, the rules around them and the tools teams use, each with a link to its source.
+- [Fintech in 2027: Payments, Stablecoins, Events](https://lowob.com/research/ground-control/fintech/index.md): Payments, stablecoins and the companies behind them. Dated 2027 fintech events, research and billing tools in one place.
+- [Media and Advertising in 2027: Events and Tools](https://lowob.com/research/ground-control/media/index.md): Advertising, publishing and creator events for 2027, with the latest lowob research and the vendors media buyers use.
+- [Ecommerce in 2027: Retail Events and Tools](https://lowob.com/research/ground-control/ecommerce/index.md): Selling online, in stores and in between. Dated 2027 retail and commerce events, research and retail media vendors.
+- [Business in 2027: Sales, Partnerships, Funding](https://lowob.com/research/ground-control/business/index.md): Sales, partnerships and raising money in 2027. Dated events, research and the tools commercial teams use.
+- [AI and Crypto Rules and Prices in 2027](https://lowob.com/research/ground-control/rules-and-prices/index.md): What changes in 2027, when it takes effect and what it costs you. Regulatory dates and AI prices, each with its source.
+- [2027 Event Finder: AI, Web3, Fintech and Media](https://lowob.com/research/ground-control/calendar/index.md): Search 509 dated 2027 events by name, city, month and field. Every event links to its page, with dates, city and pass price where published.
+- [AI Prices: Models, Tools and What Changed](https://lowob.com/research/ground-control/prices/index.md): What AI models and tools cost, and which prices change next. 20 models from six companies and 22 dated changes, read from each company's price page.
+- [All Tools: 978 for Work, Life and Ads](https://lowob.com/research/ground-control/tools/index.md): Every tool and vendor in the lowob directories, with prices where we have checked them, plus 29 free lowob calculators and trackers.
+- [groundcontrol Data and Sources](https://lowob.com/research/ground-control/sources/index.md): The datasets behind groundcontrol, where each fact comes from and how to reuse them. Free under CC BY 4.0 with credit.
+- [lowob MATCH: Find the Right Tool or Dataset](https://lowob.com/research/ground-control/match/index.md): Answer a few questions and see which tools or datasets fit, what to check first and what was ruled out. Free, with no sign-up. Part of groundcontrol by lowob.
+
+## New data files
+- [AI model prices](https://lowob.com/research/ground-control/data/model-prices.json): 20 models from six companies, US dollars per 1 million tokens
+- [AI price changes](https://lowob.com/research/ground-control/data/price-changes.json): 22 changes, before and after
