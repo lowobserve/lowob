@@ -1,67 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
-  <rect width="960" height="640" fill="#0e0f0e"/>
-  <defs>
-    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#9a9a94"/></marker>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb833d28g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb833d28g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.3"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.12"/></linearGradient><radialGradient id="lb833d28bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#39ff14" stop-opacity=".17"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient><pattern id="lb833d28dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb833d28shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb833d28glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb833d28soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="640" fill="#080a08" class="lb-bg"/><rect width="960" height="640" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="640" fill="url(#lb833d28bg)" class="lb-bg"/><defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#98a195"/></marker>
   </defs>
-  <g font-family="IBM Plex Mono, monospace">
-    <text x="48" y="56" fill="#f2f2ee" font-size="22" font-weight="600">Which vector database? Start where your data already lives</text>
-    <text x="48" y="84" fill="#9a9a94" font-size="14">Rules of thumb, not benchmarks. Test on your own data before you move.</text>
+  <g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <text x="48" y="56" fill="#f3f3ef" font-size="22" font-weight="600">Which vector database? Start where your data already lives</text>
+    <text x="48" y="84" fill="#a9b1a7" font-size="14">Rules of thumb, not benchmarks. Test on your own data before you move.</text>
 
     <!-- Q1 -->
-    <rect x="48" y="112" width="400" height="64" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-    <text x="64" y="140" fill="#f2f2ee" font-size="15">Q1  Do you already run Postgres?</text>
-    <text x="64" y="162" fill="#9a9a94" font-size="13">(including Supabase, Neon, RDS, Cloud SQL)</text>
+    <g class="lb-depth"><path d="M54.0,112.0 l5.6,-4.5 H447.6 Q453.6,107.5 453.6,113.5 V165.5 l-5.6,4.5 V118.0 Q448.0,112.0 442.0,112.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="112" width="400" height="64" fill="url(#lb833d28g0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+    <text x="64" y="140" fill="#f3f3ef" font-size="15">Q1  Do you already run Postgres?</text>
+    <text x="64" y="162" fill="#c3cac0" font-size="13">(including Supabase, Neon, RDS, Cloud SQL)</text>
 
     <!-- Q2 -->
-    <rect x="48" y="232" width="400" height="84" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-    <text x="64" y="260" fill="#f2f2ee" font-size="15">Q2  Under ~10M vectors, and recall</text>
-    <text x="64" y="282" fill="#f2f2ee" font-size="15">    and latency OK on your queries?</text>
-    <text x="64" y="304" fill="#9a9a94" font-size="13">(test with your real filters)</text>
+    <g class="lb-depth"><path d="M54.0,232.0 l5.6,-4.5 H447.6 Q453.6,227.5 453.6,233.5 V305.5 l-5.6,4.5 V238.0 Q448.0,232.0 442.0,232.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="232" width="400" height="84" fill="url(#lb833d28g0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+    <text x="64" y="260" fill="#f3f3ef" font-size="15">Q2  Under ~10M vectors, and recall</text>
+    <text x="64" y="282" fill="#f3f3ef" font-size="15">    and latency OK on your queries?</text>
+    <text x="64" y="304" fill="#c3cac0" font-size="13">(test with your real filters)</text>
 
     <!-- pgvector result -->
-    <rect x="540" y="232" width="372" height="84" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
-    <text x="556" y="264" fill="#3dff1f" font-size="16" font-weight="600">pgvector</text>
-    <text x="556" y="290" fill="#f2f2ee" font-size="13">One database, SQL joins and filters,</text>
-    <text x="556" y="308" fill="#f2f2ee" font-size="13">no new vendor</text>
+    <rect x="540" y="232" width="372" height="84" fill="none" stroke="#39ff14" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb833d28soft)"/><g class="lb-depth"><path d="M546.0,232.0 l5.6,-4.5 H911.6 Q917.6,227.5 917.6,233.5 V305.5 l-5.6,4.5 V238.0 Q912.0,232.0 906.0,232.0 Z" fill="rgba(57,255,20,0.2)" stroke="#39ff14" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="540" y="232" width="372" height="84" fill="url(#lb833d28g1)" stroke="#39ff14" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+    <text x="556" y="264" fill="#39ff14" font-size="16" font-weight="600">pgvector</text>
+    <text x="556" y="290" fill="#f3f3ef" font-size="13">One database, SQL joins and filters,</text>
+    <text x="556" y="308" fill="#f3f3ef" font-size="13">no new vendor</text>
 
     <!-- Q3 -->
-    <rect x="48" y="372" width="400" height="64" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-    <text x="64" y="400" fill="#f2f2ee" font-size="15">Q3  Do you want zero database ops?</text>
-    <text x="64" y="422" fill="#9a9a94" font-size="13">(no clusters, pay for usage)</text>
+    <g class="lb-depth"><path d="M54.0,372.0 l5.6,-4.5 H447.6 Q453.6,367.5 453.6,373.5 V425.5 l-5.6,4.5 V378.0 Q448.0,372.0 442.0,372.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="372" width="400" height="64" fill="url(#lb833d28g0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+    <text x="64" y="400" fill="#f3f3ef" font-size="15">Q3  Do you want zero database ops?</text>
+    <text x="64" y="422" fill="#c3cac0" font-size="13">(no clusters, pay for usage)</text>
 
-    <rect x="540" y="372" width="372" height="64" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
-    <text x="556" y="400" fill="#3dff1f" font-size="16" font-weight="600">Pinecone</text>
-    <text x="556" y="422" fill="#f2f2ee" font-size="13">Fully managed, serverless</text>
+    <rect x="540" y="372" width="372" height="64" fill="none" stroke="#39ff14" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb833d28soft)"/><g class="lb-depth"><path d="M546.0,372.0 l5.6,-4.5 H911.6 Q917.6,367.5 917.6,373.5 V425.5 l-5.6,4.5 V378.0 Q912.0,372.0 906.0,372.0 Z" fill="rgba(57,255,20,0.2)" stroke="#39ff14" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="540" y="372" width="372" height="64" fill="url(#lb833d28g1)" stroke="#39ff14" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+    <text x="556" y="400" fill="#39ff14" font-size="16" font-weight="600">Pinecone</text>
+    <text x="556" y="422" fill="#f3f3ef" font-size="13">Fully managed, serverless</text>
 
     <!-- Q4 -->
-    <rect x="48" y="492" width="400" height="64" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-    <text x="64" y="520" fill="#f2f2ee" font-size="15">Q4  Is keyword + vector (hybrid)</text>
-    <text x="64" y="542" fill="#f2f2ee" font-size="15">    search the main need?</text>
+    <g class="lb-depth"><path d="M54.0,492.0 l5.6,-4.5 H447.6 Q453.6,487.5 453.6,493.5 V545.5 l-5.6,4.5 V498.0 Q448.0,492.0 442.0,492.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="492" width="400" height="64" fill="url(#lb833d28g0)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+    <text x="64" y="520" fill="#f3f3ef" font-size="15">Q4  Is keyword + vector (hybrid)</text>
+    <text x="64" y="542" fill="#f3f3ef" font-size="15">    search the main need?</text>
 
-    <rect x="540" y="492" width="176" height="64" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
-    <text x="556" y="520" fill="#3dff1f" font-size="16" font-weight="600">Weaviate</text>
-    <text x="556" y="542" fill="#f2f2ee" font-size="13">yes</text>
-    <rect x="736" y="492" width="176" height="64" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
-    <text x="752" y="520" fill="#3dff1f" font-size="16" font-weight="600">Qdrant</text>
-    <text x="752" y="542" fill="#f2f2ee" font-size="13">no: filter-heavy</text>
+    <rect x="540" y="492" width="176" height="64" fill="none" stroke="#39ff14" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb833d28soft)"/><g class="lb-depth"><path d="M546.0,492.0 l5.6,-4.5 H715.6 Q721.6,487.5 721.6,493.5 V545.5 l-5.6,4.5 V498.0 Q716.0,492.0 710.0,492.0 Z" fill="rgba(57,255,20,0.2)" stroke="#39ff14" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="540" y="492" width="176" height="64" fill="url(#lb833d28g1)" stroke="#39ff14" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+    <text x="556" y="520" fill="#39ff14" font-size="16" font-weight="600">Weaviate</text>
+    <text x="556" y="542" fill="#f3f3ef" font-size="13">yes</text>
+    <rect x="736" y="492" width="176" height="64" fill="none" stroke="#39ff14" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb833d28soft)"/><g class="lb-depth"><path d="M742.0,492.0 l5.6,-4.5 H911.6 Q917.6,487.5 917.6,493.5 V545.5 l-5.6,4.5 V498.0 Q912.0,492.0 906.0,492.0 Z" fill="rgba(57,255,20,0.2)" stroke="#39ff14" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="736" y="492" width="176" height="64" fill="url(#lb833d28g1)" stroke="#39ff14" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+    <text x="752" y="520" fill="#39ff14" font-size="16" font-weight="600">Qdrant</text>
+    <text x="752" y="542" fill="#f3f3ef" font-size="13">no: filter-heavy</text>
 
     <!-- arrows -->
-    <line x1="248" y1="176" x2="248" y2="226" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
-    <text x="258" y="206" fill="#9a9a94" font-size="13">yes</text>
-    <line x1="448" y1="274" x2="534" y2="274" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
-    <text x="474" y="266" fill="#9a9a94" font-size="13">yes</text>
-    <line x1="248" y1="316" x2="248" y2="366" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
-    <text x="258" y="346" fill="#9a9a94" font-size="13">no</text>
+    <line x1="248" y1="176" x2="248" y2="226" stroke="#98a195" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="258" y="206" fill="#a9b1a7" font-size="13">yes</text>
+    <line x1="448" y1="274" x2="534" y2="274" stroke="#98a195" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="474" y="266" fill="#a9b1a7" font-size="13">yes</text>
+    <line x1="248" y1="316" x2="248" y2="366" stroke="#98a195" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="258" y="346" fill="#a9b1a7" font-size="13">no</text>
     <!-- Q1 no -> Q3 : side path -->
-    <polyline points="48,144 24,144 24,404 42,404" fill="none" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
-    <text x="28" y="280" fill="#9a9a94" font-size="13" transform="rotate(-90 28 280)">no</text>
-    <line x1="448" y1="404" x2="534" y2="404" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
-    <text x="474" y="396" fill="#9a9a94" font-size="13">yes</text>
-    <line x1="248" y1="436" x2="248" y2="486" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
-    <text x="258" y="466" fill="#9a9a94" font-size="13">no</text>
-    <line x1="448" y1="524" x2="534" y2="524" stroke="#9a9a94" stroke-width="1.5" marker-end="url(#a)"/>
+    <polyline points="48,144 24,144 24,404 42,404" fill="none" stroke="#98a195" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="28" y="280" fill="#a9b1a7" font-size="13" transform="rotate(-90 28 280)" stroke="#080a08" stroke-width="5" paint-order="stroke">no</text>
+    <line x1="448" y1="404" x2="534" y2="404" stroke="#98a195" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="474" y="396" fill="#a9b1a7" font-size="13">yes</text>
+    <line x1="248" y1="436" x2="248" y2="486" stroke="#98a195" stroke-width="1.5" marker-end="url(#a)"/>
+    <text x="258" y="466" fill="#a9b1a7" font-size="13">no</text>
+    <line x1="448" y1="524" x2="534" y2="524" stroke="#98a195" stroke-width="1.5" marker-end="url(#a)"/>
 
-    <text x="48" y="600" fill="#9a9a94" font-size="12">Weaviate and Qdrant both offer managed clouds and open-source self-hosting.</text>
-    <text x="912" y="616" fill="#f2f2ee" font-size="14" font-weight="600" text-anchor="end">lowob</text>
+    <text x="48" y="600" fill="#a9b1a7" font-size="12">Weaviate and Qdrant both offer managed clouds and open-source self-hosting.</text>
+    <text x="912" y="616" fill="#f3f3ef" font-size="14" font-weight="600" text-anchor="end">lowob</text>
   </g>
 </svg>

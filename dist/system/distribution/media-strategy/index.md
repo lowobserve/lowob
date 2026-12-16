@@ -139,4 +139,4 @@ Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Up
 
 [CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/) [Audience targeting](https://lowob.com/system/distribution/audience-targeting/)
 
-[Back to Distribution](https://lowob.com/distribution/)[Next: CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/)
+[Back to Distribution](https://lowob.com/distribution/)[Next: Search and AI answers](https://lowob.com/system/distribution/search-and-ai-answers/)

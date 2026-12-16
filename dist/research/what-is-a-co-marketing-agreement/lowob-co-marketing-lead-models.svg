@@ -1,75 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="'IBM Plex Mono', monospace">
-  <rect width="960" height="560" fill="#0e0f0e"/>
-  <text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">CO-MARKETING LEAD MODELS</text>
-  <text x="40" y="78" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">Who gets the sign-ups, four ways</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb8d3c39g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb8d3c39g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.14"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.05"/></linearGradient><linearGradient id="lb8d3c39g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd21f" stop-opacity="0.14"/><stop offset="1" stop-color="#ffd21f" stop-opacity="0.05"/></linearGradient><radialGradient id="lb8d3c39bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff42d0" stop-opacity=".17"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0"/></radialGradient><pattern id="lb8d3c39dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb8d3c39shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb8d3c39glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb8d3c39soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="560" fill="#080a08" class="lb-bg"/><rect width="960" height="560" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="560" fill="url(#lb8d3c39bg)" class="lb-bg"/><text x="40" y="48" fill="#ff42d0" font-size="13">Co-marketing lead models</text>
+  <text x="40" y="78" fill="#f3f3ef" font-size="22" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="600">Who gets the sign-ups, four ways</text>
 
-  <text x="40" y="118" fill="#9a9a94" font-size="11" letter-spacing="1">MODEL</text>
-  <text x="330" y="118" fill="#9a9a94" font-size="11" letter-spacing="1">FLOW</text>
-  <text x="920" y="118" fill="#9a9a94" font-size="11" letter-spacing="1" text-anchor="end">BEST FOR</text>
+  <text x="40" y="118" fill="#a9b1a7" font-size="11">Model</text>
+  <text x="330" y="118" fill="#a9b1a7" font-size="11">Flow</text>
+  <text x="920" y="118" fill="#a9b1a7" font-size="11" text-anchor="end">Best for</text>
 
   <!-- row 1 -->
-  <line x1="40" y1="132" x2="920" y2="132" stroke="#2a2c2a"/>
-  <text x="40" y="168" fill="#f2f2ee" font-size="14">1  Shared list</text>
-  <text x="40" y="188" fill="#9a9a94" font-size="11">Consent to both</text>
-  <rect x="330" y="150" width="120" height="44" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="390" y="177" fill="#f2f2ee" font-size="12" text-anchor="middle">Joint form</text>
-  <path d="M450 162 L540 152" stroke="#3dff1f" stroke-width="2"/>
-  <path d="M450 182 L540 192" stroke="#3dff1f" stroke-width="2"/>
-  <rect x="540" y="138" width="110" height="28" rx="5" fill="#3dff1f"/>
-  <text x="595" y="157" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner A</text>
-  <rect x="540" y="178" width="110" height="28" rx="5" fill="#3dff1f"/>
-  <text x="595" y="197" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner B</text>
-  <text x="920" y="168" fill="#f2f2ee" font-size="12" text-anchor="end">Equal partners</text>
-  <text x="920" y="188" fill="#9a9a94" font-size="11" text-anchor="end">Two opt-in boxes</text>
+  <line x1="40" y1="132" x2="920" y2="132" stroke="#2d332b"/>
+  <text x="40" y="168" fill="#f3f3ef" font-size="14">1  Shared list</text>
+  <text x="40" y="188" fill="#a9b1a7" font-size="11">Consent to both</text>
+  <g class="lb-depth"><path d="M336.0,150.0 l5.6,-4.5 H449.6 Q455.6,145.5 455.6,151.5 V183.5 l-5.6,4.5 V156.0 Q450.0,150.0 444.0,150.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="330" y="150" width="120" height="44" rx="6" fill="url(#lb8d3c39g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="390" y="177" fill="#f3f3ef" font-size="12" text-anchor="middle">Joint form</text>
+  <path d="M450 162 L540 152" stroke="#ff42d0" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><path d="M450 162 L540 152" stroke="#ff42d0" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><path d="M450 162 L540 152" stroke="#ff42d0" stroke-width="2"/>
+  <path d="M450 182 L540 192" stroke="#ff42d0" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><path d="M450 182 L540 192" stroke="#ff42d0" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><path d="M450 182 L540 192" stroke="#ff42d0" stroke-width="2"/>
+  <g class="lb-bar"><rect x="540" y="138" width="110" height="28" fill="#ff42d0" opacity=".1" filter="url(#lb8d3c39glow)" class="lb-g"/><path d="M540.00,138.00 l7.20,-5.76 h110.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M650.00,138.00 l7.20,-5.76 v28.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="540" y="138" width="110" height="28" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M541.00,139.10 h108.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+  <text x="595" y="157" fill="#f3f3ef" font-size="12" text-anchor="middle" font-weight="600">Partner A</text>
+  <g class="lb-bar"><rect x="540" y="178" width="110" height="28" fill="#ff42d0" opacity=".1" filter="url(#lb8d3c39glow)" class="lb-g"/><path d="M540.00,178.00 l7.20,-5.76 h110.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M650.00,178.00 l7.20,-5.76 v28.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="540" y="178" width="110" height="28" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M541.00,179.10 h108.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+  <text x="595" y="197" fill="#f3f3ef" font-size="12" text-anchor="middle" font-weight="600">Partner B</text>
+  <text x="920" y="168" fill="#f3f3ef" font-size="12" text-anchor="end">Equal partners</text>
+  <text x="920" y="188" fill="#a9b1a7" font-size="11" text-anchor="end">Two opt-in boxes</text>
 
   <!-- row 2 -->
-  <line x1="40" y1="222" x2="920" y2="222" stroke="#2a2c2a"/>
-  <text x="40" y="258" fill="#f2f2ee" font-size="14">2  Host passes</text>
-  <text x="40" y="278" fill="#9a9a94" font-size="11">Opted-in only</text>
-  <rect x="330" y="240" width="120" height="44" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="390" y="267" fill="#f2f2ee" font-size="12" text-anchor="middle">Host form</text>
-  <line x1="450" y1="262" x2="540" y2="262" stroke="#3dff1f" stroke-width="2"/>
-  <rect x="540" y="248" width="110" height="28" rx="5" fill="#3dff1f"/>
-  <text x="595" y="267" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Host</text>
+  <line x1="40" y1="222" x2="920" y2="222" stroke="#2d332b"/>
+  <text x="40" y="258" fill="#f3f3ef" font-size="14">2  Host passes</text>
+  <text x="40" y="278" fill="#a9b1a7" font-size="11">Opted-in only</text>
+  <g class="lb-depth"><path d="M336.0,240.0 l5.6,-4.5 H449.6 Q455.6,235.5 455.6,241.5 V273.5 l-5.6,4.5 V246.0 Q450.0,240.0 444.0,240.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="330" y="240" width="120" height="44" rx="6" fill="url(#lb8d3c39g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="390" y="267" fill="#f3f3ef" font-size="12" text-anchor="middle">Host form</text>
+  <line x1="450" y1="262" x2="540" y2="262" stroke="#ff42d0" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="450" y1="262" x2="540" y2="262" stroke="#ff42d0" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="450" y1="262" x2="540" y2="262" stroke="#ff42d0" stroke-width="2"/>
+  <g class="lb-bar"><rect x="540" y="248" width="110" height="28" fill="#ff42d0" opacity=".1" filter="url(#lb8d3c39glow)" class="lb-g"/><path d="M540.00,248.00 l7.20,-5.76 h110.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M650.00,248.00 l7.20,-5.76 v28.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="540" y="248" width="110" height="28" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M541.00,249.10 h108.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+  <text x="595" y="267" fill="#f3f3ef" font-size="12" text-anchor="middle" font-weight="600">Host</text>
   <line x1="650" y1="262" x2="690" y2="262" stroke="#f2f2ee" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <rect x="690" y="248" width="80" height="28" rx="5" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="730" y="267" fill="#f2f2ee" font-size="11" text-anchor="middle">Partner</text>
-  <text x="920" y="258" fill="#f2f2ee" font-size="12" text-anchor="end">One side hosts</text>
-  <text x="920" y="278" fill="#9a9a94" font-size="11" text-anchor="end">Subset passed</text>
+  <g class="lb-depth"><path d="M695.0,248.0 l5.6,-4.5 H770.6 Q775.6,243.5 775.6,248.5 V266.5 l-5.6,4.5 V253.0 Q770.0,248.0 765.0,248.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="690" y="248" width="80" height="28" rx="5" fill="url(#lb8d3c39g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="730" y="267" fill="#f3f3ef" font-size="11" text-anchor="middle">Partner</text>
+  <text x="920" y="258" fill="#f3f3ef" font-size="12" text-anchor="end">One side hosts</text>
+  <text x="920" y="278" fill="#a9b1a7" font-size="11" text-anchor="end">Subset passed</text>
 
   <!-- row 3 -->
-  <line x1="40" y1="312" x2="920" y2="312" stroke="#2a2c2a"/>
-  <text x="40" y="348" fill="#f2f2ee" font-size="14">3  Each keeps own</text>
-  <text x="40" y="368" fill="#9a9a94" font-size="11">Separate links</text>
-  <rect x="330" y="320" width="120" height="28" rx="5" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="390" y="339" fill="#f2f2ee" font-size="11" text-anchor="middle">Link A</text>
-  <rect x="330" y="358" width="120" height="28" rx="5" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="390" y="377" fill="#f2f2ee" font-size="11" text-anchor="middle">Link B</text>
-  <line x1="450" y1="334" x2="540" y2="334" stroke="#3dff1f" stroke-width="2"/>
-  <line x1="450" y1="372" x2="540" y2="372" stroke="#3dff1f" stroke-width="2"/>
-  <rect x="540" y="320" width="110" height="28" rx="5" fill="#3dff1f"/>
-  <text x="595" y="339" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner A</text>
-  <rect x="540" y="358" width="110" height="28" rx="5" fill="#3dff1f"/>
-  <text x="595" y="377" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Partner B</text>
-  <text x="920" y="348" fill="#f2f2ee" font-size="12" text-anchor="end">First campaign</text>
-  <text x="920" y="368" fill="#9a9a94" font-size="11" text-anchor="end">No list sharing</text>
+  <line x1="40" y1="312" x2="920" y2="312" stroke="#2d332b"/>
+  <text x="40" y="348" fill="#f3f3ef" font-size="14">3  Each keeps own</text>
+  <text x="40" y="368" fill="#a9b1a7" font-size="11">Separate links</text>
+  <g class="lb-depth"><path d="M335.0,320.0 l5.6,-4.5 H450.6 Q455.6,315.5 455.6,320.5 V338.5 l-5.6,4.5 V325.0 Q450.0,320.0 445.0,320.0 Z" fill="rgba(255,107,53,0.1)" stroke="#ff6b35" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="330" y="320" width="120" height="28" rx="5" fill="url(#lb8d3c39g1)" stroke="#ff6b35" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="390" y="339" fill="#f3f3ef" font-size="11" text-anchor="middle">Link A</text>
+  <g class="lb-depth"><path d="M335.0,358.0 l5.6,-4.5 H450.6 Q455.6,353.5 455.6,358.5 V376.5 l-5.6,4.5 V363.0 Q450.0,358.0 445.0,358.0 Z" fill="rgba(255,210,31,0.1)" stroke="#ffd21f" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="330" y="358" width="120" height="28" rx="5" fill="url(#lb8d3c39g2)" stroke="#ffd21f" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="390" y="377" fill="#f3f3ef" font-size="11" text-anchor="middle">Link B</text>
+  <line x1="450" y1="334" x2="540" y2="334" stroke="#ff42d0" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="450" y1="334" x2="540" y2="334" stroke="#ff42d0" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="450" y1="334" x2="540" y2="334" stroke="#ff42d0" stroke-width="2"/>
+  <line x1="450" y1="372" x2="540" y2="372" stroke="#ff42d0" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="450" y1="372" x2="540" y2="372" stroke="#ff42d0" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="450" y1="372" x2="540" y2="372" stroke="#ff42d0" stroke-width="2"/>
+  <g class="lb-bar"><rect x="540" y="320" width="110" height="28" fill="#ff42d0" opacity=".1" filter="url(#lb8d3c39glow)" class="lb-g"/><path d="M540.00,320.00 l7.20,-5.76 h110.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M650.00,320.00 l7.20,-5.76 v28.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="540" y="320" width="110" height="28" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M541.00,321.10 h108.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+  <text x="595" y="339" fill="#f3f3ef" font-size="12" text-anchor="middle" font-weight="600">Partner A</text>
+  <g class="lb-bar"><rect x="540" y="358" width="110" height="28" fill="#ff42d0" opacity=".1" filter="url(#lb8d3c39glow)" class="lb-g"/><path d="M540.00,358.00 l7.20,-5.76 h110.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M650.00,358.00 l7.20,-5.76 v28.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="540" y="358" width="110" height="28" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M541.00,359.10 h108.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+  <text x="595" y="377" fill="#f3f3ef" font-size="12" text-anchor="middle" font-weight="600">Partner B</text>
+  <text x="920" y="348" fill="#f3f3ef" font-size="12" text-anchor="end">First campaign</text>
+  <text x="920" y="368" fill="#a9b1a7" font-size="11" text-anchor="end">No list sharing</text>
 
   <!-- row 4 -->
-  <line x1="40" y1="402" x2="920" y2="402" stroke="#2a2c2a"/>
-  <text x="40" y="438" fill="#f2f2ee" font-size="14">4  Referral handoff</text>
-  <text x="40" y="458" fill="#9a9a94" font-size="11">Qualified only</text>
-  <rect x="330" y="420" width="120" height="44" rx="6" fill="#1a1c1a" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="390" y="447" fill="#f2f2ee" font-size="12" text-anchor="middle">Host form</text>
-  <line x1="450" y1="442" x2="540" y2="442" stroke="#3dff1f" stroke-width="2"/>
-  <rect x="540" y="428" width="110" height="28" rx="5" fill="#3dff1f"/>
-  <text x="595" y="447" fill="#0e0f0e" font-size="12" text-anchor="middle" font-weight="600">Host</text>
-  <line x1="650" y1="442" x2="680" y2="442" stroke="#9a9a94" stroke-width="1.5" stroke-dasharray="2 4"/>
-  <rect x="680" y="428" width="90" height="28" rx="5" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
-  <text x="725" y="447" fill="#9a9a94" font-size="11" text-anchor="middle">On request</text>
-  <text x="920" y="438" fill="#f2f2ee" font-size="12" text-anchor="end">Regulated products</text>
-  <text x="920" y="458" fill="#9a9a94" font-size="11" text-anchor="end">Cross-border</text>
+  <line x1="40" y1="402" x2="920" y2="402" stroke="#2d332b"/>
+  <text x="40" y="438" fill="#f3f3ef" font-size="14">4  Referral handoff</text>
+  <text x="40" y="458" fill="#a9b1a7" font-size="11">Qualified only</text>
+  <g class="lb-depth"><path d="M336.0,420.0 l5.6,-4.5 H449.6 Q455.6,415.5 455.6,421.5 V453.5 l-5.6,4.5 V426.0 Q450.0,420.0 444.0,420.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="330" y="420" width="120" height="44" rx="6" fill="url(#lb8d3c39g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="390" y="447" fill="#f3f3ef" font-size="12" text-anchor="middle">Host form</text>
+  <line x1="450" y1="442" x2="540" y2="442" stroke="#ff42d0" stroke-width="8.4" class="lb-g" opacity="0.13" fill="none"/><line x1="450" y1="442" x2="540" y2="442" stroke="#ff42d0" stroke-width="4.8" class="lb-g" opacity="0.2" fill="none"/><line x1="450" y1="442" x2="540" y2="442" stroke="#ff42d0" stroke-width="2"/>
+  <g class="lb-bar"><rect x="540" y="428" width="110" height="28" fill="#ff42d0" opacity=".1" filter="url(#lb8d3c39glow)" class="lb-g"/><path d="M540.00,428.00 l7.20,-5.76 h110.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M650.00,428.00 l7.20,-5.76 v28.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="540" y="428" width="110" height="28" fill="rgba(255,66,208,0.3)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><path d="M541.00,429.10 h108.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/></g>
+  <text x="595" y="447" fill="#f3f3ef" font-size="12" text-anchor="middle" font-weight="600">Host</text>
+  <line x1="650" y1="442" x2="680" y2="442" stroke="#98a195" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <g class="lb-depth"><path d="M685.0,428.0 l5.6,-4.5 H770.6 Q775.6,423.5 775.6,428.5 V446.5 l-5.6,4.5 V433.0 Q770.0,428.0 765.0,428.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="680" y="428" width="90" height="28" rx="5" fill="url(#lb8d3c39g0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="725" y="447" fill="#c3cac0" font-size="11" text-anchor="middle">On request</text>
+  <text x="920" y="438" fill="#f3f3ef" font-size="12" text-anchor="end">Regulated products</text>
+  <text x="920" y="458" fill="#a9b1a7" font-size="11" text-anchor="end">Cross-border</text>
 
-  <line x1="40" y1="492" x2="920" y2="492" stroke="#2a2c2a" stroke-width="1"/>
-  <text x="40" y="522" fill="#9a9a94" font-size="11">Whatever the model, the sign-up form must say who gets the data. lowob analysis, November 28, 2026.</text>
-  <text x="920" y="522" fill="#f2f2ee" font-size="12" text-anchor="end" font-weight="700">lowob</text>
+  <line x1="40" y1="492" x2="920" y2="492" stroke="#2d332b" stroke-width="1"/>
+  <text x="40" y="522" fill="#a9b1a7" font-size="11">Whatever the model, the sign-up form must say who gets the data. lowob analysis, November 28, 2026.</text>
+  <text x="920" y="522" fill="#f3f3ef" font-size="12" text-anchor="end" font-weight="700">lowob</text>
 </svg>

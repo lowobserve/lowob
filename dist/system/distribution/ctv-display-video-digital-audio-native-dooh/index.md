@@ -141,4 +141,4 @@ Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Up
 
 [Media strategy](https://lowob.com/system/distribution/media-strategy/) [Audience targeting](https://lowob.com/system/distribution/audience-targeting/)
 
-[Previous: Media strategy](https://lowob.com/system/distribution/media-strategy/)[Next: Audience targeting](https://lowob.com/system/distribution/audience-targeting/)
+[Previous: Search and AI answers](https://lowob.com/system/distribution/search-and-ai-answers/)[Next: Audience targeting](https://lowob.com/system/distribution/audience-targeting/)

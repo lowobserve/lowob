@@ -1,43 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="'IBM Plex Mono', monospace">
-<rect width="960" height="520" fill="#0e0f0e"/>
-<text x="40" y="48" fill="#3dff1f" font-size="13" letter-spacing="2">ENTERPRISE AI ADOPTION, 2026: SAME QUESTION, SEVEN POPULATIONS</text>
-<text x="40" y="80" fill="#f2f2ee" font-size="22" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600">The share "using AI" depends on who was asked</text>
-<text x="40" y="134" fill="#f2f2ee" font-size="12">Census BTOS: all US employer firms</text>
-<text x="40" y="150" fill="#9a9a94" font-size="11">May 3, 2026</text>
-<rect x="420" y="122" width="440" height="20" fill="#1a1c1a"/>
-<rect x="420" y="122" width="87.1" height="20" rx="2" fill="#3dff1f"/>
-<text x="872" y="137" fill="#f2f2ee" font-size="13" font-weight="600">19.8%</text>
-<text x="40" y="182" fill="#f2f2ee" font-size="12">Census BTOS: firms with 250+ staff</text>
-<text x="40" y="198" fill="#9a9a94" font-size="11">Oct 2026, reported</text>
-<rect x="420" y="170" width="440" height="20" fill="#1a1c1a"/>
-<rect x="420" y="170" width="179.1" height="20" rx="2" fill="#3dff1f"/>
-<text x="872" y="185" fill="#f2f2ee" font-size="13" font-weight="600">40.7%</text>
-<text x="40" y="230" fill="#f2f2ee" font-size="12">Gallup: workers whose org integrated AI</text>
-<text x="40" y="246" fill="#9a9a94" font-size="11">Aug 2026</text>
-<rect x="420" y="218" width="440" height="20" fill="#1a1c1a"/>
-<rect x="420" y="218" width="215.6" height="20" rx="2" fill="#f2f2ee"/>
-<text x="872" y="233" fill="#f2f2ee" font-size="13" font-weight="600">49%</text>
-<text x="40" y="278" fill="#f2f2ee" font-size="12">Ramp: US businesses paying for AI</text>
-<text x="40" y="294" fill="#9a9a94" font-size="11">Oct 2026</text>
-<rect x="420" y="266" width="440" height="20" fill="#1a1c1a"/>
-<rect x="420" y="266" width="249.9" height="20" rx="2" fill="#f2f2ee"/>
-<text x="872" y="281" fill="#f2f2ee" font-size="13" font-weight="600">56.8%</text>
-<text x="40" y="326" fill="#f2f2ee" font-size="12">Menlo: US enterprises (decision-makers)</text>
-<text x="40" y="342" fill="#9a9a94" font-size="11">Sep 2026</text>
-<rect x="420" y="314" width="440" height="20" fill="#1a1c1a"/>
-<rect x="420" y="314" width="286.0" height="20" rx="2" fill="#f2f2ee"/>
-<text x="872" y="329" fill="#f2f2ee" font-size="13" font-weight="600">65%</text>
-<text x="40" y="374" fill="#f2f2ee" font-size="12">McKinsey via Stanford HAI: orgs using AI</text>
-<text x="40" y="390" fill="#9a9a94" font-size="11">2025</text>
-<rect x="420" y="362" width="440" height="20" fill="#1a1c1a"/>
-<rect x="420" y="362" width="387.2" height="20" rx="2" fill="#f2f2ee"/>
-<text x="872" y="377" fill="#f2f2ee" font-size="13" font-weight="600">88%</text>
-<text x="40" y="422" fill="#f2f2ee" font-size="12">Zapier: US execs at 1,000+ staff firms</text>
-<text x="40" y="438" fill="#9a9a94" font-size="11">Mar 2026</text>
-<rect x="420" y="410" width="440" height="20" fill="#1a1c1a"/>
-<rect x="420" y="410" width="413.6" height="20" rx="2" fill="#f2f2ee"/>
-<text x="872" y="425" fill="#f2f2ee" font-size="13" font-weight="600">94%</text>
-<line x1="40" y1="462" x2="920" y2="462" stroke="#2a2c2a"/>
-<text x="40" y="486" fill="#9a9a94" font-size="11">Lime: government survey of all employer firms. Off-white: vendor, investor or panel samples.</text>
-<text x="40" y="504" fill="#9a9a94" font-size="11">Sources and definitions in the table below. 250+ figure reported by Simon Willison from Census charts.</text>
-<text x="920" y="504" fill="#f2f2ee" font-size="12" text-anchor="end" font-weight="700">lowob</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<defs class="lb-defs"><linearGradient id="lb3ec087g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39ff14" stop-opacity="0.42"/><stop offset="1" stop-color="#39ff14" stop-opacity="1"/></linearGradient><linearGradient id="lb3ec087g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3f3ef" stop-opacity="0.42"/><stop offset="1" stop-color="#f3f3ef" stop-opacity="1"/></linearGradient><radialGradient id="lb3ec087bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#39ff14" stop-opacity=".17"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient><pattern id="lb3ec087dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb3ec087shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb3ec087glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb3ec087soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="520" fill="#080a08" class="lb-bg"/><rect width="960" height="520" fill="#080a08"/>
+<rect x="0" y="0" width="960" height="520" fill="url(#lb3ec087bg)" class="lb-bg"/><text x="40" y="48" fill="#39ff14" font-size="13">Enterprise AI adoption, 2026: same question, seven populations</text>
+<text x="40" y="80" fill="#f3f3ef" font-size="22" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-weight="600">The share "using AI" depends on who was asked</text>
+<text x="40" y="134" fill="#f3f3ef" font-size="12">Census BTOS: all US employer firms</text>
+<text x="40" y="150" fill="#a9b1a7" font-size="11">May 3, 2026</text>
+<rect x="420" y="122" width="440" height="20" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="420" y="122" width="87.1" height="20" fill="#39ff14" opacity=".34" filter="url(#lb3ec087glow)" class="lb-g"/><path d="M420.00,122.00 l7.20,-5.76 h87.10 l-7.20,5.76 z" fill="rgba(57,255,20,0.5)" stroke="#39ff14" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M507.10,122.00 l7.20,-5.76 v20.00 l-7.20,5.76 z" fill="rgba(57,255,20,0.22)" stroke="#39ff14" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="420" y="122" width="87.1" height="20" fill="url(#lb3ec087g0)" stroke="#39ff14" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="420" y="122" width="87.1" height="20" fill="url(#lb3ec087dots)" opacity=".34" class="lb-dots"/><path d="M421.00,123.10 h85.10" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="420" y="122" width="26.13" height="20" fill="url(#lb3ec087shine)" class="lb-shine" style="--lb:61px"/></g>
+<text x="872" y="137" fill="#f3f3ef" font-size="13" font-weight="600">19.8%</text>
+<text x="40" y="182" fill="#f3f3ef" font-size="12">Census BTOS: firms with 250+ staff</text>
+<text x="40" y="198" fill="#a9b1a7" font-size="11">Oct 2026, reported</text>
+<rect x="420" y="170" width="440" height="20" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="420" y="170" width="179.1" height="20" fill="#39ff14" opacity=".34" filter="url(#lb3ec087glow)" class="lb-g"/><path d="M420.00,170.00 l7.20,-5.76 h179.10 l-7.20,5.76 z" fill="rgba(57,255,20,0.5)" stroke="#39ff14" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M599.10,170.00 l7.20,-5.76 v20.00 l-7.20,5.76 z" fill="rgba(57,255,20,0.22)" stroke="#39ff14" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="420" y="170" width="179.1" height="20" fill="url(#lb3ec087g0)" stroke="#39ff14" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="420" y="170" width="179.1" height="20" fill="url(#lb3ec087dots)" opacity=".34" class="lb-dots"/><path d="M421.00,171.10 h177.10" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="420" y="170" width="53.73" height="20" fill="url(#lb3ec087shine)" class="lb-shine" style="--lb:125px"/></g>
+<text x="872" y="185" fill="#f3f3ef" font-size="13" font-weight="600">40.7%</text>
+<text x="40" y="230" fill="#f3f3ef" font-size="12">Gallup: workers whose org integrated AI</text>
+<text x="40" y="246" fill="#a9b1a7" font-size="11">Aug 2026</text>
+<rect x="420" y="218" width="440" height="20" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="420" y="218" width="215.6" height="20" fill="#f3f3ef" opacity=".34" filter="url(#lb3ec087glow)" class="lb-g"/><path d="M420.00,218.00 l7.20,-5.76 h215.60 l-7.20,5.76 z" fill="rgba(243,243,239,0.5)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M635.60,218.00 l7.20,-5.76 v20.00 l-7.20,5.76 z" fill="rgba(243,243,239,0.22)" stroke="#f3f3ef" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="420" y="218" width="215.6" height="20" fill="url(#lb3ec087g1)" stroke="#f3f3ef" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="420" y="218" width="215.6" height="20" fill="url(#lb3ec087dots)" opacity=".34" class="lb-dots"/><path d="M421.00,219.10 h213.60" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="420" y="218" width="64.68" height="20" fill="url(#lb3ec087shine)" class="lb-shine" style="--lb:151px"/></g>
+<text x="872" y="233" fill="#f3f3ef" font-size="13" font-weight="600">49%</text>
+<text x="40" y="278" fill="#f3f3ef" font-size="12">Ramp: US businesses paying for AI</text>
+<text x="40" y="294" fill="#a9b1a7" font-size="11">Oct 2026</text>
+<rect x="420" y="266" width="440" height="20" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="420" y="266" width="249.9" height="20" fill="#f3f3ef" opacity=".34" filter="url(#lb3ec087glow)" class="lb-g"/><path d="M420.00,266.00 l7.20,-5.76 h249.90 l-7.20,5.76 z" fill="rgba(243,243,239,0.5)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M669.90,266.00 l7.20,-5.76 v20.00 l-7.20,5.76 z" fill="rgba(243,243,239,0.22)" stroke="#f3f3ef" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="420" y="266" width="249.9" height="20" fill="url(#lb3ec087g1)" stroke="#f3f3ef" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="420" y="266" width="249.9" height="20" fill="url(#lb3ec087dots)" opacity=".34" class="lb-dots"/><path d="M421.00,267.10 h247.90" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="420" y="266" width="70" height="20" fill="url(#lb3ec087shine)" class="lb-shine" style="--lb:180px"/></g>
+<text x="872" y="281" fill="#f3f3ef" font-size="13" font-weight="600">56.8%</text>
+<text x="40" y="326" fill="#f3f3ef" font-size="12">Menlo: US enterprises (decision-makers)</text>
+<text x="40" y="342" fill="#a9b1a7" font-size="11">Sep 2026</text>
+<rect x="420" y="314" width="440" height="20" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="420" y="314" width="286" height="20" fill="#f3f3ef" opacity=".34" filter="url(#lb3ec087glow)" class="lb-g"/><path d="M420.00,314.00 l7.20,-5.76 h286.00 l-7.20,5.76 z" fill="rgba(243,243,239,0.5)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M706.00,314.00 l7.20,-5.76 v20.00 l-7.20,5.76 z" fill="rgba(243,243,239,0.22)" stroke="#f3f3ef" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="420" y="314" width="286" height="20" fill="url(#lb3ec087g1)" stroke="#f3f3ef" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="420" y="314" width="286" height="20" fill="url(#lb3ec087dots)" opacity=".34" class="lb-dots"/><path d="M421.00,315.10 h284.00" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="420" y="314" width="70" height="20" fill="url(#lb3ec087shine)" class="lb-shine" style="--lb:216px"/></g>
+<text x="872" y="329" fill="#f3f3ef" font-size="13" font-weight="600">65%</text>
+<text x="40" y="374" fill="#f3f3ef" font-size="12">McKinsey via Stanford HAI: orgs using AI</text>
+<text x="40" y="390" fill="#a9b1a7" font-size="11">2025</text>
+<rect x="420" y="362" width="440" height="20" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="420" y="362" width="387.2" height="20" fill="#f3f3ef" opacity=".34" filter="url(#lb3ec087glow)" class="lb-g"/><path d="M420.00,362.00 l7.20,-5.76 h387.20 l-7.20,5.76 z" fill="rgba(243,243,239,0.5)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M807.20,362.00 l7.20,-5.76 v20.00 l-7.20,5.76 z" fill="rgba(243,243,239,0.22)" stroke="#f3f3ef" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="420" y="362" width="387.2" height="20" fill="url(#lb3ec087g1)" stroke="#f3f3ef" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="420" y="362" width="387.2" height="20" fill="url(#lb3ec087dots)" opacity=".34" class="lb-dots"/><path d="M421.00,363.10 h385.20" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="420" y="362" width="70" height="20" fill="url(#lb3ec087shine)" class="lb-shine" style="--lb:317px"/></g>
+<text x="872" y="377" fill="#f3f3ef" font-size="13" font-weight="600">88%</text>
+<text x="40" y="422" fill="#f3f3ef" font-size="12">Zapier: US execs at 1,000+ staff firms</text>
+<text x="40" y="438" fill="#a9b1a7" font-size="11">Mar 2026</text>
+<rect x="420" y="410" width="440" height="20" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="420" y="410" width="413.6" height="20" fill="#f3f3ef" opacity=".34" filter="url(#lb3ec087glow)" class="lb-g"/><path d="M420.00,410.00 l7.20,-5.76 h413.60 l-7.20,5.76 z" fill="rgba(243,243,239,0.5)" stroke="#f3f3ef" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M833.60,410.00 l7.20,-5.76 v20.00 l-7.20,5.76 z" fill="rgba(243,243,239,0.22)" stroke="#f3f3ef" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="420" y="410" width="413.6" height="20" fill="url(#lb3ec087g1)" stroke="#f3f3ef" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="420" y="410" width="413.6" height="20" fill="url(#lb3ec087dots)" opacity=".34" class="lb-dots"/><path d="M421.00,411.10 h411.60" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="420" y="410" width="70" height="20" fill="url(#lb3ec087shine)" class="lb-shine" style="--lb:344px"/></g>
+<text x="872" y="425" fill="#f3f3ef" font-size="13" font-weight="600">94%</text>
+<line x1="40" y1="462" x2="920" y2="462" stroke="#2d332b"/>
+<text x="40" y="486" fill="#a9b1a7" font-size="11">Lime: government survey of all employer firms. Off-white: vendor, investor or panel samples.</text>
+<text x="40" y="504" fill="#a9b1a7" font-size="11">Sources and definitions in the table below. 250+ figure reported by Simon Willison from Census charts.</text>
+<text x="920" y="504" fill="#f3f3ef" font-size="12" text-anchor="end" font-weight="700">lowob</text></svg>

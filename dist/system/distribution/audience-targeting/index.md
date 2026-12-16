@@ -131,4 +131,4 @@ Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Up
 
 [Media strategy](https://lowob.com/system/distribution/media-strategy/) [CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/)
 
-[Previous: CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/)[Next: Programmatic advertising and media buying](https://lowob.com/system/distribution/programmatic-advertising-and-media-buying/)
+[Previous: CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/)[Next: Press and earned media](https://lowob.com/system/distribution/press-and-earned-media/)

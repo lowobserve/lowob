@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="The programmatic chain: advertiser, DSP, ad exchange and SSP, publisher. Of $100 entering a DSP, $26.90 goes to transaction costs, $73.20 reaches the publisher and $47.10 lands on qualified impressions (ANA Q3 2025, web and mobile).">
-  <rect width="960" height="560" fill="#0e0f0e"/>
-  <g font-family="'IBM Plex Mono', ui-monospace, monospace">
-    <text x="48" y="56" fill="#3dff1f" font-size="14" letter-spacing="2">THE PROGRAMMATIC CHAIN</text>
-    <text x="48" y="92" fill="#f2f2ee" font-size="24">Every layer between you and the publisher takes a cut</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="The programmatic chain: advertiser, DSP, ad exchange and SSP, publisher. Of $100 entering a DSP, $26.90 goes to transaction costs, $73.20 reaches the publisher and $47.10 lands on qualified impressions (ANA Q3 2025, web and mobile)." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb975534g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.32"/><stop offset="1" stop-color="#ff6b35" stop-opacity="0.88"/></linearGradient><linearGradient id="lb975534g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd21f" stop-opacity="0.32"/><stop offset="1" stop-color="#ffd21f" stop-opacity="0.88"/></linearGradient><linearGradient id="lb975534g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff42d0" stop-opacity="0.42"/><stop offset="1" stop-color="#ff42d0" stop-opacity="1"/></linearGradient><linearGradient id="lb975534g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb975534g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff42d0" stop-opacity="0.3"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0.12"/></linearGradient><radialGradient id="lb975534bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff42d0" stop-opacity=".17"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0"/></radialGradient><pattern id="lb975534dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb975534shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb975534glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb975534soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="560" fill="#080a08" class="lb-bg"/><rect width="960" height="560" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="560" fill="url(#lb975534bg)" class="lb-bg"/><g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <text x="48" y="56" fill="#ff42d0" font-size="14">The programmatic chain</text>
+    <text x="48" y="92" fill="#f3f3ef" font-size="24">Every layer between you and the publisher takes a cut</text>
     <g font-size="15" text-anchor="middle">
-      <rect x="48" y="130" width="180" height="70" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
-      <text x="138" y="162" fill="#f2f2ee">Advertiser</text><text x="138" y="184" fill="#9a9a94" font-size="12">(+ agency)</text>
-      <rect x="276" y="130" width="180" height="70" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
-      <text x="366" y="162" fill="#f2f2ee">DSP</text><text x="366" y="184" fill="#9a9a94" font-size="12">platform + data fees</text>
-      <rect x="504" y="130" width="180" height="70" fill="none" stroke="#9a9a94" stroke-width="1.5"/>
-      <text x="594" y="162" fill="#f2f2ee">Exchange / SSP</text><text x="594" y="184" fill="#9a9a94" font-size="12">auction + SSP fee</text>
-      <rect x="732" y="130" width="180" height="70" fill="none" stroke="#3dff1f" stroke-width="2"/>
-      <text x="822" y="162" fill="#3dff1f">Publisher</text><text x="822" y="184" fill="#9a9a94" font-size="12">shows the ad</text>
+      <g class="lb-depth"><path d="M54.0,130.0 l5.6,-4.5 H227.6 Q233.6,125.5 233.6,131.5 V189.5 l-5.6,4.5 V136.0 Q228.0,130.0 222.0,130.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="130" width="180" height="70" fill="url(#lb975534g3)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+      <text x="138" y="162" fill="#f3f3ef">Advertiser</text><text x="138" y="184" fill="#c3cac0" font-size="12">(+ agency)</text>
+      <g class="lb-depth"><path d="M282.0,130.0 l5.6,-4.5 H455.6 Q461.6,125.5 461.6,131.5 V189.5 l-5.6,4.5 V136.0 Q456.0,130.0 450.0,130.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="276" y="130" width="180" height="70" fill="url(#lb975534g3)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+      <text x="366" y="162" fill="#f3f3ef">DSP</text><text x="366" y="184" fill="#c3cac0" font-size="12">platform + data fees</text>
+      <g class="lb-depth"><path d="M510.0,130.0 l5.6,-4.5 H683.6 Q689.6,125.5 689.6,131.5 V189.5 l-5.6,4.5 V136.0 Q684.0,130.0 678.0,130.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="504" y="130" width="180" height="70" fill="url(#lb975534g3)" stroke="#23d8ff" stroke-width="1.2" rx="6" stroke-opacity=".8"/>
+      <text x="594" y="162" fill="#f3f3ef">Exchange / SSP</text><text x="594" y="184" fill="#c3cac0" font-size="12">auction + SSP fee</text>
+      <rect x="732" y="130" width="180" height="70" fill="none" stroke="#ff42d0" stroke-width="5" rx="6" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb975534soft)"/><g class="lb-depth"><path d="M738.0,130.0 l5.6,-4.5 H911.6 Q917.6,125.5 917.6,131.5 V189.5 l-5.6,4.5 V136.0 Q912.0,130.0 906.0,130.0 Z" fill="rgba(255,66,208,0.2)" stroke="#ff42d0" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="732" y="130" width="180" height="70" fill="url(#lb975534g4)" stroke="#ff42d0" stroke-width="1.8" rx="6" stroke-opacity="1"/>
+      <text x="822" y="162" fill="#f3f3ef">Publisher</text><text x="822" y="184" fill="#c3cac0" font-size="12">shows the ad</text>
     </g>
     <g stroke="#9a9a94" stroke-width="1.5" fill="#9a9a94">
       <line x1="228" y1="165" x2="268" y2="165"/><polygon points="268,160 276,165 268,170"/>
       <line x1="456" y1="165" x2="496" y2="165"/><polygon points="496,160 504,165 496,170"/>
       <line x1="684" y1="165" x2="724" y2="165"/><polygon points="724,160 732,165 724,170"/>
     </g>
-    <text x="48" y="236" fill="#9a9a94" font-size="13">An ad network replaces the middle: advertiser, network, publishers.</text>
-    <text x="48" y="296" fill="#3dff1f" font-size="14" letter-spacing="2">WHERE $100 GOES</text>
+    <text x="48" y="236" fill="#a9b1a7" font-size="13">An ad network replaces the middle: advertiser, network, publishers.</text>
+    <text x="48" y="296" fill="#ff42d0" font-size="14">Where $100 goes</text>
     <g font-size="14">
-      <text x="48" y="336" fill="#9a9a94">Enters the DSP</text>
-      <rect x="300" y="320" width="612" height="24" fill="#2a2c2a"/>
-      <text x="906" y="337" fill="#f2f2ee" text-anchor="end">$100.00</text>
-      <text x="48" y="384" fill="#9a9a94">Transaction costs</text>
-      <rect x="300" y="368" width="164.6" height="24" fill="#9a9a94"/>
-      <text x="474" y="385" fill="#f2f2ee">$26.90</text>
-      <text x="48" y="432" fill="#9a9a94">Reaches the publisher</text>
-      <rect x="300" y="416" width="448" height="24" fill="#f2f2ee"/>
-      <text x="758" y="433" fill="#f2f2ee">$73.20</text>
-      <text x="48" y="480" fill="#9a9a94">Qualified impressions</text>
-      <rect x="300" y="464" width="288.3" height="24" fill="#3dff1f"/>
-      <text x="598" y="481" fill="#3dff1f">$47.10</text>
+      <text x="48" y="336" fill="#a9b1a7">Enters the DSP</text>
+      <g class="lb-bar"><path d="M300.00,320.00 l6.40,-5.12 h612.00 l-6.40,5.12 z" fill="rgba(57,255,20,0.34)" stroke="#39ff14" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M912.00,320.00 l6.40,-5.12 v24.00 l-6.40,5.12 z" fill="rgba(57,255,20,0.15)" stroke="#39ff14" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="300" y="320" width="612" height="24" fill="rgba(57,255,20,0.3)" stroke="#39ff14" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><path d="M301.00,321.10 h610.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <text x="906" y="337" fill="#f3f3ef" text-anchor="end">$100.00</text>
+      <text x="48" y="384" fill="#a9b1a7">Transaction costs</text>
+      <g class="lb-bar"><path d="M300.00,368.00 l6.40,-5.12 h164.60 l-6.40,5.12 z" fill="rgba(255,107,53,0.34)" stroke="#ff6b35" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M464.60,368.00 l6.40,-5.12 v24.00 l-6.40,5.12 z" fill="rgba(255,107,53,0.15)" stroke="#ff6b35" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="300" y="368" width="164.6" height="24" fill="url(#lb975534g0)" stroke="#ff6b35" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><rect x="300" y="368" width="164.6" height="24" fill="url(#lb975534dots)" opacity=".34" class="lb-dots"/><path d="M301.00,369.10 h162.60" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <text x="474" y="385" fill="#f3f3ef">$26.90</text>
+      <text x="48" y="432" fill="#a9b1a7">Reaches the publisher</text>
+      <g class="lb-bar"><path d="M300.00,416.00 l6.40,-5.12 h448.00 l-6.40,5.12 z" fill="rgba(255,210,31,0.34)" stroke="#ffd21f" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M748.00,416.00 l6.40,-5.12 v24.00 l-6.40,5.12 z" fill="rgba(255,210,31,0.15)" stroke="#ffd21f" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="300" y="416" width="448" height="24" fill="url(#lb975534g1)" stroke="#ffd21f" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><rect x="300" y="416" width="448" height="24" fill="url(#lb975534dots)" opacity=".34" class="lb-dots"/><path d="M301.00,417.10 h446.00" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+      <text x="758" y="433" fill="#f3f3ef">$73.20</text>
+      <text x="48" y="480" fill="#a9b1a7">Qualified impressions</text>
+      <g class="lb-bar"><rect x="300" y="464" width="288.3" height="24" fill="#ff42d0" opacity=".34" filter="url(#lb975534glow)" class="lb-g"/><path d="M300.00,464.00 l6.40,-5.12 h288.30 l-6.40,5.12 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M588.30,464.00 l6.40,-5.12 v24.00 l-6.40,5.12 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="300" y="464" width="288.3" height="24" fill="url(#lb975534g2)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="300" y="464" width="288.3" height="24" fill="url(#lb975534dots)" opacity=".34" class="lb-dots"/><path d="M301.00,465.10 h286.30" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="300" y="464" width="70" height="24" fill="url(#lb975534shine)" class="lb-shine" style="--lb:218px"/></g>
+      <text x="598" y="481" fill="#ff42d0">$47.10</text>
     </g>
-    <text x="48" y="536" fill="#9a9a94" font-size="12" letter-spacing="1">SOURCE: ANA Q3 2025 BENCHMARK, WEB AND MOBILE WATERFALL AVERAGES</text>
-    <text x="912" y="536" fill="#f2f2ee" font-size="16" text-anchor="end">lowob</text>
+    <text x="48" y="536" fill="#a9b1a7" font-size="12">Source: ANA Q3 2025 benchmark, web and mobile waterfall averages</text>
+    <text x="912" y="536" fill="#f3f3ef" font-size="16" text-anchor="end">lowob</text>
   </g>
 </svg>

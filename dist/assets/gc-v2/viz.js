@@ -17,10 +17,10 @@ const V = (() => {
   const glow = (g, x, y, r, c, a) => { if (!(r > 0)) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, 'rgba(' + c + ',' + a + ')'); q.addColorStop(1, 'rgba(' + c + ',0)'); g.fillStyle = q; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); };
   const S1 = 'M -87 -712 H 87 V -266.14094 A 280 280 0 0 0 -87 -266.14094 Z', S2 = 'M -87 -820 H 87 V -266.14094 A 280 280 0 0 0 -87 -266.14094 Z';
   // the groundcontrol mark: always flat, always facing you
-  const R1 = 'M -53 -678 H 53 V -309.5 A 314 314 0 0 0 -53 -309.5 Z', R2 = 'M -53 -786 H 53 V -309.5 A 314 314 0 0 0 -53 -309.5 Z';
+  const R1 = 'M -53 -678 H 53 V -309.5 A 314 314 0 0 0 -53 -309.5 Z', R2 = 'M -53 -678 H 53 V -309.5 A 314 314 0 0 0 -53 -309.5 Z';
   function mark(g, x, y, s, L, th = 45, push = 0) {
     const a = new Path2D(R1), b = new Path2D(R2), all = () => { g.save(); [[a, 0], [b, 90 - th], [a, 90]].forEach(([p, d]) => { g.save(); g.rotate(d * Math.PI / 180); if (p === b) g.translate(0, -push); g.fill(p); g.stroke(p); g.restore(); }); g.restore(); };
-    g.save(); g.translate(x, y); g.scale(s / 820, s / 820); g.fillStyle = g.strokeStyle = '#fff'; g.lineWidth = 68; g.lineJoin = 'round'; if (Math.abs(th - 45) > .6) { g.save(); g.rotate(Math.PI / 4); g.beginPath(); g.roundRect(-87, -820, 174, 548, 34); g.strokeStyle = 'rgba(243,243,239,' + Math.min(.42, Math.abs(th - 45) * .05) + ')'; g.lineWidth = 820 / s * 1.3; g.stroke(); g.restore(); g.strokeStyle = '#fff'; g.lineWidth = 68; } g.shadowColor = 'rgba(' + L + ',.4)'; g.shadowBlur = s * .13; all(); g.shadowBlur = 0; all(); g.restore();
+    g.save(); g.translate(x, y); g.scale(s / 820, s / 820); g.fillStyle = g.strokeStyle = '#fff'; g.lineWidth = 68; g.lineJoin = 'round'; if (Math.abs(th - 45) > .6) { g.save(); g.rotate(Math.PI / 4); g.beginPath(); g.roundRect(-87, -712, 174, 440, 34); g.strokeStyle = 'rgba(243,243,239,' + Math.min(.42, Math.abs(th - 45) * .05) + ')'; g.lineWidth = 820 / s * 1.3; g.stroke(); g.restore(); g.strokeStyle = '#fff'; g.lineWidth = 68; } g.shadowColor = 'rgba(57,255,20,.6)'; g.shadowBlur = s * .15; all(); g.shadowBlur = 0; all(); g.restore();
   }
   const shape = (g, k, x, y, r, L, a) => {
     g.globalAlpha = a; const c = 'rgb(' + L + ')';

@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="496" viewBox="0 0 960 496">
-<rect width="960" height="496" fill="#0e0f0e"/>
-<g font-family="IBM Plex Mono, monospace">
-<text x="40" y="62" fill="#f2f2ee" font-size="26" font-weight="600">Clicks per 1M informational impressions</text>
-<text x="40" y="96" fill="#9a9a94" font-size="15">Organic clicks, Google, 2025. Source: Seer Interactive, AIO Impact on Google CTR, Apr 2026.</text>
-<text x="40" y="150" fill="#f2f2ee" font-size="16">No AI Overview on the page</text>
-<rect x="40" y="162" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="162" width="688.6" height="22" rx="4" fill="#9a9a94"/>
-<text x="796" y="179" fill="#f2f2ee" font-size="18" font-weight="600">33,500</text>
-<text x="40" y="204" fill="#9a9a94" font-size="12">Baseline</text>
-<text x="40" y="242" fill="#f2f2ee" font-size="16">AI Overview shown, your brand cited</text>
-<rect x="40" y="254" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="254" width="426.4" height="22" rx="4" fill="#3dff1f"/>
-<text x="796" y="271" fill="#f2f2ee" font-size="18" font-weight="600">20,743</text>
-<text x="40" y="296" fill="#9a9a94" font-size="12">-38% vs no AI Overview</text>
-<text x="40" y="334" fill="#f2f2ee" font-size="16">AI Overview shown, your brand not cited</text>
-<rect x="40" y="346" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="346" width="194.1" height="22" rx="4" fill="#9a9a94"/>
-<text x="796" y="363" fill="#f2f2ee" font-size="18" font-weight="600">9,445</text>
-<text x="40" y="388" fill="#9a9a94" font-size="12">-72% vs no AI Overview</text>
-<text x="920" y="468" fill="#f2f2ee" font-size="20" font-weight="700" text-anchor="end">lowob</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="496" viewBox="0 0 960 496" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<defs class="lb-defs"><linearGradient id="lb4db861g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a879ff" stop-opacity="0.32"/><stop offset="1" stop-color="#a879ff" stop-opacity="0.88"/></linearGradient><linearGradient id="lb4db861g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.42"/><stop offset="1" stop-color="#23d8ff" stop-opacity="1"/></linearGradient><linearGradient id="lb4db861g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff42d0" stop-opacity="0.32"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0.88"/></linearGradient><radialGradient id="lb4db861bg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#23d8ff" stop-opacity=".17"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0"/></radialGradient><pattern id="lb4db861dots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb4db861shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb4db861glow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb4db861soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="496" fill="#080a08" class="lb-bg"/><rect width="960" height="496" fill="#080a08"/>
+<rect x="0" y="0" width="960" height="496" fill="url(#lb4db861bg)" class="lb-bg"/><g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<text x="40" y="62" fill="#f3f3ef" font-size="26" font-weight="600">Clicks per 1M informational impressions</text>
+<text x="40" y="96" fill="#a9b1a7" font-size="15">Organic clicks, Google, 2025. Source: Seer Interactive, AIO Impact on Google CTR, Apr 2026.</text>
+<text x="40" y="150" fill="#f3f3ef" font-size="16">No AI Overview on the page</text>
+<rect x="40" y="162" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><path d="M40.00,162.00 l7.20,-5.76 h688.60 l-7.20,5.76 z" fill="rgba(168,121,255,0.34)" stroke="#a879ff" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M728.60,162.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(168,121,255,0.15)" stroke="#a879ff" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="162" width="688.6" height="22" fill="url(#lb4db861g0)" stroke="#a879ff" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><rect x="40" y="162" width="688.6" height="22" fill="url(#lb4db861dots)" opacity=".34" class="lb-dots"/><path d="M41.00,163.10 h686.60" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+<text x="796" y="179" fill="#f3f3ef" font-size="18" font-weight="600">33,500</text>
+<text x="40" y="204" fill="#a9b1a7" font-size="12">Baseline</text>
+<text x="40" y="242" fill="#f3f3ef" font-size="16">AI Overview shown, your brand cited</text>
+<rect x="40" y="254" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="40" y="254" width="426.4" height="22" fill="#23d8ff" opacity=".34" filter="url(#lb4db861glow)" class="lb-g"/><path d="M40.00,254.00 l7.20,-5.76 h426.40 l-7.20,5.76 z" fill="rgba(35,216,255,0.5)" stroke="#23d8ff" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M466.40,254.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(35,216,255,0.22)" stroke="#23d8ff" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="254" width="426.4" height="22" fill="url(#lb4db861g1)" stroke="#23d8ff" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="40" y="254" width="426.4" height="22" fill="url(#lb4db861dots)" opacity=".34" class="lb-dots"/><path d="M41.00,255.10 h424.40" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="40" y="254" width="70" height="22" fill="url(#lb4db861shine)" class="lb-shine" style="--lb:356px"/></g>
+<text x="796" y="271" fill="#f3f3ef" font-size="18" font-weight="600">20,743</text>
+<text x="40" y="296" fill="#a9b1a7" font-size="12">-38% vs no AI Overview</text>
+<text x="40" y="334" fill="#f3f3ef" font-size="16">AI Overview shown, your brand not cited</text>
+<rect x="40" y="346" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><path d="M40.00,346.00 l7.20,-5.76 h194.10 l-7.20,5.76 z" fill="rgba(255,66,208,0.34)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M234.10,346.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.15)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="346" width="194.1" height="22" fill="url(#lb4db861g2)" stroke="#ff42d0" stroke-opacity=".85" stroke-width="1.1" class="lb-f"/><rect x="40" y="346" width="194.1" height="22" fill="url(#lb4db861dots)" opacity=".34" class="lb-dots"/><path d="M41.00,347.10 h192.10" stroke="#fff" stroke-opacity=".3" stroke-width="1" fill="none" class="lb-edge"/></g>
+<text x="796" y="363" fill="#f3f3ef" font-size="18" font-weight="600">9,445</text>
+<text x="40" y="388" fill="#a9b1a7" font-size="12">-72% vs no AI Overview</text>
+<text x="920" y="468" fill="#f3f3ef" font-size="20" font-weight="700" text-anchor="end">lowob</text>
 </g></svg>

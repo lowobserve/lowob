@@ -17,6 +17,7 @@ License: Data is CC BY 4.0: reuse it, including commercially, with the credit 'S
 - [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json), [.csv](https://lowob.com/research/ground-control/data/regulatory.csv): 18 dates
 - [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): everything in one file
 - [changes.json](https://lowob.com/research/ground-control/data/changes.json), [changes.xml](https://lowob.com/research/ground-control/data/changes.xml): records changed in the latest build, old and new value
+- [offers.json](https://lowob.com/offers.json): the 11 **lowob** offers in one file, with price, time and first step. These are services by **lowob**, the publisher of groundcontrol, and they are kept apart from the dataset records
 - [llms-events.txt](https://lowob.com/research/ground-control/llms-events.txt): every event on one line, with its exact name and URL
 
 ## Hubs

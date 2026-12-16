@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
-  <rect width="960" height="540" fill="#0e0f0e"/>
-  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a9a94"/></marker></defs>
-  <g font-family="IBM Plex Mono, monospace">
-    <text x="48" y="58" fill="#f2f2ee" font-size="24" font-weight="600">Measuring B2B CTV with a clean room</text>
-    <text x="48" y="88" fill="#9a9a94" font-size="14">Neither side hands over raw data. Only matched, aggregated results come out.</text>
-    <rect x="48" y="130" width="250" height="120" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-    <text x="68" y="162" fill="#f2f2ee" font-size="16" font-weight="600">Your side</text>
-    <text x="68" y="190" fill="#9a9a94" font-size="13">Target account list</text>
-    <text x="68" y="212" fill="#9a9a94" font-size="13">CRM leads, pipeline</text>
-    <text x="68" y="234" fill="#9a9a94" font-size="13">Site visits, demos</text>
-    <rect x="48" y="300" width="250" height="120" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-    <text x="68" y="332" fill="#f2f2ee" font-size="16" font-weight="600">Publisher side</text>
-    <text x="68" y="360" fill="#9a9a94" font-size="13">Households exposed</text>
-    <text x="68" y="382" fill="#9a9a94" font-size="13">Show, time, frequency</text>
-    <text x="68" y="404" fill="#9a9a94" font-size="13">Unexposed holdout</text>
-    <rect x="380" y="200" width="220" height="150" rx="6" fill="none" stroke="#3dff1f" stroke-width="2.5"/>
-    <text x="490" y="250" fill="#3dff1f" font-size="18" font-weight="600" text-anchor="middle">Clean room</text>
-    <text x="490" y="280" fill="#f2f2ee" font-size="13" text-anchor="middle">Match on hashed IDs</text>
-    <text x="490" y="302" fill="#f2f2ee" font-size="13" text-anchor="middle">Aggregate only</text>
-    <text x="490" y="324" fill="#f2f2ee" font-size="13" text-anchor="middle">Minimum group sizes</text>
-    <line x1="298" y1="190" x2="378" y2="245" stroke="#9a9a94" stroke-width="2" marker-end="url(#a)"/>
-    <line x1="298" y1="360" x2="378" y2="305" stroke="#9a9a94" stroke-width="2" marker-end="url(#a)"/>
-    <line x1="600" y1="275" x2="668" y2="275" stroke="#9a9a94" stroke-width="2" marker-end="url(#a)"/>
-    <rect x="672" y="170" width="240" height="210" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-    <text x="692" y="202" fill="#f2f2ee" font-size="16" font-weight="600">What you get</text>
-    <text x="692" y="232" fill="#9a9a94" font-size="13">Reach into target</text>
-    <text x="692" y="250" fill="#9a9a94" font-size="13">accounts</text>
-    <text x="692" y="280" fill="#9a9a94" font-size="13">Exposed vs unexposed</text>
-    <text x="692" y="298" fill="#9a9a94" font-size="13">site visits and leads</text>
-    <text x="692" y="328" fill="#9a9a94" font-size="13">Lift per segment,</text>
-    <text x="692" y="346" fill="#9a9a94" font-size="13">never per person</text>
-    <text x="48" y="478" fill="#9a9a94" font-size="12">Illustrative flow. Exact inputs and match rules vary by publisher and clean room vendor.</text>
-    <text x="912" y="510" fill="#3dff1f" font-size="18" font-weight="600" text-anchor="end">lowob</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb39450fg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb39450fg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff42d0" stop-opacity="0.3"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0.12"/></linearGradient><radialGradient id="lb39450fbg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#ff42d0" stop-opacity=".17"/><stop offset="1" stop-color="#ff42d0" stop-opacity="0"/></radialGradient><pattern id="lb39450fdots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb39450fshine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb39450fglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb39450fsoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="540" fill="#080a08" class="lb-bg"/><rect width="960" height="540" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="540" fill="url(#lb39450fbg)" class="lb-bg"/><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#98a195"/></marker></defs>
+  <g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+    <text x="48" y="58" fill="#f3f3ef" font-size="24" font-weight="600">Measuring B2B CTV with a clean room</text>
+    <text x="48" y="88" fill="#a9b1a7" font-size="14">Neither side hands over raw data. Only matched, aggregated results come out.</text>
+    <g class="lb-depth"><path d="M54.0,130.0 l5.6,-4.5 H297.6 Q303.6,125.5 303.6,131.5 V239.5 l-5.6,4.5 V136.0 Q298.0,130.0 292.0,130.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="130" width="250" height="120" rx="6" fill="url(#lb39450fg0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+    <text x="68" y="162" fill="#f3f3ef" font-size="16" font-weight="600">Your side</text>
+    <text x="68" y="190" fill="#c3cac0" font-size="13">Target account list</text>
+    <text x="68" y="212" fill="#c3cac0" font-size="13">CRM leads, pipeline</text>
+    <text x="68" y="234" fill="#c3cac0" font-size="13">Site visits, demos</text>
+    <g class="lb-depth"><path d="M54.0,300.0 l5.6,-4.5 H297.6 Q303.6,295.5 303.6,301.5 V409.5 l-5.6,4.5 V306.0 Q298.0,300.0 292.0,300.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="48" y="300" width="250" height="120" rx="6" fill="url(#lb39450fg0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+    <text x="68" y="332" fill="#f3f3ef" font-size="16" font-weight="600">Publisher side</text>
+    <text x="68" y="360" fill="#c3cac0" font-size="13">Households exposed</text>
+    <text x="68" y="382" fill="#c3cac0" font-size="13">Show, time, frequency</text>
+    <text x="68" y="404" fill="#c3cac0" font-size="13">Unexposed holdout</text>
+    <rect x="380" y="200" width="220" height="150" rx="6" fill="none" stroke="#ff42d0" stroke-width="5" stroke-opacity="1" class="lb-g" opacity=".45" filter="url(#lb39450fsoft)"/><g class="lb-depth"><path d="M386.0,200.0 l5.6,-4.5 H599.6 Q605.6,195.5 605.6,201.5 V339.5 l-5.6,4.5 V206.0 Q600.0,200.0 594.0,200.0 Z" fill="rgba(255,66,208,0.2)" stroke="#ff42d0" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round"/></g><rect x="380" y="200" width="220" height="150" rx="6" fill="url(#lb39450fg1)" stroke="#ff42d0" stroke-width="1.8" stroke-opacity="1"/>
+    <text x="490" y="250" fill="#f3f3ef" font-size="18" font-weight="600" text-anchor="middle">Clean room</text>
+    <text x="490" y="280" fill="#f3f3ef" font-size="13" text-anchor="middle">Match on hashed IDs</text>
+    <text x="490" y="302" fill="#f3f3ef" font-size="13" text-anchor="middle">Aggregate only</text>
+    <text x="490" y="324" fill="#f3f3ef" font-size="13" text-anchor="middle">Minimum group sizes</text>
+    <line x1="298" y1="190" x2="378" y2="245" stroke="#98a195" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="298" y1="360" x2="378" y2="305" stroke="#98a195" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="600" y1="275" x2="668" y2="275" stroke="#98a195" stroke-width="2" marker-end="url(#a)"/>
+    <g class="lb-depth"><path d="M678.0,170.0 l5.6,-4.5 H911.6 Q917.6,165.5 917.6,171.5 V369.5 l-5.6,4.5 V176.0 Q912.0,170.0 906.0,170.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="672" y="170" width="240" height="210" rx="6" fill="url(#lb39450fg0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+    <text x="692" y="202" fill="#f3f3ef" font-size="16" font-weight="600">What you get</text>
+    <text x="692" y="232" fill="#c3cac0" font-size="13">Reach into target</text>
+    <text x="692" y="250" fill="#c3cac0" font-size="13">accounts</text>
+    <text x="692" y="280" fill="#c3cac0" font-size="13">Exposed vs unexposed</text>
+    <text x="692" y="298" fill="#c3cac0" font-size="13">site visits and leads</text>
+    <text x="692" y="328" fill="#c3cac0" font-size="13">Lift per segment,</text>
+    <text x="692" y="346" fill="#c3cac0" font-size="13">never per person</text>
+    <text x="48" y="478" fill="#a9b1a7" font-size="12">Illustrative flow. Exact inputs and match rules vary by publisher and clean room vendor.</text>
+    <text x="912" y="510" fill="#ff42d0" font-size="18" font-weight="600" text-anchor="end">lowob</text>
   </g>
 </svg>

@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" font-family="IBM Plex Mono, monospace">
-  <defs>
-    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3dff1f"/></marker>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <defs class="lb-defs"><linearGradient id="lb36865dg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.13"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0.04"/></linearGradient><linearGradient id="lb36865dg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.05"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.02"/></linearGradient><linearGradient id="lb36865dg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff14" stop-opacity="0.1"/><stop offset="1" stop-color="#39ff14" stop-opacity="0.05"/></linearGradient><radialGradient id="lb36865dbg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#39ff14" stop-opacity=".17"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient><pattern id="lb36865ddots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb36865dshine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb36865dglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb36865dsoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="620" fill="#080a08" class="lb-bg"/><defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#39ff14"/></marker>
     <marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f2f2ee"/></marker>
   </defs>
-  <rect width="960" height="620" fill="#0e0f0e"/>
-  <text x="40" y="48" fill="#f2f2ee" font-size="22" font-weight="600">How an x402 payment works</text>
-  <text x="40" y="74" fill="#9a9a94" font-size="14">One HTTP exchange, no checkout page. Based on the x402 and Coinbase docs.</text>
-  <rect x="80" y="100" width="160" height="44" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="160" y="128" fill="#f2f2ee" font-size="16" text-anchor="middle" font-weight="600">Agent</text>
-  <rect x="400" y="100" width="160" height="44" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="480" y="128" fill="#f2f2ee" font-size="16" text-anchor="middle" font-weight="600">API server</text>
-  <rect x="720" y="100" width="160" height="44" rx="6" fill="none" stroke="#f2f2ee" stroke-width="1.5"/>
-  <text x="800" y="128" fill="#f2f2ee" font-size="16" text-anchor="middle" font-weight="600">Facilitator</text>
-  <line x1="160" y1="144" x2="160" y2="580" stroke="#9a9a94" stroke-dasharray="4 4"/>
-  <line x1="480" y1="144" x2="480" y2="580" stroke="#9a9a94" stroke-dasharray="4 4"/>
-  <line x1="800" y1="144" x2="800" y2="580" stroke="#9a9a94" stroke-dasharray="4 4"/>
+  <rect width="960" height="620" fill="#080a08"/>
+  <rect x="0" y="0" width="960" height="620" fill="url(#lb36865dbg)" class="lb-bg"/><text x="40" y="48" fill="#f3f3ef" font-size="22" font-weight="600">How an x402 payment works</text>
+  <text x="40" y="74" fill="#a9b1a7" font-size="14">One HTTP exchange, no checkout page. Based on the x402 and Coinbase docs.</text>
+  <g class="lb-depth"><path d="M86.0,100.0 l5.6,-4.5 H239.6 Q245.6,95.5 245.6,101.5 V133.5 l-5.6,4.5 V106.0 Q240.0,100.0 234.0,100.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="80" y="100" width="160" height="44" rx="6" fill="url(#lb36865dg0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="160" y="128" fill="#f3f3ef" font-size="16" text-anchor="middle" font-weight="600">Agent</text>
+  <g class="lb-depth"><path d="M406.0,100.0 l5.6,-4.5 H559.6 Q565.6,95.5 565.6,101.5 V133.5 l-5.6,4.5 V106.0 Q560.0,100.0 554.0,100.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="400" y="100" width="160" height="44" rx="6" fill="url(#lb36865dg0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="480" y="128" fill="#f3f3ef" font-size="16" text-anchor="middle" font-weight="600">API server</text>
+  <g class="lb-depth"><path d="M726.0,100.0 l5.6,-4.5 H879.6 Q885.6,95.5 885.6,101.5 V133.5 l-5.6,4.5 V106.0 Q880.0,100.0 874.0,100.0 Z" fill="rgba(35,216,255,0.1)" stroke="#23d8ff" stroke-opacity=".42" stroke-width="1" stroke-linejoin="round"/></g><rect x="720" y="100" width="160" height="44" rx="6" fill="url(#lb36865dg0)" stroke="#23d8ff" stroke-width="1.2" stroke-opacity=".8"/>
+  <text x="800" y="128" fill="#f3f3ef" font-size="16" text-anchor="middle" font-weight="600">Facilitator</text>
+  <line x1="160" y1="144" x2="160" y2="580" stroke="#98a195" stroke-dasharray="4 4"/>
+  <line x1="480" y1="144" x2="480" y2="580" stroke="#98a195" stroke-dasharray="4 4"/>
+  <line x1="800" y1="144" x2="800" y2="580" stroke="#98a195" stroke-dasharray="4 4"/>
   <!-- 1 -->
   <line x1="160" y1="180" x2="474" y2="180" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#w)"/>
-  <text x="176" y="172" fill="#f2f2ee" font-size="13">1. GET /data</text>
+  <text x="176" y="172" fill="#f3f3ef" font-size="13">1. GET /data</text>
   <!-- 2 -->
-  <line x1="480" y1="234" x2="166" y2="234" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
-  <text x="176" y="214" fill="#3dff1f" font-size="13">2. 402 Payment Required</text>
-  <text x="176" y="228" fill="#9a9a94" font-size="12">PAYMENT-REQUIRED: price, payee, options</text>
+  <line x1="480" y1="234" x2="166" y2="234" stroke="#39ff14" stroke-width="6.3" class="lb-g" opacity="0.13" fill="none"/><line x1="480" y1="234" x2="166" y2="234" stroke="#39ff14" stroke-width="3.6" class="lb-g" opacity="0.2" fill="none"/><line x1="480" y1="234" x2="166" y2="234" stroke="#39ff14" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="176" y="214" fill="#39ff14" font-size="13">2. 402 Payment Required</text>
+  <text x="176" y="228" fill="#a9b1a7" font-size="12">PAYMENT-REQUIRED: price, payee, options</text>
   <!-- 3 -->
-  <line x1="160" y1="290" x2="474" y2="290" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
-  <text x="176" y="268" fill="#3dff1f" font-size="13">3. Sign payment, resend</text>
-  <text x="176" y="282" fill="#9a9a94" font-size="12">PAYMENT-SIGNATURE</text>
+  <line x1="160" y1="290" x2="474" y2="290" stroke="#39ff14" stroke-width="6.3" class="lb-g" opacity="0.13" fill="none"/><line x1="160" y1="290" x2="474" y2="290" stroke="#39ff14" stroke-width="3.6" class="lb-g" opacity="0.2" fill="none"/><line x1="160" y1="290" x2="474" y2="290" stroke="#39ff14" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="176" y="268" fill="#39ff14" font-size="13">3. Sign payment, resend</text>
+  <text x="176" y="282" fill="#a9b1a7" font-size="12">PAYMENT-SIGNATURE</text>
   <!-- 4 -->
   <line x1="480" y1="330" x2="794" y2="330" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#w)"/>
-  <text x="496" y="322" fill="#f2f2ee" font-size="13">4. Verify payment</text>
+  <text x="496" y="322" fill="#f3f3ef" font-size="13">4. Verify payment</text>
   <!-- 5 -->
   <line x1="800" y1="370" x2="486" y2="370" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#w)"/>
-  <text x="496" y="362" fill="#f2f2ee" font-size="13">5. Valid</text>
+  <text x="496" y="362" fill="#f3f3ef" font-size="13">5. Valid</text>
   <!-- 6 -->
-  <rect x="380" y="390" width="200" height="34" rx="4" fill="#0e0f0e"/>
-  <rect x="380" y="390" width="200" height="34" rx="4" fill="#3dff1f" fill-opacity="0.12" stroke="#3dff1f"/>
-  <text x="480" y="412" fill="#f2f2ee" font-size="13" text-anchor="middle">6. Do the work</text>
+  <rect x="380" y="390" width="200" height="34" rx="4" fill="url(#lb36865dg1)" stroke="#39ff14" stroke-opacity=".42" stroke-width="1.2"/>
+  <rect x="380" y="390" width="200" height="34" rx="4" fill="url(#lb36865dg2)" stroke="#39ff14" stroke-opacity="1" stroke-width="1.8"/>
+  <text x="480" y="412" fill="#f3f3ef" font-size="13" text-anchor="middle" stroke="#080a08" stroke-width="5" paint-order="stroke">6. Do the work</text>
   <!-- 7 -->
   <line x1="480" y1="460" x2="794" y2="460" stroke="#f2f2ee" stroke-width="1.5" marker-end="url(#w)"/>
-  <text x="496" y="452" fill="#f2f2ee" font-size="13">7. Settle onchain</text>
+  <text x="496" y="452" fill="#f3f3ef" font-size="13">7. Settle onchain</text>
   <!-- 8 -->
-  <line x1="480" y1="530" x2="166" y2="530" stroke="#3dff1f" stroke-width="1.5" marker-end="url(#g)"/>
-  <text x="176" y="510" fill="#3dff1f" font-size="13">8. 200 OK + data</text>
-  <text x="176" y="524" fill="#9a9a94" font-size="12">PAYMENT-RESPONSE</text>
-  <text x="40" y="604" fill="#9a9a94" font-size="12">Lime = the payment handshake inside the normal request</text>
-  <text x="920" y="604" fill="#f2f2ee" font-size="16" text-anchor="end" font-weight="600">lowob</text>
+  <line x1="480" y1="530" x2="166" y2="530" stroke="#39ff14" stroke-width="6.3" class="lb-g" opacity="0.13" fill="none"/><line x1="480" y1="530" x2="166" y2="530" stroke="#39ff14" stroke-width="3.6" class="lb-g" opacity="0.2" fill="none"/><line x1="480" y1="530" x2="166" y2="530" stroke="#39ff14" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="176" y="510" fill="#39ff14" font-size="13">8. 200 OK + data</text>
+  <text x="176" y="524" fill="#a9b1a7" font-size="12">PAYMENT-RESPONSE</text>
+  <text x="40" y="604" fill="#a9b1a7" font-size="12">Lime = the payment handshake inside the normal request</text>
+  <text x="920" y="604" fill="#f3f3ef" font-size="16" text-anchor="end" font-weight="600">lowob</text>
 </svg>

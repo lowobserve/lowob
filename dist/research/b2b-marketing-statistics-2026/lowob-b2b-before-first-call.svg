@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680">
-<rect width="960" height="680" fill="#0e0f0e"/>
-<g font-family="IBM Plex Mono, monospace">
-<text x="40" y="62" fill="#f2f2ee" font-size="26" font-weight="600">Most of the B2B deal happens before you are called</text>
-<text x="40" y="96" fill="#9a9a94" font-size="15">Share of buyers or journeys, %. Sources: 6sense 2026 Buyer Experience Report; Gartner 2026.</text>
-<text x="40" y="150" fill="#f2f2ee" font-size="16">Requirements set before first contact</text>
-<rect x="40" y="162" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="162" width="627.5" height="22" rx="4" fill="#3dff1f"/>
-<text x="796" y="179" fill="#f2f2ee" font-size="18" font-weight="600">84.8%</text>
-<text x="40" y="204" fill="#9a9a94" font-size="12">6sense, 2026</text>
-<text x="40" y="242" fill="#f2f2ee" font-size="16">First contact started by the buyer's team</text>
-<rect x="40" y="254" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="254" width="606.8" height="22" rx="4" fill="#3dff1f"/>
-<text x="796" y="271" fill="#f2f2ee" font-size="18" font-weight="600">82%</text>
-<text x="40" y="296" fill="#9a9a94" font-size="12">6sense, 2026</text>
-<text x="40" y="334" fill="#f2f2ee" font-size="16">Pre-contact favorite wins the deal</text>
-<rect x="40" y="346" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="346" width="603.1" height="22" rx="4" fill="#3dff1f"/>
-<text x="796" y="363" fill="#f2f2ee" font-size="18" font-weight="600">81.5%</text>
-<text x="40" y="388" fill="#9a9a94" font-size="12">6sense, 2026</text>
-<text x="40" y="426" fill="#f2f2ee" font-size="16">Buyers who prefer a rep-free experience</text>
-<rect x="40" y="438" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="438" width="495.8" height="22" rx="4" fill="#3dff1f"/>
-<text x="796" y="455" fill="#f2f2ee" font-size="18" font-weight="600">67%</text>
-<text x="40" y="480" fill="#9a9a94" font-size="12">Gartner, fielded Aug-Sep 2025</text>
-<text x="40" y="518" fill="#f2f2ee" font-size="16">Share of the cycle gone at first seller contact</text>
-<rect x="40" y="530" width="740" height="22" rx="4" fill="#1d1f1d"/>
-<rect x="40" y="530" width="436.6" height="22" rx="4" fill="#3dff1f"/>
-<text x="796" y="547" fill="#f2f2ee" font-size="18" font-weight="600">59%</text>
-<text x="40" y="572" fill="#9a9a94" font-size="12">6sense, 2026</text>
-<text x="920" y="652" fill="#f2f2ee" font-size="20" font-weight="700" text-anchor="end">lowob</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<defs class="lb-defs"><linearGradient id="lb2d993dg0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#23d8ff" stop-opacity="0.42"/><stop offset="1" stop-color="#23d8ff" stop-opacity="1"/></linearGradient><linearGradient id="lb2d993dg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a879ff" stop-opacity="0.42"/><stop offset="1" stop-color="#a879ff" stop-opacity="1"/></linearGradient><linearGradient id="lb2d993dg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff42d0" stop-opacity="0.42"/><stop offset="1" stop-color="#ff42d0" stop-opacity="1"/></linearGradient><linearGradient id="lb2d993dg3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b35" stop-opacity="0.42"/><stop offset="1" stop-color="#ff6b35" stop-opacity="1"/></linearGradient><linearGradient id="lb2d993dg4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd21f" stop-opacity="0.42"/><stop offset="1" stop-color="#ffd21f" stop-opacity="1"/></linearGradient><radialGradient id="lb2d993dbg" cx="1" cy="0" r=".85"><stop offset="0" stop-color="#23d8ff" stop-opacity=".17"/><stop offset="1" stop-color="#23d8ff" stop-opacity="0"/></radialGradient><pattern id="lb2d993ddots" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="2.6" y="2.6" width="1.6" height="1.6" fill="#fff" opacity=".7"/></pattern><linearGradient id="lb2d993dshine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lb2d993dglow" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/></filter><filter id="lb2d993dsoft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="3.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>@keyframes lb{0%,55%{transform:translateX(0);opacity:0}62%{opacity:1}92%{opacity:1}100%{transform:translateX(var(--lb));opacity:0}}.lb-shine{opacity:0;animation:lb 7s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.lb-shine{animation:none}}</style><rect x="0" y="0" width="960" height="680" fill="#080a08" class="lb-bg"/><rect width="960" height="680" fill="#080a08"/>
+<rect x="0" y="0" width="960" height="680" fill="url(#lb2d993dbg)" class="lb-bg"/><g font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<text x="40" y="62" fill="#f3f3ef" font-size="26" font-weight="600">Most of the B2B deal happens before you are called</text>
+<text x="40" y="96" fill="#a9b1a7" font-size="15">Share of buyers or journeys, %. Sources: 6sense 2026 Buyer Experience Report; Gartner 2026.</text>
+<text x="40" y="150" fill="#f3f3ef" font-size="16">Requirements set before first contact</text>
+<rect x="40" y="162" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="40" y="162" width="627.5" height="22" fill="#23d8ff" opacity=".34" filter="url(#lb2d993dglow)" class="lb-g"/><path d="M40.00,162.00 l7.20,-5.76 h627.50 l-7.20,5.76 z" fill="rgba(35,216,255,0.5)" stroke="#23d8ff" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M667.50,162.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(35,216,255,0.22)" stroke="#23d8ff" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="162" width="627.5" height="22" fill="url(#lb2d993dg0)" stroke="#23d8ff" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="40" y="162" width="627.5" height="22" fill="url(#lb2d993ddots)" opacity=".34" class="lb-dots"/><path d="M41.00,163.10 h625.50" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="40" y="162" width="70" height="22" fill="url(#lb2d993dshine)" class="lb-shine" style="--lb:558px"/></g>
+<text x="796" y="179" fill="#f3f3ef" font-size="18" font-weight="600">84.8%</text>
+<text x="40" y="204" fill="#a9b1a7" font-size="12">6sense, 2026</text>
+<text x="40" y="242" fill="#f3f3ef" font-size="16">First contact started by the buyer's team</text>
+<rect x="40" y="254" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="40" y="254" width="606.8" height="22" fill="#a879ff" opacity=".34" filter="url(#lb2d993dglow)" class="lb-g"/><path d="M40.00,254.00 l7.20,-5.76 h606.80 l-7.20,5.76 z" fill="rgba(168,121,255,0.5)" stroke="#a879ff" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M646.80,254.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(168,121,255,0.22)" stroke="#a879ff" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="254" width="606.8" height="22" fill="url(#lb2d993dg1)" stroke="#a879ff" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="40" y="254" width="606.8" height="22" fill="url(#lb2d993ddots)" opacity=".34" class="lb-dots"/><path d="M41.00,255.10 h604.80" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="40" y="254" width="70" height="22" fill="url(#lb2d993dshine)" class="lb-shine" style="--lb:537px"/></g>
+<text x="796" y="271" fill="#f3f3ef" font-size="18" font-weight="600">82%</text>
+<text x="40" y="296" fill="#a9b1a7" font-size="12">6sense, 2026</text>
+<text x="40" y="334" fill="#f3f3ef" font-size="16">Pre-contact favorite wins the deal</text>
+<rect x="40" y="346" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="40" y="346" width="603.1" height="22" fill="#ff42d0" opacity=".34" filter="url(#lb2d993dglow)" class="lb-g"/><path d="M40.00,346.00 l7.20,-5.76 h603.10 l-7.20,5.76 z" fill="rgba(255,66,208,0.5)" stroke="#ff42d0" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M643.10,346.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(255,66,208,0.22)" stroke="#ff42d0" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="346" width="603.1" height="22" fill="url(#lb2d993dg2)" stroke="#ff42d0" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="40" y="346" width="603.1" height="22" fill="url(#lb2d993ddots)" opacity=".34" class="lb-dots"/><path d="M41.00,347.10 h601.10" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="40" y="346" width="70" height="22" fill="url(#lb2d993dshine)" class="lb-shine" style="--lb:533px"/></g>
+<text x="796" y="363" fill="#f3f3ef" font-size="18" font-weight="600">81.5%</text>
+<text x="40" y="388" fill="#a9b1a7" font-size="12">6sense, 2026</text>
+<text x="40" y="426" fill="#f3f3ef" font-size="16">Buyers who prefer a rep-free experience</text>
+<rect x="40" y="438" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="40" y="438" width="495.8" height="22" fill="#ff6b35" opacity=".34" filter="url(#lb2d993dglow)" class="lb-g"/><path d="M40.00,438.00 l7.20,-5.76 h495.80 l-7.20,5.76 z" fill="rgba(255,107,53,0.5)" stroke="#ff6b35" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M535.80,438.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(255,107,53,0.22)" stroke="#ff6b35" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="438" width="495.8" height="22" fill="url(#lb2d993dg3)" stroke="#ff6b35" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="40" y="438" width="495.8" height="22" fill="url(#lb2d993ddots)" opacity=".34" class="lb-dots"/><path d="M41.00,439.10 h493.80" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="40" y="438" width="70" height="22" fill="url(#lb2d993dshine)" class="lb-shine" style="--lb:426px"/></g>
+<text x="796" y="455" fill="#f3f3ef" font-size="18" font-weight="600">67%</text>
+<text x="40" y="480" fill="#a9b1a7" font-size="12">Gartner, fielded Aug-Sep 2025</text>
+<text x="40" y="518" fill="#f3f3ef" font-size="16">Share of the cycle gone at first seller contact</text>
+<rect x="40" y="530" width="740" height="22" rx="4" fill="#fff" fill-opacity=".055" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+<g class="lb-bar"><rect x="40" y="530" width="436.6" height="22" fill="#ffd21f" opacity=".34" filter="url(#lb2d993dglow)" class="lb-g"/><path d="M40.00,530.00 l7.20,-5.76 h436.60 l-7.20,5.76 z" fill="rgba(255,210,31,0.5)" stroke="#ffd21f" stroke-opacity=".6" stroke-width=".8" stroke-linejoin="round" class="lb-top"/><path d="M476.60,530.00 l7.20,-5.76 v22.00 l-7.20,5.76 z" fill="rgba(255,210,31,0.22)" stroke="#ffd21f" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round" class="lb-side"/><rect x="40" y="530" width="436.6" height="22" fill="url(#lb2d993dg4)" stroke="#ffd21f" stroke-opacity="1" stroke-width="1.1" class="lb-f"/><rect x="40" y="530" width="436.6" height="22" fill="url(#lb2d993ddots)" opacity=".34" class="lb-dots"/><path d="M41.00,531.10 h434.60" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" class="lb-edge"/><rect x="40" y="530" width="70" height="22" fill="url(#lb2d993dshine)" class="lb-shine" style="--lb:367px"/></g>
+<text x="796" y="547" fill="#f3f3ef" font-size="18" font-weight="600">59%</text>
+<text x="40" y="572" fill="#a9b1a7" font-size="12">6sense, 2026</text>
+<text x="920" y="652" fill="#f3f3ef" font-size="20" font-weight="700" text-anchor="end">lowob</text>
 </g></svg>
