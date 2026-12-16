@@ -46,6 +46,7 @@ Each section page links to everything in it.
 - [lowob SYNAPSE: tools, data and agents working together](https://lowob.com/synapse/): lowob SYNAPSE connects your AI tools, CRM, analytics and automations so your team and agents work from the same data. Free consultation; audit from $1,000. Markdown: https://lowob.com/synapse/index.md
 - [lowob CORTEX: your Personal OS, from $500](https://lowob.com/cortex/): lowob CORTEX builds your Personal OS: one place for email, calendar, money, family, health and home, run by an AI assistant you control. From $500. Markdown: https://lowob.com/cortex/index.md
 - [lowob REACH: Ads and Media Buying, Run to Your Goals](https://lowob.com/reach/): lowob REACH runs your ad platforms and media buying against goals set in a goals audit. From $1,000 a month; ad spend paid by you, directly. Free first call. Markdown: https://lowob.com/reach/index.md
+- [lowob MATCH: How It Works and How to Get Matched](https://lowob.com/match/): What lowob MATCH is, how it ranks and how a company claims or adds a profile. Markdown: https://lowob.com/match/index.md
 - [lowob SYSTEM: strategy, growth, distribution, revenue](https://lowob.com/system/): lowob runs strategy, growth, distribution and revenue as one commercial system, from plan to build to run. Every engagement starts with a free consultation. Markdown: https://lowob.com/system/index.md
 
 ## Series, courses and reference

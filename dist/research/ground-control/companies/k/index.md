@@ -1,0 +1,55 @@
+# Directory: K
+
+- [K-Fairs](https://lowob.com/research/ground-control/events/world-it-show-2027/): Event or organizer
+- [K5 GmbH](https://lowob.com/research/ground-control/events/k5-konferenz-2027/): Event or organizer
+- [Kaito](https://lowob.com/research/community-is-a-job-not-a-number/): Crypto search and attention data.
+- [Kalshi](https://lowob.com/research/prediction-markets-explained/)
+- [Kameleoon](https://lowob.com/reach/directory/): Web and feature experimentation with personalization, for marketing and product teams on one platform.
+- [Kantar](https://lowob.com/research/what-is-connected-tv-advertising/)
+- [KAOUN International](https://lowob.com/research/ground-control/events/gitex-africa-2027/): Event or organizer
+- [Kaszek](https://lowob.com/research/investors/): Backs technology founders in Latin America from pre-seed through pre-IPO, across financial services, health, education, commerce and software.
+- [Katten](https://lowob.com/research/ad-network-vs-exchange-vs-dsp/)
+- [KBRA](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [KBW](https://lowob.com/research/ground-control/deadlines/)
+- [Kellblog](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [Kenetic Capital](https://lowob.com/research/investors/): Investor
+- [Kentucky SBIR/STTR Matching Funds](https://lowob.com/research/ground-control/directory/)
+- [Kevel](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/): APIs for building your own ad server or retail media network.
+- [Keyrock](https://lowob.com/research/airdrops-points-community-incentives/)
+- [KEYT](https://lowob.com/research/marketing-2027-local-services/)
+- [Khaleej Times](https://lowob.com/news/)
+- [Khosla Ventures](https://lowob.com/research/ground-control/funding/): Backs seed and early-stage companies that carry real technical risk, in AI, fintech, space, fusion, healthcare and climate.
+- [Kindred Ventures](https://lowob.com/research/investors/): A San Francisco firm that invests at formation, pre-seed and seed across AI, crypto, fintech, consumer, health and mobility.
+- [Kinnevik](https://lowob.com/research/investors/): Listed Swedish investment company that backs tech-enabled challenger businesses in Europe and the US across healthcare, software and climate.
+- [Kiplinger](https://lowob.com/research/lowob-top-picks-2027-personal-money/)
+- [Kirkland & Ellis](https://lowob.com/research/creator-partnerships-fintech-ai/)
+- [Kiro](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Spec-driven IDE from AWS.
+- [Kisaco Research](https://lowob.com/research/ground-control/events/ai-infra-summit-2027/): Event or organizer
+- [Kit](https://lowob.com/synapse/tools/kit/): Creator newsletters, automations and digital products, formerly ConvertKit.
+- [Klarna](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Klaviyo](https://lowob.com/synapse/tools/klaviyo/): Klaviyo is a marketing platform for consumer brands that combines customer data with email, SMS and WhatsApp messaging.
+- [Kleiner Perkins](https://lowob.com/research/investors/): Invests broadly across AI at early stage through KP22, and in later-stage companies through KP Select IV.
+- [Kling](https://lowob.com/synapse/stack/video-generation-and-avatars/): Cinematic motion at low cost (Kuaishou).
+- [KnowBe4](https://lowob.com/research/personal-os/08-permissions-and-scorecard/)
+- [KnowledgeLib](https://lowob.com/research/lowob-top-picks-2027-pets/)
+- [Knowt](https://lowob.com/cortex/stack/flashcards/): Generates study materials including flashcards from recorded lectures.
+- [Kobo](https://lowob.com/cortex/stack/reading/): Offers ebooks, audiobooks, reading apps and dedicated readers.
+- [Koelnmesse GmbH](https://lowob.com/research/ground-control/events/dmexco-2027/): Event or organizer
+- [Koley Jessen](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/)
+- [Komoot](https://lowob.com/cortex/stack/outdoor-recreation/): Helps people plan and customize outdoor routes.
+- [Konfirmity](https://lowob.com/research/soc-2-for-ai-vendors/)
+- [Kong AI Gateway](https://lowob.com/research/best-llm-gateways/): Enterprise API and AI gateway.
+- [Kontempo](https://lowob.com/research/investors/portage/)
+- [Konvoy Ventures](https://lowob.com/research/investors/): A Denver firm that started in gaming and now also invests in developer tools, deep tech and critical industries such as defense and aerospace.
+- [KORAIA, SeoulMESSE](https://lowob.com/research/ground-control/events/ai-expo-korea-2027/): Event or organizer
+- [Korea Blockchain Week](https://lowob.com/research/digital-asset-tokenization-events-asia-2027/)
+- [KPMG](https://lowob.com/research/ai-agent-statistics-2026/)
+- [Kraken](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Kraken Ventures](https://lowob.com/research/investors/): Invests early in core crypto infrastructure and in fintech uses such as payments, remittances and stablecoins.
+- [Krea](https://lowob.com/research/investors/): Real-time generation and upscaling.
+- [Krisp](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/): Noise cancellation and notes.
+- [KubeCon](https://lowob.com/research/ai-infrastructure-developer-events-2027/)
+- [Kubernetes](https://lowob.com/research/ai-infrastructure-developer-events-2027/): Standard or open project
+- [KuCoin News](https://lowob.com/research/top-100-crypto-projects-2027/)
+- [KuppingerCole Analysts](https://lowob.com/research/ground-control/events/european-identity-and-cloud-conference-2027/): Event or organizer
+- [Kustomer](https://lowob.com/synapse/industries/grocery-delivery/): CRM-style help desk with AI.

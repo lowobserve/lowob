@@ -1,19 +1,19 @@
-<!-- Fintech in 2027: Payments, Stablecoins, Events | groundcontrol | https://lowob.com/research/ground-control/fintech/ | updated 2026-12-15 -->
-## Stablecoins in 2027: What Changes on January 18
+<!-- Fintech in 2027: Payments, Banking and Events | groundcontrol | https://lowob.com/research/ground-control/fintech/ | updated 2026-12-15 -->
+## The Top 100 Fintech and Payments Companies for 2027
 
-What the new US rules mean for issuers, exchanges and the companies that pay with them.
+Who runs payments, banking and lending software going into 2027.
 
-- [Read the story](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [Read the story](https://lowob.com/research/top-100-fintech-companies-2027/)
 
 ## Latest stories
 
-- [All 40](https://lowob.com/research/)
+- [All 33](https://lowob.com/research/)
 - [Fintech Ad Compliance Checklist (2027): UK and US Basics A 24-question fintech ad compliance checklist for 2027, each question tied to the FCA, FTC, CFPB or SEC page…](https://lowob.com/research/fintech-ad-compliance-checklist/)
 - [Meta's Crypto and Financial Services Ad Rules Explained (2027) Meta's ad standards set three gates for crypto and finance ads in 2027: eligibility, written permission and…](https://lowob.com/research/meta-crypto-and-financial-services-ad-rules/)
-- [The Top 100 Fintech and Payments Companies for 2027 100 fintech and payments companies to watch in 2027, from Stripe ($159B) and Revolut ($115B) to stablecoin…](https://lowob.com/research/top-100-fintech-companies-2027/)
 - [Anthropic IPO: What Is Known About the Listing, Lock-Ups, Governance and What It Means for Buyers Anthropic priced its IPO at $83 on Nov 18, 2026 and raised about $93.5B gross. Lock-up schedule, governance…](https://lowob.com/research/ground-control/funding/)
 - [The Top 100 Conferences for AI, Crypto and Go-to-Market in 2027 100 AI, crypto, fintech, GTM and security conferences for 2027. 77 have dates confirmed on organizer sites…](https://lowob.com/research/top-100-conferences-2027/)
 - [Tokenization in 2027: Stocks, Funds and Deposits Go Onchain Tokenized assets hit $41.6B onchain (rwa.xyz, Nov 2026). What 2027 brings for tokenized stocks, Treasury…](https://lowob.com/research/tokenization-2027/)
+- [GENIUS Act Checklist: What Fintechs and Crypto Firms Need in Place Before January 18, 2027 The GENIUS Act takes effect Jan 18, 2027. A checklist for stablecoin issuers, exchanges and fintechs:…](https://lowob.com/research/genius-act-checklist/)
 
 ## Coming up
 
@@ -90,12 +90,14 @@ What the new US rules mean for issuers, exchanges and the companies that pay wit
 
 ## Which tool fits the job?
 
-lowob MATCH pairs you with a tool or a dataset, and shows why.
+lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
-- [Answer community questions →](https://lowob.com/research/ground-control/match/)
-- [Start with one AI agent →](https://lowob.com/research/ground-control/match/)
-- [Follow up leads faster →](https://lowob.com/research/ground-control/match/)
-- [Find grants or investors →](https://lowob.com/research/ground-control/match/)
+- [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
+- [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
+- [Plan and create content →](https://lowob.com/research/ground-control/match/#job=write)
+- [Answer customer questions →](https://lowob.com/research/ground-control/match/#job=support)
+- [Connect your apps →](https://lowob.com/research/ground-control/match/#job=auto)
+- [Find an investor →](https://lowob.com/research/ground-control/match/#find=investors)
 - [Find a match](https://lowob.com/research/ground-control/match/)
 
 ## LA and New York
@@ -112,7 +114,7 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 
 - [Front page](https://lowob.com/research/ground-control/)
 - [AI](https://lowob.com/research/ground-control/ai/)
-- [Web3](https://lowob.com/research/ground-control/web3/)
+- [Digital assets / Web3](https://lowob.com/research/ground-control/web3/)
 - [Media](https://lowob.com/research/ground-control/media/)
 - [Ecommerce](https://lowob.com/research/ground-control/ecommerce/)
 - [Business](https://lowob.com/research/ground-control/business/)

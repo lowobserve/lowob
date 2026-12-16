@@ -1,0 +1,208 @@
+# Directory: M
+
+- [M12](https://lowob.com/research/investors/): Microsoft's venture fund backs seed through Series B enterprise technology companies.
+- [M13](https://lowob.com/research/investors/): Backs seed and Series A founders building through structural shifts that open new markets, in consumer, fintech, govtech and AI apps.
+- [m3ter](https://lowob.com/synapse/tools/m3ter/): Usage pricing for B2B, now heading into Salesforce.
+- [MaC Venture Capital](https://lowob.com/research/investors/): Investor
+- [Machenta](https://lowob.com/research/ground-control/funding/)
+- [MacObserver](https://lowob.com/research/top-100-ai-companies-2027/)
+- [MacRumors](https://lowob.com/research/lowob-top-picks-2027-health/)
+- [MAD//Fest](https://lowob.com/research/ground-control/events/mad-fest-london-2027/): Event or organizer
+- [Madgicx](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/): Meta ads automation for small teams.
+- [Madrona Venture Group](https://lowob.com/research/investors/): A Seattle firm that backs tech companies from pre-seed to Series C, with applied AI as its main current theme.
+- [Magellan AI](https://lowob.com/reach/guides/podcast-and-audio-media-stack/): Podcast advertising intelligence.
+- [Magica](https://lowob.com/research/ai-consolidation-2027/)
+- [Magnific](https://lowob.com/synapse/stack/image-and-design/): Stock plus multi-model generation, formerly Freepik.
+- [Magnific Upscaler](https://lowob.com/synapse/stack/image-and-design/): Upscaling and relighting, part of Magnific (formerly Freepik).
+- [Magnite](https://lowob.com/reach/guides/supply-partners-and-exchanges/): The largest independent sell-side platform, strong in connected TV after a series of acquisitions.
+- [mail-tester](https://lowob.com/reach/guides/publisher-inbox-health-stack/): A free check that scores one email for spam risk and shows authentication, content and blocklist problems.
+- [Mailchimp](https://lowob.com/synapse/tools/mailchimp/)
+- [MailerLite](https://lowob.com/research/newsletter-benchmarks-2026/): Simple, low-cost email.
+- [Make](https://lowob.com/synapse/tools/make/): Visual, branching automations, now with AI agents.
+- [Makers Fund](https://lowob.com/research/investors/): A global venture fund that backs early-stage game studios and interactive entertainment companies, with a stated emphasis on Asia.
+- [Malwarebytes](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/)
+- [Mangools](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Simple keyword research.
+- [Manicule](https://lowob.com/research/ground-control/funding/)
+- [Manus](https://lowob.com/research/top-100-ai-companies-2027/): General agent that also builds sites.
+- [Marble](https://lowob.com/research/investors/)
+- [Marble Imaging](https://lowob.com/research/ground-control/funding/)
+- [March Capital](https://lowob.com/research/ground-control/funding/)
+- [MarketBeat](https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/)
+- [MarketerHire](https://lowob.com/research/how-much-does-a-fractional-cmo-cost/)
+- [The Marketing Agency](https://lowob.com/research/how-much-does-native-advertising-cost/)
+- [Marketing AI Institute](https://lowob.com/research/ground-control/events/maicon-2027/)
+- [Marketing Association NZ](https://lowob.com/research/advertising-2027-ai-answers/)
+- [Marketing Brew](https://lowob.com/research/marketing-2027-ecommerce/)
+- [Marketing Dive](https://lowob.com/research/marketing-2027-ecommerce/)
+- [Marketing Examples](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [Marketing Week](https://lowob.com/research/events-that-pay-back/)
+- [Marketing-Interactive](https://lowob.com/research/how-marketing-services-are-priced/)
+- [MarketingProfs](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/): Event or organizer
+- [Marketo Engage](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/): Enterprise B2B automation (Adobe).
+- [Markets Media](https://lowob.com/research/tokenization-2027/)
+- [MarketScale](https://lowob.com/research/selling-ai-agents-pricing/)
+- [Marlowe](https://lowob.com/news/marlowe-inference-workload-economics/)
+- [Marpipe](https://lowob.com/reach/directory/): Builds catalog ads for e-commerce: it styles product feed images with templates so catalog placements look designed.
+- [MarTech](https://lowob.com/research/what-is-revenue-operations/)
+- [Martechvibe](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
+- [Maryland Community Investment Venture Fund](https://lowob.com/research/ground-control/directory/)
+- [Masai School](https://lowob.com/research/personal-os/10-profile-rules-voice/)
+- [Massive](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
+- [Mastercard](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Mastra](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): TypeScript agent framework.
+- [Mathway](https://lowob.com/cortex/stack/math-learning/): Solves problems in subjects including algebra and trigonometry.
+- [Matomo](https://lowob.com/synapse/stack/analytics-and-attribution/): Analytics you can host yourself.
+- [MAU](https://lowob.com/research/ground-control/events/mau-vegas-2027/): Event or organizer
+- [Maven](https://lowob.com/research/top-100-ai-voices-2027/)
+- [Maven 11](https://lowob.com/research/investors/): Invests early in the infrastructure and applications behind onchain finance: DeFi, payments, base layers and financial primitives.
+- [Maverick Silicon](https://lowob.com/research/ground-control/funding/)
+- [Maxio](https://lowob.com/research/usage-based-billing-platforms/): B2B SaaS billing.
+- [Mayfield](https://lowob.com/research/selling-ai-agents-2027/)
+- [McCarthy Tétrault](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/)
+- [McGill](https://lowob.com/research/what-is-incrementality-testing/)
+- [McKinsey](https://lowob.com/research/what-is-an-ai-center-of-excellence/)
+- [MCSC](https://lowob.com/research/ground-control/events/munich-cyber-security-conference-2027/)
+- [Meal Train](https://lowob.com/cortex/stack/care-coordination/): Schedules meal deliveries around a recipient’s preferences.
+- [Meanwhile](https://lowob.com/news/gemini-carbon-price-doubles-amazon-ergo/)
+- [Mechanism Capital](https://lowob.com/research/investors/): Invests from crypto-native primitives through deep tech.
+- [Mecka](https://lowob.com/research/ground-control/funding/)
+- [MEDDICC](https://lowob.com/research/what-is-meddicc/): MEDDICC is a sales qualification framework for complex B2B deals.
+- [The Media Leader](https://lowob.com/research/advertising-2027-ai-answers/)
+- [Media Rating Council](https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/)
+- [MediaNama](https://lowob.com/news/instagram-facebook-unlabeled-ai-content-reach/)
+- [Mediaocean](https://lowob.com/reach/directory/ad-servers/)
+- [MediaPost](https://lowob.com/research/advertising-2027-ai-answers/)
+- [Medito](https://lowob.com/cortex/stack/mindfulness/): Offers guided meditations, breathing exercises and courses without requiring an account.
+- [Medium](https://lowob.com/research/investors/lerer-hippeau/)
+- [MeetGeek](https://lowob.com/research/renewal-season/07-meeting-memory/)
+- [Meetup](https://lowob.com/research/ground-control/events/shoptalk-spring-2027/)
+- [Megaphone](https://lowob.com/reach/directory/): Spotify's podcast hosting and ad insertion platform for publishers, and the supply behind the Spotify Audience Network.
+- [Meltwater](https://lowob.com/synapse/stack/social-publishing-and-listening/): Media monitoring and PR.
+- [Mem0](https://lowob.com/synapse/tools/mem0/): Mem0 is a memory layer for AI agents that stores user and session facts, offered as a hosted API or self-hosted open-source software.
+- [Membership Puzzle Project](https://lowob.com/research/membership-is-the-job/)
+- [Memrise](https://lowob.com/cortex/stack/language-learning/): Uses short videos of native speakers to teach words and phrases.
+- [Mendeley Reference Manager](https://lowob.com/cortex/stack/research-and-citations/): Imports and organizes PDFs for annotation and citation.
+- [Menlo Ventures](https://lowob.com/research/investors/): Early-stage firm investing across AI, consumer, enterprise and healthcare, with fintech, security and defense among its listed sectors.
+- [Merchant Advisory Group](https://lowob.com/research/ground-control/events/mag-payments-conference-2027/): Event or organizer
+- [Merchant Risk Council](https://lowob.com/research/ground-control/events/mrc-london-2027/)
+- [Mercor](https://lowob.com/research/ground-control/funding/)
+- [Mercury](https://lowob.com/research/b2b-referral-program-examples/)
+- [MERGE](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/): Event or organizer
+- [Messari](https://lowob.com/synapse/tools/messari/): Crypto research and data, now part of Blockworks.
+- [Messe Berlin](https://lowob.com/research/ground-control/events/): Event or organizer
+- [Messe Düsseldorf](https://lowob.com/research/ground-control/events/eurocis-2027/): Event or organizer
+- [Messenger](https://lowob.com/research/how-to-set-up-a-meta-ads-campaign-small-business/)
+- [Meta](https://lowob.com/research/muse-vs-muse-code-vs-meta-one/)
+- [Meta Ads](https://lowob.com/research/how-to-set-up-a-meta-ads-campaign-small-business/): Ads across Facebook, Instagram, Messenger, WhatsApp and Threads, with broad audience targeting and automated campaign tools.
+- [Meta Advantage+](https://lowob.com/research/top-100-ai-gtm-tools-2027/): AI-run campaigns across Facebook and Instagram.
+- [Meta Muse](https://lowob.com/research/llm-guardrails-tools/): Tool
+- [Meta retargeting](https://lowob.com/reach/guides/apparel-basics/): Meta campaigns aimed at people who already visited your site, opened your app or are on your customer list.
+- [Metadata](https://lowob.com/research/marketing-2027-ai-b2b-software/)
+- [MetaMask](https://lowob.com/research/learn/web3/how-to-spot-a-crypto-scam/)
+- [METR](https://lowob.com/research/what-is-an-ai-time-horizon/)
+- [Metricool](https://lowob.com/synapse/tools/metricool/): Metricool is a social media management tool for planning, scheduling and analyzing posts and ad campaigns.
+- [Metronome](https://lowob.com/synapse/tools/metronome/): Usage billing for credits, commits and enterprise contracts, now inside Stripe.
+- [Metronome Online](https://lowob.com/cortex/stack/music-practice/): Provides an online metronome with an adjustable beat.
+- [MGI Research](https://lowob.com/research/building-the-stack-2027/)
+- [MGID](https://lowob.com/research/how-much-does-native-advertising-cost/)
+- [MGX](https://lowob.com/research/ground-control/funding/)
+- [MHI](https://lowob.com/research/ground-control/events/promat-2027/): Event or organizer
+- [Mi3](https://lowob.com/research/commercial-kpis-a-board-will-trust/)
+- [MicroConf](https://lowob.com/research/ground-control/events/microconf-europe-2027/): Event or organizer
+- [Microsoft](https://lowob.com/research/microsoft-copilot-pricing-2026/)
+- [Microsoft 365 Copilot](https://lowob.com/synapse/tools/microsoft-365-copilot/): AI inside Word, Outlook, Teams and Excel.
+- [Microsoft Advertising](https://lowob.com/news/bing-ai-training-answers-opt-out/): Bing and Copilot ad placements.
+- [Microsoft Agent Framework](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/): Microsoft Agent Framework is Microsoft's framework for building AI agents in Python and C#, with migration guides from AutoGen and Semantic Kernel.
+- [Microsoft AI](https://lowob.com/synapse/stack/model-providers/): Microsoft's in-house models.
+- [Microsoft Authenticator](https://lowob.com/cortex/stack/authenticator-apps/): Offers mobile two-factor authentication for supported accounts.
+- [Microsoft Clarity](https://lowob.com/synapse/tools/microsoft-clarity/): Tool
+- [Microsoft Entra Agent ID](https://lowob.com/synapse/stack/ai-security-identity-and-governance/): Identities for AI agents.
+- [Microsoft Fabric](https://lowob.com/research/ground-control/events/microsoft-fabric-community-conference-2027/): Event or organizer
+- [Microsoft Foundry](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/): Microsoft's platform for building with models and agents on Azure, formerly Azure AI Foundry.
+- [Microsoft To Do](https://lowob.com/cortex/tools/microsoft-to-do/): Microsoft To Do is a free task app, the successor to Wunderlist, that syncs with Outlook tasks.
+- [Microsoft Work IQ](https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/): Microsoft Work IQ is a Microsoft 365 intelligence layer that gives AI agents permission-aware access to an organization's data, context and tools.
+- [MIDEM](https://lowob.com/research/ground-control/events/midem-2027/): Event or organizer
+- [Midjourney](https://lowob.com/synapse/for/agencies/): Stylized, high-aesthetic imagery.
+- [Milestone and convertible](https://lowob.com/research/ground-control/deadlines/)
+- [Milk Road](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Milken Institute](https://lowob.com/research/ground-control/events/milken-institute-global-conference-2027/)
+- [Milvus](https://lowob.com/synapse/stack/vector-and-search-databases/): Open-source vector DB at scale.
+- [Mind the Product](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Mind The Sec](https://lowob.com/research/ground-control/events/mind-the-sec-2027/)
+- [MindMeister](https://lowob.com/cortex/stack/mind-maps/): Provides online mind mapping for brainstorming and study.
+- [MindMup](https://lowob.com/cortex/stack/mind-maps/): Offers browser-based mind mapping without an initial sign-up.
+- [MindNode](https://lowob.com/cortex/stack/mind-maps/): Shows ideas as visual maps and outlines on Apple devices.
+- [MindStudio](https://lowob.com/synapse/stack/no-code-agent-builders/): Build and deploy AI agents quickly.
+- [MiniMax](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Mining Disrupt](https://lowob.com/research/ground-control/events/mining-disrupt-2027/): Event or organizer
+- [Mint Security](https://lowob.com/research/investors/)
+- [Mintlify](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Mintz](https://lowob.com/research/ai-consolidation-2027/)
+- [MIP Talks](https://lowob.com/research/ground-control/events/mip-talks-2027/)
+- [MIPCOM](https://lowob.com/research/media-publishing-events-2027/)
+- [Miro](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [Mistral](https://lowob.com/synapse/tools/mistral/): European models, in a chat app and by API.
+- [Mistral AI](https://lowob.com/synapse/stack/model-providers/): Mistral AI is a French model company that sells the Le Chat assistant and API access to its own and some third-party open-weight models.
+- [MIT](https://lowob.com/synapse/tools/docling/)
+- [MIT NANDA](https://lowob.com/research/ai-transformation/03-the-record/)
+- [Mitratech](https://lowob.com/research/model-risk-management-software/)
+- [Mixmax](https://lowob.com/synapse/stack/outreach-and-sequencing/): Sequences and tracking inside Gmail.
+- [Mixpanel](https://lowob.com/synapse/tools/mixpanel/): Event analytics and funnels, fast and focused.
+- [MKT1 newsletter](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [MLex](https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2027/)
+- [MLflow](https://lowob.com/research/prompt-management-tools/): Standard or open project
+- [MMA Global](https://lowob.com/research/ground-control/events/mma-impact-brasil-2027/): Event or organizer
+- [Mnemoverse](https://lowob.com/research/company-brain/21-scored-tasks/)
+- [MobiHealthNews](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Mobile World Live](https://lowob.com/research/ai-deal-log-2026/)
+- [Mochatrade](https://lowob.com/research/ground-control/funding/)
+- [Mochi](https://lowob.com/cortex/stack/flashcards/): Uses Markdown for notes and spaced repetition cards.
+- [Modal](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/): Serverless compute and sandboxes.
+- [Modash](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/): Creator discovery and monitoring across Instagram, TikTok and YouTube, with audience data and fake-follower checks.
+- [Model Context Protocol](https://lowob.com/synapse/tools/model-context-protocol/): Standard or open project
+- [Model ML](https://lowob.com/research/ground-control/funding/)
+- [ModelOp](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
+- [Momentum](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Call signals pushed into CRM fields.
+- [Monarch Money](https://lowob.com/cortex/tools/monarch-money/): Tool
+- [monashees](https://lowob.com/research/investors/): Backs technology founders in Latin America, and some building globally, across AI, fintech, healthcare, enterprise SaaS and consumer.
+- [Mondaq](https://lowob.com/research/crypto-market-structure-2027/)
+- [monday CRM](https://lowob.com/synapse/stack/crm/): CRM on monday's work OS.
+- [Mondo Visione](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
+- [Monetary Authority of Singapore](https://lowob.com/research/crypto-gtm-asia-2027/): Public body
+- [Money Badger](https://lowob.com/research/ground-control/events/adopting-bitcoin-cape-town-2027/): Event or organizer
+- [Money20/20](https://lowob.com/research/fintech-events-2027/): Event or organizer
+- [Money20/20 Asia](https://lowob.com/research/ground-control/events/money20-20-asia-2027/)
+- [MoneyGeek](https://lowob.com/research/personal-os/07-devices-and-sensors/)
+- [MongoDB Atlas Vector Search](https://lowob.com/synapse/stack/vector-and-search-databases/): Vectors in MongoDB.
+- [Monzo](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Moody's](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
+- [Moonshot AI](https://lowob.com/synapse/stack/model-providers/): Open-weight agentic models.
+- [Moovit](https://lowob.com/cortex/stack/public-transit/): Provides route guidance across multiple public transit modes.
+- [Morgan Lewis](https://lowob.com/research/what-is-an-ai-bill-of-materials/)
+- [Morgan Stanley](https://lowob.com/research/partnerships-ecosystems-2027/)
+- [Morning Brew](https://lowob.com/reach/guides/business-accounting-firms/): Sponsorships in Morning Brew's daily business newsletter and its specialist newsletters, podcasts and events.
+- [Morningstar](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Morpho](https://lowob.com/research/investors/)
+- [Mostly Metrics](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Motion](https://lowob.com/cortex/tools/motion/): Motion is a creative analytics tool that reports which paid social ads perform on Meta, TikTok, YouTube and LinkedIn.
+- [Motive Partners](https://lowob.com/research/investors/): A fintech specialist investing from venture through growth and buyout in North America and Europe.
+- [Motley Fool](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [Mouro Capital](https://lowob.com/research/investors/): Backs early to growth-stage fintech companies in Europe, North America and Latin America.
+- [Moveworks](https://lowob.com/research/company-brain/08-ownership-and-exit/): Employee support agents.
+- [Moz Pro](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Domain Authority and keyword research.
+- [mParticle](https://lowob.com/synapse/stack/warehouses-pipelines-and-cdps/): Customer data platform (Rokt).
+- [MTA app](https://lowob.com/cortex/stack/public-transit/): Provides official New York transit trip planning and service information.
+- [Mueon](https://lowob.com/research/ground-control/funding/)
+- [MUFG](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [Multicoin Capital](https://lowob.com/research/investors/multicoin/): Makes long-term, concentrated bets on crypto companies and protocols.
+- [Multiliquid](https://lowob.com/research/ground-control/funding/)
+- [MultiState](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/)
+- [Mumbrella](https://lowob.com/research/ground-control/events/mumbrella360-2027/): Event or organizer
+- [Mural](https://lowob.com/research/ground-control/funding/)
+- [The Muse](https://lowob.com/cortex/stack/job-search/): Combines job listings, company information and career advice.
+- [Music Biz](https://lowob.com/research/ground-control/events/music-biz-2027/)
+- [Music Business Association](https://lowob.com/research/ground-control/events/music-biz-2027/)
+- [Musicca](https://lowob.com/cortex/stack/music-practice/): Offers interactive music theory exercises.
+- [MWC Barcelona](https://lowob.com/research/ground-control/events/4yfn-2027/)
+- [MyBib](https://lowob.com/cortex/stack/research-and-citations/): Formats references in APA, MLA, Chicago and other styles.
+- [MyItems](https://lowob.com/cortex/stack/home-inventory/): Organizes purchase receipts, warranty details and maintenance records.

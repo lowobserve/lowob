@@ -1,14 +1,14 @@
 <!-- groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools | https://lowob.com/research/ground-control/ | updated 2026-12-15 -->
 # The front page for frontier technology.
 
-AI, software, SaaS, data, Web3, fintech, media and commerce, across every industry. Dates, prices, tools and research for anyone choosing a tool or looking for resources.
+AI, software, SaaS, data, digital assets, fintech, media and commerce, across every industry. Dates, prices, tools and research for anyone choosing a tool or looking for resources.
 
 - [Open the calendar](https://lowob.com/research/ground-control/calendar/)
 
 ## Where 2027 happens
 
-- [All 509 events](https://lowob.com/research/ground-control/calendar/)
-509 events in 153 cities. Pick a city, or drag the globe.
+- [All 516 events](https://lowob.com/research/ground-control/calendar/)
+516 events in 153 cities. Pick a city, or drag the globe.
 
 ### Coming up everywhere
 
@@ -18,29 +18,29 @@ AI, software, SaaS, data, Web3, fintech, media and commerce, across every indust
 - [Jan 8–10 Media 1 Billion Followers Summit 2027 Dubai](https://lowob.com/research/ground-control/events/1-billion-followers-summit-2027/)
 - [Jan 10–12 Ecommerce NRF 2027: Retail's Big Show New York](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Jan 11–13 Ecommerce ICR Conference 2027 Orlando](https://lowob.com/research/ground-control/events/icr-conference-2027/)
-- [Jan 13–15 Web3 CfC St. Moritz 2027 St. Moritz](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
+- [Jan 13–15 Digital assets / Web3 CfC St. Moritz 2027 St. Moritz](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
 - [Jan 14–17 Media Podfest Expo 2027 Orlando](https://lowob.com/research/ground-control/events/podfest-expo-2027/)
 - [Jan 18–21 Media Content Americas 2027 Miami](https://lowob.com/research/ground-control/events/content-americas-2027/)
 - [Jan 18–19 Media Pocket Gamer Connects London 2027 London](https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/)
-- [Jan 18–21 Web3 The Hub Davos 2027 Davos](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
+- [Jan 18–21 Digital assets / Web3 The Hub Davos 2027 Davos](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
 - [Jan 18–22 General World Economic Forum Annual Meeting 2027 Davos-Klosters](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/)
 - [Jan 19–21 Media MIDEM 2027 Cannes](https://lowob.com/research/ground-control/events/midem-2027/)
 - [Jan 25–27 General Customer Contact Week Orlando 2027 Orlando](https://lowob.com/research/ground-control/events/customer-contact-week-orlando-2027/)
 - [Jan 25–27 General Cybertech Global Tel Aviv 2027 Tel Aviv](https://lowob.com/research/ground-control/events/cybertech-global-tel-aviv-2027/)
 - [Jan 25–26 Fintech ITC London 2027 London](https://lowob.com/research/ground-control/events/itc-london-2027/)
 - [Jan 26–28 Media Affiliate Summit West 2027 Las Vegas · Free](https://lowob.com/research/ground-control/events/affiliate-summit-west-2027/)
-- [Jan 26–27 Web3 BlockDown Dubai 2027 Dubai](https://lowob.com/research/ground-control/events/blockdown-dubai-2027/)
-- [Jan 26 Web3 TOK27: Tokenisation, Stablecoins and the Future of Global Markets London](https://lowob.com/research/ground-control/events/tok27-2027/)
+- [Jan 26–27 Digital assets / Web3 BlockDown Dubai 2027 Dubai](https://lowob.com/research/ground-control/events/blockdown-dubai-2027/)
+- [Jan 26 Digital assets / Web3 TOK27: Tokenisation, Stablecoins and the Future of Global Markets London](https://lowob.com/research/ground-control/events/tok27-2027/)
 - [Jan 26–28 Ecommerce WORLDEF Dubai 2027 Dubai](https://lowob.com/research/ground-control/events/worldef-dubai-2027/)
 - [Jan 27–28 Media Creator Economy Live West 2027 Las Vegas](https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/)
-- [Jan 29–30 Web3 Plan B Forum El Salvador 2027 San Salvador](https://lowob.com/research/ground-control/events/plan-b-forum-el-salvador-2027/)
+- [Jan 29–30 Digital assets / Web3 Plan B Forum El Salvador 2027 San Salvador](https://lowob.com/research/ground-control/events/plan-b-forum-el-salvador-2027/)
 - [Jan 30–31 AI FOSDEM 2027 Brussels](https://lowob.com/research/ground-control/events/fosdem-2027/)
 - [Jan 30–31 General Sharjah Entrepreneurship Festival 2027 Sharjah](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/)
 - [Jan 31–Feb 3 General Web Summit Qatar 2027 Doha](https://lowob.com/research/ground-control/events/web-summit-qatar-2027/)
-- [Feb 1–3 Web3 Consensus Hong Kong 2027 Hong Kong · From $699](https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/)
-- [Feb 1–2 Web3 Digital Assets Forum London 2027 (DAF4) London](https://lowob.com/research/ground-control/events/digital-assets-forum-london-2027/)
+- [Feb 1–3 Digital assets / Web3 Consensus Hong Kong 2027 Hong Kong · From $699](https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/)
+- [Feb 1–2 Digital assets / Web3 Digital Assets Forum London 2027 (DAF4) London](https://lowob.com/research/ground-control/events/digital-assets-forum-london-2027/)
 - [Feb 1–3 Media IAB Annual Leadership Meeting (ALM) 2027 San Antonio · From $3,495](https://lowob.com/research/ground-control/events/iab-annual-leadership-meeting-2027/)
-- [Feb 1 Web3 Liquidity 2027 (LTP Liquidity Summit) Hong Kong](https://lowob.com/research/ground-control/events/liquidity-2027/)
+- [Feb 1 Digital assets / Web3 Liquidity 2027 (LTP Liquidity Summit) Hong Kong](https://lowob.com/research/ground-control/events/liquidity-2027/)
 - [Feb 1–3 General SuperReturn North America 2027 Hollywood](https://lowob.com/research/ground-control/events/superreturn-north-america-2027/)
 Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All sources
 
@@ -175,7 +175,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 
 ## Happening
 
-- [All 509](https://lowob.com/research/ground-control/calendar/)
+- [All 516](https://lowob.com/research/ground-control/calendar/)
 - [Jan 6 CES 2027 Las Vegas, NV Marketing](https://lowob.com/research/ground-control/events/ces-2027/)
 - [Jan 10 NRF 2027: Retail's Big Show New York Commerce](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Jan 13 CfC St. Moritz 2027 St. Moritz Web3](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
@@ -220,14 +220,14 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 ## Latest from lowob NEWSDESK
 
 - [All news](https://lowob.com/news/)
-- [Fintech · FDIC FDIC finalizes its GENIUS Act rule for bank stablecoin subsidiaries](https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/)
+- [Digital assets · FDIC FDIC finalizes its GENIUS Act rule for bank stablecoin subsidiaries](https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/)
 - [Payments · European Union EU agrees digital euro law: free for consumers, required at shop tills](https://lowob.com/news/eu-digital-euro-political-deal/)
-- [Web3 · Coinbase Washington judge rules Coinbase staking is not a security](https://lowob.com/news/coinbase-staking-washington-ruling/)
+- [Digital assets · Coinbase Washington judge rules Coinbase staking is not a security](https://lowob.com/news/coinbase-staking-washington-ruling/)
 - [AI · Microsoft Bing splits AI training and AI answer opt-outs, honored from February 1, 2027](https://lowob.com/news/bing-ai-training-answers-opt-out/)
 - [AI · Salesforce Salesforce will meter outside AI agents that touch its data; registration due March 8, 2027](https://lowob.com/news/salesforce-outside-agent-data-pricing/)
 - [Marketing · US Supreme Court Supreme Court rules 9-0 that a newsletter sign-up can make a site visitor a VPPA consumer](https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/)
 
-## The 2027 Outlook 16 stories from lowob RESEARCH
+## The 2027 Outlook 45 stories from lowob RESEARCH
 
 - [Advertising Advertising in 2027: When the Answer Becomes the Ad Slot AI answers are taking clicks from search.](https://lowob.com/research/advertising-2027-ai-answers/)
 - [Community Community in 2027: Own the Room, Rent the Feed Own where your community meets and treat social feeds as rented.](https://lowob.com/research/community-owned-audience-2027/)
@@ -237,13 +237,13 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 - [Go-to-market B2B Buying in 2027: You’re Picked Before You’re Called Buyers choose a favorite before contacting sales 82% of the time.](https://lowob.com/research/gtm-teams-2027/)
 - [AI Marketing in 2027 for AI and B2B Software: Win the Shortlist Win the shortlist, then prove the price.](https://lowob.com/research/marketing-2027-ai-b2b-software/)
 - [Go-to-market Being Found in 2027: What AI Answers Actually Cite Most AEO and GEO advice isn’t backed by evidence.](https://lowob.com/research/gtm-teams-2027/)
-- [Web3 Marketing in 2027 for Crypto and Web3 Licensed reach, accountable creators.](https://lowob.com/research/marketing-2027-crypto-web3/)
+- [Digital assets Marketing in 2027 for Crypto and Web3 Licensed reach, accountable creators.](https://lowob.com/research/marketing-2027-crypto-web3/)
 - [Fintech Marketing in 2027 for Fintech: Trust Is the Channel Trust does the selling in financial services.](https://lowob.com/research/marketing-2027-fintech/)
 - [Local services Marketing in 2027 for Local Service Businesses Answer the phone, earn the recommendation.](https://lowob.com/research/marketing-2027-local-services/)
 - [Enterprise systems Commercial Systems in 2027: The Stack Behind the Marketing Plan The systems that have to work behind the plan.](https://lowob.com/research/marketing-2027-commercial-systems/)
 - [AI AI in 2027: The Money Moves From Building to Proving Where AI budgets go next, and what buyers will ask you to prove.](https://lowob.com/research/ai-budgets-2027/)
-- [Fintech Stablecoins in 2027: What Changes on January 18 The GENIUS Act takes effect January 18, 2027.](https://lowob.com/research/stablecoins-2027-genius-act/)
-- [Web3 Crypto in 2027: Building Without the CLARITY Act US crypto rules in 2027 come from the SEC and CFTC instead.](https://lowob.com/research/crypto-market-structure-2027/)
+- [Digital assets Stablecoins in 2027: What Changes on January 18 The GENIUS Act takes effect January 18, 2027.](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [Digital assets Crypto in 2027: Building Without the CLARITY Act US crypto rules in 2027 come from the SEC and CFTC instead.](https://lowob.com/research/crypto-market-structure-2027/)
 - [Infrastructure Compute in 2027: Power and Memory Set the Pace Electricity and memory decide how fast AI capacity grows.](https://lowob.com/research/ai-compute-power-memory-2027/)
 
 ## Tools, reviewed and priced
@@ -265,6 +265,16 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 - [AI pricing calculator Seat, usage, hybrid and outcome pricing](https://lowob.com/research/ai-pricing-calculator/)
 - [SaaS renewal checker Notice dates and a 90-day calendar](https://lowob.com/synapse/renewal-checker/)
 - [Conference ROI calculator Compare two 2027 conferences](https://lowob.com/research/ground-control/conference-roi/)
+
+## Who just raised
+
+- [All 108](https://lowob.com/research/ground-control/funding/)
+- [Dec 14 Monzo $500M UK digital bank for personal and business customers. Values the bank at $9.4B. Part new shares, part bought from existing holders. Led by D. E. Shaw Ventures, the venture arm of investment firm D. E. Shaw.](https://lowob.com/research/ground-control/funding/)
+- [Dec 12 ZFunds Undisclosed Wealth management platform in India, with an AI tool. Series A: money to grow a young product. Announced as 500 million rupees. Led by Elevation Capital, an early-stage firm that leads seed and Series A rounds in India.](https://lowob.com/research/ground-control/funding/)
+- [Dec 10 Tacit Labs $48M Turns scientists’ judgment into training data for life sciences AI. Series A: money to grow a young product. Two of the best-known firms share the lead. Led by Sequoia Capital, which backs founders from first idea to public listing, and Andreessen Horowitz (a16z), a large US firm focused on AI and crypto.](https://lowob.com/research/ground-control/funding/)
+- [Dec 10 Rogo $400M AI software for investment banks and other dealmakers. Series E: a late round, at a $3.75B valuation. Led by Bessemer Venture Partners, which invests from seed to growth in every sector, and General Catalyst, which backs applied AI and also buys and rebuilds established businesses.](https://lowob.com/research/ground-control/funding/)
+- [Dec 9 Valkai Undisclosed AI agents for drug companies’ regulatory, quality and medical writing work. Series C: money to scale. It has raised over $250M in total; this round’s size isn’t public. Led by Andreessen Horowitz (a16z), a large US firm focused on AI and crypto.](https://lowob.com/research/ground-control/funding/)
+- [Dec 9 Mecka $126M Collects human movement data to train robots. Series C: money to scale, at a $1.4B valuation. Led by Lightspeed Venture Partners, which invests from seed to growth and manages over $65 billion.](https://lowob.com/research/ground-control/funding/)
 
 ## Run one of these events?
 
@@ -296,19 +306,21 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 
 ## Which tool fits the job?
 
-lowob MATCH pairs you with a tool or a dataset, and shows why.
+lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
-- [Answer community questions →](https://lowob.com/research/ground-control/match/)
-- [Start with one AI agent →](https://lowob.com/research/ground-control/match/)
-- [Follow up leads faster →](https://lowob.com/research/ground-control/match/)
-- [Find grants or investors →](https://lowob.com/research/ground-control/match/)
+- [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
+- [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
+- [Plan and create content →](https://lowob.com/research/ground-control/match/#job=write)
+- [Answer customer questions →](https://lowob.com/research/ground-control/match/#job=support)
+- [Connect your apps →](https://lowob.com/research/ground-control/match/#job=auto)
+- [Find an investor →](https://lowob.com/research/ground-control/match/#find=investors)
 - [Find a match](https://lowob.com/research/ground-control/match/)
 
 ## Worth reading
 
 - [AI](https://lowob.com/research/ground-control/ai/)
 - [The best MCP servers for small business (2027), by job](https://lowob.com/research/best-mcp-servers-for-small-business/)
-- [Web3](https://lowob.com/research/ground-control/web3/)
+- [Digital assets / Web3](https://lowob.com/research/ground-control/web3/)
 - [AI, fintech and crypto deadlines 2027: a dated calendar](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/)
 - [Fintech](https://lowob.com/research/ground-control/fintech/)
 - [Fintech Ad Compliance Checklist (2027): UK and US Basics](https://lowob.com/research/fintech-ad-compliance-checklist/)
@@ -323,10 +335,11 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 
 ## Los Angeles
 
-- [All 13](https://lowob.com/research/ground-control/calendar/)
+- [All 14](https://lowob.com/research/ground-control/calendar/)
 - [Feb 23 MakeUp + LUXE PACK in Los Angeles](https://www.laconventioncenter.com/events/detail/makeup-luxe-pack-in-los-angeles-2027)
 - [Apr 1 Social Media Marketing World](https://lowob.com/research/ground-control/events/social-media-marketing-world-2027/)
 - [Apr 1 Star Wars Celebration](https://www.laconventioncenter.com/events/detail/star-wars-celebration-2027)
+- [Apr 7 DigiMarCon West](https://digimarcon.com)
 - [May 14 PyCon US](https://lowob.com/research/ground-control/events/pycon-us-2027/)
 - [Aug 8 SIGGRAPH](https://lowob.com/research/ground-control/events/siggraph-2027/)
 - [Sep 13 LA Tech Week](https://www.tech-week.com/la)
@@ -334,7 +347,7 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 
 ## New York
 
-- [All 33](https://lowob.com/research/ground-control/calendar/)
+- [All 36](https://lowob.com/research/ground-control/calendar/)
 - [Jan 10 NRF: Retail's Big Show](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Feb 18 Ondo Summit](https://lowob.com/research/ground-control/events/ondo-summit-2027/)
 - [Feb 22 AI x Bitcoin Investor Week](https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-week-2027/)
@@ -345,6 +358,7 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 - [Mar 30 CTV World](https://lowob.com/research/ground-control/events/ctv-world-2027/)
 - [Mar 30 Digital Asset Summit (DAS) NYC](https://lowob.com/research/ground-control/events/digital-asset-summit-nyc-2027/)
 - [Apr 5 InsurTech NY Spring Conference](https://lowob.com/research/ground-control/events/insurtech-ny-spring-conference-2027/)
+- [Apr 14 DigiMarCon East](https://digimarcon.com)
 - [Apr 20 IAB Connected Commerce Summit](https://lowob.com/research/ground-control/events/iab-connected-commerce-summit-2027/)
 - [Apr 26 INMA World Congress of News Media (97th)](https://lowob.com/research/ground-control/events/inma-world-congress-of-news-media-2027/)
 - [May 11 Social Media Week](https://lowob.com/research/ground-control/events/social-media-week-2027/)
@@ -352,35 +366,22 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 - [Jun 8 CommerceNext Growth Show](https://lowob.com/research/ground-control/events/commercenext-growth-show-2027/)
 - [Jun 9 Insurtech Insights USA](https://lowob.com/research/ground-control/events/insurtech-insights-usa-2027/)
 - [Jun 14 ETHConf](https://lowob.com/research/ground-control/events/ethconf-2027/)
+- [Jun 14 ETHGlobal New York](https://ethglobal.com/events)
 - [Jun 15 Datadog DASH](https://lowob.com/research/ground-control/events/datadog-dash-2027/)
-- [Jun 16 TOKEN2049 New York](https://lowob.com/research/ground-control/events/token-new-york-2027/)
-- [Jul 13 IAB AI Summit](https://lowob.com/research/ground-control/events/iab-ai-summit-2027/)
 
 ## What a top model costs
 
 - [AI prices](https://lowob.com/research/ground-control/prices/)
 Output price per 1 million tokens, standard rate, checked December 15. Source: each company’s price page.
 
-## Who just raised
-
-- [All 108](https://lowob.com/research/ground-control/funding/)
-- [Dec 14 Monzo Led by D. E. Shaw Ventures $500M](https://lowob.com/research/ground-control/funding/)
-- [Dec 12 ZFunds Series A, led by Elevation Capital Undisclosed](https://lowob.com/research/ground-control/funding/)
-- [Dec 10 Tacit Labs Series A, led by Sequoia Capital and Andreessen Horowitz (a16z) $48M](https://lowob.com/research/ground-control/funding/)
-- [Dec 10 Rogo Series E, led by Bessemer Venture Partners and General Catalyst $400M](https://lowob.com/research/ground-control/funding/)
-- [Dec 9 Valkai Series C, led by Andreessen Horowitz (a16z) Undisclosed](https://lowob.com/research/ground-control/funding/)
-- [Dec 9 Mecka Series C, led by Lightspeed Venture Partners $126M](https://lowob.com/research/ground-control/funding/)
-
 ## For AI agents
 
-The same facts in plain files. Open to assistants and crawlers, free to reuse with credit.
+Plain pages and dated records, so assistants can find an answer here and cite it.
 
 - [Start here A short map of every file, written for agents](https://lowob.com/research/ground-control/llms.txt)
 - [Events One record per event, with its source and the day we checked it](https://lowob.com/research/ground-control/data/events-2027.json)
 - [Deadlines Grants, programs and pitch dates](https://lowob.com/research/ground-control/data/deadlines.json)
 - [Rules Dates when rules start or change](https://lowob.com/research/ground-control/data/regulatory.json)
-- [Directory Companies, tools, funders and organizers](https://lowob.com/research/ground-control/data/directory.json)
-- [What changed A feed of every changed record](https://lowob.com/research/ground-control/data/changes.xml)
 
 ## Browse the rest
 
@@ -440,6 +441,7 @@ The same facts in plain files. Open to assistants and crawlers, free to reuse wi
 - [The 2027 Stack Audit workbook](https://lowob.com/research/the-2027-stack-audit/workbook/)
 - [Selling AI Agents in 2027](https://lowob.com/research/selling-ai-agents-2027/)
 - [Raising for an agentic company](https://lowob.com/research/raising-for-agentic-companies-2027/)
+- [Open the directory →](https://lowob.com/research/ground-control/directory/)
 - [groundcontrol Events Index, Q1 2027](https://lowob.com/research/ground-control/events-index-q1-2027/)
 - [AI and crypto funding deadlines, Q1 2027](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/)
 - [Top 100 conferences for 2027](https://lowob.com/research/top-100-conferences-2027/)

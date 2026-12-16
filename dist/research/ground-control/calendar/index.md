@@ -1,9 +1,9 @@
 <!-- 2027 Event Finder: AI, Web3, Fintech and Media | groundcontrol | https://lowob.com/research/ground-control/calendar/ | updated 2026-12-15 -->
 # Events
 
-509 events with announced dates, from January 2027. Each one links to its page.
+516 events with announced dates, from January 2027. Each one links to its page.
 
-Showing 20 of 509 events
+Showing 20 of 516 events
 
 - Dates | Event | Place | Field | Pass price
 - Jan 4–8 | WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision) | Orlando, FL | AI | See organizer (https://lowob.com/research/ground-control/events/wacv-2027/)
@@ -124,6 +124,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Feb 23 ProductCon London 2027 London](https://lowob.com/research/ground-control/events/productcon-london-2027/)
 - [Feb 23 Swiss Cyber Security Days 2027 Bern](https://lowob.com/research/ground-control/events/swiss-cyber-security-days-2027/)
 - [Feb 24 Nullcon Goa 2027 Goa](https://lowob.com/research/ground-control/events/nullcon-goa-2027/)
+- [Feb 24 PlatformCon Live Day: SF & Valley 2027 San Francisco, CA](https://platformcon.com)
 - [Feb 25 0100 Vienna 2027 Vienna](https://lowob.com/research/ground-control/events/0100-vienna-2027/)
 - [Feb 25 Fintech México Festival 2027 Mexico City](https://lowob.com/research/ground-control/events/fintech-mexico-festival-2027/)
 - [Feb 26 Adopting Bitcoin Cape Town 2027 Cape Town](https://lowob.com/research/ground-control/events/adopting-bitcoin-cape-town-2027/)
@@ -210,6 +211,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Apr 6 TEAMZ Summit 2027 Tokyo](https://lowob.com/research/ground-control/events/teamz-summit-2027/)
 - [Apr 7 0100 Amsterdam 2027 Amsterdam](https://lowob.com/research/ground-control/events/0100-amsterdam-2027/)
 - [Apr 7 Crypto Assets Conference 2027 (CAC27) Frankfurt am Main](https://lowob.com/research/ground-control/events/crypto-assets-conference-2027/)
+- [Apr 7 DigiMarCon West 2027 Los Angeles, CA](https://digimarcon.com)
 - [Apr 7 E-commerce & Store Week Spring 2027 (within Japan IT Week Spring) Tokyo](https://lowob.com/research/ground-control/events/e-commerce-and-store-week-spring-2027/)
 - [Apr 7 FIBE Berlin 2027 Berlin](https://lowob.com/research/ground-control/events/fibe-berlin-2027/)
 - [Apr 7 Japan IT Week Spring 2027 Tokyo](https://lowob.com/research/ground-control/events/japan-it-week-spring-2027/)
@@ -225,6 +227,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Apr 13 Google Cloud Next '27 Las Vegas, NV](https://lowob.com/research/ground-control/events/google-cloud-next-2027/)
 - [Apr 13 QCon London 2027 London](https://lowob.com/research/ground-control/events/qcon-london-2027/)
 - [Apr 13 a16z speedrun Demo Day (April 2027)](https://lowob.com/research/ground-control/events/a16z-speedrun-demo-day-2027/)
+- [Apr 14 DigiMarCon East 2027 New York, NY](https://digimarcon.com)
 - [Apr 14 International Journalism Festival 2027 Perugia](https://lowob.com/research/ground-control/events/international-journalism-festival-2027/)
 - [Apr 14 South Summit Brazil 2027 Porto Alegre](https://lowob.com/research/ground-control/events/south-summit-brazil-2027/)
 - [Apr 14 Stablecon EMEA 2027 Lisbon](https://lowob.com/research/ground-control/events/stablecon-emea-2027/)
@@ -378,6 +381,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Jun 13 IABC World Conference 2027 Calgary, AB](https://lowob.com/research/ground-control/events/iabc-world-conference-2027/)
 - [Jun 13 SIGMOD/PODS 2027 Huntington Beach, CA](https://lowob.com/research/ground-control/events/sigmod-2027/)
 - [Jun 14 ETHConf 2027 New York, NY](https://lowob.com/research/ground-control/events/ethconf-2027/)
+- [Jun 14 ETHGlobal New York 2027 New York, NY](https://ethglobal.com/events)
 - [Jun 14 Gartner Cybersecurity & Risk Management Summit 2027 (US) National Harbor, MD](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-us-2027/)
 - [Jun 14 NRF PROTECT 2027 Tampa, FL](https://lowob.com/research/ground-control/events/nrf-protect-2027/)
 - [Jun 14 PegaWorld 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/pegaworld-2027/)
@@ -399,6 +403,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Jun 21 TROOPERS27 Heidelberg](https://lowob.com/research/ground-control/events/troopers-2027/)
 - [Jun 22 K5 Konferenz 2027 Berlin](https://lowob.com/research/ground-control/events/k5-konferenz-2027/)
 - [Jun 23 MWC Shanghai 2027 Shanghai](https://lowob.com/research/ground-control/events/mwc-shanghai-2027/)
+- [Jun 24 PlatformCon Live Day New York 2027 New York, NY](https://platformcon.com)
 - [Jun 25 Product at Heart 2027 Hamburg](https://lowob.com/research/ground-control/events/product-at-heart-2027/)
 - [Jun 28 D&AD Alive 2027 (D&AD Festival) London](https://lowob.com/research/ground-control/events/d-and-ad-festival-2027/)
 - [Jun 28 Identiverse 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/identiverse-2027/)
@@ -442,6 +447,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Aug 30 Genesys Xperience 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/genesys-xperience-2027/)
 - [Aug 31 Global Fintech Fest 2027 Mumbai](https://lowob.com/research/ground-control/events/global-fintech-fest-2027/)
 - [Aug 31 The TV Festival 2027 (formerly Edinburgh TV Festival) Manchester](https://lowob.com/research/ground-control/events/the-tv-festival-2027/)
+- [Sep 1 DigiMarCon UK 2027 London](https://digimarcon.com)
 - [Sep 7 IPEM Global 2027 Paris](https://lowob.com/research/ground-control/events/ipem-global-2027/)
 - [Sep 8 GSMA M360 ASEAN 2027 Kuala Lumpur](https://lowob.com/research/ground-control/events/m360-asean-2027/)
 - [Sep 8 Solana Breakpoint 2027 San Francisco, CA](https://lowob.com/research/ground-control/events/solana-breakpoint-2027/)
@@ -535,6 +541,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Nov 2 SALT London 2027 London](https://lowob.com/research/ground-control/events/salt-london-2027/)
 - [Nov 2 SWITCH 2027 (Singapore Week of Innovation and Technology) Singapore](https://lowob.com/research/ground-control/events/switch-2027/)
 - [Nov 2 VidCon 2027 Nashville, TN](https://lowob.com/research/ground-control/events/vidcon-2027/)
+- [Nov 3 DigiMarCon Las Vegas 2027 Las Vegas, NV](https://digimarcon.com)
 - [Nov 7 AFP 2027 Washington, DC](https://lowob.com/research/ground-control/events/afp-2027/)
 - [Nov 8 Brandweek 2027 Dallas area (Frisco), TX](https://lowob.com/research/ground-control/events/brandweek-2027/)
 - [Nov 8 Gartner IT Symposium/Xpo 2027 (Barcelona) Barcelona](https://lowob.com/research/ground-control/events/gartner-it-symposium-xpo-barcelona-2027/)

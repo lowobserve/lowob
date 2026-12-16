@@ -1,0 +1,79 @@
+# Directory: O
+
+- [O'Dwyer](https://lowob.com/news/edelman-linkedin-thought-leadership-2026/)
+- [OAuth](https://lowob.com/research/best-mcp-servers-for-gtm/): Standard or open project
+- [Obsidian](https://lowob.com/cortex/tools/obsidian/): Obsidian is a note-taking app that stores notes locally as plain Markdown files, with paid sync and publishing services.
+- [Obvious Ventures](https://lowob.com/research/investors/): An early-stage firm that backs what it calls world positive companies.
+- [OCC](https://lowob.com/research/sr-26-2-vs-sr-11-7/): Public body
+- [Ocean.io](https://lowob.com/research/what-is-intent-data/): Lookalike account search.
+- [Odoo](https://lowob.com/research/ground-control/funding/)
+- [ODSC](https://lowob.com/research/ground-control/events/odsc-east-2027/): Event or organizer
+- [OFFF](https://lowob.com/research/ground-control/events/offf-barcelona-2027/): Event or organizer
+- [OfficeChai](https://lowob.com/research/sovereign-and-open-ai-2027/)
+- [Ohai](https://lowob.com/cortex/tools/ohai/): Ohai is an AI household assistant that organizes family calendars, to-dos, meals and school emails by text or voice.
+- [Okta for AI agents](https://lowob.com/synapse/stack/ai-security-identity-and-governance/): Identity and access for agents.
+- [Oktopost](https://lowob.com/research/community-owned-audience-2027/)
+- [Oliver Wyman](https://lowob.com/research/ai-pricing-2027/)
+- [Ollama](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/): Run open models locally.
+- [OMB](https://lowob.com/research/what-is-an-ai-center-of-excellence/): Public body
+- [Omnisend](https://lowob.com/reach/guides/online-retail-cart-recovery-stack/): Ecommerce email and SMS.
+- [OMR](https://lowob.com/research/ground-control/events/omr-festival-2027/): Event or organizer
+- [OMR Reviews](https://lowob.com/research/ai-pricing-2027/)
+- [On Air Presents](https://lowob.com/research/ground-control/events/on-air-fest-2027/): Event or organizer
+- [Ondo Finance](https://lowob.com/research/top-100-fintech-companies-2027/): Event or organizer
+- [One Useful Thing](https://lowob.com/research/learn/ai/where-to-keep-learning/)
+- [OneMotion Chord Player](https://lowob.com/cortex/stack/music-practice/): Generates and plays chord progressions online.
+- [OneSignal](https://lowob.com/reach/guides/mobile-gaming-reactivation-stack/): Push notifications, in-app messages, email and SMS, known for easy mobile and web push setup.
+- [OneTrust](https://lowob.com/reach/guides/privacy-and-consent-operations/): Privacy, consent and AI governance.
+- [onX Backcountry](https://lowob.com/cortex/stack/outdoor-recreation/): Offers backcountry trail maps and GPS tools.
+- [Onyx](https://lowob.com/research/enterprise-search-for-ai-agents/)
+- [Open Banking Expo](https://lowob.com/research/ground-control/events/open-banking-expo-canada-2027/): Event or organizer
+- [Open Banking Tracker](https://lowob.com/research/lowob-top-picks-2027-personal-money/)
+- [Open Philanthropy](https://lowob.com/research/ground-control/deadlines/)
+- [Open Source Guides](https://lowob.com/research/ai-community-web3-contribution-lessons/): Standard or open project
+- [Open Source Initiative](https://lowob.com/research/what-is-an-open-weight-model/)
+- [OpenAI](https://lowob.com/synapse/tools/openai/)
+- [OpenAI Agent Builder](https://lowob.com/synapse/stack/no-code-agent-builders/): Visual agent canvas in OpenAI's AgentKit.
+- [OpenAI Agents SDK](https://lowob.com/research/agent-sdks-compared/): The OpenAI Agents SDK is OpenAI's Python-first framework for building AI agents, built around agents, handoffs and guardrails.
+- [OpenAI Codex](https://lowob.com/synapse/tools/openai-codex/): OpenAI's coding agent, in the CLI, the IDE and the cloud, sold inside ChatGPT seats.
+- [OpenAI Frontier](https://lowob.com/research/enterprise-ai-agent-platforms-compared/): Deploy and manage agent "coworkers" (Feb 2026).
+- [OpenAI Realtime API](https://lowob.com/synapse/stack/voice-agents/): Speech-to-speech models by API.
+- [OpenAI Startup Fund](https://lowob.com/research/ground-control/funding/)
+- [OpenArt](https://lowob.com/synapse/stack/video-generation-and-avatars/): One subscription for 100+ image and video models.
+- [OpenID Foundation](https://lowob.com/research/what-is-agent-identity/)
+- [OpenInference](https://lowob.com/synapse/compare/langfuse-vs-braintrust-vs-arize-ax/): Standard or open project
+- [OpenLLMetry](https://lowob.com/research/agent-observability-2027/): OpenTelemetry for LLMs, from Traceloop.
+- [OpenRouter](https://lowob.com/synapse/tools/openrouter/): Tool
+- [Openspace Ventures](https://lowob.com/research/investors/): Invests in tech-native and tech-enabled companies in Southeast Asia, from Series A venture rounds through growth equity and listed small caps.
+- [OpenTelemetry](https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/): Standard or open project
+- [OpenTools](https://lowob.com/research/grok-build-pricing/)
+- [OpenX](https://lowob.com/reach/guides/supply-partners-and-exchanges/): An ad exchange with audience and curation tools for packaging inventory into deals.
+- [Opera One](https://lowob.com/cortex/stack/web-browsers/): Organizes related tabs into groups and offers ad blocking.
+- [Operator Collective](https://lowob.com/research/investors/): Backs early-stage B2B companies and pairs founders with a network of current enterprise executives who act as limited partners.
+- [Opik](https://lowob.com/research/llm-evaluation-platforms-compared/): Opik is a strong Apache 2.
+- [Optery](https://lowob.com/cortex/tools/optery/): Optery is a subscription service that finds and removes personal information from data broker and people-search sites, with free and paid plans.
+- [Optimizely](https://lowob.com/reach/guides/higher-education-inquiry-stack/): One of the original A/B testing platforms, now a suite covering web experimentation, feature flags, content and commerce.
+- [Opus Clip](https://lowob.com/synapse/tools/opus-clip/): OpusClip is an AI video tool that cuts long videos into short clips, resizes them for each platform and publishes them to social networks.
+- [Oracle](https://lowob.com/research/deal-desk-software-compared/)
+- [Orange Collective](https://lowob.com/research/ground-control/funding/)
+- [Orb](https://lowob.com/synapse/tools/orb/): Real-time usage billing and credits, now owned by Adyen.
+- [The Org](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [Organic Maps](https://lowob.com/cortex/stack/navigation/): Uses downloaded maps for offline place searches and GPS navigation.
+- [Organisatie Groep Zuid](https://lowob.com/research/ground-control/events/webwinkel-vakdagen-2027/): Event or organizer
+- [Orrick](https://lowob.com/research/ai-governance-2027/)
+- [Ortto](https://lowob.com/reach/guides/b2b-software-trial-activation-stack/): Marketing automation with a customer data layer, journeys and reporting in one tool.
+- [Orum](https://lowob.com/synapse/stack/outreach-and-sequencing/): AI parallel dialer.
+- [Osano](https://lowob.com/reach/guides/privacy-and-consent-operations/): Consent management with data-subject request handling and vendor monitoring in a simple interface.
+- [Otter](https://lowob.com/cortex/tools/otter/): Live transcription and a meeting agent, for teams up to 25.
+- [Otterly.AI](https://lowob.com/synapse/tools/otterly-ai/): Budget AI visibility monitoring with a GEO audit and unlimited seats.
+- [Oura](https://lowob.com/cortex/tools/oura/): Oura makes the Oura Ring, a smart ring that tracks sleep, activity, stress and health, with a paid membership for insights.
+- [OurFamilyWizard](https://lowob.com/cortex/stack/co-parenting/): Combines parenting calendars, messages and shared expense records.
+- [Outbound Squad](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [Outbrain](https://lowob.com/research/how-much-does-native-advertising-cost/): Content recommendation placements on news and magazine sites, the 'around the web' modules below articles.
+- [OUTFRONT](https://lowob.com/reach/guides/airport-transfers/): A large US outdoor media owner with billboards and transit advertising, including major city subway and bus systems.
+- [Outlier Ventures](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/): Investor
+- [Outmarket](https://lowob.com/research/ground-control/funding/)
+- [Outreach](https://lowob.com/synapse/tools/outreach/): Governed sequencing, agents and forecasting for large sales teams.
+- [Overture Ventures](https://lowob.com/research/ground-control/funding/)
+- [OWASP](https://lowob.com/research/what-is-an-ai-bill-of-materials/)
+- [Owl Ventures](https://lowob.com/research/investors/): Invests only in education technology, from pre-seed through IPO.

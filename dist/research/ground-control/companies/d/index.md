@@ -1,0 +1,144 @@
+# Directory: D
+
+- [D&AD](https://lowob.com/research/ground-control/events/d-and-ad-festival-2027/): Event or organizer
+- [D. E. Shaw Ventures](https://lowob.com/research/ground-control/)
+- [The Daily Gwei](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Dakota](https://lowob.com/research/fundraising-2027-vc-family-offices/)
+- [Dark Reading](https://lowob.com/research/personal-os/12-connectors-and-mcp/)
+- [DARPA](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/)
+- [Dash0](https://lowob.com/research/agent-observability-2027/)
+- [Data Innovation Summit](https://lowob.com/research/ground-control/events/data-innovation-summit-2027/)
+- [Data Protection Commission](https://lowob.com/news/ireland-dpc-ai-training-private-messages/): Public body
+- [Data Studio](https://lowob.com/synapse/stack/analytics-and-attribution/): Free dashboards and reports on Google and other data, formerly Looker Studio.
+- [Databricks](https://lowob.com/research/ground-control/events/data-ai-summit-2027/)
+- [DataCamp](https://lowob.com/research/what-is-reverse-etl/)
+- [DatacenterDynamics](https://lowob.com/research/top-100-ai-companies-2027/)
+- [Dataconomy](https://lowob.com/research/answer-engine-visibility-needs-a-citation-strategy/)
+- [Datadog](https://lowob.com/research/llm-observability-pricing-compared/)
+- [Datadog LLM Observability](https://lowob.com/research/datadog-llm-observability-pricing/): Tool
+- [Dataline](https://lowob.com/research/ground-control/funding/)
+- [Dataslayer](https://lowob.com/research/linkedin-algorithm-2026/)
+- [Day One Ventures](https://lowob.com/research/investors/): Tool
+- [Day.ai](https://lowob.com/synapse/stack/crm/): AI-native CRM built from meetings and email.
+- [Daytona](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/): Secure sandboxes for AI code.
+- [dbt](https://lowob.com/synapse/tools/dbt/): Tool
+- [DCM](https://lowob.com/research/prediction-markets-explained/)
+- [DealHub](https://lowob.com/synapse/tools/dealhub/): DealHub combines CPQ (configure, price, quote), contract management and subscription billing in a shared deal room.
+- [Dealroom](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Debevoise & Plimpton](https://lowob.com/research/finra-ai-guidance-2026/)
+- [Decagon](https://lowob.com/synapse/tools/decagon/): Tool
+- [Dechert](https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2027/)
+- [The Decoder](https://lowob.com/research/claude-plans-explained/)
+- [Decrypt](https://lowob.com/research/stablecoin-yield-ban-explained/)
+- [Deep Learning Indaba](https://lowob.com/research/ground-control/events/deep-learning-indaba-2027/): Event or organizer
+- [DeepEval](https://lowob.com/synapse/stack/observability-and-evals/): Pytest-style LLM evals.
+- [DeepIntent](https://lowob.com/reach/directory/): A healthcare DSP for reaching patients and clinicians with privacy-safe health audiences and script-level measurement.
+- [DeepLearning.AI](https://lowob.com/research/learn/ai/where-to-keep-learning/)
+- [DeepMind](https://lowob.com/research/top-100-ai-companies-2027/)
+- [DeepSeek](https://lowob.com/news/deepseek-open-weight-release-policy/): Low-cost open-weight reasoning models.
+- [DEF CON](https://lowob.com/research/ai-governance-privacy-security-events-2027/)
+- [Default](https://lowob.com/synapse/stack/ai-sdrs-and-sales-agents/): Inbound routing, enrichment and agents.
+- [DefenseScoop](https://lowob.com/research/human-in-the-loop-vs-human-on-the-loop/)
+- [DeFi Rate](https://lowob.com/research/prediction-markets-explained/)
+- [The Defiant](https://lowob.com/research/stablecoins-2027-genius-act/)
+- [DefiLlama](https://lowob.com/synapse/tools/defillama/): DefiLlama is a decentralized finance analytics site that tracks total value locked, fees, revenue, volume and yields across protocols and blockchains.
+- [DeleteMe](https://lowob.com/cortex/tools/deleteme/): DeleteMe is a subscription service, run by Abine, that removes personal information from data broker and people-search sites.
+- [DELIVER](https://lowob.com/research/ground-control/events/deliver-europe-2027/): Event or organizer
+- [Dell](https://lowob.com/research/ground-control/events/dell-technologies-world-2027/)
+- [Dell Technologies](https://lowob.com/research/ground-control/events/dell-technologies-world-2027/): Event or organizer
+- [Deloitte](https://lowob.com/research/what-is-an-ai-center-of-excellence/)
+- [Delphi Ventures](https://lowob.com/research/investors/): Started in crypto and now also backs AI, neurotech and robotics.
+- [Deltek](https://lowob.com/research/the-build-order-for-professional-services-firms/)
+- [Demand Curve](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Demandbase](https://lowob.com/research/gtm-teams-2027/): ABM with intent and advertising.
+- [DemandJen](https://lowob.com/research/top-100-gtm-voices-2027/)
+- [DEPT](https://lowob.com/research/how-marketing-teams-use-ai/)
+- [Descript](https://lowob.com/synapse/tools/descript/): Descript is an AI video and audio editor in which users edit recordings by editing the transcript text.
+- [DesignRush](https://lowob.com/research/outbound-sales-2027/)
+- [Desmos Graphing Calculator](https://lowob.com/cortex/stack/math-learning/): Plots mathematical functions on a graph.
+- [Destro AI](https://lowob.com/research/ground-control/funding/)
+- [DEV Community](https://lowob.com/research/ai-coding-2027/)
+- [Devcon](https://lowob.com/research/ground-control/events/devcon-9-lisbon-2027/)
+- [Developers Digest](https://lowob.com/research/agent-observability-2027/)
+- [DeveloperWeek](https://lowob.com/research/ground-control/events/developerweek-2027/)
+- [Devin](https://lowob.com/synapse/tools/devin/): Hand off the ticket, get a pull request back.
+- [Devin Desktop](https://lowob.com/synapse/tools/devin/): Tool
+- [Dextr AI](https://lowob.com/research/investors/)
+- [Dialpad](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Tool
+- [Didomi](https://lowob.com/reach/guides/privacy-and-consent-operations/): Consent and preference management across web, app and connected TV, with analytics on consent rates.
+- [The Diff](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Diffbot](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/): Knowledge graph built from the web.
+- [Dify](https://lowob.com/synapse/tools/dify/): Dify is an open-source platform for building, deploying and monitoring AI apps and agents, available hosted or self-hosted.
+- [Digiday](https://lowob.com/research/marketing-advertising-events-2027/)
+- [Digiday Media](https://lowob.com/research/ground-control/events/digiday-media-buying-summit-2027/): Event or organizer
+- [Digiday Publishing Summit](https://lowob.com/research/ground-control/events/digiday-publishing-summit-2027/)
+- [Diginomica](https://lowob.com/research/company-brain/12-clean-data/)
+- [Digit](https://lowob.com/research/ai-search-statistics-2026/)
+- [Digitail](https://lowob.com/research/connected-stack-for-service-businesses/)
+- [Digital Applied](https://lowob.com/research/ai-coding-2027/)
+- [Digital Assets Forum](https://lowob.com/research/ground-control/events/digital-assets-forum-london-2027/): Event or organizer
+- [Digital Assets Week](https://lowob.com/research/ground-control/events/digital-assets-week-dubai-2027/): Event or organizer
+- [The Digital Chamber](https://lowob.com/research/ground-control/events/dc-blockchain-summit-2027/)
+- [Digital Commerce 360](https://lowob.com/research/b2b-buying-2027/)
+- [Digital Content Next](https://lowob.com/research/what-is-connected-tv-advertising/)
+- [Digital Currency Group](https://lowob.com/research/investors/): Invests in, incubates and operates crypto businesses with the stated goal of a better financial system.
+- [Digital Trends](https://lowob.com/research/lowob-top-picks-2027-content/)
+- [DIGITALEUROPE](https://lowob.com/research/ground-control/events/masters-of-digital-2027/): Event or organizer
+- [Directus](https://lowob.com/synapse/stack/headless-cms/): Open data platform over SQL.
+- [DIRECTV Advertising](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/): Addressable and streaming TV advertising across DIRECTV's satellite and streaming households.
+- [Discord](https://lowob.com/synapse/tools/discord/): Discord is a communications platform with servers, channels, voice, video and text, widely used by gaming, developer and Web3 communities.
+- [Discourse](https://lowob.com/synapse/stack/community/): Open-source forums.
+- [Disney Advertising](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/): Advertising across Disney's streaming and TV properties, including Disney+, Hulu and ESPN.
+- [Dispersion Capital](https://lowob.com/research/ground-control/funding/)
+- [DL News](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [DLA Piper](https://lowob.com/research/one-thousand-people-governance-arrives/)
+- [DMCC](https://lowob.com/research/ground-control/events/blockdown-dubai-2027/): Event or organizer
+- [DMEXCO](https://lowob.com/research/ground-control/events/dmexco-2027/)
+- [Doceree](https://lowob.com/reach/directory/): A healthcare advertising platform for reaching verified prescribers and patients, including inside electronic health record and telehealth platforms.
+- [Dock](https://lowob.com/research/ground-control/events/the-ai-summit-london-2027/): Digital sales rooms.
+- [Docker](https://lowob.com/news/docker-sandboxes-ai-api-key-flaw/)
+- [Docling](https://lowob.com/synapse/tools/docling/): Docling is an open-source library, started at IBM Research, that converts PDFs and other documents into structured text for AI use.
+- [DocSend](https://lowob.com/research/the-story-isnt-landing/)
+- [DocuSign](https://lowob.com/synapse/stack/scheduling-proposals-and-signatures/): E-signature and agreement management.
+- [DoD SBIR/STTR FY2027 Release 2](https://lowob.com/research/ground-control/directory/)
+- [DOE SBIR/STTR Phase I topics](https://lowob.com/research/ground-control/directory/)
+- [Doist](https://lowob.com/cortex/tools/todoist/)
+- [DOJ](https://lowob.com/research/nvidia-hugging-face-acquisition/): Public body
+- [DoubleVerify](https://lowob.com/reach/vendors/doubleverify/): Measures whether ads were viewable, seen by a human, in the right country and beside suitable content, and can block bids before you buy.
+- [Drafts](https://lowob.com/cortex/stack/personal-writing/): Captures text and applies reusable actions to it.
+- [Dragonfly](https://lowob.com/research/investors/dragonfly/): Backs researchers and builders working on new forms of money and markets, from protocols and trading venues to stablecoin payments and compute.
+- [Drata](https://lowob.com/synapse/stack/ai-security-identity-and-governance/): Compliance automation.
+- [DRCF](https://lowob.com/research/selling-ai-agents-uk-financial-services/)
+- [Dream Labs](https://lowob.com/research/ground-control/funding/)
+- [Dreamdata](https://lowob.com/research/marketing-2027-ai-b2b-software/): B2B revenue attribution.
+- [DreamFactory](https://lowob.com/research/enterprise-context-layer-2027/)
+- [Dreamforce](https://lowob.com/research/ground-control/events/dreamforce-2027/)
+- [Dreamteam](https://lowob.com/research/ground-control/funding/)
+- [Drivvo](https://lowob.com/cortex/stack/vehicle-ownership/): Records vehicle expenses, fill-ups and servicing.
+- [Dropbox](https://lowob.com/research/affiliate-vs-partner-vs-referral/): Stores files online for access across devices.
+- [DSIT](https://lowob.com/research/business-decision-records-vs-architecture-decision-records/): Public body
+- [DSMN8](https://lowob.com/research/linkedin-algorithm-2026/)
+- [DSPy](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): Program and optimize prompts.
+- [DTCC](https://lowob.com/research/tokenization-2027/)
+- [Duane Morris](https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/)
+- [Dubai Future Foundation](https://lowob.com/research/ground-control/events/dubai-future-week-2027/)
+- [Dubai Future Week](https://lowob.com/research/ground-control/events/dubai-future-week-2027/)
+- [Dubai International Financial Centre](https://lowob.com/research/ground-control/events/1-billion-followers-summit-2027/): Event or organizer
+- [Dubai World Trade Centre](https://lowob.com/research/ground-control/events/): Event or organizer
+- [DuckDuckGo Browser](https://lowob.com/cortex/stack/web-browsers/): Includes controls that block third-party trackers.
+- [Duct Tape](https://lowob.com/research/ground-control/events/ethprague-2027/): Event or organizer
+- [Duke Fuqua](https://lowob.com/research/gtm-teams-2027/)
+- [Dune](https://lowob.com/synapse/tools/dune/): Dune is an onchain data platform for querying blockchain data with SQL, building dashboards and getting datasets through an API.
+- [Dunya News](https://lowob.com/research/renewal-season/02-why-small-teams-win-now/)
+- [Duolingo](https://lowob.com/cortex/stack/language-learning/): Includes listening exercises in its language lessons.
+- [Duplicati](https://lowob.com/cortex/stack/backup/): Creates backup copies of selected files.
+- [Dupple](https://lowob.com/research/newsletter-sponsorship-rates/)
+- [Durable](https://lowob.com/synapse/stack/website-builders/): Instant small-business sites.
+- [Dust](https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/): Dust is a platform that connects a company's knowledge and tools so employees and AI agents can work on tasks together.
+- [Dutch Blockchain Week](https://lowob.com/research/ground-control/events/dutch-blockchain-week-2027/): Event or organizer
+- [Duvo](https://lowob.com/research/ground-control/funding/)
+- [Dwarkesh Podcast](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Dynamic Business](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/)
+- [Dynamics 365 Sales](https://lowob.com/synapse/compare/salesforce-alternatives/): CRM inside the Microsoft estate.
+- [Dynatrace](https://lowob.com/research/top-100-ai-companies-2027/)
+- [The Dyrt](https://lowob.com/cortex/stack/outdoor-recreation/): Maps campgrounds and helps campers find places to stay.

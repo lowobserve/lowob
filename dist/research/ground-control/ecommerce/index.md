@@ -85,12 +85,14 @@ Where the next ecommerce dollar should go.
 
 ## Which tool fits the job?
 
-lowob MATCH pairs you with a tool or a dataset, and shows why.
+lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
-- [Answer community questions →](https://lowob.com/research/ground-control/match/)
-- [Start with one AI agent →](https://lowob.com/research/ground-control/match/)
-- [Follow up leads faster →](https://lowob.com/research/ground-control/match/)
-- [Find grants or investors →](https://lowob.com/research/ground-control/match/)
+- [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
+- [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
+- [Plan and create content →](https://lowob.com/research/ground-control/match/#job=write)
+- [Answer customer questions →](https://lowob.com/research/ground-control/match/#job=support)
+- [Connect your apps →](https://lowob.com/research/ground-control/match/#job=auto)
+- [Find an investor →](https://lowob.com/research/ground-control/match/#find=investors)
 - [Find a match](https://lowob.com/research/ground-control/match/)
 
 ## LA and New York
@@ -107,7 +109,7 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 
 - [Front page](https://lowob.com/research/ground-control/)
 - [AI](https://lowob.com/research/ground-control/ai/)
-- [Web3](https://lowob.com/research/ground-control/web3/)
+- [Digital assets / Web3](https://lowob.com/research/ground-control/web3/)
 - [Fintech](https://lowob.com/research/ground-control/fintech/)
 - [Media](https://lowob.com/research/ground-control/media/)
 - [Business](https://lowob.com/research/ground-control/business/)

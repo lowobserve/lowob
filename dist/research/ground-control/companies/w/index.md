@@ -1,0 +1,88 @@
+# Directory: W
+
+- [W&B Weave](https://lowob.com/synapse/stack/observability-and-evals/): LLM tracing and evals.
+- [W.Media](https://lowob.com/research/the-commercial-decisions-worth-recording/)
+- [W3C](https://lowob.com/research/semantic-layer-vs-knowledge-graph/): Standard or open project
+- [Waalaxy](https://lowob.com/synapse/stack/outreach-and-sequencing/): Simple LinkedIn automation.
+- [WAIB Summit](https://lowob.com/research/ground-control/events/waib-summit-monaco-2027/): Event or organizer
+- [WAICF](https://lowob.com/research/ground-control/events/world-ai-cannes-festival-2027/)
+- [WalkMe](https://lowob.com/research/company-brain/10-the-record-layer/)
+- [The Wall Street Journal](https://lowob.com/news/nvidia-southeast-asia-shipment-pause/)
+- [Walmart](https://lowob.com/reach/vendors/walmart-connect/): Walmart is a second network for most brands.
+- [Walmart Connect](https://lowob.com/reach/vendors/walmart-connect/): Walmart's retail media network: sponsored search, display, in-store screens and off-site ads using Walmart shopper data.
+- [WAN-IFRA](https://lowob.com/research/ground-control/events/wan-ifra-media-growth-summit-latam-2027/): Event or organizer
+- [Wanderlog](https://lowob.com/cortex/stack/trip-planning/): Combines daily itineraries, mapped attractions and reservation details.
+- [WARC](https://lowob.com/research/advertising-2027-ai-answers/)
+- [Warmly](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Tool
+- [Warp](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/): Agentic terminal.
+- [Warp Sciences](https://lowob.com/research/ground-control/funding/)
+- [The Washington Post](https://lowob.com/reach/directory/publisher-direct-buys/)
+- [The Washington Post Advertising](https://lowob.com/reach/guides/b2b-newsletter-and-publisher-placements/): Direct advertising with The Washington Post: display, newsletters, audio, video and branded content.
+- [Way of Life](https://lowob.com/cortex/stack/habit-tracking/): Tracks the daily habits a user wants to change.
+- [Waze](https://lowob.com/cortex/stack/navigation/): Provides driving directions with live traffic and road updates.
+- [WealthBriefing](https://lowob.com/research/fundraising-2027-vc-family-offices/)
+- [Wealthsimple](https://lowob.com/research/ground-control/funding/)
+- [Weaviate](https://lowob.com/synapse/tools/weaviate/): Open-source vector search with keyword and vector hybrid built in.
+- [The Web Conference](https://lowob.com/research/ground-control/events/the-web-conference-2027/)
+- [Web Summit](https://lowob.com/research/startup-investor-events-2027/): Event or organizer
+- [Webflow](https://lowob.com/synapse/tools/webflow/): Webflow is a platform for designing, building, hosting and managing websites, with a CMS.
+- [WebFX](https://lowob.com/research/marketing-agency-fees-2026/)
+- [Webiano](https://lowob.com/research/marketing-2027-ecommerce/)
+- [Webtonic](https://lowob.com/research/b2b-connected-tv-advertising/)
+- [Webull](https://lowob.com/research/lowob-top-picks-2027-family/)
+- [WebX](https://lowob.com/research/digital-asset-tokenization-events-asia-2027/)
+- [WebX Executive Committee](https://lowob.com/research/ground-control/events/webx-2027/): Event or organizer
+- [Wellington](https://lowob.com/research/fundraising-2027-vc-family-offices/)
+- [westwerk](https://lowob.com/research/ground-control/events/future-product-days-2027/): Event or organizer
+- [WhatsApp](https://lowob.com/research/muse-vs-muse-code-vs-meta-one/): Supports messages and calls between contacts.
+- [White & Case](https://lowob.com/research/tokenized-stocks-explained/)
+- [White House](https://lowob.com/news/white-house-ai-task-force-lab-deadlines/): Public body
+- [WHOOP](https://lowob.com/cortex/tools/whoop/): WHOOP sells wearable health trackers with a membership that reports sleep, strain and recovery.
+- [Wikipedia](https://lowob.com/research/influencer-creator-kol-ambassador/)
+- [Wikiquote](https://lowob.com/research/what-is-organizational-memory/)
+- [Wiley](https://lowob.com/research/ai-regulation-tracker/)
+- [Will Ventures](https://lowob.com/research/investors/): Backs early-stage consumer, health and media companies, with a strong lean to sports, betting, creators and fan products.
+- [William Fry](https://lowob.com/research/what-is-ai-literacy/)
+- [WilmerHale](https://lowob.com/research/top-100-crypto-voices-2027/)
+- [Windows Latest](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
+- [Windsor Drake](https://lowob.com/research/ai-consolidation-2027/)
+- [Windsor.ai](https://lowob.com/reach/guides/marketing-data-and-reporting-pipelines/): Marketing data connectors and attribution at a lower price point, with many sources and destinations.
+- [Wing Venture Capital](https://lowob.com/research/what-is-tam-sam-som/): An AI-first seed and Series A firm for business technology.
+- [Wintermute Ventures](https://lowob.com/research/investors/): Invests early across the crypto stack, with a focus on companies and protocols where financial and enterprise technology meet.
+- [Wise](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Wishlist and RFP tracks](https://lowob.com/research/ground-control/deadlines/)
+- [Wispr Flow](https://lowob.com/research/investors/forerunner/)
+- [WITF](https://lowob.com/research/personal-os/16-people/)
+- [Wix](https://lowob.com/synapse/tools/wix/): The easy all-in-one builder, now with an AI agent.
+- [Wiz](https://lowob.com/research/security-2027/)
+- [WndrCo](https://lowob.com/research/investors/): A holding company and venture firm.
+- [WOBI](https://lowob.com/research/ground-control/events/world-business-forum-new-york-2027/): Event or organizer
+- [Women in Retail Leadership Circle](https://lowob.com/research/ground-control/events/women-in-retail-leadership-summit-2027/): Event or organizer
+- [Wondercraft](https://lowob.com/synapse/stack/voice-music-and-podcast/): AI podcasts and audio ads.
+- [WordPress](https://lowob.com/synapse/compare/webflow-alternatives/)
+- [WordPress.com](https://lowob.com/synapse/compare/webflow-alternatives/): Hosted WordPress.
+- [WordPress.org](https://lowob.com/synapse/compare/webflow-alternatives/): Self-hosted open-source CMS.
+- [WordStream](https://lowob.com/research/how-much-should-a-small-business-spend-on-ads/)
+- [Wordtune](https://lowob.com/synapse/stack/writing-and-research-assistants/): Rewriting and tone.
+- [Work-Bench](https://lowob.com/research/investors/): Leads seed rounds for New York enterprise and AI infrastructure startups, on the view that customer access and distribution decide who wins.
+- [Workato](https://lowob.com/research/what-is-a-context-graph/): Tool
+- [Workday](https://lowob.com/research/the-first-two-fifths/)
+- [Workday Agents](https://lowob.com/synapse/stack/enterprise-agent-platforms/): HR and finance agents with an agent system of record.
+- [WorkOS](https://lowob.com/research/what-it-costs-to-run-an-mcp-server/)
+- [World Economic Forum](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/): Event or organizer
+- [World Federation of Advertisers](https://lowob.com/research/agency-types-field-guide/)
+- [World Governments Summit](https://lowob.com/research/ground-control/events/world-governments-summit-2027/)
+- [World Governments Summit Organization](https://lowob.com/research/ground-control/events/world-governments-summit-2027/): Event or organizer
+- [World IT Show](https://lowob.com/research/ground-control/events/world-it-show-2027/)
+- [World Retail Congress Ltd](https://lowob.com/research/ground-control/events/world-retail-congress-2027/): Event or organizer
+- [World Summit AI](https://lowob.com/research/ground-control/events/world-summit-ai-2027/)
+- [WorldatWork](https://lowob.com/research/what-is-a-sales-compensation-plan/)
+- [WORLDEF](https://lowob.com/research/ground-control/events/worldef-dubai-2027/): Event or organizer
+- [Worldwide Business Research](https://lowob.com/research/what-is-a-quarterly-business-review/): Event or organizer
+- [WPP Media](https://lowob.com/research/advertising-2027-ai-answers/)
+- [Writer](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Writer sells an enterprise AI platform with agents, playbooks, connectors and its own Palmyra models.
+- [Writer Enterprise Brain](https://lowob.com/synapse/industries/architecture-studios/): Shared context layer for agents on Writer.
+- [Writesonic GEO](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/): Tracking plus content actions.
+- [WSB-TV](https://lowob.com/research/personal-os/04-the-firewall/)
+- [WUSF](https://lowob.com/news/jensen-huang-nvidia-return-ai-buyers/)
+- [Wynter](https://lowob.com/research/gtm-teams-2027/)

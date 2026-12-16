@@ -1,4 +1,4 @@
-<!-- Web3 in 2027: Crypto Events, Rules and Tools | groundcontrol | https://lowob.com/research/ground-control/web3/ | updated 2026-12-15 -->
+<!-- Digital Assets and Web3 in 2027: Events and Rules | groundcontrol | https://lowob.com/research/ground-control/web3/ | updated 2026-12-15 -->
 ## Crypto in 2027: Building Without the CLARITY Act
 
 What to build in crypto without waiting for the CLARITY Act.
@@ -17,7 +17,7 @@ What to build in crypto without waiting for the CLARITY Act.
 
 ## Coming up
 
-- [All 61 events](https://lowob.com/research/ground-control/calendar/)
+- [All 62 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 13 CfC St. Moritz 2027 St. Moritz](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
 - [Jan 18 The Hub Davos 2027 Davos](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
 - [Jan 26 BlockDown Dubai 2027 Dubai](https://lowob.com/research/ground-control/events/blockdown-dubai-2027/)
@@ -59,6 +59,7 @@ What to build in crypto without waiting for the CLARITY Act.
 - [Jun 3 Crypto Valley Conference 2027 Rotkreuz, Zug](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/)
 - [Jun 8 Money20/20 Europe 2027 Amsterdam](https://lowob.com/research/ground-control/events/money20-20-europe-2027/)
 - [Jun 14 ETHConf 2027 New York, NY](https://lowob.com/research/ground-control/events/ethconf-2027/)
+- [Jun 14 ETHGlobal New York 2027 New York, NY](https://ethglobal.com/events)
 - [Jun 16 TOKEN2049 New York 2027 New York, NY](https://lowob.com/research/ground-control/events/token-new-york-2027/)
 - [Jul 6 Signal Week 2027 (formerly Paris Blockchain Week) Paris](https://lowob.com/research/ground-control/events/signal-week-2027/)
 - [Jul 15 Bitcoin 2027 Nashville, TN](https://lowob.com/research/ground-control/events/bitcoin-2027/)
@@ -77,7 +78,6 @@ What to build in crypto without waiting for the CLARITY Act.
 - [Oct 26 MERGE Madrid 2027 Madrid](https://lowob.com/research/ground-control/events/merge-madrid-2027/)
 - [Nov 1 Hong Kong FinTech Week x StartmeupHK 2027 Hong Kong](https://lowob.com/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/)
 - [Nov 10 Singapore FinTech Festival 2027 Singapore](https://lowob.com/research/ground-control/events/singapore-fintech-festival-2027/)
-- [Nov 18 Digital Assets Forum New York 2027 New York](https://lowob.com/research/ground-control/events/digital-assets-forum-new-york-2027/)
 
 ## Waiting on 2027 dates
 
@@ -133,21 +133,24 @@ Source: ethereum.org community list.
 
 ## Which tool fits the job?
 
-lowob MATCH pairs you with a tool or a dataset, and shows why.
+lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
-- [Answer community questions →](https://lowob.com/research/ground-control/match/)
-- [Start with one AI agent →](https://lowob.com/research/ground-control/match/)
-- [Follow up leads faster →](https://lowob.com/research/ground-control/match/)
-- [Find grants or investors →](https://lowob.com/research/ground-control/match/)
+- [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
+- [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
+- [Plan and create content →](https://lowob.com/research/ground-control/match/#job=write)
+- [Answer customer questions →](https://lowob.com/research/ground-control/match/#job=support)
+- [Connect your apps →](https://lowob.com/research/ground-control/match/#job=auto)
+- [Find an investor →](https://lowob.com/research/ground-control/match/#find=investors)
 - [Find a match](https://lowob.com/research/ground-control/match/)
 
 ## LA and New York
 
-- [All 7](https://lowob.com/research/ground-control/calendar/)
+- [All 8](https://lowob.com/research/ground-control/calendar/)
 - [Feb 18 Ondo Summit NY](https://lowob.com/research/ground-control/events/ondo-summit-2027/)
 - [Feb 22 AI x Bitcoin Investor Week NY](https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-week-2027/)
 - [Mar 30 Digital Asset Summit (DAS) NYC NY](https://lowob.com/research/ground-control/events/digital-asset-summit-nyc-2027/)
 - [Jun 14 ETHConf NY](https://lowob.com/research/ground-control/events/ethconf-2027/)
+- [Jun 14 ETHGlobal New York NY](https://ethglobal.com/events)
 - [Jun 16 TOKEN2049 New York NY](https://lowob.com/research/ground-control/events/token-new-york-2027/)
 - [Sep 28 Ripple Swell NY](https://lowob.com/research/ground-control/events/ripple-swell-2027/)
 - [Nov 18 Digital Assets Forum New York NY](https://lowob.com/research/ground-control/events/digital-assets-forum-new-york-2027/)

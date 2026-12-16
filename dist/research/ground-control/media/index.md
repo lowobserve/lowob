@@ -17,7 +17,7 @@ AI answers are taking clicks from search.
 
 ## Coming up
 
-- [All 104 events](https://lowob.com/research/ground-control/calendar/)
+- [All 108 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 6 CES 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/ces-2027/)
 - [Jan 8 1 Billion Followers Summit 2027 Dubai](https://lowob.com/research/ground-control/events/1-billion-followers-summit-2027/)
 - [Jan 14 Podfest Expo 2027 Orlando, FL](https://lowob.com/research/ground-control/events/podfest-expo-2027/)
@@ -55,8 +55,10 @@ AI answers are taking clicks from search.
 - [Apr 5 The Financial Brand Forum 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/the-financial-brand-forum-2027/)
 - [Apr 6 SMX Munich 2027 Munich](https://lowob.com/research/ground-control/events/smx-munich-2027/)
 - [Apr 7 WAN-IFRA Media Growth Summit LATAM 2027 Bogotá](https://lowob.com/research/ground-control/events/wan-ifra-media-growth-summit-latam-2027/)
+- [Apr 7 DigiMarCon West 2027 Los Angeles, CA](https://digimarcon.com)
 - [Apr 12 Rio2C 2027 Rio de Janeiro](https://lowob.com/research/ground-control/events/rio2c-2027/)
 - [Apr 14 International Journalism Festival 2027 Perugia](https://lowob.com/research/ground-control/events/international-journalism-festival-2027/)
+- [Apr 14 DigiMarCon East 2027 New York, NY](https://digimarcon.com)
 - [Apr 15 brightonSEO UK April 2027 Brighton](https://lowob.com/research/ground-control/events/brightonseo-uk-april-2027/)
 - [Apr 19 Modern Retail Marketing Summit 2027 Palm Springs, CA](https://lowob.com/research/ground-control/events/modern-retail-marketing-summit-2027/)
 - [Apr 20 Content Europe 2027 Lisbon](https://lowob.com/research/ground-control/events/content-europe-2027/)
@@ -76,8 +78,6 @@ AI answers are taking clicks from search.
 - [May 17 Music Biz 2027 San Diego, CA](https://lowob.com/research/ground-control/events/music-biz-2027/)
 - [May 18 AdExchanger Connect 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/adexchanger-connect-2027/)
 - [May 19 Ragan EARNED Conference 2027 San Francisco, CA](https://lowob.com/research/ground-control/events/ragan-earned-conference-2027/)
-- [May 19 The Podcast Show 2027 London](https://lowob.com/research/ground-control/events/the-podcast-show-2027/)
-- [May 22 TwitchCon Europe 2027 (Berlin) Berlin](https://lowob.com/research/ground-control/events/twitchcon-europe-2027/)
 
 ## Tools
 
@@ -91,22 +91,26 @@ AI answers are taking clicks from search.
 
 ## Which tool fits the job?
 
-lowob MATCH pairs you with a tool or a dataset, and shows why.
+lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
-- [Answer community questions →](https://lowob.com/research/ground-control/match/)
-- [Start with one AI agent →](https://lowob.com/research/ground-control/match/)
-- [Follow up leads faster →](https://lowob.com/research/ground-control/match/)
-- [Find grants or investors →](https://lowob.com/research/ground-control/match/)
+- [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
+- [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
+- [Plan and create content →](https://lowob.com/research/ground-control/match/#job=write)
+- [Answer customer questions →](https://lowob.com/research/ground-control/match/#job=support)
+- [Connect your apps →](https://lowob.com/research/ground-control/match/#job=auto)
+- [Find an investor →](https://lowob.com/research/ground-control/match/#find=investors)
 - [Find a match](https://lowob.com/research/ground-control/match/)
 
 ## LA and New York
 
-- [All 14](https://lowob.com/research/ground-control/calendar/)
+- [All 16](https://lowob.com/research/ground-control/calendar/)
 - [Feb 23 On Air Fest NY](https://lowob.com/research/ground-control/events/on-air-fest-2027/)
 - [Mar 22 2027 IAB NewFronts NY](https://lowob.com/research/ground-control/events/iab-newfronts-2027/)
 - [Mar 30 CTV World NY](https://lowob.com/research/ground-control/events/ctv-world-2027/)
 - [Apr 1 Social Media Marketing World LA](https://lowob.com/research/ground-control/events/social-media-marketing-world-2027/)
 - [Apr 1 Star Wars Celebration LA](https://www.laconventioncenter.com/events/detail/star-wars-celebration-2027)
+- [Apr 7 DigiMarCon West LA](https://digimarcon.com)
+- [Apr 14 DigiMarCon East NY](https://digimarcon.com)
 - [Apr 26 INMA World Congress of News Media (97th) NY](https://lowob.com/research/ground-control/events/inma-world-congress-of-news-media-2027/)
 - [May 11 Social Media Week NY](https://lowob.com/research/ground-control/events/social-media-week-2027/)
 - [Jul 26 Affiliate Summit East NY](https://lowob.com/research/ground-control/events/affiliate-summit-east-2027/)
@@ -121,7 +125,7 @@ lowob MATCH pairs you with a tool or a dataset, and shows why.
 
 - [Front page](https://lowob.com/research/ground-control/)
 - [AI](https://lowob.com/research/ground-control/ai/)
-- [Web3](https://lowob.com/research/ground-control/web3/)
+- [Digital assets / Web3](https://lowob.com/research/ground-control/web3/)
 - [Fintech](https://lowob.com/research/ground-control/fintech/)
 - [Ecommerce](https://lowob.com/research/ground-control/ecommerce/)
 - [Business](https://lowob.com/research/ground-control/business/)

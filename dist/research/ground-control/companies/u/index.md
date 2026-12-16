@@ -1,0 +1,41 @@
+# Directory: U
+
+- [UAE Government Media Office](https://lowob.com/research/ground-control/events/1-billion-followers-summit-2027/): Public body
+- [UB Media](https://lowob.com/reach/guides/beauty-and-wellness-retail-media-mix/): Ulta Beauty's retail media network, offering on-site, off-site and in-store placements built on its loyalty program data.
+- [Uber](https://lowob.com/research/what-is-tam-sam-som/)
+- [UBS](https://lowob.com/research/fundraising-2027-vc-family-offices/)
+- [UC Today](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
+- [Udio](https://lowob.com/synapse/stack/voice-music-and-podcast/): Music generation.
+- [UiPath](https://lowob.com/research/enterprise-ai-agent-platforms-compared/): Agentic automation on top of RPA.
+- [UK legislation.gov.uk](https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/): Public body
+- [UK National Cyber Security Centre](https://lowob.com/research/what-is-prompt-injection/): Event or organizer
+- [UK Research and Innovation](https://lowob.com/research/ground-control/deadlines/)
+- [UK Sovereign AI Fund](https://lowob.com/research/ground-control/funding/)
+- [UKAS](https://lowob.com/research/what-is-iso-42001/)
+- [Ulta Beauty](https://lowob.com/reach/guides/color-cosmetics/)
+- [Ultra Robotics](https://lowob.com/research/investors/)
+- [Ulysses](https://lowob.com/cortex/stack/personal-writing/): Provides a dedicated writing environment for sustained drafting.
+- [Unbounce](https://lowob.com/research/what-is-a-marketing-funnel/): Landing pages with A/B tests.
+- [Unchained](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
+- [Unify](https://lowob.com/synapse/stack/intent-and-buying-signals/): Signal-based plays and sequences.
+- [Union Square Ventures](https://lowob.com/research/ground-control/funding/)
+- [Uniswap](https://lowob.com/research/community-that-survives-the-airdrop/): Uniswap is a decentralized exchange, and OpenSea, Magic Eden, Farcaster and Zora are consumer and creator apps.
+- [Unit](https://lowob.com/research/top-100-fintech-companies-2027/)
+- [Unite.AI](https://lowob.com/research/advertising-2027-ai-answers/)
+- [Unstructured](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/): Parse documents for retrieval.
+- [Unusual Ventures](https://lowob.com/research/investors/): Backs technical enterprise founders from the first idea, often as their first institutional investor.
+- [Upfluence](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/): Influencer and affiliate software that can find creators among your existing customers and track sales through store integrations.
+- [UpGuard](https://lowob.com/research/mcp-security-checklist/)
+- [Uranium Digital](https://lowob.com/research/ground-control/funding/)
+- [US Census Bureau](https://lowob.com/research/enterprise-ai-adoption-statistics-2026/): Public body
+- [US Chamber of Commerce](https://lowob.com/research/ai-agents-for-small-business/)
+- [US Economic Development Administration](https://lowob.com/research/ground-control/deadlines/)
+- [US National Science Foundation](https://lowob.com/research/ground-control/directory/)
+- [USA Today Co](https://lowob.com/research/content-licensing-2027/)
+- [UsagePricing](https://lowob.com/research/llm-observability-pricing-compared/)
+- [USENIX Association](https://lowob.com/research/ground-control/events/usenix-security-2027/)
+- [USENIX Security](https://lowob.com/research/ground-control/events/usenix-security-2027/)
+- [Usercentrics](https://lowob.com/reach/guides/privacy-and-consent-operations/): Consent management for websites and apps with templates for major privacy laws.
+- [UserGems](https://lowob.com/synapse/tools/usergems/): Tool
+- [Utility Dive](https://lowob.com/research/ai-compute-power-memory-2027/)
+- [UXDX](https://lowob.com/research/ground-control/events/uxdx-usa-2027/): Event or organizer
