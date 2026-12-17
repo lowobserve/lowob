@@ -47,6 +47,7 @@ All offers in one file, for agents: https://lowob.com/offers.json (what it is, w
 
 - [lowob | Commercial growth for complex markets](https://lowob.com/): Senior commercial and marketing advisory, built on years of work across traditional markets, digital assets and AI. Markdown: https://lowob.com/index.md
 - [About](https://lowob.com/about/): lowob is a senior-led commercial studio founded by Chris Wells: more than fifteen years on the operator side of revenue, partnerships, media and tech. Markdown: https://lowob.com/about/index.md
+- [Press and media kit](https://lowob.com/press/): Boilerplate, founder bio, logo files, latest research numbers, and how to cite or correct lowob data. Markdown: https://lowob.com/press/index.md
 - [Contact](https://lowob.com/contact/): Tell lowob where the business is getting stuck, suggest a tool or pitch a story. READ, SYNAPSE, REACH and VOICE all start with a free one-hour consultation. Markdown: https://lowob.com/contact/index.md
 - [lowob AI: Find Tools, Research and Grant Deadlines](https://lowob.com/ai/): Search lowob AI for the tools that fit your stack, the research behind a decision, or the grants, events and rules coming up. Free, with no sign-up. Markdown: https://lowob.com/ai/index.md
 - [Free Tools: Calculators, Checkers and Builders](https://lowob.com/tools/): Free calculators, checkers and builders for growth, pricing and your AI stack: ad budget planner, AI visibility check, AI pricing calculator and more. Markdown: https://lowob.com/tools/index.md
