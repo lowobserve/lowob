@@ -17,7 +17,7 @@ Where AI budgets go next, and what buyers will ask you to prove.
 
 ## Coming up
 
-- [All 156 events](https://lowob.com/research/ground-control/calendar/)
+- [All 157 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 4 WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision) Orlando, FL](https://lowob.com/research/ground-control/events/wacv-2027/)
 - [Jan 30 FOSDEM 2027 Brussels](https://lowob.com/research/ground-control/events/fosdem-2027/)
 - [Feb 3 AI & Big Data Expo Global 2027 London](https://lowob.com/research/ground-control/events/ai-and-big-data-expo-global-2027/)
@@ -28,6 +28,7 @@ Where AI budgets go next, and what buyers will ask you to prove.
 - [Feb 10 World AI Cannes Festival (WAICF) 2027 Cannes](https://lowob.com/research/ground-control/events/world-ai-cannes-festival-2027/)
 - [Feb 16 AAAI-27 (41st AAAI Conference on Artificial Intelligence) Montréal](https://lowob.com/research/ground-control/events/aaai-2027/)
 - [Feb 17 AI Engineer Europe 2027 London](https://lowob.com/research/ground-control/events/ai-engineer-europe-2027/)
+- [Feb 18 California Lawyers Association 2027 Annual Privacy + AI Summit Los Angeles, CA](https://calawyers.org/2027-annual-privacy-ai-summit/)
 - [Feb 23 Data, AI & Security Summit UK 2027 London](https://www.coriniumintelligence.com/events-calendar)
 - [Feb 28 Black Hat Asia 2027 Singapore](https://lowob.com/research/ground-control/events/black-hat-asia-2027/)
 - [Mar 1 Legalweek 2027 New York, NY](https://lowob.com/research/ground-control/events/legalweek-2027/)
@@ -77,7 +78,6 @@ Where AI budgets go next, and what buyers will ask you to prove.
 - [May 12 Open Nexus China 2027 Shanghai](https://www.lfopensource.cn/open-nexus-china/)
 - [May 14 PyCon US 2027 Long Beach, CA](https://lowob.com/research/ground-control/events/pycon-us-2027/)
 - [May 17 Open Source Summit North America 2027 Vancouver](https://lowob.com/research/ground-control/events/open-source-summit-north-america-2027/)
-- [May 17 Agent Conference 2027 New York, NY](https://www.agentconference.com/)
 
 ## Tools
 

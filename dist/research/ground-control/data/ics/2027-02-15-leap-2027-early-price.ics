@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-15-leap-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:LEAP 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-15-leap-2027-early-price
+DESCRIPTION:USD 0 to USD 3\,150. General Pass free in advance (USD 50 on show days)\; Student and Press passes free\; Founder Pass USD 300\, then USD 450\; Priority Pass USD 400\, then USD 600\; VIP Pass USD 2\,800\, then USD 3\,150. Early-bird prices end February 15\, 2027.
+END:VEVENT
+END:VCALENDAR

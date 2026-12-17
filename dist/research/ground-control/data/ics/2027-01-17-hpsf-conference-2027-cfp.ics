@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-17-hpsf-conference-2027-cfp@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:HPSF Conference 2027: call for proposals closes
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-17-hpsf-conference-2027-cfp
+DESCRIPTION:Event runs April 12 to 16\, 2027 in Montreal.
+END:VEVENT
+END:VCALENDAR

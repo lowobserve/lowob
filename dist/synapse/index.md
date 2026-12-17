@@ -206,7 +206,7 @@ One frequent, checkable job, built and measured over 2 to 4 weeks. Fixed quote a
 
 The full layer on your own stack, quoted from the audit and pilot. Running it is scoped to fit.
 
-### Included with every **lowob** READ booked for 2027
+### Included with every **lowob** READ booked by March 31, 2027
 
 A SYNAPSE review of your tools, data and workflows comes free. On its own it starts at $1,000.
 
@@ -302,7 +302,7 @@ Not without a person. Agents search, brief and draft. Sending, pricing and chang
 
 ### Is Synapse included in **lowob** READ?
 
-For READs booked for 2027, yes. A Synapse review is included at no extra cost. On its own, a stack audit starts at $1,000.
+For READs booked by March 31, 2027, yes. A Synapse review is included at no extra cost. On its own, a stack audit starts at $1,000.
 
 ### Who does the work?
 

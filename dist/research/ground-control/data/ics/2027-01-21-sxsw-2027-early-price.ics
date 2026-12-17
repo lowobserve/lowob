@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-21-sxsw-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:SXSW 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-21-sxsw-2027-early-price
+DESCRIPTION:USD 695 (Music badge) to USD 1\,595 (Platinum badge)\; Film & TV badge USD 925\; Innovation badge USD 1\,095. The Platinum badge is USD 500 below the walk-up rate when bought by 11:59pm PT on January 21\, 2027.
+END:VEVENT
+END:VCALENDAR

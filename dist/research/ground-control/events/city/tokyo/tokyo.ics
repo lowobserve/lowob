@@ -5,6 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Tokyo\, 2027
 BEGIN:VEVENT
+UID:ecommerce-fair-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:eCommerce Fair Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ecfair.jp/en/
+URL:https://www.ecfair.jp/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:teamz-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -94,6 +107,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ethglobal-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:ETHGlobal Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pragma-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Pragma Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:webx-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270825
@@ -109,6 +148,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ad-tech-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:ad:tech Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ adtech-tokyo.com/
+URL:https://www.adtech-tokyo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:code-blue-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271130
@@ -119,6 +171,71 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://code
  blue.jp/en/\nDetails: https://lowob.com/research/ground-control/events/cod
  e-blue-2027/
 URL:https://lowob.com/research/ground-control/events/code-blue-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siggraph-asia-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271204
+SUMMARY:SIGGRAPH Asia 2027
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://asia
+ .siggraph.org/2026/about-the-event/siggraph-asia-2027/
+URL:https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:embedded-open-source-summit-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Embedded Open Source Summit Japan 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/embedded-open-source-summit-japan/
+URL:https://events.linuxfoundation.org/embedded-open-source-summit-japan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-summit-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Open Source Summit Japan 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-japan-2027/
+URL:https://events.linuxfoundation.org/open-source-summit-japan-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271211
+SUMMARY:AGNTSummit Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-tokyo/
+URL:https://events.linuxfoundation.org/agntsummit-tokyo/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-compliance-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271211
+SUMMARY:Open Compliance Summit 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-compliance-summit-2027/
+URL:https://events.linuxfoundation.org/open-compliance-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

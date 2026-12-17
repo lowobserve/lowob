@@ -3,7 +3,7 @@
 Source: https://lowob.com/synapse/stack/
 Publisher: lowob (https://lowob.com)
 
-> Summary: 578 AI and marketing tools sorted by layer, from model gateways and agent platforms to SEO crawlers and headless CMS. Free 10-question stack plan, no sign-up.
+> Summary: 573 AI and marketing tools sorted by layer, from model gateways and agent platforms to SEO crawlers and headless CMS. Free 10-question stack plan, no sign-up.
 
 ${t.pick?`lowob pick · ${esc(t.pick.label)}`:""}
 

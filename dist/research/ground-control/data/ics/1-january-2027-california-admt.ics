@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1-january-2027-california-admt@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:California's automated decision rules apply
+URL:https://lowob.com/research/ground-control/regulation/#1-january-2027-california-admt
+DESCRIPTION:List each tool that makes or replaces a decision about a person\, then confirm who handles notices and opt-outs
+END:VEVENT
+END:VCALENDAR

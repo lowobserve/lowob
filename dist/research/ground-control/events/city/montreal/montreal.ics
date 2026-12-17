@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Montreal\, 2027
+BEGIN:VEVENT
+UID:aaai-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270224
+SUMMARY:AAAI-27 (41st AAAI Conference on Artificial Intelligence)
+LOCATION:Palais des congrès de Montréal\, Montréal\, Canada
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://aaai
+ .org/conference/aaai/aaai-27/
+URL:https://aaai.org/conference/aaai/aaai-27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-summit-ai-americas-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:World Summit AI Americas 2027
+LOCATION:Montréal\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://worl
+ dsummit.ai/
+URL:https://worldsummit.ai/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hpsf-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:HPSF Conference 2027
+LOCATION:Montreal\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/hpsf-conference/
+URL:https://events.linuxfoundation.org/hpsf-conference/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-symposium-on-security-and-privacy-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:IEEE Symposium on Security and Privacy 2027
+LOCATION:Le Centre Sheraton Montreal Hotel\, Montreal\, Canada
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp20
+ 27.ieee-security.org/
+URL:https://sp2027.ieee-security.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startupfest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:Startupfest 2027
+LOCATION:Grand Quay\, Montreal\, Canada
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ startupfest.com/
+URL:https://www.startupfest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -274,6 +274,6 @@ This page uses Forrester's 2026 events research and budget data, Cvent's 2026 Ev
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 578 tools and 94 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, with the tools **lowob** picks for each job. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)

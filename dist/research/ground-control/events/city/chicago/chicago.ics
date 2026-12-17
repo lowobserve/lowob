@@ -19,6 +19,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:digital-summit-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Digital Summit Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalsummit.com/
+URL:https://www.digitalsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:salesforce-connections-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270519
@@ -49,6 +62,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:retail-media-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Retail Media Summit 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://p2pi
+ .com/
+URL:https://p2pi.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdao-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270813
+SUMMARY:CDAO Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ana-measurement-and-analytics-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270913
@@ -64,6 +103,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:splunk-conf27@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271008
+SUMMARY:Splunk .conf27
+LOCATION:McCormick Place Convention Center\, Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://conf
+ .splunk.com/
+URL:https://conf.splunk.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:prsa-icon-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271024
@@ -74,6 +126,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/rese
  arch/ground-control/events/prsa-icon-2027/
 URL:https://lowob.com/research/ground-control/events/prsa-icon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:product-led-summit-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:Product-Led Summit Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

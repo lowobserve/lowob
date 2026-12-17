@@ -182,6 +182,6 @@ Course home: [Web3 Without the Pitch](https://lowob.com/research/learn/web3/) ·
 
 Go deeper: [Security in 2027](https://lowob.com/research/security-2027/) · [Discord and Telegram community strategy](https://lowob.com/research/discord-telegram-community-strategy/) · [Web3 community tools](https://lowob.com/research/web3-community-tools/)
 
-Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Placements, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
+Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Pitching, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
 
 Track the crypto events, funding deadlines and regulatory dates that matter in [groundcontrol by **lowob** BETA →](https://lowob.com/research/ground-control/)

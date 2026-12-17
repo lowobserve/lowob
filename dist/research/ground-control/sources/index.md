@@ -7,7 +7,7 @@ What we track, and every source behind it.
 
 ### Events
 
-759 dated events, by city and field
+824 dated events, by city and field
 
 ### Deadlines
 
@@ -15,15 +15,15 @@ What we track, and every source behind it.
 
 ### Grants
 
-78 for companies, nonprofits, researchers and creators
+91 for companies, nonprofits, researchers and creators
 
 ### Accelerators and programs
 
-49 accelerators, fellowships, credits and competitions
+56 accelerators, fellowships, credits and competitions
 
 ### Rules
 
-18 dates when rules start or change
+29 dates when rules start or change
 
 ### Directory
 
@@ -39,7 +39,7 @@ What we track, and every source behind it.
 
 ### Investors
 
-256 firms, with what each one publishes about itself
+270 firms, with what each one publishes about itself
 
 ### Funding rounds
 
@@ -51,7 +51,7 @@ What we track, and every source behind it.
 
 ### AI prices
 
-20 models, 256 tools and 22 price changes
+28 models, 256 tools and 22 price changes
 
 ## Coming next
 

@@ -141,4 +141,4 @@ Go deeper: [Token or no token](https://lowob.com/research/token-or-no-token/) ·
 
 Entering web3 and need the commercial plan first? **lowob** READ, starting from $2,000, set by scope on a free one-hour consultation. [Book **lowob** READ →](https://lowob.com/the-read/)
 
-Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Placements, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
+Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Pitching, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)

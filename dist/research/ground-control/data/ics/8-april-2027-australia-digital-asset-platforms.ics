@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8-april-2027-australia-digital-asset-platforms@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Australia licenses digital asset platforms
+URL:https://lowob.com/research/ground-control/regulation/#8-april-2027-australia-digital-asset-platforms
+DESCRIPTION:Read the ASIC consultation package and decide whether you need a new or changed license
+END:VEVENT
+END:VCALENDAR

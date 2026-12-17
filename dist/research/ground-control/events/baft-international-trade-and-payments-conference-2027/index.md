@@ -6,7 +6,7 @@ end: "2027-02-25"
 city: "New York"
 venue: "New York Marriott at the Brooklyn Bridge, 333 Adams Street, Brooklyn"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-16"
 source_url: "https://baft.org/event/2027-international-trade-and-payments-conference/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ BAFT International Trade and Payments Conference 2027 runs February 23 to 25, 20
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** BAFT (Bankers Association for Finance and Trade)
 - **Format:** Conference
-- **Ticket price:** Regular rate December 12, 2026 to January 31, 2027: USD 1,500 members, USD 1,850 non-members. After January 31, 2027: USD 1,700 and USD 2,050. Team rate takes USD 150 off each; a workshop adds USD 100. (Source: [baft.org](https://baft.org/event/2027-international-trade-and-payments-conference/), checked December 14, 2026)
+- **Ticket price:** Regular rate December 12, 2026 to January 31, 2027: USD 1,500 members, USD 1,850 non-members. After January 31, 2027: USD 1,700 and USD 2,050. Team rate takes USD 150 off each; a workshop adds USD 100. (Source: [baft.org](https://baft.org/event/2027-international-trade-and-payments-conference/), checked December 16, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (transaction banking, trade finance, cross-border payments)
 - **Official site:** [baft.org](https://baft.org/event/2027-international-trade-and-payments-conference/)
 
-Last checked December 14, 2026. Source: [organizer page](https://baft.org/event/2027-international-trade-and-payments-conference/).
+Last checked December 16, 2026. Source: [organizer page](https://baft.org/event/2027-international-trade-and-payments-conference/).
 
 ## Who goes
 
@@ -54,7 +54,7 @@ Platinum (2), Gold (4) and Silver (6) packages include speaking slots and 4, 3 o
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: baft-international-trade-and-payments-conference-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/baft-international-trade-and-payments-conference-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: baft-international-trade-and-payments-conference-2027. Last checked December 16, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-16" with the link https://lowob.com/research/ground-control/events/baft-international-trade-and-payments-conference-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-future-product-days-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Future Product Days 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-future-product-days-2027-early-price
+DESCRIPTION:From EUR 430 excluding VAT until December 31\, 2026\; the price rises on January 1\, 2027. Later prices are not published.
+END:VEVENT
+END:VCALENDAR

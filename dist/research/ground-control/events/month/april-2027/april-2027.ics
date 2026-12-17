@@ -94,6 +94,47 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bitblockboom-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:BitBlockBoom 2027
+LOCATION:Stampede Ballroom\, Fort Worth Stockyard Station\, Fort Worth\, TX
+ \, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ bitblockboom.com/
+URL:https://www.bitblockboom.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-wars-celebration-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Star Wars Celebration 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/star-wars-celebration-2027
+URL:https://www.laconventioncenter.com/events/detail/star-wars-celebration-
+ 2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scale-24x-southern-california-linux-expo@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:SCaLE 24x (Southern California Linux Expo)
+LOCATION:Pasadena Convention Center\, Pasadena\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ socallinuxexpo.org/
+URL:https://www.socallinuxexpo.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bsides-san-francisco-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270403
@@ -242,6 +283,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:leadscon-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:LeadsCon 2027
+LOCATION:MGM Grand\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ leadscon.com/
+URL:https://www.leadscon.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-blockchain-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -282,6 +336,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  teamz.co.jp/en\nDetails: https://lowob.com/research/ground-control/events/
  teamz-summit-2027/
 URL:https://lowob.com/research/ground-control/events/teamz-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:product-led-summit-denver-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Product-Led Summit Denver 2027
+LOCATION:Denver\, CO\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:relevance-2027-the-ai-search-conference@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Relevance 2027: The AI Search Conference
+LOCATION:HALO\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://rele
+ vanceconf.com/
+URL:https://relevanceconf.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -390,6 +470,71 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:digimarcon-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:DigiMarCon West 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:european-seller-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:European Seller Conference 2027
+LOCATION:Grandior Hotel Prague\, Prague\, Czechia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://euro
+ peansellerconference.com/
+URL:https://europeansellerconference.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:opensearchcon-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:OpenSearchCon Europe 2027
+LOCATION:Berlin\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/opensearchcon-europe/
+URL:https://events.linuxfoundation.org/opensearchcon-europe/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pulse-ecommerce-summit-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:Pulse eCommerce Summit London 2027
+LOCATION:Tobacco Dock\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://puls
+ e.vervaunt.com/
+URL:https://pulse.vervaunt.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:un-block-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:UN:BLOCK 2027 (Riga)
+LOCATION:Riga\, Latvia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://unbl
+ ockeurope.com/
+URL:https://unblockeurope.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pytorch-conference-europe-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270408
@@ -401,6 +546,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
  com/research/ground-control/events/pytorch-conference-europe-2027/
 URL:https://lowob.com/research/ground-control/events/pytorch-conference-eur
  ope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-euro-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Digital Euro Conference 2027
+LOCATION:Frankfurt School of Finance & Management\, Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ tal-euro-conference.de/
+URL:https://digital-euro-conference.de/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-in-finance-forum-toronto-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Open Source in Finance Forum Toronto 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-finance-forum-toronto/
+URL:https://events.linuxfoundation.org/open-source-finance-forum-toronto/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -493,6 +664,73 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-in-finance-summit-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:AI in Finance Summit New York 2027
+LOCATION:Convene One Liberty Plaza\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ny-a
+ i-finance.re-work.co
+URL:https://ny-ai-finance.re-work.co
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hpsf-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:HPSF Conference 2027
+LOCATION:Montreal\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/hpsf-conference/
+URL:https://events.linuxfoundation.org/hpsf-conference/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mag-payments-summit-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:MAG Payments Summit London 2027
+LOCATION:Together 88\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ merchantadvisorygroup.org/mag-calendar/2027/04/12/default-calendar/mag-pay
+ ments-summit-london-27
+URL:https://www.merchantadvisorygroup.org/mag-calendar/2027/04/12/default-c
+ alendar/mag-payments-summit-london-27
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-fintech-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270418
+SUMMARY:New York Fintech Week 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ newyorkfintechweek.org/
+URL:https://www.newyorkfintechweek.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-assembly-hollywood-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:The Assembly Hollywood 2027
+LOCATION:Hollywood\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://acam
+ s.org/en/events/the-assembly/the-assembly-hollywood
+URL:https://acams.org/en/events/the-assembly/the-assembly-hollywood
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a16z-speedrun-demo-day-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270413
@@ -535,6 +773,85 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://qcon
  london.com/\nDetails: https://lowob.com/research/ground-control/events/qco
  n-london-2027/
 URL:https://lowob.com/research/ground-control/events/qcon-london-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdaio-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:CDAIO Singapore 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-insurance-benelux-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Digital Insurance Benelux 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ tal-insurance-benelux.com/
+URL:https://digital-insurance-benelux.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kmworld-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:KMWorld Europe 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ kmworld.com/Europe/2027/Agenda.aspx
+URL:https://www.kmworld.com/Europe/2027/Agenda.aspx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:poland-cee-retail-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Poland & CEE Retail Summit 2027
+LOCATION:Warsaw\, Poland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ retail-summit.eu/en/
+URL:https://www.retail-summit.eu/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-agora-cannes-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:The Agora Cannes 2027
+LOCATION:Palais des Festivals\, Cannes\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://agor
+ a.kaiko.com/
+URL:https://agora.kaiko.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:twilio-signal-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Twilio SIGNAL 2027
+LOCATION:Marriott Marquis San Francisco\, San Francisco\, CA\, United State
+ s
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sign
+ al.twilio.com/
+URL:https://signal.twilio.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -583,6 +900,98 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ahrefs-evolve-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ahrefs Evolve Singapore 2027
+LOCATION:Pan Pacific Orchard\, Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ahrefsevolve.com/
+URL:https://www.ahrefsevolve.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crosstech-fintech-fest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:CrossTech Fintech Fest 2027
+LOCATION:Miami Ironside\, Miami\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://cros
+ stechpayments.com/fintech-fest-2027/
+URL:https://crosstechpayments.com/fintech-fest-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-security-summit-ny-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Data\, AI & Security Summit NY 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-east-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:DigiMarCon East 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethglobal-cannes-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:ETHGlobal Cannes 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:infraday-california-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Infraday California 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ infraday.com/california
+URL:https://www.infraday.com/california
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toy-association-la-spring-preview-market-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270424
+SUMMARY:Toy Association LA Spring Preview Market Week 2027
+LOCATION:The Toy Building\, 101 Continental Blvd\, El Segundo\, CA\, United
+  States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ toyassociation.org/ta/toys/events/toy-building.aspx
+URL:https://www.toyassociation.org/ta/toys/events/toy-building.aspx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:brightonseo-uk-april-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270415
@@ -594,6 +1003,45 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://brig
  ightonseo-uk-april-2027/
 URL:https://lowob.com/research/ground-control/events/brightonseo-uk-april-2
  027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agentic-automation-in-finance-summit-frankfurt-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Agentic Automation in Finance Summit Frankfurt 2027
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/aieu/
+URL:https://kinfos.events/aieu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:instant-payments-summit-frankfurt-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Instant Payments Summit Frankfurt 2027 (11th EU)
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/ipseu/
+URL:https://kinfos.events/ipseu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pragma-cannes-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Pragma Cannes 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -715,6 +1163,71 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:coinferencex-dubai-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:CoinFerenceX Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://coin
+ ferencex.com/
+URL:https://coinferencex.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:confidential-computing-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Confidential Computing Summit 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/confidential-computing-summit/
+URL:https://events.linuxfoundation.org/confidential-computing-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-summit-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Digital Summit Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalsummit.com/
+URL:https://www.digitalsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethgeneva-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:ETHGeneva 2027
+LOCATION:Campus Biotech\, Geneva\, Switzerland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ eneva.com/
+URL:https://ethgeneva.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unchained-summit-dubai-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Unchained Summit Dubai 2027
+LOCATION:W Dubai - The Palm\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://unch
+ ainedsummit.com/dubai/
+URL:https://unchainedsummit.com/dubai/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:atlassian-team-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
@@ -771,6 +1284,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  rol/events/innovate-finance-global-summit-2027/
 URL:https://lowob.com/research/ground-control/events/innovate-finance-globa
  l-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:balkan-ecommerce-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270422
+SUMMARY:Balkan eCommerce Summit 2027
+LOCATION:Inter Expo Center\, Sofia\, Bulgaria
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://balk
+ anecommerce.com/
+URL:https://balkanecommerce.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketing-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270422
+SUMMARY:Marketing Festival 2027 (Brno)
+LOCATION:Janáčkovo divadlo (Janáček Theatre)\, Brno\, Czechia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ marketingfestival.cz/
+URL:https://www.marketingfestival.cz/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -877,6 +1416,58 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cityai-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:CityAI London 2027
+LOCATION:Kensington Town Hall\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://lond
+ on.cityaiconf.org
+URL:https://london.cityaiconf.org
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-handelsdagen-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:E-handelsdagen 2027
+LOCATION:Clarion Hotel The Hub\, Oslo\, Norway
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://inev
+ o.no/events/ehandelsdagen-2027
+URL:https://inevo.no/events/ehandelsdagen-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afroanimation-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:AfroAnimation Summit 2027
+LOCATION:Burbank\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ afroanimation.com/
+URL:https://www.afroanimation.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hot-docs-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270503
+SUMMARY:Hot Docs Festival 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://hotd
+ ocs.ca/
+URL:https://hotdocs.ca/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gitex-africa-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270426
@@ -947,6 +1538,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ol/events/women-in-retail-leadership-summit-2027/
 URL:https://lowob.com/research/ground-control/events/women-in-retail-leader
  ship-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-engineer-miami-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270428
+SUMMARY:AI Engineer Miami 2027
+LOCATION:Hyatt Regency Miami\, Miami\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ai.engineer/miami
+URL:https://www.ai.engineer/miami
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boston-tech-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270503
+SUMMARY:Boston Tech Week 2027
+LOCATION:Boston\, MA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ tech-week.com/calendar
+URL:https://www.tech-week.com/calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1026,6 +1643,84 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:data-ai-security-summit-germany-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Data\, AI & Security Summit Germany 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linux-storage-filesystem-mm-and-bpf-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Linux Storage\, Filesystem\, MM and BPF Summit 2027
+LOCATION:Porto\, Portugal
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/lsfmmbpf/
+URL:https://events.linuxfoundation.org/lsfmmbpf/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:momentum-ai-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:MOMENTUM AI New York 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://even
+ ts.reutersevents.com/
+URL:https://events.reutersevents.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payments-leaders-summit-uk-spring-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Payments Leaders Summit UK Spring 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:women-in-payments-uk-eu-symposium-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Women in Payments UK-EU Symposium 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://wome
+ ninpayments.org/uk-eu/
+URL:https://womeninpayments.org/uk-eu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beverage-forum-flagship-edition-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Beverage Forum Flagship Edition 2027
+LOCATION:Manhattan Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://beve
+ rageforum.com/
+URL:https://beverageforum.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:agntcon-mcpcon-north-america-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270428
@@ -1037,6 +1732,58 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
  ob.com/research/ground-control/events/agntcon-mcpcon-north-america-2027/
 URL:https://lowob.com/research/ground-control/events/agntcon-mcpcon-north-a
  merica-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lugano-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:Lugano Summit 2027
+LOCATION:Hotel Splendide Royal\, Lugano\, Switzerland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ luganosummit.org/
+URL:https://www.luganosummit.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecomm-live-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:eComm Live 2027
+LOCATION:Belfast City Centre\, Belfast\, United Kingdom
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://ecom
+ m.live/
+URL:https://ecomm.live/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:small-business-expo-new-york-spring-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Small Business Expo New York Spring 2027
+LOCATION:Javits Convention Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ thesmallbusinessexpo.com/city/new-york-city/
+URL:https://www.thesmallbusinessexpo.com/city/new-york-city/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acg-los-angeles-state-of-private-equity-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:ACG Los Angeles State of Private Equity 2027
+LOCATION:Regent Santa Monica\, Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/node/162424
+URL:https://www.acg.org/node/162424
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

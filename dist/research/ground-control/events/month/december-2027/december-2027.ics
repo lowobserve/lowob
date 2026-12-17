@@ -36,6 +36,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:reuters-next-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271202
+SUMMARY:Reuters NEXT New York 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://even
+ ts.reutersevents.com/
+URL:https://events.reutersevents.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siggraph-asia-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271204
+SUMMARY:SIGGRAPH Asia 2027
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://asia
+ .siggraph.org/2026/about-the-event/siggraph-asia-2027/
+URL:https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:slush-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271201
@@ -46,6 +72,62 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  slush.org/\nDetails: https://lowob.com/research/ground-control/events/slus
  h-2027/
 URL:https://lowob.com/research/ground-control/events/slush-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-california-chro-community-executive-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Southern California CHRO Community Executive Summit 2027
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/chro/southern-california/southern-california-chro-executive-sum
+ mit-9606
+URL:https://www.evanta.com/chro/southern-california/southern-california-chr
+ o-executive-summit-9606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evanta-southern-california-cio-executive-summit-december-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Evanta Southern California CIO Executive Summit (December 2027)
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/cio/southern-california/southern-california-cio-executive-summi
+ t-8507
+URL:https://www.evanta.com/cio/southern-california/southern-california-cio-
+ executive-summit-8507
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nosh-live-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271204
+SUMMARY:Nosh Live 2027
+LOCATION:Marina del Rey\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ nosh.com/events/noshlive
+URL:https://www.nosh.com/events/noshlive
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bevnet-live-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271208
+SUMMARY:BevNET Live Los Angeles 2027
+LOCATION:Marina del Rey\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bevnet.com/events/bevnetlivela2027/home
+URL:https://www.bevnet.com/events/bevnetlivela2027/home
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -95,6 +177,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:embedded-open-source-summit-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Embedded Open Source Summit Japan 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/embedded-open-source-summit-japan/
+URL:https://events.linuxfoundation.org/embedded-open-source-summit-japan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-summit-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Open Source Summit Japan 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-japan-2027/
+URL:https://events.linuxfoundation.org/open-source-summit-japan-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nextech-week-tokyo-autumn-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271208
@@ -106,6 +214,58 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  und-control/events/nextech-week-tokyo-autumn-2027/
 URL:https://lowob.com/research/ground-control/events/nextech-week-tokyo-aut
  umn-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-summit-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271210
+SUMMARY:The AI Summit New York 2027
+LOCATION:Javits Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://newy
+ ork.theaisummit.com/
+URL:https://newyork.theaisummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brewbound-live-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271210
+SUMMARY:Brewbound Live Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ brewbound.com/events/brewboundlive2027/home
+URL:https://www.brewbound.com/events/brewboundlive2027/home
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271211
+SUMMARY:AGNTSummit Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-tokyo/
+URL:https://events.linuxfoundation.org/agntsummit-tokyo/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-compliance-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271211
+SUMMARY:Open Compliance Summit 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-compliance-summit-2027/
+URL:https://events.linuxfoundation.org/open-compliance-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

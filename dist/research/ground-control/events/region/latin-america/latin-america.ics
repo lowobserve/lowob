@@ -5,6 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Latin America\, 2027
 BEGIN:VEVENT
+UID:fintech-islands-fix27-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:FinTech Islands FiX27 2027
+LOCATION:Sam Lord's Castle\, a Wyndham Grand Resort\, St. Philip\, Barbados
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fint
+ echislands.com
+URL:https://fintechislands.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:plan-b-forum-el-salvador-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -16,6 +29,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  m/research/ground-control/events/plan-b-forum-el-salvador-2027/
 URL:https://lowob.com/research/ground-control/events/plan-b-forum-el-salvad
  or-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cayman-crypto-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Cayman Crypto Week 2027
+LOCATION:Grand Cayman\, Cayman Islands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ccw2
+ 027.com/
+URL:https://ccw2027.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -78,6 +104,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  tex-ai-latam-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-finance-connect-chile-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Open Finance Connect Chile 2027
+LOCATION:InterContinental Hotel Santiago\, Santiago\, Chile
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://open
+ financeconnect.cl/en/
+URL:https://openfinanceconnect.cl/en/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -199,6 +238,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:overture-member-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Overture Member Summit 2027
+LOCATION:San Juan\, Puerto Rico
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/overture-member-summit/
+URL:https://events.linuxfoundation.org/overture-member-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mrc-sao-paulo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:MRC Sao Paulo 2027
+LOCATION:Tivoli Mofarrej Sao Paulo\, Alameda Santos 1437\, Sao Paulo\, Braz
+ il
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://merc
+ hantriskcouncil.org/events/2027/mrc-sao-paulo-2027
+URL:https://merchantriskcouncil.org/events/2027/mrc-sao-paulo-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:m360-latam-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270526
@@ -296,6 +362,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://febr
  rol/events/febraban-tech-2027/
 URL:https://lowob.com/research/ground-control/events/febraban-tech-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:interspeech-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270903
+SUMMARY:InterSpeech 2027
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://inte
+ rspeech2027.org/
+URL:https://interspeech2027.org/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

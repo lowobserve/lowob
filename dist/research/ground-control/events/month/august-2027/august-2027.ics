@@ -149,6 +149,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:paymentsed-annual-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270812
+SUMMARY:PaymentsEd Annual Forum 2027
+LOCATION:Hilton San Diego Bayfront\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ paymentsed.org/
+URL:https://www.paymentsed.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:usenix-security-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270811
@@ -160,6 +173,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  usenix.org/conference/usenixsecurity27/call-for-papers\nDetails: https://l
  owob.com/research/ground-control/events/usenix-security-2027/
 URL:https://lowob.com/research/ground-control/events/usenix-security-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdao-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270813
+SUMMARY:CDAO Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-summit-minneapolis-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270813
+SUMMARY:Digital Summit Minneapolis 2027
+LOCATION:Minneapolis\, MN\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalsummit.com/
+URL:https://www.digitalsummit.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -193,6 +232,33 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:coffee-fest-pasadena-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
+SUMMARY:Coffee Fest Pasadena 2027
+LOCATION:Pasadena Convention Center\, Pasadena\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ coffeefest.com/
+URL:https://www.coffeefest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ices-long-beach-international-congress-of-esthetics-and-spa-2027@lowob.
+ com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270824
+SUMMARY:ICES Long Beach (International Congress of Esthetics and Spa) 2027
+LOCATION:Long Beach Convention Center\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://skin
+ careshows.com/longbeach-ices/
+URL:https://skincareshows.com/longbeach-ices/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:recsys-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270823
@@ -222,6 +288,46 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-growth-summit-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:AI Growth Summit USA 2027
+LOCATION:Fort Mason Center (Festival Pavilion)\, San Francisco\, CA\, Unite
+ d States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ founderpath.com/ai-growth-summit
+URL:https://www.founderpath.com/ai-growth-summit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethglobal-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:ETHGlobal Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:connect-marketplace-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:Connect Marketplace 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/connect-marketplace/how-to-attend/
+URL:https://informaconnect.com/connect-marketplace/how-to-attend/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:febraban-tech-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270824
@@ -233,6 +339,32 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://febr
  rol/events/febraban-tech-2027/
 URL:https://lowob.com/research/ground-control/events/febraban-tech-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pragma-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Pragma Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-technology-stockholm-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270826
+SUMMARY:Retail Technology Stockholm 2027
+LOCATION:Stockholmsmässan\, Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ retailexpostockholm.se/en/
+URL:https://www.retailexpostockholm.se/en/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -267,6 +399,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kubecon-cloudnativecon-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:KubeCon + CloudNativeCon Japan 2027
+LOCATION:Yokohama\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/kubecon-cloudnativecon-japan/
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bitcoin-hong-kong-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270826
@@ -279,6 +424,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://asia
  hong-kong-2027/
 URL:https://lowob.com/research/ground-control/events/bitcoin-hong-kong-2027
  /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:interspeech-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270903
+SUMMARY:InterSpeech 2027
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://inte
+ rspeech2027.org/
+URL:https://interspeech2027.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -337,6 +495,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  thetvfestival.com/\nDetails: https://lowob.com/research/ground-control/eve
  nts/the-tv-festival-2027/
 URL:https://lowob.com/research/ground-control/events/the-tv-festival-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ciso-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270902
+SUMMARY:CISO Singapore 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

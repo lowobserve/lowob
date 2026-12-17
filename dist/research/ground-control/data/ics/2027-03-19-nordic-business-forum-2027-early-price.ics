@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-19-nordic-business-forum-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Nordic Business Forum 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-19-nordic-business-forum-2027-early-price
+DESCRIPTION:EUR 1\,290 to EUR 3\,590 excluding VAT. Early-bird prices run from EUR 1\,290 (Standard) to EUR 3\,090 (First Class) until March 19\, 2027\; regular prices run from EUR 1\,590 to EUR 3\,590. VIP is EUR 1\,790 early bird and EUR 2\,290 regular.
+END:VEVENT
+END:VCALENDAR

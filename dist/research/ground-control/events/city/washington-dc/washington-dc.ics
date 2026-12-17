@@ -5,6 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Washington\, DC\, 2027
 BEGIN:VEVENT
+UID:product-led-summit-washington-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Product-Led Summit Washington 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:state-of-the-net-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270209
@@ -121,6 +134,33 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://expo
  o-for-national-competitiveness-2027/
 URL:https://lowob.com/research/ground-control/events/ai-expo-for-national-c
  ompetitiveness-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:billington-cybersecurity-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Billington CyberSecurity Summit 2027 (18th Annual)
+LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, United 
+ States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://bill
+ ingtoncybersummit.com/
+URL:https://billingtoncybersummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbc-summit-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:CBC Summit USA 2027
+LOCATION:National Press Club\, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ cbcsummit.io/usa
+URL:https://www.cbcsummit.io/usa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

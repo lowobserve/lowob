@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-09-27-ana-masters-of-advertising-law-conference-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:ANA Masters of Advertising Law Conference 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-09-27-ana-masters-of-advertising-law-conference-2027-early-price
+DESCRIPTION:USD 1\,799 to USD 2\,499 at early-bird rates through September 27\, 2027. Client-side member USD 1\,799\; Platinum USD 2\,099\; Gold USD 2\,199\; Silver USD 2\,299\; nonmember USD 2\,499.
+END:VEVENT
+END:VCALENDAR

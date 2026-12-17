@@ -11,9 +11,12 @@ Start with the problem, not the engagement. A few lines is enough, and the first
 
 * **lowob** READ: 2 to 3 weeks, from $2,000.
 * **lowob** SYNAPSE: stack audit from $1,000. Builds run as an 8-week project.
+* **lowob** REACH: ads, from $1,000 a month plus your ad spend.
+* **lowob** VOICE: press and founder posts, from $2,000 a month.
+* **lowob** CORTEX: your own personal setup, from $500.
 * Ongoing support: monthly, scoped from what the READ finds.
 
-Both start with a free one-hour consultation.
+All of them start with a free one-hour consultation.
 
 No proposal before a conversation.
 

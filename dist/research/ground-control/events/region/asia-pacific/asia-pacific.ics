@@ -35,6 +35,46 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hong-kong-rwa-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hong Kong RWA Week 2027
+LOCATION:Causeway Centre\; The Harbourview\, Hong Kong\, Hong Kong SAR\, Ch
+ ina
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://rwaw
+ eek.com/hongkong
+URL:https://rwaweek.com/hongkong
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ciso-sydney-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:CISO Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-fintech-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Bharat Fintech Summit 2027
+LOCATION:Mumbai\, India
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://bhar
+ atfintechsummit.com
+URL:https://bharatfintechsummit.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:japan-fintech-week-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270222
@@ -74,6 +114,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
  trol/events/black-hat-asia-2027/
 URL:https://lowob.com/research/ground-control/events/black-hat-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdaio-sydney-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:CDAIO Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-martech-summit-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:The MarTech Summit Singapore 2027
+LOCATION:Raffles City Convention Centre\, Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://them
+ artechsummit.com/singapore
+URL:https://themartechsummit.com/singapore
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -126,6 +192,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fintech-data-horizons-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Fintech Data Horizons Summit 2027
+LOCATION:Sofitel Sydney Darling Harbour\, Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fint
+ echdatahorizonssummit.com.au/
+URL:https://fintechdatahorizonssummit.com.au/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wiki-finance-expo-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Wiki Finance EXPO Singapore 2027
+LOCATION:Sands Expo and Convention Centre\, MBS\, Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ wikiexpo.com/Singapore/2027/en/
+URL:https://www.wikiexpo.com/Singapore/2027/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hong-kong-crypto-festival-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270317
@@ -138,6 +230,20 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://luma
 URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-festi
  val-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-hui-taumata-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:FinTech Hui Taumata 2027
+LOCATION:Tākina Wellington Convention & Exhibition Centre\, Wellington\, N
+ ew Zealand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fint
+ echhui.nz/
+URL:https://fintechhui.nz/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -154,6 +260,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ecommerce-fair-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:eCommerce Fair Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ecfair.jp/en/
+URL:https://www.ecfair.jp/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:milken-institute-global-investors-symposium-hong-kong-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
@@ -165,6 +284,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://milk
  /events/milken-institute-global-investors-symposium-hong-kong-2027/
 URL:https://lowob.com/research/ground-control/events/milken-institute-globa
  l-investors-symposium-hong-kong-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndss-symposium-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270327
+SUMMARY:NDSS Symposium 2027
+LOCATION:Grand InterContinental Seoul Parnas Hotel\, Seoul\, South Korea
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ndss-symposium.org/ndss2027/
+URL:https://www.ndss-symposium.org/ndss2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -224,6 +356,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  control/events/japan-it-week-spring-2027/
 URL:https://lowob.com/research/ground-control/events/japan-it-week-spring-2
  027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdaio-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:CDAIO Singapore 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ahrefs-evolve-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ahrefs Evolve Singapore 2027
+LOCATION:Pan Pacific Orchard\, Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ahrefsevolve.com/
+URL:https://www.ahrefsevolve.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -302,6 +460,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:retail-fest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Retail Fest 2027
+LOCATION:Gold Coast Convention Centre\, Gold Coast\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://reta
+ ilglobal.com/
+URL:https://retailglobal.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-nexus-china-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:Open Nexus China 2027
+LOCATION:Shanghai\, China
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ lfopensource.cn/open-nexus-china/
+URL:https://www.lfopensource.cn/open-nexus-china/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:auscert-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -327,6 +511,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sush
  itech-startup.metro.tokyo.lg.jp/en/\nDetails: https://lowob.com/research/g
  round-control/events/sushi-tech-tokyo-2027/
 URL:https://lowob.com/research/ground-control/events/sushi-tech-tokyo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-icra-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270529
+SUMMARY:IEEE ICRA 2027
+LOCATION:COEX\, Seoul\, South Korea
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://2027
+ .ieee-icra.org/
+URL:https://2027.ieee-icra.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -357,6 +554,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  beyondexpo.com/\nDetails: https://lowob.com/research/ground-control/events
  /beyond-expo-2027/
 URL:https://lowob.com/research/ground-control/events/beyond-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cryptocon-auckland-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:CryptoCon Auckland 2027 (NZCryptoCon)
+LOCATION:Auckland\, New Zealand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://nzcr
+ yptocon.com/
+URL:https://nzcryptocon.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -419,6 +629,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:first-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270619
+SUMMARY:FIRST Conference 2027 (39th Annual)
+LOCATION:Bangkok\, Thailand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ first.org/conference/2027/
+URL:https://www.first.org/conference/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-sydney-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:AGNTSummit Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-sydney/
+URL:https://events.linuxfoundation.org/agntsummit-sydney/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwc-shanghai-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270623
@@ -430,6 +666,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
  mwcshanghai.com/\nDetails: https://lowob.com/research/ground-control/event
  s/mwc-shanghai-2027/
 URL:https://lowob.com/research/ground-control/events/mwc-shanghai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ciso-melbourne-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:CISO Melbourne 2027
+LOCATION:Melbourne\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -508,6 +757,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ethglobal-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:ETHGlobal Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pragma-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Pragma Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:techsauce-global-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270825
@@ -539,6 +814,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kubecon-cloudnativecon-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:KubeCon + CloudNativeCon Japan 2027
+LOCATION:Yokohama\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/kubecon-cloudnativecon-japan/
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bitcoin-hong-kong-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270826
@@ -566,6 +854,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  /events/global-fintech-fest-2027/
 URL:https://lowob.com/research/ground-control/events/global-fintech-fest-20
  27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ciso-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270902
+SUMMARY:CISO Singapore 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -659,6 +960,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:coinferencex-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271006
+SUMMARY:CoinFerenceX Singapore 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://coin
+ ferencex.com/
+URL:https://coinferencex.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gartner-it-symposium-xpo-japan-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271006
@@ -688,6 +1002,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:open-source-summit-korea-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271016
+SUMMARY:Open Source Summit Korea 2027
+LOCATION:Seoul\, South Korea
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-korea/
+URL:https://events.linuxfoundation.org/open-source-summit-korea/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ceatec-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271019
@@ -698,6 +1025,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ceatec.com/en/\nDetails: https://lowob.com/research/ground-control/events/
  ceatec-2027/
 URL:https://lowob.com/research/ground-control/events/ceatec-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-tech-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:ad:tech Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ adtech-tokyo.com/
+URL:https://www.adtech-tokyo.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -731,6 +1071,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:product-led-summit-sydney-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Product-Led Summit Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hong-kong-fintech-week-x-startmeuphk-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271101
@@ -758,6 +1111,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  switchsg.org/\nDetails: https://lowob.com/research/ground-control/events/s
  witch-2027/
 URL:https://lowob.com/research/ground-control/events/switch-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cross-border-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:Cross Border Summit 2027 (Chiang Mai)
+LOCATION:Chiang Mai Orchid Hotel\, Chiang Mai\, Thailand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://2027
+ .crossbordersummit.com/
+URL:https://2027.crossbordersummit.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -822,6 +1188,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ciso-new-zealand-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:CISO New Zealand 2027
+LOCATION:Auckland\, New Zealand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:code-blue-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271130
@@ -832,6 +1211,45 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://code
  blue.jp/en/\nDetails: https://lowob.com/research/ground-control/events/cod
  e-blue-2027/
 URL:https://lowob.com/research/ground-control/events/code-blue-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siggraph-asia-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271204
+SUMMARY:SIGGRAPH Asia 2027
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://asia
+ .siggraph.org/2026/about-the-event/siggraph-asia-2027/
+URL:https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:embedded-open-source-summit-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Embedded Open Source Summit Japan 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/embedded-open-source-summit-japan/
+URL:https://events.linuxfoundation.org/embedded-open-source-summit-japan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-summit-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Open Source Summit Japan 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-japan-2027/
+URL:https://events.linuxfoundation.org/open-source-summit-japan-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -847,6 +1265,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  und-control/events/nextech-week-tokyo-autumn-2027/
 URL:https://lowob.com/research/ground-control/events/nextech-week-tokyo-aut
  umn-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271211
+SUMMARY:AGNTSummit Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-tokyo/
+URL:https://events.linuxfoundation.org/agntsummit-tokyo/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-compliance-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271211
+SUMMARY:Open Compliance Summit 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-compliance-summit-2027/
+URL:https://events.linuxfoundation.org/open-compliance-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

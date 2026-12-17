@@ -146,6 +146,6 @@ Course home: [Web3 Without the Pitch](https://lowob.com/research/learn/web3/) ·
 
 Go deeper: [Stablecoin yield ban explained](https://lowob.com/research/stablecoin-yield-ban-explained/) · [GENIUS Act checklist](https://lowob.com/research/genius-act-checklist/) · [KOL campaign measurement](https://lowob.com/research/web3-kol-campaign-measurement/) · [Regulatory dates on groundcontrol](https://lowob.com/research/ground-control/regulation/)
 
-Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Placements, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
+Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Pitching, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
 
 Running paid media in a restricted category? **lowob** REACH, starting from $1,000 a month, set by scope on a free one-hour consultation. [Book **lowob** REACH →](https://lowob.com/reach/)

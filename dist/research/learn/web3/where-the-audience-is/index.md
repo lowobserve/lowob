@@ -143,6 +143,6 @@ Course home: [Web3 Without the Pitch](https://lowob.com/research/learn/web3/) ·
 
 Go deeper: [KOL campaign measurement](https://lowob.com/research/web3-kol-campaign-measurement/) · [The conference decision](https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/) · [Crypto conferences 2027: the 10 worth the trip](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/) · [Conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/)
 
-Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Placements, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
+Need events, sponsorships, PR or KOLs run to a standard? **lowob** VOICE Pitching, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
 
 Track the crypto events, funding deadlines and regulatory dates that matter in [groundcontrol by **lowob** BETA →](https://lowob.com/research/ground-control/)

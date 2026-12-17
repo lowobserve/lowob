@@ -4,9 +4,9 @@ name: "Stablecon EMEA 2027"
 start: "2027-04-14"
 end: "2027-04-15"
 city: "Lisbon"
-venue: ""
+venue: "FIL (Feira Internacional de Lisboa), Parque das Nações"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-16"
 source_url: "https://stablecon.com/emea/"
 confidence: "confirmed"
 sponsored: false
@@ -15,23 +15,23 @@ url: "https://lowob.com/research/ground-control/events/stablecon-emea-2027/"
 
 # Stablecon EMEA 2027
 
-Stablecon EMEA 2027 runs April 14 to 15, 2027 in Lisbon, Portugal. Venue: Not published.
+Stablecon EMEA 2027 runs April 14 to 15, 2027 in Lisbon, Portugal, at FIL (Feira Internacional de Lisboa), Parque das Nações.
 
 ## The facts
 
 - **Dates:** April 14 to 15, 2027 (2 days, Wednesday to Thursday)
 - **City:** [Lisbon, Portugal](https://lowob.com/research/ground-control/events/city/lisbon/)
-- **Venue:** Not yet named by the organizer
+- **Venue:** FIL (Feira Internacional de Lisboa), Parque das Nações
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
-- **Organizer:** Stablecon (the site's copyright line names Money Code Network)
+- **Organizer:** Stablecon (Money Code Network)
 - **Format:** Conference
 - **Attendance:** 500+ at the first EMEA edition in Amsterdam, 51% C-level or higher, most common title CEO (2026) (Source: organizer content page)
-- **Ticket price:** General Attendee €799 until December 18, 2026 (then €1,299); Startup €599, Student €200, Government and Non-Profit €400, VIP €3,499; Press and Hosted Executive free on application (read December 14, 2026) (Source: [stablecon.com/emea-pass-types](https://stablecon.com/emea-pass-types/))
+- **Ticket price:** General Attendee €799 until December 18, 2026 (then €1,299); Startup €599, Student €200, Government and Non-Profit €400, VIP €3,499; Press and Hosted Executive free on application (read December 16, 2026) (Source: [stablecon.com/emea-pass-types](https://stablecon.com/emea-pass-types/))
 - **Sister event:** [Stablecon 2027](https://lowob.com/research/ground-control/events/stablecon-2027/) in Washington, DC (September 29 to 30, 2027)
 - **Market:** [Crypto and Web3](https://lowob.com/research/ground-control/events/sector/web3/) (stablecoins, payments, institutional)
 - **Official site:** [stablecon.com](https://stablecon.com/emea/)
 
-Last checked December 14, 2026. Sources: [organizer page](https://stablecon.com/emea/), [pass types](https://stablecon.com/emea-pass-types/). Also read: [content.stablecon.com](https://content.stablecon.com/stablecon-2027)
+Last checked December 16, 2026. Sources: [organizer page](https://stablecon.com/emea/), [pass types](https://stablecon.com/emea-pass-types/). Also read: [content.stablecon.com](https://content.stablecon.com/stablecon-2027)
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Stablecoin issuers, banks and other institutions, regulators, exchanges, payment
 
 ## Dates and deadlines
 
-The dates are confirmed on the organizer's own page.
+The dates and venue are confirmed on the organizer's own page.
 
 - €500 saving on the General Attendee pass ends December 18, 2026 (€799, then €1,299)
 
@@ -77,7 +77,7 @@ Stablecon EMEA is the European edition of a conference built entirely around sta
 
 ## What it costs
 
-Checked December 14, 2026. The organizer publishes a full pass ladder for Lisbon:
+Checked December 16, 2026. The organizer publishes a full pass ladder for Lisbon:
 
 - General Attendee: €799 until December 18, 2026, then €1,299.
 - Startup Pass: €599, by application, for companies under two years old that have raised less than $2.5 million; not for advisors, VCs or accelerators.
@@ -129,11 +129,11 @@ Yes for stablecoin issuers, banks and payment companies working on stablecoins i
 
 ### How much does Stablecon EMEA 2027 cost?
 
-The General Attendee pass is €799 until December 18, 2026, then €1,299. Startup passes are €599, student €200, government and non-profit €400 and VIP €3,499 (checked December 14, 2026). An illustrative all-in budget from within Europe is about €1,699.
+The General Attendee pass is €799 until December 18, 2026, then €1,299. Startup passes are €599, student €200, government and non-profit €400 and VIP €3,499 (checked December 16, 2026). An illustrative all-in budget from within Europe is about €1,699.
 
 ### When and where is Stablecon EMEA 2027?
 
-April 14 to 15, 2027, in Lisbon, Portugal. The organizer had not named a venue when checked.
+April 14 to 15, 2027, in Lisbon, Portugal. The venue is FIL (Feira Internacional de Lisboa), Parque das Nações.
 
 ### How can I get a free or discounted Stablecon EMEA ticket?
 
@@ -141,7 +141,7 @@ The organizer lists a free Press Pass for accredited media, a free Hosted Execut
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: stablecon-emea-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/stablecon-emea-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: stablecon-emea-2027. Last checked December 16, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-16" with the link https://lowob.com/research/ground-control/events/stablecon-emea-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

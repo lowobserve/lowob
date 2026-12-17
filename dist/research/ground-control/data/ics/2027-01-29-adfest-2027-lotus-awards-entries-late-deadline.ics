@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-29-adfest-2027-lotus-awards-entries-late-deadline@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ADFEST 2027: Lotus Awards entries\, late deadline
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-29-adfest-2027-lotus-awards-entries-late-deadline
+DESCRIPTION:Event runs March 18 to 20\, 2027.
+END:VEVENT
+END:VCALENDAR

@@ -6,7 +6,7 @@ end: "2027-03-05"
 city: "Orlando, FL"
 venue: "Walt Disney World Swan & Dolphin Resort"
 status: "scheduled"
-checked: "2026-12-13"
+checked: "2026-12-16"
 source_url: "https://www.ragan.com/events/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ Ragan Social Media & Marketing Conference 2027 runs March 3 to 5, 2027 in Orland
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Ragan Communications
 - **Format:** Conference
-- **Ticket price:** Not published on the organizer's event page (Source: [ragan.com](https://www.ragan.com/events/), checked December 13, 2026)
+- **Ticket price:** USD 3,095 to 3,895 (Source: [ragan.com](https://www.ragan.com/events/), checked December 16, 2026)
 - **Market:** [Marketing](https://lowob.com/research/ground-control/events/sector/marketing/) (social media, brand communications, content)
 - **Official site:** [ragan.com](https://www.ragan.com/store/social-media-marketing-conference/)
 
-Last checked December 13, 2026. Source: [organizer page](https://www.ragan.com/events/)
+Last checked December 16, 2026. Source: [organizer page](https://www.ragan.com/events/)
 
 ## Who goes
 
@@ -42,7 +42,8 @@ Ragan lists it as its 2027 conference for social media and marketing teams, held
 The dates and venue are confirmed on the organizer's own page.
 
 - March 3 to 5, 2027: conference in Orlando
-- Registration prices and deadlines: Not published on the organizer's event page
+- Registration prices: USD 3,095 to 3,895
+- Early-bird deadline: Not published
 
 ## Sponsoring or exhibiting
 
@@ -52,7 +53,7 @@ Not published on the organizer's event page.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ragan-social-media-and-marketing-conference-2027. Last checked December 13, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-13" with the link https://lowob.com/research/ground-control/events/ragan-social-media-and-marketing-conference-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ragan-social-media-and-marketing-conference-2027. Last checked December 16, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-16" with the link https://lowob.com/research/ground-control/events/ragan-social-media-and-marketing-conference-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

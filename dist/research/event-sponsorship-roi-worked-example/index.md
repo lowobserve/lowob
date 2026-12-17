@@ -75,6 +75,6 @@ Break-even meetings equal all-in cost divided by win rate times gross profit per
 
 Run both events through the [Conference ROI Calculator](https://lowob.com/research/ground-control/conference-roi/) with the company's own win rate, then look at which meetings could be booked before the event.
 
-**lowob** VOICE runs PR, events and introductions for founders. **lowob** VOICE Placements: starting from $2,000 a month, set by scope on a free one-hour consultation.
+**lowob** VOICE runs PR, events and introductions for founders. **lowob** VOICE Pitching: starting from $2,000 a month, set by scope on a free one-hour consultation.
 
 **[Book lowob VOICE →](https://lowob.com/voice/)** Starts with a free one-hour consultation.

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-01-fintech-devcon-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:fintech_devcon 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-01-fintech-devcon-2027-early-price
+DESCRIPTION:USD 995 pre-sale until February 1\, 2027\; USD 1\,095 early bird until April 1\, 2027\; USD 1\,195 standard until July 31\, 2027\; USD 1\,395 from August 1\, 2027.
+END:VEVENT
+END:VCALENDAR

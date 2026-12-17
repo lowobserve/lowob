@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-ibc-2027-accelerator-call-for-challenges-closes@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:IBC2027: Accelerator call for challenges closes
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-ibc-2027-accelerator-call-for-challenges-closes
+DESCRIPTION:Event runs September 10 to 13\, 2027 in Amsterdam.
+END:VEVENT
+END:VCALENDAR

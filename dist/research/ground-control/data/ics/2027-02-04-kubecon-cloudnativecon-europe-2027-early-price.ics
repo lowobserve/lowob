@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-04-kubecon-cloudnativecon-europe-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:KubeCon + CloudNativeCon Europe 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-04-kubecon-cloudnativecon-europe-2027-early-price
+DESCRIPTION:All-Access: corporate EUR 1\,610\, individual EUR 875 and academic EUR 250 until February 4\, 2027\; then corporate EUR 2\,035 and individual EUR 1\,145 until March 18\, 2027. Prices exclude 21% VAT.
+END:VEVENT
+END:VCALENDAR

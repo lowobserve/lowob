@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-gartner-data-and-analytics-summit-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Gartner Data & Analytics Summit 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-08-gartner-data-and-analytics-summit-2027-early-price
+DESCRIPTION:USD 4\,175 (public sector) to USD 5\,125 (standard)\; early-bird USD 4\,650 until January 8\, 2027.
+END:VEVENT
+END:VCALENDAR

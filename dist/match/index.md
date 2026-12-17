@@ -150,7 +150,7 @@ Events in 2027 by field, place and date.
 - What you tell it: Your field, your place, how soon and your budget.
 - What you see back: Events in 2027 that fit, with the place and the date.
 
-Covers [516 events in 2027](https://lowob.com/research/ground-control/match/#jobs)
+Covers [824 events in 2027](https://lowob.com/research/ground-control/match/#jobs)
 
 [Find an event](https://lowob.com/research/ground-control/match/#find=events)
 

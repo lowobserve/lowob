@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-22-finovatespring-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:FinovateSpring 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-22-finovatespring-2027-early-price
+DESCRIPTION:All-Access is $3\,198 if booked by January 22\, 2027\, then $3\,698. Demo Day Pass from $2\,599\; Conference Day Pass from $1\,499. Rates shown are for banks\, insurers and investors.
+END:VEVENT
+END:VCALENDAR

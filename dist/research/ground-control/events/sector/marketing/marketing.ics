@@ -66,6 +66,49 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:brand-innovators-sports-culture-summit-2027-super-bowl-week@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:Brand Innovators Sports & Culture Summit 2027 (Super Bowl Week)
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://bran
+ d-innovators.com/events/sports-marketing-summit-during-super-bowl-week-la-
+ 27/
+URL:https://brand-innovators.com/events/sports-marketing-summit-during-supe
+ r-bowl-week-la-27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adweek-marketing-vanguard-inspiration-excursion-the-big-game-2027@lowob
+ .com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Adweek Marketing Vanguard Inspiration Excursion: The Big Game 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://even
+ t.adweek.com/mvie_thebiggame
+URL:https://event.adweek.com/mvie_thebiggame
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lead-generation-world-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Lead Generation World 2027
+LOCATION:Gaylord Pacific Resort & Convention Center\, Chula Vista\, San Die
+ go\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ leadgenerationworld.com/
+URL:https://www.leadgenerationworld.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ana-creator-marketing-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -97,6 +140,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:the-martech-summit-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:The MarTech Summit Singapore 2027
+LOCATION:Raffles City Convention Centre\, Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://them
+ artechsummit.com/singapore
+URL:https://themartechsummit.com/singapore
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ragan-social-media-and-marketing-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270303
@@ -114,6 +170,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:performance-marketing-world-unlocked-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Performance Marketing World Unlocked 2027
+LOCATION:Olympia\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ performancemarketingunlocked.com/
+URL:https://www.performancemarketingunlocked.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cmcx-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:CMCX 2027 (Content Marketing Conference & Expo)
+LOCATION:Motorworld München\, Munich\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ wuv.de/cmcx
+URL:https://www.wuv.de/cmcx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d3con-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -125,6 +207,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  -2027/
 URL:https://lowob.com/research/ground-control/events/d3con-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:create-cultivate-future-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Create & Cultivate Future Summit 2027
+LOCATION:Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ createcultivate.com/
+URL:https://www.createcultivate.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smx-advanced-san-diego-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:SMX Advanced San Diego 2027
+LOCATION:Marriott Marquis San Diego Marina\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sear
+ chengineland.com/smx/advanced
+URL:https://searchengineland.com/smx/advanced
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -215,6 +323,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:leadscon-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:LeadsCon 2027
+LOCATION:MGM Grand\, Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ leadscon.com/
+URL:https://www.leadscon.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:smx-munich-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270406
@@ -226,6 +347,58 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://smxm
  uenchen.de/en/\nDetails: https://lowob.com/research/ground-control/events/
  smx-munich-2027/
 URL:https://lowob.com/research/ground-control/events/smx-munich-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:relevance-2027-the-ai-search-conference@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Relevance 2027: The AI Search Conference
+LOCATION:HALO\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://rele
+ vanceconf.com/
+URL:https://relevanceconf.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:DigiMarCon West 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ahrefs-evolve-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ahrefs Evolve Singapore 2027
+LOCATION:Pan Pacific Orchard\, Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ahrefsevolve.com/
+URL:https://www.ahrefsevolve.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-east-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:DigiMarCon East 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -258,6 +431,32 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
 URL:https://lowob.com/research/ground-control/events/modern-retail-marketin
  g-summit-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-summit-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Digital Summit Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalsummit.com/
+URL:https://www.digitalsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketing-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270422
+SUMMARY:Marketing Festival 2027 (Brno)
+LOCATION:Janáčkovo divadlo (Janáček Theatre)\, Brno\, Czechia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ marketingfestival.cz/
+URL:https://www.marketingfestival.cz/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -320,6 +519,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dmwf-global-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:DMWF Global 2027 (Digital Marketing World Forum)
+LOCATION:Excel London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalmarketing-conference.com/global/
+URL:https://www.digitalmarketing-conference.com/global/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:offf-barcelona-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270506
@@ -378,6 +590,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:commerce-media-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Commerce Media Festival 2027 (incl. Retail MediaX)
+LOCATION:ICC Olympia London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://reta
+ ilx.events/
+URL:https://retailx.events/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ana-brand-masters-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270517
@@ -408,6 +633,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:socialday-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:SocialDay 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ socialday.co.uk/
+URL:https://www.socialday.co.uk/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ragan-earned-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270519
@@ -419,6 +657,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
  ound-control/events/ragan-earned-conference-2027/
 URL:https://lowob.com/research/ground-control/events/ragan-earned-conferenc
  e-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imcx-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:IMCX 2027 (Influencer Marketing Conference and Expo)
+LOCATION:Broadway Civic Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ influencermarketingexpo.com/
+URL:https://www.influencermarketingexpo.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -469,6 +720,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ahrefs-evolve-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Ahrefs Evolve London 2027
+LOCATION:Town Hall\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ahrefsevolve.com/
+URL:https://www.ahrefsevolve.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ana-ai-and-technology-for-marketers-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -497,6 +761,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
 URL:https://lowob.com/research/ground-control/events/gartner-marketing-symp
  osium-xpo-americas-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-media-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Retail Media Summit 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://p2pi
+ .com/
+URL:https://p2pi.com/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -546,6 +823,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:forrester-b2c-forum-east-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270630
+SUMMARY:Forrester B2C Forum East 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ forrester.com/event/b2c-east/
+URL:https://www.forrester.com/event/b2c-east/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b-ignite-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:B2B Ignite 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.b2bmarketing.net/b2bignite
+URL:https://events.b2bmarketing.net/b2bignite
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mad-fest-london-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270706
@@ -557,6 +860,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  nts/mad-fest-london-2027/
 URL:https://lowob.com/research/ground-control/events/mad-fest-london-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-summit-denver-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270716
+SUMMARY:Digital Summit Denver 2027
+LOCATION:Denver\, CO\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalsummit.com/
+URL:https://www.digitalsummit.com/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -591,6 +907,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:digital-summit-minneapolis-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270813
+SUMMARY:Digital Summit Minneapolis 2027
+LOCATION:Minneapolis\, MN\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalsummit.com/
+URL:https://www.digitalsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-uk-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270903
+SUMMARY:DigiMarCon UK 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:brightonseo-san-diego-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270909
@@ -602,6 +944,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://brig
  ightonseo-san-diego-2027/
 URL:https://lowob.com/research/ground-control/events/brightonseo-san-diego-
  2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ahrefs-evolve-austin-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
+SUMMARY:Ahrefs Evolve Austin 2027
+LOCATION:JW Marriott\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ahrefsevolve.com/
+URL:https://www.ahrefsevolve.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -631,6 +986,45 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dmex
  co.com/\nDetails: https://lowob.com/research/ground-control/events/dmexco-
  2027/
 URL:https://lowob.com/research/ground-control/events/dmexco-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:technology-for-marketing-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:Technology for Marketing 2027
+LOCATION:ExCeL London\, Royal Victoria Dock\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ technologyformarketing.co.uk/
+URL:https://www.technologyformarketing.co.uk/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adworld-experience-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270925
+SUMMARY:ADworld Experience 2027
+LOCATION:Bologna\, Italy
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ adworldexperience.it/
+URL:https://www.adworldexperience.it/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:create-cultivate-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:Create & Cultivate Festival 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ createcultivate.com/
+URL:https://www.createcultivate.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -695,6 +1089,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:possible-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:POSSIBLE Europe 2027
+LOCATION:Carlos Lopes Pavilion and city-centre venues\, Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://euro
+ pe.possibleevent.com/
+URL:https://europe.possibleevent.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-tech-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271023
+SUMMARY:ad:tech Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ adtech-tokyo.com/
+URL:https://www.adtech-tokyo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:prsa-icon-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271024
@@ -720,6 +1140,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ground-control/events/ana-masters-of-marketing-conference-2027/
 URL:https://lowob.com/research/ground-control/events/ana-masters-of-marketi
  ng-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-las-vegas-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:DigiMarCon Las Vegas 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -766,6 +1199,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
  conference-2027/
 URL:https://lowob.com/research/ground-control/events/ragan-future-of-commun
  ications-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-orange-county-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:DigiMarCon Orange County 2027
+LOCATION:Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ digimarcon.com/california
+URL:https://www.digimarcon.com/california
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

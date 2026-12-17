@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-nutanix-next-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Nutanix .NEXT 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-nutanix-next-2027-early-price
+DESCRIPTION:USD 999 to USD 1\,599. Early bird: partner USD 999\, end user USD 1\,199 until January 15\, 2027. Regular: partner USD 1\,399\, end user USD 1\,599. A five-for-four bulk early bird is USD 3\,996 (partner) or USD 4\,796 (end user).
+END:VEVENT
+END:VCALENDAR

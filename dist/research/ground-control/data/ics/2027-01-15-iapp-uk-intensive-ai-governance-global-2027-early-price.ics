@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-iapp-uk-intensive-ai-governance-global-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:IAPP UK Intensive + AI Governance Global 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-iapp-uk-intensive-ai-governance-global-2027-early-price
+DESCRIPTION:Main conference from GBP 1\,195 at the early-bird rate\, which ends January 15\, 2027\; training from GBP 995\; workshops GBP 685\; exams from GBP 225. The highest conference rate is not published.
+END:VEVENT
+END:VCALENDAR

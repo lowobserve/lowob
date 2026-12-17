@@ -21,6 +21,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:adweek-house-retail-media-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:ADWEEK House: Retail Media Summit 2027
+LOCATION:Avenue Sky Lounge at Edge Hudson Yards\, New York\, NY\, United St
+ ates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ t.adweek.com/retail-media-summit-2027
+URL:https://event.adweek.com/retail-media-summit-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:podfest-expo-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270114
@@ -31,6 +45,20 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  podfestexpo.com/\nDetails: https://lowob.com/research/ground-control/event
  s/podfest-expo-2027/
 URL:https://lowob.com/research/ground-control/events/podfest-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-microdrama-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Global Microdrama Summit 2027
+LOCATION:Hilton Los Angeles / Universal City\, Los Angeles\, CA\, United St
+ ates
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ topview.ai/global-microdrama-summit-2027
+URL:https://www.topview.ai/global-microdrama-summit-2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -79,6 +107,45 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sundance-film-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sundance Film Festival 2027
+LOCATION:Boulder\, CO\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ sundance.org/
+URL:https://www.sundance.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:namm-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270131
+SUMMARY:NAMM Show 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ namm.org/
+URL:https://www.namm.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-sync-summit-ai-sync-symposium-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:LA Sync Summit & AI + Sync Symposium 2027
+LOCATION:The Recording Club\, Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sync
+ summit.com/la2027agenda/
+URL:https://syncsummit.com/la2027agenda/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:european-film-market-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270210
@@ -90,6 +157,34 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  h/ground-control/events/european-film-market-2027/
 URL:https://lowob.com/research/ground-control/events/european-film-market-2
  027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Open Source Forum 2027
+LOCATION:Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/aswf-open-source-forum/
+URL:https://events.linuxfoundation.org/aswf-open-source-forum/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucla-anderson-pulse-entertainment-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:UCLA Anderson Pulse Entertainment Conference 2027
+LOCATION:UCLA Anderson\, Korn Hall\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://ande
+ rson.ucla.edu/about/centers/media-entertainment-and-sports/events-and-prog
+ rams/pulse-conference
+URL:https://anderson.ucla.edu/about/centers/media-entertainment-and-sports/
+ events-and-programs/pulse-conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -136,6 +231,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cph-dox-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270322
+SUMMARY:CPH:DOX 2027 (CPH:INDUSTRY)
+LOCATION:Copenhagen\, Denmark
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cphd
+ ox.dk/
+URL:https://cphdox.dk/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sxsw-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270315
@@ -174,6 +282,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  events/the-london-book-fair-2027/
 URL:https://lowob.com/research/ground-control/events/the-london-book-fair-2
  027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:musexpo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:MUSEXPO 2027
+LOCATION:Castaway\, Burbank\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://muse
+ xpo.net/
+URL:https://musexpo.net/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -233,6 +354,20 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  und-control/events/social-media-marketing-world-2027/
 URL:https://lowob.com/research/ground-control/events/social-media-marketing
  -world-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-wars-celebration-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Star Wars Celebration 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/star-wars-celebration-2027
+URL:https://www.laconventioncenter.com/events/detail/star-wars-celebration-
+ 2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -325,6 +460,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:afroanimation-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:AfroAnimation Summit 2027
+LOCATION:Burbank\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ afroanimation.com/
+URL:https://www.afroanimation.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hot-docs-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270503
+SUMMARY:Hot Docs Festival 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://hotd
+ ocs.ca/
+URL:https://hotdocs.ca/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:inma-world-congress-of-news-media-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270426
@@ -394,6 +555,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://musi
  cbiz.org/events/\nDetails: https://lowob.com/research/ground-control/event
  s/music-biz-2027/
 URL:https://lowob.com/research/ground-control/events/music-biz-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesbeat-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270519
+SUMMARY:GamesBeat Summit 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.gamesbeat.com/
+URL:https://events.gamesbeat.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -470,6 +644,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tribeca-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270613
+SUMMARY:Tribeca Festival 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://trib
+ ecafilm.com/
+URL:https://tribecafilm.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cine-gear-expo-la-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270606
+SUMMARY:Cine Gear Expo LA 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ cinegearexpo.com/
+URL:https://www.cinegearexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:78th-world-news-media-congress-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -482,6 +682,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wan-
 URL:https://lowob.com/research/ground-control/events/78th-world-news-media-
  congress-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sheffield-docfest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270615
+SUMMARY:Sheffield DocFest 2027
+LOCATION:Sheffield\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://shef
+ fdocfest.com/
+URL:https://sheffdocfest.com/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -524,6 +737,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  cabsat.com/\nDetails: https://lowob.com/research/ground-control/events/cab
  sat-2027/
 URL:https://lowob.com/research/ground-control/events/cabsat-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:creatorfest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:CreatorFest 2027
+LOCATION:Magazine London\, Greenwich Peninsula\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://crea
+ torfest.com/
+URL:https://creatorfest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-sauce-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:Open Sauce 2027
+LOCATION:San Mateo County Event Center\, San Mateo\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ opensauce.com/
+URL:https://www.opensauce.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -601,6 +840,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:weekend-media-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:Weekend Media Festival 2027 (Weekend.20)
+LOCATION:Stara tvornica duhana\, Rovinj\, Croatia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ weekend.hr/
+URL:https://www.weekend.hr/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:vidsummit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270928
@@ -641,6 +893,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  /frankfurter-buchmesse-2027/
 URL:https://lowob.com/research/ground-control/events/frankfurter-buchmesse-
  2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-gathering-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+SUMMARY:The Gathering 2027 (Banff)
+LOCATION:Fairmont Banff Springs\, Banff\, AB\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ thegatheringfestival.com/
+URL:https://www.thegatheringfestival.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Stockholm\, 2027
+BEGIN:VEVENT
+UID:stockholm-fintech-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Stockholm Fintech Week 2027
+LOCATION:Münchenbryggeriet\, Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://stoc
+ kholmfintechweek.com/
+URL:https://stockholmfintechweek.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-innovation-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Data Innovation Summit 2027
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://data
+ innovationsummit.com/
+URL:https://datainnovationsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nordic-blockchain-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Nordic Blockchain Conference 2027
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ nordicblockchain.com/
+URL:https://www.nordicblockchain.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:78th-world-news-media-congress-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270610
+SUMMARY:78th World News Media Congress 2027
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wan-
+ ifra.org/event_categories/conferences/
+URL:https://wan-ifra.org/event_categories/conferences/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-technology-stockholm-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270826
+SUMMARY:Retail Technology Stockholm 2027
+LOCATION:Stockholmsmässan\, Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ retailexpostockholm.se/en/
+URL:https://www.retailexpostockholm.se/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

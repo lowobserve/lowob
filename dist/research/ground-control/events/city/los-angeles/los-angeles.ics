@@ -1,0 +1,1211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Los Angeles\, 2027
+BEGIN:VEVENT
+UID:la-art-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270111
+SUMMARY:LA Art Show 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/la-art-show-2027
+URL:https://www.laconventioncenter.com/events/detail/la-art-show-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acg-oc-24th-annual-private-equity-marketplace-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:ACG OC 24th Annual Private Equity Marketplace 2027
+LOCATION:The Ritz-Carlton\, Laguna Niguel\, Dana Point\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/node/161288
+URL:https://www.acg.org/node/161288
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-microdrama-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Global Microdrama Summit 2027
+LOCATION:Hilton Los Angeles / Universal City\, Los Angeles\, CA\, United St
+ ates
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ topview.ai/global-microdrama-summit-2027
+URL:https://www.topview.ai/global-microdrama-summit-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:commerce-roundtable-roadshow-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Commerce Roundtable Roadshow Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://comm
+ erceroundtable.com/roadshow
+URL:https://commerceroundtable.com/roadshow
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-cre-executive-market-outlook-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Los Angeles CRE Executive Market Outlook Conference 2027
+LOCATION:Omni Hotel and Resort Los Angeles\, Los Angeles\, CA\, United Stat
+ es
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bisnow.com/events/los-angeles/forecast/cre-executive-market-outlook-confer
+ ence-10761
+URL:https://www.bisnow.com/events/los-angeles/forecast/cre-executive-market
+ -outlook-conference-10761
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-real-estate-private-funds-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Winter Real Estate Private Funds 2027
+LOCATION:Montage Laguna Beach\, Laguna Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/imn-laguna/attendees/
+URL:https://informaconnect.com/imn-laguna/attendees/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:impressions-expo-long-beach-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Impressions Expo Long Beach 2027
+LOCATION:Long Beach Convention Center\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://long
+ beach.impressionsexpo.com/
+URL:https://longbeach.impressionsexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:americas-lodging-investment-summit-alis-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Americas Lodging Investment Summit (ALIS) 2027
+LOCATION:JW Marriott / Ritz-Carlton Los Angeles L.A. LIVE\, Los Angeles\, C
+ A\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ alisconference.com/
+URL:https://www.alisconference.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:namm-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270131
+SUMMARY:NAMM Show 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ namm.org/
+URL:https://www.namm.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:athena-2027-conference-awards-celebration@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:ATHENA 2027 Conference & Awards Celebration
+LOCATION:Hilton Los Angeles/Universal City\, Universal City\, CA\, United S
+ tates
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://conf
+ erence.athenainternational.org/
+URL:https://conference.athenainternational.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acg-los-angeles-state-of-investment-banking-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ACG Los Angeles State of Investment Banking 2027
+LOCATION:Luxe Sunset Blvd Hotel\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/los-angeles/events
+URL:https://www.acg.org/los-angeles/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-investing-forum-kickoff-ai-and-sports-road-to-2028@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:AI Investing Forum Kickoff: AI and Sports\, Road to 2028
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://luma
+ .com/6sa5ceaq
+URL:https://luma.com/6sa5ceaq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-anaheim-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270209
+SUMMARY:Premiere Anaheim 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://prem
+ iereanaheimshow.com/en/show-info/anaheim-press.html
+URL:https://premiereanaheimshow.com/en/show-info/anaheim-press.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-sync-summit-ai-sync-symposium-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:LA Sync Summit & AI + Sync Symposium 2027
+LOCATION:The Recording Club\, Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sync
+ summit.com/la2027agenda/
+URL:https://syncsummit.com/la2027agenda/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:md-m-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:MD&M West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ mdmwest.com/
+URL:https://www.mdmwest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brand-innovators-sports-culture-summit-2027-super-bowl-week@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:Brand Innovators Sports & Culture Summit 2027 (Super Bowl Week)
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://bran
+ d-innovators.com/events/sports-marketing-summit-during-super-bowl-week-la-
+ 27/
+URL:https://brand-innovators.com/events/sports-marketing-summit-during-supe
+ r-bowl-week-la-27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ipawealth-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:IPAWealth 2027
+LOCATION:VEA Newport Beach\, Newport Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ ipa.com/events/wealth/2027
+URL:https://www.ipa.com/events/wealth/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adweek-marketing-vanguard-inspiration-excursion-the-big-game-2027@lowob
+ .com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Adweek Marketing Vanguard Inspiration Excursion: The Big Game 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://even
+ t.adweek.com/mvie_thebiggame
+URL:https://event.adweek.com/mvie_thebiggame
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Open Source Forum 2027
+LOCATION:Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/aswf-open-source-forum/
+URL:https://events.linuxfoundation.org/aswf-open-source-forum/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:california-lawyers-association-2027-annual-privacy-ai-summit@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+SUMMARY:California Lawyers Association 2027 Annual Privacy + AI Summit
+LOCATION:UCLA Luskin Conference Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cala
+ wyers.org/2027-annual-privacy-ai-summit/
+URL:https://calawyers.org/2027-annual-privacy-ai-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-california-retail-cre-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Southern California Retail CRE Summit 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bisnow.com/events/los-angeles/retail/southern-california-retail-10763
+URL:https://www.bisnow.com/events/los-angeles/retail/southern-california-re
+ tail-10763
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucla-anderson-pulse-entertainment-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:UCLA Anderson Pulse Entertainment Conference 2027
+LOCATION:UCLA Anderson\, Korn Hall\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://ande
+ rson.ucla.edu/about/centers/media-entertainment-and-sports/events-and-prog
+ rams/pulse-conference
+URL:https://anderson.ucla.edu/about/centers/media-entertainment-and-sports/
+ events-and-programs/pulse-conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-luxe-pack-in-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:MakeUp + LUXE PACK in Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/makeup-luxe-pack-in-los-angeles-2027
+URL:https://www.laconventioncenter.com/events/detail/makeup-luxe-pack-in-lo
+ s-angeles-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-textile-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:LA Textile Show 2027
+LOCATION:California Market Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cali
+ forniamarketcenter.com/latextileshow
+URL:https://californiamarketcenter.com/latextileshow
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:natural-products-expo-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:Natural Products Expo West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ expowest.com/
+URL:https://www.expowest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mayer-brown-brand-management-and-licensing-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Mayer Brown Brand Management and Licensing Summit 2027
+LOCATION:Mayer Brown LA office\, 333 S. Grand Ave\, 47th Floor\, Los Angele
+ s\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ mayerbrown.com/en/insights/events/2027/03/2027-brand-management-and-licens
+ ing-summit
+URL:https://www.mayerbrown.com/en/insights/events/2027/03/2027-brand-manage
+ ment-and-licensing-summit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ofc-conference-and-exhibition-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270312
+SUMMARY:OFC Conference and Exhibition 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/ofc-2027
+URL:https://www.laconventioncenter.com/events/detail/ofc-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-multifamily-affordable-housing-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Los Angeles Multifamily & Affordable Housing Summit 2027
+LOCATION:Omni Hotel and Resort Los Angeles\, Los Angeles\, CA\, United Stat
+ es
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bisnow.com/events/los-angeles/multifamily/multifamily-affordable-10764
+URL:https://www.bisnow.com/events/los-angeles/multifamily/multifamily-affor
+ dable-10764
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sbmt-24th-annual-neurotech-convention@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270318
+SUMMARY:SBMT 24th Annual Neurotech Convention
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/sbmt-world-congress-2027
+URL:https://www.laconventioncenter.com/events/detail/sbmt-world-congress-20
+ 27
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-california-k-12-school-real-estate-facilities-summit-2027@lowo
+ b.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Southern California K-12 School Real Estate & Facilities Summit 202
+ 7
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bisnow.com/events/los-angeles/student-housing/socal-k-12-real-estate-10765
+URL:https://www.bisnow.com/events/los-angeles/student-housing/socal-k-12-re
+ al-estate-10765
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:income-property-management-expo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Income Property Management Expo 2027
+LOCATION:Pasadena Convention Center\, Pasadena\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://memb
+ ers.aagla.org/events/income-property-management-expo-2027
+URL:https://members.aagla.org/events/income-property-management-expo-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:musexpo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270325
+SUMMARY:MUSEXPO 2027
+LOCATION:Castaway\, Burbank\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://muse
+ xpo.net/
+URL:https://musexpo.net/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:futurecon-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:FutureCon Los Angeles 2027
+LOCATION:Hilton Los Angeles Culver City\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ futureconevents.com/events/los-angeles-ca-2027
+URL:https://www.futureconevents.com/events/los-angeles-ca-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:social-media-marketing-world-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270404
+SUMMARY:Social Media Marketing World 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ socialmediaexaminer.com/smmworld/
+URL:https://www.socialmediaexaminer.com/smmworld/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:star-wars-celebration-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Star Wars Celebration 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/star-wars-celebration-2027
+URL:https://www.laconventioncenter.com/events/detail/star-wars-celebration-
+ 2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scale-24x-southern-california-linux-expo@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:SCaLE 24x (Southern California Linux Expo)
+LOCATION:Pasadena Convention Center\, Pasadena\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ socallinuxexpo.org/
+URL:https://www.socallinuxexpo.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:DigiMarCon West 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:infraday-california-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Infraday California 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ infraday.com/california
+URL:https://www.infraday.com/california
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toy-association-la-spring-preview-market-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270424
+SUMMARY:Toy Association LA Spring Preview Market Week 2027
+LOCATION:The Toy Building\, 101 Continental Blvd\, El Segundo\, CA\, United
+  States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ toyassociation.org/ta/toys/events/toy-building.aspx
+URL:https://www.toyassociation.org/ta/toys/events/toy-building.aspx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afroanimation-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270425
+SUMMARY:AfroAnimation Summit 2027
+LOCATION:Burbank\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ afroanimation.com/
+URL:https://www.afroanimation.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beverage-forum-flagship-edition-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Beverage Forum Flagship Edition 2027
+LOCATION:Manhattan Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://beve
+ rageforum.com/
+URL:https://beverageforum.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acg-los-angeles-state-of-private-equity-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:ACG Los Angeles State of Private Equity 2027
+LOCATION:Regent Santa Monica\, Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/node/162424
+URL:https://www.acg.org/node/162424
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:milken-institute-global-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270506
+SUMMARY:Milken Institute Global Conference 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://milk
+ eninstitute.org/events
+URL:https://milkeninstitute.org/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:california-hr-conference-cahr27@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270513
+SUMMARY:California HR Conference (CAHR27)
+LOCATION:Hilton Anaheim\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cahr
+ conference.org/
+URL:https://cahrconference.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:real-estate-cfo-coo-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:Real Estate CFO & COO West 2027
+LOCATION:Waldorf Astoria Monarch Beach Resort & Spa\, Dana Point\, CA\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/imn-cfo-west/networking-opportunities/
+URL:https://informaconnect.com/imn-cfo-west/networking-opportunities/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evanta-southern-california-ciso-executive-summit-may-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Evanta Southern California CISO Executive Summit (May 2027)
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/ciso/southern-california/southern-california-ciso-executive-sum
+ mit-8516
+URL:https://www.evanta.com/ciso/southern-california/southern-california-cis
+ o-executive-summit-8516
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evanta-southern-california-cio-executive-summit-may-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Evanta Southern California CIO Executive Summit (May 2027)
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/cio/southern-california/southern-california-cio-executive-summi
+ t-8478
+URL:https://www.evanta.com/cio/southern-california/southern-california-cio-
+ executive-summit-8478
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pycon-us-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:PyCon US 2027
+LOCATION:Long Beach Convention and Entertainment Center\, Long Beach\, CA\,
+  United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://us.p
+ ycon.org/2027/
+URL:https://us.pycon.org/2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-career-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:Los Angeles Career Forum 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/los-angeles-career-forum-2027
+URL:https://www.laconventioncenter.com/events/detail/los-angeles-career-for
+ um-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesbeat-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270519
+SUMMARY:GamesBeat Summit 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.gamesbeat.com/
+URL:https://events.gamesbeat.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:imcx-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:IMCX 2027 (Influencer Marketing Conference and Expo)
+LOCATION:Broadway Civic Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ influencermarketingexpo.com/
+URL:https://www.influencermarketingexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:verdexchange-conference-2027-vx2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270526
+SUMMARY:VerdeXchange Conference 2027 (VX2027)
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ verdexchange.org/
+URL:https://www.verdexchange.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cleanpower-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:CLEANPOWER 2027
+LOCATION:Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://clea
+ npower.org/events/cleanpower-2027/
+URL:https://cleanpower.org/events/cleanpower-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:international-space-development-conference-isdc-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:International Space Development Conference (ISDC) 2027
+LOCATION:Sheraton Gateway Los Angeles Hotel\, Los Angeles\, CA\, United Sta
+ tes
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://isdc
+ .nss.org/
+URL:https://isdc.nss.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nafsa-annual-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:NAFSA Annual Conference 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/nafsa-association-of-international-ed
+ ucators-annual-conference
+URL:https://www.laconventioncenter.com/events/detail/nafsa-association-of-i
+ nternational-educators-annual-conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:family-office-forum-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:Family Office Forum Los Angeles 2027
+LOCATION:The Maybourne Beverly Hills\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ prestelandpartner.com/
+URL:https://www.prestelandpartner.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:family-office-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270605
+SUMMARY:Family Office West 2027
+LOCATION:Waldorf Astoria Monarch Beach Resort\, Dana Point\, CA\, United St
+ ates
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/family-office-west/
+URL:https://informaconnect.com/family-office-west/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cine-gear-expo-la-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270606
+SUMMARY:Cine Gear Expo LA 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ cinegearexpo.com/
+URL:https://www.cinegearexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pharmasug-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270610
+SUMMARY:PharmaSUG 2027
+LOCATION:Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ pharmasug.org/
+URL:https://www.pharmasug.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270619
+SUMMARY:SIGMOD/PODS 2027
+LOCATION:Huntington Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://2027
+ .sigmod.org/
+URL:https://2027.sigmod.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:awe-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:AWE USA 2027
+LOCATION:Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ awexr.com/usa-2027
+URL:https://www.awexr.com/usa-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:space-tech-expo-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Space Tech Expo USA 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ spacetechexpo.com/
+URL:https://www.spacetechexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nbj-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270730
+SUMMARY:NBJ Summit 2027
+LOCATION:Terranea Resort\, Rancho Palos Verdes\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ nbjsummit.com/
+URL:https://www.nbjsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:futurecon-orange-county-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:FutureCon Orange County 2027
+LOCATION:Embassy Suites by Hilton Anaheim-South\, Anaheim\, CA\, United Sta
+ tes
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ futureconevents.com/events/orange-county-ca-2027
+URL:https://www.futureconevents.com/events/orange-county-ca-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siggraph-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270813
+SUMMARY:SIGGRAPH 2027
+LOCATION:Anaheim Convention Center\, 800 West Katella Avenue\, Anaheim\, CA
+  92802\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://s202
+ 7.siggraph.org/
+URL:https://s2027.siggraph.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coffee-fest-pasadena-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
+SUMMARY:Coffee Fest Pasadena 2027
+LOCATION:Pasadena Convention Center\, Pasadena\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ coffeefest.com/
+URL:https://www.coffeefest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ices-long-beach-international-congress-of-esthetics-and-spa-2027@lowob.
+ com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270824
+SUMMARY:ICES Long Beach (International Congress of Esthetics and Spa) 2027
+LOCATION:Long Beach Convention Center\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://skin
+ careshows.com/longbeach-ices/
+URL:https://skincareshows.com/longbeach-ices/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:connect-marketplace-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:Connect Marketplace 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/connect-marketplace/how-to-attend/
+URL:https://informaconnect.com/connect-marketplace/how-to-attend/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:california-restaurant-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270915
+SUMMARY:California Restaurant Show 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ californiarestaurantshow.com/
+URL:https://www.californiarestaurantshow.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-tech-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270920
+SUMMARY:LA Tech Week 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ tech-week.com/calendar
+URL:https://www.tech-week.com/calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superreturn-us-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270915
+SUMMARY:SuperReturn US West 2027
+LOCATION:Four Seasons Beverly Hills\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/superreturn-uswest/
+URL:https://informaconnect.com/superreturn-uswest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toy-association-la-fall-preview-market-weeks-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270925
+SUMMARY:Toy Association LA Fall Preview Market Weeks 2027
+LOCATION:The Toy Building\, 101 Continental Blvd\, El Segundo\, CA\, United
+  States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ toyassociation.org/ta/toys/events/toy-building.aspx
+URL:https://www.toyassociation.org/ta/toys/events/toy-building.aspx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:starwest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270925
+SUMMARY:STARWEST 2027
+LOCATION:Disneyland Hotel\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://star
+ westconf.com/
+URL:https://starwestconf.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ambition-2027-a-curated-startup-summit@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Ambition 2027: A Curated Startup Summit
+LOCATION:Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://luma
+ .com/ambition2027
+URL:https://luma.com/ambition2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:create-cultivate-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:Create & Cultivate Festival 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ createcultivate.com/
+URL:https://www.createcultivate.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-media-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:ANA Media Conference 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ ana.net/conference/index
+URL:https://www.ana.net/conference/index
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:embedded-world-north-america-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271015
+SUMMARY:embedded world North America 2027
+LOCATION:Long Beach Convention Center\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ embedded-world-na.com/
+URL:https://www.embedded-world-na.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:camx-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:CAMX 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ thecamx.org/
+URL:https://www.thecamx.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ria-edge-orange-county-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:RIA Edge Orange County 2027
+LOCATION:Waldorf Astoria Monarch Beach\, Dana Point\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/ria-edge-orange-county/
+URL:https://informaconnect.com/ria-edge-orange-county/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:small-business-expo-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Small Business Expo Los Angeles 2027
+LOCATION:Pasadena Convention Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ thesmallbusinessexpo.com/city/los-angeles/
+URL:https://www.thesmallbusinessexpo.com/city/los-angeles/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:build-expo-usa-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Build Expo USA Los Angeles 2027
+LOCATION:Los Angeles Convention Center (South Hall G)\, Los Angeles\, CA\, 
+ United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ buildexpousa.com/
+URL:https://www.buildexpousa.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elevate-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271111
+SUMMARY:ELEVATE 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ landscapeprofessionals.org/elevate
+URL:https://www.landscapeprofessionals.org/elevate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-orange-county-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:DigiMarCon Orange County 2027
+LOCATION:Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ digimarcon.com/california
+URL:https://www.digimarcon.com/california
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evanta-southern-california-ciso-executive-summit-november-2027@lowob.co
+ m
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Evanta Southern California CISO Executive Summit (November 2027)
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/ciso/southern-california/southern-california-ciso-executive-sum
+ mit-8477
+URL:https://www.evanta.com/ciso/southern-california/southern-california-cis
+ o-executive-summit-8477
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-california-chro-community-executive-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Southern California CHRO Community Executive Summit 2027
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/chro/southern-california/southern-california-chro-executive-sum
+ mit-9606
+URL:https://www.evanta.com/chro/southern-california/southern-california-chr
+ o-executive-summit-9606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evanta-southern-california-cio-executive-summit-december-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Evanta Southern California CIO Executive Summit (December 2027)
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/cio/southern-california/southern-california-cio-executive-summi
+ t-8507
+URL:https://www.evanta.com/cio/southern-california/southern-california-cio-
+ executive-summit-8507
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nosh-live-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271204
+SUMMARY:Nosh Live 2027
+LOCATION:Marina del Rey\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ nosh.com/events/noshlive
+URL:https://www.nosh.com/events/noshlive
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bevnet-live-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271208
+SUMMARY:BevNET Live Los Angeles 2027
+LOCATION:Marina del Rey\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bevnet.com/events/bevnetlivela2027/home
+URL:https://www.bevnet.com/events/bevnetlivela2027/home
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brewbound-live-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271210
+SUMMARY:Brewbound Live Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ brewbound.com/events/brewboundlive2027/home
+URL:https://www.brewbound.com/events/brewboundlive2027/home
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-28-google-cloud-next-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Google Cloud Next '27: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-28-google-cloud-next-2027-early-price
+DESCRIPTION:Full conference pass: $1\,099 through January 28\, 2027\, then $1\,699 from January 29 to March 11\, 2027 and $2\,299 from March 12 to April 11\, 2027.
+END:VEVENT
+END:VCALENDAR

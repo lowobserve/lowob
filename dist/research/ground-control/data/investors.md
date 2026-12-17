@@ -1,6 +1,6 @@
-# groundcontrol investors data (256 firms)
+# groundcontrol investors data (270 firms)
 
-Generated 2026-12-15. License CC BY 4.0. Cite as: Source: groundcontrol by lowob, with a link to the record.
+Generated 2026-12-16. License CC BY 4.0. Cite as: Source: groundcontrol by lowob, with a link to the record.
 
 Each record reports what the firm publishes about itself. Not investment advice and not a rating of any firm.
 
@@ -279,6 +279,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - website: https://www.anthemis.com/
 - checked: 2026-12-15
 
+## Anthropic
+
+- id: anthropic
+- type: ai-lab; status: active
+- markets: ai
+- stages: not published
+- latest fund: not published
+- thesis: An AI lab set up as a public benefit corporation, not an investment firm. It works with Menlo Ventures on the Anthology Fund, which backs AI infrastructure, applications, consumer products and safety tools.
+- current read: In October 2026 a press report named Anthropic in Rocker's $12.85 million round, led by Greycroft. Compute Desk lists Anthropic's venture arm among its backers, without saying when it invested.
+- leadership: Dario Amodei (Chief Executive Officer and Co-Founder); Daniela Amodei (Co-founder and President)
+- website: https://www.anthropic.com
+- checked: 2026-12-15
+
 ## Antler
 
 - id: antler
@@ -368,6 +381,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - current read: Balderton invests from its 2024 funds, $1.3 billion in total across an early stage fund and a growth fund. The firm says its team has 65 members across Europe. Its 2026 deals include Lovable and The Exploration Company.
 - leadership: Bernard Liautaud (Managing Partner); Luca Bocchio (Partner); Phil Chambers (Partner); Suranga Chandratillake (Partner); Rob Moffat (Partner); James Wise (Partner)
 - website: https://www.balderton.com
+- checked: 2026-12-15
+
+## Base10 Partners
+
+- id: base10
+- type: independent; status: active
+- markets: fintech, ai
+- stages: seed, series-a, series-b
+- latest fund: New capital closed during 2025 850000000 USD 2026-06-11
+- thesis: Backs founders from seed to Series B who use AI and automation in everyday industries.
+- current read: Base10 led Casap's $56 million Series B in November 2026, per a press report. In September it co-led Destro AI's $8 million seed round with Bonfire Ventures. In June it announced $850 million in new capital.
+- leadership: Adeyemi Ajao (Co-founder and Managing Partner)
+- website: https://www.base10.vc
 - checked: 2026-12-15
 
 ## Basis Set Ventures
@@ -589,6 +615,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - current read: Canary launched its $150 million fourth fund in February 2026, its largest so far, with BNDES, IDB and IFC among investors. It led a seed round in Revena, which builds AI for hospitals, and a pre-seed round in Bull. It invested in 10 companies in 2025.
 - leadership: Florian Hagenbuch (General Partner)
 - website: https://www.canary.com.br/
+- checked: 2026-12-15
+
+## CapitalG
+
+- id: capitalg
+- type: corporate; status: active
+- markets: ai, fintech
+- stages: growth
+- latest fund: not published
+- thesis: Alphabet's independent growth fund keeps a deliberately small portfolio and connects its companies with people across Google.
+- current read: CapitalG led LangChain's $300 million Series C in November 2026 and co-led Bedrock Robotics' $600 million Series C in October, per press reports. It also joined the $5 billion Series C of Isomorphic Labs in November as an existing investor.
+- leadership: Laela Sturdy (Managing Partner); Jill Chase (General Partner); Gene Frantz (General Partner); James Luo (General Partner); Alex Nichols (General Partner); Derek Zanutto (General Partner); Jane Alexander (Partner); Mo Jomaa (Partner)
+- website: https://capitalg.com
 - checked: 2026-12-15
 
 ## Castle Island Ventures
@@ -1358,6 +1397,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - website: https://www.generalcatalyst.com
 - checked: 2026-12-15
 
+## GIC
+
+- id: gic
+- type: sovereign; status: active
+- markets: fintech
+- stages: not published
+- latest fund: not published
+- thesis: Singapore's sovereign wealth fund manages most of the government's financial assets. Its job is to protect and grow their international buying power over the long term.
+- current read: GIC joined Monzo's round of nearly $500 million, announced on December 14, 2026 and led by D. E. Shaw Ventures. In October 2026 it led a Wealthsimple round of up to C$425 million, counting new and existing shares. Press reports also name it in LangChain's Series C in November and Jeeves' Series C-1 in October.
+- leadership: Lim Chow Kiat (Chief Executive Officer); Bryan Yeo (Group Chief Investment Officer); Sam Kim (Chief Operating Officer and Director, Investment Insights Group); Liew Tzu Mi (Deputy Group Chief Investment Officer and Director, Portfolio Execution & Solutions Group); Choo Yong Cheen (Deputy Group Chief Investment Officer and Chief Investment Officer, Private Equity); Boon Chin Hau (Chief Investment Officer, Infrastructure); Mark Ong (Chief Investment Officer, Public Equities)
+- website: https://www.gic.com.sg
+- checked: 2026-12-15
+
 ## Goodwater Capital
 
 - id: goodwater-capital
@@ -1395,6 +1447,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - current read: Greenfield added more than a dozen companies to its portfolio page in 2026, including Brahma, peaq, Self, ShopAgentic, Dapper Labs and Yield Guild Games. The additions lean to DeFi, identity, agent commerce and consumer crypto. It now operates under the Greenfield Capital name.
 - leadership: Jascha Samadi (Founding Partner); Sebastian Blum (Founding Partner); Andrzej Dzius (Partner and Chief Technology Officer); Christian Zimmermann (Partner and Chief Operating Officer)
 - website: https://greenfieldcapital.com
+- checked: 2026-12-15
+
+## Greenoaks
+
+- id: greenoaks
+- type: independent; status: active
+- markets: ai
+- stages: not published
+- latest fund: not published
+- thesis: Makes a small number of long-term investments in founders and their companies.
+- current read: In November 2026 Greenoaks co-led Sierra's $1.75 billion Series F with Lightspeed, and the $5 billion Series C of Isomorphic Labs with Sequoia Capital. It also joined Payhawk's $280 million Series C.
+- leadership: Neil Mehta (Managing Partner)
+- website: https://www.greenoaks.com
 - checked: 2026-12-15
 
 ## Greycroft
@@ -2086,6 +2151,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - website: https://menlovc.com
 - checked: 2026-12-15
 
+## MGX
+
+- id: mgx
+- type: multi-strategy; status: active
+- markets: ai
+- stages: not published
+- latest fund: not published
+- thesis: An Abu Dhabi investor in AI and advanced technology. Its launch plan covers data centers and networks, chips, and AI models, software and uses such as life sciences and robotics.
+- current read: MGX joined the $5 billion Series C of Isomorphic Labs in November 2026. In August it took part in a $5 billion round for Databricks. In July it closed the purchase of Aligned Data Centers with partners.
+- leadership: Sheikh Tahnoon bin Zayed Al Nahyan (Chairman); Khaldoon Al Mubarak (Vice Chairman); Ahmed Yahia Al Idrissi (Managing Director, Chief Executive Officer & Investment Committee Chairman); Ali Osman (Chief Investment Officer, Artificial Intelligence); Dr. Guy Harmelin (Chief Investment Officer, Advanced Technology); Omar Alismail (Chief Investment Officer, Semiconductors & Infrastructure)
+- website: https://mgx.ae
+- checked: 2026-12-15
+
 ## monashees
 
 - id: monashees
@@ -2136,6 +2214,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - current read: Multicoin's 2026 deals include a $5 million investment in Proto in December. It also led a $4 million seed round in Birch Hill in October. Mason Nystrom joined as an Investment Partner in October. The firm held its ninth annual summit in 2026.
 - leadership: Mason Nystrom (Investment Partner); Spencer Applebaum (Investment Partner); Shayon Sengupta (Investment Partner)
 - website: https://multicoin.capital
+- checked: 2026-12-15
+
+## NEA
+
+- id: nea
+- type: independent; status: active
+- markets: ai, fintech
+- stages: seed, series-a, series-b, growth
+- latest fund: Early-stage and venture growth funds (two funds) 6200000000 USD 2023-01-26
+- thesis: Invests in technology and healthcare companies at every stage, from the first idea through to a public listing.
+- current read: NEA joined a $110 million round for AI startup Noeri in November 2026 and led Spiko's $90 million Series B in October. Its latest confirmed funds closed in January 2023, at about $6.2 billion across two funds. A Nebraska state memo from November 2025 said it was raising another, NEA 19.
+- leadership: Scott Sandell (Executive Chairman & Chief Investment Officer); Tony Florence (Co-CEO); Mohamad Makhzoumi (Co-CEO); Ali Behbahani (Partner, Co-Head of Healthcare); Paul Walker (Partner, Co-Head of Healthcare); Rick Yang (Partner, Head of Technology); Philip Chopin (Managing Director, Head of Europe); Lila Tretikov (Partner, Head of AI Strategy)
+- website: https://www.nea.com
 - checked: 2026-12-15
 
 ## Neo
@@ -2253,6 +2344,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - current read: Obvious Ventures announced a fifth fund of more than $360 million in January 2026 for early-stage companies in planetary, human and economic health. Its portfolio page lists seven 2026 additions, several of them AI and robotics companies, such as Humble Robotics, Boltz and Gray Swan.
 - leadership: James Joaquin (Co-Founder & Managing Director); Vishal Vasishth (Co-Founder & Managing Director); Andrew Beebe (Managing Director); Kahini Shah (Partner); Rohan Ganesh (Partner); Mo Islam (Partner)
 - website: https://obvious.com
+- checked: 2026-12-15
+
+## OpenAI Startup Fund
+
+- id: openai-startup-fund
+- type: ai-lab; status: active
+- markets: ai
+- stages: not published
+- latest fund: OpenAI Startup Fund 175000000 USD
+- thesis: Backs early-stage startups using AI in areas such as healthcare, law, education, energy and science.
+- current read: The fund co-led Coherence Neuro's $45 million Series A with Founders Fund in October 2026, per a press report. Its site now gives its size as $175 million, up from $100 million in 2022.
+- leadership: pending
+- website: https://openai.fund
 - checked: 2026-12-15
 
 ## Openspace Ventures
@@ -2931,6 +3035,19 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - website: https://www.standardvc.com
 - checked: 2026-12-15
 
+## Stripe
+
+- id: stripe
+- type: corporate; status: active
+- markets: fintech
+- stages: not published
+- latest fund: not published
+- thesis: A payments company, not an investment firm. When it led a round for Step in 2019, it said it wanted to remove barriers to commerce and widen access to the economy.
+- current read: A press report names Stripe as an investor in Rocker's $12.85 million round in October 2026, led by Greycroft. The other investments confirmed here are from 2019, in Step and Rapyd.
+- leadership: Patrick Collison (Cofounder and CEO); John Collison (Cofounder and President); Will Gaybrick (President, Technology and Business); Steffan Tomlinson (Chief Financial Officer)
+- website: https://stripe.com
+- checked: 2026-12-15
+
 ## Susa Ventures
 
 - id: susa-ventures
@@ -2968,6 +3085,45 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - current read: Techstars now invests $220,000 per accelerator company through a SAFE plus a 5% equity agreement. Its 2026 newsroom shows a steady run of cohorts, from Tokyo to Amsterdam's ABN AMRO fintech accelerator, plus a growing Founder Catalyst pre-accelerator. No new fund announcement appears in its 2026 newsroom.
 - leadership: pending
 - website: https://www.techstars.com
+- checked: 2026-12-15
+
+## Temasek
+
+- id: temasek
+- type: sovereign; status: active
+- markets: ai
+- stages: not published
+- latest fund: not published
+- thesis: Singapore's state-owned investment company plans to raise AI from about 6 percent of its portfolio to as much as 15 percent by its 2031 financial year. Its AI targets run from energy and chips to models and software.
+- current read: Temasek reported a portfolio of S$518 billion at March 31, 2026. It put S$51 billion into investments that year and sold S$31 billion. In November 2026 it joined the $5 billion Series C of Isomorphic Labs as an existing investor.
+- leadership: Dilhan Pillay Sandrasegara (Chief Executive Officer, Temasek Holdings); Chia Song Hwee (Chief Executive Officer, Temasek Global Investments); Rohit Sipahimalani (Chief Investment Officer, Temasek International); Nagi Hamiyeh (President, Temasek Global Investments); Png Chin Yee (President, Temasek Singapore); Jane Atherton (Head, North America); Ralph Berg (Head, Europe); Teo Chee Hean (Chairman, Temasek Holdings)
+- website: https://www.temasek.com.sg
+- checked: 2026-12-15
+
+## Tencent
+
+- id: tencent
+- type: corporate; status: active
+- markets: fintech, media-commerce-consumer
+- stages: not published
+- latest fund: not published
+- thesis: A Chinese internet and technology company, not an investment firm. It runs Weixin and QQ and sells advertising, fintech and business services.
+- current read: Tencent joined Sarwa's $40 million Series C as a new investor in December 2026. In September 2026 it led Circle Games' $25 million Series A.
+- leadership: Ma Huateng (Chairman and CEO)
+- website: https://www.tencent.com
+- checked: 2026-12-15
+
+## Tether
+
+- id: tether
+- type: corporate; status: active
+- markets: web3, ai, fintech
+- stages: not published
+- latest fund: not published
+- thesis: The stablecoin issuer invests its own profits and spare reserves through Tether Capital. Stated areas include AI, financial services, energy, biotechnology, education and digital media.
+- current read: Tether announced a planned strategic investment in Ethena Labs on December 8, 2026. On October 15, 2026 Tether Capital announced a strategic investment in AIsa, an AI payments company, without giving the amount.
+- leadership: pending
+- website: https://tether.io
 - checked: 2026-12-15
 
 ## Theory Ventures
@@ -3111,6 +3267,32 @@ Files: [investors.json](investors.json) · [investors.csv](investors.csv)
 - current read: TTV closed Fund VI at US$250 million in March 2023 and backs early-stage fintech from Atlanta. Its 2026 deals include Anchorbase in June, Cashboard in July and Outmarket in September. It says it has 75 or more active portfolio companies.
 - leadership: Gardiner Garrard (Co-Founder and Managing Partner); Tom Smith (Co-Founder and Strategic Advisor); Mary Dressler (Partner); Sean Banks (Partner); Lynne Laube (Operating Partner)
 - website: https://www.ttvcapital.com/
+- checked: 2026-12-15
+
+## UK Sovereign AI Fund
+
+- id: uk-sovereign-ai-fund
+- type: sovereign; status: active
+- markets: ai
+- stages: pre-seed, seed, series-a, series-b, growth
+- latest fund: Sovereign AI 600000000 GBP
+- thesis: The UK government's venture fund for British AI startups. It invests directly in UK companies at the early and growth stages and adds public computing power, visas and data.
+- current read: In November 2026 the fund joined Agon's $70 million Series A, the $5 billion Series C of Isomorphic Labs and Fractile's $720 million Series C. Its first equity investment, in Callosum, was announced in April 2026.
+- leadership: James Wise (Chair of the Sovereign AI Unit)
+- website: https://www.sovereignai.gov.uk/
+- checked: 2026-12-15
+
+## Union Square Ventures
+
+- id: union-square-ventures
+- type: independent; status: active
+- markets: ai
+- stages: not published
+- latest fund: New funds announced October 2026 900000000 USD 2026-10-08
+- thesis: A generalist partnership. Its October 2026 note names three areas of interest: AI applications, data from the physical world such as robotics and sensors, and tools for trust, security and cost. Energy is also part of the core fund.
+- current read: USV announced $900 million in new funds on October 8, 2026. It is folding its energy investing into the core fund and says it can now lead more rounds. The same note named Michael Mignano as a new general partner.
+- leadership: Fred Wilson (Partner); Brad Burnham (Partner); Andy Weissman (Partner); John Buttrick (Partner); Michael Mignano (Partner); Nick Grossman (Partner); Rebecca Kaden (Partner); Nikhil Raman (Investment Partner); Jared Hecht (Venture Partner); Scott Belsky (Product Partner)
+- website: https://www.usv.com
 - checked: 2026-12-15
 
 ## Unusual Ventures

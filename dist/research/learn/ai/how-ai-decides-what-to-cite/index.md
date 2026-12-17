@@ -141,4 +141,4 @@ Going deeper: [How AI answer engines choose sources](https://lowob.com/research/
 
 Free first step: the [AI visibility check](https://lowob.com/voice/ai-visibility/) turns ten buyer questions into mention, citation and recommendation rates.
 
-Want AI answers to name your business? **lowob** VOICE Placements, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
+Want AI answers to name your business? **lowob** VOICE Pitching, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)

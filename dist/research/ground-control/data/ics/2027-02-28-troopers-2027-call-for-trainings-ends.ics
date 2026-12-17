@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-28-troopers-2027-call-for-trainings-ends@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TROOPERS27: call for trainings ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-28-troopers-2027-call-for-trainings-ends
+DESCRIPTION:Event runs June 21 to 25\, 2027 in Heidelberg.
+END:VEVENT
+END:VCALENDAR

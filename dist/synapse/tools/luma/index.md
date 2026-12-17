@@ -44,7 +44,7 @@ Prices come from [Luma's pricing page](https://luma.com/pricing), checked Decemb
 
 **Who it fits:** Teams running recurring events and communities. Skip it if you need complex conference ticketing.
 
-Running side events around a conference? **lowob** VOICE Placements starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=synapse-luma)
+Running side events around a conference? **lowob** VOICE Pitching starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=synapse-luma)
 
 ## Watch-outs in Luma's terms
 
@@ -101,7 +101,7 @@ Want Luma wired into the rest of the stack? **lowob** SYNAPSE audit starting fro
 
 ### Build your 2027 stack.
 
-Ten questions, a starting stack and a 30-day plan, plus 573 tools and 93 **lowob** picks. Free, and nothing you type leaves your browser.
+Ten questions, a starting stack and a 30-day plan, with the tools **lowob** picks for each job. Free, and nothing you type leaves your browser.
 
 [Build my stack →](https://lowob.com/synapse/stack/)
 

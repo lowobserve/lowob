@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-18-world-business-forum-new-york-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:World Business Forum New York 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-18-world-business-forum-new-york-2027-early-price
+DESCRIPTION:USD 1\,790 to USD 5\,090. Individual passes are USD 2\,690 (Gold) to USD 3\,890 (Platinum) on the limited offer that runs until December 18\, 2026\; Gold drops to USD 1\,790 a person for groups of 25 or more\; the Platinum standard price is USD 5\,090.
+END:VEVENT
+END:VCALENDAR
