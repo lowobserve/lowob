@@ -230,6 +230,26 @@ class Component extends DCLogic {
     });
   }
   lrBoost(x, y, t) { const L = this.lrLock; if (!L) return 0; const d = Math.hypot(x - L.x, y - L.y), per = 5600, fin = Math.min(1, (t - (this.lrLockSince || 0)) / 1200); let b = 0; for (let k = 0; k < 2; k++) { const a = (t % per) + k * per, rr = 10 + a * 0.09, dd = (d - rr) / 55; b = Math.max(b, Math.exp(-dd * dd) * Math.exp(-a / 1600)); } const beat = Math.exp(-(t % per) / 900); b = Math.max(b, Math.exp(-(d * d) / (70 * 70)) * (0.35 + 0.65 * beat)); return b * fin; }
+  // the surface: dense round dots. They take the color of the featured piece as waves pass, and light green under the scan line
+  lrDots(ctx, t, fc, litS, SR) {
+    const N = this.lrSize < 480 ? 2100 : 4200;
+    if (!this.lrPts || this.lrPts.length !== N) { this.lrPts = []; const ga = Math.PI * (3 - Math.sqrt(5)); for (let i = 0; i < N; i++) { const y = 1 - (i + 0.5) / N * 2, r = Math.sqrt(1 - y * y), th = ga * i, h = Math.sin(i * 127.1) * 43758.5453; this.lrPts.push({ x: r * Math.cos(th), y, z: r * Math.sin(th), la: -Math.asin(y), k: Math.round(lrNorm(th + Math.PI / 2) / (Math.PI / 4)) % 8, h: h - Math.floor(h) }); } }
+    const T = this.lrT || 0, L = this.lrLock, la = this.lrLa == null ? 9 : this.lrLa, B = {}, base = this.lrSize / 736 * 0.98, age = L ? (t - (this.lrLockSince || 0)) / 1000 : 0;
+    let lx = 0, ly = 0, lz = 0; if (L) { lx = Math.cos(L.glat) * Math.cos(L.glon); ly = -Math.sin(L.glat); lz = Math.cos(L.glat) * Math.sin(L.glon); }
+    const put = (c, a, x, y, r) => { const key = c + '|' + Math.max(1, Math.min(10, Math.round(a * 10))); (B[key] || (B[key] = [])).push(x, y, r); };
+    for (const q of this.lrPts) {
+      const n = (Math.sin(q.x * 4.2 + T * 0.8) + Math.sin(q.y * 5.1 - T * 0.6 + q.z * 2) + Math.sin(q.z * 4.6 + T * 0.7 + q.x * 1.5)) / 3, hill = Math.max(0, n - 0.12);
+      const dl = L ? Math.acos(Math.max(-1, Math.min(1, q.x * lx + q.y * ly + q.z * lz))) : 9;
+      const ring = Math.exp(-Math.pow((dl - age * 0.55) / 0.16, 2)) * Math.max(0, 1 - age / 5.5), near = Math.exp(-dl * dl / 0.1);
+      const p = this.lrP(q.x * SR, q.y * SR, q.z * SR), dz = p[2] / SR, sc = Math.exp(-Math.pow((q.la - la) / 0.1, 2));
+      if (dz < 0) { if (q.h < 0.5) put('255,255,255', 0.13, p[0], p[1], base * 0.7); continue; }
+      const tint = Math.max(ring, near, q.k === litS ? 0.5 : 0, hill * 1.5 - q.h * 0.35), tw = 0.75 + 0.25 * Math.sin(t / 700 + q.h * 40);
+      if (sc > 0.35) put('57,255,20', 0.35 + 0.6 * sc, p[0], p[1], base * (1 + 0.6 * sc) * p[3]);
+      else if (tint > 0.3) put(fc, 0.35 + 0.35 * dz + 0.4 * tint, p[0], p[1], base * (1 + 0.55 * tint) * p[3]);
+      else put('255,255,255', (0.26 + 0.56 * dz) * tw, p[0], p[1], base * (0.85 + 0.25 * dz) * p[3]);
+    }
+    for (const key in B) { const [c, a] = key.split('|'), b = B[key]; ctx.fillStyle = 'rgba(' + c + ',' + a / 10 + ')'; ctx.beginPath(); for (let i = 0; i < b.length; i += 3) { ctx.moveTo(b[i] + b[i + 2], b[i + 1]); ctx.arc(b[i], b[i + 1], b[i + 2], 0, 6.2832); } ctx.fill(); }
+  }
   lrDraw(t) {
     const ctx = this.lrCtx, d = this.lrDpr, cx = this.lrCx, cy = this.lrCy, w = this.lrSize, SR = this.lrSR, step = Math.PI / 4;
     if (!ctx || !w) return;
@@ -245,7 +265,7 @@ class Component extends DCLogic {
     const L = this.lrLock, fc = (L && this.lrPicked()) ? LC_FNC[this.lrFn(L)] : '57,255,20', litS = this.lrFilter != null ? this.lrFilter : (L ? L.sector : -1);
     ctx.beginPath(); ctx.arc(cx, cy, SR, 0, Math.PI * 2); ctx.strokeStyle = 'rgba(255,255,255,0.4)'; ctx.stroke();
     this.lrLoops(ctx, false);
-    this.lrFib.forEach((q) => { const p = this.lrP(q.v[0] * SR, q.v[1] * SR, q.v[2] * SR); if (p[2] < 0) return; const dz = p[2] / SR, pb = this.lrBoost(p[0], p[1], t); ctx.fillStyle = pb > 0.06 ? 'rgba(' + fc + ',' + Math.min(0.75, 0.3 + 0.3 * pb) + ')' : q.k === litS ? 'rgba(' + fc + ',' + (0.25 + 0.5 * dz) + ')' : 'rgba(255,255,255,' + (0.3 + 0.6 * dz) + ')'; const sz = (1.55 + pb * 1.4) * p[3]; ctx.fillRect(p[0] - sz / 2, p[1] - sz / 2, sz, sz); });
+    this.lrDots(ctx, t, fc, litS, SR);
     for (let k = 0; k < 8; k++) this.lrPath(ctx, this.lrSpoke(-Math.PI / 2 + k * step + step / 2), '255,255,255', 0.3);
     if (litS >= 0) this.lrPath(ctx, this.lrSpoke(-Math.PI / 2 + litS * step), fc, 0.85, 1.4);
     ctx.font = '10px Arial,Helvetica,sans-serif'; ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
