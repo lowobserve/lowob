@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-22-forrester-b2b-summit-north-america-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Forrester B2B Summit North America 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-22-forrester-b2b-summit-north-america-2027-early-price
+DESCRIPTION:Lowest USD 1\,957 (Forrester client\, early bird through December 22\, 2026)\; highest USD 2\,995 (non-client\, standard from December 23\, 2026). Non-client early bird USD 2\,097\; client standard USD 2\,795. Team of five for the price of four from USD 7\,828.
+END:VEVENT
+END:VCALENDAR

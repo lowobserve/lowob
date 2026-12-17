@@ -112,6 +112,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cayman-crypto-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Cayman Crypto Week 2027
+LOCATION:Grand Cayman\, Cayman Islands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ccw2
+ 027.com/
+URL:https://ccw2027.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-rwa-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hong Kong RWA Week 2027
+LOCATION:Causeway Centre\; The Harbourview\, Hong Kong\, Hong Kong SAR\, Ch
+ ina
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://rwaw
+ eek.com/hongkong
+URL:https://rwaweek.com/hongkong
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ipem-wealth-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270202
@@ -122,6 +149,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ipem-market.com/\nDetails: https://lowob.com/research/ground-control/event
  s/ipem-wealth-2027/
 URL:https://lowob.com/research/ground-control/events/ipem-wealth-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketplace-risk-austin-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:Marketplace Risk Austin Conference 2027
+LOCATION:Dell Jewish Community Center\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ marketplacerisk.com/austin-conference
+URL:https://www.marketplacerisk.com/austin-conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payments-leaders-summit-uae-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Payments Leaders Summit UAE 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -151,6 +204,58 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://step
  conference.com/\nDetails: https://lowob.com/research/ground-control/events
  /step-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/step-dubai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:czech-online-expo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Czech Online Expo 2027
+LOCATION:PVA EXPO Praha\, Letňany\, Prague\, Czechia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ czechonlineexpo.cz/
+URL:https://www.czechonlineexpo.cz/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daytona-compute-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Daytona Compute 2027
+LOCATION:Chase Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ daytona.com/compute
+URL:https://www.daytona.com/compute
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eee-miami-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270206
+SUMMARY:EEE Miami 2027
+LOCATION:The Ritz-Carlton Key Biscayne\, Key Biscayne\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://eeem
+ iami.com/
+URL:https://eeemiami.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:techex-global-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:TechEx Global 2027
+LOCATION:Olympia\, London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://tech
+ exevent.com/global
+URL:https://techexevent.com/global
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -185,6 +290,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:the-financial-club-retreat-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:The Financial Club Retreat 2027 (formerly Fintech Retreat)
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fina
+ ncialclub.com/retreats
+URL:https://financialclub.com/retreats
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:acquire-or-be-acquired-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270207
@@ -196,6 +314,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  b.com/research/ground-control/events/acquire-or-be-acquired-2027/
 URL:https://lowob.com/research/ground-control/events/acquire-or-be-acquired
  -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-investing-forum-kickoff-ai-and-sports-road-to-2028@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:AI Investing Forum Kickoff: AI and Sports\, Road to 2028
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://luma
+ .com/6sa5ceaq
+URL:https://luma.com/6sa5ceaq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-anaheim-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270209
+SUMMARY:Premiere Anaheim 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://prem
+ iereanaheimshow.com/en/show-info/anaheim-press.html
+URL:https://premiereanaheimshow.com/en/show-info/anaheim-press.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -243,6 +387,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:la-sync-summit-ai-sync-symposium-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:LA Sync Summit & AI + Sync Symposium 2027
+LOCATION:The Recording Club\, Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sync
+ summit.com/la2027agenda/
+URL:https://syncsummit.com/la2027agenda/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:x402-payload-north-america@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+SUMMARY:x402 {payload} North America
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/x402-payload-north-america/
+URL:https://events.linuxfoundation.org/x402-payload-north-america/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:developerweek-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270209
@@ -282,6 +452,58 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  stateofthenet.org/\nDetails: https://lowob.com/research/ground-control/eve
  nts/state-of-the-net-2027/
 URL:https://lowob.com/research/ground-control/events/state-of-the-net-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ciso-sydney-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:CISO Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketplace-cross-border-summit-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:Marketplace & Cross-border Summit Europe 2027
+LOCATION:HUNGEXPO\, Budapest\, Hungary
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ crossbordersummit.eu/
+URL:https://www.crossbordersummit.eu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:productworld-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:ProductWorld 2027
+LOCATION:Santa Clara Convention Center\, Santa Clara\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://prod
+ uctworld.co
+URL:https://productworld.co
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:md-m-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY:MD&M West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ mdmwest.com/
+URL:https://www.mdmwest.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -327,6 +549,61 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://waic
  -cannes-festival-2027/
 URL:https://lowob.com/research/ground-control/events/world-ai-cannes-festiv
  al-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-fintech-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Bharat Fintech Summit 2027
+LOCATION:Mumbai\, India
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://bhar
+ atfintechsummit.com
+URL:https://bharatfintechsummit.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brand-innovators-sports-culture-summit-2027-super-bowl-week@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:Brand Innovators Sports & Culture Summit 2027 (Super Bowl Week)
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://bran
+ d-innovators.com/events/sports-marketing-summit-during-super-bowl-week-la-
+ 27/
+URL:https://brand-innovators.com/events/sports-marketing-summit-during-supe
+ r-bowl-week-la-27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ipawealth-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:IPAWealth 2027
+LOCATION:VEA Newport Beach\, Newport Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ ipa.com/events/wealth/2027
+URL:https://www.ipa.com/events/wealth/2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adweek-marketing-vanguard-inspiration-excursion-the-big-game-2027@lowob
+ .com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Adweek Marketing Vanguard Inspiration Excursion: The Big Game 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://even
+ t.adweek.com/mvie_thebiggame
+URL:https://event.adweek.com/mvie_thebiggame
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -421,6 +698,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:lead-generation-world-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Lead Generation World 2027
+LOCATION:Gaylord Pacific Resort & Convention Center\, Chula Vista\, San Die
+ go\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ leadgenerationworld.com/
+URL:https://www.leadgenerationworld.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ondo-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -432,6 +723,61 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://summ
  s/ondo-summit-2027/
 URL:https://lowob.com/research/ground-control/events/ondo-summit-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Open Source Forum 2027
+LOCATION:Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/aswf-open-source-forum/
+URL:https://events.linuxfoundation.org/aswf-open-source-forum/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:california-lawyers-association-2027-annual-privacy-ai-summit@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+SUMMARY:California Lawyers Association 2027 Annual Privacy + AI Summit
+LOCATION:UCLA Luskin Conference Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cala
+ wyers.org/2027-annual-privacy-ai-summit/
+URL:https://calawyers.org/2027-annual-privacy-ai-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:southern-california-retail-cre-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Southern California Retail CRE Summit 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bisnow.com/events/los-angeles/retail/southern-california-retail-10763
+URL:https://www.bisnow.com/events/los-angeles/retail/southern-california-re
+ tail-10763
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucla-anderson-pulse-entertainment-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:UCLA Anderson Pulse Entertainment Conference 2027
+LOCATION:UCLA Anderson\, Korn Hall\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://ande
+ rson.ucla.edu/about/centers/media-entertainment-and-sports/events-and-prog
+ rams/pulse-conference
+URL:https://anderson.ucla.edu/about/centers/media-entertainment-and-sports/
+ events-and-programs/pulse-conference
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -613,6 +959,59 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:data-ai-security-summit-uk-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Data\, AI & Security Summit UK 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-luxe-pack-in-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:MakeUp + LUXE PACK in Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/makeup-luxe-pack-in-los-angeles-2027
+URL:https://www.laconventioncenter.com/events/detail/makeup-luxe-pack-in-lo
+ s-angeles-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:product-led-summit-austin-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Product-Led Summit Austin 2027
+LOCATION:Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-textile-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:LA Textile Show 2027
+LOCATION:California Market Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cali
+ forniamarketcenter.com/latextileshow
+URL:https://californiamarketcenter.com/latextileshow
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nullcon-goa-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270224
@@ -623,6 +1022,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://null
  con.net/\nDetails: https://lowob.com/research/ground-control/events/nullco
  n-goa-2027/
 URL:https://lowob.com/research/ground-control/events/nullcon-goa-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:platformcon-live-day-sf-valley-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:PlatformCon Live Day: SF & Valley 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://plat
+ formcon.com
+URL:https://platformcon.com
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -653,6 +1065,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
  /events/fintech-mexico-festival-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiva
  l-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nextgen-payments-regtech-forum-malta-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:NextGen Payments & RegTech Forum Malta 2027
+LOCATION:Hilton\, St. Julians\, St. Julian's\, Malta
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://qube
+ vents.com/nextgen-payments-regtech-malta
+URL:https://qubevents.com/nextgen-payments-regtech-malta
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tradingtech-summit-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:TradingTech Summit London 2027
+LOCATION:Hilton Canary Wharf\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://a-te
+ aminsight.com/events/tradingtech-summit-london
+URL:https://a-teaminsight.com/events/tradingtech-summit-london
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

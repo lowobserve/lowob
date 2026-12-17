@@ -6,7 +6,7 @@ end: "2027-03-18"
 city: "San Jose, CA"
 venue: "San Jose McEnery Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-16"
 source_url: "https://www.nvidia.com/gtc/"
 confidence: "confirmed"
 sponsored: false
@@ -21,17 +21,17 @@ NVIDIA GTC 2027 runs March 15 to 18, 2027 in San Jose, CA, United States, at the
 
 - **Dates:** March 15 to 18, 2027 (4 days, Monday to Thursday. The FAQ gives March 14 to 18, 2027; in 2026 the Sunday before was used for full-day workshops)
 - **City:** [San Jose, CA, United States](https://lowob.com/research/ground-control/events/city/san-jose/)
-- **Venue:** San Jose McEnery Convention Center and other venues around downtown San Jose
+- **Venue:** San Jose McEnery Convention Center
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** NVIDIA
 - **Format:** Conference (Hybrid, with in-person and virtual options; registration is required for both; minimum in-person age 18 ([GTC 2027 FAQ](https://www.nvidia.com/en-zz/gtc/faq/)))
 - **Audience mix:** Developers, researchers and business leaders, organizer says (NVIDIA gives no 2027 attendance figure; its page says GTC draws "thousands" ([nvidia.com](https://www.nvidia.com/gtc/)))
 - **Official housing:** EventSphere, which the FAQ calls the only official housing provider (([GTC 2027 FAQ](https://www.nvidia.com/en-zz/gtc/faq/)))
-- **Ticket price:** Not published. Registration was not open on December 14, 2026; the main page offers a "Notify Me" sign-up (read December 14, 2026)
+- **Ticket price:** USD 820 to 2,525 (Source: [nvidia.com](https://www.nvidia.com/gtc/), checked December 16, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (AI, accelerated computing, developers)
 - **Official site:** [nvidia.com](https://www.nvidia.com/gtc/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.nvidia.com/gtc/). Also read: [nvidia.com](https://www.nvidia.com/en-us/gtc/faq/)
+Last checked December 16, 2026. Source: [organizer page](https://www.nvidia.com/gtc/). Also read: [nvidia.com](https://www.nvidia.com/en-us/gtc/faq/)
 
 ## Who goes
 
@@ -43,7 +43,7 @@ From the ranked lists: [why it ranks in AI Infrastructure and Developer Events 2
 
 The dates are confirmed on the organizer's own page.
 
-Early pricing, speaker and exhibitor deadlines: Not published.
+Early-bird deadline: January 15, 2027. Speaker and exhibitor deadlines: Not published.
 
 ### Alongside it
 
@@ -71,13 +71,13 @@ GTC is NVIDIA's annual developer conference and the place where the AI infrastru
 
 ## What it costs
 
-NVIDIA had not published GTC 2027 prices on December 14, 2026; the FAQ said registration "will launch later this fall." For a sense of the structure, the 2026 pricing page listed in-person Conference passes (four days or one day), Exhibits Only passes, Sunday Full-Day Workshops, a virtual Digital Only pass and optional training labs, but showed no prices when read. In 2026 a $50 cancellation fee applied before the refund cutoff, and no refunds after it.
+NVIDIA lists GTC 2027 passes from $820 to $2,525, with an early-bird deadline of January 15, 2027. For a sense of the structure, the 2026 pricing page listed in-person Conference passes (four days or one day), Exhibits Only passes, Sunday Full-Day Workshops, a virtual Digital Only pass and optional training labs. In 2026 a $50 cancellation fee applied before the refund cutoff, and no refunds after it.
 
-Checked December 14, 2026. Source: [GTC 2027 FAQ](https://www.nvidia.com/en-zz/gtc/faq/), [2026 pricing page](https://www.nvidia.com/gtc/pricing), [GTC page](https://www.nvidia.com/gtc/)
+Checked December 16, 2026. Source: [GTC 2027 FAQ](https://www.nvidia.com/en-zz/gtc/faq/), [2026 pricing page](https://www.nvidia.com/gtc/pricing), [GTC page](https://www.nvidia.com/gtc/)
 
 ### All-in budget for one person (estimate)
 
-- **Pass:** Not yet published (add the Conference pass rate when registration opens)
+- **Pass:** $820 to $2,525 (the listed range; use the rate for the pass you need)
 - **Hotel:** $1,050 (3 nights at an assumed $350 a night in downtown San Jose in GTC week, when the small hotel stock fills early; check live rates and the EventSphere block)
 - **Flight:** $450 (assumed domestic US economy round trip to San Jose; check live fares)
 - **Total:** $1,500 plus the pass ($1,050 + $450. An estimate, not a quote)
@@ -100,7 +100,7 @@ Checked December 14, 2026. Source: [sponsors page](https://www.nvidia.com/gtc/sp
 
 ### Before
 
-- Register as soon as registration opens and book the hotel through the official provider; San Jose fills fast.
+- Register before the early-bird deadline on January 15, 2027 and book the hotel through the official provider; San Jose fills fast.
 - Book partner and customer meetings two to four weeks ahead, and pick the training labs you need.
 - Decide whether you need the workshop day before the main conference.
 
@@ -134,7 +134,7 @@ For builders, infrastructure vendors and investors in the GPU ecosystem, usually
 
 ### How much does GTC 2027 cost?
 
-NVIDIA had not published 2027 prices on December 14, 2026. Hotel and flight for three nights are estimated at about $1,500 before the pass.
+NVIDIA lists 2027 passes from $820 to $2,525, with an early-bird deadline of January 15, 2027. Hotel and flight for three nights are estimated at about $1,500 before the pass.
 
 ### When is GTC 2027?
 
@@ -146,7 +146,7 @@ Yes. NVIDIA says GTC 2027 will be hybrid, with in-person and virtual options, an
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nvidia-gtc-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/nvidia-gtc-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nvidia-gtc-2027. Last checked December 16, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-16" with the link https://lowob.com/research/ground-control/events/nvidia-gtc-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

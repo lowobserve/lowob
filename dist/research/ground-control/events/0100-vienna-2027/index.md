@@ -4,9 +4,9 @@ name: "0100 Vienna 2027"
 start: "2027-02-25"
 end: "2027-02-25"
 city: "Vienna"
-venue: ""
+venue: "Almanac Palais Vienna"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-16"
 source_url: "https://www.0100conferences.com/"
 confidence: "confirmed"
 sponsored: false
@@ -15,21 +15,21 @@ url: "https://lowob.com/research/ground-control/events/0100-vienna-2027/"
 
 # 0100 Vienna 2027
 
-0100 Vienna 2027 takes place on February 25, 2027 in Vienna, Austria. Venue: Not published.
+0100 Vienna 2027 takes place on February 25, 2027 in Vienna, Austria, at the Almanac Palais Vienna.
 
 ## The facts
 
 - **Dates:** February 25, 2027 (1 day, Thursday)
 - **City:** Vienna, Austria
-- **Venue:** Not published
+- **Venue:** Almanac Palais Vienna
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Organizer:** 0100 Conferences
 - **Format:** Forum
-- **Ticket price:** Not published (Source: [0100conferences.com](https://www.0100conferences.com/), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [0100conferences.com](https://www.0100conferences.com/), checked December 16, 2026)
 - **Market:** [Funding](https://lowob.com/research/ground-control/events/sector/funding/) (private markets, family offices, private wealth)
 - **Official site:** [0100conferences.com](https://www.0100conferences.com/conferences/0100-vienna)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.0100conferences.com/). Also read: [0100conferences.com](https://www.0100conferences.com/conferences/0100-vienna)
+Last checked December 16, 2026. Source: [organizer page](https://www.0100conferences.com/). Also read: [0100conferences.com](https://www.0100conferences.com/conferences/0100-vienna)
 
 ## Who goes
 
@@ -39,7 +39,7 @@ A curated forum for LPs, family offices, private banks and wealth managers.
 
 ## Dates and deadlines
 
-The dates are confirmed on the organizer's own page.
+The dates and venue are confirmed on the organizer's own page.
 
 - Ticket prices and deadlines: Not published on the page read
 
@@ -49,7 +49,7 @@ Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: 0100-vienna-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/0100-vienna-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: 0100-vienna-2027. Last checked December 16, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-16" with the link https://lowob.com/research/ground-control/events/0100-vienna-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-26-usenix-security-2027-cycle-2-papers-due@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:USENIX Security '27 (36th USENIX Security Symposium): cycle 2 papers due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-26-usenix-security-2027-cycle-2-papers-due
+DESCRIPTION:Event runs August 11 to 13\, 2027 in Denver\, CO.
+END:VEVENT
+END:VCALENDAR

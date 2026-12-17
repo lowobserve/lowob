@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-04-digital-assets-week-dubai-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Digital Assets Week Dubai 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-digital-assets-week-dubai-2027-early-price
+DESCRIPTION:EarlyBird VIP Full Access Pass $500 until January 4\, 2027\, then $800\; free\, subject to approval\, for financial institutions\, institutional investors\, government officials and accredited press.
+END:VEVENT
+END:VCALENDAR

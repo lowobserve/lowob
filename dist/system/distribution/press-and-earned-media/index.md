@@ -67,7 +67,7 @@ If two of these sound familiar, this is probably the right place to start.
 This page covers the plan. VOICE is how it gets carried out each month.
 
 * **This work decides.** Which stories to tell, who should hear them, who speaks and in what order.
-* **lowob** VOICE runs it. Press, founder posts on X and LinkedIn, podcast and stage pitches, introductions to KOLs (key opinion leaders) and events. Placements start from $2,000 a month. The Retainer, which adds founder posts and visibility in AI search, starts from $5,000 a month.
+* **lowob** VOICE runs it. Press, founder posts on X and LinkedIn, podcast and stage pitches, introductions to KOLs (key opinion leaders) and events. Pitching starts from $2,000 a month. The Retainer, which adds founder posts and visibility in AI search, starts from $5,000 a month.
 * **Your team can run it too.** The plan, media list and pitches are yours either way.
 
 If you already have a story to tell, [**lowob** VOICE](https://lowob.com/voice/) can be booked on its own.
@@ -119,7 +119,7 @@ The clock starts once the scope is agreed and **lowob** has access. Editors and 
 
 ### Can you guarantee coverage?
 
-No one can guarantee a story in the press. Editors decide what they run, so **lowob** never promises a specific outlet. A paid placement can be booked in advance, and it is always labeled as paid.
+No. Editors decide what they run, so no story, outlet or date can be promised. With **lowob** VOICE, pitching and deliverables are agreed in writing before work starts; editors decide what runs. Paid placements are extra and always labeled as paid.
 
 ### What’s the difference between earned and paid coverage?
 

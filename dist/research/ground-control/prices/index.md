@@ -1,4 +1,4 @@
-<!-- AI Prices: Models, Tools and What Changed | groundcontrol | https://lowob.com/research/ground-control/prices/ | updated 2026-12-15 -->
+<!-- AI Prices: Models, Tools and What Changed | groundcontrol | https://lowob.com/research/ground-control/prices/ | updated 2026-12-16 -->
 # AI prices
 
 What AI models and tools cost, and what is about to change. Read from each company’s own price page.
@@ -26,6 +26,40 @@ What AI models and tools cost, and what is about to change. Read from each compa
 - Sep 2026 | Profound | Starter and Growth self-serve plans retired | Starter $399 and Growth $499 | One Enterprise plan at a custom price
 - Jun 15, 2026 | Messari | Lite and Pro plans retired; Enterprise is the only plan | Lite and Pro | Enterprise only; complimentary Enterprise trial ran to the plan end date or June 15…
 - Sep 8, 2025 | Kit | Price increase on paid plans, the first in 12 years | Earlier plan prices (figures are not on the announcement page) | Current prices: Creator from $39 a month at 1,000 subscribers ($33 a month on yearly…
+
+## AI models
+
+US dollars per 1 million tokens, standard rate, checked December 14 to 15, 2026.
+
+- Company | Model | Input | Output | Note
+- OpenAI | GPT-6.3 Astra | $8.00 | $40.00
+- OpenAI | GPT-6.2 Sol | $2.00 | $10.00
+- OpenAI | GPT-6.1 Terra | $1.00 | $5.00
+- OpenAI | GPT-6 Luna | $0.10 | $0.50
+- Anthropic | Claude Fable 5.2 | $8.00 | $40.00
+- Anthropic | Claude Opus 5.5 | $4.00 | $20.00
+- Anthropic | Claude Sonnet 5.5 | $2.00 | $10.00
+- Anthropic | Claude Haiku 5.5 | $0.10 | $0.50 | Prompts over 100,000 tokens cost $0.50 in and $2.50 out
+- Google | Gemini 4 Carbon | $4.00 | $20.00
+- Google | Gemini 4 Neon | $3.00 | $15.00
+- Google | Gemini 4 Hydrogen | $1.50 | $7.50
+- Google | Gemini 3.8 Flash | $0.75 | $3.75 | Doubles January 1, 2027
+- Google | Gemini 3.6 Flash | $0.75 | $3.75 | Doubles January 1, 2027
+- Google | Gemini 3.5 Flash-Lite | $0.30 | $2.50
+- Google | Gemini 3.1 Flash-Lite | $0.25 | $1.50 | Audio input is $0.50
+- xAI | Grok 4.7 | $2.00 | $6.00
+- DeepSeek | DeepSeek V4 Pro | $1.32 | $3.96 | Peak rate; off-peak is half
+- DeepSeek | DeepSeek Flash (V4.1) | $0.30 | $1.20 | Peak rate; off-peak is half
+- Mistral | Mistral Large 4 | $0.70 | $2.10
+- Mistral | Mistral Small 4 | $0.15 | $0.60
+- Mistral | Ministral 3 14B | $0.20 | $0.20
+- Mistral | Ministral 3 8B | $0.15 | $0.15
+- Mistral | Ministral 3 3B | $0.10 | $0.10
+- Mistral | Codestral | $0.30 | $0.90 | Coding model
+- Alibaba | Qwen4 Max | $1.50 | $4.50 | 1M free tokens
+- Alibaba | Qwen3.8 Max | $2.00 | $6.00 | 1M free tokens
+- Alibaba | Qwen3.7 Max | $2.50 | $7.50
+- Alibaba | Qwen3.7 Plus | $0.40 | $1.60 | Requests over 256K input tokens cost $1.20 in and $4.80 out
 
 ## We just launched in beta. What did we get wrong?
 

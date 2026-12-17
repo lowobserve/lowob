@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-06-25-afp-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:AFP 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-06-25-afp-2027-early-price
+DESCRIPTION:Early pricing through June 25\, 2027: USD 1\,399 members\, USD 1\,794 non-members. Repeat attendees: USD 1\,199 and USD 1\,594. Later rates are not published.
+END:VEVENT
+END:VCALENDAR

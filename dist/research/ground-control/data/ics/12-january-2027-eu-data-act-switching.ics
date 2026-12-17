@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:12-january-2027-eu-data-act-switching@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:EU Data Act: cloud switching charges end
+URL:https://lowob.com/research/ground-control/regulation/#12-january-2027-eu-data-act-switching
+DESCRIPTION:Check renewals for exit or data transfer fees and ask for them to be removed
+END:VEVENT
+END:VCALENDAR

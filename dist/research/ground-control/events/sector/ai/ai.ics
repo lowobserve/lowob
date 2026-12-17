@@ -50,6 +50,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:daytona-compute-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Daytona Compute 2027
+LOCATION:Chase Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ daytona.com/compute
+URL:https://www.daytona.com/compute
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:masters-of-digital-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270204
@@ -123,6 +136,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:california-lawyers-association-2027-annual-privacy-ai-summit@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270220
+SUMMARY:California Lawyers Association 2027 Annual Privacy + AI Summit
+LOCATION:UCLA Luskin Conference Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cala
+ wyers.org/2027-annual-privacy-ai-summit/
+URL:https://calawyers.org/2027-annual-privacy-ai-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-security-summit-uk-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Data\, AI & Security Summit UK 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:black-hat-asia-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270228
@@ -133,6 +172,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
  trol/events/black-hat-asia-2027/
 URL:https://lowob.com/research/ground-control/events/black-hat-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-security-summit-financial-services-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:Data\, AI & Security Summit Financial Services 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cdaio-sydney-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:CDAIO Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -256,6 +321,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:dutch-ai-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Dutch AI Conference 2027
+LOCATION:Pathé Amsterdam Noord\, Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://aico
+ nference.nl
+URL:https://aiconference.nl
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iapp-global-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270321
@@ -283,6 +361,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
  events/convergence-india-2027/
 URL:https://lowob.com/research/ground-control/events/convergence-india-2027
  /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-security-summit-canada-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:Data\, AI & Security Summit Canada 2027
+LOCATION:Toronto\, ON\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -346,6 +437,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:opensearchcon-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:OpenSearchCon Europe 2027
+LOCATION:Berlin\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/opensearchcon-europe/
+URL:https://events.linuxfoundation.org/opensearchcon-europe/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pytorch-conference-europe-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270408
@@ -357,6 +461,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
  com/research/ground-control/events/pytorch-conference-europe-2027/
 URL:https://lowob.com/research/ground-control/events/pytorch-conference-eur
  ope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hpsf-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:HPSF Conference 2027
+LOCATION:Montreal\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/hpsf-conference/
+URL:https://events.linuxfoundation.org/hpsf-conference/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -392,6 +509,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cdaio-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:CDAIO Singapore 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-security-summit-ny-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Data\, AI & Security Summit NY 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gitex-ai-mediterranean-italy-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270421
@@ -418,6 +561,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
  nts/nextech-week-tokyo-spring-2027/
 URL:https://lowob.com/research/ground-control/events/nextech-week-tokyo-spr
  ing-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cityai-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:CityAI London 2027
+LOCATION:Kensington Town Hall\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://lond
+ on.cityaiconf.org
+URL:https://london.cityaiconf.org
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -451,6 +607,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-engineer-miami-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270428
+SUMMARY:AI Engineer Miami 2027
+LOCATION:Hyatt Regency Miami\, Miami\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ai.engineer/miami
+URL:https://www.ai.engineer/miami
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:talent-land-mexico-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270427
@@ -462,6 +631,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  /talent-land-mexico-2027/
 URL:https://lowob.com/research/ground-control/events/talent-land-mexico-202
  7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-security-summit-germany-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Data\, AI & Security Summit Germany 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:momentum-ai-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:MOMENTUM AI New York 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://even
+ ts.reutersevents.com/
+URL:https://events.reutersevents.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -493,6 +688,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
 URL:https://lowob.com/research/ground-control/events/servicenow-knowledge-2
  027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:enterprise-ai-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:Enterprise AI Summit 2027
+LOCATION:Porsche Studio Portland\, Portland\, OR\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.itrevolution.com/2027-portland/
+URL:https://events.itrevolution.com/2027-portland/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -570,6 +778,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:open-nexus-china-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+SUMMARY:Open Nexus China 2027
+LOCATION:Shanghai\, China
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ lfopensource.cn/open-nexus-china/
+URL:https://www.lfopensource.cn/open-nexus-china/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pycon-us-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270514
@@ -601,6 +822,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agent-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270519
+SUMMARY:Agent Conference 2027
+LOCATION:New York Hilton Midtown\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ agentconference.com/
+URL:https://www.agentconference.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:data-innovation-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -612,6 +846,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://data
  events/data-innovation-summit-2027/
 URL:https://lowob.com/research/ground-control/events/data-innovation-summit
  -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:overture-member-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:Overture Member Summit 2027
+LOCATION:San Juan\, Puerto Rico
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/overture-member-summit/
+URL:https://events.linuxfoundation.org/overture-member-summit/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -676,6 +923,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gitex-ai-belgrade-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:GITEX AI Belgrade 2027
+LOCATION:Belgrade Fair\, Belgrade\, Serbia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ gitexserbia.com
+URL:https://www.gitexserbia.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:beyond-expo-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270526
@@ -686,6 +946,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  beyondexpo.com/\nDetails: https://lowob.com/research/ground-control/events
  /beyond-expo-2027/
 URL:https://lowob.com/research/ground-control/events/beyond-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superai-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:SuperAI London 2027
+LOCATION:Olympia London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ superai.com/
+URL:https://www.superai.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -743,6 +1016,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  smarttechkorea.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/smart-tech-korea-2027/
 URL:https://lowob.com/research/ground-control/events/smart-tech-korea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-con-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270612
+SUMMARY:AI Con USA 2027
+LOCATION:Seattle\, WA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://aico
+ nusa.ai/
+URL:https://aiconusa.ai/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -868,6 +1154,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-in-production-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:AI in Production 2027
+LOCATION:The Catalyst\, Newcastle upon Tyne\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ai-i
+ n-production.jumpingrivers.com
+URL:https://ai-in-production.jumpingrivers.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sigmod-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270613
@@ -921,6 +1220,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  rol/events/ai-and-big-data-expo-north-america-2027/
 URL:https://lowob.com/research/ground-control/events/ai-and-big-data-expo-n
  orth-america-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-sydney-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:AGNTSummit Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-sydney/
+URL:https://events.linuxfoundation.org/agntsummit-sydney/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1041,6 +1353,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:humanx-paris-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:HumanX Paris 2027
+LOCATION:Palais des Congrès & Château de Versailles\, Paris\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ humanx.co/
+URL:https://www.humanx.co/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:deep-learning-indaba-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270711
@@ -1155,6 +1480,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cdao-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270813
+SUMMARY:CDAO Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:acl-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270817
@@ -1195,6 +1533,32 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://vldb
  .org/2027/\nDetails: https://lowob.com/research/ground-control/events/vldb
  -2027/
 URL:https://lowob.com/research/ground-control/events/vldb-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kubecon-cloudnativecon-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270827
+SUMMARY:KubeCon + CloudNativeCon Japan 2027
+LOCATION:Yokohama\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/kubecon-cloudnativecon-japan/
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:interspeech-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270903
+SUMMARY:InterSpeech 2027
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://inte
+ rspeech2027.org/
+URL:https://interspeech2027.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1351,6 +1715,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cdao-government-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270924
+SUMMARY:CDAO Government 2027
+LOCATION:Arlington\, VA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271008
+SUMMARY:ECAI 2027
+LOCATION:Megaron Athens International Conference Center\, Athens\, Greece
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ecai
+ 2027.org/
+URL:https://ecai2027.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gitex-nigeria-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271005
@@ -1405,6 +1795,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://worl
  dsummit.ai/\nDetails: https://lowob.com/research/ground-control/events/wor
  ld-summit-ai-2027/
 URL:https://lowob.com/research/ground-control/events/world-summit-ai-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-summit-korea-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271016
+SUMMARY:Open Source Summit Korea 2027
+LOCATION:Seoul\, South Korea
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-korea/
+URL:https://events.linuxfoundation.org/open-source-summit-korea/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1468,6 +1871,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cdao-fall-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271021
+SUMMARY:CDAO Fall 2027
+LOCATION:Boston\, MA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:odsc-west-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271026
@@ -1478,6 +1894,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://odsc
  .ai/\nDetails: https://lowob.com/research/ground-control/events/odsc-west-
  2027/
 URL:https://lowob.com/research/ground-control/events/odsc-west-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-new-york-city-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271103
+SUMMARY:AGNTSummit New York City 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-new-york-city/
+URL:https://events.linuxfoundation.org/agntsummit-new-york-city/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1609,6 +2038,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agntsummit-nairobi-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:AGNTSummit Nairobi 2027
+LOCATION:Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-nairobi/
+URL:https://events.linuxfoundation.org/agntsummit-nairobi/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gitex-global-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271206
@@ -1619,6 +2061,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  gitex.com/\nDetails: https://lowob.com/research/ground-control/events/gite
  x-global-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-global-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-summit-japan-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+SUMMARY:Open Source Summit Japan 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-summit-japan-2027/
+URL:https://events.linuxfoundation.org/open-source-summit-japan-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1634,6 +2089,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  und-control/events/nextech-week-tokyo-autumn-2027/
 URL:https://lowob.com/research/ground-control/events/nextech-week-tokyo-aut
  umn-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ai-summit-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271210
+SUMMARY:The AI Summit New York 2027
+LOCATION:Javits Center\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://newy
+ ork.theaisummit.com/
+URL:https://newyork.theaisummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271211
+SUMMARY:AGNTSummit Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-tokyo/
+URL:https://events.linuxfoundation.org/agntsummit-tokyo/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -78,4 +78,17 @@ URL:https://lowob.com/research/ground-control/events/consensus-miami-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:innovatemiami-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:InnovateMiami 2027
+LOCATION:The Bass\, Miami Beach\, FL\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ innovate.thetie.io/
+URL:https://www.innovate.thetie.io/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

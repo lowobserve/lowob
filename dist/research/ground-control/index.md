@@ -1,14 +1,15 @@
 <!-- groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools | https://lowob.com/research/ground-control/ | updated 2026-12-16 -->
-# The front page for frontier technology.
+# What we’re seeing on the frontier.
 
-AI, software, SaaS, data, digital assets, fintech, media and commerce, across every industry. Dates, prices, tools and research for anyone choosing a tool or looking for resources.
+Where every industry is heading, from AI, Web3 and fintech to media, commerce and business. Events, prices, tools, funding and rules in one place. Free to use, in beta, and growing.
 
+- [Find what you need](https://lowob.com/research/ground-control/match/)
 - [Open the calendar](https://lowob.com/research/ground-control/calendar/)
 
 ## Where 2027 happens
 
-- [All 759 events](https://lowob.com/research/ground-control/calendar/)
-759 events in 187 cities. Pick a city, or drag the globe.
+- [All 824 events](https://lowob.com/research/ground-control/calendar/)
+824 events in 197 cities. Pick a city, or drag the globe.
 
 ### Coming up everywhere
 
@@ -21,6 +22,8 @@ AI, software, SaaS, data, digital assets, fintech, media and commerce, across ev
 - [Jan 12 Media ADWEEK House: Retail Media Summit 2027 New York](https://event.adweek.com/retail-media-summit-2027)
 - [Jan 13–15 Digital assets / Web3 CfC St. Moritz 2027 St. Moritz](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
 - [Jan 14–17 Media Podfest Expo 2027 Orlando](https://lowob.com/research/ground-control/events/podfest-expo-2027/)
+- [Jan 14 General ACG OC 24th Annual Private Equity Marketplace 2027 Dana Point](https://www.acg.org/node/161288)
+- [Jan 15 Media Global Microdrama Summit 2027 Los Angeles · Free](https://www.topview.ai/global-microdrama-summit-2027)
 - [Jan 16 Digital assets / Web3 BitcoinDay Naples 2027 Naples](https://bitcoinday.io/)
 - [Jan 18–21 Media Content Americas 2027 Miami](https://lowob.com/research/ground-control/events/content-americas-2027/)
 - [Jan 18–19 Media Pocket Gamer Connects London 2027 London](https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/)
@@ -28,20 +31,18 @@ AI, software, SaaS, data, digital assets, fintech, media and commerce, across ev
 - [Jan 18–22 General World Economic Forum Annual Meeting 2027 Davos-Klosters · By invitation](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/)
 - [Jan 19–21 Media MIDEM 2027 Cannes](https://lowob.com/research/ground-control/events/midem-2027/)
 - [Jan 19–22 Ecommerce Commerce Roundtable Roadshow Los Angeles 2027 Los Angeles · From $100](https://commerceroundtable.com/roadshow)
+- [Jan 20 General Los Angeles CRE Executive Market Outlook Conference 2027 Los Angeles · From $139](https://www.bisnow.com/events/los-angeles/forecast/cre-executive-market-outlook-conference-10761)
+- [Jan 20–22 General Winter Real Estate Private Funds 2027 Laguna Beach](https://informaconnect.com/imn-laguna/attendees/)
 - [Jan 21–31 Media Sundance Film Festival 2027 Boulder](https://www.sundance.org/)
+- [Jan 21–23 Ecommerce Impressions Expo Long Beach 2027 Long Beach](https://longbeach.impressionsexpo.com/)
 - [Jan 25–27 General Customer Contact Week Orlando 2027 Orlando](https://lowob.com/research/ground-control/events/customer-contact-week-orlando-2027/)
 - [Jan 25–27 General Cybertech Global Tel Aviv 2027 Tel Aviv · Free to $1,400](https://lowob.com/research/ground-control/events/cybertech-global-tel-aviv-2027/)
 - [Jan 25–26 Fintech ITC London 2027 London](https://lowob.com/research/ground-control/events/itc-london-2027/)
+- [Jan 25–27 General Americas Lodging Investment Summit (ALIS) 2027 Los Angeles](https://www.alisconference.com/)
 - [Jan 26–28 Media Affiliate Summit West 2027 Las Vegas · Free](https://lowob.com/research/ground-control/events/affiliate-summit-west-2027/)
 - [Jan 26–27 Digital assets / Web3 BlockDown Dubai 2027 Dubai](https://lowob.com/research/ground-control/events/blockdown-dubai-2027/)
 - [Jan 26 Digital assets / Web3 TOK27: Tokenisation, Stablecoins and the Future of Global Markets London · From £345](https://lowob.com/research/ground-control/events/tok27-2027/)
 - [Jan 26–28 Ecommerce WORLDEF Dubai 2027 Dubai · Free to $1,299](https://lowob.com/research/ground-control/events/worldef-dubai-2027/)
-- [Jan 27–28 Media Creator Economy Live West 2027 Las Vegas](https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/)
-- [Jan 27 General Product-Led Summit Washington 2027 Washington](https://world.productledalliance.com/)
-- [Jan 27–29 Fintech FinTech Islands FiX27 2027 St. Philip · From $1,495](https://fintechislands.com)
-- [Jan 29–30 Digital assets / Web3 Plan B Forum El Salvador 2027 San Salvador](https://lowob.com/research/ground-control/events/plan-b-forum-el-salvador-2027/)
-- [Jan 30–31 AI FOSDEM 2027 Brussels](https://lowob.com/research/ground-control/events/fosdem-2027/)
-- [Jan 30–31 General Sharjah Entrepreneurship Festival 2027 Sharjah · From AED 49](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/)
 Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All sources
 
 - [AI · 2027 Outlook · 14-minute read AI in 2027: The Money Moves From Building to Proving Where AI budgets go next, and what buyers will ask you to prove. Gartner forecasts about $4 trillion of AI spending in 2027, and 59% of it goes to infrastructure. Most companies now run AI agents in some form, but few run them without a human finishing the job. For: Founders and budget owners](https://lowob.com/research/ai-budgets-2027/)
@@ -175,7 +176,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 
 ## Happening
 
-- [All 759](https://lowob.com/research/ground-control/calendar/)
+- [All 824](https://lowob.com/research/ground-control/calendar/)
 - [Jan 6 CES 2027 Las Vegas, NV Marketing](https://lowob.com/research/ground-control/events/ces-2027/)
 - [Jan 10 NRF 2027: Retail's Big Show New York Commerce](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Jan 13 CfC St. Moritz 2027 St. Moritz Web3](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
@@ -335,39 +336,71 @@ lowob MATCH compares reviewed tools on price, limits and fit for your team, and 
 
 ## Los Angeles
 
-- [All 14](https://lowob.com/research/ground-control/calendar/)
+- [All 90](https://lowob.com/research/ground-control/events/city/los-angeles/)
+- [Jan 6 LA Art Show](https://www.laconventioncenter.com/events/detail/la-art-show-2027)
+- [Jan 14 ACG OC 24th Annual Private Equity Marketplace](https://www.acg.org/node/161288)
+- [Jan 15 Global Microdrama Summit](https://www.topview.ai/global-microdrama-summit-2027)
+- [Jan 19 Commerce Roundtable Roadshow Los Angeles](https://commerceroundtable.com/roadshow)
+- [Jan 20 Los Angeles CRE Executive Market Outlook Conference](https://www.bisnow.com/events/los-angeles/forecast/cre-executive-market-outlook-conference-10761)
+- [Jan 20 Winter Real Estate Private Funds](https://informaconnect.com/imn-laguna/attendees/)
+- [Jan 21 Impressions Expo Long Beach](https://longbeach.impressionsexpo.com/)
+- [Jan 25 Americas Lodging Investment Summit (ALIS)](https://www.alisconference.com/)
+- [Jan 26 NAMM Show](https://www.namm.org/)
+- [Jan 28 ATHENA 2027 Conference & Awards Celebration](https://conference.athenainternational.org/)
+- [Jan 28 ACG Los Angeles State of Investment Banking](https://www.acg.org/los-angeles/events)
+- [Feb 7 AI Investing Forum Kickoff: AI and Sports, Road to 2028](https://luma.com/6sa5ceaq)
+- [Feb 7 Premiere Anaheim](https://premiereanaheimshow.com/en/show-info/anaheim-press.html)
+- [Feb 8 LA Sync Summit & AI + Sync Symposium](https://syncsummit.com/la2027agenda/)
+- [Feb 9 MD&M West](https://www.mdmwest.com/)
+- [Feb 10 Brand Innovators Sports & Culture Summit (Super Bowl Week)](https://brand-innovators.com/events/sports-marketing-summit-during-super-bowl-week-la-27/)
+- [Feb 10 IPAWealth](https://www.ipa.com/events/wealth/2027)
+- [Feb 13 Adweek Marketing Vanguard Inspiration Excursion: The Big Game](https://event.adweek.com/mvie_thebiggame)
+- [Feb 18 Open Source Forum](https://events.linuxfoundation.org/aswf-open-source-forum/)
+- [Feb 18 California Lawyers Association 2027 Annual Privacy + AI Summit](https://calawyers.org/2027-annual-privacy-ai-summit/)
+- [Feb 18 Southern California Retail CRE Summit](https://www.bisnow.com/events/los-angeles/retail/southern-california-retail-10763)
+- [Feb 19 UCLA Anderson Pulse Entertainment Conference](https://anderson.ucla.edu/about/centers/media-entertainment-and-sports/events-and-programs/pulse-conference)
 - [Feb 23 MakeUp + LUXE PACK in Los Angeles](https://www.laconventioncenter.com/events/detail/makeup-luxe-pack-in-los-angeles-2027)
-- [Apr 1 Social Media Marketing World](https://lowob.com/research/ground-control/events/social-media-marketing-world-2027/)
-- [Apr 1 Star Wars Celebration](https://www.laconventioncenter.com/events/detail/star-wars-celebration-2027)
-- [Apr 7 DigiMarCon West](https://digimarcon.com)
-- [May 14 PyCon US](https://lowob.com/research/ground-control/events/pycon-us-2027/)
-- [Aug 8 SIGGRAPH](https://lowob.com/research/ground-control/events/siggraph-2027/)
-- [Sep 13 LA Tech Week](https://www.tech-week.com/la)
-- [Oct 6 ANA Media Conference](https://lowob.com/research/ground-control/events/ana-media-conference-2027/)
+- [Feb 23 LA Textile Show](https://californiamarketcenter.com/latextileshow)
+- [Mar 2 Natural Products Expo West](https://www.expowest.com/)
+- [Mar 3 Mayer Brown Brand Management and Licensing Summit](https://www.mayerbrown.com/en/insights/events/2027/03/2027-brand-management-and-licensing-summit)
+- [Mar 7 OFC Conference and Exhibition](https://www.laconventioncenter.com/events/detail/ofc-2027)
+- [Mar 11 Los Angeles Multifamily & Affordable Housing Summit](https://www.bisnow.com/events/los-angeles/multifamily/multifamily-affordable-10764)
+- [Mar 14 SBMT 24th Annual Neurotech Convention](https://www.laconventioncenter.com/events/detail/sbmt-world-congress-2027)
+- [Mar 17 Southern California K-12 School Real Estate & Facilities Summit](https://www.bisnow.com/events/los-angeles/student-housing/socal-k-12-real-estate-10765)
 
 ## New York
 
-- [All 36](https://lowob.com/research/ground-control/calendar/)
-- [Jan 10 NRF: Retail's Big Show](https://lowob.com/research/ground-control/events/nrf-2027/)
+- [All 60](https://lowob.com/research/ground-control/events/city/new-york/)
+- [Jan 10 NRF 2027: Retail's Big Show](https://lowob.com/research/ground-control/events/nrf-2027/)
+- [Jan 12 ADWEEK House: Retail Media Summit](https://event.adweek.com/retail-media-summit-2027)
 - [Feb 18 Ondo Summit](https://lowob.com/research/ground-control/events/ondo-summit-2027/)
 - [Feb 22 AI x Bitcoin Investor Week](https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-week-2027/)
 - [Feb 23 BAFT International Trade and Payments Conference](https://lowob.com/research/ground-control/events/baft-international-trade-and-payments-conference-2027/)
-- [Feb 23 On Air Fest](https://lowob.com/research/ground-control/events/on-air-fest-2027/)
 - [Mar 1 Legalweek](https://lowob.com/research/ground-control/events/legalweek-2027/)
+- [Mar 1 Data, AI & Security Summit Financial Services](https://www.coriniumintelligence.com/events-calendar)
+- [Mar 4 Pulse eCommerce Summit New York](https://pulse.vervaunt.com/)
+- [Mar 21 New York Startup Week](https://www.nysw.org/)
 - [Mar 22 2027 IAB NewFronts](https://lowob.com/research/ground-control/events/iab-newfronts-2027/)
+- [Mar 23 American Banker ON-CHAIN Executive Summit](https://on-chain.americanbanker.com/executive-summit)
+- [Mar 25 Financial Innovation Forum New York](https://qubevents.com/financial-innovation-forum-new-york)
 - [Mar 30 CTV World](https://lowob.com/research/ground-control/events/ctv-world-2027/)
 - [Mar 30 Digital Asset Summit (DAS) NYC](https://lowob.com/research/ground-control/events/digital-asset-summit-nyc-2027/)
 - [Apr 5 InsurTech NY Spring Conference](https://lowob.com/research/ground-control/events/insurtech-ny-spring-conference-2027/)
+- [Apr 6 Relevance 2027: The AI Search Conference](https://relevanceconf.com/)
+- [Apr 12 AI in Finance Summit New York](https://ny-ai-finance.re-work.co)
+- [Apr 12 New York Fintech Week](https://www.newyorkfintechweek.org/)
+- [Apr 14 Data, AI & Security Summit NY](https://www.coriniumintelligence.com/events-calendar)
 - [Apr 14 DigiMarCon East](https://digimarcon.com)
 - [Apr 20 IAB Connected Commerce Summit](https://lowob.com/research/ground-control/events/iab-connected-commerce-summit-2027/)
 - [Apr 26 INMA World Congress of News Media (97th)](https://lowob.com/research/ground-control/events/inma-world-congress-of-news-media-2027/)
+- [Apr 27 MOMENTUM AI New York](https://events.reutersevents.com/)
+- [Apr 29 Small Business Expo New York Spring](https://www.thesmallbusinessexpo.com/city/new-york-city/)
+- [May 10 UXDX USA](https://lowob.com/research/ground-control/events/uxdx-usa-2027/)
 - [May 11 Social Media Week](https://lowob.com/research/ground-control/events/social-media-week-2027/)
-- [Jun 7 NY Tech Week](https://www.tech-week.com/)
-- [Jun 8 CommerceNext Growth Show](https://lowob.com/research/ground-control/events/commercenext-growth-show-2027/)
-- [Jun 9 Insurtech Insights USA](https://lowob.com/research/ground-control/events/insurtech-insights-usa-2027/)
-- [Jun 14 ETHConf](https://lowob.com/research/ground-control/events/ethconf-2027/)
-- [Jun 14 ETHGlobal New York](https://ethglobal.com/events)
-- [Jun 15 Datadog DASH](https://lowob.com/research/ground-control/events/datadog-dash-2027/)
+- [May 17 Agent Conference](https://www.agentconference.com/)
+- [May 19 The Lead Summit](https://the-lead.co/)
+- [May 24 Innovate](https://innovate.show/)
+- [Jun 3 Tribeca Festival](https://tribecafilm.com/)
 
 ## What a top model costs
 

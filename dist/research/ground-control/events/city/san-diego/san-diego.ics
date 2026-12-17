@@ -5,6 +5,33 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in San Diego\, 2027
 BEGIN:VEVENT
+UID:lead-generation-world-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270220
+SUMMARY:Lead Generation World 2027
+LOCATION:Gaylord Pacific Resort & Convention Center\, Chula Vista\, San Die
+ go\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ leadgenerationworld.com/
+URL:https://www.leadgenerationworld.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smx-advanced-san-diego-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:SMX Advanced San Diego 2027
+LOCATION:Marriott Marquis San Diego Marina\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sear
+ chengineland.com/smx/advanced
+URL:https://searchengineland.com/smx/advanced
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:finovatespring-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -16,6 +43,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
  rmaconnect.com/finovatespring/\nDetails: https://lowob.com/research/ground
  -control/events/finovatespring-2027/
 URL:https://lowob.com/research/ground-control/events/finovatespring-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sans-security-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270516
+SUMMARY:SANS Security West 2027
+LOCATION:Hilton San Diego Bayfront\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ sans.org/cyber-security-training-events/security-west-2027
+URL:https://www.sans.org/cyber-security-training-events/security-west-2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -49,6 +89,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:devopscon-san-diego-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270529
+SUMMARY:DevOpsCon San Diego 2027
+LOCATION:Hyatt Regency La Jolla at Aventine\, San Diego\, CA\, United State
+ s
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://devo
+ pscon.io/san-diego
+URL:https://devopscon.io/san-diego
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paymentsed-annual-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270812
+SUMMARY:PaymentsEd Annual Forum 2027
+LOCATION:Hilton San Diego Bayfront\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ paymentsed.org/
+URL:https://www.paymentsed.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:brightonseo-san-diego-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270909
@@ -75,6 +142,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://twit
  chcon-san-diego-2027/
 URL:https://lowob.com/research/ground-control/events/twitchcon-san-diego-20
  27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payments-leaders-summit-usa-san-diego-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Payments Leaders Summit USA San Diego 2027
+LOCATION:San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

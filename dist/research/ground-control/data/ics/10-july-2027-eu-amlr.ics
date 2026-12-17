@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:10-july-2027-eu-amlr@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:EU anti-money laundering rulebook applies
+URL:https://lowob.com/research/ground-control/regulation/#10-july-2027-eu-amlr
+DESCRIPTION:Compare your customer checks with the new text country by country
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1-january-2027-california-opt-me-out@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:California requires browsers to offer an opt-out signal
+URL:https://lowob.com/research/ground-control/regulation/#1-january-2027-california-opt-me-out
+DESCRIPTION:Check that your site honors opt-out signals\, and expect more visitors to send one
+END:VEVENT
+END:VCALENDAR

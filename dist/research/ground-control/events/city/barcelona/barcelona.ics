@@ -48,6 +48,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nextgen-payments-regtech-forum-barcelona-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:NextGen Payments & RegTech Forum Barcelona 2027
+LOCATION:W Hotel Barcelona\, Barcelona\, Spain
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ qubevents.com/nextgen-payments-regtech-barcelona
+URL:https://www.qubevents.com/nextgen-payments-regtech-barcelona
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gartner-supply-chain-symposium-xpo-emea-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270524

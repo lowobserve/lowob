@@ -6,13 +6,13 @@ published: ""
 updated: 2026-12-16
 author: Chris Wells
 publisher: lowob
-summary: "lowob VOICE earns press with coverage agreed in writing, AI search visibility, founder voice, KOL introductions and the right rooms. From $2,000 a month."
+summary: "lowob VOICE earns press with pitching and deliverables agreed in writing, AI search visibility, founder voice and the right rooms. From $2,000 a month."
 answer: "lowob VOICE earns press coverage, builds founder voice and gets you into the right rooms. It is for companies whose buyers look for proof from someone other than you."
 what_it_is: "Press, visibility in AI search, founder voice, KOLs and events"
 who_its_for: "AI, Web3, fintech and media companies"
-what_you_get: "Coverage agreed in writing, posts in the founder’s voice, KOL introductions and a monthly report"
+what_you_get: "Pitching and deliverables agreed in writing, posts in the founder’s voice, KOL introductions and a monthly report"
 how_long: "A twelve-week first quarter"
-starts_from: "$2,000 a month for Placements, $5,000 a month for the Retainer"
+starts_from: "$2,000 a month for Pitching, $5,000 a month for the Retainer"
 first_step: "A free one-hour consultation"
 first_step_url: https://lowob.com/contact/?offer=voice&source=voice-glance
 related: ["https://lowob.com/reach/", "https://lowob.com/growth/", "https://lowob.com/system/"]
@@ -31,9 +31,9 @@ Press, visibility in AI search, founder voice on X and LinkedIn, KOLs your buyer
 
 - What it is: Press, visibility in AI search, founder voice, KOLs and events
 - Who it’s for: AI, Web3, fintech and media companies
-- What you get: Coverage agreed in writing, posts in the founder’s voice, KOL introductions and a monthly report
+- What you get: Pitching and deliverables agreed in writing, posts in the founder’s voice, KOL introductions and a monthly report
 - How long: A twelve-week first quarter
-- Starts from: $2,000 a month for Placements, $5,000 a month for the Retainer
+- Starts from: $2,000 a month for Pitching, $5,000 a month for the Retainer
 - First step: [A free one-hour consultation](https://lowob.com/contact/?offer=voice&source=voice-glance)
 
 <a id="familiar"></a>
@@ -60,9 +60,9 @@ Banks, institutions and senior buyers have to be met in a room worth their time.
 
 Most clients start with press and founder voice, then add KOLs and rooms once there’s a story to tell.
 
-### Press, with agreed coverage
+### Press, with agreed pitching
 
-Your story in the business, fintech, crypto and tech media your buyers read. How many pieces you get is set in your scope. Wire releases are optional, on top.
+Your story in the business, fintech, crypto and tech media your buyers read. The pitching and deliverables are set in your scope, and editors decide what runs. Wire releases are optional, on top.
 
 ### Visibility in AI search
 
@@ -138,12 +138,12 @@ Approved quotes, a named story and a case study you can reuse.
 
 ## What it costs.
 
-The number of placements, the deliverables and the price are agreed in writing before work starts. Wires and paid placements are on top, and always labeled as paid.
+The pitching, the deliverables and the price are agreed in writing before work starts. Editors decide what runs. Wires and paid placements are on top, and always labeled as paid.
 
 | Option | What’s included | Price |
 | --- | --- | --- |
-| **lowob** VOICE Placements | An agreed number of placements each month in the media your buyers read, built on one story angle, with a monthly report on who read them. | From $2,000 a month |
-| **lowob** VOICE Retainer | Press with the number of pieces set in your scope, visibility in AI search, and founder voice on X and LinkedIn, plus podcast and stage pitches. | From $5,000 a month |
+| **lowob** VOICE Pitching | Agreed pitching each month to the media your buyers read, built on one story angle, with a monthly report on what ran and who read it. | From $2,000 a month |
+| **lowob** VOICE Retainer | Press with the pitching set in your scope, visibility in AI search, and founder voice on X and LinkedIn, plus podcast and stage pitches. | From $5,000 a month |
 | Rooms and events | Conference support (interviews, introductions, side events and dinners), presence at the right event, a full conference push, or a dinner or event of your own. On its own or with the retainer. | Quoted per event after the first call |
 
 Some press and event work is delivered with specialist partners. If **lowob** brings one in, it names them in your scope before you sign, along with how it is paid.
@@ -152,7 +152,7 @@ Some press and event work is delivered with specialist partners. If **lowob** br
 
 ## What we promise, and what we don’t.
 
-- Coverage agreed in writing. How many pieces you get is set in your scope. Specific outlets are never promised.
+- Pitching and deliverables agreed in writing. Editors decide what runs, so a story or a specific outlet is never promised.
 - Every piece tied to impact. Who read it, where, and what it changed, reported every month.
 - Paid is labeled. Wires, sponsored articles and paid features are disclosed as paid, and you always know which coverage is earned. For US native advertising **lowob** follows the [FTC’s guidance on clear disclosure](https://www.ftc.gov/business-guidance/resources/native-advertising-guide-businesses).
 - Built for regulated markets. Every public statement goes to your legal or compliance team for sign-off before it’s published, and the plan leaves time for that. **lowob** is not your lawyer.
@@ -194,11 +194,11 @@ Yes. **lowob** introduces you to KOLs from its roster in AI, Web3, fintech and m
 
 ### Do you commit to an amount of coverage?
 
-Yes. How many pieces you get is set in your scope. **lowob** doesn’t promise specific outlets, and paid features are always labeled.
+No. We agree the pitching and deliverables in writing; editors decide what runs. **lowob** doesn’t promise specific outlets, and paid features are always labeled.
 
 ### What’s the smallest way to start?
 
-**lowob** VOICE Placements, from $2,000 a month: an agreed number of placements each month on one story. Move up to the retainer when you want AI search and founder voice too.
+**lowob** VOICE Pitching, from $2,000 a month: agreed pitching each month on one story. Move up to the retainer when you want AI search and founder voice too.
 
 ### How is this different from lowob REACH?
 

@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Frankfurt\, 2027
+BEGIN:VEVENT
+UID:crypto-assets-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Crypto Assets Conference 2027 (CAC27)
+LOCATION:Frankfurt School of Finance & Management\, Frankfurt am Main\, Ger
+ many
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ crypto-assets-conference.de/
+URL:https://www.crypto-assets-conference.de/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-euro-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Digital Euro Conference 2027
+LOCATION:Frankfurt School of Finance & Management\, Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ tal-euro-conference.de/
+URL:https://digital-euro-conference.de/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agentic-automation-in-finance-summit-frankfurt-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Agentic Automation in Finance Summit Frankfurt 2027
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/aieu/
+URL:https://kinfos.events/aieu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:instant-payments-summit-frankfurt-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Instant Payments Summit Frankfurt 2027 (11th EU)
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/ipseu/
+URL:https://kinfos.events/ipseu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:frankfurter-buchmesse-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271011
+SUMMARY:Frankfurter Buchmesse 2027
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ buchmesse.de/en
+URL:https://www.buchmesse.de/en
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-30-nrf-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:NRF 2027: Retail's Big Show: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-30-nrf-2027-early-price
+DESCRIPTION:The Retailer Expo Pass is free if booked by December 30\, 2026\, then USD 100. All-Access: retailer members pay USD 1\,300 until January 7\, 2027\, then USD 1\,400\; retailer non-members pay USD 2\,300\, then USD 2\,400.
+END:VEVENT
+END:VCALENDAR

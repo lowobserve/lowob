@@ -19,6 +19,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bitcoinday-naples-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:BitcoinDay Naples 2027
+LOCATION:Naples Beach Club\, A Four Seasons Resort\, Naples\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://bitc
+ oinday.io/
+URL:https://bitcoinday.io/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:the-hub-davos-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270118
@@ -119,6 +133,33 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://luma
  .com/4pzt6bkv\nDetails: https://lowob.com/research/ground-control/events/l
  iquidity-2027/
 URL:https://lowob.com/research/ground-control/events/liquidity-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cayman-crypto-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Cayman Crypto Week 2027
+LOCATION:Grand Cayman\, Cayman Islands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ccw2
+ 027.com/
+URL:https://ccw2027.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hong-kong-rwa-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Hong Kong RWA Week 2027
+LOCATION:Causeway Centre\; The Harbourview\, Hong Kong\, Hong Kong SAR\, Ch
+ ina
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://rwaw
+ eek.com/hongkong
+URL:https://rwaweek.com/hongkong
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -242,6 +283,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:global-blockchain-congress-dubai-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:Global Blockchain Congress Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ gbc-uae.com/
+URL:https://www.gbc-uae.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mining-disrupt-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270322
@@ -252,6 +306,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mini
  ngdisrupt.com/\nDetails: https://lowob.com/research/ground-control/events/
  mining-disrupt-2027/
 URL:https://lowob.com/research/ground-control/events/mining-disrupt-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:american-banker-on-chain-executive-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270325
+SUMMARY:American Banker ON-CHAIN Executive Summit 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://on-c
+ hain.americanbanker.com/executive-summit
+URL:https://on-chain.americanbanker.com/executive-summit
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -296,6 +363,20 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bloc
  /research/ground-control/events/digital-asset-summit-nyc-2027/
 URL:https://lowob.com/research/ground-control/events/digital-asset-summit-n
  yc-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bitblockboom-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:BitBlockBoom 2027
+LOCATION:Stampede Ballroom\, Fort Worth Stockyard Station\, Fort Worth\, TX
+ \, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ bitblockboom.com/
+URL:https://www.bitblockboom.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -345,6 +426,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:un-block-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:UN:BLOCK 2027 (Riga)
+LOCATION:Riga\, Latvia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://unbl
+ ockeurope.com/
+URL:https://unblockeurope.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ethcc-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270412
@@ -355,6 +449,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ethc
  c.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc-202
  7/
 URL:https://lowob.com/research/ground-control/events/ethcc-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-agora-cannes-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:The Agora Cannes 2027
+LOCATION:Palais des Festivals\, Cannes\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://agor
+ a.kaiko.com/
+URL:https://agora.kaiko.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -373,6 +480,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ethglobal-cannes-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:ETHGlobal Cannes 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pragma-cannes-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Pragma Cannes 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hong-kong-web3-festival-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270419
@@ -385,6 +518,45 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ts/hong-kong-web3-festival-2027/
 URL:https://lowob.com/research/ground-control/events/hong-kong-web3-festiva
  l-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coinferencex-dubai-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:CoinFerenceX Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://coin
+ ferencex.com/
+URL:https://coinferencex.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethgeneva-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:ETHGeneva 2027
+LOCATION:Campus Biotech\, Geneva\, Switzerland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ eneva.com/
+URL:https://ethgeneva.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unchained-summit-dubai-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Unchained Summit Dubai 2027
+LOCATION:W Dubai - The Palm\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://unch
+ ainedsummit.com/dubai/
+URL:https://unchainedsummit.com/dubai/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -413,6 +585,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://cons
  ensus.coindesk.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/consensus-miami-2027/
 URL:https://lowob.com/research/ground-control/events/consensus-miami-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innovatemiami-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:InnovateMiami 2027
+LOCATION:The Bass\, Miami Beach\, FL\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ innovate.thetie.io/
+URL:https://www.innovate.thetie.io/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -475,6 +660,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:milano-blockchain-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:Milano Blockchain Week 2027
+LOCATION:Museo Nazionale della Scienza e della Tecnologia Leonardo da Vinci
+ \, Milan\, Italy
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://mila
+ noblockchainweek.com/
+URL:https://milanoblockchainweek.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nordic-blockchain-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270528
+SUMMARY:Nordic Blockchain Conference 2027
+LOCATION:Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ nordicblockchain.com/
+URL:https://www.nordicblockchain.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nfc-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270527
@@ -503,6 +715,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:adopting-bitcoin-arnhem-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270530
+SUMMARY:Adopting Bitcoin Arnhem 2027
+LOCATION:Koepelgevangenis\, Arnhem\, Netherlands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://nl27
+ .adoptingbitcoin.org/
+URL:https://nl27.adoptingbitcoin.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cryptocon-auckland-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:CryptoCon Auckland 2027 (NZCryptoCon)
+LOCATION:Auckland\, New Zealand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://nzcr
+ yptocon.com/
+URL:https://nzcryptocon.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:proof-of-talk-paris-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -514,6 +752,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://proo
  ts/proof-of-talk-paris-2027/
 URL:https://lowob.com/research/ground-control/events/proof-of-talk-paris-20
  27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-blockchain-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:Vienna Blockchain Week 2027
+LOCATION:Tech Gate Vienna\, Vienna\, Austria
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://vien
+ nablockchainweek.org/
+URL:https://viennablockchainweek.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -547,6 +798,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ethglobal-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:ETHGlobal New York 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:token-new-york-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -561,6 +825,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tokenizethis-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:TokenizeThis 2027
+LOCATION:The Glasshouse\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://toke
+ nizethis.redstone.finance/
+URL:https://tokenizethis.redstone.finance/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:signal-week-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270706
@@ -571,6 +848,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sign
  alweek.com\nDetails: https://lowob.com/research/ground-control/events/sign
  al-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monerokon-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:MoneroKon 2027
+LOCATION:Krakow\, Poland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ monerokon.org/
+URL:https://www.monerokon.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -600,6 +890,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://coin
  fest-asia-2027/
 URL:https://lowob.com/research/ground-control/events/coinfest-asia-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethglobal-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:ETHGlobal Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pragma-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Pragma Tokyo 2027
+LOCATION:Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -649,6 +965,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cbc-summit-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:CBC Summit USA 2027
+LOCATION:National Press Club\, Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ cbcsummit.io/usa
+URL:https://www.cbcsummit.io/usa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ripple-swell-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270928
@@ -677,6 +1006,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:coinferencex-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271006
+SUMMARY:CoinFerenceX Singapore 2027
+LOCATION:Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://coin
+ ferencex.com/
+URL:https://coinferencex.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:token-singapore-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271006
@@ -701,6 +1043,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://devc
  on.org/\nDetails: https://lowob.com/research/ground-control/events/devcon-
  9-lisbon-2027/
 URL:https://lowob.com/research/ground-control/events/devcon-9-lisbon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ethglobal-lisbon-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271017
+SUMMARY:ETHGlobal Lisbon 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pragma-lisbon-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Pragma Lisbon 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ethg
+ lobal.com/events
+URL:https://ethglobal.com/events
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -743,6 +1111,20 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/merg
  e-madrid-2027/
 URL:https://lowob.com/research/ground-control/events/merge-madrid-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:canadian-bitcoin-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Canadian Bitcoin Summit 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ mybtccanada.ca/events-2-1/7th-annual-canadian-bitcoin-summit
+URL:https://www.mybtccanada.ca/events-2-1/7th-annual-canadian-bitcoin-summi
+ t
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

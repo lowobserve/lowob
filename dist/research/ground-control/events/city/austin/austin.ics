@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Austin\, 2027
+BEGIN:VEVENT
+UID:marketplace-risk-austin-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:Marketplace Risk Austin Conference 2027
+LOCATION:Dell Jewish Community Center\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ marketplacerisk.com/austin-conference
+URL:https://www.marketplacerisk.com/austin-conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:product-led-summit-austin-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Product-Led Summit Austin 2027
+LOCATION:Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sxsw-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270322
+SUMMARY:SXSW 2027
+LOCATION:Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sxsw
+ .com/
+URL:https://sxsw.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:create-cultivate-future-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Create & Cultivate Future Summit 2027
+LOCATION:Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ createcultivate.com/
+URL:https://www.createcultivate.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microconf-us-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270421
+SUMMARY:MicroConf US 2027
+LOCATION:Hotel Van Zandt\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://micr
+ oconf.com/us
+URL:https://microconf.com/us
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ahrefs-evolve-austin-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
+SUMMARY:Ahrefs Evolve Austin 2027
+LOCATION:JW Marriott\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ahrefsevolve.com/
+URL:https://www.ahrefsevolve.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ragan-future-of-communications-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Ragan Future of Communications Conference 2027
+LOCATION:Hyatt Regency Austin\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
+ ragan.com/store/future-of-communications-conference-2027/
+URL:https://www.ragan.com/store/future-of-communications-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

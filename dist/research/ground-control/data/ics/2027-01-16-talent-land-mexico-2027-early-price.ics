@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-16-talent-land-mexico-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Talent Land México 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-16-talent-land-mexico-2027-early-price
+DESCRIPTION:MXN 690 (Estándar) to MXN 1\,190 (Platino) per person until January 16\, 2027\, excluding IVA and payment fees\; list prices MXN 2\,997 and MXN 4\,997. Pair tickets MXN 1\,200 and MXN 2\,200.
+END:VEVENT
+END:VCALENDAR

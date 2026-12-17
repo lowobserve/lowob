@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-31-nrf-asia-pacific-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:NRF 2027: Retail's Big Show Asia Pacific: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-nrf-asia-pacific-2027-early-price
+DESCRIPTION:Event runs June 1 to 3\, 2027 in Singapore.
+END:VEVENT
+END:VCALENDAR

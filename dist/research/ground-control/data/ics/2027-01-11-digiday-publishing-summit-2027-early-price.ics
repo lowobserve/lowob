@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-11-digiday-publishing-summit-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Digiday Publishing Summit (March 2027): early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-11-digiday-publishing-summit-2027-early-price
+DESCRIPTION:USD 3\,645 (Connect Pass) to USD 5\,045 (Premium Connect Pass) until January 11\, 2027\; then USD 3\,895 and USD 5\,245. Discounted Publisher Pass and complimentary VIP passes for qualifying publishers.
+END:VEVENT
+END:VCALENDAR

@@ -68,7 +68,7 @@ Yes. There's no sign-up and nothing behind a paywall.
 
 **Planning the entry:** Entering web3 and need the commercial plan first? **lowob** READ, starting from $2,000, set by scope on a free one-hour consultation. [Book **lowob** READ →](https://lowob.com/the-read/)
 
-**Events, sponsorships, PR and KOLs:** **lowob** VOICE Placements, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
+**Events, sponsorships, PR and KOLs:** **lowob** VOICE Pitching, starting from $2,000 a month, set by scope on a free one-hour consultation. [Book **lowob** VOICE →](https://lowob.com/voice/)
 
 **Following the space:** Track the crypto events, funding deadlines and regulatory dates that matter in [groundcontrol by **lowob** BETA →](https://lowob.com/research/ground-control/)
 

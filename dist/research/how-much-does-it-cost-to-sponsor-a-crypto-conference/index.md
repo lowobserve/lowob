@@ -135,6 +135,6 @@ No. This page gives ticket ranges beside the sponsorship data only as a second p
 
 Before asking any organizer for a quote, write down the meetings the company needs from the event to break even, then compare the quote with that number.
 
-**lowob** VOICE runs PR, events and introductions for founders. **lowob** VOICE Placements: starting from $2,000 a month, set by scope on a free one-hour consultation.
+**lowob** VOICE runs PR, events and introductions for founders. **lowob** VOICE Pitching: starting from $2,000 a month, set by scope on a free one-hour consultation.
 
 **[Book lowob VOICE →](https://lowob.com/voice/)** Starts with a free one-hour consultation.

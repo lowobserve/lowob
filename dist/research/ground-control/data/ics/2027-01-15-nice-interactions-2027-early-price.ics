@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-nice-interactions-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:NiCE Interactions 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-nice-interactions-2027-early-price
+DESCRIPTION:USD 1\,250 to USD 1\,850. Early bird USD 1\,250 until January 15\, 2027\; standard USD 1\,450 until April 2\, 2027\; last chance USD 1\,850 until the event.
+END:VEVENT
+END:VCALENDAR

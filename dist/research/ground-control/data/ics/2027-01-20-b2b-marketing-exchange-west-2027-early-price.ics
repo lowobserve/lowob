@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-20-b2b-marketing-exchange-west-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:B2B Marketing Exchange (B2BMX) West 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-20-b2b-marketing-exchange-west-2027-early-price
+DESCRIPTION:All-Access Pass: USD 1\,695 to January 20\, 2027\; USD 1\,895 from January 21 to February 20\, 2027\; USD 2\,095 on site from February 21 to 24\, 2027.
+END:VEVENT
+END:VCALENDAR

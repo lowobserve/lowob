@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-22-consensus-miami-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Consensus Miami 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-22-consensus-miami-2027-early-price
+DESCRIPTION:Pro $999 (list $1\,999) and Pro+ $1\,999 (list $2\,999) until January 22\, 2027\; Premier $4\,999 (list $5\,999)\; Startup Package $999 for three Pro passes\; Developer Pass $109 and Academia Pass $89 by application.
+END:VEVENT
+END:VCALENDAR

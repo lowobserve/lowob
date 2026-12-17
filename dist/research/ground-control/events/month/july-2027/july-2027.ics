@@ -63,6 +63,45 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:space-tech-expo-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:Space Tech Expo USA 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ spacetechexpo.com/
+URL:https://www.spacetechexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b-ignite-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:B2B Ignite 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.b2bmarketing.net/b2bignite
+URL:https://events.b2bmarketing.net/b2bignite
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ciso-uk-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:CISO UK 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fintech-meetup-europe-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270705
@@ -75,6 +114,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
 URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe-
  2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:london-regtech-fcc-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270707
+SUMMARY:London RegTech & FCC 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ eventus-international.com/london-regtech
+URL:https://www.eventus-international.com/london-regtech
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -120,6 +172,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:humanx-paris-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:HumanX Paris 2027
+LOCATION:Palais des Congrès & Château de Versailles\, Paris\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ humanx.co/
+URL:https://www.humanx.co/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:startupfest-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270707
@@ -130,6 +195,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  startupfest.com/\nDetails: https://lowob.com/research/ground-control/event
  s/startupfest-2027/
 URL:https://lowob.com/research/ground-control/events/startupfest-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monerokon-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:MoneroKon 2027
+LOCATION:Krakow\, Poland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ monerokon.org/
+URL:https://www.monerokon.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -163,6 +241,45 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ciso-melbourne-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:CISO Melbourne 2027
+LOCATION:Melbourne\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:creatorfest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270715
+SUMMARY:CreatorFest 2027
+LOCATION:Magazine London\, Greenwich Peninsula\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://crea
+ torfest.com/
+URL:https://creatorfest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-summit-denver-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270716
+SUMMARY:Digital Summit Denver 2027
+LOCATION:Denver\, CO\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ digitalsummit.com/
+URL:https://www.digitalsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bitcoin-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270715
@@ -173,6 +290,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
  erence.b.tc/\nDetails: https://lowob.com/research/ground-control/events/bi
  tcoin-2027/
 URL:https://lowob.com/research/ground-control/events/bitcoin-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-sauce-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:Open Sauce 2027
+LOCATION:San Mateo County Event Center\, San Mateo\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ opensauce.com/
+URL:https://www.opensauce.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -223,6 +353,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nbj-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270730
+SUMMARY:NBJ Summit 2027
+LOCATION:Terranea Resort\, Rancho Palos Verdes\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ nbjsummit.com/
+URL:https://www.nbjsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:forum-e-commerce-brasil-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270727
@@ -250,6 +393,20 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
 URL:https://lowob.com/research/ground-control/events/creator-economy-live-e
  ast-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:futurecon-orange-county-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:FutureCon Orange County 2027
+LOCATION:Embassy Suites by Hilton Anaheim-South\, Anaheim\, CA\, United Sta
+ tes
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ futureconevents.com/events/orange-county-ca-2027
+URL:https://www.futureconevents.com/events/orange-county-ca-2027
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

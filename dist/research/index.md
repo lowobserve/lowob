@@ -75,7 +75,7 @@ Three free datasets and all 17 free tools. No signup. [See them all in groundcon
 
 * [**lowob** CORTEX · Free tool**Personal OS builder***A personal AI setup not locked to one vendor*](https://lowob.com/cortex/builder/)
 * [**lowob** SYNAPSE · Free tool**AI stack builder for your company***Plan the shared layer your agents work from*](https://lowob.com/synapse/builder/)
-* [**lowob** SYNAPSE · Free tool**2027 stack builder and tool directory***A starter stack and 578 tools in 45 categories*](https://lowob.com/synapse/stack/)
+* [**lowob** SYNAPSE · Free tool**2027 stack builder and tool directory***A starter stack and 573 tools in 45 categories*](https://lowob.com/synapse/stack/)
 * [**lowob** SYNAPSE · Free tool**SaaS renewal checker***Exposure by contract, notice dates and build versus buy*](https://lowob.com/synapse/renewal-checker/)
 * [**lowob** SYNAPSE · Free tool**Community and CX benchmark***Cost per message and unwatched hours*](https://lowob.com/synapse/cx-benchmark/)
 * [Index**AI Pricing Index***How 26 AI products charge going into 2027.*](https://lowob.com/research/ai-pricing-index/)

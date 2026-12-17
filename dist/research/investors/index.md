@@ -1,15 +1,15 @@
-# Venture Capital Firms in AI, Web3, Fintech and Consumer, 2027: 256 Investors
+# Venture Capital Firms in AI, Web3, Fintech and Consumer, 2027: 270 Investors
 
 Source: https://lowob.com/research/investors/
 Publisher: lowob (https://lowob.com/)
 Author: Chris Wells
 Published: 2026-12-15
-Updated: 2026-12-15
+Updated: 2026-12-16
 Function: Strategy
 
-> Summary: 256 venture firms that back AI, web3, fintech and consumer companies: stages, latest funds, portfolios and stated theses, from each firm's own site.
+> Summary: 270 investors that back AI, web3, fintech and consumer companies: stages, latest funds, portfolios and stated theses, from each firm's own site.
 
-**IN SHORT:** groundcontrol by **lowob** tracks 256 venture firms that back companies in AI and software, web3 and crypto, fintech, and media, commerce and consumer. Each record says which stages the firm backs, its latest fund where it has published one, notable portfolio companies, recent deals and the thesis it states, paraphrased. 191 invest in AI, 99 in web3, 174 in fintech and 138 in media, commerce and consumer. 192 of the 256 cover two or more of those areas, so a founder in one market often has more options than the market label suggests.
+**IN SHORT:** groundcontrol by **lowob** tracks 270 investors that back companies in AI and software, web3 and crypto, fintech, and media, commerce and consumer. Most are venture firms. A few are sovereign funds, AI labs or companies that invest their own money. Each record says which stages the firm backs, its latest fund where it has published one, notable portfolio companies, recent deals and the thesis it states, paraphrased. 202 invest in AI, 100 in web3, 181 in fintech and 139 in media, commerce and consumer. 197 of the 270 cover two or more of those areas, so a founder in one market often has more options than the market label suggests.
 
 *This page reports what each firm publishes about itself, checked on the dates shown. It is not investment advice, and it does not rate any firm or say whether a firm will invest in any company.*
 
@@ -17,22 +17,25 @@ Function: Strategy
 
 | Fact | Figure |
 | --- | --- |
-| Firms tracked | 256 |
-| Invest in AI and software | 191 |
-| Invest in web3 and crypto | 99 |
-| Invest in fintech | 174 |
-| Invest in media, commerce and consumer | 138 |
-| Back pre-seed or seed rounds | 194 |
-| Back growth rounds | 85 |
-| Corporate venture arms | 23 |
+| Firms tracked | 270 |
+| Invest in AI and software | 202 |
+| Invest in web3 and crypto | 100 |
+| Invest in fintech | 181 |
+| Invest in media, commerce and consumer | 139 |
+| Back pre-seed or seed rounds | 197 |
+| Back growth rounds | 88 |
+| Corporate venture arms and companies that invest | 27 |
 | Accelerators | 10 |
-| Based in the United States | 131 |
-| Published a fund size we could source | 174 |
+| Sovereign funds | 3 |
+| AI labs and funds that carry their name | 2 |
+| Based in the United States | 139 |
+| Published a fund size we could source | 179 |
 | Checked | December 15, 2026 |
 
 ## How to read the tables
 
 - **Stages** are the stages the firm says it backs on its own site. Many firms also invest outside their stated stages.
+- **Type**, shown under each name, says what kind of investor it is. Sovereign means owned by a government. AI lab covers a lab or a fund that carries its name. Corporate covers venture arms and companies that invest their own money.
 - **Latest fund** is the most recent fund the firm or a filing has announced, with its month. Multi-fund raises show the total. "Not published" means the firm has not announced a size we could source.
 - **Focus** is the firm's own description of where it invests, shortened. It is not lowob's assessment.
 - A firm appears in every market it invests in, so totals add up to more than the number of firms.
@@ -40,7 +43,7 @@ Function: Strategy
 
 For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lowob.com/research/investors/top-10-venture-firms-2027/). It picks 10 firms in each market and shows the facts behind each pick.
 
-## AI and software: 191 firms
+## AI and software: 202 firms
 
 | Firm | Stages | Latest fund | Focus |
 | --- | --- | --- | --- |
@@ -60,11 +63,13 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Amplify Partners](https://www.amplifypartners.com)<br><small data-inv="amplify-partners">Menlo Park · Independent</small> | Seed, Series A | $900 million (Jun 2025) | AI and ML models and applications, Developer tools, Infrastructure, Data |
 | [Andreessen Horowitz](https://lowob.com/research/investors/a16z/)<br><small data-inv="a16z">United States · Multi-strategy</small> | Seed to growth | $1.1 billion (Aug 2026) | AI, American Dynamism, Bio + Health, Consumer |
 | [Anthemis](https://lowob.com/research/investors/anthemis/)<br><small data-inv="anthemis">Independent</small> | Pre-seed to growth | Not published | Embedded finance, Insurance, Climate and carbon markets, AI |
+| [Anthropic](https://www.anthropic.com)<br><small data-inv="anthropic">San Francisco · AI lab</small> | Not published | Not published | AI infrastructure, AI applications, Consumer AI, Trust and safety tools |
 | [Antler](https://www.antler.co)<br><small data-inv="antler">Accelerator</small> | Pre-seed to Series B | $510 million (Jan 2026) | AI, Fintech, Web3, E-commerce |
 | [Archetype](https://www.archetype.fund/)<br><small data-inv="archetype">New York · Independent</small> | Pre-seed, Seed | $100 million (Sep 2025) | Consumer, DeFi, Infrastructure, AI |
 | [Atomico](https://atomico.com)<br><small data-inv="atomico">London · Independent</small> | Seed to growth | $1.2 billion (Sep 2024) | Digital Work, Enterprise Data & Automation, Internet Infrastructure, Future Finance |
 | [Bain Capital Ventures](https://www.baincapitalventures.com)<br><small data-inv="bain-capital-ventures">Multi-strategy</small> | Seed to growth | $1.6 billion (Sep 2026) | Applied AI, Infrastructure, Health, Physical AI |
 | [Balderton Capital](https://www.balderton.com)<br><small data-inv="balderton">London · Independent</small> | Series A to growth | $1.3 billion (Aug 2024) | European-founded technology companies |
+| [Base10 Partners](https://www.base10.vc)<br><small data-inv="base10">San Francisco · Independent</small> | Seed to Series B | $850 million (Jun 2026) | Automation for the real economy, Applied AI |
 | [Basis Set Ventures](https://www.basisset.com)<br><small data-inv="basis-set-ventures">San Francisco · Independent</small> | Pre-seed to Series A | $250 million (Jan 2026) | Physical AI, Molecular AI, Digital: software, infrastructure, agents, AI infrastructure |
 | [Battery Ventures](https://www.battery.com/)<br><small data-inv="battery-ventures">Boston · Multi-strategy</small> | Seed to growth | $3.2 billion (Feb 2026) | Application software, Infrastructure software (data/AI, developer tools, cybersecurity), Consumer, Industrial tech and life science tools |
 | [BEENEXT](https://www.beenext.com/)<br><small data-inv="beenext">Singapore · Independent</small> | Seed, Series A | $160 million (Jun 2020) | Industry-agnostic, Fintech, Enterprise SaaS, Sustainability |
@@ -79,6 +84,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [BoxGroup](https://www.boxgroup.com)<br><small data-inv="boxgroup">New York · Independent</small> | Pre-seed, Seed | $550 million (Oct 2025) | Technology companies, Climate, Fintech, Frontier tech |
 | [byFounders](https://byfounders.vc/)<br><small data-inv="byfounders">Copenhagen · Independent</small> | Pre-seed, Seed | €130 million (Jun 2026) | Generalist tech, Deep tech, Vertical SaaS, Health |
 | [Canary](https://www.canary.com.br/)<br><small data-inv="canary">Brazil · Independent</small> | Pre-seed to Series A | $150 million (Feb 2026) | Fintech, Climate, Healthcare, Consumer |
+| [CapitalG](https://capitalg.com)<br><small data-inv="capitalg">United States · Corporate</small> | Growth | Not published | Not published |
 | [Cherry Ventures](https://www.cherry.vc)<br><small data-inv="cherry-ventures">Berlin · Independent</small> | Seed to Series B | $500 million (Feb 2025) | AI, Energy, Robotics, Space |
 | [Circle Ventures](https://www.circle.com/ventures)<br><small data-inv="circle-ventures">Corporate</small> | Seed, Series A | Not published | Blockchain infrastructure, Middleware, Applications, Financial markets infrastructure |
 | [Citi Ventures](https://www.citi.com/ventures)<br><small data-inv="citi-ventures">United States · Corporate</small> | Seed to growth | Not published | Fintech, AI & Data, Future of Commerce, Security & Enterprise IT |
@@ -126,6 +132,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [General Atlantic](https://www.generalatlantic.com)<br><small data-inv="general-atlantic">Multi-strategy</small> | Growth | Not published | Technology, Healthcare, Financial services, Consumer |
 | [General Catalyst](https://lowob.com/research/investors/general-catalyst/)<br><small data-inv="general-catalyst">Multi-strategy</small> | Pre-seed to growth | $8 billion (Oct 2024) | Applied AI, Global resilience, Healthcare, Defense and deterrence |
 | [Gradient Ventures](https://www.gradient.com)<br><small data-inv="gradient-ventures">San Francisco · Independent</small> | Pre-seed, Seed | $220 million (Mar 2026) | AI |
+| [Greenoaks](https://www.greenoaks.com)<br><small data-inv="greenoaks">United States · Independent</small> | Not published | Not published | Not published |
 | [Greycroft](https://lowob.com/research/investors/greycroft/)<br><small data-inv="greycroft">New York · Independent</small> | Seed to growth | $1 billion (Apr 2023) | Foundational models, AI infrastructure, Intelligent enterprise and consumer applications, Sustainability |
 | [Greylock](https://greylock.com)<br><small data-inv="greylock">United States · Independent</small> | Seed, Series A | $1.5 billion (Jul 2026) | AI, AI infrastructure, Cybersecurity |
 | [GV](https://www.gv.com)<br><small data-inv="gv">San Francisco Bay Area · Corporate</small> | Seed to growth | Not published | AI, Consumer, Enterprise, Life Sciences |
@@ -163,9 +170,11 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Maven 11](https://maven11.com)<br><small data-inv="maven11">Amsterdam · Multi-strategy</small> | Pre-seed, Seed | Not published | DeFi, Payments, Financial infrastructure, Base-layer infrastructure |
 | [Mechanism Capital](https://www.mechanism.capital/)<br><small data-inv="mechanism-capital">Independent</small> | Seed to Series B | Not published | Deep Tech, Web3, DeFi, AI training |
 | [Menlo Ventures](https://menlovc.com)<br><small data-inv="menlo-ventures">United States · Independent</small> | Seed to Series B | $3 billion (Jun 2026) | AI, Bio + Healthcare, Consumer, Cybersecurity |
+| [MGX](https://mgx.ae)<br><small data-inv="mgx">United Arab Emirates · Multi-strategy</small> | Not published | Not published | AI infrastructure, Data centers, Semiconductors, AI models and software |
 | [monashees](https://www.monashees.com/)<br><small data-inv="monashees">Independent</small> | Pre-seed, Seed | Not published | AI, Fintech, Healthcare, Enterprise SaaS |
 | [Motive Partners](https://www.motivepartners.com/)<br><small data-inv="motive-partners">New York · Multi-strategy</small> | Series A to growth | $2.5 billion (Jul 2022) | Wealth and asset management, Banking and payments, Insurance, Capital markets |
 | [Mouro Capital](https://www.mourocapital.com/)<br><small data-inv="mouro-capital">London · Independent</small> | Seed to growth | $400 million (May 2026) | Fintech, Better processes, Alternative delivery, New client propositions |
+| [NEA](https://www.nea.com)<br><small data-inv="nea">United States · Independent</small> | Seed to growth | $6.2 billion (Jan 2023) | Technology, Healthcare, Enterprise, Consumer |
 | [Neo](https://neo.com)<br><small data-inv="neo">San Francisco · Accelerator</small> | Pre-seed, Seed | $320 million (Apr 2025) | Technical founders, Student and pre-company talent |
 | [NextView Ventures](https://nextview.vc)<br><small data-inv="nextview-ventures">New York · Independent</small> | Pre-seed, Seed | $200 million (Oct 2022) | AI and software for mass-market problems, Consumer health, E-commerce, Fintech |
 | [NFX](https://www.nfx.com)<br><small data-inv="nfx">San Francisco · Independent</small> | Pre-seed to Series A | $325 million (Oct 2025) | Network effects businesses, AI-first consumer experiences, AI agents, AI for small businesses |
@@ -174,6 +183,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Notable Capital](https://www.notablecap.com/)<br><small data-inv="notable-capital">Menlo Park · Independent</small> | Seed to growth | Not published | AI, Cloud infrastructure, Cybersecurity, Consumer |
 | [NVentures (NVIDIA)](https://www.nventures.ai)<br><small data-inv="nventures">United States · Corporate</small> | Not published | Not published | AI infrastructure, Robotics, Digital biology, Applied AI |
 | [Obvious Ventures](https://obvious.com)<br><small data-inv="obvious-ventures">San Francisco · Independent</small> | Not published | $360 million (Jan 2026) | World positive companies, Planetary health, Human health and longevity, Economic health |
+| [OpenAI Startup Fund](https://openai.fund)<br><small data-inv="openai-startup-fund">San Francisco · AI lab</small> | Not published | $175 million | Healthcare, Law, Education, Energy and infrastructure |
 | [Openspace Ventures](https://www.openspacecapital.com/)<br><small data-inv="openspace-ventures">Singapore · Multi-strategy</small> | Series A to growth | $163 million (Nov 2024) | Tech-native and tech-enabled companies in Southeast Asia, Frontier technology, Climate tech |
 | [Operator Collective](https://www.operatorcollective.com)<br><small data-inv="operator-collective">Independent</small> | Not published | Not published | Early-stage B2B, Enterprise software |
 | [Outlier Ventures](https://outlierventures.io/)<br><small data-inv="outlier-ventures">London · Independent</small> | Pre-seed to growth | Not published | AI for designing molecules, materials and machines, Physical systems: energy, synthesis, sensing, Coordination: provenance, attestation, marketplaces |
@@ -215,6 +225,8 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Susa Ventures](https://susaventures.com)<br><small data-inv="susa-ventures">Independent</small> | Pre-seed, Seed | $175 million (Mar 2025) | Software, AI |
 | [TCV](https://www.tcv.com)<br><small data-inv="tcv">Independent</small> | Series A to growth | $460 million (Jan 2022) | Consumer internet, Enterprise technology, Fintech |
 | [Techstars](https://www.techstars.com)<br><small data-inv="techstars">Boulder · Accelerator</small> | Pre-seed, Seed | Not published | Pre-seed startups, Fintech, Healthcare, Urban mobility |
+| [Temasek](https://www.temasek.com.sg)<br><small data-inv="temasek">Singapore · Sovereign</small> | Not published | Not published | AI, Data centers and energy, Semiconductors, Foundation models |
+| [Tether](https://tether.io)<br><small data-inv="tether">Corporate</small> | Not published | Not published | AI, Financial services, Energy, Biotechnology |
 | [Theory Ventures](https://theoryvc.com)<br><small data-inv="theory-ventures">Independent</small> | Not published | $450 million (Nov 2024) | AI-built and AI-sold software, Inference infrastructure, Security for agents, Agent-driven back office and ERP |
 | [Thomvest Ventures](https://www.thomvest.com)<br><small data-inv="thomvest-ventures">Independent</small> | Seed to growth | $250 million (Jan 2024) | Fintech, AI and data infrastructure, Cybersecurity |
 | [Thrive Capital](https://lowob.com/research/investors/thrive-capital/)<br><small data-inv="thrive-capital">New York · Independent</small> | Seed, Series A, Growth | $10 billion (Feb 2026) | Internet, Software, Technology-enabled companies |
@@ -223,6 +235,8 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Torch Capital](https://www.torchcapital.vc)<br><small data-inv="torch-capital">New York · Independent</small> | Seed to Series B | $200 million (Mar 2023) | Tech-enabled consumer brands, Consumer platforms, Consumer infrastructure, Health and wellness |
 | [Tribe Capital](https://tribecap.co)<br><small data-inv="tribe-capital">United States · Independent</small> | Seed to growth | Not published | Finance, Identity, Compute, Logistics |
 | [True Ventures](https://trueventures.com)<br><small data-inv="true-ventures">San Francisco · Independent</small> | Pre-seed, Seed | $840 million (Oct 2020) | Frontier tech, Hardware, Consumer, Enterprise |
+| [UK Sovereign AI Fund](https://www.sovereignai.gov.uk/)<br><small data-inv="uk-sovereign-ai-fund">United Kingdom · Sovereign</small> | Pre-seed to growth | £600 million | Compute and infrastructure, Foundation models, Health and life sciences, Scientific discovery |
+| [Union Square Ventures](https://www.usv.com)<br><small data-inv="union-square-ventures">New York · Independent</small> | Not published | $900 million (Oct 2026) | AI applications, Robotics, Manufacturing, Energy |
 | [Unusual Ventures](https://www.unusual.vc/)<br><small data-inv="unusual-ventures">United States · Independent</small> | Pre-seed to Series A | $485 million (May 2022) | Enterprise software, AI infrastructure, Applied AI, Cybersecurity |
 | [Valor Capital Group](https://www.valorcapitalgroup.com/)<br><small data-inv="valor-capital-group">New York · Independent</small> | Seed to growth | Up to $400 million (Dec 2026) | Consumer internet, Enterprise software, Fintech, AI |
 | [Ventures Platform](https://venturesplatform.com/)<br><small data-inv="ventures-platform">Nigeria · Independent</small> | Pre-seed to Series A | $84 million (Aug 2026) | Market-creating innovations, Infrastructure gaps, Fintech, Healthcare |
@@ -236,7 +250,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Y Combinator](https://lowob.com/research/investors/y-combinator/)<br><small data-inv="y-combinator">United States · Accelerator</small> | Pre-seed, Seed | Not published | Generalist; startups across industries |
 | [YZi Labs](https://www.yzilabs.com)<br><small data-inv="yzi-labs">Multi-strategy</small> | Pre-seed to growth | Not published | Web3, AI, Biotech, Healthcare |
 
-## Web3 and crypto: 99 firms
+## Web3 and crypto: 100 firms
 
 | Firm | Stages | Latest fund | Focus |
 | --- | --- | --- | --- |
@@ -332,6 +346,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Spartan Group](https://www.spartangroup.io/)<br><small data-inv="spartan-group">Singapore · Multi-strategy</small> | Not published | Not published | DeFi, Gaming & Metaverse, Infrastructure |
 | [Speedinvest](https://www.speedinvest.com)<br><small data-inv="speedinvest">Vienna · Independent</small> | Pre-seed, Seed, Series B, Growth | €350 million (Jan 2024) | AI & Infra, Climate Tech & Industrial Tech, Deep Tech, Fintech & DeFi |
 | [Standard](https://www.standardvc.com)<br><small data-inv="standard-crypto">Independent</small> | Not published | Not published | Intelligence, Automation, Cryptography |
+| [Tether](https://tether.io)<br><small data-inv="tether">Corporate</small> | Not published | Not published | AI, Financial services, Energy, Biotechnology |
 | [Tioga Capital](https://www.tioga.capital)<br><small data-inv="tioga-capital">Independent</small> | Pre-seed to Series A | $70 million (Dec 2021) | Open finance, Freedom technologies, Coordination networks |
 | [Tribe Capital](https://tribecap.co)<br><small data-inv="tribe-capital">United States · Independent</small> | Seed to growth | Not published | Finance, Identity, Compute, Logistics |
 | [Valor Capital Group](https://www.valorcapitalgroup.com/)<br><small data-inv="valor-capital-group">New York · Independent</small> | Seed to growth | Up to $400 million (Dec 2026) | Consumer internet, Enterprise software, Fintech, AI |
@@ -340,7 +355,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Wintermute Ventures](https://www.wintermute.com/ventures)<br><small data-inv="wintermute-ventures">London · Corporate</small> | Pre-seed to Series A | Not published | DeFi applications, Data and analytics, Institutional, Trading platforms |
 | [YZi Labs](https://www.yzilabs.com)<br><small data-inv="yzi-labs">Multi-strategy</small> | Pre-seed to growth | Not published | Web3, AI, Biotech, Healthcare |
 
-## Fintech: 174 firms
+## Fintech: 181 firms
 
 | Firm | Stages | Latest fund | Focus |
 | --- | --- | --- | --- |
@@ -363,6 +378,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Atomico](https://atomico.com)<br><small data-inv="atomico">London · Independent</small> | Seed to growth | $1.2 billion (Sep 2024) | Digital Work, Enterprise Data & Automation, Internet Infrastructure, Future Finance |
 | [Bain Capital Crypto](https://baincapitalcrypto.com)<br><small data-inv="bain-capital-crypto">Multi-strategy</small> | Not published | $560 million (Mar 2022) | Open internet infrastructure, Cryptography, Privacy, Research |
 | [Balderton Capital](https://www.balderton.com)<br><small data-inv="balderton">London · Independent</small> | Series A to growth | $1.3 billion (Aug 2024) | European-founded technology companies |
+| [Base10 Partners](https://www.base10.vc)<br><small data-inv="base10">San Francisco · Independent</small> | Seed to Series B | $850 million (Jun 2026) | Automation for the real economy, Applied AI |
 | [Battery Ventures](https://www.battery.com/)<br><small data-inv="battery-ventures">Boston · Multi-strategy</small> | Seed to growth | $3.2 billion (Feb 2026) | Application software, Infrastructure software (data/AI, developer tools, cybersecurity), Consumer, Industrial tech and life science tools |
 | [BEENEXT](https://www.beenext.com/)<br><small data-inv="beenext">Singapore · Independent</small> | Seed, Series A | $160 million (Jun 2020) | Industry-agnostic, Fintech, Enterprise SaaS, Sustainability |
 | [Bessemer Venture Partners](https://www.bvp.com)<br><small data-inv="bessemer">Independent</small> | Seed to growth | $5.8 billion (Sep 2026) | AI, Vertical software, Crypto, Fintech |
@@ -372,6 +388,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [BoxGroup](https://www.boxgroup.com)<br><small data-inv="boxgroup">New York · Independent</small> | Pre-seed, Seed | $550 million (Oct 2025) | Technology companies, Climate, Fintech, Frontier tech |
 | [byFounders](https://byfounders.vc/)<br><small data-inv="byfounders">Copenhagen · Independent</small> | Pre-seed, Seed | €130 million (Jun 2026) | Generalist tech, Deep tech, Vertical SaaS, Health |
 | [Canary](https://www.canary.com.br/)<br><small data-inv="canary">Brazil · Independent</small> | Pre-seed to Series A | $150 million (Feb 2026) | Fintech, Climate, Healthcare, Consumer |
+| [CapitalG](https://capitalg.com)<br><small data-inv="capitalg">United States · Corporate</small> | Growth | Not published | Not published |
 | [Castle Island Ventures](https://castleisland.vc)<br><small data-inv="castle-island">Boston · Independent</small> | Pre-seed to Series A | Not published | Public blockchains, Financial market infrastructure, Payments and stablecoins, Protocols |
 | [Cherry Ventures](https://www.cherry.vc)<br><small data-inv="cherry-ventures">Berlin · Independent</small> | Seed to Series B | $500 million (Feb 2025) | AI, Energy, Robotics, Space |
 | [Circle Ventures](https://www.circle.com/ventures)<br><small data-inv="circle-ventures">Corporate</small> | Seed, Series A | Not published | Blockchain infrastructure, Middleware, Applications, Financial markets infrastructure |
@@ -421,6 +438,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Fuel Venture Capital](https://www.fuelvc.co)<br><small data-inv="fuel-venture-capital">Miami · Independent</small> | Seed, Series A, Growth | About $300 million (May 2023) | Fintech, Enterprise SaaS, Consumer tech, Sports and entertainment tech |
 | [Galaxy Ventures](https://ventures.galaxy.com)<br><small data-inv="galaxy-ventures">Corporate</small> | Pre-seed to Series A | $175 million (Jun 2025) | Onchain payments, Stablecoins, Decentralized markets, L1/L2 protocols |
 | [General Atlantic](https://www.generalatlantic.com)<br><small data-inv="general-atlantic">Multi-strategy</small> | Growth | Not published | Technology, Healthcare, Financial services, Consumer |
+| [GIC](https://www.gic.com.sg)<br><small data-inv="gic">Singapore · Sovereign</small> | Not published | Not published | Equities, Fixed income, Real assets, Private equity |
 | [Goodwater Capital](https://www.goodwatercap.com)<br><small data-inv="goodwater-capital">United States · Independent</small> | Seed, Series A, Growth | $1 billion (Jul 2023) | Consumer technology, Financial services, Healthcare, Food |
 | [Greenfield Capital](https://greenfieldcapital.com)<br><small data-inv="greenfield-capital">Berlin · Independent</small> | Not published | €142 million (Nov 2021) | Web3 infrastructure, DeFi, NFT technology |
 | [Hambro Perks](https://salicainvestments.com/)<br><small data-inv="hambro-perks">United Kingdom · Multi-strategy</small> | Seed to growth | Not published | Finance, Healthcare, Sustainability, Productivity |
@@ -458,6 +476,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Motive Partners](https://www.motivepartners.com/)<br><small data-inv="motive-partners">New York · Multi-strategy</small> | Series A to growth | $2.5 billion (Jul 2022) | Wealth and asset management, Banking and payments, Insurance, Capital markets |
 | [Mouro Capital](https://www.mourocapital.com/)<br><small data-inv="mouro-capital">London · Independent</small> | Seed to growth | $400 million (May 2026) | Fintech, Better processes, Alternative delivery, New client propositions |
 | [Multicoin Capital](https://lowob.com/research/investors/multicoin/)<br><small data-inv="multicoin">Austin · Multi-strategy</small> | Seed, Series A | $422 million (Jan 2022) | Crypto companies and protocols, Open Finance, Onchain credit, DePIN |
+| [NEA](https://www.nea.com)<br><small data-inv="nea">United States · Independent</small> | Seed to growth | $6.2 billion (Jan 2023) | Technology, Healthcare, Enterprise, Consumer |
 | [Neo](https://neo.com)<br><small data-inv="neo">San Francisco · Accelerator</small> | Pre-seed, Seed | $320 million (Apr 2025) | Technical founders, Student and pre-company talent |
 | [NextView Ventures](https://nextview.vc)<br><small data-inv="nextview-ventures">New York · Independent</small> | Pre-seed, Seed | $200 million (Oct 2022) | AI and software for mass-market problems, Consumer health, E-commerce, Fintech |
 | [NFX](https://www.nfx.com)<br><small data-inv="nfx">San Francisco · Independent</small> | Pre-seed to Series A | $325 million (Oct 2025) | Network effects businesses, AI-first consumer experiences, AI agents, AI for small businesses |
@@ -498,8 +517,11 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Spark Capital](https://www.sparkcapital.com/)<br><small data-inv="spark-capital">Independent</small> | Seed to growth | $2.3 billion (Mar 2024) | Consumer, Enterprise, AI, Frontier tech |
 | [Speedinvest](https://www.speedinvest.com)<br><small data-inv="speedinvest">Vienna · Independent</small> | Pre-seed, Seed, Series B, Growth | €350 million (Jan 2024) | AI & Infra, Climate Tech & Industrial Tech, Deep Tech, Fintech & DeFi |
 | [Standard](https://www.standardvc.com)<br><small data-inv="standard-crypto">Independent</small> | Not published | Not published | Intelligence, Automation, Cryptography |
+| [Stripe](https://stripe.com)<br><small data-inv="stripe">San Francisco · Corporate</small> | Not published | Not published | Not published |
 | [TCV](https://www.tcv.com)<br><small data-inv="tcv">Independent</small> | Series A to growth | $460 million (Jan 2022) | Consumer internet, Enterprise technology, Fintech |
 | [Techstars](https://www.techstars.com)<br><small data-inv="techstars">Boulder · Accelerator</small> | Pre-seed, Seed | Not published | Pre-seed startups, Fintech, Healthcare, Urban mobility |
+| [Tencent](https://www.tencent.com)<br><small data-inv="tencent">China · Corporate</small> | Not published | Not published | Not published |
+| [Tether](https://tether.io)<br><small data-inv="tether">Corporate</small> | Not published | Not published | AI, Financial services, Energy, Biotechnology |
 | [Thomvest Ventures](https://www.thomvest.com)<br><small data-inv="thomvest-ventures">Independent</small> | Seed to growth | $250 million (Jan 2024) | Fintech, AI and data infrastructure, Cybersecurity |
 | [Tioga Capital](https://www.tioga.capital)<br><small data-inv="tioga-capital">Independent</small> | Pre-seed to Series A | $70 million (Dec 2021) | Open finance, Freedom technologies, Coordination networks |
 | [TLcom Capital](https://tlcomcapital.com/)<br><small data-inv="tlcom-capital">Independent</small> | Pre-seed to Series B | $154 million (Apr 2024) | Technology companies across Africa |
@@ -519,7 +541,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [YZi Labs](https://www.yzilabs.com)<br><small data-inv="yzi-labs">Multi-strategy</small> | Pre-seed to growth | Not published | Web3, AI, Biotech, Healthcare |
 | [Zeal Capital Partners](https://www.zealcp.com/)<br><small data-inv="zeal-capital-partners">Washington, D.C. · Independent</small> | Seed, Series A | $82 million (May 2025) | Fintech, Healthcare, Future of work |
 
-## Media, commerce and consumer: 138 firms
+## Media, commerce and consumer: 139 firms
 
 | Firm | Stages | Latest fund | Focus |
 | --- | --- | --- | --- |
@@ -648,6 +670,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 | [Speedinvest](https://www.speedinvest.com)<br><small data-inv="speedinvest">Vienna · Independent</small> | Pre-seed, Seed, Series B, Growth | €350 million (Jan 2024) | AI & Infra, Climate Tech & Industrial Tech, Deep Tech, Fintech & DeFi |
 | [Stadia Ventures](https://www.stadiaventures.com)<br><small data-inv="stadia-ventures">Accelerator</small> | Pre-seed, Seed | Not published | Sports, Esports, Fan engagement, Fan commerce |
 | [TCV](https://www.tcv.com)<br><small data-inv="tcv">Independent</small> | Series A to growth | $460 million (Jan 2022) | Consumer internet, Enterprise technology, Fintech |
+| [Tencent](https://www.tencent.com)<br><small data-inv="tencent">China · Corporate</small> | Not published | Not published | Not published |
 | [Tioga Capital](https://www.tioga.capital)<br><small data-inv="tioga-capital">Independent</small> | Pre-seed to Series A | $70 million (Dec 2021) | Open finance, Freedom technologies, Coordination networks |
 | [TLcom Capital](https://tlcomcapital.com/)<br><small data-inv="tlcom-capital">Independent</small> | Pre-seed to Series B | $154 million (Apr 2024) | Technology companies across Africa |
 | [Torch Capital](https://www.torchcapital.vc)<br><small data-inv="torch-capital">New York · Independent</small> | Seed to Series B | $200 million (Mar 2023) | Tech-enabled consumer brands, Consumer platforms, Consumer infrastructure, Health and wellness |
@@ -673,7 +696,7 @@ For a shorter read, see the [**lowob** top 10 venture firms for 2027](https://lo
 
 **Which firms here invest at pre-seed or seed?**
 
-194 of the 256 firms say on their own sites that they back pre-seed or seed rounds. The Stages column in each table shows which.
+197 of the 270 firms say on their own sites that they back pre-seed or seed rounds. The Stages column in each table shows which.
 
 **Do the funds listed mean a firm is investing now?**
 
@@ -715,6 +738,7 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Andreessen Horowitz](https://a16z.com)
 - [Animoca Brands](https://www.animocabrands.com/)
 - [Anthemis](https://www.anthemis.com/)
+- [Anthropic](https://www.anthropic.com)
 - [Antler](https://www.antler.co)
 - [Arca](https://www.ar.ca)
 - [Archetype](https://www.archetype.fund/)
@@ -722,6 +746,7 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Bain Capital Crypto](https://baincapitalcrypto.com)
 - [Bain Capital Ventures](https://www.baincapitalventures.com)
 - [Balderton Capital](https://www.balderton.com)
+- [Base10 Partners](https://www.base10.vc)
 - [Basis Set Ventures](https://www.basisset.com)
 - [Battery Ventures](https://www.battery.com/)
 - [BEENEXT](https://www.beenext.com/)
@@ -738,6 +763,7 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Bullish](https://www.bullish.co)
 - [byFounders](https://byfounders.vc/)
 - [Canary](https://www.canary.com.br/)
+- [CapitalG](https://capitalg.com)
 - [Castle Island Ventures](https://castleisland.vc)
 - [Cherry Ventures](https://www.cherry.vc)
 - [Circle Ventures](https://www.circle.com/ventures)
@@ -796,9 +822,11 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Galaxy Ventures](https://ventures.galaxy.com)
 - [General Atlantic](https://www.generalatlantic.com)
 - [General Catalyst](https://www.generalcatalyst.com)
+- [GIC](https://www.gic.com.sg)
 - [Goodwater Capital](https://www.goodwatercap.com)
 - [Gradient Ventures](https://www.gradient.com)
 - [Greenfield Capital](https://greenfieldcapital.com)
+- [Greenoaks](https://www.greenoaks.com)
 - [Greycroft](https://www.greycroft.com)
 - [Greylock](https://greylock.com)
 - [Griffin Gaming Partners](https://www.griffingp.com)
@@ -852,10 +880,12 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Maven 11](https://maven11.com)
 - [Mechanism Capital](https://www.mechanism.capital/)
 - [Menlo Ventures](https://menlovc.com)
+- [MGX](https://mgx.ae)
 - [monashees](https://www.monashees.com/)
 - [Motive Partners](https://www.motivepartners.com/)
 - [Mouro Capital](https://www.mourocapital.com/)
 - [Multicoin Capital](https://multicoin.capital)
+- [NEA](https://www.nea.com)
 - [Neo](https://neo.com)
 - [NextView Ventures](https://nextview.vc)
 - [NFX](https://www.nfx.com)
@@ -865,6 +895,7 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [NVentures (NVIDIA)](https://www.nventures.ai)
 - [Nyca Partners](https://www.nyca.com/)
 - [Obvious Ventures](https://obvious.com)
+- [OpenAI Startup Fund](https://openai.fund)
 - [Openspace Ventures](https://www.openspacecapital.com/)
 - [Operator Collective](https://www.operatorcollective.com)
 - [Outlier Ventures](https://outlierventures.io/)
@@ -916,9 +947,13 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Speedinvest](https://www.speedinvest.com)
 - [Stadia Ventures](https://www.stadiaventures.com)
 - [Standard](https://www.standardvc.com)
+- [Stripe](https://stripe.com)
 - [Susa Ventures](https://susaventures.com)
 - [TCV](https://www.tcv.com)
 - [Techstars](https://www.techstars.com)
+- [Temasek](https://www.temasek.com.sg)
+- [Tencent](https://www.tencent.com)
+- [Tether](https://tether.io)
 - [Theory Ventures](https://theoryvc.com)
 - [Thomvest Ventures](https://www.thomvest.com)
 - [Thrive Capital](https://thrivecap.com)
@@ -929,6 +964,8 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Tribe Capital](https://tribecap.co)
 - [True Ventures](https://trueventures.com)
 - [TTV Capital](https://www.ttvcapital.com/)
+- [UK Sovereign AI Fund](https://www.sovereignai.gov.uk/)
+- [Union Square Ventures](https://www.usv.com)
 - [Unusual Ventures](https://www.unusual.vc/)
 - [Valar Ventures](https://www.valar.com/)
 - [Valor Capital Group](https://www.valorcapitalgroup.com/)

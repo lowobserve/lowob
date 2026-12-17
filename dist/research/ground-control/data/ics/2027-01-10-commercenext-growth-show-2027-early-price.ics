@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-commercenext-growth-show-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CommerceNext Growth Show 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-commercenext-growth-show-2027-early-price
+DESCRIPTION:Retailers and brands: USD 150 and USD 750 are both listed\, without labels\; vendor ticket USD 3\,995. Press tickets are free on approval\, and scaled retailers and brands can apply to the free 1:1 Meetings Program.
+END:VEVENT
+END:VCALENDAR

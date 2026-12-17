@@ -35,6 +35,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:la-art-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270111
+SUMMARY:LA Art Show 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/la-art-show-2027
+URL:https://www.laconventioncenter.com/events/detail/la-art-show-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1-billion-followers-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -79,6 +92,20 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:adweek-house-retail-media-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:ADWEEK House: Retail Media Summit 2027
+LOCATION:Avenue Sky Lounge at Edge Hudson Yards\, New York\, NY\, United St
+ ates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ t.adweek.com/retail-media-summit-2027
+URL:https://event.adweek.com/retail-media-summit-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cfc-st-moritz-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -103,6 +130,47 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  podfestexpo.com/\nDetails: https://lowob.com/research/ground-control/event
  s/podfest-expo-2027/
 URL:https://lowob.com/research/ground-control/events/podfest-expo-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acg-oc-24th-annual-private-equity-marketplace-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:ACG OC 24th Annual Private Equity Marketplace 2027
+LOCATION:The Ritz-Carlton\, Laguna Niguel\, Dana Point\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/node/161288
+URL:https://www.acg.org/node/161288
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-microdrama-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Global Microdrama Summit 2027
+LOCATION:Hilton Los Angeles / Universal City\, Los Angeles\, CA\, United St
+ ates
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ topview.ai/global-microdrama-summit-2027
+URL:https://www.topview.ai/global-microdrama-summit-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bitcoinday-naples-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:BitcoinDay Naples 2027
+LOCATION:Naples Beach Club\, A Four Seasons Resort\, Naples\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://bitc
+ oinday.io/
+URL:https://bitcoinday.io/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -181,6 +249,74 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:commerce-roundtable-roadshow-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Commerce Roundtable Roadshow Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://comm
+ erceroundtable.com/roadshow
+URL:https://commerceroundtable.com/roadshow
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-cre-executive-market-outlook-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Los Angeles CRE Executive Market Outlook Conference 2027
+LOCATION:Omni Hotel and Resort Los Angeles\, Los Angeles\, CA\, United Stat
+ es
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bisnow.com/events/los-angeles/forecast/cre-executive-market-outlook-confer
+ ence-10761
+URL:https://www.bisnow.com/events/los-angeles/forecast/cre-executive-market
+ -outlook-conference-10761
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-real-estate-private-funds-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Winter Real Estate Private Funds 2027
+LOCATION:Montage Laguna Beach\, Laguna Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/imn-laguna/attendees/
+URL:https://informaconnect.com/imn-laguna/attendees/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sundance-film-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sundance Film Festival 2027
+LOCATION:Boulder\, CO\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ sundance.org/
+URL:https://www.sundance.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:impressions-expo-long-beach-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Impressions Expo Long Beach 2027
+LOCATION:Long Beach Convention Center\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://long
+ beach.impressionsexpo.com/
+URL:https://longbeach.impressionsexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:customer-contact-week-orlando-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270125
@@ -221,6 +357,20 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://lond
  on.insuretechconnect.com/\nDetails: https://lowob.com/research/ground-cont
  rol/events/itc-london-2027/
 URL:https://lowob.com/research/ground-control/events/itc-london-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:americas-lodging-investment-summit-alis-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:Americas Lodging Investment Summit (ALIS) 2027
+LOCATION:JW Marriott / Ritz-Carlton Los Angeles L.A. LIVE\, Los Angeles\, C
+ A\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ alisconference.com/
+URL:https://www.alisconference.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -283,6 +433,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:namm-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270131
+SUMMARY:NAMM Show 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ namm.org/
+URL:https://www.namm.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:creator-economy-live-west-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -295,6 +458,59 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
 URL:https://lowob.com/research/ground-control/events/creator-economy-live-w
  est-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-islands-fix27-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:FinTech Islands FiX27 2027
+LOCATION:Sam Lord's Castle\, a Wyndham Grand Resort\, St. Philip\, Barbados
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fint
+ echislands.com
+URL:https://fintechislands.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:product-led-summit-washington-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Product-Led Summit Washington 2027
+LOCATION:Washington\, DC\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:athena-2027-conference-awards-celebration@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:ATHENA 2027 Conference & Awards Celebration
+LOCATION:Hilton Los Angeles/Universal City\, Universal City\, CA\, United S
+ tates
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://conf
+ erence.athenainternational.org/
+URL:https://conference.athenainternational.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acg-los-angeles-state-of-investment-banking-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ACG Los Angeles State of Investment Banking 2027
+LOCATION:Luxe Sunset Blvd Hotel\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/los-angeles/events
+URL:https://www.acg.org/los-angeles/events
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

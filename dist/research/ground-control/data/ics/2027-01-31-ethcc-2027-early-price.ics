@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-ethcc-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:EthCC[10] (Ethereum Community Conference 2027): early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-ethcc-2027-early-price
+DESCRIPTION:Full Pass: EUR 590 until January 31\, 2027\; EUR 750 from February 1 to March 29\, 2027\; EUR 990 from March 30 to April 15\, 2027.
+END:VEVENT
+END:VCALENDAR

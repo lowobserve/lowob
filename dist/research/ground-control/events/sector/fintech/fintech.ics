@@ -19,6 +19,58 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fintech-islands-fix27-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270130
+SUMMARY:FinTech Islands FiX27 2027
+LOCATION:Sam Lord's Castle\, a Wyndham Grand Resort\, St. Philip\, Barbados
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fint
+ echislands.com
+URL:https://fintechislands.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketplace-risk-austin-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:Marketplace Risk Austin Conference 2027
+LOCATION:Dell Jewish Community Center\, Austin\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ marketplacerisk.com/austin-conference
+URL:https://www.marketplacerisk.com/austin-conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payments-leaders-summit-uae-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Payments Leaders Summit UAE 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-financial-club-retreat-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:The Financial Club Retreat 2027 (formerly Fintech Retreat)
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fina
+ ncialclub.com/retreats
+URL:https://financialclub.com/retreats
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:acquire-or-be-acquired-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270207
@@ -30,6 +82,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  b.com/research/ground-control/events/acquire-or-be-acquired-2027/
 URL:https://lowob.com/research/ground-control/events/acquire-or-be-acquired
  -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:x402-payload-north-america@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+SUMMARY:x402 {payload} North America
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/x402-payload-north-america/
+URL:https://events.linuxfoundation.org/x402-payload-north-america/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bharat-fintech-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270212
+SUMMARY:Bharat Fintech Summit 2027
+LOCATION:Mumbai\, India
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://bhar
+ atfintechsummit.com
+URL:https://bharatfintechsummit.com
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -129,6 +207,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nextgen-payments-regtech-forum-malta-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:NextGen Payments & RegTech Forum Malta 2027
+LOCATION:Hilton\, St. Julians\, St. Julian's\, Malta
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://qube
+ vents.com/nextgen-payments-regtech-malta
+URL:https://qubevents.com/nextgen-payments-regtech-malta
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tradingtech-summit-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:TradingTech Summit London 2027
+LOCATION:Hilton Canary Wharf\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://a-te
+ aminsight.com/events/tradingtech-summit-london
+URL:https://a-teaminsight.com/events/tradingtech-summit-london
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:icba-live-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -139,6 +243,71 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  icba.org/events/icba-live\nDetails: https://lowob.com/research/ground-cont
  rol/events/icba-live-2027/
 URL:https://lowob.com/research/ground-control/events/icba-live-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:finai-banking-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270303
+SUMMARY:FinAi Banking Summit 2027
+LOCATION:Westin Denver\, Denver\, CO\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fina
+ i.events/banking/
+URL:https://finai.events/banking/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:epayconnect-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:ePayConnect 2027
+LOCATION:San Antonio\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://epay
+ resources.org/
+URL:https://epayresources.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-analytics-ai-for-financial-services-summit-toronto-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:Data Analytics & AI for Financial Services Summit Toronto 2027
+LOCATION:Sheraton Centre Toronto Hotel\, Toronto\, ON\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://data
+ financialservicessummit.com/
+URL:https://datafinancialservicessummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moneylive-summit-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:MoneyLIVE Summit Europe 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ moneylive-insights.com/
+URL:https://www.moneylive-insights.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wfis-kenya-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:WFIS Kenya 2027
+LOCATION:Edge Convention Centre\, Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://keny
+ a.worldfis.com/
+URL:https://kenya.worldfis.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -154,6 +323,58 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  control/events/insurtech-insights-europe-2027/
 URL:https://lowob.com/research/ground-control/events/insurtech-insights-eur
  ope-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:faster-payments-council-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:Faster Payments Council Conference 2027
+LOCATION:San Antonio\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fast
+ erpaymentscouncil.org/
+URL:https://fasterpaymentscouncil.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbc-summit-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:CBC Summit Europe 2027
+LOCATION:De Vere Grand Connaught\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://cbcs
+ ummit.io/europe
+URL:https://cbcsummit.io/europe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fix-emea-trading-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:FIX EMEA Trading Conference 2027
+LOCATION:Convene Sancroft St. Paul's\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fixt
+ rading.org/event/emea2027/
+URL:https://fixtrading.org/event/emea2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nextgen-payments-regtech-forum-zurich-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:NextGen Payments & RegTech Forum Zurich 2027
+LOCATION:Marriott Hotel\, Zurich\, Switzerland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://qube
+ vents.com/nextgen-payments-regtech-zurich
+URL:https://qubevents.com/nextgen-payments-regtech-zurich
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -183,6 +404,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  -control/events/merchant-payments-ecosystem-2027/
 URL:https://lowob.com/research/ground-control/events/merchant-payments-ecos
  ystem-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:money-motion-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:Money Motion 2027
+LOCATION:Zagreb Fair\, Zagreb\, Croatia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://mone
+ y-motion.eu/
+URL:https://money-motion.eu/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -231,6 +465,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fintech-data-horizons-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Fintech Data Horizons Summit 2027
+LOCATION:Sofitel Sydney Darling Harbour\, Sydney\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fint
+ echdatahorizonssummit.com.au/
+URL:https://fintechdatahorizonssummit.com.au/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:remittances-africa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:Remittances Africa 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://remi
+ ttancesafrica.com/
+URL:https://remittancesafrica.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fintech-americas-miami-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -242,6 +502,151 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ents/fintech-americas-miami-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-americas-miami
  -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inclusive-fintech-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Inclusive FinTech Forum 2027
+LOCATION:Kigali Convention Centre\, Kigali\, Rwanda
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://incl
+ usivefintechforum.com/
+URL:https://inclusivefintechforum.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wiki-finance-expo-singapore-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Wiki Finance EXPO Singapore 2027
+LOCATION:Sands Expo and Convention Centre\, MBS\, Singapore
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ wikiexpo.com/Singapore/2027/en/
+URL:https://www.wikiexpo.com/Singapore/2027/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:connected-banking-summit-west-africa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Connected Banking Summit West Africa 2027
+LOCATION:Kempinski Hotel Gold Coast City\, Accra\, Ghana
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://conn
+ ected-banking.com/summit/west-africa/
+URL:https://connected-banking.com/summit/west-africa/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-hui-taumata-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:FinTech Hui Taumata 2027
+LOCATION:Tākina Wellington Convention & Exhibition Centre\, Wellington\, N
+ ew Zealand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fint
+ echhui.nz/
+URL:https://fintechhui.nz/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-fintech-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Stockholm Fintech Week 2027
+LOCATION:Münchenbryggeriet\, Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://stoc
+ kholmfintechweek.com/
+URL:https://stockholmfintechweek.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-europe-2027-b2b-payments-summit@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270324
+SUMMARY:CPI Europe 2027 B2B Payments Summit
+LOCATION:Hilton London Canary Wharf\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://comm
+ ercialpaymentsinternational.com/europe-summit/
+URL:https://commercialpaymentsinternational.com/europe-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t3-technology-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:T3 Technology Conference 2027
+LOCATION:Cosmopolitan Hotel & Resort Las Vegas\, Las Vegas\, NV\, United St
+ ates
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://t3co
+ nferences.com/
+URL:https://t3conferences.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:connected-banking-summit-east-africa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Connected Banking Summit East Africa 2027
+LOCATION:Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://conn
+ ected-banking.com/summit/east-africa/
+URL:https://connected-banking.com/summit/east-africa/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:financial-innovation-forum-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Financial Innovation Forum New York 2027
+LOCATION:Convene Convention Centre\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://qube
+ vents.com/financial-innovation-forum-new-york
+URL:https://qubevents.com/financial-innovation-forum-new-york
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fintech-r-evolution-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:FinTech R:Evolution 2027
+LOCATION:Paris\, France
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fran
+ cefintech.org/fft27/
+URL:https://francefintech.org/fft27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-finance-connect-chile-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Open Finance Connect Chile 2027
+LOCATION:InterContinental Hotel Santiago\, Santiago\, Chile
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://open
+ financeconnect.cl/en/
+URL:https://openfinanceconnect.cl/en/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -305,6 +710,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:digital-euro-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Digital Euro Conference 2027
+LOCATION:Frankfurt School of Finance & Management\, Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ tal-euro-conference.de/
+URL:https://digital-euro-conference.de/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-in-finance-forum-toronto-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Open Source in Finance Forum Toronto 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-finance-forum-toronto/
+URL:https://events.linuxfoundation.org/open-source-finance-forum-toronto/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:smarter-faster-payments-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270411
@@ -317,6 +748,112 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://paym
  /smarter-faster-payments-2027/
 URL:https://lowob.com/research/ground-control/events/smarter-faster-payment
  s-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-in-finance-summit-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:AI in Finance Summit New York 2027
+LOCATION:Convene One Liberty Plaza\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ny-a
+ i-finance.re-work.co
+URL:https://ny-ai-finance.re-work.co
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mag-payments-summit-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270414
+SUMMARY:MAG Payments Summit London 2027
+LOCATION:Together 88\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ merchantadvisorygroup.org/mag-calendar/2027/04/12/default-calendar/mag-pay
+ ments-summit-london-27
+URL:https://www.merchantadvisorygroup.org/mag-calendar/2027/04/12/default-c
+ alendar/mag-payments-summit-london-27
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-fintech-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270418
+SUMMARY:New York Fintech Week 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ newyorkfintechweek.org/
+URL:https://www.newyorkfintechweek.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-assembly-hollywood-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270415
+SUMMARY:The Assembly Hollywood 2027
+LOCATION:Hollywood\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://acam
+ s.org/en/events/the-assembly/the-assembly-hollywood
+URL:https://acams.org/en/events/the-assembly/the-assembly-hollywood
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digital-insurance-benelux-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Digital Insurance Benelux 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ tal-insurance-benelux.com/
+URL:https://digital-insurance-benelux.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crosstech-fintech-fest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:CrossTech Fintech Fest 2027
+LOCATION:Miami Ironside\, Miami\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://cros
+ stechpayments.com/fintech-fest-2027/
+URL:https://crosstechpayments.com/fintech-fest-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agentic-automation-in-finance-summit-frankfurt-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Agentic Automation in Finance Summit Frankfurt 2027
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/aieu/
+URL:https://kinfos.events/aieu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:instant-payments-summit-frankfurt-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Instant Payments Summit Frankfurt 2027 (11th EU)
+LOCATION:Frankfurt\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/ipseu/
+URL:https://kinfos.events/ipseu/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -425,6 +962,45 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:payments-leaders-summit-uk-spring-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Payments Leaders Summit UK Spring 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:women-in-payments-uk-eu-symposium-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Women in Payments UK-EU Symposium 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://wome
+ ninpayments.org/uk-eu/
+URL:https://womeninpayments.org/uk-eu/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lugano-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:Lugano Summit 2027
+LOCATION:Hotel Splendide Royal\, Lugano\, Switzerland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ luganosummit.org/
+URL:https://www.luganosummit.org/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:finovatespring-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -469,6 +1045,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ica-future-of-fincrime-compliance-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:ICA Future of FinCrime & Compliance 2027
+LOCATION:InterContinental London - The O2\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ int-comp.org/events/ica-future-of-fincrime-compliance/
+URL:https://www.int-comp.org/events/ica-future-of-fincrime-compliance/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nextgen-payments-regtech-forum-barcelona-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:NextGen Payments & RegTech Forum Barcelona 2027
+LOCATION:W Hotel Barcelona\, Barcelona\, Spain
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ qubevents.com/nextgen-payments-regtech-barcelona
+URL:https://www.qubevents.com/nextgen-payments-regtech-barcelona
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aba-risk-and-compliance-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270518
@@ -481,6 +1083,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  e-conference-2027/
 URL:https://lowob.com/research/ground-control/events/aba-risk-and-complianc
  e-conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:banking-transformation-summit-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270520
+SUMMARY:Banking Transformation Summit Europe 2027
+LOCATION:Tobacco Dock\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ bankingtransformationsummit.com/
+URL:https://www.bankingtransformationsummit.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -499,6 +1114,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mrc-sao-paulo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:MRC Sao Paulo 2027
+LOCATION:Tivoli Mofarrej Sao Paulo\, Alameda Santos 1437\, Sao Paulo\, Braz
+ il
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://merc
+ hantriskcouncil.org/events/2027/mrc-sao-paulo-2027
+URL:https://merchantriskcouncil.org/events/2027/mrc-sao-paulo-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:seamless-fintech-middle-east-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270525
@@ -510,6 +1139,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  om/research/ground-control/events/seamless-fintech-middle-east-2027/
 URL:https://lowob.com/research/ground-control/events/seamless-fintech-middl
  e-east-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-regtech-summit-uk-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Global RegTech Summit UK 2027
+LOCATION:Convene 133 Houndsditch\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://fint
+ ech.global/globalregtechsummit/
+URL:https://fintech.global/globalregtechsummit/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -558,6 +1200,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agentic-automation-in-finance-summit-dallas-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Agentic Automation in Finance Summit Dallas 2027
+LOCATION:Dallas\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/aidallas
+URL:https://kinfos.events/aidallas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cross-border-faster-payments-summit-dallas-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Cross-Border Faster Payments Summit Dallas 2027
+LOCATION:Dallas\, TX\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://kinf
+ os.events/cbfp/
+URL:https://kinfos.events/cbfp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:point-zero-forum-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270628
@@ -569,6 +1237,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ents/point-zero-forum-2027/
 URL:https://lowob.com/research/ground-control/events/point-zero-forum-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-source-in-finance-forum-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Open Source in Finance Forum London 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/open-source-finance-forum-london/
+URL:https://events.linuxfoundation.org/open-source-finance-forum-london/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -587,6 +1268,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:london-regtech-fcc-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270707
+SUMMARY:London RegTech & FCC 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ eventus-international.com/london-regtech
+URL:https://www.eventus-international.com/london-regtech
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fintech-devcon-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270802
@@ -597,6 +1291,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
  echdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/f
  intech-devcon-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-devcon-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paymentsed-annual-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270812
+SUMMARY:PaymentsEd Annual Forum 2027
+LOCATION:Hilton San Diego Bayfront\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ paymentsed.org/
+URL:https://www.paymentsed.org/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -705,6 +1412,45 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:payments-leaders-summit-eu-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270923
+SUMMARY:Payments Leaders Summit EU 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smarter-payments-summit-uk-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Smarter Payments Summit UK 2027
+LOCATION:Hilton London Canary Wharf\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ smarterpaymentsummit.co.uk/
+URL:https://www.smarterpaymentsummit.co.uk/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payments-leaders-summit-uk-autumn-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271007
+SUMMARY:Payments Leaders Summit UK Autumn 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eurofinance-international-treasury-management-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271006
@@ -780,6 +1526,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mrc-amsterdam-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:MRC Amsterdam 2027
+LOCATION:Novotel Amsterdam City\, Europaboulevard 10\, Amsterdam\, Netherla
+ nds
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://merc
+ hantriskcouncil.org/events/2027/mrc-amsterdam-2027
+URL:https://merchantriskcouncil.org/events/2027/mrc-amsterdam-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:afp-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271107
@@ -791,6 +1551,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
  erence.financialprofessionals.org/\nDetails: https://lowob.com/research/gr
  ound-control/events/afp-2027/
 URL:https://lowob.com/research/ground-control/events/afp-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payments-leaders-summit-usa-san-diego-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Payments Leaders Summit USA San Diego 2027
+LOCATION:San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

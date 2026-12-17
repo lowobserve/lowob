@@ -21,6 +21,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agntsummit-new-york-city-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271103
+SUMMARY:AGNTSummit New York City 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-new-york-city/
+URL:https://events.linuxfoundation.org/agntsummit-new-york-city/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:rightscon-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271102
@@ -78,6 +91,74 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mrc-amsterdam-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:MRC Amsterdam 2027
+LOCATION:Novotel Amsterdam City\, Europaboulevard 10\, Amsterdam\, Netherla
+ nds
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://merc
+ hantriskcouncil.org/events/2027/mrc-amsterdam-2027
+URL:https://merchantriskcouncil.org/events/2027/mrc-amsterdam-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:build-expo-usa-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Build Expo USA Los Angeles 2027
+LOCATION:Los Angeles Convention Center (South Hall G)\, Los Angeles\, CA\, 
+ United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ buildexpousa.com/
+URL:https://www.buildexpousa.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cross-border-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:Cross Border Summit 2027 (Chiang Mai)
+LOCATION:Chiang Mai Orchid Hotel\, Chiang Mai\, Thailand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://2027
+ .crossbordersummit.com/
+URL:https://2027.crossbordersummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digimarcon-las-vegas-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:DigiMarCon Las Vegas 2027
+LOCATION:Las Vegas\, NV\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://digi
+ marcon.com
+URL:https://digimarcon.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:canadian-bitcoin-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Canadian Bitcoin Summit 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ mybtccanada.ca/events-2-1/7th-annual-canadian-bitcoin-summit
+URL:https://www.mybtccanada.ca/events-2-1/7th-annual-canadian-bitcoin-summi
+ t
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:afp-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271107
@@ -89,6 +170,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
  erence.financialprofessionals.org/\nDetails: https://lowob.com/research/gr
  ound-control/events/afp-2027/
 URL:https://lowob.com/research/ground-control/events/afp-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elevate-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271111
+SUMMARY:ELEVATE 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ landscapeprofessionals.org/elevate
+URL:https://www.landscapeprofessionals.org/elevate
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -153,6 +247,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:payments-leaders-summit-usa-san-diego-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Payments Leaders Summit USA San Diego 2027
+LOCATION:San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ payments-leaderssummit.com/
+URL:https://www.payments-leaderssummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:marketingprofs-b2b-forum-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271110
@@ -179,6 +286,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ents/singapore-fintech-festival-2027/
 URL:https://lowob.com/research/ground-control/events/singapore-fintech-fest
  ival-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:product-led-summit-toronto-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271113
+SUMMARY:Product-Led Summit Toronto 2027
+LOCATION:Toronto\, ON\, Canada
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -384,6 +504,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:agntsummit-nairobi-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:AGNTSummit Nairobi 2027
+LOCATION:Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-nairobi/
+URL:https://events.linuxfoundation.org/agntsummit-nairobi/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:product-led-summit-chicago-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:Product-Led Summit Chicago 2027
+LOCATION:Chicago\, IL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:digital-assets-forum-new-york-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271118
@@ -399,6 +545,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:digimarcon-orange-county-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:DigiMarCon Orange County 2027
+LOCATION:Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ digimarcon.com/california
+URL:https://www.digimarcon.com/california
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tech-for-retail-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271122
@@ -409,6 +568,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  techforretail.com/en\nDetails: https://lowob.com/research/ground-control/e
  vents/tech-for-retail-2027/
 URL:https://lowob.com/research/ground-control/events/tech-for-retail-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ciso-new-zealand-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271125
+SUMMARY:CISO New Zealand 2027
+LOCATION:Auckland\, New Zealand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -455,6 +627,48 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  it-americas-2027/
 URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-p
  lanning-summit-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reuters-next-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271202
+SUMMARY:Reuters NEXT New York 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://even
+ ts.reutersevents.com/
+URL:https://events.reutersevents.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siggraph-asia-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271204
+SUMMARY:SIGGRAPH Asia 2027
+LOCATION:Tokyo International Forum\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://asia
+ .siggraph.org/2026/about-the-event/siggraph-asia-2027/
+URL:https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evanta-southern-california-ciso-executive-summit-november-2027@lowob.co
+ m
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Evanta Southern California CISO Executive Summit (November 2027)
+LOCATION:Marriott Long Beach Downtown\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ evanta.com/ciso/southern-california/southern-california-ciso-executive-sum
+ mit-8477
+URL:https://www.evanta.com/ciso/southern-california/southern-california-cis
+ o-executive-summit-8477
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

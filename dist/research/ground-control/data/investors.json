@@ -4,8 +4,8 @@
  "license": "CC BY 4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "how_to_cite": "Source: groundcontrol by lowob, with a link to the record.",
- "generated": "2026-12-15",
- "count": 256,
+ "generated": "2026-12-16",
+ "count": 270,
  "note": "Each record reports what the firm publishes about itself, checked on the date shown. Not investment advice and not a rating of any firm.",
  "items": [
   {
@@ -2646,6 +2646,102 @@
    "sponsored": false
   },
   {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "aka": [],
+   "type": "ai-lab",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.anthropic.com",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2021,
+   "markets": [
+    "ai"
+   ],
+   "sectors_stated": [
+    "AI infrastructure",
+    "AI applications",
+    "Consumer AI",
+    "Trust and safety tools"
+   ],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "Compute Desk",
+    "Rocker"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Rocker",
+     "round": "$12.85 million round",
+     "date": "2026-10",
+     "source_url": "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant"
+    }
+   ],
+   "thesis": "An AI lab set up as a public benefit corporation, not an investment firm. It works with Menlo Ventures on the Anthology Fund, which backs AI infrastructure, applications, consumer products and safety tools.",
+   "thesis_source_url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
+   "how_they_work": "Menlo Ventures pays for the $100 million Anthology Fund. Startups in it get $25,000 in credits for Anthropic models and support from Menlo. Anthropic has also joined some rounds itself.",
+   "publishes": [],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Dario Amodei",
+     "title": "Chief Executive Officer and Co-Founder",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+    },
+    {
+     "name": "Daniela Amodei",
+     "title": "Co-founder and President",
+     "source_url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund"
+    }
+   ],
+   "history": [
+    {
+     "year": 2021,
+     "event": "Founded, and incorporated in January as a Delaware public benefit corporation.",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+    },
+    {
+     "year": 2024,
+     "event": "Launched the Anthology Fund with Menlo Ventures in July.",
+     "source_url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund"
+    },
+    {
+     "year": 2025,
+     "event": "Menlo said in October that the Anthology Fund had backed more than 45 companies.",
+     "source_url": "https://menlovc.com/perspective/q3-2025-anthology-fund-update/"
+    }
+   ],
+   "current_read": "In October 2026 a press report named Anthropic in Rocker's $12.85 million round, led by Greycroft. Compute Desk lists Anthropic's venture arm among its backers, without saying when it invested.",
+   "current_read_sources": [
+    "https://www.financialcontent.com/article/gnwcq-2026-11-17-compute-desk-raises-45m-led-by-lightspeed-to-build-infrastructure-for-hedging-compute",
+    "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Compute Desk",
+     "Rocker"
+    ],
+    "web3": [],
+    "fintech": [],
+    "media-commerce-consumer": []
+   },
+   "sources": [
+    "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
+    "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+    "https://menlovc.com/perspective/q3-2025-anthology-fund-update/",
+    "https://www.financialcontent.com/article/gnwcq-2026-11-17-compute-desk-raises-45m-led-by-lightspeed-to-build-infrastructure-for-hedging-compute",
+    "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#anthropic",
+   "sponsored": false
+  },
+  {
    "id": "antler",
    "name": "Antler",
    "aka": [],
@@ -3630,6 +3726,130 @@
    "checked": "2026-12-15",
    "confidence": "partial",
    "lowob_url": "https://lowob.com/research/investors/#balderton",
+   "sponsored": false
+  },
+  {
+   "id": "base10",
+   "name": "Base10 Partners",
+   "aka": [
+    "Base10"
+   ],
+   "type": "independent",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.base10.vc",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": null,
+   "markets": [
+    "fintech",
+    "ai"
+   ],
+   "sectors_stated": [
+    "Automation for the real economy",
+    "Applied AI"
+   ],
+   "stages": [
+    "seed",
+    "series-a",
+    "series-b"
+   ],
+   "check_size": "",
+   "latest_fund": {
+    "name": "New capital closed during 2025",
+    "size": "850000000",
+    "currency": "USD",
+    "announced": "2026-06-11",
+    "source_url": "https://www.prnewswire.com/news-releases/base10-partners-hits-2-6b-aum-closes-850m-to-back-the-next-wave-of-real-economy-ai-302797885.html"
+   },
+   "portfolio_notable": [
+    "Nubank",
+    "Figma",
+    "Brex",
+    "Notion",
+    "Motive",
+    "Instacart",
+    "HappyRobot"
+   ],
+   "portfolio_url": "https://base10.vc/companies/",
+   "recent_investments": [
+    {
+     "company": "Casap",
+     "round": "Series B (led)",
+     "date": "2026-11",
+     "source_url": "https://www.fintechfutures.com/venture-capital-funding/casap-bags-56m-series-b"
+    },
+    {
+     "company": "Destro AI",
+     "round": "Seed (co-led)",
+     "date": "2026-09",
+     "source_url": "https://www.businesswire.com/news/home/20260915793133/en/Destro-AI-Raises-%248M-to-Give-Warehouse-Robots-a-Shared-Mind"
+    }
+   ],
+   "thesis": "Backs founders from seed to Series B who use AI and automation in everyday industries.",
+   "thesis_source_url": "https://www.prnewswire.com/news-releases/base10-partners-hits-2-6b-aum-closes-850m-to-back-the-next-wave-of-real-economy-ai-302797885.html",
+   "how_they_work": "The firm and its managing partners have pledged half of their profit share from some funds to groups that help students get into tech. Part of it pays for scholarships.",
+   "publishes": [
+    {
+     "kind": "research",
+     "name": "Annual Purpose report",
+     "url": "https://base10.vc/purpose"
+    }
+   ],
+   "founders": [
+    "Adeyemi Ajao",
+    "TJ Nahigian"
+   ],
+   "leadership": [
+    {
+     "name": "Adeyemi Ajao",
+     "title": "Co-founder and Managing Partner",
+     "source_url": "https://www.prnewswire.com/news-releases/base10-partners-hits-2-6b-aum-closes-850m-to-back-the-next-wave-of-real-economy-ai-302797885.html"
+    }
+   ],
+   "history": [
+    {
+     "year": 2018,
+     "event": "Launched its first fund.",
+     "source_url": "https://www.prnewswire.com/news-releases/base10-partners-hits-2-6b-aum-closes-850m-to-back-the-next-wave-of-real-economy-ai-302797885.html"
+    },
+    {
+     "year": 2026,
+     "event": "Announced in June that it had closed $850 million in new capital during 2025, bringing assets to $2.6 billion.",
+     "source_url": "https://www.prnewswire.com/news-releases/base10-partners-hits-2-6b-aum-closes-850m-to-back-the-next-wave-of-real-economy-ai-302797885.html"
+    }
+   ],
+   "current_read": "Base10 led Casap's $56 million Series B in November 2026, per a press report. In September it co-led Destro AI's $8 million seed round with Bonfire Ventures. In June it announced $850 million in new capital.",
+   "current_read_sources": [
+    "https://www.fintechfutures.com/venture-capital-funding/casap-bags-56m-series-b",
+    "https://www.businesswire.com/news/home/20260915793133/en/Destro-AI-Raises-%248M-to-Give-Warehouse-Robots-a-Shared-Mind",
+    "https://www.prnewswire.com/news-releases/base10-partners-hits-2-6b-aum-closes-850m-to-back-the-next-wave-of-real-economy-ai-302797885.html"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "HappyRobot",
+     "Destro AI"
+    ],
+    "web3": [],
+    "fintech": [
+     "Nubank",
+     "Brex",
+     "Casap"
+    ],
+    "media-commerce-consumer": [
+     "Instacart"
+    ]
+   },
+   "sources": [
+    "https://base10.vc/",
+    "https://base10.vc/purpose",
+    "https://www.prnewswire.com/news-releases/base10-partners-hits-2-6b-aum-closes-850m-to-back-the-next-wave-of-real-economy-ai-302797885.html",
+    "https://www.businesswire.com/news/home/20260915793133/en/Destro-AI-Raises-%248M-to-Give-Warehouse-Robots-a-Shared-Mind",
+    "https://www.fintechfutures.com/venture-capital-funding/casap-bags-56m-series-b"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#base10",
    "sponsored": false
   },
   {
@@ -5839,6 +6059,187 @@
     ]
    },
    "lowob_url": "https://lowob.com/research/investors/#canary",
+   "sponsored": false
+  },
+  {
+   "id": "capitalg",
+   "name": "CapitalG",
+   "aka": [],
+   "type": "corporate",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://capitalg.com",
+   "hq_city": "",
+   "hq_country": "United States",
+   "founded": null,
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "sectors_stated": [],
+   "stages": [
+    "growth"
+   ],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "LangChain",
+    "Waymo",
+    "Databricks",
+    "Whatnot",
+    "Clay",
+    "Duolingo",
+    "Physical Intelligence",
+    "CrowdStrike",
+    "Baseten",
+    "Lovable",
+    "OpenRouter",
+    "Stripe",
+    "Airbnb",
+    "Isomorphic Labs"
+   ],
+   "portfolio_url": "https://capitalg.com/portfolio/",
+   "recent_investments": [
+    {
+     "company": "Mecka",
+     "round": "Series C",
+     "date": "2026-12",
+     "source_url": "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/"
+    },
+    {
+     "company": "Isomorphic Labs",
+     "round": "Series C",
+     "date": "2026-11",
+     "source_url": "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+    },
+    {
+     "company": "LangChain",
+     "round": "Series C (led)",
+     "date": "2026-11",
+     "source_url": "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith"
+    },
+    {
+     "company": "Bedrock Robotics",
+     "round": "Series C (co-led)",
+     "date": "2026-10",
+     "source_url": "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
+    },
+    {
+     "company": "OpenRouter",
+     "round": "Series B (led)",
+     "date": "2026-05",
+     "source_url": "https://capitalg.com/insights/leading-openrouters-series-b/"
+    }
+   ],
+   "thesis": "Alphabet's independent growth fund keeps a deliberately small portfolio and connects its companies with people across Google.",
+   "thesis_source_url": "https://capitalg.com/",
+   "how_they_work": "Alphabet is its only limited partner. A 20-member advisory board for 2026 helps portfolio founders with AI, sales, marketing, data, customer support and M&A.",
+   "publishes": [
+    {
+     "kind": "blog",
+     "name": "CapitalG Insights",
+     "url": "https://capitalg.com/insights/"
+    }
+   ],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Laela Sturdy",
+     "title": "Managing Partner",
+     "source_url": "https://capitalg.com/team/"
+    },
+    {
+     "name": "Jill Chase",
+     "title": "General Partner",
+     "source_url": "https://capitalg.com/team/"
+    },
+    {
+     "name": "Gene Frantz",
+     "title": "General Partner",
+     "source_url": "https://capitalg.com/team/"
+    },
+    {
+     "name": "James Luo",
+     "title": "General Partner",
+     "source_url": "https://capitalg.com/team/"
+    },
+    {
+     "name": "Alex Nichols",
+     "title": "General Partner",
+     "source_url": "https://capitalg.com/team/"
+    },
+    {
+     "name": "Derek Zanutto",
+     "title": "General Partner",
+     "source_url": "https://capitalg.com/team/"
+    },
+    {
+     "name": "Jane Alexander",
+     "title": "Partner",
+     "source_url": "https://capitalg.com/team/"
+    },
+    {
+     "name": "Mo Jomaa",
+     "title": "Partner",
+     "source_url": "https://capitalg.com/team/"
+    }
+   ],
+   "history": [
+    {
+     "year": 2026,
+     "event": "Named its 2026 advisory board in March: 20 members, eight of them new.",
+     "source_url": "https://capitalg.com/insights/introducing-the-capitalg-2026-advisory-board/"
+    },
+    {
+     "year": 2026,
+     "event": "Led OpenRouter's Series B, announced in May.",
+     "source_url": "https://capitalg.com/insights/leading-openrouters-series-b/"
+    }
+   ],
+   "current_read": "CapitalG led LangChain's $300 million Series C in November 2026 and co-led Bedrock Robotics' $600 million Series C in October, per press reports. It also joined the $5 billion Series C of Isomorphic Labs in November as an existing investor.",
+   "current_read_sources": [
+    "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+    "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "LangChain",
+     "Databricks",
+     "Physical Intelligence",
+     "Baseten",
+     "Lovable",
+     "OpenRouter",
+     "Clay",
+     "Isomorphic Labs"
+    ],
+    "web3": [],
+    "fintech": [
+     "Stripe",
+     "Credit Karma"
+    ],
+    "media-commerce-consumer": [
+     "Duolingo",
+     "Airbnb",
+     "Whatnot"
+    ]
+   },
+   "sources": [
+    "https://capitalg.com/",
+    "https://capitalg.com/insights/introducing-the-capitalg-2026-advisory-board/",
+    "https://capitalg.com/insights/leading-openrouters-series-b/",
+    "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+    "https://capitalg.com/about/",
+    "https://capitalg.com/team/",
+    "https://capitalg.com/team/laela-sturdy/",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html",
+    "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation",
+    "https://www.sec.gov/Archives/edgar/data/1535527/000119312520028243/d849048dsc13g.htm",
+    "https://theaiinsider.tech/2026/12/09/mecka-raises-126m-in-series-c-funding-at-1-4b-valuation-to-expand-robotics-data-business/"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#capitalg",
    "sponsored": false
   },
   {
@@ -13593,6 +13994,168 @@
    "sponsored": false
   },
   {
+   "id": "gic",
+   "name": "GIC",
+   "aka": [
+    "GIC Private Limited"
+   ],
+   "type": "sovereign",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.gic.com.sg",
+   "hq_city": "",
+   "hq_country": "Singapore",
+   "founded": 1981,
+   "markets": [
+    "fintech"
+   ],
+   "sectors_stated": [
+    "Equities",
+    "Fixed income",
+    "Real assets",
+    "Private equity",
+    "Real estate"
+   ],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "Monzo",
+    "Wealthsimple",
+    "LangChain",
+    "Jeeves"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Monzo",
+     "round": "",
+     "date": "2026-12",
+     "source_url": "https://www.gic.com.sg/newsroom/all/monzo-announces-500m-funding-round-at-9-4bn-valuation-to-turbocharge-growth-across-the-uk-and-europe/"
+    },
+    {
+     "company": "LangChain",
+     "round": "Series C",
+     "date": "2026-11",
+     "source_url": "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith"
+    },
+    {
+     "company": "Wealthsimple",
+     "round": "Equity round of up to C$425 million (led)",
+     "date": "2026-10",
+     "source_url": "https://www.gic.com.sg/newsroom/all/wealthsimple-raises-425-million-led-by-gic-at-13-8-billion-valuation-to-accelerate-growth/"
+    },
+    {
+     "company": "Jeeves",
+     "round": "Series C-1",
+     "date": "2026-10",
+     "source_url": "https://www.fintechfutures.com/venture-capital-funding/jeeves-110m-series-c1-funding-round-stablecoins"
+    }
+   ],
+   "thesis": "Singapore's sovereign wealth fund manages most of the government's financial assets. Its job is to protect and grow their international buying power over the long term.",
+   "thesis_source_url": "https://www.gic.com.sg/who-we-are/",
+   "how_they_work": "A private company wholly owned by the Government of Singapore, with the Ministry of Finance setting its mandate. Most of its money is in public markets and a smaller share is in private equity and real estate. It does not publish the size of its assets.",
+   "publishes": [
+    {
+     "kind": "research",
+     "name": "Report on the Management of the Government's Portfolio (yearly)",
+     "url": "https://www.gic.com.sg/uploads/2026/07/GIC_AR_2025-26_PRINT.pdf"
+    }
+   ],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Lim Chow Kiat",
+     "title": "Chief Executive Officer",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "name": "Bryan Yeo",
+     "title": "Group Chief Investment Officer",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "name": "Sam Kim",
+     "title": "Chief Operating Officer and Director, Investment Insights Group",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "name": "Liew Tzu Mi",
+     "title": "Deputy Group Chief Investment Officer and Director, Portfolio Execution & Solutions Group",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "name": "Choo Yong Cheen",
+     "title": "Deputy Group Chief Investment Officer and Chief Investment Officer, Private Equity",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "name": "Boon Chin Hau",
+     "title": "Chief Investment Officer, Infrastructure",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "name": "Mark Ong",
+     "title": "Chief Investment Officer, Public Equities",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    }
+   ],
+   "history": [
+    {
+     "year": 1981,
+     "event": "GIC was set up. Goh Keng Swee conceived it and Lee Kuan Yew was its founding chairman, serving until 2011.",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "year": 2016,
+     "event": "Established GIC Insights.",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "year": 2018,
+     "event": "Held the first Bridge Forum, on technology and disruption.",
+     "source_url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+     "year": 2026,
+     "event": "Led a Wealthsimple round of up to C$425 million in October.",
+     "source_url": "https://www.gic.com.sg/newsroom/all/wealthsimple-raises-425-million-led-by-gic-at-13-8-billion-valuation-to-accelerate-growth/"
+    }
+   ],
+   "current_read": "GIC joined Monzo's round of nearly $500 million, announced on December 14, 2026 and led by D. E. Shaw Ventures. In October 2026 it led a Wealthsimple round of up to C$425 million, counting new and existing shares. Press reports also name it in LangChain's Series C in November and Jeeves' Series C-1 in October.",
+   "current_read_sources": [
+    "https://www.gic.com.sg/newsroom/all/monzo-announces-500m-funding-round-at-9-4bn-valuation-to-turbocharge-growth-across-the-uk-and-europe/",
+    "https://www.gic.com.sg/newsroom/all/wealthsimple-raises-425-million-led-by-gic-at-13-8-billion-valuation-to-accelerate-growth/",
+    "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+    "https://www.fintechfutures.com/venture-capital-funding/jeeves-110m-series-c1-funding-round-stablecoins"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "LangChain"
+    ],
+    "web3": [],
+    "fintech": [
+     "Monzo",
+     "Wealthsimple",
+     "Jeeves"
+    ],
+    "media-commerce-consumer": []
+   },
+   "sources": [
+    "https://www.gic.com.sg/who-we-are/",
+    "https://www.gic.com.sg/who-we-are/faqs/",
+    "https://www.gic.com.sg/newsroom/all/monzo-announces-500m-funding-round-at-9-4bn-valuation-to-turbocharge-growth-across-the-uk-and-europe/",
+    "https://www.gic.com.sg/newsroom/all/wealthsimple-raises-425-million-led-by-gic-at-13-8-billion-valuation-to-accelerate-growth/",
+    "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+    "https://www.fintechfutures.com/venture-capital-funding/jeeves-110m-series-c1-funding-round-stablecoins",
+    "https://www.gic.com.sg/uploads/2026/07/GIC_AR_2025-26_PRINT.pdf"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#gic",
+   "sponsored": false
+  },
+  {
    "id": "goodwater-capital",
    "name": "Goodwater Capital",
    "aka": [
@@ -13993,6 +14556,108 @@
    "checked": "2026-12-15",
    "confidence": "partial",
    "lowob_url": "https://lowob.com/research/investors/#greenfield-capital",
+   "sponsored": false
+  },
+  {
+   "id": "greenoaks",
+   "name": "Greenoaks",
+   "aka": [],
+   "type": "independent",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.greenoaks.com",
+   "hq_city": "",
+   "hq_country": "United States",
+   "founded": 2012,
+   "markets": [
+    "ai"
+   ],
+   "sectors_stated": [],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "Sierra",
+    "Isomorphic Labs",
+    "Payhawk",
+    "Coupang"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Sierra",
+     "round": "Series F (co-led)",
+     "date": "2026-11",
+     "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
+    },
+    {
+     "company": "Payhawk",
+     "round": "Series C",
+     "date": "2026-11",
+     "source_url": "https://www.merchantseye.com/news/goldman-sachs-leads-280m-series-c-investment-round-in-london-based-ai-fintech-pa-7d4dfc1f"
+    },
+    {
+     "company": "Isomorphic Labs",
+     "round": "Series C (co-led)",
+     "date": "2026-11",
+     "source_url": "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+    }
+   ],
+   "thesis": "Makes a small number of long-term investments in founders and their companies.",
+   "thesis_source_url": "https://www.greenoaks.com/",
+   "how_they_work": "Greenoaks Capital Partners LLC advises a group of funds and accounts. Its website lists no team, portfolio or stages.",
+   "publishes": [],
+   "founders": [
+    "Neil Mehta"
+   ],
+   "leadership": [
+    {
+     "name": "Neil Mehta",
+     "title": "Managing Partner",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036126017102/ny20063059x1_def14a.htm"
+    }
+   ],
+   "history": [
+    {
+     "year": 2012,
+     "event": "Founded by Neil Mehta.",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036126017102/ny20063059x1_def14a.htm"
+    },
+    {
+     "year": 2026,
+     "event": "Co-led the $5 billion Series C of Isomorphic Labs with Sequoia Capital in November.",
+     "source_url": "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+    }
+   ],
+   "current_read": "In November 2026 Greenoaks co-led Sierra's $1.75 billion Series F with Lightspeed, and the $5 billion Series C of Isomorphic Labs with Sequoia Capital. It also joined Payhawk's $280 million Series C.",
+   "current_read_sources": [
+    "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html",
+    "https://www.merchantseye.com/news/goldman-sachs-leads-280m-series-c-investment-round-in-london-based-ai-fintech-pa-7d4dfc1f"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Sierra",
+     "Isomorphic Labs"
+    ],
+    "web3": [],
+    "fintech": [
+     "Payhawk"
+    ],
+    "media-commerce-consumer": [
+     "Coupang"
+    ]
+   },
+   "sources": [
+    "https://www.greenoaks.com/",
+    "https://www.sec.gov/Archives/edgar/data/1834584/000114036126017102/ny20063059x1_def14a.htm",
+    "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html",
+    "https://www.merchantseye.com/news/goldman-sachs-leads-280m-series-c-investment-round-in-london-based-ai-fintech-pa-7d4dfc1f"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#greenoaks",
    "sponsored": false
   },
   {
@@ -20873,6 +21538,142 @@
    "sponsored": false
   },
   {
+   "id": "mgx",
+   "name": "MGX",
+   "aka": [],
+   "type": "multi-strategy",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://mgx.ae",
+   "hq_city": "",
+   "hq_country": "United Arab Emirates",
+   "founded": 2024,
+   "markets": [
+    "ai"
+   ],
+   "sectors_stated": [
+    "AI infrastructure",
+    "Data centers",
+    "Semiconductors",
+    "AI models and software",
+    "Life sciences",
+    "Robotics"
+   ],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "OpenAI",
+    "Anthropic",
+    "Databricks",
+    "Isomorphic Labs",
+    "Aligned Data Centers",
+    "SpaceX",
+    "Binance"
+   ],
+   "portfolio_url": "https://mgx.ae/en",
+   "recent_investments": [
+    {
+     "company": "Isomorphic Labs",
+     "round": "Series C",
+     "date": "2026-11",
+     "source_url": "https://mgx.ae/en"
+    },
+    {
+     "company": "Databricks",
+     "round": "$5 billion strategic round",
+     "date": "2026-08",
+     "source_url": "https://mgx.ae/en"
+    }
+   ],
+   "thesis": "An Abu Dhabi investor in AI and advanced technology. Its launch plan covers data centers and networks, chips, and AI models, software and uses such as life sciences and robotics.",
+   "thesis_source_url": "https://www.mgx.ae/news-insights/abu-dhabi-launches-comprehensive-global-investment-strategy-artificial-intelligence",
+   "how_they_work": "Takes part in large company rounds and buys infrastructure. It set up the AIP infrastructure partnership with BlackRock, Global Infrastructure Partners, Microsoft and NVIDIA. Its fund manager is regulated in Abu Dhabi Global Market.",
+   "publishes": [],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Sheikh Tahnoon bin Zayed Al Nahyan",
+     "title": "Chairman",
+     "source_url": "https://www.mgx.ae/our-board"
+    },
+    {
+     "name": "Khaldoon Al Mubarak",
+     "title": "Vice Chairman",
+     "source_url": "https://www.mgx.ae/our-board"
+    },
+    {
+     "name": "Ahmed Yahia Al Idrissi",
+     "title": "Managing Director, Chief Executive Officer & Investment Committee Chairman",
+     "source_url": "https://www.mgx.ae/our-leadership-team"
+    },
+    {
+     "name": "Ali Osman",
+     "title": "Chief Investment Officer, Artificial Intelligence",
+     "source_url": "https://www.mgx.ae/our-leadership-team"
+    },
+    {
+     "name": "Dr. Guy Harmelin",
+     "title": "Chief Investment Officer, Advanced Technology",
+     "source_url": "https://www.mgx.ae/our-leadership-team"
+    },
+    {
+     "name": "Omar Alismail",
+     "title": "Chief Investment Officer, Semiconductors & Infrastructure",
+     "source_url": "https://www.mgx.ae/our-leadership-team"
+    }
+   ],
+   "history": [
+    {
+     "year": 2024,
+     "event": "Launched in March by an Abu Dhabi government council, with Mubadala and G42 as founding partners.",
+     "source_url": "https://www.mgx.ae/news-insights/abu-dhabi-launches-comprehensive-global-investment-strategy-artificial-intelligence"
+    },
+    {
+     "year": 2024,
+     "event": "Set up the AIP infrastructure partnership in September with BlackRock and others.",
+     "source_url": "https://mgx.ae/en"
+    },
+    {
+     "year": 2026,
+     "event": "Closed the purchase of Aligned Data Centers in July with AIP and Global Infrastructure Partners.",
+     "source_url": "https://mgx.ae/en"
+    }
+   ],
+   "current_read": "MGX joined the $5 billion Series C of Isomorphic Labs in November 2026. In August it took part in a $5 billion round for Databricks. In July it closed the purchase of Aligned Data Centers with partners.",
+   "current_read_sources": [
+    "https://mgx.ae/en"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Anthropic",
+     "OpenAI",
+     "Databricks",
+     "Isomorphic Labs",
+     "Campus AI",
+     "Aligned Data Centers"
+    ],
+    "web3": [
+     "Binance"
+    ],
+    "fintech": [],
+    "media-commerce-consumer": [
+     "TikTok USDS Joint Venture LLC"
+    ]
+   },
+   "sources": [
+    "https://mgx.ae/en",
+    "https://www.mgx.ae/news-insights/abu-dhabi-launches-comprehensive-global-investment-strategy-artificial-intelligence",
+    "https://www.mgx.ae/our-leadership-team",
+    "https://www.mgx.ae/our-board",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#mgx",
+   "sponsored": false
+  },
+  {
    "id": "monashees",
    "name": "monashees",
    "aka": [
@@ -21422,6 +22223,154 @@
    "checked": "2026-12-15",
    "confidence": "partial",
    "lowob_url": "https://lowob.com/research/investors/multicoin/",
+   "sponsored": false
+  },
+  {
+   "id": "nea",
+   "name": "NEA",
+   "aka": [
+    "New Enterprise Associates"
+   ],
+   "type": "independent",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.nea.com",
+   "hq_city": "",
+   "hq_country": "United States",
+   "founded": 1977,
+   "markets": [
+    "ai",
+    "fintech"
+   ],
+   "sectors_stated": [
+    "Technology",
+    "Healthcare",
+    "Enterprise",
+    "Consumer",
+    "Digital health",
+    "Life sciences",
+    "Software",
+    "Infrastructure",
+    "Fintech",
+    "AI"
+   ],
+   "stages": [
+    "seed",
+    "series-a",
+    "series-b",
+    "growth"
+   ],
+   "check_size": "",
+   "latest_fund": {
+    "name": "Early-stage and venture growth funds (two funds)",
+    "size": "6200000000",
+    "currency": "USD",
+    "announced": "2023-01-26",
+    "source_url": "https://www.nea.com/news/press-releases/nea-closes-on-two-funds-totaling-62-billion"
+   },
+   "portfolio_notable": [],
+   "portfolio_url": "https://www.nea.com/portfolio",
+   "recent_investments": [
+    {
+     "company": "Noeri",
+     "round": "$110 million round",
+     "date": "2026-11",
+     "source_url": "https://geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri"
+    },
+    {
+     "company": "Spiko",
+     "round": "Series B (led)",
+     "date": "2026-10",
+     "source_url": "https://thenextweb.com/news/spiko-90m-series-b-nea-tokenised-cash-funds"
+    }
+   ],
+   "thesis": "Invests in technology and healthcare companies at every stage, from the first idea through to a public listing.",
+   "thesis_source_url": "https://www.nea.com/about",
+   "how_they_work": "",
+   "publishes": [],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Scott Sandell",
+     "title": "Executive Chairman & Chief Investment Officer",
+     "source_url": "https://www.nea.com/team"
+    },
+    {
+     "name": "Tony Florence",
+     "title": "Co-CEO",
+     "source_url": "https://www.nea.com/team"
+    },
+    {
+     "name": "Mohamad Makhzoumi",
+     "title": "Co-CEO",
+     "source_url": "https://www.nea.com/team"
+    },
+    {
+     "name": "Ali Behbahani",
+     "title": "Partner, Co-Head of Healthcare",
+     "source_url": "https://www.nea.com/team"
+    },
+    {
+     "name": "Paul Walker",
+     "title": "Partner, Co-Head of Healthcare",
+     "source_url": "https://www.nea.com/team"
+    },
+    {
+     "name": "Rick Yang",
+     "title": "Partner, Head of Technology",
+     "source_url": "https://www.nea.com/team"
+    },
+    {
+     "name": "Philip Chopin",
+     "title": "Managing Director, Head of Europe",
+     "source_url": "https://www.nea.com/team"
+    },
+    {
+     "name": "Lila Tretikov",
+     "title": "Partner, Head of AI Strategy",
+     "source_url": "https://www.nea.com/team"
+    }
+   ],
+   "history": [
+    {
+     "year": 1977,
+     "event": "NEA was founded.",
+     "source_url": "https://www.nea.com/about"
+    },
+    {
+     "year": 2023,
+     "event": "Closed two funds totaling about $6.2 billion in January, one for early-stage and one for growth-stage companies.",
+     "source_url": "https://www.nea.com/news/press-releases/nea-closes-on-two-funds-totaling-62-billion"
+    }
+   ],
+   "current_read": "NEA joined a $110 million round for AI startup Noeri in November 2026 and led Spiko's $90 million Series B in October. Its latest confirmed funds closed in January 2023, at about $6.2 billion across two funds. A Nebraska state memo from November 2025 said it was raising another, NEA 19.",
+   "current_read_sources": [
+    "https://geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri",
+    "https://thenextweb.com/news/spiko-90m-series-b-nea-tokenised-cash-funds",
+    "https://www.nea.com/news/press-releases/nea-closes-on-two-funds-totaling-62-billion",
+    "https://nic.nebraska.gov/sites/default/files/doc/6a%20New%20Enterprise%20Associates%2019%20-%20Staff%20Memo.pdf"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Noeri"
+    ],
+    "web3": [],
+    "fintech": [
+     "Spiko"
+    ],
+    "media-commerce-consumer": []
+   },
+   "sources": [
+    "https://www.nea.com/about",
+    "https://www.nea.com/team",
+    "https://www.nea.com/news/press-releases/nea-closes-on-two-funds-totaling-62-billion",
+    "https://geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri",
+    "https://thenextweb.com/news/spiko-90m-series-b-nea-tokenised-cash-funds",
+    "https://nic.nebraska.gov/sites/default/files/doc/6a%20New%20Enterprise%20Associates%2019%20-%20Staff%20Memo.pdf"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#nea",
    "sponsored": false
   },
   {
@@ -22656,6 +23605,99 @@
    "checked": "2026-12-15",
    "confidence": "partial",
    "lowob_url": "https://lowob.com/research/investors/#obvious-ventures",
+   "sponsored": false
+  },
+  {
+   "id": "openai-startup-fund",
+   "name": "OpenAI Startup Fund",
+   "aka": [],
+   "type": "ai-lab",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://openai.fund",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": null,
+   "markets": [
+    "ai"
+   ],
+   "sectors_stated": [
+    "Healthcare",
+    "Law",
+    "Education",
+    "Energy and infrastructure",
+    "Sciences"
+   ],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": {
+    "name": "OpenAI Startup Fund",
+    "size": "175000000",
+    "currency": "USD",
+    "announced": "",
+    "source_url": "https://openai.fund/about"
+   },
+   "portfolio_notable": [
+    "Descript",
+    "Harvey",
+    "Mem",
+    "Speak",
+    "Coherence Neuro"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Coherence Neuro",
+     "round": "Series A (co-led)",
+     "date": "2026-10",
+     "source_url": "https://pulse2.com/coherence-neuro-raises-45-million-series-a-co-led-by-founders-fund-and-the-openai-startup-fund"
+    }
+   ],
+   "thesis": "Backs early-stage startups using AI in areas such as healthcare, law, education, energy and science.",
+   "thesis_source_url": "https://openai.fund/about",
+   "how_they_work": "The fund carries the OpenAI name, but says OpenAI itself is not an investor in it. Its investors include Microsoft and other OpenAI partners.",
+   "publishes": [],
+   "founders": [],
+   "leadership": [],
+   "history": [
+    {
+     "year": 2022,
+     "event": "Named its first four investments in December: Descript, Harvey, Mem and Speak. The fund was $100 million then.",
+     "source_url": "https://www.openai.fund/news/introducing-our-first-investments"
+    },
+    {
+     "year": 2024,
+     "event": "Raised a $5 million side vehicle, OpenAI Startup Fund SPV III, in May.",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2018916/000201891624000001/xslFormDX01/primary_doc.xml"
+    }
+   ],
+   "current_read": "The fund co-led Coherence Neuro's $45 million Series A with Founders Fund in October 2026, per a press report. Its site now gives its size as $175 million, up from $100 million in 2022.",
+   "current_read_sources": [
+    "https://pulse2.com/coherence-neuro-raises-45-million-series-a-co-led-by-founders-fund-and-the-openai-startup-fund",
+    "https://openai.fund/about",
+    "https://www.openai.fund/news/introducing-our-first-investments"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Descript",
+     "Harvey",
+     "Mem",
+     "Speak",
+     "Coherence Neuro"
+    ],
+    "web3": [],
+    "fintech": [],
+    "media-commerce-consumer": []
+   },
+   "sources": [
+    "https://openai.fund/about",
+    "https://www.openai.fund/news/introducing-our-first-investments",
+    "https://www.sec.gov/Archives/edgar/data/2018916/000201891624000001/xslFormDX01/primary_doc.xml",
+    "https://pulse2.com/coherence-neuro-raises-45-million-series-a-co-led-by-founders-fund-and-the-openai-startup-fund"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#openai-startup-fund",
    "sponsored": false
   },
   {
@@ -29483,6 +30525,120 @@
    "sponsored": false
   },
   {
+   "id": "stripe",
+   "name": "Stripe",
+   "aka": [],
+   "type": "corporate",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://stripe.com",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": null,
+   "markets": [
+    "fintech"
+   ],
+   "sectors_stated": [],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "Step",
+    "Rapyd",
+    "Rocker"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Rocker",
+     "round": "$12.85 million round",
+     "date": "2026-10",
+     "source_url": "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant"
+    },
+    {
+     "company": "Step",
+     "round": "Series A (led)",
+     "date": "2019-06",
+     "source_url": "https://stripe.com/newsroom/news/stripe-invests-in-step"
+    },
+    {
+     "company": "Rapyd",
+     "round": "Series B (co-led)",
+     "date": "2019-02",
+     "source_url": "https://stripe.com/newsroom/news/stripe-invests-in-rapyd"
+    }
+   ],
+   "thesis": "A payments company, not an investment firm. When it led a round for Step in 2019, it said it wanted to remove barriers to commerce and widen access to the economy.",
+   "thesis_source_url": "https://stripe.com/newsroom/news/stripe-invests-in-step",
+   "how_they_work": "Invests as a company. Its head of corporate development joined the board of Step after the 2019 deal. It has headquarters in both San Francisco and Dublin.",
+   "publishes": [],
+   "founders": [
+    "Patrick Collison",
+    "John Collison"
+   ],
+   "leadership": [
+    {
+     "name": "Patrick Collison",
+     "title": "Cofounder and CEO",
+     "source_url": "https://stripe.com/newsroom/information"
+    },
+    {
+     "name": "John Collison",
+     "title": "Cofounder and President",
+     "source_url": "https://stripe.com/newsroom/information"
+    },
+    {
+     "name": "Will Gaybrick",
+     "title": "President, Technology and Business",
+     "source_url": "https://stripe.com/newsroom/information"
+    },
+    {
+     "name": "Steffan Tomlinson",
+     "title": "Chief Financial Officer",
+     "source_url": "https://stripe.com/newsroom/information"
+    }
+   ],
+   "history": [
+    {
+     "year": 2019,
+     "event": "Co-led Rapyd's $40 million Series B in February.",
+     "source_url": "https://stripe.com/newsroom/news/stripe-invests-in-rapyd"
+    },
+    {
+     "year": 2019,
+     "event": "Led Step's $22.5 million Series A in June.",
+     "source_url": "https://stripe.com/newsroom/news/stripe-invests-in-step"
+    }
+   ],
+   "current_read": "A press report names Stripe as an investor in Rocker's $12.85 million round in October 2026, led by Greycroft. The other investments confirmed here are from 2019, in Step and Rapyd.",
+   "current_read_sources": [
+    "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant",
+    "https://stripe.com/newsroom/news/stripe-invests-in-step",
+    "https://stripe.com/newsroom/news/stripe-invests-in-rapyd"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Rocker"
+    ],
+    "web3": [],
+    "fintech": [
+     "Step",
+     "Rapyd"
+    ],
+    "media-commerce-consumer": []
+   },
+   "sources": [
+    "https://stripe.com/newsroom/information",
+    "https://stripe.com/newsroom/news/stripe-invests-in-step",
+    "https://stripe.com/newsroom/news/stripe-invests-in-rapyd",
+    "https://upstartsmedia.com/p/stripe-alums-launch-rocker-ai-assistant"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#stripe",
+   "sponsored": false
+  },
+  {
    "renamed_to": "",
    "hq_city": "",
    "hq_country": "",
@@ -29778,6 +30934,348 @@
    "checked": "2026-12-15",
    "confidence": "partial",
    "lowob_url": "https://lowob.com/research/investors/#techstars",
+   "sponsored": false
+  },
+  {
+   "id": "temasek",
+   "name": "Temasek",
+   "aka": [
+    "Temasek Holdings"
+   ],
+   "type": "sovereign",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.temasek.com.sg",
+   "hq_city": "Singapore",
+   "hq_country": "Singapore",
+   "founded": 1974,
+   "markets": [
+    "ai"
+   ],
+   "sectors_stated": [
+    "AI",
+    "Data centers and energy",
+    "Semiconductors",
+    "Foundation models",
+    "Core-plus infrastructure",
+    "Private credit",
+    "Sustainable living"
+   ],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "Anthropic",
+    "OpenAI",
+    "Isomorphic Labs",
+    "Luckin Coffee",
+    "Ermenegildo Zegna"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Isomorphic Labs",
+     "round": "Series C",
+     "date": "2026-11",
+     "source_url": "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+    },
+    {
+     "company": "Bedrock Robotics",
+     "round": "Series C",
+     "date": "2026-10",
+     "source_url": "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
+    }
+   ],
+   "thesis": "Singapore's state-owned investment company plans to raise AI from about 6 percent of its portfolio to as much as 15 percent by its 2031 financial year. Its AI targets run from energy and chips to models and software.",
+   "thesis_source_url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2026/temasek-net-portfolio-value-grows-to-518b-up-49b-from-last-year",
+   "how_they_work": "The government is its only shareholder, but Temasek owns its assets and runs as a commercial company. It is not a fund manager for the government.",
+   "publishes": [
+    {
+     "kind": "research",
+     "name": "Temasek Review (annual, published since 2004)",
+     "url": "https://www.temasek.com.sg/en/our-financials/library/temasek-review"
+    }
+   ],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Dilhan Pillay Sandrasegara",
+     "title": "Chief Executive Officer, Temasek Holdings",
+     "source_url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+     "name": "Chia Song Hwee",
+     "title": "Chief Executive Officer, Temasek Global Investments",
+     "source_url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+     "name": "Rohit Sipahimalani",
+     "title": "Chief Investment Officer, Temasek International",
+     "source_url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+     "name": "Nagi Hamiyeh",
+     "title": "President, Temasek Global Investments",
+     "source_url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+     "name": "Png Chin Yee",
+     "title": "President, Temasek Singapore",
+     "source_url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+     "name": "Jane Atherton",
+     "title": "Head, North America",
+     "source_url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+     "name": "Ralph Berg",
+     "title": "Head, Europe",
+     "source_url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+     "name": "Teo Chee Hean",
+     "title": "Chairman, Temasek Holdings",
+     "source_url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2026/temasek-net-portfolio-value-grows-to-518b-up-49b-from-last-year"
+    }
+   ],
+   "history": [
+    {
+     "year": 1974,
+     "event": "Incorporated, taking over 35 companies worth S$354 million from the Minister for Finance.",
+     "source_url": "https://www.temasek.com.sg/en/about-us/history-of-temasek"
+    },
+    {
+     "year": 2004,
+     "event": "Began publishing the yearly Temasek Review.",
+     "source_url": "https://www.temasek.com.sg/en/about-us/history-of-temasek"
+    },
+    {
+     "year": 2026,
+     "event": "Reported a portfolio of S$518 billion at March 31, up S$49 billion in a year.",
+     "source_url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2026/temasek-net-portfolio-value-grows-to-518b-up-49b-from-last-year"
+    }
+   ],
+   "current_read": "Temasek reported a portfolio of S$518 billion at March 31, 2026. It put S$51 billion into investments that year and sold S$31 billion. In November 2026 it joined the $5 billion Series C of Isomorphic Labs as an existing investor.",
+   "current_read_sources": [
+    "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2026/temasek-net-portfolio-value-grows-to-518b-up-49b-from-last-year",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Anthropic",
+     "OpenAI",
+     "Isomorphic Labs"
+    ],
+    "web3": [],
+    "fintech": [],
+    "media-commerce-consumer": [
+     "Luckin Coffee",
+     "Ermenegildo Zegna"
+    ]
+   },
+   "sources": [
+    "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2026/temasek-net-portfolio-value-grows-to-518b-up-49b-from-last-year",
+    "https://www.temasek.com.sg/en/about-us/our-leadership",
+    "https://www.temasek.com.sg/en/about-us/history-of-temasek",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html",
+    "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#temasek",
+   "sponsored": false
+  },
+  {
+   "id": "tencent",
+   "name": "Tencent",
+   "aka": [],
+   "type": "corporate",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.tencent.com",
+   "hq_city": "",
+   "hq_country": "China",
+   "founded": 1998,
+   "markets": [
+    "fintech",
+    "media-commerce-consumer"
+   ],
+   "sectors_stated": [],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "Sarwa",
+    "Circle Games"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Sarwa",
+     "round": "Series C",
+     "date": "2026-12",
+     "source_url": "https://portageinvest.com/news/sarwa-raises-us-40-million-in-portage-led-series-c-after-passing-us-1-billion-in-client-assets"
+    },
+    {
+     "company": "Circle Games",
+     "round": "Series A (led)",
+     "date": "2026-09",
+     "source_url": "https://www.bitkraft.vc/insights/why-we-invested-in-circle-games-2"
+    }
+   ],
+   "thesis": "A Chinese internet and technology company, not an investment firm. It runs Weixin and QQ and sells advertising, fintech and business services.",
+   "thesis_source_url": "https://www.prnewswire.com/apac/news-releases/tencent-announces-2025-annual-and-fourth-quarter-results-302717280.html",
+   "how_they_work": "Invests as a company. At the end of 2025 it held stakes worth RMB672.7 billion in listed companies, and carried its unlisted stakes at RMB363.1 billion.",
+   "publishes": [],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Ma Huateng",
+     "title": "Chairman and CEO",
+     "source_url": "https://www.prnewswire.com/apac/news-releases/tencent-announces-2025-annual-and-fourth-quarter-results-302717280.html"
+    }
+   ],
+   "history": [
+    {
+     "year": 1998,
+     "event": "Founded in Shenzhen.",
+     "source_url": "https://www.prnewswire.com/apac/news-releases/tencent-announces-2025-annual-and-fourth-quarter-results-302717280.html"
+    },
+    {
+     "year": 2004,
+     "event": "Listed on the Hong Kong Stock Exchange.",
+     "source_url": "https://www.prnewswire.com/apac/news-releases/tencent-announces-2025-annual-and-fourth-quarter-results-302717280.html"
+    }
+   ],
+   "current_read": "Tencent joined Sarwa's $40 million Series C as a new investor in December 2026. In September 2026 it led Circle Games' $25 million Series A.",
+   "current_read_sources": [
+    "https://portageinvest.com/news/sarwa-raises-us-40-million-in-portage-led-series-c-after-passing-us-1-billion-in-client-assets",
+    "https://www.bitkraft.vc/insights/why-we-invested-in-circle-games-2"
+   ],
+   "portfolio_by_market": {
+    "ai": [],
+    "web3": [],
+    "fintech": [
+     "Sarwa"
+    ],
+    "media-commerce-consumer": [
+     "Circle Games"
+    ]
+   },
+   "sources": [
+    "https://www.prnewswire.com/apac/news-releases/tencent-announces-2025-annual-and-fourth-quarter-results-302717280.html",
+    "https://portageinvest.com/news/sarwa-raises-us-40-million-in-portage-led-series-c-after-passing-us-1-billion-in-client-assets",
+    "https://www.bitkraft.vc/insights/why-we-invested-in-circle-games-2"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#tencent",
+   "sponsored": false
+  },
+  {
+   "id": "tether",
+   "name": "Tether",
+   "aka": [
+    "Tether Capital"
+   ],
+   "type": "corporate",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://tether.io",
+   "hq_city": "",
+   "hq_country": "",
+   "founded": 2014,
+   "markets": [
+    "web3",
+    "ai",
+    "fintech"
+   ],
+   "sectors_stated": [
+    "AI",
+    "Financial services",
+    "Energy",
+    "Biotechnology",
+    "Education",
+    "Digital media"
+   ],
+   "stages": [],
+   "check_size": "",
+   "latest_fund": null,
+   "portfolio_notable": [
+    "AIsa",
+    "Northern Data",
+    "Volcano Energy",
+    "Academy of Digital Industry"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "AIsa",
+     "round": "Strategic investment",
+     "date": "2026-10",
+     "source_url": "https://tether.io/news/tether-invests-in-aisa-to-expand-its-push-into-ai-powered-payments-and-programmable-money/"
+    }
+   ],
+   "thesis": "The stablecoin issuer invests its own profits and spare reserves through Tether Capital. Stated areas include AI, financial services, energy, biotechnology, education and digital media.",
+   "thesis_source_url": "https://tether.io/news/tether-invests-in-aisa-to-expand-its-push-into-ai-powered-payments-and-programmable-money/",
+   "how_they_work": "A company that invests its own money, not a venture fund with outside investors. Its investment arm, Tether Capital, is based in El Salvador.",
+   "publishes": [
+    {
+     "kind": "blog",
+     "name": "Tether news",
+     "url": "https://tether.io/news/"
+    }
+   ],
+   "founders": [],
+   "leadership": [],
+   "history": [
+    {
+     "year": 2014,
+     "event": "Tether was founded and launched the USDT stablecoin.",
+     "source_url": "https://tether.io/our-story/"
+    },
+    {
+     "year": 2020,
+     "event": "Launched XAUT, a token backed by gold.",
+     "source_url": "https://tether.io/our-story/"
+    },
+    {
+     "year": 2022,
+     "event": "Started Plan B with the City of Lugano.",
+     "source_url": "https://tether.io/our-story/"
+    },
+    {
+     "year": 2023,
+     "event": "Began mining and buying Bitcoin, and invested in Northern Data, Volcano Energy and the Academy of Digital Industry.",
+     "source_url": "https://tether.io/our-story/"
+    },
+    {
+     "year": 2026,
+     "event": "Announced a planned strategic investment in Ethena Labs in December.",
+     "source_url": "https://tether.io/our-story/"
+    }
+   ],
+   "current_read": "Tether announced a planned strategic investment in Ethena Labs on December 8, 2026. On October 15, 2026 Tether Capital announced a strategic investment in AIsa, an AI payments company, without giving the amount.",
+   "current_read_sources": [
+    "https://tether.io/our-story/",
+    "https://tether.io/news/tether-invests-in-aisa-to-expand-its-push-into-ai-powered-payments-and-programmable-money/"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "AIsa"
+    ],
+    "web3": [],
+    "fintech": [],
+    "media-commerce-consumer": []
+   },
+   "sources": [
+    "https://tether.io/our-story/",
+    "https://tether.io/news/tether-invests-in-aisa-to-expand-its-push-into-ai-powered-payments-and-programmable-money/"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#tether",
    "sponsored": false
   },
   {
@@ -31123,6 +32621,280 @@
    "checked": "2026-12-15",
    "confidence": "partial",
    "lowob_url": "https://lowob.com/research/investors/#ttv-capital",
+   "sponsored": false
+  },
+  {
+   "id": "uk-sovereign-ai-fund",
+   "name": "UK Sovereign AI Fund",
+   "aka": [
+    "Sovereign AI",
+    "Sovereign AI Unit"
+   ],
+   "type": "sovereign",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.sovereignai.gov.uk/",
+   "hq_city": "",
+   "hq_country": "United Kingdom",
+   "founded": null,
+   "markets": [
+    "ai"
+   ],
+   "sectors_stated": [
+    "Compute and infrastructure",
+    "Foundation models",
+    "Health and life sciences",
+    "Scientific discovery",
+    "Trust and safety",
+    "Physical and industrial AI"
+   ],
+   "stages": [
+    "pre-seed",
+    "seed",
+    "series-a",
+    "series-b",
+    "growth"
+   ],
+   "check_size": "£1M to £10M",
+   "latest_fund": {
+    "name": "Sovereign AI",
+    "size": "600000000",
+    "currency": "GBP",
+    "announced": "",
+    "source_url": "https://www.sovereignai.gov.uk/"
+   },
+   "portfolio_notable": [
+    "Callosum",
+    "Agon",
+    "Isomorphic Labs",
+    "Fractile"
+   ],
+   "portfolio_url": "",
+   "recent_investments": [
+    {
+     "company": "Agon",
+     "round": "Series A",
+     "date": "2026-11",
+     "source_url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm"
+    },
+    {
+     "company": "Isomorphic Labs",
+     "round": "Series C",
+     "date": "2026-11",
+     "source_url": "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html"
+    },
+    {
+     "company": "Fractile",
+     "round": "Series C",
+     "date": "2026-11",
+     "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/"
+    },
+    {
+     "company": "Callosum",
+     "round": "Equity investment",
+     "date": "2026-04",
+     "source_url": "https://www.gov.uk/government/news/ai-firms-pioneering-drug-discovery-cheaper-supercomputing-and-more-get-first-backing-through-uks-sovereign-ai"
+    }
+   ],
+   "thesis": "The UK government's venture fund for British AI startups. It invests directly in UK companies at the early and growth stages and adds public computing power, visas and data.",
+   "thesis_source_url": "https://www.sovereignai.gov.uk/",
+   "how_they_work": "Startups can get up to 1 million hours on UK supercomputers, faster visas for AI staff, national datasets, and awards or contracts of up to £10 million. The fund started at £500 million in April 2026, and its website now says more than £600 million.",
+   "publishes": [],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "James Wise",
+     "title": "Chair of the Sovereign AI Unit",
+     "source_url": "https://www.gov.uk/government/news/ai-firms-pioneering-drug-discovery-cheaper-supercomputing-and-more-get-first-backing-through-uks-sovereign-ai"
+    }
+   ],
+   "history": [
+    {
+     "year": 2026,
+     "event": "Announced its first backing in April: an equity investment in Callosum and supercomputer access for six other startups.",
+     "source_url": "https://www.gov.uk/government/news/ai-firms-pioneering-drug-discovery-cheaper-supercomputing-and-more-get-first-backing-through-uks-sovereign-ai"
+    },
+    {
+     "year": 2026,
+     "event": "Joined the $70 million Series A of defense AI company Agon in November.",
+     "source_url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm"
+    }
+   ],
+   "current_read": "In November 2026 the fund joined Agon's $70 million Series A, the $5 billion Series C of Isomorphic Labs and Fractile's $720 million Series C. Its first equity investment, in Callosum, was announced in April 2026.",
+   "current_read_sources": [
+    "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html",
+    "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
+    "https://www.gov.uk/government/news/ai-firms-pioneering-drug-discovery-cheaper-supercomputing-and-more-get-first-backing-through-uks-sovereign-ai"
+   ],
+   "portfolio_by_market": {
+    "ai": [
+     "Callosum",
+     "Agon",
+     "Isomorphic Labs",
+     "Fractile"
+    ],
+    "web3": [],
+    "fintech": [],
+    "media-commerce-consumer": []
+   },
+   "sources": [
+    "https://www.sovereignai.gov.uk/",
+    "https://www.gov.uk/government/news/ai-firms-pioneering-drug-discovery-cheaper-supercomputing-and-more-get-first-backing-through-uks-sovereign-ai",
+    "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+    "https://www.sovereignai.gov.uk/post/from-investment-to-sovereignty",
+    "https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html",
+    "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#uk-sovereign-ai-fund",
+   "sponsored": false
+  },
+  {
+   "id": "union-square-ventures",
+   "name": "Union Square Ventures",
+   "aka": [
+    "USV"
+   ],
+   "type": "independent",
+   "status": "active",
+   "renamed_to": "",
+   "website": "https://www.usv.com",
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founded": null,
+   "markets": [
+    "ai"
+   ],
+   "sectors_stated": [
+    "AI applications",
+    "Robotics",
+    "Manufacturing",
+    "Energy",
+    "Trust and security"
+   ],
+   "stages": [],
+   "check_size": "$1M to $30M",
+   "latest_fund": {
+    "name": "New funds announced October 2026",
+    "size": "900000000",
+    "currency": "USD",
+    "announced": "2026-10-08",
+    "source_url": "https://www.usv.com/writing/the-next-chapter-of-usv"
+   },
+   "portfolio_notable": [
+    "Twitter",
+    "Twilio",
+    "Etsy",
+    "MongoDB",
+    "Coinbase"
+   ],
+   "portfolio_url": "https://www.usv.com/portfolio",
+   "recent_investments": [],
+   "thesis": "A generalist partnership. Its October 2026 note names three areas of interest: AI applications, data from the physical world such as robotics and sensors, and tools for trust, security and cost. Energy is also part of the core fund.",
+   "thesis_source_url": "https://www.usv.com/writing/the-next-chapter-of-usv",
+   "how_they_work": "A small New York partnership that states checks of $1 million to $30 million. It says the new money lets it lead more rounds and back companies for longer, at about the same number of investments as before.",
+   "publishes": [
+    {
+     "kind": "blog",
+     "name": "USV writing",
+     "url": "https://www.usv.com/writing"
+    }
+   ],
+   "founders": [],
+   "leadership": [
+    {
+     "name": "Fred Wilson",
+     "title": "Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Brad Burnham",
+     "title": "Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Andy Weissman",
+     "title": "Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "John Buttrick",
+     "title": "Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Michael Mignano",
+     "title": "Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Nick Grossman",
+     "title": "Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Rebecca Kaden",
+     "title": "Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Nikhil Raman",
+     "title": "Investment Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Jared Hecht",
+     "title": "Venture Partner",
+     "source_url": "https://www.usv.com/people"
+    },
+    {
+     "name": "Scott Belsky",
+     "title": "Product Partner",
+     "source_url": "https://www.usv.com/people"
+    }
+   ],
+   "history": [
+    {
+     "year": 2004,
+     "event": "Fred Wilson and Brad Burnham wrote to the investors in the first fund about backing early-stage internet companies.",
+     "source_url": "https://www.usv.com/writing/the-next-chapter-of-usv"
+    },
+    {
+     "year": 2021,
+     "event": "Began investing in energy through a dedicated fund.",
+     "source_url": "https://www.usv.com/writing/the-next-chapter-of-usv"
+    },
+    {
+     "year": 2026,
+     "event": "Announced $900 million in new funds in October. The previous core fund was $275 million.",
+     "source_url": "https://www.usv.com/writing/the-next-chapter-of-usv"
+    }
+   ],
+   "current_read": "USV announced $900 million in new funds on October 8, 2026. It is folding its energy investing into the core fund and says it can now lead more rounds. The same note named Michael Mignano as a new general partner.",
+   "current_read_sources": [
+    "https://www.usv.com/writing/the-next-chapter-of-usv"
+   ],
+   "portfolio_by_market": {
+    "ai": [],
+    "web3": [
+     "Coinbase"
+    ],
+    "fintech": [],
+    "media-commerce-consumer": [
+     "Twitter",
+     "Etsy"
+    ]
+   },
+   "sources": [
+    "https://www.usv.com/writing/the-next-chapter-of-usv",
+    "https://www.usv.com/about/",
+    "https://www.usv.com/people"
+   ],
+   "checked": "2026-12-15",
+   "confidence": "partial",
+   "lowob_url": "https://lowob.com/research/investors/#union-square-ventures",
    "sponsored": false
   },
   {

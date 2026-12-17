@@ -35,6 +35,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wfis-kenya-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:WFIS Kenya 2027
+LOCATION:Edge Convention Centre\, Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://keny
+ a.worldfis.com/
+URL:https://kenya.worldfis.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:savca-private-capital-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -47,6 +60,45 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://savc
  private-capital-conference-2027/
 URL:https://lowob.com/research/ground-control/events/savca-private-capital-
  conference-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inclusive-fintech-forum-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:Inclusive FinTech Forum 2027
+LOCATION:Kigali Convention Centre\, Kigali\, Rwanda
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://incl
+ usivefintechforum.com/
+URL:https://inclusivefintechforum.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:connected-banking-summit-west-africa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Connected Banking Summit West Africa 2027
+LOCATION:Kempinski Hotel Gold Coast City\, Accra\, Ghana
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://conn
+ ected-banking.com/summit/west-africa/
+URL:https://connected-banking.com/summit/west-africa/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:connected-banking-summit-east-africa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Connected Banking Summit East Africa 2027
+LOCATION:Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://conn
+ ected-banking.com/summit/east-africa/
+URL:https://connected-banking.com/summit/east-africa/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -178,6 +230,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  l/events/africa-tech-festival-2027/
 URL:https://lowob.com/research/ground-control/events/africa-tech-festival-2
  027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-nairobi-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:AGNTSummit Nairobi 2027
+LOCATION:Nairobi\, Kenya
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/agntsummit-nairobi/
+URL:https://events.linuxfoundation.org/agntsummit-nairobi/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

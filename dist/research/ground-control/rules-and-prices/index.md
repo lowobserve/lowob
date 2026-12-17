@@ -1,4 +1,4 @@
-<!-- AI and Crypto Rules and Prices in 2027 | groundcontrol | https://lowob.com/research/ground-control/rules-and-prices/ | updated 2026-12-15 -->
+<!-- AI and Crypto Rules and Prices in 2027 | groundcontrol | https://lowob.com/research/ground-control/rules-and-prices/ | updated 2026-12-16 -->
 ## AI Pricing Index: How 26 AI Products Charge
 
 What AI products charge going into 2027, and where the meter price is missing.
@@ -20,15 +20,24 @@ What AI products charge going into 2027, and where the meter price is missing.
 - [All rules](https://lowob.com/research/ground-control/regulation/)
 - [Dec 15 Bing Webmaster Tools temporary AI grounding preferences open Publishers and brands whose pages Bing crawls, first those…](https://lowob.com/research/ground-control/regulation/#15-december-2026-bing-temporary-grounding-preferences-open)
 - [Jan 1 Colorado automated decision-making law takes effect Developers and deployers using automated decisions in lending…](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec)
+- [Jan 1 California's automated decision rules apply CCPA-covered businesses using automated tools for significant…](https://lowob.com/research/ground-control/regulation/#1-january-2027-california-admt)
+- [Jan 1 California requires browsers to offer an opt-out signal Browser makers directly; advertisers and publishers with…](https://lowob.com/research/ground-control/regulation/#1-january-2027-california-opt-me-out)
+- [Jan 1 New York RAISE Act takes effect Frontier AI model developers, with extra duties for large ones](https://lowob.com/research/ground-control/regulation/#1-january-2027-new-york-raise-act)
+- [Jan 1 Hong Kong starts crypto tax reporting (CARF) Exchanges, brokers and other firms that trade crypto for…](https://lowob.com/research/ground-control/regulation/#1-january-2027-hong-kong-carf)
+- [Jan 1 Singapore starts crypto tax reporting (CARF) Crypto service providers reporting in Singapore](https://lowob.com/research/ground-control/regulation/#1-january-2027-singapore-carf)
+- [Jan 12 EU Data Act: cloud switching charges end Cloud and software providers serving EU customers, and the…](https://lowob.com/research/ground-control/regulation/#12-january-2027-eu-data-act-switching)
 - [Jan 15 FDIC request for information on IT exams: comments due Banks the FDIC examines and the technology vendors that sell to…](https://lowob.com/research/ground-control/regulation/#15-january-2027-fdic-it-exam-request-for-information-comments-due)
 - [Jan 18 FDIC GENIUS Act rule takes effect with the GENIUS Act Banks the FDIC supervises that plan to issue stablecoins…](https://lowob.com/research/ground-control/regulation/#18-january-2027-fdic-genius-act-final-rule-takes-effect)
 - [Feb 1 Bing starts honoring AI training and grounding preferences Publishers and brands whose pages Bing crawls](https://lowob.com/research/ground-control/regulation/#1-february-2027-bing-honors-ai-training-and-grounding-preferences)
 - [Mar 1 Bing: NoArchive and NoCache sites move to the new AI preferences Sites that rely on NoArchive or NoCache to limit AI use of…](https://lowob.com/research/ground-control/regulation/#1-march-2027-bing-noarchive-and-nocache-transition-deadline)
 - [Mar 8 Salesforce: register personal AI agents already in use Salesforce customers using AI assistants, enrichment or…](https://lowob.com/research/ground-control/regulation/#8-march-2027-salesforce-deadline-to-register-personal-agents)
+- [Apr 8 Australia licenses digital asset platforms Firms running crypto platforms or tokenized custody for…](https://lowob.com/research/ground-control/regulation/#8-april-2027-australia-digital-asset-platforms)
+- [Jul 10 EU anti-money laundering rulebook applies Banks, payment and crypto firms, plus accountants, lawyers and…](https://lowob.com/research/ground-control/regulation/#10-july-2027-eu-amlr)
 - [Aug 2 EU AI Act: each member state must have an AI regulatory sandbox Firms that want to test AI systems under supervision in the EU](https://lowob.com/research/ground-control/regulation/#2-august-2027-general-purpose-ai-models-placed-on-the)
 - [Aug 2 EU AI Act: legacy general-purpose AI models must comply Model providers directly; firms that fine-tune or rebrand models](https://lowob.com/research/ground-control/regulation/#2-august-2027-general-purpose-ai-models-placed-on-the-gpai)
 - [Oct 25 UK crypto regime starts Firms carrying out regulated UK cryptoasset activities](https://lowob.com/research/ground-control/regulation/#25-october-2027-the-fca-s-new-uk-cryptoasset-regime-star)
 - [Dec 2 EU AI Act: high-risk obligations for Annex III systems Lenders, insurers and employers using AI in the EU](https://lowob.com/research/ground-control/regulation/#2-december-2027-eu-ai-act-high-risk-obligations-for-anne)
+- [Dec 11 EU Cyber Resilience Act applies in full Makers and sellers of software or connected devices in the EU](https://lowob.com/research/ground-control/regulation/#11-december-2027-eu-cyber-resilience-act)
 - [Aug 2 EU AI Act: high-risk obligations for Annex I products Product makers, rarely financial firms](https://lowob.com/research/ground-control/regulation/#2-august-2028-high-risk-obligations-for-ai-built-into)
 
 ## Tools

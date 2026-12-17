@@ -1,14 +1,14 @@
 ---
 title: "groundcontrol data: files, fields and how to cite"
 url: "https://lowob.com/research/ground-control/data/"
-built: "2026-12-14"
+built: "2026-12-16"
 license: "https://creativecommons.org/licenses/by/4.0/"
 schema_version: "2.0"
 ---
 
 # groundcontrol data: files, fields and how to cite
 
-groundcontrol by **lowob** BETA publishes 783 events for 2027, 385 directory entries, 93 funding deadlines and 18 regulatory dates as open data files, last built December 14, 2026.
+groundcontrol by **lowob** BETA publishes 861 events for 2027, 385 directory entries, 93 funding deadlines and 29 regulatory dates as open data files, last built December 16, 2026.
 
 ## How to cite
 
@@ -27,7 +27,7 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 ## Freshness
 
 - Every record carries checked: the day the fact was last read at its source_url.
-- Every JSON file carries built: the day the file was produced. This build is December 14, 2026; the newest checked date in it is December 14, 2026.
+- Every JSON file carries built: the day the file was produced. This build is December 16, 2026; the newest checked date in it is December 16, 2026.
 - Files are rebuilt whenever a record changes. Changed records are listed in changes.json and changes.xml with the old and new value.
 - A record checked more than 30 days ago should be confirmed at its source_url before anyone relies on it.
 - Dates in the data are YYYY-MM-DD. An empty field means the source has not published the value. It is never a guess.
@@ -35,16 +35,16 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 
 ## Files
 
-- [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json): 783 events for 2027, one record each
+- [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json): 861 events for 2027, one record each
 - [events-2027.csv](https://lowob.com/research/ground-control/data/events-2027.csv): The same events as a spreadsheet
-- [events-2027.ics](https://lowob.com/research/ground-control/data/events-2027.ics): One calendar with the 745 dated events
+- [events-2027.ics](https://lowob.com/research/ground-control/data/events-2027.ics): One calendar with the 824 dated events
 - [directory.json](https://lowob.com/research/ground-control/data/directory.json): 385 directory entries
 - [directory.csv](https://lowob.com/research/ground-control/data/directory.csv): The directory as a spreadsheet
-- [deadlines.json](https://lowob.com/research/ground-control/data/deadlines.json): 93 deadlines and always-open programs
+- [deadlines.json](https://lowob.com/research/ground-control/data/deadlines.json): 93 deadlines and always-open programs, plus 88 event ticket and call-for-papers dates
 - [deadlines.csv](https://lowob.com/research/ground-control/data/deadlines.csv): Deadlines as a spreadsheet
-- [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json): 18 regulatory dates
+- [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json): 29 regulatory dates
 - [regulatory.csv](https://lowob.com/research/ground-control/data/regulatory.csv): Regulatory dates as a spreadsheet
-- [investors.json](https://lowob.com/research/ground-control/data/investors.json): 256 venture firms, one record each
+- [investors.json](https://lowob.com/research/ground-control/data/investors.json): 270 investors, one record each
 - [investors.csv](https://lowob.com/research/ground-control/data/investors.csv): The same firms as a spreadsheet
 - [investors.md](https://lowob.com/research/ground-control/data/investors.md): The same firms as Markdown
 - [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): Events, deadlines, regulatory dates and directory in one file. Investors stay in their own files.
@@ -117,7 +117,7 @@ One record per application deadline or always-open program. Files: deadlines.jso
 | watch_date | date | When the date is estimated or not published: the day to look again, YYYY-MM-DD. Not a deadline; do not quote it as one. |
 | org | string | Who runs it, with place or timing where useful. |
 | kind | string | One of: Accelerator, Grant, Event gate, Pitch competition, Research deadline. |
-| market | string | One of: AI, web3, AI and web3, Fintech. |
+| market | string | One of: AI, web3, AI and web3, Fintech. Event gates can also carry Media, Marketing, Commerce, Cybersecurity, SaaS, GTM, Business or Funding. |
 | status | string | One of: open, upcoming, closed, rolling, date not published. |
 | confidence | string | One of: confirmed, announced, expected (estimated from the last cycle), not announced. |
 | detail | string | Terms, amounts and eligibility in one or two sentences. |
@@ -157,7 +157,7 @@ One record per venture firm on the [investors hub](https://lowob.com/research/in
 | --- | --- | --- |
 | id | string | Stable slug; also the anchor on the investors hub and the profile address where one exists. |
 | name | string | The firm name as the firm writes it. |
-| type | string | One of: independent, multi-strategy, corporate, accelerator. |
+| type | string | One of: independent, multi-strategy, corporate, accelerator, sovereign, ai-lab. |
 | status | string | One of: active, renamed. Firms that have stopped investing or could not be verified are left out. |
 | renamed_to | string | The new name when status is renamed. Empty otherwise. |
 | website | URL | The firm's own site. |
@@ -181,7 +181,7 @@ One record per venture firm on the [investors hub](https://lowob.com/research/in
 
 ## The combined file
 
-ground-control.json keeps its earlier keys (built, deadlines, rolling, undated, events, regulatory, directory, news) and adds schema_version, license and events_2027, which holds the full 2027 events list in the record format above. In that file and in deadlines.json the earlier status key keeps its earlier meaning; the standard status value is in record_status. There the earlier date key still holds the watch date for an estimated or unpublished deadline (conf says which); date_published holds only a published date.
+ground-control.json keeps its earlier keys (built, deadlines, rolling, undated, events, regulatory, directory, news) and adds schema_version, license and events_2027, which holds the full 2027 events list in the record format above. In that file and in deadlines.json, event_gates holds the 88 event ticket and call-for-papers dates, apart from the funding deadlines; in deadlines.csv their kind is Event gate. In that file and in deadlines.json the earlier status key keeps its earlier meaning; the standard status value is in record_status. There the earlier date key still holds the watch date for an estimated or unpublished deadline (conf says which); date_published holds only a published date.
 
 ## The hubs
 

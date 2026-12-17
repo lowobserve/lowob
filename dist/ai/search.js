@@ -4,7 +4,8 @@ const STOP = new Set('cannot tell works working work spend spending the a an and
 export const words = (s) => (s.toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => (w.length > 2 || w === 'ai') && !STOP.has(w));
 
 const BOOST = [
-  [/\b(grant|grants|fund|funding|accelerator|incubator|pitch|competition|deadline|sbir|non-?dilutive)\b/, { deadline: 6, directory: 4, outside: 2 }],
+  [/\b(grant|grants|fund|funding|accelerator|incubator|pitch|competition|deadline|sbir|non-?dilutive)\b/, { deadline: 6, grant: 5, directory: 4, outside: 2 }],
+  [/\b(investor|investors|invest|vc|vcs|venture|angel)\b/, { investor: 4, page: 2 }],
   [/\b(event|events|conference|summit|meetup|week)\b/, { event: 6 }],
   [/\b(regulat|law|act|rule|compliance|deadline for|sec|mica|eu ai)\w*/, { regulation: 6, news: 2 }],
   [/\b(news|latest|this week|this month|changed|just announced)\b/, { news: 5 }],
@@ -12,6 +13,7 @@ const BOOST = [
 ];
 
 const SYN = {
+  web3: ['crypto'], crypto: ['web3'], vc: ['venture', 'investor'], vcs: ['venture', 'investor'], invest: ['investor'], pr: ['press', 'coverage'],
   ads: ['advertising', 'paid', 'media'], ad: ['advertising', 'paid'], meta: ['paid', 'social'], facebook: ['meta', 'paid', 'social'],
   raise: ['fundraising', 'investors', 'raising'], raising: ['fundraising', 'investors'], seed: ['fundraising'], investors: ['raise', 'fundraising'],
   press: ['coverage', 'media'], cited: ['citations', 'citation'], chatgpt: ['answer', 'search'], crm: ['data', 'stack'],

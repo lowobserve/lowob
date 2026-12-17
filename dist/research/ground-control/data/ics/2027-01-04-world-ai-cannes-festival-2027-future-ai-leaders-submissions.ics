@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-04-world-ai-cannes-festival-2027-future-ai-leaders-submissions@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:World AI Cannes Festival (WAICF) 2027: Future AI Leaders submissions
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-world-ai-cannes-festival-2027-future-ai-leaders-submissions
+DESCRIPTION:Event runs February 10 to 11\, 2027 in Cannes.
+END:VEVENT
+END:VCALENDAR

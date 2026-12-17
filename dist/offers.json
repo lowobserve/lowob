@@ -120,9 +120,9 @@
       "summary": "lowob VOICE earns press coverage, builds founder voice and gets you into the right rooms. It is for companies whose buyers look for proof from someone other than you.",
       "what_it_is": "Press, visibility in AI search, founder voice, KOLs and events",
       "who_its_for": "AI, Web3, fintech and media companies",
-      "what_you_get": "Coverage agreed in writing, posts in the founder’s voice, KOL introductions and a monthly report",
+      "what_you_get": "Pitching and deliverables agreed in writing, posts in the founder’s voice, KOL introductions and a monthly report",
       "how_long": "A twelve-week first quarter",
-      "starts_from": "$2,000 a month for Placements, $5,000 a month for the Retainer",
+      "starts_from": "$2,000 a month for Pitching, $5,000 a month for the Retainer",
       "first_step": "A free one-hour consultation",
       "first_step_url": "https://lowob.com/contact/?offer=voice&source=voice-glance",
       "prices_from": [
@@ -133,7 +133,7 @@
           "per": null
         },
         {
-          "name": "lowob VOICE Placements",
+          "name": "lowob VOICE Pitching",
           "amount": 2000,
           "currency": "USD",
           "per": "month"

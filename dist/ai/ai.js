@@ -1,6 +1,6 @@
 // lowob AI, free mode: searches lowob.com in the browser and links the closest pages.
 // Nothing is sent anywhere unless the visitor passes a question to the team.
-import { search } from '/ai/search.js?v=1';
+import { search } from '/ai/search.js?v=2';
 const FORMSPREE = 'https://formspree.io/f/myeyngpb';
 const log = document.getElementById('ai-log');
 const form = document.getElementById('ai-form');
@@ -12,7 +12,7 @@ const passForm = document.getElementById('ai-passform');
 const asked = [];
 let kn = null;
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const KIND = { research: 'Research', page: 'Page', directory: 'Directory', deadline: 'Deadline', event: 'Event', regulation: 'Regulatory date', news: 'NEWSDESK', outside: 'Public listing, not yet checked' };
+const KIND = { research: 'Research', page: 'Page', directory: 'Directory', deadline: 'Deadline', event: 'Event', regulation: 'Regulatory date', news: 'NEWSDESK', investor: 'Investor', grant: 'Grant or program', tool: 'Tool', freetool: 'Free tool', outside: 'Public listing, not yet checked' };
 function label(h) {
   if (/\/(synapse|cortex)\/tools\/[^/]+\/$/.test(h.url)) return 'Tool review';
   if (/\/(synapse|cortex)\/stack\/[^/]+\/$/.test(h.url)) return 'Tool category';
@@ -23,8 +23,9 @@ function snippet(t) { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.
 function local(u) { return String(u).replace(/^https:\/\/(www\.)?lowob\.com/, '') || '/'; }
 async function load() {
   if (kn) return kn;
-  const r = await fetch('/ai/knowledge.json?v=20261209');
+  const r = await fetch('/ai/knowledge.json?v=20261216');
   kn = await r.json();
+  for (const it of kn.items) if (!it.kw) it.kw = (it.title + ' ' + (it.text || '') + ' ' + (it.tags || '')).toLowerCase();
   return kn;
 }
 function bubble(cls, html) {

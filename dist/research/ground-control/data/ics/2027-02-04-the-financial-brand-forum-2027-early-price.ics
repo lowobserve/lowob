@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-04-the-financial-brand-forum-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:The Financial Brand Forum 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-04-the-financial-brand-forum-2027-early-price
+DESCRIPTION:USD 1\,990 to USD 2\,690 per person depending on registration type. Banks and credit unions save USD 505 before February 4\, 2027\; a further discount deadline is February 18\, 2027.
+END:VEVENT
+END:VCALENDAR

@@ -15,7 +15,7 @@ Ask **lowob** AI
 
 Find the right tool for your stack, the research behind a decision, or the grant deadline you're about to miss.
 
-**lowob** AI searches about 1,700 pages of **lowob** research, tool reviews and groundcontrol and brings back the closest matches, each with a line on what it covers. When you need more than a link, pass your question to the team.
+**lowob** AI searches about 2,500 pages of **lowob** research, tool reviews and groundcontrol and brings back the closest matches, each with a line on what it covers. When you need more than a link, pass your question to the team.
 
 ###
 
@@ -41,9 +41,9 @@ What's coming, checked at the source, with the date.
 
 For each question it finds the closest matches across six parts of lowob.com and links them. Open a section to see what it searches. The examples are illustrative.
 
-## Tool reviews and directories173 reviews · 578 tools
+## Tool reviews and directories173 reviews · 978 tools
 
-Every **lowob** SYNAPSE and **lowob** CORTEX review, the 92 category pages and the 578-tool stack directory. It brings back the reviews and category pages closest to your question.
+Every **lowob** SYNAPSE and **lowob** CORTEX review, the 92 category pages and the directory of 978 tools. It brings back the reviews and category pages closest to your question.
 
 Try asking
 

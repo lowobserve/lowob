@@ -302,7 +302,7 @@ Start with pages that say plainly what the product is, who it’s for and what i
 
 ### Can **lowob** guarantee press coverage or a mention in ChatGPT?
 
-No, and no one else can. Editors decide what they publish, and AI tools decide which sources they use. **lowob** makes you easier to find, check and quote, then reports what changed.
+No. Editors decide what they publish, and AI tools decide which sources they use. With **lowob** VOICE, pitching and deliverables are agreed in writing; editors decide what runs. **lowob** makes you easier to find, check and quote, then reports what changed.
 
 ### When do you need distribution work?
 

@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:groundcontrol events in Munich\, 2027
+BEGIN:VEVENT
+UID:cmcx-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270312
+SUMMARY:CMCX 2027 (Content Marketing Conference & Expo)
+LOCATION:Motorworld München\, Munich\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ wuv.de/cmcx
+URL:https://www.wuv.de/cmcx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smx-munich-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:SMX Munich 2027
+LOCATION:ICM – International Congress Center Messe München\, Munich\, Ge
+ rmany
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://smxm
+ uenchen.de/en/
+URL:https://smxmuenchen.de/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-ai-security-summit-germany-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Data\, AI & Security Summit Germany 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ coriniumintelligence.com/events-calendar
+URL:https://www.coriniumintelligence.com/events-calendar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bits-and-pretzels-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270930
+SUMMARY:Bits & Pretzels 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+ bitsandpretzels.com/
+URL:https://www.bitsandpretzels.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-singapore-fintech-festival-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Singapore FinTech Festival 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-15-singapore-fintech-festival-2027-early-price
+DESCRIPTION:Super Early Bird Delegate Pass S$499\; promotional rates end January 15\, 2027. Other named passes: Executive\, Startup\, Policy\, Speaker\, Media and VIP\; no refunds for cancellations\, and passes are non-transferable.
+END:VEVENT
+END:VCALENDAR

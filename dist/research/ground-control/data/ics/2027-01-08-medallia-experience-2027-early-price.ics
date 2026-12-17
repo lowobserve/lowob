@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-medallia-experience-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Medallia Experience 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-08-medallia-experience-2027-early-price
+DESCRIPTION:USD 1\,195 to USD 1\,495 for a ticket alone. The discount rate of USD 1\,195 applies until the standard rate of USD 1\,495 starts on January 8\, 2027\; the USD 895 early-bird rate ended November 8\, 2026.
+END:VEVENT
+END:VCALENDAR

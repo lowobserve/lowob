@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-27-mrc-vegas-2027-early-price@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:MRC Vegas 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-27-mrc-vegas-2027-early-price
+DESCRIPTION:Event runs March 15 to 18\, 2027 in Las Vegas\, NV.
+END:VEVENT
+END:VCALENDAR

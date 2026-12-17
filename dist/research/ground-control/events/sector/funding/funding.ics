@@ -5,6 +5,45 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol Funding events 2027
 BEGIN:VEVENT
+UID:acg-oc-24th-annual-private-equity-marketplace-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:ACG OC 24th Annual Private Equity Marketplace 2027
+LOCATION:The Ritz-Carlton\, Laguna Niguel\, Dana Point\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/node/161288
+URL:https://www.acg.org/node/161288
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:winter-real-estate-private-funds-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:Winter Real Estate Private Funds 2027
+LOCATION:Montage Laguna Beach\, Laguna Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/imn-laguna/attendees/
+URL:https://informaconnect.com/imn-laguna/attendees/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acg-los-angeles-state-of-investment-banking-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ACG Los Angeles State of Investment Banking 2027
+LOCATION:Luxe Sunset Blvd Hotel\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/los-angeles/events
+URL:https://www.acg.org/los-angeles/events
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sharjah-entrepreneurship-festival-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -79,6 +118,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-investing-forum-kickoff-ai-and-sports-road-to-2028@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:AI Investing Forum Kickoff: AI and Sports\, Road to 2028
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://luma
+ .com/6sa5ceaq
+URL:https://luma.com/6sa5ceaq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:africa-tech-summit-nairobi-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270210
@@ -90,6 +142,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://afri
  ts/africa-tech-summit-nairobi-2027/
 URL:https://lowob.com/research/ground-control/events/africa-tech-summit-nai
  robi-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ipawealth-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:IPAWealth 2027
+LOCATION:VEA Newport Beach\, Newport Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ ipa.com/events/wealth/2027
+URL:https://www.ipa.com/events/wealth/2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -193,6 +258,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  echchill-riga-2027/
 URL:https://lowob.com/research/ground-control/events/techchill-riga-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-startup-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270328
+SUMMARY:New York Startup Week 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ nysw.org/
+URL:https://www.nysw.org/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -343,6 +421,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:acg-los-angeles-state-of-private-equity-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:ACG Los Angeles State of Private Equity 2027
+LOCATION:Regent Santa Monica\, Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ acg.org/node/162424
+URL:https://www.acg.org/node/162424
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:milken-institute-global-conference-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270502
@@ -459,6 +550,33 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:family-office-forum-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270604
+SUMMARY:Family Office Forum Los Angeles 2027
+LOCATION:The Maybourne Beverly Hills\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ prestelandpartner.com/
+URL:https://www.prestelandpartner.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:family-office-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270605
+SUMMARY:Family Office West 2027
+LOCATION:Waldorf Astoria Monarch Beach Resort\, Dana Point\, CA\, United St
+ ates
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/family-office-west/
+URL:https://informaconnect.com/family-office-west/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:superreturn-international-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -485,6 +603,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
  ontrol/events/superreturn-venture-2027/
 URL:https://lowob.com/research/ground-control/events/superreturn-venture-20
  27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-alts-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270610
+SUMMARY:Global Alts New York 2027
+LOCATION:The Glasshouse\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://icon
+ nections.io/global-alts-new-york/
+URL:https://iconnections.io/global-alts-new-york/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -575,6 +706,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:superreturn-us-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270915
+SUMMARY:SuperReturn US West 2027
+LOCATION:Four Seasons Beverly Hills\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/superreturn-uswest/
+URL:https://informaconnect.com/superreturn-uswest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ambition-2027-a-curated-startup-summit@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Ambition 2027: A Curated Startup Summit
+LOCATION:Santa Monica\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://luma
+ .com/ambition2027
+URL:https://luma.com/ambition2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bits-and-pretzels-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270927
@@ -644,6 +801,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fii-
  institute.org/\nDetails: https://lowob.com/research/ground-control/events/
  fii10-week-2027/
 URL:https://lowob.com/research/ground-control/events/fii10-week-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ria-edge-orange-county-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:RIA Edge Orange County 2027
+LOCATION:Waldorf Astoria Monarch Beach\, Dana Point\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://info
+ rmaconnect.com/ria-edge-orange-county/
+URL:https://informaconnect.com/ria-edge-orange-county/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

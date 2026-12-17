@@ -23,6 +23,26 @@ all_offers: https://lowob.com/offers.json
 
 One shared layer under your CRM, analytics, AI tools and automations, so your team and your agents work from the same live data.
 
+## What the system can be
+
+### Today
+
+Each tool holds part of the story. People link them by hand, and the links break. Nobody can say which number is right.
+
+### One workflow
+
+Meeting notes go through the four layers. A person approves, then the CRM and email are updated. No more retyping notes.
+
+### One function
+
+The rest of Revenue joins. The CRM, billing and support share one record of each customer. See who needs attention, and why.
+
+### The whole system
+
+Strategy, growth, distribution and revenue all work from one memory, and so do your agents. Ask why a deal stalled, and see the sources.
+
+How to read it: work comes in from a tool, passes through Record, Reasoning, Connections and Actions, and goes back out once a person approves. Examples are illustrative.
+
 <a id="facts"></a>
 
 ## At a glance
@@ -36,15 +56,29 @@ One shared layer under your CRM, analytics, AI tools and automations, so your te
 - Starts from: $1,000 for the stack audit
 - First step: [A free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=synapse-glance)
 
-<a id="related"></a>
+<a id="free-tools"></a><a id="tools"></a><a id="directory"></a>
 
-For your own life, not your company
+## See what yours could look like.
 
-## Setting up AI for your own life, not your company?
+These free tools use the same method as **lowob** SYNAPSE. Start with the stack builder, or pick the question you have today.
 
-**lowob** CORTEX is the personal side: a Personal OS builder and a directory of personal tools, from calendars and money to health and home.
+### [The 2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Go to **lowob** CORTEX](https://lowob.com/cortex/stack/?source=synapse-overview)
+Answer ten questions about your company and get a place to start, a stack sorted by layer, and a 30-day plan.
+
+### Plan your system
+
+- [Company workbench](https://lowob.com/synapse/workbench/): Map your stack by function, cost it and plan the rollout.
+- [Stack by role](https://lowob.com/synapse/for/): The first three tools to buy, for seven roles.
+- [Industry guides](https://lowob.com/synapse/industries/): Ten tools and a first pilot for 40 industries.
+- [Tool directory](https://lowob.com/synapse/stack/#directory): 573 tools in 45 categories, with 93 **lowob** picks.
+
+### Check what you have
+
+- [Stack cost optimizer](https://lowob.com/synapse/optimizer/): What your stack costs and what cutting a tool saves.
+- [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/): Contracts, notice dates and build versus buy.
+- [Company Brain access check](https://lowob.com/synapse/access-check/): What each role and assistant may use.
+- [AI BOM generator](https://lowob.com/research/ai-bom-generator/): A list of every AI part you run, in a standard format.
 
 <a id="familiar"></a><a id="connects"></a>
 
@@ -52,229 +86,134 @@ For your own life, not your company
 
 Every tool talks to a few others, copies disagree, and nobody can say which number is right.
 
-### Every tool talks to a few others.
-
-Today
-
-Data stalls part-way Handoff breaks Tools go stale
-
-Handoffs break quietly, and the same customer looks different in each tool.
-
-### Every tool works from one layer.
-
-With **lowob** SYNAPSE
-
-One shared record Every tool in step Updates flow back out
-
-One set of definitions and permissions. Change a vendor and the memory stays yours.
-
 ### “We pay for three AI assistants.”
 
 Overlapping seats, and nobody’s sure which one the team uses.
+
+The audit puts every tool, owner and seat on one list.
 
 ### “Notes never reach the CRM.”
 
 Follow-ups depend on memory, and the pipeline is always out of date.
 
+Notes are saved once, and the CRM update is drafted for a person to approve.
+
 ### “Who owns this automation?”
 
 Set up by someone who left. It still runs, and nobody knows what it touches.
 
-<a id="where"></a>
+Every automation gets a named owner, a log and a cost cap.
 
-## One commercial system, one shared memory underneath.
+<a id="how"></a><a id="pricing"></a><a id="included"></a>
 
-The **lowob** SYSTEM runs strategy, growth, distribution and revenue as one loop. **lowob** SYNAPSE is the layer underneath, so every function, person and agent works from the same live data.
+## Start with one workflow. Prove it. Then connect the rest.
 
-**lowob** SYSTEM The work
+SYNAPSE configures the tools you already pay for and builds only what’s yours: the definitions, the permissions and the tests. Every step ends with a clear recommendation, and you decide whether to take the next one.
 
-- [Strategy](https://lowob.com/strategy/): Choose where to compete. Out: Clear commercial direction.
-- [Growth](https://lowob.com/growth/): Create demand. Out: Visible demand.
-- [Distribution](https://lowob.com/distribution/): Reach the right audience. Out: Audience reach.
-- [Revenue](https://lowob.com/revenue/): Turn interest into business. Out: Commercial traction.
+### Talk it through
 
-**lowob** SYNAPSE The shared layer
+- When: One hour
+- Price: Free
+- You leave with: Whether an audit is worth it, and a fixed quote if it is.
 
-Record What happened?
+What you run, what breaks and who owns it.
 
-Reasoning Why?
+### Audit the stack
 
-Connections How it relates
+- When: Weeks 1 to 2
+- Price: From $1,000
+- You leave with: What to keep, connect, consolidate or retire, scored on the **lowob** ten-question scorecard.
 
-Actions What’s next?
+Every tool, seat, owner and permission, plus one workflow traced from input to decision to action.
 
-Team Agents Reports
+What the audit looks at:
 
-Governance · shared definitions · permissions · scored tasks · logs · cost caps
+- Tools and seats: every AI tool, CRM, analytics and automation you pay for, including AI hidden inside software you already have.
+- Owners and permissions: who owns each tool, who can see what, and where access is wider than it should be.
+- Handoffs: one workflow followed end to end, with where it breaks.
+- Data and definitions: where your customer and pipeline data lives, and where the copies disagree.
+- Ownership and exit: who owns each vendor, whether you can export everything, and what breaks if it disappears.
 
-Your tools Configured, not replaced
+### Write the shared definitions
 
-Research and intel BI and dashboards Meeting notes
+- When: Weeks 2 to 3
+- Price: Quoted after the audit
+- You leave with: Definitions every tool and agent can read, in files you own.
 
-Website and CMS SEO and AI search Content and design
+One meaning for customer, contact, deal, pipeline and outcome.
 
-Paid media Social and community Email and partners
+### Connect one workflow
 
-CRM and pipeline Billing Support
+- When: Weeks 3 to 6
+- Price: Quoted after the audit
+- You leave with: One job running on shared data, with a person approving every change.
 
-You keep paying vendors directly.
+One frequent, checkable job, such as meeting notes into the CRM with a drafted follow-up.
 
-<a id="included"></a>
+### Prove it with scored tasks
 
-## Everything that holds or acts on company memory.
+- When: Weeks 6 to 8
+- Price: Quoted after the audit
+- You leave with: Proof of what works, and a test you can run again.
 
-What the stack audit looks at, and two free tools to start on your own.
+Twenty to thirty real tasks with good answers, re-run before any prompt, tool or model change ships.
 
-### Tools and seats
+### Run it
 
-Every AI tool, CRM, analytics and automation you pay for, including AI hidden inside software you already have.
+- When: Ongoing
+- Price: Scoped to fit
+- You leave with: A named owner, and a layer that can take the next workflow.
 
-### Owners and permissions
+Monthly cost caps with alerts, a weekly export of everything, and a monthly review of what broke.
 
-Who owns each tool, who can see what, and where access is wider than it should be.
+A pilot of one workflow takes 2 to 4 weeks after the audit. The full layer takes 8 weeks. Fees are flat and agreed before work starts. You pay for tools and model usage directly.
 
-### Handoffs
-
-One workflow followed end to end, with where it breaks.
-
-### Data and definitions
-
-Where your customer and pipeline data lives, and where the copies disagree.
-
-### Ownership and exit
-
-Who owns each vendor, whether you can export everything, and what breaks if it disappears.
-
-- [The 2027 stack builder](https://lowob.com/synapse/stack/): Build my stack. Ten questions about your company. You get a starting module, a stage 1 stack by layer, the triggers for stage 2 and a 30-day plan. It runs in your browser; nothing you type is sent anywhere. 7 questions 30-day plan.
-- [The 2027 tool directory](https://lowob.com/synapse/stack/#directory): Browse the directory. Every tool category behind an AI-ready company, each marked by layer and by whether to keep, buy, configure or build it. 573 tools 45 categories 93 **lowob** picks.
-
-<a id="how"></a>
-
-## Configure what you have. Build only what’s yours.
-
-Every major platform now sells itself as your company’s brain. SYNAPSE keeps the memory yours, so you can change vendors without starting again.
-
-Step 0 1 2 3 4 5 6 7 8+
-
-Audit the stack
-
-Weeks 1 to 2. Every tool, seat, owner and permission, plus one workflow traced from input to decision to action, scored on the **lowob** ten-question scorecard.
-
-Write the shared definitions
-
-Weeks 2 to 3. One meaning for customer, contact, deal, pipeline and outcome, in a form every tool and agent can read.
-
-Connect one workflow
-
-Weeks 3 to 6. One frequent, checkable job, such as meeting notes into the CRM with a drafted follow-up. A person approves every change.
-
-Prove it with scored tasks
-
-Weeks 6 to 8. Twenty to thirty real tasks with good answers, re-run before any prompt, tool or model change ships.
-
-Run it
-
-Ongoing. A named owner, monthly cost caps with alerts, a weekly export of everything, and a monthly review of what broke.
-
-<a id="pricing"></a>
-
-## Start small. Decide at every step.
-
-Every step ends with a clear recommendation, and you decide whether to take the next one. Fees are flat and agreed before work starts. Tools and model usage are paid by you directly.
-
-### One-hour consultation
-
-Free
-
-What you run, what breaks and who owns it. You leave knowing whether an audit is worth it.
-
-### Stack audit and advice
-
-From $1,000
-
-What to keep, connect, consolidate or retire. Priced by the number of tools and workflows.
-
-### Pilot: one workflow
-
-Quoted
-
-One frequent, checkable job, built and measured over 2 to 4 weeks. Fixed quote after the audit.
-
-### Build and run
-
-8 weeks
-
-The full layer on your own stack, quoted from the audit and pilot. Running it is scoped to fit.
-
-### Included with every **lowob** READ booked for 2027
+### Included with every **lowob** READ booked by March 31, 2027
 
 A SYNAPSE review of your tools, data and workflows comes free. On its own it starts at $1,000.
 
-- [About **lowob** READ](https://lowob.com/the-read/)
+<a id="where"></a>
+
+## What each layer keeps.
+
+Every major platform now sells itself as your company’s brain. These four layers stay yours, so you can change vendors without starting again.
+
+| Layer | The question it answers | What’s in it |
+| --- | --- | --- |
+| Record | What happened? | Calls, emails, tickets, spend and sales, saved once with a date and a source. |
+| Reasoning | Why? | The decision, who made it and the rule behind it. |
+| Connections | How does it relate? | Links between customers, deals, campaigns, content and support. |
+| Actions | What’s next? | Drafts, updates and next steps. A person approves before anything is sent. |
+| Governance | Is it safe to act on? | Shared definitions, permissions, scored tasks, logs and cost caps, across all four. |
+
+It sits under all four functions of the **lowob** SYSTEM:[Strategy](https://lowob.com/strategy/) · [Growth](https://lowob.com/growth/) · [Distribution](https://lowob.com/distribution/) · [Revenue](https://lowob.com/revenue/)
 
 <a id="research"></a><a id="picks"></a>
 
 ## **lowob** top picks for 2027
 
-[All picks](https://lowob.com/synapse/stack/#directory)
-
 Two or three per category, scored the way **lowob** scores an audit: does it export your data, respect permissions, log what it did, use open standards and stay under a cost cap? Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-Sales generation 16 picks Clay, Apollo, UserGems, Common Room…
+- Sales generation: Clay, Apollo, UserGems, Common Room…
+- Marketing and distribution: Google Search Console, Ahrefs, SE Ranking, Peec AI…
+- Site creation: Lovable, Replit, Framer, Webflow…
+- Content creation: Claude, Gemini Notebook, Canva, Nano Banana…
+- Agents and AI providers: Anthropic, OpenAI, Qwen, Claude Enterprise…
+- Data, memory and context: Supabase, dbt, Cube, Atlan…
+- Run and govern: LiteLLM, Cloudflare AI Gateway, OpenRouter, Langfuse…
+- Customer support and voice: Help Scout, Fin, Vapi, ElevenLabs Agents…
+- Web3 go-to-market: Dune, DefiLlama, Layer3, Zealy…
 
-Marketing and distribution 16 picks Google Search Console, Ahrefs, SE Ranking, Peec AI…
+### **lowob** RESEARCH: the method, in public
 
-Site creation 7 picks Lovable, Replit, Framer, Webflow…
-
-Content creation 9 picks Claude, Gemini Notebook, Canva, Nano Banana…
-
-Agents and AI providers 17 picks Anthropic, OpenAI, Qwen, Claude Enterprise…
-
-Data, memory and context 11 picks Supabase, dbt, Cube, Atlan…
-
-Run and govern 9 picks LiteLLM, Cloudflare AI Gateway, OpenRouter, Langfuse…
-
-Customer support and voice 4 picks Help Scout, Fin, Vapi, ElevenLabs Agents…
-
-Web3 go-to-market 4 picks Dune, DefiLlama, Layer3, Zealy…
-
-## **lowob** RESEARCH: the method, in public
-
-[All research](https://lowob.com/research/)
-
-- [An AI stack audit, worked through](https://lowob.com/research/what-an-ai-stack-audit-finds/): Worked example.
-- [Every SYNAPSE tool in one directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools): groundcontrol by **lowob** BETA.
-- [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/): The seven-pass audit.
-- [The Company Brain, in 25 chapters](https://lowob.com/research/company-brain/): The full series.
-- [What is an enterprise brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/): Explainer.
-- [The enterprise brain is a record](https://lowob.com/research/company-brain/13-capturing-reasoning/): Essay.
-- [The enterprise context layer in 2027](https://lowob.com/research/enterprise-context-layer-2027/): 2027 Outlook.
-- [How to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/): Guide.
-
-<a id="personal"></a>
-
-For one person, not a company
-
-## **lowob** CORTEX: your Personal OS
-
-The same idea for your own life: one core you own for email, calendar, money, family, health and home. **lowob** SYNAPSE is for the organization; **lowob** CORTEX is for the individual, and the two never share access.
-
-- [See **lowob** CORTEX](https://lowob.com/cortex/)
-- [Plan your Personal OS, free](https://lowob.com/cortex/builder/)
-
-<a id="free-tools"></a>
-
-## Free tools
-
-- [Company workbench](https://lowob.com/synapse/workbench/): Map your stack by function, cost it and plan the rollout.
-- [Industry guides](https://lowob.com/synapse/industries/): Ten tools and a first pilot for 40 industries.
-- [Stack by role](https://lowob.com/synapse/for/): The first three tools to buy and 12 picks by job, for seven roles.
-- [Stack cost optimizer](https://lowob.com/synapse/optimizer/): What your stack costs and what cutting a tool saves.
-- [Company Brain access check](https://lowob.com/synapse/access-check/): What each role and assistant may use.
-- [SaaS renewal checker](https://lowob.com/synapse/renewal-checker/): Exposure by contract, notice dates and build versus buy.
-- [Community and CX benchmark](https://lowob.com/synapse/cx-benchmark/): Cost per message and what an AI first pass changes.
-- [AI BOM generator](https://lowob.com/research/ai-bom-generator/): A CycloneDX 1.6 AI bill of materials in minutes.
-- [All free tools](https://lowob.com/tools/): Calculators, checkers and builders, all in your browser.
+- [An AI stack audit, worked through](https://lowob.com/research/what-an-ai-stack-audit-finds/)
+- [Every SYNAPSE tool in one directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools)
+- [The 2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/)
+- [The Company Brain, in 25 chapters](https://lowob.com/research/company-brain/)
+- [What is an enterprise brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
+- [The enterprise brain is a record](https://lowob.com/research/company-brain/13-capturing-reasoning/)
+- [The enterprise context layer in 2027](https://lowob.com/research/enterprise-context-layer-2027/)
+- [How to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/)
 
 <a id="faq"></a>
 
@@ -302,7 +241,7 @@ Not without a person. Agents search, brief and draft. Sending, pricing and chang
 
 ### Is Synapse included in **lowob** READ?
 
-For READs booked for 2027, yes. A Synapse review is included at no extra cost. On its own, a stack audit starts at $1,000.
+For READs booked by March 31, 2027, yes. A Synapse review is included at no extra cost. On its own, a stack audit starts at $1,000.
 
 ### Who does the work?
 
@@ -323,8 +262,6 @@ Updated December 16, 2026 · By Chris Wells
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=synapse-close) Starts with a free one-hour consultation.
 
 <a id="related-end"></a>
-
-For your own life, not your company
 
 ## Setting up AI for your own life, not your company?
 

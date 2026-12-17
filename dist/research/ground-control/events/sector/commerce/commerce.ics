@@ -33,6 +33,32 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:commerce-roundtable-roadshow-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270123
+SUMMARY:Commerce Roundtable Roadshow Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://comm
+ erceroundtable.com/roadshow
+URL:https://commerceroundtable.com/roadshow
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:impressions-expo-long-beach-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Impressions Expo Long Beach 2027
+LOCATION:Long Beach Convention Center\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://long
+ beach.impressionsexpo.com/
+URL:https://longbeach.impressionsexpo.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:worldef-dubai-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270126
@@ -47,6 +73,45 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:czech-online-expo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Czech Online Expo 2027
+LOCATION:PVA EXPO Praha\, Letňany\, Prague\, Czechia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ czechonlineexpo.cz/
+URL:https://www.czechonlineexpo.cz/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eee-miami-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270206
+SUMMARY:EEE Miami 2027
+LOCATION:The Ritz-Carlton Key Biscayne\, Key Biscayne\, FL\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://eeem
+ iami.com/
+URL:https://eeemiami.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:premiere-anaheim-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270209
+SUMMARY:Premiere Anaheim 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://prem
+ iereanaheimshow.com/en/show-info/anaheim-press.html
+URL:https://premiereanaheimshow.com/en/show-info/anaheim-press.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:manifest-vegas-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -57,6 +122,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  manife.st/\nDetails: https://lowob.com/research/ground-control/events/mani
  fest-vegas-2027/
 URL:https://lowob.com/research/ground-control/events/manifest-vegas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketplace-cross-border-summit-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270211
+SUMMARY:Marketplace & Cross-border Summit Europe 2027
+LOCATION:HUNGEXPO\, Budapest\, Hungary
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ crossbordersummit.eu/
+URL:https://www.crossbordersummit.eu/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -90,6 +168,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:southern-california-retail-cre-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Southern California Retail CRE Summit 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bisnow.com/events/los-angeles/retail/southern-california-retail-10763
+URL:https://www.bisnow.com/events/los-angeles/retail/southern-california-re
+ tail-10763
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:rila-link-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270221
@@ -101,6 +193,59 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  b.com/research/ground-control/events/rila-link-2027/
 URL:https://lowob.com/research/ground-control/events/rila-link-2027/
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeup-luxe-pack-in-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:MakeUp + LUXE PACK in Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ laconventioncenter.com/events/detail/makeup-luxe-pack-in-los-angeles-2027
+URL:https://www.laconventioncenter.com/events/detail/makeup-luxe-pack-in-lo
+ s-angeles-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-textile-show-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270226
+SUMMARY:LA Textile Show 2027
+LOCATION:California Market Center\, Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://cali
+ forniamarketcenter.com/latextileshow
+URL:https://californiamarketcenter.com/latextileshow
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:natural-products-expo-west-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:Natural Products Expo West 2027
+LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ expowest.com/
+URL:https://www.expowest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pulse-ecommerce-summit-new-york-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Pulse eCommerce Summit New York 2027
+LOCATION:Lavan Midtown\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://puls
+ e.vervaunt.com/
+URL:https://pulse.vervaunt.com/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -148,6 +293,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amazon-sales-kongress-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:Amazon Sales Kongress 2027
+LOCATION:Kongress Palais Kassel\, Kassel\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://amaz
+ on-sales-kongress.de/wp/
+URL:https://amazon-sales-kongress.de/wp/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:retail-week-live-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270318
@@ -158,6 +316,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://live
  .retail-week.com/\nDetails: https://lowob.com/research/ground-control/even
  ts/retail-week-live-2027/
 URL:https://lowob.com/research/ground-control/events/retail-week-live-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecommerce-fair-tokyo-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:eCommerce Fair Tokyo 2027
+LOCATION:Tokyo Big Sight\, Tokyo\, Japan
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ ecfair.jp/en/
+URL:https://www.ecfair.jp/en/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -206,6 +377,59 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:european-seller-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270411
+SUMMARY:European Seller Conference 2027
+LOCATION:Grandior Hotel Prague\, Prague\, Czechia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://euro
+ peansellerconference.com/
+URL:https://europeansellerconference.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pulse-ecommerce-summit-london-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:Pulse eCommerce Summit London 2027
+LOCATION:Tobacco Dock\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://puls
+ e.vervaunt.com/
+URL:https://pulse.vervaunt.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:poland-cee-retail-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Poland & CEE Retail Summit 2027
+LOCATION:Warsaw\, Poland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ retail-summit.eu/en/
+URL:https://www.retail-summit.eu/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toy-association-la-spring-preview-market-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270424
+SUMMARY:Toy Association LA Spring Preview Market Week 2027
+LOCATION:The Toy Building\, 101 Continental Blvd\, El Segundo\, CA\, United
+  States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ toyassociation.org/ta/toys/events/toy-building.aspx
+URL:https://www.toyassociation.org/ta/toys/events/toy-building.aspx
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:promat-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270419
@@ -231,6 +455,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  .com/research/ground-control/events/iab-connected-commerce-summit-2027/
 URL:https://lowob.com/research/ground-control/events/iab-connected-commerce
  -summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:balkan-ecommerce-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270422
+SUMMARY:Balkan eCommerce Summit 2027
+LOCATION:Inter Expo Center\, Sofia\, Bulgaria
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://balk
+ anecommerce.com/
+URL:https://balkanecommerce.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -264,6 +501,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-handelsdagen-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:E-handelsdagen 2027
+LOCATION:Clarion Hotel The Hub\, Oslo\, Norway
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://inev
+ o.no/events/ehandelsdagen-2027
+URL:https://inevo.no/events/ehandelsdagen-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:women-in-retail-leadership-summit-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270426
@@ -275,6 +525,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ol/events/women-in-retail-leadership-summit-2027/
 URL:https://lowob.com/research/ground-control/events/women-in-retail-leader
  ship-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beverage-forum-flagship-edition-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:Beverage Forum Flagship Edition 2027
+LOCATION:Manhattan Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://beve
+ rageforum.com/
+URL:https://beverageforum.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecomm-live-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
+SUMMARY:eComm Live 2027
+LOCATION:Belfast City Centre\, Belfast\, United Kingdom
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://ecom
+ m.live/
+URL:https://ecomm.live/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -292,6 +568,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
  -2027/
 URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-s
  ymposium-xpo-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seller-sessions-live-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Seller Sessions Live 2027
+LOCATION:St Ethelburga's Centre\, Bishopsgate\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sell
+ ersessions.com/product/seller-sessions-live-2027/
+URL:https://sellersessions.com/product/seller-sessions-live-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -325,6 +614,71 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b2b-ecommerce-world-uk-europe-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:B2B eCommerce World UK & Europe 2027
+LOCATION:8 Northumberland Avenue\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://b2be
+ a.org/events/b2b-ecommerce-world-uk-eu
+URL:https://b2bea.org/events/b2b-ecommerce-world-uk-eu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketplace-risk-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Marketplace Risk Conference 2027
+LOCATION:Convene\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ marketplacerisk.com/conference
+URL:https://www.marketplacerisk.com/conference
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-fest-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Retail Fest 2027
+LOCATION:Gold Coast Convention Centre\, Gold Coast\, Australia
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://reta
+ ilglobal.com/
+URL:https://retailglobal.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:commerce-ai-festival-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Commerce AI Festival 2027
+LOCATION:Olympia London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://reta
+ ilx.events/
+URL:https://retailx.events/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:score-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:SCORE! 2027
+LOCATION:StageOne\, Zürich-Oerlikon\, Zürich\, Switzerland
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://scor
+ e.swiss/
+URL:https://score.swiss/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:apas-show-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270517
@@ -336,6 +690,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://apas
  show.com/\nDetails: https://lowob.com/research/ground-control/events/apas-
  show-2027/
 URL:https://lowob.com/research/ground-control/events/apas-show-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-lead-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:The Lead Summit 2027
+LOCATION:New York\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://the-
+ lead.co/
+URL:https://the-lead.co/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -352,6 +719,19 @@ DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
  a-2027/
 URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-s
  ymposium-xpo-emea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innovate-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:Innovate 2027
+LOCATION:Pier Sixty\, Chelsea Piers\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://inno
+ vate.show/
+URL:https://innovate.show/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -414,6 +794,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:shopware-community-day-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Shopware Community Day 2027
+LOCATION:Confex\, Cologne\, Germany
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://scd.
+ shopware.com/en-US/
+URL:https://scd.shopware.com/en-US/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:deliver-europe-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270602
@@ -439,6 +832,32 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://grow
  ol/events/commercenext-growth-show-2027/
 URL:https://lowob.com/research/ground-control/events/commercenext-growth-sh
  ow-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-commerce-live-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:E-commerce Live 2027
+LOCATION:WTC Rotterdam\, Beursplein 37\, Rotterdam\, Netherlands
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ ecommercelive.nl/
+URL:https://www.ecommercelive.nl/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ecommerce-day-vienna-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:eCommerce Day Vienna 2027
+LOCATION:Stage 3\, Lilienthalgasse 6\, Vienna\, Austria
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ handelsverband.at/events/ecommerce-day/ecommerce-day-2027/
+URL:https://www.handelsverband.at/events/ecommerce-day/ecommerce-day-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -499,6 +918,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nbj-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270730
+SUMMARY:NBJ Summit 2027
+LOCATION:Terranea Resort\, Rancho Palos Verdes\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ nbjsummit.com/
+URL:https://www.nbjsummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:forum-e-commerce-brasil-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270727
@@ -514,6 +946,46 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:coffee-fest-pasadena-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270822
+SUMMARY:Coffee Fest Pasadena 2027
+LOCATION:Pasadena Convention Center\, Pasadena\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ coffeefest.com/
+URL:https://www.coffeefest.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ices-long-beach-international-congress-of-esthetics-and-spa-2027@lowob.
+ com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270824
+SUMMARY:ICES Long Beach (International Congress of Esthetics and Spa) 2027
+LOCATION:Long Beach Convention Center\, Long Beach\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://skin
+ careshows.com/longbeach-ices/
+URL:https://skincareshows.com/longbeach-ices/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-technology-stockholm-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270826
+SUMMARY:Retail Technology Stockholm 2027
+LOCATION:Stockholmsmässan\, Stockholm\, Sweden
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ retailexpostockholm.se/en/
+URL:https://www.retailexpostockholm.se/en/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:groceryshop-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270913
@@ -524,6 +996,33 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://groc
  eryshop.com/\nDetails: https://lowob.com/research/ground-control/events/gr
  oceryshop-2027/
 URL:https://lowob.com/research/ground-control/events/groceryshop-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beanstalk-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Beanstalk 2027
+LOCATION:Industry City\, Brooklyn\, Brooklyn\, NY\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://bean
+ stalkevents.com/
+URL:https://beanstalkevents.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:toy-association-la-fall-preview-market-weeks-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270925
+SUMMARY:Toy Association LA Fall Preview Market Weeks 2027
+LOCATION:The Toy Building\, 101 Continental Blvd\, El Segundo\, CA\, United
+  States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ toyassociation.org/ta/toys/events/toy-building.aspx
+URL:https://www.toyassociation.org/ta/toys/events/toy-building.aspx
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -571,6 +1070,19 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:amazon-ecommerce-masters-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271003
+SUMMARY:Amazon & Ecommerce Masters Summit 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://ams-
+ mastersummit.com/
+URL:https://ams-mastersummit.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:shoptalk-fall-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271005
@@ -597,6 +1109,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  mmit-emea-2027/
 URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-p
  lanning-summit-emea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cross-border-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:Cross Border Summit 2027 (Chiang Mai)
+LOCATION:Chiang Mai Orchid Hotel\, Chiang Mai\, Thailand
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://2027
+ .crossbordersummit.com/
+URL:https://2027.crossbordersummit.com/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -628,6 +1153,45 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  it-americas-2027/
 URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-p
  lanning-summit-americas-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nosh-live-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271204
+SUMMARY:Nosh Live 2027
+LOCATION:Marina del Rey\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ nosh.com/events/noshlive
+URL:https://www.nosh.com/events/noshlive
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bevnet-live-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271208
+SUMMARY:BevNET Live Los Angeles 2027
+LOCATION:Marina del Rey\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ bevnet.com/events/bevnetlivela2027/home
+URL:https://www.bevnet.com/events/bevnetlivela2027/home
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brewbound-live-los-angeles-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271210
+SUMMARY:Brewbound Live Los Angeles 2027
+LOCATION:Los Angeles\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ brewbound.com/events/brewboundlive2027/home
+URL:https://www.brewbound.com/events/brewboundlive2027/home
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

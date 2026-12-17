@@ -21,7 +21,7 @@ A **lowob** engagement starts with a free one-hour consultation and, for most co
 | **lowob** READ | Starting from $2,000, set by scope | 2 to 3 weeks | **lowob** READ page |
 | **lowob** SYNAPSE audit | Starting from $1,000, set by scope | Weeks 1 to 2 | **lowob** SYNAPSE page, updated December 13, 2026 |
 | **lowob** REACH | Starting from $1,000 a month; ad spend paid by the client | Goals audit in month one, then monthly | **lowob** REACH page, updated December 9, 2026 |
-| **lowob** VOICE Placements | Starting from $2,000 a month; events quoted per event | Twelve-week first quarter | **lowob** VOICE page, updated December 9, 2026 |
+| **lowob** VOICE Pitching | Starting from $2,000 a month; events quoted per event | Twelve-week first quarter | **lowob** VOICE page, updated December 9, 2026 |
 | **lowob** CORTEX | Starting from $500, set by scope | About 30 days | **lowob** CORTEX page, updated December 3, 2026 |
 | Work after a READ | Priced in the READ, from what it finds | 2 to 6 weeks for most; monthly for embedded support | **lowob** READ and SYSTEM pages |
 | 2027 bonus | A SYNAPSE review included with every READ booked by March 31, 2027 | Inside the READ | **lowob** READ page |
@@ -45,7 +45,7 @@ All pages accessed December 14, 2026.
 **Not promised:**
 
 - **A guaranteed return.** No return on ad spend or cost per lead is promised before **lowob** has seen the accounts.
-- **Named outlets.** VOICE agrees how many pieces of coverage, never which outlets.
+- **Named outlets.** VOICE agrees the pitching and deliverables in writing. Editors decide what runs, and where.
 - **Control over AI answers.** Nobody controls what an AI tool says; VOICE reports what changed.
 - **A free diagnosis.** The consultation is free; the READ isn't.
 - **Answers this week.** A READ takes 2 to 3 weeks; a faster 1 to 2 weeks can be asked about.
@@ -101,10 +101,10 @@ Each has its own page with the full steps. The short version:
 
 - **[**lowob** SYNAPSE](https://lowob.com/synapse/)** connects a company's CRM, analytics, AI tools and automations so the team and its agents work from the same live data. It runs in steps, an audit, a pilot on one checkable job, then a build, and each step ends with a decision about the next. The audit is the entry point, starting from $1,000; later steps are quoted from what it finds. [An AI stack audit, worked through](https://lowob.com/research/what-an-ai-stack-audit-finds/) shows a before and after.
 - **[**lowob** REACH](https://lowob.com/reach/)** runs ad platforms and media buying against goals set together: a goals audit in weeks 1 and 2, launch in weeks 3 and 4, then a monthly one-page report comparing spend with targets. Starting from $1,000 a month, before ad spend.
-- **[**lowob** VOICE](https://lowob.com/voice/)** earns coverage, builds founder voice and fills the right rooms across a twelve-week first quarter. VOICE Placements start from $2,000 a month; events are quoted per event. Wires and paid placements are on top and always labeled as paid.
+- **[**lowob** VOICE](https://lowob.com/voice/)** earns coverage, builds founder voice and fills the right rooms across a twelve-week first quarter. VOICE Pitching starts from $2,000 a month; events are quoted per event. Wires and paid placements are on top and always labeled as paid.
 - **[**lowob** CORTEX](https://lowob.com/cortex/)** is the personal side: a Personal OS for one person's email, calendar, money, family, health and home, built over about 30 days. Starting from $500.
 
-![Flow diagram. A free one-hour consultation leads to a lowob READ, 2 to 3 weeks, starting from $2,000, which splits into three branches: run it in-house (no further fee); build, 6 to 8 weeks, priced in the READ; embedded, monthly, priced in the READ. Four other offers start from the same consultation. SYNAPSE: audit weeks 1 to 2, starting from $1,000; pilot and build quoted. REACH: goals audit and launch in month one, then monthly, starting from $1,000 a month. VOICE: twelve-week first quarter, Placements starting from $2,000 a month. CORTEX: 30-day build, starting from $500. Entry prices from lowob’s live pages, December 14, 2026. Ad spend, tools and AI usage are paid by the client directly.](https://lowob.com/assets/research/how-a-lowob-engagement-works-1.svg)
+![Flow diagram. A free one-hour consultation leads to a lowob READ, 2 to 3 weeks, starting from $2,000, which splits into three branches: run it in-house (no further fee); build, 6 to 8 weeks, priced in the READ; embedded, monthly, priced in the READ. Four other offers start from the same consultation. SYNAPSE: audit weeks 1 to 2, starting from $1,000; pilot and build quoted. REACH: goals audit and launch in month one, then monthly, starting from $1,000 a month. VOICE: twelve-week first quarter, Pitching starting from $2,000 a month. CORTEX: 30-day build, starting from $500. Entry prices from lowob’s live pages, December 14, 2026. Ad spend, tools and AI usage are paid by the client directly.](https://lowob.com/assets/research/how-a-lowob-engagement-works-1.svg)
 
 *Chart: **lowob** RESEARCH. Source: **lowob** READ, SYNAPSE, REACH, VOICE, CORTEX and SYSTEM pages, December 2026.*
 

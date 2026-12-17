@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-21-fibe-berlin-2027-pitch-perfect-startup-competition-closes@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:FIBE Berlin 2027: Pitch Perfect startup competition closes
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-21-fibe-berlin-2027-pitch-perfect-startup-competition-closes
+DESCRIPTION:Event runs April 7 to 8\, 2027 in Berlin.
+END:VEVENT
+END:VCALENDAR

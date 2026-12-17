@@ -1,17 +1,20 @@
 # groundcontrol by **lowob** BETA: every 2027 event
 
-> 783 events, one line each: name, link, dates, place. Built December 16, 2026. Cite as "Source: groundcontrol by lowob, checked <date>" with the link. Data is CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+> 861 events, one line each: name, link, dates, place. Built December 16, 2026. Cite as "Source: groundcontrol by lowob, checked <date>" with the link. Data is CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 ## January 2027
 
 - [WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision)](https://lowob.com/research/ground-control/events/wacv-2027/): January 4 to 8, 2027, Orlando, FL, United States
 - [CES 2027](https://lowob.com/research/ground-control/events/ces-2027/): January 6 to 9, 2027, Las Vegas, NV, United States
+- [LA Art Show 2027](https://www.laconventioncenter.com/events/detail/la-art-show-2027): January 6 to 10, 2027, Los Angeles, CA, United States
 - [1 Billion Followers Summit 2027](https://lowob.com/research/ground-control/events/1-billion-followers-summit-2027/): January 8 to 10, 2027, Dubai, United Arab Emirates
 - [NRF 2027: Retail's Big Show](https://lowob.com/research/ground-control/events/nrf-2027/): January 10 to 12, 2027, New York, United States
 - [ICR Conference 2027](https://lowob.com/research/ground-control/events/icr-conference-2027/index.md): January 11 to 13, 2027 (announced), Orlando, FL, United States
 - [ADWEEK House: Retail Media Summit 2027](https://event.adweek.com/retail-media-summit-2027): January 12, 2027, New York, NY, United States
 - [CfC St. Moritz 2027](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/): January 13 to 15, 2027, St. Moritz, Switzerland
 - [Podfest Expo 2027](https://lowob.com/research/ground-control/events/podfest-expo-2027/index.md): January 14 to 17, 2027, Orlando, FL, United States
+- [ACG OC 24th Annual Private Equity Marketplace 2027](https://www.acg.org/node/161288): January 14, 2027, Dana Point, CA, United States
+- [Global Microdrama Summit 2027](https://www.topview.ai/global-microdrama-summit-2027): January 15, 2027, Los Angeles, CA, United States
 - [BitcoinDay Naples 2027](https://bitcoinday.io/): January 16, 2027, Naples, FL, United States
 - [Content Americas 2027](https://lowob.com/research/ground-control/events/content-americas-2027/): January 18 to 21, 2027, Miami, FL, United States
 - [Pocket Gamer Connects London 2027](https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/index.md): January 18 to 19, 2027, London, United Kingdom
@@ -19,17 +22,24 @@
 - [World Economic Forum Annual Meeting 2027](https://lowob.com/research/ground-control/events/world-economic-forum-annual-meeting-2027/): January 18 to 22, 2027, Davos-Klosters, Switzerland
 - [MIDEM 2027](https://lowob.com/research/ground-control/events/midem-2027/index.md): January 19 to 21, 2027, Cannes, France
 - [Commerce Roundtable Roadshow Los Angeles 2027](https://commerceroundtable.com/roadshow): January 19 to 22, 2027, Los Angeles, CA, United States
+- [Los Angeles CRE Executive Market Outlook Conference 2027](https://www.bisnow.com/events/los-angeles/forecast/cre-executive-market-outlook-conference-10761): January 20, 2027, Los Angeles, CA, United States
+- [Winter Real Estate Private Funds 2027](https://informaconnect.com/imn-laguna/attendees/): January 20 to 22, 2027, Laguna Beach, CA, United States
 - [Sundance Film Festival 2027](https://www.sundance.org/): January 21 to 31, 2027, Boulder, CO, United States
+- [Impressions Expo Long Beach 2027](https://longbeach.impressionsexpo.com/): January 21 to 23, 2027, Long Beach, CA, United States
 - [Customer Contact Week Orlando 2027](https://lowob.com/research/ground-control/events/customer-contact-week-orlando-2027/index.md): January 25 to 27, 2027, Orlando, FL, United States
 - [Cybertech Global Tel Aviv 2027](https://lowob.com/research/ground-control/events/cybertech-global-tel-aviv-2027/): January 25 to 27, 2027, Tel Aviv, Israel
 - [ITC London 2027](https://lowob.com/research/ground-control/events/itc-london-2027/): January 25 to 26, 2027, London, United Kingdom
+- [Americas Lodging Investment Summit (ALIS) 2027](https://www.alisconference.com/): January 25 to 27, 2027, Los Angeles, CA, United States
 - [Affiliate Summit West 2027](https://lowob.com/research/ground-control/events/affiliate-summit-west-2027/): January 26 to 28, 2027, Las Vegas, NV, United States
 - [BlockDown Dubai 2027](https://lowob.com/research/ground-control/events/blockdown-dubai-2027/): January 26 to 27, 2027 (announced), Dubai, United Arab Emirates
 - [TOK27: Tokenisation, Stablecoins and the Future of Global Markets](https://lowob.com/research/ground-control/events/tok27-2027/): January 26, 2027, London, United Kingdom
 - [WORLDEF Dubai 2027](https://lowob.com/research/ground-control/events/worldef-dubai-2027/index.md): January 26 to 28, 2027, Dubai, United Arab Emirates
+- [NAMM Show 2027](https://www.namm.org/): January 26 to 30, 2027, Anaheim, CA, United States
 - [Creator Economy Live West 2027](https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/index.md): January 27 to 28, 2027 (announced), Las Vegas, NV, United States
 - [Product-Led Summit Washington 2027](https://world.productledalliance.com/): January 27, 2027, Washington, DC, United States
 - [FinTech Islands FiX27 2027](https://fintechislands.com): January 27 to 29, 2027, St. Philip, Barbados
+- [ATHENA 2027 Conference & Awards Celebration](https://conference.athenainternational.org/): January 28 to 30, 2027, Universal City, CA, United States
+- [ACG Los Angeles State of Investment Banking 2027](https://www.acg.org/los-angeles/events): January 28, 2027, Los Angeles, CA, United States
 - [Plan B Forum El Salvador 2027](https://lowob.com/research/ground-control/events/plan-b-forum-el-salvador-2027/): January 29 to 30, 2027, San Salvador, El Salvador
 - [FOSDEM 2027](https://lowob.com/research/ground-control/events/fosdem-2027/index.md): January 30 to 31, 2027, Brussels, Belgium
 - [Sharjah Entrepreneurship Festival 2027](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/index.md): January 30 to 31, 2027, Sharjah, United Arab Emirates
@@ -58,6 +68,8 @@
 - [Masters of Digital 2027](https://lowob.com/research/ground-control/events/masters-of-digital-2027/index.md): February 4, 2027, Brussels, Belgium
 - [The Financial Club Retreat 2027 (formerly Fintech Retreat)](https://financialclub.com/retreats): February 5, 2027, San Francisco, CA, United States
 - [Acquire or Be Acquired 2027](https://lowob.com/research/ground-control/events/acquire-or-be-acquired-2027/index.md): February 7 to 9, 2027, Phoenix, AZ, United States
+- [AI Investing Forum Kickoff: AI and Sports, Road to 2028](https://luma.com/6sa5ceaq): February 7, 2027, Los Angeles, CA, United States
+- [Premiere Anaheim 2027](https://premiereanaheimshow.com/en/show-info/anaheim-press.html): February 7 to 8, 2027, Anaheim, CA, United States
 - [Financial Cryptography and Data Security 2027 (FC'27)](https://lowob.com/research/ground-control/events/financial-cryptography-and-data-security-2027/): February 8 to 12, 2027, Christ Church (Barbados)
 - [Manifest Vegas 2027](https://lowob.com/research/ground-control/events/manifest-vegas-2027/): February 8 to 10, 2027, Las Vegas, NV, United States
 - [S4x27](https://lowob.com/research/ground-control/events/s4x27-2027/index.md): February 8 to 11, 2027, Tampa, FL, United States
@@ -69,10 +81,14 @@
 - [ProductWorld 2027](https://productworld.co): February 9 to 11, 2027, Santa Clara, CA, United States
 - [CISO Sydney 2027](https://www.coriniumintelligence.com/events-calendar): February 9 to 10, 2027, Sydney, Australia
 - [Marketplace & Cross-border Summit Europe 2027](https://www.crossbordersummit.eu/): February 9 to 10, 2027, Budapest, Hungary
+- [MD&M West 2027](https://www.mdmwest.com/): February 9 to 11, 2027, Anaheim, CA, United States
 - [Africa Tech Summit Nairobi 2027](https://lowob.com/research/ground-control/events/africa-tech-summit-nairobi-2027/): February 10 to 11, 2027, Nairobi, Kenya
 - [European Film Market (EFM) 2027](https://lowob.com/research/ground-control/events/european-film-market-2027/index.md): February 10 to 16, 2027, Berlin, Germany
 - [World AI Cannes Festival (WAICF) 2027](https://lowob.com/research/ground-control/events/world-ai-cannes-festival-2027/): February 10 to 11, 2027, Cannes, France
 - [Bharat Fintech Summit 2027](https://bharatfintechsummit.com): February 10 to 11, 2027, Mumbai, India
+- [Brand Innovators Sports & Culture Summit 2027 (Super Bowl Week)](https://brand-innovators.com/events/sports-marketing-summit-during-super-bowl-week-la-27/): February 10 to 12, 2027, Los Angeles, CA, United States
+- [IPAWealth 2027](https://www.ipa.com/events/wealth/2027): February 10 to 12, 2027, Newport Beach, CA, United States
+- [Adweek Marketing Vanguard Inspiration Excursion: The Big Game 2027](https://event.adweek.com/mvie_thebiggame): February 13, 2027, Los Angeles, CA, United States
 - [ABA Conference for Community Bankers 2027](https://lowob.com/research/ground-control/events/aba-conference-for-community-bankers-2027/index.md): February 14 to 16, 2027, Chula Vista, CA, United States
 - [AAAI-27 (41st AAAI Conference on Artificial Intelligence)](https://lowob.com/research/ground-control/events/aaai-2027/): February 16 to 23, 2027, Montréal, Canada
 - [EuroCIS 2027](https://lowob.com/research/ground-control/events/eurocis-2027/): February 16 to 18, 2027, Düsseldorf, Germany
@@ -82,6 +98,9 @@
 - [Lead Generation World 2027](https://www.leadgenerationworld.com/): February 17 to 19, 2027, San Diego, CA, United States
 - [Ondo Summit 2027](https://lowob.com/research/ground-control/events/ondo-summit-2027/index.md): February 18, 2027 (announced), New York, United States
 - [Open Source Forum 2027](https://events.linuxfoundation.org/aswf-open-source-forum/): February 18, 2027, Santa Monica, CA, United States
+- [California Lawyers Association 2027 Annual Privacy + AI Summit](https://calawyers.org/2027-annual-privacy-ai-summit/): February 18 to 19, 2027, Los Angeles, CA, United States
+- [Southern California Retail CRE Summit 2027](https://www.bisnow.com/events/los-angeles/retail/southern-california-retail-10763): February 18, 2027, Los Angeles, CA, United States
+- [UCLA Anderson Pulse Entertainment Conference 2027](https://anderson.ucla.edu/about/centers/media-entertainment-and-sports/events-and-programs/pulse-conference): February 19, 2027, Los Angeles, CA, United States
 - [RILA LINK 2027: The Retail Supply Chain Conference](https://lowob.com/research/ground-control/events/rila-link-2027/index.md): February 21 to 24, 2027 (announced), Orlando, FL, United States
 - [AI x Bitcoin Investor Week 2027](https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-week-2027/index.md): February 22 to 26, 2027, New York, United States
 - [B2B Marketing Exchange (B2BMX) West 2027](https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/): February 22 to 24, 2027, Carlsbad, CA, United States
@@ -96,7 +115,10 @@
 - [Swiss Cyber Security Days 2027](https://lowob.com/research/ground-control/events/swiss-cyber-security-days-2027/index.md): February 23 to 24, 2027, Bern, Switzerland
 - [Product-Led Summit Austin 2027](https://world.productledalliance.com/): February 23 to 24, 2027, Austin, TX, United States
 - [Data, AI & Security Summit UK 2027](https://www.coriniumintelligence.com/events-calendar): February 23 to 24, 2027, London, United Kingdom
+- [MakeUp + LUXE PACK in Los Angeles 2027](https://www.laconventioncenter.com/events/detail/makeup-luxe-pack-in-los-angeles-2027): February 23 to 24, 2027, Los Angeles, CA, United States
+- [LA Textile Show 2027](https://californiamarketcenter.com/latextileshow): February 23 to 25, 2027, Los Angeles, CA, United States
 - [Nullcon Goa 2027](https://lowob.com/research/ground-control/events/nullcon-goa-2027/index.md): February 24 to 28, 2027, Goa, India
+- [PlatformCon Live Day: SF & Valley 2027](https://platformcon.com): February 24, 2027, San Francisco, CA, United States
 - [0100 Vienna 2027](https://lowob.com/research/ground-control/events/0100-vienna-2027/index.md): February 25, 2027, Vienna, Austria
 - [Fintech México Festival 2027](https://lowob.com/research/ground-control/events/fintech-mexico-festival-2027/index.md): February 25, 2027, Mexico City
 - [NextGen Payments & RegTech Forum Malta 2027](https://qubevents.com/nextgen-payments-regtech-malta): February 25, 2027, St. Julian's, Malta
@@ -121,16 +143,19 @@
 - [MoneyLIVE Summit Europe 2027](https://www.moneylive-insights.com/): March 2 to 3, 2027, London, United Kingdom
 - [Data Analytics & AI for Financial Services Summit Toronto 2027](https://datafinancialservicessummit.com/): March 2 to 3, 2027, Toronto, ON, Canada
 - [WFIS Kenya 2027](https://kenya.worldfis.com/): March 2, 2027, Nairobi, Kenya
+- [Natural Products Expo West 2027](https://www.expowest.com/): March 2 to 5, 2027, Anaheim, CA, United States
 - [Digital Assets Week Asia 2027 (Hong Kong)](https://lowob.com/research/ground-control/events/digital-assets-week-asia-2027/): March 3, 2027, Hong Kong
 - [Insurtech Insights Europe 2027](https://lowob.com/research/ground-control/events/insurtech-insights-europe-2027/): March 3 to 4, 2027, London, United Kingdom
 - [Ragan Social Media & Marketing Conference 2027](https://lowob.com/research/ground-control/events/ragan-social-media-and-marketing-conference-2027/index.md): March 3 to 5, 2027, Orlando, FL, United States
 - [Faster Payments Council Conference 2027](https://fasterpaymentscouncil.org/): March 3 to 5, 2027, San Antonio, TX, United States
 - [Performance Marketing World Unlocked 2027](https://www.performancemarketingunlocked.com/): March 3, 2027, London, United Kingdom
+- [Mayer Brown Brand Management and Licensing Summit 2027](https://www.mayerbrown.com/en/insights/events/2027/03/2027-brand-management-and-licensing-summit): March 3, 2027, Los Angeles, CA, United States
 - [NextGen Payments & RegTech Forum Zurich 2027](https://qubevents.com/nextgen-payments-regtech-zurich): March 4, 2027, Zurich, Switzerland
 - [CBC Summit Europe 2027](https://cbcsummit.io/europe): March 4, 2027, London, United Kingdom
 - [FIX EMEA Trading Conference 2027](https://fixtrading.org/event/emea2027/): March 4, 2027, London, United Kingdom
 - [Pulse eCommerce Summit New York 2027](https://pulse.vervaunt.com/): March 4, 2027, New York, NY, United States
 - [FIA Boca 2027 (International Futures Industry Conference)](https://lowob.com/research/ground-control/events/fia-boca-2027/index.md): March 7 to 10, 2027, Boca Raton, FL, United States
+- [OFC Conference and Exhibition 2027](https://www.laconventioncenter.com/events/detail/ofc-2027): March 7 to 11, 2027, Los Angeles, CA, United States
 - [CPDP 2027 (Computers, Privacy and Data Protection), 20th edition](https://lowob.com/research/ground-control/events/cpdp-20th-edition-2027/): March 8 to 11, 2027, Brussels, Belgium
 - [FabCon and SQLCon 2027 (Microsoft Fabric Community Conference)](https://lowob.com/research/ground-control/events/microsoft-fabric-community-conference-2027/index.md): March 8 to 12, 2027, Atlanta, GA, United States
 - [Gartner Cybersecurity & Risk Management Summit 2027 (India)](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-india-2027/index.md): March 8 to 9, 2027, Mumbai, India
@@ -148,6 +173,8 @@
 - [CPH:DOX 2027 (CPH:INDUSTRY)](https://cphdox.dk/): March 10 to 21, 2027, Copenhagen, Denmark
 - [CMCX 2027 (Content Marketing Conference & Expo)](https://www.wuv.de/cmcx): March 10 to 11, 2027, Munich, Germany
 - [Open Banking Expo Canada 2027](https://lowob.com/research/ground-control/events/open-banking-expo-canada-2027/index.md): March 11, 2027 (announced), Toronto, ON, Canada
+- [Los Angeles Multifamily & Affordable Housing Summit 2027](https://www.bisnow.com/events/los-angeles/multifamily/multifamily-affordable-10764): March 11, 2027, Los Angeles, CA, United States
+- [SBMT 24th Annual Neurotech Convention](https://www.laconventioncenter.com/events/detail/sbmt-world-congress-2027): March 14 to 17, 2027, Los Angeles, CA, United States
 - [CBA LIVE 2027](https://lowob.com/research/ground-control/events/cba-live-2027/index.md): March 15 to 17, 2027 (announced), Orlando, FL, United States
 - [Channel Partners Conference & Expo 2027](https://lowob.com/research/ground-control/events/channel-partners-conference-and-expo-2027/index.md): March 15 to 18, 2027, Las Vegas, NV, United States
 - [Gartner Cybersecurity & Risk Management Summit 2027 (Australia)](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-australia-2027/): March 15 to 16, 2027, Sydney, Australia
@@ -176,12 +203,15 @@
 - [Connected Banking Summit West Africa 2027](https://connected-banking.com/summit/west-africa/): March 17, 2027, Accra, Ghana
 - [FinTech Hui Taumata 2027](https://fintechhui.nz/): March 17 to 18, 2027, Wellington, New Zealand
 - [Stockholm Fintech Week 2027](https://stockholmfintechweek.com/): March 17 to 18, 2027, Stockholm, Sweden
+- [Southern California K-12 School Real Estate & Facilities Summit 2027](https://www.bisnow.com/events/los-angeles/student-housing/socal-k-12-real-estate-10765): March 17, 2027, Los Angeles, CA, United States
+- [Income Property Management Expo 2027](https://members.aagla.org/events/income-property-management-expo-2027): March 17, 2027, Pasadena, CA, United States
 - [ADFEST 2027](https://lowob.com/research/ground-control/events/adfest-2027/): March 18 to 20, 2027
 - [Retail Week LIVE 2027](https://lowob.com/research/ground-control/events/retail-week-live-2027/): March 18, 2027, London, United Kingdom
 - [Global Blockchain Congress Dubai 2027](https://www.gbc-uae.com/): March 18 to 19, 2027, Dubai, United Arab Emirates
 - [eCommerce Fair Tokyo 2027](https://www.ecfair.jp/en/): March 18 to 19, 2027, Tokyo, Japan
 - [IAPP Global Summit 2027](https://lowob.com/research/ground-control/events/iapp-global-summit-2027/): March 21 to 24, 2027, Washington, DC, United States
 - [New York Startup Week 2027](https://www.nysw.org/): March 21 to 27, 2027, New York, NY, United States
+- [MUSEXPO 2027](https://musexpo.net/): March 21 to 24, 2027, Burbank, CA, United States
 - [2027 IAB NewFronts](https://lowob.com/research/ground-control/events/iab-newfronts-2027/): March 22 to 25, 2027, New York, United States
 - [Adobe Summit 2027](https://lowob.com/research/ground-control/events/adobe-summit-2027/index.md): March 22 to 25, 2027, Las Vegas, NV, United States
 - [Advertising Week Europe 2027](https://lowob.com/research/ground-control/events/advertising-week-europe-2027/): March 22 to 24, 2027, London, United Kingdom
@@ -208,12 +238,15 @@
 - [FII PRIORITY Miami 2027](https://lowob.com/research/ground-control/events/fii-priority-miami-2027/): March 31 to April 2, 2027, Miami Beach, FL, United States
 - [FinTech R:Evolution 2027](https://francefintech.org/fft27/): March 31, 2027, Paris, France
 - [Open Finance Connect Chile 2027](https://openfinanceconnect.cl/en/): March 31, 2027, Santiago, Chile
+- [FutureCon Los Angeles 2027](https://www.futureconevents.com/events/los-angeles-ca-2027): March 31, 2027, Los Angeles, CA, United States
 
 ## April 2027
 
 - [eCommerce Day Tour 2027](https://lowob.com/research/ground-control/events/ecommerce-day-tour-2027/): April 1, 2027, Madrid (opening stop), then 10 Latin American countries
 - [Social Media Marketing World 2027](https://lowob.com/research/ground-control/events/social-media-marketing-world-2027/): April 1 to 3, 2027, Anaheim, CA, United States
 - [BitBlockBoom 2027](https://www.bitblockboom.com/): April 1 to 4, 2027, Fort Worth, TX, United States
+- [Star Wars Celebration 2027](https://www.laconventioncenter.com/events/detail/star-wars-celebration-2027): April 1 to 4, 2027, Los Angeles, CA, United States
+- [SCaLE 24x (Southern California Linux Expo)](https://www.socallinuxexpo.org/): April 1 to 4, 2027, Pasadena, CA, United States
 - [BSidesSF 2027](https://lowob.com/research/ground-control/events/bsides-san-francisco-2027/index.md): April 3 to 4, 2027, San Francisco, CA, United States
 - [NAB Show 2027](https://lowob.com/research/ground-control/events/nab-show-2027/): April 3 to 7, 2027, Las Vegas, United States
 - [Bologna Children's Book Fair 2027](https://lowob.com/research/ground-control/events/bologna-childrens-book-fair-2027/index.md): April 5 to 8, 2027, Bologna, Italy
@@ -241,6 +274,7 @@
 - [European Seller Conference 2027](https://europeansellerconference.com/): April 7 to 10, 2027, Prague, Czechia
 - [UN:BLOCK 2027 (Riga)](https://unblockeurope.com/): April 7 to 8, 2027, Riga, Latvia
 - [Pulse eCommerce Summit London 2027](https://pulse.vervaunt.com/): April 7 to 8, 2027, London, United Kingdom
+- [DigiMarCon West 2027](https://digimarcon.com): April 7 to 8, 2027, Los Angeles, CA, United States
 - [PyTorch Conference Europe 2027](https://lowob.com/research/ground-control/events/pytorch-conference-europe-2027/): April 8 to 9, 2027, Amsterdam, Netherlands
 - [Open Source in Finance Forum Toronto 2027](https://events.linuxfoundation.org/open-source-finance-forum-toronto/): April 8, 2027, Toronto, Canada
 - [Digital Euro Conference 2027](https://digital-euro-conference.de/): April 8, 2027, Frankfurt, Germany
@@ -271,6 +305,9 @@
 - [CrossTech Fintech Fest 2027](https://crosstechpayments.com/fintech-fest-2027/): April 14 to 15, 2027, Miami, FL, United States
 - [Ahrefs Evolve Singapore 2027](https://www.ahrefsevolve.com/): April 14 to 15, 2027, Singapore
 - [ETHGlobal Cannes 2027](https://ethglobal.com/events): April 14 to 16, 2027, Cannes, France
+- [DigiMarCon East 2027](https://digimarcon.com): April 14 to 15, 2027, New York, NY, United States
+- [Infraday California 2027](https://www.infraday.com/california): April 14, 2027, Los Angeles, CA, United States
+- [Toy Association LA Spring Preview Market Week 2027](https://www.toyassociation.org/ta/toys/events/toy-building.aspx): April 14 to 23, 2027, El Segundo, CA, United States
 - [brightonSEO UK April 2027](https://lowob.com/research/ground-control/events/brightonseo-uk-april-2027/): April 15 to 16, 2027, Brighton, United Kingdom
 - [Pragma Cannes 2027](https://ethglobal.com/events): April 15, 2027, Cannes, France
 - [Instant Payments Summit Frankfurt 2027 (11th EU)](https://kinfos.events/ipseu/): April 15, 2027, Frankfurt, Germany
@@ -303,6 +340,7 @@
 - [TOKEN2049 Dubai 2027](https://lowob.com/research/ground-control/events/token-dubai-2027/): April 21 to 22, 2027, Dubai, United Arab Emirates
 - [CityAI London 2027](https://london.cityaiconf.org): April 21 to 23, 2027, London, United Kingdom
 - [E-handelsdagen 2027](https://inevo.no/events/ehandelsdagen-2027): April 21, 2027, Oslo, Norway
+- [AfroAnimation Summit 2027](https://www.afroanimation.com/): April 22 to 24, 2027, Burbank, CA, United States
 - [Hot Docs Festival 2027](https://hotdocs.ca/): April 23 to May 2, 2027, Toronto, Canada
 - [GITEX Africa 2027](https://lowob.com/research/ground-control/events/gitex-africa-2027/): April 26 to 28, 2027, Marrakech, Morocco
 - [ICLR 2027 (Fifteenth International Conference on Learning Representations)](https://lowob.com/research/ground-control/events/iclr-2027/): April 26 to 30, 2027, United States
@@ -321,10 +359,12 @@
 - [MOMENTUM AI New York 2027](https://events.reutersevents.com/): April 27 to 28, 2027, New York, NY, United States
 - [Payments Leaders Summit UK Spring 2027](https://www.payments-leaderssummit.com/): April 27 to 28, 2027, London, United Kingdom
 - [Women in Payments UK-EU Symposium 2027](https://womeninpayments.org/uk-eu/): April 27 to 28, 2027, London, United Kingdom
+- [Beverage Forum Flagship Edition 2027](https://beverageforum.com/): April 27 to 28, 2027, Manhattan Beach, CA, United States
 - [AGNTCon + MCPCon North America 2027](https://lowob.com/research/ground-control/events/agntcon-mcpcon-north-america-2027/index.md): April 28 to 29, 2027, San Francisco, CA, United States
 - [eComm Live 2027](https://ecomm.live/): April 28 to 29, 2027, Belfast, United Kingdom
 - [Lugano Summit 2027](https://www.luganosummit.org/): April 28 to 30, 2027, Lugano, Switzerland
 - [Small Business Expo New York Spring 2027](https://www.thesmallbusinessexpo.com/city/new-york-city/): April 29, 2027, New York, NY, United States
+- [ACG Los Angeles State of Private Equity 2027](https://www.acg.org/node/162424): April 29, 2027, Santa Monica, CA, United States
 
 ## May 2027
 
@@ -365,6 +405,7 @@
 - [World Retail Congress 2027](https://lowob.com/research/ground-control/events/world-retail-congress-2027/): May 10 to 12, 2027, Milan, Italy
 - [ACM CHI 2027](https://chi2027.acm.org/): May 10 to 14, 2027, Pittsburgh, PA, United States
 - [SANS Security West 2027](https://www.sans.org/cyber-security-training-events/security-west-2027): May 10 to 15, 2027, San Diego, CA, United States
+- [California HR Conference (CAHR27)](https://cahrconference.org/): May 10 to 12, 2027, Anaheim, CA, United States
 - [Campaign360 2027](https://lowob.com/research/ground-control/events/campaign360-2027/): May 11 to 12, 2027 (announced), Singapore
 - [CYBERUK 2027](https://lowob.com/research/ground-control/events/cyberuk-2027/): May 11 to 13, 2027, Liverpool, United Kingdom
 - [European Identity and Cloud Conference 2027](https://lowob.com/research/ground-control/events/european-identity-and-cloud-conference-2027/index.md): May 11 to 14, 2027, Berlin, Germany
@@ -375,16 +416,20 @@
 - [Retail Fest 2027](https://retailglobal.com/): May 11 to 13, 2027, Gold Coast, Australia
 - [B2B eCommerce World UK & Europe 2027](https://b2bea.org/events/b2b-ecommerce-world-uk-eu): May 11 to 12, 2027, London, United Kingdom
 - [Marketplace Risk Conference 2027](https://www.marketplacerisk.com/conference): May 11 to 13, 2027, San Francisco, CA, United States
+- [Real Estate CFO & COO West 2027](https://informaconnect.com/imn-cfo-west/networking-opportunities/): May 11 to 12, 2027, Dana Point, CA, United States
 - [ETHCluj 2027](https://lowob.com/research/ground-control/events/ethcluj-2027/): May 12 to 13, 2027, Cluj-Napoca, Romania
 - [IPI World Congress and Media Innovation Festival 2027](https://lowob.com/research/ground-control/events/ipi-world-congress-and-media-innovation-festival-2027/): May 12 to 14, 2027 (announced), Budapest, Hungary
 - [Open Nexus China 2027](https://www.lfopensource.cn/open-nexus-china/): May 12 to 13, 2027, Shanghai, China
 - [Commerce AI Festival 2027](https://retailx.events/): May 12, 2027, London, United Kingdom
 - [SCORE! 2027](https://score.swiss/): May 12, 2027, Zürich, Switzerland
+- [Evanta Southern California CISO Executive Summit (May 2027)](https://www.evanta.com/ciso/southern-california/southern-california-ciso-executive-summit-8516): May 12, 2027, Long Beach, CA, United States
 - [EU-Startups Summit 2027](https://lowob.com/research/ground-control/events/eu-startups-summit-2027/): May 13 to 14, 2027, Valletta, Malta
 - [MMA IMPACT Brasil 2027](https://lowob.com/research/ground-control/events/mma-impact-brasil-2027/): May 13 to 14, 2027 (announced), Brazil
 - [Commerce Media Festival 2027 (incl. Retail MediaX)](https://retailx.events/): May 13, 2027, London, United Kingdom
+- [Evanta Southern California CIO Executive Summit (May 2027)](https://www.evanta.com/cio/southern-california/southern-california-cio-executive-summit-8478): May 13, 2027, Long Beach, CA, United States
 - [Ekoparty Miami 2027](https://lowob.com/research/ground-control/events/ekoparty-miami-2027/): May 14 to 15, 2027, Fort Lauderdale, FL, United States
 - [PyCon US 2027](https://lowob.com/research/ground-control/events/pycon-us-2027/index.md): May 14 to 16, 2027, Long Beach, CA, United States
+- [Los Angeles Career Forum 2027](https://www.laconventioncenter.com/events/detail/los-angeles-career-forum-2027): May 15 to 16, 2027, Los Angeles, CA, United States
 - [ANA Brand Masters Conference 2027](https://lowob.com/research/ground-control/events/ana-brand-masters-conference-2027/index.md): May 17 to 19, 2027 (announced), San Diego, CA, United States
 - [APAS Show 2027](https://lowob.com/research/ground-control/events/apas-show-2027/index.md): May 17 to 20, 2027, São Paulo, Brazil
 - [Dutch Blockchain Week 2027 (DBW27)](https://lowob.com/research/ground-control/events/dutch-blockchain-week-2027/): May 17 to 23, 2027, Amsterdam, Netherlands
@@ -413,6 +458,7 @@
 - [SusHi Tech Tokyo 2027](https://lowob.com/research/ground-control/events/sushi-tech-tokyo-2027/): May 20 to 22, 2027, Tokyo, Japan
 - [Milano Blockchain Week 2027](https://milanoblockchainweek.com/): May 20 to 22, 2027, Milan, Italy
 - [TwitchCon Europe 2027 (Berlin)](https://lowob.com/research/ground-control/events/twitchcon-europe-2027/): May 22 to 23, 2027, Berlin, Germany
+- [VerdeXchange Conference 2027 (VX2027)](https://www.verdexchange.org/): May 23 to 25, 2027, Los Angeles, CA, United States
 - [AI+ Expo 2027](https://lowob.com/research/ground-control/events/ai-expo-for-national-competitiveness-2027/index.md): May 24 to 25, 2027, Washington, DC, United States
 - [ANA Masters of B2B Conference 2027](https://lowob.com/research/ground-control/events/ana-masters-of-b2b-conference-2027/index.md): May 24 to 26, 2027 (announced), Chicago, IL, United States
 - [City Week 2027](https://lowob.com/research/ground-control/events/city-week-2027/index.md): May 24 to 25, 2027, London, United Kingdom
@@ -426,6 +472,7 @@
 - [IEEE ICRA 2027](https://2027.ieee-icra.org/): May 24 to 28, 2027, Seoul, South Korea
 - [Innovate 2027](https://innovate.show/): May 24 to 25, 2027, New York, NY, United States
 - [MRC Sao Paulo 2027](https://merchantriskcouncil.org/events/2027/mrc-sao-paulo-2027): May 24 to 25, 2027, Sao Paulo, Brazil
+- [CLEANPOWER 2027](https://cleanpower.org/events/cleanpower-2027/): May 24 to 27, 2027, Anaheim, CA, United States
 - [Brand Licensing Expo 2027](https://lowob.com/research/ground-control/events/brand-licensing-expo-2027/index.md): May 25 to 27, 2027, Las Vegas, NV, United States
 - [Seamless Digital Commerce Middle East 2027](https://lowob.com/research/ground-control/events/seamless-digital-commerce-middle-east-2027/): May 25 to 26, 2027, Dubai, United Arab Emirates
 - [Seamless Fintech Middle East 2027](https://lowob.com/research/ground-control/events/seamless-fintech-middle-east-2027/): May 25 to 26, 2027, Dubai, United Arab Emirates
@@ -441,6 +488,7 @@
 - [Ahrefs Evolve London 2027](https://www.ahrefsevolve.com/): May 26 to 27, 2027, London, United Kingdom
 - [NFC Summit 2027 (Non Fungible Conference)](https://lowob.com/research/ground-control/events/nfc-summit-2027/): May 27 to 29, 2027, Lisbon, Portugal
 - [Global RegTech Summit UK 2027](https://fintech.global/globalregtechsummit/): May 27, 2027, London, United Kingdom
+- [International Space Development Conference (ISDC) 2027](https://isdc.nss.org/): May 27 to 30, 2027, Los Angeles, CA, United States
 - [ETHPrague 2027](https://lowob.com/research/ground-control/events/ethprague-2027/index.md): May 28 to 30, 2027 (announced), Prague, Czechia
 - [Adopting Bitcoin Arnhem 2027](https://nl27.adoptingbitcoin.org/): May 28 to 29, 2027, Arnhem, Netherlands
 - [CryptoCon Auckland 2027 (NZCryptoCon)](https://nzcryptocon.com/): May 29 to 30, 2027, Auckland, New Zealand
@@ -456,16 +504,21 @@
 - [SAP Sapphire 2027 (Barcelona)](https://lowob.com/research/ground-control/events/sap-sapphire-barcelona-2027/): June 1 to 3, 2027 (announced), Barcelona, Spain
 - [Shoptalk Europe 2027](https://lowob.com/research/ground-control/events/shoptalk-europe-2027/): June 1 to 3, 2027, Barcelona, Spain
 - [Shopware Community Day 2027](https://scd.shopware.com/en-US/): June 1, 2027, Cologne, Germany
+- [NAFSA Annual Conference 2027](https://www.laconventioncenter.com/events/detail/nafsa-association-of-international-educators-annual-conference): June 1 to 4, 2027, Los Angeles, CA, United States
 - [DELIVER Europe 2027](https://lowob.com/research/ground-control/events/deliver-europe-2027/index.md): June 2 to 3, 2027, Amsterdam, Netherlands
 - [Hello Tomorrow Summit 2027](https://lowob.com/research/ground-control/events/hello-tomorrow-summit-2027/index.md): June 2 to 3, 2027, Amsterdam, Netherlands
 - [Proof of Talk Paris 2027](https://lowob.com/research/ground-control/events/proof-of-talk-paris-2027/): June 2 to 3, 2027, Paris, France
 - [Smart Tech Korea 2027](https://lowob.com/research/ground-control/events/smart-tech-korea-2027/index.md): June 2 to 4, 2027, Seoul, South Korea
 - [South Summit Madrid 2027](https://lowob.com/research/ground-control/events/south-summit-madrid-2027/): June 2 to 4, 2027 (announced), Madrid, Spain
 - [Vienna Blockchain Week 2027](https://viennablockchainweek.org/): June 2 to 3, 2027, Vienna, Austria
+- [Family Office Forum Los Angeles 2027](https://www.prestelandpartner.com/): June 2 to 3, 2027, Los Angeles, CA, United States
 - [Crypto Valley Conference 2027](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/): June 3, 2027 (announced), Rotkreuz, Zug, Switzerland
 - [Tribeca Festival 2027](https://tribecafilm.com/): June 3 to 12, 2027, New York, NY, United States
+- [Family Office West 2027](https://informaconnect.com/family-office-west/): June 3 to 4, 2027, Dana Point, CA, United States
+- [Cine Gear Expo LA 2027](https://www.cinegearexpo.com/): June 4 to 5, 2027, Los Angeles, CA, United States
 - [Cisco Live 2027](https://lowob.com/research/ground-control/events/cisco-live-2027/): June 6 to 10, 2027 (announced), Las Vegas, NV, United States
 - [AI Con USA 2027](https://aiconusa.ai/): June 6 to 11, 2027, Seattle, WA, United States
+- [PharmaSUG 2027](https://www.pharmasug.org/): June 6 to 9, 2027, Anaheim, CA, United States
 - [78th World News Media Congress 2027](https://lowob.com/research/ground-control/events/78th-world-news-media-congress-2027/): June 7 to 9, 2027 (announced), Stockholm, Sweden
 - [ANA AI and Technology for Marketers Conference 2027](https://lowob.com/research/ground-control/events/ana-ai-and-technology-for-marketers-conference-2027/index.md): June 7 to 9, 2027 (announced), Phoenix, AZ, United States
 - [Gartner CSO & Sales Leader Conference 2027 (EMEA, London)](https://lowob.com/research/ground-control/events/gartner-cso-and-sales-leader-conference-emea-london-2027/): June 7 to 8, 2027, London, United Kingdom
@@ -526,6 +579,7 @@
 - [Cross-Border Faster Payments Summit Dallas 2027](https://kinfos.events/cbfp/): June 22, 2027, Dallas, TX, United States
 - [Agentic Automation in Finance Summit Dallas 2027](https://kinfos.events/aidallas): June 22, 2027, Dallas, TX, United States
 - [MWC Shanghai 2027](https://lowob.com/research/ground-control/events/mwc-shanghai-2027/index.md): June 23 to 25, 2027, Shanghai, China
+- [PlatformCon Live Day New York 2027](https://platformcon.com): June 24, 2027, New York, NY, United States
 - [Product at Heart 2027](https://lowob.com/research/ground-control/events/product-at-heart-2027/index.md): June 25, 2027, Hamburg, Germany
 - [D&AD Alive 2027 (D&AD Festival)](https://lowob.com/research/ground-control/events/d-and-ad-festival-2027/index.md): June 28 to 30, 2027, London, United Kingdom
 - [Identiverse 2027](https://lowob.com/research/ground-control/events/identiverse-2027/): June 28 to July 1, 2027, Las Vegas, NV, United States
@@ -536,6 +590,7 @@
 - [CABSAT 2027](https://lowob.com/research/ground-control/events/cabsat-2027/index.md): June 29 to July 1, 2027, Dubai, United Arab Emirates
 - [GISEC Global 2027](https://lowob.com/research/ground-control/events/gisec-global-2027/): June 29 to July 1, 2027, Dubai, United Arab Emirates
 - [Open Source in Finance Forum London 2027](https://events.linuxfoundation.org/open-source-finance-forum-london/): June 29, 2027, London, United Kingdom
+- [Space Tech Expo USA 2027](https://www.spacetechexpo.com/): June 29 to July 1, 2027, Anaheim, CA, United States
 
 ## July 2027
 
@@ -559,8 +614,10 @@
 - [Gartner Cybersecurity & Risk Management Summit 2027 (Japan)](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-japan-2027/index.md): July 21 to 23, 2027, Tokyo, Japan
 - [Online Retailer 2027](https://lowob.com/research/ground-control/events/online-retailer-2027/): July 21 to 22, 2027, Sydney, Australia
 - [Affiliate Summit East 2027](https://lowob.com/research/ground-control/events/affiliate-summit-east-2027/index.md): July 26 to 27, 2027, New York, NY, United States
+- [NBJ Summit 2027](https://www.nbjsummit.com/): July 26 to 29, 2027, Rancho Palos Verdes, CA, United States
 - [Fórum E-Commerce Brasil 2027](https://lowob.com/research/ground-control/events/forum-e-commerce-brasil-2027/): July 27 to 29, 2027 (announced), Brazil
 - [Creator Economy Live East 2027](https://lowob.com/research/ground-control/events/creator-economy-live-east-2027/index.md): July 28, 2027 (announced), New York, NY, United States
+- [FutureCon Orange County 2027](https://www.futureconevents.com/events/orange-county-ca-2027): July 28, 2027, Anaheim, CA, United States
 - [Black Hat USA 2027](https://lowob.com/research/ground-control/events/black-hat-usa-2027/): July 31 to August 5, 2027, Las Vegas, United States
 - [ICML 2027 (International Conference on Machine Learning)](https://lowob.com/research/ground-control/events/icml-2027/): July 31 to August 6, 2027, Rio de Janeiro, Brazil
 
@@ -580,10 +637,13 @@
 - [Digital Summit Minneapolis 2027](https://www.digitalsummit.com/): August 11 to 12, 2027, Minneapolis, MN, United States
 - [ACL 2027 (65th Annual Meeting of the Association for Computational Linguistics)](https://lowob.com/research/ground-control/events/acl-2027/): August 17 to 22, 2027 (announced), Kyoto, Japan
 - [Coinfest Asia 2027](https://lowob.com/research/ground-control/events/coinfest-asia-2027/): August 19 to 20, 2027 (announced), Bali, Indonesia
+- [Coffee Fest Pasadena 2027](https://www.coffeefest.com/): August 20 to 21, 2027, Pasadena, CA, United States
+- [ICES Long Beach (International Congress of Esthetics and Spa) 2027](https://skincareshows.com/longbeach-ices/): August 22 to 23, 2027, Long Beach, CA, United States
 - [ACM RecSys 2027](https://lowob.com/research/ground-control/events/recsys-2027/index.md): August 23 to 27, 2027, Honolulu, HI, United States
 - [VLDB 2027](https://lowob.com/research/ground-control/events/vldb-2027/index.md): August 23 to 27, 2027, Athens, Greece
 - [AI Growth Summit USA 2027](https://www.founderpath.com/ai-growth-summit): August 23 to 25, 2027, San Francisco, CA, United States
 - [ETHGlobal Tokyo 2027](https://ethglobal.com/events): August 23 to 25, 2027, Tokyo, Japan
+- [Connect Marketplace 2027](https://informaconnect.com/connect-marketplace/how-to-attend/): August 23 to 25, 2027, Anaheim, CA, United States
 - [Febraban Tech 2027](https://lowob.com/research/ground-control/events/febraban-tech-2027/): August 24 to 26, 2027 (expected), São Paulo, Brazil
 - [Retail Technology Stockholm 2027](https://www.retailexpostockholm.se/en/): August 24 to 25, 2027, Stockholm, Sweden
 - [Pragma Tokyo 2027](https://ethglobal.com/events): August 24, 2027, Tokyo, Japan
@@ -600,6 +660,7 @@
 
 ## September 2027
 
+- [DigiMarCon UK 2027](https://digimarcon.com): September 1 to 2, 2027, London, United Kingdom
 - [IPEM Global 2027](https://lowob.com/research/ground-control/events/ipem-global-2027/index.md): September 7 to 9, 2027, Paris, France
 - [Billington CyberSecurity Summit 2027 (18th Annual)](https://billingtoncybersummit.com/): September 7 to 9, 2027, Washington, DC, United States
 - [GSMA M360 ASEAN 2027](https://lowob.com/research/ground-control/events/m360-asean-2027/index.md): September 8 to 9, 2027, Kuala Lumpur, Malaysia
@@ -611,6 +672,7 @@
 - [Open Nexus India 2027 (incl. KubeCon + CloudNativeCon India, PyTorch Conference, AGNTSummit)](https://lowob.com/research/ground-control/events/open-nexus-india-2027/): September 9 to 10, 2027, Bengaluru, India
 - [Ahrefs Evolve Austin 2027](https://www.ahrefsevolve.com/): September 9 to 10, 2027, Austin, TX, United States
 - [IBC2027](https://lowob.com/research/ground-control/events/ibc-2027/): September 10 to 13, 2027, Amsterdam, Netherlands
+- [California Restaurant Show 2027](https://www.californiarestaurantshow.com/): September 12 to 14, 2027, Anaheim, CA, United States
 - [ANA Measurement & Analytics Conference 2027](https://lowob.com/research/ground-control/events/ana-measurement-and-analytics-conference-2027/index.md): September 13 to 15, 2027 (announced), Chicago, IL, United States
 - [FinovateFall 2027](https://lowob.com/research/ground-control/events/finovatefall-2027/): September 13 to 15, 2027, New York, United States
 - [Gartner Data & Analytics Summit 2027 (Mumbai)](https://lowob.com/research/ground-control/events/gartner-data-and-analytics-summit-mumbai-2027/index.md): September 13 to 14, 2027, Mumbai, India
@@ -619,6 +681,7 @@
 - [LA Tech Week 2027](https://www.tech-week.com/calendar): September 13 to 19, 2027, Los Angeles, CA, United States
 - [SuperReturn US West 2027](https://informaconnect.com/superreturn-uswest/): September 13 to 14, 2027, Los Angeles, CA, United States
 - [Beanstalk 2027](https://beanstalkevents.com/): September 13 to 15, 2027, Brooklyn, NY, United States
+- [Toy Association LA Fall Preview Market Weeks 2027](https://www.toyassociation.org/ta/toys/events/toy-building.aspx): September 13 to 24, 2027, El Segundo, CA, United States
 - [FAME Week Africa 2027](https://lowob.com/research/ground-control/events/fame-week-africa-2027/index.md): September 14 to 16, 2027, Cape Town, South Africa
 - [Gartner Customer Service & Support Conference 2027](https://lowob.com/research/ground-control/events/gartner-customer-service-and-support-conference-2027/index.md): September 14 to 15, 2027 (announced), Las Vegas, NV, United States
 - [IAB CreatorFronts 2027](https://lowob.com/research/ground-control/events/iab-creatorfronts-2027/): September 14 to 15, 2027, New York, NY, United States
@@ -629,6 +692,7 @@
 - [AGNTCon + MCPCon Europe 2027](https://lowob.com/research/ground-control/events/agntcon-mcpcon-europe-2027/index.md): September 15 to 16, 2027, London, United Kingdom
 - [CBC Summit USA 2027](https://www.cbcsummit.io/usa): September 15, 2027, Washington, DC, United States
 - [MAG Payments Conference 2027](https://lowob.com/research/ground-control/events/mag-payments-conference-2027/index.md): September 19 to 22, 2027, Orlando, FL, United States
+- [STARWEST 2027](https://starwestconf.com/): September 19 to 24, 2027, Anaheim, CA, United States
 - [InfoSec World 2027](https://lowob.com/research/ground-control/events/infosec-world-2027/index.md): September 20 to 22, 2027, Aurora, CO, United States
 - [Open Source Summit Europe 2027](https://lowob.com/research/ground-control/events/open-source-summit-europe-2027/index.md): September 20 to 22, 2027, Glasgow, United Kingdom
 - [Sibos 2027](https://lowob.com/research/ground-control/events/sibos-2027/): September 20 to 23, 2027, Singapore
@@ -650,6 +714,7 @@
 - [Smarter Payments Summit UK 2027](https://www.smarterpaymentsummit.co.uk/): September 23, 2027, London, United Kingdom
 - [ADworld Experience 2027](https://www.adworldexperience.it/): September 23 to 24, 2027, Bologna, Italy
 - [Weekend Media Festival 2027 (Weekend.20)](https://www.weekend.hr/): September 23 to 26, 2027, Rovinj, Croatia
+- [Ambition 2027: A Curated Startup Summit](https://luma.com/ambition2027): September 23, 2027, Santa Monica, CA, United States
 - [Create & Cultivate Festival 2027](https://www.createcultivate.com/): September 25 to 26, 2027, Los Angeles, CA, United States
 - [AdExchanger Next: Programmatic I/O 2027](https://lowob.com/research/ground-control/events/adexchanger-next-programmatic-io-2027/index.md): September 27 to 28, 2027, New York, NY, United States
 - [Bits & Pretzels 2027](https://lowob.com/research/ground-control/events/bits-and-pretzels-2027/): September 27 to 29, 2027, Munich, Germany
@@ -694,6 +759,7 @@
 - [Devcon 9 (Devcon IX) Lisbon 2027](https://lowob.com/research/ground-control/events/devcon-9-lisbon-2027/): October 12 to 14, 2027, Lisbon, Portugal
 - [Gartner Supply Chain Planning Summit 2027 (EMEA)](https://lowob.com/research/ground-control/events/gartner-supply-chain-planning-summit-emea-2027/index.md): October 12 to 13, 2027, London, United Kingdom
 - [POSSIBLE Europe 2027](https://europe.possibleevent.com/): October 12 to 14, 2027, Lisbon, Portugal
+- [embedded world North America 2027](https://www.embedded-world-na.com/): October 12 to 14, 2027, Long Beach, CA, United States
 - [Invest Europe Venture Capital Forum 2027](https://lowob.com/research/ground-control/events/invest-europe-venture-capital-forum-2027/index.md): October 13 to 14, 2027, Amsterdam, Netherlands
 - [Open Banking Expo UK & Europe 2027](https://lowob.com/research/ground-control/events/open-banking-expo-uk-and-europe-2027/index.md): October 13 to 14, 2027 (announced), London, United Kingdom
 - [Venture Atlanta 2027](https://lowob.com/research/ground-control/events/venture-atlanta-2027/index.md): October 13 to 14, 2027 (announced), Atlanta, GA, United States
@@ -704,6 +770,7 @@
 - [Gartner IT Symposium/Xpo 2027 (Orlando)](https://lowob.com/research/ground-control/events/gartner-it-symposium-xpo-orlando-2027/index.md): October 18 to 21, 2027, Orlando, FL, United States
 - [MIPCOM Cannes 2027](https://lowob.com/research/ground-control/events/mipcom-cannes-2027/): October 18 to 21, 2027, Cannes, France
 - [Oracle AI World 2027](https://lowob.com/research/ground-control/events/oracle-ai-world-2027/index.md): October 18 to 21, 2027, Las Vegas, NV, United States
+- [CAMX 2027](https://www.thecamx.org/): October 18 to 21, 2027, Anaheim, CA, United States
 - [AI & Big Data Expo Europe 2027](https://lowob.com/research/ground-control/events/ai-and-big-data-expo-europe-2027/index.md): October 19 to 20, 2027, Amsterdam, Netherlands
 - [CEATEC 2027](https://lowob.com/research/ground-control/events/ceatec-2027/index.md): October 19 to 22, 2027, Japan
 - [FIPP World Media Congress 2027](https://lowob.com/research/ground-control/events/fipp-world-media-congress-2027/): October 19 to 21, 2027, Cape Town, South Africa
@@ -723,6 +790,7 @@
 - [ODSC West 2027](https://lowob.com/research/ground-control/events/odsc-west-2027/index.md): October 26 to 28, 2027, San Francisco, CA, United States
 - [SecTor 2027](https://lowob.com/research/ground-control/events/sector-2027/): October 26 to 28, 2027, Toronto, Canada
 - [Product-Led Summit Boston 2027](https://world.productledalliance.com/): October 26 to 27, 2027, Boston, MA, United States
+- [RIA Edge Orange County 2027](https://informaconnect.com/ria-edge-orange-county/): October 26 to 28, 2027, Dana Point, CA, United States
 - [Productized Conference 2027](https://lowob.com/research/ground-control/events/productized-conference-2027/index.md): October 27 to 28, 2027 (announced), Lisbon, Portugal
 - [Product-Led Summit Sydney 2027](https://world.productledalliance.com/): October 27, 2027, Sydney, Australia
 - [Small Business Expo Los Angeles 2027](https://www.thesmallbusinessexpo.com/city/los-angeles/): October 28, 2027, Los Angeles, CA, United States
@@ -736,9 +804,12 @@
 - [SWITCH 2027 (Singapore Week of Innovation and Technology)](https://lowob.com/research/ground-control/events/switch-2027/index.md): November 2 to 4, 2027, Singapore
 - [VidCon 2027](https://lowob.com/research/ground-control/events/vidcon-2027/): November 2 to 4, 2027, Nashville, TN, United States
 - [MRC Amsterdam 2027](https://merchantriskcouncil.org/events/2027/mrc-amsterdam-2027): November 2 to 4, 2027, Amsterdam, Netherlands
+- [Build Expo USA Los Angeles 2027](https://www.buildexpousa.com/): November 2 to 3, 2027, Los Angeles, CA, United States
 - [Cross Border Summit 2027 (Chiang Mai)](https://2027.crossbordersummit.com/): November 3 to 5, 2027, Chiang Mai, Thailand
+- [DigiMarCon Las Vegas 2027](https://digimarcon.com): November 3 to 5, 2027, Las Vegas, NV, United States
 - [Canadian Bitcoin Summit 2027](https://www.mybtccanada.ca/events-2-1/7th-annual-canadian-bitcoin-summit): November 4, 2027, Toronto, Canada
 - [AFP 2027](https://lowob.com/research/ground-control/events/afp-2027/index.md): November 7 to 10, 2027, Washington, DC, United States
+- [ELEVATE 2027](https://www.landscapeprofessionals.org/elevate): November 7 to 10, 2027, Anaheim, CA, United States
 - [Brandweek 2027](https://lowob.com/research/ground-control/events/brandweek-2027/): November 8 to 10, 2027, Dallas area (Frisco), TX, United States
 - [Gartner IT Symposium/Xpo 2027 (Barcelona)](https://lowob.com/research/ground-control/events/gartner-it-symposium-xpo-barcelona-2027/index.md): November 8 to 11, 2027, Barcelona, Spain
 - [KubeCon + CloudNativeCon North America 2027](https://lowob.com/research/ground-control/events/kubecon-cloudnativecon-north-america-2027/): November 8 to 11, 2027, New Orleans, LA, United States
@@ -763,6 +834,7 @@
 - [AGNTSummit Nairobi 2027](https://events.linuxfoundation.org/agntsummit-nairobi/): November 17 to 18, 2027, Nairobi, Kenya
 - [Product-Led Summit Chicago 2027](https://world.productledalliance.com/): November 17 to 18, 2027, Chicago, IL, United States
 - [Digital Assets Forum New York 2027](https://lowob.com/research/ground-control/events/digital-assets-forum-new-york-2027/index.md): November 18, 2027 (announced), New York, United States
+- [DigiMarCon Orange County 2027](https://www.digimarcon.com/california): November 18, 2027, Anaheim, CA, United States
 - [Tech for Retail 2027](https://lowob.com/research/ground-control/events/tech-for-retail-2027/): November 22 to 23, 2027, France
 - [CISO New Zealand 2027](https://www.coriniumintelligence.com/events-calendar): November 23 to 24, 2027, Auckland, New Zealand
 - [International Cyber Expo 2027](https://lowob.com/research/ground-control/events/international-cyber-expo-2027/index.md): November 24 to 25, 2027, London, United Kingdom
@@ -770,16 +842,23 @@
 - [Gartner Supply Chain Planning Summit 2027 (Americas)](https://lowob.com/research/ground-control/events/gartner-supply-chain-planning-summit-americas-2027/index.md): November 30 to December 1, 2027, Denver, CO, United States
 - [SIGGRAPH Asia 2027](https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/): November 30 to December 3, 2027, Tokyo, Japan
 - [Reuters NEXT New York 2027](https://events.reutersevents.com/): November 30 to December 1, 2027, New York, NY, United States
+- [Evanta Southern California CISO Executive Summit (November 2027)](https://www.evanta.com/ciso/southern-california/southern-california-ciso-executive-summit-8477): November 30, 2027, Long Beach, CA, United States
 
 ## December 2027
 
 - [Slush 2027](https://lowob.com/research/ground-control/events/slush-2027/): December 1 to 2, 2027, Helsinki, Finland
+- [Southern California CHRO Community Executive Summit 2027](https://www.evanta.com/chro/southern-california/southern-california-chro-executive-summit-9606): December 1, 2027, Long Beach, CA, United States
+- [Evanta Southern California CIO Executive Summit (December 2027)](https://www.evanta.com/cio/southern-california/southern-california-cio-executive-summit-8507): December 2, 2027, Long Beach, CA, United States
+- [Nosh Live 2027](https://www.nosh.com/events/noshlive): December 2 to 3, 2027, Marina del Rey, CA, United States
+- [BevNET Live Los Angeles 2027](https://www.bevnet.com/events/bevnetlivela2027/home): December 5 to 7, 2027, Marina del Rey, CA, United States
 - [Gartner Identity & Access Management Summit 2027](https://lowob.com/research/ground-control/events/gartner-identity-and-access-management-summit-2027/index.md): December 6 to 8, 2027, Las Vegas, NV, United States
 - [GITEX GLOBAL 2027](https://lowob.com/research/ground-control/events/gitex-global-2027/index.md): December 6 to 9, 2027, Dubai, United Arab Emirates
 - [TechCrunch Disrupt 2027](https://lowob.com/research/ground-control/events/techcrunch-disrupt-2027/): December 6 to 8, 2027, San Francisco, CA, United States
 - [Embedded Open Source Summit Japan 2027](https://events.linuxfoundation.org/embedded-open-source-summit-japan/): December 6 to 8, 2027, Tokyo, Japan
 - [Open Source Summit Japan 2027](https://events.linuxfoundation.org/open-source-summit-japan-2027/): December 6 to 8, 2027, Tokyo, Japan
 - [NexTech Week Tokyo 2027 Autumn](https://lowob.com/research/ground-control/events/nextech-week-tokyo-autumn-2027/index.md): December 8 to 10, 2027, Chiba, Japan
+- [The AI Summit New York 2027](https://lowob.com/research/ground-control/events/the-ai-summit-new-york-2027/index.md): December 8 to 9, 2027, New York, NY, United States
+- [Brewbound Live Los Angeles 2027](https://www.brewbound.com/events/brewboundlive2027/home): December 8 to 9, 2027, Los Angeles, CA, United States
 - [AGNTSummit Tokyo 2027](https://events.linuxfoundation.org/agntsummit-tokyo/): December 9 to 10, 2027, Tokyo, Japan
 - [Open Compliance Summit 2027](https://events.linuxfoundation.org/open-compliance-summit-2027/): December 9 to 10, 2027, Tokyo, Japan
 
@@ -818,7 +897,6 @@
 - [SAP Sapphire 2027 (Orlando)](https://lowob.com/research/ground-control/events/sap-sapphire-orlando-2027/): Orlando, FL, United States
 - [Seamless Saudi Arabia 2027](https://lowob.com/research/ground-control/events/seamless-saudi-arabia-2027/): Riyadh, Saudi Arabia
 - [SuperReturn Africa 2027](https://lowob.com/research/ground-control/events/superreturn-africa-2027/index.md): Cape Town, South Africa
-- [The AI Summit New York 2027](https://lowob.com/research/ground-control/events/the-ai-summit-new-york-2027/index.md): New York, NY, United States
 - [WAIB Summit Monaco 2027](https://lowob.com/research/ground-control/events/waib-summit-monaco-2027/index.md): Monte Carlo, Monaco
 - [Webwinkel Vakdagen 2027](https://lowob.com/research/ground-control/events/webwinkel-vakdagen-2027/index.md): Utrecht, Netherlands
 - [WFA Global Marketer Week 2027](https://lowob.com/research/ground-control/events/wfa-global-marketer-week-2027/): London, United Kingdom

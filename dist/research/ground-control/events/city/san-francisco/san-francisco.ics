@@ -5,6 +5,58 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in San Francisco\, 2027
 BEGIN:VEVENT
+UID:daytona-compute-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Daytona Compute 2027
+LOCATION:Chase Center\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ daytona.com/compute
+URL:https://www.daytona.com/compute
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-financial-club-retreat-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:The Financial Club Retreat 2027 (formerly Fintech Retreat)
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://fina
+ ncialclub.com/retreats
+URL:https://financialclub.com/retreats
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:x402-payload-north-america@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+SUMMARY:x402 {payload} North America
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/x402-payload-north-america/
+URL:https://events.linuxfoundation.org/x402-payload-north-america/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:platformcon-live-day-sf-valley-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:PlatformCon Live Day: SF & Valley 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://plat
+ formcon.com
+URL:https://platformcon.com
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gdc-festival-of-gaming-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -49,6 +101,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:twilio-signal-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:Twilio SIGNAL 2027
+LOCATION:Marriott Marquis San Francisco\, San Francisco\, CA\, United State
+ s
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://sign
+ al.twilio.com/
+URL:https://signal.twilio.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:confidential-computing-summit-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Confidential Computing Summit 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/confidential-computing-summit/
+URL:https://events.linuxfoundation.org/confidential-computing-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:atlassian-team-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270420
@@ -88,6 +167,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://stri
  pesessions.com/\nDetails: https://lowob.com/research/ground-control/events
  /stripe-sessions-2027/
 URL:https://lowob.com/research/ground-control/events/stripe-sessions-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marketplace-risk-conference-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Marketplace Risk Conference 2027
+LOCATION:Convene\, San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ marketplacerisk.com/conference
+URL:https://www.marketplacerisk.com/conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -178,6 +270,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-growth-summit-usa-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270826
+SUMMARY:AI Growth Summit USA 2027
+LOCATION:Fort Mason Center (Festival Pavilion)\, San Francisco\, CA\, Unite
+ d States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://www.
+ founderpath.com/ai-growth-summit
+URL:https://www.founderpath.com/ai-growth-summit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:solana-breakpoint-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270908
@@ -193,6 +299,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:product-led-summit-san-francisco-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270916
+SUMMARY:Product-Led Summit San Francisco 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
+ d.productledalliance.com/
+URL:https://world.productledalliance.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dreamforce-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270921
@@ -203,6 +322,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  salesforce.com/dreamforce/\nDetails: https://lowob.com/research/ground-con
  trol/events/dreamforce-2027/
 URL:https://lowob.com/research/ground-control/events/dreamforce-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-tech-week-2027@lowob.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271011
+SUMMARY:SF Tech Week 2027
+LOCATION:San Francisco\, CA\, United States
+DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
+ tech-week.com/calendar
+URL:https://www.tech-week.com/calendar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
