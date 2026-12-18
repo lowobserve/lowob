@@ -119,7 +119,7 @@ After the 2 a.m. night, Priya wrote five approved incident answers and piloted a
 
 > **Deciding what to do about community and CX support?** Talk to Chris directly. **lowob** helps AI, Web3, fintech, gaming and media companies work out what their community and customer support should look like: which channels to staff, what an agent may answer alone, which tools to keep, and what a two-person team can realistically cover. [Book a free consultation on community and CX](https://lowob.com/contact/?offer=read&topic=community-cx&source=renewal-ch09) or email [chris@lowob.com](mailto:chris@lowob.com).
 
-You can map your community stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or [suggest a community tool for review](https://lowob.com/contact/?offer=review&source=renewal-ch09).
+You can map your community stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or [suggest a community tool for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 The [community and CX benchmark](https://lowob.com/synapse/cx-benchmark/) prices your queue at public per-resolution rates. [More free tools](https://lowob.com/tools/).
 

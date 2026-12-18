@@ -75,7 +75,7 @@ SEO PowerSuite is made by Link-Assistant.com. SEOprofiler is a separate tool fro
 
 Also in marketing and distribution: [AI search visibility (AEO and GEO)](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/), [email, lifecycle and newsletters](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/), [social publishing and listening](https://lowob.com/synapse/stack/social-publishing-and-listening/), [community](https://lowob.com/synapse/stack/community/), [paid media and creative analytics](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/), [analytics and attribution](https://lowob.com/synapse/stack/analytics-and-attribution/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=SEO%20Tools&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20SEO%20Tools). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

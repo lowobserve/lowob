@@ -93,6 +93,6 @@ See every option in [onchain analytics and research](https://lowob.com/synapse/s
 - [CryptoRank: Artemis M&A](https://cryptorank.io/insights/deals/artemis-ai-m-a-2026-12-04) (December 2026)
 - [**lowob** top picks for 2027: web3](https://lowob.com/research/lowob-top-picks-2027-web3/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Artemis also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](https://lowob.com/contact/?offer=review&source=synapse-directory). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Artemis also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-artemis) Starting from $1,000, set by scope on a free one-hour consultation.

@@ -48,7 +48,7 @@ Also in web3 go-to-market: [quests, attention and onchain marketing](https://low
 
 Related research: [MCP servers for crypto and onchain data (2027): the register](https://lowob.com/research/mcp-servers-for-crypto-and-onchain-data/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Onchain%20Analytics%20Tools&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Onchain%20Analytics%20Tools). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

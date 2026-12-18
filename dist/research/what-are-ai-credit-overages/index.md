@@ -187,7 +187,7 @@ Pull last month's AI usage, apply the run-rate formula to this month, and check 
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batcha-ba-n09) for a look at your AI contracts and usage, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n09) to wire usage alerts into your stack. Planning tools for 2027? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n09).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

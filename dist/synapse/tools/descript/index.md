@@ -74,7 +74,7 @@ See every option in [editing, clipping and presentations](https://lowob.com/syna
 
 **Descript or Opus Clip?** Descript is the top pick for editing talking content. Opus Clip is the best-value pick for teams that publish long video and want short clips without manual editing.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-descript-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Descript&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-descript-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Descript). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-descript) It starts with a free one-hour consultation.
 

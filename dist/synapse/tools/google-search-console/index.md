@@ -80,7 +80,7 @@ Also in this category, without a **lowob** review yet: Moz Pro, Similarweb, Scre
 
 **Do you still need a paid SEO tool?** For backlinks, competitor keywords and site crawls, yes. Ahrefs is the top pick and SE Ranking the best value; both estimate what Search Console measures for your own site.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-google-search-console-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Google%20Search%20Console&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-google-search-console-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Google%20Search%20Console).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

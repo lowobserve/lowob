@@ -40,7 +40,7 @@ Published: 2026-12-08 · Updated: 2026-12-14
 
 Also in data, memory and context: [warehouses, pipelines and CDPs](https://lowob.com/synapse/stack/warehouses-pipelines-and-cdps/), [semantic and context layer](https://lowob.com/synapse/stack/semantic-and-context-layer/), [vector and search databases](https://lowob.com/synapse/stack/vector-and-search-databases/), [parsing, crawling and web data](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/), [enterprise search and brain products](https://lowob.com/synapse/stack/enterprise-search-and-brain-products/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=AI%20Agent%20Memory%20Tools&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20AI%20Agent%20Memory%20Tools). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

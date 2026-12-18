@@ -78,7 +78,7 @@ Compare them all in [Best Family Organizer Apps](https://lowob.com/cortex/stack/
 * [Personal OS](https://lowob.com/research/your-life-is-a-fingerprint/)
 * [The life audit: everything AI can now help with](https://lowob.com/research/personal-os/05-the-life-audit/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-fambot-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Fambot&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-fambot-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Fambot). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-fambot)
 

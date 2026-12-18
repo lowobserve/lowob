@@ -937,7 +937,7 @@ Market
 
 Picked for **lowob** SYNAPSE in our nine business top-picks pages. Each one links to its own review. Eleven more picks were already listed under Vendors our research ranks or Companies and protocols, with their reviews linked there. Browse all 582 tools by category in the [2027 stack directory](https://lowob.com/synapse/stack/), or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/) to get a starting stack for your company.
 
-Know a tool, vendor or program that belongs here? [Suggest it](https://lowob.com/contact/?offer=review&source=gc-directory). Listings are free and editorial.
+Know a tool, vendor or program that belongs here? [Suggest it](mailto:chris@lowob.com?subject=Tool%20review). Listings are free and editorial.
 
 * ### [Ahrefs](https://lowob.com/synapse/tools/ahrefs/)
 
@@ -1734,6 +1734,6 @@ Free to use with a link back. CSV for spreadsheets, ICS for your calendar, JSON 
 
 [**lowob**](https://lowob.com/)
 
-[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](https://lowob.com/contact/?offer=featured&source=footer)[Suggest a tool](https://lowob.com/contact/?offer=review&source=footer)
+[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](mailto:chris@lowob.com?subject=Story%20submission)[Suggest a tool](mailto:chris@lowob.com?subject=Tool%20review)
 
 © **lowob** 2026

@@ -314,7 +314,7 @@ Open your spend data and compute one number per channel: the standard deviation 
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r07) for a one-hour look at your measurement setup and whether your data can support a model, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r07) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r07).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

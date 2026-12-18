@@ -1769,6 +1769,6 @@ Free to use with a link back. CSV for spreadsheets, ICS for your calendar, JSON 
 
 [**lowob**](https://lowob.com/)
 
-[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](https://lowob.com/contact/?offer=featured&source=footer)[Suggest a tool](https://lowob.com/contact/?offer=review&source=footer)
+[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](mailto:chris@lowob.com?subject=Story%20submission)[Suggest a tool](mailto:chris@lowob.com?subject=Tool%20review)
 
 © **lowob** 2026

@@ -320,7 +320,7 @@ Print the checklist, open the guidance PDF beside it, and mark each of the 24 it
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r03) for a one-hour look at how your AI and model inventory lines up with the text, or [Book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=batchb-bb-r03) to put the records behind it in one place.
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r03).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

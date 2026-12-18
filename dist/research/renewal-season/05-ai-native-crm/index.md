@@ -137,8 +137,8 @@ Increasingly, yes. Activity capture from email, calendars and calls can log meet
 
 ## Next move
 
-Find where your CRM sits with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to design the capture layer and the record together. Building a CRM challenger? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch05).
+Find where your CRM sits with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to design the capture layer and the record together. Building a CRM challenger? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch05)
+[Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review)

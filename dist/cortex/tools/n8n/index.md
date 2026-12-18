@@ -84,7 +84,7 @@ Compare them all in [Best Personal Automation Tools](https://lowob.com/cortex/st
 * [The Top 100 AI Tools for Go-to-Market Teams in 2027](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
 * [When an app has no AI connector, build one](https://lowob.com/research/personal-os/13-build-your-own-connectors/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-n8n-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=n8n&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-n8n-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20n8n). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-n8n)
 

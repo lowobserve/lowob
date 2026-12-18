@@ -80,7 +80,7 @@ It's the also worth a look for booking links in [**lowob** top picks for 2027: e
 
 Compare them all in [Best AI Email and Calendar Apps](https://lowob.com/cortex/stack/email-and-calendar/).
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-calendly-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Calendly&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-calendly-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Calendly). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-calendly)
 

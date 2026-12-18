@@ -94,7 +94,7 @@ Side by side: [Stripe Billing vs Metronome vs Orb vs m3ter vs Lago for AI compan
 
 **Lago or Stripe?** Stripe is the top pick for payments, subscriptions and usage metering for companies selling online. Lago is the open-source pick for teams that want to control the billing logic and where it runs.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-lago-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Lago&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-lago-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Lago).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

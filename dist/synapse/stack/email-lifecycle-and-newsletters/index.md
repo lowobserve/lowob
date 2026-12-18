@@ -57,7 +57,7 @@ Also in marketing and distribution: [SEO platforms and crawlers](https://lowob.c
 
 Related research: [Email marketing for a small business: the first 90 days](https://lowob.com/research/email-marketing-first-90-days-small-business/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Email%20Marketing%20and%20Newsletter%20Platforms&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Email%20Marketing%20and%20Newsletter%20Platforms). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

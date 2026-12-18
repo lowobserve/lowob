@@ -81,7 +81,7 @@ Start with where your devices live and how much planning you want help with. A p
 
 [AI email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/), [Meeting notes and voice recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Family organizer apps](https://lowob.com/cortex/stack/family-organizers/), [Health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Tasks and planning apps&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Know a tool we should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Tasks%20and%20planning%20apps). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Head to head
 

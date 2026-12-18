@@ -72,7 +72,7 @@ See every option in [enterprise agent platforms](https://lowob.com/synapse/stack
 
 **Who should pick Copilot Studio and Agent 365?** Companies whose records live in Microsoft 365. If yours sit elsewhere, look at Claude Enterprise or, on Google Workspace, Gemini Enterprise.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-copilot-studio-and-agent-365-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Copilot%20Studio%20and%20Agent%20365&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-copilot-studio-and-agent-365-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Copilot%20Studio%20and%20Agent%20365). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-copilot-studio-and-agent-365) It starts with a free one-hour consultation.
 

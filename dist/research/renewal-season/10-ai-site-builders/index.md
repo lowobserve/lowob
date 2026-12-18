@@ -139,7 +139,7 @@ They can be, if titles, structured data, sitemaps and page structure are control
 
 ## Next move
 
-Need pages that convert once they're live? **lowob** [REACH](https://lowob.com/reach/) runs the ads behind them. Mapping your whole stack? Use the free [2027 stack builder](https://lowob.com/synapse/stack/). Building a site builder? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch10).
+Need pages that convert once they're live? **lowob** [REACH](https://lowob.com/reach/) runs the ads behind them. Mapping your whole stack? Use the free [2027 stack builder](https://lowob.com/synapse/stack/). Building a site builder? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [REACH](https://lowob.com/reach/)
 

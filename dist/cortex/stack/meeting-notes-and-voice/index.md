@@ -53,7 +53,7 @@ Decide how the audio is captured. A bot that joins the call (Otter, Fireflies) i
 
 [AI email and calendar apps](https://lowob.com/cortex/stack/email-and-calendar/), [Tasks and planning apps](https://lowob.com/cortex/stack/tasks-and-planning/), [AI personal assistants](https://lowob.com/cortex/stack/ai-personal-assistants/), [Budgeting and money apps](https://lowob.com/cortex/stack/budgeting-and-money/), [Notes and document tools](https://lowob.com/cortex/stack/notes-and-documents/), [Password managers and data removal](https://lowob.com/cortex/stack/passwords-and-privacy/), [Personal automation tools](https://lowob.com/cortex/stack/personal-automation/), [Family organizer apps](https://lowob.com/cortex/stack/family-organizers/), [Health hubs and wearables](https://lowob.com/cortex/stack/health-hubs-and-wearables/), [Smart home and maintenance](https://lowob.com/cortex/stack/smart-home-and-maintenance/), [Pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Or answer ten questions in the [Personal OS builder](https://lowob.com/cortex/builder/).
 
-Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Meeting notes and voice recorders&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Know a tool we should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Meeting%20notes%20and%20voice%20recorders). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Head to head
 

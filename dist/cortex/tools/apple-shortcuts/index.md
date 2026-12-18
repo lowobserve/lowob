@@ -76,7 +76,7 @@ Compare them all in [Best Personal Automation Tools](https://lowob.com/cortex/st
 * [When an app has no AI connector, build one](https://lowob.com/research/personal-os/13-build-your-own-connectors/)
 * [How to build your own AI personal assistant](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-apple-shortcuts-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Apple%20Shortcuts&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-apple-shortcuts-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Apple%20Shortcuts). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-apple-shortcuts)
 

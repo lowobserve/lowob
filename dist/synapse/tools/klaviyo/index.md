@@ -91,7 +91,7 @@ Side by side: [Klaviyo vs Mailchimp vs Kit](https://lowob.com/synapse/compare/kl
 
 **What if the business is B2B?** HubSpot Marketing Hub is the pick for B2B teams that want marketing email on the same record as sales.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-klaviyo-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Klaviyo&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-klaviyo-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Klaviyo).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

@@ -140,7 +140,7 @@ Often for the first version, rarely over three years. Hosting, security, access 
 
 ## Next move
 
-Sort your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/) and the [2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/), or book **lowob** SYNAPSE to run the sort together. Building a tool that belongs in the rent pile? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch04).
+Sort your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/) and the [2027 Stack Audit](https://lowob.com/research/the-2027-stack-audit/), or book **lowob** SYNAPSE to run the sort together. Building a tool that belongs in the rent pile? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 

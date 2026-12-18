@@ -97,6 +97,6 @@ None of the customer success platforms has a **lowob** SYNAPSE review yet. See t
 - [**lowob** RESEARCH: Totango vs Gainsight](https://lowob.com/research/totango-vs-gainsight/)
 - [**lowob** RESEARCH: Customer Success Platforms Compared](https://lowob.com/research/customer-success-platforms-compared/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Totango also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Totango&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Totango also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Totango). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-totango) Starting from $1,000, set by scope on a free one-hour consultation.

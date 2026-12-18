@@ -246,7 +246,7 @@ Take the one piece of content you'd be happy to put in front of strangers, work 
 
 [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batchc-bc-16) to plan and run the test against goals set in a goals audit, from $1,000 a month with ad spend paid by you, directly. Comparing networks first? Start with the [REACH directory](https://lowob.com/reach/directory/native-and-contextual-advertising/) or the [**lowob** REACH overview](https://lowob.com/reach/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchc-bc-16).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

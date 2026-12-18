@@ -86,7 +86,7 @@ See every option in [coding agents and AI IDEs](https://lowob.com/synapse/stack/
 
 **What precautions should a team take with Claude Code?** Review the changes it makes, and keep permissions tight on what it can run.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-claude-code-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Claude%20Code&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-claude-code-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Claude%20Code). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-claude-code) It starts with a free one-hour consultation.
 

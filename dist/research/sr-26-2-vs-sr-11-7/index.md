@@ -272,7 +272,7 @@ Open the 12-page guidance and the table above side by side, and check the five r
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r02) for a one-hour look at how your product or program lines up with the published text, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r02) to connect the tools that hold your model records.
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r02).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

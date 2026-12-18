@@ -79,7 +79,7 @@ It's the also worth a look for letting AI schedule your day in [The Best Task an
 
 Compare them all in [Best Task and Planning Apps](https://lowob.com/cortex/stack/tasks-and-planning/).
 
-Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Motion&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Motion). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-motion)
 

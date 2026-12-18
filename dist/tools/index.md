@@ -27,7 +27,7 @@ Every free **lowob** tool on one page. Each runs in your browser, saves your ans
 
 Free templates, from QBR decks to marketing RFPs, are in [**lowob** RESEARCH templates](https://lowob.com/research/templates/). Reviewed tools are in the [**lowob** reviews](https://lowob.com/synapse/tools/), and the full list is in the [tool directory in groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/).
 
-Built a tool we should review? [Suggest it](https://lowob.com/contact/?offer=review&source=tools-hub).
+Built a tool we should review? [Suggest it](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## What these tools do
 

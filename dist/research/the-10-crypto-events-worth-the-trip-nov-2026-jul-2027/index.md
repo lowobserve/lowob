@@ -271,11 +271,11 @@ Pick your two or three events this week, block the dates and buy any ticket with
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batchc-bc-15)
 
-[Or tell **lowob** →](https://lowob.com/contact/?offer=featured&source=batchc-bc-15)
+[Or tell **lowob** →](mailto:chris@lowob.com?subject=Story%20submission)
 
 [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batchc-bc-15) to plan event spend, sponsorships and the paid media around them. Starts with a free one-hour consultation.
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batchc-bc-15). Every claim is checked at the source.
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](mailto:chris@lowob.com?subject=Story%20submission). Every claim is checked at the source.
 
 ## Sources
 

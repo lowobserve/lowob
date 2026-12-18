@@ -86,7 +86,7 @@ See every option in [SEO platforms and crawlers](https://lowob.com/synapse/stack
 
 **How many users does SEOptimer allow?** White Label includes 2 extra users and White Label and Embedding includes 5. DIY SEO lists none.
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=SEOptimer&source=synapse-review).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20SEOptimer).
 
 Connecting SEOptimer to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-seoptimer)
 

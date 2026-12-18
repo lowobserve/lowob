@@ -227,7 +227,7 @@ Take your current eval set, count the cases and put a 95% interval on this week'
 
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-07) to wire evals, traces and cost per run into one scorecard. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchd-bd-07).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

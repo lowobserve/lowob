@@ -309,7 +309,7 @@ Open Settings > Usage today and note the two percentages, session and week. Chec
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-n01) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n01) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-n01).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

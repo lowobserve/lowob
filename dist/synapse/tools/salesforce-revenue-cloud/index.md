@@ -88,7 +88,7 @@ See every option in [scheduling, proposals and signatures](https://lowob.com/syn
 
 **Is there a free trial of Salesforce Revenue Cloud?** No. Salesforce's pricing FAQ says it does not currently offer one.
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Salesforce%20Revenue%20Cloud&source=synapse-review).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Salesforce%20Revenue%20Cloud).
 
 Connecting Salesforce Revenue Cloud to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-salesforce-revenue-cloud)
 

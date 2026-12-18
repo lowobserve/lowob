@@ -54,7 +54,7 @@ Also considered: [**Decagon**](https://lowob.com/synapse/tools/decagon/), for en
 
 Also in customer support and voice: [voice agents](https://lowob.com/synapse/stack/voice-agents/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=AI%20Customer%20Support%20Agents%20and%20Help%20Desks&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20AI%20Customer%20Support%20Agents%20and%20Help%20Desks). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 For your own cost per message, use the [community and CX benchmark](https://lowob.com/synapse/cx-benchmark/). [More free tools](https://lowob.com/tools/).
 

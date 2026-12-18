@@ -305,7 +305,7 @@ Open your app-store and card statements and look for any Meta charge near $20. C
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-n04) for a one-hour look at which AI plans and seats your team is paying for, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n04) to connect the tools you keep. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-n04).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

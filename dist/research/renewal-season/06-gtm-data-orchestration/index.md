@@ -129,7 +129,7 @@ A revenue operations role that builds automated workflows for prospecting, enric
 
 ## Next move
 
-Map your sales data spend with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to design the workflow. Running ads on that data? **lowob** [REACH](https://lowob.com/reach/) runs the platforms. Building a data tool? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch06).
+Map your sales data spend with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to design the workflow. Running ads on that data? **lowob** [REACH](https://lowob.com/reach/) runs the platforms. Building a data tool? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 

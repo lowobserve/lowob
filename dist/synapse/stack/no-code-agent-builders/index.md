@@ -43,7 +43,7 @@ Published: 2026-12-08 · Updated: 2026-12-14
 
 Also in agents and ai providers: [model providers](https://lowob.com/synapse/stack/model-providers/), [enterprise agent platforms](https://lowob.com/synapse/stack/enterprise-agent-platforms/), [agent frameworks, SDKs and standards](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/), [coding agents and AI IDEs](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/), [workflow automation](https://lowob.com/synapse/stack/workflow-automation/), [agent tools, browsing and sandboxes](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=No-Code%20AI%20Agent%20Builders&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20No-Code%20AI%20Agent%20Builders). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

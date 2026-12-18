@@ -55,12 +55,12 @@ Reviews are editorial. Prices are checked on the vendor's own page and dated. No
 
 ## Suggest a tool or a correction
 
-Know a tool **lowob** should look at, or see something out of date? [Suggest it for review](https://lowob.com/contact/?offer=review&source=how-we-review). Suggesting a tool is free.
+Know a tool **lowob** should look at, or see something out of date? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review). Suggesting a tool is free.
 
 Browse the picks: [**lowob** SYNAPSE top picks](https://lowob.com/synapse/stack/) and [**lowob** CORTEX top picks](https://lowob.com/cortex/stack/).
 
 [**lowob**](https://lowob.com/)
 
-[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](https://lowob.com/contact/?offer=featured&source=footer)[Suggest a tool](https://lowob.com/contact/?offer=review&source=footer)
+[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](mailto:chris@lowob.com?subject=Story%20submission)[Suggest a tool](mailto:chris@lowob.com?subject=Tool%20review)
 
 © **lowob** 2026

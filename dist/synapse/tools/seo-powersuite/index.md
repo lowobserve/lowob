@@ -97,7 +97,7 @@ See every option in [SEO platforms and crawlers](https://lowob.com/synapse/stack
 
 **Can one SEO PowerSuite app be bought on its own?** Yes. Rank Tracker costs $179 to $419 a year, WebSite Auditor $149 to $359, and SEO SpyGlass and LinkAssistant $129 to $259 each.
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=SEO%20PowerSuite&source=synapse-review).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20SEO%20PowerSuite).
 
 Connecting SEO PowerSuite to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-seo-powersuite)
 

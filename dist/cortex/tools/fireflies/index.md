@@ -75,7 +75,7 @@ It's the also worth a look for a searchable archive of every call in [The Best A
 
 Compare them all in [Best AI Meeting Notes Apps and Voice Recorders](https://lowob.com/cortex/stack/meeting-notes-and-voice/).
 
-Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Fireflies.ai&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Fireflies.ai). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-fireflies)
 

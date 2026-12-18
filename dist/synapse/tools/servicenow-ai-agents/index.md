@@ -77,7 +77,7 @@ See every option in [enterprise agent platforms](https://lowob.com/synapse/stack
 
 **What is included in ServiceNow AI Agents?** The product page names AI Agent Studio, AI Agent Orchestrator, AI Agent Advisor, Action Fabric, Super Intelligence Control Tower, ServiceNow Otto and Autonomous Workforce.
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=ServiceNow%20AI%20Agents&source=synapse-review).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20ServiceNow%20AI%20Agents).
 
 Connecting ServiceNow AI Agents to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-servicenow-ai-agents)
 

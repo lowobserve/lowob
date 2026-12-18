@@ -246,7 +246,7 @@ Pick the plan you pay for now, open its usage meter today, and note the percenta
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batcha-ba-n14) for a one-hour look at your AI spend and plan mix, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-n14) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-n14).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

@@ -57,7 +57,7 @@ Also in run and govern: [model gateways and inference](https://lowob.com/synapse
 
 Related research: [A golden dataset for a support agent: 25 scored tasks](https://lowob.com/research/golden-dataset-for-a-support-agent/), [Five LLM-as-a-judge prompts that hold up, with validation](https://lowob.com/research/llm-as-a-judge-prompts-that-hold-up/), [LLM observability for a three-person team: setup and cost](https://lowob.com/research/llm-observability-for-a-three-person-team/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=LLM%20Observability%20and%20Eval%20Tools&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20LLM%20Observability%20and%20Eval%20Tools). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 If a customer has asked for an AIBOM, start with the [AI BOM generator](https://lowob.com/research/ai-bom-generator/). [More free tools](https://lowob.com/tools/).
 

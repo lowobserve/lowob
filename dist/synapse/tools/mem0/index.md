@@ -87,7 +87,7 @@ Also in this category, without a **lowob** review yet: Graphiti, Letta, Cognee, 
 
 **Mem0 or Zep?** Mem0 is the top pick for developers who want agent memory with minimal code. Zep is the pick for agents that work with facts that change over time, such as accounts, roles and preferences.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-mem0-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Mem0&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-mem0-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Mem0).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

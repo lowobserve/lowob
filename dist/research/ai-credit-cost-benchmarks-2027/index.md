@@ -193,7 +193,7 @@ The method is fixed, so editions can be compared. Any change to it is listed in 
 5. **Basket.** The same vendors and actions are rechecked each quarter. New vendors are added at the start of an edition and flagged in the change column; a vendor that withdraws a published price stays in the dataset as NOT PUBLISHED for one edition.
 6. **Cadence.** Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The Q2 2027 edition is due in April 2027 and will report each measure's change from this one.
 
-Read about review standards on [how **lowob** reviews](https://lowob.com/how-we-review/). Spotted a price that has changed? [Send a correction](https://lowob.com/contact/?offer=review&source=batche-f2a) and the row will be fixed and noted in the changelog.
+Read about review standards on [how **lowob** reviews](https://lowob.com/how-we-review/). Spotted a price that has changed? [Send a correction](mailto:chris@lowob.com?subject=Tool%20review) and the row will be fixed and noted in the changelog.
 
 ## What **lowob** would do
 
@@ -249,7 +249,7 @@ Download the CSV, price your top task across two vendors, and see which unit is 
 
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-f2a) to choose and connect the tools that fit those numbers.
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batche-f2a).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

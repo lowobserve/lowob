@@ -283,7 +283,7 @@ Answers with a link show as checked. Answers without one show as â€œvendor saysâ
 - The rules. A fact you confirm can change whether you fit, in either direction, like any fact **lowob** checks.
 
 - [Claim or add a profile](https://lowob.com/research/ground-control/match/#companies)
-- [Talk to **lowob**](https://lowob.com/contact/?offer=featured&source=match)
+- [Talk to **lowob**](mailto:chris@lowob.com?subject=Story%20submission)
 
 <a id="pricing"></a><a id="hands-on"></a>
 

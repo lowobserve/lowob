@@ -100,6 +100,6 @@ See every option in [agent memory](https://lowob.com/synapse/stack/agent-memory/
 - [Supermemory on GitHub](https://github.com/supermemoryai/supermemory), checked December 14, 2026
 - [**lowob** RESEARCH: Mem0 vs Zep vs Supermemory](https://lowob.com/research/mem0-vs-zep-vs-supermemory/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Supermemory also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#supermemory). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Supermemory&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Supermemory also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#supermemory). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Supermemory). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-supermemory) Starting from $1,000, set by scope on a free one-hour consultation.

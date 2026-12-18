@@ -50,7 +50,7 @@ Published: 2026-12-08 · Updated: 2026-12-14
 
 Also in content creation: [writing and research assistants](https://lowob.com/synapse/stack/writing-and-research-assistants/), [image and design](https://lowob.com/synapse/stack/image-and-design/), [voice, music and podcast](https://lowob.com/synapse/stack/voice-music-and-podcast/), [editing, clipping and presentations](https://lowob.com/synapse/stack/editing-clipping-and-presentations/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=AI%20Video%20and%20Avatar%20Tools&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20AI%20Video%20and%20Avatar%20Tools). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

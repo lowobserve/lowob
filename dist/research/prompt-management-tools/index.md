@@ -217,7 +217,7 @@ List every prompt your product runs in production this week, with its owner and 
 
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-05) to pick and connect a prompt registry and tracing tool that fit your team, or map the rest of your tools in the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchd-bd-05).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

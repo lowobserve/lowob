@@ -327,7 +327,7 @@ Run the last-20-customers exercise this week, then price your likely terms with 
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r11) for a one-hour look at which program your customer data points to, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r11) to connect referral, affiliate and partner tracking to your CRM. For how these programs sit inside a wider plan, see [business development](https://lowob.com/system/revenue/business-development/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r11).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

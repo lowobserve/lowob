@@ -164,8 +164,8 @@ Use the help desk's own agent if you want one vendor and your questions are comp
 
 ## Next move
 
-Price your own support stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to set up a pilot with the right limits. Building in support? [Suggest your product for review](https://lowob.com/contact/?offer=review&source=renewal-ch08).
+Price your own support stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to set up a pilot with the right limits. Building in support? [Suggest your product for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Suggest your product for review](https://lowob.com/contact/?offer=review&source=renewal-ch08)
+[Suggest your product for review](mailto:chris@lowob.com?subject=Tool%20review)

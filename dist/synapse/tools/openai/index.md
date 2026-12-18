@@ -87,7 +87,7 @@ See every option in [model providers](https://lowob.com/synapse/stack/model-prov
 
 **OpenAI or Anthropic?** Both are **lowob** top picks. OpenAI is the pick for range of models, tools and integrations; Anthropic for long documents, careful reasoning, coding and agentic work. Keeping models swappable behind a gateway removes the need to choose once.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-openai-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=OpenAI&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-openai-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20OpenAI).
 
 Connecting OpenAI to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-openai)
 

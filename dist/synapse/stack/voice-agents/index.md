@@ -46,7 +46,7 @@ Published: 2026-12-08 · Updated: 2026-12-14
 
 Also in customer support and voice: [support agents and help desks](https://lowob.com/synapse/stack/support-agents-and-help-desks/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=AI%20Voice%20Agent%20Platforms&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20AI%20Voice%20Agent%20Platforms). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

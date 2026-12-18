@@ -82,7 +82,7 @@ Compare them all in [Best Smart Home Hubs and Home Maintenance Apps](https://low
 * [Connecting your AI assistant to the rest of your life](https://lowob.com/research/personal-os/12-connectors-and-mcp/)
 * [Build your own AI assistant, and never start over](https://lowob.com/research/personal-os/03-own-the-core/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-home-assistant-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Home%20Assistant&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-home-assistant-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Home%20Assistant). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-home-assistant)
 

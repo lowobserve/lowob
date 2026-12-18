@@ -117,10 +117,10 @@ Pass your question to the team from any search, or book a free one-hour consulta
 
 Built a tool that belongs in the directory? Suggest it. Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
-[Suggest a tool →](https://lowob.com/contact/?offer=review&source=lowob-ai)
+[Suggest a tool →](mailto:chris@lowob.com?subject=Tool%20review)
 
 ### Pitch us your story
 
 A launch, a number or a customer result worth covering in **lowob** RESEARCH or NEWSDESK. Coverage is editorial; paid visibility is [**lowob** VOICE](https://lowob.com/voice/).
 
-[Pitch a story →](https://lowob.com/contact/?offer=featured&source=lowob-ai)
+[Pitch a story →](mailto:chris@lowob.com?subject=Story%20submission)

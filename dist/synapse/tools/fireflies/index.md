@@ -94,6 +94,6 @@ Compare the team picks in [Granola vs Fathom vs Avoma](https://lowob.com/synapse
 - [Fireflies docs: MCP configuration](https://docs.fireflies.ai/getting-started/mcp-configuration), checked December 14, 2026
 - [**lowob** CORTEX: Fireflies.ai review](https://lowob.com/cortex/tools/fireflies/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Fireflies also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#fireflies-ai). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Fireflies&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Fireflies also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#fireflies-ai). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Fireflies). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-fireflies) Starting from $1,000, set by scope on a free one-hour consultation.

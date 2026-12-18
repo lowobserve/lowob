@@ -138,7 +138,7 @@ The method is fixed, so editions can be compared. Any change to it is listed in 
 5. **Headline measure.** The median cost per contact across tools with a published or derived figure.
 6. **Cadence.** Quarterly. This is the Q1 2027 edition, checked December 13, 2026. The Q2 2027 edition is due in April 2027 and will report each tool's change from this one.
 
-Review standards are on [how **lowob** reviews](https://lowob.com/how-we-review/). Changed your pricing? [Send a correction](https://lowob.com/contact/?offer=review&source=batche-f2b) and the row will be fixed and noted in the changelog.
+Review standards are on [how **lowob** reviews](https://lowob.com/how-we-review/). Changed your pricing? [Send a correction](mailto:chris@lowob.com?subject=Tool%20review) and the row will be fixed and noted in the changelog.
 
 ## What **lowob** would do
 
@@ -190,7 +190,7 @@ Before any demo, read [what an AI SDR is](https://lowob.com/research/what-is-an-
 
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-f2b) to choose and connect the AI SDR that fits your CRM and volume.
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batche-f2b).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 
