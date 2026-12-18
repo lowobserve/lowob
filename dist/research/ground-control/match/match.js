@@ -118,7 +118,7 @@ const QX={'tools.budget':['What can you spend a month?','For the whole team, in 
 const qt=id=>QX[A.find+'.'+id]||QT[id]||[id];
 const SK={none:'Nobody technical',some:'Someone comfortable with settings',engineer:'A developer'},BL={mo:'Month to month',yr:'Yearly is fine'};
 const money=v=>v===0?'Free only':L.money(v),CH=2;
-let A={find:'tools'},open=null,skip={},more=0,jq='',js='business',D={},wait={},seen=0,V='',W='vendor',focus=null;
+let A={find:'tools'},open=null,skip={},more=0,jq='',js='business',D={},wait={},seen=0,V='',W='buyer',focus=null;const toolMail=(n,b)=>'mailto:chris@lowob.com?subject='+encodeURIComponent('Tool review'+(n?': '+n:''))+(b?'&body='+encodeURIComponent(b):'');
 window.LMD=(k,a,b)=>{D[k]={tools:a,also:b||{}};(wait[k]||[]).forEach(f=>f());delete wait[k]};
 const chunk=()=>!A.find?null:A.find=='tools'?(A.job&&JOB[A.job]?JOB[A.job].g:null):A.find=='datasets'||!L.MODES[A.find]?null:L.MODES[A.find].chunk(A);
 function load(k,cb){if(D[k])return cb();if(wait[k])return wait[k].push(cb);wait[k]=[cb];const s=document.createElement('script');s.src='/research/ground-control/match/m/'+k+'.js?v=20261216';s.onerror=()=>{delete wait[k];$('#out').innerHTML='<div class="pn"><p>That didn’t load. Check your connection and try again.</p></div>'};document.head.appendChild(s)}
@@ -246,9 +246,9 @@ function gaps(n){n=(n||'').trim().toLowerCase();if(!n)return[];const t=recs().fi
 function nf(){const a=W=='vendor'&&!FD.vendor.claim?gaps(FD.vendor.name):[];$('#nf').innerHTML=a.length?`<b>What would help most for ${esc(FD.vendor.name.trim())}</b><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:W=='buyer'?'We started this from your answers above. Change anything. Please leave out passwords and customer details.':W=='vendor'&&FD.vendor.claim?'We check a claim against the company’s own pages before anything changes. Fill in what you know.':''}
 const trk=(n,p)=>{try{window.posthog&&window.posthog.capture&&window.posthog.capture(n,p)}catch(e){}};
 const want=()=>{W='buyer';if(!(FD.buyer.need||'').trim()&&A.find)FD.buyer.need=$('#br').textContent};
-function ff(){nf();$('#who').innerHTML=[['vendor','A tool or dataset'],['buyer','My team or project'],['sift','Ask about Sift AI']].map(a=>`<button class="c" type="button" data-w="${a[0]}" aria-pressed="${W==a[0]}">${a[1]}</button>`).join('');$('#ff').innerHTML=F[W].map(([k,l,b])=>`<label ${b?'class="full"':''}>${l}${b?`<textarea id="f-${k}" data-f="${k}"></textarea>`:`<input id="f-${k}" data-f="${k}" ${k=='name'?'required':k=='mail'?'type="email" required':''}>`}</label>`).join('');for(const e of root.querySelectorAll('[data-f]'))e.value=FD[W][e.dataset.f]||'';$('#done').hidden=true}
+function ff(){if(W=='vendor')W='buyer';nf();$('#who').innerHTML=[['buyer','My team or project'],['sift','Ask about Sift AI']].map(a=>`<button class="c" type="button" data-w="${a[0]}" aria-pressed="${W==a[0]}">${a[1]}</button>`).join('');$('#ff').innerHTML=F[W].map(([k,l,b])=>`<label ${b?'class="full"':''}>${l}${b?`<textarea id="f-${k}" data-f="${k}"></textarea>`:`<input id="f-${k}" data-f="${k}" ${k=='name'?'required':k=='mail'?'type="email" required':''}>`}</label>`).join('');for(const e of root.querySelectorAll('[data-f]'))e.value=FD[W][e.dataset.f]||'';$('#done').hidden=true}
 $('#ff').oninput=e=>{FD[W][e.target.dataset.f]=e.target.value;if(e.target.dataset.f=='name')nf();$('#done').hidden=true};
-$('#df').onsubmit=async e=>{e.preventDefault();const t=$('#stt'),m=F[W].filter(f=>(FD[W][f[0]]||'').trim()).map(f=>f[1]+'\n'+FD[W][f[0]].trim()).join('\n\n'),sub=(W=='sift'?'Sift AI for ':W=='buyer'?'lowob MATCH team profile: ':'lowob MATCH tool profile: ')+FD[W].name;
+$('#df').onsubmit=async e=>{e.preventDefault();if(W=='vendor')return;const t=$('#stt'),m=F[W].filter(f=>(FD[W][f[0]]||'').trim()).map(f=>f[1]+'\n'+FD[W][f[0]].trim()).join('\n\n'),sub=(W=='sift'?'Sift AI for ':W=='buyer'?'lowob MATCH team profile: ':'lowob MATCH tool profile: ')+FD[W].name;
  $('#msg').textContent=m;$('#ml2').href='mailto:chris@lowob.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(m);$('#cp').textContent='Copy message';
  if(!/^(www\.)?lowob\.com$/.test(location.hostname)){t.textContent='Preview only. Nothing was sent.';$('#done').hidden=false;return}
  t.textContent='Sending…';$('#sd').disabled=true;const b=new FormData();b.set('name',FD[W].name.slice(0,120));b.set('email',FD[W].mail.slice(0,200));b.set('problem',m.slice(0,4000));b.set('category',W);b.set('source','match');if(FD[W].claim)b.set('claim',FD[W].claim);b.set('_subject',sub.slice(0,150));
@@ -261,13 +261,13 @@ function setMode(m){const o=A,B={find:m},c=CARRY[m]||{},mk={'media-commerce-cons
  if(pl&&c.hq)B.hq=pl;if(pl&&c.region&&(c.region===1||c.region.includes(pl)))B.region=pl;
  A=B;open=null;skip={};more=0}
 function claim(name,kind,fact){let facts=[];const t=recs().find(t=>t.n==name);if(kind=='fact')facts=[fact];else if(kind=='tool'&&t)facts=need(t);else if(kind=='listed')facts=['What it does, in one sentence','Its plans and prices','Where it works','Who it suits, and who it doesn’t'];
- W='vendor';FD.vendor={name,mail:FD.vendor.mail||'',claim:slug(name),ck:kind,facts:facts.length?(kind=='fact'?'':'Still missing:\n')+facts.map(f=>'- '+f+': ').join('\n'):''};ff();$('#data').scrollIntoView();const f=$(facts.length?'#f-facts':'#f-mail');f.focus({preventScroll:true});if(facts.length)try{f.setSelectionRange(f.value.length,f.value.length)}catch(e){}}
+ trk('match_tool_email',{claim:slug(name),kind});location.href=toolMail(name,facts.length?(kind=='fact'?'':'Still missing:\n')+facts.map(f=>'- '+f+': ').join('\n'):'')}
 const ans=()=>{if(!seen){seen=1;trk('match_finished',{mode:A.find})}more=0};
 function setNum(id,raw){const v=id=='people'?parseInt(raw,10):id=='rival'?String(raw).replace(/[<>"&]/g,'').trim().slice(0,40):L.amount(raw);if(v==null||v===''||(typeof v=='number'&&!(v>=0))||(id=='people'&&!(v>0)))return false;A[id]=v;return true}
 root.addEventListener('click',e=>{const a=e.target.closest('a[data-hash]');if(a){e.preventDefault();go(a.getAttribute('href'));$('#match').scrollIntoView();return}
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.claim){claim(d.claim,d.kind,d.fact);return}
- if(d.go||d.add){if(d.go=='buyer')want();else W=d.go||'vendor';if(d.add&&FD.vendor.name!=d.add)FD.vendor={name:d.add,mail:FD.vendor.mail||'',rel:''};ff();$('#data').scrollIntoView();$('#f-'+(d.add?'mail':'name')).focus({preventScroll:true});return}
+ if(d.go||d.add){if(d.go=='buyer')want();else if(d.go=='sift')W='sift';else{trk('match_tool_email',{claim:d.add?slug(d.add):'none',kind:'add'});location.href=toolMail(d.add||'');return}if(d.add&&FD.vendor.name!=d.add)FD.vendor={name:d.add,mail:FD.vendor.mail||'',rel:''};ff();$('#data').scrollIntoView();$('#f-'+(d.add?'mail':'name')).focus({preventScroll:true});return}
  if(d.w){W=d.w;ff();$(`[data-w="${W}"]`).focus();return}
  if(d.copy){const u=location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>$('#cps').textContent='Link copied',()=>$('#cps').textContent='Copy it from the address bar');return}
  if(d.m){setMode(d.m);focus=`[data-m="${d.m}"]`}
