@@ -259,7 +259,7 @@ Name the one workflow you'd hand to an agent first and the system that holds its
 
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-08) to choose and connect the platform, or [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-08) for a one-hour look at the contract terms before you sign. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchd-bd-08).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

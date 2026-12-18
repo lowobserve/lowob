@@ -85,7 +85,7 @@ See every option in [observability and evals](https://lowob.com/synapse/stack/ob
 
 **What is the difference between Arize AX and Phoenix?** Phoenix is the tool you run yourself, licensed under Elastic License 2.0. AX is the hosted product with Free, Pro and Enterprise plans, and only Enterprise can be self-hosted.
 
-Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Arize%20AX&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Arize%20AX). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-arize-ax) It starts with a free one-hour consultation.
 

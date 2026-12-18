@@ -77,7 +77,7 @@ See every option in [scheduling, proposals and signatures](https://lowob.com/syn
 
 **Who should skip DealHub?** Teams that only need proposals and e-signature. PandaDoc covers that job at a published price.
 
-Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=DealHub&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20DealHub). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-dealhub) It starts with a free one-hour consultation.
 

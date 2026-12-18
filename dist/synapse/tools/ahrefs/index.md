@@ -89,7 +89,7 @@ See every option in [SEO platforms and crawlers](https://lowob.com/synapse/stack
 
 **Is Ahrefs or SE Ranking the better buy for a small team?** SE Ranking, when price and seats matter more than backlink depth; it is **lowob**'s best-value pick. Ahrefs wins when the quality of backlink and keyword data decides the work.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-ahrefs-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Ahrefs&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-ahrefs-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Ahrefs). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-ahrefs) It starts with a free one-hour consultation.
 

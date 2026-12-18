@@ -97,7 +97,7 @@ Side by side: [Langfuse vs Braintrust vs Arize AX](https://lowob.com/synapse/com
 
 **How do you keep Langfuse costs under control?** Sample. Scores count toward units, so scoring every trace pushes the bill up at $8 per 100,000 units.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-langfuse-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Langfuse&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-langfuse-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Langfuse).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

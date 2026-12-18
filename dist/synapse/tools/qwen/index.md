@@ -85,7 +85,7 @@ See every option in [model providers](https://lowob.com/synapse/stack/model-prov
 
 **What does a team take on by running Qwen itself?** Hosting, updates and security. All three move from the vendor to the team.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-qwen-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Qwen&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-qwen-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Qwen).
 
 Connecting Qwen to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-qwen)
 

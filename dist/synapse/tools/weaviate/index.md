@@ -100,6 +100,6 @@ See every option in [vector and search databases](https://lowob.com/synapse/stac
 - [Weaviate on GitHub](https://github.com/weaviate/weaviate), checked December 14, 2026
 - [**lowob** RESEARCH: Vector Databases Compared](https://lowob.com/research/vector-databases-compared/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Weaviate also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Weaviate&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Weaviate also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Weaviate). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-weaviate) Starting from $1,000, set by scope on a free one-hour consultation.

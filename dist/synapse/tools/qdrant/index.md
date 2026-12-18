@@ -91,7 +91,7 @@ See every option in [vector and search databases](https://lowob.com/synapse/stac
 
 **What is the overhead of running Qdrant?** It is a second system: it has to be sized, monitored and kept in sync with the source database.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-qdrant-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Qdrant&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-qdrant-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Qdrant).
 
 Connecting Qdrant to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-qdrant)
 

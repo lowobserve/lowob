@@ -51,7 +51,7 @@ Also in marketing and distribution: [SEO platforms and crawlers](https://lowob.c
 
 Related research: [How to get a small business recommended by ChatGPT](https://lowob.com/research/how-to-get-a-small-business-recommended-by-chatgpt/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=AI%20Search%20Visibility%20Tools%20for%202027%20%28AEO%20and%20GEO%29&source=synapse-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20AI%20Search%20Visibility%20Tools%20for%202027%20%28AEO%20and%20GEO%29). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 The [AI visibility check](https://lowob.com/voice/ai-visibility/) gives you a mention rate and share of voice from ten buyer questions. [More free tools](https://lowob.com/tools/).
 

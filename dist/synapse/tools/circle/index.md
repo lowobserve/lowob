@@ -96,6 +96,6 @@ Comparing the main options? Read [Circle vs Skool vs Discord](https://lowob.com/
 - [Circle: pricing](https://circle.so/pricing), checked December 14, 2026
 - [**lowob** SYNAPSE: The Best Community Platforms for 2027](https://lowob.com/synapse/stack/community/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Circle also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Circle&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Circle also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Circle). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-circle) Starting from $1,000, set by scope on a free one-hour consultation.

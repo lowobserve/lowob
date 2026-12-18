@@ -257,7 +257,7 @@ Write down your CRM, the approval rule you need most, and how many people create
 
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchd-bd-17) to pick and connect the quoting tool that fits your CRM, or start with the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchd-bd-17).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

@@ -97,7 +97,7 @@ See every option in [billing, pricing and payments](https://lowob.com/synapse/st
 
 **Is there an open-source alternative to Stripe Billing?** Lago is **lowob**'s open-source pick for teams that want control over usage billing logic.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-stripe-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Stripe&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-stripe-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Stripe).
 
 Connecting Stripe to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-stripe)
 

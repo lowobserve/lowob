@@ -130,8 +130,8 @@ Recording rules vary by country and US state, and some require everyone's consen
 
 ## Next move
 
-Find out where your meeting data lives with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to wire meetings into your company brain. Building a meeting or memory tool? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch07).
+Find out where your meeting data lives with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to wire meetings into your company brain. Building a meeting or memory tool? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch07)
+[Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review)

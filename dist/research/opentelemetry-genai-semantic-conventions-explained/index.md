@@ -288,7 +288,7 @@ Install the official instrumentation for your main model client and send one age
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r04)
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-r04).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

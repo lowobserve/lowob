@@ -98,7 +98,7 @@ See every option in [enterprise agent platforms](https://lowob.com/synapse/stack
 
 **Can Agentforce conversations and Flex Credits be mixed?** No. Per-conversation pricing and Flex Credits cannot be used in the same org.
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Salesforce%20Agentforce&source=synapse-review).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Salesforce%20Agentforce).
 
 Connecting Salesforce Agentforce to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-salesforce-agentforce)
 

@@ -146,8 +146,8 @@ Many run on top of an existing help desk. Some help desk vendors now sell their 
 
 ## Next move
 
-Map which of your tools are overlays and which are records with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to set the rules before a pilot. Building an overlay product? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch03).
+Map which of your tools are overlays and which are records with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE to set the rules before a pilot. Building an overlay product? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch03)
+[Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review)

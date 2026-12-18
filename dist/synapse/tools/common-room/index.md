@@ -83,7 +83,7 @@ See every option in [intent and buying signals](https://lowob.com/synapse/stack/
 
 **Common Room or UserGems?** UserGems is the top pick for intent and buying signals, suited to companies with a customer base large enough to produce regular job-change signals. Common Room is the pick for community-led companies.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-common-room-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Common%20Room&source=synapse-review). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-common-room-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Common%20Room). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 Want this tool connected to the rest of your stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-common-room) It starts with a free one-hour consultation.
 

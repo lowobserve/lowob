@@ -55,7 +55,7 @@ Compare them all in [Best Smart Home Hubs and Home Maintenance Apps](https://low
 
 * [Home and car with AI: maintenance and the smart home](https://lowob.com/research/personal-os/22-home-and-car/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-centriq-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Centriq&source=cortex-review). Reviews are free and editorial; nobody pays for a pick.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-centriq-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool we should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Centriq). Reviews are free and editorial; nobody pays for a pick.
 
 **Disclosure.** No vendor paid for a pick or a listing, and none of these links earn us a commission. If we ever work with a vendor named here, we'll say so on the page.
 

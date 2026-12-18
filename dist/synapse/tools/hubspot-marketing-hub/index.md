@@ -93,7 +93,7 @@ Side by side: [HubSpot alternatives: 5 CRM and marketing platforms priced for a 
 
 **Is HubSpot Marketing Hub right for ecommerce or newsletters?** It is the pick for B2B. Klaviyo is the pick for ecommerce, and beehiiv for newsletters and media businesses.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-hubspot-marketing-hub-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=HubSpot%20Marketing%20Hub&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-hubspot-marketing-hub-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20HubSpot%20Marketing%20Hub).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

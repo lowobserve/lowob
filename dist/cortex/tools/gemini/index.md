@@ -85,7 +85,7 @@ Compare them all in [Best AI Personal Assistants](https://lowob.com/cortex/stack
 * [Enterprise Search for AI Agents: Glean and Alternatives Compared](https://lowob.com/research/enterprise-search-for-ai-agents/)
 * [The 5 Enterprise Context Platforms, Ranked for Regulated Firms](https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-gemini-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Gemini&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-gemini-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Gemini). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-gemini)
 

@@ -90,7 +90,7 @@ The **lowob** desks: **lowob** RESEARCH, **lowob** SYNAPSE, **lowob** CORTEX, **
 
 ### Are vendors consulted for picks?
 
-Vendors can suggest a tool or a correction through the [review form](https://lowob.com/contact/?offer=review&source=research-methods), and the review stays editorial.
+Vendors can suggest a tool or a correction through the [review form](mailto:chris@lowob.com?subject=Tool%20review), and the review stays editorial.
 
 ### What does "checked" mean next to a price?
 

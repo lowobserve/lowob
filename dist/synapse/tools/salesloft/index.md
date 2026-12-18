@@ -94,6 +94,6 @@ See every option in [outreach and sequencing](https://lowob.com/synapse/stack/ou
 - [Salesloft newsroom: MCP server announcement, July 9, 2026](https://www.salesloft.com/company/newsroom/salesloft-mcp-server-revenue-data-ai-ecosystem)
 - [**lowob** top picks for 2027: sales generation](https://lowob.com/research/lowob-top-picks-2027-sales/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Salesloft also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Salesloft&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Salesloft also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Salesloft). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-salesloft) Starting from $1,000, set by scope on a free one-hour consultation.

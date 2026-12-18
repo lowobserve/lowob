@@ -112,6 +112,6 @@ See every option in [onchain analytics and research](https://lowob.com/synapse/s
 - [AOL Finance, citing Cointelegraph: Arkham denies shutdown](https://www.aol.com/finance/popular-crypto-exchange-denies-shutdown-135756711.html) (February 11, 2026)
 - [**lowob** top picks for 2027: web3](https://lowob.com/research/lowob-top-picks-2027-web3/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Arkham (Arkham Intelligence) also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](https://lowob.com/contact/?offer=review&source=synapse-directory). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Arkham (Arkham Intelligence) also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-arkham) Starting from $1,000, set by scope on a free one-hour consultation.

@@ -93,7 +93,7 @@ See every option in [SEO platforms and crawlers](https://lowob.com/synapse/stack
 
 **How does SE Ranking compare with Ahrefs?** Its backlink data is lighter. In return it bundles rank tracking, audits, research and AI search tracking at a lower price, which is why **lowob** rates it best value.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-se-ranking-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=SE%20Ranking&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-se-ranking-synapse). Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20SE%20Ranking).
 
 Connecting SE Ranking to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-se-ranking)
 

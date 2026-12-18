@@ -15,7 +15,7 @@ Commercial systems, research, deadlines and the news that moves markets.
 
 Checked Dec 13, 2026
 
-Have news we should cover? [Pitch us your story →](https://lowob.com/contact/?offer=featured&source=newsdesk) Coverage is editorial and free.
+Have news we should cover? [Pitch us your story →](mailto:chris@lowob.com?subject=Story%20submission) Coverage is editorial and free.
 
 [Monday Morning Brief archive](https://lowob.com/news/monday-brief/) · [The weekly →](https://lowob.com/news/weekly/) Past issues: [Issue 02, week of November 27, 2026](https://lowob.com/news/weekly/2026-11-27/); [Issue 01, week of November 20, 2026](https://lowob.com/news/weekly/2026-11-20/).
 
@@ -909,6 +909,6 @@ No stories in this topic yet.
 
 [**lowob**](https://lowob.com/)
 
-[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](https://lowob.com/contact/?offer=featured&source=footer)[Suggest a tool](https://lowob.com/contact/?offer=review&source=footer)
+[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](mailto:chris@lowob.com?subject=Story%20submission)[Suggest a tool](mailto:chris@lowob.com?subject=Tool%20review)
 
 © **lowob** 2026

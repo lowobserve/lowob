@@ -91,7 +91,7 @@ Side by side: [n8n vs Zapier vs Make for teams](https://lowob.com/synapse/compar
 
 **n8n or Zapier?** Zapier is the top pick for non-technical teams that need to connect many tools quickly. n8n is the top pick when you want workflows and AI agent nodes you can self-host.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-n8n-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=n8n&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-n8n-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20n8n).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

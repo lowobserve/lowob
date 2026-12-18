@@ -247,7 +247,7 @@ Write your rate card on one page this week: credit value, credits per action, co
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchd-bd-03) for a one-hour review of your credit design and rate card before it goes live.
 
-Building a billing or pricing tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchd-bd-03).
+Building a billing or pricing tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

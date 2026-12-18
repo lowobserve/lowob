@@ -81,7 +81,7 @@ Compare them all in [Best Health Hubs and Wearables](https://lowob.com/cortex/st
 * [Your health data with AI: organized and private](https://lowob.com/research/personal-os/21-health-and-body/)
 * [One home for your life admin](https://lowob.com/research/personal-os/09-the-record/)
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-chatgpt-health-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=ChatGPT%20Health&source=cortex-review). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-chatgpt-health-cortex), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20ChatGPT%20Health). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 Want this set up as part of a personal OS you own? **lowob** CORTEX is priced starting from $500 and begins with a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=tool-chatgpt-health)
 

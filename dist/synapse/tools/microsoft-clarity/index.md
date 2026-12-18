@@ -72,7 +72,7 @@ Also in this category, without a **lowob** review yet: Heap, Contentsquare (form
 
 **Does Clarity replace a product analytics tool?** No. It shows where visitors click, scroll and get stuck. For events, funnels and experiments use PostHog, with Google Analytics 4 as the free baseline for web analytics.
 
-This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-microsoft-clarity-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Microsoft%20Clarity&source=synapse-review).
+This tool also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#pick-microsoft-clarity-synapse), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Microsoft%20Clarity).
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

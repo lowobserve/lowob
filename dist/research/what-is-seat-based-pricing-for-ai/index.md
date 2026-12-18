@@ -308,7 +308,7 @@ Sellers: pull last month's usage per seat for one large account and mark each se
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r05) for a one-hour look at your pricing or your AI spend, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r05) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r05).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

@@ -143,8 +143,8 @@ The press name for the sharp fall in software stocks in early 2026, after Anthro
 
 ## Next move
 
-Run the keep, rent and build pass on your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE and run it together. Building something that belongs in this series? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch01).
+Run the keep, rent and build pass on your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE and run it together. Building something that belongs in this series? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch01)
+[Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review)

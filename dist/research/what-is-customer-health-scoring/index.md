@@ -332,7 +332,7 @@ Pull last year's renewals and rebuild your score as of 90 days before each one. 
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r09) for a one-hour look at your score, your weights and your back-test, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r09) to connect the tools that feed it. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r09).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

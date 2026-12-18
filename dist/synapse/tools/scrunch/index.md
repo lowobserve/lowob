@@ -99,6 +99,6 @@ Comparing the main options? Read [Profound vs Peec AI vs Scrunch](https://lowob.
 - [B&T: Sitecore acquires Scrunch, June 5, 2026](https://www.bandt.com.au/sitecore-acquires-scrunch-in-potential-225-million-deal/)
 - [**lowob** SYNAPSE: The Best AI Search Visibility Tools for 2027](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Scrunch also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Scrunch&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Scrunch also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Scrunch). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-scrunch) Starting from $1,000, set by scope on a free one-hour consultation.

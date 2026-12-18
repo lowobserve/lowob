@@ -264,11 +264,11 @@ Pick your two events this week and register before the next price step. Every da
 
 [Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=batche-be-ev1)
 
-[Or tell **lowob** →](https://lowob.com/contact/?offer=featured&source=batche-be-ev1)
+[Or tell **lowob** →](mailto:chris@lowob.com?subject=Story%20submission)
 
 [Book **lowob** REACH](https://lowob.com/contact/?offer=reach&source=batche-be-ev1) to sponsor one of these events or buy the event media around it. To speak on a stage or get press at the event instead, see [**lowob** VOICE](https://lowob.com/voice/). Starts with a free one-hour consultation.
 
-Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](https://lowob.com/contact/?offer=featured&source=batche-be-ev1). Every claim is checked at the source.
+Running an event that belongs here, or changed your dates or prices? [Tell **lowob**](mailto:chris@lowob.com?subject=Story%20submission). Every claim is checked at the source.
 
 ## Sources
 

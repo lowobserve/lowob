@@ -255,7 +255,7 @@ Pick the two tools that match where your developers work and run them side by si
 
 [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batche-best-ai-coding-tools-2026) to connect the tools you pick to the rest of your stack.
 
-Building a coding tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batche-best-ai-coding-tools-2026).
+Building a coding tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

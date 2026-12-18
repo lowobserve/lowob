@@ -99,6 +99,6 @@ See every option in [writing and research assistants](https://lowob.com/synapse/
 - [Microsoft: Microsoft 365 E7](https://www.microsoft.com/en-us/microsoft-365/enterprise/e7)
 - [Microsoft 365 Copilot Pricing for 2027 (**lowob** RESEARCH)](https://lowob.com/research/microsoft-copilot-pricing-2026/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Microsoft 365 Copilot also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](https://lowob.com/contact/?offer=review&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Microsoft 365 Copilot also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-microsoft-365-copilot) Starting from $1,000, set by scope on a free one-hour consultation.

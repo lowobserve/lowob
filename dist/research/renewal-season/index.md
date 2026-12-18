@@ -103,8 +103,8 @@ In batches of five. Chapters 1 to 10 are live now.
 
 ## Next move
 
-Run the keep, rent and build sort on your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE. Building something that belongs in this series? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-hub).
+Run the keep, rent and build sort on your own stack with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE. Building something that belongs in this series? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-hub)
+[Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review)

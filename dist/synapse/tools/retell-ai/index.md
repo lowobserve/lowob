@@ -99,6 +99,6 @@ Comparing the main options? Read [Vapi vs Retell AI vs Bland](https://lowob.com/
 - [Retell AI docs: billing](https://docs.retellai.com/accounts/billing), checked December 14, 2026
 - [**lowob** SYNAPSE: The Best AI Voice Agent Platforms for 2027](https://lowob.com/synapse/stack/voice-agents/)
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Retell AI also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](https://lowob.com/contact/?offer=review&category=Retell%20AI&source=synapse-review). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Retell AI also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Retell%20AI). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-retell-ai) Starting from $1,000, set by scope on a free one-hour consultation.

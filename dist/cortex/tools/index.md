@@ -112,7 +112,7 @@ Published: 2026-12-08 · Updated: 2026-12-14
 * [**Plaud NotePin**](https://lowob.com/cortex/tools/plaud/): top pick for recording in-person conversations. People whose important conversations happen in person (doctors' visits, site walks, interviews) and who want a small wearable recorder.
 * [**Fireflies.ai**](https://lowob.com/cortex/tools/fireflies/): also worth a look for a searchable archive of every call. People with many video calls who want every one recorded, transcribed and searchable in one place.
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](https://lowob.com/contact/?offer=review&category=The%20lowob%20CORTEX%20Tool%20Reviews&source=cortex-directory). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-cortex-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should look at? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20The%20lowob%20CORTEX%20Tool%20Reviews). Reviews are editorial. Prices are checked on the vendor's own page and dated.
 
 ## Common questions
 

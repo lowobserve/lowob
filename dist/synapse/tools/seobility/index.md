@@ -96,7 +96,7 @@ See every option in [SEO platforms and crawlers](https://lowob.com/synapse/stack
 
 **Does Seobility track AI search visibility?** Yes. Plans include 15, 50 or 250 AI visibility prompts, on 1 platform for Premium and 2 for the other plans. Extra prompts are sold in packs and run on up to 4 platforms.
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](https://lowob.com/contact/?offer=review&category=Seobility&source=synapse-review).
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Seobility).
 
 Connecting Seobility to the rest of the stack is **lowob** SYNAPSE work. The SYNAPSE audit is starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-seobility)
 

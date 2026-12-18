@@ -331,7 +331,7 @@ Build the four-quarter table this week: one row per quarter, one column per stag
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-r08) for a one-hour look at your funnel numbers and where the constraint sits, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-r08) to connect the tools that hold the counts. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batchb-bb-r08).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 

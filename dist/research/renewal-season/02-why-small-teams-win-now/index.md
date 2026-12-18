@@ -140,8 +140,8 @@ The Model Context Protocol is an open standard that lets AI tools connect to oth
 
 ## Next move
 
-See which of your tools have credible challengers with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE for a stack audit. Building a challenger yourself? [Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch02).
+See which of your tools have credible challengers with the free [2027 stack builder](https://lowob.com/synapse/stack/), or book **lowob** SYNAPSE for a stack audit. Building a challenger yourself? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 [2027 stack builder](https://lowob.com/synapse/stack/)
 
-[Suggest it for review](https://lowob.com/contact/?offer=review&source=renewal-ch02)
+[Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review)

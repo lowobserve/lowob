@@ -226,7 +226,7 @@ Pick your highest-volume AI task and price it in two vendors' units this week. I
 
 [Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batcha-ba-r02) for a one-hour look at your AI spend and contract terms, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batcha-ba-r02) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
-Building a tool that belongs here? [Suggest it for review](https://lowob.com/contact/?offer=review&source=batcha-ba-r02).
+Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
 ## Sources
 
