@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-marketing-services-are-priced/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-04-20
 Updated: 2026-12-13
 Function: Strategy

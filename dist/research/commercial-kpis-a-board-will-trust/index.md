@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/commercial-kpis-a-board-will-trust/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-01
 Updated: 2026-12-08
 Function: Strategy

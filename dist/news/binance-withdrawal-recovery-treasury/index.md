@@ -43,7 +43,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 - [Binance incident update](https://www.binance.com/en/blog/community/3229153443759566763)
 - [Reuters via The Globe and Mail on Binance recovery](https://www.theglobeandmail.com/business/article-binance-withdrawals-reopen-after-crypto-platform-completes-recovery/)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/a16z/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -137,4 +137,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [The Bridge: Embo seed](https://thebridge.jp/2026/11/embo-raises-110m-seed)
 - [TechCrunch: a16z crypto fund, 2018](https://techcrunch.com/2018/06/25/andreessen-horowitz-has-a-new-crypto-fund-and-its-first-female-general-partner-is-running-it-with-chris-dixon/amp)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

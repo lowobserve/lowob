@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/long-context-vs-rag/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-04
 Updated: 2026-12-08
 Function: Strategy

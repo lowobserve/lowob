@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/community-feedback-creative-research/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -88,7 +88,7 @@ Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/rese
 
 - [Strategyzer on test design](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/opentelemetry-genai-semantic-conventions-explained/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-12
 Function: Strategy
@@ -310,7 +310,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Arize: Arize AX supports OpenTelemetry GenAI semantic conventions (August 11, 2026)](https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/)
 - [Datadog: Agent Observability OpenTelemetry instrumentation](https://docs.datadoghq.com/llm_observability/instrumentation/otel_instrumentation/)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

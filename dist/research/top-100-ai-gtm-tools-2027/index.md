@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/top-100-ai-gtm-tools-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Updated: 2026-12-14
 Function: Growth
@@ -1437,7 +1437,7 @@ List what you pay for today against the 11 groups in the free [stack builder](ht
 - [Microsoft licensing guidance: Copilot Studio](https://www.microsoft.com/licensing/guidance/microsoft-copilot-studio)
 - [Download the full dataset (CSV)](https://lowob.com/data/top100/top-100-ai-gtm-tools-2027.csv)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 
@@ -1461,4 +1461,4 @@ List what you pay for today against the 11 groups in the free [stack builder](ht
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or table from it.
 
-Cite as: Wells, C. (2026). The Top 100 AI GTM Tools for 2027: Sales, Marketing, CS and RevOps. **lowob** RESEARCH. Published November 30, 2026, updated December 14, 2026. https://lowob.com/research/top-100-ai-gtm-tools-2027/
+Cite as: **lowob** RESEARCH (2026). The Top 100 AI GTM Tools for 2027: Sales, Marketing, CS and RevOps. **lowob** RESEARCH. Published November 30, 2026, updated December 14, 2026. https://lowob.com/research/top-100-ai-gtm-tools-2027/

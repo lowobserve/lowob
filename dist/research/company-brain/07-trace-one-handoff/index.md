@@ -354,13 +354,13 @@ Previous: [Chapter 6: Owners and permissions](https://lowob.com/research/company
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Find where work gets lost: trace one handoff. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/07-trace-one-handoff/](https://lowob.com/research/company-brain/07-trace-one-handoff/)
+**Cite as:** **lowob** SYNAPSE (2026). Find where work gets lost: trace one handoff. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/07-trace-one-handoff/](https://lowob.com/research/company-brain/07-trace-one-handoff/)
 
 BibTeX
 
 ```
 @online{lowob202607traceonehandoff,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Trace one handoff end to end: the workflow audit},
   organization = {lowob},
   date    = {2026-12-02},

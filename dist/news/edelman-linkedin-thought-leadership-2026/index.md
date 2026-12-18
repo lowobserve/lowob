@@ -117,7 +117,7 @@ Pick your last flagship piece and check whether its main claim and its evidence 
 - [O'Dwyer's: Thought leadership counts in B2B buying decisions (Nov 13, 2026)](https://www.odwyerpr.com/story/public/25611/2026-11-13/thought-leadership-counts-b2b-buying-decisions.html)
 - [PPC Land: 82% of B2B buyers value thought leadership more as AI spreads (Nov 14, 2026)](https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

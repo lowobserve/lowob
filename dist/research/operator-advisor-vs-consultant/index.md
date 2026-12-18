@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/operator-advisor-vs-consultant/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -238,7 +238,7 @@ Write down the last three decisions you wished you'd had help with. If they're t
 - Go Fractional fractional CMO rate (mid-2026), as cited on [fractional CMO vs agency vs advisor](https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/)
 - The operator-advisor definition and the comparison tables are **lowob**'s framework.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

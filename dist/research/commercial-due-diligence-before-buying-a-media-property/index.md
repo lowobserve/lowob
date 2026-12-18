@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/commercial-due-diligence-before-buying-a-media-property/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-05
 Function: Strategy
 

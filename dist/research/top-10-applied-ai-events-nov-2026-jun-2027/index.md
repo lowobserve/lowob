@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-26
 Updated: 2026-12-14
 Function: Events
@@ -286,7 +286,7 @@ Running an event that belongs here, or changed your dates or prices? [Tell **low
 - [Evident: AI Symposium](https://evidentinsights.com/events/the-evident-ai-symposium/)
 - Other calendar dates: the organizer page linked from each groundcontrol by **lowob** BETA event page, read December 13, 2026
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

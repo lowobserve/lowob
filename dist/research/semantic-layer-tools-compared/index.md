@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/semantic-layer-tools-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -224,7 +224,7 @@ Write down your five most disputed metrics this week and define one of them in d
 - [Databricks docs: Metric views](https://docs.databricks.com/aws/en/metric-views/)
 - [Google Cloud docs: Looker-managed MCP server](https://docs.cloud.google.com/looker/docs/mcp)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/40-000-members-and-nobody-does-anything/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-18
 Updated: 2026-12-14
 Function: Growth

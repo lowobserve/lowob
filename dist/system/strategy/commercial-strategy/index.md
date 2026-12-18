@@ -137,14 +137,14 @@ Usually with **lowob** READ: a 2 to 3 week audit of how you find, win and keep c
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [The Commercial System: What It's, and Why Most Firms Run Without One
 Strategy, 10 min, 2 July 2026](https://lowob.com/research/the-commercial-system-what-it-is/)[What Is a Go-to-Market Strategy?
 Strategy, 5 min, 27 August 2026](https://lowob.com/research/what-is-a-go-to-market-strategy/)[Brand vs Performance Marketing: Different Time Horizons
 Growth, 7 min, 29 April 2026](https://lowob.com/research/brand-vs-performance-marketing/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Market entry and launch planning](https://lowob.com/system/strategy/market-entry-and-launch-planning/) [Product-market definition](https://lowob.com/system/strategy/product-market-definition/) [Monetization](https://lowob.com/system/strategy/monetization/)
 

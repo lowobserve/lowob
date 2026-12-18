@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-conversation-intelligence/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-31
 Updated: 2026-12-08
 Function: Revenue

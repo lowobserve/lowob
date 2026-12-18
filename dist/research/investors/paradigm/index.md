@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/paradigm/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -143,4 +143,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch: Paradigm debuts $2.5 billion fund (2021)](https://techcrunch.com/2021/11/15/crypto-vc-firm-paradigm-debuts-monster-2-5-billion-fund/)
 - [Bloomberg: Paradigm raises $850 million for early-stage fund (2024)](https://www.bloomberg.com/news/articles/2024-06-13/paradigm-raises-850-million-for-early-stage-crypto-venture-fund)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

@@ -7,7 +7,7 @@ pillar: research
 type: guide
 primary_query: "AI for small service businesses"
 secondary_queries: ["AI tools for small business 2027", "AI for local businesses", "AI for appointment-based businesses", "AI for field service businesses", "missed calls small business", "tech stack for small business", "AI receptionist for small business"]
-author: Chris Wells
+author: lowob RESEARCH
 status: ready
 aiAssisted: true
 reviewedBy: ""
@@ -23,7 +23,7 @@ charts: [/assets/research/2027/connected-stack-for-service-businesses-1.svg]
 
 # AI for service businesses in 2027: why a connected stack wins
 
-*Published 1 December 2026 · Next review: 1 March 2027 · By Chris Wells*
+*Published 1 December 2026 · Next review: 1 March 2027 · By **lowob** RESEARCH*
 
 **IN SHORT:** Most service businesses lose work in the gap between tools: a call nobody answers, a booking form that never reaches the calendar, a quote sitting in an inbox, a review left unanswered. In 2027 that gap matters more, because AI assistants now pick which local businesses people see, and they name very few. A connected stack means your phone, calendar, customer records, quotes, invoices and reviews share one record, with AI doing the reading and drafting while you approve what goes out. Field crews, clinics, studios, advisors and small teams that connect their tools answer faster, show up in AI search, and keep more of the leads they already pay for. Start with an audit of what you have before you buy anything new.
 

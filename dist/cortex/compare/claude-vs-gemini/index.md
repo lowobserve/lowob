@@ -8,7 +8,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Verdict: Claude for building a personal OS you own, with core files in projects and memory you can read and move; Gemini for Google households, and the cheaper paid plan for a family.
 
-By Chris Wells · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
 
 ## The short answer
 

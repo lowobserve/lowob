@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ground-control/events-index-q1-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: groundcontrol by lowob
 Published: 2026-12-13
 Updated: 2026-12-13
 Function: groundcontrol by lowob BETA
@@ -558,7 +558,7 @@ Yes. The CSV is free to reuse with a link to this page as the source.
 
 ## How to cite this index
 
-groundcontrol by **lowob** BETA. "groundcontrol Events Index, Q1 2027." Chris Wells, December 13, 2026. https://lowob.com/research/ground-control/events-index-q1-2027/
+groundcontrol by **lowob** BETA. "groundcontrol Events Index, Q1 2027." December 13, 2026. https://lowob.com/research/ground-control/events-index-q1-2027/
 
 ## Next move
 
@@ -607,4 +607,4 @@ Planning a 2027 event budget, or deciding which three of these deserve the money
 - December 13, 2026: Synced to the corrected groundcontrol pages and the published CSV: status split 247 / 15 / 23 (TechCrunch Disrupt 2027 now confirmed for December 6 to 8 in San Francisco), published prices for Gartner Data & Analytics, both Gartner CSO & Sales Leader editions, IAB ALM and IAPP UK (46 events now publish a price; USD medians $1,147 lowest and $3,150 highest), 131 events with an attendance figure, and Snowflake Summit placed in San Francisco.
 - December 13, 2026: Rechecked the organizer page of every event without confirmed dates. Twelve now show organizer-confirmed dates (status split 259 / 9 / 17, 268 dated events), Hong Kong Crypto Festival carries the organizer's to-be-confirmed dates of March 17 to 18, and GITEX AI LATAM and the Munich Cyber Security Conference move from search results to an organizer release and a press listing. Top cities now name the tie: Dubai and San Francisco at 10 each.
 
-*Last checked December 13, 2026. Next update: April 2027. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Next update: April 2027. Written by groundcontrol by **lowob**.*

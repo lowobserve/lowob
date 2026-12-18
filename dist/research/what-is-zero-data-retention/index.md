@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-zero-data-retention/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-14
 Updated: 2026-12-08
 Function: Revenue
@@ -172,7 +172,7 @@ Map where your prompts go this week, with retention in days for each stop. If a 
 - [OpenRouter docs: Zero Data Retention](https://openrouter.ai/docs/guides/features/zdr)
 - [OpenRouter: Data processing incidents on inference providers, Nov 22, 2026](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

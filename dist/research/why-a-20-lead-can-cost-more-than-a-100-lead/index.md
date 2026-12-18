@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/why-a-20-lead-can-cost-more-than-a-100-lead/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-21
 Function: Revenue
 

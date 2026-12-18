@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-customer-health-scoring/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-18
 Updated: 2026-12-14
 Function: Revenue
@@ -349,7 +349,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [SaaS Capital: 2025 B2B SaaS Retention Benchmarks, full report (PDF)](https://www.saas-capital.com/wp-content/uploads/2025/09/RB32WS1-2025-B2B-SaaS-Retention-Benchmarks.pdf)
 - [Gartner: Survey shows 95% of chief sales officers expect higher growth from key accounts (October 26, 2021)](https://www.gartner.com/en/newsroom/press-releases/gartner-survey-shows-95--of-chief-sales-officers-expect-higher-g)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

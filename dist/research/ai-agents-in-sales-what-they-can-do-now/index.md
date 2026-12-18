@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-21
 Updated: 2026-12-14
 Function: Revenue

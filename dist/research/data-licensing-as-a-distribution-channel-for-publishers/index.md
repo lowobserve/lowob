@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/data-licensing-as-a-distribution-channel-for-publishers/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-10
 Function: Distribution
 

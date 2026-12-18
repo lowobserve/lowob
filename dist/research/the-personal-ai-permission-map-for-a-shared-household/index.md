@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-personal-ai-permission-map-for-a-shared-household/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-17
 Function: Cortex
 

@@ -136,14 +136,14 @@ From your best content, events and partners, judged on who stays subscribed, not
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Content With a Job
 Growth, 9 min, 10 August 2026](https://lowob.com/research/content-with-a-job/)[How to Test Audience Fit With a Niche Newsletter Sponsorship
 Distribution, 3 min](https://lowob.com/research/niche-newsletter-audience-fit-test/)[Community in 2027: Own the Room, Rent the Feed
 Distribution, 12 min](https://lowob.com/research/community-owned-audience-2027/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Campaign development](https://lowob.com/system/growth/campaign-development/) [Launch campaigns](https://lowob.com/system/growth/launch-campaigns/) [Founder content](https://lowob.com/system/growth/founder-content/)
 

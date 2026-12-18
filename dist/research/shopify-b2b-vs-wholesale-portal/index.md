@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/shopify-b2b-vs-wholesale-portal/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -94,7 +94,7 @@ Related: [Marketplace listings for B2B](https://lowob.com/research/marketplace-l
 - [Shopify store types](https://help.shopify.com/en/manual/b2b/getting-started/store-type)
 - [Shopify catalogs](https://help.shopify.com/en/manual/b2b/catalogs)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

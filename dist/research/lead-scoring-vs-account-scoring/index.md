@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lead-scoring-vs-account-scoring/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-07
 Updated: 2026-12-08
 Function: Growth

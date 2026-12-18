@@ -142,14 +142,14 @@ Yes. Signals can be routed to the people and systems that act on them; that’s 
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Market Maps That Sales Actually Uses
 Strategy, 9 min, 20 July 2026](https://lowob.com/research/market-maps-that-sales-actually-uses/)[The Ten Commercial Decisions Worth Recording
 Revenue, 10 min, 1 August 2026](https://lowob.com/research/the-commercial-decisions-worth-recording/)[Commercial KPIs a Board Will Trust
 Strategy, 9 min, 1 August 2026](https://lowob.com/research/commercial-kpis-a-board-will-trust/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Fractional commercial leadership](https://lowob.com/system/strategy/fractional-commercial-leadership/)
 

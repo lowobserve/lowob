@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/revenue-intelligence-platforms-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -190,7 +190,7 @@ Pull 20 closed deals from last quarter and check how many of their calls and ema
 - [HubSpot: Sales Hub pricing](https://www.hubspot.com/pricing/sales)
 - [Avoma: pricing](https://www.avoma.com/pricing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

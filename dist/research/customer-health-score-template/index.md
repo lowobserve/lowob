@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/customer-health-score-template/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -224,7 +224,7 @@ This week, score your top 20 accounts with the template and back-test five that 
 - [HubSpot Knowledge Base: Customize a health score in the customer success workspace](https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace)
 - [ChurnZero Churnopedia: Customer Health Score (vendor guidance)](https://churnzero.com/churnopedia/health-score/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

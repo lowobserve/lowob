@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-search-statistics-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-09
 Function: Distribution
@@ -241,7 +241,7 @@ This week, export 90 days of Search Console data and tag which of your top 50 qu
 - [PPC Land: Edelman-LinkedIn 2026 B2B Thought Leadership Impact Report, Nov 14, 2026](https://ppc.land/82-of-b2b-buyers-value-thought-leadership-more-as-ai-spreads-edelman-finds/)
 - [Content Marketing Institute: Faster and Cheaper, But Not Better, Nov 4, 2026](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

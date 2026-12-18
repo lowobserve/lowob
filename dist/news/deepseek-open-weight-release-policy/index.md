@@ -37,7 +37,7 @@ Teams that self-host DeepSeek to cut costs or keep data in house have assumed th
 
 - [DeepSeek release policy (PDF)](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
 
-*Checked December 5, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 5, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -2,13 +2,13 @@
 
 Source: https://lowob.com/synapse/for/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob SYNAPSE
 Published: 2026-12-14
 Updated: 2026-12-14
 
 > Summary: Seven role guides from lowob SYNAPSE: the first three tools to buy, 12 picks by job and a typical monthly cost for founders, marketers, sales, support and more.
 
-*By Chris Wells · Published December 14, 2026 · **lowob** SYNAPSE*
+*By **lowob** SYNAPSE · Published December 14, 2026 · **lowob** SYNAPSE*
 
 Seven guides, one per role. Each names the first three tools to buy, a dozen picks by job, a typical monthly bill with the arithmetic, and what not to buy yet.
 

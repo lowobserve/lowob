@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/qed-investors/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -128,4 +128,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [QED Investors: companies](https://www.qedinvestors.com/companies)
 - [QED Investors: team](https://www.qedinvestors.com/team)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

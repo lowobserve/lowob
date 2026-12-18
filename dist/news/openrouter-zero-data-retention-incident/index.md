@@ -41,7 +41,7 @@ Press reports say the researchers planted unique links and fake credentials in a
 
 - [OpenRouter blog, Nov 22](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

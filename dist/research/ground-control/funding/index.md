@@ -1,6 +1,6 @@
 # Who's funding what: AI, web3 and fintech rounds
 
-groundcontrol by lowob BETA. Checked December 15, 2026. By Chris Wells.
+groundcontrol by lowob BETA. Checked December 15, 2026. By groundcontrol by **lowob**.
 
 Over the last 90 days, 108 announced rounds named at least one of 90 tracked investors, and 80 were led or co-led by one of them. AI appears in 80 of the 108. Sequoia Capital shows up most, in 12 rounds. Y Combinator is next with 11. Lightspeed Venture Partners led the most, with 8. The median disclosed round was $35M, based on the 98 with a US dollar amount.
 

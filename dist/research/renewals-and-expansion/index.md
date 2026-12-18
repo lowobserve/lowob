@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/renewals-and-expansion/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-12
 Updated: 2026-12-13
 Function: Revenue

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-seat-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-18
 Updated: 2026-12-14
 Function: Revenue
@@ -337,7 +337,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [ICONIQ: 2026 State of AI Report](https://www.iconiq.com/growth/insights/state-of-ai-2026)
 - [**lowob** AI Pricing Index, Q1 2027](https://lowob.com/research/ai-pricing-index/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -42,7 +42,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 - [Bernama](https://www.bernama.com/en/news.php?id=2637013)
 - [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

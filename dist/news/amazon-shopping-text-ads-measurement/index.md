@@ -42,7 +42,7 @@ Related: [Programmatic media numbers you can trust](https://lowob.com/research/p
 - [Digiday](https://digiday.com/media-buying/amazons-shopping-agent-now-takes-orders-by-text-with-sponsored-product-ads-in-the-replies/)
 - [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

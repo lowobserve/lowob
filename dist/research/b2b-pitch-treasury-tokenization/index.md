@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-pitch-treasury-tokenization/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -88,7 +88,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 
 - [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

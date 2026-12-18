@@ -127,14 +127,14 @@ Often two or more quarters. The pilot milestones tell you early if it’s on tra
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Partner Channel Design
 Distribution, 9 min, 28 August 2026](https://lowob.com/research/partner-channel-design/)[Integrators, OEMs and Channel Partners
 Distribution, 7 min, 25 August 2026](https://lowob.com/research/integrators-oems-and-channel-partners/)[Co-Selling With Platforms
 Distribution, 9 min, 17 September 2026](https://lowob.com/research/co-selling-with-platforms/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Distribution partnerships](https://lowob.com/system/revenue/distribution-partnerships/) [Ecosystem development](https://lowob.com/system/revenue/ecosystem-development/) [Sponsorship and commercial integrations](https://lowob.com/system/revenue/sponsorship-and-commercial-integrations/)
 

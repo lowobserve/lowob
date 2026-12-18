@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-advisors-do-ai-companies/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-02-19
 Updated: 2026-12-08
 Function: Strategy

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/stop-forecasting-pipeline-from-first-meetings/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-12
 Function: Revenue
 

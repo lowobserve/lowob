@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/onchain-data-apis-for-ai-agents/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Distribution
@@ -198,7 +198,7 @@ Write down the 10 onchain questions your team asks every week, then run them thr
 - [Alchemy blog: Alchemy MCP server](https://www.alchemy.com/blog/alchemy-mcp-server)
 - [Alchemy pricing](https://www.alchemy.com/pricing)
 
-*Dune pricing and the wider MCP list checked December 14, 2026; other details November 28, 2026. Written by Chris Wells, **lowob**.*
+*Dune pricing and the wider MCP list checked December 14, 2026; other details November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Managed sponsored placements across thousands of independent beehiiv newsletters.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on beehiiv Ad Network:** Newsletter reach at scale without negotiating with each publisher, but only for buyers ready to commit $20,000 or more. Smaller tests belong on Paved.
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-generative-engine-optimization/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Distribution
@@ -113,7 +113,7 @@ Ask an AI assistant the question your best customer asks first. If you're not in
 - [Ahrefs: llms.txt study (137,210 domains, May 2026)](https://ahrefs.com/blog/llmstxt-study/)
 - [Ahrefs (Linehan and Guan): We tracked 1,885 pages adding schema](https://ahrefs.com/blog/schema-ai-citations/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

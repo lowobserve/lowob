@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-06
 Function: Growth
 

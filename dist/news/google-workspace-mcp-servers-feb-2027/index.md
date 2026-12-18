@@ -41,7 +41,7 @@ Secondary reports disagree on whether agents still calling REST directly get cut
 
 - [Google Workspace developers: quota and usage tiers](https://developers.google.com/workspace/guides/quota-usage-tiers)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

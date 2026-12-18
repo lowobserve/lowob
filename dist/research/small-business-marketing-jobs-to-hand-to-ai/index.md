@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/small-business-marketing-jobs-to-hand-to-ai/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-14
 Updated: 2026-12-14
 Function: Growth

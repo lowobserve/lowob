@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/your-personal-ai-needs-a-retention-and-deletion-schedule/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-18
 Function: Cortex
 

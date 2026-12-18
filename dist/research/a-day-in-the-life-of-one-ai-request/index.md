@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/a-day-in-the-life-of-one-ai-request/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Function: Synapse
 

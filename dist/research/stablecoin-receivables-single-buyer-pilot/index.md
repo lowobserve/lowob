@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -89,7 +89,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 - [PNC announcement](https://pnc.mediaroom.com/2026-11-09-PNC-Bank-Launches-Incoming-Stablecoin-Payments-for-Corporate-and-Institutional-Banking-Clients)
 - [Reuters via The Globe and Mail on Binance recovery](https://www.theglobeandmail.com/business/article-binance-withdrawals-reopen-after-crypto-platform-completes-recovery/)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

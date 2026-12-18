@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/publisher-distribution-ai-license-rights-map/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -91,7 +91,7 @@ Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/rese
 - [Press Gazette on the PLS collective AI license](https://pressgazette.co.uk/news/new-ai-licensing-scheme-helps-smaller-publishers-strike-deals-with-platforms/)
 - [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

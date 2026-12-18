@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 A podcast marketplace of 140,000+ shows, bought self-serve, programmatically or through a sales team.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Acast:** The broadest podcast marketplace for independent shows, with a real self-serve entry point. Use self-serve to find the shows, then the sales team for host-read sponsorships.
 

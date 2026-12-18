@@ -4,7 +4,7 @@ name: "lowob CORTEX"
 url: https://lowob.com/cortex/
 published: 2026-12-03
 updated: 2026-12-16
-author: Chris Wells
+author: lowob CORTEX
 publisher: lowob
 summary: "lowob CORTEX builds your Personal OS: one place for email, calendar, money, family, health and home, run by an AI assistant you control. From $500."
 answer: "lowob CORTEX is a Personal OS you own: one core for your email, calendar, money, family, health and home. Your AI assistant works from it, and you approve anything that goes out."
@@ -306,7 +306,7 @@ No. It organizes health records and gives you a read-only view of money, so you 
 
 Most people have a working daily brief within the first two weeks. The full build follows a 30-day plan.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** CORTEX
 
 <a id="book"></a>
 

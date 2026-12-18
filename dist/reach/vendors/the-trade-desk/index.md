@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 The largest independent DSP, across the open internet, connected TV, audio and digital outdoor.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on The Trade Desk:** The widest independent DSP, for budgets of $25,000+ a month with a trader; publishes no fees or minimums.
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/crypto-conference-side-events/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Distribution
 
@@ -235,7 +235,7 @@ Every crypto and Web3 conference on the 2027 calendar, 48 as of December 13, 202
 - [b.tc: Hosted happy hour in the Satoshi Social room, sponsor kit](https://b.tc/conference/sponsor-kit/hosted-happy-hour-in-satoshi-social-room) (undated copy read December 13, 2026; edition year not stated)
 - [Luma: Pricing](https://luma.com/pricing) (copy of October 27, 2026)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

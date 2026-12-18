@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-30-days-of-search-data-taught-us/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -91,7 +91,7 @@ If you've just launched a content library, export your Search Console Pages repo
 
 - Google Search Console export for lowob.com, October 29 to November 26, 2026 (first-party data)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

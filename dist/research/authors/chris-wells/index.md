@@ -4,11 +4,11 @@ Source: https://lowob.com/research/authors/chris-wells/
 Publisher: lowob (https://lowob.com/)
 Published: 2026-12-13
 
-> Summary: Chris Wells founded lowob and writes lowob RESEARCH. Fifteen-plus years on the operator side of revenue, partnerships, media, advertising and technology.
+> Summary: Chris Wells founded lowob. Fifteen-plus years on the operator side of revenue, partnerships, media, advertising and technology.
 
 <section id="answer">
 
-Chris Wells is the founder of **lowob** and the author of **lowob** RESEARCH. He has spent more than fifteen years on the operator side of revenue, partnerships, media, advertising and technology, across media companies, technology businesses, startups and emerging-market platforms. He is based in Los Angeles.
+Chris Wells is the founder of **lowob**. He has spent more than fifteen years on the operator side of revenue, partnerships, media, advertising and technology, across media companies, technology businesses, startups and emerging-market platforms. He is based in Los Angeles.
 
 </section>
 
@@ -35,7 +35,7 @@ Research pieces on **lowob** carry his byline. The library covers AI pricing and
 
 [All research by Chris Wells](https://lowob.com/research/?author=chris-wells)
 
-## How is his research made?
+## How is lowob research made?
 
 Each piece starts from primary sources, tags every fact by how it was sourced, dates every price and goes through an independent fact check before it is published. The full standard is on [How **lowob** RESEARCH is made](https://lowob.com/research/methods/). Tool picks follow [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 

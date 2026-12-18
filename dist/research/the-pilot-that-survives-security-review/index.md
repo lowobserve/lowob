@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-pilot-that-survives-security-review/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-04-09
 Updated: 2026-12-08
 Function: Revenue

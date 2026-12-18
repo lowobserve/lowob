@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-llms-txt/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Distribution
@@ -132,7 +132,7 @@ Open yoursite.com/robots.txt and check which AI crawlers it allows. Then open yo
 - [Ahrefs: llms.txt study (137,210 domains, May 2026)](https://ahrefs.com/blog/llmstxt-study/)
 - [lowob llms.txt](https://lowob.com/llms.txt)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -49,7 +49,7 @@ This sits alongside the Article 50 marking deadline that also landed December 2,
 - [European Commission, Dec 2](https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en)
 - [Eunews, Dec 2](https://www.eunews.it/en/2026/12/02/the-eu-cracks-down-on-sexual-deepfakes-and-requests-information-from-big-tech/)
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

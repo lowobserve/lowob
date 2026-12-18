@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/token-or-no-token/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-12
 Updated: 2026-12-08
 Function: Strategy

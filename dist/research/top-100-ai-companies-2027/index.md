@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/top-100-ai-companies-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Updated: 2026-12-14
 Function: Strategy
@@ -1420,7 +1420,7 @@ Prefer to work from the data first? [Download the CSV](https://lowob.com/data/to
 - [Salesforce, Jun 8, 2026 (editor's note on close): m3ter (Salesforce)](https://salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/)
 - [CoinGecko, Nov 30, 2026: Bittensor](https://www.coingecko.com/)
 
-*Next review: March 2027, covering the Hugging Face, Anyscale, OpenRouter and Braze closes, Anthropic's listing, the Cohere and Aleph Alpha close, Grok Build team pricing, and every entry without a December check date. Written by Chris Wells, **lowob**.*
+*Next review: March 2027, covering the Hugging Face, Anyscale, OpenRouter and Braze closes, Anthropic's listing, the Cohere and Aleph Alpha close, Grok Build team pricing, and every entry without a December check date. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -128,14 +128,14 @@ Yes: subscriptions, licensing and sponsorship are compared the same way, by what
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Pricing Experiments in B2B
 Revenue, 9 min, 2 November 2026](https://lowob.com/research/pricing-experiments-in-b2b/)[Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product
 Revenue, 12 min, 29 April 2026](https://lowob.com/research/seats-usage-or-outcomes/)[How to Price an AI Product: A Decision Tree, a Margin Model and Real Pricing Pages
 Revenue, 12 min, 16 November 2026](https://lowob.com/research/how-to-price-an-ai-product/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Commercial strategy](https://lowob.com/system/strategy/commercial-strategy/) [Market entry and launch planning](https://lowob.com/system/strategy/market-entry-and-launch-planning/) [Product-market definition](https://lowob.com/system/strategy/product-market-definition/)
 

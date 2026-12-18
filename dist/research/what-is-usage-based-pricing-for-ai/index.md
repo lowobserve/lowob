@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-usage-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-12
 Updated: 2026-12-14
 Function: Revenue
@@ -227,7 +227,7 @@ Take one usage-billed AI tool, divide last month's bill by the tasks it complete
 - [Growth Unhinged: the state of B2B monetization in 2026, May 13, 2026](https://www.growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)
 - [Futurum Group: 42.9% of buyers prefer consumption pricing for GenAI, April 10, 2026](https://futurumgroup.com/press-release/42-9-of-buyers-prefer-consumption-pricing-for-genai-reject-it-for-core-saas/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

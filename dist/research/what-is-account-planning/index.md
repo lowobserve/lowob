@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-account-planning/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-29
 Updated: 2026-12-13
 Function: Revenue
@@ -286,7 +286,7 @@ Ask the owner of your largest account to write the customer's top three prioriti
 - [Salesforce Ben: Salesforce Account Plans, Winter '25 release feature (third-party, Aug 26, 2024)](https://www.salesforceben.com/get-strategic-with-salesforce-account-plans-new-winter-25-release-feature/)
 - [Salesforce: Consumer Goods Cloud trade promotion management](https://salesforce.com/consumer-goods/trade-promotion-management-software)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

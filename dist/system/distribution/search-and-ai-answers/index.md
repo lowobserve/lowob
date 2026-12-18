@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/system/distribution/search-and-ai-answers/
 Publisher: lowob (https://lowob.com)
-Author: Chris Wells
+Author: lowob SYSTEM
 Published: 2026-12-16 · Updated: 2026-12-16
 
 > Summary: Make your site easy to find in search and easy for AI answers to use as a source. Main deliverable: buyer question map. 3 to 5 weeks after a lowob READ.
@@ -145,7 +145,7 @@ The price is set after [**lowob** READ](https://lowob.com/the-read/), which star
 
 Related work: [Press and earned media](https://lowob.com/system/distribution/press-and-earned-media/), [Content strategy](https://lowob.com/system/growth/content-strategy/)
 
-By [Chris Wells](https://lowob.com/about/#chris). Updated December 16, 2026.
+By [**lowob** SYSTEM](https://lowob.com/system/). Updated December 16, 2026.
 
 Previous: [Media strategy](https://lowob.com/system/distribution/media-strategy/)
 

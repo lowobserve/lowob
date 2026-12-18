@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Function: Strategy
 
@@ -293,7 +293,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Arize AX: OTLP exporter](https://arize.com/docs/ax/concepts/otel-openinference/exporter)
 - [Arize AX: Configure your tracer](https://arize.com/docs/ax/instrument/configure-your-tracer)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

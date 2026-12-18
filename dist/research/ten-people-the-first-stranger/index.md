@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ten-people-the-first-stranger/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-09
 Updated: 2026-12-14
 Function: Strategy

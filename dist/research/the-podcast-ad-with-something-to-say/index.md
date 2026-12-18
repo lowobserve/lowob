@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-podcast-ad-with-something-to-say/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-24
 Function: Distribution
 

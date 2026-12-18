@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-saas-sales-gtm-events-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-08
 Updated: 2026-12-14
 Function: Revenue
@@ -277,7 +277,7 @@ Running an event that belongs here, or changed your dates or prices? [Tell **low
 - [The Next Web: SaaStock rebrand (April 15, 2026)](https://thenextweb.com/news/saastock-dead-shift-ai-theuma-saas-conference-rebrand)
 - Other calendar dates: the organizer page linked from each groundcontrol by **lowob** BETA event page, read December 13, 2026
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/three-dashboards-claim-the-same-sale/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-21
 Function: Growth
 

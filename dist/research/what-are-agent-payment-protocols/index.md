@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-are-agent-payment-protocols/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
@@ -183,7 +183,7 @@ Pick one endpoint you'd happily sell for a cent and put a 402 in front of it on 
 - [Mastercard: Agent Pay (April 29, 2025)](https://www.mastercard.com/us/en/news-and-trends/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai.html)
 - [Nansen Docs: Agentic payments](https://docs.nansen.ai/getting-started/agentic-payments)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

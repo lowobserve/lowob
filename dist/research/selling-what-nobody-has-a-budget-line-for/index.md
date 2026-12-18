@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/selling-what-nobody-has-a-budget-line-for/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-06
 Updated: 2026-12-08
 Function: Strategy

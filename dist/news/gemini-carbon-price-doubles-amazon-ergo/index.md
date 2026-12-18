@@ -48,7 +48,7 @@ Google's cost-per-task comparisons and Amazon's benchmarks are their own claims.
 - [Google, Gemini 4 Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
 - [Amazon Web Services, Amazon Ergo](https://aws.amazon.com/products/ergo/)
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

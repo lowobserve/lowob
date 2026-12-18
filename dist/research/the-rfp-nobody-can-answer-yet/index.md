@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-rfp-nobody-can-answer-yet/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-10
 Updated: 2026-12-13
 Function: Strategy

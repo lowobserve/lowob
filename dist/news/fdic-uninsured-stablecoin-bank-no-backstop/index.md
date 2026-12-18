@@ -47,7 +47,7 @@ The ambiguity sits in Section 11(g). Hill's point is that it invites legal chall
 - [Hill's written testimony, Dec 1](https://financialservices.house.gov/uploadedfiles/hhrg-119-ba00-wstate-hillt-20261201.pdf)
 - [The Block, Dec 2](https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003)
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/which-ai-assistant-which-seats/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-12
 Updated: 2026-12-14
 Function: Strategy

@@ -41,7 +41,7 @@ The FSC's own page wouldn't load; these details come from two press reports that
 - [crypto.news, Nov 24](https://crypto.news/south-korea-crypto-bill-ico-ban-stablecoin-rules/)
 - [The Block, Nov 23](https://www.theblock.co/news/regulation/2026-11-23-south-korea-to-publish-draft-digital-asset-basic-act-444881)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

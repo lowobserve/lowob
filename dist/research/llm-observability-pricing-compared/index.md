@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/llm-observability-pricing-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-13
 Function: Revenue
@@ -271,7 +271,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Braintrust pricing](https://www.braintrust.dev/pricing)
 - [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

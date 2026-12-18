@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ground-control/funding-deadlines-q1-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: groundcontrol by lowob
 Published: 2026-12-13
 Function: groundcontrol by lowob BETA
 
@@ -194,7 +194,7 @@ Deciding which grant, accelerator or round fits the company before the first qua
 
 ## How to cite this table
 
-groundcontrol by **lowob** BETA. "AI and crypto funding deadlines, Q1 2027." Chris Wells, December 13, 2026. https://lowob.com/research/ground-control/funding-deadlines-q1-2027/
+groundcontrol by **lowob** BETA. "AI and crypto funding deadlines, Q1 2027." December 13, 2026. https://lowob.com/research/ground-control/funding-deadlines-q1-2027/
 
 ## groundcontrol pages
 
@@ -234,7 +234,7 @@ All read December 13, 2026.
 - [ETHDenver](https://www.ethdenver.com/)
 - [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/), [CSV](https://lowob.com/research/ground-control/data/deadlines.csv) and [JSON](https://lowob.com/research/ground-control/data/deadlines.json)
 
-*Last checked December 13, 2026. Next update: April 2027. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Next update: April 2027. Written by groundcontrol by **lowob**.*
 
 ## Changelog
 

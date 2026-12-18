@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/partner-ecosystem-platforms/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -197,7 +197,7 @@ Write your commission rule in one sentence and run one test referral this week. 
 - [Crossbeam: Crossbeam and Reveal merger announcement](https://crossbeam.com/crossbeam-and-reveal-merger-announcement/)
 - [Tech.eu: Crossbeam acquires Reveal in all-stock deal, Jun 25, 2024](https://tech.eu/2024/06/25/crossbeam-acquires-reveal-in-all-stock-transaction/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

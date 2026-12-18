@@ -138,14 +138,14 @@ The same process moves to other leaders; our research on founder-led to team-led
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Thought Leadership That Sales Can Use
 Growth, 9 min, 18 August 2026](https://lowob.com/research/thought-leadership-that-sales-can-use/)[One Founder Interview Should Produce a Month of Content. Here Is the System.
 Growth, 6 min, 20 June 2026](https://lowob.com/research/founder-interview-content-engine/)[From Founder-Led to Team-Led Marketing
 Growth, 9 min, 22 August 2026](https://lowob.com/research/from-founder-led-to-team-led-marketing/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Campaign development](https://lowob.com/system/growth/campaign-development/) [Launch campaigns](https://lowob.com/system/growth/launch-campaigns/) [Newsletters and educational content](https://lowob.com/system/growth/newsletters-and-educational-content/)
 

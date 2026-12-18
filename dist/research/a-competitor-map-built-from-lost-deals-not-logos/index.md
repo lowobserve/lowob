@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/a-competitor-map-built-from-lost-deals-not-logos/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-03
 Function: Strategy
 

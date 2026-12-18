@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-connected-tv-advertising/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Updated: 2026-12-08
 Function: Distribution

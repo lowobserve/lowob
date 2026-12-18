@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/enterprise-ai-agent-platforms-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -279,7 +279,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Anthropic: Claude Managed Agents (page copy dated October 4, 2026)](https://claude.com/blog/claude-managed-agents)
 - [HubSpot: Customer Agent and Prospecting Agent, pay when the task is complete](https://www.hubspot.com/company-news/hubspots-customer-agent-and-prospecting-agent-now-you-pay-when-the-task-is-complete)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

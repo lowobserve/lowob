@@ -127,14 +127,14 @@ We reconcile against your own records; see measurement and reporting.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Campaign Testing That Reaches a Decision
 Growth, 9 min, 14 August 2026](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)[Stop, Hold or Scale? How to Decide What to Do With a Paid Campaign
 Growth, 4 min](https://lowob.com/research/stop-hold-scale-paid-campaign/)[When a High-ROAS Campaign Still Loses Money
 Growth, 4 min](https://lowob.com/research/high-roas-negative-contribution/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Measurement and reporting](https://lowob.com/system/distribution/measurement-and-reporting/)
 

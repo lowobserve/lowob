@@ -130,14 +130,14 @@ Someone with time and authority to answer, even if part time. Unanswered questio
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Content With a Job
 Growth, 9 min, 10 August 2026](https://lowob.com/research/content-with-a-job/)[Community Management vs Social Media Management
 Growth, 8 min, 18 August 2026](https://lowob.com/research/community-vs-social-media-management/)[“40,000 Members and Nobody Does Anything”
 Growth, 8 min, 18 September 2026](https://lowob.com/research/40-000-members-and-nobody-does-anything/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Events](https://lowob.com/system/growth/events/) [Conversion optimization](https://lowob.com/system/growth/conversion-optimization/)
 

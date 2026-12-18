@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Function: Strategy
 
@@ -271,7 +271,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Meta help: About Meta One Premium plans](https://www.meta.com/help/artificial-intelligence/1864308977565149/)
 - Press and third parties, attributed in the text: [TechCrunch on the $100 Pro tier](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/), [The New Stack on Pro 500](https://thenewstack.io/openai-halves-200-plan/), [The New Stack on shared ChatGPT and Codex limits](https://thenewstack.io/openai-chatgpt-codex-shared-limits/), [TechRepublic on shared usage limits](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/), [The New Stack on The X Subscription](https://thenewstack.io/x-subscription-cursor-pricing/), [The New Stack on Muse Code](https://thenewstack.io/muse-code-sdk-pricing/), [Roborhythms on Grok weekly limits](https://www.roborhythms.com/grok-weekly-usage-limits/) and [on legacy SuperGrok prices](https://www.roborhythms.com/is-supergrok-worth-it/), SmartScope and ToolColumn (relaying Meta help text), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

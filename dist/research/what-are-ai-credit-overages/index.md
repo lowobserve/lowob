@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-are-ai-credit-overages/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
@@ -204,7 +204,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Braintrust: Pricing](https://www.braintrust.dev/pricing)
 - [Langfuse: Pricing](https://langfuse.com/pricing)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

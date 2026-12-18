@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-build-a-channel-economics-sheet-before-signing-resellers/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-10
 Function: Distribution
 

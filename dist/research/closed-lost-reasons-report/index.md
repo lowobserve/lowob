@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/closed-lost-reasons-report/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -279,7 +279,7 @@ Pull last quarter's closed-lost deals and run the count and value views side by 
 - [HubSpot Knowledge Base: Create custom single-object reports](https://knowledge.hubspot.com/reports/create-custom-single-object-reports) (updated Aug 1, 2026)
 - [HubSpot Community: Changing field type for Closed Lost Reason](https://community.hubspot.com/t/changing-field-type-for-closed-lost-reason/113407) (third-party, user posts July 31 and August 1, 2024)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

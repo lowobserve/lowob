@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-ctv-test-a-midmarket-brand-can-evaluate/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-09
 Function: Distribution
 

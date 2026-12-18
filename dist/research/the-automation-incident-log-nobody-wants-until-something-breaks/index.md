@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-automation-incident-log-nobody-wants-until-something-breaks/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Function: Synapse
 

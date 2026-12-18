@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-an-ai-regulatory-sandbox/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Strategy
@@ -221,7 +221,7 @@ Write your one-sentence regulatory question today. If you're in UK financial ser
 - [Utah Office of AI Policy: agreements](https://commerce.utah.gov/ai/agreements/)
 - [AI Verify Foundation: Global AI Assurance Sandbox](https://aiverifyfoundation.sg/ai-assurance/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

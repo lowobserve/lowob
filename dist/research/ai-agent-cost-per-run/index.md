@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-agent-cost-per-run/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -253,7 +253,7 @@ Pick your highest-volume agent, add a run ID and an outcome field this week, and
 - [AWS: Amazon Bedrock cost management best practices](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html) (as of December 10, 2026)
 - [OpenTelemetry: GenAI metrics page](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-metrics/) (states it has moved to the semantic-conventions-genai repository; checked December 13, 2026)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

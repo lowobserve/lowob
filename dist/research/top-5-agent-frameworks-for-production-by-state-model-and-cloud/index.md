@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-19
 Updated: 2026-12-14
 Function: Strategy

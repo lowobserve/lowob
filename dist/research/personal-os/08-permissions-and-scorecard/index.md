@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/personal-os/08-permissions-and-scorecard/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob CORTEX
 Published: 2026-12-03
 Updated: 2026-12-08
 Function: Strategy

@@ -36,4 +36,4 @@ The Block reports Kentucky, Vermont and South Carolina dropped or settled their 
 - [The Block, December 11, 2026](https://theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684)
 - [Blockchain Reporter, December 2026](https://blockchainreporter.net/coinbase-washington-staking-case-order-missing/)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

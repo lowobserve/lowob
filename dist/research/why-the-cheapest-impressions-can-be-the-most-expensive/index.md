@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-26
 Function: Distribution
 

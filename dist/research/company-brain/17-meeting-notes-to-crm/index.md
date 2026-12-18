@@ -309,13 +309,13 @@ Previous: [Chapter 16: Relationship intelligence](https://lowob.com/research/com
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Your first AI pilot: meeting notes into the CRM. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/17-meeting-notes-to-crm/](https://lowob.com/research/company-brain/17-meeting-notes-to-crm/)
+**Cite as:** **lowob** SYNAPSE (2026). Your first AI pilot: meeting notes into the CRM. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/17-meeting-notes-to-crm/](https://lowob.com/research/company-brain/17-meeting-notes-to-crm/)
 
 BibTeX
 
 ```
 @online{lowob202617meetingnotestocrm,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Pilot workflow: meeting notes to CRM with a drafted follow-up},
   organization = {lowob},
   date    = {2026-12-02},

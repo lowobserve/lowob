@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lowob-top-picks-2027-web3/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Updated: 2026-12-14
 Function: Top picks
@@ -166,7 +166,7 @@ Build a free shortlist for your web3 stack in the [stack builder](https://lowob.
 - [Discord: Nitro](https://discord.com/nitro)
 - [Luma: Pricing](https://luma.com/pricing)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

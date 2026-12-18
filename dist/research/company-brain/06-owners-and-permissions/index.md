@@ -315,13 +315,13 @@ Previous: [Chapter 5: Inventory every tool](https://lowob.com/research/company-b
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Who owns each tool, and who can see what. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/06-owners-and-permissions/](https://lowob.com/research/company-brain/06-owners-and-permissions/)
+**Cite as:** **lowob** SYNAPSE (2026). Who owns each tool, and who can see what. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/06-owners-and-permissions/](https://lowob.com/research/company-brain/06-owners-and-permissions/)
 
 BibTeX
 
 ```
 @online{lowob202606ownersandpermissions,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Owners and permissions: who owns each tool, and who can see what},
   organization = {lowob},
   date    = {2026-12-02},

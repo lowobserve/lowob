@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-user-story-before-the-token-story/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-05
 Updated: 2026-12-08
 Function: Strategy

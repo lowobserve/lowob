@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Bot, fake-lead and AI-agent traffic protection for paid marketing.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on CHEQ:** The pick for junk clicks and fake leads from paid search and social; CHEQ is sold by demo, its ClickCease brand self-serve with a trial.
 

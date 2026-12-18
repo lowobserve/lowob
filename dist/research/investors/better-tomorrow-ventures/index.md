@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/better-tomorrow-ventures/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -132,4 +132,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch: better tomorrow ventures closes 140m remains bullish on fintech](https://techcrunch.com/2025/10/01/better-tomorrow-ventures-closes-140m-remains-bullish-on-fintech)
 - [Better Tomorrow Ventures: partnerships](https://www.btv.vc/partnerships)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

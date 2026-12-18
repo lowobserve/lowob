@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lowob-top-picks-2027-customer-support/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Updated: 2026-12-14
 Function: Growth
@@ -192,7 +192,7 @@ Price your own volume in the free [community and CX benchmark](https://lowob.com
 - [Vapi: Pricing](https://vapi.ai/pricing)
 - [ElevenLabs: Agents pricing](https://elevenlabs.io/pricing/agents)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

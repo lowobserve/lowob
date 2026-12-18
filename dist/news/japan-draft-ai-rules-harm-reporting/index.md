@@ -38,7 +38,7 @@ There's no bill text yet, and the compute threshold that would define "high-perf
 - [Cabinet Office, working group draft summary, Nov 27, 2026 (Japanese)](https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf)
 - [Nikkei, Nov 27, 2026 (Japanese)](https://www.nikkei.com/article/DGXZQOUA278X70X21C26A1000000/)
 
-*Checked December 9, 2026. Sources updated December 9 to the Cabinet Office draft. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 9, 2026. Sources updated December 9 to the Cabinet Office draft. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

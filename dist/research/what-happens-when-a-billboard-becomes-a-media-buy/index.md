@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-happens-when-a-billboard-becomes-a-media-buy/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-24
 Function: Distribution
 

@@ -4,7 +4,7 @@ name: "Revenue"
 url: https://lowob.com/revenue/
 published: 2026-12-03
 updated: 2026-12-16
-author: Chris Wells
+author: lowob SYSTEM
 publisher: lowob
 summary: "Revenue in the lowob SYSTEM. lowob turns the interest you’ve built into pipeline, partnerships and signed deals, from outbound to the final negotiation."
 answer: "Revenue is the function in the lowob SYSTEM that turns interest into business. It builds pipeline, partnerships and signed deals, then hands Strategy commercial traction."
@@ -55,7 +55,7 @@ Revenue is the function in the **lowob** SYSTEM that turns interest into busines
 
 Turn attention into revenue. **lowob** turns the interest you’ve built into pipeline, partnerships and signed deals. It takes in audience reach and hands Strategy commercial traction.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** SYSTEM
 
 ### You’ll recognize these
 
@@ -139,7 +139,7 @@ Map how the buyer approves, define what each stage needs, and prepare trade-offs
 
 [Browse all](https://lowob.com/research/#revenue)
 
-By Chris Wells.
+By **lowob** SYSTEM.
 
 - [Qualification Frameworks Compared](https://lowob.com/research/qualification-frameworks-compared/): Revenue, 9 min, September 25, 2026.
 - [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/): Revenue, 9 min, October 12, 2026.

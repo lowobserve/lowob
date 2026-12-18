@@ -364,13 +364,13 @@ Previous: [Chapter 8: Ownership and exit](https://lowob.com/research/company-bra
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Ten questions to ask of every AI tool. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/09-tool-scorecard/](https://lowob.com/research/company-brain/09-tool-scorecard/)
+**Cite as:** **lowob** SYNAPSE (2026). Ten questions to ask of every AI tool. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/09-tool-scorecard/](https://lowob.com/research/company-brain/09-tool-scorecard/)
 
 BibTeX
 
 ```
 @online{lowob202609toolscorecard,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {The ten-question scorecard for every AI tool},
   organization = {lowob},
   date    = {2026-12-02},

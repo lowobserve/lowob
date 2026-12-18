@@ -41,7 +41,7 @@ This is a vendor's proposal; no bill has been introduced. It lines up with the H
 
 - [GeekWire, Dec 8](https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/)
 
-*Checked December 8, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 8, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

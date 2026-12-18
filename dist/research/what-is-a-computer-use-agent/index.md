@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-computer-use-agent/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-26
 Updated: 2026-12-08
 Function: Strategy

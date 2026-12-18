@@ -39,7 +39,7 @@ Reports say ten banks joined at launch; that couldn't be confirmed from the HKMA
 
 - [LeapRate, Nov 25](https://www.leaprate.com/institutional/hong-kongs-hkma-launches-on-chain-settlement-platform-for-debt-securities/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

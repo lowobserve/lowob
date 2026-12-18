@@ -384,13 +384,13 @@ Sort your current tools into the four boxes using the worksheet. Then read [Chap
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Keep, buy, configure or build: every part of your AI stack. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/03-keep-buy-configure-build/](https://lowob.com/research/company-brain/03-keep-buy-configure-build/)
+**Cite as:** **lowob** SYNAPSE (2026). Keep, buy, configure or build: every part of your AI stack. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/03-keep-buy-configure-build/](https://lowob.com/research/company-brain/03-keep-buy-configure-build/)
 
 BibTeX
 
 ```
 @online{lowob202603keepbuyconfigurebuild,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Keep, buy, configure or build: deciding every part of your AI stack},
   organization = {lowob},
   date    = {2026-12-02},

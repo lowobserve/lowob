@@ -37,7 +37,7 @@ Topic
 
 Showing 9 of 9 research articles.
 
-[AnalysisBy **Chris Wells** · 16 November 2026
+[AnalysisBy **lowob** RESEARCH · 16 November 2026
 
 ## AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates
 

@@ -321,13 +321,13 @@ Previous: [Chapter 18: The community and support queue](https://lowob.com/resear
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Signals from outside: knowing when to call. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/19-outside-signals/](https://lowob.com/research/company-brain/19-outside-signals/)
+**Cite as:** **lowob** SYNAPSE (2026). Signals from outside: knowing when to call. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/19-outside-signals/](https://lowob.com/research/company-brain/19-outside-signals/)
 
 BibTeX
 
 ```
 @online{lowob202619outsidesignals,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Signals from outside: feeding market events into your company brain},
   organization = {lowob},
   date    = {2026-12-02},

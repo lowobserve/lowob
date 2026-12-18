@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Google's enterprise DSP for display, video, YouTube, audio and connected TV.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Google Display & Video 360:** Google's enterprise DSP, best for advertisers already in Google Marketing Platform; sales-led, with no published pricing or minimum.
 

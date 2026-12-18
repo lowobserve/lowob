@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-incrementality-test-guide/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -191,7 +191,7 @@ This week, export 90 days of demo requests by state and plot two random halves a
 - [Google Ads Help: Comparing lift types](https://support.google.com/google-ads/answer/14097991)
 - [LinkedIn Marketing Solutions: Ads testing](https://business.linkedin.com/advertise/ads/testing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

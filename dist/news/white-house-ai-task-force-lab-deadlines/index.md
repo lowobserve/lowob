@@ -41,7 +41,7 @@ The "critical areas" the labs' internal controls must monitor haven't been defin
 
 - [GazeWire, Dec 4, citing Semafor](https://gazewire.com/technology-innovation/ai-and-automation/white-house-ai-task-force-sets-first-compliance-deadlines-for-frontier-labs)
 
-*Checked December 5, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 5, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

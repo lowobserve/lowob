@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/reviewer-minutes-per-useful-decision/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-28
 Updated: 2026-12-14
 Function: Strategy

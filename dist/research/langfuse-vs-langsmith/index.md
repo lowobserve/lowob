@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/langfuse-vs-langsmith/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-12
 Function: Strategy
@@ -204,7 +204,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [LangChain: new controls for sensitive data in traces](https://langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith)
 - [UsagePricing: LangSmith reprice, July 21, 2026](https://www.usagepricing.com/blueprint/activity/langsmith-2026-07-21-lcu-lsu-reprice)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

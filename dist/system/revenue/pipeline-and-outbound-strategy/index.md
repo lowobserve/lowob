@@ -126,14 +126,14 @@ Timing and relevance: reaching accounts when something changed, with a reason sp
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Qualification Frameworks Compared
 Revenue, 9 min, 25 September 2026](https://lowob.com/research/qualification-frameworks-compared/)[What Is Pipeline Coverage?
 Revenue, 5 min, 3 August 2026](https://lowob.com/research/what-is-pipeline-coverage/)[Cold Outreach Works Better With a Real Reason to Talk
 Revenue, 8 min, 28 May 2026](https://lowob.com/research/signal-based-outbound/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Business development](https://lowob.com/system/revenue/business-development/) [Account strategy](https://lowob.com/system/revenue/account-strategy/)
 

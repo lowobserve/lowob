@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-raise-for-an-emerging-tech-company/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-08
 Updated: 2026-12-08
 Function: Strategy

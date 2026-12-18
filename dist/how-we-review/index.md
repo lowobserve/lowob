@@ -15,13 +15,13 @@ METHOD / **lowob**
 
 How **lowob** chooses its **lowob** SYNAPSE and **lowob** CORTEX picks, how pricing is shown, and how often reviews are updated.
 
-Updated 10 December 2026 · By Chris Wells
+Updated 10 December 2026 · By **lowob** RESEARCH
 
 01
 
 ## How picks are chosen
 
-Every **lowob** SYNAPSE and **lowob** CORTEX review is editorial. Picks are made by **lowob**, not by vendors, and each review is written by Chris Wells.
+Every **lowob** SYNAPSE and **lowob** CORTEX review is editorial. Picks are made by **lowob**, not by vendors, and each review is written and checked by **lowob**.
 
 **lowob SYNAPSE (business tools).** Every pick needs a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap.
 

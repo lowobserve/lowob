@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-stablecoin/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -195,7 +195,7 @@ Pick the one stablecoin your product depends on most and pull its latest reserve
 - [Decrypt: Coinbase takes 50% share of Circle's residual USDC reserve revenue (April 1, 2025)](https://decrypt.co/312757/coinbase-circles-residual-usdc-reserve-revenue-sharing-filing)
 - [KuCoin: Circle renews USDC revenue-sharing agreement with Coinbase through 2029 (August 10, 2026)](https://www.kucoin.com/blog/circle-renews-usdc-revenue-sharing-agreement-with-coinbase-through-2029)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

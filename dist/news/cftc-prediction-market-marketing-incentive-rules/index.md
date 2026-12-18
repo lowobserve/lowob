@@ -33,7 +33,7 @@ If your growth plan for a prediction market or derivatives app leans on bonuses,
 
 - [CFTC press release, Dec 3](https://www.cftc.gov/PressRoom/PressReleases/9333-26)
 
-*Checked December 5, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 5, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

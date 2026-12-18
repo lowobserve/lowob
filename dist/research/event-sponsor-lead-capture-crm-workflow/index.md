@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -93,7 +93,7 @@ Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/rese
 
 - [Cvent lead export documentation](https://support.cvent.com/s/communityarticle/Exporting-Your-Leads-Post-Event)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

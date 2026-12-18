@@ -345,13 +345,13 @@ Score your five layers with the worksheet above. Then read [Chapter 3: keep, buy
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). The four layers of a company brain. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/02-the-four-layers/](https://lowob.com/research/company-brain/02-the-four-layers/)
+**Cite as:** **lowob** SYNAPSE (2026). The four layers of a company brain. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/02-the-four-layers/](https://lowob.com/research/company-brain/02-the-four-layers/)
 
 BibTeX
 
 ```
 @online{lowob202602thefourlayers,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {The four layers of a company brain: record, reasoning, connections, actions},
   organization = {lowob},
   date    = {2026-12-02},

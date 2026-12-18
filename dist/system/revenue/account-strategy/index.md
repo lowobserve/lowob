@@ -130,14 +130,14 @@ Yes; our free account plan template has the structure and a worked example.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Account Planning for the Top Twenty
 Revenue, 9 min, 29 October 2026](https://lowob.com/research/account-planning-for-the-top-twenty/)[Account Plan Template: One Page, With a Filled-In Example
 Revenue, 10 min](https://lowob.com/research/account-plan-template/)[Renewals and Expansion
 Revenue, 9 min, 12 October 2026](https://lowob.com/research/renewals-and-expansion/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Business development](https://lowob.com/system/revenue/business-development/) [Pipeline and outbound strategy](https://lowob.com/system/revenue/pipeline-and-outbound-strategy/)
 

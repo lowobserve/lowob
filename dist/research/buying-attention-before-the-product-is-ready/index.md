@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/buying-attention-before-the-product-is-ready/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-22
 Function: Strategy
 

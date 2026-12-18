@@ -128,14 +128,14 @@ Yes. The method is the same: judge sources on who stays, not who arrives.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Demand Generation Economics
 Growth, 9 min, 4 August 2026](https://lowob.com/research/demand-generation-economics/)[What Is CAC Payback?
 Revenue, 5 min, 16 July 2026](https://lowob.com/research/what-is-cac-payback/)[When to Count Repeat Purchases in Your Acquisition Budget
 Growth, 4 min](https://lowob.com/research/repeat-purchase-acquisition-budget/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Growth strategy](https://lowob.com/system/growth/growth-strategy/) [Content strategy](https://lowob.com/system/growth/content-strategy/)
 

@@ -334,13 +334,13 @@ Previous: [Chapter 15: The actions layer](https://lowob.com/research/company-bra
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Knowing when to reach out: relationship intelligence. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/16-relationship-intelligence/](https://lowob.com/research/company-brain/16-relationship-intelligence/)
+**Cite as:** **lowob** SYNAPSE (2026). Knowing when to reach out: relationship intelligence. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/16-relationship-intelligence/](https://lowob.com/research/company-brain/16-relationship-intelligence/)
 
 BibTeX
 
 ```
 @online{lowob202616relationshipintelligen,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {The first module: relationship intelligence},
   organization = {lowob},
   date    = {2026-12-02},

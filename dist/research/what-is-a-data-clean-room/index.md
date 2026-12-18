@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-data-clean-room/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Distribution
@@ -191,7 +191,7 @@ Ask your biggest media partner which clean room they use and what your match rat
 - [Google Ads Data Hub: Privacy checks](https://developers.google.com/ads-data-hub/guides/privacy-checks)
 - [Amazon Ads: Amazon Marketing Cloud](https://advertising.amazon.com/solutions/products/amazon-marketing-cloud)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

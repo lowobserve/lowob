@@ -131,7 +131,7 @@ Score your three highest-impact AI use cases against the four tiers this week. F
 - [OCC Bulletin 2026-13: Model Risk Management: Revised Guidance (Apr 17, 2026)](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html)
 - [Wiley: Executive Order 14434 rebrands AI as Super Intelligence](https://www.wiley.law/alert-Executive-Order-Rebrands-AI-as-Super-Intelligence-and-Signals-Potential-Federal-Legislative-Changes)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

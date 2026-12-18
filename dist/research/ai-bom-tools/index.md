@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-bom-tools/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -241,7 +241,7 @@ Run one free scanner against your main AI repo this week and send the file to wh
 - [Wiz blog: AI Security Posture Management](https://wiz.io/blog/ai-security-posture-management)
 - [Morgan Lewis: CISA and G7 partners release minimum elements for AI SBOMs](https://www.morganlewis.com/pubs/2026/06/us-cisa-g7-partners-in-europe-and-asia-release-minimum-elements-for-ai-software-bills-of-materials)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

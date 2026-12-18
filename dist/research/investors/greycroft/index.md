@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/greycroft/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -129,4 +129,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch, growth fund, 2017](https://techcrunch.com/2017/02/09/greycroft-announces-250-million-growth-fund)
 - [TechCrunch, two funds, 2020](https://techcrunch.com/2020/10/06/greycroft-has-rounded-up-678-million-in-capital-across-two-new-funds)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

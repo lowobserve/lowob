@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ecommerce-retail-events-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-08
 Updated: 2026-12-13
 Function: Growth

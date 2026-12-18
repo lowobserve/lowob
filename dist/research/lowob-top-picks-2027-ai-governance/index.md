@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lowob-top-picks-2027-ai-governance/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Updated: 2026-12-14
 Function: Strategy
@@ -226,7 +226,7 @@ Run your stack through the free [stack builder](https://lowob.com/synapse/stack/
 - [Salesforce: Signs definitive agreement to acquire m3ter (editor's note: completed Jul 1, 2026)](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-m3ter/)
 - [Gibson Dunn: EU AI Act omnibus agreement (May 27, 2026)](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

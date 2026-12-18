@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/best-llm-gateways/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Revenue
@@ -370,7 +370,7 @@ Open your gateway config today and search for "fallback". If sensitive calls can
 - [Azure: API Management pricing](https://azure.microsoft.com/en-us/pricing/details/api-management/)
 - [AWS: Amazon Bedrock AgentCore pricing](https://aws.amazon.com/bedrock/agentcore/pricing/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

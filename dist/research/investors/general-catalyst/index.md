@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/general-catalyst/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -130,4 +130,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Fierce Healthcare: HATCo closes Summa Health acquisition](https://www.fiercehealthcare.com/providers/general-catalysts-hatco-closes-500m-acquisition-summa-health)
 - [CEO quarterly review](https://hemant-taneja.com)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

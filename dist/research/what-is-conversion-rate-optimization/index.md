@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-conversion-rate-optimization/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-05
 Updated: 2026-12-08
 Function: Growth

@@ -36,7 +36,7 @@ The governors' message is that states want to keep a say, so a single federal la
 - [National Governors Association, Nov 22](https://www.nga.org/news/press-releases/governors-call-for-ai-action/)
 - [Al Jazeera, Nov 24](https://www.aljazeera.com/news/2026/11/24/un-chief-calls-for-world-to-agree-on-ai-oversight-within-a-year)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

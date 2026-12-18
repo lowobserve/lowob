@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-turn-expert-interviews-into-buyer-proof/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-08
 Function: Growth
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-transformation/04-the-people-question/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-09
 Function: Strategy
 

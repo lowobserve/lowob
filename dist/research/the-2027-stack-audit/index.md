@@ -10,10 +10,10 @@ signature: true
 download: /downloads/lowob-2027-stack-audit.pdf
 primary_query: "ai stack audit"
 secondary_queries: ["how to audit ai tools", "enterprise brain", "build vs buy ai 2027", "ai tool audit checklist", "company brain"]
-author: Chris Wells
+author: lowob RESEARCH
 status: ready
 aiAssisted: true
-reviewedBy: "Chris Wells"
+reviewedBy: "lowob RESEARCH"
 reviewedOn: "2026-12-01"
 published: 2026-12-01
 dataAsOf: 2026-12-01
@@ -25,7 +25,7 @@ charts: [/assets/research/charts/the-2027-stack-audit-1.svg]
 
 # The 2027 Stack Audit: How to Audit Your Tools and Own Your Company's Memory
 
-*Published 1 December 2026 · Next review: June 2027 · By Chris Wells*
+*Published 1 December 2026 · Next review: June 2027 · By **lowob** RESEARCH*
 
 <!-- Render snippets/stack-audit-download-panel.html here. The blockquote below is the text-only fallback. -->
 > **Free: The 2027 Stack Audit workbook.** The seven audit tables, the scorecard and a 90-day plan. [Fill it in online](/research/the-2027-stack-audit/workbook/), where scores add up for you, or [download the fillable PDF](/downloads/lowob-2027-stack-audit.pdf) (15 pages).

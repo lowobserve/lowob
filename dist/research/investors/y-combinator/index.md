@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/y-combinator/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -133,4 +133,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Startup School](https://startupschool.org)
 - [YC newsletter](https://www.ycombinator.com/subscribe)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/creative-refresh-calendar-small-catalog/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -93,7 +93,7 @@ Related: [Brand vs performance marketing](https://lowob.com/research/brand-vs-pe
 - [Amazon Ads case study](https://advertising.amazon.com/library/case-studies/mam-and-remazing)
 - [Strategyzer test card](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

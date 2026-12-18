@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/per-resolution-vs-per-outcome-pricing/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-14
 Function: Revenue

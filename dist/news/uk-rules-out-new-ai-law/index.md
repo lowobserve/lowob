@@ -38,7 +38,7 @@ If you sell AI in the UK, the rules that apply are the sector ones already in fo
 
 - [Crypto Briefing, Dec 6, on the BBC interview](https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/)
 
-*Checked December 7, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 7, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

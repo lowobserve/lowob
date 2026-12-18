@@ -4,7 +4,7 @@ name: "lowob REACH"
 url: https://lowob.com/reach/
 published: ""
 updated: 2026-12-16
-author: Chris Wells
+author: lowob REACH
 publisher: lowob
 summary: "lowob REACH runs your ad platforms and media buying against goals set in a goals audit. From $1,000 a month; ad spend paid by you, directly. Free first call."
 answer: "lowob REACH runs your ad platforms and media buying against goals you set together. The budget moves each month toward what works."
@@ -220,7 +220,7 @@ Chris Wells leads strategy and the goals audit on every account, with specialist
 
 Yes. A launch, a raise or an event can be quoted on its own.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** REACH
 
 <a id="book"></a>
 

@@ -33,7 +33,7 @@ If you rent GPUs or run mining, power costs in new hosting contracts are likely 
 
 - [Bitcoin Magazine, Dec 4, citing the White House fact sheet](https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs)
 
-*Checked December 6, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 6, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

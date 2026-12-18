@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-an-ai-risk-review-looks-like-before-the-board-meeting/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-03
 Function: Strategy
 

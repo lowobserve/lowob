@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-context-graph/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-13
 Function: Strategy
@@ -249,7 +249,7 @@ This week, write down your last five discount or refund exceptions with the appr
 - [RelationalAI: Relational knowledge graphs (legacy documentation)](https://rel.relational.ai/rel/concepts/relational-knowledge-graphs)
 - [Google (Amit Singhal): Introducing the Knowledge Graph, May 16, 2012](https://blog.google/products/search/introducing-knowledge-graph-things-not/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

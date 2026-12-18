@@ -126,14 +126,14 @@ Ask for audience data and past results, then start small.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Partner Channel Design
 Distribution, 9 min, 28 August 2026](https://lowob.com/research/partner-channel-design/)[How to Test Audience Fit With a Niche Newsletter Sponsorship
 Distribution, 3 min](https://lowob.com/research/niche-newsletter-audience-fit-test/)[How Publisher Distribution Deals and AI Licenses Fit Together
 Revenue, 3 min](https://lowob.com/research/publisher-distribution-ai-license-rights-map/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Programmatic advertising and media buying](https://lowob.com/system/distribution/programmatic-advertising-and-media-buying/) [Platform and creator distribution](https://lowob.com/system/distribution/platform-and-creator-distribution/)
 

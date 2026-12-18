@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/stablecoin-distribution/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -214,7 +214,7 @@ List the 10 platforms that hold your target users and write down the slot you'd 
 - [Paradigm: GENIUS Act tracker](https://paradigm.xyz/genius)
 - [MAS: consultation on legislative amendments for the stablecoin framework, Sep 1, 2026](https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

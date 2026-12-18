@@ -130,14 +130,14 @@ It depends on the platform; our self-serve DSP comparison lists minimums.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Campaign Testing That Reaches a Decision
 Growth, 9 min, 14 August 2026](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)[You're Buying Media and You Don't Trust the Numbers. You're Right Not To.
 Distribution, 7 min, 2 June 2026](https://lowob.com/research/programmatic-media-numbers-you-can-trust/)[Self-Serve vs Managed Desk vs Agency: Who Runs Your Media?
 Distribution, 7 min, 16 February 2026](https://lowob.com/research/self-serve-vs-managed-media/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/) [Platform and creator distribution](https://lowob.com/system/distribution/platform-and-creator-distribution/)
 

@@ -4,7 +4,7 @@ name: "lowob VOICE"
 url: https://lowob.com/voice/
 published: ""
 updated: 2026-12-16
-author: Chris Wells
+author: lowob VOICE
 publisher: lowob
 summary: "lowob VOICE earns press with pitching and deliverables agreed in writing, AI search visibility, founder voice and the right rooms. From $2,000 a month."
 answer: "lowob VOICE earns press coverage, builds founder voice and gets you into the right rooms. It is for companies whose buyers look for proof from someone other than you."
@@ -216,7 +216,7 @@ Yes. Rooms and events can be booked on their own, quoted per event.
 
 If a specialist partner delivers part of the work, **lowob** names them in your scope before you sign, along with how **lowob** is paid.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** VOICE
 
 <a id="book"></a>
 

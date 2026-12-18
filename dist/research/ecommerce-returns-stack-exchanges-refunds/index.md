@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ecommerce-returns-stack-exchanges-refunds/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -94,7 +94,7 @@ Related: [What is customer churn?](https://lowob.com/research/what-is-customer-c
 - [NRF and Happy Returns, 2025 Retail Returns Landscape](https://cdn.nrf.com/research/2025-retail-returns-landscape)
 - [Shopify order management](https://help.shopify.com/en/manual/fulfillment/managing-orders)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/vector-databases-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Strategy
@@ -166,7 +166,7 @@ Run 100 real queries with their filters against pgvector this week and write dow
 
 - [Supabase docs: choosing your compute add-on for vector workloads (checked December 14, 2026)](https://supabase.com/docs/guides/ai/choosing-compute-addon)
 
-*Prices and licenses checked December 14, 2026; other details November 28, 2026. Written by Chris Wells, **lowob**.*
+*Prices and licenses checked December 14, 2026; other details November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

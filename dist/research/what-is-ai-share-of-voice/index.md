@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-ai-share-of-voice/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -197,7 +197,7 @@ Write your 30-prompt set today and run it once in ChatGPT by hand. Then read AI 
 - [Search Engine Land: AI recommendation lists rarely repeat, study](https://searchengineland.com/ai-recommendation-lists-rarely-repeat-study-468076)
 - [SparkToro: Office Hours, can you actually track AI visibility? (May 7, 2026)](https://sparktoro.com/blog/office-hours-can-you-actually-track-ai-visibility/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

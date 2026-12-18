@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-the-model-context-protocol/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-15
 Updated: 2026-12-13
 Function: Strategy

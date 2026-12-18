@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/publisher-revenue-diversification-without-inventing-five-new-products/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-13
 Function: Revenue
 

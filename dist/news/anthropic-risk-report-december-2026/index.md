@@ -37,4 +37,4 @@ Governance owners running an [AI center of excellence](https://lowob.com/researc
 - [Anthropic, "AI R&D Risk Update," December 10, 2026](https://www.anthropic.com/dec-2026-aird-risk-update). CONFIRMED, read December 13, 2026.
 - [Anthropic, "Alignment Risk Update: December 2026," December 10, 2026](https://www.anthropic.com/dec-2026-alignment-risk-update). CONFIRMED, read December 13, 2026.
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

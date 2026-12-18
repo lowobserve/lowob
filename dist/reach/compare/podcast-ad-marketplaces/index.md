@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Acast, Spotify Advertising and Podbean: minimums, CPMs, targeting, self-serve and a worked $5,000 test.
 
 Comparison · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **The short answer:** all three sell podcast ads self-serve for a few hundred dollars. [Podbean](https://lowob.com/reach/vendors/podbean/) starts at $200 and is the only one that publishes what a budget buys. [Spotify](https://lowob.com/reach/vendors/spotify-advertising/) starts at 250 in local currency and reaches music and podcast listeners from one auction. [Acast](https://lowob.com/reach/vendors/acast/) has the broadest independent catalog (140,000+ shows). Its self-serve tier starts at $250 or $500, depending on which Acast page you read, and it's the only one of the three with a clear route to host-read sponsorships, typically $10,000 to $15,000 through its sales team. All terms checked December 14, 2026.
 

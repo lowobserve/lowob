@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-marketing-mix-modeling/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-24
 Updated: 2026-12-14
 Function: Growth
@@ -334,7 +334,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [EMARKETER: Nearly half of US marketers plan to invest in MMM over the next year (October 10, 2025)](https://www.emarketer.com/content/nearly-half-of-us-marketers-plan-invest-mmm-over-next-year)
 - **lowob** simulation: 156 weeks of generated data, seeded script, bounded least-squares fit, 300-replicate residual bootstrap, run December 13, 2026
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

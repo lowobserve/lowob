@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/renewal-season/10-ai-site-builders/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-09
 Updated: 2026-12-13
 Function: Growth

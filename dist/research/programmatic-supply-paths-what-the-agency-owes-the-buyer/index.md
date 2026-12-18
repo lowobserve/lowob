@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-09
 Function: Distribution
 

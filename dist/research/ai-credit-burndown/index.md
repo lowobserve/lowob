@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-credit-burndown/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -282,7 +282,7 @@ Pull last month's usage from each AI vendor and start the burndown table this we
 - [HubSpot Knowledge Base: Understand HubSpot Credits and billing (updated Nov 12, 2026)](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
 - [GitHub: GitHub Copilot is moving to usage-based billing (Apr 27, 2026)](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

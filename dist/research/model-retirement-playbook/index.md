@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/model-retirement-playbook/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
@@ -103,7 +103,7 @@ Check the [retirement calendar](https://lowob.com/research/ai-model-retirement-c
 - [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations)
 - [Anthropic model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

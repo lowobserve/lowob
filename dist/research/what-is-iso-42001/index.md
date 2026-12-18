@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-iso-42001/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-27
 Updated: 2026-12-08
 Function: Strategy

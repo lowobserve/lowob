@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/marketplace-seller-onboarding-build-vs-buy/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -92,7 +92,7 @@ Related: [Building the commercial system at every size](https://lowob.com/resear
 
 - [Stripe Connect hosted onboarding documentation](https://docs.stripe.com/connect/hosted-onboarding)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

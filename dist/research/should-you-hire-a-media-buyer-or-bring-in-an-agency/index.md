@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/should-you-hire-a-media-buyer-or-bring-in-an-agency/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-23
 Function: Strategy
 

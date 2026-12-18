@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/chatgpt-plans-explained/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -351,7 +351,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [OpenAI: API pricing](https://developers.openai.com/api/docs/pricing) (read Dec 12, 2026)
 - Press, attributed in the text: [The New Stack on shared ChatGPT and Codex limits (Nov 2, 2026)](https://thenewstack.io/openai-chatgpt-codex-shared-limits/), [TechRepublic on shared usage limits (Nov 27, 2026)](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/), [TechCrunch on the $100 Pro tier (Apr 9, 2026)](https://techcrunch.com/2026/04/09/chatgpt-pro-plan-100-month-codex/), [The New Stack on Pro 500 (Sep 29, 2026)](https://thenewstack.io/openai-halves-200-plan/), [Digital Trends on Pro 500 (Sep 29, 2026)](https://digitaltrends.com/computing/openai-wants-500-a-month-for-chatgpt), [TechRepublic on the Plus five-hour limit (Aug 26, 2026)](https://www.techrepublic.com/article/news-openai-five-hour-codex-limit-chatgpt-plus/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

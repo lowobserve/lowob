@@ -37,7 +37,7 @@ If you build AI music or creator tools, your users' earnings just changed.
 
 - [YouTube blog, Dec 4](https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/)
 
-*Checked December 7, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 7, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

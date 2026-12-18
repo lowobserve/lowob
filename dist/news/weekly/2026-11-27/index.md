@@ -6,7 +6,7 @@ Published: 2026-11-27 · Updated: 2026-12-08
 
 > Summary: Week of Nov 27, 2026: Google's Feb 1 Workspace rule, the FCA on agents that move money, OpenAI API shutdowns, and South Korea's crypto draft.
 
-*The groundcontrol by **lowob** BETA weekly · Issue 02 · Week of November 27, 2026 · By Chris Wells*
+*The groundcontrol by **lowob** BETA weekly · Issue 02 · Week of November 27, 2026 · By **lowob** NEWSDESK*
 
 > This is the web edition. Dates, prices and statuses are as of November 27, 2026. [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/) has the current version of every date.
 

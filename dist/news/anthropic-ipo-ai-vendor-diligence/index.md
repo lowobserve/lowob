@@ -45,7 +45,7 @@ Related: [How to choose an AI agent platform](https://lowob.com/research/how-to-
 - [SEC Anthropic prospectus filing](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/0001628280-26-074944-index.htm)
 - [Anthropic closing release](https://www.anthropic.com/news/ipo-close)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

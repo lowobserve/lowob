@@ -41,7 +41,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 - [OCC decision](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1370.pdf)
 - [Coinbase announcement](https://www.coinbase.com/en-gb/blog/coinbase-launches-national-trust-company-with-federally-regulated-institutional-grade-custody-offering)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

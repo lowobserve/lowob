@@ -31,7 +31,7 @@ It's a public example of a structure staff accepted: tokens for participation, e
 - [The Block, Nov 24](https://www.theblock.co/news/regulation/2026-11-24-sec-staff-gives-molecule-no-action-relief-scientific-research-tokens-446067)
 - [crypto.news, Nov 24](https://crypto.news/molecule-sec-no-action-letter-biotech-tokens/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

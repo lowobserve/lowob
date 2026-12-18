@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-marketing-report-that-gets-the-ceo-to-make-a-decision/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-04
 Function: Growth
 

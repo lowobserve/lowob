@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/multichannel-inventory-source-of-truth/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -94,7 +94,7 @@ Related: [Building the commercial system at every size](https://lowob.com/resear
 - [Shopify case study directory, Brownie](https://www.shopify.com/case-studies)
 - [Shopify order routing](https://help.shopify.com/en/manual/fulfillment/setup/order-routing)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

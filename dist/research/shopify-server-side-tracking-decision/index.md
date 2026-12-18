@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/shopify-server-side-tracking-decision/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -94,7 +94,7 @@ Related: [What is lead source attribution?](https://lowob.com/research/what-is-l
 - [Shopify pixels](https://help.shopify.com/en/manual/promoting-marketing/pixels)
 - [Google Analytics ecommerce events](https://developers.google.com/analytics/devguides/collection/ga4/ecommerce)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

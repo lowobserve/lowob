@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 A self-serve podcast ad marketplace where the advertiser sets a CPM bid.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Podbean Ads Marketplace:** The cheapest way to test podcast audio on niche shows, and the only marketplace here that publishes impression estimates by budget. Expect pre-recorded spots, not host-reads.
 

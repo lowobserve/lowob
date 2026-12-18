@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Pay-per-click product listings inside Amazon search results and product pages.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Amazon Sponsored Products:** The first retail media dollar for any brand that sells on Amazon. The $1 daily floor is real, so margin after fulfillment is the only gate that matters.
 

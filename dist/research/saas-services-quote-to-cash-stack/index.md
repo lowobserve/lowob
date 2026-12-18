@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/saas-services-quote-to-cash-stack/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -93,7 +93,7 @@ Related: [Pricing architecture for services firms](https://lowob.com/research/pr
 - [Stripe API documentation on invoice finalization](https://docs.stripe.com/api/invoices/finalize)
 - [Stripe Invoicing](https://docs.stripe.com/invoicing)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

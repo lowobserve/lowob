@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/synapse/for/agencies/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob SYNAPSE
 Published: 2026-12-14
 Updated: 2026-12-14
 
@@ -12,7 +12,7 @@ Twelve tools for the agency that scopes, produces and reports for many clients a
 
 Role guide · **lowob** SYNAPSE
 
-By Chris Wells · Published Dec 14, 2026
+By **lowob** SYNAPSE · Published Dec 14, 2026
 
 Prices checked December 14, 2026 · Next review: June 2027
 

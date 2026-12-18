@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/intent-data-vs-first-party-data/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-10
 Updated: 2026-12-08
 Function: Growth

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-20
 Function: Growth
 

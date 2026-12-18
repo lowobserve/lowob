@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/qbr-template/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -261,7 +261,7 @@ Copy the agenda table into your next QBR invite today and grade last quarter's g
 
 - [Gainsight: The Essential Guide to Quarterly Business Reviews (QBRs)](https://www.gainsight.com/essential-guide/quarterly-business-reviews-qbrs/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

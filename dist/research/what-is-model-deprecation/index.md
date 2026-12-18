@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-model-deprecation/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -96,7 +96,7 @@ Search your code for every model ID you call today. If you find more than one pl
 - [Anthropic model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 - [Inception wind-down notice](https://docs.inceptionlabs.ai/support/wind-down)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

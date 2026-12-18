@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-price-an-ai-product/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-14
 Function: Revenue
@@ -336,7 +336,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Google Workspace pricing (as of October 27, 2026)](https://workspace.google.com/pricing)
 - [Notion: Pricing](https://www.notion.com/pricing)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-marketing-statistics-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-09
 Function: Growth
@@ -253,7 +253,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Bain & Company: Raising the Odds on a Deal, Jun 19, 2026](https://www.bain.com/insights/raising-the-odds-on-a-deal-how-likelihood-to-buy-rewires-b2b-growth/)
 - [Demandbase: ChatGPT referrals to B2B websites nearly quadrupled, Aug 12, 2026](https://www.demandbase.com/press-release/chatgpt-b2b-referrals-growth/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

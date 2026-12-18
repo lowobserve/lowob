@@ -4,7 +4,7 @@ name: "lowob SYSTEM"
 url: https://lowob.com/system/
 published: 2026-12-03
 updated: 2026-12-16
-author: Chris Wells
+author: lowob SYSTEM
 publisher: lowob
 summary: "lowob runs strategy, growth, distribution and revenue as one commercial system, from plan to build to run. Every engagement starts with a free consultation."
 answer: "The lowob SYSTEM is how lowob runs commercial work: strategy, growth, distribution and revenue as four connected functions. Each one hands the next what it needs."
@@ -55,7 +55,7 @@ The **lowob** SYSTEM is how **lowob** runs commercial work: strategy, growth, di
 
 It’s how **lowob** runs commercial work: four connected functions, where each one hands the next what it needs. Every engagement is shaped to the problem in front of you, not picked from a menu.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** SYSTEM
 
 Plan
 

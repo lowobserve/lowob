@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/media-publishing-events-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-08
 Updated: 2026-12-13
 Function: Distribution
@@ -307,7 +307,7 @@ Pick the one or two events where your buyers will be, then decide what media goe
 
 Rankings are **lowob**'s judgment of who attends, whether business gets done there and what a small team pays to get value. No survey is behind them. Facts tagged to groundcontrol come from its event pages, which record the organizer page read on December 13, 2026.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

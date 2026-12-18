@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-community-web3-contribution-lessons/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -88,7 +88,7 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 
 - [Open Source Guides on building communities](https://opensource.guide/building-community/)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

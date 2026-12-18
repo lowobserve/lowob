@@ -33,7 +33,7 @@ Clouds and chip makers are buying the layer that makes inference cheaper. Expect
 
 - [Analytics Insight, Nov 24](https://www.analyticsinsight.net/news/amazon-acquires-israeli-startup-in-reported-usd-75-billion-deal-2)
 
-*Checked November 28, 2026. Event date corrected to November 24, 2026, the date of the source article, on December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Event date corrected to November 24, 2026, the date of the source article, on December 13, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

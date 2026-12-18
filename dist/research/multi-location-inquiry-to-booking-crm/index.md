@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/multi-location-inquiry-to-booking-crm/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -92,7 +92,7 @@ Related: [CRM vs CDP vs data warehouse](https://lowob.com/research/crm-vs-cdp-vs
 
 - [Mindbody case study, MVP Dance Fit](https://www.mindbodyonline.com/education/case-study/how-mvp-dance-fit-expanded-with-mindbody)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-makes-a-case-study-believable/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-21
 Updated: 2026-12-08
 Function: Revenue
@@ -206,7 +206,7 @@ Rewrite one existing case study with the before/after pattern this week and send
 - [Spiegel Research Center, Northwestern: Star ratings and review content (April 14, 2021)](https://spiegel.medill.northwestern.edu/?p=1962)
 - [Eisend: Two-sided advertising, a meta-analysis (2006)](https://data.zhenzhi.com/details/1/862192765)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

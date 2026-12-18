@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/field-services-inquiry-to-dispatch-stack/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -93,7 +93,7 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 - [Jobber case study, Frankie's Plumbing](https://www.getjobber.com/academy/plumbing/frankies-plumbing/)
 - [Jobber requests](https://help.getjobber.com/en/articles/request-basics/)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

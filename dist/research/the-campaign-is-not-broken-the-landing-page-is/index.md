@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-21
 Function: Growth
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-sales-statistics-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-09
 Function: Revenue
@@ -197,7 +197,7 @@ Put your own win rate, cycle length and contacts-per-deal next to the table abov
 - [Salesforce: State of Sales report announcement (February 3, 2026)](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/)
 - [6sense via Business Wire: BDR report (April 20, 2026)](https://www.businesswire.com/news/home/20260420728960/en/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

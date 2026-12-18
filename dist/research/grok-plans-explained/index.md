@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/grok-plans-explained/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -324,7 +324,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [SpaceXSI: consumer FAQ (dated May 12, 2025)](https://spacexsi.com/legal/faq)
 - Press and third parties, attributed in the text: [The New Stack on The X Subscription (Oct 13, 2026)](https://thenewstack.io/x-subscription-cursor-pricing/), [Business Today on SuperGrok Lite (Mar 26, 2026)](https://www.businesstoday.in/technology/story/xai-makes-grok-affordable-with-new-supergrok-lite-plan-check-price-and-what-it-offers-522462-2026-03-26), [Roborhythms on Grok pricing (updated Nov 27, 2026)](https://www.roborhythms.com/grok-pricing/) and [on weekly usage limits](https://www.roborhythms.com/grok-weekly-usage-limits/), [Enterprise DNA on SuperGrok Plus (Aug 2, 2026)](https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-02-xai-added-a-100-month-supergrok-plus-tier)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

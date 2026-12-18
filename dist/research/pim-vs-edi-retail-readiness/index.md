@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/pim-vs-edi-retail-readiness/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -94,7 +94,7 @@ Related: [Marketplace listings for B2B](https://lowob.com/research/marketplace-l
 - [Shopify B2B external integrations](https://help.shopify.com/en/manual/b2b/reports-and-automations/external-integrations)
 - [GS1 EDI standards](https://www.gs1.org/standards/edi)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

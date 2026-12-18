@@ -44,7 +44,7 @@ All three are in [groundcontrol by **lowob** BETA's deadlines list](https://lowo
 
 *Updated December 13, 2026: added that the Canada AI Compute Access Fund's current call is limited to Health and Life Sciences (ISED page, read December 13, 2026).*
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

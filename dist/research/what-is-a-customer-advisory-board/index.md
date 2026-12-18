@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-customer-advisory-board/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -194,7 +194,7 @@ Write the one-sentence purpose for your board and send it to the executive you'd
 - [Gainsight: 7 tips to run an effective customer advisory board (Puja Ramani, Jan 5, 2016)](https://www.gainsight.com/blog/7-tips-to-run-an-effective-customer-advisory-board/)
 - [TechCrunch: Customer advisory boards are a gold mine for startup brand champions (Yousuf Khan, Jan 29, 2021)](https://techcrunch.com/2021/01/29/customer-advisory-boards-are-a-gold-mine-for-startup-brand-champions)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

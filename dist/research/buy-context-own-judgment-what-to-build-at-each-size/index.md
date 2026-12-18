@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-20
 Updated: 2026-12-14
 Function: Strategy

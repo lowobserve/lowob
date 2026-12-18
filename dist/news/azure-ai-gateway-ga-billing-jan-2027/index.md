@@ -47,7 +47,7 @@ Linking a gateway to Foundry doesn't block direct Foundry calls. Per InfoQ, you 
 
 *Updated December 13, 2026: noted that Microsoft's post gives the 10,000 free requests as per gateway in its text and per subscription in its pricing footnote.*
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

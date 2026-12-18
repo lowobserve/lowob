@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-15
 Updated: 2026-12-08
 Function: Growth

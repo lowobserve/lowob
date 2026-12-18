@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/slow-ventures/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -124,4 +124,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Snail Mail newsletter](https://snailmail.slow.co/)
 - [Slow Ventures on YouTube](https://www.youtube.com/@Slow_Ventures)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

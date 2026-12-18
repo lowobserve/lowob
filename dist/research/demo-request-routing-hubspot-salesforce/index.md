@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/demo-request-routing-hubspot-salesforce/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -93,7 +93,7 @@ Related: [What is CRM data hygiene?](https://lowob.com/research/what-is-crm-data
 - [HubSpot case study, Kinsta](https://www.hubspot.com/case-studies/kinsta)
 - [HubSpot owner assignment and rotation](https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

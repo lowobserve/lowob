@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/personal-os-for-caring-for-an-aging-parent/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob CORTEX
 Published: 2026-12-08
 Function: Personal OS
 

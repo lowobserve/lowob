@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/eu-ai-act-after-the-omnibus/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -111,7 +111,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Orrick: 8 compliance changes](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes)
 - [National Law Review: Omnibus enters into force](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

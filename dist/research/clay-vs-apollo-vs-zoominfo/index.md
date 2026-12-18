@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/clay-vs-apollo-vs-zoominfo/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Revenue
@@ -180,7 +180,7 @@ Build your 200-contact truth set this week and run it through two tools. If you'
 - [GDPR Article 14: information where data is not obtained from the data subject](https://gdpr-info.eu/art-14-gdpr/)
 - [CalPrivacy: processing DROP requests](https://privacy.ca.gov/drop-for-data-brokers/process-drop-requests/)
 
-*Prices checked December 14, 2026; other details November 28, 2026. Written by Chris Wells, **lowob**.*
+*Prices checked December 14, 2026; other details November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

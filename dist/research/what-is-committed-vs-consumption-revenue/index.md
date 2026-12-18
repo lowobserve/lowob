@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-committed-vs-consumption-revenue/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -178,7 +178,7 @@ Split last month's revenue into the three buckets before your next board meeting
 - [Intel Capital: Your AI revenue is not recurrent (Jan 26, 2026)](https://www.intelcapital.com/your-ai-revenue-is-not-recurrent/)
 - [TechCrunch: How VCs and founders use inflated ARR to crown AI startups (May 22, 2026)](https://techcrunch.com/2026/05/22/how-vcs-and-founders-use-inflated-arr-to-kingmake-ai-startups/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

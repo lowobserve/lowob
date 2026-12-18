@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-much-ai-usage-do-you-get/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Function: Strategy
 
@@ -287,7 +287,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Roborhythms: Grok weekly usage limits (third-party)](https://www.roborhythms.com/grok-weekly-usage-limits/)
 - Gizmodo: Mike Pearl's Muse test (Sep 8, 2026, press)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

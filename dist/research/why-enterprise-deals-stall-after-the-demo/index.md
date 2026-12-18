@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/why-enterprise-deals-stall-after-the-demo/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-11
 Function: Revenue
 

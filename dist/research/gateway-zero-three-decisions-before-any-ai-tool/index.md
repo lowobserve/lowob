@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-22
 Updated: 2026-12-08
 Function: Strategy

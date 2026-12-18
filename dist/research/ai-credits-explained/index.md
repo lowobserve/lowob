@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-credits-explained/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-13
 Function: Revenue
@@ -244,7 +244,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Zendesk help center: About the automated resolutions platform (prior to resolution tiers)](https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents)
 - [eesel: Zendesk AI pricing (third-party)](https://www.eesel.ai/blog/zendesk-ai-pricing)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

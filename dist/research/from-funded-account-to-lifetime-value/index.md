@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/from-funded-account-to-lifetime-value/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-30
 Updated: 2026-12-14
 Function: Revenue

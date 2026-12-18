@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/native-advertising-and-sponsored-content/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-06
 Updated: 2026-12-08
 Function: Distribution
@@ -198,7 +198,7 @@ Pick the one newsletter or trade publication your best customer reads, request i
 - [Snopes: Partnership brief, Q3 2026](https://partners.snopes.com/rate-card-brief.html)
 - [INTA Daily News: 2026 rate card](https://www.inta.org/wp-content/uploads/public-files/perspectives/daily-news/2026-INTA-DAILY-RATE-CARD.pdf)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

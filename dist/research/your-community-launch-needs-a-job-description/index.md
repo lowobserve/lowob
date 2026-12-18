@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/your-community-launch-needs-a-job-description/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-07
 Function: Growth
 

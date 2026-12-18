@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-deal-desk/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-16
 Updated: 2026-12-08
 Function: Revenue
@@ -194,7 +194,7 @@ Copy the approval matrix into a doc this week, fill in your own bands and names,
 - [HubSpot Knowledge Base: set up quote approvals](https://knowledge.hubspot.com/quotes/set-up-quote-approvals)
 - [Salesforce Trailhead: Discover Advanced Approvals](https://trailhead.salesforce.com/content/learn/modules/advanced-approvals-for-admins/discover-advanced-approvals)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

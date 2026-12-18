@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-trade-must-clear-on-the-spot/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-20
 Updated: 2026-12-14
 Function: Strategy

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -191,7 +191,7 @@ Before you book any demo, read [CRM vs CDP vs data warehouse](https://lowob.com/
 - [RudderStack docs: introduction](https://www.rudderstack.com/docs/get-started/introduction/)
 - [rudder-server README on GitHub](https://github.com/rudderlabs/rudder-server)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

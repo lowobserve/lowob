@@ -38,4 +38,4 @@ On yield, The Block reports the FDIC followed the Act's narrow ban and did not a
 - [The Block, December 11, 2026](https://theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693)
 - [Duane Morris, December 10, 2026](https://blogs.duanemorris.com/bankinglaw/2026/12/10/fdic-finalizes-genius-act-rule-for-bank-subsidiary-stablecoin-issuers/)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

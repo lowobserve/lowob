@@ -322,13 +322,13 @@ Previous: [Chapter 24: Running it](https://lowob.com/research/company-brain/24-r
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). What a company brain costs, and your 90-day plan. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/25-cost-and-90-day-plan/](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/)
+**Cite as:** **lowob** SYNAPSE (2026). What a company brain costs, and your 90-day plan. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/25-cost-and-90-day-plan/](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/)
 
 BibTeX
 
 ```
 @online{lowob202625costand90dayplan,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {What it costs, how pricing changes, and your 90-day plan},
   organization = {lowob},
   date    = {2026-12-02},

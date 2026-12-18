@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/marketing-spend-not-getting-results/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Growth
 
@@ -219,7 +219,7 @@ Run tests four and six this week. If they pass and the money still isn't working
 - [Gartner: Awareness and conversion account for 62.6% of media spend, June 8, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-06-08-gartner-marketing-survey-finds-awareness-and-conversion-account-for-62-6-of-total-media-spend)
 - [Gartner: 2026 CMO Spend Survey, May 11, 2026](https://gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

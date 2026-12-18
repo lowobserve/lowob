@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/a-shared-commercial-dictionary-is-more-valuable-than-another-dashboard/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-14
 Function: Synapse
 

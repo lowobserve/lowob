@@ -313,13 +313,13 @@ Previous: [Chapter 21: Scored tasks](https://lowob.com/research/company-brain/21
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Switch AI models without rebuilding. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/22-model-gateway-and-mcp/](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/)
+**Cite as:** **lowob** SYNAPSE (2026). Switch AI models without rebuilding. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/22-model-gateway-and-mcp/](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/)
 
 BibTeX
 
 ```
 @online{lowob202622modelgatewayandmcp,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Models behind a gateway, tools on open standards},
   organization = {lowob},
   date    = {2026-12-02},

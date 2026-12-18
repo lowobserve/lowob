@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/settlement-pilot-launch-status/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -88,7 +88,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 
 - [TechNode on BTSE Bhutan's in-principle approval](https://technode.global/2026/05/14/virtual-asset-trading-firm-btse-bhutan-approved-for-financial-services-license-in-gelephu-mindfulness-city/)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

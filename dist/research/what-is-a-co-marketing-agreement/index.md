@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-co-marketing-agreement/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -226,7 +226,7 @@ Before your next partner campaign, fill in the template's lead model and attribu
 - [GDPR Article 26: Joint controllers](https://gdpr-info.eu/art-26-gdpr/)
 - [Salesforce: Partner Co-Marketing Agreement, version dated June 7, 2017](https://partners.salesforce.com/s/Partner_Co_Marketing_Agreement.pdf)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

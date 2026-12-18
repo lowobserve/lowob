@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-are-embeddings/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-23
 Updated: 2026-12-08
 Function: Strategy

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-vector-database/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-18
 Updated: 2026-12-14
 Function: Strategy

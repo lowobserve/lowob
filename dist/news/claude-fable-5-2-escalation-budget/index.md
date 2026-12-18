@@ -43,7 +43,7 @@ Related: [How much does an AI agent cost?](https://lowob.com/research/how-much-d
 - [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 - [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

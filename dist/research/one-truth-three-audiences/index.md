@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/one-truth-three-audiences/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-02-06
 Updated: 2026-12-14
 Function: Strategy

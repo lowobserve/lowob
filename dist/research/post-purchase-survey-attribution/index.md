@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/post-purchase-survey-attribution/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -89,7 +89,7 @@ Related: [Attribution vs incrementality](https://lowob.com/research/attribution-
 
 - [Shopify customer reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

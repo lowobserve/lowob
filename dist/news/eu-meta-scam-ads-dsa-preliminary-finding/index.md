@@ -33,7 +33,7 @@ If you advertise crypto, trading or other financial products on Meta in the EU, 
 
 - [European Commission press release, Dec 3](https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2670_en.pdf)
 
-*Checked December 7, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 7, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

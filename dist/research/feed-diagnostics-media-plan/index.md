@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/feed-diagnostics-media-plan/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -92,7 +92,7 @@ Related: [Programmatic media numbers you can trust](https://lowob.com/research/p
 
 - [Google Merchant Center product data specification](https://support.google.com/merchants/answer/7052112)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/turn-a-funding-database-into-a-buyer-timing-map/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-19
 Function: Groundcontrol
 

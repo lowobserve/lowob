@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-qbr-that-sells-the-renewal/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -185,7 +185,7 @@ Pick your next renewal and write slide one, the goal you agreed, today. If there
 - [Subscription Insider: 77% reevaluate AI vendors at least every six months (September 4, 2026)](https://www.subscriptioninsider.com/blog/survey-77-reevaluate-ai-vendors-at-least-every-six-months)
 - [TechCrunch: startup ARR is less secure than ever (September 3, 2026)](https://techcrunch.com/2026/09/03/startup-arr-is-less-secure-than-ever-new-research-shows/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

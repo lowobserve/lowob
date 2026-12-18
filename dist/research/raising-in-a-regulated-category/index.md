@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/raising-in-a-regulated-category/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-11
 Updated: 2026-12-14
 Function: Strategy

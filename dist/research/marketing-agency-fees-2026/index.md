@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/marketing-agency-fees-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-09
 Function: Distribution
@@ -229,7 +229,7 @@ Take your last three agency invoices and work out your effective fee in dollars 
 - [Idea Grove: how much does a B2B PR agency cost in 2026 (Aug 16, 2026)](https://www.ideagrove.com/blog/how-much-does-a-b2b-pr-agency-cost-in-2026)
 - [Credo: digital marketing agency hourly rates (pricing survey, updated Jul 21, 2022)](https://www.getcredo.com/guide/digital-marketing-industry-pricing-survey/digital-marketing-agency-hourly-rates/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

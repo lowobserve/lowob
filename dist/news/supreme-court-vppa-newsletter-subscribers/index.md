@@ -32,4 +32,4 @@ The Court decided only who counts as a consumer. Whether short clips are "simila
 - [Supreme Court of the United States, Salazar v. Paramount Global, No. 25-459, opinion (December 9, 2026)](https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf)
 - [Adweek, Supreme Court's Paramount Ruling Threatens "Wave" of Privacy Suits (December 11, 2026)](https://www.adweek.com/media/supreme-courts-paramount-ruling-threatens-wave-of-privacy-suits-for-retailers-brands-publishers/)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

@@ -134,14 +134,14 @@ Longer, with more people involved. Our B2B sales statistics page has the current
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Qualification Frameworks Compared
 Revenue, 9 min, 25 September 2026](https://lowob.com/research/qualification-frameworks-compared/)[B2B Sales Statistics for 2027 Planning: Cycle Length, Win Rates, Buying Groups and AI
 Revenue, 10 min](https://lowob.com/research/b2b-sales-statistics-2026/)[What Are Pipeline Stage Definitions?
 Revenue, 5 min, 8 July 2026](https://lowob.com/research/what-are-pipeline-stage-definitions/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Commercial negotiations](https://lowob.com/system/revenue/commercial-negotiations/) [Revenue architecture and monetization](https://lowob.com/system/revenue/revenue-architecture-and-monetization/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-false-premise-is-the-expensive-failure/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-02
 Updated: 2026-12-14
 Function: Strategy

@@ -4,7 +4,7 @@ name: "Distribution"
 url: https://lowob.com/distribution/
 published: 2026-12-03
 updated: 2026-12-16
-author: Chris Wells
+author: lowob SYSTEM
 publisher: lowob
 summary: "How a new company or product gets found: search (SEO), AI answers (AEO and GEO), press, publishers, partners, community and paid media, run as one plan."
 answer: "Distribution is how a new company or product gets found and talked about by the people who would buy it. lowob runs search, AI answers, press, publishers, partners, community and paid media as one plan, then hands Revenue audience reach."
@@ -57,7 +57,7 @@ It’s the work of deciding how the right buyers will come across you, then maki
 
 The plan says which channels matter for your buyers, which to do first, who does the work and how each will be judged. Paid media is one part, used to add reach once something works. **lowob** coordinates the partners and the buying infrastructure; it owns none of it. Distribution takes in visible demand and hands Revenue audience reach.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** SYSTEM
 
 ### You’ll recognize these
 
@@ -276,7 +276,7 @@ Agree one source for each number and the rules to stop, hold or scale before mor
 
 [Browse all](https://lowob.com/research/#distribution)
 
-By Chris Wells.
+By **lowob** SYSTEM.
 
 - [What Is Generative Engine Optimization (GEO)?](https://lowob.com/research/what-is-generative-engine-optimization/): Distribution, 5 min, November 29, 2026.
 - [Marketing in 2027 for AI and B2B Software](https://lowob.com/research/marketing-2027-ai-b2b-software/): Growth, 14 min, November 29, 2026.

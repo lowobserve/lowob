@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/why-ai-agent-projects-fail/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-09
 Function: Strategy

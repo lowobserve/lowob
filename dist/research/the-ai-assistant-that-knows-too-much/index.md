@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-ai-assistant-that-knows-too-much/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-02
 Function: Cortex
 

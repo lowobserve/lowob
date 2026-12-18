@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-sr-26-2/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-13
 Function: Strategy
@@ -337,7 +337,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 
 Not read for this update: the FDIC's own PDF copy of the guidance and the FDIC press release. The read of the guidance stopped inside Section VII on page 12, so any text after the vendor-customization paragraph is not reflected here.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

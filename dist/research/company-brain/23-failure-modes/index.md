@@ -327,13 +327,13 @@ Previous: [Chapter 22: Models behind a gateway](https://lowob.com/research/compa
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Nine ways company AI breaks, and the fix for each. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/23-failure-modes/](https://lowob.com/research/company-brain/23-failure-modes/)
+**Cite as:** **lowob** SYNAPSE (2026). Nine ways company AI breaks, and the fix for each. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/23-failure-modes/](https://lowob.com/research/company-brain/23-failure-modes/)
 
 BibTeX
 
 ```
 @online{lowob202623failuremodes,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {What breaks, and the safeguard for each},
   organization = {lowob},
   date    = {2026-12-02},

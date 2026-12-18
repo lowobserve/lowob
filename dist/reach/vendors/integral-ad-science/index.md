@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Verification and optimization for viewability, fraud, brand suitability and attention.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Integral Ad Science:** The main alternative or second measurer to DoubleVerify, built into DSPs such as DV360; pricing on request.
 

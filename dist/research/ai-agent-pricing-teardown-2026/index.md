@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-agent-pricing-teardown-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Revenue
@@ -217,7 +217,7 @@ Put your own pricing page in row 21 of this table this week and see where it's v
 - [Vapi: pricing](https://vapi.ai/pricing)
 - [ElevenLabs: ElevenAgents pricing](https://elevenlabs.io/pricing/agents)
 
-*Retell AI checked December 14, 2026; other rows November 28, 2026. Written by Chris Wells, **lowob**.*
+*Retell AI checked December 14, 2026; other rows November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

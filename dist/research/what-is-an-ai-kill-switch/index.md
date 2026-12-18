@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-an-ai-kill-switch/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-11
 Updated: 2026-12-08
 Function: Distribution

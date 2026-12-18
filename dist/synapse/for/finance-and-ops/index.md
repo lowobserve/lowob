@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/synapse/for/finance-and-ops/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob SYNAPSE
 Published: 2026-12-14
 Updated: 2026-12-14
 
@@ -12,7 +12,7 @@ Twelve tools for the team that bills, reconciles, reports and keeps the vendors 
 
 Role guide · **lowob** SYNAPSE
 
-By Chris Wells · Published Dec 14, 2026
+By **lowob** SYNAPSE · Published Dec 14, 2026
 
 Prices checked December 14, 2026 · Next review: June 2027
 

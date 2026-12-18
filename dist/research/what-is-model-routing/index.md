@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-model-routing/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Revenue
@@ -169,7 +169,7 @@ Price last week's traffic on two models this week. If the gap is big, build the 
 - [OpenRouter Docs: Auto Router](https://openrouter.ai/docs/guides/routing/routers/auto-router)
 - [Anthropic: Claude API pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

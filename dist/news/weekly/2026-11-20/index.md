@@ -6,7 +6,7 @@ Published: 2026-11-20 · Updated: 2026-12-08
 
 > Summary: Week of Nov 20, 2026: banks put AI agent risk on customers, two model price cuts, and January 18 becomes the US stablecoin date to plan around.
 
-*The groundcontrol by **lowob** BETA weekly · Issue 01 · Week of November 20, 2026 · By Chris Wells*
+*The groundcontrol by **lowob** BETA weekly · Issue 01 · Week of November 20, 2026 · By **lowob** NEWSDESK*
 
 > This is the web edition. Dates, prices and statuses are as of November 20, 2026. [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/) has the current version of every date.
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-20
 Updated: 2026-12-14
 Function: Strategy
@@ -269,7 +269,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Geekflare: 12 best MCP servers for financial data in 2026, updated November 17, 2026](https://geekflare.com/guides/best-financial-data-mcp-servers/)
 - Keep from the current version, with their existing links: FactSet Q3 call (Motley Fool, July 1, 2026); S&P Global Q2 (Nasdaq, July 28); LSEG H1 (MarketBeat, July 30); LSEG MCP page; Moody's Q2 (Nasdaq, July 22); Moody's and Anthropic (Business Wire, April 9); Moody's on AWS Marketplace (April 16); Bloomberg Enterprise MCP (IT Brief UK, October 13); Dun & Bradstreet and OpenAI (June 3); MSCI AI connectors (February 24); Verisk and Claude (May 5).
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

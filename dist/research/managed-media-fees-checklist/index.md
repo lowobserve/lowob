@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/managed-media-fees-checklist/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -92,7 +92,7 @@ Related: [How to read a media plan](https://lowob.com/research/how-to-read-a-med
 - [IAB on programmatic supply-chain transparency](https://www.iab.com/blog/the-supply-chain-is-under-scrutiny-transparency-is-critical-to-its-evolution/)
 - [Strategyzer test card](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

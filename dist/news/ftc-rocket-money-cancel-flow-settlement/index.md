@@ -33,4 +33,4 @@ The order runs for 20 years after entry. The state share includes $863,888.30 fo
 - [FTC complaint, No. 8:26-cv-05156-TDC](https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Complaint-RM.pdf)
 - [Proposed stipulated order](https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-ProposedOrderConsent-RM.pdf)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

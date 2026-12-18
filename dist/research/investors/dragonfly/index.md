@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/dragonfly/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -136,4 +136,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [State of Airdrops Report 2025](https://airdropreport2025.dragonfly.xyz)
 - [Dragonfly Crypto Compensation Report](https://dccr.dragonfly.xyz/report)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

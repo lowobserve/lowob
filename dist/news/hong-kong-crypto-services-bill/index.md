@@ -35,7 +35,7 @@ Hong Kong already licenses exchanges and stablecoin issuers. This covers almost 
 
 - [Hong Kong Government press release, Nov 20](https://www.info.gov.hk/gia/general/202611/20/P2026112000582.htm)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

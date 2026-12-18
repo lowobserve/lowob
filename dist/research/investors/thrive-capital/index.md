@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/thrive-capital/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -117,4 +117,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch: Thrive closes eighth fund, 2022](https://techcrunch.com/2022/02/17/new-yorks-thrive-capital-closes-its-eighth-fund-with-a-whopping-3-billion/)
 - [Announcing Thrive IX](https://medium.com/@thrivecapital/announcing-thrive-ix-60ee01645547)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/self-serve-vs-managed-media/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-02-16
 Updated: 2026-12-13
 Function: Distribution

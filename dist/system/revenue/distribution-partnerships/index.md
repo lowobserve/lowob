@@ -138,14 +138,14 @@ They move slowly and need compliance answers early; our research covers selling 
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Channel Conflict, and How to Manage It
 Distribution, 9 min, 21 September 2026](https://lowob.com/research/channel-conflict-and-how-to-manage-it/)[Integrators, OEMs and Channel Partners
 Distribution, 7 min, 25 August 2026](https://lowob.com/research/integrators-oems-and-channel-partners/)[How to Sell Into a Bank-Led Stablecoin Partnership
 Distribution, 4 min](https://lowob.com/research/sell-bank-led-stablecoin-partnership/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Strategic and channel partnerships](https://lowob.com/system/revenue/strategic-and-channel-partnerships/) [Ecosystem development](https://lowob.com/system/revenue/ecosystem-development/) [Sponsorship and commercial integrations](https://lowob.com/system/revenue/sponsorship-and-commercial-integrations/)
 

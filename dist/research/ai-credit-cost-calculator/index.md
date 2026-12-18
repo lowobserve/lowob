@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-credit-cost-calculator/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
@@ -206,7 +206,7 @@ Put last month's volume for your busiest AI task into the calculator for two ven
 - [HubSpot pricing: Customer Platform](https://www.hubspot.com/pricing/suite)
 - [Intercom Help: Fin outcomes and pricing](https://intercom.com/help/en/articles/8205718-fin-ai-agent-resolutions)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

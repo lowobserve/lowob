@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-minimum-commit/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -166,7 +166,7 @@ Pull your last three months of spend with your biggest AI vendor and calculate b
 - [OpenAI: API Scale Tier](https://openai.com/api-scale-tier/)
 - [OpenAI: API Reserved Tier](https://openai.com/api-reserved-tier/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

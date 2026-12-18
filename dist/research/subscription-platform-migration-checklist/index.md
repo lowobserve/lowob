@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/subscription-platform-migration-checklist/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -94,7 +94,7 @@ Related: [What is customer churn?](https://lowob.com/research/what-is-customer-c
 - [Recharge case study, BODi](https://getrecharge.com/case-studies/bodi-migrates-800000-subscriptions-to-recharge-as-part-of-landmark-shopify-replatform/)
 - [Shopify subscription apps](https://help.shopify.com/en/manual/products/purchase-options/subscriptions)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

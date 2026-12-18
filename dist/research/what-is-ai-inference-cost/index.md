@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-ai-inference-cost/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-16
 Updated: 2026-12-14
 Function: Revenue
@@ -289,7 +289,7 @@ Take your highest-volume AI task, count its tokens, and price it on two models f
 - [Anthropic engineering: the multi-agent research system, June 13, 2025](https://www.anthropic.com/engineering/multi-agent-research-system)
 - [Gartner: GenAI cost per resolution for customer service will exceed offshore human agent costs by 2030, January 26, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-01-26-gartner-predicts-genai-cost-per-resolution-for-customer-service-will-exceed-offshore-human-agent-costs-by-2030)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

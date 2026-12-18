@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-data-enrichment/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-05
 Updated: 2026-12-08
 Function: Revenue

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/lerer-hippeau/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -134,4 +134,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch, two funds, 2022](https://techcrunch.com/2022/09/20/lerer-hippeau-closes-230m-across-two-new-funds-ben-lerer-is-back)
 - [TechCrunch, follow-on fund, 2017](https://techcrunch.com/2017/06/09/lhv-select/amp/)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

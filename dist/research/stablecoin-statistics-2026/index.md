@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/stablecoin-statistics-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-09
 Function: Revenue
@@ -56,7 +56,7 @@ Why it matters: Glassnode reads redemptions as cash leaving crypto, and called r
 
 ## Who issues the stablecoins?
 
-![Horizontal bar chart of the top 10 stablecoins by supply on 16 November 2026: USDT $175.33B (60.7%), USDC $69.24B (24.0%), USDS $5.34B, USDe $4.87B, DAI $4.63B, USD1 $3.08B, RLUSD $2.79B, USDG $2.65B, PYUSD $2.60B, U $1.63B." 2. Schema: Article + Dataset (name "lowob stablecoin statistics 2026", temporalCoverage 2025-07-18/2026-11-16, creator Chris Wells / lowob, license as per site, distribution: CSV download at /data/stablecoin-statistics-2026.csv and JSON in /data/statistics.json, dateModified 2026-11-28). FAQPage from the 8 questions. 3. /data/statistics.json rows, one per stat, fields value, unit, date, source_url, page "stablecoin-statistics-2026](https://lowob.com/research/stablecoin-statistics-2026/lowob-stablecoin-supply-top10.svg)
+![Horizontal bar chart of the top 10 stablecoins by supply on 16 November 2026: USDT $175.33B (60.7%), USDC $69.24B (24.0%), USDS $5.34B, USDe $4.87B, DAI $4.63B, USD1 $3.08B, RLUSD $2.79B, USDG $2.65B, PYUSD $2.60B, U $1.63B." 2. Schema: Article + Dataset (name "lowob stablecoin statistics 2026", temporalCoverage 2025-07-18/2026-11-16, creator lowob RESEARCH, license as per site, distribution: CSV download at /data/stablecoin-statistics-2026.csv and JSON in /data/statistics.json, dateModified 2026-11-28). FAQPage from the 8 questions. 3. /data/statistics.json rows, one per stat, fields value, unit, date, source_url, page "stablecoin-statistics-2026](https://lowob.com/research/stablecoin-statistics-2026/lowob-stablecoin-supply-top10.svg)
 
 **Two issuers dominate: Tether (USDT) at 60.7% and Circle (USDC) at 24.0%, together 84.7% of supply on November 16, 2026.** No other stablecoin is above 2%.
 
@@ -200,7 +200,7 @@ Pick the one statistic your pitch or plan leans on, and replace it with the date
 - [FCA: cryptoasset regime policy statements, Jun 30, 2026](https://www.fca.org.uk/publications/policy-statements/cryptoasset-regime)
 - [EBA: asset-referenced and e-money tokens (MiCA)](https://eba.europa.eu/regulation-and-policy/asset-referenced-and-e-money-tokens-mica)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-test-a-new-segment-with-fifty-real-accounts/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-07
 Function: Growth
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/best-ai-coding-tools-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Updated: 2026-12-14
 Function: Strategy
@@ -273,7 +273,7 @@ Building a coding tool that belongs here? [Suggest it for review](https://lowob.
 - [Lovable: Pricing](https://lovable.dev/pricing)
 - [Bloomberg via Advisor Perspectives: SpaceX completes $60 billion Cursor acquisition (August 14, 2026)](https://www.advisorperspectives.com/articles/2026/08/14/spacex-completes-60-billion-cursor-acquisition?firm=bloomberg-news)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

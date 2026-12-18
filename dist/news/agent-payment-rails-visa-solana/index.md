@@ -37,7 +37,7 @@ Agents now have several ways to pay: x402 on AWS, Visa's wallet and Solana's too
 - [solana.ai](https://solana.ai/)
 - [crypto.news, Nov 23](https://crypto.news/solana-launches-solana-ai-platform-for-autonomous-ai-agents-and-payments/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

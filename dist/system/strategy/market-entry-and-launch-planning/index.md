@@ -134,14 +134,14 @@ One segment, one offer and a fixed time, with the result that would make you sto
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [First Customers in a Market That Doesn’t Exist Yet
 Revenue, 7 min, 19 August 2026](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)[A Launch Sequence for One Product and One Audience
 Strategy, 4 min](https://lowob.com/research/one-product-one-audience-launch-sequence/)[Marketplace Listings for B2B Sellers
 Distribution, 9 min, 7 September 2026](https://lowob.com/research/marketplace-listings-for-b2b/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Commercial strategy](https://lowob.com/system/strategy/commercial-strategy/) [Product-market definition](https://lowob.com/system/strategy/product-market-definition/) [Monetization](https://lowob.com/system/strategy/monetization/)
 

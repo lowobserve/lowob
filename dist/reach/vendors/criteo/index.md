@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Commerce media: sponsored products and retailer-data ads across hundreds of retailers from one platform.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Criteo:** The way to buy many retailers at once. Worth it when a brand is stocked across several retailers too small to run one by one; otherwise start on the retailer's own network.
 

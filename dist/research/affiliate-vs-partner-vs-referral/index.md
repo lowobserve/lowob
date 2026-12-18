@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/affiliate-vs-partner-vs-referral/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-03-20
 Updated: 2026-12-13
 Function: Distribution
@@ -355,7 +355,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Competition and Markets Authority (CMA): Social media endorsements, guidance for content creators (updated September 3, 2025)](https://www.gov.uk/government/publications/social-media-endorsements-guide-for-influencers/social-media-endorsements-being-transparent-with-your-followers)
 - [CMA: Online endorsements, guidance for brands and agencies (updated August 28, 2025)](https://www.gov.uk/government/publications/online-reviews-and-endorsements-advice-for-businesses/online-endorsements-being-open-and-honest-with-your-audience)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Self-serve audio and video ads on Spotify, reaching music and podcast listeners.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Spotify Advertising:** The easiest first step into streaming audio, reaching music and podcast listeners from one self-serve account. Separate music and podcast results before judging it.
 

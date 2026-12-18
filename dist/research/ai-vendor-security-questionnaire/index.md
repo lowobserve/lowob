@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-vendor-security-questionnaire/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -262,7 +262,7 @@ Answer questions 13, 14 and 33 in writing today. If any takes more than ten minu
 - [EU AI Act implementation timeline (artificialintelligenceact.eu)](https://artificialintelligenceact.eu/implementation-timeline/)
 - [OpenAI: enterprise privacy (example of published data terms)](https://openai.com/enterprise-privacy/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

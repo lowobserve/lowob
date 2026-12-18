@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-local-business-that-does-not-need-a-national-campaign/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-26
 Function: Growth
 

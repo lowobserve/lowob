@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-golden-record/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-02
 Updated: 2026-12-14
 Function: Revenue
@@ -312,7 +312,7 @@ Run the domain count on your accounts this week and write the number down. Then 
 - [Zingg: open source entity resolution](https://www.zingg.ai/)
 - [Glean: How do you build a context graph?](https://www.glean.com/blog/how-do-you-build-a-context-graph) (vendor writing about its own product)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

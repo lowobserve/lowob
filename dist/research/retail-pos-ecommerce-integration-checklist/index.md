@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/retail-pos-ecommerce-integration-checklist/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -94,7 +94,7 @@ Related: [Building the commercial system at every size](https://lowob.com/resear
 - [Shopify POS case study, Allbirds](https://www.shopify.com/ca/case-studies/allbirds)
 - [Shopify POS documentation](https://help.shopify.com/en/manual/sell-in-person)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

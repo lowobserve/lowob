@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/fintech-api-sandbox-to-paid-pilot/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -92,7 +92,7 @@ Related: [What is a buying committee?](https://lowob.com/research/what-is-a-buyi
 
 - [Plaid customer documentation on sandbox and production](https://support.plaid.com/hc/en-us/articles/16110110883479-How-are-Sandbox-Production-Trial-plan-and-Limited-Production-different)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -130,14 +130,14 @@ The role is set up to be handed over: the cadence, the decision record and the o
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [The Commercial Operating Rhythm: Weekly, Monthly, Quarterly
 Strategy, 10 min, 26 July 2026](https://lowob.com/research/the-commercial-operating-rhythm/)[Fractional CMO vs Agency vs Advisor: Which One You Need
 Strategy, 10 min](https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/)[The Ten Commercial Decisions Worth Recording
 Revenue, 10 min, 1 August 2026](https://lowob.com/research/the-commercial-decisions-worth-recording/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Market intelligence](https://lowob.com/system/strategy/market-intelligence/)
 

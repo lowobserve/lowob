@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-creative-budget-nobody-wants-to-fund/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-22
 Function: Growth
 

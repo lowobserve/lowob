@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/enterprise-brain-rfp-guide/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -135,7 +135,7 @@ Before you send an RFP, write five questions only your company's records can ans
 - [lowob: The enterprise brain is a record, not a mind](https://lowob.com/research/company-brain/13-capturing-reasoning/)
 - [lowob: The RFP nobody can answer yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

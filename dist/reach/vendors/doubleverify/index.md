@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Independent verification: was the ad viewable, seen by a person and placed somewhere suitable?
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on DoubleVerify:** The default independent verifier for display, video, social and CTV, now owned by Nielsen; pricing on request.
 

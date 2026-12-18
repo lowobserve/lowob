@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/fractional-cmo-vs-agency-vs-advisor/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Strategy
@@ -188,7 +188,7 @@ Answer step 1 of the decision tree in writing this week. For the wider set of op
 - [Clutch: digital marketing pricing guide (updated September 2026)](https://clutch.co/agencies/digital-marketing/pricing)
 - [Founder Institute: FAST Agreement, Version 3 (July 2026)](https://fi.co/fast)
 
-*Rates checked December 14, 2026; other details November 28, 2026. Written by Chris Wells, **lowob**.*
+*Rates checked December 14, 2026; other details November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

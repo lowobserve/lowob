@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/a-personal-os-that-survives-changing-jobs/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-17
 Function: Cortex
 
