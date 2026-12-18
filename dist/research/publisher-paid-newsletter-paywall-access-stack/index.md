@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/publisher-paid-newsletter-paywall-access-stack/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -93,7 +93,7 @@ Related: [What is customer churn?](https://lowob.com/research/what-is-customer-c
 - [The Browser subscription FAQ](https://thebrowser.com/who/)
 - [Ghost members](https://ghost.org/help/setup-members/)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

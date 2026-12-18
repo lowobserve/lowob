@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/synapse/for/founders/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob SYNAPSE
 Published: 2026-12-14
 Updated: 2026-12-14
 
@@ -12,7 +12,7 @@ Twelve tools for the founder who still sells, hires and ships, priced from dated
 
 Role guide · **lowob** SYNAPSE
 
-By Chris Wells · Published Dec 14, 2026
+By **lowob** SYNAPSE · Published Dec 14, 2026
 
 Prices checked December 14, 2026 · Next review: June 2027
 

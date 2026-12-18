@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-outcome-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-18
 Updated: 2026-12-13
 Function: Revenue
@@ -303,7 +303,7 @@ Pull last month's AI-resolved conversations and check 50 by hand. The share that
 - [Gartner press release, July 1, 2026: $234 billion at risk from agentic AI](https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence)
 - [Deloitte TMT Predictions 2026: SaaS and AI agents](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-model-risk-management/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-02
 Updated: 2026-12-13
 Function: Revenue
@@ -226,7 +226,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Bank of England PRA: SS1/23 Model risk management principles for banks (updated April 23, 2026)](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss)
 - [The IIA: The Three Lines Model, an update of the Three Lines of Defense](https://www.theiia.org/globalassets/documents/resources/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense-july-2020/three-lines-model-updated-english.pdf)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

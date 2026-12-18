@@ -4,7 +4,7 @@ name: "Growth"
 url: https://lowob.com/growth/
 published: 2026-12-03
 updated: 2026-12-16
-author: Chris Wells
+author: lowob SYSTEM
 publisher: lowob
 summary: "Growth in the lowob SYSTEM. lowob turns your positioning into content, campaigns, community and events that bring in buyers who are ready to talk."
 answer: "Growth is the function in the lowob SYSTEM that creates demand. It turns your positioning into content, campaigns, community and events, then hands Distribution visible demand."
@@ -55,7 +55,7 @@ Growth is the function in the **lowob** SYSTEM that creates demand. It turns you
 
 Make the strategy visible. **lowob** turns your positioning into content, campaigns, community and events that bring in buyers who are ready to talk. It takes in clear commercial direction and hands Distribution visible demand.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** SYSTEM
 
 ### You’ll recognize these
 
@@ -162,7 +162,7 @@ Agree one source for each number and the rules to stop, hold or scale before mor
 
 [Browse all](https://lowob.com/research/#growth)
 
-By Chris Wells.
+By **lowob** SYSTEM.
 
 - [Content With a Job](https://lowob.com/research/content-with-a-job/): Growth, 9 min, August 10, 2026.
 - [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/): Growth, 9 min, August 14, 2026.

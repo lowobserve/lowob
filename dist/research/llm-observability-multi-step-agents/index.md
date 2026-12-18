@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/llm-observability-multi-step-agents/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Function: Strategy
 
@@ -182,7 +182,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Datadog: Pricing](https://www.datadoghq.com/pricing/?product=llm-observability)
 - [Arize: Arize AX supports OpenTelemetry GenAI semantic conventions (August 11, 2026)](https://arize.com/blog/arize-ax-opentelemetry-genai-semantic-conventions/)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

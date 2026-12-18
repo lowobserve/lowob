@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-buying-committee/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-13
 Updated: 2026-12-08
 Function: Revenue
@@ -228,7 +228,7 @@ Run the five-deal role count from step 1 before your next pipeline meeting. For 
 - [6sense: 2025 B2B Buyer Experience Report](https://6sense.com/report/buyer-experience/)
 - [HG Insights: TrustRadius 2026 B2B Buying Disconnect report, July 15, 2026](https://hginsights.com/news/trustradius-2026-b2b-buying-disconnect-report-reveals-ai-has-changed-how-buyers-research-but-not-what-they-trust/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

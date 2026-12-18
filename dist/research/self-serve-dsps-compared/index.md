@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/self-serve-dsps-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Distribution
@@ -179,7 +179,7 @@ Email two platforms this week asking for a written fee breakdown and a sample do
 - [Gourmet Ads: DSP pricing (September 9, 2026)](https://www.gourmetads.com/articles/dsp-pricing/)
 - [ANA: Q1 2026 Programmatic Transparency Benchmark (May 27, 2026)](https://www.ana.net/content/show/id/pr-2026-05-programmatic)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-connected-tv-advertising/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-30
 Updated: 2026-12-08
 Function: Distribution
@@ -194,7 +194,7 @@ Before any CTV spend, record your cost per qualified opportunity on your best ch
 - [Digital Content Next: Can clean rooms tidy up transparency for streaming TV?](https://digitalcontentnext.org/blog/2026/06/01/can-clean-rooms-tidy-up-transparency-for-streaming-tv/)
 - [Roku Ads Manager: Ad policies](https://help.ads.roku.com/en/articles/7134032-ad-policies)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -8,7 +8,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Verdict: ChatGPT for one assistant connected to as much of your life as possible, if you'll review its memory; Gemini for households whose mail, calendar and files already live in Google, and the cheaper choice for a family.
 
-By Chris Wells · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
 
 ## The short answer
 

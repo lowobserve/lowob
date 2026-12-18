@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-an-ai-bill-of-materials/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-01
 Updated: 2026-12-14
 Function: Trust
@@ -409,7 +409,7 @@ All read on December 13, 2026.
 - [Morgan Lewis: US CISA, G7 partners in Europe and Asia release minimum elements for AI software bills of materials (June 16, 2026)](https://www.morganlewis.com/pubs/2026/06/us-cisa-g7-partners-in-europe-and-asia-release-minimum-elements-for-ai-software-bills-of-materials) (law firm commentary)
 - [Erfan, Ryan and Rahman: A Large-Scale Measurement of AI Bill of Materials Completeness in Hugging Face Models, arXiv:2607.17242](https://www.alphaxiv.org/abs/2607.17242.md) (preprint, read via the alphaXiv mirror)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

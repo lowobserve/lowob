@@ -128,14 +128,14 @@ Included. Activation is a conversion step like any other.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Campaign Testing That Reaches a Decision
 Growth, 9 min, 14 August 2026](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)[What Is Conversion Rate Optimization, and When to Do It
 Growth, 7 min, 5 June 2026](https://lowob.com/research/what-is-conversion-rate-optimization/)[What Is a Marketing Funnel? Stages, Metrics, B2B Benchmarks and How to Find the Leak
 Growth, 10 min, 18 May 2026](https://lowob.com/research/what-is-a-marketing-funnel/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Events](https://lowob.com/system/growth/events/) [Social and community](https://lowob.com/system/growth/social-and-community/)
 

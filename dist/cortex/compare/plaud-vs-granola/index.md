@@ -8,7 +8,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Verdict: Plaud NotePin when the conversations that matter happen in person; Granola when they happen on your own computer or phone, with no bot joining the call.
 
-By Chris Wells · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
 
 ## The short answer
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-15
 Function: Synapse
 

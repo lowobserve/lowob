@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/usage-based-billing-platforms/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Revenue
@@ -300,7 +300,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Zuora: Pricing](https://www.zuora.com/pricing/)
 - [Growth Unhinged: The state of B2B monetization in 2026 (May 13, 2026; sponsored by Metronome)](https://growthunhinged.com/p/the-state-of-b2b-monetization-in-2026)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

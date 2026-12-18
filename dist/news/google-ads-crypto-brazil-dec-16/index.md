@@ -37,7 +37,7 @@ Brazil becomes a paid search market for licensed crypto firms. Unlicensed firms 
 
 - [Google Ads policy update](https://support.google.com/adspolicy/answer/18990224)
 
-*Checked December 8, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 8, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -43,7 +43,7 @@ Related: [The build order for media and publishing](https://lowob.com/research/t
 - [Court press release](https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155en.pdf)
 - [IPTC NewsML-G2 guidelines](https://iptc.org/std/NewsML-G2/guidelines/)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

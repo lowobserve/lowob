@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-06
 Function: Growth
 

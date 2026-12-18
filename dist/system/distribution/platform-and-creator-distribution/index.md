@@ -138,14 +138,14 @@ Usually, once it’s adapted. A report can become threads, short video, a newsle
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Marketplace Listings for B2B Sellers
 Distribution, 9 min, 7 September 2026](https://lowob.com/research/marketplace-listings-for-b2b/)[Meta Said No. That Isn't the End of Your Distribution Plan.
 Distribution, 7 min, 21 April 2026](https://lowob.com/research/distribution-when-ad-platforms-restrict-you/)[When to Turn a Creator Relationship Into Recurring Distribution
 Distribution, 4 min](https://lowob.com/research/creator-recurring-distribution-renewal/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Programmatic advertising and media buying](https://lowob.com/system/distribution/programmatic-advertising-and-media-buying/) [Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/)
 

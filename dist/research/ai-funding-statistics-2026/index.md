@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-funding-statistics-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-09
 Function: Strategy
@@ -250,7 +250,7 @@ Before your next investor meeting, write down your stage's real market size from
 - [Anthropic: $65B Series H at $965B post-money (May 28, 2026)](https://www.anthropic.com/news/series-h)
 - [Anthropic: closing of initial public offering (Nov 20, 2026)](https://www.anthropic.com/news/ipo-close)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

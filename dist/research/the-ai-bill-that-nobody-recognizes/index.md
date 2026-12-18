@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-ai-bill-that-nobody-recognizes/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-27
 Function: Revenue
 

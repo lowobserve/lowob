@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/newsletter-sponsorship-rates/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Distribution
 
@@ -287,7 +287,7 @@ Weighing a newsletter against an event sponsorship? The [groundcontrol by **lowo
 - [Poynter: Advertise](https://www.poynter.org/advertise/), as of December 3, 2026
 - [SparkLoop Help: Setting your partner program CPA](https://help.sparkloop.app/en/articles/8958147-setting-your-partner-program-cpa), read December 13, 2026
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-real-world-asset-tokenization/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -180,7 +180,7 @@ Write a one-page buyer map this week: the 20 holders you'd want, where their mon
 - [Sidley: SEC staff unveils a playbook for tokenized securities (January 2026)](https://www.sidley.com/en/insights/newsupdates/2026/01/sec-staff-unveils-a-playbook-for-tokenized-securities)
 - [BlackRock press release via Nasdaq: BlackRock launches its first tokenized fund, BUIDL (March 20, 2024)](https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

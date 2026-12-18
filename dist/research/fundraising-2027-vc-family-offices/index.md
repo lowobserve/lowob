@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/fundraising-2027-vc-family-offices/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue

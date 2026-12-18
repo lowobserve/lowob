@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-explainability-adverse-action/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -265,7 +265,7 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 - [Lundberg and Lee: A Unified Approach to Interpreting Model Predictions (arXiv 1705.07874)](https://arxiv.org/abs/1705.07874)
 - [Ribeiro, Singh and Guestrin: Explaining the Predictions of Any Classifier (arXiv 1602.04938)](https://arxiv.org/abs/1602.04938)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

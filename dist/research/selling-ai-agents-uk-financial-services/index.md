@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/selling-ai-agents-uk-financial-services/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -187,7 +187,7 @@ Write your agent's activity map this week and take it to a UK regulatory lawyer.
 - [Bratby Law: when does an AI agent business need FCA authorisation?](https://bratby.law/ai-agent-fca-authorisation/) (secondary legal analysis)
 - [Freshfields: Agentic AI, the UK FCA sets out expectations for firms and providers](https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/agentic-ai-the-uk-fca-sets-out-expectations-for-firms-and-providers-102ob2g) (secondary)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

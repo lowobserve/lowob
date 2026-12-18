@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/running-a-growth-experiment-when-attribution-is-incomplete/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-08
 Function: Growth
 

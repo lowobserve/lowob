@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/build-a-read-only-money-brief-without-giving-ai-payment-authority/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-17
 Function: Cortex
 

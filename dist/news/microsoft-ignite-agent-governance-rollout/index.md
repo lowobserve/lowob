@@ -43,7 +43,7 @@ Related: [AI agent monitoring checklist](https://lowob.com/research/ai-agent-mon
 - [Microsoft Ignite Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news)
 - [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

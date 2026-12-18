@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-27
 Function: Revenue
 

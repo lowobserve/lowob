@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-do-you-know-if-your-ai-employee-is-doing-a-good-job/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Function: Synapse
 

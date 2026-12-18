@@ -130,14 +130,14 @@ Covered. Those need separate messages and timing for each audience, and we plan 
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Campaign Testing That Reaches a Decision
 Growth, 9 min, 14 August 2026](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)[A Launch Sequence for One Product and One Audience
 Strategy, 4 min](https://lowob.com/research/one-product-one-audience-launch-sequence/)[How to Buy Media Around a Product Launch Without Overpaying for Attention
 Growth, 4 min](https://lowob.com/research/buying-media-around-a-launch/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Campaign development](https://lowob.com/system/growth/campaign-development/) [Founder content](https://lowob.com/system/growth/founder-content/) [Newsletters and educational content](https://lowob.com/system/growth/newsletters-and-educational-content/)
 

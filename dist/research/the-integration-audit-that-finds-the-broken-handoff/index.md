@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-14
 Function: Synapse
 

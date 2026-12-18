@@ -8,7 +8,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Verdict: Otter for live transcription with a good free start and the cheapest annual Pro plan; Fireflies for a searchable archive of every call, with unlimited free transcription but small free storage.
 
-By Chris Wells · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
 
 ## The short answer
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-marketing-budget-benchmarks-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Growth
 
@@ -255,7 +255,7 @@ If the gap is large and nobody can explain it, [book **lowob** READ](https://low
 - [Forrester: 2027 Budget Planning Guides press release (July 15, 2026)](https://www.forrester.com/press-newsroom/forresters-2027-budget-planning-guides/)
 - [Forrester blog: Budget Planning 2027 for B2B marketing leaders (July 9, 2026)](https://www.forrester.com/blogs/budget-planning-2027-b2b-marketing-leaders-must-prioritize-focus-for-resilience/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

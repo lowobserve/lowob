@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-13
 Updated: 2026-12-14
 Function: Strategy
@@ -332,7 +332,7 @@ List every AI tool and AI feature your company uses, with one owner next to each
 - [ISO: ISO/IEC 42001:2023](https://www.iso.org/standard/42001)
 - [Future of Privacy Forum: The AI Act implementation timeline under the AI Omnibus, July 28, 2026, updated August 5, 2026](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -363,13 +363,13 @@ Previous: [Chapter 4: Stage 1 to stage 2](https://lowob.com/research/company-bra
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). How to find every AI tool, seat and hidden feature you pay for. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/05-tool-inventory/](https://lowob.com/research/company-brain/05-tool-inventory/)
+**Cite as:** **lowob** SYNAPSE (2026). How to find every AI tool, seat and hidden feature you pay for. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/05-tool-inventory/](https://lowob.com/research/company-brain/05-tool-inventory/)
 
 BibTeX
 
 ```
 @online{lowob202605toolinventory,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {How to inventory every tool, seat and hidden AI feature},
   organization = {lowob},
   date    = {2026-12-02},

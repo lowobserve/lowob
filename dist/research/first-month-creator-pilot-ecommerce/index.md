@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/first-month-creator-pilot-ecommerce/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -88,7 +88,7 @@ Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/rese
 
 - [FTC creator disclosure guidance](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-founder-who-has-to-explain-ai-margins-to-the-board/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Function: Revenue
 

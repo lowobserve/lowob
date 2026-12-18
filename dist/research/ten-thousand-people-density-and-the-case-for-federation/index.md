@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-19
 Updated: 2026-12-08
 Function: Strategy

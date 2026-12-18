@@ -42,7 +42,7 @@ Related: [How much does an AI agent cost?](https://lowob.com/research/how-much-d
 - [Accel](https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory)
 - [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

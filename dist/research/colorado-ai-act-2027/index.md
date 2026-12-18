@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/colorado-ai-act-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Strategy
@@ -191,7 +191,7 @@ January 1, 2027 sits alongside the other deadlines in [the 10 AI regulatory date
 
 *This page explains the law; it isn't legal advice.*
 
-*Rule status checked December 14, 2026 on the Department of Law's page; other sources November 28, 2026. Written by Chris Wells, **lowob**.*
+*Rule status checked December 14, 2026 on the Department of Law's page; other sources November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

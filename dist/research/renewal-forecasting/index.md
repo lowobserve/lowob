@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/renewal-forecasting/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -241,7 +241,7 @@ Pull next quarter's renewals into one list today, with an owner and a category a
 - [HubSpot Knowledge Base: Set up the forecast tool (updated September 9, 2026)](https://knowledge.hubspot.com/forecast/set-up-the-forecast-tool)
 - [HubSpot Knowledge Base: Set up and customize pipelines (updated October 22, 2026)](https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

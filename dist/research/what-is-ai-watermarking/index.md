@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-ai-watermarking/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Strategy
@@ -209,7 +209,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Morgan Lewis: new California AI disclosure rules become operative (Aug 2026)](https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative)
 - [Loeb & Loeb: China's AI labeling measures take effect September 1 (2025)](https://www.loeb.com/en/insights/publications/2025/03/chinas-ai-labeling-measures-and-mandatory-national-standards-take-effect-september-1)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

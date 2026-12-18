@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-choose-the-first-vertical-without-betting-the-company/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-04
 Function: Strategy
 

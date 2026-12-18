@@ -38,7 +38,7 @@ Korean users won't owe the tax for two more years. Venues and the firms that int
 
 - [CryptoSlate](https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/)
 
-*Checked December 5, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 5, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

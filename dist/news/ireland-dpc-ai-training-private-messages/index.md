@@ -41,7 +41,7 @@ The statement sets no deadline and no fine. Read it as a preview of where the DP
 
 - [Data Protection Commission statement, Dec 4](https://www.dataprotection.ie/en/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training)
 
-*Checked December 7, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 7, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

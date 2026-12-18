@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/portage/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -139,4 +139,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Portage: team](https://portageinvest.com/team)
 - [Portage announces $600 million final close of Ventures Fund IV (PR Newswire via Morningstar)](https://www.morningstar.com/news/pr-newswire/20260916ny48919/portage-announces-us600m-final-close-of-ventures-fund-iv)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

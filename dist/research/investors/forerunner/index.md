@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/forerunner/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -136,4 +136,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Fortune, $500 million fund, 2020](https://fortune.com/2020/07/21/kirsten-greens-forerunner-ventures-raises-a-new-500-million-fund-amid-the-pandemic/)
 - [Fortune, $1 billion raise, 2022](https://fortune.com/2022/09/08/forerunner-ventures-founder-kirsten-greens-1-billion-fund-aims-to-expand-the-definition-of-consumer-investing/)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

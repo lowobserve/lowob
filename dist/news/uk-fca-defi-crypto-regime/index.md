@@ -40,7 +40,7 @@ The authorization requirement for DeFi platforms and the retail routing ban are 
 - [FCA, CP26/36: Cryptoasset perimeter guidance](https://www.fca.org.uk/publications/consultation-papers/cp26-36-cryptoasset-perimeter-guidance)
 - [FCA, new cryptoasset regime: what you need to do](https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do)
 
-*Checked December 9, 2026. Sources updated December 9 to the FCA's own pages. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 9, 2026. Sources updated December 9 to the FCA's own pages. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-eu-ai-act-for-commercial-teams/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-23
 Updated: 2026-12-08
 Function: Strategy

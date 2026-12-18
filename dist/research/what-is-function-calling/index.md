@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-function-calling/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-05
 Updated: 2026-12-13
 Function: Systems
@@ -400,7 +400,7 @@ If you want your tools connected, scoped and logged without the trial and error,
 - [Model Context Protocol: Tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md)
 - [Patil et al.: The Berkeley Function Calling Leaderboard (BFCL), ICML 2025](https://proceedings.mlr.press/v267/patil25a.html)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

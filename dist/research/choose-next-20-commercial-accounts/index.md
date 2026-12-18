@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/choose-next-20-commercial-accounts/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -88,7 +88,7 @@ Related: [Building the commercial system at every size](https://lowob.com/resear
 
 - [SBA market and competitive research guidance](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-measure-ai-search-visibility/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Distribution
@@ -215,7 +215,7 @@ Write and run your 40-prompt baseline this week. To turn it into a single number
 - [OpenAI: overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots)
 - [Ahrefs: How to track and analyze AI traffic (updated May 31, 2026)](https://ahrefs.com/blog/track-analyze-ai-traffic)
 
-*Google guide citation updated December 14, 2026; other details last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Google guide citation updated December 14, 2026; other details last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

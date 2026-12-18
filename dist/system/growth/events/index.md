@@ -130,14 +130,14 @@ Within a few days, by a named owner, with the context from the meeting in the CR
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Events That Pay Back
 Distribution, 9 min, 13 September 2026](https://lowob.com/research/events-that-pay-back/)[How Event Organizers Turn Sponsor Scans Into Follow-Up They Can Report On
 Distribution, 3 min](https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/)[Top 10 applied-AI events, Nov 2026 to Jun 2027
 Distribution, 4 min, 26 October 2026](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Social and community](https://lowob.com/system/growth/social-and-community/) [Conversion optimization](https://lowob.com/system/growth/conversion-optimization/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/startup-investor-events-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-08
 Updated: 2026-12-13
 Function: Strategy
@@ -305,4 +305,4 @@ Rankings are **lowob**'s judgment of who attends, whether business gets done the
 - December 13, 2026: Rebuilt. Added two category walk-throughs with tests and a comparison table each, a "what changed" block, organizer-claimed sizes and published prices, "pick by situation" lines, a timeline chart, a data file and ItemList markup. Corrected TechCrunch Disrupt from "not announced" to December 6 to 8, 2027. Corrected SXSW to March 15 to 21, the organizer's current range. Ranks unchanged.
 - December 8, 2026: First published.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*

@@ -120,14 +120,14 @@ Targeting stays within each platform’s rules and your consent setup; we flag a
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Market Maps That Sales Actually Uses
 Strategy, 9 min, 20 July 2026](https://lowob.com/research/market-maps-that-sales-actually-uses/)[Segment Selection With Evidence
 Strategy, 9 min, 10 July 2026](https://lowob.com/research/segment-selection-with-evidence/)[How to Write an Ideal Customer Profile Sales Will Use
 Strategy, 8 min, 13 May 2026](https://lowob.com/research/how-to-write-an-icp/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Media strategy](https://lowob.com/system/distribution/media-strategy/) [CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/)
 

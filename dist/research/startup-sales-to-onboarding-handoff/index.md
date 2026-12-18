@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/startup-sales-to-onboarding-handoff/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -92,7 +92,7 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 
 - [Rocketlane case study, Graphite Connect](https://www.rocketlane.com/customers/how-graphite-reduced-onboarding-time-by-90-implementing-a-30k-client-in-just-26-hours)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

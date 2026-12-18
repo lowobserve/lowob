@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/affiliate-commission-rates/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Distribution
 
@@ -250,7 +250,7 @@ Compute your ceiling this week, then price a flat fee and a 12-month share at yo
 - [Walmart: Affiliate program](https://affiliates.walmart.com/), as of October 22, 2026
 - [Booking.com: Affiliate program](https://www.booking.com/affiliate-program/v2/index.html), as of December 13, 2026
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

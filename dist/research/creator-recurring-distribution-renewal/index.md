@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/creator-recurring-distribution-renewal/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -88,7 +88,7 @@ Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/rese
 
 - [Google Ads guidance on conversion lift and attribution](https://support.google.com/google-ads/answer/12003020)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

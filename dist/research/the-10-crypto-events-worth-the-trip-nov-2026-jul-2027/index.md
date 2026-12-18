@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-26
 Updated: 2026-12-14
 Function: Events
@@ -301,7 +301,7 @@ Running an event that belongs here, or changed your dates or prices? [Tell **low
 - [Stablecon](https://www.stablecon.com)
 - Dates for the other calendar events: the organizer page linked from each groundcontrol by **lowob** BETA event page, read December 13, 2026
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -35,4 +35,4 @@ The Council release does not say how long the transitional fee cap lasts. Both i
 - [TNW, December 10, 2026](https://thenextweb.com/news/eu-digital-euro-legal-framework-agreement)
 - [The Block, December 10, 2026](https://theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-01
 Updated: 2026-12-14
 Function: Growth

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-an-ai-impact-assessment/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-17
 Updated: 2026-12-08
 Function: Governance
@@ -207,7 +207,7 @@ Fill in the one-page template for one live AI use case this week. Then check you
 - [ICO: Examples of processing likely to result in high risk](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/examples-of-processing-likely-to-result-in-high-risk)
 - [NIST: AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

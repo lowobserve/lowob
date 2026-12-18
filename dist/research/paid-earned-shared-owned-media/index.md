@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/paid-earned-shared-owned-media/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-03-06
 Updated: 2026-12-08
 Function: Growth

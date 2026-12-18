@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/agent-account-record-exception-handoff/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -91,7 +91,7 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 
 - [NIST Generative AI Risk Management Profile](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.600-1.pdf)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

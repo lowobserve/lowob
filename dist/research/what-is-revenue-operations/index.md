@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-revenue-operations/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-16
 Updated: 2026-12-13
 Function: Revenue
@@ -283,7 +283,7 @@ This week, ask marketing, sales and finance separately for last quarter's new pi
 - [EHL: Revenue management (July 12, 2021, updated August 14, 2026)](https://insights.ehl.edu/revenue-management)
 - [HubSpot: Sales Hub pricing (checked December 13, 2026)](https://www.hubspot.com/pricing/sales)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

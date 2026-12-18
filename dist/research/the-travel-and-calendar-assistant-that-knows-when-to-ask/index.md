@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-travel-and-calendar-assistant-that-knows-when-to-ask/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-18
 Function: Cortex
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/openai-evals-alternatives/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Operations
@@ -194,7 +194,7 @@ Run the export today, before the API goes dark on November 30. Then read [LLM-as
 - [LangSmith pricing (LangChain)](https://www.langchain.com/pricing)
 - [Arize pricing (Phoenix and AX)](https://arize.com/pricing/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

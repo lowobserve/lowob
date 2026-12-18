@@ -37,7 +37,7 @@ In a sale or bankruptcy, your users' conversations can change hands. Regulators 
 
 - [Engadget, Dec 3](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/)
 
-*Checked December 4, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 4, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -41,7 +41,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 - [Ant International announcement via The Asian Banker](https://www.theasianbanker.com/press-releases/ant-international-launches-whale-orchestration-protocol-under-mas-bloom-initiative-to-connect-tokenised-money-market-funds-and-tokenised-deposits)
 - [BIS Annual Economic Report 2026](https://www.bis.org/publ/arpdf/ar2026e.pdf)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

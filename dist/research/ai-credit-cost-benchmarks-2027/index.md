@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-credit-cost-benchmarks-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Updated: 2026-12-13
 Function: Revenue
@@ -274,7 +274,7 @@ All read December 13, 2026, except the Salesforce Help article on conversation c
 - [Langfuse: Pricing](https://langfuse.com/pricing)
 - [Datadog: Agent Observability pricing](https://www.datadoghq.com/pricing/?product=llm-observability)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 
@@ -292,4 +292,4 @@ All read December 13, 2026, except the Salesforce Help article on conversation c
 
 ## How to cite this
 
-Wells, C. (2026). *AI Credit Cost Index, Q1 2027*. **lowob** RESEARCH. Published December 12, 2026, updated December 13, 2026. https://lowob.com/research/ai-credit-cost-benchmarks-2027/
+**lowob** RESEARCH (2026). *AI Credit Cost Index, Q1 2027*. **lowob** RESEARCH. Published December 12, 2026, updated December 13, 2026. https://lowob.com/research/ai-credit-cost-benchmarks-2027/

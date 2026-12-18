@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-agentic-commerce/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Revenue
@@ -192,7 +192,7 @@ Open your product feed this week and check that price, stock, shipping and retur
 - [Coinbase Developer Platform: x402](https://docs.cdp.coinbase.com/x402/welcome)
 - [Pinsent Masons Out-Law: what new rules for agentic AI payments could look like (Jul 8, 2026)](https://www.pinsentmasons.com/out-law/analysis/what-new-rules-agentic-ai-payments-look-like)
 
-*Instant Checkout status updated December 14, 2026; other details last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Instant Checkout status updated December 14, 2026; other details last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/developers-marketplaces-and-the-answer-engines/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-04-16
 Updated: 2026-12-14
 Function: Distribution

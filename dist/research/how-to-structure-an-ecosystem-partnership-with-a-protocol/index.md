@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-structure-an-ecosystem-partnership-with-a-protocol/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-13
 Function: Revenue
 

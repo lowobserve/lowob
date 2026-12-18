@@ -36,4 +36,4 @@ The conditions to benchmark are the 15% leverage ratio and the written agreement
 - [Affirm press release, December 10, 2026](https://investors.affirm.com/news-releases/news-release-details/affirm-receives-fdic-approval-establish-affirm-bank)
 - [Payments Dive, December 11, 2026](https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

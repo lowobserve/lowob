@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lowob-top-picks-2027-data-and-memory/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Updated: 2026-12-14
 Function: Strategy
@@ -195,7 +195,7 @@ List where your five most disputed numbers live today in the free [stack builder
 - [Firecrawl: Pricing](https://www.firecrawl.dev/pricing)
 - [Docling on GitHub](https://github.com/DS4SD/docling)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

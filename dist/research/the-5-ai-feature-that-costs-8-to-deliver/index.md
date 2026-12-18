@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-5-ai-feature-that-costs-8-to-deliver/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-28
 Function: Revenue
 

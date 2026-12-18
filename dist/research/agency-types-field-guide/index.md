@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/agency-types-field-guide/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-02-05
 Updated: 2026-12-08
 Function: Distribution
@@ -182,7 +182,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Gartner: 2025 CMO Spend Survey, May 12, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue)
 - [Gartner: 2026 CMO Spend Survey, May 11, 2026](https://gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

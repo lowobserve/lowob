@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ecommerce-repeat-orders-klaviyo-vs-sales/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -93,7 +93,7 @@ Related: [What is customer churn?](https://lowob.com/research/what-is-customer-c
 - [Klaviyo case study, Half Magic](https://www.klaviyo.com/customers/case-studies/half-magic)
 - [Klaviyo Shopify integration](https://help.klaviyo.com/hc/en-us/articles/115005080407)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

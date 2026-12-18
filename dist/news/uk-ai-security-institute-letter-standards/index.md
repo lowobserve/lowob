@@ -37,7 +37,7 @@ The standards will be voluntary and aimed at frontier labs. Buyers tend to borro
 
 - [UK AI Security Institute, letter to the Prime Minister (PDF)](https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf)
 
-*Checked December 2, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 2, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

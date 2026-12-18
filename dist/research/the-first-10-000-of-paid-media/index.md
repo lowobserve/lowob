@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-first-10-000-of-paid-media/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-20
 Function: Growth
 

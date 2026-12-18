@@ -37,7 +37,7 @@ If you sell AI support agents to large companies, your buyers need a working hum
 
 - [Quarles law firm summary](https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots)
 
-*Checked December 6, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 6, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

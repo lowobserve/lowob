@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-model-is-not-the-product/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-04-03
 Updated: 2026-12-08
 Function: Strategy

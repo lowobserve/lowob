@@ -319,13 +319,13 @@ Previous: [Chapter 10: The record layer](https://lowob.com/research/company-brai
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). One meaning for every number: shared definitions. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/11-shared-definitions/](https://lowob.com/research/company-brain/11-shared-definitions/)
+**Cite as:** **lowob** SYNAPSE (2026). One meaning for every number: shared definitions. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/11-shared-definitions/](https://lowob.com/research/company-brain/11-shared-definitions/)
 
 BibTeX
 
 ```
 @online{lowob202611shareddefinitions,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Shared definitions every tool and agent can read},
   organization = {lowob},
   date    = {2026-12-02},

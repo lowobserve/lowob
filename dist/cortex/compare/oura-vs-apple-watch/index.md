@@ -8,7 +8,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Verdict: Oura if it will be worn at night and the $69.99 yearly membership is acceptable; Apple Watch for iPhone users who want one device and no subscription. Both write to Apple Health, where an assistant should read.
 
-By Chris Wells · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
 
 ## The short answer
 

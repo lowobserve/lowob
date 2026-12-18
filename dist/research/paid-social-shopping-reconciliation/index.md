@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/paid-social-shopping-reconciliation/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -90,7 +90,7 @@ Related: [Attribution vs incrementality](https://lowob.com/research/attribution-
 - [Google Analytics ecommerce events](https://support.google.com/analytics/answer/12200568)
 - [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

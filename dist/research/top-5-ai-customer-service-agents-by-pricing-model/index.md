@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-22
 Updated: 2026-12-14
 Function: Revenue

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/why-two-departments-can-give-ai-two-different-answers/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-02
 Function: Synapse
 

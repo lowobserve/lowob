@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/product-usage-signals-enterprise-sales/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -93,7 +93,7 @@ Related: [What is a buying committee?](https://lowob.com/research/what-is-a-buyi
 - [Pocus case study, OpenPhone](https://www.pocus.com/blog/openphone-case-study)
 - [PostHog group analytics](https://posthog.com/docs/product-analytics/group-analytics)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

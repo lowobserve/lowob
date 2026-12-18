@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/enterprise-brain-vs-knowledge-base/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-08
 Function: Strategy

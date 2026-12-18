@@ -38,7 +38,7 @@ A license doesn't stop a regulator from halting an exchange or custodian overnig
 - [FMA notice (German)](https://www.fma.gv.at/fma-untersagt-kucoin-eu-exchange-gmbh-geschaftsbetrieb-wegen-vorkehrungen-zur-einhaltung-von-eu-sanktionsmassnahmen/)
 - [KuCoin EU statement, Dec 8](https://www.prnewswire.com/news-releases/kucoin-eu-refutes-fma-order-and-challenges-its-publication-302960441.html)
 
-*Checked December 8, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 8, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

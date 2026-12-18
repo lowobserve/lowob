@@ -41,7 +41,7 @@ Related: [Fintech go-to-market: trust and distribution](https://lowob.com/resear
 
 - [Mastercard](https://www.mastercard.com/us/en/news-and-trends/press/2026/november/Introducing-Mastercard-Accept.html)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

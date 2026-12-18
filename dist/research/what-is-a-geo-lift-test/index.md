@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-geo-lift-test/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -214,7 +214,7 @@ Pull 90 days of outcome data by region and run a power analysis before you commi
 - [Haus: Pricing](https://www.haus.io/pricing)
 - [Haus: Commuting Zones for holdout tests](https://haus.io/blog/run-cleaner-more-accurate-holdout-tests-with-haus-commuting-zones)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

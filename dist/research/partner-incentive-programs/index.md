@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/partner-incentive-programs/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Distribution
 
@@ -255,7 +255,7 @@ Planning partner meetings around a conference? The [groundcontrol by **lowob** B
 - [Incentive Research Foundation: Using Incentives to Drive Pipeline, 2026 Channel Incentive Report](https://theirf.org/wp-content/uploads/2026/04/1_2026-Channel-Incentive-Report.pdf) (read December 13, 2026)
 - [Forrester: Beyond MDF, blog post on partner incentives](https://www.forrester.com/blogs/beyond-mdf-partner-incentives-enter-a-new-era-of-strategic-investment/) (Kathy Contreras, September 22, 2026; analyst blog)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

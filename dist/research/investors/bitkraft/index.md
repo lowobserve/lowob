@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/bitkraft/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -129,4 +129,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [YourStory, GameRamp pre-seed](https://yourstory.com/2025/08/gameramp-funding-54m-pre-seed-round-bitkraft-ventures)
 - [Bitkraft on YouTube](https://www.youtube.com/channel/UCqEmviINQC7iVSQK3i0hXPg)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

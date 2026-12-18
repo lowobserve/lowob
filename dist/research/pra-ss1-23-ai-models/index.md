@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/pra-ss1-23-ai-models/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -237,7 +237,7 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 - [Federal Reserve: SR 26-2 attachment (PDF)](https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf)
 - [OCC Bulletin 2026-13: Model Risk Management, Revised Guidance](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

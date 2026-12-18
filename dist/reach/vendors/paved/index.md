@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 A newsletter sponsorship marketplace with a pay-per-click ad network attached.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Paved:** The best place to start a newsletter test: no fee, no minimum, and you choose the newsletters. Run the same offer in three before judging the channel.
 

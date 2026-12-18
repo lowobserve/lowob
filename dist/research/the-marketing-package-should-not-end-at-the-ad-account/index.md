@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-marketing-package-should-not-end-at-the-ad-account/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-26
 Function: Revenue
 

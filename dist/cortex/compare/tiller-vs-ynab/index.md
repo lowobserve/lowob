@@ -8,7 +8,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Verdict: Tiller for people who want their transactions in a spreadsheet they own, at $99 a year; YNAB for people who'll work a hands-on budget every week, at $109 a year.
 
-By Chris Wells · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
 
 This page is about systems for organizing money. For investments, taxes or debt, talk to a licensed professional.
 

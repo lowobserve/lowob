@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/ribbit-capital/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -121,4 +121,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch: in another good sign for fintech ribbit capital is raising a new 500m fund](https://techcrunch.com/2025/03/19/in-another-good-sign-for-fintech-ribbit-capital-is-raising-a-new-500m-fund)
 - [The Block: Ribbit Capital leads $23.6 million round for Crossmint](https://www.theblock.co/post/346863/ribbit-capital-leads-23-6-million-funding-round-for-enterprise-blockchain-platform-crossmint)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

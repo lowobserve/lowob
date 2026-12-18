@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lowob-top-picks-2027-ai-agents/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Updated: 2026-12-14
 Function: Strategy
@@ -235,7 +235,7 @@ Map these picks against the tools you already pay for in the free [stack builder
 - [AWS: Bedrock AgentCore pricing](https://aws.amazon.com/bedrock/agentcore/pricing/)
 - [IBM: watsonx Orchestrate pricing](https://www.ibm.com/products/watsonx-orchestrate/pricing)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

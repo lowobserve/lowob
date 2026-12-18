@@ -8,7 +8,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Verdict: ChatGPT Go at $8 a month is enough to start a personal OS on a budget; upgrade to Plus at $20 when daily use runs into Go's limits or you want the stronger models, the agent everywhere and no ads.
 
-By Chris Wells · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
 
 ## The short answer
 

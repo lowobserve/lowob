@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Function: Revenue
 
@@ -141,7 +141,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Microsoft Learn: Copilot Studio billing rates and management](https://learn.microsoft.com/microsoft-copilot-studio/requirements-messages-management)
 - [HubSpot Knowledge Base: Understand HubSpot Credits and billing](https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

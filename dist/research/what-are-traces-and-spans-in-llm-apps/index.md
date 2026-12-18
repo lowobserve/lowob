@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -221,7 +221,7 @@ Pick one agent, trace 100 real requests, and sort them by span count. The top fi
 - [Arize Phoenix README (GitHub)](https://raw.githubusercontent.com/Arize-ai/phoenix/main/README.md)
 - [Traceloop OpenLLMetry README (GitHub)](https://raw.githubusercontent.com/traceloop/openllmetry/main/README.md)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

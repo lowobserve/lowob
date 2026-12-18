@@ -44,7 +44,7 @@ The approval stored the allowed domains, but the check at request time only look
 - [The Hacker News, Dec 1](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html)
 - [Docker Sandboxes release notes](https://docs.docker.com/ai/sandboxes/release-notes)
 
-*Checked December 2, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 2, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

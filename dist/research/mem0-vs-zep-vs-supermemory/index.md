@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/mem0-vs-zep-vs-supermemory/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Strategy
@@ -184,7 +184,7 @@ Pick the one question your agent most often gets wrong, and test it on the match
 - [Supermemory pricing](https://supermemory.ai/pricing)
 - [Zhu et al.: SWE Context Bench, arXiv 2602.08316 (Feb 2026)](https://arxiv.org/abs/2602.08316)
 
-*Supermemory checked December 14, 2026; Mem0 and Zep November 28, 2026. Written by Chris Wells, **lowob**.*
+*Supermemory checked December 14, 2026; Mem0 and Zep November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

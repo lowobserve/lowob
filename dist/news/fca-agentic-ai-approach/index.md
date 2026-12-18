@@ -39,7 +39,7 @@ Separately, press reports say the FCA plans to bring DeFi front ends into its cr
 
 - [FCA: our approach to agentic AI](https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

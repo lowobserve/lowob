@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/tam-sam-som-calculator/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Strategy
@@ -211,7 +211,7 @@ Run your own segments through the calculator this week and compare the expected 
 
 - [Wing Venture Capital: Understanding TAM (and SAM and SOM)](https://docs.wing.vc/docs/product/understanding-tam-and-sam-and-som)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

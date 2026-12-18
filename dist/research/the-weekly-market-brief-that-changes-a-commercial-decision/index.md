@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-weekly-market-brief-that-changes-a-commercial-decision/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-20
 Function: Groundcontrol
 

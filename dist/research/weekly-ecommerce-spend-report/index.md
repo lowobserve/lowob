@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/weekly-ecommerce-spend-report/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -91,7 +91,7 @@ Related: [How to read a media plan](https://lowob.com/research/how-to-read-a-med
 
 - [Google Analytics campaign parameters](https://support.google.com/analytics/answer/10917952)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

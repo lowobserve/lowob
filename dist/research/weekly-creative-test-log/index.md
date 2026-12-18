@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/weekly-creative-test-log/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -94,7 +94,7 @@ Related: [Attribution vs incrementality](https://lowob.com/research/attribution-
 - [Google Ads experiments](https://support.google.com/google-ads/answer/10682377)
 - [Google Analytics campaign parameters](https://support.google.com/analytics/answer/10917952)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

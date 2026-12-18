@@ -44,7 +44,7 @@ Related: [Programmatic media numbers you can trust](https://lowob.com/research/p
 - [Amazon Ads announcement](https://advertising.amazon.com/library/news/amazon-ads-chat-gpt-advertising-integration)
 - [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

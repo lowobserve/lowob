@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-customer-journey-after-the-first-advertisement/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-05
 Function: Growth
 

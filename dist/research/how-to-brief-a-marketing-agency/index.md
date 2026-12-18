@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-brief-a-marketing-agency/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Growth
 
@@ -234,7 +234,7 @@ Take the next brief you're about to send and check it against the field table: o
 - [IPA: Briefing an agency, best practice guide (February 21, 2013, not reviewed)](https://ipa.co.uk/document/briefing-an-agency-best-practice-guide)
 - WFA study of 69 multinationals, as reported by VideoWeek and Marketing-Interactive (September to October 2026) and cited on [How to write a marketing RFP](https://lowob.com/research/marketing-rfp-template/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

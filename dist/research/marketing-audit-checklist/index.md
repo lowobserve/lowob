@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/marketing-audit-checklist/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -143,7 +143,7 @@ Run section 5 yourself this week. If more than a fifth of spend can't be tied to
 
 - [lowob: **lowob** READ](https://lowob.com/the-read/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

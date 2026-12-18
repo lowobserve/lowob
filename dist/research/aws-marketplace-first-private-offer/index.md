@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/aws-marketplace-first-private-offer/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -93,7 +93,7 @@ Related: [Marketplace listings for B2B](https://lowob.com/research/marketplace-l
 - [AWS case study, Spireon](https://aws.amazon.com/solutions/case-studies/Vonage-Epsagon-AWSMarketplace/)
 - [AWS Marketplace private offers](https://docs.aws.amazon.com/marketplace/latest/userguide/creating-private-offer.html)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

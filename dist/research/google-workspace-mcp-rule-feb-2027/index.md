@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/google-workspace-mcp-rule-feb-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -105,7 +105,7 @@ Count your daily Workspace requests per customer this week. That number decides 
 
 - [Google Workspace developers: quota and usage tiers](https://developers.google.com/workspace/guides/quota-usage-tiers)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

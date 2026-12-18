@@ -6,7 +6,7 @@ Published: 2026-11-29 · Updated: 2026-12-14
 
 > Summary: The Securitize-issued HINC fund can now back stablecoin loans on Aave Horizon. The token gains a use as collateral, and the open questions move to the borrower.
 
-News analysis · **lowob** NEWSDESK · By Chris Wells · November 29, 2026 · Event November 24, 2026 (2026-11-24) · 2-minute read
+News analysis · **lowob** NEWSDESK · By **lowob** NEWSDESK · November 29, 2026 · Event November 24, 2026 (2026-11-24) · 2-minute read
 
 **A high-yield fund you can borrow against. The real test comes when markets move after hours.**
 
@@ -57,6 +57,6 @@ The 1.50x example is illustrative; Aave sets its own liquidation threshold for e
 
 Record: event date 2026-11-24 · no dated groundcontrol record (Aave has a directory card)
 
-Written by Chris Wells for **lowob** NEWSDESK.
+Written by **lowob** NEWSDESK.
 
 The **lowob** NEWSDESK is commentary on public sources. It is not legal, financial, tax or investment advice, and "The **lowob** take" is opinion.

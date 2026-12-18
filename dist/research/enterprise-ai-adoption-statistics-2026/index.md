@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/enterprise-ai-adoption-statistics-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-14
 Function: Revenue
@@ -206,7 +206,7 @@ Write down which AI benchmark your board should use (population, figure, date) a
 - [Pew Research Center: About 1 in 5 US workers now use AI in their job (October 6, 2025)](https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/)
 - [S&P Global Market Intelligence: Generative AI shows rapid growth but yields mixed results (October 27, 2025)](https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/generative-ai-shows-rapid-growth-but-yields-mixed-results)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

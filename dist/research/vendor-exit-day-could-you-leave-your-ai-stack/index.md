@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/vendor-exit-day-could-you-leave-your-ai-stack/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-15
 Function: Synapse
 

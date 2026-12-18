@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/b2b-referral-program-examples/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Distribution
 
@@ -271,7 +271,7 @@ Write down your program's trigger, payout timing and fraud rules in one paragrap
 - [Intuit Accountants: Referral program](https://accountants.intuit.com/referral-program/) (as of October 13, 2026)
 - [BambooHR: Rewards program terms](https://www.bamboohr.com/uk/legal/rewards-program-terms) (as of December 7, 2026)
 
-*Last checked December 13, 2026. Reward amounts, Intuit's program window (ends April 15, 2027) and Xero's beta program change often; check each source before relying on a figure. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Reward amounts, Intuit's program window (ends April 15, 2027) and Xero's beta program change often; check each source before relying on a figure. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

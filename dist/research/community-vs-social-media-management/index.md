@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/community-vs-social-media-management/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-18
 Updated: 2026-12-08
 Function: Growth

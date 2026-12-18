@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/account-plan-template/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -182,7 +182,7 @@ Fill in block 3, the relationship map, for your single biggest account today. If
 
 - [Gartner: the B2B buying journey](https://www.gartner.com/en/sales/insights/b2b-buying-journey)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

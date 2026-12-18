@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/agent-task-escalation-threshold/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -87,7 +87,7 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 
 - [NIST generative AI profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

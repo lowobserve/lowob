@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-migrate-off-a-deprecated-ai-model/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Function: Strategy
 
@@ -224,7 +224,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Hackceleration: Best AI gateway (third party)](https://hackceleration.com/labs/best/ai-gateway)
 - [Vercel: Best AI gateways (published by a gateway vendor)](https://vercel.com/i/best-ai-gateways)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-partner-program/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-19
 Updated: 2026-12-13
 Function: Distribution
@@ -345,7 +345,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Kit: Affiliate program](https://kit.com/affiliate) (read Dec 12, 2026)
 - [Canalys: IT spending forecasts 2025](https://canalys.com/insights/it-spending-forecasts-2025) (analyst forecast; no publication date on the page)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

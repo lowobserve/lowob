@@ -4,7 +4,7 @@ name: "lowob SYNAPSE"
 url: https://lowob.com/synapse/
 published: 2026-12-03
 updated: 2026-12-16
-author: Chris Wells
+author: lowob SYNAPSE
 publisher: lowob
 summary: "lowob SYNAPSE connects your AI tools, CRM, analytics and automations so your team and agents work from the same data. Free consultation; audit from $1,000."
 answer: "lowob SYNAPSE is one shared layer under your CRM, analytics, AI tools and automations. It lets your team and your agents work from the same live data."
@@ -251,7 +251,7 @@ Chris Wells leads every Synapse engagement, with specialists where a part needs 
 
 A pilot workflow runs in 2 to 4 weeks after the audit. The full layer takes 8 weeks to build.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** SYNAPSE
 
 <a id="book"></a>
 

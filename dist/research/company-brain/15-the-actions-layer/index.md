@@ -328,13 +328,13 @@ Previous: [Chapter 14: Connections](https://lowob.com/research/company-brain/14-
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). What AI agents may do alone, and when they must ask. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/15-the-actions-layer/](https://lowob.com/research/company-brain/15-the-actions-layer/)
+**Cite as:** **lowob** SYNAPSE (2026). What AI agents may do alone, and when they must ask. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/15-the-actions-layer/](https://lowob.com/research/company-brain/15-the-actions-layer/)
 
 BibTeX
 
 ```
 @online{lowob202615theactionslayer,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {The actions layer: what agents may do alone, and where they stop and ask},
   organization = {lowob},
   date    = {2026-12-02},

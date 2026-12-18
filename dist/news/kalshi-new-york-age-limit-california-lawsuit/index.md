@@ -45,7 +45,7 @@ Combo contracts are the ones California compares to parlays. If you're designing
 - [The Block, New York order, Dec 2](https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999)
 - [The Block, California suit, Dec 2](https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540)
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

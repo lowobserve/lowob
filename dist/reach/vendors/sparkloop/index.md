@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Pay-per-subscriber newsletter growth through recommendations from other newsletters.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on SparkLoop:** The cleanest way to buy newsletter subscribers on performance. It only makes sense if the brand runs a newsletter worth subscribing to.
 

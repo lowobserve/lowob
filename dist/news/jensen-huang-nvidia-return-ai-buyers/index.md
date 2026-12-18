@@ -39,7 +39,7 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 - [NVIDIA press release on reinstatement (8-K exhibit, Nov 23)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)
 - [NPR via WUSF: board says it does not intend to reinstate Huang (Nov 17)](https://www.wusf.org/2026-11-17/nvidia-board-says-it-does-not-intend-to-reinstate-jensen-huang-as-ceo)
 
-*Written by Chris Wells for **lowob** NEWSDESK.*
+*Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

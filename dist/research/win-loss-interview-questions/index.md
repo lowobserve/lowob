@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/win-loss-interview-questions/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -272,7 +272,7 @@ Pick the last five closed deals, wins and losses, and draft the opening and clos
 - [Systematic review of sample sizes for saturation, Social Science & Medicine 292 (2022), 114523](https://pubmed.ncbi.nlm.nih.gov/34785096/)
 - [Forrester: The Forrester Win/Loss Interview Guide (paywalled, not read)](https://www.forrester.com/report/the-forrester-winloss-interview-guide/RES174041)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

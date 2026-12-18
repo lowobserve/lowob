@@ -47,7 +47,7 @@ Bernstein's view, per The Block, is that bitcoin's price now hinges on whether d
 - [Joint industry statement, Dec 2](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 - [The Block, Dec 3](https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627)
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

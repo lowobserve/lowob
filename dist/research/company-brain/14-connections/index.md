@@ -322,13 +322,13 @@ Previous: [Chapter 13: Capturing reasoning](https://lowob.com/research/company-b
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Who knows whom: mapping your company's relationships. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/14-connections/](https://lowob.com/research/company-brain/14-connections/)
+**Cite as:** **lowob** SYNAPSE (2026). Who knows whom: mapping your company's relationships. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/14-connections/](https://lowob.com/research/company-brain/14-connections/)
 
 BibTeX
 
 ```
 @online{lowob202614connections,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Connections: people, companies, deals and outcomes},
   organization = {lowob},
   date    = {2026-12-02},

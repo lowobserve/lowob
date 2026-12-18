@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ecommerce-variants-product-feeds/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -92,7 +92,7 @@ Related: [The build order for retail, DTC and luxury](https://lowob.com/research
 - [Google Merchant Center product data specification](https://support.google.com/merchants/answer/7052112)
 - [Google Merchant Center item group ID](https://support.google.com/merchants/answer/6324507)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

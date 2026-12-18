@@ -43,7 +43,7 @@ A Wallet inside ChatGPT keeps the payment inside OpenAI's own system, which side
 
 - [TechCrunch, Dec 2](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

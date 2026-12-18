@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-model-retirement-calendar/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
@@ -90,7 +90,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Inception wind-down notice](https://docs.inceptionlabs.ai/support/wind-down)
 - [Google Gemini API deprecations](https://ai.google.dev/gemini-api/docs/deprecations)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Next move
 

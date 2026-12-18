@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-crm-data-hygiene/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-23
 Updated: 2026-12-08
 Function: Revenue
@@ -215,7 +215,7 @@ Build the five monthly reports this week and log the first counts. When you're r
 - [HubSpot Knowledge Base: Manage duplicate records](https://knowledge.hubspot.com/records/manage-duplicate-records)
 - [HubSpot Knowledge Base: Data quality tools](https://knowledge.hubspot.com/reports/data-quality-command-center)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

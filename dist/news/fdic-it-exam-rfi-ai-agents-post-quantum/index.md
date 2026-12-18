@@ -45,7 +45,7 @@ The RFI says "SI" (super intelligence) where you'd expect "AI", including "agent
 
 *Updated December 13, 2026: the comment deadline is now confirmed as January 15, 2027 from the Federal Register notice.*
 
-*Checked December 4, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 4, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

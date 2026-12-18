@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/pricing-an-ai-workflow-around-saved-work-not-tokens/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-13
 Function: Revenue
 

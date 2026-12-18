@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-04
 Function: Strategy
 

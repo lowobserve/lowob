@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-sales-forecasting/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-03
 Updated: 2026-12-08
 Function: Revenue
@@ -191,7 +191,7 @@ Save this quarter's forecast at the next fixed point, by manager, and put a remi
 - [Gong blog: how we made our forecast boring and more accurate (Dec 15, 2025)](https://www.gong.io/blog/from-guesswork-to-gospel-how-we-made-our-forecast-boring-and-15-more-accurate)
 - [Salesloft: Clari Forecast sales forecasting software](https://www.salesloft.com/platform/sales-forecasting-software)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

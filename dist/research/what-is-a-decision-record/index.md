@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-decision-record/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-13
 Updated: 2026-12-08
 Function: Strategy

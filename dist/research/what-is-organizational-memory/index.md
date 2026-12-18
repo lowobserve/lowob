@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-organizational-memory/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-08
 Function: Strategy
@@ -167,7 +167,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Brynjolfsson, Li and Raymond: Generative AI at Work, NBER Working Paper 31161, Apr 2023](https://www.nber.org/papers/w31161)
 - [Long et al.: MemTrace: probing what final accuracy misses in long-term memory (arXiv, Jun 15, 2026)](https://arxiv.org/abs/2606.17328)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

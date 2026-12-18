@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/your-team-has-ai-does-it-have-more-time/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-28
 Function: Synapse
 

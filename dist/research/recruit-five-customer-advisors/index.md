@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/recruit-five-customer-advisors/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Distribution
@@ -88,7 +88,7 @@ Related: [Sponsorships, events, newsletters and podcasts](https://lowob.com/rese
 
 - [SBA guidance on customer and market research](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

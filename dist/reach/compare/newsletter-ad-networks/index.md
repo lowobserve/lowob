@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 beehiiv Ad Network, Paved and SparkLoop: minimums, prices, targeting and a worked $5,000 test.
 
 Comparison · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **The short answer:** start on [Paved](https://lowob.com/reach/vendors/paved/). It has no fee or minimum, you choose the newsletters, and its CPC network is available if you'd rather pay per click. Add [SparkLoop](https://lowob.com/reach/vendors/sparkloop/) only if the goal is subscribers to your own newsletter, from $100 a month. The [beehiiv Ad Network](https://lowob.com/reach/vendors/beehiiv-ad-network/) is the scale option: managed, with a $20,000 minimum over a six-week campaign. Book it once a smaller test shows the channel works. All terms checked December 14, 2026.
 

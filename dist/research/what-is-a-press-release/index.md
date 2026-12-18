@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-press-release/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-03-02
 Updated: 2026-12-14
 Function: Distribution
@@ -359,7 +359,7 @@ Take your last press release and rewrite only the headline and lead sentence wit
 - [arXiv 2605.25517: What Gets Cited: Competitive GEO in AI Answer Engines (preprint, May 25, 2026)](https://arxiv.org/abs/2605.25517)
 - [Omniscient Digital: Content types cited in LLMs (updated June 25, 2026)](https://beomniscient.com/blog/content-types-cited-in-llms/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

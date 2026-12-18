@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/agent-sdks-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -173,7 +173,7 @@ Run the kill-and-resume test on your top two candidates this week. For the wider
 - [Claude Agent SDK: permissions](https://code.claude.com/docs/en/agent-sdk/permissions)
 - [Claude Agent SDK: observability with OpenTelemetry](https://code.claude.com/docs/en/agent-sdk/observability)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

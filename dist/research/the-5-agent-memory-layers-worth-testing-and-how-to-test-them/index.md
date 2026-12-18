@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-19
 Updated: 2026-12-14
 Function: Strategy
@@ -199,7 +199,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [TechCrunch: Supermemory backing (October 6, 2025)](https://techcrunch.com/2025/10/06/a-19-year-old-nabs-backing-from-google-execs-for-his-ai-memory-startup-supermemory/)
 - [Supermemory: pricing](https://supermemory.ai/pricing.md)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

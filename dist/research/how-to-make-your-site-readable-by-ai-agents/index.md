@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Distribution
@@ -125,7 +125,7 @@ Pick the page you most want quoted. Write its 50-word answer block today, with o
 - [Martinez: critical survey of GEO research (arXiv 2607.14035, July 2026)](https://arxiv.org/html/2607.14035v1)
 - [Schema.org](https://schema.org/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

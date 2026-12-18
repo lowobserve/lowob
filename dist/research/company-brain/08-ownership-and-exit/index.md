@@ -356,13 +356,13 @@ Previous: [Chapter 7: Trace one handoff](https://lowob.com/research/company-brai
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Can you leave? The exit test for every AI tool. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/08-ownership-and-exit/](https://lowob.com/research/company-brain/08-ownership-and-exit/)
+**Cite as:** **lowob** SYNAPSE (2026). Can you leave? The exit test for every AI tool. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/08-ownership-and-exit/](https://lowob.com/research/company-brain/08-ownership-and-exit/)
 
 BibTeX
 
 ```
 @online{lowob202608ownershipandexit,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Ownership and exit: the vendor test for every AI tool},
   organization = {lowob},
   date    = {2026-12-02},

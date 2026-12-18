@@ -38,7 +38,7 @@ The statement doesn't say which schemes are weakened. Treat that as unknown, and
 
 - [OpenAI and Anthropic joint statement, Dec 5](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 
-*Checked December 6, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 6, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

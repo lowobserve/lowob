@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-pricing-statistics-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-13
 Function: Revenue
@@ -243,7 +243,7 @@ Take your own AI product or your biggest AI contract and rebuild its price per f
 - [Intercom Help Center: Fin AI Agent outcomes](https://www.intercom.com/help/en/articles/8205718)
 - [Zendesk Help Center: About automated resolution tiers](https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -6,7 +6,7 @@ Published: 2026-12-13 · Updated: 2026-12-14
 
 > Summary: Every issue of the lowob NEWSDESK Monday Morning Brief, newest first: last week in AI, fintech, crypto and GTM, this week day by day, and the next five weeks.
 
-**lowob** NEWSDESK · By Chris Wells
+**lowob** NEWSDESK · By **lowob** NEWSDESK
 
 The Monday Morning Brief is published Sunday night for Monday morning. Each issue covers last week in AI, fintech, crypto and GTM in five items, this week day by day, the deadlines in the next five weeks and one action to take, with every date checked against its source.
 
@@ -18,4 +18,4 @@ The Monday Morning Brief is published Sunday night for Monday morning. Each issu
 
 [Get the groundcontrol by **lowob** BETA weekly email](https://lowob.com/news/weekly/), free. Deadlines, events and regulatory dates live on [groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/), and every piece is on the [full NEWSDESK](https://lowob.com/news/).
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

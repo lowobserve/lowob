@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/methods/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Research
 
@@ -78,7 +78,7 @@ It depends on the format. Tool picks are reviewed twice a year: the current revi
 
 Research pages end with a "How to cite this" block. Quoting and linking are free with credit: link to the page when using a figure, chart or framework from it. Each chart has its own link. If a chart is quoted, credit "Source: **lowob** RESEARCH" and link to the page. The citation format is:
 
-> Wells, C. (2026). *Title of the page*. **lowob** RESEARCH. Published date, updated date. URL
+> **lowob** RESEARCH (2026). *Title of the page*. **lowob** RESEARCH. Published date, updated date. URL
 
 Rebuilt pages such as [AI Credits Explained](https://lowob.com/research/ai-credits-explained/) also give a BibTeX entry.
 
@@ -86,7 +86,7 @@ Rebuilt pages such as [AI Credits Explained](https://lowob.com/research/ai-credi
 
 ### Who writes **lowob** research?
 
-[Chris Wells](https://lowob.com/research/authors/chris-wells/), founder of **lowob**, writes and bylines the research.
+The **lowob** desks: **lowob** RESEARCH, **lowob** SYNAPSE, **lowob** CORTEX, **lowob** REACH, **lowob** NEWSDESK and groundcontrol by **lowob**. Every desk follows the sourcing, checking and corrections rules on this page.
 
 ### Are vendors consulted for picks?
 
@@ -115,7 +115,7 @@ To see the method applied to one company's commercial system, **lowob** READ is 
 ## Related
 
 - [How **lowob** reviews tools](https://lowob.com/how-we-review/)
-- [Chris Wells, author profile](https://lowob.com/research/authors/chris-wells/)
+- [Chris Wells, founder of **lowob**](https://lowob.com/research/authors/chris-wells/)
 - [About **lowob**](https://lowob.com/about/)
 - [Definitions](https://lowob.com/research/definitions/)
 

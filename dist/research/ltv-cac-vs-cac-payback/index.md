@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ltv-cac-vs-cac-payback/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-05
 Updated: 2026-12-08
 Function: Revenue

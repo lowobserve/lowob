@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-much-of-your-ad-budget-should-be-working/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-25
 Function: Distribution
 

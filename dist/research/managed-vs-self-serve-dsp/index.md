@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/managed-vs-self-serve-dsp/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Distribution
 
@@ -247,7 +247,7 @@ Timing a flight around a trade show or conference? The [groundcontrol by **lowob
 - [eMarketer: The Trade Desk loosens fees as Amazon DSP pressure intensifies](https://www.emarketer.com/content/trade-desk-loosens-fees-amazon-dsp-pressure-intensifies), December 3, 2025
 - [ANA: Q1 2026 Programmatic Transparency Benchmark](https://www.ana.net/content/show/id/pr-2026-05-programmatic), released May 27, 2026
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

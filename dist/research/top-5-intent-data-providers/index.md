@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/top-5-intent-data-providers/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Growth
@@ -176,7 +176,7 @@ Building a product or service that belongs here? Running a raise, a program or a
 - [Informa TechTarget: Priority Engine](https://www.informatechtarget.com/PriorityEngine)
 - [HG Insights: The Hidden Cost of a 50% Hit Rate (vendor report, Aug 2026)](https://hginsights.com/wp-content/uploads/2026/08/HG-Insights-Insight-Report_-The-Hidden-Cost-of-a-50-Hit-Rate.pdf)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

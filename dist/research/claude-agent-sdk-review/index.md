@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/claude-agent-sdk-review/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -261,7 +261,7 @@ Build the account research brief agent this week with a 20-turn cap and a $1 bud
 - [OpenAI Agents SDK documentation](https://openai.github.io/openai-agents-python/)
 - [Google Agent Development Kit (ADK) documentation](https://adk.dev/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

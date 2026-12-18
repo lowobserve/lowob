@@ -318,13 +318,13 @@ Previous: [Chapter 23: What breaks](https://lowob.com/research/company-brain/23-
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Keeping your company brain running. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/24-running-it/](https://lowob.com/research/company-brain/24-running-it/)
+**Cite as:** **lowob** SYNAPSE (2026). Keeping your company brain running. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/24-running-it/](https://lowob.com/research/company-brain/24-running-it/)
 
 BibTeX
 
 ```
 @online{lowob202624runningit,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Running it: the owner, the rituals and the monthly review},
   organization = {lowob},
   date    = {2026-12-02},

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/conference-trip-budget/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Distribution
 
@@ -239,7 +239,7 @@ Price your next trip in the six lines above this week, then run the all-in figur
 - [GovExec: GSA per diem increases for fall 2026](https://www.govexec.com/pay-benefits/2026/09/gsa-per-diem-increases-fall-2026/415884/)
 - [GBTA: Business travel price forecast, July 28, 2026](https://gbta.org/fuel-shock-keeps-business-travel-prices-elevated-through-2026-with-relief-ahead-in-2027-according-to-new-gbta-forecast/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

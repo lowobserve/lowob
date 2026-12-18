@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-confidential-computing-for-ai/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -175,7 +175,7 @@ Send your AI vendors the three questions in step 2 this week, and file the answe
 - [VentureBeat: OpenAI's new Private Intelligence (September 29, 2026)](https://venturebeat.com/ai/openais-new-private-intelligence-targets-a-growing-enterprise-concern-who-can-see-your-ai-data/)
 - [EDPS TechSonar: Confidential computing](https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/confidential-computing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

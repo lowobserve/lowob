@@ -128,14 +128,14 @@ Treat the first ten as design partners: fair price, close feedback, and packages
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Proposal Standards That Win and Teach
 Revenue, 9 min, 3 October 2026](https://lowob.com/research/proposal-standards/)[Your First Ten Sponsors Are Design Partners
 Revenue, 8 min, 24 July 2026](https://lowob.com/research/your-first-ten-sponsors-are-design-partners/)[The Publisher Stack for Selling Sponsorships Without Overselling Inventory
 Distribution, 3 min](https://lowob.com/research/publisher-sponsorship-inventory-operations-stack/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Strategic and channel partnerships](https://lowob.com/system/revenue/strategic-and-channel-partnerships/) [Distribution partnerships](https://lowob.com/system/revenue/distribution-partnerships/) [Ecosystem development](https://lowob.com/system/revenue/ecosystem-development/)
 

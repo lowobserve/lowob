@@ -37,7 +37,7 @@ If a marketplace is your main storefront, its terms decide what happens to your 
 - [Value Added Resource](https://www.valueaddedresource.net/etsy-revises-ai-training-terms/)
 - [Etsy CEO's note to sellers](https://www.etsy.com/news/etsyas-terms-of-use)
 
-*Checked December 7, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 7, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

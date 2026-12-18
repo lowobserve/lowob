@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-friday-afternoon-ai-failure-nobody-planned-for/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-03
 Function: Synapse
 

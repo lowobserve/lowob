@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Ad channels compared side by side for **lowob** REACH, with worked test budgets.
 
 Hub · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **IN SHORT:** Three **lowob** REACH comparisons cover newsletter advertising, podcast advertising and ad verification. Three **lowob** RESEARCH comparisons cover DSPs and media measurement. Vendor terms were checked December 14, 2026; each page carries its own sources and dates.
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/roll-back-ai-workflow-keep-learning/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -89,7 +89,7 @@ Related: [The commercial operating rhythm](https://lowob.com/research/the-commer
 - [NIST AI RMF](https://nvlpubs.nist.gov/nistpubs/AI/NIST.AI.100-1.pdf)
 - [NVIDIA reinstatement filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

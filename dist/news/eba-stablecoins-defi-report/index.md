@@ -31,7 +31,7 @@ The likeliest line in the sand is which stablecoin you touch. Products that rout
 - [Norton Rose Fulbright, Regulation Tomorrow, Nov 25](https://www.regulationtomorrow.com/2026/11/eba-report-examines-the-use-of-stablecoins-in-defi/)
 - [EBA release](https://www.eba.europa.eu/publications-and-media/press-releases/eba-examines-use-stablecoins-including-emts-decentralised-finance)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

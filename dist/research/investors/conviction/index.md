@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/conviction/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -117,4 +117,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Conviction home and portfolio](https://www.conviction.com/)
 - [TechCrunch: Conviction raises $230M, Fund II](https://techcrunch.com/2025/01/31/guos-conviction-partners-adds-mike-vernal-as-gp-raises-230m-fund)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

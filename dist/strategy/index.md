@@ -4,7 +4,7 @@ name: "Strategy"
 url: https://lowob.com/strategy/
 published: 2026-12-03
 updated: 2026-12-16
-author: Chris Wells
+author: lowob SYSTEM
 publisher: lowob
 summary: "Strategy in the lowob SYSTEM. lowob works out who the first customers are, what they’ll pay for, how to position against the alternatives, and how to get in."
 answer: "Strategy is the first of four functions in the lowob SYSTEM. It finds who the first customers are, what they’ll pay for and how to get in, then hands Growth clear commercial direction."
@@ -55,7 +55,7 @@ Strategy is the first of four functions in the **lowob** SYSTEM. It finds who th
 
 Know the market before you try to scale into it. **lowob** works out who the first customers are, what they’ll pay for, how to position against the alternatives, and how to get in. It takes in market reality and hands Growth clear commercial direction.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** SYSTEM
 
 ### You’ll recognize these
 
@@ -161,7 +161,7 @@ Map how the buyer approves, define what each stage needs, and prepare trade-offs
 
 [Browse all](https://lowob.com/research/#strategy)
 
-By Chris Wells.
+By **lowob** SYSTEM.
 
 - [First Customers in a Market That Doesn’t Exist Yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/): Revenue, 7 min, August 19, 2026.
 - [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/): Strategy, 9 min, July 7, 2026.

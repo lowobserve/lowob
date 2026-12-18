@@ -130,14 +130,14 @@ Yes. Short interviews can become the raw material; see founder content.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Content With a Job
 Growth, 9 min, 10 August 2026](https://lowob.com/research/content-with-a-job/)[One Founder Interview Should Produce a Month of Content. Here Is the System.
 Growth, 6 min, 20 June 2026](https://lowob.com/research/founder-interview-content-engine/)[What Is Generative Engine Optimization (GEO)?
 Distribution, 5 min](https://lowob.com/research/what-is-generative-engine-optimization/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Growth strategy](https://lowob.com/system/growth/growth-strategy/) [Audience development and acquisition](https://lowob.com/system/growth/audience-development-and-acquisition/)
 

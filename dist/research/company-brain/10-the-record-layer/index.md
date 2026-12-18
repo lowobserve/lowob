@@ -325,13 +325,13 @@ Previous: [Chapter 9: The ten-question scorecard](https://lowob.com/research/com
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). One record of what happened with every customer. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/10-the-record-layer/](https://lowob.com/research/company-brain/10-the-record-layer/)
+**Cite as:** **lowob** SYNAPSE (2026). One record of what happened with every customer. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/10-the-record-layer/](https://lowob.com/research/company-brain/10-the-record-layer/)
 
 BibTeX
 
 ```
 @online{lowob202610therecordlayer,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {The record layer: one record of what happened},
   organization = {lowob},
   date    = {2026-12-02},

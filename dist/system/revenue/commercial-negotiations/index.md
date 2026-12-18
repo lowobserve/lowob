@@ -127,14 +127,14 @@ Price it, limit it by time and scope, and tie it to the other side’s commitmen
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Discount Governance
 Revenue, 9 min, 29 September 2026](https://lowob.com/research/discount-governance/)[How to Negotiate an AI Software Contract: Caps, Credits and Outcome Terms
 Revenue, 7 min, 16 November 2026](https://lowob.com/research/how-to-negotiate-an-ai-software-contract/)[What Is a Minimum Commit in an AI Contract?
 Revenue, 9 min](https://lowob.com/research/what-is-a-minimum-commit/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Enterprise sales strategy](https://lowob.com/system/revenue/enterprise-sales-strategy/) [Revenue architecture and monetization](https://lowob.com/system/revenue/revenue-architecture-and-monetization/)
 

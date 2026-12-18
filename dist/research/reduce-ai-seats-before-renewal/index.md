@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/reduce-ai-seats-before-renewal/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -255,7 +255,7 @@ List every AI plan with its renewal date, seats paid and seats active in the [re
 - [Slack Help Center: Fair Billing Policy](https://slack.com/help/articles/218915077)
 - [Zylo: 2026 SaaS Management Index press release, January 29, 2026 (vendor study)](https://zylo.com/news/2026-saas-management-index)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

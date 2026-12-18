@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/marketing-rfp-template/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Distribution
@@ -360,7 +360,7 @@ Write your one-sentence outcome today and share it with whoever signs off the bu
 - [Marketing-Interactive: Brands move away from paying agencies for time, September 27, 2026](https://www.marketing-interactive.com/brands-move-away-from-paying-agencies-for-time-as-output-models-gain-ground)
 - Further reading: [ISBA and IPA best-practice guide on agency search and selection](https://www.isba.org.uk/article/isba-and-ipa-publish-best-practice-guide-agency-search-and-selection) and [IPA: The Good Pitch](https://ipa.co.uk/knowledge/the-good-pitch/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

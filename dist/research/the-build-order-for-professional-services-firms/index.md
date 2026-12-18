@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-build-order-for-professional-services-firms/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-09
 Updated: 2026-12-08
 Function: Strategy

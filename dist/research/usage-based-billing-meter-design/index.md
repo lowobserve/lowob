@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/usage-based-billing-meter-design/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -95,7 +95,7 @@ Related: [What is usage-based pricing for AI?](https://lowob.com/research/what-i
 - [Stripe usage-based billing](https://stripe.com/billing/features)
 - [Stripe meters](https://docs.stripe.com/billing/subscriptions/usage-based)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/mcp-vs-api-integrations/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-01
 Updated: 2026-12-08
 Function: Strategy

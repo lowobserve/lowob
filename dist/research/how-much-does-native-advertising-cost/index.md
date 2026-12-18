@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-much-does-native-advertising-cost/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Updated: 2026-12-13
 Function: Distribution
@@ -260,7 +260,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Life360: Life360 to acquire Nativo (headline only)](https://ads.life360.com/newsroom/life360-to-acquire-nativo)
 - [**lowob** RESEARCH: Native ad placements and sponsored content (Snopes and INTA rate-card examples)](https://lowob.com/research/native-advertising-and-sponsored-content/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

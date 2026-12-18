@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/llm-evaluation-metrics/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -240,7 +240,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Yao et al., τ-bench, arXiv 2406.12045](https://arxiv.org/abs/2406.12045)
 - [Anthropic: A statistical approach to model evaluations](https://www.anthropic.com/research/statistical-approach-to-model-evals) (checked December 13, 2026; paper: Adding Error Bars to Evals, arXiv 2411.00640)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

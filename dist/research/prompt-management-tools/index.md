@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/prompt-management-tools/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -231,7 +231,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Braintrust: Pricing](https://www.braintrust.dev/pricing)
 - [Humanloop: Changelog](https://humanloop.com/docs/changelog)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

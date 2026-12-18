@@ -137,14 +137,14 @@ Long enough to reach the decision you set in advance; the review cadence keeps t
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Demand Generation Economics
 Growth, 9 min, 4 August 2026](https://lowob.com/research/demand-generation-economics/)[Product-Led vs Sales-Led vs Partner-Led Growth
 Strategy, 8 min, 22 May 2026](https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/)[How to Run a Weekly Growth Meeting That Ends in a Decision
 Strategy, 3 min](https://lowob.com/research/weekly-growth-meeting-decision/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Content strategy](https://lowob.com/system/growth/content-strategy/) [Audience development and acquisition](https://lowob.com/system/growth/audience-development-and-acquisition/)
 

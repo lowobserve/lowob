@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-search-citations-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Distribution

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/when-a-brand-should-pay-for-search-and-when-it-should-not/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-23
 Function: Growth
 

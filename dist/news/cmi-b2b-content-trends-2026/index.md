@@ -126,7 +126,7 @@ Audit your last 10 published pieces and mark which had a clear job. Kill or merg
 - [Content Marketing Institute: What the 2027 B2B Content and Marketing Trends Report reveals (Robert Rose, Nov 4, 2026)](https://contentmarketinginstitute.com/articles/b2b-content-marketing-trends-research)
 - [Content Marketing Institute: B2B Content and Marketing Trends, Insights for 2027 (full report, registration)](https://contentmarketinginstitute.com/b2b-research/2027-b2b-content-marketing-trends-insights-download)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

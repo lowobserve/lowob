@@ -128,14 +128,14 @@ Crypto and some fintech ads face platform limits; we plan around them, often thr
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Demand Generation Economics
 Growth, 9 min, 4 August 2026](https://lowob.com/research/demand-generation-economics/)[Percent of Spend Is a Conflict of Interest With a Logo on It.
 Distribution, 7 min, 9 May 2026](https://lowob.com/research/how-marketing-services-are-priced/)[How to Package Media Execution With Commercial Strategy
 Strategy, 3 min](https://lowob.com/research/package-media-execution-commercial-strategy/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [CTV, display, video, digital audio, native, DOOH](https://lowob.com/system/distribution/ctv-display-video-digital-audio-native-dooh/) [Audience targeting](https://lowob.com/system/distribution/audience-targeting/)
 

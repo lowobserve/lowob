@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-model-drift/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-15
 Updated: 2026-12-14
 Function: Systems
@@ -290,7 +290,7 @@ Pick your most-used AI workflow and write down its first 50 eval cases this week
 - [Gartner press release: 40% of organizations deploying AI will use AI observability by 2028 (May 12, 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-05-12-gartner-predicts-40-percent-of-organizations-deploying-ai-will-use-ai-observability-to-monitor-model-performance-by-2028)
 - [Gartner: Market Guide for AI Evaluation and Observability Platforms (February 2, 2026)](https://www.gartner.com/en/documents/7387730)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

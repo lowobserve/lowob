@@ -128,14 +128,14 @@ Net and gross revenue retention, explained in our research on NRR vs GRR.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Renewals and Expansion
 Revenue, 9 min, 12 October 2026](https://lowob.com/research/renewals-and-expansion/)[Pricing Architecture for Services Firms
 Strategy, 10 min, 14 July 2026](https://lowob.com/research/pricing-architecture-for-services-firms/)[NRR vs GRR: Which Retention Number to Report
 Revenue, 6 min, 24 October 2026](https://lowob.com/research/nrr-vs-grr/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Enterprise sales strategy](https://lowob.com/system/revenue/enterprise-sales-strategy/) [Commercial negotiations](https://lowob.com/system/revenue/commercial-negotiations/)
 

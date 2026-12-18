@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-renewal-conversation-should-start-ninety-days-earlier/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-14
 Function: Revenue
 

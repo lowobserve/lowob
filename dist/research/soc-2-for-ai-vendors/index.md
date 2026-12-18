@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/soc-2-for-ai-vendors/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-01
 Updated: 2026-12-08
 Function: Strategy
@@ -223,7 +223,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Linford & Co: AI supply chain risk and SOC 2, April 15, 2026](https://linfordco.com/blog/ai-supply-chain-risk-soc-2/)
 - [Schellman: SOC 2 Type 1 and Type 2 overview](https://www.schellman.com/blog/2015/06/soc-2-type-1-type-2-overview/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/choose-skus-shopping-test/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -92,7 +92,7 @@ Related: [How to read a media plan](https://lowob.com/research/how-to-read-a-med
 - [Google Merchant Center product data specification](https://support.google.com/merchants/answer/7052112)
 - [Shopify customer reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

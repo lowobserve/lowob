@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/top-100-fintech-companies-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Updated: 2026-12-14
 Function: Distribution
@@ -1419,7 +1419,7 @@ Every entry links its own source above. The sources behind the category blocks, 
 - [Mastercard unveils Agent Pay (Apr 29, 2025)](https://www.mastercard.com/us/en/news-and-trends/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai.html)
 - [Dealroom: fintech unicorns (read Nov 30, 2026)](https://dealroom.co/unicorns/fintech/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

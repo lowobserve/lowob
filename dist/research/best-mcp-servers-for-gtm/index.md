@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/best-mcp-servers-for-gtm/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -189,7 +189,7 @@ Connect one read-only server this week, Gong or your CRM, and run your Monday pi
 - [Google Ads API: MCP server developer guide](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server)
 - [Model Context Protocol: Security best practices](https://modelcontextprotocol.io/specification/draft/basic/security_best_practices)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

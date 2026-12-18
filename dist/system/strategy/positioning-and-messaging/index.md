@@ -126,14 +126,14 @@ We can, or we hand the hierarchy to your team or agency. Either way, the proof p
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Positioning for Complex Markets
 Strategy, 9 min, 7 July 2026](https://lowob.com/research/positioning-for-complex-markets/)[Positioning vs Messaging vs Branding: Which Is Broken?
 Strategy, 8 min, 7 May 2026](https://lowob.com/research/positioning-vs-messaging-vs-branding/)[Your Customers Already Wrote Your Messaging. Claude Can Help You Find It.
 Strategy, 8 min, 29 July 2026](https://lowob.com/research/claude-voice-of-customer-research/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [ICP and segmentation](https://lowob.com/system/strategy/icp-and-segmentation/) [Go-to-market](https://lowob.com/system/strategy/go-to-market/) [Competitive analysis](https://lowob.com/system/strategy/competitive-analysis/)
 

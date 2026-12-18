@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/intent-data-30-day-lift-test/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 

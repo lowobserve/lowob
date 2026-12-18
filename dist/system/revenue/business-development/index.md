@@ -126,14 +126,14 @@ Usually you or your team, with our drafts and target research. Some engagements 
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Market Maps That Sales Actually Uses
 Strategy, 9 min, 20 July 2026](https://lowob.com/research/market-maps-that-sales-actually-uses/)[Thought Leadership That Sales Can Use
 Growth, 9 min, 18 August 2026](https://lowob.com/research/thought-leadership-that-sales-can-use/)[Selling What Nobody Has a Budget Line For
 Strategy, 7 min, 6 August 2026](https://lowob.com/research/selling-what-nobody-has-a-budget-line-for/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Pipeline and outbound strategy](https://lowob.com/system/revenue/pipeline-and-outbound-strategy/) [Account strategy](https://lowob.com/system/revenue/account-strategy/)
 

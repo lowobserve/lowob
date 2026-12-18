@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-validate-an-llm-for-model-risk/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -266,7 +266,7 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 - [Bank of England and FCA: Artificial intelligence in UK financial services, 2026](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026)
 - [PRA: SS1/23, Model risk management principles for banks (April 2026 version)](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2026/liaf0126app5.pdf)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

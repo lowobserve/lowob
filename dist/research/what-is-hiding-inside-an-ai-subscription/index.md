@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-hiding-inside-an-ai-subscription/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Function: Synapse
 

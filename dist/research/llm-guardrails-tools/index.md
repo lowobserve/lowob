@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/llm-guardrails-tools/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -213,7 +213,7 @@ Write down every tool your agent can call and cut the list in half before you ad
 - [Guardrails AI on GitHub](https://github.com/guardrails-ai/guardrails)
 - [Lakera: PINT benchmark (archived Aug 5, 2026)](https://github.com/lakeraai/pint-benchmark)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

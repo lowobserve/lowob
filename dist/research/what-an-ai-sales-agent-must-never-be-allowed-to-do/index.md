@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Function: Synapse
 

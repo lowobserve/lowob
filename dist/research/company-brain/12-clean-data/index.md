@@ -322,13 +322,13 @@ Previous: [Chapter 11: Shared definitions](https://lowob.com/research/company-br
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Clean CRM data that stays clean. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/12-clean-data/](https://lowob.com/research/company-brain/12-clean-data/)
+**Cite as:** **lowob** SYNAPSE (2026). Clean CRM data that stays clean. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/12-clean-data/](https://lowob.com/research/company-brain/12-clean-data/)
 
 BibTeX
 
 ```
 @online{lowob202612cleandata,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Clean data: one record per person, conflicts flagged, nothing silently overwritten},
   organization = {lowob},
   date    = {2026-12-02},

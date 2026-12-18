@@ -43,7 +43,7 @@ The managed agents service is in preview, and AWS hasn't said where AI Factories
 - [Amazon, Dec 2](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)
 - [TechCrunch, Dec 2](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
 
-*Checked December 4, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 4, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ad-network-vs-exchange-vs-dsp/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-09
 Updated: 2026-12-08
 Function: Distribution
@@ -217,7 +217,7 @@ Ask your current programmatic partner for a per-layer fee schedule and last mont
 - [Google AdSense Help: AdSense revenue share](https://support.google.com/adsense/answer/180195?hl=en)
 - [MarTech: IAB Tech Lab releases sellers.json and SupplyChain object for comment, April 12, 2019](https://martech.org/iab-tech-lab-releases-new-specs-for-ad-seller-transparency-sellers-json-and-supplychain-object)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

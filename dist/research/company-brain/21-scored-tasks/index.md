@@ -310,13 +310,13 @@ Previous: [Chapter 20: Human gates](https://lowob.com/research/company-brain/20-
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Test before you trust: scoring AI on your own tasks. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/21-scored-tasks/](https://lowob.com/research/company-brain/21-scored-tasks/)
+**Cite as:** **lowob** SYNAPSE (2026). Test before you trust: scoring AI on your own tasks. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/21-scored-tasks/](https://lowob.com/research/company-brain/21-scored-tasks/)
 
 BibTeX
 
 ```
 @online{lowob202621scoredtasks,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Scored tasks: proving a change helped before it ships},
   organization = {lowob},
   date    = {2026-12-02},

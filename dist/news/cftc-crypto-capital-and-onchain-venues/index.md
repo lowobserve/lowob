@@ -37,7 +37,7 @@ The US is offering a path, and it will take time to walk. Venues can hold part o
 - [CFTC, Nov 23](https://www.cftc.gov/PressRoom/PressReleases/9331-26)
 - [The Block, Nov 19](https://www.theblock.co/news/regulation/2026-11-19-cftc-chair-selig-hyperliquid-onchain-venues-the-us-444106)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

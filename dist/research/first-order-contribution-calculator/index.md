@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/first-order-contribution-calculator/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Growth
@@ -100,7 +100,7 @@ Related: [How to read a media plan](https://lowob.com/research/how-to-read-a-med
 
 - [Shopify customer reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

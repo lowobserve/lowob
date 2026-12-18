@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 A self-serve DSP for native, display, video, connected TV, audio and digital out-of-home.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on StackAdapt:** The easiest first DSP for a mid-size or B2B team: no stated minimum, self-serve or managed, but no published fees.
 

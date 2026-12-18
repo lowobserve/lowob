@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Eighteen ad platforms reviewed for **lowob** REACH: what each costs to start, how it's bought and what to check first.
 
 Hub · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **IN SHORT:** Each line below gives the vendor's minimum or pricing status as its own pages showed it, checked December 14, 2026, unless a line gives an earlier date. Where a vendor publishes nothing, the line says so. Press-reported figures are labeled "(reported)" with the outlet and date. Each review carries the full sources.
 

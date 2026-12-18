@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/buying-media-around-a-launch/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -91,7 +91,7 @@ Related: [The build order for retail, DTC and luxury](https://lowob.com/research
 
 - [Google Analytics campaign parameters](https://support.google.com/analytics/answer/10917952)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

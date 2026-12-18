@@ -4,7 +4,7 @@ name: "lowob READ"
 url: https://lowob.com/the-read/
 published: ""
 updated: 2026-12-16
-author: Chris Wells
+author: lowob READ
 publisher: lowob
 summary: "A written, priced audit of how your company finds, wins and keeps customers. From $2,000, set by scope. Starts with a free one-hour consultation."
 answer: "lowob READ is a written, priced audit of how a company finds, wins and keeps customers. It takes 2 to 3 weeks and covers strategy, growth, distribution, revenue and the tools underneath."
@@ -329,7 +329,7 @@ If you want **lowob** to. The plan is written so your own team can run it, and m
 
 Share what you can. Access is read-only and ends when the READ is delivered. Anything **lowob** couldn't see is listed in the report, so you know what the findings rest on.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By **lowob** READ
 
 <a id="book"></a>
 

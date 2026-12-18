@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-5-enterprise-context-platforms-ranked-for-regulated-firms/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-23
 Updated: 2026-12-14
 Function: Strategy

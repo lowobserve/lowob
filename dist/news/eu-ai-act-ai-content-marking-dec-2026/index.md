@@ -131,7 +131,7 @@ Email your model vendors this week asking how their outputs are marked and detec
 - [AI Act Service Desk: Article 2, scope](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2)
 - [Faegre Drinker: Commission confirms transparency code adequate, final guidelines (Jul 2026)](https://www.faegredrinker.com/zh/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

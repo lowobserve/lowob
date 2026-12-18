@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/when-a-partnership-is-a-market-entry-strategy/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-05
 Function: Strategy
 

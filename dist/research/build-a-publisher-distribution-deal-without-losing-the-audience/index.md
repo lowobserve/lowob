@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/build-a-publisher-distribution-deal-without-losing-the-audience/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-08
 Function: Distribution
 

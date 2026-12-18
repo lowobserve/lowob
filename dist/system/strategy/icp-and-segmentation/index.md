@@ -137,14 +137,14 @@ Review it quarterly. Change it when the evidence does, not when a single big dea
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Segment Selection With Evidence
 Strategy, 9 min, 10 July 2026](https://lowob.com/research/segment-selection-with-evidence/)[How to Write an Ideal Customer Profile Sales Will Use
 Strategy, 8 min, 13 May 2026](https://lowob.com/research/how-to-write-an-icp/)[Cold Outreach Works Better With a Real Reason to Talk
 Revenue, 8 min, 28 May 2026](https://lowob.com/research/signal-based-outbound/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Positioning and messaging](https://lowob.com/system/strategy/positioning-and-messaging/) [Go-to-market](https://lowob.com/system/strategy/go-to-market/) [Competitive analysis](https://lowob.com/system/strategy/competitive-analysis/)
 

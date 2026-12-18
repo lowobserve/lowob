@@ -357,13 +357,13 @@ Fill in the one-page brain map above. Then read [Chapter 2: the four layers](htt
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). What a company brain is, and what it isn't. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/01-what-a-company-brain-is/](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
+**Cite as:** **lowob** SYNAPSE (2026). What a company brain is, and what it isn't. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/01-what-a-company-brain-is/](https://lowob.com/research/company-brain/01-what-a-company-brain-is/)
 
 BibTeX
 
 ```
 @online{lowob202601whatacompanybrainis,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {What a company brain is, and what it isn't},
   organization = {lowob},
   date    = {2026-12-02},

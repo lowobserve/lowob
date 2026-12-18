@@ -223,13 +223,13 @@ Start with [Chapter 1](https://lowob.com/research/company-brain/01-what-a-compan
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Build your company brain in 2027, in 25 chapters. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/](https://lowob.com/research/company-brain/)
+**Cite as:** **lowob** SYNAPSE (2026). Build your company brain in 2027, in 25 chapters. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/](https://lowob.com/research/company-brain/)
 
 BibTeX
 
 ```
 @online{lowob2026companybrain,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {The Company Brain, in 25 Chapters},
   organization = {lowob},
   date    = {2026-12-02},

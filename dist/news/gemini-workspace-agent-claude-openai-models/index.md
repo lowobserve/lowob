@@ -38,4 +38,4 @@ Pichai's post claims "nearly 90% of the Fortune 100 uses Gemini" and "more than 
 - [Google Workspace pricing page](https://workspace.google.com/pricing). CONFIRMED, read December 13, 2026.
 - [VentureBeat, Carl Franzen, December 9, 2026](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees). REPORTED (add-on terms, Google Cloud opt-in), read December 13, 2026.
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

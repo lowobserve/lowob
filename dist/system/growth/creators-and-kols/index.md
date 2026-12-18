@@ -139,14 +139,14 @@ Only with paid usage rights agreed up front. We set those terms before productio
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Influencer vs Creator vs KOL vs Ambassador: Definitions
 Growth, 7 min, 25 March 2026](https://lowob.com/research/influencer-creator-kol-ambassador/)[KOL Campaigns Need More Than Impression Screenshots
 Growth, 8 min, 16 August 2026](https://lowob.com/research/web3-kol-campaign-measurement/)[What to Put in a Creator Paid Usage Agreement Brief
 Distribution, 3 min](https://lowob.com/research/creator-paid-usage-agreement-brief/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Campaign development](https://lowob.com/system/growth/campaign-development/) [Launch campaigns](https://lowob.com/system/growth/launch-campaigns/) [Founder content](https://lowob.com/system/growth/founder-content/)
 

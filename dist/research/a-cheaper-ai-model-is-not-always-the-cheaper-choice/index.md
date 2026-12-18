@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/a-cheaper-ai-model-is-not-always-the-cheaper-choice/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Function: Synapse
 

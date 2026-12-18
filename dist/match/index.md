@@ -4,7 +4,7 @@ name: "lowob MATCH"
 url: https://lowob.com/match/
 published: ""
 updated: 2026-12-16
-author: Chris Wells
+author: groundcontrol by lowob
 publisher: lowob
 summary: "What lowob MATCH is, how it ranks and how a company claims or adds a profile. The free matchmaker itself runs in groundcontrol by lowob."
 answer: "lowob MATCH is a free matchmaker for tools, investors, grants and programs, places to advertise, events and datasets. You say what you need done, and it shows what fits, what it costs and why."
@@ -386,7 +386,7 @@ Answers live in the page address, so a match can be copied and shared. Nothing a
 
 Yes. [**lowob** READ](https://lowob.com/the-read/) is the audit for choosing with a person, starting from $2,000, set by scope. [**lowob** SYNAPSE](https://lowob.com/synapse/) makes the tools work together, and its stack audit starts from $1,000. Both start with a free one-hour consultation. Working with **lowob** never changes a match.
 
-Updated December 16, 2026 · By Chris Wells
+Updated December 16, 2026 · By groundcontrol by **lowob**
 
 <a id="book"></a>
 

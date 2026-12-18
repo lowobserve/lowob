@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-budget-ai-credits-for-a-20-person-team/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-14
 Updated: 2026-12-14
 Function: Strategy

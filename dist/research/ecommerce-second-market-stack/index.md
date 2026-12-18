@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ecommerce-second-market-stack/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -93,7 +93,7 @@ Related: [The commercial decisions worth recording](https://lowob.com/research/t
 - [Shopify case study, SuitShop](https://www.shopify.com/case-studies/suitshop)
 - [Shopify Markets](https://help.shopify.com/en/manual/markets)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-incrementality-testing/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -182,7 +182,7 @@ Pick your most over-credited channel and write the one-line decision rule for it
 - [Tinuiti: Ghost ads explained (December 15, 2025)](https://tinuiti.com/blog/measurement/ghost-ads/)
 - [James Hanley, McGill: The 16 s-squared over d-squared rule for sample size (after Lehr, 1992)](https://jhanley.biostat.mcgill.ca/c607/ch07/16_s_sq_over_d_sq.pdf)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

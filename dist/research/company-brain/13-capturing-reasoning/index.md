@@ -302,13 +302,13 @@ Previous: [Chapter 12: Clean data](https://lowob.com/research/company-brain/12-c
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Write down why: a decision log your team will keep. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/13-capturing-reasoning/](https://lowob.com/research/company-brain/13-capturing-reasoning/)
+**Cite as:** **lowob** SYNAPSE (2026). Write down why: a decision log your team will keep. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/13-capturing-reasoning/](https://lowob.com/research/company-brain/13-capturing-reasoning/)
 
 BibTeX
 
 ```
 @online{lowob202613capturingreasoning,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Capturing reasoning: recording why decisions were made},
   organization = {lowob},
   date    = {2026-12-02},

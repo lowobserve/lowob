@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-an-ai-center-of-excellence/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-14
 Updated: 2026-12-14
 Function: Strategy
@@ -263,7 +263,7 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 - [trussed.ai: Digital Omnibus and the EU AI Act AI literacy obligation](https://trussed.ai/resources/digital-omnibus-eu-ai-act-ai-literacy-obligation). Third-party summary of the original Article 4.
 - [OMB: Memorandum M-25-21, Accelerating Federal Use of AI through Innovation, Governance, and Public Trust (April 3, 2025)](https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf). Applies to US Executive Branch departments and agencies.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

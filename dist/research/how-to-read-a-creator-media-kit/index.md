@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-read-a-creator-media-kit/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-07
 Updated: 2026-12-08
 Function: Growth

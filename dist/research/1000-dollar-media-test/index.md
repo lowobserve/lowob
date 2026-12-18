@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/1000-dollar-media-test/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -91,7 +91,7 @@ Related: [How to read a media plan](https://lowob.com/research/how-to-read-a-med
 
 - [Google Ads Conversion Lift](https://support.google.com/google-ads/answer/12003020)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

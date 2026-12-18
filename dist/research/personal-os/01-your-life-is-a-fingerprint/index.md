@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob CORTEX
 Published: 2026-12-03
 Updated: 2026-12-14
 Function: Strategy

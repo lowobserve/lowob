@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/we-shipped-everything-and-the-number-went-down/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-24
 Updated: 2026-12-08
 Function: Growth

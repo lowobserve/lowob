@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-semantic-layer/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-21
 Updated: 2026-12-14
 Function: Intelligence
@@ -320,7 +320,7 @@ Write your five definitions this week and paste them into every assistant your t
 - [TechTarget: New consortium to aid AI by standardizing semantic modeling, September 23, 2025](https://www.techtarget.com/searchdatamanagement/news/366631576/New-consortium-to-aid-AI-by-standardizing-semantic-modeling)
 - [IT Brief UK: Apache Ossie joins the Apache Incubator, July 15, 2026](https://itbrief.co.uk/story/apache-ossie-joins-incubator-to-standardise-metrics)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/two-week-commercial-diagnostic/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Strategy
@@ -88,7 +88,7 @@ Related: [Building the commercial system at every size](https://lowob.com/resear
 
 - [Strategyzer on designing a test](https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

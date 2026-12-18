@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/how-to-get-cited-by-chatgpt/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Updated: 2026-12-09
 Function: Distribution

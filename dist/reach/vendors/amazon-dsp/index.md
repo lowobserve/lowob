@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Amazon's programmatic buying, now DVA+ inside Amazon Ads Agent.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Amazon DSP:** Best DSP for Amazon shopping audiences and Prime Video; fees are named but not priced, and managed service typically needs $50,000 (US).
 

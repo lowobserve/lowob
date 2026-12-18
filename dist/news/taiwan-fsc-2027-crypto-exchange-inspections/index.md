@@ -32,7 +32,7 @@ If you run or serve an exchange in Taiwan, this is next year's audit checklist.
 
 - [TokenPost, Dec 8](https://www.tokenpost.com/news/regulation/71099)
 
-*Checked December 8, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 8, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

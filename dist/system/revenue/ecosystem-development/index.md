@@ -120,14 +120,14 @@ Partner platforms track recruitment and payouts; our comparison covers PartnerSt
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Co-Selling With Platforms
 Distribution, 9 min, 17 September 2026](https://lowob.com/research/co-selling-with-platforms/)[What Is Ecosystem-Led Growth?
 Distribution, 5 min, 30 September 2026](https://lowob.com/research/what-is-ecosystem-led-growth/)[Partner Ecosystem Platforms Compared: PartnerStack, Impact, Crossbeam
 Distribution, 9 min](https://lowob.com/research/partner-ecosystem-platforms/)
 
-Related work in RevenueBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in RevenueBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Strategic and channel partnerships](https://lowob.com/system/revenue/strategic-and-channel-partnerships/) [Distribution partnerships](https://lowob.com/system/revenue/distribution-partnerships/) [Sponsorship and commercial integrations](https://lowob.com/system/revenue/sponsorship-and-commercial-integrations/)
 

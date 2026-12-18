@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/muse-vs-muse-code-vs-meta-one/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -321,7 +321,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Meta help: How to manage your Muse data](https://www.meta.com/en-gb/help/superintelligence/2225571704857152/) (UK version, read Dec 13, 2026)
 - Press and third parties, attributed in the text: [9to5Mac on the EU launch (Dec 7, 2026)](https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/), [The New Stack on Muse Code (Sep 1, 2026)](https://thenewstack.io/muse-code-sdk-pricing/), [TechCrunch on Meta One (Sep 15, 2026)](https://techcrunch.com/2026/09/15/meta-expands-subscription-push-with-new-ai-focused-plans/), [ToolColumn on Muse Code plans (third-party, updated Nov 22, 2026)](https://www.toolcolumn.com/learn/muse-code-pricing-and-plans), Gizmodo (Sep 8, 2026), Tubefilter (Sep 17, 2026)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/renewal-season/09-community-and-social-care/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-09
 Function: Growth
 

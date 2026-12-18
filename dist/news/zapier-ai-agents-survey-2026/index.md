@@ -116,7 +116,7 @@ Run step 3 above on one agent this week, then compare your number with the wider
 - [Zapier via GlobeNewswire: 2025 survey release (Dec 15, 2025)](https://www.globenewswire.com/news-release/2025/12/15/3205351/0/en/Zapier-Survey-Finds-84-of-Enterprises-Plan-to-Boost-AI-Agent-Investment.html)
 - [CFO Dive: finance teams ramp agentic AI adoption (Nov 17, 2026)](https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-18
 Function: Groundcontrol
 

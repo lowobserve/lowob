@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-07
 Function: Distribution
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-an-ai-time-horizon/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-07
 Updated: 2026-12-14
 Function: Strategy

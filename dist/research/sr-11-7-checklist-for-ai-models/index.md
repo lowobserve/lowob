@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/sr-11-7-checklist-for-ai-models/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -249,7 +249,7 @@ The dates these rules hang on, from the EU AI Act to Colorado, are tracked, with
 - [FDIC: Model Risk Management: Core Analysis Procedures (dated 10/25)](https://www.fdic.gov/risk-management-manual-examination-policies/rc-mrm.pdf)
 - [Anthropic: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

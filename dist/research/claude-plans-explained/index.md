@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/claude-plans-explained/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Strategy
 
@@ -332,7 +332,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Anthropic help: About free Claude usage ](https://support.claude.com/en/articles/8602283-about-free-claude-usage)
 - Press, attributed in the text: The Register (Thomas Claburn, Apr 16, 2026); [Notebookcheck (Aug 29, 2026)](https://www.notebookcheck.net/Anthropic-announces-a-25-increase-to-Claude-Code-limits-but-there-s-a-17-catch.1382735.0.html); [Tech Times (Jun 2, 2026)](https://techtimes.com/articles/317625/20260602/anthropic-ends-subscription-subsidy-agents-june-15-credit-pool-replaces-flat-rate-access.htm); The New Stack (Paul Sawers, Jun 16, 2026); [The Decoder (Jul 18, 2026)](https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/); [PricingSaaS (Oct 31, 2026)](https://pricingsaas.com/news/article/anthropic-splits-max-into-max-100-and-ultra-200-dropping-the-20x-label)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

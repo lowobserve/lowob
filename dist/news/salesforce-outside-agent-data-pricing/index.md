@@ -32,4 +32,4 @@ Enterprise and partner agents are targeted for general availability in February 
 - [Salesforce newsroom, agents pricing and packaging update (December 2, 2026)](https://salesforce.com/news/stories/agents-pricing-packaging-update)
 - [Salesforce, Agentforce pricing](https://www.salesforce.com/agentforce/pricing/)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

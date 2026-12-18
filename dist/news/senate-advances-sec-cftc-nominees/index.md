@@ -37,7 +37,7 @@ The SEC's crypto custody proposal and the CFTC's prediction market rules are sti
 
 - [crypto.news, Dec 8](https://crypto.news/us-senate-advances-sec-cftc-nominees-final-confirmation)
 
-*Checked December 8, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 8, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

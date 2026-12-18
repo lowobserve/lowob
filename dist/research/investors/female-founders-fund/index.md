@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/female-founders-fund/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -119,4 +119,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch, third fund, 2021](https://techcrunch.com/2021/07/13/female-founder-fund-closes-third-fund-with-57m-for-female-bipoc-founders)
 - [TechCrunch, 2018 fund](https://techcrunch.com/2018/05/09/some-of-the-top-female-founders-in-the-u-s-are-backing-the-latest-female-founders-fund)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

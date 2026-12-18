@@ -51,7 +51,7 @@ Every model you use will be retired, usually with weeks of notice. The [retireme
 
 *Updated December 13, 2026: added OpenAI's December 15 shutdown of new self-serve fine-tuning jobs, moved up from January 6, 2027, and corrected the GPT-5, GPT-5 pro and o3 replacement to gpt-6.2-sol, as OpenAI's deprecations page states.*
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

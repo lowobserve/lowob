@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-deal-log-2026/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Updated: 2026-12-13
 Function: Strategy
@@ -268,7 +268,7 @@ Open your vendor list this week and add an owner column from this log. If more t
 
 ## How to cite this
 
-Cite as: Wells, C. (2026). The 2026 AI Deal Log: Who Bought the AI Tools and GTM Software. **lowob** RESEARCH. Published December 13, 2026. https://lowob.com/research/ai-deal-log-2026/
+Cite as: **lowob** RESEARCH (2026). The 2026 AI Deal Log: Who Bought the AI Tools and GTM Software. **lowob** RESEARCH. Published December 13, 2026. https://lowob.com/research/ai-deal-log-2026/
 
 Using the data? Credit "Source: **lowob** RESEARCH 2026 AI deal log" and link to this page.
 
@@ -281,4 +281,4 @@ Using the data? Credit "Source: **lowob** RESEARCH 2026 AI deal log" and link to
 
 Next update: January 2027, to add December deals and record closings for the 18 open deals.
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*

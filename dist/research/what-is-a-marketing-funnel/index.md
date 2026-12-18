@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-marketing-funnel/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-05-18
 Updated: 2026-12-13
 Function: Growth
@@ -350,7 +350,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Powered by Search: B2B SaaS funnel conversion benchmarks (third-party; no sample stated)](https://www.poweredbysearch.com/learn/b2b-saas-funnel-conversion-benchmarks/)
 - [First Page Sage: Sales funnel conversion rate benchmarks (third-party; no company count stated)](https://firstpagesage.com/seo-blog/sales-funnel-conversion-rate-benchmarks/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

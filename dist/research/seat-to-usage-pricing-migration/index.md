@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/seat-to-usage-pricing-migration/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -257,7 +257,7 @@ Run a shadow bill this week. Export last month's usage per account, apply the ne
 - [TechCrunch: Cursor apologizes for unclear pricing changes that upset users (July 7, 2025; headline only)](https://techcrunch.com/2025/07/07/cursor-apologizes-for-unclear-pricing-changes-that-upset-users/)
 - [The Register: Replit Agent 3 pricing (September 18, 2025; headline only)](https://www.theregister.com/2025/09/18/replit_agent3_pricing/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

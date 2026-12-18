@@ -6,7 +6,7 @@ Published: 2026-12-13 · Updated: 2026-12-14
 
 > Summary: Issue 1: the FDIC GENIUS Act rule, the Supreme Court VPPA ruling and Anthropic's delayed frontier run. One action: OpenAI fine-tuning ends December 15, 2026.
 
-**lowob** NEWSDESK · Issue 1 · Monday, December 14, 2026 · By Chris Wells · 9-minute read
+**lowob** NEWSDESK · Issue 1 · Monday, December 14, 2026 · By **lowob** NEWSDESK · 9-minute read
 
 **Three open questions became dates last week. One of them can't wait past December 15.**
 
@@ -250,6 +250,6 @@ All read December 13, 2026.
 - [CryptoSlate on South Korea crypto reporting](https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/): press report.
 - [Google for Startups Accelerator: Sovereign AI](https://startup.google.com/programs/accelerator/sovereign-ai/europe-israel/): the program page.
 
-Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.
+Checked December 13, 2026. Written by **lowob** NEWSDESK.
 
 The **lowob** NEWSDESK is commentary on public sources. It is not legal, financial, tax or investment advice, and "The **lowob** take" is opinion.

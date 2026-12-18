@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/per-resolution-vs-per-seat-ai-support-pricing/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-12
 Updated: 2026-12-13
 Function: Revenue
@@ -180,7 +180,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Salesforce Help: Agentforce Conversations billable usage types](https://help.salesforce.com/s/articleView?id=ai.generative_ai_usage_conversations.htm&type=5)
 - [eesel: Understanding Zendesk AI pricing (third party)](https://www.eesel.ai/blog/zendesk-ai-pricing)
 
-*Last checked December 12, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

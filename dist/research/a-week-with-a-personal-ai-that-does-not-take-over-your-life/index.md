@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/a-week-with-a-personal-ai-that-does-not-take-over-your-life/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-06
 Function: Cortex
 

@@ -323,13 +323,13 @@ Previous: [Chapter 19: Signals from outside](https://lowob.com/research/company-
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Where a person must approve AI work. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/20-human-gates/](https://lowob.com/research/company-brain/20-human-gates/)
+**Cite as:** **lowob** SYNAPSE (2026). Where a person must approve AI work. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/20-human-gates/](https://lowob.com/research/company-brain/20-human-gates/)
 
 BibTeX
 
 ```
 @online{lowob202620humangates,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {Human gates: where a person must approve, and how to keep it meaningful},
   organization = {lowob},
   date    = {2026-12-02},

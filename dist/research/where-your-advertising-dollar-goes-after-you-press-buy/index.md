@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/where-your-advertising-dollar-goes-after-you-press-buy/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-23
 Function: Distribution
 

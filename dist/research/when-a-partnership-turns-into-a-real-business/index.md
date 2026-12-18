@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/when-a-partnership-turns-into-a-real-business/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-05
 Function: Revenue
 

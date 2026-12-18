@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/why-an-ai-answer-needs-a-receipt/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-03
 Function: Synapse
 

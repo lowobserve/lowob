@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lowob-top-picks-2027-marketing/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Updated: 2026-12-14
 Function: Growth
@@ -241,7 +241,7 @@ List every marketing tool you pay for against the categories above in the free [
 - [Motion: Pricing](https://motionapp.com/pricing)
 - [PostHog: Pricing](https://posthog.com/pricing)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

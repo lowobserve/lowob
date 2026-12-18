@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Self-serve retargeting and prospecting for smaller advertisers.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on AdRoll:** The simplest first retargeting program: no minimum spend and pay as you go, but managed help needs unstated qualifying spend.
 

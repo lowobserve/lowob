@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-01
 Updated: 2026-12-08
 Function: Growth

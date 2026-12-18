@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/claude-gtm-operating-system/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-01
 Updated: 2026-12-08
 Function: Strategy

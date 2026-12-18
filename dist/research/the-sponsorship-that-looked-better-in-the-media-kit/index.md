@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-25
 Function: Distribution
 

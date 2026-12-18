@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/coinbase-ventures/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -121,4 +121,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Coinbase Ventures](https://www.coinbase.com/ventures)
 - [Fortune: Coinbase Ventures launch (2018)](https://fortune.com/2018/04/06/coinbase-ventures-cryptocurrency-startups/)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Walmart's retail media network: sponsored search, display, in-store screens and off-site ads.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Walmart Connect:** The second retail media network for brands stocked at Walmart. Start with Sponsored Products on in-stock, Buy Box-winning items, and keep store and online results apart.
 

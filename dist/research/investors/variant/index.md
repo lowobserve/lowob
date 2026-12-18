@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/variant/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -133,4 +133,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Variant: Investing in Hello Clever](https://variant.fund/articles/investing-hello-clever/)
 - [The Block: Variant raises $450 million (2022)](https://www.theblock.co/news/deals/2022-07-28-variant-raises-450-million-for-two-new-venture-funds-160041)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

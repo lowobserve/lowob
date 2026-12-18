@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/web3-multi-audience-launch-plan/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-25
 Updated: 2026-12-08
 Function: Strategy

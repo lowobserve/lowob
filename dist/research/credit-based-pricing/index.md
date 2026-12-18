@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/credit-based-pricing/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -265,7 +265,7 @@ Building a billing or pricing tool that belongs here? [Suggest it for review](ht
 - [Clay: Pricing](https://www.clay.com/pricing) (checked December 13, 2026)
 - [Lovable Docs: Plans and credits](https://docs.lovable.dev/introduction/plans-and-credits) (checked December 13, 2026)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

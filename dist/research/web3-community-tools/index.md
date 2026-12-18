@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/web3-community-tools/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -166,7 +166,7 @@ List every bot and community tool in your server today, and cut it to one per ca
 - [human.tech blog: proof of humanity and sybil defense for Web3 communities (Dec 16, 2025; vendor content)](https://waap.human.tech/blog/proof-of-humanity-and-sybil-defense-for-web3-communities-when-to-start-verifying-users-and-what-tools-to-use)
 - [Discord Support: AutoMod FAQ](https://support.discord.com/hc/articles/4421269296535)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

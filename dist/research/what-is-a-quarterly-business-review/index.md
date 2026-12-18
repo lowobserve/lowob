@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-quarterly-business-review/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-10
 Updated: 2026-12-13
 Function: Revenue
@@ -335,7 +335,7 @@ Open your calendar and count the QBRs booked for next quarter. Label each one cu
 - [Commoncog: The Amazon Weekly Business Review](https://commoncog.com/the-amazon-weekly-business-review/) (by Cedric Chin; July 2, 2024; updated June 14, 2026; third-party summary of the book *Working Backwards*)
 - [AWS Partner Network: Services Partner Tiers](https://aws.amazon.com/partners/services-tiers)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

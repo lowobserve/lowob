@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-golden-dataset/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Strategy
@@ -184,7 +184,7 @@ Pick one AI workflow, export 200 real cases from it this week, and get your best
 - [OpenAI: Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices)
 - [OpenAI: Getting started with datasets (Evals platform deprecation notice)](https://developers.openai.com/api/docs/guides/evaluation-getting-started)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

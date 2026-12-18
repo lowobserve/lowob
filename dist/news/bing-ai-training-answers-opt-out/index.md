@@ -32,4 +32,4 @@ Temporary grounding preferences in Bing Webmaster Tools apply only to sites usin
 - [Microsoft Advertising blog, GEO in 2026: What's changed, what still works (December 9, 2026)](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works)
 - [Bing Blog, Your content, your choice: clearer preferences for training and grounding (October 30, 2026)](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/)
 
-*Checked December 13, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 13, 2026. Written by **lowob** NEWSDESK.*

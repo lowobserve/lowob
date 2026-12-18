@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-inference-budget-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Revenue
@@ -166,7 +166,7 @@ Pull last month's token logs for your single most expensive task and calculate i
 - [Anthropic: Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)
 - [TechCrunch: Nvidia hits pause on chip shipments to Southeast Asia (Nov 26, 2026, citing the WSJ)](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

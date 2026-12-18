@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/nothing-sends-without-a-person/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-24
 Updated: 2026-12-08
 Function: Distribution

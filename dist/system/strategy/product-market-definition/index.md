@@ -126,14 +126,14 @@ It overlaps. Our focus is commercial: who pays, why now, and what it takes to se
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Positioning for Complex Markets
 Strategy, 9 min, 7 July 2026](https://lowob.com/research/positioning-for-complex-markets/)[Your First Ten Customers Are Design Partners
 Revenue, 8 min, 10 March 2026](https://lowob.com/research/your-first-ten-customers-are-design-partners/)[First Customers in a Market That Doesn’t Exist Yet
 Revenue, 7 min, 19 August 2026](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Commercial strategy](https://lowob.com/system/strategy/commercial-strategy/) [Market entry and launch planning](https://lowob.com/system/strategy/market-entry-and-launch-planning/) [Monetization](https://lowob.com/system/strategy/monetization/)
 

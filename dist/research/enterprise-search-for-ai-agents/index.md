@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/enterprise-search-for-ai-agents/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-14
 Function: Strategy
@@ -194,7 +194,7 @@ This week, run the permission test on whatever search you already have: restrict
 - [Coveo: pricing](https://www.coveo.com/pricing)
 - [Onyx: pricing](https://www.onyx.app/pricing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

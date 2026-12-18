@@ -9,7 +9,7 @@ Published: 2026-12-14 · Updated: 2026-12-14
 Sponsored products and display inside Instacart's grocery marketplace.
 
 Vendor review · **lowob** REACH
-By Chris Wells · Published Dec 14, 2026
+By **lowob** REACH · Published Dec 14, 2026
 
 **Verdict on Instacart Ads:** The grocery retail media network for food, beverage and household brands. Sponsored products first, and judge it on new-to-brand sales, not total attributed ROAS.
 

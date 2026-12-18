@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-an-agent-framework/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-22
 Updated: 2026-12-13
 Function: Strategy

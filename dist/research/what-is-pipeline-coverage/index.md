@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-pipeline-coverage/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-03
 Updated: 2026-12-08
 Function: Revenue

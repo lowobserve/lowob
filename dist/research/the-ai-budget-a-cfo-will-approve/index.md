@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-ai-budget-a-cfo-will-approve/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-30
 Function: Strategy
 

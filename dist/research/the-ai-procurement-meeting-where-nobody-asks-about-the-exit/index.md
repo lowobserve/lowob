@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-ai-procurement-meeting-where-nobody-asks-about-the-exit/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-28
 Function: Strategy
 

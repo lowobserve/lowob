@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/deal-desk-software-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -272,7 +272,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [Conga: Pricing](https://www.conga.com/pricing)
 - [Zuora: Pricing](https://www.zuora.com/pricing)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

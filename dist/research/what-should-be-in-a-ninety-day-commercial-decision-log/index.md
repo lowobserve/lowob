@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-should-be-in-a-ninety-day-commercial-decision-log/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-04
 Function: Strategy
 

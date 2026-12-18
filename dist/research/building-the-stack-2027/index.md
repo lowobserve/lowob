@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/building-the-stack-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-05
 Updated: 2026-12-13
 Function: Strategy

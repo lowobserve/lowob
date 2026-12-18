@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/soc-2-vs-iso-27001/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-06
 Updated: 2026-12-08
 Function: Strategy
@@ -195,7 +195,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Vanta: how much does it cost to get ISO 27001 certified (vendor estimates)](https://www.vanta.com/resources/how-much-does-it-cost-to-get-iso-27001-certified)
 - [Cloud Security Alliance: research note on the SOC 2 AI controls gap, August 30, 2026](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

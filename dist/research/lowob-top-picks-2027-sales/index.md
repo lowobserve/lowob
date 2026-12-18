@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/lowob-top-picks-2027-sales/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-01
 Updated: 2026-12-14
 Function: Revenue
@@ -258,7 +258,7 @@ Build your 2027 sales stack in the free [stack builder](https://lowob.com/synaps
 - [Salesforce: Salesforce signs definitive agreement to acquire Qualified, with completion note](https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-qualified) (completed April 1, 2026)
 - [Outreach: full MCP suite](https://www.outreach.ai/company/newsroom/outreach-becomes-the-first-agentic-ai-platform-for-revenue-teams-with-full-mcp-suite) (June 2, 2026)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

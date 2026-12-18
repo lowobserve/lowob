@@ -130,14 +130,14 @@ With measures agreed up front, such as share of search or lift studies, not clic
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Measuring Brand in B2B
 Growth, 9 min, 25 August 2026](https://lowob.com/research/measuring-brand-in-b2b/)[Native Ad Placements and Sponsored Content: Formats, Costs and FTC Disclosure Rules
 Distribution, 11 min, 6 July 2026](https://lowob.com/research/native-advertising-and-sponsored-content/)[What Is Connected TV Advertising, and Is It Effective for B2B?
 Distribution, 12 min, 30 June 2026](https://lowob.com/research/what-is-connected-tv-advertising/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Media strategy](https://lowob.com/system/distribution/media-strategy/) [Audience targeting](https://lowob.com/system/distribution/audience-targeting/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/pricing-architecture-for-services-firms/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-07-14
 Updated: 2026-12-08
 Function: Strategy

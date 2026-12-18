@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-value-metric/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -196,7 +196,7 @@ Ask five customers "when this works, what number goes up for you?" this week. Th
 - [Twilio: SMS pricing, United States](https://www.twilio.com/en-us/sms/pricing/us)
 - [OpenAI: API pricing](https://developers.openai.com/api/docs/pricing)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

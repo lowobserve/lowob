@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/a-commercial-term-sheet-for-data-partnerships/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-12
 Function: Revenue
 

@@ -120,14 +120,14 @@ We set up a simple win-loss routine so new evidence comes in every month, rather
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Running a Win-Loss Program
 Revenue, 9 min, 16 October 2026](https://lowob.com/research/win-loss-programmes/)[What Is Win-Loss Analysis?
 Strategy, 5 min, 9 June 2026](https://lowob.com/research/what-is-win-loss-analysis/)[Positioning for Complex Markets
 Strategy, 9 min, 7 July 2026](https://lowob.com/research/positioning-for-complex-markets/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [ICP and segmentation](https://lowob.com/system/strategy/icp-and-segmentation/) [Positioning and messaging](https://lowob.com/system/strategy/positioning-and-messaging/) [Go-to-market](https://lowob.com/system/strategy/go-to-market/)
 

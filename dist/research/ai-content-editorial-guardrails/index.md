@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/ai-content-editorial-guardrails/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-07
 Function: Growth
 

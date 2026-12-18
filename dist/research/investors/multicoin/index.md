@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/investors/multicoin/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-15
 Updated: 2026-12-15
 Function: Strategy
@@ -130,4 +130,4 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [TechCrunch: Multicoin launches venture fund (2022)](https://techcrunch.com/2022/07/12/crypto-focused-multicoin-capital-launches-430m-venture-fund)
 - [Fortune: Multicoin Capital, crypto ranking 2026](https://fortune.com/ranking/crypto/2026/multicoin-capital/)
 
-*Last checked December 15, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 15, 2026. Written by **lowob** RESEARCH.*

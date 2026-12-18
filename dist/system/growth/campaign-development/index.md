@@ -128,14 +128,14 @@ We choose tests that can reach a decision at your volume. Our research on low-vo
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Campaign Testing That Reaches a Decision
 Growth, 9 min, 14 August 2026](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)[Stop, Hold or Scale? How to Decide What to Do With a Paid Campaign
 Growth, 4 min](https://lowob.com/research/stop-hold-scale-paid-campaign/)[Which Product Should Lead Your First Paid Campaign? A Selection Checklist
 Growth, 4 min](https://lowob.com/research/choose-product-first-paid-campaign/)
 
-Related work in GrowthBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in GrowthBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Launch campaigns](https://lowob.com/system/growth/launch-campaigns/) [Founder content](https://lowob.com/system/growth/founder-content/) [Newsletters and educational content](https://lowob.com/system/growth/newsletters-and-educational-content/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-03
 Function: Strategy
 

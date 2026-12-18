@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/system/distribution/press-and-earned-media/
 Publisher: lowob (https://lowob.com)
-Author: Chris Wells
+Author: lowob SYSTEM
 Published: 2026-12-16 · Updated: 2026-12-16
 
 > Summary: Give journalists, podcast hosts and analysts a reason to talk about you. Main deliverable: story plan and media list, 3 to 5 weeks after a lowob READ.
@@ -145,7 +145,7 @@ The plan is priced after [**lowob** READ](https://lowob.com/the-read/), which st
 
 Related work: [Search and AI answers](https://lowob.com/system/distribution/search-and-ai-answers/), [Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/)
 
-By [Chris Wells](https://lowob.com/about/#chris). Updated December 16, 2026.
+By [**lowob** SYSTEM](https://lowob.com/system/). Updated December 16, 2026.
 
 Previous: [Audience targeting](https://lowob.com/system/distribution/audience-targeting/)
 

@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/seats-usage-or-outcomes/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-04-29
 Updated: 2026-12-13
 Function: Revenue
@@ -257,7 +257,7 @@ Pull last month's usage by customer and divide your seat price by your usage pri
 - [SaaStr: five takeaways from ICONIQ's State of AI report](https://www.saastr.com/the-execution-era-of-ai-5-key-takeaways-from-iconiqs-state-of-ai-report)
 - [The Futurum Group: 42.9% of buyers prefer consumption pricing for GenAI](https://futurumgroup.com/press-release/42-9-of-buyers-prefer-consumption-pricing-for-genai-reject-it-for-core-saas/)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

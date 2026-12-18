@@ -142,14 +142,14 @@ Where useful. The definitions matter more than the tool.
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Commercial KPIs a Board Will Trust
 Strategy, 9 min, 1 August 2026](https://lowob.com/research/commercial-kpis-a-board-will-trust/)[Attribution vs Incrementality: What Did Your Marketing Actually Cause?
 Strategy, 7 min, 4 July 2026](https://lowob.com/research/attribution-vs-incrementality/)[Stop Reporting Reach
 Revenue, 6 min, 23 March 2026](https://lowob.com/research/stop-reporting-reach/)
 
-Related work in DistributionBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in DistributionBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [Campaign optimization](https://lowob.com/system/distribution/campaign-optimization/)
 

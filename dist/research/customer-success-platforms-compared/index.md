@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/customer-success-platforms-compared/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -207,7 +207,7 @@ Write your five health inputs on one page and test them against last year's chur
 - [ChurnZero: integration details](https://churnzero.com/integrations-details/)
 - [Vendr: ChurnZero buyer guide (reported contract values)](https://www.vendr.com/buyer-guides/churnzero)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

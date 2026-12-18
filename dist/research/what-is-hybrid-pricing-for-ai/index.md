@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-hybrid-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-13
 Function: Revenue
@@ -188,7 +188,7 @@ Run the three-customer margin table on your own numbers this week. If one column
 - [HubSpot Credits](https://www.hubspot.com/products/artificial-intelligence/credits)
 - [HubSpot pricing: Customer Platform](https://www.hubspot.com/pricing/suite)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

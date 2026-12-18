@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/churn-reasons/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-13
 Function: Revenue
 
@@ -238,7 +238,7 @@ The measures behind the reasons are in [what is customer churn](https://lowob.co
 - [Stripe blog: Subscription business leaders are looking for a better way to combat churn (November 13, 2024)](https://stripe.com/es-us/blog/subscription-business-leaders-are-looking-for-a-better-way-to-combat-churn)
 - [Recurly press release: Failed payments could cost subscription companies (January 9, 2024)](https://recurly.com/press/failed-payments-could-cost-subscription-companies-more-than-102-billion-in-2025-uk/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

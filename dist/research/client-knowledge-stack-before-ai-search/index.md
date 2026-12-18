@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/client-knowledge-stack-before-ai-search/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Revenue
@@ -94,7 +94,7 @@ Related: [The permission problem: when commercial context leaks](https://lowob.c
 - [Microsoft SharePoint permission levels](https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels)
 - [Google shared drive access](https://support.google.com/a/users/answer/12380484)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

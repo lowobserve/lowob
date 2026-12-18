@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/sr-26-2-vs-sr-11-7/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-16
 Updated: 2026-12-14
 Function: Strategy
@@ -291,7 +291,7 @@ Building a tool that belongs here? [Suggest it for review](https://lowob.com/con
 - [FDIC FIL-22-2017: Adoption of Supervisory Guidance on Model Risk Management (June 7, 2017)](https://www.fdic.gov/news/financial-institution-letters/2017/fil17022.html)
 - [Sullivan & Cromwell: Federal Banking Agencies Issue Revised Guidance on Model Risk Management (April 29, 2026; law firm reading)](https://www.sullcrom.com/insights/memo/2026/April/OCC-Fed-FDIC-Issue-Revised-Guidance-Model-Risk-Management)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

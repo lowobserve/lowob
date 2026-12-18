@@ -34,7 +34,7 @@ Southeast Asia has been a fast-growing source of GPU capacity. A pause, even a s
 
 - [TechCrunch, Nov 26, citing the WSJ](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
 
-*Checked November 28, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked November 28, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

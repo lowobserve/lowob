@@ -328,13 +328,13 @@ Previous: [Chapter 17: Meeting notes to CRM](https://lowob.com/research/company-
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** Wells, C. (2026). Answering the community and support queue with AI. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/18-community-queue/](https://lowob.com/research/company-brain/18-community-queue/)
+**Cite as:** **lowob** SYNAPSE (2026). Answering the community and support queue with AI. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/18-community-queue/](https://lowob.com/research/company-brain/18-community-queue/)
 
 BibTeX
 
 ```
 @online{lowob202618communityqueue,
-  author  = {Wells, Chris},
+  author  = {{lowob SYNAPSE}},
   title   = {The community and support queue: find, triage, respond, investigate},
   organization = {lowob},
   date    = {2026-12-02},

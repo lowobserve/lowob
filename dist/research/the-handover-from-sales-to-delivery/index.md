@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-handover-from-sales-to-delivery/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-23
 Updated: 2026-12-08
 Function: Revenue

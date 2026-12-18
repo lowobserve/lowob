@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-a-crypto-points-program/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -198,7 +198,7 @@ Write down the one behavior you want users to keep after the rewards end, before
 - [Sullivan & Cromwell: SEC clarifies application of securities laws to crypto assets, Mar 2026](https://www.sullcrom.com/insights/memo/2026/March/SEC-Clarifies-Application-Securities-Laws-Crypto-Assets)
 - [ESMA Interactive Single Rulebook: MiCA Article 4](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-4-offers-public-crypto-assets-other)
 
-*Last checked November 28, 2026. Written by Chris Wells, **lowob**.*
+*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

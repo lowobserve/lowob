@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/distribution-when-ad-platforms-restrict-you/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-04-21
 Updated: 2026-12-14
 Function: Distribution

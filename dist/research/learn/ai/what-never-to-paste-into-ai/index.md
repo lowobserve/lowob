@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/learn/ai/what-never-to-paste-into-ai/
 Publisher: lowob (https://lowob.com)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-12-14
 Updated: 2026-12-14
 

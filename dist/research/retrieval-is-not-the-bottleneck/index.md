@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/retrieval-is-not-the-bottleneck/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-08-28
 Updated: 2026-12-08
 Function: Strategy

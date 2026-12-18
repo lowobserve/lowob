@@ -37,7 +37,7 @@ If you fit, it costs time and no equity, and the introductions to sovereign clou
 
 - [Google for Startups program page](https://startup.google.com/programs/accelerator/sovereign-ai/europe-israel/)
 
-*Checked December 6, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 6, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

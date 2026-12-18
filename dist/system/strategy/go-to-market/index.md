@@ -126,14 +126,14 @@ That’s a result. The plan says in advance what counts as not working, so you c
 
 ## What should you read next?
 
-**lowob**RESEARCHBy Chris Wells
+**lowob**RESEARCHBy **lowob** RESEARCH
 
 [Segment Selection With Evidence
 Strategy, 9 min, 10 July 2026](https://lowob.com/research/segment-selection-with-evidence/)[Your First Ten Customers Are Design Partners
 Revenue, 8 min, 10 March 2026](https://lowob.com/research/your-first-ten-customers-are-design-partners/)[First Customers in a Market That Doesn’t Exist Yet
 Revenue, 7 min, 19 August 2026](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)
 
-Related work in StrategyBy [Chris Wells](https://lowob.com/about/#chris). Updated 29 November 2026.
+Related work in StrategyBy [**lowob** SYSTEM](https://lowob.com/system/). Updated 29 November 2026.
 
 [ICP and segmentation](https://lowob.com/system/strategy/icp-and-segmentation/) [Positioning and messaging](https://lowob.com/system/strategy/positioning-and-messaging/) [Competitive analysis](https://lowob.com/system/strategy/competitive-analysis/)
 

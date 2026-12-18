@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/creator-asset-licensed-paid-performance/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-29
 Updated: 2026-12-08
 Function: Growth
@@ -90,7 +90,7 @@ Related: [How to read a creator media kit](https://lowob.com/research/how-to-rea
 - [FTC creator disclosure guidance](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers)
 - [Google Analytics campaign parameters](https://support.google.com/analytics/answer/10917952)
 
-*Written by Chris Wells, **lowob**.*
+*Written by **lowob** RESEARCH.*
 
 ## Changelog
 

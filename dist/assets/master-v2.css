@@ -20,6 +20,8 @@ html body nav.detail-system > a > .preview-footer-label .lk {
   white-space: normal;
 }
 html body nav.detail-system > a > .preview-footer-label { white-space: normal !important; }
+/* Bottom strip label: same size as the link on every page (some templates fell back to the 9px number style). */
+html body nav.detail-system > a > .preview-footer-label { font: inherit !important; letter-spacing: inherit !important; }
 .v2-service-explainer { display: block; font: 400 14px/1.4 Arial, sans-serif; }
 .v2-page-cta { margin-block: 1.5rem; }
 .v2-page-cta a:not(.primary-action) { text-decoration: underline; }

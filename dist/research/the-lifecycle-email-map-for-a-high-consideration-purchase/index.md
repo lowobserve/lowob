@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-11-07
 Function: Growth
 

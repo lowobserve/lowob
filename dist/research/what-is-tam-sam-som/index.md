@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/what-is-tam-sam-som/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-09-04
 Updated: 2026-12-13
 Function: Capital
@@ -277,7 +277,7 @@ Pick one segment, find a dated count of its accounts, and run it through the [TA
 - [Aswath Damodaran: A Disruptive Cab Ride to Riches: The Uber Payoff (June 9, 2014)](https://aswathdamodaran.substack.com/p/a-disruptive-cab-ride-to-riches-the-14-06-09)
 - [Bill Gurley: How to Miss By a Mile, an alternative look at Uber's potential market size (July 11, 2014)](https://abovethecrowd.com/2014/07/11/how-to-miss-by-a-mile-an-alternative-look-at-ubers-potential-market-size/)
 
-*Last checked December 13, 2026. Written by Chris Wells, **lowob**.*
+*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
 
 ## Changelog
 

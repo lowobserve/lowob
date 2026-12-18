@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/first-100-community-members/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-06-12
 Updated: 2026-12-08
 Function: Growth

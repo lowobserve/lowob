@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2027/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-22
 Updated: 2026-12-14
 Function: Strategy

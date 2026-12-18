@@ -2,7 +2,7 @@
 
 Source: https://lowob.com/research/nist-ai-rmf-vs-iso-42001/
 Publisher: lowob (https://lowob.com/)
-Author: Chris Wells
+Author: lowob RESEARCH
 Published: 2026-10-18
 Updated: 2026-12-14
 Function: Strategy

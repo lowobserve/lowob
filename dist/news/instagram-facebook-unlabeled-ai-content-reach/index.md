@@ -40,7 +40,7 @@ The penalty is lost reach, and it's easy to avoid. Brands, agencies and creators
 - [TechCrunch, Dec 2](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
 - [MediaNama, Dec 3](https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/)
 
-*Checked December 4, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 4, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 

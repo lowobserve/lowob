@@ -38,7 +38,7 @@ A comment from a company that operates the thing being regulated carries more we
 
 - [SEC, File S7-2026-35](https://www.sec.gov/rules-regulations/2026/10/s7-2026-35)
 
-*Checked December 3, 2026. Written by Chris Wells for **lowob** NEWSDESK.*
+*Checked December 3, 2026. Written by **lowob** NEWSDESK.*
 
 [All News](https://lowob.com/news/)
 
