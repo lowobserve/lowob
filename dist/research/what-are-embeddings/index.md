@@ -4,111 +4,170 @@ Source: https://lowob.com/research/what-are-embeddings/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-23
-Updated: 2026-12-08
+Updated: 2026-12-20
 Function: Strategy
 
-> Summary: Embeddings turn text or other data into lists of numbers, so similar meanings sit close together. How they power AI search, matching and RAG, and their limits.
-
-*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+> Summary: An embedding is a list of numbers that represents the meaning of text so that similar items sit close together. Dated history from word2vec to today.
 
 <section id="answer">
 
-An embedding is a list of numbers that represents a piece of text, an image or another item, arranged so that items with similar meaning sit close together. Comparing those numbers lets software find related content without matching exact words. Embeddings power semantic search, recommendations and retrieval for AI assistants. They measure similarity, not truth, and the right model depends on the task.
+**An embedding is a list of numbers that represents the meaning of a piece of text, an image or other data, so that items with similar meaning end up close together and software can compare them.** Embeddings are what make search by meaning, retrieval for AI answers and recommendations work. A model turns each item into a vector; a database finds the nearest vectors to a question. They are not the words themselves, and two different embedding models are not interchangeable.
 
 </section>
 
-## What embeddings mean
+**IN SHORT:** Embeddings turn text into numbers so a computer can tell which things mean something similar. It measures closeness of meaning, not whether something is true.
 
-Computers compare numbers easily and meaning poorly. An embedding model bridges the gap. It reads an input, such as a sentence, an email or a product description, and outputs a fixed-length list of numbers. Each list is a point in a space with hundreds or thousands of dimensions.
+## Key facts
 
-The model is trained so that position carries meaning. Google's machine learning crash course uses food as its example. In a simple illustrative space, hot dog and shawarma sit near each other, while apple strudel sits further away. Real embeddings have far more dimensions; Google notes that word embeddings often use 256, 512 or 1,024, and that the individual dimensions are rarely as readable as "sandwich-ness".
+| Field | Value |
+|---|---|
+| Term | Embedding (vector embedding) |
+| Also called | Vector, vector representation, text embedding, dense vector |
+| Created by | No single creator. word2vec: Tomas Mikolov and colleagues, arXiv, January 16, 2013 ([arXiv](https://arxiv.org/abs/1301.3781)). Sentence-BERT: Nils Reimers and Iryna Gurevych, arXiv, August 27, 2019 ([arXiv](https://arxiv.org/abs/1908.10084)) |
+| First released | Neural-network word embeddings predate 2013; **lowob** has not read the earlier work, so **lowob** gives no earlier date |
+| Current version | Not versioned. Each embedding model has its own version, dimensions and limits |
+| Standard body | None |
+| Key property | Vectors from different models cannot be compared with each other |
+| Related terms | Vector database, semantic search, RAG, cosine similarity, tokenization, reranking |
+| Checked | December 20, 2026 |
 
-The same course makes a point that matters for buyers: embeddings reflect the task they were trained for. Cereal and breakfast sausage might sit close together in a model organized by time of day and far apart in one organized by vegetarian or not.
+## What is an embedding?
+
+Put simply, it's how software represents meaning as numbers. Computers compare numbers easily and meaning poorly, and an embedding model bridges the gap. It reads an input, such as a sentence, an email or a product description, and outputs a fixed-length list of numbers. Each list is a point in a space, and the model is trained so that position carries meaning.
+
+The word gets used three ways: for the vector, for the process, and for the model that makes it (the embedding model). Context usually tells you which.
+
+## What does an embedding look like?
+
+Take "How do I get my money back?" and "Refund policy." They share no words. An embedding model turns both into lists of numbers that land close together. A search by meaning then finds the refund policy where a keyword search would not.
+
+The numbers themselves aren't readable. A real embedding has hundreds or thousands of values, and no single one means "refund." What matters is the distance between two lists.
 
 | Embeddings are | Embeddings are not |
 |---|---|
 | Numeric representations of meaning | A summary a person can read |
 | A way to measure similarity between items | A check on whether content is true |
-| Produced by a separate, usually cheap, model | The language model that writes answers |
+| Produced by a separate model | The language model that writes answers |
 | Comparable only within the same embedding model | Portable between providers without re-embedding |
 
-## How embeddings work, and why they matter for a commercial team
+Visual: From text to a nearest match
 
-The workflow has three steps. Each document, record or passage is converted to an embedding and stored, usually in a vector database. A query is converted with the same model. The system then finds the stored items whose vectors sit closest to the query. OpenAI recommends cosine similarity, a measure of the angle between two vectors, as the distance function.
+1. Source: Your documents: Policies, tickets, pages.
+2. Agent step: Split into chunks: A few paragraphs each.
+3. Tool call: An embedding model makes vectors: One list of numbers per chunk.
+4. Data: A vector store keeps them: With the source text.
+5. Input: A question becomes a vector too: Same model.
+6. Output: The nearest chunks come back: Passed to the model or shown.
+Notice that the question goes through the same model as the documents. That isn't optional.
 
-OpenAI lists the main uses as search, clustering, recommendations, anomaly detection, diversity measurement and classification. For a commercial team these translate into concrete jobs:
+## How did embeddings come about?
 
-- Finding past proposals that answered a similar question, even when the wording differs.
-- Matching inbound leads to the closest existing accounts to catch duplicates.
-- Grouping win-loss notes by theme without a fixed tag list.
-- Retrieving the relevant policy or case study before an assistant drafts a reply, the retrieval step in RAG.
+No single person created them. Keyword search misses meaning: "refund" and "money back" look unrelated to a keyword index. Embeddings let software compare meaning by the distance between lists of numbers, and a handful of papers show how the idea became practical.
 
-Embedding is also cheap compared with generation. OpenAI estimates about 62,500 pages per dollar with text-embedding-3-small and about 9,615 with the large model, assuming roughly 800 tokens a page. A library of 10,000 documents can be embedded for a small one-off cost, though it must be redone when content changes or the model is replaced.
+| Date | Milestone | Source |
+|---|---|---|
+| Jan 16, 2013 | Mikolov et al. post "Efficient Estimation of Word Representations in Vector Space" (word2vec) on arXiv | [arXiv](https://arxiv.org/abs/1301.3781) |
+| Aug 27, 2019 | Reimers and Gurevych post "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks", which made sentence-level embeddings practical for search | [arXiv](https://arxiv.org/abs/1908.10084) |
+| Apr 10, 2020 | Karpukhin et al. post "Dense Passage Retrieval for Open-Domain Question Answering" | [arXiv](https://arxiv.org/abs/2004.04906) |
+| May 22, 2020 | Lewis et al. post the RAG paper, which retrieves passages by embedding similarity | [arXiv](https://arxiv.org/abs/2005.11401) |
 
-In **lowob**'s model of the enterprise brain, embeddings sit in the wiring stage. They help the context layer choose what reaches the model. They do not record what was decided or why; that belongs in the record.
+Earlier neural work on word representations exists, and **lowob** has left it out because **lowob** hasn't read a primary source for it. Where it stands today: embedding models come from AI providers and open-source projects, and they're the base of vector search and RAG. Choose one model per index, record its version, and re-embed everything if you change it.
 
-## How to evaluate embeddings, and common mistakes
+## How are embeddings used?
 
-| Check | Why it matters |
-|---|---|
-| Test on your own queries | Public rankings average many tasks that may not match yours |
-| Check language coverage | Performance varies by language and domain vocabulary |
-| Decide chunk size | Whole documents blur meaning; very short passages lose context |
-| Plan for re-embedding | Vectors from different models cannot be compared |
-| Restrict access in the store | Embeddings derived from sensitive text remain sensitive |
+Three jobs cover most of it.
 
-The MTEB benchmark, published in October 2022 by Muennighoff and colleagues, tested 33 models and concluded that no particular method dominated across all tasks. A model that ranks first for retrieval may rank lower for clustering. Build a test set of 30 to 50 real queries with the documents a person would expect to see, and measure how often the right one appears in the top five.
+- **Search by meaning.** Find the page that answers the question even when the wording differs. See [what is semantic search?](https://lowob.com/research/what-is-semantic-search/)
+- **Retrieval for AI answers.** Fetch the right passages before a model writes a reply. See [what is retrieval-augmented generation?](https://lowob.com/research/what-is-retrieval-augmented-generation/)
+- **Recommendations and matching.** Find the closest existing accounts to an inbound lead, or group win-loss notes by theme without a fixed tag list.
 
-The most common mistake is treating similarity as relevance. Two contracts can be close in embedding space and differ on the one clause that matters. A second is ignoring security. OWASP's 2025 Top 10 for LLM applications lists vector and embedding weaknesses as a risk category of their own. An assistant that retrieves from a shared store can surface content a user should not see. Apply the same permissions to the vector store as to the source documents.
+The usual workflow has three steps. Each document, record or passage is converted to an embedding and stored, normally in a [vector database](https://lowob.com/research/what-is-a-vector-database/). A query is converted with the same model. The system then returns the stored items whose vectors sit closest to the query. Closeness is often measured with cosine similarity, which compares the angle between two vectors.
 
-## What **lowob** would do
+## What are the limits?
 
-- **Embeddings measure closeness of meaning.** They let software find related content without exact words.
-- **They are task-specific.** Test on your own queries before choosing a model.
-- **Similar is not correct.** Retrieval narrows the field; a person or a check still decides.
-- **Permissions travel with the data.** Secure the vector store like the source system.
+The main ones are model lock-in, chunking and trust.
+
+- **Model lock-in.** Each model produces its own vector space, so vectors from two models can't be compared. Change the model and you re-embed everything. Vendors differ on vector length and on the maximum text per embedding, so check the model card.
+- **Chunking.** Whole documents blur meaning, and very short passages lose context. Split long documents into chunks of a few paragraphs.
+- **Similarity isn't truth.** An embedding finds related content. It doesn't check that the content is right.
+- **Privacy.** Embeddings can leak information about the text they came from, so treat them as sensitive as the source.
+
+Embeddings also reflect the task they were trained for, so test on your own questions. A public ranking averages many tasks that may not match yours.
+
+## How do embeddings differ from tokens?
+
+A token is a piece of text a model reads, while the vector that represents meaning is the embedding. They're easy to confuse, and unrelated to weights, which are the numbers inside a model. See [what is a token?](https://lowob.com/research/what-is-a-token-in-ai/)
+
+Two other mix-ups. The embedding is the data, and a vector database is where it's stored and searched. And embeddings help find content, while fine-tuning changes the model itself; see [RAG vs fine-tuning](https://lowob.com/research/rag-vs-fine-tuning/).
+
+## Copy this
+
+Embedding checklist (copy into your build notes):
+
+1. Pick one embedding model per index and write down its name and version.
+2. Embed documents and questions with the same model.
+3. Split long documents into chunks before embedding.
+4. Keep the source text and a link next to every vector.
+5. If you change the model, re-embed everything.
+
+## What we'd do
+
+Choose the 100 questions your team answers most, and write down the right document for each. Then test whether a search by meaning finds that document in its top five. Do it before you buy anything. If it does, you have a case for building on embeddings. If it doesn't, the problem is usually the content or the chunking, not the model. For the content side, see [what is a knowledge base for AI?](https://lowob.com/research/what-is-a-knowledge-base-for-ai/)
 
 ## Common questions
 
-### What are embeddings in simple terms?
+### What is an embedding in AI?
 
-They are lists of numbers that represent the meaning of text or other data. Items with similar meaning get similar numbers, so software can find related content by comparing them.
+A list of numbers that stands for the meaning of a piece of text, an image or other data. Similar meanings get similar numbers, so software can find related items by measuring distance.
 
-### What is the difference between embeddings and a vector database?
+### Who invented embeddings?
 
-Embeddings are the numeric representations. A vector database stores them and finds the closest matches to a query quickly, often across millions of items.
+No one person. Tomas Mikolov and colleagues published word2vec on arXiv on January 16, 2013, and Reimers and Gurevych published Sentence-BERT on August 27, 2019. Earlier neural work exists.
 
-### Are embeddings the same as a large language model?
+### Can I mix embeddings from different models?
 
-No. Embedding models convert input into vectors for comparison. Language models generate text. Many AI systems use both: embeddings to retrieve, a language model to write.
+No. Each model produces its own vector space. Use one model for documents and questions, record its version, and re-embed everything if you switch.
 
-### Can embeddings leak sensitive data?
+### What is the difference between embeddings and RAG?
 
-They can. OWASP lists vector and embedding weaknesses among its 2025 LLM risks. Treat vector stores as sensitive and apply the same access rules as the source documents.
+Embeddings represent meaning as numbers. RAG is a method that retrieves relevant content, often using embeddings, and gives it to a model to write an answer.
 
-## Sources and notes
+### Are embeddings private?
 
-- [OpenAI, Vector embeddings guide](https://developers.openai.com/api/docs/guides/embeddings.md), accessed November 2026. Vendor documentation; page-per-dollar figures are vendor estimates.
-- [Google for Developers, Machine Learning Crash Course: Embedding space](https://developers.google.com/machine-learning/crash-course/embeddings/embedding-space), accessed November 2026. Educational material; food examples are illustrative.
-- [Muennighoff et al., MTEB: Massive Text Embedding Benchmark](https://arxiv.org/abs/2210.07316v3), October 2022, revised March 2023. Academic benchmark; model rankings have since changed.
-- [OWASP, Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/), November 2024. Community security project.
+They can leak information about the text. Treat them as sensitive as the source.
+
+### How long is an embedding?
+
+It depends on the model. Check the model card.
+
+### Do I need embeddings for AI?
+
+Only for search by meaning and RAG.
+
+### Can images be embedded?
+
+Yes, with multimodal embedding models.
+
+## Sources
+
+- [Mikolov et al., Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781), January 16, 2013
+- [Reimers and Gurevych, Sentence-BERT](https://arxiv.org/abs/1908.10084), August 27, 2019
+- [Karpukhin et al., Dense Passage Retrieval for Open-Domain Question Answering](https://arxiv.org/abs/2004.04906), April 10, 2020
+- [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401), May 22, 2020
+- Related on **lowob**: [What is a vector database?](https://lowob.com/research/what-is-a-vector-database/), [What is a knowledge graph?](https://lowob.com/research/what-is-a-knowledge-graph/)
+
+Next move: book **lowob** SYNAPSE to connect your tools: [lowob.com/contact/?offer=synapse](/contact/?offer=synapse).
+
+*Checked December 20, 2026. By the **lowob** RESEARCH.*
 
 ## Changelog
 
-- Aug 23, 2026: First published.
+- December 20, 2026: Rebuilt with a plain-English answer, a key facts table, sourced figures and common questions. Rechecked December 20, 2026.
 
 ## Related research
 
 - [What Is a Vector Database?](https://lowob.com/research/what-is-a-vector-database/)
 - [What Is Retrieval-Augmented Generation (RAG)?](https://lowob.com/research/what-is-retrieval-augmented-generation/)
-- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
-- [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
-- [What Is a Customer Data Platform?](https://lowob.com/research/what-is-a-customer-data-platform/)
-
-## Next move
-
-Write down 30 questions your team asks of past proposals or case studies, each with the document that should answer it. Use that list to test any search or assistant before you buy.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+- [RAG vs Fine-Tuning: Which One Your Use Case Needs](https://lowob.com/research/rag-vs-fine-tuning/)
+- [What Is a Token in AI, and Why Does It Drive Cost?](https://lowob.com/research/what-is-a-token-in-ai/)
+- [What Is a Knowledge Graph (for AI)?](https://lowob.com/research/what-is-a-knowledge-graph/)

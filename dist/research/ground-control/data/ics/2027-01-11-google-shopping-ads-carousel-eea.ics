@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-11-google-shopping-ads-carousel-eea@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:New Shopping ads carousel in the EEA (estimated)
+URL:https://lowob.com/research/ground-control/regulation/#2027-01-11-google-shopping-ads-carousel-eea
+DESCRIPTION:Export Shopping results by country now for a clean before-and-after
+END:VEVENT
+END:VCALENDAR

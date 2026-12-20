@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="How AI pricing evolved: from per-seat to tokens to credits"/><meta name="citation_author" content="lowob RESEARCH"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/how-ai-pricing-evolved/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>How AI Pricing Evolved: Seats, Tokens, Credits, Outcomes | lowob</title><link href="https://lowob.com/research/how-ai-pricing-evolved/" rel="canonical"/><link href="/research/how-ai-pricing-evolved/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="A dated history of AI pricing: the $20 seat, per-token APIs, $30 Copilot seats, credits and per-outcome fees, with primary sources and live price data."/><meta name="author" content="lowob RESEARCH"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="How AI Pricing Evolved: Seats, Tokens, Credits, Outcomes | lowob" property="og:title"/><meta content="A dated history of AI pricing: the $20 seat, per-token APIs, $30 Copilot seats, credits and per-outcome fees, with primary sources and live price data." property="og:description"/><meta content="https://lowob.com/research/how-ai-pricing-evolved/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="How AI pricing evolved: from per-seat to tokens to credits" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="How AI Pricing Evolved: Seats, Tokens, Credits, Outcomes | lowob" name="twitter:title"/><meta content="A dated history of AI pricing: the $20 seat, per-token APIs, $30 Copilot seats, credits and per-outcome fees, with primary sources and live price data." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How AI pricing evolved: from per-seat to tokens to credits", "description": "A dated history of AI pricing: the $20 seat, per-token APIs, $30 Copilot seats, credits and per-outcome fees, with primary sources and live price data.", "author": {"@type": "Organization", "@id": "https://lowob.com/research/#desk", "name": "lowob RESEARCH", "url": "https://lowob.com/research/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/how-ai-pricing-evolved/", "url": "https://lowob.com/research/how-ai-pricing-evolved/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "citation": ["https://blogs.microsoft.com/blog/2023/07/18/furthering-our-ai-ambitions-announcing-bing-chat-enterprise-and-microsoft-365-copilot-pricing/", "https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/CHANGELOG.md"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How AI pricing evolved: from per-seat to tokens to credits", "item": "https://lowob.com/research/how-ai-pricing-evolved/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is AI priced per token?", "acceptedAnswer": {"@type": "Answer", "text": "Model APIs run on metered compute, and tokens are the unit of work. OpenAI's API priced by use from its June 2020 launch."}}, {"@type": "Question", "name": "Why do most AI assistants cost $20 a month?", "acceptedAnswer": {"@type": "Answer", "text": "ChatGPT Plus set that price on February 1, 2023, and competitors matched it. See Claude vs ChatGPT vs Grok vs Muse plans."}}, {"@type": "Question", "name": "What replaced per-seat pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing fully. Seats now usually come with a meter such as credits, actions or resolutions."}}, {"@type": "Question", "name": "Are AI prices going down?", "acceptedAnswer": {"@type": "Answer", "text": "Per-token prices for a given capability have fallen since 2023, but vendors also raise prices on new tiers. Gemini 4 Carbon doubled on December 1, 2026. Check the date on any number."}}, {"@type": "Question", "name": "What is an AI credit?", "acceptedAnswer": {"@type": "Answer", "text": "A vendor's own prepaid currency, where each AI action deducts a set number. In December 2026 one credit costs $0.005 at Salesforce and $0.010 at HubSpot."}}, {"@type": "Question", "name": "When did Microsoft 365 Copilot cost $30?", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft announced the $30 per user per month price on July 18, 2023, for E3, E5, Business Standard and Business Premium customers."}}, {"@type": "Question", "name": "How much did the first ChatGPT API cost?", "acceptedAnswer": {"@type": "Answer", "text": "gpt-3.5-turbo launched at $0.002 per 1,000 tokens, which OpenAI said was 10 times cheaper than its earlier GPT-3.5 models."}}, {"@type": "Question", "name": "What is outcome-based AI pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Paying per defined result, such as a resolved support conversation. Fin charges $0.99 per resolution as of December 13, 2026. See outcome-based pricing for AI."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-ai-pricing-evolved" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-ai-pricing-evolved" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How AI pricing evolved: from per-seat to tokens to credits</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>History</span><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a></p><span class="byline-by">By <a href="/research/"><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 8-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="how-ai-pricing-evolved" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>AI pricing is the set of units vendors use to charge for AI: seats (per user), tokens (per unit of text processed), credits (a vendor's own prepaid currency), and outcomes (per finished result).</strong> The units arrived in roughly that order. Model APIs have priced by token since OpenAI's API opened in June 2020; assistant apps anchored on a $20 monthly seat from February 2023; and since 2024 business software has added credits and per-outcome fees on top of seats.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> AI pricing moved from paying per person, to paying per word processed, to paying in a vendor's own tokens or per job done. Each new unit was added on top of the old ones, so a 2026 bill often has a seat, a meter and an overage rule. The seat price is now the least informative number on the quote.</p>
+<h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Units</td>
+<td>Seat, token, credit, action, outcome (resolution)</td>
+</tr>
+<tr id="fact-2">
+<td>First token-priced model API</td>
+<td>OpenAI's API, opened June 11, 2020 (<a href="https://openai.com/index/openai-api/" rel="noopener noreferrer" target="_blank">OpenAI</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Assistant seat anchor</td>
+<td>$20 a month, ChatGPT Plus, February 1, 2023 (<a href="https://openai.com/index/chatgpt-plus/" rel="noopener noreferrer" target="_blank">OpenAI</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Business seat anchor</td>
+<td>$30 per user per month, Microsoft 365 Copilot, announced July 18, 2023 (<a href="https://blogs.microsoft.com/blog/2023/07/18/furthering-our-ai-ambitions-announcing-bing-chat-enterprise-and-microsoft-365-copilot-pricing/" rel="noopener noreferrer" target="_blank">Microsoft</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>API price spread, December 2026</td>
+<td>$0.10 to $8.00 per million input tokens (<a href="/research/ground-control/prices/"><b>lowob</b> prices page</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Credit prices, December 2026</td>
+<td>$0.005 at Salesforce, about $0.008 at Microsoft, $0.010 at HubSpot (<a href="/research/ai-credits-explained/">AI credits explained</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Hybrid is the norm</td>
+<td>37% of software companies per <b>lowob</b>'s <a href="/research/ai-pricing-statistics-2026/">pricing statistics</a>; 11 of 26 products in the <a href="/research/ai-pricing-index/">AI Pricing Index</a> pair a seat with a meter</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/research/visuals/how-ai-pricing-evolved-1-m.svg"/><img alt="AI pricing began with per-token APIs in 2020, added the $20 and $30 seats in 2023, and by 2026 layered credits, usage and per-outcome meters on top of seats." decoding="async" height="809" loading="lazy" src="/assets/research/visuals/how-ai-pricing-evolved-1.svg" width="1200"/></picture><figcaption>AI pricing added a new unit every couple of years, and kept the old ones <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Jun 11, 2020 (origin): Token-priced model API. Source: openai.com.</li><li>Feb 1, 2023 (release): $20 assistant seat. Source: openai.com.</li><li>Jul 18, 2023 (release): $30 business seat. Source: blogs.microsoft.com.</li><li>Nov 6, 2023 (shift): GPT-4 Turbo 2-3x cheaper. Source: openai.com.</li><li>Aug 14, 2024 (shift): Prompt caching discount. Source: anthropic-sdk changelog.</li><li>Jun 1, 2026 (shift): Copilot plans move to usage billing. Source: <b>lowob</b> usage-pricing page.</li><li>Dec 13, 2026 (adoption): Credits $0.005-$0.010. Source: <b>lowob</b> credit benchmarks.</li><li>Jan 5, 2027 (shift): MCP tool calls metered (Zapier). Source: <b>lowob</b> prices page.</li><li>Now, Dec 2026: Where it stands: seat + meter; prices change monthly</li></ol></details></figure><h2 id="how-it-came-about">How it came about</h2><p>AI pricing evolved from per-token API fees (OpenAI, June 2020) and the $20-a-month assistant seat (ChatGPT Plus, February 1, 2023) to $30 business seats (Microsoft 365 Copilot, announced July 18, 2023), and then to credits and per-outcome fees layered on seats by 2025 and 2026. "Read" means the primary record was read on December 20, 2026. Rows marked "per <b>lowob</b> page" rest on its own pages, which carry their own sources.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Milestone</th>
+<th>Unit</th>
+<th>Source</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>June 11, 2020</td>
+<td>OpenAI's API opens: GPT-3 models through a "text in, text out" interface, priced on use.</td>
+<td>Tokens</td>
+<td><a href="https://openai.com/index/openai-api/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+<td>Page read. The pricing unit on that page is not confirmed</td>
+</tr>
+<tr>
+<td>February 1, 2023</td>
+<td>ChatGPT Plus at $20 a month, the consumer AI seat price most assistants still match.</td>
+<td>Seat</td>
+<td><a href="https://openai.com/index/chatgpt-plus/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>March 2023</td>
+<td><code>gpt-3.5-turbo</code> in the API at $0.002 per 1,000 tokens, "10x cheaper" than earlier GPT-3.5 models.</td>
+<td>Tokens</td>
+<td><a href="https://openai.com/index/introducing-chatgpt-and-whisper-apis/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+<td>Price read. Exact date not confirmed; the page shows only an update date</td>
+</tr>
+<tr>
+<td>June 13, 2023</td>
+<td><code>gpt-3.5-turbo</code> input cut 25% to $0.0015 per 1,000 tokens; embeddings cut 75%.</td>
+<td>Tokens</td>
+<td><a href="https://openai.com/index/function-calling-and-other-api-updates/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>July 18, 2023</td>
+<td>Microsoft 365 Copilot priced at $30 per user per month for E3, E5, Business Standard and Business Premium.</td>
+<td>Seat</td>
+<td><a href="https://blogs.microsoft.com/blog/2023/07/18/furthering-our-ai-ambitions-announcing-bing-chat-enterprise-and-microsoft-365-copilot-pricing/" rel="noopener noreferrer" target="_blank">Microsoft</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>November 6, 2023</td>
+<td>GPT-4 Turbo at $0.01 input and $0.03 output per 1,000 tokens, about 3 times and 2 times cheaper than GPT-4.</td>
+<td>Tokens</td>
+<td><a href="https://openai.com/index/new-models-and-developer-products-announced-at-devday/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>April 15, 2024</td>
+<td>OpenAI's SDK adds the Batch API, a discounted, asynchronous option.</td>
+<td>Tokens (discount)</td>
+<td><a href="https://raw.githubusercontent.com/openai/openai-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">openai-python changelog</a></td>
+<td>SDK date read. Discount size not confirmed here</td>
+</tr>
+<tr>
+<td>August 14, 2024</td>
+<td>Anthropic adds prompt caching in beta: repeated input is billed at a lower rate.</td>
+<td>Tokens (discount)</td>
+<td><a href="https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">anthropic-sdk-python changelog</a></td>
+<td>SDK date read</td>
+</tr>
+<tr>
+<td>October 8, 2024</td>
+<td>Anthropic adds the Message Batches API.</td>
+<td>Tokens (discount)</td>
+<td><a href="https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">anthropic-sdk-python changelog</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>May 18, 2026</td>
+<td>Zendesk counts only LLM-verified resolutions against its resolution meter.</td>
+<td>Outcome</td>
+<td><a href="/research/what-is-outcome-based-pricing-for-ai/">outcome-based pricing</a></td>
+<td>Per <b>lowob</b> page. Zendesk's own page not re-read</td>
+</tr>
+<tr>
+<td>June 1, 2026</td>
+<td>GitHub moves every Copilot plan to usage-based billing.</td>
+<td>Usage on seats</td>
+<td><a href="/research/what-is-usage-based-pricing-for-ai/">usage-based pricing</a></td>
+<td>Per <b>lowob</b> page</td>
+</tr>
+<tr>
+<td>December 13, 2026</td>
+<td>Published credit prices: $0.005 (Salesforce), about $0.008 (Microsoft), $0.010 (HubSpot). A resolved conversation runs $0.50 to $2.00.</td>
+<td>Credits, outcomes</td>
+<td><a href="/research/ai-credit-cost-benchmarks-2027/">credit benchmarks</a></td>
+<td>Per <b>lowob</b> page</td>
+</tr>
+<tr>
+<td>December 15, 2026</td>
+<td>API list prices span $0.10 / $0.50 (Claude Haiku 5.5, GPT-6 Luna) to $8 / $40 (Claude Fable 5.2, GPT-6.3 Astra) per million input and output tokens.</td>
+<td>Tokens</td>
+<td><a href="/research/ground-control/prices/">prices page</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>January 1, 2027 (scheduled)</td>
+<td>Gemini 3.8 Flash and 3.6 Flash double to $1.50 / $7.50. Microsoft 365 Copilot Business's promotional $18 ends after December 31, 2026, against a $21 list price.</td>
+<td>Tokens, seat</td>
+<td><a href="/research/ground-control/prices/">prices page</a></td>
+<td>Read</td>
+</tr>
+</tbody>
+</table></div><figure class="lw-visual" id="figure-2"><picture><source media="(max-width: 600px)" srcset="/assets/research/visuals/how-ai-pricing-evolved-2-m.svg"/><img alt="How AI pricing connects to the terms around it. The term AI pricing sits in the middle, linked to seat, token, credit, overage, burn rate, hybrid pricing, outcome pricing, prompt caching." decoding="async" height="487" loading="lazy" src="/assets/research/visuals/how-ai-pricing-evolved-2.svg" width="1200"/></picture><figcaption>How AI pricing connects to the terms around it <a href="#figure-2">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ul><li>The term: AI pricing</li><li>Related: seat</li><li>Related: token</li><li>Related: credit</li><li>Related: overage</li><li>Related: burn rate</li><li>Related: hybrid pricing</li><li>Related: outcome pricing</li><li>Related: prompt caching</li><li>Related: batch discount</li></ul></details></figure><h2 id="why-did-the-units-keep-changing">Why did the units keep changing?</h2><ol>
+<li><strong>APIs inherited cloud pricing.</strong> Model APIs ran on metered GPUs, so they charged like cloud services: by the unit of compute, the token.</li>
+<li><strong>Apps inherited SaaS pricing.</strong> Assistants sold to people, so they used the seat. $20 in February 2023 became the anchor, and Microsoft's $30 business seat in July 2023 set the enterprise anchor.</li>
+<li><strong>Costs fell fast, so units got finer.</strong> Token prices dropped repeatedly: a 25% cut in June 2023, then GPT-4 Turbo at two to three times cheaper in November 2023. Discounts for batches and caching in 2024 made the bill depend on how you call, not only how much.</li>
+<li><strong>Agents broke the seat.</strong> One agent can do many people's work, and heavy users cost far more to serve than light ones. Vendors added meters on top of seats.</li>
+<li><strong>Credits solved a seller's problem.</strong> One prepaid currency can price a cheap answer and an expensive agent run differently without new invoice lines. It also makes comparison hard. See <a href="/research/ai-credits-explained/">AI credits explained</a>.</li>
+<li><strong>Outcomes need a countable result.</strong> Per-resolution pricing took hold first in customer service, where a resolved ticket is easy to count.</li>
+</ol><h2 id="where-does-ai-pricing-stand-in-december-2026">Where does AI pricing stand in December 2026?</h2><p>Hybrid is the norm: a seat or platform fee plus a meter. Prices also change monthly now, not at renewal. <b>lowob</b> logged 12 AI pricing changes between November 9 and December 15, 2026, including Gemini 4 Carbon doubling to $4 / $20 on December 1 (<a href="/research/ai-pricing-changes-december-2026/">December 2026 changes</a>).</p>
+<p>Model choice has become the biggest lever on cost. Within one vendor, the cheapest and most expensive tiers sit about 80 times apart: Claude Haiku 5.5 is $0.10 per million input tokens against $8.00 for Claude Fable 5.2, and OpenAI's GPT-6 Luna is $0.10 against $8.00 for GPT-6.3 Astra. New meters keep appearing, too. Zapier will count each successful MCP tool call as one task from January 5, 2027 (<a href="/research/ground-control/prices/">prices page</a>). For where this is heading, see <a href="/research/ai-pricing-2027/">AI pricing in 2027</a>.</p><h2 id="what-does-one-support-task-cost-under-each-unit">What does one support task cost under each unit?</h2><p>Here is one finished support task priced four ways. The figures are list prices as of December 2026, and it is a <b>lowob</b> worked example, so treat the seat line as illustrative.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>How <b>lowob</b> priced it</th>
+<th>Cost per task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Seat share</td>
+<td>A $20 seat that handles 333 tasks a month (the illustrative figure from <b>lowob</b>'s <a href="/research/what-is-seat-based-pricing-for-ai/">seat-pricing page</a>)</td>
+<td>About $0.06</td>
+</tr>
+<tr>
+<td>Tokens</td>
+<td>3,000 input and 500 output tokens: Claude Haiku 5.5 at $0.10 / $0.50 per million is $0.00055; Claude Fable 5.2 at $8 / $40 per million is $0.044</td>
+<td>$0.0006 to $0.044, model cost only</td>
+</tr>
+<tr>
+<td>Credits</td>
+<td>HubSpot: 50 credits per resolved conversation at $0.010 (<a href="/research/ai-credits-explained/">AI credits explained</a>)</td>
+<td>$0.50</td>
+</tr>
+<tr>
+<td>Per resolution</td>
+<td>Fin: $0.99 per outcome (<a href="/research/ai-credits-explained/">AI credits explained</a>)</td>
+<td>$0.99</td>
+</tr>
+</tbody>
+</table></div>
+<p>The token line is only the cost of the model call, with no vendor tooling or margin on top. That gap is the point. A support task costs a fraction of a cent in model fees, and the price you pay depends on which unit the vendor chose to sell. See <a href="/research/per-resolution-vs-per-outcome-pricing/">per-resolution vs per-outcome pricing</a>.</p><h2 id="what-did-it-look-like-for-a-team">What did it look like for a team?</h2><p>In 2023 a team paid $20 per person for an assistant, and that was the whole bill. In 2026 the same team pays a seat fee plus credits. The month an agent drafts 5,000 support replies, the credits, not the seats, decide the invoice.</p><h2 id="what-gets-mixed-up">What gets mixed up?</h2><ul>
+<li><strong>Credits vs tokens.</strong> Tokens measure text a model processes. Credits are a vendor's currency that may bundle many tokens, tool calls or actions.</li>
+<li><strong>Usage-based vs outcome-based.</strong> Usage charges for work attempted. Outcome charges only for a defined result.</li>
+<li><strong>List price vs effective price.</strong> Caching, batch discounts and long-prompt surcharges can move the effective price far from the list.</li>
+</ul><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li><strong>Ask every vendor three questions.</strong> For your task, what is (1) the price of one unit of the meter, (2) how many units one finished task uses on average, and (3) what happens when your balance runs out: blocked, overage at what rate, or auto top-up?</li>
+<li><strong>Budget per finished task, not per seat or per credit.</strong> Use the <a href="/research/ai-credit-cost-calculator/">AI credit cost calculator</a> and the <a href="/research/ai-pricing-calculator/">AI pricing calculator</a>.</li>
+<li><strong>Put a price-change clause in your contracts.</strong> Monthly changes are now normal.</li>
+<li><strong>Choose the unit that fits the work.</strong> <a href="/research/seats-usage-or-outcomes/">Seats, usage or outcomes</a> gives the decision rule.</li>
+</ol><h2 id="common-questions">Common questions</h2><h3>Why is AI priced per token?</h3><p>Model APIs run on metered compute, and tokens are the unit of work. OpenAI's API priced by use from its June 2020 launch.</p><h3>Why do most AI assistants cost $20 a month?</h3><p>ChatGPT Plus set that price on February 1, 2023, and competitors matched it. See <a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">Claude vs ChatGPT vs Grok vs Muse plans</a>.</p><h3>What replaced per-seat pricing?</h3><p>Nothing fully. Seats now usually come with a meter such as credits, actions or resolutions.</p><h3>Are AI prices going down?</h3><p>Per-token prices for a given capability have fallen since 2023, but vendors also raise prices on new tiers. Gemini 4 Carbon doubled on December 1, 2026. Check the date on any number.</p><h3>What is an AI credit?</h3><p>A vendor's own prepaid currency, where each AI action deducts a set number. In December 2026 one credit costs $0.005 at Salesforce and $0.010 at HubSpot.</p><h3>When did Microsoft 365 Copilot cost $30?</h3><p>Microsoft announced the $30 per user per month price on July 18, 2023, for E3, E5, Business Standard and Business Premium customers.</p><h3>How much did the first ChatGPT API cost?</h3><p><code>gpt-3.5-turbo</code> launched at $0.002 per 1,000 tokens, which OpenAI said was 10 times cheaper than its earlier GPT-3.5 models.</p><h3>What is outcome-based AI pricing?</h3><p>Paying per defined result, such as a resolved support conversation. Fin charges $0.99 per resolution as of December 13, 2026. See <a href="/research/what-is-outcome-based-pricing-for-ai/">outcome-based pricing for AI</a>.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-how-ai-pricing-evolved"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li>OpenAI: <a href="https://openai.com/index/openai-api/" rel="noopener noreferrer" target="_blank">GPT-3 API</a>, <a href="https://openai.com/index/chatgpt-plus/" rel="noopener noreferrer" target="_blank">ChatGPT Plus</a>, <a href="https://openai.com/index/introducing-chatgpt-and-whisper-apis/" rel="noopener noreferrer" target="_blank">ChatGPT and Whisper APIs</a>, <a href="https://openai.com/index/function-calling-and-other-api-updates/" rel="noopener noreferrer" target="_blank">function calling and API updates</a>, <a href="https://openai.com/index/new-models-and-developer-products-announced-at-devday/" rel="noopener noreferrer" target="_blank">DevDay</a>, <a href="https://raw.githubusercontent.com/openai/openai-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">openai-python changelog</a></li>
+<li><a href="https://blogs.microsoft.com/blog/2023/07/18/furthering-our-ai-ambitions-announcing-bing-chat-enterprise-and-microsoft-365-copilot-pricing/" rel="noopener noreferrer" target="_blank">Microsoft, Copilot pricing announcement</a></li>
+<li><a href="https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">anthropic-sdk-python changelog</a></li>
+<li><b>lowob</b> pages: <a href="/research/ground-control/prices/">prices</a>, <a href="/research/ai-credits-explained/">AI credits explained</a>, <a href="/research/ai-credit-cost-benchmarks-2027/">credit benchmarks</a>, <a href="/research/ai-pricing-statistics-2026/">pricing statistics</a>, <a href="/research/ai-pricing-index/">AI Pricing Index</a>, <a href="/research/ai-pricing-changes-december-2026/">December 2026 changes</a>, <a href="/research/what-is-seat-based-pricing-for-ai/">seat-based pricing</a>, <a href="/research/what-is-usage-based-pricing-for-ai/">usage-based pricing</a>, <a href="/research/what-is-outcome-based-pricing-for-ai/">outcome-based pricing</a></li>
+<li>Related reading: <a href="/research/credit-based-pricing/">credit-based pricing</a>, <a href="/research/what-are-ai-credit-overages/">what are AI credit overages</a>, <a href="/research/do-ai-credits-roll-over/">do AI credits roll over</a>, <a href="/research/can-you-negotiate-ai-credits/">can you negotiate AI credits</a>, <a href="/research/what-is-hybrid-pricing-for-ai/">what is hybrid pricing for AI</a></li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> RESEARCH.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> RESEARCH</span> (2026). <cite>How AI pricing evolved: from per-seat to tokens to credits</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/how-ai-pricing-evolved/">https://lowob.com/research/how-ai-pricing-evolved/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> RESEARCH</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/ai-pricing-2027/">AI Pricing in 2027: The Seat Survives, the Meter Takes Over</a></li>
+<li><a href="/research/seats-usage-or-outcomes/">Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product</a></li>
+<li><a href="/research/what-is-seat-based-pricing-for-ai/">Seat-Based Pricing: How It Works and Where AI Breaks It</a></li>
+<li><a href="/research/what-is-usage-based-pricing-for-ai/">Usage-Based Pricing for AI: How It Works, Real Examples and Overage Rules (2027 Guide)</a></li>
+<li><a href="/research/ai-credits-explained/">AI Credits Explained: What One Costs, How They Burn, and How to Budget</a></li>
+<li><a href="/research/what-is-outcome-based-pricing-for-ai/">Outcome-Based Pricing for AI: Prices, Examples, Risks</a></li>
+<li><a href="/research/ai-pricing-index/">AI Pricing Index, Q1 2027: How 26 AI Products Charge, and Where the Price Hides</a></li>
+<li><a href="/research/ai-pricing-changes-december-2026/">What Changed in AI Pricing: December 2026</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-it-came-about">How it came about</a></li><li><a href="#why-did-the-units-keep-changing">Why did the units keep changing?</a></li><li><a href="#where-does-ai-pricing-stand-in-december-2026">Where does AI pricing stand in December 2026?</a></li><li><a href="#what-does-one-support-task-cost-under-each-unit">What does one support task cost under each unit?</a></li><li><a href="#what-did-it-look-like-for-a-team">What did it look like for a team?</a></li><li><a href="#what-gets-mixed-up">What gets mixed up?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/ai-pricing-2027/" style="--next-signal:#39FF14"><div><h2>AI Pricing in 2027: The Seat Survives, the Meter Takes Over</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-ai-pricing-evolved">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

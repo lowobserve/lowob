@@ -1,36 +1,36 @@
 ---
 id: "superreturn-africa-2027"
 name: "SuperReturn Africa 2027"
-start: ""
-end: ""
+start: "2027-11-30"
+end: "2027-12-02"
 city: "Cape Town"
 venue: "The Westin Cape Town"
-status: "dates not announced"
-checked: "2026-12-13"
+status: "scheduled"
+checked: "2026-12-20"
 source_url: "https://informaconnect.com/superreturn-africa/"
-confidence: "expected"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/superreturn-africa-2027/"
 ---
 
 # SuperReturn Africa 2027
 
-SuperReturn Africa 2027 is expected in December 2027 in Cape Town, South Africa; the organizer has not published exact dates.
+SuperReturn Africa 2027 runs November 30 to December 2, 2027 in Cape Town, South Africa, at The Westin Cape Town.
 
 ## The facts
 
-- **Dates:** Expected December 2027. Exact dates: Not published
+- **Dates:** November 30 to December 2, 2027 (3 days, Tuesday to Thursday)
 - **City:** [Cape Town, South Africa](https://lowob.com/research/ground-control/events/city/cape-town/)
 - **Venue:** The Westin Cape Town
 - **Region:** [Africa](https://lowob.com/research/ground-control/events/region/africa/)
 - **Organizer:** Informa Connect
 - **Format:** Conference
 - **Attendance:** 700+ private capital leaders (year not stated) (Source: organizer page)
-- **Ticket price:** Not published (Source: [informaconnect.com](https://informaconnect.com/superreturn-africa/), checked December 13, 2026)
+- **Ticket price:** Not published (Source: [informaconnect.com](https://informaconnect.com/superreturn-africa/), checked December 20, 2026)
 - **Market:** [Funding](https://lowob.com/research/ground-control/events/sector/funding/) (private equity, venture capital, limited partners)
 - **Official site:** [informaconnect.com](https://informaconnect.com/superreturn-africa/)
 
-Last checked December 13, 2026. Source: [organizer page](https://informaconnect.com/superreturn-africa/).
+Last checked December 20, 2026. Source: [organizer page](https://informaconnect.com/superreturn-africa/).
 
 ## Who goes
 
@@ -40,10 +40,10 @@ Last checked December 13, 2026. Source: [organizer page](https://informaconnect.
 
 ## Dates and deadlines
 
-The organizer has not published exact 2027 dates.
+The dates are confirmed on the organizer's own page.
 
-- December 2027: expected, The Westin Cape Town
-- Exact dates and delegate prices: Not published
+- November 30 to December 2, 2027: SuperReturn Africa 2027
+- Ticket prices and deadlines: Not published
 
 ## Sponsoring or exhibiting
 
@@ -53,7 +53,7 @@ Speaking, sponsoring or pitching press at SuperReturn Africa 2027? [Book **lowob
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: superreturn-africa-2027. Last checked December 13, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-13" with the link https://lowob.com/research/ground-control/events/superreturn-africa-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: superreturn-africa-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/superreturn-africa-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

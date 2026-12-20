@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-mistral-retires-codestral-25-08@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Mistral retires Codestral 25.08
+URL:https://lowob.com/research/ground-control/regulation/#2026-12-31-mistral-retires-codestral-25-08
+DESCRIPTION:Find every call to Codestral 25.08 and choose a replacement before the date; Mistral has not named one
+END:VEVENT
+END:VCALENDAR

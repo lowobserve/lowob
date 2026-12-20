@@ -17,7 +17,7 @@ Where AI budgets go next, and what buyers will ask you to prove.
 
 ## Coming up
 
-- [All 157 events](https://lowob.com/research/ground-control/calendar/)
+- [All 160 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 4 WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision) Orlando, FL](https://lowob.com/research/ground-control/events/wacv-2027/)
 - [Jan 30 FOSDEM 2027 Brussels](https://lowob.com/research/ground-control/events/fosdem-2027/)
 - [Feb 3 AI & Big Data Expo Global 2027 London](https://lowob.com/research/ground-control/events/ai-and-big-data-expo-global-2027/)
@@ -81,7 +81,7 @@ Where AI budgets go next, and what buyers will ask you to prove.
 
 ## Tools
 
-- [All 978](https://lowob.com/research/ground-control/tools/)
+- [All 1,031](https://lowob.com/research/ground-control/tools/)
 - [Amazon Bedrock AgentCore Enterprise agent platforms](https://lowob.com/synapse/tools/amazon-bedrock-agentcore/)
 - [Arize AX Observability and evals](https://lowob.com/synapse/tools/arize-ax/)
 - [Braintrust Observability and evals](https://lowob.com/synapse/tools/braintrust/)
@@ -91,7 +91,7 @@ Where AI budgets go next, and what buyers will ask you to prove.
 
 ## Which tool fits the job?
 
-lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
+**lowob** MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
 - [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
 - [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
@@ -123,9 +123,9 @@ lowob MATCH compares reviewed tools on price, limits and fit for your team, and 
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

@@ -6,7 +6,7 @@ end: "2027-06-10"
 city: "Amsterdam"
 venue: "RAI Amsterdam"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://europe.money2020.com/"
 confidence: "confirmed"
 sponsored: false
@@ -31,7 +31,7 @@ Money20/20 Europe 2027 runs June 8 to 10, 2027 in Amsterdam, Netherlands at RAI 
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (payments, banking, fintech)
 - **Official site:** [europe.money2020.com](https://europe.money2020.com/)
 
-Last checked December 14, 2026. Sources: [organizer page](https://europe.money2020.com/), [attend page](https://europe.money2020.com/attend), [sponsor page](https://europe.money2020.com/sponsor)
+Last checked December 20, 2026. Sources: [organizer page](https://europe.money2020.com/), [attend page](https://europe.money2020.com/attend), [sponsor page](https://europe.money2020.com/sponsor)
 
 ## Who goes
 
@@ -81,7 +81,7 @@ Money20/20 Europe is the largest fintech show in Europe by the organizer's count
 
 ## What it costs
 
-Checked December 14, 2026. The organizer's pages do not show pass prices. The attend page carries a banner offering a €900 saving until January 22, 2027, and the pass picker offers a standard pass or an application for a specialized pass.
+Checked December 20, 2026. The organizer's pages do not show pass prices. The attend page carries a banner offering a €900 saving until January 22, 2027, and the pass picker offers a standard pass or an application for a specialized pass.
 
 ### All-in budget for one person (estimate, not a quote)
 
@@ -139,7 +139,7 @@ Buy before January 22, 2027 for the €900 saving, or apply for a specialized pa
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: money20-20-europe-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/money20-20-europe-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: money20-20-europe-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/money20-20-europe-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

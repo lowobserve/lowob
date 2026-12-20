@@ -184,7 +184,7 @@ groundcontrol by **lowob** BETA · 292 organizations
 
   ### The tool directory
 
-  Every tool we track, linked to SYNAPSE and CORTEX stacks.](https://lowob.com/research/ground-control/directory/)
+  Every tool **lowob** tracks, linked to SYNAPSE and CORTEX stacks.](https://lowob.com/research/ground-control/directory/)
 * [→
 
   **lowob** AI
@@ -203,7 +203,7 @@ groundcontrol by **lowob** BETA · 292 organizations
 * [**62**2027 guides](https://lowob.com/research/2027/)
 * [**17**2027 events](https://lowob.com/research/events/)
 
-972 library entries, including series hubs.
+1,194 library entries, including series hubs.
 
 THE LIBRARY
 
@@ -213,7 +213,23 @@ Search **lowob** RESEARCH
 
 Topic
 
-Showing 20 of 38 featured articles.
+Showing 20 of 40 featured articles.
+
+[Series-hubBy **lowob** SYNAPSE · 20 December 2026
+
+## **lowob** AGENTS: build AI agents one job at a time
+
+Growth · AI
+
+A free course on AI agents plus copy-ready skills: what agents are, how to build them in Claude, OpenAI or n8n, what they cost, and where a person approves.](https://lowob.com/research/agents/)
+
+[Series-hubBy **lowob** RESEARCH · 20 December 2026
+
+## AI terms: plain-English definitions for AI, APIs and models
+
+Strategy · AI
+
+93 AI terms defined in plain English, from API and MCP to embeddings, RAG and model tiers, each with an example and a link to the full explainer.](https://lowob.com/research/ai-terms/)
 
 [Series-hubBy **lowob** RESEARCH · 9 December 2026
 
@@ -233,7 +249,7 @@ A 25-chapter series following one company through a year of software renewals, a
 
 Strategy · AI
 
-Sprinklr, Sprout Social and Hootsuite each rebuilt their identity in 2026. What an agent-first product like Sift AI does differently for lean teams.](https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/)[Series-hubBy **lowob** RESEARCH · 3 December 2026
+Sprinklr, Sprout Social and Hootsuite each rebuilt their identity in 2026. What an agent-first product like Sift AI (**lowob** client; disclosure on the Sift page) does differently for lean teams.](https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/)[Series-hubBy **lowob** RESEARCH · 3 December 2026
 
 ## Build Your Personal OS in 2027, in 25 Chapters
 
@@ -263,7 +279,7 @@ AI answers that cite you need to get your claims right. Test 40 buyer questions,
 
 Strategy · Emerging technology
 
-Our 2027 picks for connecting your apps to your personal OS: phone automations, no-code connectors, self-hosted workflows, MCP servers and the free doors you already have.](https://lowob.com/research/lowob-top-picks-2027-personal-automation/)[ResearchBy **lowob** RESEARCH · 1 December 2026
+**lowob**'s 2027 picks for connecting your apps to your personal OS: phone automations, no-code connectors, self-hosted workflows, MCP servers and the free doors you already have.](https://lowob.com/research/lowob-top-picks-2027-personal-automation/)[ResearchBy **lowob** RESEARCH · 1 December 2026
 
 ## A Day in the Life of One AI Request
 
@@ -299,7 +315,7 @@ A $15,000 CTV test can prove delivery or estimate added demand. Doing both cheap
 
 Strategy · AI
 
-Our 2027 picks for running an AI stack you can prove and afford: model gateways, tracing and evals, AI security and usage billing.](https://lowob.com/research/lowob-top-picks-2027-ai-governance/)[ResearchBy **lowob** RESEARCH · 4 November 2026
+**lowob**'s 2027 picks for running an AI stack you can prove and afford: model gateways, tracing and evals, AI security and usage billing.](https://lowob.com/research/lowob-top-picks-2027-ai-governance/)[ResearchBy **lowob** RESEARCH · 4 November 2026
 
 ## What Should Be in a Ninety-Day Commercial Decision Log?
 
@@ -311,7 +327,7 @@ A decision log records what changed, who approved it, what the team expected and
 
 Strategy · Emerging technology
 
-Our 2027 picks for pets in a personal OS: GPS and health collars, records you own, and what changed after Whistle shut down.](https://lowob.com/research/lowob-top-picks-2027-pets/)[ResearchBy **lowob** RESEARCH · 4 November 2026
+**lowob**'s 2027 picks for pets in a personal OS: GPS and health collars, records you own, and what changed after Whistle shut down.](https://lowob.com/research/lowob-top-picks-2027-pets/)[ResearchBy **lowob** RESEARCH · 4 November 2026
 
 ## Pricing a Pilot When the Customer Wants a Proof of Concept
 
@@ -323,7 +339,7 @@ Price a pilot around the buying decision it settles. Agree acceptance tests, buy
 
 Revenue · Emerging technology
 
-Our 2027 picks for prospect data, buying signals, outreach, AI SDRs, CRM, revenue intelligence, notetakers and proposals, and why we chose each.](https://lowob.com/research/lowob-top-picks-2027-sales/)[ResearchBy **lowob** RESEARCH · 25 November 2026
+**lowob**'s 2027 picks for prospect data, buying signals, outreach, AI SDRs, CRM, revenue intelligence, notetakers and proposals, and why **lowob** chose each.](https://lowob.com/research/lowob-top-picks-2027-sales/)[ResearchBy **lowob** RESEARCH · 25 November 2026
 
 ## How Much of Your Ad Budget Should Be Working?
 
@@ -335,7 +351,7 @@ Working media is the share of budget that buys ad space. Agree what the ratio in
 
 Strategy · Emerging technology
 
-Our 2027 picks for running personal email, messages and your calendar with AI: inbox apps, filters, scheduling assistants and booking links.](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/)[ResearchBy **lowob** RESEARCH · 6 November 2026
+**lowob**'s 2027 picks for running personal email, messages and your calendar with AI: inbox apps, filters, scheduling assistants and booking links.](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/)[ResearchBy **lowob** RESEARCH · 6 November 2026
 
 ## When SEO Traffic Is the Wrong Growth Target
 
@@ -407,7 +423,7 @@ Structure a protocol partnership around separate payments for building and adopt
 
 Growth · Crypto
 
-Our 2027 picks for onchain analytics, research and growth tools for crypto teams, and how to measure who actually stays.](https://lowob.com/research/lowob-top-picks-2027-web3/)[ResearchBy **lowob** RESEARCH · 5 November 2026
+**lowob**'s 2027 picks for onchain analytics, research and growth tools for crypto teams, and how to measure who actually stays.](https://lowob.com/research/lowob-top-picks-2027-web3/)[ResearchBy **lowob** RESEARCH · 5 November 2026
 
 ## Commercial Due Diligence Before Buying a Media Property
 
@@ -443,7 +459,7 @@ Set up a household AI one task at a time and let each person control what it rev
 
 Strategy · Emerging technology
 
-Our 2027 picks for securing a personal OS: password managers and passkeys, and services that remove your data from brokers, plus the free state tool.](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)
+**lowob**'s 2027 picks for securing a personal OS: password managers and passkeys, and services that remove your data from brokers, plus the free state tool.](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)
 
 [Series-hubBy **lowob** RESEARCH · 9 December 2026
 
@@ -457,31 +473,31 @@ Workers say AI makes them faster, yet company profit impact hasn't moved. What A
 
 Strategy · AI
 
-Six hundred AI licenses, happier staff and a flat P&L. Chapter 1 of lowob's AI Transformation series: why rollouts stall, and what a board should ask.](https://lowob.com/research/ai-transformation/01-the-board-slide/)[GuideBy **lowob** RESEARCH · 9 December 2026
+Six hundred AI licenses, happier staff and a flat P&L. Chapter 1 of **lowob**'s AI Transformation series: why rollouts stall, and what a board should ask.](https://lowob.com/research/ai-transformation/01-the-board-slide/)[GuideBy **lowob** RESEARCH · 9 December 2026
 
 ## One Workflow, End to End: Redesigning Work Around Agents
 
 Strategy · AI
 
-Chapter 2 of lowob's AI Transformation series: mapping invoice disputes step by step, deciding where agents act and people approve, and measuring it.](https://lowob.com/research/ai-transformation/02-one-workflow/)[GuideBy **lowob** RESEARCH · 9 December 2026
+Chapter 2 of **lowob**'s AI Transformation series: mapping invoice disputes step by step, deciding where agents act and people approve, and measuring it.](https://lowob.com/research/ai-transformation/02-one-workflow/)[GuideBy **lowob** RESEARCH · 9 December 2026
 
 ## The Record: Why Agents Need a Company That Writes Things Down
 
 Strategy · AI
 
-Chapter 3 of lowob's AI Transformation series: an agent applies the wrong fee schedule, and the fix turns out to be the company's written record, with an owner.](https://lowob.com/research/ai-transformation/03-the-record/)[GuideBy **lowob** RESEARCH · 9 December 2026
+Chapter 3 of **lowob**'s AI Transformation series: an agent applies the wrong fee schedule, and the fix turns out to be the company's written record, with an owner.](https://lowob.com/research/ai-transformation/03-the-record/)[GuideBy **lowob** RESEARCH · 9 December 2026
 
 ## The People Question: What to Tell a Team When the Board Expects Cuts
 
 Strategy · AI
 
-Chapter 4 of lowob's AI Transformation series: the board expects cuts, the team expects the worst, and roles change faster than jobs disappear.](https://lowob.com/research/ai-transformation/04-the-people-question/)[GuideBy **lowob** RESEARCH · 9 December 2026
+Chapter 4 of **lowob**'s AI Transformation series: the board expects cuts, the team expects the worst, and roles change faster than jobs disappear.](https://lowob.com/research/ai-transformation/04-the-people-question/)[GuideBy **lowob** RESEARCH · 9 December 2026
 
 ## Earned Autonomy: How Agents Get More Room, and Who Decides
 
 Strategy · AI
 
-Chapter 5 of lowob's AI Transformation series: giving agents more autonomy step by step, the controls that make it safe, and the year-one review.](https://lowob.com/research/ai-transformation/05-earned-autonomy/)[Series-hubBy **lowob** RESEARCH · 9 December 2026
+Chapter 5 of **lowob**'s AI Transformation series: giving agents more autonomy step by step, the controls that make it safe, and the year-one review.](https://lowob.com/research/ai-transformation/05-earned-autonomy/)[Series-hubBy **lowob** RESEARCH · 9 December 2026
 
 ## Renewal Season: How Nimble Software Is Taking Apart the Enterprise Stack
 
@@ -553,7 +569,7 @@ Prompt-built sites and apps grew faster than any website builder before them. Wh
 
 Strategy · AI
 
-Sprinklr, Sprout Social and Hootsuite each rebuilt their identity in 2026. What an agent-first product like Sift AI does differently for lean teams.](https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/)[ResearchBy **lowob** RESEARCH · 5 December 2026
+Sprinklr, Sprout Social and Hootsuite each rebuilt their identity in 2026. What an agent-first product like Sift AI (**lowob** client; disclosure on the Sift page) does differently for lean teams.](https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/)[ResearchBy **lowob** RESEARCH · 5 December 2026
 
 ## Building the Stack in 2027: Own the Core, Rent the Parts
 
@@ -583,13 +599,13 @@ Open the marketing report with a decision the CEO can make today, sized to the m
 
 Strategy · AI
 
-Our 2027 picks for running an AI stack you can prove and afford: model gateways, tracing and evals, AI security and usage billing.](https://lowob.com/research/lowob-top-picks-2027-ai-governance/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
+**lowob**'s 2027 picks for running an AI stack you can prove and afford: model gateways, tracing and evals, AI security and usage billing.](https://lowob.com/research/lowob-top-picks-2027-ai-governance/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
 
-## B2B SaaS, Sales and GTM Events 2027: The 10 Worth the Trip
+## B2B SaaS conferences in 2027, sorted by ticket price
 
 Revenue
 
-The 10 B2B SaaS, sales and go-to-market events worth the trip in 2027, with dates checked on organizer sites, who should go and the caveats for each.](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)[ResearchBy **lowob** RESEARCH · 8 December 2026
+SaaStr, UNBOUND, Forrester, MicroConf and more: 2027 B2B SaaS conferences sorted by ticket price, with the date each price rises. Read Dec 2026.](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)[ResearchBy **lowob** RESEARCH · 8 December 2026
 
 ## Manage paid media in-house or hire an agency? Start with the work
 
@@ -667,19 +683,19 @@ Research articles do most of their work before anyone fills a form. Give each on
 
 Strategy · Emerging technology
 
-Our 2027 picks for connecting your apps to your personal OS: phone automations, no-code connectors, self-hosted workflows, MCP servers and the free doors you already have.](https://lowob.com/research/lowob-top-picks-2027-personal-automation/)[GuideBy **lowob** RESEARCH · 3 December 2026
+**lowob**'s 2027 picks for connecting your apps to your personal OS: phone automations, no-code connectors, self-hosted workflows, MCP servers and the free doors you already have.](https://lowob.com/research/lowob-top-picks-2027-personal-automation/)[GuideBy **lowob** RESEARCH · 3 December 2026
 
 ## **lowob** Top Picks 2027: Email, Messages and Calendar
 
 Strategy · Emerging technology
 
-Our 2027 picks for running personal email, messages and your calendar with AI: inbox apps, filters, scheduling assistants and booking links.](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/)[GuideBy **lowob** RESEARCH · 1 December 2026
+**lowob**'s 2027 picks for running personal email, messages and your calendar with AI: inbox apps, filters, scheduling assistants and booking links.](https://lowob.com/research/lowob-top-picks-2027-personal-email-calendar/)[GuideBy **lowob** RESEARCH · 1 December 2026
 
 ## **lowob** Top Picks 2027: AI Models, Agent Platforms and Builders
 
 Strategy · AI
 
-Our 2027 picks for model providers, enterprise agent platforms, no-code agent builders, frameworks, coding agents, automation and agent tools.](https://lowob.com/research/lowob-top-picks-2027-ai-agents/)[ResearchBy **lowob** RESEARCH · 6 December 2026
+**lowob**'s 2027 picks for model providers, enterprise agent platforms, no-code agent builders, frameworks, coding agents, automation and agent tools.](https://lowob.com/research/lowob-top-picks-2027-ai-agents/)[ResearchBy **lowob** RESEARCH · 6 December 2026
 
 ## The Commercial Opportunity Hidden in a Company's Public Announcements
 
@@ -751,7 +767,7 @@ Median email open rate 43.46%, click rate 2.09% (MailerLite); paid conversion 0.
 
 Strategy · Emerging technology
 
-Our 2027 picks for pets in a personal OS: GPS and health collars, records you own, and what changed after Whistle shut down.](https://lowob.com/research/lowob-top-picks-2027-pets/)[ResearchBy **lowob** RESEARCH · 4 December 2026
+**lowob**'s 2027 picks for pets in a personal OS: GPS and health collars, records you own, and what changed after Whistle shut down.](https://lowob.com/research/lowob-top-picks-2027-pets/)[ResearchBy **lowob** RESEARCH · 4 December 2026
 
 ## Why Your Biggest Customer Might Not Renew
 
@@ -769,7 +785,7 @@ Give an AI assistant only what each task needs and match outputs to who's listen
 
 Strategy · Emerging technology
 
-Our 2027 picks for running family logistics: shared calendars, AI tools that read school emails and flyers, wall displays, and how to keep kids' data minimal.](https://lowob.com/research/lowob-top-picks-2027-family/)[ResearchBy **lowob** RESEARCH · 30 November 2026
+**lowob**'s 2027 picks for running family logistics: shared calendars, AI tools that read school emails and flyers, wall displays, and how to keep kids' data minimal.](https://lowob.com/research/lowob-top-picks-2027-family/)[ResearchBy **lowob** RESEARCH · 30 November 2026
 
 ## Your AI Assistant Stopped Working. Where Do You Look First?
 
@@ -847,7 +863,7 @@ The largest disclosed AI licensing deals pay about $50M a year, while small publ
 
 Strategy · Emerging technology
 
-Our 2027 picks for where your personal OS core and records live: local-first notes, shared workspaces, cloud drives, grounded research and scanning.](https://lowob.com/research/lowob-top-picks-2027-personal-notes/)[ResearchBy **lowob** RESEARCH · 3 December 2026
+**lowob**'s 2027 picks for where your personal OS core and records live: local-first notes, shared workspaces, cloud drives, grounded research and scanning.](https://lowob.com/research/lowob-top-picks-2027-personal-notes/)[ResearchBy **lowob** RESEARCH · 3 December 2026
 
 ## The Friday Afternoon AI Failure Nobody Planned For
 
@@ -901,7 +917,7 @@ Channel reports often claim more sales than you made. Use the ledger, test what 
 
 Growth · Crypto
 
-Our 2027 picks for onchain analytics, research and growth tools for crypto teams, and how to measure who actually stays.](https://lowob.com/research/lowob-top-picks-2027-web3/)[ComparisonBy **lowob** RESEARCH · 30 November 2026
+**lowob**'s 2027 picks for onchain analytics, research and growth tools for crypto teams, and how to measure who actually stays.](https://lowob.com/research/lowob-top-picks-2027-web3/)[ComparisonBy **lowob** RESEARCH · 30 November 2026
 
 ## Per-Resolution Pricing in AI Customer Service: What Fin, Zendesk, Salesforce, Sierra and Decagon Charge (2027 Guide)
 
@@ -949,19 +965,19 @@ Companies record what was decided and lose why. Keep the reason, approver, dates
 
 Revenue · Emerging technology
 
-Our 2027 picks for prospect data, buying signals, outreach, AI SDRs, CRM, revenue intelligence, notetakers and proposals, and why we chose each.](https://lowob.com/research/lowob-top-picks-2027-sales/)[GuideBy **lowob** RESEARCH · 1 December 2026
+**lowob**'s 2027 picks for prospect data, buying signals, outreach, AI SDRs, CRM, revenue intelligence, notetakers and proposals, and why **lowob** chose each.](https://lowob.com/research/lowob-top-picks-2027-sales/)[GuideBy **lowob** RESEARCH · 1 December 2026
 
 ## **lowob** Top Picks 2027: AI Customer Support and Voice Agents
 
 Revenue · AI
 
-Our 2027 picks for AI support agents, help desks and voice agents, and how to roll them out safely.](https://lowob.com/research/lowob-top-picks-2027-customer-support/)[GuideBy **lowob** RESEARCH · 1 December 2026
+**lowob**'s 2027 picks for AI support agents, help desks and voice agents, and how to roll them out safely.](https://lowob.com/research/lowob-top-picks-2027-customer-support/)[GuideBy **lowob** RESEARCH · 1 December 2026
 
 ## **lowob** Top Picks 2027: AI Content Creation Tools
 
 Distribution · AI
 
-Our 2027 picks for AI writing, image, video, voice and editing tools, and how to use them without losing your voice.](https://lowob.com/research/lowob-top-picks-2027-content/)[ExplainerBy **lowob** RESEARCH · 30 November 2026
+**lowob**'s 2027 picks for AI writing, image, video, voice and editing tools, and how to use them without losing your voice.](https://lowob.com/research/lowob-top-picks-2027-content/)[ExplainerBy **lowob** RESEARCH · 30 November 2026
 
 ## Stripe's OpenRouter Deal: What Model Routing Is and What Changes for Your Team
 
@@ -1057,7 +1073,7 @@ Strategy
 
 Distribution · Emerging technology
 
-Our 2027 picks for AI app builders, website builders, headless CMS and hosting, and when to use each.](https://lowob.com/research/lowob-top-picks-2027-websites/)[ComparisonBy **lowob** RESEARCH · 30 November 2026
+**lowob**'s 2027 picks for AI app builders, website builders, headless CMS and hosting, and when to use each.](https://lowob.com/research/lowob-top-picks-2027-websites/)[ComparisonBy **lowob** RESEARCH · 30 November 2026
 
 ## Open-Source LLM Observability Tools Going Into 2027: Who Got Acquired, What's Still Independent, and How to Stay Portable
 
@@ -1153,7 +1169,7 @@ Binance lost about $6.3B in October 2026, the largest crypto theft on record. Wh
 
 Growth · AI
 
-Our 2027 picks for SEO, AI search visibility, email, social, community, paid media and analytics, with why we chose each.](https://lowob.com/research/lowob-top-picks-2027-marketing/)[ExplainerBy **lowob** RESEARCH · 30 November 2026
+**lowob**'s 2027 picks for SEO, AI search visibility, email, social, community, paid media and analytics, with why **lowob** chose each.](https://lowob.com/research/lowob-top-picks-2027-marketing/)[ExplainerBy **lowob** RESEARCH · 30 November 2026
 
 ## NVIDIA Buying Hugging Face: What Happens to Open Models, the Hub and Its Users
 
@@ -1393,7 +1409,7 @@ An AI subscription's flat fee hides allowances, overage and third-party costs. M
 
 Strategy · Emerging technology
 
-Our 2027 picks for securing a personal OS: password managers and passkeys, and services that remove your data from brokers, plus the free state tool.](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)[ResearchBy **lowob** RESEARCH
+**lowob**'s 2027 picks for securing a personal OS: password managers and passkeys, and services that remove your data from brokers, plus the free state tool.](https://lowob.com/research/lowob-top-picks-2027-security-and-privacy/)[ResearchBy **lowob** RESEARCH
 
 ## How to Design a Holdout Test for a Small Ecommerce Brand
 
@@ -1429,7 +1445,7 @@ An LLM gateway routes, logs and caps every model call so you can switch models i
 
 Revenue
 
-AI support agents now cost about $1 to $2 per resolution, yet Gartner finds only 4% of service leaders hit their expected AI ROI. Our 2027 outlook.](https://lowob.com/research/ai-customer-service-2027/)[2027 OutlookBy **lowob** RESEARCH · 30 November 2026
+AI support agents now cost about $1 to $2 per resolution, yet Gartner finds only 4% of service leaders hit their expected AI ROI. **lowob**'s 2027 outlook.](https://lowob.com/research/ai-customer-service-2027/)[2027 OutlookBy **lowob** RESEARCH · 30 November 2026
 
 ## Measuring Marketing in 2027: MMM, Experiments and the AI Answer Blind Spot
 
@@ -1489,7 +1505,7 @@ Explain an AI margin drop with a simple bridge from revenue to the costs that mo
 
 Strategy · Emerging technology
 
-Our 2027 picks for the read-only money layer of a personal OS: budgeting and spending views, subscription tracking, net worth, and what to connect.](https://lowob.com/research/lowob-top-picks-2027-personal-money/)[ResearchBy **lowob** RESEARCH
+**lowob**'s 2027 picks for the read-only money layer of a personal OS: budgeting and spending views, subscription tracking, net worth, and what to connect.](https://lowob.com/research/lowob-top-picks-2027-personal-money/)[ResearchBy **lowob** RESEARCH
 
 ## When Is Server-Side Tracking Worth It for a Shopify Brand?
 
@@ -1579,7 +1595,7 @@ An AI feature can lose money on its heaviest customers while the average looks f
 
 Strategy · AI
 
-Our 2027 picks for the main assistant in a personal OS: which to choose, what each does best, the budget tiers, and how to keep your core portable.](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/)[ResearchBy **lowob** RESEARCH
+**lowob**'s 2027 picks for the main assistant in a personal OS: which to choose, what each does best, the budget tiers, and how to keep your core portable.](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/)[ResearchBy **lowob** RESEARCH
 
 ## Shopify B2B or a Separate Wholesale Portal? How to Decide
 
@@ -1669,7 +1685,7 @@ Ask how to leave an AI vendor before you sign. Price rebuild, dual running, reva
 
 Strategy · Emerging technology
 
-Our 2027 picks for the home and car layer of a personal OS: smart-home hubs and Matter, home maintenance and warranty apps, and keeping the car's data in check.](https://lowob.com/research/lowob-top-picks-2027-home-and-car/)[ResearchBy **lowob** RESEARCH
+**lowob**'s 2027 picks for the home and car layer of a personal OS: smart-home hubs and Matter, home maintenance and warranty apps, and keeping the car's data in check.](https://lowob.com/research/lowob-top-picks-2027-home-and-car/)[ResearchBy **lowob** RESEARCH
 
 ## How to Audit Shipping Promises Before a Seasonal Push
 
@@ -1753,7 +1769,7 @@ A rising AI bill with the same users usually means unused capacity, retries or r
 
 Strategy · Emerging technology
 
-Our 2027 picks for organizing health data in a personal OS: the hub, the assistants that connect to it, wearables that feed it, and the privacy trade-offs.](https://lowob.com/research/lowob-top-picks-2027-health/)[ResearchBy **lowob** RESEARCH
+**lowob**'s 2027 picks for organizing health data in a personal OS: the hub, the assistants that connect to it, wearables that feed it, and the privacy trade-offs.](https://lowob.com/research/lowob-top-picks-2027-health/)[ResearchBy **lowob** RESEARCH
 
 ## How to Connect Store and Online Orders Before Opening a Second Location
 
@@ -1833,7 +1849,7 @@ Revenue
 
 Paying an AI vendor per outcome works when both sides agree what counts. Compare price per accepted outcome and settle a disputed case first.](https://lowob.com/research/would-you-pay-an-ai-vendor-only-when-it-gets-the-job-done/)[GuideBy **lowob** RESEARCH · 3 December 2026
 
-## How to Build Your Own AI Personal Assistant: The lowob CORTEX Field Guide
+## How to Build Your Own AI Personal Assistant: The **lowob** CORTEX Field Guide
 
 Strategy · AI
 
@@ -2289,11 +2305,11 @@ Strategy
 
 The 30 most valuable AI startups, led by OpenAI at $1.25T, trade at a median of about 37x revenue. Rankings, multiples by category and the bubble debate.](https://lowob.com/research/ai-startup-valuations-2026/)[GuideBy **lowob** RESEARCH · 6 November 2026
 
-## What Is an Open-Weight Model?
+## Open-Weight vs Closed Models: What You Gain and What You Run
 
 Strategy · AI
 
-An open-weight model is an AI model whose trained weights are published to download and run yourself. How it differs from open source, and what to check first.](https://lowob.com/research/what-is-an-open-weight-model/)[AnalysisBy **lowob** RESEARCH · 2 October 2026
+Open-weight models publish their weights; closed models are API-only. Compare control, cost, data and risk, with dated sources and current examples.](https://lowob.com/research/what-is-an-open-weight-model/)[AnalysisBy **lowob** RESEARCH · 2 October 2026
 
 ## Built to Be Kept Without Us
 
@@ -2757,11 +2773,11 @@ Distribution · AI
 
 The vendor shows are where roadmaps are announced. The analyst and finance-specific events are where regulated firms compare what actually works.](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/)[ReviewBy **lowob** RESEARCH · 20 October 2026
 
-## LLM Observability Tools: 5 Platforms Compared on Tracing, Evals, OpenTelemetry and Price
+## Agent observability tools compared: tracing, cost and review for small teams
 
 Operations · AI
 
-Langfuse, LangSmith, Arize, Braintrust and Datadog compared on tracing, evals, OpenTelemetry, self-hosting and list price, plus how to move off OpenAI Evals.](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)[GuideBy **lowob** RESEARCH · 27 August 2026
+Compare LLM and agent observability tools for a small team: tracing, cost per run, price as written and a replay test. Upgrades **lowob**'s observability guides.](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)[GuideBy **lowob** RESEARCH · 27 August 2026
 
 ## What Is a Go-to-Market Strategy?
 
@@ -2839,7 +2855,7 @@ Intent data infers which companies are researching a topic; first-party data is 
 
 Strategy · AI
 
-Structured output makes an AI model answer in a fixed schema, usually JSON, so software can read it. What it guarantees, what it does not, and how to use it.](https://lowob.com/research/what-is-structured-output/)[PlaybookBy **lowob** RESEARCH · 22 August 2026
+Structured output makes an AI answer follow a JSON schema so software can read it. Dated history from function calling in 2023 to MCP structured results.](https://lowob.com/research/what-is-structured-output/)[PlaybookBy **lowob** RESEARCH · 22 August 2026
 
 ## From Founder-Led to Team-Led Marketing
 
@@ -2905,7 +2921,7 @@ NRR counts expansion and can exceed 100%; GRR counts only what was kept and cann
 
 Strategy · AI
 
-An AI autonomy level states how much an agent may do without a person. lowob's five-step dial, how it compares with other scales, and how to set one per task.](https://lowob.com/research/what-is-an-ai-autonomy-level/)[PlaybookBy **lowob** RESEARCH · 1 October 2026
+An AI autonomy level states how much an agent may do without a person. **lowob**'s five-step dial, how it compares with other scales, and how to set one per task.](https://lowob.com/research/what-is-an-ai-autonomy-level/)[PlaybookBy **lowob** RESEARCH · 1 October 2026
 
 ## The Agency You Hired Spent $50K. What Did You Actually Get?
 
@@ -3283,7 +3299,7 @@ Automate the returns that follow clear rules and route the ones that need judgme
 
 Strategy · Emerging technology
 
-Our 2027 picks for the data and memory under an enterprise brain: warehouses, semantic layers, vector search, agent memory, parsing and enterprise search.](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/)[PlaybookBy **lowob** RESEARCH · 16 October 2026
+**lowob**'s 2027 picks for the data and memory under an enterprise brain: warehouses, semantic layers, vector search, agent memory, parsing and enterprise search.](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/)[PlaybookBy **lowob** RESEARCH · 16 October 2026
 
 ## Running a Win-Loss Program
 
@@ -3553,7 +3569,7 @@ How to position a B2B offer when 13 people decide, buyers research alone and the
 
 Strategy · AI
 
-Data residency for AI means controlling where prompts, files and outputs are stored and where the model runs. What vendors offer and what to ask before buying.](https://lowob.com/research/what-is-data-residency-for-ai/)[GuideBy **lowob** RESEARCH · 20 July 2026
+Data residency for AI is control over where prompts and files are stored and where the model runs. Storage vs inference, with Anthropic's settings.](https://lowob.com/research/what-is-data-residency-for-ai/)[GuideBy **lowob** RESEARCH · 20 July 2026
 
 ## What Is Ad Fraud? Bots, MFA Sites, and Controls
 
@@ -3693,11 +3709,11 @@ Distribution · Media
 
 Email, owned content and the search presence it earns are channels no platform can revoke. Why firms neglect them, what they cost, and why email comes first.](https://lowob.com/research/owned-channels-email-content/)[ExplainerBy **lowob** RESEARCH · 14 September 2026
 
-## What Is Zero Data Retention (ZDR)? Vendor Policies Compared and How to Verify a Claim
+## What Is Zero Data Retention (ZDR)?
 
 Revenue · AI
 
-Zero data retention means an AI provider keeps no prompts or outputs after responding. What it excludes, a dated vendor table, the OpenRouter incident, and how to verify it.](https://lowob.com/research/what-is-zero-data-retention/)[PlaybookBy **lowob** RESEARCH · July 1, 2026
+Zero data retention means an AI provider processes your request and keeps nothing at rest afterward. Definition, limits and dated vendor terms.](https://lowob.com/research/what-is-zero-data-retention/)[PlaybookBy **lowob** RESEARCH · July 1, 2026
 
 ## Run Your GTM Workflows Through Claude
 
@@ -3771,11 +3787,11 @@ Strategy · Media
 
 Founder, company and community accounts need different jobs: judgment, proof and participation. How to cascade one message and set roles before a crisis.](https://lowob.com/research/founder-brand-community-social-strategy/)[GuideBy **lowob** RESEARCH · 8 September 2026
 
-## What Is Reverse ETL?
+## ETL vs Reverse ETL: What Each Does
 
 Revenue · Emerging technology
 
-Reverse ETL copies modeled data from a data warehouse into the CRM and other tools teams work in. How it works, what it is for, and how to sync it safely.](https://lowob.com/research/what-is-reverse-etl/)[PlaybookBy **lowob** RESEARCH · May 13, 2026
+ETL loads data into a warehouse; reverse ETL sends modeled data back to the tools teams use. Plain definitions, dated history and when each fits.](https://lowob.com/research/what-is-reverse-etl/)[PlaybookBy **lowob** RESEARCH · May 13, 2026
 
 ## A $10,000 Test That Closes a Question Beats a $10,000 Bet That Leaves It Open.
 
@@ -3817,7 +3833,7 @@ Committed revenue is contracted; consumption revenue depends on usage. How to de
 
 Strategy · Emerging technology
 
-A personal OS is a core you own, with assistants and apps plugged in as parts. What it is, what it isn't, why one vendor can't fit you, and how close we are to a digital twin.](https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/)[ResearchBy **lowob** CORTEX
+A personal OS is a core you own, with assistants and apps plugged in as parts. What it is, what it isn't, why one vendor can't fit you, and how close **lowob** is to a digital twin.](https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/)[ResearchBy **lowob** CORTEX
 
 ## A Creative Refresh Calendar for a Small Catalog
 
@@ -3895,7 +3911,7 @@ A value metric is the unit you charge by: seats, contacts, messages, resolutions
 
 Strategy · Emerging technology
 
-Your life is a fingerprint. Build one that fits, instead of buying one that doesn't. Why to build a personal OS you own, and how far we are from a digital twin.](https://lowob.com/research/your-life-is-a-fingerprint/)[ResearchBy **lowob** RESEARCH
+Your life is a fingerprint. Build one that fits, instead of buying one that doesn't. Why to build a personal OS you own, and how far **lowob** is from a digital twin.](https://lowob.com/research/your-life-is-a-fingerprint/)[ResearchBy **lowob** RESEARCH
 
 ## How to Choose Which SKUs Enter a Google Shopping Test
 
@@ -4039,7 +4055,7 @@ Price an AI retrieval feed as onboarding, a base license and feed, defined usage
 
 Revenue · Fintech
 
-The GENIUS Act takes effect on 18 January 2027. Who can issue, what the OCC finalized, what's still missing, and what the shrinking stablecoin supply is telling us.](https://lowob.com/research/stablecoins-2027-genius-act/)[ExplainerBy **lowob** RESEARCH
+The GENIUS Act takes effect on 18 January 2027. Who can issue, what the OCC finalized, what's still missing, and what the shrinking stablecoin supply is telling **lowob**.](https://lowob.com/research/stablecoins-2027-genius-act/)[ExplainerBy **lowob** RESEARCH
 
 ## What Are AI Credit Overages? What Happens When Credits Run Out
 
@@ -4087,7 +4103,7 @@ Marketing mix modeling estimates what each channel contributed to sales using we
 
 Strategy · AI
 
-Embeddings turn text or other data into lists of numbers, so similar meanings sit close together. How they power AI search, matching and RAG, and their limits.](https://lowob.com/research/what-are-embeddings/)[GuideBy **lowob** RESEARCH · 9 April 2026
+An embedding is a list of numbers that represents the meaning of text so that similar items sit close together. Dated history from word2vec to today.](https://lowob.com/research/what-are-embeddings/)[GuideBy **lowob** RESEARCH · 9 April 2026
 
 ## What Go-to-Market Means: A Plain Guide for Founders
 
@@ -4165,7 +4181,7 @@ Brand safety avoids harm; brand suitability judges fit. How verification enforce
 
 Distribution · AI
 
-AI hallucination is when a model states something false as if it were true. Why it happens, who is liable for it and how to reduce it in client-facing work.](https://lowob.com/research/what-is-ai-hallucination/)[PlaybookBy **lowob** RESEARCH · 27 March 2026
+An AI hallucination is a fluent but false statement from a language model. Dated history from 2022, why it happens, and what reduces it.](https://lowob.com/research/what-is-ai-hallucination/)[PlaybookBy **lowob** RESEARCH · 27 March 2026
 
 ## Build It to Run Without You
 
@@ -4345,7 +4361,7 @@ A crypto points program rewards activity now with an implied future token or per
 
 Revenue · AI
 
-We read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each.](https://lowob.com/research/ai-agent-pricing-teardown-2026/)[ResearchBy **lowob** RESEARCH · 17 November 2026
+**lowob** read 20 public AI agent pricing pages. 14 pair a recurring fee with metered usage; one is pure outcome pricing. Model, unit, price and overage for each.](https://lowob.com/research/ai-agent-pricing-teardown-2026/)[ResearchBy **lowob** RESEARCH · 17 November 2026
 
 ## Build a Read-Only Money Brief Without Giving AI Payment Authority
 
@@ -4441,7 +4457,7 @@ Past the demos, AI tools have settled into specific jobs in marketing teams. Wha
 
 Strategy · AI
 
-RAG lets an AI model look up relevant documents before answering, so responses draw on your data. How it works, where it fails and how to evaluate a RAG system.](https://lowob.com/research/what-is-retrieval-augmented-generation/)[AnalysisBy **lowob** RESEARCH · 2 February 2026
+RAG retrieves relevant content and gives it to a model before it answers. Dated history from the 2020 Lewis et al. paper, and what RAG does not fix.](https://lowob.com/research/what-is-retrieval-augmented-generation/)[AnalysisBy **lowob** RESEARCH · 2 February 2026
 
 ## You Don't Have Three Problems
 
@@ -4483,7 +4499,7 @@ A decision log records what changed, who approved it, what the team expected and
 
 Revenue · Crypto
 
-Web3 from lowob RESEARCH: From Hype to Revenue: Web3's Next Competitive Advantage Is Operating Discipline.](https://lowob.com/research/from-hype-to-revenue/)[GuideBy **lowob** RESEARCH · 22 July 2026
+Web3 from **lowob** RESEARCH: From Hype to Revenue: Web3's Next Competitive Advantage Is Operating Discipline.](https://lowob.com/research/from-hype-to-revenue/)[GuideBy **lowob** RESEARCH · 22 July 2026
 
 ## What Is Agent Memory?
 
@@ -4881,11 +4897,11 @@ Growth · Local services · Professional services
 
 Nearly half of consumers ask AI for local picks, Local Services Ads moved into Google Ads, and missed calls still lose jobs. How local businesses should plan 2027.](https://lowob.com/research/marketing-2027-local-services/)[ReviewBy **lowob** RESEARCH
 
-## LLM Guardrails Tools Compared
+## Agent security tools for small teams: what to add after a policy table
 
 Strategy · AI
 
-Bedrock Guardrails, Azure Prompt Shields, Model Armor, Lakera, Prompt Guard 2, NeMo and Guardrails AI compared: what each blocks, published test results, latency, price.](https://lowob.com/research/llm-guardrails-tools/)[Tool review / comparisonBy **lowob** RESEARCH
+Compare agent security tools for a small team: guardrails, injection tests, identity. Prices as written, unpriced tools flagged, plus a refuse-row test.](https://lowob.com/research/llm-guardrails-tools/)[Tool review / comparisonBy **lowob** RESEARCH
 
 ## Self-Serve DSPs Compared for B2B Advertisers
 
@@ -4989,11 +5005,11 @@ Distribution · Media
 
 A copyable marketing RFP template for agencies and vendors, with a weighted scoring rubric, a six-week timeline and a filled-in example. Markdown and CSV.](https://lowob.com/research/marketing-rfp-template/)[Ranked listBy **lowob** RESEARCH · 19 October 2026
 
-## Mem0 vs Zep (and Letta, Cognee, Supermemory): The 5 Agent Memory Layers Worth Testing, and How to Test Them
+## Agent memory tools compared: what to try after a plain text file
 
 Strategy · AI
 
-Mem0 vs Zep, plus Letta, Cognee and Supermemory: a head-to-head on how each handles changing facts, what the independent tests show, current prices, and a two-week test.](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)[GuideBy **lowob** RESEARCH · 8 July 2026
+Compare agent memory tools after a text file stops being enough. Prices as written and a test for recall, forgetting and refusing to store secrets.](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)[GuideBy **lowob** RESEARCH · 8 July 2026
 
 ## What Are Pipeline Stage Definitions?
 
@@ -5359,7 +5375,7 @@ Agent payment protocols let software pay software with a permission trail. x402,
 
 Distribution · Emerging technology
 
-llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and lowob's own file as an example.](https://lowob.com/research/what-is-llms-txt/)[GuideBy **lowob** RESEARCH · 6 October 2026
+llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and **lowob**'s own file as an example.](https://lowob.com/research/what-is-llms-txt/)[GuideBy **lowob** RESEARCH · 6 October 2026
 
 ## The Scale Ladder
 
@@ -5401,13 +5417,13 @@ A short handoff record from sales to delivery: goal, first visible result, scope
 
 Strategy · AI
 
-What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and our verdict by use case. Based on Anthropic's docs.](https://lowob.com/research/claude-agent-sdk-review/)[ResearchBy **lowob** RESEARCH
+What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and **lowob**'s verdict by use case. Based on Anthropic's docs.](https://lowob.com/research/claude-agent-sdk-review/)[ResearchBy **lowob** RESEARCH
 
 ## What 30 Days of Search Data Taught Us About Getting Indexed
 
 Distribution · Emerging technology
 
-lowob.com went from near zero to 500 search impressions a day in two weeks and still got only 14 clicks. What moved, what didn't, and what we're changing.](https://lowob.com/research/what-30-days-of-search-data-taught-us/)[GuideBy **lowob** RESEARCH · 2 October 2026
+lowob.com went from near zero to 500 search impressions a day in two weeks and still got only 14 clicks. What moved, what didn't, and what **lowob** is changing.](https://lowob.com/research/what-30-days-of-search-data-taught-us/)[GuideBy **lowob** RESEARCH · 2 October 2026
 
 ## What Is a Golden Record?
 
@@ -5431,7 +5447,7 @@ The official MCP servers worth connecting first for sales and marketing: CRM, in
 
 Strategy · Emerging technology
 
-A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist we use, by area.](https://lowob.com/research/marketing-audit-checklist/)[AnalysisBy **lowob** RESEARCH · 1 October 2026
+A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist **lowob** uses, by area.](https://lowob.com/research/marketing-audit-checklist/)[AnalysisBy **lowob** RESEARCH · 1 October 2026
 
 ## Handovers Are Where Reasoning Pours Out
 
@@ -5445,11 +5461,11 @@ Growth
 
 Route accounts to sales on signals a person can interpret: team adoption, relied-on integrations, buying questions. Rules, stop conditions and how to start weekly.](https://lowob.com/research/product-usage-signals-enterprise-sales/)[Tool comparisonBy **lowob** RESEARCH
 
-## LangGraph vs CrewAI vs OpenAI Agents SDK vs Claude Agent SDK
+## Agent SDKs for small teams: what to pick when one developer builds
 
 Strategy · AI
 
-LangGraph, CrewAI, OpenAI Agents SDK and Claude Agent SDK compared on state, human approval, tracing, MCP, hosting and license. Choose on recovery, not demos.](https://lowob.com/research/agent-sdks-compared/)[ResearchBy **lowob** RESEARCH
+Pick an agent SDK by what keeps a small team in control: approval step, spend cap, tracing. Prices as written, plus a 20-task test. Upgrades **lowob**'s SDK guide.](https://lowob.com/research/agent-sdks-compared/)[ResearchBy **lowob** RESEARCH
 
 ## How to Make Your Website Readable by AI Agents
 

@@ -6,7 +6,7 @@ end: "2027-01-12"
 city: "New York"
 venue: "Jacob K. Javits Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://nrfbigshow.nrf.com/"
 confidence: "confirmed"
 sponsored: false
@@ -32,7 +32,7 @@ NRF 2027: Retail's Big Show runs January 10 to 12, 2027 in New York, United Stat
 - **Program note:** The NRF Innovators Showcase marks 10 years in 2027 (organizer)
 - **Official site:** [nrfbigshow.nrf.com](https://nrfbigshow.nrf.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://nrfbigshow.nrf.com/). Also read: [nrfbigshow.nrf.com](https://nrfbigshow.nrf.com/register), [nrfbigshow.nrf.com](https://nrfbigshow.nrf.com/register/international-resources)
+Last checked December 20, 2026. Source: [organizer page](https://nrfbigshow.nrf.com/). Also read: [nrfbigshow.nrf.com](https://nrfbigshow.nrf.com/register), [nrfbigshow.nrf.com](https://nrfbigshow.nrf.com/register/international-resources)
 
 ## Who goes
 
@@ -81,7 +81,7 @@ NRF is retail's January reset: more than 41,000 people, the organizer says, and 
 
 ## What it costs
 
-All prices are in the facts above. Two more from the organizer's [registration page](https://nrfbigshow.nrf.com/register): retail team passes run $900 per person for 5 to 9 members ($750 for 10 or more), and paid add-ons include Commerce Media Saturday ($195 for retailers), Expo Tours ($150) and Retail Store Tours ($180). Checked December 14, 2026.
+All prices are in the facts above. Two more from the organizer's [registration page](https://nrfbigshow.nrf.com/register): retail team passes run $900 per person for 5 to 9 members ($750 for 10 or more), and paid add-ons include Commerce Media Saturday ($195 for retailers), Expo Tours ($150) and Retail Store Tours ($180). Checked December 20, 2026.
 
 ### All-in budget for one person (estimate, not a quote)
 
@@ -147,7 +147,7 @@ Qualifying retailers get a free Expo Pass through December 30, 2026; verified pr
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nrf-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/nrf-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nrf-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/nrf-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -1,21 +1,21 @@
 ---
 id: "nice-interactions-2027"
-name: "NiCE Interactions 2027"
+name: "NiCE World 2027"
 start: "2027-05-24"
 end: "2027-05-26"
 city: "Orlando, FL"
 venue: "Walt Disney World Swan and Dolphin Resort"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.nice.com/interactions"
 confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/nice-interactions-2027/"
 ---
 
-# NiCE Interactions 2027
+# NiCE World 2027
 
-NiCE Interactions 2027 runs May 24 to 26, 2027 in Orlando, FL, United States, at Walt Disney World Swan and Dolphin Resort.
+NiCE World 2027 runs May 24 to 26, 2027 in Orlando, FL, United States, at Walt Disney World Swan and Dolphin Resort.
 
 ## The facts
 
@@ -25,11 +25,11 @@ NiCE Interactions 2027 runs May 24 to 26, 2027 in Orlando, FL, United States, at
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** NiCE
 - **Format:** Vendor conference
-- **Ticket price:** USD 1,250 to USD 1,850. Early bird USD 1,250 until January 15, 2027; standard USD 1,450 until April 2, 2027; last chance USD 1,850 until the event (Source: [nice.com](https://www.nice.com/interactions), checked December 14, 2026)
+- **Ticket price:** USD 1,250 to USD 1,850. Early bird USD 1,250 until January 15, 2027; standard USD 1,450 until April 2, 2027; last chance USD 1,850 until the event (Source: [nice.com](https://www.nice.com/interactions), checked December 20, 2026)
 - **Market:** [GTM](https://lowob.com/research/ground-control/events/sector/gtm/) (contact center, customer experience AI)
 - **Official site:** [nice.com](https://www.nice.com/interactions)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.nice.com/interactions).
+Last checked December 20, 2026. Source: [organizer page](https://www.nice.com/interactions).
 
 ## Who goes
 
@@ -53,7 +53,7 @@ Not published. The page refers to partner solutions on the showfloor but lists n
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nice-interactions-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/nice-interactions-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nice-interactions-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/nice-interactions-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

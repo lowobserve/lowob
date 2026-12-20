@@ -6,7 +6,7 @@ end: ""
 city: "Utrecht"
 venue: "Jaarbeurs Utrecht"
 status: "dates not announced"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.webwinkelvakdagen.nl/en/"
 confidence: "expected"
 sponsored: false
@@ -15,7 +15,7 @@ url: "https://lowob.com/research/ground-control/events/webwinkel-vakdagen-2027/"
 
 # Webwinkel Vakdagen 2027
 
-Webwinkel Vakdagen 2027 is expected in April 2027 in Utrecht, Netherlands. Exact 2027 dates are not published as of December 14, 2026.
+Webwinkel Vakdagen 2027 is expected in April 2027 in Utrecht, Netherlands. Exact 2027 dates are not published as of December 20, 2026.
 
 ## The facts
 
@@ -25,11 +25,11 @@ Webwinkel Vakdagen 2027 is expected in April 2027 in Utrecht, Netherlands. Exact
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Organizer:** Organisatie Groep Zuid
 - **Format:** Trade show
-- **Ticket price:** Free standard ticket. Premium tickets exist; their price is not published (Source: [webwinkelvakdagen.nl](https://www.webwinkelvakdagen.nl/en/), checked December 14, 2026)
+- **Ticket price:** Free standard ticket. Premium tickets exist; their price is not published (Source: [webwinkelvakdagen.nl](https://www.webwinkelvakdagen.nl/en/), checked December 20, 2026)
 - **Market:** [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (Dutch ecommerce)
 - **Official site:** [webwinkelvakdagen.nl](https://www.webwinkelvakdagen.nl/en/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.webwinkelvakdagen.nl/en/).
+Last checked December 20, 2026. Source: [organizer page](https://www.webwinkelvakdagen.nl/en/).
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Ecommerce professionals from the Dutch market; the organizer says more than 13,0
 
 ## Dates and deadlines
 
-Exact 2027 dates are not published as of December 14, 2026.
+Exact 2027 dates are not published as of December 20, 2026.
 
 - Free registration: open
 - Premium ticket prices: Not published
@@ -50,7 +50,7 @@ Stands, sponsorships and speaking slots are offered under the organizer's partic
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: webwinkel-vakdagen-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/webwinkel-vakdagen-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: webwinkel-vakdagen-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/webwinkel-vakdagen-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

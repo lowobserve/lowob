@@ -6,9 +6,9 @@ end: "2027-01-28"
 city: "Las Vegas, NV"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.creatoreconomylive.com/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/"
 ---
@@ -25,11 +25,11 @@ Creator Economy Live West 2027 runs January 27 to 28, 2027 in Las Vegas, NV, Uni
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Clarion Events
 - **Format:** Conference
-- **Ticket price:** Not published on the organizer's event page (Source: [creatoreconomylive.com](https://www.creatoreconomylive.com/), checked December 14, 2026)
+- **Ticket price:** Not published on the organizer's event page (Source: [creatoreconomylive.com](https://www.creatoreconomylive.com/), checked December 20, 2026)
 - **Market:** [Marketing](https://lowob.com/research/ground-control/events/sector/marketing/) and [Media](https://lowob.com/research/ground-control/events/sector/media/) (creator economy, influencer marketing, brand partnerships)
 - **Official site:** [creatoreconomylive.com](https://www.creatoreconomylive.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.creatoreconomylive.com/)
+Last checked December 20, 2026. Source: [organizer page](https://www.creatoreconomylive.com/)
 
 ## Who goes
 
@@ -39,7 +39,7 @@ The organizer says attendees meet and learn from 500+ brands, naming Nike, Pepsi
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; the venue is pending.
+The dates are confirmed on the organizer's own page; the venue is pending.
 
 - January 27 to 28, 2027: conference in Las Vegas
 - Venue, ticket prices and deadlines: Not published on the organizer's event page
@@ -52,7 +52,7 @@ Not published on the organizer's event page.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: creator-economy-live-west-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: creator-economy-live-west-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

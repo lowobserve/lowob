@@ -1,14 +1,2787 @@
 {
  "schema_version": "2.0",
- "built": "2026-12-16",
+ "built": "2026-12-20",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: groundcontrol by lowob",
  "documentation": "https://lowob.com/research/ground-control/data/",
- "count": 1194,
+ "count": 1378,
  "compared": "verified rows and updated pages against the files and pages live before this build",
- "fact_changes": 886,
+ "fact_changes": 1004,
  "note": "kind is fact for a changed date, place, venue, organizer, owner, price, status or confidence, and editorial for a reworded description, a changed link or a detail recorded for the first time outside events. changes.xml carries the fact changes only.",
  "items": [
+  {
+   "dataset": "events",
+   "id": "icr-conference-2027",
+   "name": "ICR Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/icr-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "pocket-gamer-connects-london-2027",
+   "name": "Pocket Gamer Connects London 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-17",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-17; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-17 → blank; status_note: blank → early price ended 2026-12-17; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "the-hub-davos-2027",
+   "name": "The Hub Davos 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/the-hub-davos-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "cybertech-global-tel-aviv-2027",
+   "name": "Cybertech Global Tel Aviv 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/cybertech-global-tel-aviv-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-15",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-15; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-15 → blank; status_note: blank → early price ended 2026-12-15; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "creator-economy-live-west-2027",
+   "name": "Creator Economy Live West 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/creator-economy-live-west-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "consensus-hong-kong-2027",
+   "name": "Consensus Hong Kong 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-15",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-15; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-15 → blank; status_note: blank → early price ended 2026-12-15; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "superreturn-north-america-2027",
+   "name": "SuperReturn North America 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/superreturn-north-america-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-18",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-18; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-18 → blank; status_note: blank → early price ended 2026-12-18; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "ondo-summit-2027",
+   "name": "Ondo Summit 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ondo-summit-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "rila-link-2027",
+   "name": "RILA LINK 2027: The Retail Supply Chain Conference",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/rila-link-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ilmc-2027",
+   "name": "ILMC 39 (International Live Music Conference 2027)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ilmc-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "gdc-festival-of-gaming-2027",
+   "name": "GDC Festival of Gaming 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/gdc-festival-of-gaming-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-18",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-18; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-18 → blank; status_note: blank → early price ended 2026-12-18; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "microsoft-fabric-community-conference-2027",
+   "name": "FabCon and SQLCon 2027 (Microsoft Fabric Community Conference)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/microsoft-fabric-community-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "Georgia World Congress Center",
+     "kind": "fact"
+    },
+    {
+     "field": "price_low",
+     "old": "",
+     "new": 1425,
+     "kind": "fact"
+    },
+    {
+     "field": "price_high",
+     "old": "",
+     "new": 3395,
+     "kind": "fact"
+    },
+    {
+     "field": "currency",
+     "old": "",
+     "new": "USD",
+     "kind": "fact"
+    },
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-18",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "dates announced, venue pending",
+     "new": "early price ended 2026-12-18; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → Georgia World Congress Center; price_low: blank → 1425; price_high: blank → 3395; currency: blank → USD; earlybird_deadline: 2026-12-18 → blank; status_note: dates announced, venue pending → early price ended 2026-12-18; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "merchant-payments-ecosystem-2027",
+   "name": "Merchant Payments Ecosystem (MPE) 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/merchant-payments-ecosystem-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-16",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-16; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-16 → blank; status_note: blank → early price ended 2026-12-16; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "e-commerce-one-to-one-monaco-2027",
+   "name": "One to One Retail E-Commerce Monaco 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/e-commerce-one-to-one-monaco-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "open-banking-expo-canada-2027",
+   "name": "Open Banking Expo Canada 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/open-banking-expo-canada-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "cba-live-2027",
+   "name": "CBA LIVE 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/cba-live-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "d3con-2027",
+   "name": "d3con 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/d3con-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "innovative-payments-conference-2027",
+   "name": "Innovative Payments Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/innovative-payments-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "possible-2027",
+   "name": "POSSIBLE 2027 (Miami)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/possible-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-16",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-16; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-16 → blank; status_note: blank → early price ended 2026-12-16; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "smarter-faster-payments-2027",
+   "name": "Smarter Faster Payments 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/smarter-faster-payments-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-17",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-17; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-17 → blank; status_note: blank → early price ended 2026-12-17; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "stablecon-emea-2027",
+   "name": "Stablecon EMEA 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/stablecon-emea-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-18",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "early price ended 2026-12-18; next tier not published",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "earlybird_deadline: 2026-12-18 → blank; status_note: blank → early price ended 2026-12-18; next tier not published"
+  },
+  {
+   "dataset": "events",
+   "id": "international-journalism-festival-2027",
+   "name": "International Journalism Festival 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/international-journalism-festival-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "modern-retail-marketing-summit-2027",
+   "name": "Modern Retail Marketing Summit 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/modern-retail-marketing-summit-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "The Ritz-Carlton, Rancho Mirage",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → The Ritz-Carlton, Rancho Mirage; confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "qualtrics-x4-2027",
+   "name": "Qualtrics X4 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/qualtrics-x4-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "experiential-marketing-summit-2027",
+   "name": "Experiential Marketing Summit 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/experiential-marketing-summit-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "milken-institute-global-conference-2027",
+   "name": "Milken Institute Global Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/milken-institute-global-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "pendomonium-2027",
+   "name": "Pendomonium 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/pendomonium-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "servicenow-knowledge-2027",
+   "name": "ServiceNow Knowledge 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/servicenow-knowledge-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "payments-canada-summit-2027",
+   "name": "The Payments Canada SUMMIT 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/payments-canada-summit-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "digiday-programmatic-marketing-summit-2027",
+   "name": "Digiday Programmatic Marketing Summit 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/digiday-programmatic-marketing-summit-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "The Ritz-Carlton Orlando, Grande Lakes",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → The Ritz-Carlton Orlando, Grande Lakes; confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "campaign360-2027",
+   "name": "Campaign360 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/campaign360-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "social-media-week-2027",
+   "name": "Social Media Week 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/social-media-week-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "marche-du-film-2027",
+   "name": "Marché du Film 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/marche-du-film-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ipi-world-congress-and-media-innovation-festival-2027",
+   "name": "IPI World Congress and Media Innovation Festival 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ipi-world-congress-and-media-innovation-festival-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "mma-impact-brasil-2027",
+   "name": "MMA IMPACT Brasil 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/mma-impact-brasil-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ana-brand-masters-conference-2027",
+   "name": "ANA Brand Masters Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ana-brand-masters-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "Manchester Grand Hyatt San Diego",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → Manchester Grand Hyatt San Diego; confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "salesforce-connections-2027",
+   "name": "Salesforce Connections 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/salesforce-connections-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ana-masters-of-b2b-conference-2027",
+   "name": "ANA Masters of B2B Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ana-masters-of-b2b-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "Marriott Chicago Downtown Magnificent Mile",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → Marriott Chicago Downtown Magnificent Mile; confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "nice-interactions-2027",
+   "name": "NiCE World 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/nice-interactions-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "name",
+     "old": "NiCE Interactions 2027",
+     "new": "NiCE World 2027",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "name: NiCE Interactions 2027 → NiCE World 2027"
+  },
+  {
+   "dataset": "events",
+   "id": "gartner-marketing-symposium-xpo-emea-2027",
+   "name": "Gartner Marketing Symposium/Xpo 2027 (EMEA)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/gartner-marketing-symposium-xpo-emea-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ethprague-2027",
+   "name": "ETHPrague 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ethprague-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "vtex-day-2027",
+   "name": "VTEX DAY 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/vtex-day-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "anga-com-2027",
+   "name": "ANGA COM 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/anga-com-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "sap-sapphire-barcelona-2027",
+   "name": "SAP Sapphire 2027 (Barcelona)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/sap-sapphire-barcelona-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "naacl-2027",
+   "name": "NAACL 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/naacl-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "south-summit-madrid-2027",
+   "name": "South Summit Madrid 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/south-summit-madrid-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "crypto-valley-conference-2027",
+   "name": "Crypto Valley Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "2027-06-03",
+     "new": "2027-06-01",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "2027-06-03",
+     "new": "2027-06-01",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: 2027-06-03 → 2027-06-01; end: 2027-06-03 → 2027-06-01; confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "cisco-live-2027",
+   "name": "Cisco Live 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/cisco-live-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "78th-world-news-media-congress-2027",
+   "name": "78th World News Media Congress 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/78th-world-news-media-congress-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ana-ai-and-technology-for-marketers-conference-2027",
+   "name": "ANA AI and Technology for Marketers Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ana-ai-and-technology-for-marketers-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "Arizona Biltmore",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → Arizona Biltmore; confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "gartner-marketing-symposium-xpo-americas-2027",
+   "name": "Gartner Marketing Symposium/Xpo 2027 (Americas)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/gartner-marketing-symposium-xpo-americas-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "microsoft-build-2027",
+   "name": "Microsoft Build 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/microsoft-build-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "iabc-world-conference-2027",
+   "name": "IABC World Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/iabc-world-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "BMO Centre",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "dates announced, venue pending",
+     "new": "dates and venue announced",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → BMO Centre; confidence: announced → confirmed; status_note: dates announced, venue pending → dates and venue announced; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "banff-world-media-festival-2027",
+   "name": "Banff World Media Festival 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/banff-world-media-festival-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "mifa-2027",
+   "name": "Mifa 2027 (Annecy International Animation Film Market)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/mifa-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "cvpr-2027",
+   "name": "CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recognition)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/cvpr-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "subsummit-2027",
+   "name": "SubSummit 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/subsummit-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "point-zero-forum-2027",
+   "name": "Point Zero Forum 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/point-zero-forum-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "fintech-meetup-europe-2027",
+   "name": "Fintech Meetup Europe 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/fintech-meetup-europe-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "mad-fest-london-2027",
+   "name": "MAD//Fest London 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/mad-fest-london-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "iab-ai-summit-2027",
+   "name": "IAB AI Summit 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/iab-ai-summit-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social) (announced by the organizer, not yet on the event's own page)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) (announced by the organizer, not yet on the event's own page) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "forum-e-commerce-brasil-2027",
+   "name": "Fórum E-Commerce Brasil 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/forum-e-commerce-brasil-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "creator-economy-live-east-2027",
+   "name": "Creator Economy Live East 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/creator-economy-live-east-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "gartner-cybersecurity-and-risk-management-summit-brazil-2027",
+   "name": "Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-brazil-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ijcai-2027",
+   "name": "IJCAI-27 (International Joint Conference on Artificial Intelligence)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ijcai-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "acl-2027",
+   "name": "ACL 2027 (65th Annual Meeting of the Association for Computational Linguistics)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/acl-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "coinfest-asia-2027",
+   "name": "Coinfest Asia 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/coinfest-asia-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ana-measurement-and-analytics-conference-2027",
+   "name": "ANA Measurement & Analytics Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ana-measurement-and-analytics-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "venue",
+     "old": "",
+     "new": "Marriott Chicago Downtown Magnificent Mile",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "price_low",
+     "old": "",
+     "new": 0,
+     "kind": "fact"
+    },
+    {
+     "field": "price_high",
+     "old": "",
+     "new": 1999,
+     "kind": "fact"
+    },
+    {
+     "field": "currency",
+     "old": "",
+     "new": "USD",
+     "kind": "fact"
+    },
+    {
+     "field": "earlybird_deadline",
+     "old": "",
+     "new": "2026-12-31",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "venue: blank → Marriott Chicago Downtown Magnificent Mile; confidence: announced → confirmed; price_low: blank → 0; price_high: blank → 1999; currency: blank → USD; earlybird_deadline: blank → 2026-12-31; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "gartner-customer-service-and-support-conference-2027",
+   "name": "Gartner Customer Service & Support Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/gartner-customer-service-and-support-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "nordic-business-forum-2027",
+   "name": "Nordic Business Forum 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/nordic-business-forum-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "prosper-show-2027",
+   "name": "Prosper Show 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/prosper-show-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "eurofinance-international-treasury-management-2027",
+   "name": "EuroFinance International Treasury Management 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/eurofinance-international-treasury-management-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "open-banking-expo-uk-and-europe-2027",
+   "name": "Open Banking Expo UK & Europe 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/open-banking-expo-uk-and-europe-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "productized-conference-2027",
+   "name": "Productized Conference 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/productized-conference-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "world-business-forum-new-york-2027",
+   "name": "World Business Forum New York 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/world-business-forum-new-york-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "price_low",
+     "old": 1790,
+     "new": 4090,
+     "kind": "fact"
+    },
+    {
+     "field": "earlybird_deadline",
+     "old": "2026-12-18",
+     "new": "",
+     "kind": "fact"
+    },
+    {
+     "field": "status_note",
+     "old": "",
+     "new": "limited offer ended 2026-12-18; standard prices shown",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "price_low: 1790 → 4090; earlybird_deadline: 2026-12-18 → blank; status_note: blank → limited offer ended 2026-12-18; standard prices shown"
+  },
+  {
+   "dataset": "events",
+   "id": "digital-assets-forum-new-york-2027",
+   "name": "Digital Assets Forum New York 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/digital-assets-forum-new-york-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "confidence",
+     "old": "announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "announced by organizer elsewhere (press release, social)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "confidence: announced → confirmed; date_status: announced by organizer elsewhere (press release, social) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "ai-expo-africa-2027",
+   "name": "AI Expo Africa 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/ai-expo-africa-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "",
+     "new": "2027-10-27",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "",
+     "new": "2027-10-28",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: blank → 2027-10-27; end: blank → 2027-10-28"
+  },
+  {
+   "dataset": "events",
+   "id": "aws-reinvent-2027",
+   "name": "AWS re:Invent 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/aws-reinvent-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "",
+     "new": "2027-11-29",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "",
+     "new": "2027-12-03",
+     "kind": "fact"
+    },
+    {
+     "field": "status",
+     "old": "dates not announced",
+     "new": "scheduled",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "not announced",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "not yet announced (the organizer has not announced 2027 dates)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: blank → 2027-11-29; end: blank → 2027-12-03; status: dates not announced → scheduled; confidence: not announced → confirmed; date_status: not yet announced (the organizer has not announced 2027 dates) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "future-proof-citywide-2027",
+   "name": "Future Proof Citywide 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/future-proof-citywide-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "",
+     "new": "2027-03-14",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "",
+     "new": "2027-03-17",
+     "kind": "fact"
+    },
+    {
+     "field": "status",
+     "old": "dates not announced",
+     "new": "scheduled",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "expected",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "expected (not yet confirmed by the organizer)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: blank → 2027-03-14; end: blank → 2027-03-17; status: dates not announced → scheduled; confidence: expected → confirmed; date_status: expected (not yet confirmed by the organizer) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "future-proof-festival-2027",
+   "name": "Future Proof Festival 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/future-proof-festival-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "",
+     "new": "2027-09-12",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "",
+     "new": "2027-09-15",
+     "kind": "fact"
+    },
+    {
+     "field": "status",
+     "old": "dates not announced",
+     "new": "scheduled",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "expected",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "expected (not yet confirmed by the organizer)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: blank → 2027-09-12; end: blank → 2027-09-15; status: dates not announced → scheduled; confidence: expected → confirmed; date_status: expected (not yet confirmed by the organizer) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "sap-sapphire-orlando-2027",
+   "name": "SAP Sapphire 2027 (Orlando)",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/sap-sapphire-orlando-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "",
+     "new": "2027-05-24",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "",
+     "new": "2027-05-26",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "expected",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "expected (not yet confirmed by the organizer)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: blank → 2027-05-24; end: blank → 2027-05-26; confidence: expected → confirmed; date_status: expected (not yet confirmed by the organizer) → confirmed on organizer page"
+  },
+  {
+   "dataset": "events",
+   "id": "seamless-saudi-arabia-2027",
+   "name": "Seamless Saudi Arabia 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/seamless-saudi-arabia-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "",
+     "new": "2027-11-02",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "",
+     "new": "2027-11-03",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: blank → 2027-11-02; end: blank → 2027-11-03"
+  },
+  {
+   "dataset": "events",
+   "id": "superreturn-africa-2027",
+   "name": "SuperReturn Africa 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/events/superreturn-africa-2027/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "start",
+     "old": "",
+     "new": "2027-11-30",
+     "kind": "fact"
+    },
+    {
+     "field": "end",
+     "old": "",
+     "new": "2027-12-02",
+     "kind": "fact"
+    },
+    {
+     "field": "confidence",
+     "old": "expected",
+     "new": "confirmed",
+     "kind": "fact"
+    },
+    {
+     "field": "date_status",
+     "old": "expected (not yet confirmed by the organizer)",
+     "new": "confirmed on organizer page",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "start: blank → 2027-11-30; end: blank → 2027-12-02; confidence: expected → confirmed; date_status: expected (not yet confirmed by the organizer) → confirmed on organizer page"
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-14-entrepreneur-first-bangalore-ai-infra-2027",
+   "name": "Entrepreneur First Bangalore AI Infra 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-14-entrepreneur-first-bangalore-ai-infra-2027",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "date",
+     "old": "2026-12-14",
+     "new": "2027-01-20",
+     "kind": "fact"
+    },
+    {
+     "field": "detail",
+     "old": "Apply by December 14, 2026. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco.",
+     "new": "Apply by January 20, 2027 (final selection round).",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": true,
+   "summary": "date: 2026-12-14 → 2027-01-20; detail: Apply by December 14, 2026. The program starts in February 2027 in Bangalore and spends its last three months in San Francisco. → Apply by January 20, 2027 (final selection round)."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-17-canada-ai-compute-access-fund-statement-of-interest",
+   "name": "Canada AI Compute Access Fund: statement of interest",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-17-canada-ai-compute-access-fund-statement-of-interest",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "record_status",
+     "old": "open",
+     "new": "closed",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "record_status: open → closed"
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes",
+   "name": "GSMA Innovation Fund for AI-enabled financial health closes",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "record_status",
+     "old": "open",
+     "new": "closed",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "record_status: open → closed"
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2027-01-05-nih-sbir-sttr-omnibus",
+   "name": "NIH SBIR/STTR omnibus",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2027-01-05-nih-sbir-sttr-omnibus",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "detail",
+     "old": "Health-related small-business R&D including AI and ML diagnostics. Next window Apr 5, 2027.",
+     "new": "Next window Jan 5, 2027 (then Apr 5, 2027).",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": false,
+   "summary": "detail: Health-related small-business R&D including AI and ML diagnostics. Next window Apr 5, 2027. → Next window Jan 5, 2027 (then Apr 5, 2027)."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2027-01-27-alliance-dao-next-cohort-early-admission",
+   "name": "Alliance ALL20, early admission",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2027-01-27-alliance-dao-next-cohort-early-admission",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Alliance DAO next cohort, early admission",
+     "new": "Alliance ALL20, early admission",
+     "kind": "fact"
+    },
+    {
+     "field": "detail",
+     "old": "Alliance lists early admission Jan 27, regular admission Mar 24 and a program start of May 10, in person in New York. The apply page names no cohort and no year. Interview invites go out within a week of applying.",
+     "new": "Alliance invests $150,000 per startup through a SAFE at a $2.5M post-money valuation, with a 1:1 token side letter (alliance.xyz). Early admission closes Jan 27, regular admission Mar 24, and ALL20 starts May 10, 2027, in person in New York. The apply page itself shows no year or cohort name; the home page names ALL20 and the May 10, 2027 start. Interview invites go out within a week of applying.",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": true,
+   "summary": "name: Alliance DAO next cohort, early admission → Alliance ALL20, early admission; detail: Alliance lists early admission Jan 27, regular admission Mar 24 and a program start of May 10, in person in New York. The apply page names no cohort and no year. Interview invites go out within a week of applying. → Alliance invests $150,000 per startup through a SAFE at a $2.5M post-money valuation, with a 1:1 token side letter (alliance.xyz). Early admission closes Jan 27, regular admission Mar 24, and ALL20 starts May 10, 2027, in person in New York. The apply page itself shows no year or cohort name; the home page names ALL20 and the May 10, 2027 start. Interview invites go out within a week of applying."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2027-03-24-alliance-dao-next-cohort-regular-admission",
+   "name": "Alliance ALL20, regular admission",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2027-03-24-alliance-dao-next-cohort-regular-admission",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "name",
+     "old": "Alliance DAO next cohort, regular admission",
+     "new": "Alliance ALL20, regular admission",
+     "kind": "fact"
+    },
+    {
+     "field": "detail",
+     "old": "Regular admission deadline on the Alliance apply page. Early admission closes Jan 27 and the program starts May 10 in New York. The page names no cohort and no year.",
+     "new": "Regular admission for ALL20 closes Mar 24. Early admission closes Jan 27 and the program starts May 10, 2027 in New York. Alliance invests $150,000 per startup through a SAFE at a $2.5M post-money valuation, with a 1:1 token side letter (alliance.xyz). The apply page shows no year; the home page names ALL20 and the 2027 start.",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": true,
+   "summary": "name: Alliance DAO next cohort, regular admission → Alliance ALL20, regular admission; detail: Regular admission deadline on the Alliance apply page. Early admission closes Jan 27 and the program starts May 10 in New York. The page names no cohort and no year. → Regular admission for ALL20 closes Mar 24. Early admission closes Jan 27 and the program starts May 10, 2027 in New York. Alliance invests $150,000 per startup through a SAFE at a $2.5M post-money valuation, with a 1:1 token side letter (alliance.xyz). The apply page shows no year; the home page names ALL20 and the 2027 start."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-11-20-ethdenver-2027-applications-expected-to-open",
+   "name": "ETHDenver 2027 applications",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-11-20-ethdenver-2027-applications-expected-to-open",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "detail",
+     "old": "ETHDenver 2027 runs March 24 to 25 at the Colorado Convention Center (ethdenver.com, read December 13, 2026). Application dates are not announced.",
+     "new": "Hackathon (brAInstorm) applications open in December 2026; tickets go live in December; speaker applications 'open soon'; no day given.",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": false,
+   "summary": "detail: ETHDenver 2027 runs March 24 to 25 at the Colorado Convention Center (ethdenver.com, read December 13, 2026). Application dates are not announced. → Hackathon (brAInstorm) applications open in December 2026; tickets go live in December; speaker applications 'open soon'; no day given."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2027-06-30-ai-engineer-worlds-fair-2027",
+   "name": "AI Engineer World's Fair 2027",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2027-06-30-ai-engineer-worlds-fair-2027",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "detail",
+     "old": "Moscone West. The call for papers deadline has not been announced.",
+     "new": "Event dates June 29 to July 1, 2027 at Moscone West, San Francisco; CFP deadline still not announced.",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": false,
+   "summary": "detail: Moscone West. The call for papers deadline has not been announced. → Event dates June 29 to July 1, 2027 at Moscone West, San Francisco; CFP deadline still not announced."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-18-gdc-festival-of-gaming-2027-early-price",
+   "name": "GDC Festival of Gaming 2027: early price ends",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-18-gdc-festival-of-gaming-2027-early-price",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "record_status",
+     "old": "open",
+     "new": "closed",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "record_status: open → closed"
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-18-microsoft-fabric-community-conference-2027-early-price",
+   "name": "FabCon and SQLCon 2027 (Microsoft Fabric Community Conference): early price ends",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-18-microsoft-fabric-community-conference-2027-early-price",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "record_status",
+     "old": "open",
+     "new": "closed",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "record_status: open → closed"
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-18-stablecon-emea-2027-early-price",
+   "name": "Stablecon EMEA 2027: early price ends",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-18-stablecon-emea-2027-early-price",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "record_status",
+     "old": "open",
+     "new": "closed",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "record_status: open → closed"
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-18-world-business-forum-new-york-2027-early-price",
+   "name": "World Business Forum New York 2027: early price ends",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-18-world-business-forum-new-york-2027-early-price",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "record_status",
+     "old": "open",
+     "new": "closed",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "record_status: open → closed"
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2026-12-31-merge-buenos-aires-2027-early-price",
+   "name": "MERGE Buenos Aires 2027: early price ends",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2026-12-31-merge-buenos-aires-2027-early-price",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "detail",
+     "old": "USD 0 to USD 1,402. Free Pass (March 10, 2027 only) USD 0; Standard USD 247 (list USD 431); Pro USD 539 (list USD 971); Business USD 1,402 (list USD 2,158). Early-bird prices apply until December 31, 2026, and the organizer says prices rise every month.",
+     "new": "USD 0 to USD 1,389. Free Pass (March 10, 2027 only) USD 0; Standard USD 245 (list USD 427); Pro USD 534 (list USD 961); Business USD 1,389 (list USD 2,137). Early-bird prices apply until December 31, 2026, and the organizer says prices rise every month.",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": false,
+   "summary": "detail: USD 0 to USD 1,402. Free Pass (March 10, 2027 only) USD 0; Standard USD 247 (list USD 431); Pro USD 539 (list USD 971); Business USD 1,402 (list USD 2,158). Early-bird prices apply until December 31, 2026, and the organizer says prices rise every month. → USD 0 to USD 1,389. Free Pass (March 10, 2027 only) USD 0; Standard USD 245 (list USD 427); Pro USD 534 (list USD 961); Business USD 1,389 (list USD 2,137). Early-bird prices apply until December 31, 2026, and the organizer says prices rise every month."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2027-01-14-european-film-market-2027-early-price",
+   "name": "European Film Market (EFM) 2027: early price ends",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2027-01-14-european-film-market-2027-early-price",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "detail",
+     "old": "Event runs February 10 to 16, 2027 in Berlin.",
+     "new": "Add: Market Badge incl. VAT: Early Bird EUR 320 (ended Dec 10, 2026); Regular EUR 390 until Jan 14, 2027; Late EUR 450 from Jan 15, 2027.",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": false,
+   "summary": "detail: Event runs February 10 to 16, 2027 in Berlin. → Add: Market Badge incl. VAT: Early Bird EUR 320 (ended Dec 10, 2026); Regular EUR 390 until Jan 14, 2027; Late EUR 450 from Jan 15, 2027."
+  },
+  {
+   "dataset": "deadlines",
+   "id": "2027-01-15-nice-interactions-2027-early-price",
+   "name": "NiCE World 2027: early price ends",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/deadlines/#2027-01-15-nice-interactions-2027-early-price",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "name",
+     "old": "NiCE Interactions 2027: early price ends",
+     "new": "NiCE World 2027: early price ends",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "name: NiCE Interactions 2027: early price ends → NiCE World 2027: early price ends"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "14-december-2026-occ-accepts-genius-act-applications-and-waiver-requests",
+   "name": "OCC accepts GENIUS Act applications and waiver requests",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#14-december-2026-occ-accepts-genius-act-applications-and-waiver-requests",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "14-december-2026-uk-cma-interim-order-whatsapp-rival-ai-agents",
+   "name": "UK CMA orders Meta to keep WhatsApp open to rival AI agents",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#14-december-2026-uk-cma-interim-order-whatsapp-rival-ai-agents",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "15-december-2026-bing-temporary-grounding-preferences-open",
+   "name": "Bing Webmaster Tools temporary AI grounding preferences open",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/regulation/#15-december-2026-bing-temporary-grounding-preferences-open",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "status",
+     "old": "upcoming",
+     "new": "passed",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "status: upcoming → passed"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "16-december-2026-google-removes-shopping-ads-in-italy",
+   "name": "Google removes Shopping ads in Italy; no return date",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#16-december-2026-google-removes-shopping-ads-in-italy",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "16-december-2026-sec-staff-statement-onchain-lending-pools",
+   "name": "SEC staff: some onchain lending pools are not securities offerings",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#16-december-2026-sec-staff-statement-onchain-lending-pools",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "16-december-2026-ftc-proposed-order-google-gemini-children",
+   "name": "FTC files proposed $1 billion COPPA order against Google over Gemini",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#16-december-2026-ftc-proposed-order-google-gemini-children",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "16-december-2026-eu-general-court-annuls-nvidia-run-ai-referral",
+   "name": "EU General Court annuls the Commission's review of Nvidia and Run:ai",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#16-december-2026-eu-general-court-annuls-nvidia-run-ai-referral",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "17-december-2026-eu-22nd-russia-sanctions-package-crypto-ban",
+   "name": "EU adopts 22nd Russia sanctions package with a transaction ban on crypto and payment platforms",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#17-december-2026-eu-22nd-russia-sanctions-package-crypto-ban",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "18-december-2026-kucoin-global-transaction-ban-takes-effect",
+   "name": "KuCoin Global transaction ban takes effect",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#18-december-2026-kucoin-global-transaction-ban-takes-effect",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2026-12-21-meta-whatsapp-business-terms-change-cma-order",
+   "name": "Meta's deadline to change its WhatsApp Business terms (CMA order)",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2026-12-21-meta-whatsapp-business-terms-change-cma-order",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2026-12-31-mistral-retires-codestral-25-08",
+   "name": "Mistral retires Codestral 25.08",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2026-12-31-mistral-retires-codestral-25-08",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "1-january-2027-colorado-s-automated-decision-making-tec",
+   "name": "Colorado automated decision-making law takes effect",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "what",
+     "old": "Colorado's Automated Decision-Making Technology in Consequential Decisions Act (SB 26-189) takes effect, replacing the 2024 Colorado AI Act: notice before use, an explanation within 30 days of an adverse outcome, and meaningful human review on request. The Chatbot Safety Act (HB 26-1263) takes effect the same day. The attorney general's office adopted the rules on November 19, 2026; they need a formal attorney general opinion, then become final 20 days after publication",
+     "new": "Colorado's Automated Decision-Making Technology in Consequential Decisions Act (SB 26-189) takes effect, replacing the 2024 Colorado AI Act: notice before use, an explanation within 30 days of an adverse outcome, and meaningful human review on request. The Chatbot Safety Act (HB 26-1263) takes effect the same day. The attorney general's office adopted the rules on November 19, 2026. The attorney general's opinion on the rules was received, and the final rules were filed with the Secretary of State on December 9, 2026; they become final 20 days after publication",
+     "kind": "fact"
+    }
+   ],
+   "fact_change": true,
+   "summary": "what: Colorado's Automated Decision-Making Technology in Consequential Decisions Act (SB 26-189) takes effect, replacing the 2024 Colorado AI Act: notice before use, an explanation within 30 days of an adverse outcome, and meaningful human review on request. The Chatbot Safety Act (HB 26-1263) takes effect the same day. The attorney general's office adopted the rules on November 19, 2026; they need a formal attorney general opinion, then become final 20 days after publication → Colorado's Automated Decision-Making Technology in Consequential Decisions Act (SB 26-189) takes effect, replacing the 2024 Colorado AI Act: notice before use, an explanation within 30 days of an adverse outcome, and meaningful human review on request. The Chatbot Safety Act (HB 26-1263) takes effect the same day. The attorney general's office adopted the rules on November 19, 2026. The attorney general's opinion on the rules was received, and the final rules were filed with the Secretary of State on December 9, 2026; they become final 20 days after publication"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2026-12-31-shopify-custom-app-ip-allowlist",
+   "name": "Shopify: custom apps installed outside their organization need an IP allowlist",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2026-12-31-shopify-custom-app-ip-allowlist",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-06-openai-api-retires-tts-1-tts-1-hd-gpt-4o-mini-tts",
+   "name": "OpenAI API retires tts-1, tts-1-hd and gpt-4o-mini-tts",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-06-openai-api-retires-tts-1-tts-1-hd-gpt-4o-mini-tts",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-07-meta-cma-compliance-report",
+   "name": "Meta's deadline to report WhatsApp compliance to the CMA",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-07-meta-cma-compliance-report",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-11-google-shopping-ads-carousel-eea",
+   "name": "New Shopping ads carousel in the EEA (estimated)",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-11-google-shopping-ads-carousel-eea",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-11-openai-eu-data-residency-fast-priority-tiers-end",
+   "name": "OpenAI: GPT-5.2, GPT-5.4 and GPT-5.4 mini lose fast and priority tiers with EU data residency",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-11-openai-eu-data-residency-fast-priority-tiers-end",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-14-openai-api-retires-gpt-4o-gpt-4-1-families",
+   "name": "OpenAI API retires gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-14-openai-api-retires-gpt-4o-gpt-4-1-families",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-14-shopify-public-app-ip-allowlist-last-chance",
+   "name": "Shopify: last day for public apps to enforce an IP allowlist before removal",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-14-shopify-public-app-ip-allowlist-last-chance",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-15-cline-credits-clinepass-and-sign-in-end",
+   "name": "Cline credits, ClinePass, sign-in and dashboard end",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-15-cline-credits-clinepass-and-sign-in-end",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "18-january-2027-genius-act-takes-effect-occ-waivers",
+   "name": "GENIUS Act takes effect; OCC waivers need a pending application",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#18-january-2027-genius-act-takes-effect-occ-waivers",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-01-20-openai-api-retires-realtime-and-audio-models",
+   "name": "OpenAI API retires gpt-realtime, gpt-audio and related GPT-4o voice models",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-01-20-openai-api-retires-realtime-and-audio-models",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "8-february-2027-cftc-event-contract-rule-takes-effect",
+   "name": "CFTC event contract rule takes effect; 24 states sue",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#8-february-2027-cftc-event-contract-rule-takes-effect",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-02-26-openai-api-retires-whisper-1-and-gpt-4o-transcription-models",
+   "name": "OpenAI API retires whisper-1 and the gpt-4o transcription models",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-02-26-openai-api-retires-whisper-1-and-gpt-4o-transcription-models",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "regulatory",
+   "id": "2027-04-30-mistral-retires-medium-3-5",
+   "name": "Mistral retires Mistral Medium 3.5 (26.04)",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/regulation/#2027-04-30-mistral-retires-medium-3-5",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": true,
+   "summary": "added"
+  },
+  {
+   "dataset": "directory",
+   "id": "nih",
+   "name": "NIH",
+   "type": "changed",
+   "url": "https://lowob.com/research/ground-control/directory/",
+   "date": "2026-12-20",
+   "changes": [
+    {
+     "field": "owner",
+     "old": "",
+     "new": "National Institutes of Health (HHS)",
+     "kind": "editorial"
+    }
+   ],
+   "fact_change": false,
+   "summary": "owner: blank → National Institutes of Health (HHS)"
+  },
   {
    "dataset": "events",
    "id": "acg-oc-24th-annual-private-equity-marketplace-2027",
@@ -22111,6 +24884,786 @@
    ],
    "fact_change": true,
    "summary": "what: The FCA’s new UK cryptoasset regime starts. → The FCA's new UK cryptoasset regime starts, when the Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026 take effect. The application window for authorization runs September 30, 2026 to February 28, 2027."
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/humanize-ai-drafts",
+   "name": "Humanize AI drafts",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/humanize-ai-drafts/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a stiff, generic AI draft into plain, specific writing that sounds like a person wrote it, without adding facts or changing the meaning.",
+   "job": "editing-and-voice",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-in-brand-voice",
+   "name": "Write in your brand voice",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-in-brand-voice/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes or rewrites any copy to match a short brand voice card, then checks itself against the card.",
+   "job": "editing-and-voice",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/fact-check-against-sources",
+   "name": "Fact-check a draft against sources",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/fact-check-against-sources/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Pulls every checkable claim out of a draft and checks each one against the sources you provide, quoting the line that supports or contradicts it.",
+   "job": "editing-and-voice",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/tighten-to-length",
+   "name": "Tighten a draft to a word count",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/tighten-to-length/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Cuts a draft to a target length by removing repetition and filler first, so the meaning and key facts survive.",
+   "job": "editing-and-voice",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/build-voice-guide-from-samples",
+   "name": "Build a voice guide from your best writing",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/build-voice-guide-from-samples/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads three to five samples of writing you like and turns them into a one-page voice card that other skills and teammates can follow.",
+   "job": "editing-and-voice",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-a-content-brief",
+   "name": "Write a content brief",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-a-content-brief/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a topic and a target reader into a one-page brief a writer (or an agent) can execute: angle, questions to answer, outline, sources, and how you'll know it worked.",
+   "job": "content-writing",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/one-article-to-five-posts",
+   "name": "Turn one article into five posts",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/one-article-to-five-posts/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Breaks one article into five different social posts, each built around a different idea from the piece, ready for a person to review and schedule.",
+   "job": "content-writing",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/newsletter-from-notes",
+   "name": "Write a newsletter from rough notes",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/newsletter-from-notes/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a pile of links, bullet notes and half-thoughts into a readable newsletter issue with a subject line, a lead story and short items, ready for a person to review and send.",
+   "job": "content-writing",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-a-how-to-guide",
+   "name": "Write a beginner how-to guide",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-a-how-to-guide/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes a clear 101-level guide that walks a beginner through a task step by step, with the answer first, real checkpoints and the common mistakes.",
+   "job": "content-writing",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/faq-from-real-questions",
+   "name": "Write an FAQ from real customer questions",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/faq-from-real-questions/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Groups messy customer questions from email, chat or calls into a clean FAQ with short, direct answers drawn only from your own docs.",
+   "job": "content-writing",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/case-study-from-notes",
+   "name": "Write a case study from interview notes",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/case-study-from-notes/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns call notes or an interview transcript into a short, honest case study (problem, what changed, results), with every number traced back to the notes and a permission check before publishing.",
+   "job": "content-writing",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/cluster-search-console-queries",
+   "name": "Cluster Search Console queries",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/cluster-search-console-queries/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Groups a Search Console query export into topic clusters, totals clicks and impressions for each, and says which page should own each cluster and what to do next.",
+   "job": "seo",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/find-content-gaps-serp",
+   "name": "Find content gaps against the results page",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/find-content-gaps-serp/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Compares your page with the pages that rank above it and lists the subtopics, questions and formats you're missing, plus one angle nobody covers.",
+   "job": "seo",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-schema-markup",
+   "name": "Write schema markup",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-schema-markup/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes valid JSON-LD structured data for a page using only facts that are visible on the page, then tells you how to test it.",
+   "job": "seo",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/audit-on-page-seo",
+   "name": "Audit a page's on-page SEO",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/audit-on-page-seo/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Checks one page against a short on-page SEO checklist (title, description, headings, answer-first intro, links, images, schema, URL) and gives a ranked fix list with rewrites.",
+   "job": "seo",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/check-internal-links",
+   "name": "Check internal links",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/check-internal-links/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads a list of your pages and the links between them, then finds orphan pages, broken links and weak spots, and suggests specific links with anchor text.",
+   "job": "seo",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-meta-titles-descriptions",
+   "name": "Write meta titles and descriptions",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-meta-titles-descriptions/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes title tags and meta descriptions for a batch of pages, within length limits, each one matching what the page actually offers.",
+   "job": "seo",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/refresh-a-decaying-page",
+   "name": "Refresh a page that's losing traffic",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/refresh-a-decaying-page/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads a before-and-after Search Console comparison for one page, works out why it slipped, and writes a refresh plan with the exact sections to add, update or cut.",
+   "job": "seo",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/track-ai-answer-citations",
+   "name": "Track AI answer citations",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/track-ai-answer-citations/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Builds a fixed set of buyer questions, then logs whether AI assistants mention and cite you in their answers, so you can track it month to month.",
+   "job": "ai-search-visibility",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/answer-first-rewrite",
+   "name": "Make a page quotable for AI answers",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/answer-first-rewrite/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Rewrites a section so it opens with a direct, self-contained answer that search engines and AI assistants can quote, followed by the detail.",
+   "job": "ai-search-visibility",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/ai-crawler-access-check",
+   "name": "Check which AI crawlers can read your site",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/ai-crawler-access-check/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads your robots.txt and tells you, crawler by crawler, which AI search and training bots can reach your site, then helps you write the rules you actually want.",
+   "job": "ai-search-visibility",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/brand-facts-consistency",
+   "name": "Make your brand facts match everywhere",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/brand-facts-consistency/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Compares how your business is described on your site, profiles and directory listings, finds the mismatches that confuse search engines and AI assistants, and writes one canonical fact sheet.",
+   "job": "ai-search-visibility",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/site-change-pack-with-undo",
+   "name": "Build a site change pack from live, with undo copies",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/site-change-pack-with-undo/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Before changing any page, saves an exact copy of what's live, makes the edits on separate copies, and hands a person one tidy pack: the new files, the undo files and a plain change list to approve.",
+   "job": "site-and-web-dev",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/redirect-map-for-broken-urls",
+   "name": "Map broken URLs to redirects",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/redirect-map-for-broken-urls/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Matches old or broken URLs to the best current page, writes a redirect map in the format your host uses, and lists the URLs that should stay gone.",
+   "job": "site-and-web-dev",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/page-speed-triage",
+   "name": "Triage a slow page",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/page-speed-triage/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a PageSpeed Insights or Lighthouse report into a short, plain-English fix list: what matters, who fixes it, and what to do first.",
+   "job": "site-and-web-dev",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/accessibility-quick-check",
+   "name": "Run an accessibility quick check",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/accessibility-quick-check/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Checks a page's HTML for the most common accessibility problems (missing alt text, skipped headings, vague links, unlabeled form fields, low contrast) and gives the fixed code.",
+   "job": "site-and-web-dev",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/sitemap-and-canonical-check",
+   "name": "Check your sitemap and canonicals",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/sitemap-and-canonical-check/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Cross-checks your sitemap against each page's status code and canonical tag, and lists the URLs confusing search engines (redirects, 404s, http, www and trailing-slash mismatches).",
+   "job": "site-and-web-dev",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/ad-copy-variants",
+   "name": "Write ad copy variants that fit the limits",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/ad-copy-variants/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes search and social ad copy in sets you can test, inside each platform's character limits, with counts and a quick policy check.",
+   "job": "marketing-and-ads",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/weekly-ad-performance-read",
+   "name": "Read weekly ad performance",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/weekly-ad-performance-read/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a campaign export into a one-screen read: what spent, what returned, what to change, with every budget move left for a person to approve.",
+   "job": "marketing-and-ads",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/one-page-campaign-plan",
+   "name": "Write a one-page campaign plan",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/one-page-campaign-plan/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a goal, budget and deadline into a one-page campaign plan with the audience, message, channel split, timeline and how you'll measure it.",
+   "job": "marketing-and-ads",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/launch-email-sequence",
+   "name": "Write a launch email sequence",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/launch-email-sequence/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Drafts a three-email launch sequence (announce, proof, last call) with subject lines and send timing, held as drafts until a person approves the send.",
+   "job": "marketing-and-ads",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/social-calendar-month",
+   "name": "Plan a month of social posts",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/social-calendar-month/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Builds a four-week social calendar from your themes and real events, with a post idea, format and goal for each slot, ready for drafts and approval.",
+   "job": "marketing-and-ads",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/landing-page-offer-critique",
+   "name": "Critique a landing page offer",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/landing-page-offer-critique/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads a landing page like a first-time visitor, scores how clear the offer is in five seconds, lists the unanswered objections and rewrites the top of the page.",
+   "job": "marketing-and-ads",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/research-a-prospect",
+   "name": "Research a prospect",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/research-a-prospect/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Builds a one-page account brief on a target company, with every fact dated and sourced, likely priorities, fit, and three honest opening angles.",
+   "job": "sales-and-crm",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/clean-crm-records",
+   "name": "Clean CRM records",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/clean-crm-records/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Finds duplicates, inconsistent fields and broken values in a CRM export and produces a change list for a person to approve. It never merges or deletes on its own.",
+   "job": "sales-and-crm",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-a-qbr",
+   "name": "Write a QBR",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-a-qbr/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a quarter's numbers, wins and issues into a quarterly business review: an executive summary, results against goals, what's next, and a slide outline.",
+   "job": "sales-and-crm",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/cold-email-first-draft",
+   "name": "Write a cold email worth replying to",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/cold-email-first-draft/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes a short, specific first-touch email from real research, in three variants, held as drafts until a person approves and sends.",
+   "job": "sales-and-crm",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/call-notes-to-crm-update",
+   "name": "Turn call notes into a CRM update",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/call-notes-to-crm-update/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads sales call notes or a transcript and writes the CRM update: stage, next step with a date, people, budget, timeline, risks, as a list a person approves before it's saved.",
+   "job": "sales-and-crm",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/meeting-follow-up-email",
+   "name": "Draft a meeting follow-up",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/meeting-follow-up-email/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes the follow-up email after a meeting: what was decided, who does what by when, and the next meeting, as a draft for you to check and send.",
+   "job": "sales-and-crm",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/watch-competitor-pricing",
+   "name": "Watch competitors' pricing pages",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/watch-competitor-pricing/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Keeps a dated snapshot of each competitor's pricing page and, on every run, reports exactly what changed: plans, prices, limits, wording and what it might mean.",
+   "job": "research",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/research-brief-with-citations",
+   "name": "Write a research brief with citations",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/research-brief-with-citations/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Answers a research question in a short brief where every claim carries a citation, the evidence is graded, and what isn't known is said out loud.",
+   "job": "research",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/customer-interview-synthesis",
+   "name": "Synthesize customer interviews",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/customer-interview-synthesis/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads a set of customer interview notes and pulls out the themes, with how many people said each and their exact words, plus what surprised you.",
+   "job": "research",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/build-a-market-map",
+   "name": "Build a market map",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/build-a-market-map/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Sorts a list of companies or tools into a clear market map by segment and approach, and points out where the market is crowded and where it's thin.",
+   "job": "research",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/extract-numbers-from-a-report",
+   "name": "Pull every number out of a report",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/extract-numbers-from-a-report/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Goes through a report or PDF and lists every statistic with its exact wording, unit, date, base and page, so nothing gets misquoted later.",
+   "job": "research",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/weekly-analytics-summary",
+   "name": "Write a weekly analytics summary",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/weekly-analytics-summary/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns this week's and last week's site numbers into a five-line summary anyone can read, with what moved, what might explain it, and one thing to do.",
+   "job": "data-and-analytics",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/explain-a-metric-change",
+   "name": "Explain why a metric changed",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/explain-a-metric-change/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Breaks a metric change into its parts (which segment moved, and whether it was a change in mix or in performance) so you know where to look.",
+   "job": "data-and-analytics",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/spreadsheet-formula-helper",
+   "name": "Write a spreadsheet formula and test it",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/spreadsheet-formula-helper/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Writes the formula you need for Google Sheets and Excel from a plain description, explains it, and tests it on sample rows before you paste it in.",
+   "job": "data-and-analytics",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/code-open-text-responses",
+   "name": "Code open-text survey responses",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/code-open-text-responses/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Sorts open-ended survey or review answers into a small set of themes with counts and real quotes, so free text becomes something you can chart.",
+   "job": "data-and-analytics",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/monthly-subscription-audit",
+   "name": "Run a monthly subscription audit",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/monthly-subscription-audit/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Finds every recurring charge in a bank or card statement, totals what you really spend a month and a year, flags price rises, overlaps and trial conversions, and gives you a keep-or-cancel list. You do the cancelling.",
+   "job": "finance-and-ops",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/categorize-business-expenses",
+   "name": "Categorize business expenses",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/categorize-business-expenses/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Sorts a month of business transactions into bookkeeping categories, totals them, and flags anything that looks personal, unclear or in need of a receipt, ready for you or your bookkeeper to confirm.",
+   "job": "finance-and-ops",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-an-sop",
+   "name": "Turn a walkthrough into an SOP",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-an-sop/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a rambling explanation, a screen-recording transcript or messy notes into a clean standard operating procedure: trigger, owner, numbered steps, checks and what to do when it goes wrong.",
+   "job": "finance-and-ops",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/support-reply-drafts",
+   "name": "Draft support replies from your help docs",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/support-reply-drafts/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Drafts a reply to a customer ticket using only your help docs and policies, cites the doc it used, and hands anything outside policy (refunds, exceptions, angry escalations) to a person.",
+   "job": "support-and-community",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/weekly-community-digest",
+   "name": "Write a weekly community digest",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/weekly-community-digest/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads a week of community messages (Discord, Slack, forum) and writes a digest: top questions and whether they were answered, bugs reported, ideas, mood, and members to thank, ready for a person to review and post.",
+   "job": "support-and-community",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/triage-support-tickets",
+   "name": "Tag and triage support tickets",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/triage-support-tickets/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads a batch of incoming tickets and gives each one a category, urgency and route, with a one-line reason, so the right person sees the right ticket first.",
+   "job": "support-and-community",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/triage-an-inbox",
+   "name": "Triage an inbox (drafts only, never sends)",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/triage-an-inbox/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Sorts your inbox into reply today, this week, waiting, read later and suspicious, writes draft replies for the urgent ones, and never sends, archives or deletes anything without you.",
+   "job": "personal-productivity",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/plan-week-from-calendar",
+   "name": "Plan a week from your calendar",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/plan-week-from-calendar/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads your calendar and task list, works out how much free time you really have, and fits your priorities into focus blocks, flagging what won't fit before the week starts.",
+   "job": "personal-productivity",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/meeting-prep-brief",
+   "name": "Prep for a meeting in five minutes",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/meeting-prep-brief/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Pulls the invite, past notes and shared docs into a one-page brief: why the meeting exists, what each person wants, what you need to decide, and the questions to ask.",
+   "job": "personal-productivity",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/write-an-agent-brief",
+   "name": "Write an agent brief",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/write-an-agent-brief/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Turns a job you do over and over into a clear brief for an AI agent: goal, trigger, tools with the least access needed, steps, where a person approves, what it hands back, and tests.",
+   "job": "agents-and-orchestration",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/turn-a-prompt-into-a-skill",
+   "name": "Turn a prompt you keep pasting into a skill",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/turn-a-prompt-into-a-skill/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Takes the long prompt you paste into chats over and over and rewrites it as a proper Agent Skill: a valid name, a description that triggers at the right time, clear steps, an example and the edge cases.",
+   "job": "agents-and-orchestration",
+   "sponsored": false
+  },
+  {
+   "dataset": "skills",
+   "id": "lowob/summarize-contract-key-terms",
+   "name": "Summarize a contract's key terms",
+   "type": "added",
+   "url": "https://lowob.com/research/ground-control/skills/summarize-contract-key-terms/",
+   "date": "2026-12-20",
+   "changes": [],
+   "fact_change": false,
+   "summary": "new lowob skill: Reads a contract and lays out the terms that matter (parties, length, renewal and notice dates, payment, termination, liability, IP, confidentiality, law), with clause numbers, the dates to diarize and questions to take to a lawyer. Not legal advice.",
+   "job": "legal-and-compliance",
+   "sponsored": false
   }
  ]
 }

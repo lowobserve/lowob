@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:18-january-2027-genius-act-takes-effect-occ-waivers@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:GENIUS Act takes effect; OCC waivers need a pending application
+URL:https://lowob.com/research/ground-control/regulation/#18-january-2027-genius-act-takes-effect-occ-waivers
+DESCRIPTION:Make sure your application is pending with the OCC before January 18, 2027 if you need a waiver
+END:VEVENT
+END:VCALENDAR

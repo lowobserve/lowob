@@ -3,7 +3,7 @@
 Source: https://lowob.com/ai/
 Publisher: lowob (https://lowob.com)
 
-> Summary: Search lowob AI for the tools that fit your stack, the research behind a decision, or the grants, events and rules coming up. Free, with no sign-up.
+> Summary: Search **lowob** AI for the tools that fit your stack, the research behind a decision, or the grants, events and rules coming up. Free, with no sign-up.
 
 **lowob** / SITE MENU
 
@@ -41,9 +41,9 @@ What's coming, checked at the source, with the date.
 
 For each question it finds the closest matches across six parts of lowob.com and links them. Open a section to see what it searches. The examples are illustrative.
 
-## Tool reviews and directories173 reviews · 978 tools
+## Tool reviews and directories176 reviews · 1,031 tools
 
-Every **lowob** SYNAPSE and **lowob** CORTEX review, the 92 category pages and the directory of 978 tools. It brings back the reviews and category pages closest to your question.
+Every **lowob** SYNAPSE and **lowob** CORTEX review, the 92 category pages and the directory of 1,031 tools. It brings back the reviews and category pages closest to your question.
 
 Try asking
 

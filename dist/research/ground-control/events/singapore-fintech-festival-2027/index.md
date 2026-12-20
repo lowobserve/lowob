@@ -6,7 +6,7 @@ end: "2027-11-12"
 city: "Singapore"
 venue: "Singapore EXPO"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.fintechfestival.sg/"
 confidence: "confirmed"
 sponsored: false
@@ -30,7 +30,7 @@ Singapore FinTech Festival 2027 runs November 10 to 12, 2027 in Singapore at Sin
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (financial regulation, payments, digital assets)
 - **Official site:** [fintechfestival.sg](https://www.fintechfestival.sg/)
 
-Last checked December 14, 2026. Sources: [organizer page](https://fintechfestival.sg/), [FAQ](https://www.fintechfestival.sg/faq), [sponsors page](https://www.fintechfestival.sg/sponsors-singapore-fintech-festival)
+Last checked December 20, 2026. Sources: [organizer page](https://fintechfestival.sg/), [FAQ](https://www.fintechfestival.sg/faq), [sponsors page](https://www.fintechfestival.sg/sponsors-singapore-fintech-festival)
 
 ## Who goes
 
@@ -86,7 +86,7 @@ The Singapore FinTech Festival is run by the Monetary Authority of Singapore wit
 
 ## What it costs
 
-Checked December 14, 2026. The organizer lists a Super Early Bird Delegate Pass for SFF 2027 at S$499 and says promotional rates end January 15, 2027. Other passes are named without 2027 prices, and the FAQ says passes are non-refundable; substitutions need an email at least two weeks before.
+Checked December 20, 2026. The organizer lists a Super Early Bird Delegate Pass for SFF 2027 at S$499 and says promotional rates end January 15, 2027. Other passes are named without 2027 prices, and the FAQ says passes are non-refundable; substitutions need an email at least two weeks before.
 
 ### All-in budget for one person (estimate, not a quote)
 
@@ -131,7 +131,7 @@ Yes for companies selling to Asian banks and payments firms or needing regulator
 
 ### How much does Singapore FinTech Festival 2027 cost?
 
-The Super Early Bird Delegate Pass is S$499 until January 15, 2027 (checked December 14, 2026). An illustrative all-in budget for one person from Southeast Asia is about S$2,299.
+The Super Early Bird Delegate Pass is S$499 until January 15, 2027 (checked December 20, 2026). An illustrative all-in budget for one person from Southeast Asia is about S$2,299.
 
 ### When and where is Singapore FinTech Festival 2027?
 
@@ -143,7 +143,7 @@ Buy before January 15, 2027 for the Super Early Bird rate. The organizer also na
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: singapore-fintech-festival-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/singapore-fintech-festival-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: singapore-fintech-festival-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/singapore-fintech-festival-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

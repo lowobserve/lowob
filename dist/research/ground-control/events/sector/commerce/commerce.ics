@@ -6,30 +6,30 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol Commerce events 2027
 BEGIN:VEVENT
 UID:nrf-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270113
 SUMMARY:NRF 2027: Retail's Big Show
 LOCATION:Jacob K. Javits Convention Center\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nrfb
- igshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/events
- /nrf-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://nrf
+ bigshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/nrf-2027/
 URL:https://lowob.com/research/ground-control/events/nrf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icr-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:ICR Conference 2027
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://icrc
- onference.com/\nDetails: https://lowob.com/research/ground-control/events/
- icr-conference-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://icr
+ conference.com/\nDetails: https://lowob.com/research/ground-control/events
+ /icr-conference-2027/
 URL:https://lowob.com/research/ground-control/events/icr-conference-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -183,16 +183,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rila-link-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270225
 SUMMARY:RILA LINK 2027: The Retail Supply Chain Conference
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- rila.org/conferences/retail-supply-chain-conference\nDetails: https://lowo
- b.com/research/ground-control/events/rila-link-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .rila.org/conferences/retail-supply-chain-conference\nDetails: https://low
+ ob.com/research/ground-control/events/rila-link-2027/
 URL:https://lowob.com/research/ground-control/events/rila-link-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -250,17 +250,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-commerce-one-to-one-monaco-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270312
 SUMMARY:One to One Retail E-Commerce Monaco 2027
 LOCATION:Monaco\, Monaco
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- 1to1-retail-ecommerce.com/fr-FR\nDetails: https://lowob.com/research/groun
- d-control/events/e-commerce-one-to-one-monaco-2027/
-URL:https://lowob.com/research/ground-control/events/e-commerce-one-to-one-
- monaco-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .1to1-retail-ecommerce.com/fr-FR\nDetails: https://lowob.com/research/grou
+ nd-control/events/e-commerce-one-to-one-monaco-2027/
+URL:https://lowob.com/research/ground-control/events/e-commerce-one-to-one
+ -monaco-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -753,16 +753,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vtex-day-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270604
 SUMMARY:VTEX DAY 2027
 LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- vtex.com/pt-br/vtexday\nDetails: https://lowob.com/research/ground-control
- /events/vtex-day-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .vtex.com/pt-br/vtexday\nDetails: https://lowob.com/research/ground-contro
+ l/events/vtex-day-2027/
 URL:https://lowob.com/research/ground-control/events/vtex-day-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -822,16 +822,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:commercenext-growth-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270610
 SUMMARY:CommerceNext Growth Show 2027
 LOCATION:Javits Center (North Javits)\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://grow
- thshow.commercenext.com/\nDetails: https://lowob.com/research/ground-contr
- ol/events/commercenext-growth-show-2027/
-URL:https://lowob.com/research/ground-control/events/commercenext-growth-sh
- ow-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://gro
+ wthshow.commercenext.com/\nDetails: https://lowob.com/research/ground-cont
+ rol/events/commercenext-growth-show-2027/
+URL:https://lowob.com/research/ground-control/events/commercenext-growth-s
+ how-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -877,16 +877,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:subsummit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270624
 SUMMARY:SubSummit 2027
 LOCATION:Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://subs
- ummit.com/\nDetails: https://lowob.com/research/ground-control/events/subs
- ummit-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sub
+ summit.com/\nDetails: https://lowob.com/research/ground-control/events/sub
+ summit-2027/
 URL:https://lowob.com/research/ground-control/events/subsummit-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -932,17 +932,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-e-commerce-brasil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 SUMMARY:Fórum E-Commerce Brasil 2027
 LOCATION:Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contro
- l/events/forum-e-commerce-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/forum-e-commerce-brasi
- l-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/forum-e-commerce-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/forum-e-commerce-bras
+ il-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1057,16 +1057,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prosper-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prosper Show 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- prospershow.com/\nDetails: https://lowob.com/research/ground-control/event
- s/prosper-show-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .prospershow.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/prosper-show-2027/
 URL:https://lowob.com/research/ground-control/events/prosper-show-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1110,6 +1110,21 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
 URL:https://lowob.com/research/ground-control/events/gartner-supply-chain-p
  lanning-summit-emea-2027/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-saudi-arabia-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Seamless Saudi Arabia 2027
+LOCATION:Riyadh Front\, Riyadh\, Saudi Arabia
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .terrapinn.com/exhibition/seamless-saudi-arabia/index.stm\nDetails: https:
+ //lowob.com/research/ground-control/events/seamless-saudi-arabia-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-saudi-arabia
+ -2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

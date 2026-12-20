@@ -6,7 +6,7 @@ end: "2027-04-07"
 city: "Las Vegas"
 venue: "Las Vegas Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://nabshow.com/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ NAB Show 2027 runs April 3 to 7, 2027 in Las Vegas, United States, at the Las Ve
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** National Association of Broadcasters
 - **Format:** Trade show
-- **Ticket price:** USD 75 to USD 1,999 for non-members. Show Floor Pass USD 75 until January 31, 2027, USD 149 to March 12, 2027, USD 199 to April 2, 2027, USD 299 on site (free for members, government and students before the show). Premium Conference Pass USD 799 to USD 999 (members USD 599 to USD 799). All Access Pass USD 1,699 to USD 1,999 (members USD 1,399 to USD 1,699) (Source: [nabshow.com](https://www.nabshow.com/las-vegas/passes-and-pricing/), checked December 14, 2026)
+- **Ticket price:** USD 75 to USD 1,999 for non-members. Show Floor Pass USD 75 until January 31, 2027, USD 149 to March 12, 2027, USD 199 to April 2, 2027, USD 299 on site (free for members, government and students before the show). Premium Conference Pass USD 799 to USD 999 (members USD 599 to USD 799). All Access Pass USD 1,699 to USD 1,999 (members USD 1,399 to USD 1,699) (Source: [nabshow.com](https://www.nabshow.com/las-vegas/passes-and-pricing/), checked December 20, 2026)
 - **Market:** [Media](https://lowob.com/research/ground-control/events/sector/media/) (broadcast, streaming, production technology)
 - **Official site:** [nabshow.com](https://nabshow.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://nabshow.com/), [ticket page](https://www.nabshow.com/las-vegas/passes-and-pricing/)
+Last checked December 20, 2026. Source: [organizer page](https://nabshow.com/), [ticket page](https://www.nabshow.com/las-vegas/passes-and-pricing/)
 
 ## Who goes
 
@@ -59,7 +59,7 @@ Sponsorship or exhibiting is open. [Details at nabshow.com](https://www.nabshow.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nab-show-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/nab-show-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: nab-show-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/nab-show-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -6,9 +6,9 @@ end: "2027-01-21"
 city: "Davos"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://hubdavos.com/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/the-hub-davos-2027/"
 ---
@@ -25,11 +25,11 @@ The Hub Davos 2027 runs January 18 to 21, 2027 in Davos, Switzerland.
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Organizer:** CV VC and CV Labs
 - **Format:** Invite-only session program
-- **Ticket price:** Not published. Entry is by invite-only registration, and each registration covers one session. (Source: [hubdavos.com](https://hubdavos.com/), checked December 14, 2026)
+- **Ticket price:** Not published. Entry is by invite-only registration, and each registration covers one session. (Source: [hubdavos.com](https://hubdavos.com/), checked December 20, 2026)
 - **Market:** [Web3](https://lowob.com/research/ground-control/events/sector/web3/), [Funding](https://lowob.com/research/ground-control/events/sector/funding/) (blockchain, AI, institutional finance, during the Davos week)
 - **Official site:** [hubdavos.com](https://hubdavos.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://hubdavos.com/).
+Last checked December 20, 2026. Source: [organizer page](https://hubdavos.com/).
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Executives from financial institutions, blockchain founders, institutional inves
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; the venue is not published.
+The dates are confirmed on the organizer's own page; the venue is not published.
 
 - January 18 to 21, 2027: The Hub Davos 2027
 - Registration deadline: Not published
@@ -52,7 +52,7 @@ Partnerships for 2027 are open by enquiry. Prices are not published. [Details at
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: the-hub-davos-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/the-hub-davos-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: the-hub-davos-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/the-hub-davos-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

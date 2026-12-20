@@ -6,7 +6,7 @@ end: "2027-05-06"
 city: "Miami Beach"
 venue: "Miami Beach Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://consensus.coindesk.com/"
 confidence: "confirmed"
 sponsored: false
@@ -32,7 +32,7 @@ Consensus Miami 2027 runs May 4 to 6, 2027 in Miami Beach, United States at Miam
 - **Organizer group:** CoinDesk, part of Bullish (NYSE: BLSH)
 - **Official site:** [consensus.coindesk.com](https://consensus.coindesk.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://consensus.coindesk.com/). Also read: [miamibeachconvention.com](https://www.miamibeachconvention.com/events/consensus-miami-2027). Also checked December 14, 2026: [register page](https://consensus.coindesk.com/register/), [developer and academia passes](https://consensus.coindesk.com/register-apply/), [sponsor page](https://consensus.coindesk.com/become-a-sponsor/)
+Last checked December 20, 2026. Source: [organizer page](https://consensus.coindesk.com/). Also read: [miamibeachconvention.com](https://www.miamibeachconvention.com/events/consensus-miami-2027). Also checked December 20, 2026: [register page](https://consensus.coindesk.com/register/), [developer and academia passes](https://consensus.coindesk.com/register-apply/), [sponsor page](https://consensus.coindesk.com/become-a-sponsor/)
 
 ## Who goes
 
@@ -76,7 +76,7 @@ For US-facing crypto, tokenization and fintech teams, it is the biggest room of 
 
 ## What it costs
 
-Prices from the organizer's register pages, in USD. Checked December 14, 2026.
+Prices from the organizer's register pages, in USD. Checked December 20, 2026.
 
 | Pass | Price | Price holds until | Includes |
 | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ The organizer offers a $109 Developer Pass and an $89 Academia Pass by applicati
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: consensus-miami-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/consensus-miami-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: consensus-miami-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/consensus-miami-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

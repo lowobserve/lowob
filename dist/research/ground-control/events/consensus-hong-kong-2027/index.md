@@ -6,7 +6,7 @@ end: "2027-02-03"
 city: "Hong Kong"
 venue: "Hong Kong Convention and Exhibition Centre"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://consensus-hongkong.coindesk.com/"
 confidence: "confirmed"
 sponsored: false
@@ -26,12 +26,12 @@ Consensus Hong Kong 2027 runs February 1 to 3, 2027 in Hong Kong, Hong Kong SAR,
 - **Organizer:** CoinDesk
 - **Format:** Conference
 - **Attendance:** 10,000+ executives, investors and builders, organizer says; 200+ Fortune 500 companies expected (Source: organizer home page; year not stated)
-- **Ticket price:** List prices: Pro $1,299 and Pro+ $2,199. Sale prices of $699 and $1,399, and the $699 Startup Package for three Pro passes, end December 15, 2026 at 11:00 am ET; Premier is $3,999 (list $4,999) until January 8, 2027 (organizer register page, read December 14, 2026)
+- **Ticket price:** List prices: Pro $1,299 and Pro+ $2,199. Sale prices of $699 and $1,399, and the $699 Startup Package for three Pro passes, ended December 15, 2026 at 11:00 am ET; Premier is $3,999 (list $4,999) until January 8, 2027 (organizer register page, read December 14, 2026)
 - **Market:** [Crypto and Web3](https://lowob.com/research/ground-control/events/sector/web3/) (digital assets, AI, institutional finance)
 - **Exhibition:** February 2 to 3, 2027
 - **Official site:** [consensus-hongkong.coindesk.com](https://consensus-hongkong.coindesk.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://consensus-hongkong.coindesk.com/). Also checked December 14, 2026: [register page](https://consensus-hongkong.coindesk.com/register/), [sponsor page](https://consensus-hongkong.coindesk.com/become-a-sponsor/)
+Last checked December 20, 2026. Source: [organizer page](https://consensus-hongkong.coindesk.com/). Also checked December 20, 2026: [register page](https://consensus-hongkong.coindesk.com/register/), [sponsor page](https://consensus-hongkong.coindesk.com/become-a-sponsor/)
 
 ## Who goes
 
@@ -54,6 +54,7 @@ The dates are confirmed on the organizer's own page.
 - Institutional Summit
 - PitchFest
 - organizer-listed side events
+- Status as of December 20, 2026: the price that ended December 15, 2026 is no longer available; the organizer has not published the next tier.
 
 ## Sponsoring or exhibiting
 
@@ -77,7 +78,7 @@ For teams selling into Asian exchanges, custodians and institutions, yes. The va
 
 ## What it costs
 
-Prices from the organizer's register page, in USD. Checked December 14, 2026.
+Prices from the organizer's register page, in USD. Checked December 20, 2026.
 
 | Pass | Price | Price holds until | Includes |
 | --- | --- | --- | --- |
@@ -150,7 +151,7 @@ The organizer lists a $0 Press Pass for media, subject to review, and limited pa
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: consensus-hong-kong-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: consensus-hong-kong-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/consensus-hong-kong-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

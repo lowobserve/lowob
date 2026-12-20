@@ -6,9 +6,9 @@ end: "2027-07-07"
 city: "Paris"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://fintechmeetup.com/overview"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/fintech-meetup-europe-2027/"
 ---
@@ -24,11 +24,11 @@ Fintech Meetup Europe 2027 runs July 5 to 7, 2027 in Paris, France; the venue is
 - **Venue:** Not published
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Format:** Conference
-- **Ticket price:** Not published (checked December 14, 2026)
+- **Ticket price:** Not published (checked December 20, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (payments, banking, meetings-led)
 - **Official site:** [fintechmeetup.com](https://fintechmeetup.com/overview)
 
-Last checked December 14, 2026. Source: [organizer page](https://fintechmeetup.com/overview)
+Last checked December 20, 2026. Source: [organizer page](https://fintechmeetup.com/overview)
 
 ## Who goes
 
@@ -42,7 +42,7 @@ Early pricing, speaker and exhibitor deadlines: Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: fintech-meetup-europe-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/fintech-meetup-europe-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: fintech-meetup-europe-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/fintech-meetup-europe-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

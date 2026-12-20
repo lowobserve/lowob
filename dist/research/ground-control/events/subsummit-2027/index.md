@@ -6,9 +6,9 @@ end: "2027-06-23"
 city: "Nashville, TN"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://subsummit.com/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/subsummit-2027/"
 ---
@@ -25,11 +25,11 @@ SubSummit 2027 runs June 21 to 23, 2027 in Nashville, TN, United States.
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** SubSummit (part of Nineteen Group)
 - **Format:** Conference and expo
-- **Ticket price:** Not published (Source: [subsummit.com](https://subsummit.com/), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [subsummit.com](https://subsummit.com/), checked December 20, 2026)
 - **Market:** [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (subscription commerce, DTC)
 - **Official site:** [subsummit.com](https://subsummit.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://subsummit.com/).
+Last checked December 20, 2026. Source: [organizer page](https://subsummit.com/).
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Subscription brands and the suppliers that serve them; the organizer calls it th
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; some details are still pending.
+The dates are confirmed on the organizer's own page; some details are still pending.
 
 - June 21 to 23, 2027: event dates
 - October 26, 2027: SubSummit Mastermind East in New York, a separate operator event
@@ -51,7 +51,7 @@ Not published on the main page. [Details at subsummit.com](https://subsummit.com
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: subsummit-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/subsummit-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: subsummit-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/subsummit-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -6,13 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:SXSW 2027
 BEGIN:VEVENT
 UID:sxsw-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270322
 SUMMARY:SXSW 2027
 LOCATION:Austin\, TX\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sxsw
- .com/\nDetails: https://lowob.com/research/ground-control/events/sxsw-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sxs
+ w.com/\nDetails: https://lowob.com/research/ground-control/events/sxsw-202
+ 7/
 URL:https://lowob.com/research/ground-control/events/sxsw-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

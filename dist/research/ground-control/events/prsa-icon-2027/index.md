@@ -6,7 +6,7 @@ end: "2027-10-26"
 city: "Chicago, IL"
 venue: "Chicago Hilton"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.prsa.org/conferences-and-awards/icon-2027"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ PRSA ICON 2027 runs October 24 to 26, 2027 in Chicago, IL, United States, at Chi
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Public Relations Society of America (PRSA)
 - **Format:** Conference
-- **Ticket price:** USD 1,495 to USD 2,395 for full three-day registration. Members: $1,495 through December 31, 2026; $1,550 in January 2027; $1,750 from February 1 to August 31, 2027; $1,995 after. Nonmembers: $1,795, $1,950, $2,150 and $2,395 on the same dates (Source: [prsa.org](https://www.prsa.org/conferences-and-awards/icon-2027), checked December 14, 2026)
+- **Ticket price:** USD 1,495 to USD 2,395 for full three-day registration. Members: $1,495 through December 31, 2026; $1,550 in January 2027; $1,750 from February 1 to August 31, 2027; $1,995 after. Nonmembers: $1,795, $1,950, $2,150 and $2,395 on the same dates (Source: [prsa.org](https://www.prsa.org/conferences-and-awards/icon-2027), checked December 20, 2026)
 - **Market:** [Marketing](https://lowob.com/research/ground-control/events/sector/marketing/) (public relations, corporate communications)
 - **Official site:** [prsa.org](https://www.prsa.org/conferences-and-awards/icon-2027)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.prsa.org/conferences-and-awards/icon-2027)
+Last checked December 20, 2026. Source: [organizer page](https://www.prsa.org/conferences-and-awards/icon-2027)
 
 ## Who goes
 
@@ -55,7 +55,7 @@ Not published on the organizer's event page.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: prsa-icon-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/prsa-icon-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: prsa-icon-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/prsa-icon-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

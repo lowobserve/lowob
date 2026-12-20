@@ -6,9 +6,9 @@ end: "2027-07-29"
 city: ""
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.ecommercebrasil.com.br/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/forum-e-commerce-brasil-2027/"
 ---
@@ -24,11 +24,11 @@ Fórum E-Commerce Brasil 2027 runs July 27 to 29, 2027 in Brazil; the city and v
 - **Region:** [Latin America](https://lowob.com/research/ground-control/events/region/latin-america/)
 - **Organizer:** E-Commerce Brasil
 - **Format:** Conference
-- **Ticket price:** Not published (checked December 14, 2026)
+- **Ticket price:** Not published (checked December 20, 2026)
 - **Market:** [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (ecommerce, marketplaces, Brazil)
 - **Official site:** [ecommercebrasil.com.br](https://www.ecommercebrasil.com.br/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.ecommercebrasil.com.br/)
+Last checked December 20, 2026. Source: [organizer page](https://www.ecommercebrasil.com.br/)
 
 ## Who goes
 
@@ -42,7 +42,7 @@ Early pricing, speaker and exhibitor deadlines: Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: forum-e-commerce-brasil-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/forum-e-commerce-brasil-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: forum-e-commerce-brasil-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/forum-e-commerce-brasil-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

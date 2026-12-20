@@ -6,7 +6,7 @@ end: "2027-04-16"
 city: "Brighton"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://brightonseo.com/"
 confidence: "confirmed"
 sponsored: false
@@ -26,11 +26,11 @@ brightonSEO UK April 2027 runs April 15 to 16, 2027 in Brighton, United Kingdom.
 - **Organizer:** brightonSEO (Rough Agenda)
 - **Format:** Conference
 - **Attendance:** About 11,000 attendees (figure in an organizer graphic, undated)
-- **Ticket price:** GBP 400 plus VAT; one price is shown. The price rises on January 28, 2027 (Source: [brightonseo.com](https://brightonseo.com/), checked December 14, 2026)
+- **Ticket price:** GBP 400 plus VAT; one price is shown. The price rises on January 28, 2027 (Source: [brightonseo.com](https://brightonseo.com/), checked December 20, 2026)
 - **Market:** [Marketing](https://lowob.com/research/ground-control/events/sector/marketing/) (SEO, search marketing, content)
 - **Official site:** [brightonseo.com](https://brightonseo.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://brightonseo.com/)
+Last checked December 20, 2026. Source: [organizer page](https://brightonseo.com/)
 
 ## Who goes
 
@@ -44,7 +44,7 @@ The dates are confirmed on the organizer's own page.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: brightonseo-uk-april-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/brightonseo-uk-april-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: brightonseo-uk-april-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/brightonseo-uk-april-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:8-february-2027-cftc-event-contract-rule-takes-effect@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:CFTC event contract rule takes effect; 24 states sue
+URL:https://lowob.com/research/ground-control/regulation/#8-february-2027-cftc-event-contract-rule-takes-effect
+DESCRIPTION:Plan for February 8, 2027 and watch the lawsuit for any order that delays the rule
+END:VEVENT
+END:VCALENDAR

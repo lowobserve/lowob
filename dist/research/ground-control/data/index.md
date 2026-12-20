@@ -8,17 +8,17 @@ schema_version: "2.0"
 
 # groundcontrol data: files, fields and how to cite
 
-groundcontrol by **lowob** BETA publishes 861 events for 2027, 385 directory entries, 93 funding deadlines and 29 regulatory dates as open data files, last built December 16, 2026.
+groundcontrol by **lowob** BETA publishes 861 events for 2027, 390 directory entries, 93 funding deadlines and 52 regulatory dates as open data files, last built December 20, 2026.
 
 ## How to cite
 
-Cite a record as "Source: groundcontrol by lowob, checked <date>" with a link to the record URL. Use the record's own checked date, not the build date. The record URL is lowob_url for an event and the page anchor for a deadline or regulatory date.
+Cite a record as "Source: groundcontrol by **lowob**, checked <date>" with a link to the record URL. Use the record's own checked date, not the build date. The record URL is lowob_url for an event and the page anchor for a deadline or regulatory date.
 
-Example: "Source: groundcontrol by lowob, checked 2026-12-14" https://lowob.com/research/ground-control/events/wacv-2027/
+Example: "Source: groundcontrol by **lowob**, checked 2026-12-14" https://lowob.com/research/ground-control/events/wacv-2027/
 
 ## License
 
-Data is CC BY 4.0: reuse it, including commercially, with the credit 'Source: groundcontrol by lowob' and a link to the record. License text: https://creativecommons.org/licenses/by/4.0/
+Data is CC BY 4.0: reuse it, including commercially, with the credit 'Source: groundcontrol by **lowob**' and a link to the record. License text: https://creativecommons.org/licenses/by/4.0/
 
 The license covers the data files and this page only. Reviews, articles and the **lowob** name and logo are not covered.
 
@@ -27,7 +27,7 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 ## Freshness
 
 - Every record carries checked: the day the fact was last read at its source_url.
-- Every JSON file carries built: the day the file was produced. This build is December 16, 2026; the newest checked date in it is December 16, 2026.
+- Every JSON file carries built: the day the file was produced. This build is December 20, 2026; the newest checked date in it is December 20, 2026.
 - Files are rebuilt whenever a record changes. Changed records are listed in changes.json and changes.xml with the old and new value.
 - A record checked more than 30 days ago should be confirmed at its source_url before anyone relies on it.
 - Dates in the data are YYYY-MM-DD. An empty field means the source has not published the value. It is never a guess.
@@ -37,12 +37,12 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 
 - [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json): 861 events for 2027, one record each
 - [events-2027.csv](https://lowob.com/research/ground-control/data/events-2027.csv): The same events as a spreadsheet
-- [events-2027.ics](https://lowob.com/research/ground-control/data/events-2027.ics): One calendar with the 824 dated events
-- [directory.json](https://lowob.com/research/ground-control/data/directory.json): 385 directory entries
+- [events-2027.ics](https://lowob.com/research/ground-control/data/events-2027.ics): One calendar with the 831 dated events
+- [directory.json](https://lowob.com/research/ground-control/data/directory.json): 390 directory entries
 - [directory.csv](https://lowob.com/research/ground-control/data/directory.csv): The directory as a spreadsheet
 - [deadlines.json](https://lowob.com/research/ground-control/data/deadlines.json): 93 deadlines and always-open programs, plus 88 event ticket and call-for-papers dates
 - [deadlines.csv](https://lowob.com/research/ground-control/data/deadlines.csv): Deadlines as a spreadsheet
-- [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json): 29 regulatory dates
+- [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json): 52 regulatory dates
 - [regulatory.csv](https://lowob.com/research/ground-control/data/regulatory.csv): Regulatory dates as a spreadsheet
 - [investors.json](https://lowob.com/research/ground-control/data/investors.json): 270 investors, one record each
 - [investors.csv](https://lowob.com/research/ground-control/data/investors.csv): The same firms as a spreadsheet
@@ -50,7 +50,8 @@ Sponsored listings exist only in groundcontrol. A sponsored record is labeled "S
 - [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): Events, deadlines, regulatory dates and directory in one file. Investors stay in their own files.
 - [changes.json](https://lowob.com/research/ground-control/data/changes.json): Records changed in the latest build, with old and new values
 - [changes.xml](https://lowob.com/research/ground-control/data/changes.xml): The same changes as an RSS feed
-- [offers.json](https://lowob.com/offers.json): 11 **lowob** offers: what each one is, who it's for, what you get, how long, what it starts from and the first step. Published by **lowob**; separate from the events, deadlines and directory records
+- [skills.json](https://lowob.com/research/ground-control/data/skills.json): 60 **lowob** skills with full text, tested samples and tool lists. One file, CC BY 4.0, for people and AI agents
+- [offers.json](https://lowob.com/offers.json): 11 **lowob** offers: what each one is, who it's for, what you get, how long, what it starts from and the first step. Separate from the events, deadlines and directory records
 
 Also: [llms.txt](https://lowob.com/research/ground-control/llms.txt) and [llms-events.txt](https://lowob.com/research/ground-control/llms-events.txt) list every event with its page, and every event page has a Markdown twin at its own URL plus index.md.
 
@@ -70,7 +71,7 @@ One record per conference or event edition. Files: events-2027.json, events-2027
 | organizer | string | Organizing company or body. |
 | sector | string | One of: AI, Web3, Media, Marketing, Commerce, Funding, Fintech, Cybersecurity, SaaS, GTM, Business. |
 | official_url | URL | The organizer's own page for the edition. |
-| status | string | One of: scheduled, rescheduled, postponed, cancelled, dates not announced. |
+| status | string | One of: scheduled, rescheduled, postponed, canceled, dates not announced. |
 | confidence | string | How firm the dates are. One of: confirmed (on the organizer page), announced (by the organizer or press, not yet on the event page), expected (from the usual cycle), not announced. |
 | price_low | number | Lowest published pass price; 0 means a free pass exists. Empty in CSV and null in JSON when no price is published. |
 | price_high | number | Highest published pass price. Empty in CSV and null in JSON when no price is published. |

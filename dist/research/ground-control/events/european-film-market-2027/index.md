@@ -6,7 +6,7 @@ end: "2027-02-16"
 city: "Berlin"
 venue: "Gropius Bau and Marriott Hotel"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.efm-berlinale.de/en/home/homepage.html"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ European Film Market (EFM) 2027 runs February 10 to 16, 2027 in Berlin, Germany,
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Organizer:** Berlinale (Berlin International Film Festival)
 - **Format:** Film market
-- **Ticket price:** Not published. The Market Badge is on sale at a regular rate until January 14, 2027, without amounts on the organizer's event page (Source: [efm-berlinale.de](https://www.efm-berlinale.de/en/home/homepage.html), checked December 14, 2026)
+- **Ticket price:** Not published. The Market Badge is on sale at a regular rate until January 14, 2027, without amounts on the organizer's event page (Source: [efm-berlinale.de](https://www.efm-berlinale.de/en/home/homepage.html), checked December 20, 2026)
 - **Market:** [Media](https://lowob.com/research/ground-control/events/sector/media/) (film sales, co-production, distribution)
 - **Official site:** [efm-berlinale.de](https://www.efm-berlinale.de/en/home/homepage.html)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.efm-berlinale.de/en/home/homepage.html)
+Last checked December 20, 2026. Source: [organizer page](https://www.efm-berlinale.de/en/home/homepage.html)
 
 ## Who goes
 
@@ -53,7 +53,7 @@ Exhibition space is sold at Gropius Bau and at the Marriott Hotel; prices are no
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: european-film-market-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/european-film-market-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: european-film-market-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/european-film-market-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -1,10 +1,10 @@
 {
  "schema_version": "2.0",
- "built": "2026-12-14",
+ "built": "2026-12-20",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Source: groundcontrol by lowob",
  "documentation": "https://lowob.com/research/ground-control/data/",
- "count": 385,
+ "count": 390,
  "items": [
   {
    "id": "11x",
@@ -2367,7 +2367,7 @@
    ],
    "description": "The National Institutes of Health funds small-business health research and development through its SBIR and STTR programs, run by the NIH SEED office.",
    "url": "https://seed.nih.gov",
-   "owner": "",
+   "owner": "National Institutes of Health (HHS)",
    "status": "active",
    "source_url": "https://seed.nih.gov",
    "checked": "2026-10-27",
@@ -4812,7 +4812,7 @@
   },
   {
    "id": "motion",
-   "name": "Motion",
+   "name": "Motion (creative analytics)",
    "types": [
     "Tool for your company"
    ],
@@ -9355,6 +9355,121 @@
    "tracked": [
     "Devcon 9"
    ]
+  },
+  {
+   "id": "appy-ai",
+   "name": "Appy AI",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Agents and AI providers"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "description": "A set of AI coworkers led by one agent, working inside your chat app and your connected tools. lowob expects to earn a commission if you buy Appy through this site.",
+   "url": "https://lowob.com/synapse/tools/appy-ai/",
+   "owner": "",
+   "status": "active",
+   "source_url": "https://lowob.com/synapse/tools/appy-ai/",
+   "checked": "2026-12-20",
+   "research": [
+    "https://lowob.com/synapse/tools/appy-ai/"
+   ],
+   "sponsored": false
+  },
+  {
+   "id": "community-on-call",
+   "name": "Community on Call",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Customer support and voice"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "description": "An AI moderator that answers from your approved documents, removes scam links and alerts your team to sensitive topics.",
+   "url": "https://lowob.com/synapse/tools/community-on-call/",
+   "owner": "",
+   "status": "active",
+   "source_url": "https://lowob.com/synapse/tools/community-on-call/",
+   "checked": "2026-12-20",
+   "research": [
+    "https://lowob.com/synapse/tools/community-on-call/"
+   ],
+   "sponsored": false
+  },
+  {
+   "id": "discord-automod",
+   "name": "Discord AutoMod",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Customer support and voice"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "description": "Discord’s built-in filter catches spam and flagged words. Your team still answers every question.",
+   "url": "https://lowob.com/synapse/tools/discord-automod/",
+   "owner": "",
+   "status": "active",
+   "source_url": "https://lowob.com/synapse/tools/discord-automod/",
+   "checked": "2026-12-20",
+   "research": [
+    "https://lowob.com/synapse/tools/discord-automod/"
+   ],
+   "sponsored": false
+  },
+  {
+   "id": "mava",
+   "name": "Mava",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Customer support and voice"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "description": "A shared inbox for Discord, Telegram, Slack and email, with an AI bot that answers common questions.",
+   "url": "https://lowob.com/synapse/tools/mava/",
+   "owner": "",
+   "status": "active",
+   "source_url": "https://lowob.com/synapse/tools/mava/",
+   "checked": "2026-12-20",
+   "research": [
+    "https://lowob.com/synapse/tools/mava/"
+   ],
+   "sponsored": false
+  },
+  {
+   "id": "sift-ai",
+   "name": "Sift AI",
+   "types": [
+    "Tool for your company"
+   ],
+   "categories": [
+    "Customer support and voice"
+   ],
+   "markets": [
+    "ai"
+   ],
+   "description": "Finds open questions across community and social channels, sorts them and drafts replies for a person to review. Sift AI is a lowob client.",
+   "url": "https://lowob.com/synapse/tools/sift-ai/",
+   "owner": "",
+   "status": "active",
+   "source_url": "https://lowob.com/synapse/tools/sift-ai/",
+   "checked": "2026-12-20",
+   "research": [
+    "https://lowob.com/synapse/tools/sift-ai/"
+   ],
+   "sponsored": false
   }
  ]
 }

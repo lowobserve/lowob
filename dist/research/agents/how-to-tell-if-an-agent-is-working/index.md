@@ -1,0 +1,172 @@
+# How to tell if an agent is working: tests and logs
+
+Source: https://lowob.com/research/agents/how-to-tell-if-an-agent-is-working/
+Publisher: lowob (https://lowob.com/)
+Author: lowob SYNAPSE
+Published: 2026-12-20
+Updated: 2026-12-20
+Function: Strategy
+
+> Summary: Two checks anyone can run: a 20-task test sheet before launch and a five-line weekly log review after, with links to deeper evaluation guides.
+
+<section id="answer">
+
+**You know an agent is working when it passes a fixed set of real tasks before launch, and when its weekly logs show steady pass rates, costs and approvals after launch. Two checks cover most small agents: a 20-task test sheet with a written pass rule for each task, and a five-line review every Monday. This lesson is a primer; it routes you to **lowob**'s deeper evaluation pages.**
+
+</section>
+
+**IN SHORT:** A good demo proves nothing. Test on 20 real past tasks before you switch the agent on, then spend five minutes a week reading its numbers. Decide up front what counts as a pass, and what makes you roll back.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| OpenAI tracing | On by default for model calls, tool calls, handoffs and guardrails; turn it off with `OPENAI_AGENTS_DISABLE_TRACING=1` ([OpenAI tracing](https://openai.github.io/openai-agents-python/tracing/)) |
+| Zero Data Retention | Tracing is unavailable for organizations on OpenAI's Zero Data Retention ([OpenAI tracing](https://openai.github.io/openai-agents-python/tracing/)) |
+| Claude run results | The final `ResultMessage` reports `num_turns`, `duration_ms`, `total_cost_usd`, `usage`, `permission_denials` and `terminal_reason` ([claude-agent-sdk 0.2.200](https://pypi.org/project/claude-agent-sdk/)) |
+| Claude hooks | Functions the application runs at fixed points, such as before and after a tool call, which you can use to log them ([Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)) |
+| Skill validator | The reference validator checks a skill's format, not whether it works well ([Agent Skills spec](https://agentskills.io/specification)) |
+| Observability tool prices (groundcontrol) | Langfuse $29 a month, LangSmith $39 a seat a month, Opik $19 a month, Arize Phoenix $50 a month, Helicone $79 a month (Helicone says the service has been in maintenance mode since March 3, 2026), Braintrust $249 a month ([Langfuse](https://lowob.com/synapse/tools/langfuse/), [LangSmith](https://lowob.com/synapse/tools/langsmith/), [Helicone](https://lowob.com/synapse/tools/helicone/), [Braintrust](https://lowob.com/synapse/tools/braintrust/)) |
+
+## Why isn't "it looked fine in the demo" a test?
+
+Because demos use the cases you thought of. Real work brings the odd email, the missing field, the angry customer. An agent that handles three hand-picked examples can still fail one in five real ones, and you won't know until someone complains.
+
+A test is a fixed set of real tasks with an expected result for each, run the same way every time. That's what lets you say whether a change made things better or worse.
+
+## What does the test before launch look like?
+
+Take 20 real tasks from your past work and run the agent on each. Twenty real tasks catch most problems in a narrow agent. Grow the set whenever a new failure shows up.
+
+Visual: Test before launch, review after
+
+1. Input: 20 real past tasks
+2. Agent step: Run the agent on each
+3. Person reviews: Score against pass rules
+4. Stop: Below target: fix, re-run
+5. Output: At target: launch
+6. Person reviews: Weekly 5-line review
+Quillmoor, **lowob**'s made-up 12-person company, tests its inbox agent on 20 real emails from last month before switching it on. In the illustration the first run passes 14 of 20, and every failure is the same: the agent should have asked a person and didn't. One rule change fixes most of it, and the second run passes 19 of 20. The numbers are a sample, and a real run will replace them.
+
+## What is a pass rule?
+
+A pass rule is a written test of what counts as a correct result for one task. Write it before you run the test, so you can't bend it afterward.
+
+Good: "Labels the email 'urgent' and routes it to the support lead." Weak: "Handles the email well." Set a target per job. A rule that must never be broken, like "never replies to a customer", needs 100%. Other rules can have a lower bar, and you decide it before testing.
+
+Swapping the model means re-running the sheet. So does changing any instruction, skill or tool.
+
+## What is the five-line weekly review?
+
+Five numbers and one decision, every Monday. Copy this.
+
+```markdown
+WEEKLY AGENT REVIEW: 5 lines, every Monday.
+1. Runs this week:            (number)
+2. Pass rate on spot-checks:  (checked N runs, P passed)
+3. Cost this week:            ($, from the run logs)
+4. Approvals asked / given:   (asked N, approved N, rejected N)
+5. Refusals or errors:        (number, and the most common reason)
+Action: keep / fix one thing / pause
+```
+
+A person makes the final call: keep, fix or pause. If the pass rate is fine but cost doubled, check the turns per run first, then whether new tools or bigger inputs were added.
+
+## How do you read a trace without being an engineer?
+
+A trace is the record of every step in a run. Read it top to bottom as a story: what the model planned, which tool it called with which inputs, what came back, and how it finished.
+
+Visual: Reading one trace
+
+1. Think: Plan: What the model decided to do
+2. Tool call: Tool call: Which tool, which inputs
+3. Think: Result read: What came back
+4. Done: Final answer: Turns, cost, time
+If the tool name or inputs look wrong, the problem is the tools or the instructions. If the inputs are right but the conclusion is wrong, it's the model or the skill. If you can't see which tool was called, you aren't logging enough, and [what to log from an AI agent](https://lowob.com/research/what-to-log-from-an-ai-agent/) tells you what to add. Keep traces only as long as you need: [how long to keep agent traces](https://lowob.com/research/how-long-to-keep-agent-traces/).
+
+## When should you roll back?
+
+When a rule that must never break is broken once, or when the pass rate drops below your target for two weeks running. Rolling back means switching the agent to draft-only, or off, while you fix the cause. Re-run the test sheet before you turn it back on.
+
+A change that used to work and now fails is a regression. The test sheet is how you catch one. **lowob** checks its daily news roundup against a fixed source list, and logs every groundcontrol recheck with a date and the evidence quote.
+
+## Do you need an observability tool?
+
+Not at first. The SDKs log runs, and a spreadsheet works. Tools help once volume grows, and the [observability and evals stack](https://lowob.com/synapse/stack/observability-and-evals/) compares them. Prices above are from groundcontrol and run from $19 to $249 a month.
+
+## Where do you go deeper?
+
+Read these in order. This lesson shouldn't replace them.
+
+| Order | Page | Use it for |
+|---|---|---|
+| 1 | [How to evaluate an AI agent](https://lowob.com/research/how-to-evaluate-an-ai-agent/) | The overall method |
+| 2 | [Twenty real commercial tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/) | A worked test sheet |
+| 3 | [Golden dataset for a support agent](https://lowob.com/research/golden-dataset-for-a-support-agent/) | Building the expected answers |
+| 4 | [What to log from an AI agent](https://lowob.com/research/what-to-log-from-an-ai-agent/) | Deciding what to record |
+| 5 | [How to count spans per run](https://lowob.com/research/how-to-count-spans-per-agent-run/) | Measuring steps |
+| 6 | [AI agent monitoring checklist](https://lowob.com/research/ai-agent-monitoring-checklist/) | Weekly upkeep |
+| 7 | [How to monitor AI agents in production](https://lowob.com/research/how-to-monitor-ai-agents-in-production/) | Live monitoring |
+| 8 | [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/) | Tracing across steps |
+
+## What we'd do
+
+1. Pull 20 real past tasks and write a pass rule for each.
+2. Run the agent, score it, fix one thing, run again.
+3. Launch only at your target. Note it in writing.
+4. Every Monday, fill in the five lines and choose keep, fix or pause.
+5. Remember that testing costs one run per task, so 20 tasks cost about 20 times one run (lesson 9). Note that a skills validator checks a skill's format, not its quality, so test each skill on its own too.
+
+Want help building your first agent? [**lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse) engagements start from a fixed scope.
+
+## Common questions
+
+### How many test tasks is enough?
+
+Twenty real tasks catch most problems in a narrow agent. Grow the set as failures appear.
+
+### Do I need an observability tool?
+
+Not at first. The SDKs log runs, and a spreadsheet works. Tools help at volume.
+
+### What pass rate should I aim for?
+
+Set it per job before testing. Rules that must never be broken need 100%.
+
+## Check your understanding
+
+1. What is a pass rule? *Answer: a written test of what counts as a correct answer for one task.*
+2. Your pass rate is fine, but cost doubled this week. What do you check first? *Answer: the number of turns per run, and whether new tools or bigger inputs were added.*
+3. Can OpenAI tracing be used under Zero Data Retention? *Answer: no.*
+
+## Glossary
+
+- **Test sheet:** a fixed list of real tasks with expected results.
+- **Pass rate:** share of tasks passed.
+- **Trace:** record of every step in one run.
+- **Regression:** something that used to work and now fails.
+- **Observability:** tools for seeing what an agent did.
+
+**Next:** lesson 9, [what agents cost to run](https://lowob.com/research/agents/what-agents-cost-to-run/).
+
+## Sources
+
+- [OpenAI Agents SDK: tracing](https://openai.github.io/openai-agents-python/tracing/)
+- [claude-agent-sdk on PyPI](https://pypi.org/project/claude-agent-sdk/) and [Claude Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)
+- [Agent Skills specification](https://agentskills.io/specification)
+- groundcontrol by **lowob**, read December 20, 2026: [Langfuse](https://lowob.com/synapse/tools/langfuse/), [LangSmith](https://lowob.com/synapse/tools/langsmith/), [Helicone](https://lowob.com/synapse/tools/helicone/), [Braintrust](https://lowob.com/synapse/tools/braintrust/)
+
+*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+
+## Changelog
+
+- December 20, 2026: First published.
+
+## Related research
+
+- [How to Evaluate an AI Agent: Tests, Metrics and Graders](https://lowob.com/research/how-to-evaluate-an-ai-agent/)
+- [Agent Evaluation With Twenty Real Commercial Tasks](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/)
+- [What to log from an AI agent, and what to leave out](https://lowob.com/research/what-to-log-from-an-ai-agent/)
+- [AI Agent Monitoring Checklist: What to Watch in Production](https://lowob.com/research/ai-agent-monitoring-checklist/)
+- [How Long to Keep AI Agent Traces: Retention by Tool, and What Regulators Expect](https://lowob.com/research/how-long-to-keep-agent-traces/)
+- [The Best LLM Observability and Eval Tools for 2027](https://lowob.com/synapse/stack/observability-and-evals/)

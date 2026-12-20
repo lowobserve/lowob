@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="Build your first agent with the Claude Agent SDK"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/agents/build-an-agent-with-the-claude-agent-sdk/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Build Your First Agent With the Claude Agent SDK (2026) | lowob</title><link href="https://lowob.com/research/agents/build-an-agent-with-the-claude-agent-sdk/" rel="canonical"/><link href="/research/agents/build-an-agent-with-the-claude-agent-sdk/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="A complete Claude Agent SDK agent that turns a Search Console export into a weekly digest: one skill, about 50 lines of Python, locked tools, a spend cap."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Build Your First Agent With the Claude Agent SDK (2026) | lowob" property="og:title"/><meta content="A complete Claude Agent SDK agent that turns a Search Console export into a weekly digest: one skill, about 50 lines of Python, locked tools, a spend cap." property="og:description"/><meta content="https://lowob.com/research/agents/build-an-agent-with-the-claude-agent-sdk/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Build your first agent with the Claude Agent SDK" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Build Your First Agent With the Claude Agent SDK (2026) | lowob" name="twitter:title"/><meta content="A complete Claude Agent SDK agent that turns a Search Console export into a weekly digest: one skill, about 50 lines of Python, locked tools, a spend cap." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Build your first agent with the Claude Agent SDK", "description": "A complete Claude Agent SDK agent that turns a Search Console export into a weekly digest: one skill, about 50 lines of Python, locked tools, a spend cap.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/agents/build-an-agent-with-the-claude-agent-sdk/", "url": "https://lowob.com/research/agents/build-an-agent-with-the-claude-agent-sdk/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://code.claude.com/docs/en/agent-sdk/overview", "https://code.claude.com/docs/en/agent-sdk/permissions", "https://github.com/anthropics/claude-agent-sdk-python", "https://pypi.org/project/claude-agent-sdk/"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/agents/", "name": "lowob AGENTS", "url": "https://lowob.com/research/agents/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "lowob AGENTS", "item": "https://lowob.com/research/agents/"}, {"@type": "ListItem", "position": 4, "name": "Build your first agent with the Claude Agent SDK", "item": "https://lowob.com/research/agents/build-an-agent-with-the-claude-agent-sdk/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Python or TypeScript?", "acceptedAnswer": {"@type": "Answer", "text": "Both are supported. This guide uses Python 3.10 or later, and the TypeScript package needs Node 18 or later."}}, {"@type": "Question", "name": "Can I use my Claude subscription?", "acceptedAnswer": {"@type": "Answer", "text": "For a product, no. Use API-key authentication. Anthropic doesn't allow third-party products to use claude.ai login."}}, {"@type": "Question", "name": "Does it cost anything?", "acceptedAnswer": {"@type": "Answer", "text": "The SDK is free. You pay API token rates for the model's work, and the Cost: line at the end of each run shows what that run cost."}}, {"@type": "Question", "name": "Can I call it \"Claude Code\"?", "acceptedAnswer": {"@type": "Answer", "text": "No. \"Claude Agent\" is allowed, and \"Claude Code Agent\" is not. Name your agent for what it does."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-build-an-agent-with-the-claude-agent-sdk" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-build-an-agent-with-the-claude-agent-sdk" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Build your first agent with the Claude Agent SDK</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 10-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="build-an-agent-with-the-claude-agent-sdk" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>To build an agent with the Claude Agent SDK, install the Python package, write a skill with the know-how, then call <code>query()</code> with options that name the allowed tools, the skill, a turn limit and a spend limit. The agent below does one real job: it reads a Google Search Console export and writes a weekly digest of query clusters and quick wins. It was checked against version 0.2.200 of the SDK, but its model run is still to test as of December 20, 2026.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> An agent is a model that can use tools in a loop, and the SDK is the code that runs that loop for you. You give it a skill (written instructions), three tools and two safety limits. It does the job and writes a file, and a person decides what to do with the result.</p>
+<p>Already weighing this SDK against others? Read the <a href="/research/claude-agent-sdk-review/">review</a> and the <a href="/synapse/tools/claude-agent-sdk/">tool card</a>. This page is the build.</p><h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Versions</td>
+<td>Python <code>claude-agent-sdk</code> 0.2.200, needs Python 3.10 or later; TypeScript package 0.3.353 (<a href="https://pypi.org/project/claude-agent-sdk/" rel="noopener noreferrer" target="_blank">PyPI</a>, checked December 20, 2026). It ships several times a week.</td>
+</tr>
+<tr id="fact-2">
+<td>What it is</td>
+<td>The same tools, agent loop and context management as Claude Code, in Python and TypeScript (<a href="https://code.claude.com/docs/en/agent-sdk/overview" rel="noopener noreferrer" target="_blank">Anthropic docs</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Bundled CLI</td>
+<td>The Python package bundles the Claude Code command-line program (<a href="https://github.com/anthropics/claude-agent-sdk-python" rel="noopener noreferrer" target="_blank">GitHub README</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Locked-down pattern</td>
+<td>Pair <code>allowed_tools</code> with <code>permission_mode="dontAsk"</code> (<a href="https://code.claude.com/docs/en/agent-sdk/permissions" rel="noopener noreferrer" target="_blank">Anthropic permissions docs</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Limits</td>
+<td><code>max_turns</code> and <code>max_budget_usd</code> are options on <code>ClaudeAgentOptions</code> (checked in v0.2.200, <a href="https://github.com/anthropics/claude-agent-sdk-python" rel="noopener noreferrer" target="_blank">GitHub</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Cost line</td>
+<td><code>ResultMessage</code> reports <code>num_turns</code> and <code>total_cost_usd</code> (<a href="https://github.com/anthropics/claude-agent-sdk-python" rel="noopener noreferrer" target="_blank">GitHub</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Price</td>
+<td>$0 for the SDK; usage at API token rates (<a href="/research/ground-control/prices/">groundcontrol prices</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Sign-in</td>
+<td>Products built on the SDK must use API-key authentication (<a href="https://code.claude.com/docs/en/agent-sdk/overview" rel="noopener noreferrer" target="_blank">Anthropic docs</a>)</td>
+</tr>
+</tbody>
+</table></div><h2 id="want-this-copy-this-skill">Want this? Copy this skill</h2><p>This is a complete agent in two parts: a skill (the know-how) and a Python script of about 50 lines (the agent). It is locked down to three tools (Read, Glob, Write), capped at 12 turns and $1, and it logs every tool call.</p>
+<p>Save the skill as <code>.claude/skills/gsc-digest/SKILL.md</code> inside your project folder:</p>
+<div class="skill-block" data-skill-name="gsc-digest"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>---
+name: gsc-digest
+description: Turns a Google Search Console Queries.csv export into a one-page weekly digest of query clusters and quick wins. Use when the user shares a Search Console export, asks what people search to find the site, or asks for SEO quick wins.
+---
+
+# Search Console weekly digest
+
+## Input
+A Search Console &quot;Queries.csv&quot; export with the columns: Top queries, Clicks, Impressions, CTR, Position.
+
+## Steps
+1. Read the whole file. Ignore rows with fewer than 3 impressions.
+2. Group the queries into 5 to 10 clusters by what the searcher wants (not by shared words alone). Name each cluster in plain words.
+3. For each cluster give: total impressions, total clicks, the best (lowest) average position, and up to 5 example queries.
+4. List &quot;quick wins&quot;: queries with at least 10 impressions and an average position between 5 and 20. Sort by impressions.
+5. List &quot;gaps&quot;: clusters where no query ranks better than position 30.
+
+## Output
+Write the digest as Markdown with these headings, in this order:
+- `## Clusters` (a table: cluster, impressions, clicks, best position, example queries)
+- `## Quick wins` (a table: query, impressions, position)
+- `## Gaps` (bullets)
+- `## Three things to do this week` (three bullets, each naming a page to write or update)
+
+## Rules
+- Use only numbers that are in the file. Do not estimate or round impressions.
+- If the file is not a Queries export, say so and stop.
+- Keep the digest under 400 words, not counting the tables.
+</code></pre></div>
+<p>Then save the agent as <code>digest_claude.py</code> in the same folder:</p>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>&quot;&quot;&quot;Weekly Search Console digest, built with the Claude Agent SDK (Python).
+
+Run:  pip install claude-agent-sdk
+      export ANTHROPIC_API_KEY=...        # your own API key
+      python digest_claude.py Queries.csv
+&quot;&quot;&quot;
+import json
+import sys
+import time
+
+import anyio
+from claude_agent_sdk import (
+    AssistantMessage,
+    ClaudeAgentOptions,
+    HookMatcher,
+    ResultMessage,
+    TextBlock,
+    query,
+)
+
+
+async def log_tool_use(input_data, tool_use_id, context):
+    # Append one line per tool call to run-log.jsonl (the agent's audit trail).
+    with open(&quot;run-log.jsonl&quot;, &quot;a&quot;) as f:
+        f.write(json.dumps({
+            &quot;time&quot;: time.strftime(&quot;%Y-%m-%dT%H:%M:%S&quot;),
+            &quot;tool&quot;: input_data.get(&quot;tool_name&quot;),
+            &quot;input&quot;: input_data.get(&quot;tool_input&quot;),
+        }) + &quot;\n&quot;)
+    return {}
+
+
+async def main(csv_path: str) -&gt; None:
+    options = ClaudeAgentOptions(
+        cwd=&quot;.&quot;,                              # the folder the agent may work in
+        setting_sources=[&quot;project&quot;],          # load .claude/skills from this folder
+        skills=[&quot;gsc-digest&quot;],                # the one skill this agent uses
+        allowed_tools=[&quot;Read&quot;, &quot;Glob&quot;, &quot;Write&quot;],
+        permission_mode=&quot;dontAsk&quot;,            # anything not allowed above is refused
+        max_turns=12,                         # stop runaway loops
+        max_budget_usd=1.00,                  # stop runaway spend
+        hooks={&quot;PostToolUse&quot;: [HookMatcher(hooks=[log_tool_use])]},
+    )
+    prompt = (
+        f&quot;Use the gsc-digest skill on {csv_path}. &quot;
+        &quot;Save the digest to digest.md, then reply with the three things to do this week.&quot;
+    )
+    async for message in query(prompt=prompt, options=options):
+        if isinstance(message, AssistantMessage):
+            for block in message.content:
+                if isinstance(block, TextBlock):
+                    print(block.text)
+        elif isinstance(message, ResultMessage):
+            print(f&quot;\nTurns: {message.num_turns}  Cost: ${message.total_cost_usd}&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    anyio.run(main, sys.argv[1] if len(sys.argv) &gt; 1 else &quot;Queries.csv&quot;)
+</code></pre></div><h2 id="try-it-in-5-minutes">Try it in 5 minutes</h2><ol>
+<li>Run <code>pip install claude-agent-sdk</code>. You need Python 3.10 or later, and the command-line program it relies on comes bundled.</li>
+<li>Set your API key: <code>export ANTHROPIC_API_KEY=...</code>. Products built on the SDK must use an API key, not a claude.ai login.</li>
+<li>Export <strong>Queries.csv</strong> from Search Console (Performance, then Export) into the project folder.</li>
+<li>Run <code>python digest_claude.py Queries.csv</code>.</li>
+<li>No code? The skill alone works in Claude. Paste it, attach Queries.csv and say "Use gsc-digest on this file."</li>
+</ol><h2 id="what-you-should-see">What you should see</h2><p>The model run has not been done yet, so <b>lowob</b> can't show you real output. The script compiles, and its options build without error on claude-agent-sdk 0.2.200. The skill passes the open-format validator. Treat everything below as the pass rule, not as a result.</p>
+<p><b>lowob</b> computed the answer directly from a real three-month <b>lowob</b> Search Console export (1,000 rows) with plain Python on December 20, 2026. So the agent's "Quick wins" table has to match this: 75 queries meet the rule (at least 10 impressions, position 5 to 20), and the top five by impressions are:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Query</th>
+<th>Impressions</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>seobility alternative</td>
+<td>130</td>
+<td>7.44</td>
+</tr>
+<tr>
+<td>better than seobility</td>
+<td>114</td>
+<td>7.1</td>
+</tr>
+<tr>
+<td>what is ai credit overages</td>
+<td>85</td>
+<td>8.96</td>
+</tr>
+<tr>
+<td>zendesk relate 2027</td>
+<td>83</td>
+<td>5.94</td>
+</tr>
+<tr>
+<td>marketing mix modelling</td>
+<td>68</td>
+<td>16.13</td>
+</tr>
+</tbody>
+</table></div>
+<p>When it runs for real, the output to check is the three things to do this week, the first rows of <code>digest.md</code> and the <code>Turns: ... Cost: $...</code> line. <b>lowob</b> will replace this section with the logged run.</p><h2 id="make-it-yours">Make it yours</h2><ol>
+<li><strong><code>allowed_tools</code>:</strong> add <code>"Bash"</code> only if the skill needs to run scripts, and keep <code>dontAsk</code>.</li>
+<li><strong><code>max_turns=12</code> and <code>max_budget_usd=1.00</code>:</strong> these are your brakes.</li>
+<li><strong>The skill's quick-win rule</strong> (at least 10 impressions, position 5 to 20): change the thresholds to suit your site.</li>
+<li><strong>The prompt:</strong> change the output file name, or ask for Slack-ready text.</li>
+<li><strong><code>model=</code>:</strong> add it to <code>ClaudeAgentOptions</code> to pin a model, for example a smaller one for cost.</li>
+</ol><h2 id="when-it-goes-wrong">When it goes wrong</h2><p>The usual failure is a "tool call denied" message. <code>permission_mode="dontAsk"</code> refuses anything not in <code>allowed_tools</code>, such as a <code>Bash</code> call. The one-line fix: check <code>ResultMessage.permission_denials</code>, then either add the tool to <code>allowed_tools</code> or change the skill so it doesn't need it.</p><h2 id="what-youre-building-and-the-five-parts">What you&#x27;re building, and the five parts</h2><p>The agent has five parts: a model, instructions, skills, tools and memory, all running inside a loop. Here is how this one fills them.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>This agent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model</td>
+<td>The default, or pin one with <code>model=</code></td>
+</tr>
+<tr>
+<td>Instructions</td>
+<td>The prompt plus the skill</td>
+</tr>
+<tr>
+<td>Skills</td>
+<td><code>gsc-digest</code></td>
+</tr>
+<tr>
+<td>Tools</td>
+<td>Read, Glob, Write only</td>
+</tr>
+<tr>
+<td>Memory</td>
+<td>None. Add last week's numbers later if you want week-on-week change</td>
+</tr>
+</tbody>
+</table></div>
+<p><figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/agents/build-an-agent-with-the-claude-agent-sdk-2-m.svg"/><img alt="This agent&#x27;s five parts. The five parts of an agent and which ones are used here." decoding="async" height="376" loading="lazy" src="/assets/agents/build-an-agent-with-the-claude-agent-sdk-2.svg" width="1200"/></picture><figcaption>The card for this build. <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Model, used. Default model</li><li>Instructions, used. Prompt + skill</li><li>Skills, used. gsc-digest</li><li>Tools, used. Read, Glob, Write</li><li>Memory, not used</li></ol></details></figure>
+<figure class="lw-visual" id="figure-2"><picture><source media="(max-width: 600px)" srcset="/assets/agents/build-an-agent-with-the-claude-agent-sdk-1-m.svg"/><img alt="The digest agent. Steps: Queries.csv; Skill loads: gsc-digest; Read the file; Cluster + quick wins; Write digest.md; Marketing lead picks actions." decoding="async" height="321" loading="lazy" src="/assets/agents/build-an-agent-with-the-claude-agent-sdk-1.svg" width="1200"/></picture><figcaption>What the 40 lines do. <a href="#figure-2">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Input: Queries.csv</li><li>Agent step: Skill loads: gsc-digest</li><li>Tool call: Read the file</li><li>Agent step: Cluster + quick wins</li><li>Tool call: Write digest.md</li><li>Person approves: Marketing lead picks actions</li></ol></details></figure>
+Picture Quillmoor, a made-up 12-person firm with two people in marketing. Their weekly Search Console digest is this agent. The marketing lead reads the draft and decides the three actions. The agent can't publish anything.</p><h2 id="install-and-authenticate">Install and authenticate</h2><p>Install the package with <code>pip install claude-agent-sdk</code> and export your own API key. That's it. You don't install a separate command-line program, because the Python package ships with one.</p>
+<p>One rule matters if you ever turn this into a product: Anthropic doesn't let third parties offer claude.ai login or its rate limits without approval. Use an API key. On names, "Claude Agent" and "{YourAgentName} Powered by Claude" are allowed, and "Claude Code Agent" is not (<a href="https://code.claude.com/docs/en/agent-sdk/overview" rel="noopener noreferrer" target="_blank">Anthropic docs</a>).</p><h2 id="the-skill-the-know-how">The skill: the know-how</h2><p>A skill is a folder holding a <code>SKILL.md</code> file: a short header with a name and description, then plain-language steps. The agent reads the header at startup and the body only when the task needs it. That keeps the know-how out of your code, so a marketing person can edit the thresholds without touching Python.</p>
+<p>Look at what this skill pins down. It says what the input looks like, numbers the steps, fixes the output headings, and sets rules such as "use only numbers that are in the file". Rules like that are what let you test the result against known answers later.</p><h2 id="the-script-line-by-line">The script, line by line</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part of the script</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cwd="."</code></td>
+<td>The folder the agent works in</td>
+</tr>
+<tr>
+<td><code>setting_sources=["project"]</code></td>
+<td>Loads <code>.claude/skills</code> from this folder</td>
+</tr>
+<tr>
+<td><code>skills=["gsc-digest"]</code></td>
+<td>The one skill this agent may use</td>
+</tr>
+<tr>
+<td><code>allowed_tools=[...]</code></td>
+<td>Pre-approves Read, Glob and Write</td>
+</tr>
+<tr>
+<td><code>permission_mode="dontAsk"</code></td>
+<td>Refuses everything else instead of asking</td>
+</tr>
+<tr>
+<td><code>max_turns=12</code>, <code>max_budget_usd=1.00</code></td>
+<td>Stops loops and runaway spend</td>
+</tr>
+<tr>
+<td><code>hooks={"PostToolUse": ...}</code></td>
+<td>Runs <code>log_tool_use</code> after every tool call</td>
+</tr>
+<tr>
+<td><code>query(prompt=..., options=...)</code></td>
+<td>Runs the agent and streams messages back</td>
+</tr>
+<tr>
+<td><code>ResultMessage</code></td>
+<td>Gives you turns and cost at the end</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="lw-visual" id="figure-3"><picture><source media="(max-width: 600px)" srcset="/assets/agents/build-an-agent-with-the-claude-agent-sdk-3-m.svg"/><img alt="Project folder layout. An architecture map joining the parts left to right." decoding="async" height="803" loading="lazy" src="/assets/agents/build-an-agent-with-the-claude-agent-sdk-3.svg" width="1200"/></picture><figcaption>Where files go. <a href="#figure-3">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Project folder: digest_claude.py; Queries.csv; digest.md; run-log.jsonl</li><li>.claude/skills: gsc-digest/SKILL.md</li><li>Link 1: digest_claude.py to gsc-digest/SKILL.md, setting_sources=project</li></ol></details></figure><h2 id="locking-it-down-allowed-tools-dontask-limits">Locking it down: allowed tools, dontAsk, limits</h2><p>Pair a short tool list with <code>dontAsk</code> and the agent can only do what you named. Without <code>dontAsk</code>, an SDK app starts in <code>default</code> mode, where a call that needs approval is denied unless something approves it. With <code>dontAsk</code>, the refusal is explicit and shows up in <code>permission_denials</code>.</p>
+<p>Listing a tool in <code>allowed_tools</code> approves it but doesn't remove the others, which is why the mode matters. And <code>allowed_tools</code> doesn't constrain <code>bypassPermissions</code> mode at all, so never use that mode for an agent like this one (<a href="https://code.claude.com/docs/en/agent-sdk/permissions" rel="noopener noreferrer" target="_blank">Anthropic permissions docs</a>).</p>
+<figure class="lw-visual" id="figure-4"><picture><source media="(max-width: 600px)" srcset="/assets/agents/build-an-agent-with-the-claude-agent-sdk-4-m.svg"/><img alt="What the agent may do. What runs alone, what needs a person, and what is never done." decoding="async" height="484" loading="lazy" src="/assets/agents/build-an-agent-with-the-claude-agent-sdk-4.svg" width="1200"/></picture><figcaption>The lock-down. <a href="#figure-4">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Runs alone: Read files in the folder: allowed_tools</li><li>Runs alone: Write digest.md: allowed_tools</li><li>Needs a person: Act on the 3 recommendations: Marketing lead</li><li>Never: Run shell commands: dontAsk refuses</li><li>Never: Spend over $1 a run: max_budget_usd</li><li>Rule: Anything not allowed is refused, not asked.</li></ol></details></figure><h2 id="logging-and-cost">Logging and cost</h2><p>The <code>log_tool_use</code> hook writes one line per tool call to <code>run-log.jsonl</code>. A hook is a function your program runs at a fixed point in the loop, not something the model decides. That file is your audit trail: what the agent read, what it wrote, in what order.</p>
+<p>For cost, the <code>ResultMessage</code> at the end of the run carries <code>total_cost_usd</code>. Put the figure from your first real run into a cost calculator. <b>lowob</b> won't print a number until <b>lowob</b> has run it.</p><h2 id="testing-against-known-answers">Testing against known answers</h2><p>Test it the way you'd test a new hire: on a task where you already know the answer. <b>lowob</b> computed the ground truth above. Run the agent on the same export, then check the quick-wins table against it: 75 rows, with the top five in the order shown. If the agent invents a number, the skill's "only numbers in the file" rule failed, and you tighten the skill.</p>
+<figure class="lw-visual" id="figure-5"><picture><source media="(max-width: 600px)" srcset="/assets/agents/build-an-agent-with-the-claude-agent-sdk-5-m.svg"/><img alt="The expected run. A numbered trace of each step the agent takes." decoding="async" height="587" loading="lazy" src="/assets/agents/build-an-agent-with-the-claude-agent-sdk-5.svg" width="1200"/></picture><figcaption>Replace with the logged trace after the test. <a href="#figure-5">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Think: Plan from the skill</li><li>Tool call: Read Queries.csv: 1,000 rows</li><li>Think: Cluster; find 75 quick wins</li><li>Tool call: Write digest.md</li><li>Done: Reply with 3 actions + cost</li></ol></details></figure><h2 id="next-run-it-every-monday">Next: run it every Monday</h2><p>Once the digest is right, stop running it by hand. Where it runs matters: your laptop, a scheduled server or a Cloudflare Worker each suit different jobs. See <a href="/research/agents/where-to-run-an-agent/">where to run an agent</a>. To see the same agent built with OpenAI's SDK, read <a href="/research/agents/build-an-agent-with-the-openai-agents-sdk/">the OpenAI version</a>, and for the wider comparison, <a href="/research/agent-sdks-compared/">agent SDKs compared</a>.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>Run the agent on a small export first (50 rows), then on your full file.</li>
+<li>Check the quick-wins table against your own count before you trust any other part.</li>
+<li>Keep <code>dontAsk</code>, three tools and both limits. Loosen one at a time, only when a denial tells you to.</li>
+<li>Read <code>run-log.jsonl</code> after every early run.</li>
+<li>Pick one person who owns the digest and acts on it. The agent drafts; it never publishes.</li>
+</ol>
+<p>Want this agent running on your own data, tested and scheduled? <a href="/contact/?offer=synapse">Book <b>lowob</b> SYNAPSE</a>. Engagements start from a fixed scope.</p><h2 id="common-questions">Common questions</h2><h3>Python or TypeScript?</h3><p>Both are supported. This guide uses Python 3.10 or later, and the TypeScript package needs Node 18 or later.</p><h3>Can I use my Claude subscription?</h3><p>For a product, no. Use API-key authentication. Anthropic doesn't allow third-party products to use claude.ai login.</p><h3>Does it cost anything?</h3><p>The SDK is free. You pay API token rates for the model's work, and the <code>Cost:</code> line at the end of each run shows what that run cost.</p><h3>Can I call it &quot;Claude Code&quot;?</h3><p>No. "Claude Agent" is allowed, and "Claude Code Agent" is not. Name your agent for what it does.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · <span class="lk"><b>lowob</b> AGENTS</span> · Module 1: Building agents</p><ul><li class="r2-hub"><a href="/research/agents/"><span class="lk"><b>lowob</b> AGENTS</span>: build AI agents one job at a time</a><span>Hub</span></li><li><a href="/research/agents/how-to-write-an-agent-job-description/">How to write an AI agent&#x27;s job description (with a skill that interviews you)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-write-agent-instructions/">How to write agent instructions that hold up</a><span>Building agents</span></li><li><a href="/research/agents/how-to-write-a-skill/">How to write a skill (SKILL.md), with a working &quot;humanize AI drafts&quot; example</a><span>Building agents</span></li><li><a href="/research/agents/how-to-turn-a-prompt-into-a-skill/">How to turn a prompt you already use into a skill</a><span>Building agents</span></li><li><a href="/research/agents/how-to-connect-tools-through-mcp/">How to connect tools through MCP: Drive, Gmail, Slack and a CRM</a><span>Building agents</span></li><li><a href="/research/agents/how-to-build-a-small-mcp-server/">How to build your own small MCP server (in about 20 lines of Python)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-give-an-agent-memory/">How to give an agent memory, and what to make it forget</a><span>Building agents</span></li><li><a href="/research/agents/how-to-give-an-agent-company-knowledge/">How to give an agent your company&#x27;s knowledge (and make it cite its sources)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-set-agent-permissions-and-approvals/">How to set an agent&#x27;s permissions and approval steps</a><span>Building agents</span></li><li><a href="/research/agents/how-to-test-an-agent-with-20-real-tasks/">How to test an agent with 20 real tasks (and a skill that grades them)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-log-trace-and-cost-an-agent/">How to log, trace and cost an agent run</a><span>Building agents</span></li><li><a href="/research/agents/build-an-agent-with-the-openai-agents-sdk/">Build the same agent with the OpenAI Agents SDK</a><span>Building agents</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-build-an-agent-with-the-claude-agent-sdk"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/overview" rel="noopener noreferrer" target="_blank">Claude Agent SDK overview, Anthropic</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/permissions" rel="noopener noreferrer" target="_blank">Agent SDK permissions, Anthropic</a></li>
+<li><a href="https://github.com/anthropics/claude-agent-sdk-python" rel="noopener noreferrer" target="_blank">claude-agent-sdk-python, GitHub</a></li>
+<li><a href="https://pypi.org/project/claude-agent-sdk/" rel="noopener noreferrer" target="_blank">claude-agent-sdk, PyPI</a></li>
+<li><a href="/research/ground-control/prices/" rel="noopener noreferrer" target="_blank">groundcontrol prices, <b>lowob</b></a></li>
+<li><a href="/research/claude-agent-sdk-review/" rel="noopener noreferrer" target="_blank">Claude Agent SDK review, <b>lowob</b></a></li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>Build your first agent with the Claude Agent SDK</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/agents/build-an-agent-with-the-claude-agent-sdk/">https://lowob.com/research/agents/build-an-agent-with-the-claude-agent-sdk/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/claude-agent-sdk-review/">Claude Agent SDK Review: What It Is Good For in Commercial Teams</a></li>
+<li><a href="/synapse/tools/claude-agent-sdk/">Claude Agent SDK Review (2027)</a></li>
+<li><a href="/research/agent-sdks-compared/">Agent SDKs for small teams: what to pick when one developer builds</a></li>
+<li><a href="/synapse/stack/agent-frameworks-sdks-and-standards/">The Best AI Agent Frameworks and SDKs for 2027</a></li>
+<li><a href="/synapse/stack/seo-platforms-and-crawlers/">The Best SEO Tools for 2027</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#want-this-copy-this-skill">Want this? Copy this skill</a></li><li><a href="#try-it-in-5-minutes">Try it in 5 minutes</a></li><li><a href="#what-you-should-see">What you should see</a></li><li><a href="#make-it-yours">Make it yours</a></li><li><a href="#when-it-goes-wrong">When it goes wrong</a></li><li><a href="#what-youre-building-and-the-five-parts">What you&#x27;re building, and the five parts</a></li><li><a href="#install-and-authenticate">Install and authenticate</a></li><li><a href="#the-skill-the-know-how">The skill: the know-how</a></li><li><a href="#the-script-line-by-line">The script, line by line</a></li><li><a href="#locking-it-down-allowed-tools-dontask-limits">Locking it down: allowed tools, dontAsk, limits</a></li><li><a href="#logging-and-cost">Logging and cost</a></li><li><a href="#testing-against-known-answers">Testing against known answers</a></li><li><a href="#next-run-it-every-monday">Next: run it every Monday</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/claude-agent-sdk-review/" style="--next-signal:#39FF14"><div><h2>Claude Agent SDK Review: What It Is Good For in Commercial Teams</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-build-an-agent-with-the-claude-agent-sdk">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

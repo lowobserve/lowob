@@ -119,6 +119,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:seamless-saudi-arabia-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Seamless Saudi Arabia 2027
+LOCATION:Riyadh Front\, Riyadh\, Saudi Arabia
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .terrapinn.com/exhibition/seamless-saudi-arabia/index.stm\nDetails: https:
+ //lowob.com/research/ground-control/events/seamless-saudi-arabia-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-saudi-arabia
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cross-border-summit-2027@lowob.com
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20271103
@@ -276,16 +291,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:singapore-fintech-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271113
 SUMMARY:Singapore FinTech Festival 2027
 LOCATION:Singapore EXPO\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/ev
- ents/singapore-fintech-festival-2027/
-URL:https://lowob.com/research/ground-control/events/singapore-fintech-fest
- ival-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/e
+ vents/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fes
+ tival-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -490,16 +505,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-business-forum-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271119
 SUMMARY:World Business Forum New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wobi
- .us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/wo
- rld-business-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/world-business-forum-n
- ew-york-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wob
+ i.us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/w
+ orld-business-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/world-business-forum-
+ new-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -531,17 +546,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-forum-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Digital Assets Forum New York 2027
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://digi
- talassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-c
- ontrol/events/digital-assets-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-forum-n
- ew-york-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dig
+ italassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-
+ control/events/digital-assets-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-forum-
+ new-york-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -596,6 +611,19 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  ntrol/events/international-cyber-expo-2027/
 URL:https://lowob.com/research/ground-control/events/international-cyber-ex
  po-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271204
+SUMMARY:AWS re:Invent 2027
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://aws
+ .amazon.com/events/reinvent/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/aws-reinvent-2027/
+URL:https://lowob.com/research/ground-control/events/aws-reinvent-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -669,6 +697,21 @@ DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
  mit-8477
 URL:https://www.evanta.com/ciso/southern-california/southern-california-cis
  o-executive-summit-8477
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superreturn-africa-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271203
+SUMMARY:SuperReturn Africa 2027
+LOCATION:The Westin Cape Town\, Cape Town\, South Africa
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/superreturn-africa/\nDetails: https://lowob.com/research/g
+ round-control/events/superreturn-africa-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-africa-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

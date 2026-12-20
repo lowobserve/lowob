@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI stack builder for your company | lowob SYNAPSE</title>
-<meta property="article:modified_time" content="2026-12-14"/>
+<meta property="article:modified_time" content="2026-12-14T12:00:00-08:00"/>
 <meta name="robots" content="index, follow, max-image-preview:large"/>
 <meta name="description" content="Answer ten questions about your company and get a starting AI stack: what to keep, buy, configure or build, the risks to fix first and a 30-day plan."/>
 <link rel="canonical" href="https://lowob.com/synapse/builder/">
@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://lowob.com/synapse/builder/">
 <meta property="og:image" content="https://lowob.com/assets/synapse/builder-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lowob.com/assets/synapse/builder-og.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "lowob SYNAPSE stack builder", "url": "https://lowob.com/synapse/builder/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "A free tool that turns ten answers about a company into a starting AI stack, agent permission table, risk list and 30-day plan.", "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "dateModified": "2026-12-14", "isAccessibleForFree": true, "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "SYNAPSE", "item": "https://lowob.com/synapse/"}, {"@type": "ListItem", "position": 3, "name": "Stack builder", "item": "https://lowob.com/synapse/builder/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is anything I enter sent to lowob?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you fill in the send form and press Send. Building the plan, downloading files and copying the link all happen in the browser."}}, {"@type": "Question", "name": "Are my answers saved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in this browser only, so they survive a reload. Start over clears them. A copied plan link carries the answers, so share it with care."}}, {"@type": "Question", "name": "How is this different from the workbench?", "acceptedAnswer": {"@type": "Answer", "text": "The builder writes a plan from your answers. The lowob SYNAPSE Workbench is where a stack gets edited, priced, given a workflow and turned into a 30-day plan."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "lowob SYNAPSE stack builder", "url": "https://lowob.com/synapse/builder/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "A free tool that turns ten answers about a company into a starting AI stack, agent permission table, risk list and 30-day plan.", "publisher": {"@type": "Organization", "name": "lowob", "url": "https://lowob.com/"}, "dateModified": "2026-12-14T12:00:00-08:00", "isAccessibleForFree": true, "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "SYNAPSE", "item": "https://lowob.com/synapse/"}, {"@type": "ListItem", "position": 3, "name": "Stack builder", "item": "https://lowob.com/synapse/builder/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is anything I enter sent to lowob?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you fill in the send form and press Send. Building the plan, downloading files and copying the link all happen in the browser."}}, {"@type": "Question", "name": "Are my answers saved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in this browser only, so they survive a reload. Start over clears them. A copied plan link carries the answers, so share it with care."}}, {"@type": "Question", "name": "How is this different from the workbench?", "acceptedAnswer": {"@type": "Answer", "text": "The builder writes a plan from your answers. The lowob SYNAPSE Workbench is where a stack gets edited, priced, given a workflow and turned into a 30-day plan."}}]}]}</script>
 <style>
 :root{--bg:#0a0c0a;--panel:#0f130f;--panel2:#141a14;--line:#252c25;--ink:#f4f4f1;--mute:#a7ada6;--dim:#8a938a;--lime:#3dff1f;--lime2:#2bd10f}
 *{box-sizing:border-box}
@@ -142,6 +142,22 @@ a.tl.lp{border-color:#2f6b20}a.tl:hover{border-color:var(--lime)}a.tl small{colo
 @media (max-width:760px){.grid3,.grid2,.fields{grid-template-columns:1fr}td.layer{white-space:normal}}
 @media (max-width:640px){table.stack thead{display:none}table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}table.stack tr{border-top:1px solid var(--line);padding:12px 14px;position:relative}table.stack tr:first-child{border-top:0}table.stack td{border:0;padding:3px 0}table.stack td.layer{font-size:12px;text-transform:uppercase;letter-spacing:.05em}table.stack td:last-child{position:absolute;top:12px;right:14px;width:auto}.whyr{max-width:none}}
 @media print{.send,#quick,#deep,.co{display:none!important}}
+
+/* ux fixes 2026-12-20 */
+#plan,#plan .plan-head,#plan .card,.send,.fields>label{min-width:0;max-width:100%}
+.plan-head h2,.plan-head p,.card h3,.card h4{overflow-wrap:anywhere;max-width:100%}
+.fields input,.fields label{min-width:0;max-width:100%}
+.plan-head .eyebrow{text-transform:none;letter-spacing:0;font-size:15px;color:var(--mute);font-weight:400}
+.qerr{color:#ffb4a8;font-size:15px;margin:14px 0 0;flex:1 1 100%}
+.qerr[hidden]{display:none}
+.opts span{padding:11px 14px;min-height:44px}
+.co input{min-height:44px}
+#quick:empty{min-height:1630px}
+@media(max-width:1000px){#quick:empty{min-height:1855px}}
+@media(max-width:640px){#quick:empty{min-height:1910px}}
+@media(max-width:520px){#quick:empty{min-height:2385px}}
+@media(max-width:420px){#quick:empty{min-height:2830px}}
+@media(max-width:370px){#quick:empty{min-height:3160px}}
 </style>
 <link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
 <link rel="stylesheet" href="/assets/synapse-menu.css?v=1"/><link rel="stylesheet" href="/assets/dec2-shared-shell.css"/>
@@ -158,7 +174,7 @@ a.tl.lp{border-color:#2f6b20}a.tl:hover{border-color:var(--lime)}a.tl small{colo
     <h1>Build your company's AI stack</h1>
     <p class="lede">Ten quick questions, about two minutes. You get a starting stack by layer, what to keep, buy, configure or build, what agents may do on their own, the risks to fix first and a 30-day plan, with starter files to take away.</p>
     <p class="note">Want it sharper? Go deeper for nine more sections, then send the plan to <b>lowob</b> for a closer look. Nothing you enter leaves this page unless you press Send. Browse every tool in the <a href="/synapse/stack/">2027 stack directory</a> or read the <a href="/synapse/tools/"><b>lowob</b> tool reviews</a>, each also listed in the <a href="/research/ground-control/directory/#gc-synapse-tools">groundcontrol directory</a>. Setting up AI for your own life instead? <a href="/cortex/stack/?source=synapse-builder">Go to <b>lowob</b> CORTEX →</a></p>
-    <div class="co"><label for="company">Company name <small>optional, used only on your plan</small></label><input id="company" type="text" autocomplete="organization" placeholder="Your company"></div>
+    <div class="co"><label for="company">Company name <small>optional, used only on your plan</small></label><input id="company" type="text" maxlength="80" autocomplete="organization" placeholder="Your company"></div>
     <form id="quick" autocomplete="off"></form>
     <div id="deep" hidden>
       <h2 style="font-size:28px;margin:34px 0 6px;letter-spacing:-.02em">Go deeper</h2>
@@ -329,18 +345,18 @@ function bind(root) {
    root.querySelectorAll(`[name="${qid}"]`).forEach(x => { x.checked = cur.includes(x.value); });
    if (q.ordered) root.querySelector(`[data-q="${qid}"]`).outerHTML = qHTML(q, cur);
   } else A[qid] = inp.value;
-  save(); updateProg();
+  save(); updateProg(); document.querySelectorAll(".qerr").forEach(x => { x.hidden = true; });
  });
 }
 function renderQuick() {
  $("#quick").innerHTML = QUICK.map(q => qHTML(q, A[q.id])).join("") +
-  `<div class="actions"><button class="btn primary" type="submit">Build my stack →</button><button class="btn" type="button" id="goDeep">Go deeper first</button><button class="btn ghost" type="button" id="reset">Start over</button></div>`;
+  `<p class="qerr" role="alert" hidden></p><div class="actions"><button class="btn primary" type="submit">Build my stack →</button><button class="btn" type="button" id="goDeep">Go deeper first</button><button class="btn ghost" type="button" id="reset">Start over</button></div>`;
 }
 let cur = 0;
 function renderDeep() {
  $("#steps").innerHTML = STEPS.map((s, i) => `<button type="button" data-step="${i}" class="${i === cur ? "on" : ""} ${s.qs.some(q => A[q.id] && (A[q.id].length || typeof A[q.id] === "string")) ? "done" : ""}">${esc(s.t)}</button>`).join("");
  $("#form").innerHTML = STEPS.map((s, i) => `<section class="step${i === cur ? " on" : ""}"><h2>${esc(s.t)}</h2><p class="why">${esc(s.why)}</p>${s.qs.map(q => qHTML(q, A[q.id])).join("")}
-  <div class="actions">${i > 0 ? `<button class="btn" type="button" data-go="${i - 1}">← Back</button>` : ""}${i < STEPS.length - 1 ? `<button class="btn" type="button" data-go="${i + 1}">Next: ${esc(STEPS[i + 1].t)} →</button>` : ""}<button class="btn primary" type="button" data-build>Build my stack →</button></div></section>`).join("");
+  <div class="actions">${i > 0 ? `<button class="btn" type="button" data-go="${i - 1}">← Back</button>` : ""}${i < STEPS.length - 1 ? `<button class="btn" type="button" data-go="${i + 1}">Next: ${esc(STEPS[i + 1].t)} →</button>` : ""}<button class="btn primary" type="button" data-build>Build my stack →</button></div><p class="qerr" role="alert" hidden></p></section>`).join("");
  updateProg();
 }
 function updateProg() {
@@ -496,8 +512,8 @@ function render() {
  const tr = rows.map(r => `<tr><td class="layer">${r.layer}</td><td><div class="need">${esc(r.need)}</div><div class="whyr">${esc(r.why)}</div></td><td><div class="picks">${r.tools.length ? r.tools.map(t => `<a class="tl${t.p ? " lp" : ""}" href="${t.url}"${t.rev ? "" : ' target="_blank" rel="noopener nofollow"'} title="${esc(t.n || "")}">${esc(t.name)}${t.rev ? ' <small>review</small>' : ""}</a>`).join("") : `<span class="dim">${r.box === "Keep" ? "What you have" : "Yours to write"}</span>`}</div></td><td><span class="box ${r.box}">${r.box}</span></td></tr>`).join("");
  $("#plan").classList.add("on");
  $("#plan").innerHTML = `
- <div class="plan-head"><p class="eyebrow">Your starting stack${deepN ? "" : " · from ten answers"}</p><h2>${who}: start with ${esc(start.label[0].toLowerCase() + start.label.slice(1))}.</h2>
- <p>${L.size[A.size] || ""} people · ${esc(L.sector[A.sector] || "")} · ${rows.filter(r => r.box === "Keep").length} to keep, ${rows.filter(r => r.box === "Buy" || r.box === "Configure").length} to buy or configure, ${rows.filter(r => r.box === "Build").length} to build. ${deepN ? `Sharpened by ${deepN} deeper answers.` : `<a href="#deep" id="toDeep">Go deeper</a> for a sharper plan.`}</p></div>
+ <div class="plan-head"><p class="eyebrow">Your starting stack${deepN ? "" : quickCount() >= 10 ? " · from ten answers" : ` · from ${quickCount()} of 10 answers, the rest assumed`}</p><h2>${who}: start with ${esc(start.label[0].toLowerCase() + start.label.slice(1))}.</h2>
+ <p>${[L.size[A.size] ? L.size[A.size] + " people" : "", esc(L.sector[A.sector] || "")].filter(Boolean).join(" · ")}${L.size[A.size] || L.sector[A.sector] ? " · " : ""}${rows.filter(r => r.box === "Keep").length} to keep, ${rows.filter(r => r.box === "Buy" || r.box === "Configure").length} to buy or configure, ${rows.filter(r => r.box === "Build").length} to build. ${deepN ? `Sharpened by ${deepN} deeper answers.` : `<a href="#deep" id="toDeep">Go deeper</a> for a sharper plan.`}</p></div>
  ${R.length ? `<div class="block"><h3>Fix these first</h3><div class="risks">${R.map(([h, p]) => `<div class="card"><h4>${esc(h)}</h4><p>${esc(p)}</p></div>`).join("")}</div></div>` : ""}
  <div class="block"><h3>Where to start</h3><div class="card"><h4>${esc(start.label)}</h4><p>${esc(start.why)}</p><ol>${start.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol></div></div>
  <div class="block"><h3>Stage 1 stack</h3><div class="tablewrap"><table class="stack"><thead><tr><th>Layer</th><th>Need</th><th>Picks</th><th>Default</th></tr></thead><tbody>${tr}</tbody></table></div>
@@ -557,7 +573,14 @@ function openDeep() { $("#deep").hidden = false; renderDeep(); $("#deep").scroll
 /* ---------- wire up ---------- */
 renderQuick(); bind($("#quick")); bind($("#form"));
 const co = $("#company"); co.value = A.company || ""; co.oninput = () => { A.company = co.value.trim(); save(); };
-$("#quick").addEventListener("submit", e => { e.preventDefault(); render(); });
+const answered = q => A[q.id] && (Array.isArray(A[q.id]) ? A[q.id].length : true);
+const quickCount = () => QUICK.filter(answered).length;
+function tryBuild() {
+ const errs = document.querySelectorAll(".qerr");
+ if (!quickCount()) { errs.forEach(x => { x.textContent = "Answer at least one question above to build your stack. Skip any you are unsure about."; x.hidden = false; }); return; }
+ errs.forEach(x => { x.hidden = true; }); render();
+}
+$("#quick").addEventListener("submit", e => { e.preventDefault(); tryBuild(); });
 $("#quick").addEventListener("click", e => {
  if (e.target.id === "goDeep") openDeep();
  if (e.target.id === "reset") { A = {}; save(); try { history.replaceState(null, "", location.pathname + location.search); } catch (err) {} co.value = ""; renderQuick(); $("#deep").hidden = true; $("#plan").innerHTML = ""; $("#plan").classList.remove("on"); toast("Cleared"); }
@@ -565,7 +588,7 @@ $("#quick").addEventListener("click", e => {
 $("#steps").addEventListener("click", e => { const b = e.target.closest("[data-step]"); if (!b) return; cur = +b.dataset.step; renderDeep(); });
 $("#form").addEventListener("click", e => {
  const g = e.target.closest("[data-go]"); if (g) { cur = +g.dataset.go; renderDeep(); $("#deep").scrollIntoView(SB()); }
- if (e.target.closest("[data-build]")) render();
+ if (e.target.closest("[data-build]")) tryBuild();
 });
 if (fromLink) { save(); try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} if (Object.keys(A).length) { render(); toast("Opened with the answers from the link"); } }
 else if (Object.keys(A).length > 1) toast("Your answers from last time are filled in");

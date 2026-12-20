@@ -17,7 +17,7 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 
 ## Coming up
 
-- [All 192 events](https://lowob.com/research/ground-control/calendar/)
+- [All 195 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 11 ICR Conference 2027 Orlando, FL](https://lowob.com/research/ground-control/events/icr-conference-2027/)
 - [Jan 14 ACG OC 24th Annual Private Equity Marketplace 2027 Dana Point, CA](https://www.acg.org/node/161288)
 - [Jan 18 The Hub Davos 2027 Davos](https://lowob.com/research/ground-control/events/the-hub-davos-2027/)
@@ -81,7 +81,7 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 
 ## Tools
 
-- [All 978](https://lowob.com/research/ground-control/tools/)
+- [All 1,031](https://lowob.com/research/ground-control/tools/)
 - [11x AI SDRs and sales agents](https://lowob.com/synapse/tools/11x/)
 - [Apollo Prospect data and enrichment](https://lowob.com/synapse/tools/apollo/)
 - [Artisan AI SDRs and sales agents](https://lowob.com/synapse/tools/artisan/)
@@ -91,7 +91,7 @@ Most buyers have a shortlist before they talk to sales. How to be on it.
 
 ## Which tool fits the job?
 
-lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
+**lowob** MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
 - [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
 - [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
@@ -124,9 +124,9 @@ lowob MATCH compares reviewed tools on price, limits and fit for your team, and 
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

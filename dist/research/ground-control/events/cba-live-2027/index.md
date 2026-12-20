@@ -6,9 +6,9 @@ end: "2027-03-17"
 city: "Orlando, FL"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.cbalive.info/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/cba-live-2027/"
 ---
@@ -25,11 +25,11 @@ CBA LIVE 2027 runs March 15 to 17, 2027 in Orlando, FL, United States.
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Consumer Bankers Association (CBA)
 - **Format:** Conference
-- **Ticket price:** Not published (Source: [cbalive.info](https://www.cbalive.info/), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [cbalive.info](https://www.cbalive.info/), checked December 20, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (retail banking, consumer lending, deposits)
 - **Official site:** [cbalive.info](https://www.cbalive.info/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.cbalive.info/).
+Last checked December 20, 2026. Source: [organizer page](https://www.cbalive.info/).
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Leaders from across retail banking, with 80+ hours of general sessions and forum
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; the venue is not published.
+The dates are confirmed on the organizer's own page; the venue is not published.
 
 - March 15 to 17, 2027: CBA LIVE 2027
 - Early-bird deadline: Not published
@@ -53,7 +53,7 @@ Sponsorship and exhibiting are open to CBA members only. Prices are not publishe
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: cba-live-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/cba-live-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: cba-live-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/cba-live-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

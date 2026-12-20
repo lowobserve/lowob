@@ -6,9 +6,9 @@ end: "2027-02-18"
 city: "New York"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://summit.ondo.finance/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/ondo-summit-2027/"
 ---
@@ -25,11 +25,11 @@ Ondo Summit 2027 takes place on February 18, 2027 in New York, United States.
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Ondo Finance
 - **Format:** One-day summit, application only
-- **Ticket price:** Not published. Attendance is by application. (Source: [summit.ondo.finance](https://summit.ondo.finance/), checked December 14, 2026)
+- **Ticket price:** Not published. Attendance is by application. (Source: [summit.ondo.finance](https://summit.ondo.finance/), checked December 20, 2026)
 - **Market:** [Web3](https://lowob.com/research/ground-control/events/sector/web3/), [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (tokenized securities, real-world assets)
 - **Official site:** [summit.ondo.finance](https://summit.ondo.finance/)
 
-Last checked December 14, 2026. Source: [organizer page](https://summit.ondo.finance/).
+Last checked December 20, 2026. Source: [organizer page](https://summit.ondo.finance/).
 
 ## Who goes
 
@@ -39,7 +39,7 @@ The organizer cites 200+ institutional and crypto leaders for a one-day program 
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; the venue is not published.
+The dates are confirmed on the organizer's own page; the venue is not published.
 
 - February 18, 2027: Ondo Summit 2027
 - Application deadline: Not published
@@ -52,7 +52,7 @@ Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ondo-summit-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/ondo-summit-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ondo-summit-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/ondo-summit-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

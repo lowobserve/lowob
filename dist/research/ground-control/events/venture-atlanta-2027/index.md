@@ -6,7 +6,7 @@ end: "2027-10-14"
 city: "Atlanta, GA"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.ventureatlanta.org/"
 confidence: "announced"
 sponsored: false
@@ -25,11 +25,11 @@ Venture Atlanta 2027 runs October 13 to 14, 2027 in Atlanta, GA, United States. 
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Venture Atlanta
 - **Format:** Conference
-- **Ticket price:** Not published (Source: [ventureatlanta.org](https://www.ventureatlanta.org/), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [ventureatlanta.org](https://www.ventureatlanta.org/), checked December 20, 2026)
 - **Market:** [Funding](https://lowob.com/research/ground-control/events/sector/funding/) (Southeast startups, venture capital, pitch showcase)
 - **Official site:** [ventureatlanta.org](https://www.ventureatlanta.org/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.ventureatlanta.org/)
+Last checked December 20, 2026. Source: [organizer page](https://www.ventureatlanta.org/)
 
 ## Who goes
 
@@ -49,7 +49,7 @@ The site has a sponsor package page; prices are not published on the page read. 
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: venture-atlanta-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/venture-atlanta-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: venture-atlanta-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/venture-atlanta-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

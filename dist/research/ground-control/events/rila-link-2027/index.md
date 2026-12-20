@@ -6,9 +6,9 @@ end: "2027-02-24"
 city: "Orlando, FL"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.rila.org/conferences/retail-supply-chain-conference"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/rila-link-2027/"
 ---
@@ -25,11 +25,11 @@ RILA LINK 2027: The Retail Supply Chain Conference runs February 21 to 24, 2027 
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Retail Industry Leaders Association (RILA)
 - **Format:** Conference and expo
-- **Ticket price:** Not published (Source: [rila.org](https://www.rila.org/conferences/retail-supply-chain-conference), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [rila.org](https://www.rila.org/conferences/retail-supply-chain-conference), checked December 20, 2026)
 - **Market:** [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (retail supply chain, logistics)
 - **Official site:** [rila.org](https://www.rila.org/conferences/retail-supply-chain-conference)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.rila.org/conferences/retail-supply-chain-conference).
+Last checked December 20, 2026. Source: [organizer page](https://www.rila.org/conferences/retail-supply-chain-conference).
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Supply chain executives from large retailers, with suppliers and logistics provi
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; some details are still pending.
+The dates are confirmed on the organizer's own page; some details are still pending.
 
 - February 21 to 24, 2027: conference and expo
 - Venue: Not published on the main conference page
@@ -51,7 +51,7 @@ The organizer sells exhibit space, sponsorships, a Startup Innovation Station an
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: rila-link-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/rila-link-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: rila-link-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/rila-link-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

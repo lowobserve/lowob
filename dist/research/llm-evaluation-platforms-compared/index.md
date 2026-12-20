@@ -1,106 +1,165 @@
-# LLM Evaluation Platforms Compared for 2027: Braintrust, LangSmith, Langfuse, Arize and Opik
+# LLM evaluation platform pricing compared (2027)
 
 Source: https://lowob.com/research/llm-evaluation-platforms-compared/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-09 · Updated: 2026-12-09
+Publisher: lowob (https://lowob.com/)
+Author: lowob SYNAPSE
+Published: 2026-12-09
+Updated: 2026-12-20
+Function: Strategy
 
-> Summary: Five LLM evaluation platforms compared on datasets, LLM-as-a-judge, scoring live traffic and price per score, from $0.08 to $2.50 per 1,000, plus judge costs.
+> Summary: Braintrust, Langfuse, Logfire, LangSmith and Arize priced on one workload of 100,000 traces and 300,000 scores a month. Rates checked December 2026.
 
-**The platform fee for a score runs from $0.08 per 1,000 on Langfuse to $2.50 per 1,000 on Braintrust Starter**, and the judge model's own tokens usually cost more than either. All five platforms here support datasets, LLM-as-a-judge scoring and scoring of live traffic; they differ on how scores are billed and whether you can self-host.
+<section id="answer">
 
-**IN SHORT:** Braintrust prices scores openly, Langfuse counts a score as one cheap unit, LangSmith bills traces plus a separate managed-evaluator meter, and Arize and Opik bill spans without saying whether scores add to them. Price the judge model separately, because it is usually the larger line.
+**LLM evaluation platforms bill on different units (Braintrust per score, Langfuse per unit, Logfire per record, LangSmith per trace), so the same 100,000-trace workload costs anywhere from about $49 to about $624 a month on published rates. Two of the five platforms **lowob** priced don't publish the overage rate that matters at this volume, so **lowob** can't compute them. Pick on the billable unit first, then retention, then seats.**
 
-**What this means for 2027:** Evals are moving from test sets into production traffic. Budget for three lines: the platform's fee per score, the judge model's tokens, and the people who label the cases that keep the judge honest.
+</section>
+
+**IN SHORT:** The monthly fee is not the price. Each platform counts something different (scores, units, records, traces or spans), and the count decides your bill. **lowob** priced one workload on all five, said where **lowob** had to assume, and said where the number isn't published.
 
 ## Key facts
 
-| Platform | Datasets | LLM-as-a-judge | Scores live traffic | Human review | How scores are billed | Open source |
-| --- | --- | --- | --- | --- | --- | --- |
-| Braintrust | Unlimited on all plans | Yes, plus autoevals and code scorers | Online scoring rules with a sampling % | Human review scores | 10k scores free, then $2.50 per 1,000; Pro 50k, then $1.50 | No public edition listed |
-| LangSmith | Dataset collection; offline evals | Yes | Online evaluators with sampling and filters | Annotation queues | Traces and seats; Tuned Evaluator 0.015 LSU ($0.015) per run | No (SDK MIT) |
-| Langfuse | Datasets | Yes, run on Langfuse Cloud | Rule filters and sampling | Yes | A score is one unit: $8 per 100k, falling to $6 | Core MIT |
-| Arize AX | Datasets and experiments | LLM judge, code, another agent or your own endpoint | Online evals with cadence and sampling | Annotations as ground truth | Not stated on the pricing doc | Phoenix: Elastic License 2.0 |
-| Comet Opik | Evaluation datasets and experiments | 30+ built-in LLM-judge and heuristic metrics | Online evaluation rules | Annotation queues, all plans | Pro $19: 100k spans, $5 per 100k after | Apache 2.0 |
+| Fact | Detail |
+|---|---|
+| Braintrust Starter | $0; 10 credits (+$1 per credit), 1 GB processed data (+$4 per GB), 10,000 scores (then $2.50 per 1,000), 14-day retention, unlimited users ([Braintrust](https://www.braintrust.dev/pricing)) |
+| Braintrust Pro | $249 a month; 100 credits (+$1), 5 GB (+$3 per GB), 50,000 scores (+$1.50 per 1,000), 30-day retention ([Braintrust](https://www.braintrust.dev/pricing)) |
+| Braintrust credit | The page doesn't explain what a credit buys. Not confirmed as of December 20, 2026 ([Braintrust](https://www.braintrust.dev/pricing)) |
+| Pydantic Logfire Team | $49 a month; 10 million records included, then $2 per million up to a spending cap; 5 seats; 30-day retention ([Pydantic](https://pydantic.dev/pricing)) |
+| Logfire Personal and Growth | Personal: free, 10 million records, hard-capped, 30-day retention. Growth: $249 a month, unlimited seats, up to 90-day retention ([Pydantic](https://pydantic.dev/pricing)) |
+| Langfuse | Hobby free (50,000 units, 30-day access); Core $29 a month (100,000 units, $8 per 100,000 extra, 90 days); Pro $199 a month; Enterprise $2,499 a month; Teams add-on $300 a month ([Langfuse](https://langfuse.com/pricing)) |
+| Langfuse "unit" | The definition wasn't on the part of the pricing page **lowob** read: not confirmed ([Langfuse](https://langfuse.com/pricing)) |
+| LangSmith | Developer $0 per seat, 5,000 base traces; Plus $39 per seat a month, 10,000 base traces; base traces kept 14 days, extended 180 days; overage rate not stated ([LangChain](https://www.langchain.com/pricing)) |
+| Arize AX | Free $0: 25,000 spans, 1 GB, 15-day retention; AX Pro $50 a month: 50,000 spans, 10 GB, 30-day retention; overage not stated ([Arize](https://arize.com/pricing/)) |
+| Logfire session replay | Early access; $4 per 1,000 units from January 1, 2027 ([Pydantic](https://pydantic.dev/pricing)) |
 
-Checked December 9, 2026 on each vendor's pricing page and docs (sources below). We didn't run the same eval suite through each tool.
+## What are you actually paying for in an LLM evaluation platform?
 
-## What does an evaluation platform actually do?
+You pay for storing traces and running scorers over them, and each vendor meters a different piece. A trace is one recorded run of your app. A score is one automated check on that run, such as "did the answer cite a source?". Braintrust bills scores. LangSmith bills traces. Logfire bills records, which are the spans it logs. Langfuse bills units, and Arize bills spans.
 
-It runs scorers over outputs and keeps the results. Offline, it scores a fixed dataset so you can compare a prompt or model change before release. Online, it scores a sample of live traces. All five platforms here do both, and all support model-graded scoring, where one model grades another against a rubric (see [LLM-as-a-judge explained](https://lowob.com/research/llm-as-a-judge-explained/)). The differences are in billing, hosting and how much of the judge you manage yourself.
+That's why a headline like "Pro is $249" tells you little. The base fee buys an allowance, and your workload either fits it or doesn't.
 
-## How are scores billed?
+## What does each platform's free plan include?
 
-Three ways. Braintrust bills scores directly, and its page defines a score as an output from "LLM-as-a-judge, autoevals, or custom code scorers." Langfuse counts each score as one billing unit, the same as a span. LangSmith bills traces and seats, plus a separate meter for its managed Tuned Evaluators (public beta, US, Plus and Cloud Enterprise). Arize and Opik bill spans and data, and neither pricing page says whether eval results add to that count.
+Every platform here has a free way in, and they differ in what stops you.
 
-None of these fees include the judge model's own tokens. Langfuse's docs estimate "$0.01-0.10 per assessment" for a typical evaluation. At Claude Sonnet 5.5 list prices ($2 per million input tokens, $10 per million output), a 2,000-token prompt with a 200-token verdict costs $0.006 per call, which is $6 per 1,000: more than any platform fee except LangSmith's managed evaluator. Our [judge cost and validation guide](https://lowob.com/research/llm-as-a-judge-cost-and-validation/) works through the model side.
+| Platform | Free plan | What happens at the limit |
+|---|---|---|
+| Braintrust Starter | 10,000 scores, 1 GB, 14-day retention | Overage rates apply ($2.50 per 1,000 scores) |
+| Logfire Personal | 10 million records a month, 3 projects, 30-day retention | Hard cap: ingestion pauses, no overage |
+| Langfuse Hobby | 50,000 units, 30-day access | Paid plan needed; unit definition not confirmed |
+| LangSmith Developer | 5,000 base traces, 1 seat | Pay-as-you-go thereafter; rate not stated |
+| Arize AX Free | 25,000 spans, 1 GB, 15-day retention | Upgrade to Pro; overage not stated |
 
-## What does scoring cost on a real workload?
+If you need to stay at $0 without surprises, Logfire's hard cap is the one design here that can't bill you by accident. That's a design fact from its pricing page, not a quality ranking.
 
-Take the agent from the [cost benchmark](https://lowob.com/research/llm-observability-cost-benchmark/) at 600,000 runs a month, with one judge score per scored run.
+## What does each paid plan cost?
 
-| Line | 10% of runs scored (60,000) | Every run scored (600,000) |
-| --- | --- | --- |
-| Braintrust Pro score fee (50k included) | $15 | $825 |
-| Langfuse score units at $8 per 100k | $4.80 | $48 |
-| LangSmith Tuned Evaluator at $0.015 per run | $900 | $9,000 |
-| Judge model, Sonnet 5.5, 2,000 in / 200 out tokens | $360 | $3,600 |
+Prices read December 19 and 20, 2026.
 
-Token counts are our assumption; your rubric and trace length set the real figure. The Langfuse line assumes you are already past the 100,000 units included in Pro, which the tracing alone does at this volume.
+| Platform | Paid plan | Price | Included | Overage |
+|---|---|---|---|---|
+| Braintrust Pro | Pro | $249 a month | 50,000 scores, 5 GB, 100 credits | $1.50 per 1,000 scores; $3 per GB; $1 per credit |
+| Langfuse Core | Core | $29 a month | 100,000 units, 90 days | $8 per 100,000 units |
+| Logfire Team | Team | $49 a month | 10 million records, 5 seats | $2 per million, up to a spending cap |
+| LangSmith Plus | Plus | $39 per seat a month | 10,000 base traces | Not stated |
+| Arize AX Pro | AX Pro | $50 a month | 50,000 spans, 10 GB | Not stated |
 
-## Which platform fits which team?
+## What does 100,000 traces and 300,000 scores cost on each?
 
-* **Braintrust** if evals are the main job and you want scores priced openly, with experiments and datasets unlimited on every plan.
-* **Langfuse** if you need to self-host or want scoring to cost about the same as tracing.
-* **LangSmith** if you build on LangChain or LangGraph and want filters on which runs get judged (for example, runs with negative user feedback).
-* **Arize AX** if you want one evaluator reused across online monitoring, batch runs and dataset experiments.
-* **Comet Opik** if you want an Apache-licensed option with a cheap hosted tier and 60 days of span retention.
+The same monthly workload runs from about $49 to about $624 on the platforms where **lowob** can compute it. The assumption: 100,000 traces a month, 3 automated scorers per trace (300,000 scores), no judge-model cost, no retention upgrade. This is **lowob**'s arithmetic from the published rates, not a quote from any vendor.
+
+| Platform | Calculation | Monthly cost |
+|---|---|---|
+| Braintrust Pro | $249 + (300,000 - 50,000) x $1.50 per 1,000 = $249 + $375 | $624, before data and credit overage (data volume unknown) |
+| Langfuse Core | If each trace and each score is one unit: 400,000 units; 300,000 over the 100,000 included = 3 x $8 = $24; plus $29 | $53, a lower bound, and only if that unit definition is right |
+| Logfire Team | About 4 records per trace (1 app span + 3 scorer spans) = 400,000 records, under the 10 million included | $49, if evals are logged as spans (not confirmed) |
+| LangSmith Plus | 100,000 traces exceeds the 10,000 base; overage not published | Cannot compute |
+| Arize AX Pro | 100,000 traces exceeds the 50,000 spans; overage not published | Cannot compute |
+
+
+Read the spread, not the winner. Roughly an order of magnitude separates $49 and $624, and the gap comes from the billable unit, not from quality. **lowob**'s Langfuse and Logfire figures rest on assumptions **lowob** couldn't confirm, so treat them as floors.
+
+## Which vendors do not publish overage rates?
+
+LangSmith and Arize AX. LangSmith's page says "pay-as-you-go thereafter" without a rate, and Arize's page gives allowances for Free and Pro with no overage price. If your volume is above the base allowance, you can't price either from the public page. Ask for the rate in writing before you commit.
+
+Braintrust and Langfuse print overage rates. Logfire prints one too ($2 per million records), with a spending cap. Braintrust also doesn't explain what a "credit" buys, so even its printed $1 per credit is hard to model.
+
+## What costs are missing from every price page?
+
+Four things sit outside the numbers above.
+
+- **The judge model.** If an LLM grades your outputs, you pay the model vendor for those calls. None of these pages includes that cost, and **lowob** hasn't priced it here because that needs a dated price list from the model vendor.
+- **Retention.** Braintrust charges $0.50 per GB a month for extra retention on Pro. LangSmith's extended traces are kept 180 days against 14 for base traces, with the upgrade fee not stated.
+- **Seats.** LangSmith charges per seat. Logfire Team includes 5 seats, then $25 per extra seat up to 12.
+- **Data volume.** Braintrust bills processed data per GB, and **lowob** had no volume to model.
+
+## How does retention change the bill?
+
+Retention is where the cheap plan stops being cheap. Braintrust Starter keeps data 14 days and Pro 30. Logfire Team keeps 30 days, Growth up to 90. Langfuse Core keeps 90 days and Pro keeps 3 years. If you must show an auditor last quarter's evals, the retention column picks your plan before the price does.
+
+## Which should you pick by team size?
+
+**lowob** hasn't tested these platforms against each other, so this is a decision rule, not a ranking.
+
+- **Solo or tiny team, light volume:** start on a free plan and watch the limit. Logfire Personal won't bill you past its cap.
+- **A small team scoring heavily:** compare Braintrust (scores) with Langfuse (units) on your own score count first, because they meter the same work very differently.
+- **A larger team:** ask LangSmith and Arize for overage rates in writing. The public pages can't answer the question.
 
 ## What we'd do
 
-Start offline: build a dataset from 100 or so real cases and score it on two platforms' free tiers. Then turn on online scoring at 1 to 10% of traffic, the range Braintrust recommends for high-volume apps, and price the judge tokens before raising it. For tracing costs alongside scoring, see the [top LLM observability platforms](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/) and [OpenAI Evals alternatives](https://lowob.com/research/openai-evals-alternatives/).
-
-Want help choosing? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&topic=eval-platforms&source=llm-evaluation-platforms-compared)
+1. Count your own monthly traces, scorers per trace and retention need.
+2. Convert that to each vendor's unit using the table above.
+3. Email LangSmith and Arize for overage rates, and Langfuse for its unit definition.
+4. Add the judge-model bill from your model vendor's current price page.
+5. Re-check on the first of each month. Logfire's session-replay price starts January 1, 2027.
 
 ## Common questions
 
-### What is the cheapest LLM evaluation platform per score?
+### How much does Braintrust cost?
 
-Of the published rates, Langfuse is lowest: each score is one billing unit at $8 per 100,000 (about $0.08 per 1,000), falling to $6 per 100,000 above 50 million units. Braintrust charges $2.50 per 1,000 on Starter and $1.50 on Pro beyond the included scores.
+Starter is $0 and Pro is $249 a month. Pro includes 50,000 scores, then charges $1.50 per 1,000. What a credit buys isn't explained on the page.
 
-### Do eval platforms include the cost of the judge model?
+### Is Logfire cheaper than Braintrust?
 
-Not in the published per-score fees. The judge model's tokens are a separate cost; Langfuse estimates a typical evaluation at $0.01 to $0.10.
+On **lowob**'s 100,000-trace example, $49 against $624. That assumes evals are logged as spans, which hasn't been confirmed, and the two platforms measure different things.
 
-### Which LLM evaluation platforms are open source?
+### What is a "unit" in Langfuse?
 
-Langfuse's core is MIT-licensed, Comet Opik is Apache 2.0, and Arize Phoenix is under the Elastic License 2.0. LangSmith's SDK is MIT but the platform is proprietary.
+Langfuse's pricing page **lowob** read doesn't define it, so that can't be said. The $53 figure assumes one unit per trace and per score and is a lower bound.
 
-### Can you score production traffic with these tools?
+### Is there a free LLM evaluation platform?
 
-Yes. All five support online scoring of live traces, with a sampling rate so you only judge a share of traffic.
+Yes, all five have a free plan, from Braintrust Starter to Logfire Personal. Their limits differ, so read the table above.
+
+### Do I pay for the judge model separately?
+
+Yes. If an LLM grades your outputs, the model vendor bills those calls and none of the platform price pages includes them.
 
 ## Sources
 
-* [Braintrust: pricing](https://www.braintrust.dev/pricing)
-* [Braintrust docs: online scoring](https://docs.braintrust.dev/evaluate/score-online)
-* [LangSmith: pricing (Tuned Evaluators, LSUs)](https://www.langchain.com/pricing)
-* [LangSmith docs: online LLM-as-a-judge evaluators](https://docs.langchain.com/langsmith/online-evaluations-llm-as-judge)
-* [Langfuse: pricing](https://langfuse.com/pricing)
-* [Langfuse: self-hosted pricing](https://langfuse.com/pricing-self-host)
-* [Langfuse docs: LLM-as-a-judge](https://langfuse.com/docs/evaluation/evaluation-methods/llm-as-a-judge)
-* [Arize AX docs: what are evals](https://arize.com/docs/ax/evaluate/what-are-evals)
-* [Arize AX docs: online vs offline evaluators](https://arize.com/docs/ax/concepts/evaluators/online-vs-offline)
-* [Arize AX: pricing and usage](https://arize.com/docs/ax/get-started/pricing-and-usage)
-* [Arize Phoenix: license](https://github.com/Arize-ai/phoenix/blob/main/LICENSE)
-* [Comet Opik: pricing](https://www.comet.com/site/pricing/)
-* [Comet Opik docs](https://www.comet.com/docs/opik/)
-* [Comet Opik: license](https://github.com/comet-ml/opik/blob/main/LICENSE)
-* [Langfuse: license](https://github.com/langfuse/langfuse/blob/main/LICENSE)
-* [Anthropic: Claude API pricing (judge model example)](https://claude.com/pricing)
-* [lowob RESEARCH: LLM observability cost benchmark, Q1 2027](https://lowob.com/research/llm-observability-cost-benchmark/)
+- [Braintrust pricing](https://www.braintrust.dev/pricing)
+- [Pydantic Logfire pricing](https://pydantic.dev/pricing)
+- [Langfuse pricing](https://langfuse.com/pricing)
+- [LangChain (LangSmith) pricing](https://www.langchain.com/pricing)
+- [Arize pricing](https://arize.com/pricing/)
+- Related on **lowob**: [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/), [Braintrust pricing](https://lowob.com/research/braintrust-pricing/), [Logfire pricing](https://lowob.com/research/pydantic-logfire-pricing/), [LangSmith pricing](https://lowob.com/research/langsmith-pricing-2027/), [Langfuse pricing](https://lowob.com/research/langfuse-pricing/), [LLM evaluation metrics](https://lowob.com/research/llm-evaluation-metrics/), [LLM observability cost calculator](https://lowob.com/research/llm-observability-cost-calculator/), [observability and evals](https://lowob.com/synapse/stack/observability-and-evals/)
 
-Using a chart or the data? Credit "Source: **lowob** RESEARCH" and link to this page.
+Want help choosing and wiring up an evaluation stack? [Book SYNAPSE](/contact/?offer=synapse).
 
-Changelog
+*Checked December 20, 2026. By the **lowob** SYNAPSE.*
 
-* 9 Dec 2026: Published.
+## Changelog
+
+- December 20, 2026: Rebuilt with a plain-English answer, a key facts table, sourced figures and common questions. Rechecked December 20, 2026.
+
+## Related research
+
+- [LLM Observability Pricing Compared for 2027: LangSmith, Langfuse, Datadog, Arize and Braintrust](https://lowob.com/research/llm-observability-pricing-compared/)
+- [Braintrust Pricing: GB Processed, Scores, Retention, the Startup Offer and Worked Monthly Costs](https://lowob.com/research/braintrust-pricing/)
+- [Pydantic Logfire Pricing for 2027: What a Record Costs and Why It Wins at Volume](https://lowob.com/research/pydantic-logfire-pricing/)
+- [LangSmith pricing 2027: seats, traces and the rate that isn't published](https://lowob.com/research/langsmith-pricing-2027/)
+- [Langfuse pricing explained: units and the four volume tiers](https://lowob.com/research/langfuse-pricing/)
+- [LLM Evaluation Metrics: Which Predict Production Quality](https://lowob.com/research/llm-evaluation-metrics/)
+- [LLM Observability Cost Calculator](https://lowob.com/research/llm-observability-cost-calculator/)
+- [The Best LLM Observability and Eval Tools for 2027](https://lowob.com/synapse/stack/observability-and-evals/)

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="Claude vs GPT vs Gemini in the API, tier by tier"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/claude-vs-gpt-vs-gemini-api/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Claude vs GPT vs Gemini API (Dec 2026): Tier by Tier | lowob</title><link href="https://lowob.com/research/claude-vs-gpt-vs-gemini-api/" rel="canonical"/><link href="/research/claude-vs-gpt-vs-gemini-api/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Anthropic, OpenAI and Google API models compared tier by tier: prices, context, batch and cache discounts, clouds, agent features and ranks. Dec 2026."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Claude vs GPT vs Gemini API (Dec 2026): Tier by Tier | lowob" property="og:title"/><meta content="Anthropic, OpenAI and Google API models compared tier by tier: prices, context, batch and cache discounts, clouds, agent features and ranks. Dec 2026." property="og:description"/><meta content="https://lowob.com/research/claude-vs-gpt-vs-gemini-api/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Claude vs GPT vs Gemini in the API, tier by tier" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Claude vs GPT vs Gemini API (Dec 2026): Tier by Tier | lowob" name="twitter:title"/><meta content="Anthropic, OpenAI and Google API models compared tier by tier: prices, context, batch and cache discounts, clouds, agent features and ranks. Dec 2026." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude vs GPT vs Gemini in the API, tier by tier", "description": "Anthropic, OpenAI and Google API models compared tier by tier: prices, context, batch and cache discounts, clouds, agent features and ranks. Dec 2026.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/claude-vs-gpt-vs-gemini-api/", "url": "https://lowob.com/research/claude-vs-gpt-vs-gemini-api/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://platform.claude.com/docs/en/about-claude/pricing", "https://developers.openai.com/api/docs/pricing", "https://aistudio.google.com/docs/pricing", "https://ai.google.dev/gemini-api/docs/changelog", "https://www.anthropic.com/claude-fable-and-mythos-5-2", "https://openai.com/index/introducing-gpt-6-3-astra/", "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/", "https://artificialanalysis.ai/"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/ai-terms/", "name": "AI terms", "url": "https://lowob.com/research/ai-terms/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI terms", "item": "https://lowob.com/research/ai-terms/"}, {"@type": "ListItem", "position": 4, "name": "Claude vs GPT vs Gemini in the API, tier by tier", "item": "https://lowob.com/research/claude-vs-gpt-vs-gemini-api/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Claude API cheaper than OpenAI's?", "acceptedAnswer": {"@type": "Answer", "text": "At the top and bottom tiers they match ($8 / $40 and $0.10 / $0.50). Claude Sonnet 5.5 and GPT-6.2 Sol both list at $2 / $10. OpenAI's GPT-6.1 Terra ($1 / $5) has no direct Claude price match."}}, {"@type": "Question", "name": "Which API has the biggest context?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI's GPT-6 tiers list 1.05M tokens. Claude and Gemini list 1M."}}, {"@type": "Question", "name": "Which is best?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the board and the task, and lowob hasn't tested them yet. The leaderboard tables above show who leads where."}}, {"@type": "Question", "name": "Can I use Claude on Azure?", "acceptedAnswer": {"@type": "Answer", "text": "Claude models are listed on Microsoft Foundry, as well as AWS and Google Cloud, per Anthropic's pricing page as recorded December 20, 2026."}}, {"@type": "Question", "name": "Which is best for coding, Claude or GPT?", "acceptedAnswer": {"@type": "Answer", "text": "On Arena's WebDev board (December 18, 2026), GPT-6.3 Astra is first, and Claude Opus 5.5 and Fable 5.2 are second and third. Not yet tested by lowob."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-claude-vs-gpt-vs-gemini-api" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-claude-vs-gpt-vs-gemini-api" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Claude vs GPT vs Gemini in the API, tier by tier</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Comparison</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 6-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="claude-vs-gpt-vs-gemini-api" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Claude, GPT and Gemini are the model families sold through the APIs of Anthropic, OpenAI and Google, each in three or four price tiers from a budget model to a flagship. As of December 20, 2026, Anthropic's top API model, Claude Fable 5.2, and OpenAI's, GPT-6.3 Astra, both list at $8 input and $40 output per million tokens, while Google's Gemini 4 Carbon lists at $4 and $20 and Gemini 4 Neon at $3 and $15. All three families offer about a million tokens of context and 50% batch discounts. They differ most in long-prompt pricing, which clouds sell them, and where each leads on independent leaderboards.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Three companies, three model families, similar prices. Pick on where each wins your task and which cloud you already use. <b>lowob</b> sells no model, and <b>lowob</b> has not yet tested these three against each other.</p>
+<p>This page is the developer API view. For consumer and team subscriptions, see <a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">Claude vs ChatGPT vs Grok vs Muse plans</a> and <a href="/research/chatgpt-business-vs-claude-team/">ChatGPT Business vs Claude Team</a>. A plan and a model are different things: ChatGPT is an app with plans, while the GPT API sells models per token.</p><h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Flagship prices per 1M tokens (input / output)</td>
+<td>Fable 5.2 $8 / $40; GPT-6.3 Astra $8 / $40; Gemini 4 Carbon $4 / $20; Gemini 4 Neon $3 / $15</td>
+<td><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic</a>, <a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI</a>, <a href="https://aistudio.google.com/docs/pricing" rel="noopener noreferrer" target="_blank">Google</a>, Dec 20, 2026</td>
+</tr>
+<tr id="fact-2">
+<td>Budget prices per 1M tokens</td>
+<td>Haiku 5.5 $0.10 / $0.50; GPT-6 Luna $0.10 / $0.50; Gemini 3.1 Flash-Lite $0.25 / $1.50</td>
+<td>same pages, Dec 20, 2026</td>
+</tr>
+<tr id="fact-3">
+<td>Batch discount</td>
+<td>50% at all three</td>
+<td>same pages, Dec 20, 2026</td>
+</tr>
+<tr id="fact-4">
+<td>Flagship context</td>
+<td>Claude 1M; GPT-6.3 Astra 1.05M; Gemini 1M</td>
+<td>same pages, Dec 20, 2026</td>
+</tr>
+<tr id="fact-5">
+<td>Top of the Artificial Analysis Intelligence Index</td>
+<td>See Artificial Analysis</td>
+<td><a href="https://artificialanalysis.ai/" rel="noopener noreferrer" target="_blank">Artificial Analysis</a>, Dec 20, 2026</td>
+</tr>
+<tr id="fact-6">
+<td><b>lowob</b> test</td>
+<td>Not yet tested by <b>lowob</b></td>
+<td>n/a</td>
+</tr>
+</tbody>
+</table></div><h2 id="what-does-each-tier-cost">What does each tier cost?</h2><p>Prices below are list prices per 1 million tokens (input / output), from the makers' own pricing pages, checked December 20, 2026. Google's tier names are not confirmed on its live models page as of that date, so the Gemini placement is <b>lowob</b>'s reading of price, not Google's label.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Anthropic (Claude)</th>
+<th>OpenAI (GPT)</th>
+<th>Google (Gemini)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flagship</td>
+<td>Fable 5.2: $8 / $40</td>
+<td>GPT-6.3 Astra: $8 / $40 (up to 272K); $16 / $60 above</td>
+<td>4 Carbon: $4 / $20. 4 Neon: $3 / $15</td>
+</tr>
+<tr>
+<td>Upper-mid</td>
+<td>Opus 5.5: $4 / $20</td>
+<td>GPT-6.2 Sol: $2 / $10 (up to 272K)</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Mid</td>
+<td>Sonnet 5.5: $2 / $10</td>
+<td>GPT-6.1 Terra: $1 / $5</td>
+<td>4 Hydrogen and Helium: $1.50 / $7.50</td>
+</tr>
+<tr>
+<td>Budget</td>
+<td>Haiku 5.5: $0.10 / $0.50 (prompts up to 100K); $0.50 / $2.50 above</td>
+<td>GPT-6 Luna: $0.10 / $0.50 (up to 272K)</td>
+<td>3.5 Flash-Lite $0.30 / $2.50; 3.1 Flash-Lite $0.25 / $1.50; 3.8 Flash $0.75 / $3.75</td>
+</tr>
+<tr>
+<td>Restricted</td>
+<td>Mythos 5.2 (verified programs)</td>
+<td>GPT-6 Rosalind (life sciences), GPT-6.2 Astra for Law</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two dates matter. Gemini 3.8 Flash doubles on January 1, 2027 (to $1.50 / $7.50), and Gemini 4 cache writes start costing 1.25 times the input price from January 12, 2027. Prices moved monthly in late 2026, so keep the model a setting you can change.</p><h2 id="how-do-they-compare-side-by-side">How do they compare side by side?</h2><p>They look alike on paper and differ in the details.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Claude</th>
+<th>GPT</th>
+<th>Gemini</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Context (flagship)</td>
+<td>1M</td>
+<td>1.05M</td>
+<td>1M</td>
+</tr>
+<tr>
+<td>Max output (flagship)</td>
+<td>128K</td>
+<td>128K</td>
+<td>Not confirmed</td>
+</tr>
+<tr>
+<td>Input types (flagship)</td>
+<td>Text, image</td>
+<td>Text, image, audio, video (Responses API)</td>
+<td>Text, image, audio, video (detail not confirmed)</td>
+</tr>
+<tr>
+<td>Batch discount</td>
+<td>50%</td>
+<td>50%</td>
+<td>50% (Neon, Hydrogen, Flash)</td>
+</tr>
+<tr>
+<td>Cached input (flagship)</td>
+<td>$0.20 per 1M on a hit; 5-minute and 1-hour cache writes priced separately</td>
+<td>$0.40</td>
+<td>Neon $0.15; Carbon $0.20 (cache writes 1.25x input from Jan 12, 2027)</td>
+</tr>
+<tr>
+<td>Long-prompt surcharge</td>
+<td>Haiku 5.5 above 100K</td>
+<td>All GPT-6 tiers above 272K</td>
+<td>Gemini 4 cache writes (from Jan 12, 2027)</td>
+</tr>
+<tr>
+<td>Clouds</td>
+<td>Claude API, AWS, Google Cloud, Microsoft Foundry</td>
+<td>OpenAI API; Azure (third-party listing, not confirmed for 6.3)</td>
+<td>Gemini API, Vertex AI, Google products</td>
+</tr>
+<tr>
+<td>Agent features in the API</td>
+<td>Managed agents (Apr 8, 2026); MCP connector (May 22, 2025); computer use (Oct 22, 2024)</td>
+<td>Tool search and computer tool (Mar 5, 2026); agent session settings (Sep 18, 2026)</td>
+<td>Not read</td>
+</tr>
+</tbody>
+</table></div>
+<p>The agent-feature dates come from each maker's SDK changelog. <b>lowob</b> didn't read Google's, so <b>lowob</b> says nothing about it.</p><h2 id="where-does-each-lead-on-the-leaderboards">Where does each lead on the leaderboards?</h2><p>Each family leads somewhere, and the order changes by board. These are other people's tests, dated, and not <b>lowob</b> results.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Board</th>
+<th>Claude</th>
+<th>GPT</th>
+<th>Gemini</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Artificial Analysis Intelligence Index (Dec 20)</td>
+<td>See Artificial Analysis</td>
+<td>See Artificial Analysis</td>
+<td>See Artificial Analysis</td>
+</tr>
+<tr>
+<td>Arena Text (Dec 17)</td>
+<td>Fable 5.2: #6</td>
+<td>Astra: #1 (1,550)</td>
+<td>Carbon: #2 (1,527)</td>
+</tr>
+<tr>
+<td>Arena WebDev (Dec 18)</td>
+<td>Opus 5.5: #2; Fable 5.2: #3</td>
+<td>Astra: #1 (1,942)</td>
+<td>Neon: #7</td>
+</tr>
+<tr>
+<td>Arena Creative Writing (Dec 17)</td>
+<td>Fable 5.2: #4</td>
+<td>Astra: #2</td>
+<td>Carbon: #1 (1,545)</td>
+</tr>
+<tr>
+<td>Arena Agent index (Dec 20)</td>
+<td>Fable 5.2: #1 (1,448)</td>
+<td>Astra: #2</td>
+<td>Neon: #4</td>
+</tr>
+<tr>
+<td><b>lowob</b> test</td>
+<td>Not yet tested</td>
+<td>Not yet tested</td>
+<td>Not yet tested</td>
+</tr>
+</tbody>
+</table></div>
+<p>So on Arena's WebDev board, GPT-6.3 Astra is first and two Claude models follow. On the Agent index it's Fable 5.2 first. On creative writing it's Gemini 4 Carbon. If you read one row and call it "best", you'll be wrong on the next. <b>lowob</b> hasn't tested any of them on your task, and neither has the leaderboard.</p><h2 id="how-it-came-about">How it came about</h2><p>Short on history, but these dates frame the table:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Milestone</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sep 22, 2026</td>
+<td>GPT-6 Luna released (press-reported); Opus 5.5 the same day (press-reported)</td>
+<td><a href="https://openai.com/index/introducing-gpt-6-sol-and-luna" rel="noopener noreferrer" target="_blank">OpenAI</a>, <a href="https://techcrunch.com/2026/09/22/anthropic-releases-opus-5-5-with-lower-prices-and-fable-level-performance/" rel="noopener noreferrer" target="_blank">TechCrunch</a></td>
+</tr>
+<tr>
+<td>Nov 9, 2026</td>
+<td>Claude Fable 5.2 released</td>
+<td><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener noreferrer" target="_blank">Anthropic</a></td>
+</tr>
+<tr>
+<td>Nov 10, 2026</td>
+<td>Gemini 4 Carbon generally available</td>
+<td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" rel="noopener noreferrer" target="_blank">Google</a></td>
+</tr>
+<tr>
+<td>Nov 17, 2026</td>
+<td>GPT-6.2 Sol released (press-reported)</td>
+<td><a href="https://9to5google.com/2026/11/17/openai-releases-gpt-6-2-astra-and-sol-for-complex-projects-a-week-after-claude-5-2/" rel="noopener noreferrer" target="_blank">9to5Google</a></td>
+</tr>
+<tr>
+<td>Dec 11, 2026</td>
+<td>GPT-6.3 Astra released (press-reported)</td>
+<td><a href="https://openai.com/index/introducing-gpt-6-3-astra/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+</tr>
+<tr>
+<td>Dec 15, 2026</td>
+<td>Gemini 4 Argon retired and routed to Gemini 4 Carbon</td>
+<td><a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener noreferrer" target="_blank">Google changelog</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>GPT-6.1 Terra's release date isn't confirmed (autumn 2026), so it isn't dated here.</p><h2 id="what-does-it-mean-for-you">What does it mean for you?</h2><p>Match the API to your constraints before you chase a leaderboard.</p>
+<ul>
+<li><strong>Already on AWS or Microsoft?</strong> Claude lists AWS, Google Cloud and Microsoft Foundry. GPT-6.x's Azure listing is third-party, and unconfirmed for 6.3.</li>
+<li><strong>Long prompts?</strong> Watch OpenAI's 272K threshold and Claude Haiku's 100K threshold.</li>
+<li><strong>Video or audio input?</strong> GPT-6.3 Astra and Gemini list them. Claude lists text and image.</li>
+<li><strong>Tightest budget?</strong> Haiku 5.5 and GPT-6 Luna tie at $0.10 / $0.50. Google's cheapest current input is Gemini 3.1 Flash-Lite at $0.25.</li>
+</ul>
+<p>A plain example. A company already paying for Google Cloud runs Gemini 4 Neon for document analysis on its existing bill, and calls Claude Opus 5.5 through Vertex AI for coding tasks, with no new vendor contract.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>Write down the tier your job needs, using the table above. Start lower than you think.</li>
+<li>Check prompt size: under 100K, under 272K, or larger.</li>
+<li>Ask whether the job can run in batch. It's half price at all three.</li>
+<li>List the cloud contracts you already hold. They often decide it.</li>
+<li>Run a 30-task comparison on your two finalists with your own data.</li>
+<li>Keep the model name in a setting, not in your code.</li>
+</ol><h2 id="common-questions">Common questions</h2><h3>Is the Claude API cheaper than OpenAI&#x27;s?</h3><p>At the top and bottom tiers they match ($8 / $40 and $0.10 / $0.50). Claude Sonnet 5.5 and GPT-6.2 Sol both list at $2 / $10. OpenAI's GPT-6.1 Terra ($1 / $5) has no direct Claude price match.</p><h3>Which API has the biggest context?</h3><p>OpenAI's GPT-6 tiers list 1.05M tokens. Claude and Gemini list 1M.</p><h3>Which is best?</h3><p>It depends on the board and the task, and <b>lowob</b> hasn't tested them yet. The leaderboard tables above show who leads where.</p><h3>Can I use Claude on Azure?</h3><p>Claude models are listed on Microsoft Foundry, as well as AWS and Google Cloud, per Anthropic's pricing page as recorded December 20, 2026.</p><h3>Which is best for coding, Claude or GPT?</h3><p>On Arena's WebDev board (December 18, 2026), GPT-6.3 Astra is first, and Claude Opus 5.5 and Fable 5.2 are second and third. Not yet tested by <b>lowob</b>.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI models</p><ul><li class="r2-hub"><a href="/research/ai-terms/">AI terms: plain-English definitions for AI, APIs and models</a><span>Glossary hub</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-claude-vs-gpt-vs-gemini-api"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic pricing</a></li>
+<li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI API pricing</a></li>
+<li><a href="https://aistudio.google.com/docs/pricing" rel="noopener noreferrer" target="_blank">Google Gemini API pricing</a></li>
+<li><a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener noreferrer" target="_blank">Google Gemini API changelog</a></li>
+<li><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener noreferrer" target="_blank">Claude Fable 5.2 announcement</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" rel="noopener noreferrer" target="_blank">GPT-6.3 Astra announcement</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" rel="noopener noreferrer" target="_blank">Gemini 4 Carbon announcement</a></li>
+<li><a href="https://artificialanalysis.ai/" rel="noopener noreferrer" target="_blank">Artificial Analysis</a> and Arena leaderboards, read December 17 to 20, 2026</li>
+<li>Anthropic and OpenAI SDK changelogs, read Dec 20, 2026</li>
+<li>Related on <b>lowob</b>: <a href="/research/claude-plans-explained/">Claude plans explained</a>, <a href="/research/chatgpt-plans-explained/">ChatGPT plans explained</a>, <a href="/research/ground-control/prices/">groundcontrol prices</a>, <a href="/research/best-llm-gateways/">Best LLM gateways</a></li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>Claude vs GPT vs Gemini in the API, tier by tier</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/claude-vs-gpt-vs-gemini-api/">https://lowob.com/research/claude-vs-gpt-vs-gemini-api/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/">Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It&#x27;s For (December 2026)</a></li>
+<li><a href="/research/chatgpt-business-vs-claude-team/">ChatGPT Business vs Claude Team: seats, credits and limits for 2027</a></li>
+<li><a href="/research/claude-plans-explained/">Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)</a></li>
+<li><a href="/research/chatgpt-plans-explained/">ChatGPT Plans Explained: Free, Go, Plus and Three Pros (December 2026)</a></li>
+<li><a href="/research/ground-control/prices/">AI prices</a></li>
+<li><a href="/research/best-llm-gateways/">Best LLM Gateways 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone Compared</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-does-each-tier-cost">What does each tier cost?</a></li><li><a href="#how-do-they-compare-side-by-side">How do they compare side by side?</a></li><li><a href="#where-does-each-lead-on-the-leaderboards">Where does each lead on the leaderboards?</a></li><li><a href="#how-it-came-about">How it came about</a></li><li><a href="#what-does-it-mean-for-you">What does it mean for you?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/" style="--next-signal:#39FF14"><div><h2>Claude vs ChatGPT vs Grok vs Muse: What Each Plan Is and Who It&#x27;s For (December 2026)</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-claude-vs-gpt-vs-gemini-api">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

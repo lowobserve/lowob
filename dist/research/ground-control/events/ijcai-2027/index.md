@@ -6,9 +6,9 @@ end: "2027-08-13"
 city: "Kyoto"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.ijcai.org/future_conferences"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/ijcai-2027/"
 ---
@@ -25,11 +25,11 @@ IJCAI-27 (International Joint Conference on Artificial Intelligence) runs August
 - **Region:** [Asia Pacific](https://lowob.com/research/ground-control/events/region/asia-pacific/)
 - **Organizer:** International Joint Conferences on Artificial Intelligence Organization (IJCAI)
 - **Format:** Conference
-- **Ticket price:** Not published (checked December 14, 2026)
+- **Ticket price:** Not published (checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (AI research, machine learning, academic conference)
 - **Official site:** [ijcai.org](https://www.ijcai.org/future_conferences)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.ijcai.org/future_conferences)
+Last checked December 20, 2026. Source: [organizer page](https://www.ijcai.org/future_conferences)
 
 ## Who goes
 
@@ -47,7 +47,7 @@ Early pricing, speaker and exhibitor deadlines: Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ijcai-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/ijcai-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ijcai-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/ijcai-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

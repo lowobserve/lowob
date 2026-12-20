@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="How to write a skill (SKILL.md), with a working &quot;humanize AI drafts&quot; example"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/agents/how-to-write-a-skill/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>How to Write a Skill (SKILL.md), With a Working Example | lowob</title><link href="https://lowob.com/research/agents/how-to-write-a-skill/" rel="canonical"/><link href="/research/agents/how-to-write-a-skill/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Copy a working &quot;humanize AI drafts&quot; skill, then learn the SKILL.md rules: folder, name, description, steps, output and tests. An open format."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="How to Write a Skill (SKILL.md), With a Working Example | lowob" property="og:title"/><meta content="Copy a working &quot;humanize AI drafts&quot; skill, then learn the SKILL.md rules: folder, name, description, steps, output and tests. An open format." property="og:description"/><meta content="https://lowob.com/research/agents/how-to-write-a-skill/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="How to write a skill (SKILL.md), with a working &quot;humanize AI drafts&quot; example" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="How to Write a Skill (SKILL.md), With a Working Example | lowob" name="twitter:title"/><meta content="Copy a working &quot;humanize AI drafts&quot; skill, then learn the SKILL.md rules: folder, name, description, steps, output and tests. An open format." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to write a skill (SKILL.md), with a working \"humanize AI drafts\" example", "description": "Copy a working \"humanize AI drafts\" skill, then learn the SKILL.md rules: folder, name, description, steps, output and tests. An open format.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/agents/how-to-write-a-skill/", "url": "https://lowob.com/research/agents/how-to-write-a-skill/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://agentskills.io/specification", "https://github.com/agentskills/agentskills", "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview", "https://support.claude.com/en/articles/12512180", "https://code.claude.com/docs/en/skills", "https://developers.openai.com/api/docs/guides/tools-skills", "https://openai.com/academy/skills"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/agents/", "name": "lowob AGENTS", "url": "https://lowob.com/research/agents/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "lowob AGENTS", "item": "https://lowob.com/research/agents/"}, {"@type": "ListItem", "position": 4, "name": "How to write a skill (SKILL.md), with a working \"humanize AI drafts\" example", "item": "https://lowob.com/research/agents/how-to-write-a-skill/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do skills work outside Claude?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The format is an open standard that Anthropic released, and OpenAI's API documents the same format. ChatGPT describes skills too, though its plan details aren't confirmed."}}, {"@type": "Question", "name": "How long can a skill be?", "acceptedAnswer": {"@type": "Answer", "text": "Keep SKILL.md under 500 lines and move long reference text into files. The spec recommends under 5,000 tokens for the body."}}, {"@type": "Question", "name": "Will my skill sync from claude.ai to Claude Code?", "acceptedAnswer": {"@type": "Answer", "text": "No. Custom skills don't sync across Claude surfaces, so install it in each place."}}, {"@type": "Question", "name": "Is it safe to install skills from the internet?", "acceptedAnswer": {"@type": "Answer", "text": "Only from sources you trust. Read the file first, the same way you would before installing software."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-to-write-a-skill" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-to-write-a-skill" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How to write a skill (SKILL.md), with a working &quot;humanize AI drafts&quot; example</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 11-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="how-to-write-a-skill" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A skill is a folder with a SKILL.md file: a short header with a name and a description of when to use it, then plain-language steps, an output format and rules, which an AI agent loads only when a task matches.</strong> The example below rewrites AI-sounding drafts while keeping every fact, and it passed the reference validator. Copy it, then use the rules on this page to write your own.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> A skill is a reusable set of instructions the agent reads only when it needs them. The <code>description</code> line decides whether it ever loads, so write that line first. Keep the file short and test it on three real inputs.</p>
+<h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>What a skill is</td>
+<td>A folder containing at least a <code>SKILL.md</code> file, with optional <code>scripts/</code>, <code>references/</code> and <code>assets/</code> folders (<a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">Agent Skills specification</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Required fields</td>
+<td><code>name</code> (1 to 64 characters; lowercase letters, numbers and hyphens; must match the folder name) and <code>description</code> (1 to 1,024 characters) (<a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">specification</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Optional fields</td>
+<td><code>license</code>, <code>compatibility</code> (500 characters at most), <code>metadata</code> and <code>allowed-tools</code> (experimental, support varies) (<a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">specification</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>How it loads</td>
+<td>Name and description at startup (about 100 tokens), the body when the skill is used (under 5,000 tokens recommended), other files only as needed (<a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">specification</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Size advice</td>
+<td>Keep <code>SKILL.md</code> under 500 lines and file references one level deep (<a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">specification</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Who made it</td>
+<td>Anthropic created the format and released it as an open standard (<a href="https://github.com/agentskills/agentskills" rel="noopener noreferrer" target="_blank">agentskills on GitHub</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Claude's extra rules</td>
+<td><code>name</code> can't contain "anthropic" or "claude", and <code>description</code> can't contain XML tags (<a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="noopener noreferrer" target="_blank">Claude docs</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Syncing</td>
+<td>Custom skills don't sync between Claude surfaces (<a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="noopener noreferrer" target="_blank">Claude docs</a>)</td>
+</tr>
+<tr id="fact-9">
+<td>Validator</td>
+<td><code>pip install skills-ref</code> installs a command named <code>agentskills</code>, used as <code>agentskills validate &lt;dir&gt;</code>; the spec text says <code>skills-ref validate</code> (<a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">specification</a>, checked by <b>lowob</b> December 20, 2026)</td>
+</tr>
+</tbody>
+</table></div><h2 id="the-opening-five">The opening five</h2><h3 id="want-this-copy-this-skill">Want this? Copy this skill</h3>
+<p>Want your AI drafts to sound like a person wrote them? Copy this skill. It is a valid Agent Skills <code>SKILL.md</code>, checked with the reference validator, that rewrites an AI draft while keeping every fact. It also serves as the worked example for how to write any skill.</p>
+<div class="skill-block" data-skill-name="humanize-ai-drafts"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>---
+name: humanize-ai-drafts
+description: Rewrites an AI-written draft so it reads like a specific person wrote it, keeping every fact and claim. Use when the user asks to humanize, de-AI, tighten or &quot;make this sound like me&quot; for a blog post, email, LinkedIn post or page copy.
+---
+
+# Humanize an AI draft
+
+## What to keep
+- Every fact, number, name, date, link and claim. Do not add new ones.
+- The order of the main points, unless a point is repeated.
+
+## What to change
+1. Cut throat-clearing openers (&quot;In today's fast-paced world&quot;, &quot;Let's dive in&quot;, &quot;It's no secret that&quot;). Start with the point.
+2. Replace inflated words with plain ones: leverage → use; utilize → use; robust → strong (or cut); seamless → smooth (or cut); delve → look; unlock → get; game-changer → cut it.
+3. Remove stacked triplets (&quot;fast, flexible and scalable&quot;) unless all three are true and needed. Keep the one that matters.
+4. Vary sentence length. Mix short sentences with longer ones. No more than two sentences in a row that start the same way.
+5. Turn vague claims into the concrete version the draft already supports. If the draft has no concrete version, keep the claim plain and short. Never invent an example.
+6. Cut &quot;not only… but also&quot;, &quot;it's important to note&quot;, &quot;in conclusion&quot; and summary paragraphs that repeat the post.
+7. Use contractions where a person would say them out loud.
+8. Remove em-dash chains; use a full stop or a comma.
+
+## Voice
+If the user gives a voice sample or rules, follow them over the rules above. If not, write like a clear, direct person explaining something to a smart colleague.
+
+## Output
+1. The rewritten draft.
+2. A short list headed &quot;Changed&quot; with the 3 to 5 biggest changes.
+3. A list headed &quot;Check&quot; with anything you could not keep without a fact the draft lacks.
+</code></pre></div>
+<p>For a fuller guide to humanizing drafts, a longer <b>lowob</b> piece on that topic is planned for the content-skills module.</p>
+<h3 id="try-it-in-5-minutes">Try it in 5 minutes</h3>
+<ul>
+<li><strong>Claude (claude.ai or desktop):</strong> the quickest route is to paste the whole block into a new chat, then your input. To install it, save it as <code>SKILL.md</code> inside a folder named <code>humanize-ai-drafts</code>, ZIP the folder, and upload it under Customize &gt; Skills &gt; + &gt; "Upload a skill". This needs code execution switched on (<a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude support</a>). Menu names move, so check the current label.</li>
+<li><strong>Claude Code:</strong> save it to <code>.claude/skills/humanize-ai-drafts/SKILL.md</code> in a project, or <code>~/.claude/skills/humanize-ai-drafts/SKILL.md</code> for every project. Then type <code>/humanize-ai-drafts</code> (<a href="https://code.claude.com/docs/en/skills" rel="noopener noreferrer" target="_blank">Claude Code docs</a>).</li>
+<li><strong>ChatGPT:</strong> paste the block with your input, or ask "Build me a skill from this" and install it when offered (<a href="https://openai.com/academy/skills" rel="noopener noreferrer" target="_blank">OpenAI Academy</a>). Which ChatGPT plans have skills is not confirmed as of December 20, 2026.</li>
+<li><strong>First message:</strong> "Humanize this draft:" followed by any AI-written paragraph.</li>
+</ul>
+<h3 id="what-you-should-see">What you should see</h3>
+<p>Tested by <b>lowob</b> on December 20, 2026, using the template text exactly. Your output will differ in wording. <b>lowob</b> hasn't yet re-run it in each app.</p>
+<p><em>Before (a sample AI draft):</em></p>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>In today's fast-paced digital landscape, it's no secret that businesses need to leverage AI to stay competitive. Our new reporting dashboard offers a robust, seamless and scalable solution that unlocks powerful insights. Not only does it save time, but it also empowers teams to make data-driven decisions. It's important to note that setup takes just 15 minutes. In conclusion, this game-changing tool is a must-have for any modern team.
+</code></pre></div>
+<p><em>After:</em></p>
+<div class="skill-block"><pre><code>Our new reporting dashboard saves your team time and helps them make decisions from data. Setup takes 15 minutes.
+</code></pre></div>
+<p><em>Changed:</em>
+- Cut the stock opener about the fast-paced digital world.
+- Cut the stack of three adjectives and the phrase "game-changing".
+- Replaced "not only… but also" with one plain sentence.
+- Cut the "In conclusion" summary.</p>
+<p><em>Check:</em>
+- The draft promises "powerful" results but never says which. Add one real example (a report it replaces, or a time saved), or leave it out.</p>
+<p>The rewrite is short because the original held two real facts. The skill refused to pad it, and that is the behavior you want.</p>
+<figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-write-a-skill-2-m.svg"/><img alt="An AI draft, before and after the skill. A before and after comparison, with the changes listed." decoding="async" height="514" loading="lazy" src="/assets/agents/how-to-write-a-skill-2.svg" width="1200"/></picture><figcaption>The real run from section 0. <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Before (Before): In today&#x27;s fast-paced digital landscape, it&#x27;s no secret that businesses need to leverage AI…</li><li>After (After): Our new reporting dashboard saves your team time and helps them make decisions from data. Setup takes 15 minutes.</li><li>Change: Cut the opener</li><li>Change: Cut stacked adjectives</li><li>Change: Cut the summary</li></ol></details></figure>
+<h3 id="make-it-yours">Make it yours</h3>
+<ol>
+<li><strong>"What to change", item 2:</strong> add your own banned words and their plain swaps.</li>
+<li><strong>"Voice":</strong> paste three sentences you wrote yourself and add "Match this voice."</li>
+<li><strong>"Output":</strong> remove the "Changed" list if you only want the clean draft.</li>
+<li><strong>The <code>description</code>:</strong> add trigger words your team uses, like "de-AI" or "make it sound like me".</li>
+<li><strong>Long style guides:</strong> if your house style runs longer than a page, put it in <code>references/style.md</code> and link it from the body.</li>
+</ol>
+<h3 id="when-it-goes-wrong">When it goes wrong</h3>
+<p>The usual failure is that the skill adds facts or examples that weren't in the draft, to make the copy livelier. The one-line fix: keep "Do not add new ones" in "What to keep", and add this to Output: "List any sentence you added that isn't in the original." Then test it on five drafts.</p><h2 id="what-is-a-skill-and-what-isnt-it">What is a skill, and what isn&#x27;t it?</h2><p>A skill is a how-to the agent reads on demand. It isn't a tool (which does things), a model setting, or a standing instruction. Instructions run on every task. A skill sits on the shelf until a task matches its description.</p>
+<p>That on-demand loading is the point. The agent sees only each skill's name and description at startup, about 100 tokens per skill. The body loads when the skill is used, and extra files only when needed. So you can keep dozens of skills installed without paying for all of them on every message.</p>
+<p><figure class="lw-visual" id="figure-2"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-write-a-skill-1-m.svg"/><img alt="How a skill loads. Steps: Startup: name + description only; You ask: &quot;humanize this&quot;; Description matches; Full SKILL.md loads; Rewritten draft." decoding="async" height="346" loading="lazy" src="/assets/agents/how-to-write-a-skill-1.svg" width="1200"/></picture><figcaption>Progressive disclosure, in plain words. <a href="#figure-2">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Agent step: Startup: name + description only: about 100 tokens (S8)</li><li>Person: You ask: &quot;humanize this&quot;</li><li>Agent step: Description matches</li><li>Data: Full SKILL.md loads</li><li>Output: Rewritten draft</li></ol></details></figure>
+A skill also isn't an agent framework. If you're weighing the two, see <a href="/research/what-is-an-agent-framework/">what an agent framework is</a>.</p><h2 id="what-goes-in-the-folder-and-the-file">What goes in the folder and the file?</h2><p>One folder, one required file. The folder name must match the <code>name</code> in the header.</p>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>humanize-ai-drafts/
+  SKILL.md          required
+  references/       optional: longer notes the skill links to
+  scripts/          optional: code it can run
+  assets/           optional: templates, images
+</code></pre></div>
+<p><figure class="lw-visual" id="figure-3"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-write-a-skill-3-m.svg"/><img alt="Inside a skill folder. An architecture map joining the parts left to right." decoding="async" height="684" loading="lazy" src="/assets/agents/how-to-write-a-skill-3.svg" width="1200"/></picture><figcaption>The folder layout (S1). <a href="#figure-3">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Required: SKILL.md</li><li>Optional: references/; scripts/; assets/</li><li>Link 1: SKILL.md to references/, one level deep</li></ol></details></figure>
+<code>SKILL.md</code> is a short YAML header (the block between the two <code>---</code> lines) followed by ordinary Markdown. Keep the file under 500 lines, and keep any file it points to one level deep. If you're writing more than that, you're probably describing two skills.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Required?</th>
+<th>Limit</th>
+<th>Plain meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code></td>
+<td>Yes</td>
+<td>1 to 64 characters</td>
+<td>The skill's ID. Lowercase letters, numbers and single hyphens. Matches the folder.</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>Yes</td>
+<td>1 to 1,024 characters</td>
+<td>What it does and when to use it.</td>
+</tr>
+<tr>
+<td><code>license</code></td>
+<td>No</td>
+<td>none stated</td>
+<td>Licensing for shared skills.</td>
+</tr>
+<tr>
+<td><code>compatibility</code></td>
+<td>No</td>
+<td>500 characters</td>
+<td>Environment needs. Most skills don't need it.</td>
+</tr>
+<tr>
+<td><code>metadata</code></td>
+<td>No</td>
+<td>none stated</td>
+<td>Extra key-value notes.</td>
+</tr>
+<tr>
+<td><code>allowed-tools</code></td>
+<td>No</td>
+<td>none stated</td>
+<td>Pre-approved tools. Experimental.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Source: <a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">Agent Skills specification</a>.</p><h2 id="what-are-the-rules-for-the-name-field">What are the rules for the name field?</h2><p>Use lowercase letters, numbers and hyphens only, up to 64 characters. No hyphen at the start or end, no double hyphens, and match the folder name exactly. <code>humanize-ai-drafts</code> works. <code>Humanize_AI Drafts</code> doesn't.</p>
+<p>Claude adds two rules of its own: the name can't contain "anthropic" or "claude". So <code>claude-email-helper</code> will be refused in Claude, even though it is valid in the open spec.</p><h2 id="how-do-you-write-a-description-that-triggers">How do you write a description that triggers?</h2><p>Say what the skill does, then say when to use it, in the words a person would actually type. The description is the only part the agent sees before deciding to load the skill. A vague one means the skill never fires.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Won't trigger</th>
+<th>Triggers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Helps with writing.</code></td>
+<td><code>Rewrites an AI-written draft so it reads like a specific person wrote it, keeping every fact and claim. Use when the user asks to humanize, de-AI, tighten or "make this sound like me" for a blog post, email, LinkedIn post or page copy.</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><figure class="lw-visual" id="figure-4"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-write-a-skill-4-m.svg"/><img alt="A description that triggers vs one that doesn&#x27;t. A before and after comparison, with the changes listed." decoding="async" height="368" loading="lazy" src="/assets/agents/how-to-write-a-skill-4.svg" width="1200"/></picture><figcaption>The description is what makes it load. <a href="#figure-4">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Before (Won&#x27;t trigger): description: Helps with writing.</li><li>After (Triggers): description: Rewrites an AI-written draft… Use when the user asks to humanize, de-AI… or &quot;make this sound like me&quot;.</li></ol></details></figure>
+Claude also bars XML tags in descriptions, so skip angle brackets there.</p><h2 id="what-goes-in-the-body">What goes in the body?</h2><p>Steps, an output format and rules, in that order, in plain sentences. Look at the example: "What to keep" says what's off limits, "What to change" is eight numbered steps, "Voice" says whose rules win, and "Output" fixes the shape of the answer. Numbered steps are easier to test than paragraphs.</p>
+<p>Write for a smart colleague who has never seen your work. If a step needs a long reference (a 4-page style guide, a product list), move it to <code>references/</code> and link it.</p><h2 id="how-do-you-check-it">How do you check it?</h2><p>Run the validator, then try three real inputs. The validator checks format, not quality. It will tell you the name is too long. It won't tell you the skill gives bad rewrites.</p>
+<div class="skill-block"><pre><code>pip install skills-ref
+agentskills validate ./humanize-ai-drafts
+</code></pre></div>
+<p>The spec text shows the command as <code>skills-ref validate</code>, but the package <b>lowob</b> installed on December 20, 2026 provides <code>agentskills</code>. If one name fails, try the other. The example on this page passed.</p>
+<p>Then test with three inputs: one typical, one where the skill should do almost nothing (a draft that is already good), and one that tempts it to invent facts. In <b>lowob</b>'s run, the skill kept a two-fact draft short instead of padding it.</p><h2 id="where-do-skills-work-today">Where do skills work today?</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Status as of December 20, 2026</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude apps (claude.ai)</td>
+<td>Custom skills listed for Pro, Max, Ultra, Team and Enterprise with code execution on; the support article also lists Free, so treat Free as pre-built skills only until checked</td>
+<td><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="noopener noreferrer" target="_blank">Claude docs</a>, <a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude support</a></td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>Reads skills from <code>.claude/skills/</code> and <code>~/.claude/skills/</code>; call one with <code>/skill-name</code></td>
+<td><a href="https://code.claude.com/docs/en/skills" rel="noopener noreferrer" target="_blank">Claude Code docs</a></td>
+</tr>
+<tr>
+<td>Claude API</td>
+<td>Needs the code execution tool</td>
+<td><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="noopener noreferrer" target="_blank">Claude docs</a></td>
+</tr>
+<tr>
+<td>OpenAI API</td>
+<td>Same format, uploaded as multipart form data or a ZIP (from a stored copy of the page)</td>
+<td><a href="https://developers.openai.com/api/docs/guides/tools-skills" rel="noopener noreferrer" target="_blank">OpenAI docs</a></td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Has skills, described as reusable workflows; plans and menu paths not confirmed</td>
+<td><a href="https://openai.com/academy/skills" rel="noopener noreferrer" target="_blank">OpenAI Academy</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Custom skills don't sync across Claude surfaces. A skill uploaded to claude.ai isn't in the API or Claude Code. Install it in each place you use it.</p>
+<p>One safety point: use skills only from sources you trust, and treat installing one like installing software. A skill is text that steers an agent, and it can tell the agent to run scripts.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>Pick one task you repeat weekly and write down the steps you follow.</li>
+<li>Write the <code>description</code> first, with the words you'd type to ask for it.</li>
+<li>Add steps, an output format and three rules, in that order.</li>
+<li>Name the folder to match the <code>name</code>, then run the validator.</li>
+<li>Test on three real inputs, including one that should barely change.</li>
+<li>Install it in every app where you'll use it, because skills don't sync.</li>
+</ol>
+<p><b>lowob</b>'s own house-style rules (plain English, no hype words) are the seed of this skill's "What to change" list. For a mid-size team example, imagine a fictional 12-person firm called Quillmoor, where marketing gets AI first drafts from three people. They install the skill once and add the founder's voice sample under "Voice".</p>
+<p>Want help building your first agent? <b>lowob</b> SYNAPSE engagements start from a fixed scope. <a href="/contact/?offer=synapse">Book <b>lowob</b> SYNAPSE</a>.</p><h2 id="common-questions">Common questions</h2><h3>Do skills work outside Claude?</h3><p>Yes. The format is an open standard that Anthropic released, and OpenAI's API documents the same format. ChatGPT describes skills too, though its plan details aren't confirmed.</p><h3>How long can a skill be?</h3><p>Keep <code>SKILL.md</code> under 500 lines and move long reference text into files. The spec recommends under 5,000 tokens for the body.</p><h3>Will my skill sync from claude.ai to Claude Code?</h3><p>No. Custom skills don't sync across Claude surfaces, so install it in each place.</p><h3>Is it safe to install skills from the internet?</h3><p>Only from sources you trust. Read the file first, the same way you would before installing software.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · <span class="lk"><b>lowob</b> AGENTS</span> · Module 1: Building agents</p><ul><li class="r2-hub"><a href="/research/agents/"><span class="lk"><b>lowob</b> AGENTS</span>: build AI agents one job at a time</a><span>Hub</span></li><li><a href="/research/agents/how-to-write-an-agent-job-description/">How to write an AI agent&#x27;s job description (with a skill that interviews you)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-write-agent-instructions/">How to write agent instructions that hold up</a><span>Building agents</span></li><li><a href="/research/agents/how-to-turn-a-prompt-into-a-skill/">How to turn a prompt you already use into a skill</a><span>Building agents</span></li><li><a href="/research/agents/how-to-connect-tools-through-mcp/">How to connect tools through MCP: Drive, Gmail, Slack and a CRM</a><span>Building agents</span></li><li><a href="/research/agents/how-to-build-a-small-mcp-server/">How to build your own small MCP server (in about 20 lines of Python)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-give-an-agent-memory/">How to give an agent memory, and what to make it forget</a><span>Building agents</span></li><li><a href="/research/agents/how-to-give-an-agent-company-knowledge/">How to give an agent your company&#x27;s knowledge (and make it cite its sources)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-set-agent-permissions-and-approvals/">How to set an agent&#x27;s permissions and approval steps</a><span>Building agents</span></li><li><a href="/research/agents/how-to-test-an-agent-with-20-real-tasks/">How to test an agent with 20 real tasks (and a skill that grades them)</a><span>Building agents</span></li><li><a href="/research/agents/how-to-log-trace-and-cost-an-agent/">How to log, trace and cost an agent run</a><span>Building agents</span></li><li><a href="/research/agents/build-an-agent-with-the-claude-agent-sdk/">Build your first agent with the Claude Agent SDK</a><span>Building agents</span></li><li><a href="/research/agents/build-an-agent-with-the-openai-agents-sdk/">Build the same agent with the OpenAI Agents SDK</a><span>Building agents</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-how-to-write-a-skill"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">Agent Skills specification</a></li>
+<li><a href="https://github.com/agentskills/agentskills" rel="noopener noreferrer" target="_blank">agentskills on GitHub</a></li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="noopener noreferrer" target="_blank">Claude docs: Agent Skills overview</a></li>
+<li><a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude support: skills</a></li>
+<li><a href="https://code.claude.com/docs/en/skills" rel="noopener noreferrer" target="_blank">Claude Code docs: skills</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/tools-skills" rel="noopener noreferrer" target="_blank">OpenAI API docs: skills</a></li>
+<li><a href="https://openai.com/academy/skills" rel="noopener noreferrer" target="_blank">OpenAI Academy: skills</a></li>
+<li><b>lowob</b> test run and validator check, December 20, 2026</li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>How to write a skill (SKILL.md), with a working &quot;humanize AI drafts&quot; example</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/agents/how-to-write-a-skill/">https://lowob.com/research/agents/how-to-write-a-skill/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-an-agent-framework/">What Is an Agent Framework?</a></li>
+<li><a href="/research/the-first-ai-agent-should-be-boring/">The First AI Agent Should Be Boring</a></li>
+<li><a href="/synapse/tools/claude/">Claude Review (2027)</a></li>
+<li><a href="/synapse/tools/claude-code/">Claude Code Review (2027)</a></li>
+<li><a href="/synapse/stack/writing-and-research-assistants/">The Best AI Writing and Research Assistants for 2027</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-opening-five">The opening five</a></li><li><a href="#what-is-a-skill-and-what-isnt-it">What is a skill, and what isn&#x27;t it?</a></li><li><a href="#what-goes-in-the-folder-and-the-file">What goes in the folder and the file?</a></li><li><a href="#what-are-the-rules-for-the-name-field">What are the rules for the name field?</a></li><li><a href="#how-do-you-write-a-description-that-triggers">How do you write a description that triggers?</a></li><li><a href="#what-goes-in-the-body">What goes in the body?</a></li><li><a href="#how-do-you-check-it">How do you check it?</a></li><li><a href="#where-do-skills-work-today">Where do skills work today?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-an-agent-framework/" style="--next-signal:#39FF14"><div><h2>What Is an Agent Framework?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-to-write-a-skill">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

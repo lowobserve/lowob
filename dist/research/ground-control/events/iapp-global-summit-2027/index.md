@@ -6,7 +6,7 @@ end: "2027-03-24"
 city: "Washington, DC"
 venue: "Walter E. Washington Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://iapp.org/conference/iapp-global-summit"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ IAPP Global Summit 2027 runs March 21 to 24, 2027 in Washington, DC, United Stat
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** International Association of Privacy Professionals (IAPP)
 - **Format:** Conference
-- **Ticket price:** Main conference from USD 1,545 at the early-bird rate, which ends January 15, 2027. Workshops USD 795; training from USD 645; certification exams from USD 295. Highest conference rate: Not published (Source: [iapp.org](https://iapp.org/conference/iapp-global-summit), checked December 14, 2026)
+- **Ticket price:** Main conference from USD 1,545 at the early-bird rate, which ends January 15, 2027. Workshops USD 795; training from USD 645; certification exams from USD 295. Highest conference rate: Not published (Source: [iapp.org](https://iapp.org/conference/iapp-global-summit), checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (privacy, AI governance, regulation)
 - **Official site:** [iapp.org](https://iapp.org/conference/iapp-global-summit)
 
-Last checked December 14, 2026. Source: [organizer page](https://iapp.org/conference/iapp-global-summit)
+Last checked December 20, 2026. Source: [organizer page](https://iapp.org/conference/iapp-global-summit)
 
 ## Who goes
 
@@ -57,7 +57,7 @@ Sponsorship or exhibiting is open. [Details at iapp.org](https://iapp.org/confer
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: iapp-global-summit-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/iapp-global-summit-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: iapp-global-summit-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/iapp-global-summit-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

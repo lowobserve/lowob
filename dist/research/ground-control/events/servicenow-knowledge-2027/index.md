@@ -6,9 +6,9 @@ end: "2027-05-06"
 city: "Las Vegas, NV"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.servicenow.com/knowledge"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/servicenow-knowledge-2027/"
 ---
@@ -26,11 +26,11 @@ ServiceNow Knowledge 2027 runs May 4 to 6, 2027 in Las Vegas, NV, United States;
 - **Organizer:** ServiceNow
 - **Format:** Conference
 - **Attendance:** 20,000+ expected for 2027 (ServiceNow events page)
-- **Ticket price:** Not published. Registration not yet open (checked December 14, 2026)
+- **Ticket price:** Not published. Registration not yet open (checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (enterprise AI, workflow automation, vendor conference)
 - **Official site:** [servicenow.com](https://www.servicenow.com/knowledge)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.servicenow.com/knowledge). Also read: [servicenow.com](https://www.servicenow.com/events.html)
+Last checked December 20, 2026. Source: [organizer page](https://www.servicenow.com/knowledge). Also read: [servicenow.com](https://www.servicenow.com/events.html)
 
 ## Who goes
 
@@ -44,7 +44,7 @@ Early pricing, speaker and exhibitor deadlines: Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: servicenow-knowledge-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/servicenow-knowledge-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: servicenow-knowledge-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/servicenow-knowledge-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

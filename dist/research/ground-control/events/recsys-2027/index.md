@@ -6,7 +6,7 @@ end: "2027-08-27"
 city: "Honolulu, HI"
 venue: "Hilton Hawaiian Village Waikiki Beach Resort"
 status: "scheduled"
-checked: "2026-10-26"
+checked: "2026-12-20"
 source_url: "https://recsys.acm.org/recsys27/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ ACM RecSys 2027 runs August 23 to 27, 2027 in Honolulu, HI, at Hilton Hawaiian V
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** ACM
 - **Format:** Research conference
-- **Ticket price:** Not published (checked October 26, 2026)
+- **Ticket price:** Not published (checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) and [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (recommender systems, personalization, ranking)
 - **Official site:** [recsys.acm.org](https://recsys.acm.org/recsys27/)
 
-Last checked October 26, 2026. Source: [organizer page](https://recsys.acm.org/recsys27/)
+Last checked December 20, 2026. Source: [organizer page](https://recsys.acm.org/recsys27/)
 
 ## Who goes
 
@@ -49,7 +49,7 @@ Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: recsys-2027. Last checked October 26, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-10-26" with the link https://lowob.com/research/ground-control/events/recsys-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: recsys-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/recsys-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -62,46 +62,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-mexico-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Fintech México Festival 2027
-LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Chap
- ultepec\, Mexico City\, Mexico
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
- echmexicofestival.com/\nDetails: https://lowob.com/research/ground-control
- /events/fintech-mexico-festival-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiva
- l-2027/
+LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Cha
+ pultepec\, Mexico City\, Mexico
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
+ techmexicofestival.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/fintech-mexico-festival-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiv
+ al-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merge-buenos-aires-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:MERGE Buenos Aires 2027
 LOCATION:Palacio Libertad\, Buenos Aires\, Argentina
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/merg
- e-buenos-aires-2027/
-URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-202
- 7/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/mer
+ ge-buenos-aires-2027/
+URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gitex-ai-latam-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:GITEX AI LATAM 2027
 LOCATION:Distrito Anhembi\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gitex.com/media/gitex-expands-to-latin-america-propelling-us950-billion-di
- gital-future\nDetails: https://lowob.com/research/ground-control/events/gi
- tex-ai-latam-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .gitex.com/media/gitex-expands-to-latin-america-propelling-us950-billion-d
+ igital-future\nDetails: https://lowob.com/research/ground-control/events/g
+ itex-ai-latam-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -180,16 +180,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:talent-land-mexico-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270430
 SUMMARY:Talent Land México 2027
 LOCATION:Expo Santa Fe\, Mexico City\, Mexico
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- talent-land.mx/\nDetails: https://lowob.com/research/ground-control/events
- /talent-land-mexico-2027/
-URL:https://lowob.com/research/ground-control/events/talent-land-mexico-202
- 7/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .talent-land.mx/\nDetails: https://lowob.com/research/ground-control/event
+ s/talent-land-mexico-2027/
+URL:https://lowob.com/research/ground-control/events/talent-land-mexico-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -209,17 +209,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-impact-brasil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270515
 SUMMARY:MMA IMPACT Brasil 2027
 LOCATION:Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mmag
- lobal.com/events\nDetails: https://lowob.com/research/ground-control/event
- s/mma-impact-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-2027
- /
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mma
+ global.com/events\nDetails: https://lowob.com/research/ground-control/even
+ ts/mma-impact-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-202
+ 7/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -280,16 +280,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vtex-day-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270604
 SUMMARY:VTEX DAY 2027
 LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- vtex.com/pt-br/vtexday\nDetails: https://lowob.com/research/ground-control
- /events/vtex-day-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .vtex.com/pt-br/vtexday\nDetails: https://lowob.com/research/ground-contro
+ l/events/vtex-day-2027/
 URL:https://lowob.com/research/ground-control/events/vtex-day-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -308,17 +308,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-e-commerce-brasil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 SUMMARY:Fórum E-Commerce Brasil 2027
 LOCATION:Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contro
- l/events/forum-e-commerce-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/forum-e-commerce-brasi
- l-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/forum-e-commerce-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/forum-e-commerce-bras
+ il-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -336,18 +336,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-cybersecurity-and-risk-management-summit-brazil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270805
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)
 LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:/
- /lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-m
- anagement-summit-brazil-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
- and-risk-management-summit-brazil-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:
+ //lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-
+ management-summit-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity
+ -and-risk-management-summit-brazil-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

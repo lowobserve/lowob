@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="How to produce an AI BOM, step by step"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/how-to-produce-an-ai-bom/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>How to Produce an AI BOM, Step by Step (CycloneDX, SPDX) | lowob</title><link href="https://lowob.com/research/how-to-produce-an-ai-bom/" rel="canonical"/><link href="/research/how-to-produce-an-ai-bom/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Make an AI bill of materials in six steps: inventory models, datasets and services, pick CycloneDX or SPDX 3, generate, enrich and validate it."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="How to Produce an AI BOM, Step by Step (CycloneDX, SPDX) | lowob" property="og:title"/><meta content="Make an AI bill of materials in six steps: inventory models, datasets and services, pick CycloneDX or SPDX 3, generate, enrich and validate it." property="og:description"/><meta content="https://lowob.com/research/how-to-produce-an-ai-bom/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="How to produce an AI BOM, step by step" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="How to Produce an AI BOM, Step by Step (CycloneDX, SPDX) | lowob" name="twitter:title"/><meta content="Make an AI bill of materials in six steps: inventory models, datasets and services, pick CycloneDX or SPDX 3, generate, enrich and validate it." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to produce an AI BOM, step by step", "description": "Make an AI bill of materials in six steps: inventory models, datasets and services, pick CycloneDX or SPDX 3, generate, enrich and validate it.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/how-to-produce-an-ai-bom/", "url": "https://lowob.com/research/how-to-produce-an-ai-bom/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://cyclonedx.org/specification/overview/", "https://cyclonedx.org/capabilities/mlbom/", "https://github.com/CycloneDX/specification/releases", "https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/", "https://spdx.github.io/spdx-spec/v3.0.1/model/Dataset/Dataset/", "https://pypi.org/project/cisco-aibom/", "https://github.com/CycloneDX/cdxgen", "https://docs.snyk.io/", "https://www.wiz.io/solutions/ai-spm", "https://www.linuxfoundation.org/hubfs/LF%20Research/lfr_spdx_aibom_102524a.pdf"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "How to produce an AI BOM, step by step", "item": "https://lowob.com/research/how-to-produce-an-ai-bom/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between an AIBOM and an SBOM?", "acceptedAnswer": {"@type": "Answer", "text": "An SBOM lists software components. An AI BOM adds models, datasets and their configurations. See AI SBOM vs AIBOM vs ML-BOM."}}, {"@type": "Question", "name": "Is an AI BOM required by law?", "acceptedAnswer": {"@type": "Answer", "text": "lowob hasn't found a regulator requirement it can cite, so it can't say it is. Check the regulator's own pages and take advice. General information, not legal advice."}}, {"@type": "Question", "name": "Can I generate an AI BOM automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Tools such as Cisco aibom, cdxgen and Snyk generate files from code. You still add versions, licenses and limits by hand."}}, {"@type": "Question", "name": "AIBOM vs CBOM?", "acceptedAnswer": {"@type": "Answer", "text": "They're different bills of materials with different contents. An AI BOM lists models and datasets. CBOMs weren't researched for this page, so lowob doesn't define them here."}}, {"@type": "Question", "name": "Which format do customers prefer?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the customer. Ask. CycloneDX suits scanner pipelines, and SPDX suits buyers who ask for it by name."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-to-produce-an-ai-bom" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-to-produce-an-ai-bom" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How to produce an AI BOM, step by step</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 6-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="how-to-produce-an-ai-bom" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>To produce an AI BOM, inventory every model, dataset, library and service in your AI system, then record it in CycloneDX (ML-BOM) or SPDX 3.0 (AI profile) using a generator, fill the gaps by hand and validate the file. A generator finds what's in your code. You supply what isn't, such as model versions, licenses, training data and known limits.</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> An AI BOM (AI bill of materials) is a list of everything an AI system is built from, in a standard file format. Software already has SBOMs for libraries. An AI BOM adds models and datasets. Six steps get you a file a customer or security team can read.</p>
+<h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>CycloneDX version</td>
+<td>Current version 1.7, with a release date of 2025-10-21 on the spec page, which also shows a second date, 2025-12-10, unexplained (<a href="https://cyclonedx.org/specification/overview/" rel="noopener noreferrer" target="_blank">CycloneDX</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>CycloneDX formats</td>
+<td>JSON, XML, Protobuf; built on ECMA-424 (<a href="https://cyclonedx.org/specification/overview/" rel="noopener noreferrer" target="_blank">CycloneDX</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>CycloneDX ML-BOM</td>
+<td>Represents "datasets, models, and configurations for AI and machine learning systems" (<a href="https://cyclonedx.org/capabilities/mlbom/" rel="noopener noreferrer" target="_blank">CycloneDX</a>); added in version 1.5 (<a href="https://github.com/CycloneDX/specification/releases" rel="noopener noreferrer" target="_blank">release notes</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>SPDX AI profile</td>
+<td>Class AIPackage with properties including autonomyType, energyConsumption, limitation, metric, safetyRiskAssessment and typeOfModel (<a href="https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/" rel="noopener noreferrer" target="_blank">SPDX 3.0.1</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>SPDX conformance</td>
+<td>Each AIPackage needs exactly one hasConcludedLicense and one hasDeclaredLicense relationship (<a href="https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/" rel="noopener noreferrer" target="_blank">SPDX 3.0.1</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>SPDX Dataset profile</td>
+<td>A separate profile "provides additional metadata" for datasets (<a href="https://spdx.github.io/spdx-spec/v3.0.1/model/Dataset/Dataset/" rel="noopener noreferrer" target="_blank">SPDX 3.0.1</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Cisco aibom</td>
+<td>Version 1.10.1, released November 4, 2026, Apache-2.0, Python 3.11.4 or later but below 3.14 (<a href="https://pypi.org/project/cisco-aibom/" rel="noopener noreferrer" target="_blank">PyPI</a>); re-check for newer</td>
+</tr>
+<tr id="fact-8">
+<td>Linux Foundation report</td>
+<td>"Implementing AI Bill of Materials (AI BOM) with SPDX 3.0," October 2024 (<a href="https://www.linuxfoundation.org/hubfs/LF%20Research/lfr_spdx_aibom_102524a.pdf" rel="noopener noreferrer" target="_blank">Linux Foundation</a>)</td>
+</tr>
+</tbody>
+</table></div><h2 id="what-is-an-ai-bom-and-how-is-it-different-from-an-sbom">What is an AI BOM, and how is it different from an SBOM?</h2><p>An AI BOM lists the models, datasets, configurations and services in an AI system, alongside the libraries an SBOM already covers. It's the same idea, a parts list, applied to AI. For definitions and the differences with ML-BOM, read <a href="/research/ai-sbom-vs-aibom-vs-ml-bom/">AI SBOM vs AIBOM vs ML-BOM</a>.</p><h2 id="who-asks-for-one-and-what-do-they-expect">Who asks for one, and what do they expect?</h2><p>Security and procurement teams ask, usually as part of a vendor review. They expect a machine-readable file, a list of models with versions, the data sources and licenses. Whether any regulator requires an AI BOM isn't something <b>lowob</b> has researched, so <b>lowob</b> doesn't say one does. If a requirement matters to you, check the regulator's own page and take advice. This is general information, not legal advice.</p><h2 id="step-1-how-do-you-inventory-models-datasets-prompts-and-services">Step 1: How do you inventory models, datasets, prompts and services?</h2><p>Write a flat list of everything the system calls or loads. Include four kinds of item:</p>
+<ul>
+<li><strong>Models</strong>, hosted or local, with the exact version or checkpoint.</li>
+<li><strong>Datasets</strong>, for training, fine-tuning and retrieval.</li>
+<li><strong>Libraries and frameworks</strong>, as in an ordinary SBOM.</li>
+<li><strong>Services</strong>, such as hosted APIs, vector stores and other third-party tools.</li>
+</ul>
+<p>Prompts and system instructions belong in the list if your reviewers will want them. Don't skip the "unpinned" ones, such as a model called by a name that points to whatever's latest. Flag them.</p><h2 id="step-2-cyclonedx-or-spdx-3-0-which-format-should-you-use">Step 2: CycloneDX or SPDX 3.0: which format should you use?</h2><p>Use CycloneDX if you already run SBOM tooling and want a JSON file a vulnerability scanner can read. Use SPDX 3.0.1 with the AI and Dataset profiles if a buyer or regulator asks for SPDX, or you want its named fields for energy consumption and safety risk. That's <b>lowob</b>'s decision rule.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>CycloneDX</th>
+<th>SPDX 3.0.1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI support</td>
+<td>ML-BOM, added in 1.5; modelCard fields for model parameters, quantitative analysis and considerations</td>
+<td>AI profile (AIPackage) plus a separate Dataset profile</td>
+</tr>
+<tr>
+<td>Current version</td>
+<td>1.7</td>
+<td>3.0.1</td>
+</tr>
+<tr>
+<td>Formats</td>
+<td>JSON, XML, Protobuf</td>
+<td>See the SPDX spec</td>
+</tr>
+<tr>
+<td>License rule</td>
+<td>Not covered here</td>
+<td>One hasConcludedLicense and one hasDeclaredLicense per AIPackage</td>
+</tr>
+</tbody>
+</table></div>
+<p>Not every SPDX property is mapped here to its closest CycloneDX field. For the CycloneDX side, see <a href="/research/cyclonedx-ml-bom-fields/">CycloneDX ML-BOM fields</a>. <b>lowob</b>'s own <a href="/research/ai-bom-generator/">AI BOM generator</a> outputs CycloneDX 1.6.</p><h2 id="step-3-which-tool-should-generate-it">Step 3: Which tool should generate it?</h2><p>Pick a generator that matches your language and format, then check its output. Here is what <b>lowob</b> has confirmed.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What <b>lowob</b> confirmed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cisco aibom</td>
+<td>Scans codebases, container images and cloud environments; CycloneDX 1.6 is one of 10 output formats; analyze needs an LLM model and provider extra (<a href="https://pypi.org/project/cisco-aibom/" rel="noopener noreferrer" target="_blank">PyPI</a>)</td>
+</tr>
+<tr>
+<td>cdxgen</td>
+<td>Defaults to CycloneDX 1.7, also supports 1.6 and 2.0, has an AI-BOM mode (<a href="https://github.com/CycloneDX/cdxgen" rel="noopener noreferrer" target="_blank">GitHub</a>)</td>
+</tr>
+<tr>
+<td>Snyk</td>
+<td><code>snyk aibom</code> outputs CycloneDX v1.6 JSON for Python, Java, JavaScript and Go (<a href="https://docs.snyk.io/" rel="noopener noreferrer" target="_blank">Snyk docs</a>)</td>
+</tr>
+<tr>
+<td>Wiz</td>
+<td>Lists AI-BOM capabilities in its AI-SPM product (<a href="https://www.wiz.io/solutions/ai-spm" rel="noopener noreferrer" target="_blank">Wiz</a>)</td>
+</tr>
+<tr>
+<td>OWASP AIBOM Generator</td>
+<td>Not confirmed; <b>lowob</b> couldn't read its repository</td>
+</tr>
+<tr>
+<td>Manifest</td>
+<td>Not read</td>
+</tr>
+</tbody>
+</table></div>
+<p>No tool is "best" here. <b>lowob</b> hasn't tested them against each other. The <a href="/research/ai-bom-tools/">AI BOM tools</a> page goes deeper.</p><h2 id="step-4-what-do-you-have-to-add-by-hand-versions-licenses-limitations">Step 4: What do you have to add by hand (versions, licenses, limitations)?</h2><p>Everything a scanner can't see. That means exact model versions, the license for each model and dataset, where the training data came from, and known limits and intended uses. In CycloneDX these go in the modelCard (fields include modelParameters, quantitativeAnalysis and considerations). In SPDX they map to properties like limitation, informationAboutTraining and safetyRiskAssessment. Check key names against the schema before you write them.</p><h2 id="step-5-how-do-you-validate-it">Step 5: How do you validate it?</h2><p>Run a validator against the schema, then read the file as a reviewer would. For CycloneDX, <code>cyclonedx-cli validate</code> checks a file against the spec. Then ask: are all models pinned? Does every model and dataset have a license? Is anything marked unknown? Signing isn't covered on this page.</p><h2 id="step-6-where-do-you-store-it-and-when-do-you-regenerate-it">Step 6: Where do you store it and when do you regenerate it?</h2><p>Store it with the release, in version control or your artifact store, and regenerate it whenever a model, dataset or dependency changes. Treat it like an SBOM: one file per release. Re-check the spec versions at least when CycloneDX or SPDX publishes a new one.</p><h2 id="what-does-a-finished-ai-bom-look-like">What does a finished AI BOM look like?</h2><p>Here is a minimal, invented example in CycloneDX JSON. It's illustrative and not complete. Check every field name against the schema.</p>
+<div class="skill-block"><pre><code>{
+  &quot;bomFormat&quot;: &quot;CycloneDX&quot;,
+  &quot;specVersion&quot;: &quot;1.6&quot;,
+  &quot;version&quot;: 1,
+  &quot;components&quot;: [
+    {
+      &quot;type&quot;: &quot;machine-learning-model&quot;,
+      &quot;name&quot;: &quot;example-classifier&quot;,
+      &quot;version&quot;: &quot;2.3.0&quot;,
+      &quot;licenses&quot;: [{ &quot;license&quot;: { &quot;id&quot;: &quot;Apache-2.0&quot; } }],
+      &quot;modelCard&quot;: {
+        &quot;modelParameters&quot;: {},
+        &quot;quantitativeAnalysis&quot;: {},
+        &quot;considerations&quot;: {}
+      }
+    },
+    {
+      &quot;type&quot;: &quot;data&quot;,
+      &quot;name&quot;: &quot;example-training-set&quot;,
+      &quot;version&quot;: &quot;2026-11&quot;
+    }
+  ]
+}
+</code></pre></div><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>List every model, dataset, library and service in one AI system this week.</li>
+<li>Choose CycloneDX or SPDX using the rule above.</li>
+<li>Run one generator and read what it missed.</li>
+<li>Add versions, licenses and limitations by hand.</li>
+<li>Validate the file and fix every blank.</li>
+<li>Save it with the release and set a reminder to regenerate it.</li>
+</ol>
+<p>To have <b>lowob</b> set this up for your team, book <b>lowob</b> SYNAPSE at <a href="/contact/?offer=synapse">lowob.com/contact/?offer=synapse</a>. Related: <a href="/research/ai-governance-framework-template/">AI governance framework template</a>.</p><h2 id="common-questions">Common questions</h2><h3>What is the difference between an AIBOM and an SBOM?</h3><p>An SBOM lists software components. An AI BOM adds models, datasets and their configurations. See <a href="/research/ai-sbom-vs-aibom-vs-ml-bom/">AI SBOM vs AIBOM vs ML-BOM</a>.</p><h3>Is an AI BOM required by law?</h3><p><b>lowob</b> hasn't found a regulator requirement it can cite, so it can't say it is. Check the regulator's own pages and take advice. General information, not legal advice.</p><h3>Can I generate an AI BOM automatically?</h3><p>Partly. Tools such as Cisco aibom, cdxgen and Snyk generate files from code. You still add versions, licenses and limits by hand.</p><h3>AIBOM vs CBOM?</h3><p>They're different bills of materials with different contents. An AI BOM lists models and datasets. CBOMs weren't researched for this page, so <b>lowob</b> doesn't define them here.</p><h3>Which format do customers prefer?</h3><p>It depends on the customer. Ask. CycloneDX suits scanner pipelines, and SPDX suits buyers who ask for it by name.</p><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-how-to-produce-an-ai-bom"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://cyclonedx.org/specification/overview/" rel="noopener noreferrer" target="_blank">CycloneDX specification overview</a></li>
+<li><a href="https://cyclonedx.org/capabilities/mlbom/" rel="noopener noreferrer" target="_blank">CycloneDX ML-BOM</a></li>
+<li><a href="https://github.com/CycloneDX/specification/releases" rel="noopener noreferrer" target="_blank">CycloneDX specification releases</a></li>
+<li><a href="https://spdx.github.io/spdx-spec/v3.0.1/model/AI/AI/" rel="noopener noreferrer" target="_blank">SPDX 3.0.1 AI profile</a></li>
+<li><a href="https://spdx.github.io/spdx-spec/v3.0.1/model/Dataset/Dataset/" rel="noopener noreferrer" target="_blank">SPDX 3.0.1 Dataset profile</a></li>
+<li><a href="https://pypi.org/project/cisco-aibom/" rel="noopener noreferrer" target="_blank">Cisco aibom on PyPI</a></li>
+<li><a href="https://github.com/CycloneDX/cdxgen" rel="noopener noreferrer" target="_blank">cdxgen</a></li>
+<li><a href="https://docs.snyk.io/" rel="noopener noreferrer" target="_blank">Snyk documentation</a></li>
+<li><a href="https://www.wiz.io/solutions/ai-spm" rel="noopener noreferrer" target="_blank">Wiz AI-SPM</a></li>
+<li><a href="https://www.linuxfoundation.org/hubfs/LF%20Research/lfr_spdx_aibom_102524a.pdf" rel="noopener noreferrer" target="_blank">Linux Foundation: Implementing AI BOM with SPDX 3.0</a></li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>How to produce an AI BOM, step by step</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/how-to-produce-an-ai-bom/">https://lowob.com/research/how-to-produce-an-ai-bom/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/ai-bom-tools/">AI Bill of Materials Tools: How to Generate an AIBOM</a></li>
+<li><a href="/research/ai-bom-generator/">AI BOM Generator</a></li>
+<li><a href="/research/ai-sbom-vs-aibom-vs-ml-bom/">AI SBOM vs AIBOM vs ML-BOM: What Each Name Means, Who Uses It, and Which Format to Ask For</a></li>
+<li><a href="/research/cyclonedx-ml-bom-fields/">CycloneDX 1.6 Machine Learning BOM Fields: The Model Card and Dataset Reference</a></li>
+<li><a href="/research/ai-governance-framework-template/">AI Governance Framework Template for Mid-Size Financial Firms</a></li>
+<li><a href="/research/top-5-ai-governance-and-audit-trail-tools/">Top 5 AI Governance and Audit-Trail Tools</a></li>
+<li><a href="/synapse/stack/ai-security-identity-and-governance/">The Best AI Security and Governance Tools for 2027</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-an-ai-bom-and-how-is-it-different-from-an-sbom">What is an AI BOM, and how is it different from an SBOM?</a></li><li><a href="#who-asks-for-one-and-what-do-they-expect">Who asks for one, and what do they expect?</a></li><li><a href="#step-1-how-do-you-inventory-models-datasets-prompts-and-services">Step 1: How do you inventory models, datasets, prompts and services?</a></li><li><a href="#step-2-cyclonedx-or-spdx-3-0-which-format-should-you-use">Step 2: CycloneDX or SPDX 3.0: which format should you use?</a></li><li><a href="#step-3-which-tool-should-generate-it">Step 3: Which tool should generate it?</a></li><li><a href="#step-4-what-do-you-have-to-add-by-hand-versions-licenses-limitations">Step 4: What do you have to add by hand (versions, licenses, limitations)?</a></li><li><a href="#step-5-how-do-you-validate-it">Step 5: How do you validate it?</a></li><li><a href="#step-6-where-do-you-store-it-and-when-do-you-regenerate-it">Step 6: Where do you store it and when do you regenerate it?</a></li><li><a href="#what-does-a-finished-ai-bom-look-like">What does a finished AI BOM look like?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/ai-bom-tools/" style="--next-signal:#39FF14"><div><h2>AI Bill of Materials Tools: How to Generate an AIBOM</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-to-produce-an-ai-bom">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

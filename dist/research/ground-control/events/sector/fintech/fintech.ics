@@ -113,18 +113,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aba-conference-for-community-bankers-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270217
 SUMMARY:ABA Conference for Community Bankers 2027
-LOCATION:Gaylord Pacific Resort & Convention Center\, Chula Vista\, CA\, Un
- ited States
-DESCRIPTION:Dates last checked October 27\, 2026.\nOrganizer: https://www.a
- ba.com/training-events/conferences/conference-for-community-bankers/progra
- m\nDetails: https://lowob.com/research/ground-control/events/aba-conferenc
- e-for-community-bankers-2027/
-URL:https://lowob.com/research/ground-control/events/aba-conference-for-com
- munity-bankers-2027/
+LOCATION:Gaylord Pacific Resort & Convention Center\, Chula Vista\, CA\, U
+ nited States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .aba.com/training-events/conferences/conference-for-community-bankers/prog
+ ram\nDetails: https://lowob.com/research/ground-control/events/aba-confere
+ nce-for-community-bankers-2027/
+URL:https://lowob.com/research/ground-control/events/aba-conference-for-co
+ mmunity-bankers-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -175,34 +175,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:baft-international-trade-and-payments-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270226
 SUMMARY:BAFT International Trade and Payments Conference 2027
-LOCATION:New York Marriott at the Brooklyn Bridge\, 333 Adams Street\, Broo
- klyn\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://baft
- .org/event/2027-international-trade-and-payments-conference/\nDetails: htt
- ps://lowob.com/research/ground-control/events/baft-international-trade-and
- -payments-conference-2027/
-URL:https://lowob.com/research/ground-control/events/baft-international-tra
- de-and-payments-conference-2027/
+LOCATION:New York Marriott at the Brooklyn Bridge\, 333 Adams Street\, Bro
+ oklyn\, New York\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://baf
+ t.org/event/2027-international-trade-and-payments-conference/\nDetails: ht
+ tps://lowob.com/research/ground-control/events/baft-international-trade-an
+ d-payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/baft-international-tr
+ ade-and-payments-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-mexico-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Fintech México Festival 2027
-LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Chap
- ultepec\, Mexico City\, Mexico
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
- echmexicofestival.com/\nDetails: https://lowob.com/research/ground-control
- /events/fintech-mexico-festival-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiva
- l-2027/
+LOCATION:Papalote Museo del Niño\, Av. Constituyentes 268\, Bosque de Cha
+ pultepec\, Mexico City\, Mexico
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
+ techmexicofestival.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/fintech-mexico-festival-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-mexico-festiv
+ al-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -394,16 +394,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merchant-payments-ecosystem-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270312
 SUMMARY:Merchant Payments Ecosystem (MPE) 2027
 LOCATION:InterContinental Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- merchantpaymentsecosystem.com/\nDetails: https://lowob.com/research/ground
- -control/events/merchant-payments-ecosystem-2027/
-URL:https://lowob.com/research/ground-control/events/merchant-payments-ecos
- ystem-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .merchantpaymentsecosystem.com/\nDetails: https://lowob.com/research/groun
+ d-control/events/merchant-payments-ecosystem-2027/
+URL:https://lowob.com/research/ground-control/events/merchant-payments-eco
+ system-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -422,44 +422,60 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:open-banking-expo-canada-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Open Banking Expo Canada 2027
 LOCATION:Toronto\, ON\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/open-banking-expo-canada-2027/
-URL:https://lowob.com/research/ground-control/events/open-banking-expo-cana
- da-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/
+ events/open-banking-expo-canada-2027/
+URL:https://lowob.com/research/ground-control/events/open-banking-expo-can
+ ada-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:future-proof-citywide-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270318
+SUMMARY:Future Proof Citywide 2027
+LOCATION:South Beach\, on the beach between 6th and 10th Streets\, Miami B
+ each\, FL\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fut
+ ureproofhq.com/citywide/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/future-proof-citywide-2027/
+URL:https://lowob.com/research/ground-control/events/future-proof-citywide
+ -2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cba-live-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270318
 SUMMARY:CBA LIVE 2027
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/c
- ba-live-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/
+ cba-live-2027/
 URL:https://lowob.com/research/ground-control/events/cba-live-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mrc-vegas-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:MRC Vegas 2027
-LOCATION:ARIA Resort & Casino\, 3730 S. Las Vegas Blvd\, Las Vegas\, NV\, U
- nited States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://merc
- hantriskcouncil.org/events/2027/mrc-vegas-2027\nDetails: https://lowob.com
- /research/ground-control/events/mrc-vegas-2027/
+LOCATION:ARIA Resort & Casino\, 3730 S. Las Vegas Blvd\, Las Vegas\, NV\, 
+ United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mer
+ chantriskcouncil.org/events/2027/mrc-vegas-2027\nDetails: https://lowob.co
+ m/research/ground-control/events/mrc-vegas-2027/
 URL:https://lowob.com/research/ground-control/events/mrc-vegas-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -652,17 +668,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:innovative-payments-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270408
 SUMMARY:Innovative Payments Conference 2027
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ipa.org/ipc.html\nDetails: https://lowob.com/research/ground-control/event
- s/innovative-payments-conference-2027/
-URL:https://lowob.com/research/ground-control/events/innovative-payments-co
- nference-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ipa.org/ipc.html\nDetails: https://lowob.com/research/ground-control/even
+ ts/innovative-payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/innovative-payments-c
+ onference-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -737,17 +753,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smarter-faster-payments-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270415
 SUMMARY:Smarter Faster Payments 2027
-LOCATION:Gaylord National Harbor Resort & Convention Center\, National Harb
- or\, MD (Washington\, DC area)\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://paym
- ents.nacha.org/\nDetails: https://lowob.com/research/ground-control/events
- /smarter-faster-payments-2027/
-URL:https://lowob.com/research/ground-control/events/smarter-faster-payment
- s-2027/
+LOCATION:Gaylord National Harbor Resort & Convention Center\, National Har
+ bor\, MD (Washington\, DC area)\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://pay
+ ments.nacha.org/\nDetails: https://lowob.com/research/ground-control/event
+ s/smarter-faster-payments-2027/
+URL:https://lowob.com/research/ground-control/events/smarter-faster-paymen
+ ts-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1002,46 +1018,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finovatespring-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:FinovateSpring 2027
-LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, Un
- ited States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
- rmaconnect.com/finovatespring/\nDetails: https://lowob.com/research/ground
- -control/events/finovatespring-2027/
+LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, U
+ nited States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/finovatespring/\nDetails: https://lowob.com/research/groun
+ d-control/events/finovatespring-2027/
 URL:https://lowob.com/research/ground-control/events/finovatespring-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stripe-sessions-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:Stripe Sessions 2027
 LOCATION:Moscone North & South\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://stri
- pesessions.com/\nDetails: https://lowob.com/research/ground-control/events
- /stripe-sessions-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://str
+ ipesessions.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/stripe-sessions-2027/
 URL:https://lowob.com/research/ground-control/events/stripe-sessions-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:payments-canada-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:The Payments Canada SUMMIT 2027
 LOCATION:Toronto\, ON\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- payments.ca/summit\nDetails: https://lowob.com/research/ground-control/eve
- nts/payments-canada-summit-2027/
-URL:https://lowob.com/research/ground-control/events/payments-canada-summit
- -2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .payments.ca/summit\nDetails: https://lowob.com/research/ground-control/ev
+ ents/payments-canada-summit-2027/
+URL:https://lowob.com/research/ground-control/events/payments-canada-summi
+ t-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1157,16 +1173,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:money20-20-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270611
 SUMMARY:Money20/20 Europe 2027
 LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://euro
- pe.money2020.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/money20-20-europe-2027/
-URL:https://lowob.com/research/ground-control/events/money20-20-europe-2027
- /
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://eur
+ ope.money2020.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/money20-20-europe-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-europe-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1227,16 +1243,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:point-zero-forum-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270701
 SUMMARY:Point Zero Forum 2027
 LOCATION:Zurich\, Switzerland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- pointzeroforum.com/\nDetails: https://lowob.com/research/ground-control/ev
- ents/point-zero-forum-2027/
-URL:https://lowob.com/research/ground-control/events/point-zero-forum-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .pointzeroforum.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/point-zero-forum-2027/
+URL:https://lowob.com/research/ground-control/events/point-zero-forum-2027
+ /
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1254,17 +1271,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-meetup-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270708
 SUMMARY:Fintech Meetup Europe 2027
 LOCATION:Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
- echmeetup.com/overview\nDetails: https://lowob.com/research/ground-control
- /events/fintech-meetup-europe-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe-
- 2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
+ techmeetup.com/overview\nDetails: https://lowob.com/research/ground-contro
+ l/events/fintech-meetup-europe-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe
+ -2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1282,14 +1299,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-devcon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270805
 SUMMARY:fintech_devcon 2027
 LOCATION:Limelight Boulder\, Boulder\, CO\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
- echdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/f
- intech-devcon-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
+ techdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/
+ fintech-devcon-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-devcon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1333,6 +1350,22 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
  /events/global-fintech-fest-2027/
 URL:https://lowob.com/research/ground-control/events/global-fintech-fest-20
  27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:future-proof-festival-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270916
+SUMMARY:Future Proof Festival 2027
+LOCATION:Huntington Beach boardwalk (outdoor festival site)\, Huntington B
+ each\, CA\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fut
+ ureproofhq.com/festival/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/future-proof-festival-2027/
+URL:https://lowob.com/research/ground-control/events/future-proof-festival
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1452,32 +1485,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eurofinance-international-treasury-management-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271009
 SUMMARY:EuroFinance International Treasury Management 2027
 LOCATION:Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- eurofinance.com/international/\nDetails: https://lowob.com/research/ground
- -control/events/eurofinance-international-treasury-management-2027/
-URL:https://lowob.com/research/ground-control/events/eurofinance-internatio
- nal-treasury-management-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .eurofinance.com/international/\nDetails: https://lowob.com/research/groun
+ d-control/events/eurofinance-international-treasury-management-2027/
+URL:https://lowob.com/research/ground-control/events/eurofinance-internati
+ onal-treasury-management-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:open-banking-expo-uk-and-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271015
 SUMMARY:Open Banking Expo UK & Europe 2027
 LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/open-banking-expo-uk-and-europe-2027/
-URL:https://lowob.com/research/ground-control/events/open-banking-expo-uk-a
- nd-europe-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/
+ events/open-banking-expo-uk-and-europe-2027/
+URL:https://lowob.com/research/ground-control/events/open-banking-expo-uk-
+ and-europe-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1569,16 +1602,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:singapore-fintech-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271113
 SUMMARY:Singapore FinTech Festival 2027
 LOCATION:Singapore EXPO\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/ev
- ents/singapore-fintech-festival-2027/
-URL:https://lowob.com/research/ground-control/events/singapore-fintech-fest
- ival-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/e
+ vents/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fes
+ tival-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -6,9 +6,9 @@ end: "2027-04-21"
 city: "Las Vegas, NV"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.qualtrics.com/x4summit/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/qualtrics-x4-2027/"
 ---
@@ -25,11 +25,11 @@ Qualtrics X4 2027 runs April 19 to 21, 2027 in Las Vegas, NV, United States.
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Qualtrics
 - **Format:** Vendor conference
-- **Ticket price:** USD 899 to USD 1,699. Early bird USD 899 until January 4, 2027; early bird with XM Basecamp workshops USD 1,298; full price USD 1,699 after March 9, 2027 (Source: [qualtrics.com](https://www.qualtrics.com/x4summit/), checked December 14, 2026)
+- **Ticket price:** USD 899 to USD 1,699. Early bird USD 899 until January 4, 2027; early bird with XM Basecamp workshops USD 1,298; full price USD 1,699 after March 9, 2027 (Source: [qualtrics.com](https://www.qualtrics.com/x4summit/), checked December 20, 2026)
 - **Market:** [GTM](https://lowob.com/research/ground-control/events/sector/gtm/) (customer experience, experience management)
 - **Official site:** [qualtrics.com](https://www.qualtrics.com/x4summit/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.qualtrics.com/x4summit/).
+Last checked December 20, 2026. Source: [organizer page](https://www.qualtrics.com/x4summit/).
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Experience leaders, meaning executives and practitioners who run customer, emplo
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; some details are still pending.
+The dates are confirmed on the organizer's own page; some details are still pending.
 
 - January 4, 2027: early-bird price of $899 ends
 - March 9, 2027: last day before the full price of $1,699 applies
@@ -52,7 +52,7 @@ Not published. The page shows a partners area but no sponsorship packages.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: qualtrics-x4-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/qualtrics-x4-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: qualtrics-x4-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/qualtrics-x4-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

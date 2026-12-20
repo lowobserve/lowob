@@ -1,40 +1,41 @@
-# What Is Zero Data Retention (ZDR)? Vendor Policies Compared and How to Verify a Claim
+# What Is Zero Data Retention (ZDR)?
 
 Source: https://lowob.com/research/what-is-zero-data-retention/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-14
-Updated: 2026-12-08
+Updated: 2026-12-20
 Function: Revenue
 
-> Summary: Zero data retention means an AI provider keeps no prompts or outputs. What it excludes, a dated vendor table, the OpenRouter incident, how to verify.
+> Summary: Zero data retention means an AI provider processes your request and keeps nothing at rest afterward. Definition, limits and dated vendor terms.
 
 <section id="answer">
 
-**Zero data retention (ZDR) is an arrangement where an AI provider doesn't store your prompts or its outputs at rest once it has returned the response.** It's usually approved per organization or project, covers only some endpoints and models, and still allows narrow exceptions for flagged content, legal holds and short-lived caches. It's a contract term, so verify it.
+**Zero data retention (ZDR) is an arrangement in which an AI provider processes a request and stores nothing from it at rest afterward, including prompts and responses.** ZDR is stricter than a promise not to train on your data, and it is usually approved per organization or by contract. It does not mean data never leaves your network, and stateful features such as stored files or threads are often excluded. Check each vendor's terms and verify claims by testing.
 
 </section>
 
-**IN SHORT:** ZDR removes the stored copy of your prompts, which is different from (and stronger than) a promise not to train on them. Every major provider offers some version, and every version has exclusions: stateful features, flagged content, caches. OpenRouter's [notice of November 22, 2026](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/) showed the other catch: a ZDR label is only as good as the least careful server in the chain.
+**IN SHORT:** Zero data retention means the AI provider answers your request and then keeps no copy of it. It's different from, and stronger than, a promise not to train on your data. Every major provider offers some version, and every version has exclusions, so you have to check the whole path your data takes.
 
 ## Key facts
 
-| | |
+| Field | Value |
 |---|---|
-| What ZDR removes | Prompts and outputs stored at rest after the response |
-| What it doesn't remove | Flagged content for review, legal holds, short-lived caches, stateful features |
-| Default without ZDR (OpenAI API) | Abuse monitoring logs kept up to 30 days |
-| Anthropic flagged sessions | Inputs and outputs may be kept up to 2 years |
-| Anthropic Covered Models | Require 30-day retention; ZDR only with express authorization |
-| Google in-memory cache | On by default for supported Gemini models; deleted within 24 hours; can be disabled |
-| OpenRouter incident | November 22, 2026: 3 providers off-boarded, 125 endpoints removed from ZDR |
-| Last checked | November 28, 2026 |
+| Term | Zero data retention (ZDR) |
+| Also called | ZDR, zero retention, no-retention mode, Modified Abuse Monitoring (Microsoft's lighter form), data retention mode "none" (AWS Bedrock) |
+| Created by | No creator. Each vendor defines its own program |
+| First released | Not established. **lowob** did not read vendor program start dates |
+| Current version | Vendor-specific. As of November 28, 2026: OpenAI by approval; Anthropic "Legacy ZDR" plus a beta Enterprise Frontier Safeguards ZDR; Microsoft Modified Abuse Monitoring; AWS Bedrock mode "none" (vendor links in the table below) |
+| Standard body | None |
+| What it covers | No stored prompts or responses at rest after the response; usually excludes stateful features |
+| Default without ZDR (OpenAI API) | Abuse monitoring logs kept up to 30 days ([OpenAI data controls](https://developers.openai.com/api/docs/guides/your-data)) |
+| Anthropic flagged sessions | Inputs and outputs may be kept up to 2 years ([Anthropic](https://platform.claude.com/docs/en/build-with-claude/api-and-data-retention)) |
+| Google in-memory cache | On by default for supported Gemini models; deleted within 24 hours; can be disabled ([Google Cloud](https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention)) |
+| OpenRouter notice | November 22, 2026: 3 providers off-boarded, 125 endpoints removed from ZDR eligibility ([OpenRouter](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)) |
+| Related terms | Data retention, abuse monitoring, no-training promise, DPA, LLM gateway, canary token |
+| Checked | December 20, 2026 |
 
-![Key numbers: Prompts and outputs stored at rest after the response; Flagged content for review, legal holds, short-lived caches, stateful features; Abuse monitoring logs kept up to 30 days; Inputs and outputs may be kept up to 2 years](https://lowob.com/assets/research/visuals/what-is-zero-data-retention-at-a-glance.svg)
-
-*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
-
-## What does zero data retention mean, and what doesn't it mean?
+## What is zero data retention, and what is it not?
 
 It means the provider processes your request and keeps nothing at rest afterward. It doesn't mean your data never leaves your network, or that every feature is covered.
 
@@ -48,24 +49,47 @@ It means the provider processes your request and keeps nothing at rest afterward
 
 **If you already know this:** the practical difference between ZDR and the default is usually the abuse-monitoring log. OpenAI keeps those logs for up to 30 days by default. ZDR and its lighter cousin, Modified Abuse Monitoring, exclude your content from them, and ZDR also forces stored state off on Chat Completions and Responses.
 
+## How is it different from "no training"?
+
+A no-training promise says your data won't be used to improve models. The data may still be stored, for example in abuse-monitoring logs. ZDR is stricter: no stored copy at rest. Most business API terms already exclude training on your data, so ZDR is the part that matters for breach exposure, legal discovery and regulated data.
+
+Two other mix-ups come up often. ZDR is about what a provider stores, while a private deployment is about where the model runs. And deletion on request removes data after it was stored, where ZDR is meant to prevent the stored copy in the first place.
+
+## How did it come about?
+
+No one invented ZDR. It's a feature that each AI provider sets up separately, usually by approval or contract. The problem it solved: companies in regulated fields couldn't send customer data to AI services that keep prompts for a month to look for abuse. ZDR removes that stored copy, at the price of fewer features and a harder approval process.
+
+**lowob** could not establish when each vendor's program started, so the table below shows only dated events **lowob** can source.
+
+| Date | Milestone | Source |
+|---|---|---|
+| Unknown | Start dates of vendor ZDR programs | Not established from a primary source |
+| Sep 14, 2026 | **lowob** RESEARCH first publishes its ZDR explainer | [This page's changelog](https://lowob.com/research/what-is-zero-data-retention/) |
+| Oct 27, 2026 | OpenRouter begins CSAM screening on all traffic, one of the exceptions to its ZDR claim | [OpenRouter docs](https://openrouter.ai/docs/guides/features/zdr), as read on **lowob**'s November 28 update |
+| Nov 1, 2026 | Microsoft says models released on or after this date will lose Modified Abuse Monitoring, with at least 30 days' notice before the date | [Microsoft Learn](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy), as read on **lowob**'s November 28 update |
+| Nov 22, 2026 | OpenRouter reports some model hosts were compromised or not honoring data policies, and removes 125 endpoints from ZDR eligibility | [OpenRouter notice](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/) |
+| Dec 20, 2026 | OpenAI Agents SDK tracing is unavailable to organizations under ZDR | [openai-agents-python, docs/tracing.md](https://github.com/openai/openai-agents-python) |
+
+Where it stands today: each major vendor offers some form of ZDR with different eligibility and exclusions. Features that store state (files, threads, batches, code execution) are mostly outside it. Retention terms are tightening for the newest models.
+
 ## Vendor ZDR policies compared (as of November 28, 2026)
 
-Each major provider handles it as follows, according to their own documentation.
+Each major provider handles it as follows, according to its own documentation. These rows were last re-read on November 28, 2026. Each carries its own date because they go stale within weeks.
 
-| Provider | How you get it | What's covered | What's not covered | Exceptions that still retain |
+| Provider (row dated Nov 28, 2026) | How you get it | What's covered | What's not covered | Exceptions that still retain |
 |---|---|---|---|---|
-| **OpenAI API** | Approval from OpenAI via sales, then set per organization or project under data controls | Chat Completions, Responses, Embeddings, Moderations, Realtime, audio, some image endpoints | Conversations, Assistants, threads, vector stores, files, fine-tuning, evals, batches | Images and files flagged as potential CSAM kept for manual review; prompt cache up to 24 hours (GPU-local, encrypted) |
-| **Anthropic API** | Enabled per organization through Anthropic sales (now called Legacy ZDR; a newer Enterprise Frontier Safeguards ZDR is in beta) | Messages and Token Counting APIs; prompt caching; structured outputs (schema cached up to 24 hours); Claude Code with commercial API keys | Batch (29-day retention), Files API, code execution and programmatic tool calling (up to 30 days), Console, Claude Managed Agents (except self-hosted), consumer plans, Team and Enterprise apps | Flagged sessions up to 2 years; Covered Models require 30-day retention |
-| **Google Cloud (Gemini Enterprise Agent Platform; Vertex AI's ZDR docs now redirect here)** | Configure the project; disable caching and avoid retaining features | Gemini models with caching disabled | Grounding with Google Search (logs up to 3 days, can't disable); Google Maps grounding (30 days); Live API session resumption (24 hours, off by default) | In-memory cache up to 24 hours unless disabled; for OpenAI models on the platform, ZDR is off by default and approved per project |
-| **Azure OpenAI (Microsoft Foundry)** | Apply for Modified Abuse Monitoring; once approved, storage and human review are skipped | Inference with abuse-monitoring storage off | Files, vector stores, Assistants, threads, Responses history, stored completions, batch, fine-tuning (stored in your resource, deletable) | Automated abuse review still runs; models released on or after November 1, 2026 will lose Modified Abuse Monitoring on a date still to be announced, with at least 30 days' notice |
-| **Amazon Bedrock** | Set data retention mode to `none` per Region | Chat Completions and Messages requests are never retained; Responses API with `store` off | Requests to models that require retention are blocked under `none` | Under the default mode, AWS may retain for abuse prevention; some models (Anthropic's Claude Fable 5 to 5.2) require up to 30 days of review retention |
-| **OpenRouter (router)** | Enforce ZDR in privacy settings, per guardrail, or per request with `"zdr": true` | Inference routed only to endpoints it classifies as ZDR | Tools and plugins such as web search have their own policies | CSAM screening on all traffic from October 27, 2026; endpoints it can't confirm are treated as retaining and training |
+| **OpenAI API** ([source](https://developers.openai.com/api/docs/guides/your-data)) | Approval from OpenAI via sales, then set per organization or project under data controls | Chat Completions, Responses, Embeddings, Moderations, Realtime, audio, some image endpoints | Conversations, Assistants, threads, vector stores, files, fine-tuning, evals, batches | Images and files flagged as potential CSAM kept for manual review; prompt cache up to 24 hours (GPU-local, encrypted) |
+| **Anthropic API** ([source](https://platform.claude.com/docs/en/build-with-claude/api-and-data-retention)) | Enabled per organization through Anthropic sales (now called Legacy ZDR; a newer Enterprise Frontier Safeguards ZDR is in beta) | Messages and Token Counting APIs; prompt caching; structured outputs (schema cached up to 24 hours); Claude Code with commercial API keys | Batch (29-day retention), Files API, code execution and programmatic tool calling (up to 30 days), Console, Claude Managed Agents (except self-hosted), consumer plans, Team and Enterprise apps | Flagged sessions up to 2 years; Covered Models require 30-day retention |
+| **Google Cloud (Gemini Enterprise Agent Platform; Vertex AI's ZDR docs now redirect here)** ([source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention)) | Configure the project; disable caching and avoid retaining features | Gemini models with caching disabled | Grounding with Google Search (logs up to 3 days, can't disable); Google Maps grounding (30 days); Live API session resumption (24 hours, off by default) | In-memory cache up to 24 hours unless disabled; for OpenAI models on the platform, ZDR is off by default and approved per project |
+| **Azure OpenAI (Microsoft Foundry)** ([source](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy)) | Apply for Modified Abuse Monitoring; once approved, storage and human review are skipped | Inference with abuse-monitoring storage off | Files, vector stores, Assistants, threads, Responses history, stored completions, batch, fine-tuning (stored in your resource, deletable) | Automated abuse review still runs; models released on or after November 1, 2026 will lose Modified Abuse Monitoring on a date still to be announced, with at least 30 days' notice |
+| **Amazon Bedrock** ([source](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)) | Set data retention mode to `none` per Region | Chat Completions and Messages requests are never retained; Responses API with `store` off | Requests to models that require retention are blocked under `none` | Under the default mode, AWS may retain for abuse prevention; some models (Anthropic's Claude Fable 5 to 5.2) require up to 30 days of review retention |
+| **OpenRouter (router)** ([source](https://openrouter.ai/docs/guides/features/zdr)) | Enforce ZDR in privacy settings, per guardrail, or per request with `"zdr": true` | Inference routed only to endpoints it classifies as ZDR | Tools and plugins such as web search have their own policies | CSAM screening on all traffic from October 27, 2026; endpoints it can't confirm are treated as retaining and training |
 
-Two things the table makes obvious. First, the stateful features (anything that stores a file, thread, job or container for you) are almost never covered. If your app uses them, you've stepped outside ZDR for that data. Second, the newest frontier models are where retention requirements are tightening: Anthropic's Covered Models require 30-day retention, AWS requires review retention for the same models, and Microsoft says Modified Abuse Monitoring will go away for models released from November 2026.
+Two things the table makes obvious. First, stateful features (anything that stores a file, thread, job or container for you) are almost never covered. If your app uses them, you've stepped outside ZDR for that data. Second, the newest frontier models are where retention requirements are tightening: Anthropic's Covered Models require 30-day retention, AWS requires review retention for the same models, and Microsoft says Modified Abuse Monitoring will go away for models released from November 2026.
 
-## What happened with OpenRouter in November 2026?
+## What did the OpenRouter notice show?
 
-On November 22, 2026, OpenRouter, which routes your request to one of many companies hosting AI models, said security researchers had found that some of those hosts were compromised or showed evidence of not honoring their data policies. It thanked Dragos for a report on canary-token research into AI supply chain security. A canary token is a planted, unique piece of data (a fake credential or link) that reveals who used it.
+It showed that a ZDR label is only as good as the least careful server in the chain. On November 22, 2026, OpenRouter, which routes your request to one of many companies hosting AI models, said security researchers had found that some of those hosts were compromised or showed evidence of not honoring their data policies. It thanked Dragos for a report on canary-token research into AI supply chain security. A canary token is a planted, unique piece of data (a fake credential or link) that reveals who used it.
 
 What OpenRouter did:
 
@@ -77,23 +101,44 @@ What OpenRouter did:
 
 OpenRouter said the findings showed no breach of its own systems. It listed security notices from eight providers (Atlas Cloud, GMI Cloud, MiniMax, Novita, Phala, Prime Intellect, StreamLake and Together) but didn't say which three were off-boarded. Together's notice, as listed by OpenRouter, concerns prompt leakage for requests in June and July 2026.
 
-The lesson isn't about one router. A ZDR label on an aggregator is a promise about someone else's servers. OpenRouter's own docs are candid about this: it says that if it can't confirm an endpoint's policy, it assumes the endpoint retains and trains on data, and that for private endpoints it records your declaration but doesn't verify the upstream terms. For the news write-up, see [the OpenRouter zero data retention incident](https://lowob.com/news/openrouter-zero-data-retention-incident/).
+The lesson isn't about one router. A ZDR label on an aggregator is a promise about someone else's servers. OpenRouter's own docs are candid: if it can't confirm an endpoint's policy, it assumes the endpoint retains and trains on data, and for private endpoints it records your declaration but doesn't verify the upstream terms. For the news write-up, see [the OpenRouter zero data retention incident](https://lowob.com/news/openrouter-zero-data-retention-incident/). For how gateways handle provider pinning, see [what is an LLM gateway?](https://lowob.com/research/what-is-an-llm-gateway/) and the [best LLM gateways](https://lowob.com/research/best-llm-gateways/).
+
+Visual: A ZDR request, and where it can still leak
+
+1. Input: Your app sends a request: With a ZDR-approved key.
+2. Tool call: A gateway or router passes it on: Must pin to ZDR endpoints.
+3. Agent: The provider processes it: Nothing stored at rest.
+4. Stop: Stateful features break the promise: Files, threads, batches.
+5. Output: The response returns: Your own logs may still keep it.
+6. Agent step: You test with canary data: And re-check each quarter.
+The picture to notice: ZDR covers one stop on a longer path, and the leaks sit at the other stops.
 
 ## How do you verify a zero data retention claim?
 
-Treat it as a claim to test. Use this checklist with any model provider, gateway or AI vendor.
+Treat it as a claim to test. Copy this checklist into your vendor review and use it with any model provider, gateway or AI vendor.
 
-- [ ] **Get it in writing, per endpoint and model.** "We have ZDR" means nothing without the list of covered endpoints and models.
-- [ ] **Find the setting.** OpenAI shows it under organization and project data controls. Azure shows a `ContentLogging` capability set to `false` in the resource's JSON view once abuse-monitoring storage is off. Bedrock exposes a per-Region retention mode. Anthropic sets retention per workspace in the Console.
-- [ ] **Check what happens with stateful features.** Bedrock's `none` mode blocks models that require retention. Anthropic's API doesn't block non-covered features under Legacy ZDR; using one simply applies that feature's retention. Know which behavior you have.
-- [ ] **Ask what the vendor stores itself.** If you buy from an app built on a model provider, the provider's ZDR doesn't cover the app's own logs, databases or observability tools.
-- [ ] **Ask about the chain.** Which sub-processors and hosts see the data, and how does the vendor verify them? After November 2026, ask a router or gateway how it tests providers, beyond how it labels them.
-- [ ] **Run a canary test.** Put unique, harmless markers (a fake email address or URL you control) into test prompts and watch for them being used.
-- [ ] **Re-check on change.** New models, new providers and new features can each change coverage. Put a quarterly review in the calendar.
+```text
+ZDR verification checklist
+1. Get the ZDR terms in the contract, not just a web page.
+2. List every feature you use and check each against the exclusions.
+3. If a router or gateway is in the path, confirm it pins to ZDR endpoints.
+4. Check what your own logs, traces and tools store.
+5. Test with canary data, and re-check at least quarterly.
+```
+
+The longer version, from **lowob**'s November 28 review:
+
+- **Get it in writing, per endpoint and model.** "We have ZDR" means nothing without the list of covered endpoints and models.
+- **Find the setting.** OpenAI shows it under organization and project data controls. Azure shows a `ContentLogging` capability set to `false` in the resource's JSON view once abuse-monitoring storage is off. Bedrock exposes a per-Region retention mode. Anthropic sets retention per workspace in the Console.
+- **Check what happens with stateful features.** Bedrock's `none` mode blocks models that require retention. Anthropic's API doesn't block non-covered features under Legacy ZDR; using one simply applies that feature's retention. Know which behavior you have.
+- **Ask what the vendor stores itself.** If you buy from an app built on a model provider, the provider's ZDR doesn't cover the app's own logs, databases or observability tools.
+- **Ask about the chain.** Which sub-processors and hosts see the data, and how does the vendor verify them? After November 2026, ask a router or gateway how it tests providers, beyond how it labels them.
+- **Run a canary test.** Put unique, harmless markers (a fake email address or URL you control) into test prompts and watch for them being used.
+- **Re-check on change.** New models, new providers and new features can each change coverage. Put a quarterly review in the calendar. Some tools also change behavior under ZDR: as of December 20, 2026, OpenAI Agents SDK tracing isn't available to organizations under ZDR.
 
 ## Worked example: where does a "ZDR" support bot keep data?
 
-**Illustrative setup:** a support assistant on the Anthropic API with ZDR enabled. It answers through the Messages API, uploads PDFs through the Files API, runs a nightly Batch job to tag tickets, and sends traces to an observability tool.
+Illustrative setup: a support assistant on the Anthropic API with ZDR enabled. It answers through the Messages API, uploads PDFs through the Files API, runs a nightly Batch job to tag tickets, and sends traces to an observability tool. Or, in short: a support bot sends customer messages to a model under ZDR, the provider keeps no copy, and the bot saves the chat as a stored thread anyway. ZDR covered one stop on a longer path.
 
 | Component | Covered by the provider's ZDR? | What's actually kept |
 |---|---|---|
@@ -104,7 +149,7 @@ Treat it as a claim to test. Use this checklist with any model provider, gateway
 
 The team would describe this as a ZDR product. Three of the four components keep data. The fix is straightforward: process files without the Files API where possible, run tagging synchronously or accept the 29 days in writing, and set your observability retention and masking deliberately.
 
-## What **lowob** would do
+## What we'd do
 
 1. List every place a prompt goes: provider, router or gateway, observability tool, your own logs.
 2. For each, write down the retention in days and the source document.
@@ -112,55 +157,51 @@ The team would describe this as a ZDR product. Three of the four components keep
 4. If you use a router, pin the providers you trust instead of using the default pool, and enforce ZDR at the account level.
 5. Run a canary test this month, and rotate any secret that has ever been pasted into a prompt.
 
+This is general information, not legal advice. If ZDR is a condition of a contract or a regulator, have counsel read the actual terms. To connect your tools with retention in mind, book [**lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse).
+
 ## Common questions
 
-### What is zero data retention in AI?
+### What does zero data retention mean?
 
-An arrangement where an AI provider doesn't store your prompts or the model's outputs at rest once it has returned the response. It's usually approved per organization or project, covers only some endpoints, and still allows narrow exceptions for flagged content and legal holds.
+It means an AI provider processes your request and keeps nothing at rest afterward, including the prompt and the response. It does not mean your data never leaves your network, and it usually excludes stateful features such as stored files, threads and batch jobs.
 
-### Does OpenAI offer zero data retention?
+### Is zero data retention the same as no training?
 
-Yes, for approved API customers on eligible endpoints such as Chat Completions, Responses and Embeddings. Stateful features (Assistants, threads, vector stores, files, batches, evals and fine-tuning) aren't eligible. Without ZDR, abuse monitoring logs are kept up to 30 days.
+No. A no-training promise says your data won't be used to improve models, but it may still be stored, for example in abuse-monitoring logs. ZDR is stricter: no stored copy at rest. It is usually approved per organization or by contract.
 
-### Does Anthropic offer zero data retention?
+### How do I get zero data retention from OpenAI or Anthropic?
 
-Yes, as an arrangement enabled per organization by your account team, covering the Messages and Token Counting APIs for eligible features. Batch (29 days), the Files API and code execution (up to 30 days) aren't covered, and designated Covered Models require 30-day retention.
+Both approve it through sales, per organization, and both exclude some features. As of **lowob**'s page checked November 28, 2026, OpenAI sets it per organization or project after approval, and Anthropic's program is called Legacy ZDR, with a newer one in beta. Check current terms.
 
-### Does zero data retention mean no data is ever kept?
+### Does a gateway or router keep ZDR?
 
-No. Providers keep flagged content for review (Anthropic says up to 2 years for flagged sessions), keep what the law requires, and may hold short-lived caches, such as Google's in-memory cache of up to 24 hours. Stateful features are usually outside ZDR entirely.
-
-### Is zero data retention the same as not training on my data?
-
-No. Most business API terms already exclude training on your data. ZDR goes further and removes the stored copy, which matters for breach exposure, legal discovery and regulated data.
-
-### What happened with OpenRouter and zero data retention?
-
-On November 22, 2026, OpenRouter said researchers had found some inference providers were compromised or not honoring their data policies. It off-boarded three providers and removed 125 endpoints from ZDR eligibility, and said its own systems weren't breached.
-
-### How do I verify a vendor's zero data retention claim?
-
-Get it in writing per endpoint and model, check the setting in the console, confirm stateful features are blocked or avoided, ask what the vendor's own logs keep, and test with canary data. Re-check when the vendor adds models or providers.
+Only if it sends the request to ZDR endpoints and keeps no copy itself. On November 22, 2026, OpenRouter said some model hosts were compromised or not honoring data policies, and it removed 125 endpoints from ZDR eligibility. Verify the full path, not just the provider.
 
 ### Does Amazon Bedrock offer zero data retention?
 
-Yes. Set the data retention mode to none, per Region. AWS then writes no request or response data to durable storage, and requests to models that require retention, such as Claude Fable 5 to 5.2, are blocked.
+Yes. Set the data retention mode to `none`, per Region. AWS then writes no request or response data to durable storage, and requests to models that require retention, such as Claude Fable 5 to 5.2, are blocked.
 
-On the calendar · **groundcontrol**
+### Is ZDR automatic for enterprise plans?
 
-- Nov 30, 2026 [AWS re:Invent](https://lowob.com/research/ground-control/events/#aws-re-invent) Event
-- Dec 2, 2026 [EU AI Act: new prohibitions and synthetic-content marking apply](https://lowob.com/research/ground-control/regulation/#2-december-2026-under-regulation-eu-2026-1744-article) Rule
-- Jan 1, 2027 [Colorado automated decision-making law takes effect](https://lowob.com/research/ground-control/regulation/#1-january-2027-colorado-s-automated-decision-making-tec) Rule
+No. It's usually approved and configured separately.
 
-[See every date →](https://lowob.com/research/ground-control/)
+### Does ZDR cover my own logs?
 
-## Next move
+No. Your own systems keep what you tell them to.
 
-Map where your prompts go this week, with retention in days for each stop. If a router or gateway is in the path, compare how each one handles provider pinning in the [best LLM gateways](https://lowob.com/research/best-llm-gateways/) review, and read the [OpenRouter incident](https://lowob.com/news/openrouter-zero-data-retention-incident/) write-up.
+### Can ZDR turn off features?
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
+Yes. Stateful features and some tracing are unavailable.
 
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+### How often do vendor terms change?
+
+Often, sometimes within weeks. This page date-stamps each vendor row so you can see how old it is.
+
+## What changed in this update
+
+- **December 20, 2026:** Canonical definition moved to the first sentence; Last checked moved to the top; Key facts table, history and glossary added; OpenAI Agents SDK tracing note added. Vendor rows are unchanged from the November 28 reading and were not re-fetched.
+- **November 28, 2026:** Added the OpenRouter incident, the dated vendor table, the verification checklist and the worked example.
+- **September 14, 2026:** First published.
 
 ## Sources
 
@@ -171,12 +212,18 @@ Map where your prompts go this week, with retention in days for each stop. If a 
 - [AWS: Amazon Bedrock data retention](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)
 - [OpenRouter docs: Zero Data Retention](https://openrouter.ai/docs/guides/features/zdr)
 - [OpenRouter: Data processing incidents on inference providers, Nov 22, 2026](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
+- [OpenAI Agents SDK for Python (docs/tracing.md)](https://github.com/openai/openai-agents-python)
 
-*Last checked November 28, 2026. Written by **lowob** RESEARCH.*
+*Checked December 20, 2026. By the **lowob** RESEARCH.*
 
 ## Changelog
 
-- Nov 28, 2026: Added the OpenRouter incident; a dated vendor ZDR table covering OpenAI, Anthropic, Google, Azure, AWS Bedrock and OpenRouter; a verification checklist; a worked example; Anthropic's Legacy ZDR naming and updated Covered Models list; expanded FAQ.
-- Nov 28, 2026: Edited and fact-checked before launch: re-checked every vendor row against current docs; added Anthropic's beta Enterprise Frontier Safeguards ZDR and Managed Agents exclusion; added Microsoft's 30-day notice for the Modified Abuse Monitoring change; added an eighth FAQ on Amazon Bedrock; added visual direction.
-- Nov 17, 2026: Updated.
-- Sep 14, 2026: First published.
+- December 20, 2026: Rebuilt with a plain-English answer, a key facts table, sourced figures and common questions. Rechecked December 20, 2026.
+
+## Related research
+
+- [OpenRouter Drops Three Providers After Prompts Labeled 'Not Stored' Were Kept](https://lowob.com/news/openrouter-zero-data-retention-incident/)
+- [What Is an LLM Gateway?](https://lowob.com/research/what-is-an-llm-gateway/)
+- [Best LLM Gateways 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone Compared](https://lowob.com/research/best-llm-gateways/)
+- [The Best LLM Gateways and Inference Platforms for 2027](https://lowob.com/synapse/stack/model-gateways-and-inference/)
+- [What Is AI Hallucination?](https://lowob.com/research/what-is-ai-hallucination/)

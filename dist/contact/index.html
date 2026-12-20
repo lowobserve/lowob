@@ -123,6 +123,7 @@ svg.lowob-mark{display:block;flex:none;width:31px;height:31px;color:var(--ink,#f
 <form id="brief-form" action="https://formspree.io/f/myeyngpb" method="POST" novalidate="" data-brief-handler="" data-reply-email="chris@lowob.com" data-reply-promise="He reads every brief and replies within two working days.">
 <input type="hidden" name="_subject" id="subject" value="New brief from lowob.com"/>
 <input type="hidden" name="source" id="source" value="contact"/>
+<input type="hidden" name="offer" id="offer" value=""/>
 <input type="hidden" name="category" id="category" value=""/>
 <fieldset class="nd" id="needs">
 <legend>What's going on? <span>Tick anything that sounds familiar.</span></legend>
@@ -162,6 +163,33 @@ svg.lowob-mark{display:block;flex:none;width:31px;height:31px;color:var(--ink,#f
 </form>
 </div></main>
 <nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=contact">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer>
+<script id="ux-fix-js">(function(){
+var form=document.getElementById('brief-form');if(!form)return;
+var q=new URLSearchParams(location.search);
+function clean(v,n){return (v||'').replace(/[^a-z0-9-]/gi,'').slice(0,n)}
+/* offer and source from the link. contact-v3.js also sets source; this keeps "contact" when there is none. */
+function fill(){var o=document.getElementById('offer'),s=document.getElementById('source');
+ if(o)o.value=clean(q.get('offer'),60);
+ if(s)s.value=clean(q.get('source'),60)||'contact';}
+fill();document.addEventListener('DOMContentLoaded',fill);window.addEventListener('load',fill);
+/* inline errors: runs before contact-v3.js because this script is not deferred */
+var rules=[['name','Enter your name.'],['email','Enter a valid email address, like name@company.com.'],['brief','Tell Chris a few lines about where the business is stuck.']];
+function err(id){return document.getElementById(id+'-err')}
+function setErr(id,msg){var f=document.getElementById(id);if(!f)return;var e=err(id);
+ if(!e){e=document.createElement('p');e.id=id+'-err';e.className='fld-err';e.setAttribute('role','alert');f.parentNode.appendChild(e)}
+ if(msg){e.textContent=msg;e.hidden=false;f.setAttribute('aria-invalid','true');f.setAttribute('aria-describedby',id+'-err')}
+ else{e.hidden=true;f.removeAttribute('aria-invalid');f.removeAttribute('aria-describedby')}}
+function ok(id){var f=document.getElementById(id);if(!f)return true;var v=(f.value||'').trim();
+ if(!v)return false;if(id==='email')return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);return true}
+form.addEventListener('submit',function(ev){
+ var first=null;
+ rules.forEach(function(r){var good=ok(r[0]);setErr(r[0],good?'':r[1]);if(!good&&!first)first=document.getElementById(r[0])});
+ if(first){ev.preventDefault();ev.stopImmediatePropagation();first.focus()}
+});
+rules.forEach(function(r){var f=document.getElementById(r[0]);if(f)f.addEventListener('input',function(){if(ok(r[0]))setErr(r[0],'')})});
+})();
+</script>
+<style>.fld-err{color:#ffb4a8;font-size:14px;margin:6px 0 0}.fld-err[hidden]{display:none}.f input[aria-invalid="true"],.f textarea[aria-invalid="true"]{border-color:#ffb4a8}.f select,.f input[type=text],.f input[type=email]{min-height:44px}</style>
 <script defer="True" src="/assets/contact-v3.js?v=2"></script>
 <script src="/assets/clone.js?v=dec2-company-brain" defer="True"></script>
 <script id="nd-js">(function(){

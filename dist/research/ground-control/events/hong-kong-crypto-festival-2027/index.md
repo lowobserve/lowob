@@ -6,7 +6,7 @@ end: "2027-03-18"
 city: "Hong Kong"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://luma.com/1m4fxhgq"
 confidence: "expected"
 sponsored: false
@@ -25,11 +25,11 @@ Hong Kong Crypto Festival 2027 is scheduled for March 17 to 18, 2027 in Hong Kon
 - **Region:** [Asia Pacific](https://lowob.com/research/ground-control/events/region/asia-pacific/)
 - **Organizer:** Hong Kong Crypto Festival (hkcryptofest.com)
 - **Format:** Festival
-- **Ticket price:** USD 79 (Early Bird, limited) to USD 399 (VIP). The organizer says final pricing is confirmed at launch (Source: [luma.com](https://luma.com/1m4fxhgq), checked December 14, 2026)
+- **Ticket price:** USD 79 (Early Bird, limited) to USD 399 (VIP). The organizer says final pricing is confirmed at launch (Source: [luma.com](https://luma.com/1m4fxhgq), checked December 20, 2026)
 - **Market:** [Crypto and Web3](https://lowob.com/research/ground-control/events/sector/web3/) (retail, trading, asia)
 - **Official site:** [luma.com](https://luma.com/1m4fxhgq)
 
-Last checked December 14, 2026. Source: [organizer event listing](https://luma.com/1m4fxhgq)
+Last checked December 20, 2026. Source: [organizer event listing](https://luma.com/1m4fxhgq)
 
 ## Who goes
 
@@ -43,7 +43,7 @@ Early pricing, speaker and exhibitor deadlines: Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: hong-kong-crypto-festival-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/hong-kong-crypto-festival-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: hong-kong-crypto-festival-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/hong-kong-crypto-festival-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -6,9 +6,9 @@ end: "2027-06-30"
 city: "Zurich"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.pointzeroforum.com/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/point-zero-forum-2027/"
 ---
@@ -26,11 +26,11 @@ Point Zero Forum 2027 runs June 28 to 30, 2027 in Zurich, Switzerland; the venue
 - **Organizer:** Global Finance & Technology Network (GFTN)
 - **Format:** Summit
 - **Attendance:** 2,000+ (2026 edition, organizer page)
-- **Ticket price:** Not published (checked December 14, 2026)
+- **Ticket price:** Not published (checked December 20, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (financial regulation, digital assets, central banks)
 - **Official site:** [pointzeroforum.com](https://www.pointzeroforum.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.pointzeroforum.com/)
+Last checked December 20, 2026. Source: [organizer page](https://www.pointzeroforum.com/)
 
 ## Who goes
 
@@ -48,7 +48,7 @@ Sponsorship or exhibiting is open. [Details at pointzeroforum.com](https://www.p
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: point-zero-forum-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/point-zero-forum-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: point-zero-forum-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/point-zero-forum-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

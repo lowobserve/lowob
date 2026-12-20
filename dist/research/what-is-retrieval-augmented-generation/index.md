@@ -4,103 +4,162 @@ Source: https://lowob.com/research/what-is-retrieval-augmented-generation/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-19
-Updated: 2026-12-08
+Updated: 2026-12-20
 Function: Strategy
 
-> Summary: RAG lets an AI model look up relevant documents before answering, so responses draw on your data. How it works, where it fails and how to evaluate a RAG system.
-
-*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+> Summary: RAG retrieves relevant content and gives it to a model before it answers. Dated history from the 2020 Lewis et al. paper, and what RAG does not fix.
 
 <section id="answer">
 
-Retrieval-augmented generation (RAG) is a technique in which an AI system first searches a store of documents for passages relevant to a question, then gives those passages to a language model to write its answer. It lets a general model answer from your proposals, contracts and policies without retraining it. It reduces made-up answers but does not remove them. Most RAG failures are retrieval failures, so the quality of what goes in decides the quality of what comes out.
+**Retrieval-augmented generation (RAG) is a method in which a system first retrieves relevant content from a chosen source and then gives it to a language model, so the answer is written from that content instead of from memory alone.** The term comes from a May 2020 paper by Lewis and colleagues. In most business uses the source is a set of documents, searched by meaning with embeddings. RAG can ground answers and let a team cite sources, but it does not guarantee truth: poor retrieval gives poor answers.
 
 </section>
 
-## What RAG means
+**IN SHORT:** RAG looks up the relevant documents first, then lets the AI write its answer from them. It's a pattern many products implement, not a product, and it's only as good as the content and search behind it.
 
-Language models know what was in their training data, up to a cut-off date. They do not know your price list, last quarter's proposals or the terms in a client's contract. Retraining a model on that material is slow and costly, and it goes stale.
+## Key facts
 
-RAG solves this by looking things up at the moment of the question. The term was introduced in a May 2020 paper by Lewis and colleagues, who combined a model's built-in knowledge with a retrievable index of documents. They found the combined system produced "more specific, diverse and factual language" than a model alone.
-
-| RAG is | RAG is not |
+| Field | Value |
 |---|---|
-| Looking up relevant passages before answering | Training or fine-tuning a model on your data |
-| A way to ground answers in current documents | A guarantee that answers are correct |
-| Only as good as the documents and search behind it | A substitute for keeping source documents current |
-| Usually paired with citations to the passages used | A record of decisions or their reasons |
+| Term | Retrieval-augmented generation (RAG) |
+| Also called | Retrieval-based generation; grounding (loosely) |
+| Created by | Patrick Lewis and colleagues, from Facebook AI Research, University College London and New York University ([arXiv](https://arxiv.org/abs/2005.11401)) |
+| First released | arXiv, May 22, 2020; published at NeurIPS 2020 ([arXiv](https://arxiv.org/abs/2005.11401)) |
+| Current version | Not versioned. A pattern with many variants: hybrid search, reranking, contextual retrieval, agentic RAG |
+| Standard body | None |
+| Typical parts | Chunking, embeddings, an index, retrieval, optional reranking, a prompt, a model |
+| Related terms | Embeddings, vector database, semantic search, fine-tuning, long context, grounding, citations, knowledge base |
+| Checked | December 20, 2026 |
 
-## How it works
+## What is RAG?
 
-A RAG system has two phases. In preparation, documents are split into chunks, usually no more than a few hundred tokens each, and indexed. The index is commonly a vector database that stores each chunk as an embedding, a list of numbers capturing its meaning, often alongside a keyword index. At question time, the system finds the chunks most similar to the question and adds them to the model's input with an instruction to answer from them.
+Language models know what was in their training data, up to a cut-off date. They don't know your price list, last quarter's proposals or the terms in a client's contract, and you can't see where an answer came from. RAG fixes that by looking things up at the moment of the question.
 
-Each step can fail. Chunking can cut a sentence from the context that gives it meaning, so a passage saying "revenue grew 3%" loses which company and which quarter. Search can return near-matches rather than the right passage. The model can ignore what it was given.
+Here's a case. An employee asks, "How many vacation days do new hires get?" A plain model might guess. A RAG system searches the HR handbook, finds the paragraph on leave, and asks the model to answer from it, with a link to the page, so the employee can check.
 
-Anthropic's September 2024 work on "contextual retrieval" measured some of the fixes. Adding a short explanation of each chunk's context before indexing cut failed retrievals by 35%. Adding keyword search on top took the reduction to 49%. Reranking the results brought it to 67%. These are vendor figures from Anthropic's own test sets, but the direction is consistent with wider practice: hybrid search beats meaning-based search alone.
+## How does RAG work, step by step?
 
-## Why it matters for a commercial team, and how to evaluate it
+There are two phases. In preparation, documents are split into chunks and indexed, commonly as embeddings in a [vector database](https://lowob.com/research/what-is-a-vector-database/), sometimes alongside a keyword index. At question time, the system finds the chunks closest to the question and adds them to the model's input with an instruction to answer from them.
 
-RAG is the technology behind most "chat with your documents" features in sales tools, proposal software and AI assistants. It is how an assistant answers "what did we propose to this client last year" or "what are our standard payment terms".
+Visual: RAG: look up first, then answer
 
-The main risk is trust. Vendors have described RAG as a cure for hallucination. Stanford's 2024 study tested that claim on legal research tools from LexisNexis and Thomson Reuters. Lexis+ AI and Ask Practical Law AI produced incorrect information more than 17% of the time; Westlaw AI-Assisted Research did so more than 34% of the time. These were specialist tools built on curated sources.
+1. Input: A person asks a question: In plain words.
+2. Tool call: The system searches your content: By meaning and keywords.
+3. Data: It picks the best passages: A few, with their sources.
+4. Agent: The model writes from them: Told to use only that content.
+5. Output: The answer shows its sources: Links to the documents.
+6. Person approves: A person checks risky answers: Before they go out.
+Notice the last step. The answer shows its sources, and a person checks the risky ones before they go out.
 
-| Question to ask of a RAG system | What good looks like |
-|---|---|
-| Does every answer cite the passages it used? | Yes, with links to the source document |
-| How fresh are the indexed documents? | Re-indexed on change, with a visible date |
-| Does it combine keyword and meaning-based search? | Yes, hybrid search with reranking |
-| What happens when nothing relevant is found? | It says so instead of guessing |
-| Can you test it on 20 questions with known answers? | Yes, before rollout and after changes |
+Each step can fail. Chunking can cut a sentence from the context that gives it meaning. Search can return near-matches instead of the right passage. The model can ignore what it was handed. That's why **lowob** would test retrieval on its own before judging the model.
 
-**lowob**'s view is that retrieval is rarely the real bottleneck. Most failures trace back to what is in the store: duplicate proposals, outdated price sheets, no record of which version was approved. RAG retrieves documents; it does not know which decision superseded which. Keeping a decision record, with status and owner, alongside the documents is what lets retrieval return the current answer rather than a plausible old one.
+## How did RAG come about?
 
-## What **lowob** would do
+Lewis and colleagues posted "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks" on arXiv on May 22, 2020. Their model combined a retriever with a text generator, and it was published at NeurIPS 2020. It built on dense passage retrieval work from the month before.
 
-- **RAG looks up before it answers.** It grounds a general model in your documents without retraining.
-- **It reduces errors, though it can't remove them.** Specialist legal RAG tools still erred on more than one query in six.
-- **Retrieval quality decides results.** Context-aware chunks, hybrid search and reranking measurably help.
-- **Fix the store first.** Duplicate and outdated documents produce confident wrong answers.
+| Date | Milestone | Source |
+|---|---|---|
+| Apr 10, 2020 | Karpukhin et al. post "Dense Passage Retrieval for Open-Domain Question Answering", the retrieval method Lewis et al. build on | [arXiv](https://arxiv.org/abs/2004.04906) |
+| May 22, 2020 | Lewis et al. post the RAG paper on arXiv | [arXiv](https://arxiv.org/abs/2005.11401) |
+| 2020 | The RAG paper appears at NeurIPS 2020 (month not confirmed) | [arXiv listing](https://arxiv.org/abs/2005.11401) |
+| May 2024 | Stanford HAI work on legal research tools tests RAG-based products for hallucinations | [Stanford HAI](https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries) (cited on **lowob**'s earlier page; not re-fetched) |
+| Sep 19, 2024 | Anthropic publishes "Contextual Retrieval" | [Anthropic](https://anthropic.com/research/contextual-retrieval) (cited on **lowob**'s earlier page; not re-fetched) |
+
+Where it stands today: RAG is the standard way to let an assistant answer from a company's documents. Longer context windows reduce, but don't remove, the need for retrieval. Quality depends on content, chunking, retrieval and checks more than on the model.
+
+## What is the original meaning vs today's?
+
+In the 2020 paper, RAG meant a specific trained model that joined a retriever and a generator. In industry it usually means any system that retrieves text and puts it in a prompt. This page uses the industry meaning.
+
+Vendors stretch the word further with "agentic RAG," "graph RAG" and "hybrid RAG." Treat those as variants of the pattern and ask what each one changes in practice.
+
+## What does RAG not fix?
+
+It doesn't guarantee correct answers. Vendors have described RAG as a cure for hallucination, and Stanford's 2024 study tested that on legal research tools. On **lowob**'s earlier page's reading, Lexis+ AI and Ask Practical Law AI produced incorrect information more than 17% of the time, and Westlaw AI-Assisted Research more than 34% of the time. These were specialist tools built on curated sources, and they have been updated since.
+
+Retrieval itself can improve. Anthropic's Contextual Retrieval work reported, on its own test sets, 35% fewer failed retrievals from adding chunk context, 49% with keyword search added, and 67% with reranking. Those are vendor figures, but they point the same way as wider practice: hybrid search beats meaning-based search alone. See [what are embeddings?](https://lowob.com/research/what-are-embeddings/) and [what is semantic search?](https://lowob.com/research/what-is-semantic-search/)
+
+The other thing RAG won't fix is the store. Duplicate proposals and out-of-date price sheets produce confident wrong answers. Keep a managed [knowledge base for AI](https://lowob.com/research/what-is-a-knowledge-base-for-ai/) behind it. For the AI-wide issue, see [what is AI hallucination?](https://lowob.com/research/what-is-ai-hallucination/)
+
+## RAG vs fine-tuning vs long context
+
+| Method | What it does | Suits |
+|---|---|---|
+| RAG | Fetches content at question time and supplies it in the prompt | Changing facts, answers that must cite sources |
+| Fine-tuning | Trains the model on examples to change its behavior or style | Consistent behavior |
+| Long context | Pastes content into the prompt without selecting | Smaller sets of documents |
+
+RAG also isn't plain search: search returns documents, and RAG writes an answer from them. Comparisons live in [RAG vs fine-tuning](https://lowob.com/research/rag-vs-fine-tuning/) and [long context vs RAG](https://lowob.com/research/long-context-vs-rag/).
+
+## How do you test a RAG system?
+
+Test retrieval first, then the answer. **lowob**'s test plan:
+
+1. Write 30 real questions with the correct source page for each.
+2. Check that retrieval finds the right page for each, before judging the model.
+3. Check that answers cite the page and say "not found" when the content is missing.
+4. Re-run the test after every content or model change.
+5. Name the owner of each source document.
+
+## What we'd do
+
+Write the 30 questions your team asks every week, with the right source page for each, and test retrieval before you choose a model. That one list is also your acceptance test for every future change. If retrieval misses a page, look at the page first: its title, its length and whether a newer version contradicts it. The model is rarely where the problem starts.
 
 ## Common questions
 
-### What is RAG in simple terms?
+### What does RAG stand for?
 
-RAG is a way for an AI model to look up relevant passages in your documents before answering, so its response draws on your own information rather than only its training data.
+Retrieval-augmented generation. A system retrieves relevant content from a chosen source and gives it to a language model so the answer is written from that content.
 
-### Does RAG stop AI hallucinations?
+### Who invented RAG?
 
-No. It reduces them, but Stanford researchers found RAG-based legal tools still produced incorrect information on more than 17% of test queries.
+Patrick Lewis and colleagues, from Facebook AI Research, University College London and New York University, in a paper posted May 22, 2020 and published at NeurIPS 2020. It built on dense passage retrieval work from April 2020.
+
+### Does RAG stop hallucinations?
+
+No. It helps, but retrieval can miss the right passage and the model can still misstate it. Test retrieval separately, require citations, and keep a person in the loop for risky answers.
 
 ### What is the difference between RAG and fine-tuning?
 
-Fine-tuning changes the model itself by training it on new data. RAG leaves the model unchanged and supplies relevant documents at the moment of each question.
+RAG fetches content at question time and can use current documents. Fine-tuning trains the model to change behavior or style. RAG suits changing facts.
 
 ### Do I need a vector database for RAG?
 
-Usually, but not always. Many systems combine a vector index with keyword search, and a small knowledge base can sometimes be placed directly in the prompt.
+Often, not always. Keyword search can work for small sets.
 
-## Sources and notes
+### Does long context replace RAG?
 
-- [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401), arXiv, May 2020. Academic paper that named the technique.
-- [Anthropic, Introducing Contextual Retrieval](https://anthropic.com/research/contextual-retrieval), September 19, 2024. Vendor research on its own test sets.
-- [Stanford HAI, AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries](https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries), May 2024. Academic benchmark; tools have been updated since.
-- The evaluation questions are **lowob**'s working method.
+Not entirely. Cost, speed and accuracy still favor retrieval for large sets.
+
+### Is RAG private?
+
+Only if the tools and data flows you use are. Check retention terms.
+
+### Is RAG a product?
+
+No. It's a pattern many products implement.
+
+## Sources
+
+- [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401), May 22, 2020
+- [Karpukhin et al., Dense Passage Retrieval](https://arxiv.org/abs/2004.04906), April 10, 2020
+- [Anthropic, Introducing Contextual Retrieval](https://anthropic.com/research/contextual-retrieval), September 19, 2024. Vendor research on its own test sets
+- [Stanford HAI, AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries](https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries), May 2024
+- Related on **lowob**: [What is a vector database?](https://lowob.com/research/what-is-a-vector-database/), [What is a knowledge graph?](https://lowob.com/research/what-is-a-knowledge-graph/)
+
+Next move: book **lowob** SYNAPSE to connect your tools: [lowob.com/contact/?offer=synapse](/contact/?offer=synapse).
+
+*Checked December 20, 2026. By the **lowob** RESEARCH.*
 
 ## Changelog
 
-- Jul 19, 2026: First published.
+- December 20, 2026: Rebuilt with a plain-English answer, a key facts table, sourced figures and common questions. Rechecked December 20, 2026.
 
 ## Related research
 
-- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
-- [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/)
-- [Supersede, Never Overwrite](https://lowob.com/research/supersede-never-overwrite/)
-- [The Context Layer, Followed Through One Account](https://lowob.com/research/the-context-layer-followed-through-one-account/)
-
-## Next move
-
-Write 20 questions your team asks often, with the correct answer and source document for each. Run them through your current AI assistant and count how many it answers correctly with a citation.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+- [What Are Embeddings?](https://lowob.com/research/what-are-embeddings/)
+- [What Is a Vector Database?](https://lowob.com/research/what-is-a-vector-database/)
+- [Long Context Windows vs RAG](https://lowob.com/research/long-context-vs-rag/)
+- [RAG vs Fine-Tuning: Which One Your Use Case Needs](https://lowob.com/research/rag-vs-fine-tuning/)
+- [What Is AI Hallucination?](https://lowob.com/research/what-is-ai-hallucination/)
+- [What Is a Knowledge Graph (for AI)?](https://lowob.com/research/what-is-a-knowledge-graph/)

@@ -58,16 +58,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gdc-festival-of-gaming-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:GDC Festival of Gaming 2027
 LOCATION:Moscone Center\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://gdco
- nf.com/\nDetails: https://lowob.com/research/ground-control/events/gdc-fes
- tival-of-gaming-2027/
-URL:https://lowob.com/research/ground-control/events/gdc-festival-of-gaming
- -2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://gdc
+ onf.com/\nDetails: https://lowob.com/research/ground-control/events/gdc-fe
+ stival-of-gaming-2027/
+URL:https://lowob.com/research/ground-control/events/gdc-festival-of-gamin
+ g-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -158,14 +158,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stripe-sessions-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:Stripe Sessions 2027
 LOCATION:Moscone North & South\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://stri
- pesessions.com/\nDetails: https://lowob.com/research/ground-control/events
- /stripe-sessions-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://str
+ ipesessions.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/stripe-sessions-2027/
 URL:https://lowob.com/research/ground-control/events/stripe-sessions-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -200,16 +200,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:naacl-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270606
 SUMMARY:NAACL 2027
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
- .naacl.org/\nDetails: https://lowob.com/research/ground-control/events/naa
- cl-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://202
+ 7.naacl.org/\nDetails: https://lowob.com/research/ground-control/events/na
+ acl-2027/
 URL:https://lowob.com/research/ground-control/events/naacl-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -228,16 +228,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:microsoft-build-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270611
 SUMMARY:Microsoft Build 2027
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://buil
- d.microsoft.com/\nDetails: https://lowob.com/research/ground-control/event
- s/microsoft-build-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://bui
+ ld.microsoft.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/microsoft-build-2027/
 URL:https://lowob.com/research/ground-control/events/microsoft-build-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

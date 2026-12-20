@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:BAFT International Trade and Payments Conference 2027
 BEGIN:VEVENT
 UID:baft-international-trade-and-payments-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270226
 SUMMARY:BAFT International Trade and Payments Conference 2027
-LOCATION:New York Marriott at the Brooklyn Bridge\, 333 Adams Street\, Broo
- klyn\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://baft
- .org/event/2027-international-trade-and-payments-conference/\nDetails: htt
- ps://lowob.com/research/ground-control/events/baft-international-trade-and
- -payments-conference-2027/
-URL:https://lowob.com/research/ground-control/events/baft-international-tra
- de-and-payments-conference-2027/
+LOCATION:New York Marriott at the Brooklyn Bridge\, 333 Adams Street\, Bro
+ oklyn\, New York\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://baf
+ t.org/event/2027-international-trade-and-payments-conference/\nDetails: ht
+ tps://lowob.com/research/ground-control/events/baft-international-trade-an
+ d-payments-conference-2027/
+URL:https://lowob.com/research/ground-control/events/baft-international-tr
+ ade-and-payments-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -34,29 +34,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-ai-cannes-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270212
 SUMMARY:World AI Cannes Festival (WAICF) 2027
 LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://waic
- f.com/\nDetails: https://lowob.com/research/ground-control/events/world-ai
- -cannes-festival-2027/
-URL:https://lowob.com/research/ground-control/events/world-ai-cannes-festiv
- al-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wai
+ cf.com/\nDetails: https://lowob.com/research/ground-control/events/world-a
+ i-cannes-festival-2027/
+URL:https://lowob.com/research/ground-control/events/world-ai-cannes-festi
+ val-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethcc-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270416
 SUMMARY:EthCC[10] (Ethereum Community Conference 2027)
 LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ethc
- c.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc-202
- 7/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://eth
+ cc.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc-20
+ 27/
 URL:https://lowob.com/research/ground-control/events/ethcc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -102,16 +102,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-du-film-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270520
 SUMMARY:Marché du Film 2027
 LOCATION:Cannes\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- marchedufilm.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/marche-du-film-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .marchedufilm.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/marche-du-film-2027/
 URL:https://lowob.com/research/ground-control/events/marche-du-film-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

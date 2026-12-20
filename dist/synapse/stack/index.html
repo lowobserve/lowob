@@ -200,7 +200,7 @@ section.cat{padding:28px 0 4px}
 .tool:hover{border-color:#4a4a4a}
 .tool.hit{background:var(--soft)}
 .tool.picked{border-color:rgba(57,255,20,.45);background:linear-gradient(180deg,rgba(57,255,20,.06),transparent 60%),var(--card)}
-.pk{align-self:flex-start;font:500 12px var(--label);color:#080808;background:var(--lime);border-radius:6px;padding:2px 8px;margin-bottom:2px}
+.pk b{font-weight:700}.pk{align-self:flex-start;font:500 12px var(--label);color:#080808;background:var(--lime);border-radius:6px;padding:2px 8px;margin-bottom:2px}
 .tool p.sum{color:#cfcfca;font-size:15px;flex:none}
 .tool p.fit{flex:1}
 .tool p.why{font-size:14px;color:#cfcfca;border-top:1px solid var(--line);padding-top:8px;flex:none}
@@ -1876,7 +1876,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 
 /* ---------- stats ---------- */
 document.getElementById("stats").innerHTML=[
- [TOOLS.length,"tools"],[CATS.length,"categories"],[GROUPS.length,"functions"],[TOOLS.filter(t=>t.pick).length,"lowob picks"]
+ [TOOLS.length,"tools"],[CATS.length,"categories"],[GROUPS.length,"functions"],[TOOLS.filter(t=>t.pick).length,"<b>lowob</b> picks"]
 ].map(([n,l])=>`<div><strong>${n}</strong>${l}</div>`).join("");
 
 /* ---------- tabs ---------- */
@@ -1950,7 +1950,7 @@ function flagBadges(t){
   return b.join("");
 }
 function toolCard(t){const inS=stack.includes(t.id);
-  return`<article class="tool${t.pick?" picked":""}" id="tool-${t.id}">${t.pick?`<span class="pk">lowob pick · ${esc(t.pick.label)}</span>`:""}<div class="t"><div><a class="name" href="${t.url}" target="_blank" rel="noopener">${esc(t.name)}</a><div class="d">${esc(t.domain.split("/")[0])}</div></div>
+  return`<article class="tool${t.pick?" picked":""}" id="tool-${t.id}">${t.pick?`<span class="pk"><b>lowob</b> pick · ${esc(t.pick.label)}</span>`:""}<div class="t"><div><a class="name" href="${t.url}" target="_blank" rel="noopener">${esc(t.name)}</a><div class="d">${esc(t.domain.split("/")[0])}</div></div>
   <button class="add" data-id="${t.id}" aria-pressed="${inS}">${inS?"In stack":"+ Stack"}</button></div>
   <p class="sum">${esc(t.note)}</p><p class="fit">${esc(t.fit)}</p>${t.pick?`<p class="why"><b>Why it is a pick:</b> ${esc(t.pick.why)}</p>`:""}<div class="badges">${flagBadges(t)}</div>${GC[t.name]?`<a class="gcl" href="/research/ground-control/directory/#${GC[t.name]}">groundcontrol card →</a>`:""}</article>`}
 function matches(t){

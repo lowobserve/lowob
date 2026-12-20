@@ -6,7 +6,7 @@ end: "2027-02-16"
 city: "Chula Vista, CA"
 venue: "Gaylord Pacific Resort & Convention Center"
 status: "scheduled"
-checked: "2026-10-27"
+checked: "2026-12-20"
 source_url: "https://www.aba.com/training-events/conferences/conference-for-community-bankers/program"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ ABA Conference for Community Bankers 2027 runs February 14 to 16, 2027 in Chula 
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** American Bankers Association (ABA)
 - **Format:** Conference
-- **Ticket price:** Not published (Source: [aba.com](https://www.aba.com/training-events/conferences/conference-for-community-bankers/program), checked October 27, 2026)
+- **Ticket price:** Not published (Source: [aba.com](https://www.aba.com/training-events/conferences/conference-for-community-bankers/program), checked December 20, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (community banking)
 - **Official site:** [aba.com](https://www.aba.com/training-events/conferences/conference-for-community-bankers/program)
 
-Last checked October 27, 2026. Source: [organizer page](https://www.aba.com/training-events/conferences/conference-for-community-bankers/program).
+Last checked December 20, 2026. Source: [organizer page](https://www.aba.com/training-events/conferences/conference-for-community-bankers/program).
 
 ## Who goes
 
@@ -53,7 +53,7 @@ Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: aba-conference-for-community-bankers-2027. Last checked October 27, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-10-27" with the link https://lowob.com/research/ground-control/events/aba-conference-for-community-bankers-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: aba-conference-for-community-bankers-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/aba-conference-for-community-bankers-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

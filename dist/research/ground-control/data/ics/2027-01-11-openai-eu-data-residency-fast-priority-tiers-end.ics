@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-11-openai-eu-data-residency-fast-priority-tiers-end@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:OpenAI: GPT-5.2, GPT-5.4 and GPT-5.4 mini lose fast and priority tiers with EU data residency
+URL:https://lowob.com/research/ground-control/regulation/#2027-01-11-openai-eu-data-residency-fast-priority-tiers-end
+DESCRIPTION:Find every call to these models and test the named replacement before the date
+END:VEVENT
+END:VCALENDAR

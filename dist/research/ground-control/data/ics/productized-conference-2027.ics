@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Productized Conference 2027
 BEGIN:VEVENT
 UID:productized-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271029
 SUMMARY:Productized Conference 2027
 LOCATION:Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://prod
- uctized.co/\nDetails: https://lowob.com/research/ground-control/events/pro
- ductized-conference-2027/
-URL:https://lowob.com/research/ground-control/events/productized-conference
- -2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://pro
+ ductized.co/\nDetails: https://lowob.com/research/ground-control/events/pr
+ oductized-conference-2027/
+URL:https://lowob.com/research/ground-control/events/productized-conferenc
+ e-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -17,7 +17,7 @@ Where the next ecommerce dollar should go.
 
 ## Coming up
 
-- [All 96 events](https://lowob.com/research/ground-control/calendar/)
+- [All 97 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 10 NRF 2027: Retail's Big Show New York](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Jan 11 ICR Conference 2027 Orlando, FL](https://lowob.com/research/ground-control/events/icr-conference-2027/)
 - [Jan 19 Commerce Roundtable Roadshow Los Angeles 2027 Los Angeles, CA](https://commerceroundtable.com/roadshow)
@@ -81,7 +81,7 @@ Where the next ecommerce dollar should go.
 
 ## Tools
 
-- [All 978](https://lowob.com/research/ground-control/tools/)
+- [All 1,031](https://lowob.com/research/ground-control/tools/)
 - [Amazon Sponsored Products Retail media](https://lowob.com/reach/vendors/amazon-sponsored-products/)
 - [Criteo Retail media](https://lowob.com/reach/vendors/criteo/)
 - [Instacart Ads Retail media](https://lowob.com/reach/vendors/instacart-ads/)
@@ -91,7 +91,7 @@ Where the next ecommerce dollar should go.
 
 ## Which tool fits the job?
 
-lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
+**lowob** MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
 - [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
 - [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
@@ -123,9 +123,9 @@ lowob MATCH compares reviewed tools on price, limits and fit for your team, and 
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

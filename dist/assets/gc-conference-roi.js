@@ -24,6 +24,7 @@ function mount(root){
 .ev-take{padding:16px 0;font-size:1.1rem;line-height:1.45}
 @media(max-width:550px){.ev-main{grid-template-columns:1fr}}
 .ev-row,.ev-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.ev-row{justify-content:space-between;padding:13px 0;border-bottom:1px solid #333}.ev-row a{color:white;overflow-wrap:anywhere}.ev-actions button:disabled{opacity:.5;cursor:default}.ev-actions{margin:12px 0}
+.fe{display:block;color:#ffb4a8;font-size:13px;margin:4px 0 0}.fe[hidden]{display:none}input[aria-invalid=true]{border-color:#ffb4a8}input:not([type=checkbox]):not([type=radio]),select{min-height:44px}.ev-actions label{display:flex;align-items:center;gap:8px;min-height:44px}.ev-actions input[type=checkbox]{width:24px;height:24px}
 </style>
 <div class="ev-fields ev-main">
 <label>Find a conference, city or sector<input type="search" id="ev-query" placeholder="Try Las Vegas or retail"></label>
@@ -58,8 +59,21 @@ function mount(root){
  show(hits);
  $('#ev-count').textContent=hits.length+' of '+events.length+' conferences match. Choose from either menu above. Both current picks stay pinned.';
  }
+ function fieldMsg(el){
+ if(el.validity.badInput)return 'Enter a number.';
+ if(el.value==='')return '';
+ const n=Number(el.value),min=el.min===''?null:Number(el.min),max=el.max===''?null:Number(el.max);
+ if(!isFinite(n))return 'Enter a number.';
+ if(el.id==='ev-rate'&&(n<0||n>100))return 'Use a rate from 0 to 100.';
+ if(min!==null&&n<min)return 'Use '+min+' or more.';
+ if(max!==null&&n>max)return 'Use '+max.toLocaleString('en-US')+' or less.';
+ if(el.validity.stepMismatch)return el.step&&el.step!=='1'&&el.step!=='any'?'Use no more than two decimals.':'Use a whole number.';
+ return '';
+ }
+ function showMsgs(nums){nums.forEach(el=>{let fe=el.parentNode.querySelector('.fe');if(!fe){fe=document.createElement('span');fe.className='fe';fe.setAttribute('role','alert');el.after(fe)}
+ const m=fieldMsg(el);fe.textContent=m;fe.hidden=!m;if(m)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')})}
  function calc(){
- const nums=[...root.querySelectorAll('input[type=number]')];
+ const nums=[...root.querySelectorAll('input[type=number]')];showMsgs(nums);
  if(nums.every(el=>el.value==='')){$('#ev-take').textContent='Enter your numbers to see results.';cards.forEach(c=>c.querySelector('.ev-result').replaceChildren());last=null;sync();return}
  const valid=nums.every(el=>el.value!=='' && el.validity.valid);
  if(!valid){$('#ev-take').textContent='Enter costs and whole meeting counts for both trips. Use a win rate from 0 to 100%.';cards.forEach(c=>c.querySelector('.ev-result').replaceChildren());last=null;sync();return}
@@ -159,6 +173,10 @@ function mount(root){
  root.addEventListener('input',e=>{if(e.target.type==='number')touched=true},true);
  root.addEventListener('change',e=>{if(e.target.tagName==='SELECT'&&e.target.closest('.ev-card'))touched=true},true);
  root.querySelectorAll('input[type=number]').forEach(el=>el.oninput=calc);
+ const mq=matchMedia('(max-width:800px)'),gridEl=root.querySelector('.grid'),takeEl=$('#ev-take'),shareEl=root.querySelector('.ev-share'),mainEl=root.querySelector('.ev-main');
+ const place=()=>{if(mq.matches)gridEl.after(takeEl,shareEl);else mainEl.after(takeEl,shareEl)};
+ try{mq.addEventListener('change',place)}catch(e){mq.addListener&&mq.addListener(place)}
+ place();
  populate();calc();
 }
 

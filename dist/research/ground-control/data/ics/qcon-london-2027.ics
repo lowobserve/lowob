@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:QCon London 2027
 BEGIN:VEVENT
 UID:qcon-london-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 SUMMARY:QCon London 2027
-LOCATION:The Queen Elizabeth II Conference Centre\, Broad Sanctuary\, Westm
- inster\, London SW1P 3EE\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://qcon
- london.com/\nDetails: https://lowob.com/research/ground-control/events/qco
- n-london-2027/
+LOCATION:The Queen Elizabeth II Conference Centre\, Broad Sanctuary\, West
+ minster\, London SW1P 3EE\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://qco
+ nlondon.com/\nDetails: https://lowob.com/research/ground-control/events/qc
+ on-london-2027/
 URL:https://lowob.com/research/ground-control/events/qcon-london-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

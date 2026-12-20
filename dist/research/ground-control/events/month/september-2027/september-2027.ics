@@ -271,18 +271,35 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:future-proof-festival-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270916
+SUMMARY:Future Proof Festival 2027
+LOCATION:Huntington Beach boardwalk (outdoor festival site)\, Huntington B
+ each\, CA\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fut
+ ureproofhq.com/festival/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/future-proof-festival-2027/
+URL:https://lowob.com/research/ground-control/events/future-proof-festival
+ -2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ana-measurement-and-analytics-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:ANA Measurement & Analytics Conference 2027
-LOCATION:Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
- na.net/conference/show/id/ROI-SEP27\nDetails: https://lowob.com/research/g
- round-control/events/ana-measurement-and-analytics-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-measurement-and-an
- alytics-conference-2027/
-STATUS:TENTATIVE
+LOCATION:Marriott Chicago Downtown Magnificent Mile\, Chicago\, IL\, Unite
+ d States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ana.net/conference/show/id/ROI-SEP27\nDetails: https://lowob.com/research
+ /ground-control/events/ana-measurement-and-analytics-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-measurement-and-a
+ nalytics-conference-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -416,18 +433,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-customer-service-and-support-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
 SUMMARY:Gartner Customer Service & Support Conference 2027
 LOCATION:Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/na/customer-service-support-us\nDetails: https:
- //lowob.com/research/ground-control/events/gartner-customer-service-and-su
- pport-conference-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-customer-servi
- ce-and-support-conference-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .gartner.com/en/conferences/na/customer-service-support-us\nDetails: https
+ ://lowob.com/research/ground-control/events/gartner-customer-service-and-s
+ upport-conference-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-customer-serv
+ ice-and-support-conference-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -736,32 +753,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:future-product-days-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270925
 SUMMARY:Future Product Days 2027
 LOCATION:CityCube Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- futureproductdays.com/\nDetails: https://lowob.com/research/ground-control
- /events/future-product-days-2027/
-URL:https://lowob.com/research/ground-control/events/future-product-days-20
- 27/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .futureproductdays.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/future-product-days-2027/
+URL:https://lowob.com/research/ground-control/events/future-product-days-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nordic-business-forum-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270924
 SUMMARY:Nordic Business Forum 2027
 LOCATION:Helsinki\, Finland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- nbforum.com/nbf2027/\nDetails: https://lowob.com/research/ground-control/e
- vents/nordic-business-forum-2027/
-URL:https://lowob.com/research/ground-control/events/nordic-business-forum-
- 2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .nbforum.com/nbf2027/\nDetails: https://lowob.com/research/ground-control/
+ events/nordic-business-forum-2027/
+URL:https://lowob.com/research/ground-control/events/nordic-business-forum
+ -2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -915,16 +932,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prosper-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prosper Show 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- prospershow.com/\nDetails: https://lowob.com/research/ground-control/event
- s/prosper-show-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .prospershow.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/prosper-show-2027/
 URL:https://lowob.com/research/ground-control/events/prosper-show-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

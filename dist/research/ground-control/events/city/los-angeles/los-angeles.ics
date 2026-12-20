@@ -576,14 +576,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:milken-institute-global-conference-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270506
 SUMMARY:Milken Institute Global Conference 2027
 LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://milk
- eninstitute.org/events
-URL:https://milkeninstitute.org/events
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mil
+ keninstitute.org/events\nDetails: https://lowob.com/research/ground-contro
+ l/events/milken-institute-global-conference-2027/
+URL:https://lowob.com/research/ground-control/events/milken-institute-glob
+ al-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -936,6 +938,22 @@ LOCATION:Anaheim Convention Center\, Anaheim\, CA\, United States
 DESCRIPTION:Dates last checked December 16\, 2026.\nOrganizer: https://www.
  californiarestaurantshow.com/
 URL:https://www.californiarestaurantshow.com/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:future-proof-festival-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270916
+SUMMARY:Future Proof Festival 2027
+LOCATION:Huntington Beach boardwalk (outdoor festival site)\, Huntington B
+ each\, CA\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fut
+ ureproofhq.com/festival/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/future-proof-festival-2027/
+URL:https://lowob.com/research/ground-control/events/future-proof-festival
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

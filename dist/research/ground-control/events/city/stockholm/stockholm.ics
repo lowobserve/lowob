@@ -45,14 +45,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:78th-world-news-media-congress-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:78th World News Media Congress 2027
 LOCATION:Stockholm\, Sweden
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://wan-
- ifra.org/event_categories/conferences/
-URL:https://wan-ifra.org/event_categories/conferences/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wan
+ -ifra.org/event_categories/conferences/\nDetails: https://lowob.com/resear
+ ch/ground-control/events/78th-world-news-media-congress-2027/
+URL:https://lowob.com/research/ground-control/events/78th-world-news-media
+ -congress-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

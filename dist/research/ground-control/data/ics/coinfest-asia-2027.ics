@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Coinfest Asia 2027
 BEGIN:VEVENT
 UID:coinfest-asia-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270821
 SUMMARY:Coinfest Asia 2027
 LOCATION:Bali\, Indonesia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://coin
- fest.asia/\nDetails: https://lowob.com/research/ground-control/events/coin
- fest-asia-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://coi
+ nfest.asia/\nDetails: https://lowob.com/research/ground-control/events/coi
+ nfest-asia-2027/
 URL:https://lowob.com/research/ground-control/events/coinfest-asia-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

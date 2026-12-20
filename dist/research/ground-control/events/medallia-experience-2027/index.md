@@ -6,7 +6,7 @@ end: "2027-02-11"
 city: "Las Vegas, NV"
 venue: "Wynn Las Vegas"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.medallia.com/experience/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ Medallia Experience 2027 runs February 9 to 11, 2027 in Las Vegas, NV, United St
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Medallia
 - **Format:** Vendor conference
-- **Ticket price:** USD 1,195 to USD 1,495 for a ticket alone. The discount rate of USD 1,195 applies until the standard rate of USD 1,495 starts on January 8, 2027; the USD 895 early-bird rate ended November 8, 2026. Bundles with three or four nights at the Wynn run USD 1,995 to USD 2,795 (Source: [medallia.com](https://www.medallia.com/experience/), checked December 14, 2026)
+- **Ticket price:** USD 1,195 to USD 1,495 for a ticket alone. The discount rate of USD 1,195 applies until the standard rate of USD 1,495 starts on January 8, 2027; the USD 895 early-bird rate ended November 8, 2026. Bundles with three or four nights at the Wynn run USD 1,995 to USD 2,795 (Source: [medallia.com](https://www.medallia.com/experience/), checked December 20, 2026)
 - **Market:** [GTM](https://lowob.com/research/ground-control/events/sector/gtm/) (customer experience, contact center)
 - **Official site:** [medallia.com](https://www.medallia.com/experience/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.medallia.com/experience/).
+Last checked December 20, 2026. Source: [organizer page](https://www.medallia.com/experience/).
 
 ## Who goes
 
@@ -52,7 +52,7 @@ The organizer lists sponsors on a sponsors page. Packages and prices: Not publis
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: medallia-experience-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/medallia-experience-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: medallia-experience-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/medallia-experience-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -6,7 +6,7 @@ end: "2027-03-24"
 city: "Vail, CO"
 venue: "The Hythe Vail"
 status: "scheduled"
-checked: "2026-12-13"
+checked: "2026-12-20"
 source_url: "https://digiday.com/events/digiday-publishing-summit-march-2027/"
 confidence: "confirmed"
 sponsored: false
@@ -29,7 +29,7 @@ Digiday Publishing Summit (March 2027) runs March 22 to 24, 2027 in Vail, CO, Un
 - **Market:** [Media](https://lowob.com/research/ground-control/events/sector/media/) (publishing, media revenue, AI in media)
 - **Official site:** [digiday.com](https://digiday.com/events/digiday-publishing-summit-march-2027/)
 
-Last checked December 13, 2026. Source: [organizer page](https://digiday.com/events/digiday-publishing-summit-march-2027/)
+Last checked December 20, 2026. Source: [organizer page](https://digiday.com/events/digiday-publishing-summit-march-2027/)
 
 ## Who goes
 
@@ -51,7 +51,7 @@ Sponsorship or exhibiting is open. [Details at digiday.com](https://digiday.com/
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: digiday-publishing-summit-2027. Last checked December 13, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-13" with the link https://lowob.com/research/ground-control/events/digiday-publishing-summit-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: digiday-publishing-summit-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/digiday-publishing-summit-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

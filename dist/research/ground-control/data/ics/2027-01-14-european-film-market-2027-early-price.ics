@@ -4,11 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-14-european-film-market-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:European Film Market (EFM) 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-14-european-film-market-2027-early-price
-DESCRIPTION:Event runs February 10 to 16\, 2027 in Berlin.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-14-europea
+ n-film-market-2027-early-price
+DESCRIPTION:Add: Market Badge incl. VAT: Early Bird EUR 320 (ended Dec 10\,
+  2026)\; Regular EUR 390 until Jan 14\, 2027\; Late EUR 450 from Jan 15\, 
+ 2027.
 END:VEVENT
 END:VCALENDAR

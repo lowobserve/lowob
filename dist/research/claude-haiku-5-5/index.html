@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="Claude Haiku 5.5"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/claude-haiku-5-5/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Claude Haiku 5.5: Specs, Two-Tier Price, History | lowob</title><link href="https://lowob.com/research/claude-haiku-5-5/" rel="canonical"/><link href="/research/claude-haiku-5-5/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Claude Haiku 5.5, released Oct 7, 2026: from $0.10 in, $0.50 out per 1M tokens, higher on prompts over 100K tokens. 1M context. Evidence and fit."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Claude Haiku 5.5: Specs, Two-Tier Price, History | lowob" property="og:title"/><meta content="Claude Haiku 5.5, released Oct 7, 2026: from $0.10 in, $0.50 out per 1M tokens, higher on prompts over 100K tokens. 1M context. Evidence and fit." property="og:description"/><meta content="https://lowob.com/research/claude-haiku-5-5/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Claude Haiku 5.5" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Claude Haiku 5.5: Specs, Two-Tier Price, History | lowob" name="twitter:title"/><meta content="Claude Haiku 5.5, released Oct 7, 2026: from $0.10 in, $0.50 out per 1M tokens, higher on prompts over 100K tokens. 1M context. Evidence and fit." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude Haiku 5.5", "description": "Claude Haiku 5.5, released Oct 7, 2026: from $0.10 in, $0.50 out per 1M tokens, higher on prompts over 100K tokens. 1M context. Evidence and fit.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/claude-haiku-5-5/", "url": "https://lowob.com/research/claude-haiku-5-5/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://www.anthropic.com/news/claude-haiku-5-5", "https://platform.claude.com/docs/en/about-claude/pricing", "https://platform.claude.com/docs/en/about-claude/models/overview", "https://arena.ai/leaderboard", "https://artificialanalysis.ai/leaderboards/models", "https://developers.openai.com/api/docs/pricing"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/ai-terms/", "name": "AI terms", "url": "https://lowob.com/research/ai-terms/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI terms", "item": "https://lowob.com/research/ai-terms/"}, {"@type": "ListItem", "position": 4, "name": "Claude Haiku 5.5", "item": "https://lowob.com/research/claude-haiku-5-5/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does Haiku 5.5 have two prices?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic prices Haiku 5.5 by prompt length. Prompts up to 100,000 tokens cost $0.10 in and $0.50 out per million tokens, and longer prompts cost $0.50 in and $2.50 out. Cache reads and writes count toward the length, and each request is priced on its own."}}, {"@type": "Question", "name": "How much cheaper is Haiku 5.5 than Haiku 4.5?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic notes prices are 90% lower in the up-to-100K tier and 50% lower above it, and that it costs about 75% less to run on average."}}, {"@type": "Question", "name": "Is Haiku 5.5 good for coding?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic says it works well as a coding subagent alongside Opus 5.5 and Sonnet 5.5, but isn't the choice for complex agentic coding."}}, {"@type": "Question", "name": "Can Haiku 5.5 do penetration testing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Anthropic reports its cyber safeguards are stricter than Haiku 4.5's and block penetration testing."}}, {"@type": "Question", "name": "What counts toward the 100,000-token threshold?", "acceptedAnswer": {"@type": "Answer", "text": "All input tokens, including cache reads and writes, per Anthropic's pricing page."}}, {"@type": "Question", "name": "What is Haiku 5.5's context window?", "acceptedAnswer": {"@type": "Answer", "text": "1 million tokens."}}, {"@type": "Question", "name": "Is Haiku 5.5 available with Batch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, at half price: $0.05 / $0.25 per million tokens for prompts up to 100K."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-claude-haiku-5-5" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-claude-haiku-5-5" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>Claude Haiku 5.5</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Profile</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 8-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="claude-haiku-5-5" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>Claude Haiku 5.5 is Anthropic's smallest and fastest current large language model, released on October 7, 2026, for high-volume, latency-sensitive tasks such as classification, extraction and routing.</strong> It has a 1 million token context window and 128,000 output tokens, and it's the first Haiku-class model with an adjustable effort setting. Its price depends on prompt length: $0.10 in and $0.50 out per million tokens for prompts up to 100,000 tokens, and $0.50 in and $2.50 out above that.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> Haiku 5.5 is Anthropic's cheapest and fastest AI model, built to sort, extract and route large amounts of simple work. Its low price holds only for prompts up to 100,000 tokens. Above that, it costs five times as much.</p>
+<p><b>lowob</b> sells no model, and this page is vendor-neutral: maker claims are labeled as the maker's, and anything without evidence reads "not yet tested by <b>lowob</b>".</p><h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Term</td>
+<td>Claude Haiku 5.5 (API ID <code>claude-haiku-5-5</code>)</td>
+</tr>
+<tr id="fact-2">
+<td>Also called</td>
+<td>Haiku</td>
+</tr>
+<tr id="fact-3">
+<td>Created by</td>
+<td>Anthropic</td>
+</tr>
+<tr id="fact-4">
+<td>First released</td>
+<td>October 7, 2026 (<a href="https://www.anthropic.com/news/claude-haiku-5-5" rel="noopener noreferrer" target="_blank">Anthropic</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Current version</td>
+<td>5.5, checked December 20, 2026</td>
+</tr>
+<tr id="fact-6">
+<td>Standard body</td>
+<td>None</td>
+</tr>
+<tr id="fact-7">
+<td>Status</td>
+<td>Generally available</td>
+</tr>
+<tr id="fact-8">
+<td>Context window and max output</td>
+<td>1M tokens in; 128K tokens out</td>
+</tr>
+<tr id="fact-9">
+<td>Modalities</td>
+<td>In: text, image. Out: text</td>
+</tr>
+<tr id="fact-10">
+<td>API price</td>
+<td>$0.10 in / $0.50 out per 1M tokens for prompts up to 100K tokens; $0.50 / $2.50 over 100K (<a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic pricing</a>; <a href="/research/ground-control/prices/">groundcontrol prices page</a>, checked December 14 to 15, 2026)</td>
+</tr>
+<tr id="fact-11">
+<td>Batch and cache</td>
+<td>Batch $0.05 / $0.25 (up to 100K) or $0.25 / $1.25 (over). Cache hit $0.01 / $0.05; 5-minute write $0.125 / $0.625 (<a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic pricing</a>)</td>
+</tr>
+<tr id="fact-12">
+<td>Where to run it</td>
+<td>Claude API. Anthropic says it's on all platforms, including AWS, Google Cloud and Azure. A third-party list shows Bedrock and Azure IDs for <code>claude-haiku-5-5</code>, which <b>lowob</b> hasn't confirmed</td>
+</tr>
+<tr id="fact-13">
+<td>Knowledge cutoff</td>
+<td>June 2026</td>
+</tr>
+<tr id="fact-14">
+<td>Data and retention</td>
+<td>Not stated on the Haiku page. Zero data retention availability: not confirmed as of December 20, 2026</td>
+</tr>
+<tr id="fact-15">
+<td>Speed tier</td>
+<td>Anthropic lists it as its "Fastest" latency tier (<a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener noreferrer" target="_blank">models overview</a>)</td>
+</tr>
+<tr id="fact-16">
+<td>Related terms</td>
+<td>Small language model, Haiku 4.5, Sonnet 5.5, prompt-length pricing, subagent</td>
+</tr>
+<tr id="fact-17">
+<td>Checked</td>
+<td>December 20, 2026</td>
+</tr>
+</tbody>
+</table></div><h2 id="what-is-claude-haiku-5-5">What is Claude Haiku 5.5?</h2><p>It's the model you give the boring, huge jobs: tag these 200,000 product reviews, label these tickets, pull these fields out of these forms. Anthropic's overview lists "classification, extraction, and routing" as its use case.</p>
+<p>A plain example: a help desk runs every incoming ticket through Haiku 5.5, which labels it billing, bug or how-to and sets an urgency. A person handles anything marked urgent.</p>
+<p>It's a small model. Anthropic doesn't publish its parameter count, so <b>lowob</b> can't say how small. See <a href="/research/what-is-a-small-language-model/">what is a small language model?</a> for the general idea. Anthropic reports it works well as a coding subagent next to Opus 5.5 and Sonnet 5.5, but it isn't the choice for complex agentic coding. Its cyber safeguards are stricter than Haiku 4.5's and block penetration testing.</p><h2 id="how-did-haiku-5-5-come-about">How did Haiku 5.5 come about?</h2><p>Anthropic released Haiku 5.5 on October 7, 2026, as the successor to Haiku 4.5 in its small, fast tier. It cut prices by about 90% in the common short-prompt tier, added effort control, and moved to a 1M context with a length-based price.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Milestone</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mar 13, 2024</td>
+<td>Claude 3 Haiku</td>
+<td>Not confirmed in <b>lowob</b>'s reading</td>
+</tr>
+<tr>
+<td>Before Oct 2026</td>
+<td>Haiku 4.5 at $1 / $5 with a 200K context (release date not confirmed)</td>
+<td><a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener noreferrer" target="_blank">Anthropic models overview</a></td>
+</tr>
+<tr>
+<td>Oct 7, 2026</td>
+<td>Haiku 5.5 launches with two-tier pricing and effort controls</td>
+<td><a href="https://www.anthropic.com/news/claude-haiku-5-5" rel="noopener noreferrer" target="_blank">Anthropic</a></td>
+</tr>
+<tr>
+<td>Dec 20, 2026</td>
+<td>Anthropic lists it as its "Fastest" latency tier</td>
+<td><a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener noreferrer" target="_blank">Anthropic models overview</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Where it stands today: it's Anthropic's budget tier, and Haiku 4.5 is still listed at $1 / $5. Haiku 5.5 was the first Claude model priced by prompt length.</p><h2 id="how-does-its-two-tier-price-work">How does its two-tier price work?</h2><p>The price depends on how long your prompt is, not on how long the answer is. Prompts up to 100,000 tokens cost $0.10 in and $0.50 out per million tokens. Longer prompts cost $0.50 in and $2.50 out. Five times as much, and nobody should budget on the low rate alone.</p>
+<p>All input tokens count toward the threshold, including cache reads and writes, and each request is priced on its own. Anthropic states prices are 90% lower than Haiku 4.5's in the short tier and 50% lower above it, and that it costs about 75% less to run on average. Its updated tokenizer uses slightly more tokens per task, which is Anthropic's own note.</p>
+<p>Copy this guard into your pipeline:</p>
+<div class="skill-block"><pre><code>Keep Haiku 5.5 in its cheap tier: count tokens before sending.
+If prompt_tokens (including cache reads and writes) &gt; 100,000,
+  split the input or route to a flat-priced model.
+</code></pre></div>
+<p><b>lowob</b>'s standard task is 20,000 tokens in and 2,000 out at list price, no caching, so it falls in the cheap tier. The second row prices the same tokens at the over-100K rates, for comparison only. Thinking tokens aren't counted, and this is arithmetic, not a measurement.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>In / out per 1M</th>
+<th>One standard task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Haiku 5.5 (short prompt)</td>
+<td>$0.10 / $0.50</td>
+<td>$0.0030</td>
+</tr>
+<tr>
+<td>Claude Haiku 5.5 (over-100K rates, for comparison)</td>
+<td>$0.50 / $2.50</td>
+<td>$0.015</td>
+</tr>
+<tr>
+<td>GPT-6 Luna</td>
+<td>$0.10 / $0.50</td>
+<td>$0.0030</td>
+</tr>
+<tr>
+<td>Gemini 3.1 Flash-Lite</td>
+<td>$0.25 / $1.50</td>
+<td>$0.0080</td>
+</tr>
+<tr>
+<td>Claude Sonnet 5.5</td>
+<td>$2 / $10</td>
+<td>$0.060</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources: <a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic pricing</a>, <a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI pricing</a> and the <a href="/research/ground-control/prices/">groundcontrol prices page</a>.</p>
+<figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/research/visuals/claude-haiku-5-5-3-m.svg"/><img alt="One standard task: 20,000 tokens in, 2,000 out. Bars: Claude Haiku 5.5 (short prompt) 0.003; Claude Haiku 5.5 (over-100K rates, for comparison) 0.015; GPT-6 Luna 0.003; Gemini 3.1 Flash-Lite 0.008; Claude Sonnet 5.5 0.06." decoding="async" height="494" loading="lazy" src="/assets/research/visuals/claude-haiku-5-5-3.svg" width="1200"/></picture><figcaption>One standard task: 20,000 tokens in, 2,000 out <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Basis: One task = 20,000 input + 2,000 output tokens, standard list price, no caching, thinking tokens excluded.</li><li>Claude Haiku 5.5 (short prompt): $0.0030 [highlighted]</li><li>Claude Haiku 5.5 (over-100K rates, for comparison): $0.0150</li><li>GPT-6 Luna: $0.0030</li><li>Gemini 3.1 Flash-Lite: $0.0080</li><li>Claude Sonnet 5.5: $0.0600</li></ol></details></figure><h2 id="what-is-it-best-and-worst-at">What is it best and worst at?</h2><p><strong>Strongest at</strong></p>
+<ul>
+<li><strong>Bulk, simple work (maker claim).</strong> Summaries, compaction, database queries and classification, plus live support and browser use.</li>
+<li><strong>Computer use for its size (maker figures).</strong> OSWorld 2.1 offline at 72.4% (Haiku 4.5: 15.7%) and Terminal-Bench 4.0 at 39.2% (Haiku 4.5: 0.0%).</li>
+<li><strong>Price (fact).</strong> It ties GPT-6 Luna for the lowest standard rates on the groundcontrol list: $0.10 / $0.50.</li>
+</ul>
+<p><strong>Weakest at</strong></p>
+<ul>
+<li><strong>Complex agentic coding (maker).</strong> Anthropic points you to Sonnet 5.5 or Opus 5.5.</li>
+<li><strong>Long prompts (fact).</strong> Over 100,000 tokens the price rises to $0.50 / $2.50.</li>
+<li><strong>Independent rank.</strong> <b>lowob</b> has no independent leaderboard rank for Haiku 5.5 that <b>lowob</b> can cite as of December 20, 2026. Arena's <a href="https://arena.ai/leaderboard" rel="noopener noreferrer" target="_blank">Agent Arena chart</a> shows it with no rank.</li>
+</ul>
+<p><b>lowob</b> doesn't republish Artificial Analysis scores, because its terms bar it. You can read its <a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer" target="_blank">models leaderboard</a> yourself. SWE-bench Verified has no entry for this model.</p>
+<h3 id="what-will-lowob-test">What will <b>lowob</b> test?</h3>
+<p>Five tasks from the groundcontrol skills library, run the same way for every model, scored on the skill's own checklist plus accepted without edits, minutes of fixing and dollars per accepted output. None has been run.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>What it checks</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/research/ground-control/skills/triage-support-tickets/">triage-support-tickets</a></td>
+<td>Bulk classification, its core job</td>
+<td>Not yet tested</td>
+</tr>
+<tr>
+<td><a href="/research/ground-control/skills/code-open-text-responses/">code-open-text-responses</a></td>
+<td>Themes and counts at volume</td>
+<td>Not yet tested</td>
+</tr>
+<tr>
+<td><a href="/research/ground-control/skills/categorize-business-expenses/">categorize-business-expenses</a></td>
+<td>Structured extraction</td>
+<td>Not yet tested</td>
+</tr>
+<tr>
+<td><a href="/research/ground-control/skills/fact-check-against-sources/">fact-check-against-sources</a></td>
+<td>The shared accuracy baseline</td>
+<td>Not yet tested</td>
+</tr>
+<tr>
+<td><a href="/research/ground-control/skills/extract-numbers-from-a-report/">extract-numbers-from-a-report</a></td>
+<td>Precision inside the 100K tier</td>
+<td>Not yet tested</td>
+</tr>
+</tbody>
+</table></div><h2 id="haiku-5-5-vs-gpt-6-luna-vs-gemini-3-1-flash-lite">Haiku 5.5 vs GPT-6 Luna vs Gemini 3.1 Flash-Lite</h2><p>On list price, Haiku 5.5 and GPT-6 Luna tie at $0.10 / $0.50 for short prompts, and Gemini 3.1 Flash-Lite is $0.25 / $1.50. Luna's rate holds up to 272K input tokens, where Haiku's holds to 100K. That's a pricing fact. Which one does your task better, <b>lowob</b> hasn't tested.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pick Haiku 5.5 when</th>
+<th>Skip it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You run millions of short, simple calls</td>
+<td>Prompts often go over 100K tokens (5x price)</td>
+</tr>
+<tr>
+<td>You need the lowest latency in the Claude family</td>
+<td>The work is complex coding or open-ended reasoning</td>
+</tr>
+<tr>
+<td>Your prompts stay under 100K tokens</td>
+<td>Your workflow needs pen-testing, which it blocks</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mix-ups to avoid: 5.5 is far cheaper than Haiku 4.5 on short prompts and has a 1M context instead of 200K. Sonnet is the mid tier, and it beats Haiku on every benchmark in Anthropic's table.</p>
+<p>Skills that fit: <a href="/research/ground-control/skills/triage-support-tickets/">triage-support-tickets</a> for routing, <a href="/research/ground-control/skills/triage-an-inbox/">triage-an-inbox</a> for sorting with drafts only, <a href="/research/ground-control/skills/code-open-text-responses/">code-open-text-responses</a> for survey coding, and <a href="/research/ground-control/skills/clean-crm-records/">clean-crm-records</a> for bulk record checks. See also <a href="/research/claude-sonnet-5-5/">Claude Sonnet 5.5</a>.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>Pick one bulk job you do today, such as ticket labels or review tags.</li>
+<li>Count tokens on a sample, so you know which price tier you're in.</li>
+<li>Run a few hundred items on Haiku 5.5 and on Sonnet 5.5, and have a person check both.</li>
+<li>If Haiku passes, route that job to it and keep a person on the exceptions.</li>
+<li>Before sending anything sensitive, confirm retention terms with Anthropic, because they aren't stated on the Haiku page.</li>
+</ol>
+<p>To set up model routing across your tools, book <a href="/contact/?offer=synapse"><span class="lk"><b>lowob</b> SYNAPSE</span></a>.</p><h2 id="common-questions">Common questions</h2><h3>Why does Haiku 5.5 have two prices?</h3><p>Anthropic prices Haiku 5.5 by prompt length. Prompts up to 100,000 tokens cost $0.10 in and $0.50 out per million tokens, and longer prompts cost $0.50 in and $2.50 out. Cache reads and writes count toward the length, and each request is priced on its own.</p><h3>How much cheaper is Haiku 5.5 than Haiku 4.5?</h3><p>Anthropic notes prices are 90% lower in the up-to-100K tier and 50% lower above it, and that it costs about 75% less to run on average.</p><h3>Is Haiku 5.5 good for coding?</h3><p>Anthropic says it works well as a coding subagent alongside Opus 5.5 and Sonnet 5.5, but isn't the choice for complex agentic coding.</p><h3>Can Haiku 5.5 do penetration testing?</h3><p>No. Anthropic reports its cyber safeguards are stricter than Haiku 4.5's and block penetration testing.</p><h3>What counts toward the 100,000-token threshold?</h3><p>All input tokens, including cache reads and writes, per Anthropic's pricing page.</p><h3>What is Haiku 5.5&#x27;s context window?</h3><p>1 million tokens.</p><h3>Is Haiku 5.5 available with Batch?</h3><p>Yes, at half price: $0.05 / $0.25 per million tokens for prompts up to 100K.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI models</p><ul><li class="r2-hub"><a href="/research/ai-terms/">AI terms: plain-English definitions for AI, APIs and models</a><span>Glossary hub</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-claude-haiku-5-5"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.anthropic.com/news/claude-haiku-5-5" rel="noopener noreferrer" target="_blank">Anthropic: Claude Haiku 5.5 (October 7, 2026)</a></li>
+<li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener noreferrer" target="_blank">Anthropic: Claude pricing</a></li>
+<li><a href="https://platform.claude.com/docs/en/about-claude/models/overview" rel="noopener noreferrer" target="_blank">Anthropic: Models overview</a></li>
+<li><a href="https://arena.ai/leaderboard" rel="noopener noreferrer" target="_blank">Arena: Agent Arena Index leaderboard (read December 20, 2026)</a></li>
+<li><a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer" target="_blank">Artificial Analysis: models leaderboard (linked only)</a></li>
+<li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener noreferrer" target="_blank">OpenAI: API pricing</a></li>
+<li><a href="/research/ground-control/prices/" rel="noopener noreferrer" target="_blank">groundcontrol by <b>lowob</b>: prices</a></li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>Claude Haiku 5.5</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/claude-haiku-5-5/">https://lowob.com/research/claude-haiku-5-5/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/synapse/tools/claude/">Claude Review (2027)</a></li>
+<li><a href="/synapse/tools/anthropic/">Anthropic Review (2027)</a></li>
+<li><a href="/research/claude-plans-explained/">Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)</a></li>
+<li><a href="/research/what-is-a-small-language-model/">What Is a Small Language Model?</a></li>
+<li><a href="/research/what-is-a-token-in-ai/">What Is a Token in AI, and Why Does It Drive Cost?</a></li>
+<li><a href="/research/what-is-prompt-caching/">What Is Prompt Caching?</a></li>
+<li><a href="/research/what-is-model-routing/">What Is Model Routing?</a></li>
+<li><a href="/research/ground-control/prices/">AI prices</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-claude-haiku-5-5">What is Claude Haiku 5.5?</a></li><li><a href="#how-did-haiku-5-5-come-about">How did Haiku 5.5 come about?</a></li><li><a href="#how-does-its-two-tier-price-work">How does its two-tier price work?</a></li><li><a href="#what-is-it-best-and-worst-at">What is it best and worst at?</a></li><li><a href="#haiku-5-5-vs-gpt-6-luna-vs-gemini-3-1-flash-lite">Haiku 5.5 vs GPT-6 Luna vs Gemini 3.1 Flash-Lite</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/claude-plans-explained/" style="--next-signal:#39FF14"><div><h2>Claude Plans Explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-claude-haiku-5-5">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>
