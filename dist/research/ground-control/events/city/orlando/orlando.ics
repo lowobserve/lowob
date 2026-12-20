@@ -21,16 +21,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icr-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:ICR Conference 2027
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://icrc
- onference.com/\nDetails: https://lowob.com/research/ground-control/events/
- icr-conference-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://icr
+ conference.com/\nDetails: https://lowob.com/research/ground-control/events
+ /icr-conference-2027/
 URL:https://lowob.com/research/ground-control/events/icr-conference-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -79,16 +79,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rila-link-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270225
 SUMMARY:RILA LINK 2027: The Retail Supply Chain Conference
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- rila.org/conferences/retail-supply-chain-conference\nDetails: https://lowo
- b.com/research/ground-control/events/rila-link-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .rila.org/conferences/retail-supply-chain-conference\nDetails: https://low
+ ob.com/research/ground-control/events/rila-link-2027/
 URL:https://lowob.com/research/ground-control/events/rila-link-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -110,45 +110,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-data-and-analytics-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:Gartner Data & Analytics Summit 2027
-LOCATION:Gaylord Palms Resort & Convention Center\, Orlando\, FL\, United S
- tates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/na/data-analytics-us\nDetails: https://lowob.co
- m/research/ground-control/events/gartner-data-and-analytics-summit-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-data-and-analy
- tics-summit-2027/
+LOCATION:Gaylord Palms Resort & Convention Center\, Orlando\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .gartner.com/en/conferences/na/data-analytics-us\nDetails: https://lowob.c
+ om/research/ground-control/events/gartner-data-and-analytics-summit-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-data-and-anal
+ ytics-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cba-live-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270318
 SUMMARY:CBA LIVE 2027
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/c
- ba-live-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/
+ cba-live-2027/
 URL:https://lowob.com/research/ground-control/events/cba-live-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:strategy-world-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270402
 SUMMARY:Strategy World 2027 (with Bitcoin for Corporations 2027)
-LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\,
-  United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://soft
- ware.strategy.com/world27\nDetails: https://lowob.com/research/ground-cont
- rol/events/strategy-world-2027/
+LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\
+ , United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sof
+ tware.strategy.com/world27\nDetails: https://lowob.com/research/ground-con
+ trol/events/strategy-world-2027/
 URL:https://lowob.com/research/ground-control/events/strategy-world-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -201,33 +201,49 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digiday-programmatic-marketing-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270508
 SUMMARY:Digiday Programmatic Marketing Summit 2027
-LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://digi
- day.com/events/digiday-programmatic-marketing-summit-may-2027/\nDetails: h
- ttps://lowob.com/research/ground-control/events/digiday-programmatic-marke
- ting-summit-2027/
-URL:https://lowob.com/research/ground-control/events/digiday-programmatic-m
- arketing-summit-2027/
-STATUS:TENTATIVE
+LOCATION:The Ritz-Carlton Orlando\, Grande Lakes\, Orlando\, FL\, United S
+ tates
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dig
+ iday.com/events/digiday-programmatic-marketing-summit-may-2027/\nDetails: 
+ https://lowob.com/research/ground-control/events/digiday-programmatic-mark
+ eting-summit-2027/
+URL:https://lowob.com/research/ground-control/events/digiday-programmatic-
+ marketing-summit-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nice-interactions-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270527
-SUMMARY:NiCE Interactions 2027
-LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United 
- States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- nice.com/interactions\nDetails: https://lowob.com/research/ground-control/
- events/nice-interactions-2027/
-URL:https://lowob.com/research/ground-control/events/nice-interactions-2027
- /
+SUMMARY:NiCE World 2027
+LOCATION:Walt Disney World Swan and Dolphin Resort\, Orlando\, FL\, United
+  States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .nice.com/interactions\nDetails: https://lowob.com/research/ground-control
+ /events/nice-interactions-2027/
+URL:https://lowob.com/research/ground-control/events/nice-interactions-202
+ 7/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sap-sapphire-orlando-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:SAP Sapphire 2027 (Orlando)
+LOCATION:Orlando\, FL\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .sap.com/events.html\nDetails: https://lowob.com/research/ground-control/e
+ vents/sap-sapphire-orlando-2027/
+URL:https://lowob.com/research/ground-control/events/sap-sapphire-orlando-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,7 +1,7 @@
 /* The Build Order: visual components for lowob research articles.
    Scoped to body.research-live .bo-article so nothing else on the site changes. */
 body.research-live .bo-series{display:flex;width:100%;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 18px;font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#9a9d97}
-body.research-live .bo-series span{color:#39FF14;font-weight:700;padding:4px 10px;border:1px solid color-mix(in srgb,#39FF14 45%,transparent);border-radius:8px;background:color-mix(in srgb,#39FF14 8%,transparent)}
+body.research-live .bo-series span{color:inherit;font-weight:600;padding:0;border:0;border-radius:0;background:none;text-transform:none;letter-spacing:normal}
 
 body.research-live .bo-article .bo-figure{margin:34px 0 38px;padding:22px 22px 16px;border:1px solid #2c302c;border-radius:14px;background:#0f110f}
 body.research-live .bo-article .bo-figure svg{display:block;width:100%;height:auto}
@@ -47,8 +47,8 @@ body.research-live .bo-article .kol-sources ul li{font-size:15px;line-height:1.5
 
 /* lowob editorial system | November 2026 launch | restrained, readable, consistent */
 body.research-live .bo-article .kol-intro.lowob-intro {
-  position:relative; margin:0 0 40px; padding:5px 0 5px 22px;
-  border-left:2px solid #39ff14; background:transparent; border-radius:0;
+  position:relative; margin:8px 0 40px; padding:5px 0;
+  border-left:0; background:transparent; border-radius:0;
   color:#f3f3f0; font-size:clamp(18px,1.7vw,22px); line-height:1.65;
 }
 body.research-live .bo-article .article-table-scroll {
@@ -76,7 +76,7 @@ body.research-live .bo-article .article-table-scroll tbody tr:hover td {backgrou
 body.research-live .bo-article .bo-figure {
   width:100%; max-width:100%; box-sizing:border-box; margin:35px 0 42px;
   padding:18px 18px 15px; overflow-x:auto; border:1px solid #282d28;
-  border-left:2px solid #39ff14; border-radius:0; background:#0b0d0b;
+  border-radius:0; background:#0b0d0b;
   box-shadow:none; -webkit-overflow-scrolling:touch;
 }
 body.research-live .bo-article .bo-figure svg {height:auto; max-width:none; min-width: min(690px, 100%);}
@@ -85,8 +85,8 @@ body.research-live .bo-article .bo-figure figcaption {
   font:400 13px/1.55 Arial,Helvetica,sans-serif; color:#acb1a9;
 }
 body.research-live .bo-article :is(.bo-example,.bo-gateway) {
-  border:0; border-top:1px solid #3c493c; border-left:2px solid #39ff14;
-  background:#0c0e0c; border-radius:0; padding:23px 24px; box-shadow:none;
+  border:0; border-top:1px solid #3c493c;
+  background:#0c0e0c; border-radius:0; padding:23px 0; margin-top:40px; margin-bottom:40px; box-shadow:none;
 }
 body.research-live .bo-article .bo-label {font-style:normal; font-size:12px; letter-spacing:.025em; text-transform:none}
 body.research-live .bo-article .bo-example .bo-note {font-style:normal}
@@ -116,7 +116,7 @@ body.research-live .research-card:focus-visible .research-card-desc {color:#1d21
   body.research-live .bo-article .article-table-scroll :is(th,td) {padding:12px 14px}
   body.research-live .bo-article .bo-figure {padding:12px 12px 10px}
   body.research-live .bo-article .bo-figure svg {min-width:650px}
-  body.research-live .bo-article .kol-intro.lowob-intro {padding-left:17px}
+  body.research-live .bo-article .kol-intro.lowob-intro {padding-left:0}
 }
 
 /* Common questions, restored November 2026 in the editorial style */

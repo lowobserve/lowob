@@ -6,15 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:ILMC 39 (International Live Music Conference 2027)
 BEGIN:VEVENT
 UID:ilmc-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270227
 SUMMARY:ILMC 39 (International Live Music Conference 2027)
 LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ilmc
- .com/\nDetails: https://lowob.com/research/ground-control/events/ilmc-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://ilm
+ c.com/\nDetails: https://lowob.com/research/ground-control/events/ilmc-202
+ 7/
 URL:https://lowob.com/research/ground-control/events/ilmc-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

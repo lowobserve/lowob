@@ -6,7 +6,7 @@ end: ""
 city: ""
 venue: ""
 status: "dates not announced"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://githubuniverse.com/"
 confidence: "expected"
 sponsored: false
@@ -15,21 +15,21 @@ url: "https://lowob.com/research/ground-control/events/github-universe-2027/"
 
 # GitHub Universe 2027
 
-GitHub Universe 2027 is set for October 2027; as of December 14, 2026, GitHub has not published the exact days, city or venue.
+GitHub Universe 2027 is set for October 2027; as of December 20, 2026, GitHub has not published the exact days, city or venue.
 
 ## The facts
 
-- **Dates:** October 2027; exact days not published (checked December 14, 2026)
+- **Dates:** October 2027; exact days not published (checked December 20, 2026)
 - **City:** Not published
 - **Venue:** Not published
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** GitHub
 - **Format:** Vendor conference
-- **Ticket price:** Not published (checked December 14, 2026)
+- **Ticket price:** Not published (checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (developer tools, AI coding, software engineering)
 - **Official site:** [githubuniverse.com](https://githubuniverse.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://githubuniverse.com/)
+Last checked December 20, 2026. Source: [organizer page](https://githubuniverse.com/)
 
 ## Who goes
 
@@ -50,7 +50,7 @@ Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: github-universe-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/github-universe-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: github-universe-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/github-universe-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

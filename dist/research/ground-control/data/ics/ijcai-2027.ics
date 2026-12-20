@@ -3,21 +3,21 @@ VERSION:2.0
 PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:IJCAI-27 (International Joint Conference on Artificial Intelli
- gence)
+X-WR-CALNAME:IJCAI-27 (International Joint Conference on Artificial Intell
+ igence)
 BEGIN:VEVENT
 UID:ijcai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270814
-SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligence
- )
+SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligenc
+ e)
 LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ijcai.org/future_conferences\nDetails: https://lowob.com/research/ground-c
- ontrol/events/ijcai-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ijcai.org/future_conferences\nDetails: https://lowob.com/research/ground-
+ control/events/ijcai-2027/
 URL:https://lowob.com/research/ground-control/events/ijcai-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

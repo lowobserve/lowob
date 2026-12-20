@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Dutch Blockchain Week 2027 (DBW27)
 BEGIN:VEVENT
 UID:dutch-blockchain-week-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270524
 SUMMARY:Dutch Blockchain Week 2027 (DBW27)
 LOCATION:Johan Cruijff ArenA (main summit)\, Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dutc
- hblockchainweek.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/dutch-blockchain-week-2027/
-URL:https://lowob.com/research/ground-control/events/dutch-blockchain-week-
- 2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dut
+ chblockchainweek.com/\nDetails: https://lowob.com/research/ground-control/
+ events/dutch-blockchain-week-2027/
+URL:https://lowob.com/research/ground-control/events/dutch-blockchain-week
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

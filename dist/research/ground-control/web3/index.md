@@ -73,9 +73,9 @@ What to build in crypto without waiting for the CLARITY Act.
 - [May 28 ETHPrague 2027 Prague](https://lowob.com/research/ground-control/events/ethprague-2027/)
 - [May 28 Adopting Bitcoin Arnhem 2027 Arnhem](https://nl27.adoptingbitcoin.org/)
 - [May 29 CryptoCon Auckland 2027 (NZCryptoCon) Auckland](https://nzcryptocon.com/)
+- [Jun 1 Crypto Valley Conference 2027 Rotkreuz](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/)
 - [Jun 2 Proof of Talk Paris 2027 Paris](https://lowob.com/research/ground-control/events/proof-of-talk-paris-2027/)
 - [Jun 2 Vienna Blockchain Week 2027 Vienna](https://viennablockchainweek.org/)
-- [Jun 3 Crypto Valley Conference 2027 Rotkreuz](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/)
 - [Jun 8 Money20/20 Europe 2027 Amsterdam](https://lowob.com/research/ground-control/events/money20-20-europe-2027/)
 - [Jun 14 ETHConf 2027 New York, NY](https://lowob.com/research/ground-control/events/ethconf-2027/)
 
@@ -123,7 +123,7 @@ Source: ethereum.org community list.
 
 ## Tools
 
-- [All 978](https://lowob.com/research/ground-control/tools/)
+- [All 1,031](https://lowob.com/research/ground-control/tools/)
 - [Addressable Quests, attention and onchain marketing](https://addressable.io)
 - [Allium Onchain analytics and research](https://allium.so)
 - [Blockworks Intel (formerly Messari) Onchain analytics and research](https://blockworks.com/products/intel)
@@ -133,7 +133,7 @@ Source: ethereum.org community list.
 
 ## Which tool fits the job?
 
-lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
+**lowob** MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
 - [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
 - [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
@@ -167,9 +167,9 @@ lowob MATCH compares reviewed tools on price, limits and fit for your team, and 
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

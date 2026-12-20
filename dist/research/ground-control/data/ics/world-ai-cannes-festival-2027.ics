@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:World AI Cannes Festival (WAICF) 2027
 BEGIN:VEVENT
 UID:world-ai-cannes-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270212
 SUMMARY:World AI Cannes Festival (WAICF) 2027
 LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://waic
- f.com/\nDetails: https://lowob.com/research/ground-control/events/world-ai
- -cannes-festival-2027/
-URL:https://lowob.com/research/ground-control/events/world-ai-cannes-festiv
- al-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wai
+ cf.com/\nDetails: https://lowob.com/research/ground-control/events/world-a
+ i-cannes-festival-2027/
+URL:https://lowob.com/research/ground-control/events/world-ai-cannes-festi
+ val-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

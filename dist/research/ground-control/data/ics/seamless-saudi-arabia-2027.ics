@@ -6,18 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Seamless Saudi Arabia 2027
 BEGIN:VEVENT
 UID:seamless-saudi-arabia-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271104
 SUMMARY:Seamless Saudi Arabia 2027
-LOCATION:Riyadh Front\, Saudi Arabia
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ww
- w.terrapinn.com/exhibition/seamless-saudi-arabia/index.stm\nDetails: htt
- ps://lowob.com/research/ground-control/events/seamless-saudi-arabia-2027
- /
-URL:https://lowob.com/research/ground-control/events/seamless-saudi-arabi
- a-2027/
-STATUS:CONFIRMED
+LOCATION:Riyadh Front\, Riyadh\, Saudi Arabia
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .terrapinn.com/exhibition/seamless-saudi-arabia/index.stm\nDetails: https:
+ //lowob.com/research/ground-control/events/seamless-saudi-arabia-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-saudi-arabia
+ -2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 # groundcontrol by **lowob** BETA
 
-> groundcontrol by **lowob** BETA is an open dataset of 861 conferences and events for 2027, 385 directory entries, 93 funding deadlines and 29 regulatory dates across AI, Web3, fintech, marketing and fundraising. Every record names its primary source and the date it was last checked there.
+> groundcontrol by **lowob** BETA is an open dataset of 861 conferences and events for 2027, 390 directory entries, 93 funding deadlines and 52 regulatory dates across AI, Web3, fintech, marketing and fundraising. Every record names its primary source and the date it was last checked there.
 
 Built December 14, 2026 (2026-12-14). Each record has its own checked date; the newest is 2026-12-14. Rebuilt whenever a record changes. A record checked more than 30 days ago should be confirmed at its source_url before use.
 
@@ -11,10 +11,10 @@ License: Data is CC BY 4.0: reuse it, including commercially, with the credit 'S
 ## Data files
 
 - [Files, fields and how to cite](https://lowob.com/research/ground-control/data/): the data dictionary ([Markdown](https://lowob.com/research/ground-control/data/index.md))
-- [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json), [.csv](https://lowob.com/research/ground-control/data/events-2027.csv), [.ics](https://lowob.com/research/ground-control/data/events-2027.ics): 861 events, 824 with dates
-- [directory.json](https://lowob.com/research/ground-control/data/directory.json), [.csv](https://lowob.com/research/ground-control/data/directory.csv): 385 entries
+- [events-2027.json](https://lowob.com/research/ground-control/data/events-2027.json), [.csv](https://lowob.com/research/ground-control/data/events-2027.csv), [.ics](https://lowob.com/research/ground-control/data/events-2027.ics): 861 events, 831 with dates
+- [directory.json](https://lowob.com/research/ground-control/data/directory.json), [.csv](https://lowob.com/research/ground-control/data/directory.csv): 390 entries
 - [deadlines.json](https://lowob.com/research/ground-control/data/deadlines.json), [.csv](https://lowob.com/research/ground-control/data/deadlines.csv): 93 deadlines and always-open programs
-- [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json), [.csv](https://lowob.com/research/ground-control/data/regulatory.csv): 29 dates
+- [regulatory.json](https://lowob.com/research/ground-control/data/regulatory.json), [.csv](https://lowob.com/research/ground-control/data/regulatory.csv): 52 dates
 - [ground-control.json](https://lowob.com/research/ground-control/data/ground-control.json): everything in one file
 - [changes.json](https://lowob.com/research/ground-control/data/changes.json), [changes.xml](https://lowob.com/research/ground-control/data/changes.xml): records changed in the latest build, old and new value
 - [offers.json](https://lowob.com/offers.json): the 11 **lowob** offers in one file, with price, time and first step. These are services by **lowob**, the publisher of groundcontrol, and they are kept apart from the dataset records
@@ -51,7 +51,7 @@ License: Data is CC BY 4.0: reuse it, including commercially, with the credit 'S
 - Dates not announced: 38 events
 
 ## groundcontrol v2 pages
-- [groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools](https://lowob.com/research/ground-control/index.md): Dates, prices, tools and research across AI, software, SaaS, data, digital assets, fintech, media and commerce. 824 dated 2027 events and 978 tools, in one place.
+- [groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools](https://lowob.com/research/ground-control/index.md): Dates, prices, tools and research across AI, software, SaaS, data, digital assets, fintech, media and commerce. 831 dated 2027 events and 1,031 tools, in one place.
 - [AI in 2027: Stories, Events and Tools | groundcontrol](https://lowob.com/research/ground-control/ai/index.md): What to build with AI, what to buy and what it costs to run. Dated 2027 events, the latest lowob research and tools, updated by groundcontrol.
 - [Digital Assets and Web3 in 2027: Events and Rules | groundcontrol](https://lowob.com/research/ground-control/web3/index.md): Crypto, stablecoin and token events for 2027, local Ethereum groups, the rules around them and the tools teams use, each with a link to its source.
 - [Fintech in 2027: Payments, Banking and Events | groundcontrol](https://lowob.com/research/ground-control/fintech/index.md): Payments, banking and the companies behind them. Dated 2027 fintech events, research and billing tools in one place.
@@ -59,11 +59,20 @@ License: Data is CC BY 4.0: reuse it, including commercially, with the credit 'S
 - [Ecommerce in 2027: Retail Events and Tools | groundcontrol](https://lowob.com/research/ground-control/ecommerce/index.md): Selling online, in stores and in between. Dated 2027 retail and commerce events, research and retail media vendors.
 - [Business in 2027: Sales, Partnerships, Funding | groundcontrol](https://lowob.com/research/ground-control/business/index.md): Sales, partnerships and raising money in 2027. Dated events, research and the tools commercial teams use.
 - [AI and Crypto Rules and Prices in 2027 | groundcontrol](https://lowob.com/research/ground-control/rules-and-prices/index.md): What changes in 2027, when it takes effect and what it costs you. Regulatory dates and AI prices, each with its source.
-- [2027 Event Finder: AI, Web3, Fintech and Media | groundcontrol](https://lowob.com/research/ground-control/calendar/index.md): Search 824 dated 2027 events by name, city, month and field. Every event links to its page, with dates, city and pass price where published.
-- [AI Prices: Models, Tools and What Changed | groundcontrol](https://lowob.com/research/ground-control/prices/index.md): What AI models and tools cost, and which prices change next. 28 models from seven companies and 22 dated changes, read from each company's price page.
-- [All Tools: 978 for Work, Life and Ads | groundcontrol](https://lowob.com/research/ground-control/tools/index.md): Every tool and vendor in the lowob directories, with prices where we have checked them, plus 29 free lowob calculators and trackers.
+- [2027 Event Finder: AI, Web3, Fintech and Media | groundcontrol](https://lowob.com/research/ground-control/calendar/index.md): Search 831 dated 2027 events by name, city, month and field. Every event links to its page, with dates, city and pass price where published.
+- [AI Prices: Models, Tools and What Changed | groundcontrol](https://lowob.com/research/ground-control/prices/index.md): What AI models and tools cost, and which prices change next. 28 models from seven companies and 23 dated changes, read from each company's price page.
+- [All Tools: 1,031 for Work, Life and Ads | groundcontrol](https://lowob.com/research/ground-control/tools/index.md): Every tool and vendor in the lowob directories, with prices where we have checked them, plus 29 free lowob calculators and trackers.
 - [groundcontrol Data and Sources](https://lowob.com/research/ground-control/sources/index.md): The datasets behind groundcontrol, where each fact comes from and how to reuse them. Free under CC BY 4.0 with credit.
 - [lowob MATCH: Find Tools, Investors, Grants and Events](https://lowob.com/research/ground-control/match/index.md): Say what you are looking for and see which tools, investors, grants, ad vendors or events fit, why, and what to check first. Free, with no sign-up.
 - [Grants for Startups, Nonprofits and Creators 2027 | groundcontrol](https://lowob.com/research/ground-control/grants/index.md): Grants for companies, nonprofits, researchers and creators in AI, software, Web3, fintech, media and more. Filter by field, place and who can apply.
 - [Accelerators, Fellowships and Startup Credits 2027 | groundcontrol](https://lowob.com/research/ground-control/accelerators/index.md): Accelerators, fellowships, startup credits and pitch competitions, with what each one gives, what it asks for and the next deadline.
 - [Directory: 2,800+ Tools, Companies, Investors | groundcontrol](https://lowob.com/research/ground-control/companies/index.md): Every tool, company, investor, event, publication and public body that lowob covers or cites, A to Z. Each name opens the page that says the most about it.
+
+## Skills library
+
+- [The skills library](https://lowob.com/research/ground-control/skills/): 60 free, tested AI skills (CC BY 4.0), each with a copy block, a five-minute test and the real before and after. Markdown: https://lowob.com/research/ground-control/skills/index.md
+- [skills.json](https://lowob.com/research/ground-control/data/skills.json): all 60 lowob skills with full text, one file, CC BY 4.0
+- [Skills by tool](https://lowob.com/research/ground-control/skills/tools/): which skills use which tools
+- [Public libraries](https://lowob.com/research/ground-control/skills/libraries/): 68 public skills libraries, linked with license and safety notes
+- [Public items](https://lowob.com/research/ground-control/skills/items/): 920 public skills, prompts, subagents and MCP servers, linked
+- Every skill page has a Markdown copy at its URL followed by index.md.

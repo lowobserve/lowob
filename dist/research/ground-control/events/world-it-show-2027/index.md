@@ -6,7 +6,7 @@ end: ""
 city: "Seoul"
 venue: "COEX"
 status: "dates not announced"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.worlditshow.co.kr/"
 confidence: "expected"
 sponsored: false
@@ -25,11 +25,11 @@ World IT Show 2027 is expected in April 2027 in Seoul, South Korea; the organize
 - **Region:** [Asia-Pacific](https://lowob.com/research/ground-control/events/region/asia-pacific/)
 - **Organizer:** K-Fairs (secretariat)
 - **Format:** Trade show
-- **Ticket price:** Not published (Source: [worlditshow.co.kr](https://www.worlditshow.co.kr/), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [worlditshow.co.kr](https://www.worlditshow.co.kr/), checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (ICT, devices, enterprise IT)
 - **Official site:** [worlditshow.co.kr](https://www.worlditshow.co.kr/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.worlditshow.co.kr/).
+Last checked December 20, 2026. Source: [organizer page](https://www.worlditshow.co.kr/).
 
 ## Who goes
 
@@ -52,7 +52,7 @@ Speaking, sponsoring or pitching press at World IT Show 2027? [Book **lowob** VO
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: world-it-show-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/world-it-show-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: world-it-show-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/world-it-show-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

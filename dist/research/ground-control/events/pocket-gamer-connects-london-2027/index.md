@@ -6,7 +6,7 @@ end: "2027-01-19"
 city: "London"
 venue: "The Brewery and Barbican Centre"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.pgconnects.com/london/"
 confidence: "confirmed"
 sponsored: false
@@ -26,11 +26,11 @@ Pocket Gamer Connects London 2027 runs January 18 to 19, 2027 in London, United 
 - **Organizer:** Steel Media
 - **Format:** Conference
 - **Attendance:** 3,000 attendees from 1,600 companies at the 2026 edition (Source: organizer page)
-- **Ticket price:** Not published as amounts. The organizer advertises savings of up to $435 on early tickets; the mid-term rate ends December 17, 2026 (Source: [pgconnects.com](https://www.pgconnects.com/london/), checked December 14, 2026)
+- **Ticket price:** Not published as amounts. The organizer advertises savings of up to $435 on early tickets; the mid-term rate ended December 17, 2026 (Source: [pgconnects.com](https://www.pgconnects.com/london/), checked December 20, 2026)
 - **Market:** [Media](https://lowob.com/research/ground-control/events/sector/media/) (mobile games, publishing, user acquisition)
 - **Official site:** [pgconnects.com](https://www.pgconnects.com/london/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.pgconnects.com/london/)
+Last checked December 20, 2026. Source: [organizer page](https://www.pgconnects.com/london/)
 
 ## Who goes
 
@@ -44,6 +44,7 @@ The dates and venue are confirmed on the organizer's own page.
 
 - December 17, 2026: mid-term ticket rate ends
 - January 18 to 19, 2027: conference
+- Status as of December 20, 2026: the price that ended December 17, 2026 is no longer available; the organizer has not published the next tier.
 
 ## Sponsoring or exhibiting
 
@@ -53,7 +54,7 @@ Sponsorship is open, with Diamond, Titanium and Platinum tiers; prices are not p
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: pocket-gamer-connects-london-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: pocket-gamer-connects-london-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

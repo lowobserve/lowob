@@ -6,7 +6,7 @@ end: ""
 city: ""
 venue: ""
 status: "dates not announced"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://indiablockchainweek.com/"
 confidence: "expected"
 sponsored: false
@@ -25,11 +25,11 @@ India Blockchain Week 2027 is expected in November 2027 in India; the organizer 
 - **Region:** [Asia-Pacific](https://lowob.com/research/ground-control/events/region/asia-pacific/)
 - **Organizer:** India Blockchain Week
 - **Format:** Conference
-- **Ticket price:** Not published (Source: [indiablockchainweek.com](https://indiablockchainweek.com/), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [indiablockchainweek.com](https://indiablockchainweek.com/), checked December 20, 2026)
 - **Market:** [Web3](https://lowob.com/research/ground-control/events/sector/web3/) (developers, protocols, India market)
 - **Official site:** [indiablockchainweek.com](https://indiablockchainweek.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://indiablockchainweek.com/).
+Last checked December 20, 2026. Source: [organizer page](https://indiablockchainweek.com/).
 
 ## Who goes
 
@@ -52,7 +52,7 @@ Speaking, sponsoring or pitching press at India Blockchain Week 2027? [Book **lo
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: india-blockchain-week-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/india-blockchain-week-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: india-blockchain-week-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/india-blockchain-week-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

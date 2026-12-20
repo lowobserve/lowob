@@ -78,17 +78,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sap-sapphire-barcelona-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270604
 SUMMARY:SAP Sapphire 2027 (Barcelona)
 LOCATION:Barcelona\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- sap.com/events.html\nDetails: https://lowob.com/research/ground-control/ev
- ents/sap-sapphire-barcelona-2027/
-URL:https://lowob.com/research/ground-control/events/sap-sapphire-barcelona
- -2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .sap.com/events.html\nDetails: https://lowob.com/research/ground-control/e
+ vents/sap-sapphire-barcelona-2027/
+URL:https://lowob.com/research/ground-control/events/sap-sapphire-barcelon
+ a-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -6,7 +6,7 @@ end: "2027-04-01"
 city: "Orlando, FL"
 venue: "Signia by Hilton and Waldorf Astoria Bonnet Creek"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://software.strategy.com/world27"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ Strategy World 2027 (with Bitcoin for Corporations 2027) runs March 29 to April 
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Strategy (formerly MicroStrategy)
 - **Format:** Conference
-- **Ticket price:** USD 995 (Winter Special, until January 1, 2027) to USD 1,495 (Regular Rate); Spring Special USD 1,295 until March 12, 2027 (Source: [software.strategy.com](https://software.strategy.com/world27), checked December 14, 2026)
+- **Ticket price:** USD 995 (Winter Special, until January 1, 2027) to USD 1,495 (Regular Rate); Spring Special USD 1,295 until March 12, 2027 (Source: [software.strategy.com](https://software.strategy.com/world27), checked December 20, 2026)
 - **Market:** [Crypto and Web3](https://lowob.com/research/ground-control/events/sector/web3/) (bitcoin treasury, institutional, corporate finance)
 - **Official site:** [software.strategy.com](https://software.strategy.com/world27)
 
-Last checked December 14, 2026. Source: [organizer page](https://software.strategy.com/world27)
+Last checked December 20, 2026. Source: [organizer page](https://software.strategy.com/world27)
 
 ## Who goes
 
@@ -52,7 +52,7 @@ Sponsorship or exhibiting is open. [Details at software.strategy.com](https://so
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: strategy-world-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/strategy-world-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: strategy-world-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/strategy-world-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

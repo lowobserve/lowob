@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Digital Assets Forum New York 2027
 BEGIN:VEVENT
 UID:digital-assets-forum-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Digital Assets Forum New York 2027
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://digi
- talassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-c
- ontrol/events/digital-assets-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-forum-n
- ew-york-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dig
+ italassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-
+ control/events/digital-assets-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-forum-
+ new-york-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:MERGE Buenos Aires 2027
 BEGIN:VEVENT
 UID:merge-buenos-aires-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:MERGE Buenos Aires 2027
 LOCATION:Palacio Libertad\, Buenos Aires\, Argentina
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/merg
- e-buenos-aires-2027/
-URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-202
- 7/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/mer
+ ge-buenos-aires-2027/
+URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

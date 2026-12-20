@@ -4,105 +4,156 @@ Source: https://lowob.com/research/what-is-ai-hallucination/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-20
-Updated: 2026-12-08
-Function: Distribution
+Updated: 2026-12-20
+Function: Strategy
 
-> Summary: AI hallucination is when a model states something false as if it were true. Why it happens, who is liable for it and how to reduce it in client-facing work.
-
-*[The Build Order](https://lowob.com/research/#the-build-order) · The commercial line*
+> Summary: An AI hallucination is a fluent but false statement from a language model. Dated history from 2022, why it happens, and what reduces it.
 
 <section id="answer">
 
-AI hallucination is when a language model produces a statement that sounds plausible but is false, such as an invented figure, policy or citation. NIST calls it confabulation. It happens because models generate likely text rather than checking facts, and because standard training and testing reward a confident guess over "I don't know". It can be reduced but not eliminated, so outputs that reach clients need a person to check them.
+**AI hallucination is when a language model produces a statement that sounds plausible but is false, such as an invented figure, policy or citation.** NIST calls it confabulation. It happens because models generate likely text rather than checking facts, and because standard training and testing reward a confident guess over saying "I don't know." It can be reduced but not eliminated, so anything that reaches a client needs a person to check it.
 
 </section>
 
-## What AI hallucination means
+**IN SHORT:** A hallucination is when an AI states something false in a confident, believable way. The model has no intent to deceive. It writes what is likely to come next, and sometimes that is wrong. Sources, tests and a human check reduce the problem without removing it.
 
-A language model writes by predicting the next token from patterns in its training data and its input. Nothing in that process checks the output against a source. When the model lacks the information, it can still produce fluent text that fills the gap.
+## Key facts
 
-OpenAI's research paper "Why language models hallucinate", published in September 2025, gives a second reason. Standard training and evaluation reward guessing over acknowledging uncertainty. Under accuracy-only scoring, a lucky guess scores better than an honest abstention, so models learn to guess.
-
-Its SimpleQA example makes the trade visible. One model abstained on 52% of questions, answered 22% correctly and was wrong on 26%. An older model abstained on 1%, was correct on 24% and wrong on 75%. The second looks slightly more accurate on a leaderboard and is far more likely to tell you something false.
-
-| Type | What it looks like at work |
+| Fact | Detail |
 |---|---|
-| Fabricated fact | A revenue figure, date or product feature that does not exist |
-| Fabricated source | A citation, case or link that was never published |
-| Misgrounded answer | A real source cited for a claim it does not support |
-| Wrong policy | A confident statement of terms, pricing or eligibility that is out of date or invented |
-| Unfaithful summary | A call summary that adds a commitment nobody made |
+| Survey of the field | Ji et al. published a survey of hallucination in natural language generation on February 8, 2022 ([arXiv:2202.03629](https://arxiv.org/abs/2202.03629)) |
+| Main cause, per one 2025 paper | Kalai et al. (September 4, 2025) argue that training and evaluation procedures reward guessing over acknowledging uncertainty ([arXiv:2509.04664](https://arxiv.org/abs/2509.04664)) |
+| Best-known method of reducing it | Retrieval-augmented generation (RAG), proposed May 22, 2020 ([Lewis et al., arXiv:2005.11401](https://arxiv.org/abs/2005.11401)) |
+| Search grounding as a product | Google bills $14 per 1,000 search requests after 5,000 free a month, on Gemini 3 and newer ([Google AI for Developers](https://ai.google.dev/gemini-api/docs/google-search)) |
+| NIST usage | NIST uses "confabulation" in its generative AI profile (July 2024), as carried on **lowob**'s earlier version of this page ([lowob](https://lowob.com/research/what-is-ai-hallucination/)); not re-read on December 20, 2026 |
 
-## Why it matters for a commercial team
+Visual: Hallucination is fluent text that is not backed by a source, and grounding is the main defense
 
-The risk is not that a model is wrong sometimes. People are wrong sometimes. The risk is that a model is wrong in the same confident tone it uses when it is right, and at volume.
+- The term: AI hallucination
+- Related: Grounding: ties answers to sources
+- Related: RAG: retrieves text to ground answers
+- Related: Knowledge cutoff: a source of missing facts
+- Related: Temperature: higher means more varied, not truer
+- Related: Benchmark: can reward guessing
+- Related: Guardrails: check outputs before use
+- Related: Human review: the backstop
 
-Retrieval helps but does not solve it. Stanford's RegLab and Human-Centered AI researchers tested legal research tools that ground answers in case law databases. In their May 2024 preprint, the tools hallucinated on more than 17% of benchmark queries, less often than a general model but far from zero. Thomson Reuters said the study tested the wrong product, and LexisNexis said its own analysis found a lower rate. The study also counted misgrounded citations as hallucinations. Even with those caveats, the finding holds: a retrieval system can still invent or misattribute.
+## What is an AI hallucination?
 
-Liability stays with the business. In Moffatt v. Air Canada, decided on February 14, 2024, the airline's website chatbot told a customer he could claim a bereavement fare after travel. The policy said otherwise. The British Columbia Civil Resolution Tribunal rejected Air Canada's argument that the chatbot was a separate legal entity and awarded about CA$650 in damages, plus interest and fees. The amount was small. The principle is that what an AI tool tells a customer is what the company told the customer.
+It's a false statement delivered with the same confidence as a true one. The sentence reads well, which is the problem. An assistant asked about a contract clause cites a court case that doesn't exist, in a perfectly formatted citation. A grounded system would instead quote the clause from the contract and name the page.
 
-For a revenue team the exposure sits in client-facing text: proposals, questionnaire answers, renewal emails and support replies. That is where **lowob**'s rule applies: nothing sends without a person.
+Researchers often say hallucination, while NIST uses confabulation for the same behavior.
 
-## How to reduce hallucination in practice
+## Why do models hallucinate?
 
-| Control | What it does | Limit |
+A language model writes the most likely next piece of text, and nothing in that process checks a source. Two things make this worse.
+
+The first is incentives. Kalai and colleagues (September 4, 2025) argue that models hallucinate because training and evaluation reward guessing over acknowledging uncertainty. A test that scores a wrong answer and a blank the same way teaches a model to guess. See [what an AI benchmark is](https://lowob.com/research/what-is-an-ai-benchmark/) for how those tests get built.
+
+The second is missing or stale information. A model has a date after which it knows nothing reliable (see [what a knowledge cutoff is](https://lowob.com/research/what-is-a-knowledge-cutoff/)). Ask about something after that date, without giving it a source, and it may guess.
+
+## Where did the term come from?
+
+**lowob** couldn't verify its first use. The word was borrowed from earlier machine translation and image research, and Ji et al. surveyed it for language generation in 2022. The dated milestones are in the table below.
+
+## How common is it?
+
+**lowob** can't give you a rate. No source read on December 20, 2026 measures how often current models hallucinate, and any single percentage would depend on the model, the task and the test. That's why **lowob** doesn't trust a universal number, and why the check on your own tasks matters more than any quoted figure.
+
+## What reduces hallucinations?
+
+Four things help, and none of them is a cure.
+
+- **Grounding.** Give the model a source and make it answer from that source. See [what grounding is](https://lowob.com/research/what-is-grounding-in-ai/).
+- **Better evals.** Test on your own tasks, and give credit for "not found." See [what AI evals are](https://lowob.com/research/what-are-ai-evals/).
+- **Guardrails.** Automatic checks on output before anyone uses it. See [what AI guardrails are](https://lowob.com/research/what-are-ai-guardrails/).
+- **Human review.** The backstop. Anything client-facing gets a person's eyes.
+
+One thing does not help the way people expect: a lower temperature. It makes output more repeatable, not more true. See [what temperature is](https://lowob.com/research/what-is-temperature-in-ai/).
+
+Do reasoning models hallucinate less? Not confirmed. No source **lowob** read measures it, so test on your own tasks.
+
+## Does RAG stop hallucinations?
+
+It reduces them and doesn't remove them. RAG hands the model source text to answer from. The model can still misread or ignore the passage, and retrieval can fetch the wrong passage. For the method itself, see [what retrieval-augmented generation is](https://lowob.com/research/what-is-retrieval-augmented-generation/).
+
+## Hallucination vs error vs bias
+
+They overlap but they aren't the same.
+
+| Term | What it is |
+|---|---|
+| Hallucination | An unsupported statement, delivered as fact |
+| Bias | A systematic skew in outputs. Both can occur together |
+| Outdated answer | True before the model's knowledge cutoff, wrong today |
+| Lie | Needs intent. The model has none, it generates likely text |
+
+## How should a business handle it?
+
+Assume it will happen and build the check into the process. Quillmoor, an example company, uses an assistant to draft customer emails. Before anything is sent, the drafter checks every figure against a named source, every quote against the source text, and every name, date and citation by looking it up. Anything the assistant couldn't source says "not found."
+
+For plain-language background, see [why AI makes things up](https://lowob.com/research/learn/ai/why-ai-makes-things-up/).
+
+## How it came about
+
+| Date | Milestone | Source |
 |---|---|---|
-| Ground in supplied sources | Retrieval or attached documents give the model facts to use | Retrieval can miss or misrank; the model can still misread |
-| Require citations | Each claim points to a source a reviewer can open | Citations can themselves be wrong; check a sample |
-| Allow "I don't know" | Instructions and scoring that accept abstention | Fewer answers, more escalations |
-| Automated grounding checks | Guardrail tools flag responses not supported by the source | Catch some errors, while others get through |
-| Evaluation sets | A test set of real questions with known answers | Only measures what you thought to test |
-| Human review before send | A named person approves client-facing output | Costs time; reviewers fatigue |
+| May 22, 2020 | Lewis et al. propose retrieval-augmented generation, a way to tie answers to retrieved text. | [arXiv:2005.11401](https://arxiv.org/abs/2005.11401) |
+| Feb 8, 2022 | Ji et al. publish a survey of hallucination in natural language generation. | [arXiv:2202.03629](https://arxiv.org/abs/2202.03629) |
+| Jul 2024 | NIST's generative AI profile uses the term confabulation, as carried on **lowob**'s earlier page; not re-read on December 20, 2026. | [Earlier version of this page](https://lowob.com/research/what-is-ai-hallucination/) |
+| Sep 4, 2025 | Kalai et al. argue models hallucinate because training and evaluation reward guessing. | [arXiv:2509.04664](https://arxiv.org/abs/2509.04664) |
+| Dec 2026 | Grounding with search is sold as a feature: Google bills $14 per 1,000 search requests after 5,000 free a month on Gemini 3 and newer. | [Google AI for Developers](https://ai.google.dev/gemini-api/docs/google-search) |
 
-Two design choices do most of the work. First, keep facts that change, such as prices, terms and product details, in a maintained record and supply them at run time. Second, set the autonomy dial by consequence. Internal research notes can run at level 1, draft only. Anything a client or regulator reads should stay at level 2, act with approval, until evaluation data shows the error rate is acceptable for that task.
+Hallucination is reduced by grounding, better evals and abstention, not removed.
 
-## What **lowob** would do
+## What we'd do
 
-- **Hallucination is built in.** Models generate likely text; they do not check it.
-- **Accuracy scores can hide it.** A model that guesses more can look better and be wrong more.
-- **Retrieval reduces errors. It can't remove them.** Grounded legal tools still erred on more than one query in six.
-- **The firm is liable.** A tribunal has ruled that a chatbot's answer is the company's answer.
+This is general information, not professional advice. For any output that reaches a client:
+
+1. Make sure every figure has a named source.
+2. Check that every quote matches the source text.
+3. Have a person look up every name, date and citation.
+4. Make "not found" an acceptable answer, in your instructions and in your tests.
+5. Keep a list of the 20 questions that tripped the system, and rerun it whenever the model version changes.
 
 ## Common questions
 
 ### What is an AI hallucination?
 
-It is a false statement produced by an AI model and presented as fact, such as an invented statistic, policy or citation. NIST's term for it is confabulation.
+It is a confident statement from a language model that is false or unsupported.
 
-### Why do AI models hallucinate?
+### Can hallucinations be eliminated?
 
-They predict likely text rather than verifying facts. OpenAI's 2025 research adds that training and evaluation reward guessing over admitting uncertainty, so models learn to answer anyway.
+Not currently. They can be reduced with grounding, better evaluation and human checks.
 
-### Does RAG stop hallucinations?
+### Does a lower temperature stop hallucinations?
 
-No. Retrieval reduces them by supplying sources, but a 2024 Stanford study found retrieval-based legal tools still hallucinated on more than 17% of test queries.
+No. It makes output more repeatable, not more true.
 
-### Is a company liable for what its AI chatbot says?
+### Is hallucination the same as confabulation?
 
-In Moffatt v. Air Canada in 2024, a Canadian tribunal held the airline responsible for its chatbot's incorrect advice. Firms should assume the same applies to their own tools.
+NIST uses confabulation for the same behavior. Researchers often use hallucination.
 
-## Sources and notes
+### How do I check an AI answer?
 
-- [OpenAI, Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/), September 5, 2025. Vendor research; examples use OpenAI's own models.
-- [NIST, AI 600-1: Generative Artificial Intelligence Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), July 2024. US standards body guidance.
-- [LawSites, Stanford will augment its study finding AI legal research tools hallucinate in 17% of queries](https://www.lawnext.com/2024/05/stanford-will-augment-its-study-finding-that-ai-legal-research-tools-hallucinate-in-17-of-queries-as-some-raise-questions-about-the-results.html), May 2024. Trade press report of a preprint, including vendor objections.
-- [American Bar Association, BC tribunal confirms companies remain liable for information provided by AI chatbot](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/), February 2024. Legal commentary on a small-claims tribunal decision.
+Ask for the source, open it, and compare the quote and the figure. Anything without a source gets a person's check before it goes to a client.
+
+## Sources
+
+- [Ji et al., Survey of Hallucination in Natural Language Generation, arXiv:2202.03629](https://arxiv.org/abs/2202.03629)
+- [Kalai et al., Why Language Models Hallucinate, arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+- [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, arXiv:2005.11401](https://arxiv.org/abs/2005.11401)
+- [Google AI for Developers, Grounding with Google Search](https://ai.google.dev/gemini-api/docs/google-search)
+
+*Checked December 20, 2026. By the **lowob** RESEARCH.*
 
 ## Changelog
 
-- Aug 20, 2026: First published.
+- December 20, 2026: Rebuilt with a plain-English answer, a key facts table, sourced figures and common questions. Rechecked December 20, 2026.
 
 ## Related research
 
-- [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
 - [What Is Retrieval-Augmented Generation (RAG)?](https://lowob.com/research/what-is-retrieval-augmented-generation/)
-- [What Is Human-in-the-Loop AI?](https://lowob.com/research/what-is-human-in-the-loop-ai/)
-- [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
-
-## Next move
-
-List every place an AI tool currently writes text a client could read. For each, name the person who approves it before it goes out, and fix any gap this week.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+- [What Are AI Guardrails?](https://lowob.com/research/what-are-ai-guardrails/)
+- [Module 3: Why AI makes things up, and how to catch it](https://lowob.com/research/learn/ai/why-ai-makes-things-up/)
+- [What Are AI Evals?](https://lowob.com/research/what-are-ai-evals/)

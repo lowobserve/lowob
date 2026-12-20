@@ -33,15 +33,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finovatespring-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:FinovateSpring 2027
-LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, Un
- ited States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
- rmaconnect.com/finovatespring/\nDetails: https://lowob.com/research/ground
- -control/events/finovatespring-2027/
+LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, U
+ nited States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/finovatespring/\nDetails: https://lowob.com/research/groun
+ d-control/events/finovatespring-2027/
 URL:https://lowob.com/research/ground-control/events/finovatespring-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -61,17 +61,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-brand-masters-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270520
 SUMMARY:ANA Brand Masters Conference 2027
-LOCATION:San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 4\, 2026.\nOrganizer: https://www.a
- na.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research/g
- round-control/events/ana-brand-masters-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-brand-masters-conf
- erence-2027/
-STATUS:TENTATIVE
+LOCATION:Manchester Grand Hyatt San Diego\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ana.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research
+ /ground-control/events/ana-brand-masters-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-brand-masters-con
+ ference-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

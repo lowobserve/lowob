@@ -103,17 +103,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-meetup-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270708
 SUMMARY:Fintech Meetup Europe 2027
 LOCATION:Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
- echmeetup.com/overview\nDetails: https://lowob.com/research/ground-control
- /events/fintech-meetup-europe-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe-
- 2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
+ techmeetup.com/overview\nDetails: https://lowob.com/research/ground-contro
+ l/events/fintech-meetup-europe-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe
+ -2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -131,16 +131,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mad-fest-london-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270709
 SUMMARY:MAD//Fest London 2027
 LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- madfestlondon.com/\nDetails: https://lowob.com/research/ground-control/eve
- nts/mad-fest-london-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .madfestlondon.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/mad-fest-london-2027/
 URL:https://lowob.com/research/ground-control/events/mad-fest-london-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -159,14 +159,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:signal-week-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270708
 SUMMARY:Signal Week 2027 (formerly Paris Blockchain Week)
 LOCATION:Palais des Congrès de Paris\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sign
- alweek.com\nDetails: https://lowob.com/research/ground-control/events/sign
- al-week-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sig
+ nalweek.com\nDetails: https://lowob.com/research/ground-control/events/sig
+ nal-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -228,16 +228,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iab-ai-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:IAB AI Summit 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resear
- ch/ground-control/events/iab-ai-summit-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .iab.com/news/iab-announces-2027-events/\nDetails: https://lowob.com/resea
+ rch/ground-control/events/iab-ai-summit-2027/
 URL:https://lowob.com/research/ground-control/events/iab-ai-summit-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -367,32 +367,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forum-e-commerce-brasil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 SUMMARY:Fórum E-Commerce Brasil 2027
 LOCATION:Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contro
- l/events/forum-e-commerce-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/forum-e-commerce-brasi
- l-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ecommercebrasil.com.br/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/forum-e-commerce-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/forum-e-commerce-bras
+ il-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:creator-economy-live-east-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Creator Economy Live East 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/creator-economy-live-east-2027/
-URL:https://lowob.com/research/ground-control/events/creator-economy-live-e
- ast-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/creator-economy-live-east-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-
+ east-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -6,7 +6,7 @@ end: "2027-02-24"
 city: "Carlsbad, CA"
 venue: "Omni La Costa Resort & Spa"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://b2bmarketing.exchange/registration/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ B2B Marketing Exchange (B2BMX) West 2027 runs February 22 to 24, 2027 in Carlsba
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Emerald
 - **Format:** Conference
-- **Ticket price:** All-Access Pass USD 1,495 (Super Early Bird, extended to December 14, 2026); USD 1,695 Early Bird to January 20, 2027; USD 1,895 Standard from January 21 to February 20, 2027; USD 2,095 onsite from February 21 to 24, 2027. Solution Provider All-Access Pass USD 7,995 (Source: [b2bmarketing.exchange](https://b2bmarketing.exchange/registration/), checked December 14, 2026)
+- **Ticket price:** All-Access Pass USD 1,495 (Super Early Bird, extended to December 14, 2026); USD 1,695 Early Bird to January 20, 2027; USD 1,895 Standard from January 21 to February 20, 2027; USD 2,095 onsite from February 21 to 24, 2027. Solution Provider All-Access Pass USD 7,995 (Source: [b2bmarketing.exchange](https://b2bmarketing.exchange/registration/), checked December 20, 2026)
 - **Market:** [SaaS](https://lowob.com/research/ground-control/events/sector/saas/) (B2B marketing, demand generation, ABM)
 - **Official site:** [b2bmarketing.exchange](https://b2bmarketing.exchange/)
 
-Last checked December 14, 2026. Source: [organizer page](https://b2bmarketing.exchange/registration/). Also read: [b2bmarketing.exchange](https://b2bmarketing.exchange/why-attend/)
+Last checked December 20, 2026. Source: [organizer page](https://b2bmarketing.exchange/registration/). Also read: [b2bmarketing.exchange](https://b2bmarketing.exchange/why-attend/)
 
 ## Who goes
 
@@ -57,7 +57,7 @@ Sponsorship or exhibiting is open. [Details at b2bmarketing.exchange](https://b2
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: b2b-marketing-exchange-west-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: b2b-marketing-exchange-west-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

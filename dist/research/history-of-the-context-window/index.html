@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="A history of the context window: how models went from pages to libraries"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/history-of-the-context-window/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Context Window History: From 4K to 1M Tokens and Beyond | lowob</title><link href="https://lowob.com/research/history-of-the-context-window/" rel="canonical"/><link href="/research/history-of-the-context-window/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="How context windows grew from short early limits to 1 million tokens and a 10 million peak, with dated maker records, and why bigger isn&#x27;t always better."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Context Window History: From 4K to 1M Tokens and Beyond | lowob" property="og:title"/><meta content="How context windows grew from short early limits to 1 million tokens and a 10 million peak, with dated maker records, and why bigger isn&#x27;t always better." property="og:description"/><meta content="https://lowob.com/research/history-of-the-context-window/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="A history of the context window: how models went from pages to libraries" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Context Window History: From 4K to 1M Tokens and Beyond | lowob" name="twitter:title"/><meta content="How context windows grew from short early limits to 1 million tokens and a 10 million peak, with dated maker records, and why bigger isn&#x27;t always better." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A history of the context window: how models went from pages to libraries", "description": "How context windows grew from short early limits to 1 million tokens and a 10 million peak, with dated maker records, and why bigger isn't always better.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/history-of-the-context-window/", "url": "https://lowob.com/research/history-of-the-context-window/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/", "https://raw.githubusercontent.com/meta-llama/llama-models/main/README.md", "https://artificialanalysis.ai/leaderboards/models"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/ai-terms/", "name": "AI terms", "url": "https://lowob.com/research/ai-terms/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI terms", "item": "https://lowob.com/research/ai-terms/"}, {"@type": "ListItem", "position": 4, "name": "A history of the context window: how models went from pages to libraries", "item": "https://lowob.com/research/history-of-the-context-window/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which model has the largest context window?", "acceptedAnswer": {"@type": "Answer", "text": "The largest published figure is 10 million tokens, Llama 4 Scout (April 5, 2025). Most frontier models in December 2026 offer 1 million."}}, {"@type": "Question", "name": "How many words is a million tokens?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly 750,000 English words, using about 75 words per 100 tokens. Tokenizers differ."}}, {"@type": "Question", "name": "Who offered the first 1 million token context?", "acceptedAnswer": {"@type": "Answer", "text": "In the records lowob read, Google, with Gemini 1.5 Pro in preview, announced February 15, 2024."}}, {"@type": "Question", "name": "What is the context window of GPT-4?", "acceptedAnswer": {"@type": "Answer", "text": "At launch in 2023 GPT-4 came in 8K and 32K versions. GPT-4 Turbo (November 6, 2023) raised it to 128K."}}, {"@type": "Question", "name": "Why do models forget the middle?", "acceptedAnswer": {"@type": "Answer", "text": "Research in 2023 (\"lost in the middle\") found models use the start and end of long inputs best. Test on your own documents."}}, {"@type": "Question", "name": "Does a bigger window cost more?", "acceptedAnswer": {"@type": "Answer", "text": "You pay per token, and some models charge a higher rate above a threshold, for example 100K or 256K tokens."}}, {"@type": "Question", "name": "Is a bigger window better than RAG?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. Long windows are simpler. Retrieval is cheaper and often more accurate on large collections."}}, {"@type": "Question", "name": "What happens when you exceed the window?", "acceptedAnswer": {"@type": "Answer", "text": "The request fails or the output stops. Anthropic's API returns a modelcontextwindowexceeded stop reason, added in July 2026."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-history-of-the-context-window" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-history-of-the-context-window" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>A history of the context window: how models went from pages to libraries</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>History</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 8-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="history-of-the-context-window" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>A context window is all the text a language model can consider in a single request, including the response it is writing, measured in tokens.</strong> It works as the model's working memory for that request, separate from what it learned in training. Windows reached 1 million tokens in 2024, and 1 million has become the norm for frontier models by 2026.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> The context window is how much a model can read and write at once before it runs out of room. It went from a few thousand tokens in early models to 100,000 with Claude in May 2023, 1 million with Gemini 1.5 in February 2024, and a published peak of 10 million with Llama 4 Scout in April 2025. Since then makers have focused on managing the window, not just growing it.</p>
+<h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Largest published</td>
+<td>10 million tokens, Llama 4 Scout, April 5, 2025 (<a href="https://raw.githubusercontent.com/meta-llama/llama-models/main/README.md" rel="noopener noreferrer" target="_blank">llama-models README</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Typical frontier window, December 2026</td>
+<td>About 1 million tokens, per the makers' own pages (<a href="https://raw.githubusercontent.com/moonshotai/Kimi-K3/main/README.md" rel="noopener noreferrer" target="_blank">Kimi K3</a>, <a href="https://raw.githubusercontent.com/zai-org/GLM-5/main/README.md" rel="noopener noreferrer" target="_blank">GLM-5</a>); see the <a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer" target="_blank">current ranking on Artificial Analysis</a></td>
+</tr>
+<tr id="fact-3">
+<td>Earliest 1 million token window in this timeline</td>
+<td>Gemini 1.5 Pro in preview, announced February 15, 2024 (<a href="https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/" rel="noopener noreferrer" target="_blank">Google</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>100,000 tokens</td>
+<td>Claude, expanded from 9K to 100K on May 11, 2023 (<a href="https://www.anthropic.com/news/100k-context-windows" rel="noopener noreferrer" target="_blank">Anthropic</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Created by</td>
+<td>Inherent to transformers (2017). No single creator</td>
+</tr>
+<tr id="fact-6">
+<td>Long-prompt price tiers</td>
+<td>Claude Haiku 5.5 charges $0.50 in and $2.50 out per million tokens above 100,000 prompt tokens, against $0.10 and $0.50 below (<a href="/research/ground-control/prices/"><b>lowob</b> prices page</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/research/visuals/history-of-the-context-window-1-m.svg"/><img alt="Windows went from short early limits to 1 million tokens by 2024, peaked at 10 million in 2025, and by 2026 makers competed on managing context rather than size." decoding="async" height="936" loading="lazy" src="/assets/research/visuals/history-of-the-context-window-1.svg" width="1200"/></picture><figcaption>Context windows grew from thousands of tokens to a million in about four years, then makers turned to managing them <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Mar 2023 (release): GPT-4: 8K and 32K. Source: openai-python model IDs.</li><li>May 11, 2023 (release): Claude: 100K. Source: anthropic.com.</li><li>Jul 18, 2023 (release): Llama 2 (open): 4K. Source: llama-models.</li><li>Nov 6, 2023 (release): GPT-4 Turbo: 128K. Source: openai.com.</li><li>Nov 21, 2023 (release): Claude 2.1: 200K. Source: anthropic.com.</li><li>Feb 15, 2024 (release): Gemini 1.5: 1M preview. Source: blog.google.</li><li>Jul 23, 2024 (release): Llama 3.1 (open): 128K. Source: llama-models.</li><li>Apr 5, 2025 (release): Llama 4 Scout: 10M. Source: llama-models.</li><li>Nov 24, 2025 (shift): Autocompaction. Source: anthropic-sdk changelog.</li><li>Dec 2026 (adoption): 1M is the frontier norm. Source: maker pages.</li><li>Now, Dec 2026: Where it stands: 1M typical, 10M peak, long-prompt surcharges</li></ol></details></figure><h2 id="how-it-came-about">How it came about</h2><p>The rows below run from 2020 to 2026. "Read" means <b>lowob</b> read the primary record on December 20, 2026. "ID only" means the month comes from the arXiv ID and the abstract was not re-read.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Window</th>
+<th>Milestone</th>
+<th>Source</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>May 2020</td>
+<td>A few thousand tokens</td>
+<td>GPT-3 is trained with a short context. The 2,048-token figure is not confirmed.</td>
+<td><a href="https://arxiv.org/abs/2005.14165" rel="noopener noreferrer" target="_blank">arXiv 2005.14165</a></td>
+<td>Not confirmed as of December 20, 2026</td>
+</tr>
+<tr>
+<td>April 2021</td>
+<td>n/a</td>
+<td>RoPE (rotary position embeddings), later used to stretch windows.</td>
+<td><a href="https://arxiv.org/abs/2104.09864" rel="noopener noreferrer" target="_blank">arXiv 2104.09864</a></td>
+<td>ID only</td>
+</tr>
+<tr>
+<td>March 2023</td>
+<td>8K and 32K</td>
+<td>GPT-4 ships in two variants. The model IDs <code>gpt-4-0314</code> and <code>gpt-4-32k-0314</code> show the two versions; sizes are inferred from the names.</td>
+<td><a href="https://raw.githubusercontent.com/openai/openai-python/main/src/openai/types/shared/chat_model.py" rel="noopener noreferrer" target="_blank">openai-python model IDs</a></td>
+<td>IDs read</td>
+</tr>
+<tr>
+<td>May 11, 2023</td>
+<td>9K to 100K</td>
+<td>Anthropic expands Claude to 100K tokens, "around 75,000 words".</td>
+<td><a href="https://www.anthropic.com/news/100k-context-windows" rel="noopener noreferrer" target="_blank">Anthropic</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>June 13, 2023</td>
+<td>16K</td>
+<td><code>gpt-3.5-turbo-16k</code>: four times the context at twice the price.</td>
+<td><a href="https://openai.com/index/function-calling-and-other-api-updates/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>July 2023</td>
+<td>n/a</td>
+<td>"Lost in the middle": models use information at the start and end of long inputs better than the middle.</td>
+<td><a href="https://arxiv.org/abs/2307.03172" rel="noopener noreferrer" target="_blank">arXiv 2307.03172</a></td>
+<td>ID only</td>
+</tr>
+<tr>
+<td>July 18, 2023</td>
+<td>4K</td>
+<td>Llama 2 ships open weights with a 4K context.</td>
+<td><a href="https://raw.githubusercontent.com/meta-llama/llama-models/main/README.md" rel="noopener noreferrer" target="_blank">llama-models README</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>November 6, 2023</td>
+<td>128K</td>
+<td>GPT-4 Turbo: 128K, "more than 300 pages" in OpenAI's wording.</td>
+<td><a href="https://openai.com/index/new-models-and-developer-products-announced-at-devday/" rel="noopener noreferrer" target="_blank">OpenAI</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>November 21, 2023</td>
+<td>200K</td>
+<td>Claude 2.1: 200K tokens, roughly 150,000 words or over 500 pages.</td>
+<td><a href="https://www.anthropic.com/news/claude-2-1" rel="noopener noreferrer" target="_blank">Anthropic</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>February 15, 2024</td>
+<td>128K, 1M, 10M</td>
+<td>Gemini 1.5 Pro: 128K standard, up to 1M in preview, 10M tested in research.</td>
+<td><a href="https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/" rel="noopener noreferrer" target="_blank">Google</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>July 23, 2024</td>
+<td>128K</td>
+<td>Llama 3.1: open weights at 128K.</td>
+<td><a href="https://raw.githubusercontent.com/meta-llama/llama-models/main/README.md" rel="noopener noreferrer" target="_blank">llama-models README</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>April 5, 2025</td>
+<td>10M</td>
+<td>Llama 4 Scout lists a 10M-token context. Maverick lists 1M.</td>
+<td><a href="https://raw.githubusercontent.com/meta-llama/llama-models/main/README.md" rel="noopener noreferrer" target="_blank">llama-models README</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>August 8, 2025</td>
+<td>1M</td>
+<td>Qwen3-2507 handles 1 million tokens, with open weights.</td>
+<td><a href="https://raw.githubusercontent.com/QwenLM/Qwen3/main/README.md" rel="noopener noreferrer" target="_blank">Qwen3 README</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>September 29 to November 24, 2025</td>
+<td>n/a</td>
+<td>Anthropic adds context-management features (September 29) and autocompaction (November 24): the model summarizes older turns to keep working.</td>
+<td><a href="https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">anthropic-sdk-python changelog</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>July 23, 2026</td>
+<td>n/a</td>
+<td>Anthropic's API adds a <code>model_context_window_exceeded</code> stop reason.</td>
+<td><a href="https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">anthropic-sdk-python changelog</a></td>
+<td>Read</td>
+</tr>
+<tr>
+<td>December 2026</td>
+<td>1M</td>
+<td>Frontier models list 1M or close to it. Open models GLM-5.2, Kimi K3 and MiniMax-M4 claim 1M.</td>
+<td><a href="https://raw.githubusercontent.com/zai-org/GLM-5/main/README.md" rel="noopener noreferrer" target="_blank">GLM-5</a>, <a href="https://raw.githubusercontent.com/moonshotai/Kimi-K3/main/README.md" rel="noopener noreferrer" target="_blank">Kimi K3</a>, <a href="https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/README.md" rel="noopener noreferrer" target="_blank">MiniMax-M4</a></td>
+<td>Read</td>
+</tr>
+</tbody>
+</table></div><figure class="lw-visual" id="figure-2"><picture><source media="(max-width: 600px)" srcset="/assets/research/visuals/history-of-the-context-window-2-m.svg"/><img alt="How context window connects to the terms around it. The term context window sits in the middle, linked to token, prompt, output limit, prompt caching, RAG, compaction, agent memory, lost in the middle." decoding="async" height="425" loading="lazy" src="/assets/research/visuals/history-of-the-context-window-2.svg" width="1200"/></picture><figcaption>How context window connects to the terms around it <a href="#figure-2">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ul><li>The term: context window</li><li>Related: token</li><li>Related: prompt</li><li>Related: output limit</li><li>Related: prompt caching</li><li>Related: RAG</li><li>Related: compaction</li><li>Related: agent memory</li><li>Related: lost in the middle</li></ul></details></figure><h2 id="why-did-context-windows-grow-so-fast">Why did context windows grow so fast?</h2><ol>
+<li><strong>Users wanted whole documents.</strong> Contracts, codebases and transcripts don't fit in 4K tokens. Bigger windows were the most visible selling point in 2023.</li>
+<li><strong>Attention's cost was the wall.</strong> Standard attention cost grows with the square of the input length. FlashAttention (2022), better position encodings such as RoPE, and sparse or linear attention (2025 to 2026) moved the wall. The mechanics are in <a href="/research/how-the-transformer-changed-everything/">how the transformer changed everything</a>.</li>
+<li><strong>Makers competed on the headline number.</strong> 100K (May 2023), 128K and 200K (November 2023), 1M (February 2024) and 10M (April 2025) came in quick succession, each from a different maker.</li>
+<li><strong>Agents fill windows fast.</strong> Tool results, file reads and long plans consume tokens. Since 2025, makers have shifted from "bigger" to "managed": compaction, context editing and clear overflow signals.</li>
+<li><strong>Bigger isn't better by itself.</strong> "Lost in the middle" (2023) and later long-context benchmarks showed accuracy dropping as inputs grow, so retrieval (RAG) stayed useful. See <a href="/research/long-context-vs-rag/">long context vs RAG</a>.</li>
+</ol><h2 id="where-do-context-windows-stand-in-december-2026">Where do context windows stand in December 2026?</h2><p>One million tokens is the frontier norm, going by the makers' own pages <b>lowob</b> read on December 20, 2026. The largest published figure is still 10 million (Llama 4 Scout). For the current numbers, see the <a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer" target="_blank">current ranking on Artificial Analysis</a>.</p>
+<p>Long prompts can cost more. Claude Haiku 5.5 prompts over 100,000 tokens cost $0.50 in and $2.50 out per million tokens instead of $0.10 and $0.50, and prompt length counts cache reads and writes. GPT-6.3 Astra prompts over 272K tokens cost $16 in and $60 out per million, applied to the whole request. Qwen3.7 Plus requests over 256K input tokens cost $1.20 in and $4.80 out. Gemini 4 cache writes rise to 1.25 times the base input rate on January 12, 2027 (<a href="/research/ground-control/prices/"><b>lowob</b> prices page</a>).</p>
+<p>Here is the same 300,000-token prompt on three models with long-prompt tiers, input side only. It is a <b>lowob</b> worked example, using prices as of December 20, 2026.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Rate above the threshold, input per million</th>
+<th>Threshold</th>
+<th>Input cost for 300,000 tokens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Haiku 5.5</td>
+<td>$0.50</td>
+<td>100,000 tokens</td>
+<td>$0.15 (it would be $0.03 at the base $0.10)</td>
+</tr>
+<tr>
+<td>Qwen3.7 Plus</td>
+<td>$1.20</td>
+<td>256K tokens</td>
+<td>$0.36</td>
+</tr>
+<tr>
+<td>GPT-6.3 Astra</td>
+<td>$16</td>
+<td>272K tokens</td>
+<td>$4.80 (it would be $2.40 at the base $8)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Same model, same prompt, up to five times the bill once you cross a line.</p><h2 id="what-does-a-200-000-token-window-actually-hold">What does a 200,000-token window actually hold?</h2><p>About 150,000 words, roughly a 500-page book, per Anthropic's November 2023 description. That is the whole book in one question, but the model may still miss a detail on page 250.</p><h2 id="what-gets-mixed-up">What gets mixed up?</h2><ul>
+<li><strong>Context window vs memory.</strong> The window resets each request. Memory persists across sessions. See <a href="/research/what-is-agent-memory/">what agent memory is</a>.</li>
+<li><strong>Context window vs output limit.</strong> Many models cap output far below the window.</li>
+<li><strong>Context window vs training data.</strong> Training is what the model learned. Context is what you gave it now.</li>
+</ul>
+<p>For the basics, read <a href="/research/what-is-a-context-window/">what a context window is</a> and <a href="/research/what-is-a-token-in-ai/">what a token is</a>.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li><strong>Don't buy on window size.</strong> Test whether the model finds facts in the middle of your real documents. This takes about 10 minutes:</li>
+<li>Take a real 100-page document.</li>
+<li>Insert one invented fact on page 50, such as "The project code name is BLUE HERON".</li>
+<li>Ask the model three questions, one of them about that fact.</li>
+<li>Repeat with the fact on page 5 and page 95.</li>
+<li>If page 50 fails and pages 5 and 95 pass, chunk or retrieve instead of pasting everything.</li>
+<li><strong>Watch long-prompt price tiers.</strong> The same model can cost five times more above a threshold. Check the line for your prompts before you budget.</li>
+<li><strong>For agents, prefer models and frameworks with compaction.</strong> Log when runs hit the limit. See <a href="/research/prompt-engineering-vs-context-engineering/">prompt engineering vs context engineering</a>.</li>
+</ol><h2 id="common-questions">Common questions</h2><h3>Which model has the largest context window?</h3><p>The largest published figure is 10 million tokens, Llama 4 Scout (April 5, 2025). Most frontier models in December 2026 offer 1 million.</p><h3>How many words is a million tokens?</h3><p>Roughly 750,000 English words, using about 75 words per 100 tokens. Tokenizers differ.</p><h3>Who offered the first 1 million token context?</h3><p>In the records <b>lowob</b> read, Google, with Gemini 1.5 Pro in preview, announced February 15, 2024.</p><h3>What is the context window of GPT-4?</h3><p>At launch in 2023 GPT-4 came in 8K and 32K versions. GPT-4 Turbo (November 6, 2023) raised it to 128K.</p><h3>Why do models forget the middle?</h3><p>Research in 2023 ("lost in the middle") found models use the start and end of long inputs best. Test on your own documents.</p><h3>Does a bigger window cost more?</h3><p>You pay per token, and some models charge a higher rate above a threshold, for example 100K or 256K tokens.</p><h3>Is a bigger window better than RAG?</h3><p>Not always. Long windows are simpler. Retrieval is cheaper and often more accurate on large collections.</p><h3>What happens when you exceed the window?</h3><p>The request fails or the output stops. Anthropic's API returns a <code>model_context_window_exceeded</code> stop reason, added in July 2026.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI terms</p><ul><li class="r2-hub"><a href="/research/ai-terms/">AI terms: plain-English definitions for AI, APIs and models</a><span>Glossary hub</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-history-of-the-context-window"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li>Anthropic: <a href="https://www.anthropic.com/news/100k-context-windows" rel="noopener noreferrer" target="_blank">100K context windows</a>, <a href="https://www.anthropic.com/news/claude-2-1" rel="noopener noreferrer" target="_blank">Claude 2.1</a>, <a href="https://raw.githubusercontent.com/anthropics/anthropic-sdk-python/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">anthropic-sdk-python changelog</a></li>
+<li>OpenAI: <a href="https://openai.com/index/function-calling-and-other-api-updates/" rel="noopener noreferrer" target="_blank">function calling and API updates</a>, <a href="https://openai.com/index/new-models-and-developer-products-announced-at-devday/" rel="noopener noreferrer" target="_blank">DevDay</a>, <a href="https://raw.githubusercontent.com/openai/openai-python/main/src/openai/types/shared/chat_model.py" rel="noopener noreferrer" target="_blank">openai-python model IDs</a></li>
+<li><a href="https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/" rel="noopener noreferrer" target="_blank">Google, Gemini 1.5</a></li>
+<li><a href="https://raw.githubusercontent.com/meta-llama/llama-models/main/README.md" rel="noopener noreferrer" target="_blank">llama-models README</a>, <a href="https://raw.githubusercontent.com/QwenLM/Qwen3/main/README.md">Qwen3 README</a>, <a href="https://raw.githubusercontent.com/zai-org/GLM-5/main/README.md">GLM-5 README</a>, <a href="https://raw.githubusercontent.com/moonshotai/Kimi-K3/main/README.md">Kimi K3 README</a>, <a href="https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/README.md">MiniMax-M4 README</a></li>
+<li>arXiv: <a href="https://arxiv.org/abs/2005.14165" rel="noopener noreferrer" target="_blank">2005.14165</a>, <a href="https://arxiv.org/abs/2104.09864" rel="noopener noreferrer" target="_blank">2104.09864</a>, <a href="https://arxiv.org/abs/2307.03172" rel="noopener noreferrer" target="_blank">2307.03172</a></li>
+<li><a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer" target="_blank">Artificial Analysis models leaderboard</a> (pointer to the current ranking)</li>
+<li><a href="/research/ground-control/prices/" rel="noopener noreferrer" target="_blank"><b>lowob</b> prices page</a></li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>A history of the context window: how models went from pages to libraries</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/history-of-the-context-window/">https://lowob.com/research/history-of-the-context-window/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-a-context-window/">What Is a Context Window?</a></li>
+<li><a href="/research/long-context-vs-rag/">Long Context Windows vs RAG</a></li>
+<li><a href="/research/what-is-a-token-in-ai/">What Is a Token in AI, and Why Does It Drive Cost?</a></li>
+<li><a href="/research/what-is-agent-memory/">What Is Agent Memory?</a></li>
+<li><a href="/research/prompt-engineering-vs-context-engineering/">Prompt Engineering vs Context Engineering</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#how-it-came-about">How it came about</a></li><li><a href="#why-did-context-windows-grow-so-fast">Why did context windows grow so fast?</a></li><li><a href="#where-do-context-windows-stand-in-december-2026">Where do context windows stand in December 2026?</a></li><li><a href="#what-does-a-200-000-token-window-actually-hold">What does a 200,000-token window actually hold?</a></li><li><a href="#what-gets-mixed-up">What gets mixed up?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-a-context-window/" style="--next-signal:#39FF14"><div><h2>What Is a Context Window?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-history-of-the-context-window">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

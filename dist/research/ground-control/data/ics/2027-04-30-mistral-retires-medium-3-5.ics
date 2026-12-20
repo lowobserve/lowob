@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-04-30-mistral-retires-medium-3-5@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Mistral retires Mistral Medium 3.5 (26.04)
+URL:https://lowob.com/research/ground-control/regulation/#2027-04-30-mistral-retires-medium-3-5
+DESCRIPTION:Find every call to Mistral Medium 3.5 and test Mistral Large 4 before the date
+END:VEVENT
+END:VCALENDAR

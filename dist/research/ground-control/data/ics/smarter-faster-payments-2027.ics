@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Smarter Faster Payments 2027
 BEGIN:VEVENT
 UID:smarter-faster-payments-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270415
 SUMMARY:Smarter Faster Payments 2027
-LOCATION:Gaylord National Harbor Resort & Convention Center\, National Harb
- or\, MD (Washington\, DC area)\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://paym
- ents.nacha.org/\nDetails: https://lowob.com/research/ground-control/events
- /smarter-faster-payments-2027/
-URL:https://lowob.com/research/ground-control/events/smarter-faster-payment
- s-2027/
+LOCATION:Gaylord National Harbor Resort & Convention Center\, National Har
+ bor\, MD (Washington\, DC area)\, United States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://pay
+ ments.nacha.org/\nDetails: https://lowob.com/research/ground-control/event
+ s/smarter-faster-payments-2027/
+URL:https://lowob.com/research/ground-control/events/smarter-faster-paymen
+ ts-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

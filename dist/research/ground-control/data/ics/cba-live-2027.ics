@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:CBA LIVE 2027
 BEGIN:VEVENT
 UID:cba-live-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270318
 SUMMARY:CBA LIVE 2027
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/c
- ba-live-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .cbalive.info/\nDetails: https://lowob.com/research/ground-control/events/
+ cba-live-2027/
 URL:https://lowob.com/research/ground-control/events/cba-live-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

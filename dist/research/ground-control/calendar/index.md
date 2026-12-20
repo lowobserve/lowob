@@ -1,9 +1,9 @@
-<!-- 2027 Event Finder: AI, Web3, Fintech and Media | groundcontrol | https://lowob.com/research/ground-control/calendar/ | updated 2026-12-16 -->
+<!-- 2027 Event Finder: AI, Web3, Fintech and Media | groundcontrol | https://lowob.com/research/ground-control/calendar/ | updated 2026-12-20 -->
 # Events
 
-824 events with announced dates, from January 2027. Each one links to its page or the organizer's site.
+831 events with announced dates, from January 2027. Each one links to its page or the organizer's site.
 
-Showing 20 of 824 events
+Showing 20 of 831 events
 
 - Dates | Event | Place | Field | Pass price
 - Jan 4–8 | WACV 2027 (IEEE/CVF Winter Conference on Applications of Computer Vision) | Orlando, FL | AI | See organizer (https://lowob.com/research/ground-control/events/wacv-2027/)
@@ -29,7 +29,7 @@ Showing 20 of 824 events
 
 ## Run one of these events?
 
-Four ways to work with groundcontrol by lowob .
+Four ways to work with groundcontrol by **lowob** .
 
 ### Claim your page
 
@@ -45,13 +45,13 @@ Reach the people planning their 2027 trips. Paid placements are always labeled.
 
 ### Request a review
 
-A standalone lowob review: who should go, what it costs and what it returns. Our view stays our own.
+A standalone **lowob** review: who should go, what it costs and what it returns. The view stays independent.
 
 - [Request a review](https://lowob.com/research/ground-control/events/)
 
 ### Invite us to cover it
 
-Offer a press pass and we will consider your event for NEWSDESK and RESEARCH coverage.
+Offer a press pass and **lowob** will consider your event for NEWSDESK and RESEARCH coverage.
 
 - [Offer a press pass](https://lowob.com/research/ground-control/events/)
 
@@ -222,6 +222,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Mar 11 Open Banking Expo Canada 2027 Toronto](https://lowob.com/research/ground-control/events/open-banking-expo-canada-2027/)
 - [Mar 11 Los Angeles Multifamily & Affordable Housing Summit 2027 Los Angeles, CA](https://www.bisnow.com/events/los-angeles/multifamily/multifamily-affordable-10764)
 - [Mar 14 SBMT 24th Annual Neurotech Convention Los Angeles, CA](https://www.laconventioncenter.com/events/detail/sbmt-world-congress-2027)
+- [Mar 14 Future Proof Citywide 2027 Miami Beach, FL](https://lowob.com/research/ground-control/events/future-proof-citywide-2027/)
 - [Mar 15 CBA LIVE 2027 Orlando, FL](https://lowob.com/research/ground-control/events/cba-live-2027/)
 - [Mar 15 Channel Partners Conference & Expo 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/channel-partners-conference-and-expo-2027/)
 - [Mar 15 Gartner Cybersecurity & Risk Management Summit 2027 (Australia) Sydney](https://lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-management-summit-australia-2027/)
@@ -505,7 +506,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [May 24 City Week 2027 London](https://lowob.com/research/ground-control/events/city-week-2027/)
 - [May 24 Dell Technologies World 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/dell-technologies-world-2027/)
 - [May 24 Gartner Supply Chain Symposium/Xpo 2027 (EMEA) Barcelona](https://lowob.com/research/ground-control/events/gartner-supply-chain-symposium-xpo-emea-2027/)
-- [May 24 NiCE Interactions 2027 Orlando, FL](https://lowob.com/research/ground-control/events/nice-interactions-2027/)
+- [May 24 NiCE World 2027 Orlando, FL](https://lowob.com/research/ground-control/events/nice-interactions-2027/)
 - [May 24 Red Hat Summit 2027 Boston, MA](https://lowob.com/research/ground-control/events/red-hat-summit-2027/)
 - [May 24 SXSW London 2027 London](https://lowob.com/research/ground-control/events/sxsw-london-2027/)
 - [May 24 Zendesk Relate 2027 Seattle, WA](https://lowob.com/research/ground-control/events/zendesk-relate-2027/)
@@ -514,6 +515,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [May 24 Innovate 2027 New York, NY](https://innovate.show/)
 - [May 24 MRC Sao Paulo 2027 Sao Paulo](https://merchantriskcouncil.org/events/2027/mrc-sao-paulo-2027)
 - [May 24 CLEANPOWER 2027 Anaheim, CA](https://cleanpower.org/events/cleanpower-2027/)
+- [May 24 SAP Sapphire 2027 (Orlando) Orlando, FL](https://lowob.com/research/ground-control/events/sap-sapphire-orlando-2027/)
 - [May 25 Brand Licensing Expo 2027 Las Vegas, NV](https://lowob.com/research/ground-control/events/brand-licensing-expo-2027/)
 - [May 25 Seamless Digital Commerce Middle East 2027 Dubai](https://lowob.com/research/ground-control/events/seamless-digital-commerce-middle-east-2027/)
 - [May 25 Seamless Fintech Middle East 2027 Dubai](https://lowob.com/research/ground-control/events/seamless-fintech-middle-east-2027/)
@@ -543,6 +545,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Jun 1 Shoptalk Europe 2027 Barcelona](https://lowob.com/research/ground-control/events/shoptalk-europe-2027/)
 - [Jun 1 NAFSA Annual Conference 2027 Los Angeles, CA](https://www.laconventioncenter.com/events/detail/nafsa-association-of-international-educators-annual-conference)
 - [Jun 1 Shopware Community Day 2027 Cologne](https://scd.shopware.com/en-US/)
+- [Jun 1 Crypto Valley Conference 2027 Rotkreuz](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/)
 - [Jun 2 DELIVER Europe 2027 Amsterdam](https://lowob.com/research/ground-control/events/deliver-europe-2027/)
 - [Jun 2 Hello Tomorrow Summit 2027 Amsterdam](https://lowob.com/research/ground-control/events/hello-tomorrow-summit-2027/)
 - [Jun 2 Proof of Talk Paris 2027 Paris](https://lowob.com/research/ground-control/events/proof-of-talk-paris-2027/)
@@ -550,7 +553,6 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Jun 2 South Summit Madrid 2027 Madrid](https://lowob.com/research/ground-control/events/south-summit-madrid-2027/)
 - [Jun 2 Vienna Blockchain Week 2027 Vienna](https://viennablockchainweek.org/)
 - [Jun 2 Family Office Forum Los Angeles 2027 Los Angeles, CA](https://www.prestelandpartner.com/)
-- [Jun 3 Crypto Valley Conference 2027 Rotkreuz](https://lowob.com/research/ground-control/events/crypto-valley-conference-2027/)
 - [Jun 3 Tribeca Festival 2027 New York, NY](https://tribecafilm.com/)
 - [Jun 3 Family Office West 2027 Dana Point, CA](https://informaconnect.com/family-office-west/)
 - [Jun 4 Cine Gear Expo LA 2027 Los Angeles, CA](https://www.cinegearexpo.com/)
@@ -702,6 +704,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Sep 9 Ahrefs Evolve Austin 2027 Austin, TX](https://www.ahrefsevolve.com/)
 - [Sep 10 IBC2027 Amsterdam](https://lowob.com/research/ground-control/events/ibc-2027/)
 - [Sep 12 California Restaurant Show 2027 Anaheim, CA](https://www.californiarestaurantshow.com/)
+- [Sep 12 Future Proof Festival 2027 Huntington Beach, CA](https://lowob.com/research/ground-control/events/future-proof-festival-2027/)
 - [Sep 13 ANA Measurement & Analytics Conference 2027 Chicago, IL](https://lowob.com/research/ground-control/events/ana-measurement-and-analytics-conference-2027/)
 - [Sep 13 FinovateFall 2027 New York](https://lowob.com/research/ground-control/events/finovatefall-2027/)
 - [Sep 13 Gartner Data & Analytics Summit 2027 (Mumbai) Mumbai](https://lowob.com/research/ground-control/events/gartner-data-and-analytics-summit-mumbai-2027/)
@@ -819,6 +822,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Oct 26 RIA Edge Orange County 2027 Dana Point, CA](https://informaconnect.com/ria-edge-orange-county/)
 - [Oct 27 Productized Conference 2027 Lisbon](https://lowob.com/research/ground-control/events/productized-conference-2027/)
 - [Oct 27 Product-Led Summit Sydney 2027 Sydney](https://world.productledalliance.com/)
+- [Oct 27 AI Expo Africa 2027 Johannesburg](https://lowob.com/research/ground-control/events/ai-expo-africa-2027/)
 - [Oct 28 Small Business Expo Los Angeles 2027 Los Angeles, CA](https://www.thesmallbusinessexpo.com/city/los-angeles/)
 - [Nov 1 Hong Kong FinTech Week x StartmeupHK 2027 Hong Kong](https://lowob.com/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/)
 - [Nov 1 AGNTSummit New York City 2027 New York, NY](https://events.linuxfoundation.org/agntsummit-new-york-city/)
@@ -828,6 +832,7 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Nov 2 VidCon 2027 Nashville, TN](https://lowob.com/research/ground-control/events/vidcon-2027/)
 - [Nov 2 MRC Amsterdam 2027 Amsterdam](https://merchantriskcouncil.org/events/2027/mrc-amsterdam-2027)
 - [Nov 2 Build Expo USA Los Angeles 2027 Los Angeles, CA](https://www.buildexpousa.com/)
+- [Nov 2 Seamless Saudi Arabia 2027 Riyadh](https://lowob.com/research/ground-control/events/seamless-saudi-arabia-2027/)
 - [Nov 3 DigiMarCon Las Vegas 2027 Las Vegas, NV](https://digimarcon.com)
 - [Nov 3 Cross Border Summit 2027 (Chiang Mai) Chiang Mai](https://2027.crossbordersummit.com/)
 - [Nov 4 Canadian Bitcoin Summit 2027 Toronto](https://www.mybtccanada.ca/events-2-1/7th-annual-canadian-bitcoin-summit)
@@ -861,11 +866,13 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 - [Nov 22 Tech for Retail 2027 France](https://lowob.com/research/ground-control/events/tech-for-retail-2027/)
 - [Nov 23 CISO New Zealand 2027 Auckland](https://www.coriniumintelligence.com/events-calendar)
 - [Nov 24 International Cyber Expo 2027 London](https://lowob.com/research/ground-control/events/international-cyber-expo-2027/)
+- [Nov 29 AWS re:Invent 2027 ](https://lowob.com/research/ground-control/events/aws-reinvent-2027/)
 - [Nov 30 CODE BLUE 2027 Tokyo](https://lowob.com/research/ground-control/events/code-blue-2027/)
 - [Nov 30 Gartner Supply Chain Planning Summit 2027 (Americas) Denver, CO](https://lowob.com/research/ground-control/events/gartner-supply-chain-planning-summit-americas-2027/)
 - [Nov 30 SIGGRAPH Asia 2027 Tokyo](https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/)
 - [Nov 30 Reuters NEXT New York 2027 New York, NY](https://events.reutersevents.com/)
 - [Nov 30 Evanta Southern California CISO Executive Summit (November 2027) Long Beach, CA](https://www.evanta.com/ciso/southern-california/southern-california-ciso-executive-summit-8477)
+- [Nov 30 SuperReturn Africa 2027 Cape Town](https://lowob.com/research/ground-control/events/superreturn-africa-2027/)
 - [Dec 1 Slush 2027 Helsinki](https://lowob.com/research/ground-control/events/slush-2027/)
 - [Dec 1 Southern California CHRO Community Executive Summit 2027 Long Beach, CA](https://www.evanta.com/chro/southern-california/southern-california-chro-executive-summit-9606)
 - [Dec 2 Evanta Southern California CIO Executive Summit (December 2027) Long Beach, CA](https://www.evanta.com/cio/southern-california/southern-california-cio-executive-summit-8507)
@@ -975,9 +982,9 @@ Offer a press pass and we will consider your event for NEWSDESK and RESEARCH cov
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

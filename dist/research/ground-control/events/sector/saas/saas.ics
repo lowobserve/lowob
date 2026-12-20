@@ -19,16 +19,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b2b-marketing-exchange-west-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270225
 SUMMARY:B2B Marketing Exchange (B2BMX) West 2027
 LOCATION:Omni La Costa Resort & Spa\, Carlsbad\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://b2bm
- arketing.exchange/\nDetails: https://lowob.com/research/ground-control/eve
- nts/b2b-marketing-exchange-west-2027/
-URL:https://lowob.com/research/ground-control/events/b2b-marketing-exchange
- -west-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://b2b
+ marketing.exchange/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/b2b-marketing-exchange-west-2027/
+URL:https://lowob.com/research/ground-control/events/b2b-marketing-exchang
+ e-west-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -160,16 +160,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:forrester-b2b-summit-north-america-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270505
 SUMMARY:Forrester B2B Summit North America 2027
 LOCATION:Phoenix Convention Center\, Phoenix\, AZ\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- forrester.com/event/b2b-summit-north-america/\nDetails: https://lowob.com/
- research/ground-control/events/forrester-b2b-summit-north-america-2027/
-URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit-n
- orth-america-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .forrester.com/event/b2b-summit-north-america/\nDetails: https://lowob.com
+ /research/ground-control/events/forrester-b2b-summit-north-america-2027/
+URL:https://lowob.com/research/ground-control/events/forrester-b2b-summit-
+ north-america-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -189,16 +189,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pendomonium-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:Pendomonium 2027
 LOCATION:Raleigh\, NC\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- pendo.io/pendomonium/\nDetails: https://lowob.com/research/ground-control/
- events/pendomonium-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .pendo.io/pendomonium/\nDetails: https://lowob.com/research/ground-control
+ /events/pendomonium-2027/
 URL:https://lowob.com/research/ground-control/events/pendomonium-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -260,17 +260,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salesforce-connections-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Salesforce Connections 2027
 LOCATION:Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- salesforce.com/connections/\nDetails: https://lowob.com/research/ground-co
- ntrol/events/salesforce-connections-2027/
-URL:https://lowob.com/research/ground-control/events/salesforce-connections
- -2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .salesforce.com/connections/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/salesforce-connections-2027/
+URL:https://lowob.com/research/ground-control/events/salesforce-connection
+ s-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -439,16 +439,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:future-product-days-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270925
 SUMMARY:Future Product Days 2027
 LOCATION:CityCube Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- futureproductdays.com/\nDetails: https://lowob.com/research/ground-control
- /events/future-product-days-2027/
-URL:https://lowob.com/research/ground-control/events/future-product-days-20
- 27/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .futureproductdays.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/future-product-days-2027/
+URL:https://lowob.com/research/ground-control/events/future-product-days-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -522,17 +522,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:productized-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271029
 SUMMARY:Productized Conference 2027
 LOCATION:Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://prod
- uctized.co/\nDetails: https://lowob.com/research/ground-control/events/pro
- ductized-conference-2027/
-URL:https://lowob.com/research/ground-control/events/productized-conference
- -2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://pro
+ ductized.co/\nDetails: https://lowob.com/research/ground-control/events/pr
+ oductized-conference-2027/
+URL:https://lowob.com/research/ground-control/events/productized-conferenc
+ e-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

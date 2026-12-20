@@ -4,113 +4,170 @@ Source: https://lowob.com/research/what-is-data-residency-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-10
-Updated: 2026-12-08
+Updated: 2026-12-20
 Function: Strategy
 
-> Summary: Data residency for AI means controlling where prompts, files and outputs are stored and where the model runs. What vendors offer and what to ask before buying.
-
-*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
+> Summary: Data residency for AI is control over where prompts and files are stored and where the model runs. Storage vs inference, with Anthropic's settings.
 
 <section id="answer">
 
-Data residency for AI tools is the ability to control the geographic location where your prompts, files, conversation history and outputs are stored, and where the model processes them. For AI the second part matters as much as the first: a vendor can store data in Europe and still run inference in another region. Residency is usually a contract or security requirement rather than a legal one, so the right choice depends on what customers, sector rules and your own data map require.
+**Data residency for AI tools is the ability to control the geographic location where your prompts, files, conversation history and outputs are stored, and where the model processes them.** For AI the second part matters as much as the first: a vendor can store data in Europe and still run inference (the model's work on your prompt) in another region. Anthropic's API separates the two. The inference_geo setting sets where the model runs, and workspace geo sets where data is stored at rest. On December 20, 2026, US-only inference was priced at 1.1 times the standard rate on Claude 4.6 and later models.
 
 </section>
 
-## What data residency means for AI
+**IN SHORT:** Data residency means choosing which country your AI data is stored in and which country the AI runs in. Those are two separate settings, and a vendor can meet one and miss the other. Ask about both before you sign.
 
-A traditional SaaS application stores records in a database in a chosen region. An AI tool handles data in more places, and each can sit in a different country.
+## Key facts
 
-| Where data goes | Example | Residency question |
+| Field | Detail |
+|---|---|
+| Term | Data residency for AI |
+| Also called | Data location, regional processing, inference geography; data localization is a related legal term (**lowob**'s list of the usual names) |
+| Created by | A concept from privacy and cloud law; no single creator |
+| First released | Not confirmed as of December 20, 2026 |
+| State on December 20, 2026* | Anthropic's inference_geo options are global (the default) and **lowob**. Workspace geo supports **lowob** only. US-only inference costs 1.1x the standard rate on Claude 4.6 and later ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/data-residency)) |
+| Anthropic inference_geo | global (default; inference may run in any available geography) or **lowob** (US-based infrastructure only) ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/data-residency)) |
+| Anthropic workspace geo | Controls storage at rest; set when the workspace is created and not changeable afterward; only **lowob** is available ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/data-residency)) |
+| US-only inference price | 1.1x the standard rate across input, output, cache writes and cache reads, on Claude 4.6 and later ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/data-residency)) |
+| Earlier Claude models | The inference_geo parameter returns a 400 error ([Anthropic docs](https://platform.claude.com/docs/en/build-with-claude/data-residency)) |
+| Related terms | Zero data retention, inference geography, workspace region, data processing addendum, model host, open-weight model |
+
+*Fast-changing row; **lowob** rechecks it weekly.
+
+## How it came about
+
+Residency is an old idea from privacy and cloud law that AI has made harder, because the data now has two homes. The one dated milestone **lowob** could verify is the vendor setting itself.
+
+| Date | Milestone | Source |
 |---|---|---|
-| Storage at rest | Saved conversations, uploaded files, custom assistants | Which region holds the stored copy? |
-| Inference | The model call that processes a prompt | Which region's servers run the model? |
-| Logs and safety review | Abuse monitoring logs, flagged content | Where are logs held, and for how long? |
-| Support access | Engineers investigating a ticket | From which countries can staff see data? |
-| Subprocessors | Cloud hosts, search tools, connectors | Do third parties process data elsewhere? |
+| December 20, 2026 | Anthropic's docs separate inference location from storage location and price US-only inference at 1.1x | [Anthropic docs, Data residency](https://platform.claude.com/docs/en/build-with-claude/data-residency) |
 
-Residency is not the same as zero data retention, which is about whether data is stored at all. A vendor can offer one without the other. It is also not the same as sovereignty: storing data in a region controls where it sits, not by itself which governments can compel a provider to produce it.
+**lowob** left out the dates of the GDPR, the Schrems II ruling and the EU AI Act's general-purpose model duties, because the primary texts weren't read. They are not confirmed as of December 20, 2026. The EU AI Act's Annex XII covers transparency information for model providers and isn't about residency, so it is cited for context only: [Annex XII](https://artificialintelligenceact.eu/annex/12/). General information, not legal advice. Where it stands today: residency has two settings that must be read together, and some makers charge a premium for the stricter option.
 
-## What vendors offer in 2026
+## What is data residency for AI?
 
-Offerings differ in what they localize and who can use them.
+It's your say over where AI data sits and where the work happens. "Data" here means prompts, files, conversation history and outputs. A firm that stores client files in Europe but whose AI vendor runs the model in the US has met the storage rule and missed the processing rule. It needs both settings checked.
 
-| Provider | What is offered | Notes |
+## Where does AI data live?
+
+In more places than one. A single request touches your office, the vendor's storage, the machine that runs the model, and any logs or files kept afterward. Each stage can sit in a different country.
+
+Visual: A request touches several places
+
+1. Trigger: Prompt leaves your office
+2. Tool call: Stored at rest: Workspace geo.
+3. Agent step: Model runs: inference_geo.
+4. Tool call: Logs and files: Check retention.
+5. Output: Answer returned
+
+## What is the difference between storage and inference location?
+
+Storage is data at rest. Inference is where the model runs on it. They're independent settings at Anthropic, and moving one doesn't move the other. Checking only storage is the common mistake.
+
+## How does Anthropic handle it?
+
+Anthropic gives you two controls, and the second is limited today.
+
+| Setting | What it controls | Options on December 20, 2026 |
 |---|---|---|
-| OpenAI ChatGPT Enterprise and Edu | Conversations, files, custom GPTs and image outputs stored at rest in the selected region | New workspaces; announcement covers storage, without saying where inference runs |
-| OpenAI API | Region-specific projects with in-region request handling | For enterprise customers approved for advanced data controls |
-| Anthropic Claude API | Inference geo "us" or "global"; workspace geo for storage | Only "us" storage available; US inference at 1.1 times standard price |
-| Microsoft cloud services | EU Data Boundary for customer data, pseudonymized personal data and support data | Core services in EU and EFTA; limited global security transfers |
+| inference_geo | Where the model runs, set per request | global (default) or **lowob** |
+| Workspace geo | Where data is stored at rest, set when you create the workspace | **lowob** only |
 
-Two points are easy to miss. First, residency usually applies to new workspaces or projects, so an existing account may need migrating. Second, features differ: on Anthropic's API, for example, older models do not support the inference geography setting and return an error if it is set.
+The inference_geo setting works on Claude 4.6 and later models. On earlier models the parameter returns a 400 error. Because only **lowob** is available for workspace geo, Anthropic's docs don't offer a European option for storage as of today. Settings like these change, so read the page before you build on it.
+
+## What does a stricter region cost?
+
+At Anthropic, US-only inference costs 1.1 times the standard rate, on every token category. Global routing uses standard pricing. Here's a worked example using Sonnet 5.5, which costs $2 per million input tokens and $10 per million output tokens at the standard rate. That arithmetic is **lowob**'s, not Anthropic's.
+
+| Monthly usage | Standard (global) | US-only (1.1x) |
+|---|---|---|
+| 10 million input tokens | $20.00 | $22.00 |
+| 2 million output tokens | $20.00 | $22.00 |
+| Total | $40.00 | $44.00 |
+
+The premium is $4 on a $40 bill. For a small team that's trivial, and for a heavy workload it grows with volume. Opus 5.5 at $4 and $20 would follow the same 1.1x rule.
+
+## How do cloud hosts and open-weight models change it?
+
+With a cloud host, the region is something you choose in your cloud account, so check the host's own settings. **lowob** didn't read each host's region options here. With an open-weight model you run yourself, both storage and inference stay in your own region. That is **lowob**'s reasoning, not a dated source, and you then carry the hosting, patching and security. See [What Is an Open-Weight Model?](https://lowob.com/research/what-is-an-open-weight-model/), [Model Makers vs Model Hosts](https://lowob.com/research/model-makers-vs-model-hosts/) and [What Is a Small Language Model?](https://lowob.com/research/what-is-a-small-language-model/).
+
+## Residency vs sovereignty vs retention
+
+Three words that get mixed up.
+
+- **Residency** is where data sits.
+- **Sovereignty** is who has legal control over it, a stricter idea.
+- **Retention** is how long data is kept. Zero data retention means it isn't kept. See [What Is Zero Data Retention?](https://lowob.com/research/what-is-zero-data-retention/).
+
+Residency also doesn't mean your data isn't used for training. That's a separate term in the vendor's data addendum.
+
+## What to ask a vendor
+
+Put these five questions in writing:
+
+1. Where is data stored at rest?
+2. Where does the model run for each request?
+3. Can I set both, and what does it cost?
+4. Are logs and files kept elsewhere?
+5. Which models support the setting?
+
+## What we'd do
+
+1. Map one real workflow from prompt to answer and write down each place the data touches.
+2. Send the five questions to every AI vendor in that workflow.
+3. If you use Claude, check which model version you call, because inference_geo needs 4.6 or later.
+4. Price the stricter setting on your actual volume, like the table above.
+5. Decide which workflows need it. For the rest, global routing is cheaper. **lowob**'s [three decisions before any AI tool](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/) page helps frame this, and an [LLM gateway](https://lowob.com/research/what-is-an-llm-gateway/) can add control in front.
 
 ## Is data residency legally required?
 
-For most commercial data, no. The GDPR regulates transfers of personal data outside the EEA rather than requiring storage inside it. Transfers to US providers certified under the EU-US Data Privacy Framework rely on an adequacy decision that the General Court upheld in September 2025 in Latombe v Commission. That decision is under appeal, which is one reason some European buyers ask for EU residency as a fallback.
+*From the earlier version of this page, as last checked December 8, 2026.*
+
+For most commercial data, no. The GDPR regulates transfers of personal data outside the EEA rather than requiring storage inside it. **lowob** has not re-read the primary texts, so treat this as a starting point for your own adviser, not a conclusion.
 
 Residency requirements more often come from three other places: customer contracts and security questionnaires, sector rules in areas such as financial services, health and the public sector, and internal policy for sensitive categories of data.
 
-## What to ask an AI vendor
-
-| Question | Why it matters |
-|---|---|
-| Is residency for storage, inference, or both? | Many offers cover one only |
-| Which products, models and features are included? | Tools, connectors and older models may fall outside |
-| Where are abuse monitoring and safety logs held? | Logs are a copy of your data |
-| Can it apply to our existing workspace? | Some vendors require a new workspace or project |
-| What is the price difference? | Regional inference can cost more per token |
-| Which subprocessors handle data outside the region? | Contractual commitments should list them |
-
-Before asking any of these, map which AI uses touch personal or client-confidential data. **lowob**'s Gateway 0 places that question before tool choice. A sales assistant drafting outreach from public information has different needs from a service agent reading support tickets with account details. Residency settings belong on the inventory line for each use, alongside the owner and the autonomy level.
-
-## What **lowob** would do
-
-- **Ask about inference as well as storage.** For AI the model call is a separate location from the database.
-- **Residency is not retention.** Where data is kept and whether it is kept are different controls.
-- **GDPR regulates transfers. Location alone isn't the test.** Residency demands usually come from contracts and sector rules.
-- **Check the fine print.** New workspaces, supported models and price premiums vary by vendor.
+General information, not legal advice.
 
 ## Common questions
 
 ### What is data residency in AI?
 
-Control over the geographic region where an AI tool stores prompts, files and outputs, and where the model processes them.
+Control over where your AI data is stored and where the model processes it.
 
-### Does GDPR require data to be stored in the EU?
+### Is storage in Europe enough?
 
-No. GDPR regulates transfers of personal data outside the EEA, for example through adequacy decisions or standard contractual clauses, rather than requiring EU storage.
+Not if inference runs elsewhere. Ask where the model runs too.
 
-### Does ChatGPT Enterprise offer EU data residency?
+### Does Anthropic offer US-only inference?
 
-Yes. OpenAI offers residency in Europe and nine other regions for new ChatGPT Enterprise and Edu workspaces, storing content at rest in the chosen region.
+Yes, inference_geo **lowob** on Claude 4.6 and later, at 1.1x the standard rate per docs read December 20, 2026.
 
-### What is the difference between data residency and zero data retention?
+### Does self-hosting solve residency?
 
-Residency controls where data is stored and processed. Zero data retention means the provider does not store prompts and outputs after responding.
+It keeps processing in your own region, but you carry hosting and security.
 
-## Sources and notes
+### Does data residency mean my data isn't used for training?
 
-- [OpenAI, Expanding data residency access to business customers worldwide](https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide), November 25, 2025. Vendor announcement; regions and scope.
-- [Anthropic, Data residency (Claude Platform docs)](https://platform.claude.com/docs/en/manage-claude/data-residency), accessed November 2026. Vendor documentation; inference and workspace geography, pricing.
-- [Microsoft, Microsoft completes landmark EU Data Boundary](https://blogs.microsoft.com/on-the-issues/2025/02/26/microsoft-completes-landmark-eu-data-boundary-offering-enhanced-data-residency-and-transparency/), February 26, 2025. Vendor announcement.
-- [Wilson Sonsini, EU court upholds the validity of the EU-U.S. Data Privacy Framework](https://www.wsgr.com/en/insights/eu-court-upholds-the-validity-of-the-eu-us-data-privacy-framework.html), September 2025, and [WilmerHale, European Court of Justice to review challenge to EU-U.S. Data Privacy Framework](https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20251201-european-court-of-justice-to-review-challenge-to-eu-us-data-privacy-framework), December 1, 2025. Law firm analyses of the judgment and appeal.
+No. Residency is about location. Training use is a separate term in the vendor's data addendum.
+
+## Sources
+
+- [Anthropic docs, Data residency](https://platform.claude.com/docs/en/build-with-claude/data-residency)
+- [EU AI Act, Annex XII (artificialintelligenceact.eu)](https://artificialintelligenceact.eu/annex/12/)
+- Model prices: [claude.com/pricing](https://claude.com/pricing) and [Claude API pricing docs](https://platform.claude.com/docs/en/about-claude/pricing), confirmed December 20, 2026
+- Related on **lowob**: [What Is Zero Data Retention?](https://lowob.com/research/what-is-zero-data-retention/), [What Is an Open-Weight Model?](https://lowob.com/research/what-is-an-open-weight-model/), [What Is an LLM Gateway?](https://lowob.com/research/what-is-an-llm-gateway/), [What Is a Small Language Model?](https://lowob.com/research/what-is-a-small-language-model/), [Gateway 0: three decisions before any AI tool](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
+
+*Checked December 20, 2026. By the **lowob** RESEARCH.*
 
 ## Changelog
 
-- Sep 10, 2026: First published.
+- December 20, 2026: Rebuilt with a plain-English answer, a key facts table, sourced figures and common questions. Rechecked December 20, 2026.
 
 ## Related research
 
-- [Which AI Assistant, Which Seats](https://lowob.com/research/which-ai-assistant-which-seats/)
+- [What Is Zero Data Retention (ZDR)?](https://lowob.com/research/what-is-zero-data-retention/)
+- [Open-Weight vs Closed Models: What You Gain and What You Run](https://lowob.com/research/what-is-an-open-weight-model/)
+- [What Is an LLM Gateway?](https://lowob.com/research/what-is-an-llm-gateway/)
+- [What Is a Small Language Model?](https://lowob.com/research/what-is-a-small-language-model/)
 - [Gateway 0: Three Decisions Before Any AI Tool](https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/)
-- [The Pilot That Survives Security Review](https://lowob.com/research/the-pilot-that-survives-security-review/)
-- [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
-- [What Is an AI Impact Assessment?](https://lowob.com/research/what-is-an-ai-impact-assessment/)
-
-## Next move
-
-For each AI tool your teams use, find out this week whether storage and inference each run in a known region, and record both on the inventory. Flag any tool that handles client data with neither answer.
-
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

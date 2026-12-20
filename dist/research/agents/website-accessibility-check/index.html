@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="How to run an accessibility check on your website with an agent"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/agents/website-accessibility-check/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Website Accessibility Check With AI: WCAG 2.2 Quick Check | lowob</title><link href="https://lowob.com/research/agents/website-accessibility-check/" rel="canonical"/><link href="/research/agents/website-accessibility-check/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="A quick WCAG 2.2 AA check you can run with an AI: alt text, headings, labels, contrast and the new 2.2 rules. Free skill. Not a legal certificate."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Website Accessibility Check With AI: WCAG 2.2 Quick Check | lowob" property="og:title"/><meta content="A quick WCAG 2.2 AA check you can run with an AI: alt text, headings, labels, contrast and the new 2.2 rules. Free skill. Not a legal certificate." property="og:description"/><meta content="https://lowob.com/research/agents/website-accessibility-check/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="How to run an accessibility check on your website with an agent" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Website Accessibility Check With AI: WCAG 2.2 Quick Check | lowob" name="twitter:title"/><meta content="A quick WCAG 2.2 AA check you can run with an AI: alt text, headings, labels, contrast and the new 2.2 rules. Free skill. Not a legal certificate." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to run an accessibility check on your website with an agent", "description": "A quick WCAG 2.2 AA check you can run with an AI: alt text, headings, labels, contrast and the new 2.2 rules. Free skill. Not a legal certificate.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/agents/website-accessibility-check/", "url": "https://lowob.com/research/agents/website-accessibility-check/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://www.w3.org/TR/WCAG22/", "https://www.ada.gov/resources/web-rule-first-steps/", "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en", "https://github.com/dequelabs/axe-core", "https://agentskills.io/specification", "https://support.claude.com/en/articles/12512180", "https://openai.com/academy/skills"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/agents/", "name": "lowob AGENTS", "url": "https://lowob.com/research/agents/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "lowob AGENTS", "item": "https://lowob.com/research/agents/"}, {"@type": "ListItem", "position": 4, "name": "How to run an accessibility check on your website with an agent", "item": "https://lowob.com/research/agents/website-accessibility-check/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a clean check mean we comply?", "acceptedAnswer": {"@type": "Answer", "text": "No. Deque says its engine finds on average 57% of WCAG issues, so manual testing is still needed."}}, {"@type": "Question", "name": "What is the ADA Title II rule?", "acceptedAnswer": {"@type": "Answer", "text": "It requires US state and local governments to meet WCAG 2.1 AA, from April 26, 2027 or 2028 depending on population, per ADA.gov. This is general information, not legal advice."}}, {"@type": "Question", "name": "Was 4.1.1 Parsing removed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in WCAG 2.2."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-website-accessibility-check" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-website-accessibility-check" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How to run an accessibility check on your website with an agent</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 12-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="website-accessibility-check" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>To check your site's accessibility with an agent, give it your page HTML and a WCAG 2.2 AA checklist, let it list the problems with fixes, and then test the page yourself with a keyboard and a screen reader, because automated checks find only part of the issues.</strong> WCAG (the Web Content Accessibility Guidelines) is the standard most rules point to, and AA is the level most people aim for. The skill below is a quick check. It isn't a full audit and it isn't a legal certificate.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> An agent can read code and catch the common problems: missing alt text, skipped headings, unlabeled form fields, weak contrast. It can't tell you whether a screen reader user can finish your checkout. So the agent covers the first half, and a person with a keyboard covers the second.</p>
+<h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>WCAG 2.2</td>
+<td>A W3C Recommendation dated December 12, 2024. It adds 9 success criteria (including Focus Not Obscured, Dragging Movements, Target Size (Minimum), Consistent Help, Redundant Entry and Accessible Authentication) and removes 4.1.1 Parsing (<a href="https://www.w3.org/TR/WCAG22/" rel="noopener noreferrer" target="_blank">W3C</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Target Size (Minimum)</td>
+<td>2.5.8 is listed as a Level AA criterion. The pixel size was not on the part of the page <b>lowob</b> read, so <b>lowob</b> isn't printing it (<a href="https://www.w3.org/TR/WCAG22/" rel="noopener noreferrer" target="_blank">W3C</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>What automation finds</td>
+<td>axe-core is an open-source rules engine (MPL-2.0) covering WCAG 2.0, 2.1 and 2.2. Its README says it finds on average 57% of WCAG issues automatically. That's the vendor's claim, from a copy read November 6, 2026 (<a href="https://github.com/dequelabs/axe-core" rel="noopener noreferrer" target="_blank">axe-core</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>ADA Title II</td>
+<td>ADA.gov's first-steps page, read December 20, 2026, gives April 26, 2027 for state and local governments with populations of 50,000 or more, and April 26, 2028 for smaller ones and special districts. The April 2026 interim final rule set those dates, one year later than before (<a href="https://www.ada.gov/resources/web-rule-first-steps/" rel="noopener noreferrer" target="_blank">ADA.gov</a>; <a href="https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm" rel="noopener noreferrer" target="_blank">Federal Register, April 20, 2026</a>). It doesn't cover private sites</td>
+</tr>
+<tr id="fact-5">
+<td>European Accessibility Act</td>
+<td>Its application dates and any microenterprise exemption are not confirmed as of December 20, 2026. The page <b>lowob</b> read lists e-commerce among covered services (<a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en" rel="noopener noreferrer" target="_blank">European Commission</a>)</td>
+</tr>
+<tr id="fact-6">
+<td><b>lowob</b>'s pilot</td>
+<td>All 11 saved groundcontrol pages have a <code>lang</code> attribute and exactly one H1; none has an <code>img</code> tag, so there were no alt-text issues to find (<b>lowob</b> count, December 20, 2026)</td>
+</tr>
+</tbody>
+</table></div><h2 id="the-opening-five">The opening five</h2><h3 id="want-this-copy-this-skill">Want this? Copy this skill</h3>
+<p>This skill reviews page HTML against the common WCAG 2.2 AA problems (alt text, headings, link names, form labels, contrast, language, keyboard) and returns fixes. It's a quick check, not a full audit and not a legal certificate. This is version 1.1 of the groundcontrol library's accessibility skill; the section "Added rules for this piece" covers what changed in WCAG 2.2.</p>
+<div class="skill-block" data-skill-name="accessibility-quick-check"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>---
+name: accessibility-quick-check
+description: &quot;Runs a quick accessibility review of page HTML against common WCAG 2.2 AA issues: image alt text, heading order, link and button text, form labels, color contrast (computed when colors are given), language attribute and keyboard traps. Outputs issues with the fixed code. Not a full audit or a legal compliance certificate. Use for pre-launch checks, template reviews and quick fixes.&quot;
+license: CC-BY-4.0
+metadata:
+  author: lowob
+  version: &quot;1.1&quot;
+  source: https://lowob.com/research/ground-control/skills/accessibility-quick-check/
+---
+# Accessibility quick check
+
+This is a quick check, not a full audit. Say so in the output. A full audit needs testing with a keyboard and a screen reader.
+
+## Check these
+1. **Images:** meaningful images have alt text that says what the image shows or does; decorative images have `alt=&quot;&quot;`. Linked images describe the link destination.
+2. **Headings:** one H1; levels don't skip (H2 to H4) for styling.
+3. **Links and buttons:** text makes sense out of context. No &quot;click here&quot;, &quot;read more&quot; alone, or icon-only buttons without an accessible name.
+4. **Forms:** every input has a visible label tied to it (`&lt;label for&gt;`), placeholders aren't the only label, errors are described in text.
+5. **Contrast:** if colors are given, compute the WCAG contrast ratio. Normal text needs 4.5:1; large text (24px, or 18.66px bold) needs 3:1. Show the ratio.
+6. **Page language:** `&lt;html lang=&quot;...&quot;&gt;` is set.
+7. **Keyboard:** flag anything that looks mouse-only (click handlers on divs, hover-only menus).
+
+## Output
+Table: issue / where / why it matters / fix. Then the corrected code snippets. End with: &quot;Quick check only. Test with a keyboard and a screen reader before calling it done.&quot;
+
+## Added rules for this piece (WCAG 2.2)
+- Say &quot;WCAG 2.2 AA&quot; at the top. 4.1.1 Parsing was removed in 2.2: do not report duplicate IDs or unclosed tags as WCAG failures (report them as code quality).
+- Also check the nine criteria new in 2.2 that you can see in code: focus not obscured by a sticky header or banner (2.4.11); dragging movements have a click or tap alternative (2.5.7); target size (2.5.8: say &quot;target size minimum, check the standard for the pixel size&quot; until confirmed); help in the same place on every page (3.2.6); do not ask for the same information twice in one process (3.3.7); no sign-in step that depends on solving a puzzle or remembering text (3.3.8).
+- Say how much an automated check can find. Deque says its engine finds on average 57% of WCAG issues, so a clean result is not a pass.
+- Never claim legal compliance.
+</code></pre></div>
+<h3 id="try-it-in-5-minutes">Try it in 5 minutes</h3>
+<ol>
+<li>Add the skill using the steps below, or paste it into a new chat.</li>
+<li>Send this prompt. It includes a short sample, so you can see the skill work before you use your own page.</li>
+<li>Compare what you get with the result under "What you should see", then swap in your own HTML.</li>
+</ol>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>Quick-check this HTML. Body text color is #777777 on #ffffff, 16px.
+
+&lt;html&gt;
+&lt;h1&gt;Spring Sale&lt;/h1&gt;
+&lt;h3&gt;New arrivals&lt;/h3&gt;
+&lt;img src=&quot;jacket.jpg&quot;&gt;
+&lt;a href=&quot;/sale/&quot;&gt;Click here&lt;/a&gt;
+&lt;input type=&quot;email&quot; placeholder=&quot;Email&quot;&gt;
+&lt;div onclick=&quot;openMenu()&quot;&gt;Menu&lt;/div&gt;
+&lt;/html&gt;
+</code></pre></div>
+<ul>
+<li><strong>Claude (claude.ai or desktop):</strong> save the block as <code>SKILL.md</code> inside a folder named <code>accessibility-quick-check</code>, ZIP the folder, and upload it at Customize &gt; Skills &gt; + &gt; "Upload a skill" (<a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude help</a>). This needs code execution turned on.</li>
+<li><strong>Claude Code:</strong> save it to <code>.claude/skills/accessibility-quick-check/SKILL.md</code>, then type <code>/accessibility-quick-check</code> (<a href="https://code.claude.com/docs/en/skills" rel="noopener noreferrer" target="_blank">Claude Code docs</a>).</li>
+<li><strong>ChatGPT:</strong> paste the block with your input (<a href="https://openai.com/academy/skills" rel="noopener noreferrer" target="_blank">OpenAI Academy</a>). Plan availability is not confirmed as of December 20, 2026.</li>
+</ul>
+<h3 id="what-you-should-see">What you should see</h3>
+<p>Tested by <b>lowob</b> on December 20, 2026. The output below is what came back when the original library version (1.0) was followed strictly on this made-up sample. Version 1.1's added rules haven't been re-run on it yet, so expect the same shape plus the WCAG 2.2 checks. Your wording will differ.</p>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>| Issue | Where | Why it matters | Fix |
+|---|---|---|---|
+| No page language | &lt;html&gt; | Screen readers may use the wrong pronunciation | &lt;html lang=&quot;en&quot;&gt; |
+| Skipped heading level | H1 then H3 | Heading list looks broken to screen reader users | Make &quot;New arrivals&quot; an H2 |
+| Missing alt text | jacket.jpg | Screen readers may read the file name | Describe the image |
+| Vague link text | &quot;Click here&quot; | Makes no sense when links are listed alone | Say where it goes |
+| Placeholder as label | email input | Label disappears when typing; not reliably announced | Add a visible label |
+| Mouse-only control | div onclick | Can't be reached or used by keyboard | Use a &lt;button&gt; |
+| Low contrast | #777777 on #ffffff | 4.48:1, below 4.5:1 for normal text | Use #767676 (4.54:1) or darker |
+
+Corrected code
+&lt;html lang=&quot;en&quot;&gt;
+&lt;h1&gt;Spring Sale&lt;/h1&gt;
+&lt;h2&gt;New arrivals&lt;/h2&gt;
+&lt;img src=&quot;jacket.jpg&quot; alt=&quot;[describe the jacket, e.g. green rain jacket with hood]&quot;&gt;
+&lt;a href=&quot;/sale/&quot;&gt;Shop the spring sale&lt;/a&gt;
+&lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;
+&lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; autocomplete=&quot;email&quot;&gt;
+&lt;button type=&quot;button&quot; onclick=&quot;openMenu()&quot;&gt;Menu&lt;/button&gt;
+&lt;/html&gt;
+
+Quick check only. Test with a keyboard and a screen reader before calling it done.
+</code></pre></div>
+<p>The contrast ratios come from the WCAG formula, not a guess. #777777 misses 4.5:1 by a hair, and #767676 is the lightest gray that passes on white. The alt text is a placeholder because nobody told the skill what the image shows.</p>
+<h3 id="make-it-yours">Make it yours</h3>
+<ul>
+<li>Add your brand colors, so every check computes contrast for your real palette.</li>
+<li>Run it on each template, not each page. Fixing the template fixes every page that uses it.</li>
+<li>Add your platform's quirks, for example "our CMS adds empty headings in cards".</li>
+<li>Add the pages that matter most: home, pricing, sign-up and contact.</li>
+<li>If you serve US state or local government, the ADA Title II rule requires WCAG 2.1 AA from April 26, 2027 (populations of 50,000 or more). A 2.2 AA check covers it.</li>
+</ul>
+<h3 id="when-it-goes-wrong">When it goes wrong</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It writes alt text guessing what the image shows.</td>
+<td>Give it a one-line description of each image, or keep the placeholder and fill it in.</td>
+</tr>
+<tr>
+<td>Contrast numbers look estimated.</td>
+<td>Ask it to show the calculation, or check in a contrast checker.</td>
+</tr>
+<tr>
+<td>Someone treats this as legal sign-off.</td>
+<td>It isn't. For compliance, commission a full audit.</td>
+</tr>
+<tr>
+<td>It says the site "is WCAG compliant".</td>
+<td>Added rule 4 says never. Only people testing with a keyboard and a screen reader can say that.</td>
+</tr>
+</tbody>
+</table></div><h2 id="what-can-an-automated-check-find-and-what-cant-it">What can an automated check find, and what can&#x27;t it?</h2><p>It finds problems you can see in code, and it misses the rest. Deque, the maker of axe-core, says its engine finds on average 57% of WCAG issues automatically (<a href="https://github.com/dequelabs/axe-core" rel="noopener noreferrer" target="_blank">axe-core</a>). That's a vendor claim, but the point stands: a clean result isn't a pass. The check can see a missing label. It can't tell whether your focus order makes sense or your error message helps.</p>
+<figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/agents/website-accessibility-check-1-m.svg"/><img alt="A quick check finds the code problems; a person tests the rest. Steps: Page HTML; Check against WCAG 2.2 AA; List problems with fixes; A person reviews the fixes; Keyboard and screen-reader test; Fixed page." decoding="async" height="342" loading="lazy" src="/assets/agents/website-accessibility-check-1.svg" width="1200"/></picture><figcaption>Two halves: automated and human. <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Input: Page HTML</li><li>Agent step: Check against WCAG 2.2 AA</li><li>Agent step: List problems with fixes</li><li>Person approves: A person reviews the fixes</li><li>Agent step: Keyboard and screen-reader test</li><li>Output: Fixed page</li></ol></details></figure><h2 id="what-changed-in-wcag-2-2">What changed in WCAG 2.2?</h2><p>Nine success criteria were added and one was removed. The removed one is 4.1.1 Parsing, so duplicate IDs and unclosed tags are now code quality issues, not WCAG failures (<a href="https://www.w3.org/TR/WCAG22/" rel="noopener noreferrer" target="_blank">W3C</a>). The skill checks the new criteria it can see in code. <b>lowob</b>'s read on each:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>New in 2.2</th>
+<th>What to look for</th>
+<th>Can an agent see it in code?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.4.11 Focus Not Obscured</td>
+<td>A sticky header or banner covering the focused item</td>
+<td>Partly: it can spot sticky elements, not test focus</td>
+</tr>
+<tr>
+<td>2.5.7 Dragging Movements</td>
+<td>A click or tap alternative to dragging</td>
+<td>Partly</td>
+</tr>
+<tr>
+<td>2.5.8 Target Size (Minimum)</td>
+<td>Controls big enough to hit; pixel size not confirmed by <b>lowob</b></td>
+<td>Partly</td>
+</tr>
+<tr>
+<td>3.2.6 Consistent Help</td>
+<td>Help in the same place on every page</td>
+<td>Only across several pages</td>
+</tr>
+<tr>
+<td>3.3.7 Redundant Entry</td>
+<td>Asking for the same information twice in one process</td>
+<td>Partly</td>
+</tr>
+<tr>
+<td>3.3.8 Accessible Authentication</td>
+<td>No sign-in step that depends on solving a puzzle or remembering text</td>
+<td>Partly</td>
+</tr>
+</tbody>
+</table></div>
+<p>The remaining three of the nine aren't covered by the skill, so a person checks them.</p><h2 id="who-is-legally-covered">Who is legally covered?</h2><p>It depends on who you are and where, and <b>lowob</b> can't say if a rule reaches you. This is general information, not legal advice. In the US, the ADA Title II web rule applies to state and local governments and requires WCAG 2.1 AA from April 26, 2027 for populations of 50,000 or more, and from April 26, 2028 for smaller ones and special districts (<a href="https://www.ada.gov/resources/web-rule-first-steps/" rel="noopener noreferrer" target="_blank">ADA.gov</a>). It doesn't cover private sites. That page, read December 20, 2026, shows the dates after the April 2026 interim final rule moved them back a year. Dates can move, so check the current page. For the European Accessibility Act, <b>lowob</b> hasn't confirmed the application dates or any exemptions, so ask a specialist.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Who</th>
+<th>Dates</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ADA Title II web rule</td>
+<td>US state and local governments</td>
+<td>April 26, 2027 (50,000+) and April 26, 2028 (smaller)</td>
+<td>ADA.gov first-steps page, read December 20, 2026</td>
+</tr>
+<tr>
+<td>European Accessibility Act</td>
+<td>Not confirmed</td>
+<td>Not confirmed</td>
+<td>Not confirmed as of December 20, 2026</td>
+</tr>
+</tbody>
+</table></div><h2 id="how-do-you-run-the-quick-check-on-one-page">How do you run the quick check on one page?</h2><p>Paste the page's HTML (view source, not the inspector) and tell the skill the text and background colors. <b>lowob</b> hasn't run the skill on its own pages yet. A plain count of the 11 saved groundcontrol pages found a language attribute and exactly one H1 on all of them, and no images at all. That says nothing about contrast or forms. At Quillmoor, a made-up 12-person firm with a WordPress site, the marketing lead runs it each month and before each launch.</p><h2 id="what-are-the-common-five-fixes">What are the common five fixes?</h2><p>Alt text, headings, labels, link text and contrast. Alt text describes what the image shows or does, and decorative images get an empty <code>alt=""</code>. Headings go in order without skipping levels for styling. Every input gets a visible label tied to it, not just a placeholder. Links say where they go. Normal text needs a 4.5:1 contrast ratio, and large text needs 3:1.</p><h2 id="what-must-a-person-test">What must a person test?</h2><p>A person tests with a keyboard and a screen reader. Tab through the page: can you reach every control, see where you are and get out of every menu? Then listen to it. Quillmoor has a contractor do that once a year. The agent changes no page, a person approves each code fix, and a person signs off.</p>
+<p><figure class="lw-visual" id="figure-3"><picture><source media="(max-width: 600px)" srcset="/assets/agents/website-accessibility-check-4-m.svg"/><img alt="The agent reviews code; a person tests and signs off. What runs alone, what needs a person, and what is never done." decoding="async" height="484" loading="lazy" src="/assets/agents/website-accessibility-check-4.svg" width="1200"/></picture><figcaption>The skill ends with that line. <a href="#figure-3">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Runs alone: Read page HTML: Read only</li><li>Runs alone: List issues and fixes: Text</li><li>Needs a person: Apply fixes: Developer</li><li>Needs a person: Manual keyboard and screen-reader test: Tester</li><li>Never: Claim legal compliance: Only a person can</li><li>Never: Edit the live site: Out of scope</li><li>Rule: Quick check only; people test.</li></ol></details></figure>
+The five parts: Claude reads the HTML, the instructions are the library skill plus the WCAG 2.2 rules, the tools are the page HTML in and, optionally, an axe-core run, and there's no memory.</p>
+<figure class="lw-visual" id="figure-2"><picture><source media="(max-width: 600px)" srcset="/assets/agents/website-accessibility-check-2-m.svg"/><img alt="The accessibility check is one skill and one file in. The five parts of an agent and which ones are used here." decoding="async" height="396" loading="lazy" src="/assets/agents/website-accessibility-check-2.svg" width="1200"/></picture><figcaption>The accessibility check is one skill and one file in <a href="#figure-2">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Model, used. Claude reads the HTML.</li><li>Instructions, used. Library skill plus WCAG 2.2 rules.</li><li>Skills, used. accessibility-quick-check v1.1.</li><li>Tools, used. Page HTML in; optional axe-core run.</li><li>Memory, not used</li></ol></details></figure><h2 id="what-does-a-monthly-routine-look-like">What does a monthly routine look like?</h2><p>Run the check on each template, apply the fixes through a change pack, and keep the dates. <b>lowob</b>'s own rule: every change is a change pack applied by a person. See <a href="/research/agents/site-change-pack-with-undo/">how to build a change pack with undo copies</a>. The tools are free: axe-core is open source, and Lighthouse is free, plus tokens for the run. Neither is in groundcontrol yet, so <b>lowob</b> isn't printing prices for them. From groundcontrol by <b>lowob</b>, read December 20, 2026: Webflow is $15 a month billed yearly, Framer is $10 a month, WordPress.org is free and open source, Squarespace is from $19 a month billed annually ($25 monthly), Wix is from $17 a month billed yearly and Cloudflare is $5 a month minimum. See <a href="/synapse/tools/webflow/">Webflow</a>, <a href="/synapse/tools/framer/">Framer</a>, <a href="/synapse/stack/seo-platforms-and-crawlers/">SEO platforms and crawlers</a> and <a href="/research/how-to-make-your-site-readable-by-ai-agents/">making your site readable by AI agents</a>.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>Pick your three most important templates: home, pricing and sign-up.</li>
+<li>Run the skill on each, with your brand colors.</li>
+<li>Fix the table's top five, through a change pack.</li>
+<li>Have someone do a keyboard-only pass and a screen-reader pass.</li>
+<li>Put it on the calendar for each month and before each launch.</li>
+<li>Want an accessibility review process for your site? <b>lowob</b> SYNAPSE engagements start from a fixed scope. <a href="/contact/?offer=synapse">Book <b>lowob</b> SYNAPSE</a>.</li>
+</ol><h2 id="common-questions">Common questions</h2><h3>Does a clean check mean we comply?</h3><p>No. Deque says its engine finds on average 57% of WCAG issues, so manual testing is still needed.</p><h3>What is the ADA Title II rule?</h3><p>It requires US state and local governments to meet WCAG 2.1 AA, from April 26, 2027 or 2028 depending on population, per ADA.gov. This is general information, not legal advice.</p><h3>Was 4.1.1 Parsing removed?</h3><p>Yes, in WCAG 2.2.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · <span class="lk"><b>lowob</b> AGENTS</span> · Module 4: Site management and web</p><ul><li class="r2-hub"><a href="/research/agents/"><span class="lk"><b>lowob</b> AGENTS</span>: build AI agents one job at a time</a><span>Hub</span></li><li><a href="/research/agents/site-change-pack-with-undo/">How to build a website change pack from live, with undo copies</a><span>Site management and web</span></li><li><a href="/research/agents/deploy-github-cloudflare-pages/">How to deploy a website through GitHub and Cloudflare Pages with an agent</a><span>Site management and web</span></li><li><a href="/research/agents/link-checker-and-404-watch/">How to check links and watch for 404s with an agent</a><span>Site management and web</span></li><li><a href="/research/agents/scheduled-data-rechecks/">How to recheck your data on a schedule: the groundcontrol recheck, step by step</a><span>Site management and web</span></li><li><a href="/research/agents/weekly-analytics-report-agent/">How to get a weekly analytics report written for you</a><span>Site management and web</span></li><li><a href="/research/agents/website-forms-and-lead-routing/">How to route website form leads to the right person with an agent</a><span>Site management and web</span></li><li><a href="/research/agents/page-speed-check/">How to check and fix page speed with an agent</a><span>Site management and web</span></li><li><a href="/research/agents/image-and-asset-tidy-up/">How to tidy up your website images and assets with an agent</a><span>Site management and web</span></li><li><a href="/research/agents/website-uptime-and-change-alerts/">How to watch your website for downtime and unexpected changes</a><span>Site management and web</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-website-accessibility-check"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://www.w3.org/TR/WCAG22/" rel="noopener noreferrer" target="_blank">W3C: WCAG 2.2</a></li>
+<li><a href="https://www.ada.gov/resources/web-rule-first-steps/" rel="noopener noreferrer" target="_blank">ADA.gov: web rule first steps</a></li>
+<li><a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en" rel="noopener noreferrer" target="_blank">European Commission: European Accessibility Act</a></li>
+<li><a href="https://github.com/dequelabs/axe-core" rel="noopener noreferrer" target="_blank">axe-core on GitHub</a></li>
+<li><a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">Agent Skills specification</a></li>
+<li><a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude help: skills</a> and <a href="https://code.claude.com/docs/en/skills">Claude Code: skills</a></li>
+<li><a href="https://openai.com/academy/skills" rel="noopener noreferrer" target="_blank">OpenAI Academy: skills</a></li>
+<li>groundcontrol by <b>lowob</b>, tool entries read December 20, 2026</li>
+<li><b>lowob</b> pilot count on 11 saved groundcontrol pages, December 20, 2026</li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>How to run an accessibility check on your website with an agent</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/agents/website-accessibility-check/">https://lowob.com/research/agents/website-accessibility-check/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/synapse/stack/seo-platforms-and-crawlers/">The Best SEO Tools for 2027</a></li>
+<li><a href="/research/how-to-make-your-site-readable-by-ai-agents/">How to Make Your Website Readable by AI Agents</a></li>
+<li><a href="/synapse/tools/microsoft-clarity/">Microsoft Clarity Review (2027)</a></li>
+<li><a href="/synapse/tools/webflow/">Webflow Review (2027)</a></li>
+<li><a href="/synapse/tools/framer/">Framer Review (2027)</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-opening-five">The opening five</a></li><li><a href="#what-can-an-automated-check-find-and-what-cant-it">What can an automated check find, and what can&#x27;t it?</a></li><li><a href="#what-changed-in-wcag-2-2">What changed in WCAG 2.2?</a></li><li><a href="#who-is-legally-covered">Who is legally covered?</a></li><li><a href="#how-do-you-run-the-quick-check-on-one-page">How do you run the quick check on one page?</a></li><li><a href="#what-are-the-common-five-fixes">What are the common five fixes?</a></li><li><a href="#what-must-a-person-test">What must a person test?</a></li><li><a href="#what-does-a-monthly-routine-look-like">What does a monthly routine look like?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/how-to-make-your-site-readable-by-ai-agents/" style="--next-signal:#39FF14"><div><h2>How to Make Your Website Readable by AI Agents</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-website-accessibility-check">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

@@ -6,9 +6,9 @@ end: "2027-08-20"
 city: "Bali"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://coinfest.asia/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/coinfest-asia-2027/"
 ---
@@ -25,11 +25,11 @@ Coinfest Asia 2027 runs August 19 to 20, 2027 in Bali, Indonesia; the venue is n
 - **Region:** [Asia Pacific](https://lowob.com/research/ground-control/events/region/asia-pacific/)
 - **Organizer:** Coinfest Asia
 - **Format:** Festival
-- **Ticket price:** Not published. Waitlist only ([coinfest.asia](https://coinfest.asia/event/waitlist)) (checked December 14, 2026)
+- **Ticket price:** Not published. Waitlist only ([coinfest.asia](https://coinfest.asia/event/waitlist)) (checked December 20, 2026)
 - **Market:** [Crypto and Web3](https://lowob.com/research/ground-control/events/sector/web3/) (crypto, Web3, Southeast Asia)
 - **Official site:** [coinfest.asia](https://coinfest.asia/)
 
-Last checked December 14, 2026. Source: [organizer page](https://coinfest.asia/)
+Last checked December 20, 2026. Source: [organizer page](https://coinfest.asia/)
 
 ## Who goes
 
@@ -55,7 +55,7 @@ Sponsorship or exhibiting is open. [Details at coinfest.asia](https://coinfest.a
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: coinfest-asia-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/coinfest-asia-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: coinfest-asia-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/coinfest-asia-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

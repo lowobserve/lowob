@@ -1,42 +1,54 @@
-<!-- lowob MATCH: Find the Right Tool or Dataset | https://lowob.com/research/ground-control/match/ | updated 2026-12-16 -->
+<!-- **lowob** MATCH: Find the Right Tool or Dataset | https://lowob.com/research/ground-control/match/ | updated 2026-12-20 -->
 - [groundcontrol](https://lowob.com/research/ground-control/)
 
-# lowob MATCH: find the tool that fits, and see why
+# **lowob** MATCH: find the tool that fits, and see why
 
-lowob MATCH is a free matchmaker inside groundcontrol by lowob. A person says what they need done and answers a few questions. It shows what fits, what it costs for their team, what to check first, what was ruled out and the closest near miss. No sign-up. Nothing answered is stored or sent.
+**lowob** MATCH is a free matchmaker inside groundcontrol by lowob. You describe what you need, in a sentence or with a few questions. It shows which tools fit, what each costs for your team, what to confirm before you buy, what was ruled out and the closest near miss. No sign-up. Nothing you answer is stored or sent.
 
-It covers 258 reviewed tools across 68 jobs. It also matches investors, grants and programs, places to advertise, events in 2027 and datasets.
+It covers 1,031 tools across 124 jobs, 254 of them reviewed by lowob. It also matches investors, grants and programs, places to advertise, events in 2027 and datasets.
 
 ## How it ranks
 
-1. Hard limits first. A tool that fails a must-have (must run in Telegram, must have single sign-on, must cost under the budget, must be bought without a sales call) is ruled out, with the reason.
-2. Unknown is not no. A fact lowob couldn't confirm shows as "Ask the vendor". Confirmed facts rank above open questions.
-3. Then fit: team size, skill and who the tool is best for.
-4. Then cost, worked out for the number of people, on the plan that has what was asked for, with the billing named. A free plan with limits counts as a way to start. Prices in another currency are not converted. Percentage fees and one-time prices are never shown as a monthly cost. "Price not published" is a valid result.
-5. A lowob pick may break a near tie, and the match says so. A tool lowob reviewed and didn't pick doesn't lead when another fits just as well (companies over 200 people are the exception), and one the review advises against goes last. Money lowob earns never changes the order.
-6. Tools that are ending never match. The page says why and names an alternative.
-7. For investors, a round a firm led or joined in the market and stage in the last 12 months counts for more than a stated interest. Investor matches are a research list, not investment advice or an introduction.
+1. Hard limits first. A tool is ruled out only by a fact **lowob** knows: a confirmed "doesn't work in Telegram", a known price over your budget, a confirmed missing must-have (single sign-on, an audit log, HIPAA), a plan that stops below your team size, or "sold by quote" when you need to buy without a sales call. Every rule-out gives its reason, and the page shows the closest near miss and the one change that would bring it in.
+2. Unknown is not no. A fact **lowob** couldn't confirm never rules a tool out. It is listed under "Not confirmed yet" on the card, with a link to add it if you know it. For ranking, an unknown counts as even odds: it lowers how sure **lowob** is, not the fit.
+3. Fit, out of 100. How well the tool matches your job, team size, budget, channels, current apps, must-haves, how much it should do on its own and who will set it up, using the facts **lowob** has.
+4. How sure, shown as three dots: High, Medium or Low. It is how much of that picture **lowob** knows, not a second opinion on quality. A well-documented good fit ranks above an undocumented one. Results within one point of each other are flagged as a close call, with what decided it.
+5. Cost, worked out for the people who will log in, on the plan that has what you asked for, with the billing named and where the price came from (a **lowob** review or the vendor's own price page). If you don't say how many will log in, MATCH asks instead of ruling tools out. A free plan with limits counts as a way to start. Prices in another currency are not converted. Percentage fees and one-time prices are never shown as a monthly cost. "Price not published" is a valid result.
+6. One per vendor. No company appears twice in the top three, and no more than twice in the top ten. A tool that moves down is never dropped. A vendor means the owner after any acquisition.
+7. **lowob**'s reviews count, and are labeled. A pick adds to fit. A tool that was reviewed and not picked doesn't lead when another fits as well (companies over 200 people are the exception), and one the review advises against goes last. Tools that are ending go after the matches, with the date and an alternative.
+8. Sponsored never changes rank. The scoring never reads whether a listing is sponsored, and a test checks that flipping every sponsored, commission and disclosure flag on every tool leaves the order unchanged. Sponsored listings carry a "Sponsored" label.
+9. A **lowob** client ranks on the same rules as every other tool, with no boost and no penalty. Its card always shows the disclosure. Money **lowob** earns never changes the order.
+10. For investors, a round a firm led or joined in your market and stage in the last 12 months counts for more than a stated interest. Investor matches are a research list, not investment advice or an introduction.
+
+Each card has one plain reason sentence, the cost for your team, the checks, the labels, "Not confirmed yet", and links to the review, the vendor and the price. "Compare these 3" shows fit, how sure, cost and every fact side by side as Yes, No or Not confirmed.
 
 ## Open a match directly
 
-Answers live in the page address after `#`. Build a link and open it in a browser. The page needs scripts to show results.
+Answers live in the page address after `#`. Build a link and open it in a browser. The page needs scripts to show results. The link carries what MATCH read from your sentence, never the sentence itself. Older links that start `#job=` still open.
 
-`https://lowob.com/research/ground-control/match/#job=support&people=12&budget=500&must=sso,hipaa`
+`https://lowob.com/research/ground-control/match/#v=2&job=support&people=12&users=4&budget=500&must=sso,hipaa`
 
 | Key | Meaning | Values |
 | --- | --- | --- |
+| `v` | Version of the link | `2` |
 | `job` | The job to be done | A job id from the table below |
-| `people` | How many people will use it | A whole number |
+| `jobs` | More than one job, when a sentence fits two | Comma list of job ids |
+| `people` | How many people are on the team | A whole number |
+| `users` | How many people will log in | A whole number. Most prices depend on it |
 | `budget` | Most to spend a month, in US dollars | A number. `0` means free only |
+| `free` | Free plan needed | `1` |
 | `bill` | How to pay | `mo` (month to month), `yr` (yearly is fine) |
 | `skill` | Who sets it up | `none`, `some`, `engineer` |
 | `where` | Where it must work | Comma list: slack, teams, discord, telegram, whatsapp, sms, phone, email, web, x, instagram, facebook, linkedin, tiktok, youtube, google, microsoft, hubspot, salesforce, shopify, stripe, notion, github, zapier, wordpress, warehouse, iphone, android, mac, windows, linux |
 | `must` | Must-haves | Comma list: free, self_serve, monthly_billing, sso, scim, audit_log, roles, soc2, iso27001, hipaa, gdpr, eu_data, no_training, export, spend_cap, human_approval, acts_alone, self_hosted, open_source, api, mcp, white_label, mobile_app, offline, multi_workspace, agency, web3, family |
-| `vol` | Monthly use, for tools priced by use | `unit:number`, for example `vol=resolution:1000` |
+| `auto` | How much it should do on its own | `assist` (suggests only), `approve` (a person approves first), `alone` (acts on its own) |
+| `market` | Kind of business | ecommerce, saas, agency, crypto, fintech, bank, health, nonprofit, creator, household |
+| `terms` | Words that make the request specific | Comma list, for example `avatar` |
+| `compare` | Tools to compare | Two or three tool ids, comma separated |
 
 Other kinds of match use `find`:
 
-- Investors: `#find=investors&market=fintech&stage=seed&hq=us&raise=3m&lead=yes&crypto=no`. `market`: ai, fintech, web3, media-commerce-consumer. `stage`: pre-seed, seed, series-a, series-b, growth. `hq`: us, uk, europe, asia, other.
+- Investors: `#find=investors&market=fintech&stage=seed&hq=us&raise=3m&lead=yes&crypto=no`. `market`: ai, fintech, web3, media-commerce-consumer. `stage`: pre-seed, seed, series-a, series-b, growth. `hq`: **lowob**, uk, europe, asia, other.
 - Recent raises, for investors: `#find=raises&market=ai&stage=seed`
 - Grants and programs: `#find=funding&org=company&kind=grant&market=ai&region=us&by=90`. `org`: company, nonprofit, research, news, person. `kind`: grant, program.
 - Places to advertise: `#find=ads&format=audio&budget=1000&route=self&sells=crypto`. `format`: search_social, video_tv, audio, newsletter, outdoor, display, creators, retail, owned, tools.
@@ -46,7 +58,7 @@ Other kinds of match use `find`:
 
 ## Jobs, with where to start
 
-The pick is the one named in the lowob review for that job. Where no review names a pick, it is the first match with no answers given. Each link goes to the review, which has the facts and the date they were checked.
+The 68 jobs below have a reviewed pick. The other 56 jobs are in MATCH too, with no pick named here. The pick is the one named in the **lowob** review for that job. Where no review names a pick, it is the first match with no answers given. Each link goes to the review, which has the facts and the date they were checked.
 
 | Job | Job id | Reviewed tools | Start with |
 | --- | --- | --- | --- |
@@ -121,12 +133,12 @@ The pick is the one named in the lowob review for that job. Where no review name
 
 ## What this page does not offer
 
-There is no download or bulk copy of the profiles behind MATCH. For facts about one tool, read its review. To reuse lowob's open data (events, deadlines, investors, rules), see [groundcontrol data](https://lowob.com/research/ground-control/data/).
+There is no download or bulk copy of the profiles behind MATCH. For facts about one tool, read its review. To reuse **lowob**'s open data (events, deadlines, investors, rules), see [groundcontrol data](https://lowob.com/research/ground-control/data/).
 
 ## For companies
 
-Listing is free. A company can claim or add a profile on the page. lowob checks a claim against the company's own pages before anything changes. Claiming a profile never changes the order.
+Listing is free. A company can claim or add a profile on the page. **lowob** checks a claim against the company's own pages before anything changes. Claiming a profile never changes the order.
 
-Sift AI is a lowob client, and Chris Wells works with Sift on its go-to-market. lowob expects to earn a commission if you buy Appy through us. We haven't finished testing it.
+Sift AI is a **lowob** client and Chris Wells works with Sift on its go-to-market, and **lowob** expects to earn a commission if you buy Appy through this site. Testing of Appy isn't finished.
 
-Facts checked December 15, 2026. Confirm any price with the vendor. lowob MATCH recommends tools and data, and gives no legal, tax or investment advice.
+Facts checked December 20, 2026. Confirm any price with the vendor. **lowob** MATCH recommends tools and data, and gives no legal, tax or investment advice.

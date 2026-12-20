@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:ICR Conference 2027
 BEGIN:VEVENT
 UID:icr-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:ICR Conference 2027
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://icrc
- onference.com/\nDetails: https://lowob.com/research/ground-control/events/
- icr-conference-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://icr
+ conference.com/\nDetails: https://lowob.com/research/ground-control/events
+ /icr-conference-2027/
 URL:https://lowob.com/research/ground-control/events/icr-conference-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

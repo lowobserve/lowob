@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:AI Expo Africa 2027
 BEGIN:VEVENT
 UID:ai-expo-africa-2027@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271029
 SUMMARY:AI Expo Africa 2027
 LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ai
- expoafrica.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/ai-expo-africa-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://aie
+ xpoafrica.com/\nDetails: https://lowob.com/research/ground-control/events/
+ ai-expo-africa-2027/
 URL:https://lowob.com/research/ground-control/events/ai-expo-africa-2027/
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

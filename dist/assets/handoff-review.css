@@ -23,7 +23,7 @@ body.research-live [data-handoff-batch="3"] .research-article-body .handoff-end-
   scroll-margin-top: 96px;
 }
 .research-article-body .handoff-figure::before { content: none !important; }
-.handoff-in-short, .research-article-body .handoff-answer { padding: 13px 17px; border-left: 2px solid var(--lime,#39ff14); background: #151a14; }
+.handoff-in-short, .research-article-body .handoff-answer { padding: 13px 17px; border-left: 0; margin-top: 18px; background: #151a14; }
 .handoff-in-short { clear: both; }
 .research-article-body .handoff-answer > :first-child { margin-top: 0; }
 .research-article-body .handoff-answer > :last-child { margin-bottom: 0; }

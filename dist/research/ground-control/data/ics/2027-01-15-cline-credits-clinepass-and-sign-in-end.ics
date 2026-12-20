@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-15-cline-credits-clinepass-and-sign-in-end@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cline credits, ClinePass, sign-in and dashboard end
+URL:https://lowob.com/research/ground-control/regulation/#2027-01-15-cline-credits-clinepass-and-sign-in-end
+DESCRIPTION:Move to your own model provider and save invoices before the dashboard closes
+END:VEVENT
+END:VCALENDAR

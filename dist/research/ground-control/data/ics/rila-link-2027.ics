@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:RILA LINK 2027: The Retail Supply Chain Conference
 BEGIN:VEVENT
 UID:rila-link-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270225
 SUMMARY:RILA LINK 2027: The Retail Supply Chain Conference
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- rila.org/conferences/retail-supply-chain-conference\nDetails: https://lowo
- b.com/research/ground-control/events/rila-link-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .rila.org/conferences/retail-supply-chain-conference\nDetails: https://low
+ ob.com/research/ground-control/events/rila-link-2027/
 URL:https://lowob.com/research/ground-control/events/rila-link-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

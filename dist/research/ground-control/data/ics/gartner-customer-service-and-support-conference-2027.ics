@@ -6,18 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:Gartner Customer Service & Support Conference 2027
 BEGIN:VEVENT
 UID:gartner-customer-service-and-support-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
 SUMMARY:Gartner Customer Service & Support Conference 2027
 LOCATION:Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/na/customer-service-support-us\nDetails: https:
- //lowob.com/research/ground-control/events/gartner-customer-service-and-su
- pport-conference-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-customer-servi
- ce-and-support-conference-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .gartner.com/en/conferences/na/customer-service-support-us\nDetails: https
+ ://lowob.com/research/ground-control/events/gartner-customer-service-and-s
+ upport-conference-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-customer-serv
+ ice-and-support-conference-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

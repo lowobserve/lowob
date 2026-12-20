@@ -6,7 +6,7 @@ end: "2027-04-07"
 city: "Seattle, WA"
 venue: ""
 status: "scheduled"
-checked: ""
+checked: "2026-12-20"
 source_url: "https://rwc.iacr.org/2027/"
 confidence: "confirmed"
 sponsored: false
@@ -51,7 +51,7 @@ Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: real-world-crypto-2027. Last checked Not published. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/real-world-crypto-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: real-world-crypto-2027. Last checked 2026-12-20Not published. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-202026-12-14" with the link https://lowob.com/research/ground-control/events/real-world-crypto-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

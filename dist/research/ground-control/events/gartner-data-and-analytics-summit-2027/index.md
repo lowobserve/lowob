@@ -6,7 +6,7 @@ end: "2027-03-10"
 city: "Orlando, FL"
 venue: "Gaylord Palms Resort & Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.gartner.com/en/conferences/na/data-analytics-us"
 confidence: "confirmed"
 sponsored: false
@@ -30,7 +30,7 @@ Gartner Data & Analytics Summit 2027 runs March 8 to 10, 2027 in Orlando, FL, Un
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (data and analytics, AI strategy, data governance)
 - **Official site:** [gartner.com](https://www.gartner.com/en/conferences/na/data-analytics-us)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.gartner.com/en/conferences/na/data-analytics-us), [ticket page](https://www.gartner.com/en/conferences/na/data-analytics-us/register)
+Last checked December 20, 2026. Source: [organizer page](https://www.gartner.com/en/conferences/na/data-analytics-us), [ticket page](https://www.gartner.com/en/conferences/na/data-analytics-us/register)
 
 ## Who goes
 
@@ -52,7 +52,7 @@ Sponsorship or exhibiting is open. [Details at gartner.com](https://www.gartner.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: gartner-data-and-analytics-summit-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/gartner-data-and-analytics-summit-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: gartner-data-and-analytics-summit-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/gartner-data-and-analytics-summit-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -2258,7 +2258,7 @@
 
 - [lowob REACH: Ads and Media Buying, Run to Your Goals](https://lowob.com/reach/): lowob REACH runs your ad platforms and media buying against goals set in a goals audit. From $1,000 a month; ad spend paid by you, directly. Free first call. Markdown: https://lowob.com/reach/index.md
 - [Ad Budget Planner: Break-Even CPC by Channel](https://lowob.com/reach/planner/): Work out the most you can pay per click and per conversion, then test Google, Meta, LinkedIn, ChatGPT and native ads against your own break-even. Markdown: https://lowob.com/reach/planner/index.md
-- [The lowob REACH Directory](https://lowob.com/reach/directory/): 201 ad platforms, networks and tools in 31 categories, from search and retail media to DSPs, measurement and email. Who each suits and how you buy it.
+- [The lowob REACH Directory](https://lowob.com/reach/directory/): 211 ad platforms, networks and tools in 31 categories, from search and retail media to DSPs, measurement and email. Who each suits and how you buy it.
 - [Ad creative tools](https://lowob.com/reach/directory/ad-creative-tools/): 17 ad creative tools compared for 2027: Adobe Express, VEED, AdCreative.ai and 14 more. What each one is, who it suits, how you buy it and what to check first.
 - [Ad servers](https://lowob.com/reach/directory/ad-servers/): 6 ad servers compared for 2027: Innovid, AdButler, Campaign Manager 360 and 3 more. What each one is, who it suits, how you buy it and what to check first.
 - [Ad verification](https://lowob.com/reach/directory/ad-verification/): 7 ad verification options compared for 2027: CHEQ, Confiant, DoubleVerify and 4 more. What each one is, who it suits, how you buy it and what to check first.

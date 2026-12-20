@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-26-openai-api-retires-whisper-1-and-gpt-4o-transcription-models@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:OpenAI API retires whisper-1 and the gpt-4o transcription models
+URL:https://lowob.com/research/ground-control/regulation/#2027-02-26-openai-api-retires-whisper-1-and-gpt-4o-transcription-models
+DESCRIPTION:Find every call to these models and test the named replacement before the date
+END:VEVENT
+END:VCALENDAR

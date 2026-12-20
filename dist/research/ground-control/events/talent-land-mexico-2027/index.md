@@ -6,7 +6,7 @@ end: "2027-04-29"
 city: "Mexico City"
 venue: "Expo Santa Fe"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.talent-land.mx/"
 confidence: "confirmed"
 sponsored: false
@@ -26,11 +26,11 @@ Talent Land México 2027 runs April 27 to 29, 2027 in Mexico City, Mexico, at Ex
 - **Organizer:** Talent Land
 - **Format:** Festival and exhibition
 - **Attendance:** More than 30,000 people (year not stated) (Source: organizer page)
-- **Ticket price:** MXN 690 (Estándar) to MXN 1,190 (Platino) per person until January 16, 2027, excluding IVA and payment fees; list prices MXN 2,997 and MXN 4,997. Pair tickets MXN 1,200 and MXN 2,200 (Source: [talent-land.mx](https://www.talent-land.mx/), checked December 14, 2026)
+- **Ticket price:** MXN 690 (Estándar) to MXN 1,190 (Platino) per person until January 16, 2027, excluding IVA and payment fees; list prices MXN 2,997 and MXN 4,997. Pair tickets MXN 1,200 and MXN 2,200 (Source: [talent-land.mx](https://www.talent-land.mx/), checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) and [Business](https://lowob.com/research/ground-control/events/sector/business/) (tech talent, developers, startups)
 - **Official site:** [talent-land.mx](https://www.talent-land.mx/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.talent-land.mx/).
+Last checked December 20, 2026. Source: [organizer page](https://www.talent-land.mx/).
 
 ## Who goes
 
@@ -53,7 +53,7 @@ Speaking, sponsoring or pitching press at Talent Land México 2027? [Book **lowo
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: talent-land-mexico-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/talent-land-mexico-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: talent-land-mexico-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/talent-land-mexico-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

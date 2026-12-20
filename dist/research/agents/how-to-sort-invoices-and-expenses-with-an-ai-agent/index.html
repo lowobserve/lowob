@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="How to sort invoices and expenses with an AI agent (that never pays or posts)"/><meta name="citation_author" content="lowob SYNAPSE"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>Sort Invoices and Expenses With an AI Agent Safely | lowob</title><link href="https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/" rel="canonical"/><link href="/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="Copy a skill that sorts a month of expenses and invoices, flags duplicates and missing receipts, and stops before anything is posted or paid."/><meta name="author" content="lowob SYNAPSE"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="Sort Invoices and Expenses With an AI Agent Safely | lowob" property="og:title"/><meta content="Copy a skill that sorts a month of expenses and invoices, flags duplicates and missing receipts, and stops before anything is posted or paid." property="og:description"/><meta content="https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="How to sort invoices and expenses with an AI agent (that never pays or posts)" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="Sort Invoices and Expenses With an AI Agent Safely | lowob" name="twitter:title"/><meta content="Copy a skill that sorts a month of expenses and invoices, flags duplicates and missing receipts, and stops before anything is posted or paid." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to sort invoices and expenses with an AI agent (that never pays or posts)", "description": "Copy a skill that sorts a month of expenses and invoices, flags duplicates and missing receipts, and stops before anything is posted or paid.", "author": {"@type": "Organization", "@id": "https://lowob.com/synapse/#desk", "name": "lowob SYNAPSE", "url": "https://lowob.com/synapse/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/", "url": "https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob SYNAPSE", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Revenue", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob SYNAPSE", "citation": ["https://agentskills.io/specification", "https://support.claude.com/en/articles/12512180", "https://openai.com/academy/skills", "https://code.claude.com/docs/en/agent-sdk/permissions", "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/agents/", "name": "lowob AGENTS", "url": "https://lowob.com/research/agents/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "lowob AGENTS", "item": "https://lowob.com/research/agents/"}, {"@type": "ListItem", "position": 4, "name": "How to sort invoices and expenses with an AI agent (that never pays or posts)", "item": "https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can an agent pay my invoices?", "acceptedAnswer": {"@type": "Answer", "text": "It should not. A person approves and makes every payment, in the bank's own site."}}, {"@type": "Question", "name": "Does it replace my bookkeeper?", "acceptedAnswer": {"@type": "Answer", "text": "No. It prepares a clean list. Your bookkeeper confirms it and posts it."}}, {"@type": "Question", "name": "How long should I keep records?", "acceptedAnswer": {"@type": "Answer", "text": "The IRS general rule is 3 years from filing, with longer periods in some cases. This is general information, not tax advice, so ask your accountant."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-how-to-sort-invoices-and-expenses-with-an-ai-agent" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-how-to-sort-invoices-and-expenses-with-an-ai-agent" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>How to sort invoices and expenses with an AI agent (that never pays or posts)</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Guide</span><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a></p><span class="byline-by">By <a href="/synapse/"><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 11-minute read · Revenue</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="how-to-sort-invoices-and-expenses-with-an-ai-agent" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>To sort invoices and expenses with an AI agent, give it your exports read-only, have it categorize each line and flag duplicates and missing receipts, and let a person confirm the categories and post the entries. The agent never signs in to a bank, posts to your books, pays an invoice or marks one paid. It hands your bookkeeper a CSV, and "sorted" never means "posted".</strong></p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> An agent can do the dull part of month-end: put each charge in a category, add up the totals and point at the odd ones. A person does everything that moves money or changes the books. Think of it as a tidy pile of paper for your bookkeeper, not a replacement for one.</p>
+<h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>A skill is a folder with a SKILL.md file</td>
+<td>YAML front matter followed by Markdown (<a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">Agent Skills spec</a>)</td>
+</tr>
+<tr id="fact-2">
+<td>Where it goes in Claude Code</td>
+<td><code>~/.claude/skills/&lt;name&gt;/SKILL.md</code> for every project, or <code>.claude/skills/&lt;name&gt;/SKILL.md</code> for one (<a href="https://code.claude.com/docs/en/skills" rel="noopener noreferrer" target="_blank">Claude Code docs</a>)</td>
+</tr>
+<tr id="fact-3">
+<td>Where it goes on claude.ai</td>
+<td>ZIP the folder and upload it at Customize &gt; Skills &gt; + &gt; "Upload a skill"; code execution must be on (<a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude help</a>)</td>
+</tr>
+<tr id="fact-4">
+<td>Making an agent read-only</td>
+<td><code>allowed_tools</code> auto-approves the tools you list but does not remove the others, so block Write and Bash with <code>disallowed_tools</code>. A deny rule still applies in <code>bypassPermissions</code> mode (<a href="https://code.claude.com/docs/en/agent-sdk/permissions" rel="noopener noreferrer" target="_blank">Agent SDK permissions</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Record keeping</td>
+<td>The IRS says to keep records indefinitely if you do not file a return. The page does not list receipts or invoices separately (<a href="https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records" rel="noopener noreferrer" target="_blank">IRS</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Claude</td>
+<td>$20 a month or $17 on annual billing ($200) (<a href="/research/ground-control/directory/">groundcontrol</a>)</td>
+</tr>
+<tr id="fact-7">
+<td>Tiller</td>
+<td>$99 a year after a 30-day free trial (<a href="/research/ground-control/directory/">groundcontrol</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Accounting software agents (QuickBooks, Xero, Bill.com)</td>
+<td>Not read by <b>lowob</b> as of December 20, 2026</td>
+</tr>
+</tbody>
+</table></div><h2 id="the-opening-five">The opening five</h2><h3 id="want-this-copy-this-skill">Want this? Copy this skill</h3>
+<p>Want a month of business transactions sorted into bookkeeping categories, totaled, and checked for anything unclear, personal or missing a receipt? Copy this skill. It is groundcontrol skill #50, set up to read invoice files too and to stop before anything is posted or paid.</p>
+<div class="skill-block" data-skill-name="categorize-business-expenses"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>---
+name: categorize-business-expenses
+description: &quot;Categorizes small-business transactions from a bank, card or accounting export into standard expense categories (software, advertising, travel, meals, office, utilities, contractors, fees), totals each, flags personal-looking or ambiguous charges, notes where a receipt or business purpose is usually needed, and outputs a review list for a bookkeeper. Not tax advice. Use for monthly bookkeeping, expense reports and tax prep.&quot;
+license: CC-BY-4.0
+metadata:
+  author: lowob
+  version: &quot;1.0&quot;
+  source: https://lowob.com/research/ground-control/skills/categorize-business-expenses/
+---
+# Categorize business expenses
+
+Not tax or accounting advice. A bookkeeper or accountant confirms categories and what's deductible.
+
+## Step 1: Categories
+Use the user's chart of accounts if given. Otherwise use: Software and subscriptions, Advertising and marketing, Travel, Meals, Office supplies, Utilities and internet, Contractors, Bank and payment fees, Equipment, Other.
+
+## Step 2: Assign
+Each transaction gets one category and a confidence (high, medium, low). Use the merchant and amount. Don't guess the business purpose.
+
+## Step 3: Flag
+- Looks personal (streaming, groceries, personal shopping).
+- Needs a business purpose note (meals, travel).
+- Large one-offs that might be equipment rather than an expense.
+- Unknown merchants.
+
+## Step 4: Output
+1. Table: date / merchant / amount / category / confidence / flag.
+2. Totals by category, with a check that they add up to the total.
+3. Review list for the bookkeeper.
+
+## Running as an agent
+- Read only the exports or files you are given (a card or bank CSV, a folder of invoice PDFs). Never sign in to a bank or card account.
+- Never post entries to accounting software, pay an invoice, mark one paid or delete anything. Write a CSV for the bookkeeper to import.
+- For each invoice, list: vendor, invoice number, date, due date, amount, currency, and the page you read it from. If a field is not on the page write &quot;not shown&quot;.
+- Flag possible duplicates (same vendor and amount within 7 days) and any amount that differs from the last invoice from that vendor.
+- Keep a &quot;needs a receipt&quot; list. A person confirms every category before it is used.
+</code></pre></div>
+<p>The skill is groundcontrol skill #50 (<code>categorize-business-expenses</code>), unchanged except for the last section, <strong>Running as an agent</strong>, which this piece adds.</p>
+<h3 id="try-it-in-5-minutes">Try it in 5 minutes</h3>
+<ul>
+<li><strong>Claude (claude.ai or desktop):</strong> the quickest way is to paste the whole block into a new chat, then your input. To install it, save it as <code>SKILL.md</code> inside a folder named <code>categorize-business-expenses</code>, ZIP the folder, and upload it at Customize &gt; Skills &gt; + &gt; "Upload a skill" (<a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude help</a>). This needs code execution turned on. Menu names move, so check the current help article.</li>
+<li><strong>Claude Code:</strong> save it to <code>.claude/skills/categorize-business-expenses/SKILL.md</code> in a project, or <code>~/.claude/skills/categorize-business-expenses/SKILL.md</code> for every project, then type <code>/categorize-business-expenses</code> (<a href="https://code.claude.com/docs/en/skills" rel="noopener noreferrer" target="_blank">Claude Code docs</a>).</li>
+<li><strong>ChatGPT:</strong> paste the block with your input, or ask "Build me a skill from this" and install it when offered (<a href="https://openai.com/academy/skills" rel="noopener noreferrer" target="_blank">OpenAI Academy</a>). Which ChatGPT plans include skills is not confirmed as of December 20, 2026.</li>
+<li><strong>First message:</strong></li>
+</ul>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>Categorize December's business card charges.
+
+Dec 1 Google Workspace 14.00
+Dec 2 Adobe 59.99
+Dec 4 Delta Air Lines 412.30
+Dec 4 Uber 38.20
+Dec 6 Staples 64.15
+Dec 8 Blue Bottle Coffee 11.50
+Dec 10 Meta Ads 250.00
+Dec 12 Netflix 17.99
+Dec 15 Comcast Business 129.99
+</code></pre></div>
+<h3 id="what-you-should-see">What you should see</h3>
+<p>Tested by <b>lowob</b> on December 20, 2026, following the skill text exactly. Your wording will differ; the shape should not.</p>
+<p>Before:</p>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>Dec 1 Google Workspace 14.00 / Dec 2 Adobe 59.99 / Dec 4 Delta 412.30 / Dec 4 Uber 38.20 / Dec 6 Staples 64.15 / Dec 8 Blue Bottle Coffee 11.50 / Dec 10 Meta Ads 250.00 / Dec 12 Netflix 17.99 / Dec 15 Comcast Business 129.99
+</code></pre></div>
+<p>After:</p>
+<div class="skill-block"><button class="skill-copy" type="button" aria-label="Copy this text">Copy</button><pre><code>| Date | Merchant | Amount | Category | Confidence | Flag |
+|---|---|---|---|---|---|
+| Dec 1 | Google Workspace | $14.00 | Software and subscriptions | high | |
+| Dec 2 | Adobe | $59.99 | Software and subscriptions | high | |
+| Dec 4 | Delta Air Lines | $412.30 | Travel | high | note the business purpose of the trip |
+| Dec 4 | Uber | $38.20 | Travel | medium | note the purpose |
+| Dec 6 | Staples | $64.15 | Office supplies | medium | keep the receipt (could include equipment) |
+| Dec 8 | Blue Bottle Coffee | $11.50 | Meals | low | who and what it was for |
+| Dec 10 | Meta Ads | $250.00 | Advertising and marketing | high | |
+| Dec 12 | Netflix | $17.99 | Other | low | looks personal |
+| Dec 15 | Comcast Business | $129.99 | Utilities and internet | high | |
+
+Totals
+| Category | Total |
+|---|---|
+| Travel | $450.50 |
+| Advertising and marketing | $250.00 |
+| Utilities and internet | $129.99 |
+| Software and subscriptions | $73.99 |
+| Office supplies | $64.15 |
+| Other (looks personal) | $17.99 |
+| Meals | $11.50 |
+| Total | $998.12 |
+Check: matches the sum of all nine charges.
+
+For the bookkeeper
+- Netflix: personal charge on the business card? If so, record it as an owner draw or reimburse it, as your bookkeeper prefers.
+- Blue Bottle and Uber: add business purpose notes.
+- Delta: trip purpose and dates.
+
+Not tax advice; confirm categories and deductibility with your bookkeeper or accountant.
+</code></pre></div>
+<p>Two things to notice. Netflix landed in "Other" with a "looks personal" flag instead of being quietly filed as software. And the totals carry a check against the sum of all nine charges. The test covered the card export. It did not cover reading invoice PDFs, so <b>lowob</b> has not tested that step as of December 20, 2026.</p>
+<figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-3-m.svg"/><img alt="Raw lines and sorted lines. A before and after comparison, with the changes listed." decoding="async" height="368" loading="lazy" src="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-3.svg" width="1200"/></picture><figcaption>The real test run. <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Before (Raw lines): Netflix 17.99 · Staples 64.15 · Delta Air Lines 412.30 · Uber 38.20</li><li>After (Sorted): Netflix looks personal · Staples office supplies (keep the receipt) · Delta and Uber travel (note the purpose)</li></ol></details></figure>
+<h3 id="make-it-yours">Make it yours</h3>
+<ul>
+<li>Paste your chart of accounts so the categories match your books exactly.</li>
+<li>Add rules you always apply, such as "All Meta and Google Ads charges are Advertising".</li>
+<li>If your accounting app has an AI categorizer, use this skill to review its choices.</li>
+<li><strong>As an agent:</strong> add a "vendor rules" list (for example "Slack is always Software") that a person edits, so the same vendor is sorted the same way each month.</li>
+</ul>
+<h3 id="when-it-goes-wrong">When it goes wrong</h3>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>It decides a meal is deductible.</td>
+<td>It shouldn't. Deductibility is for your accountant.</td>
+</tr>
+<tr>
+<td>Totals are off by cents.</td>
+<td>Ask it to recheck, or sum the column in a sheet.</td>
+</tr>
+<tr>
+<td>Merchant names are ambiguous ("SQ *JOES").</td>
+<td>It marks them low confidence. Add a note on what the charge was.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Agent-only failure: it reads an invoice total from the wrong line, such as a subtotal or a past balance. The fix is to keep "page it was read from" in the output and spot-check the five largest invoices against the PDF.</p><h2 id="what-does-the-agent-do-and-what-does-it-never-do">What does the agent do, and what does it never do?</h2><p>It reads files you give it, sorts each line, adds up the totals and flags what looks wrong. It never signs in to a bank or card account, posts an entry to your accounting software, pays an invoice, marks one paid or deletes anything. Those are the steps where a mistake costs money, so they stay with a person.</p>
+<p><figure class="lw-visual" id="figure-3"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-4-m.svg"/><img alt="Sort freely, post never. What runs alone, what needs a person, and what is never done." decoding="async" height="484" loading="lazy" src="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-4.svg" width="1200"/></picture><figcaption>Sort freely, post never <a href="#figure-3">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Runs alone: Read exports: No change</li><li>Runs alone: Suggest categories: A person confirms</li><li>Needs a person: Post entries to accounting software: Finance person</li><li>Needs a person: Mark an invoice paid: Finance person</li><li>Never: Pay or move money: Only a person, in the bank</li><li>Never: Sign in to a bank: Never needed</li><li>Rule: Sorted does not mean posted, and read does not mean paid.</li></ol></details></figure>
+Picture Quillmoor, a made-up 12-person company with two founders, a small sales and marketing team, one finance person and one ops lead. On the first of the month the finance person exports December's card transactions and drops the vendor invoices into one folder. The agent sorts both. The finance person confirms the categories and sends the CSV to the bookkeeper.</p>
+<figure class="lw-visual" id="figure-2"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-1-m.svg"/><img alt="From exports to a checked CSV. Steps: Card export and invoice folder, read-only; Sort into categories; Flag duplicates, odd amounts, missing receipts; CSV for the bookkeeper; Finance person confirms; Agent never posts or pays." decoding="async" height="363" loading="lazy" src="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-1.svg" width="1200"/></picture><figcaption>The agent flow. <a href="#figure-2">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Input: Card export and invoice folder, read-only</li><li>Agent step: Sort into categories</li><li>Agent step: Flag duplicates, odd amounts, missing receipts</li><li>Output: CSV for the bookkeeper</li><li>Person approves: Finance person confirms</li><li>Stop: Agent never posts or pays</li></ol></details></figure><h2 id="how-do-exports-go-in-and-a-csv-come-out">How do exports go in and a CSV come out?</h2><p>Give the agent a card or bank CSV and a folder of invoice PDFs, read-only, and ask for one CSV back. In Claude Code or the Agent SDK you can enforce that: allow Read, and block Write and Bash for the invoice folder. Note that <code>allowed_tools</code> does not remove other tools by itself. You have to list the ones to block, and a deny rule holds even in <code>bypassPermissions</code> mode.</p>
+<p>The agent should never be the one that imports the CSV. Your bookkeeper does that, after reading it.</p>
+<p><figure class="lw-visual" id="figure-4"><picture><source media="(max-width: 600px)" srcset="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-2-m.svg"/><img alt="This agent&#x27;s five parts. The five parts of an agent and which ones are used here." decoding="async" height="396" loading="lazy" src="/assets/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent-2.svg" width="1200"/></picture><figcaption>Which parts of the frame this piece uses. <a href="#figure-4">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Model, used. Mid-tier model</li><li>Instructions, used. Never sign in, post or pay</li><li>Skills, used. categorize-business-expenses</li><li>Tools, used. Read-only files</li><li>Memory, used. Vendor rules list</li></ol></details></figure>
+If you want a tool to hold the export, Tiller lists $99 a year after a 30-day free trial and Claude lists $20 a month (both from groundcontrol). <b>lowob</b> hasn't read QuickBooks, Xero or Bill.com agent features, so <b>lowob</b> won't compare them here.</p><h2 id="how-should-categories-and-vendor-rules-work">How should categories and vendor rules work?</h2><p>Use your own chart of accounts if you have one. If not, the skill's ten defaults are enough to start. The real gain comes from a vendor-rules list that a person edits: "Slack is always Software", "Meta and Google Ads are Advertising". With that list in the same folder, March's sort matches February's.</p><h2 id="how-does-it-catch-duplicates-and-odd-amounts">How does it catch duplicates and odd amounts?</h2><p>For each invoice the skill lists the vendor, invoice number, date, due date, amount, currency and the page it read the figures from. If a field isn't on the page it writes "not shown". It then flags any charge from the same vendor for the same amount within 7 days, and any amount that differs from that vendor's last invoice.</p>
+<p>Here is the layout, with made-up numbers:</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Vendor</th>
+<th>Invoice</th>
+<th>Date</th>
+<th>Amount</th>
+<th>Page</th>
+<th>Flag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Northfield Hosting</td>
+<td>4471</td>
+<td>Dec 3</td>
+<td>$87.50</td>
+<td>p. 1</td>
+<td></td>
+</tr>
+<tr>
+<td>Northfield Hosting</td>
+<td>4471</td>
+<td>Dec 5</td>
+<td>$87.50</td>
+<td>p. 1</td>
+<td>possible duplicate</td>
+</tr>
+<tr>
+<td>Brightpath Print</td>
+<td>220</td>
+<td>Dec 9</td>
+<td>$312.00</td>
+<td>p. 2</td>
+<td>differs from last invoice ($284.00)</td>
+</tr>
+</tbody>
+</table></div>
+<p>A flag is a question for a person, not a verdict. Two identical charges might be two seats.</p><h2 id="which-receipts-do-you-still-need">Which receipts do you still need?</h2><p>The skill keeps a "needs a receipt" list: meals, travel, anything it can't tie to a business purpose, and large one-offs that might be equipment. It doesn't guess purposes. It asks.</p><h2 id="how-long-should-you-keep-records">How long should you keep records?</h2><p>The IRS's general rule is three years from filing, longer in some cases, and indefinitely if you never file a return. Its page doesn't list receipts and invoices as separate items, they support the return. That is general information, not tax advice, so ask your accountant what applies to you.</p><h2 id="what-does-the-month-end-check-look-like">What does the month-end check look like?</h2><p>Four checks, in this order. Do the totals add up to the export total? Is every flagged line answered? Is the receipts list shorter than last month's? Has someone other than the agent read the CSV? Only then does it go to the bookkeeper. For reading a single AI vendor's invoice line by line, see <a href="/research/how-to-read-an-ai-vendor-invoice/">how to read an AI vendor invoice</a>.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>Export this month's card transactions as a CSV and remove card numbers.</li>
+<li>Put the month's invoices in one folder the agent can read but not change.</li>
+<li>Paste the skill and the export, and run it once on the transactions alone.</li>
+<li>Read the flags. Fix the vendor-rules list for anything it got wrong.</li>
+<li>Add the invoice folder next month, and spot-check the five largest against the PDFs.</li>
+<li>Send the CSV to your bookkeeper. You post, they post, the agent never does.</li>
+<li>Want help building your first agent? <b>lowob</b> SYNAPSE engagements start from a fixed scope. <a href="/contact/?offer=synapse">Book <b>lowob</b> SYNAPSE</a>.</li>
+</ol><h2 id="common-questions">Common questions</h2><h3>Can an agent pay my invoices?</h3><p>It should not. A person approves and makes every payment, in the bank's own site.</p><h3>Does it replace my bookkeeper?</h3><p>No. It prepares a clean list. Your bookkeeper confirms it and posts it.</p><h3>How long should I keep records?</h3><p>The IRS general rule is 3 years from filing, with longer periods in some cases. This is general information, not tax advice, so ask your accountant.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · <span class="lk"><b>lowob</b> AGENTS</span> · Module 6: Research, data and operations</p><ul><li class="r2-hub"><a href="/research/agents/"><span class="lk"><b>lowob</b> AGENTS</span>: build AI agents one job at a time</a><span>Hub</span></li><li><a href="/research/agents/how-to-run-a-market-research-brief-with-an-ai-agent/">How to get a market research brief you can trust from an AI agent</a><span>Research, data and operations</span></li><li><a href="/research/agents/how-to-analyze-a-spreadsheet-with-an-ai-agent/">How to analyze a spreadsheet with an AI agent (and check its math)</a><span>Research, data and operations</span></li><li><a href="/research/agents/how-to-write-a-dashboard-narrative-with-an-ai-agent/">How to write the weekly story behind your dashboard with an AI agent</a><span>Research, data and operations</span></li><li><a href="/research/agents/how-to-audit-your-software-subscriptions-with-an-ai-agent/">How to audit your software subscriptions with an AI agent</a><span>Research, data and operations</span></li><li><a href="/research/agents/how-to-summarize-contract-key-terms-with-ai/">How to pull the key terms out of a contract with AI (not legal advice)</a><span>Research, data and operations</span></li><li><a href="/research/agents/how-to-track-policy-and-compliance-dates-with-an-agent/">How to track policy and compliance dates with an AI agent (without invented deadlines)</a><span>Research, data and operations</span></li><li><a href="/research/agents/how-to-write-a-job-description-and-screening-notes-with-ai/">How to write a job description and screening notes with AI (without ranking people)</a><span>Research, data and operations</span></li><li><a href="/research/agents/how-to-plan-your-week-from-your-calendar-with-an-ai-agent/">How to plan your week from your calendar with an AI agent</a><span>Research, data and operations</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-how-to-sort-invoices-and-expenses-with-a"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://agentskills.io/specification" rel="noopener noreferrer" target="_blank">Agent Skills specification</a></li>
+<li><a href="https://support.claude.com/en/articles/12512180" rel="noopener noreferrer" target="_blank">Claude help: skills</a> and <a href="https://code.claude.com/docs/en/skills">Claude Code: skills</a></li>
+<li><a href="https://openai.com/academy/skills" rel="noopener noreferrer" target="_blank">OpenAI Academy: skills</a></li>
+<li><a href="https://code.claude.com/docs/en/agent-sdk/permissions" rel="noopener noreferrer" target="_blank">Claude Agent SDK: permissions</a></li>
+<li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records" rel="noopener noreferrer" target="_blank">IRS: how long should I keep records</a></li>
+<li>groundcontrol by <b>lowob</b>, tool entries read December 20, 2026</li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> SYNAPSE.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> SYNAPSE</span> (2026). <cite>How to sort invoices and expenses with an AI agent (that never pays or posts)</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/">https://lowob.com/research/agents/how-to-sort-invoices-and-expenses-with-an-ai-agent/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> SYNAPSE</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/how-to-read-an-ai-vendor-invoice/">How to read an AI vendor invoice, line by line</a></li>
+<li><a href="/research/what-is-a-true-up-in-an-ai-contract/">What is a true-up in an AI contract? Definition and examples</a></li>
+<li><a href="/research/personal-os/17-bills-and-spending/">Everyday money with AI: bills and spending</a></li>
+<li><a href="/research/weekly-ecommerce-spend-report/">A Weekly Marketing Report That Ends in a Spend Decision</a></li>
+<li><a href="/research/ai-credit-cost-calculator/">AI Credit Cost Calculator: Credits Used, Monthly Cost and Overage Risk</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#the-opening-five">The opening five</a></li><li><a href="#what-does-the-agent-do-and-what-does-it-never-do">What does the agent do, and what does it never do?</a></li><li><a href="#how-do-exports-go-in-and-a-csv-come-out">How do exports go in and a CSV come out?</a></li><li><a href="#how-should-categories-and-vendor-rules-work">How should categories and vendor rules work?</a></li><li><a href="#how-does-it-catch-duplicates-and-odd-amounts">How does it catch duplicates and odd amounts?</a></li><li><a href="#which-receipts-do-you-still-need">Which receipts do you still need?</a></li><li><a href="#how-long-should-you-keep-records">How long should you keep records?</a></li><li><a href="#what-does-the-month-end-check-look-like">What does the month-end check look like?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/how-to-read-an-ai-vendor-invoice/" style="--next-signal:#39FF14"><div><h2>How to read an AI vendor invoice, line by line</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-how-to-sort-invoices-and-expenses-with-an-ai-agent">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

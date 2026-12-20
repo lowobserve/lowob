@@ -1,4 +1,4 @@
-<!-- groundcontrol by lowob BETA: AI, Software and Web3 Dates, Prices, Tools | https://lowob.com/research/ground-control/ | updated 2026-12-16 -->
+<!-- groundcontrol by **lowob** BETA: AI, Software and Web3 Dates, Prices, Tools | https://lowob.com/research/ground-control/ | updated 2026-12-16 -->
 # What we’re seeing on the frontier.
 
 Where every industry is heading, from AI, Web3 and fintech to media, commerce and business. Events, prices, tools, funding and rules in one place. Free to use, in beta, and growing.
@@ -8,8 +8,8 @@ Where every industry is heading, from AI, Web3 and fintech to media, commerce an
 
 ## Where 2027 happens
 
-- [All 824 events](https://lowob.com/research/ground-control/calendar/)
-824 events in 197 cities. Pick a city, or drag the globe.
+- [All 831 events](https://lowob.com/research/ground-control/calendar/)
+831 events in 193 cities. Pick a city, or drag the globe.
 
 ### Coming up everywhere
 
@@ -96,7 +96,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 - [Jan 15 IAPP Global Summit 2027 Early ticket price ends 31 days](https://lowob.com/research/ground-control/events/iapp-global-summit-2027/)
 - [Jan 15 Nutanix .NEXT 2027 Early ticket price ends 31 days](https://lowob.com/research/ground-control/events/nutanix-next-2027/)
 - [Jan 15 IAPP UK Intensive + AI Governance Global 2027 Early ticket price ends 31 days](https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/)
-- [Jan 15 NiCE Interactions 2027 Early ticket price ends 31 days](https://lowob.com/research/ground-control/events/nice-interactions-2027/)
+- [Jan 15 NiCE World 2027 Early ticket price ends 31 days](https://lowob.com/research/ground-control/events/nice-interactions-2027/)
 - [Jan 15 Singapore FinTech Festival 2027 Early ticket price ends 31 days](https://lowob.com/research/ground-control/events/singapore-fintech-festival-2027/)
 - [Jan 16 Talent Land México 2027 Early ticket price ends 32 days](https://lowob.com/research/ground-control/events/talent-land-mexico-2027/)
 - [Jan 17 HumanX 2027 Early ticket price ends 33 days](https://lowob.com/research/ground-control/events/humanx-2027/)
@@ -176,7 +176,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 
 ## Happening
 
-- [All 824](https://lowob.com/research/ground-control/calendar/)
+- [All 831](https://lowob.com/research/ground-control/calendar/)
 - [Jan 6 CES 2027 Las Vegas, NV Marketing](https://lowob.com/research/ground-control/events/ces-2027/)
 - [Jan 10 NRF 2027: Retail's Big Show New York Commerce](https://lowob.com/research/ground-control/events/nrf-2027/)
 - [Jan 13 CfC St. Moritz 2027 St. Moritz Web3](https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/)
@@ -218,7 +218,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 - [May 25 Web Summit Vancouver 2027 Vancouver, BC AI, Web3](https://lowob.com/research/ground-control/events/web-summit-vancouver-2027/)
 - [Jun 1 Shoptalk Europe 2027 Barcelona Commerce](https://lowob.com/research/ground-control/events/shoptalk-europe-2027/)
 
-## Latest from lowob NEWSDESK
+## Latest from **lowob** NEWSDESK
 
 - [All news](https://lowob.com/news/)
 - [Digital assets · FDIC FDIC finalizes its GENIUS Act rule for bank stablecoin subsidiaries](https://lowob.com/news/fdic-genius-act-final-rule-bank-stablecoin-subsidiaries/)
@@ -228,7 +228,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 - [AI · Salesforce Salesforce will meter outside AI agents that touch its data; registration due March 8, 2027](https://lowob.com/news/salesforce-outside-agent-data-pricing/)
 - [Marketing · US Supreme Court Supreme Court rules 9-0 that a newsletter sign-up can make a site visitor a VPPA consumer](https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/)
 
-## The 2027 Outlook 45 stories from lowob RESEARCH
+## The 2027 Outlook 45 stories from **lowob** RESEARCH
 
 - [Advertising Advertising in 2027: When the Answer Becomes the Ad Slot AI answers are taking clicks from search.](https://lowob.com/research/advertising-2027-ai-answers/)
 - [Community Community in 2027: Own the Room, Rent the Feed Own where your community meets and treat social feeds as rented.](https://lowob.com/research/community-owned-audience-2027/)
@@ -249,7 +249,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 
 ## Tools, reviewed and priced
 
-- [Search all 978](https://lowob.com/research/ground-control/tools/)
+- [Search all 1,031](https://lowob.com/research/ground-control/tools/)
 - [HubSpot $20 a seat a month at list](https://lowob.com/synapse/tools/hubspot/)
 - [Zapier from $19.99 a month billed annually ($29.99…](https://lowob.com/synapse/tools/zapier/)
 - [Clay $50 a month](https://lowob.com/synapse/tools/clay/)
@@ -279,7 +279,7 @@ Dates: organizers’ own pages. City locations: GeoNames (CC BY 4.0). All source
 
 ## Run one of these events?
 
-Four ways to work with groundcontrol by lowob .
+Four ways to work with groundcontrol by **lowob** .
 
 ### Claim your page
 
@@ -295,19 +295,19 @@ Reach the people planning their 2027 trips. Paid placements are always labeled.
 
 ### Request a review
 
-A standalone lowob review: who should go, what it costs and what it returns. Our view stays our own.
+A standalone **lowob** review: who should go, what it costs and what it returns. The view stays independent.
 
 - [Request a review](https://lowob.com/research/ground-control/events/)
 
 ### Invite us to cover it
 
-Offer a press pass and we will consider your event for NEWSDESK and RESEARCH coverage.
+Offer a press pass and **lowob** will consider your event for NEWSDESK and RESEARCH coverage.
 
 - [Offer a press pass](https://lowob.com/research/ground-control/events/)
 
 ## Which tool fits the job?
 
-lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
+**lowob** MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
 - [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
 - [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
@@ -499,16 +499,16 @@ Plain pages and dated records, so assistants can find an answer here and cite it
 - [Commercial Systems in 2027: The Stack Behind the Marketing Plan](https://lowob.com/research/marketing-2027-commercial-systems/)
 - [Files, fields and how to cite](https://lowob.com/research/ground-control/data/)
 
-### More from lowob
+### More from **lowob**
 
 - [AI readiness scorecard](https://lowob.com/the-read/ai-readiness/)
 - [AI visibility check](https://lowob.com/voice/ai-visibility/)
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-14-shopify-public-app-ip-allowlist-last-chance@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Shopify: last day for public apps to enforce an IP allowlist before removal
+URL:https://lowob.com/research/ground-control/regulation/#2027-01-14-shopify-public-app-ip-allowlist-last-chance
+DESCRIPTION:Check the admin for removal notices and get the app maker's enforcement date in writing
+END:VEVENT
+END:VCALENDAR

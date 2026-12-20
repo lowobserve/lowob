@@ -81,4 +81,19 @@ URL:https://lowob.com/research/ground-control/events/africa-tech-festival-2
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:superreturn-africa-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271203
+SUMMARY:SuperReturn Africa 2027
+LOCATION:The Westin Cape Town\, Cape Town\, South Africa
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/superreturn-africa/\nDetails: https://lowob.com/research/g
+ round-control/events/superreturn-africa-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-africa-20
+ 27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

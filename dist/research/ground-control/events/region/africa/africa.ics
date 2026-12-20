@@ -218,6 +218,20 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-expo-africa-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:AI Expo Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://aie
+ xpoafrica.com/\nDetails: https://lowob.com/research/ground-control/events/
+ ai-expo-africa-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-africa-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:africa-tech-festival-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271116
@@ -243,6 +257,21 @@ LOCATION:Nairobi\, Kenya
 DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://even
  ts.linuxfoundation.org/agntsummit-nairobi/
 URL:https://events.linuxfoundation.org/agntsummit-nairobi/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superreturn-africa-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271203
+SUMMARY:SuperReturn Africa 2027
+LOCATION:The Westin Cape Town\, Cape Town\, South Africa
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/superreturn-africa/\nDetails: https://lowob.com/research/g
+ round-control/events/superreturn-africa-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-africa-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

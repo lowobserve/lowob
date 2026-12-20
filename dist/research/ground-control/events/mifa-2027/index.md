@@ -6,9 +6,9 @@ end: "2027-06-18"
 city: "Annecy"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.annecyfestival.com/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/mifa-2027/"
 ---
@@ -26,11 +26,11 @@ Mifa 2027 (Annecy International Animation Film Market) runs June 15 to 18, 2027 
 - **Organizer:** CITIA (Annecy Festival)
 - **Format:** Film market
 - **Attendance:** More than 12,000 professionals (year not stated) (Source: organizer page)
-- **Ticket price:** Not published on the organizer's event page (Source: [annecyfestival.com](https://www.annecyfestival.com/), checked December 14, 2026)
+- **Ticket price:** Not published on the organizer's event page (Source: [annecyfestival.com](https://www.annecyfestival.com/), checked December 20, 2026)
 - **Market:** [Media](https://lowob.com/research/ground-control/events/sector/media/) (animation, co-production, kids and family content)
 - **Official site:** [annecyfestival.com](https://www.annecyfestival.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.annecyfestival.com/)
+Last checked December 20, 2026. Source: [organizer page](https://www.annecyfestival.com/)
 
 ## Who goes
 
@@ -40,7 +40,7 @@ The organizer calls Mifa the worldwide meeting place for more than 12,000 animat
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; the venue is pending.
+The dates are confirmed on the organizer's own page; the venue is pending.
 
 - June 13 to 19, 2027: Annecy Festival
 - June 15 to 18, 2027: Mifa market
@@ -54,7 +54,7 @@ Not published on the organizer's event page.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: mifa-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/mifa-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: mifa-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/mifa-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

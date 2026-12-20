@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-21-meta-whatsapp-business-terms-change-cma-order@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Meta's deadline to change its WhatsApp Business terms (CMA order)
+URL:https://lowob.com/research/ground-control/regulation/#2026-12-21-meta-whatsapp-business-terms-change-cma-order
+DESCRIPTION:Read Meta's revised terms when they post and save a copy
+END:VEVENT
+END:VCALENDAR

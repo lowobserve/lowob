@@ -6,7 +6,7 @@ end: "2027-08-04"
 city: "Boulder, CO"
 venue: "Limelight Boulder"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://fintechdevcon.io/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ fintech_devcon 2027 runs August 2 to 4, 2027 in Boulder, CO, United States, at L
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Not published
 - **Format:** Conference
-- **Ticket price:** USD 995 pre-sale until February 1, 2027; USD 1,095 early bird until April 1, 2027; USD 1,195 standard until July 31, 2027; USD 1,395 from August 1, 2027. (Source: [fintechdevcon.io](https://fintechdevcon.io/), checked December 14, 2026)
+- **Ticket price:** USD 995 pre-sale until February 1, 2027; USD 1,095 early bird until April 1, 2027; USD 1,195 standard until July 31, 2027; USD 1,395 from August 1, 2027. (Source: [fintechdevcon.io](https://fintechdevcon.io/), checked December 20, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (fintech engineering, payments infrastructure)
 - **Official site:** [fintechdevcon.io](https://fintechdevcon.io/)
 
-Last checked December 14, 2026. Source: [organizer page](https://fintechdevcon.io/).
+Last checked December 20, 2026. Source: [organizer page](https://fintechdevcon.io/).
 
 ## Who goes
 
@@ -55,7 +55,7 @@ Sponsorships are sold by email enquiry under published sponsorship terms. Prices
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: fintech-devcon-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/fintech-devcon-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: fintech-devcon-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/fintech-devcon-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

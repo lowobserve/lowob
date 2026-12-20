@@ -22,30 +22,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cybertech-global-tel-aviv-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
 SUMMARY:Cybertech Global Tel Aviv 2027
 LOCATION:EXPO Tel Aviv\, Tel Aviv\, Israel
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- cybertechisrael.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/cybertech-global-tel-aviv-2027/
-URL:https://lowob.com/research/ground-control/events/cybertech-global-tel-a
- viv-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .cybertechisrael.com/\nDetails: https://lowob.com/research/ground-control/
+ events/cybertech-global-tel-aviv-2027/
+URL:https://lowob.com/research/ground-control/events/cybertech-global-tel-
+ aviv-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blockdown-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
 SUMMARY:BlockDown Dubai 2027
-LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://dmcc
- .ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-d
- ubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/bl
- ockdown-dubai-2027/
+LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirate
+ s
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dmc
+ c.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-
+ dubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/b
+ lockdown-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/blockdown-dubai-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -138,16 +139,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-week-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Digital Assets Week Dubai 2027
 LOCATION:Dubai Exhibition Centre\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dawe
- ek.org/dubai\nDetails: https://lowob.com/research/ground-control/events/di
- gital-assets-week-dubai-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-week-du
- bai-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://daw
+ eek.org/dubai\nDetails: https://lowob.com/research/ground-control/events/d
+ igital-assets-week-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-d
+ ubai-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -381,6 +382,21 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fii-
  fii10-week-2027/
 URL:https://lowob.com/research/ground-control/events/fii10-week-2027/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seamless-saudi-arabia-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271104
+SUMMARY:Seamless Saudi Arabia 2027
+LOCATION:Riyadh Front\, Riyadh\, Saudi Arabia
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .terrapinn.com/exhibition/seamless-saudi-arabia/index.stm\nDetails: https:
+ //lowob.com/research/ground-control/events/seamless-saudi-arabia-2027/
+URL:https://lowob.com/research/ground-control/events/seamless-saudi-arabia
+ -2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

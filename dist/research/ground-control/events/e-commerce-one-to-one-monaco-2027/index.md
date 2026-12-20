@@ -6,9 +6,9 @@ end: "2027-03-11"
 city: "Monaco"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.1to1-retail-ecommerce.com/fr-FR"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/e-commerce-one-to-one-monaco-2027/"
 ---
@@ -26,11 +26,11 @@ One to One Retail E-Commerce Monaco 2027 runs March 9 to 11, 2027 in Monaco, Mon
 - **Organizer:** Comexposium
 - **Format:** Invitation-only business meetings and conference
 - **Attendance:** More than 2,000 decision-makers at the March 2026 edition (Source: organizer page)
-- **Ticket price:** Not published (Source: [1to1-retail-ecommerce.com](https://www.1to1-retail-ecommerce.com/fr-FR), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [1to1-retail-ecommerce.com](https://www.1to1-retail-ecommerce.com/fr-FR), checked December 20, 2026)
 - **Market:** [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (French retail and ecommerce, invitation-only meetings)
 - **Official site:** [1to1-retail-ecommerce.com](https://www.1to1-retail-ecommerce.com/fr-FR)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.1to1-retail-ecommerce.com/fr-FR).
+Last checked December 20, 2026. Source: [organizer page](https://www.1to1-retail-ecommerce.com/fr-FR).
 
 ## Who goes
 
@@ -40,7 +40,7 @@ Retail and ecommerce decision-makers with live investment projects, such as ecom
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; some details are still pending.
+The dates are confirmed on the organizer's own page; some details are still pending.
 
 - March 9 to 11, 2027: event dates
 - Invitation requests: open, deadline Not published
@@ -52,7 +52,7 @@ Solution providers can apply to exhibit and get a meeting space with pre-qualifi
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: e-commerce-one-to-one-monaco-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/e-commerce-one-to-one-monaco-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: e-commerce-one-to-one-monaco-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/e-commerce-one-to-one-monaco-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

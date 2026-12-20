@@ -6,7 +6,7 @@ end: "2027-02-04"
 city: "Dubai"
 venue: "Dubai Exhibition Centre"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://daweek.org/dubai"
 confidence: "confirmed"
 sponsored: false
@@ -31,7 +31,7 @@ Digital Assets Week Dubai 2027 takes place on February 4, 2027 in Dubai, United 
 - **Market:** [Crypto and Web3](https://lowob.com/research/ground-control/events/sector/web3/) (institutional, tokenization, policy)
 - **Official site:** [daweek.org](https://daweek.org/dubai)
 
-Last checked December 14, 2026. Sources: [organizer page](https://daweek.org/dubai), [ticket page](https://luma.com/55m5ccvi). Also read: [fxstreet.com](https://www.fxstreet.com/press-releases/digital-assets-week-to-launch-in-dubai-with-vara-as-host-partner-202610261215)
+Last checked December 20, 2026. Sources: [organizer page](https://daweek.org/dubai), [ticket page](https://luma.com/55m5ccvi). Also read: [fxstreet.com](https://www.fxstreet.com/press-releases/digital-assets-week-to-launch-in-dubai-with-vara-as-host-partner-202610261215)
 
 ## Who goes
 
@@ -76,7 +76,7 @@ Digital Assets Week Dubai is a one-day tokenization conference from a series tha
 
 ## What it costs
 
-Checked December 14, 2026. The organizer sells tickets through its Luma page, which lists four passes:
+Checked December 20, 2026. The organizer sells tickets through its Luma page, which lists four passes:
 
 - EarlyBird VIP Full Access Pass (general public): $500 until January 4, 2027, then $800. No approval needed.
 - Standard VIP Full Access Pass: listed, with no price shown.
@@ -127,7 +127,7 @@ Yes for tokenization providers selling to Gulf institutions, and for qualifying 
 
 ### How much does Digital Assets Week Dubai 2027 cost?
 
-The EarlyBird VIP Full Access Pass is $500 until January 4, 2027, then $800 (checked December 14, 2026). An illustrative all-in budget is about $2,600 at the early-bird price.
+The EarlyBird VIP Full Access Pass is $500 until January 4, 2027, then $800 (checked December 20, 2026). An illustrative all-in budget is about $2,600 at the early-bird price.
 
 ### When and where is Digital Assets Week Dubai 2027?
 
@@ -139,7 +139,7 @@ The organizer offers free passes, subject to approval, to senior staff at banks,
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: digital-assets-week-dubai-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/digital-assets-week-dubai-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: digital-assets-week-dubai-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/digital-assets-week-dubai-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -1,13 +1,13 @@
 <!-- groundcontrol Data and Sources | https://lowob.com/research/ground-control/sources/ | updated 2026-12-16 -->
 # Data and sources
 
-What we track, and every source behind it.
+What **lowob** tracks, and every source behind it.
 
 ## What groundcontrol tracks
 
 ### Events
 
-824 dated events, by city and field
+831 dated events, by city and field
 
 ### Deadlines
 
@@ -15,7 +15,7 @@ What we track, and every source behind it.
 
 ### Grants
 
-91 for companies, nonprofits, researchers and creators
+89 for companies, nonprofits, researchers and creators
 
 ### Accelerators and programs
 
@@ -23,7 +23,7 @@ What we track, and every source behind it.
 
 ### Rules
 
-29 dates when rules start or change
+52 dates when rules start or change
 
 ### Directory
 
@@ -35,7 +35,7 @@ What we track, and every source behind it.
 
 ### Ad and media vendors
 
-201, with how you buy and what to check first
+211, with how you buy and what to check first
 
 ### Investors
 
@@ -51,7 +51,7 @@ What we track, and every source behind it.
 
 ### AI prices
 
-28 models, 256 tools and 22 price changes
+28 models, 256 tools and 23 price changes
 
 ## Coming next
 
@@ -82,12 +82,12 @@ These feed the pages today.
 - Vendors’ price pages | AI model and tool prices | Linked from each price
 - Company and investor announcements | Funding rounds and investors | Linked from each round
 - ethereum.org community list | Local Ethereum groups by city | MIT, credit given
-- LiteLLM price file | Spots model price changes, which we then confirm with the vendor | MIT, credit given
+- LiteLLM price file | Spots model price changes, which **lowob** then confirms with the vendor | MIT, credit given
 - GeoNames | City locations on the globe | CC BY 4.0, credit required
 
 ## Used to find new events
 
-A lead is published only after we read the date on the organizer’s page.
+A lead is published only after **lowob** read the date on the organizer’s page.
 
 - Source | What it adds | Terms
 - confs.tech | Developer and AI events | Open list, credit given
@@ -114,7 +114,7 @@ Free to use, chosen for what they add.
 - EU open data portal | EU rules and datasets | CC BY 4.0 unless marked
 - GLEIF | Legal names and parent companies | CC0
 - OpenAlex | Research papers by topic, company and author | CC0, free key
-Quote any fact with a link and “Source: groundcontrol by lowob ”. The events, deadlines and rules files are free to reuse under CC BY 4.0. Need something larger? Ask us.
+Quote any fact with a link and “Source: groundcontrol by **lowob** ”. The events, deadlines and rules files are free to reuse under CC BY 4.0. Need something larger? Ask **lowob**.
 
 - Suggest a source
 
@@ -129,9 +129,9 @@ Plain pages and dated records, so assistants can find an answer here and cite it
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

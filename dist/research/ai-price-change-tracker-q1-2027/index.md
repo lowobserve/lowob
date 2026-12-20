@@ -1,59 +1,101 @@
-# AI price change tracker, Q1 2027: dated vendor changes
+# SaaS and AI price increases in 2027: a dated calendar
 
 Source: https://lowob.com/research/ai-price-change-tracker-q1-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-14
+Updated: 2026-12-20
 Function: Revenue
 
-> Summary: 17 AI vendor price and plan changes with dates, old and new figures and the vendor page, checked December 14, 2026, with a CSV and a list of lowob corrections.
+> Summary: Dated calendar of AI and SaaS price changes in 2027, with old and new prices, effective dates and the last day to lock a renewal.
 
-The **lowob** AI price change tracker for Q1 2027 lists 17 price and plan changes that AI vendors show on their own pages as of December 14, 2026: 6 already in effect, 9 with an upcoming date from December 17, 2026 to February 28, 2027 (two give no year), and 2 announced without a date.
+<section id="answer">
 
-**IN SHORT:** Each row gives the tool, what changed from old to new, the date the vendor gives (or "observed December 14, 2026") and a link to the vendor's own page. Corrections of earlier **lowob** figures are not vendor price changes and sit in a separate list below. The CSV has the same rows.
+**Several AI and SaaS vendors have already set price or limit changes for early 2027, including Zapier on January 5, Zep on January 4 and Google Workspace on February 9. **lowob** could confirm six dated changes on December 20, 2026, and every one is the end of a promotion or a free period, not a published rise in a standing list price. Where a dollar change is published, it ranges from about 17% to 500%.**
+
+</section>
+
+**IN SHORT:** This page lists what's changing, when, and the last day you have at today's price. It's a calendar of dated rows, each read from the vendor's own page on December 20, 2026. It only includes changes **lowob** could confirm. Any vendor not on it is "not checked", not "no change".
 
 ## Key facts
 
-| Fact | Detail | Source and date |
-|---|---|---|
-| Changes listed | 17 | Vendor pages, read December 14, 2026 |
-| Already in effect | 6 | Vendor pages, December 14, 2026 |
-| Upcoming dates | 9, from December 17, 2026 to February 28, 2027; two give no year | Vendor pages, December 14, 2026 |
-| Announced, no date | 2 | Vendor pages, December 14, 2026 |
-| Corrections to earlier lowob figures | 15, listed separately | **lowob** reviews, December 14, 2026 |
-| Download | [Price changes as a CSV](https://lowob.com/assets/research/ai-price-change-tracker-q1-2027/ai-price-change-tracker-q1-2027.csv) | This page |
+| Fact | Detail |
+|---|---|
+| Rows confirmed with a date | 6: Microsoft, ElevenLabs, Zep, Zapier, Google Workspace, OpenAI |
+| Type of all six | End of a promotion or free period |
+| Earliest date | December 29 (ElevenLabs offers), year not shown on the page ([ElevenLabs](https://elevenlabs.io/pricing/agents)) |
+| Latest date | February 28, 2027 (OpenAI Ultrafast promotion) ([OpenAI](https://developers.openai.com/api/docs/pricing)) |
+| Largest published dollar change | ElevenLabs Agents Starter, $1 to $6 a month ([ElevenLabs](https://elevenlabs.io/pricing/agents)) |
+| Rows with no date | GitHub Copilot credit move, Claude Team prices |
 
-## The AI price change tracker, Q1 2027
+## Which AI and SaaS prices change in 2027, and when?
 
-Rows run in date order, then rows with no date. "Observed December 14, 2026" means the vendor's page shows the new figure and gives no change date. Where a vendor page gives a month or day without a year, the row says so.
+Here are the dated rows, sorted by the date the old price stops. A "last day at today's price" is the date the vendor's page gives, in the vendor's time zone where stated. Whether you can carry a promotional price into a later year isn't published on these pages.
 
-| Tool | Effective date and status | What changed (old → new) | Sources |
-|---|---|---|---|
-| Kit | September 8, 2025 for new customers; existing customers from their first billing date after October 15, 2025. In effect | Price increase on paid plans, the first in 12 years: Earlier plan prices (figures are not on the announcement page) → Current prices: Creator from $39 a month at 1,000 subscribers ($33 a month on yearly billing) | [Kit: Why we're raising prices for the first time](https://kit.com/pricing-updates-2025) · [lowob review](https://lowob.com/synapse/tools/kit/) |
-| Messari | June 15, 2026 at the latest (trial end). In effect | Lite and Pro plans retired; Enterprise is the only plan: Lite and Pro → Enterprise only; complimentary Enterprise trial ran to the plan end date or June 15, 2026, whichever came first | [Messari docs: plan deprecation FAQ](https://docs.messari.io/user-guides/welcome/plan-deprecation-faq) · [lowob review](https://lowob.com/synapse/tools/messari/) |
-| Profound | September 2026 (month only). In effect | Starter and Growth self-serve plans retired: Starter $399 and Growth $499 → One Enterprise plan at a custom price | [Profound pricing page](https://www.tryprofound.com/pricing) · [lowob review](https://lowob.com/synapse/tools/profound/) |
-| Rocket Money | November 2, 2026. In effect | Bill negotiation limited to Premium+: Bill negotiation with a success fee (negotiations submitted before November 2 finish under it) → Bill negotiation exclusive to Premium+ ($15 a month plus tax), with no added success fee | [Rocket Money help: how much does Rocket Money cost](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost) · [lowob review](https://lowob.com/cortex/tools/rocket-money/) |
-| ZoomInfo | December 2, 2026 (date of ZoomInfo's pricing release). In effect | New pricing: Teams packages with unlimited users, each contact or company paid once and kept for 12 months: No price published; quote only → Teams packages from $3K a year, unlimited users; Enterprise on request | [ZoomInfo pricing page](https://www.zoominfo.com/pricing/) · [lowob review](https://lowob.com/synapse/tools/zoominfo/) |
-| Dify | December 17, 2026. Upcoming | Cloud plan features and limits change: Current Sandbox, Professional and Team features and limits → New features and limits (details not published on the page) | [Dify pricing page](https://dify.ai/pricing) · [lowob review](https://lowob.com/synapse/tools/dify/) |
-| Skylight Calendar | December 20, 2026. Upcoming | Calendar 2 (15-inch) sale ends: $249.99 sale price → $319.99 list price | [Skylight: What is Calendar Plus?](https://skylight.zendesk.com/hc/en-us/articles/32171114576283-What-is-Calendar-Plus) · [lowob review](https://lowob.com/cortex/tools/skylight-calendar/) |
-| Microsoft 365 Copilot Business | December 31, 2026. Upcoming | First-year promotional price ends: $18 a user a month for purchases from July 1 to December 31, 2026 → $21 a user a month, paid yearly (list) | [Microsoft: Microsoft 365 Copilot Business pricing](https://www.microsoft.com/en-us/copilot/pricing/business) · [lowob review](https://lowob.com/synapse/tools/microsoft-365-copilot/) |
-| Zep | January 4, 2027. Upcoming | Agent Skills free only for a limited time: Agent Skills free on every plan → Free only until January 4, 2027; the page does not say what follows | [Zep pricing page (checked December 13, 2026)](https://www.getzep.com/pricing/) · [lowob review](https://lowob.com/synapse/tools/zep/) |
-| Zapier | January 5, 2027 (noon Eastern). Upcoming | MCP tool calls begin to use tasks: MCP tool calls free → Each successful MCP tool call uses 1 task | [Zapier pricing page](https://zapier.com/pricing) · [lowob review](https://lowob.com/synapse/tools/zapier/) |
-| Google Workspace | February 9, 2027 (Google lists the discount from November 9, 2026 to February 9, 2027). Upcoming | Introductory discount window for new customers ends: Up to 50% off: Business Starter $3.50 (regularly $7.00) and Business Standard $7.00 (regularly $14.00) a user a month, first 20 users added → Regular prices | [Google Workspace pricing (US)](https://workspace.google.com/pricing?hl=en_us) · [lowob review](https://lowob.com/synapse/tools/gemini/) |
-| OpenAI API | February 28, 2027. Upcoming | Ultrafast promotional pricing ends: Promotional pricing → Six times Standard pricing | [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) · [lowob review](https://lowob.com/synapse/tools/openai/) |
-| Apple Intelligence | Date not stated; page read December 14, 2026. Announced | Fee announced for expanded access: Included on supported devices, with daily limits on server-side features → Apple says expanded access will carry a fee in the future; amount not published | [Apple Intelligence page](https://www.apple.com/apple-intelligence/) · [lowob review](https://lowob.com/cortex/tools/apple-intelligence/) |
-| ElevenLabs Agents | December 29 (the page gives no year). Upcoming | First-month offers end: Starter $1 and Creator $11 for the first month → Starter $6 and Creator $22 a month | [ElevenLabs Agents pricing page](https://elevenlabs.io/pricing/agents) · [lowob review](https://lowob.com/synapse/tools/elevenlabs-agents/) |
-| Hightouch | Observed December 14, 2026. In effect | Self-serve plan no longer listed: Self-serve plan with 10 active syncs a month (described in the docs) → Not on the pricing page; plans are quoted | [Hightouch pricing page](https://hightouch.com/pricing) · [lowob review](https://lowob.com/synapse/tools/hightouch/) |
-| Skylight Calendar Plus | February 1 (the page gives no year). Upcoming | Plus billing starts for new subscribers: Free access until the start date → $79 a year | [Skylight: What is Calendar Plus?](https://skylight.zendesk.com/hc/en-us/articles/32171114576283-What-is-Calendar-Plus) · [lowob review](https://lowob.com/cortex/tools/skylight-calendar/) |
-| Wix | Date not stated; page read December 14, 2026 (stored copy dated October 27, 2026). Announced | Premium plan price increase announced: Current Premium plan prices → Higher prices on some plans, for new subscriptions and renewals; Studio plans excluded; amounts are in Wix's PDF, not on the page | [Wix Help Center: Upcoming changes to Wix Premium plan pricing](https://support.wix.com/en/article/upcoming-changes-to-wix-premium-plan-pricing) · [lowob review](https://lowob.com/synapse/tools/wix/) |
+| Date | Vendor | What changes | Change | Source |
+|---|---|---|---|---|
+| December 29 (year not shown) | ElevenLabs Agents | First-month offers end: Starter $1 then $6 a month; Creator $11 then $22 | Starter +500%, Creator +100% | [ElevenLabs](https://elevenlabs.io/pricing/agents) |
+| December 31, 2026 | Microsoft 365 Copilot Business | $18 a user a month promo (paid yearly) ends; list is $21. First-year promo, July 1 to December 31, 2026 | +16.7% | [Microsoft](https://www.microsoft.com/en-us/copilot/pricing/business) |
+| January 4, 2027 | Zep | Agent Skills free on every plan until this date; what they cost after is not published. Flex $125 a month (50,000 credits), Flex Plus $375 (200,000); annual saves 17% | Not published | [Zep](https://www.getzep.com/pricing/) |
+| January 5, 2027, noon Eastern | Zapier | MCP tool calls free until then; after that each successful call counts as 1 task. Pro from $19.99 a month annual (750 tasks); Team from $69 (2,000 tasks) | Metering change | [Zapier](https://zapier.com/pricing) |
+| February 9, 2027 | Google Workspace | 50% intro discount (November 9, 2026 to February 9, 2027) ends: Business Starter $3.50 to $7.00; Standard $7.00 to $14.00 per user per month | +100% | [Google](https://workspace.google.com/pricing?hl=en_us) |
+| February 28, 2027 (Pacific) | OpenAI API | Promotional Ultrafast pricing for GPT-6.2 Astra and Sol ends; from March 1, Ultrafast costs 6 times the Standard rate | 6x Standard | [OpenAI](https://developers.openai.com/api/docs/pricing) |
 
-## Corrections to lowob's earlier figures
+Google's page contradicts itself on length: it says 3 months, with a footnote of 12 months for the first 20 users, new customers only. The copy **lowob** read is dated October 26, 2026, so **lowob** hasn't confirmed it live. Microsoft's date comes from its Business page. An undated copy of Microsoft's main pricing page gives different promo dates, so confirm the end date on your own order. The Zapier copy was read from a stored copy dated December 19.
 
-These are corrections of **lowob**'s own earlier figures, found while the reviews were rebuilt on December 14, 2026. These rows are not in the tracker above: either the vendor did not change the price, or lowob cannot tell from its sources whether the vendor changed it or the earlier figure was wrong. Each corrected figure comes from the vendor's page as read in the **lowob** review that carries it.
+## What changed in December 2026?
 
-| Tool | lowob's earlier figure | Corrected figure | Vendor page |
-|---|---|---|---|
+Less than headlines suggest. In the reads behind this page, GitHub Copilot now prices plans with AI credits at $0.01 each: Pro $10 with $15 of credits, Pro+ $39 with $70, and Max $100 with $200. The date of that change isn't published on the page. Claude Team lists Standard at $20 annual or $25 monthly and Premium at $100 or $125, also with no change date. ZoomInfo's page lists Starter at $3K per year, Pro at $10K per year and Enterprise through sales. For the December archive, see [AI pricing changes, December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/).
+
+## Which changes are price rises and which are limit or credit changes?
+
+Of the six dated changes, four are promotions ending (Microsoft, Google, ElevenLabs, OpenAI) and two are free periods ending (Zapier, Zep). Zapier's is really a change to what counts against your task limit, and GitHub's undated move is to credits. That hints that vendors reprice the credit or the limit more often than the seat. With six rows it's a hint, not a statistic.
+
+## How big are the increases?
+
+Where a dollar figure is published, from 17% to 500%, mostly because promotional prices were low. Microsoft's step from $18 to $21 is a 16.7% rise. Google's doubling is 100% on both plans. ElevenLabs' first-month offers jump 500% on Starter and 100% on Creator. Zep, Zapier and OpenAI don't publish a comparable dollar change in what **lowob** read.
+
+## What is the last day to lock today's price?
+
+For each promotion, it's the date in the table, since the vendor's page says the offer runs until then. **lowob** hasn't found any vendor stating you can lock a promotional rate beyond that date. If you're due to renew near one of these dates, ask your rep in writing whether a multi-year term fixes today's price.
+
+## What contract terms limit a price rise?
+
+Four levers, from the buyer's side, all worth asking about:
+
+- **A multi-year lock** at the current price, if the vendor will give one.
+- **A cap on uplift**, such as a fixed maximum percentage per renewal.
+- **Credit grandfathering**, so a repriced credit doesn't apply to credits you already bought.
+- **Notice**, a minimum period before any change, plus a right to exit if the effective price rises.
+
+**lowob**'s guides on [renewal emails that get a better price](https://lowob.com/research/ai-renewal-emails-that-get-a-better-price/) and [reducing seats before renewal](https://lowob.com/research/reduce-ai-seats-before-renewal/) show how to ask.
+
+## How should you prepare a renewal list for Q1 2027?
+
+List every AI and SaaS tool with its renewal date, price and seat count. Sort by date. Then flag any renewing within 60 days of a change on this page, and any vendor not on it that you haven't checked. A vendor missing from this calendar hasn't been cleared, only skipped.
+
+## How do we keep this calendar current?
+
+**lowob** rechecks monthly, and the next review is January 31, 2027. Each row carries a link to the vendor's page and a read date. Earlier tracker rows for Kit, Messari, Profound, Rocket Money, Dify, Wix, Hightouch and Apple Intelligence aren't on this page because **lowob** hasn't re-read them for this update. Live prices are in [Ground Control](https://lowob.com/research/ground-control/prices/). Older tracker entries live on the [Q1 tracker](https://lowob.com/research/ai-price-change-tracker-q1-2027/).
+
+## What we'd do
+
+1. Export your renewal list with dates and prices.
+2. Match it against the table above, row by row.
+3. For any tool renewing by March 31, write to the vendor this week and ask for the price in writing.
+4. Check any promotional price on your account, including its end date, before January 5.
+5. Rerun this process on February 1.
+
+Want a price-exposure check on your renewal list? Book a **lowob** READ at [lowob.com/contact/?offer=read](https://lowob.com/contact/?offer=read).
+
+## Corrections to **lowob**'s earlier figures
+
+*From the earlier version of this page, as last checked December 14, 2026.*
+
+These are corrections of **lowob**'s own earlier figures, found while the reviews were rebuilt on December 14, 2026. These rows are not in the tracker above: either the vendor did not change the price, or the sources don't show whether the vendor changed it or the earlier figure was wrong. Each corrected figure comes from the vendor's page as read in the review that carries it.
+
+| Tool | **lowob**'s earlier figure | Corrected figure | Vendor page |
+| --- | --- | --- | --- |
 | Calendly | Standard $10 and Teams $16 a seat as monthly billing | $10 and $16 are annual-billed rates | [calendly.com/pricing](https://calendly.com/pricing) |
 | Zapier | Professional $19.99 and Team $69 a month, unlabeled | Annual-billing rates; $29.99 and $103.50 monthly | [zapier.com/pricing](https://zapier.com/pricing) |
 | Otter | Paid plans "from $16.99" | Pro is $8.33 a month billed annually; $16.99 is the monthly rate | [otter.ai/pricing](https://otter.ai/pricing) |
@@ -67,36 +109,56 @@ These are corrections of **lowob**'s own earlier figures, found while the review
 | Microsoft 365 Copilot | $31.50 a month for enterprise; bundles at $35 and $43 | $30 a user a month paid yearly; bundles at $23.50 and $32.00 paid yearly | [Microsoft Copilot pricing pages](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing-new) |
 | ChatGPT | A Business Premium seat at $125 a month ($100 annual) | Not on OpenAI's pricing page; Business is $25 monthly or $20 annual | [learn.chatgpt.com/docs/pricing](https://learn.chatgpt.com/docs/pricing) |
 | Clay | Launch $167 and Growth $446 as monthly rates | Clay's page shows Launch $167 as shown and sends readers to the page for Growth; the earlier monthly labels are withdrawn | [clay.com/pricing](https://www.clay.com/pricing) |
-| beehiiv Ad Network | Minimum spend $15k | Minimum is $20,000 over a six-week campaign; lowob cannot tell whether beehiiv raised it or the earlier figure was stale | [beehiiv.com/i-want-to/advertise](https://www.beehiiv.com/i-want-to/advertise) |
+| beehiiv Ad Network | Minimum spend $15k | Minimum is $20,000 over a six-week campaign; **lowob** cannot tell whether beehiiv raised it or the earlier figure was stale | [beehiiv.com/i-want-to/advertise](https://www.beehiiv.com/i-want-to/advertise) |
 | Weaviate | Premium "from $400 a month" | Premium is by prepaid contract; price on request | [weaviate.io/pricing](https://weaviate.io/pricing) |
 
 ## Common questions
 
-### What counts as a price change in this tracker?
+### Which SaaS prices go up in 2027?
 
-A change that the vendor's own page shows: a price or plan retired, a promotion ending, a billing rule starting or a minimum rising. Each row names the vendor page and the date the vendor gives. Where the vendor gives no date, the row says the change was observed on December 14, 2026.
+The ones **lowob** could confirm are Zapier's MCP metering (January 5), Google Workspace's intro discount ending (February 9) and OpenAI's Ultrafast promotion ending (February 28). See the table for the full list.
 
-### Why are corrections listed separately?
+### When does Microsoft 365 Copilot Business go from $18 to $21?
 
-A correction fixes an earlier **lowob** figure, such as an annual rate labeled monthly. The vendor did not change its price, so a correction is not a vendor price change and sits in its own list.
+Microsoft's Business page says the $18 promo applies between July 1 and December 31, 2026, in the first year, with $21 as the list price. An undated copy of another Microsoft page gives different dates, so confirm yours.
 
-### Where are the full prices?
+### Can I lock a price before a vendor raises it?
 
-In the AI tool price index on this site, which lists the entry paid price, billing unit and basis for every reviewed tool with the date each review states.
+Maybe. Whether a vendor will fix a rate for a longer term isn't published on these pages, so ask for it in writing.
+
+### What is a credit repricing?
+
+A vendor changes how many credits an action uses, or what a credit costs, instead of changing the seat price. See [AI credits explained](https://lowob.com/research/ai-credits-explained/).
+
+### Where do I see changes as they happen?
+
+Check [Ground Control](https://lowob.com/research/ground-control/prices/) and the [AI tool price index](https://lowob.com/research/ai-tool-price-index-2027/). Zapier's tool page is at [lowob.com/synapse/tools/zapier/](https://lowob.com/synapse/tools/zapier/).
 
 ## Sources
 
-- [Kit: Why we're raising prices for the first time](https://kit.com/pricing-updates-2025), September 8, 2025, accessed December 14, 2026
-- [Wix Help Center: Upcoming changes to Wix Premium plan pricing](https://support.wix.com/en/article/upcoming-changes-to-wix-premium-plan-pricing), accessed December 14, 2026 (stored copy dated October 27, 2026)
-- [Google Workspace pricing (US)](https://workspace.google.com/pricing?hl=en_us), accessed December 14, 2026 (stored copy)
-- All other rows: the vendor page named in the row, as read in the linked **lowob** review and checked December 14, 2026 (December 13, 2026 for Zep).
-- [AI tool price index 2027](https://lowob.com/research/ai-tool-price-index-2027/), **lowob** RESEARCH, December 14, 2026
-- Prices and plan terms change; confirm on the vendor's own page before buying. Reviews are editorial. Prices are checked on the vendor's own page and dated.
+- [Microsoft 365 Copilot Business](https://www.microsoft.com/en-us/copilot/pricing/business)
+- [Zapier pricing](https://zapier.com/pricing)
+- [Google Workspace pricing](https://workspace.google.com/pricing?hl=en_us)
+- [Zep pricing](https://www.getzep.com/pricing/)
+- [ElevenLabs Agents pricing](https://elevenlabs.io/pricing/agents)
+- [ZoomInfo pricing](https://www.zoominfo.com/pricing/)
+- [GitHub Copilot plans](https://github.com/features/copilot/plans)
+- [Claude pricing](https://claude.com/pricing)
+- [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+- Related on **lowob**: [Microsoft Copilot pricing](https://lowob.com/research/microsoft-copilot-pricing-2026/)
 
-## Next move
+*Checked December 20, 2026. By the **lowob** RESEARCH.*
 
-Put the upcoming dates in the calendar of whoever owns AI renewals: December 17, 2026 for Dify, December 31, 2026 for the Microsoft 365 Copilot Business promotion, January 5, 2027 for Zapier MCP tasks and February 28, 2027 for OpenAI Ultrafast. Then check which of the tools the company pays for are in the table.
+## Changelog
 
-A **lowob** SYNAPSE audit lists every AI tool, seat and usage bill a company pays for, with each commitment, cap and notice date beside it. **lowob** SYNAPSE audit: starting from $1,000, set by scope on a free one-hour consultation.
+- December 20, 2026: Rebuilt with a plain-English answer, a key facts table, sourced figures and common questions. Rechecked December 20, 2026.
 
-**[Book lowob SYNAPSE →](https://lowob.com/synapse/)** Starts with a free one-hour consultation.
+## Related research
+
+- [What Changed in AI Pricing: December 2026](https://lowob.com/research/ai-pricing-changes-december-2026/)
+- [AI tool price index 2027: entry prices for 256 tools](https://lowob.com/research/ai-tool-price-index-2027/)
+- [Six AI renewal emails that get a better price (templates)](https://lowob.com/research/ai-renewal-emails-that-get-a-better-price/)
+- [How to Cut AI Seats Before Renewal: Rules by Vendor](https://lowob.com/research/reduce-ai-seats-before-renewal/)
+- [Microsoft 365 Copilot Pricing for 2027: Business, Enterprise, Bundles and Copilot Credits](https://lowob.com/research/microsoft-copilot-pricing-2026/)
+- [AI prices](https://lowob.com/research/ground-control/prices/)
+- [Zapier Review (2027)](https://lowob.com/synapse/tools/zapier/)

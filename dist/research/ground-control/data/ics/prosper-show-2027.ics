@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Prosper Show 2027
 BEGIN:VEVENT
 UID:prosper-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prosper Show 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- prospershow.com/\nDetails: https://lowob.com/research/ground-control/event
- s/prosper-show-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .prospershow.com/\nDetails: https://lowob.com/research/ground-control/even
+ ts/prosper-show-2027/
 URL:https://lowob.com/research/ground-control/events/prosper-show-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

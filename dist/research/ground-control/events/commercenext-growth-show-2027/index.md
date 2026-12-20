@@ -6,7 +6,7 @@ end: "2027-06-09"
 city: "New York, NY"
 venue: "Javits Center (North Javits)"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://growthshow.commercenext.com/"
 confidence: "confirmed"
 sponsored: false
@@ -26,11 +26,11 @@ CommerceNext Growth Show 2027 runs June 8 to 9, 2027 in New York, NY, United Sta
 - **Organizer:** CommerceNext
 - **Format:** Conference
 - **Attendance:** 2,500+ attendees, 150+ speakers (organizer home page, year not stated)
-- **Ticket price:** Retailers and brands: USD 150 and USD 750 are both listed, without labels; vendor ticket USD 3,995. Press tickets are free on approval, and scaled retailers and brands can apply to the free 1:1 Meetings Program (checked December 14, 2026)
+- **Ticket price:** Retailers and brands: USD 150 and USD 750 are both listed, without labels; vendor ticket USD 3,995. Press tickets are free on approval, and scaled retailers and brands can apply to the free 1:1 Meetings Program (checked December 20, 2026)
 - **Market:** [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (ecommerce, retail marketing, DTC)
 - **Official site:** [growthshow.commercenext.com](https://growthshow.commercenext.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://growthshow.commercenext.com/)
+Last checked December 20, 2026. Source: [organizer page](https://growthshow.commercenext.com/)
 
 ## Who goes
 
@@ -53,7 +53,7 @@ Sponsorship or exhibiting is open. [Details at growthshow.commercenext.com](http
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: commercenext-growth-show-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/commercenext-growth-show-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: commercenext-growth-show-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/commercenext-growth-show-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

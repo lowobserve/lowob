@@ -6,7 +6,7 @@ end: "2027-04-08"
 city: "London"
 venue: "Hilton London Metropole"
 status: "scheduled"
-checked: "2026-12-13"
+checked: "2026-12-20"
 source_url: "https://iapp.org/conference/iapp-uk-intensive"
 confidence: "confirmed"
 sponsored: false
@@ -29,7 +29,7 @@ IAPP UK Intensive + AI Governance Global 2027 runs April 5 to 8, 2027 in London,
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (AI governance, privacy, data protection)
 - **Official site:** [iapp.org](https://iapp.org/conference/iapp-uk-intensive)
 
-Last checked December 13, 2026. Source: [organizer page](https://iapp.org/conference/iapp-uk-intensive)
+Last checked December 20, 2026. Source: [organizer page](https://iapp.org/conference/iapp-uk-intensive)
 
 ## Who goes
 
@@ -54,7 +54,7 @@ Sponsorship or exhibiting is open.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: iapp-uk-intensive-ai-governance-global-2027. Last checked December 13, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-13" with the link https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: iapp-uk-intensive-ai-governance-global-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-governance-global-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

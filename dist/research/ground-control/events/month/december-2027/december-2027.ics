@@ -5,6 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events\, December 2027
 BEGIN:VEVENT
+UID:aws-reinvent-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271204
+SUMMARY:AWS re:Invent 2027
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://aws
+ .amazon.com/events/reinvent/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/aws-reinvent-2027/
+URL:https://lowob.com/research/ground-control/events/aws-reinvent-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:code-blue-2027@lowob.com
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20271130
@@ -58,6 +71,21 @@ LOCATION:Tokyo International Forum\, Tokyo\, Japan
 DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://asia
  .siggraph.org/2026/about-the-event/siggraph-asia-2027/
 URL:https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superreturn-africa-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271203
+SUMMARY:SuperReturn Africa 2027
+LOCATION:The Westin Cape Town\, Cape Town\, South Africa
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/superreturn-africa/\nDetails: https://lowob.com/research/g
+ round-control/events/superreturn-africa-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-africa-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

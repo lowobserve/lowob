@@ -19,14 +19,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:open-banking-expo-canada-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Open Banking Expo Canada 2027
 LOCATION:Toronto\, ON\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- openbankingexpo.com/
-URL:https://www.openbankingexpo.com/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/
+ events/open-banking-expo-canada-2027/
+URL:https://lowob.com/research/ground-control/events/open-banking-expo-can
+ ada-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -71,14 +73,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:payments-canada-summit-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:The Payments Canada SUMMIT 2027
 LOCATION:Toronto\, ON\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- payments.ca/summit
-URL:https://www.payments.ca/summit
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .payments.ca/summit\nDetails: https://lowob.com/research/ground-control/ev
+ ents/payments-canada-summit-2027/
+URL:https://lowob.com/research/ground-control/events/payments-canada-summi
+ t-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

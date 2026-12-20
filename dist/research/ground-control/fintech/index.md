@@ -17,7 +17,7 @@ Who runs payments, banking and lending software going into 2027.
 
 ## Coming up
 
-- [All 118 events](https://lowob.com/research/ground-control/calendar/)
+- [All 120 events](https://lowob.com/research/ground-control/calendar/)
 - [Jan 25 ITC London 2027 London](https://lowob.com/research/ground-control/events/itc-london-2027/)
 - [Jan 27 FinTech Islands FiX27 2027 St. Philip](https://fintechislands.com)
 - [Feb 2 Marketplace Risk Austin Conference 2027 Austin, TX](https://www.marketplacerisk.com/austin-conference)
@@ -81,7 +81,7 @@ Who runs payments, banking and lending software going into 2027.
 
 ## Tools
 
-- [All 978](https://lowob.com/research/ground-control/tools/)
+- [All 1,031](https://lowob.com/research/ground-control/tools/)
 - [Chargebee Billing, pricing and payments](https://chargebee.com)
 - [Maxio Billing, pricing and payments](https://maxio.com)
 - [Paddle Billing, pricing and payments](https://paddle.com)
@@ -91,7 +91,7 @@ Who runs payments, banking and lending software going into 2027.
 
 ## Which tool fits the job?
 
-lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
+**lowob** MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
 - [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
 - [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
@@ -123,9 +123,9 @@ lowob MATCH compares reviewed tools on price, limits and fit for your team, and 
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

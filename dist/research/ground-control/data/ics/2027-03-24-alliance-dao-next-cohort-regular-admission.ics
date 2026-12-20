@@ -4,11 +4,16 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-03-24-alliance-dao-next-cohort-regular-admission@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:Alliance DAO next cohort\, regular admission
-URL:https://lowob.com/research/ground-control/deadlines/#2027-03-24-alliance-dao-next-cohort-regular-admission
-DESCRIPTION:Regular admission deadline on the Alliance apply page. Early admission closes Jan 27 and the program starts May 10 in New York. The page names no cohort and no year.
+SUMMARY:Alliance ALL20\, regular admission
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-24-allianc
+ e-dao-next-cohort-regular-admission
+DESCRIPTION:Regular admission for ALL20 closes Mar 24. Early admission clos
+ es Jan 27 and the program starts May 10\, 2027 in New York. Alliance inves
+ ts $150\,000 per startup through a SAFE at a $2.5M post-money valuation\, 
+ with a 1:1 token side letter (alliance.xyz). The apply page shows no year\
+ ; the home page names ALL20 and the 2027 start.
 END:VEVENT
 END:VCALENDAR

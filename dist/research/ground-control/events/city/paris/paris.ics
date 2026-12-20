@@ -48,17 +48,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-meetup-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270708
 SUMMARY:Fintech Meetup Europe 2027
 LOCATION:Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
- echmeetup.com/overview\nDetails: https://lowob.com/research/ground-control
- /events/fintech-meetup-europe-2027/
-URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe-
- 2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
+ techmeetup.com/overview\nDetails: https://lowob.com/research/ground-contro
+ l/events/fintech-meetup-europe-2027/
+URL:https://lowob.com/research/ground-control/events/fintech-meetup-europe
+ -2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -77,14 +77,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:signal-week-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270708
 SUMMARY:Signal Week 2027 (formerly Paris Blockchain Week)
 LOCATION:Palais des Congrès de Paris\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sign
- alweek.com\nDetails: https://lowob.com/research/ground-control/events/sign
- al-week-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sig
+ nalweek.com\nDetails: https://lowob.com/research/ground-control/events/sig
+ nal-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

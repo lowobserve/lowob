@@ -6,7 +6,7 @@ end: "2027-04-15"
 city: "Cannes"
 venue: "Palais des Festivals et des Congrès"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://ethcc.io/"
 confidence: "confirmed"
 sponsored: false
@@ -32,7 +32,7 @@ EthCC[10] (Ethereum Community Conference 2027) runs April 12 to 15, 2027 in Cann
 - **Free passes:** Volunteer Pass (100 seats) and Student Pass (400 seats); applications open early 2027 (Source: organizer tickets page)
 - **Official site:** [ethcc.io](https://ethcc.io/)
 
-Last checked December 14, 2026. Source: [organizer page](https://ethcc.io/). Also checked December 14, 2026: [tickets page](https://ethcc.io/tickets)
+Last checked December 20, 2026. Source: [organizer page](https://ethcc.io/). Also checked December 20, 2026: [tickets page](https://ethcc.io/tickets)
 
 ## Who goes
 
@@ -74,7 +74,7 @@ EthCC is Europe's main Ethereum gathering, and the organizer calls it the longes
 
 ## What it costs
 
-Prices from the organizer's tickets page, in euros, VAT included. Checked December 14, 2026.
+Prices from the organizer's tickets page, in euros, VAT included. Checked December 20, 2026.
 
 | Pass | Price | Price holds until | Includes |
 | --- | --- | --- | --- |
@@ -147,7 +147,7 @@ The organizer offers a free Volunteer Pass (100 seats) and a free Student Pass (
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ethcc-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/ethcc-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ethcc-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/ethcc-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

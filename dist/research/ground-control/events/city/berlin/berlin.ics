@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Berlin\, 2027
 BEGIN:VEVENT
 UID:european-film-market-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270217
 SUMMARY:European Film Market (EFM) 2027
 LOCATION:Gropius Bau and Marriott Hotel\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- efm-berlinale.de/en/home/homepage.html\nDetails: https://lowob.com/researc
- h/ground-control/events/european-film-market-2027/
-URL:https://lowob.com/research/ground-control/events/european-film-market-2
- 027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .efm-berlinale.de/en/home/homepage.html\nDetails: https://lowob.com/resear
+ ch/ground-control/events/european-film-market-2027/
+URL:https://lowob.com/research/ground-control/events/european-film-market-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -36,16 +36,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merchant-payments-ecosystem-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270312
 SUMMARY:Merchant Payments Ecosystem (MPE) 2027
 LOCATION:InterContinental Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- merchantpaymentsecosystem.com/\nDetails: https://lowob.com/research/ground
- -control/events/merchant-payments-ecosystem-2027/
-URL:https://lowob.com/research/ground-control/events/merchant-payments-ecos
- ystem-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .merchantpaymentsecosystem.com/\nDetails: https://lowob.com/research/groun
+ d-control/events/merchant-payments-ecosystem-2027/
+URL:https://lowob.com/research/ground-control/events/merchant-payments-eco
+ system-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -191,16 +191,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:future-product-days-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270925
 SUMMARY:Future Product Days 2027
 LOCATION:CityCube Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- futureproductdays.com/\nDetails: https://lowob.com/research/ground-control
- /events/future-product-days-2027/
-URL:https://lowob.com/research/ground-control/events/future-product-days-20
- 27/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .futureproductdays.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/future-product-days-2027/
+URL:https://lowob.com/research/ground-control/events/future-product-days-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

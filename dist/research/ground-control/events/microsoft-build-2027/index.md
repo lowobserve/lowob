@@ -6,9 +6,9 @@ end: "2027-06-10"
 city: "San Francisco, CA"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://build.microsoft.com/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/microsoft-build-2027/"
 ---
@@ -30,7 +30,7 @@ Microsoft Build 2027 runs June 9 to 10, 2027 in San Francisco, CA, United States
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (developers, AI tooling, cloud)
 - **Official site:** [build.microsoft.com](https://build.microsoft.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://build.microsoft.com/)
+Last checked December 20, 2026. Source: [organizer page](https://build.microsoft.com/)
 
 ## Who goes
 
@@ -66,7 +66,7 @@ Build is Microsoft's developer conference, where the year's changes to Azure, Gi
 
 Microsoft had not published a price for Build 2027 on December 14, 2026. The site gives the dates and city and a single "Request to attend" button, with no detail on eligibility, fees or deadlines. Treat any third-party price as unconfirmed until Microsoft publishes it.
 
-Checked December 14, 2026. Source: [build.microsoft.com](https://build.microsoft.com/)
+Checked December 20, 2026. Source: [build.microsoft.com](https://build.microsoft.com/)
 
 ### All-in budget for one person (estimate)
 
@@ -79,7 +79,7 @@ Checked December 14, 2026. Source: [build.microsoft.com](https://build.microsoft
 
 Microsoft does not publish a Build 2027 sponsorship program or prices on the event site. Partners should go through their Microsoft partner contacts. Companies without that route usually get visibility by hosting their own developer events nearby in the same week.
 
-Checked December 14, 2026. Source: [build.microsoft.com](https://build.microsoft.com/)
+Checked December 20, 2026. Source: [build.microsoft.com](https://build.microsoft.com/)
 
 ### What a sponsor or partner should ask for
 
@@ -139,7 +139,7 @@ Use the "Request to attend" form on build.microsoft.com. Microsoft does not say 
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: microsoft-build-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/microsoft-build-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: microsoft-build-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/microsoft-build-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

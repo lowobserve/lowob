@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="b8moqNiPCsqIR6K2kQkzT6rwR_HK4ENDAaPeyEQIi08" name="google-site-verification"/><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/assets/site.css?v=18" rel="stylesheet"/><link href="/assets/refined.css?v=20261220p" rel="stylesheet"/><link href="/assets/research-release.css?v=1" rel="stylesheet"/><link href="/assets/scroll-reveal.css?v=6" rel="stylesheet"/>
+
+<link href="/assets/research-design.css?v=20261220p" rel="stylesheet"/><link href="/assets/build-order.css?v=20261220p" rel="stylesheet"/><link href="/assets/handoff-review.css?v=20261220p" rel="stylesheet"/><meta name="citation_title" content="What Is an Agent Card?"/><meta name="citation_author" content="lowob RESEARCH"/><meta name="citation_publication_date" content="2026/12/20"/><meta name="citation_online_date" content="2026/12/20"/><meta name="citation_publisher" content="lowob"/><meta name="citation_public_url" content="https://lowob.com/research/what-is-an-agent-card/"/><meta name="citation_language" content="en"/><meta name="DC.rights" content="Text and charts © lowob. Quote with credit and a link."/><link rel="stylesheet" href="/assets/fonts/instrument-sans.css"/><link rel="stylesheet" href="/assets/dec2.css?v=dec2-wordmark-hover"/><link rel="stylesheet" href="/assets/master-v2.css?v=master-v2-20261202"/><link rel="stylesheet" href="/assets/series-nav/series-nav.css?v=2">
+<script src="/assets/series-nav/series-data.js?v=2" defer></script>
+<script src="/assets/series-nav/series-nav.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/lowob-nav.css?v=4"/>
+<title>What Is an Agent Card? The A2A Business Card for AI Agents | lowob</title><link href="https://lowob.com/research/what-is-an-agent-card/" rel="canonical"/><link href="/research/what-is-an-agent-card/index.md" rel="alternate" title="Markdown version" type="text/markdown"/><meta name="description" content="An Agent Card is a JSON file in which an A2A agent describes itself: identity, endpoint, skills and sign-in. Definition, dated history and where it lives."/><meta name="author" content="lowob RESEARCH"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="article" property="og:type"/><meta content="What Is an Agent Card? The A2A Business Card for AI Agents | lowob" property="og:title"/><meta content="An Agent Card is a JSON file in which an A2A agent describes itself: identity, endpoint, skills and sign-in. Definition, dated history and where it lives." property="og:description"/><meta content="https://lowob.com/research/what-is-an-agent-card/" property="og:url"/><meta content="https://lowob.com/assets/research/master/research.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="What Is an Agent Card?" property="og:image:alt"/><meta content="lowob" property="og:site_name"/><meta content="2026-12-20" property="article:published_time"/><meta content="2026-12-20" property="article:modified_time"/><meta content="summary_large_image" name="twitter:card"/><meta content="What Is an Agent Card? The A2A Business Card for AI Agents | lowob" name="twitter:title"/><meta content="An Agent Card is a JSON file in which an A2A agent describes itself: identity, endpoint, skills and sign-in. Definition, dated history and where it lives." name="twitter:description"/><meta content="https://lowob.com/assets/research/master/research.jpg" name="twitter:image"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Is an Agent Card?", "description": "An Agent Card is a JSON file in which an A2A agent describes itself: identity, endpoint, skills and sign-in. Definition, dated history and where it lives.", "author": {"@type": "Organization", "@id": "https://lowob.com/research/#desk", "name": "lowob RESEARCH", "url": "https://lowob.com/research/", "parentOrganization": {"@id": "https://lowob.com/#org"}}, "publisher": {"@id": "https://lowob.com/#org"}, "mainEntityOfPage": "https://lowob.com/research/what-is-an-agent-card/", "url": "https://lowob.com/research/what-is-an-agent-card/", "datePublished": "2026-12-20T12:00:00-08:00", "dateModified": "2026-12-20T12:00:00-08:00", "image": {"@type": "ImageObject", "url": "https://lowob.com/assets/research/master/research.jpg", "width": 1200, "height": 630, "creator": {"@type": "Organization", "@id": "https://lowob.com/#org", "name": "lowob", "url": "https://lowob.com/"}, "creditText": "lowob RESEARCH", "copyrightNotice": "© 2026 lowob", "acquireLicensePage": "https://lowob.com/terms/"}, "articleSection": "Strategy", "copyrightHolder": {"@id": "https://lowob.com/#org"}, "isAccessibleForFree": true, "creditText": "lowob RESEARCH", "citation": ["https://github.com/a2aproject/A2A", "https://www.rfc-editor.org/rfc/rfc8615"], "isPartOf": {"@type": "CollectionPage", "@id": "https://lowob.com/research/ai-terms/", "name": "AI terms", "url": "https://lowob.com/research/ai-terms/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "lowob", "item": "https://lowob.com/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://lowob.com/research/"}, {"@type": "ListItem", "position": 3, "name": "AI terms", "item": "https://lowob.com/research/ai-terms/"}, {"@type": "ListItem", "position": 4, "name": "What Is an Agent Card?", "item": "https://lowob.com/research/what-is-an-agent-card/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an Agent Card?", "acceptedAnswer": {"@type": "Answer", "text": "It's a JSON document, defined by the A2A protocol, in which an AI agent describes itself: identity, endpoint URL, capabilities, authentication and skills. Other agents read it to decide whether and how to call that agent."}}, {"@type": "Question", "name": "Where is an Agent Card published?", "acceptedAnswer": {"@type": "Answer", "text": "A2A recommends the well-known path /.well-known/agent-card.json on the agent's domain, following the well-known URI convention of RFC 8615. The path was changed from agent.json to agent-card.json on July 29, 2025."}}, {"@type": "Question", "name": "What is the difference between an Agent Card and MCP?", "acceptedAnswer": {"@type": "Answer", "text": "MCP connects an AI app to tools and data through servers. An Agent Card belongs to A2A and describes an agent that other agents can send tasks to. MCP has no card; clients and servers exchange capabilities when they connect."}}, {"@type": "Question", "name": "How do agents find Agent Cards?", "acceptedAnswer": {"@type": "Answer", "text": "If they know the domain, they fetch the well-known URL. For unknown agents, curated registries can list cards. The A2A specification doesn't prescribe a registry API, so each registry works its own way."}}, {"@type": "Question", "name": "Is an Agent Card signed?", "acceptedAnswer": {"@type": "Answer", "text": "The specification supports signing options. Check the version you use."}}, {"@type": "Question", "name": "Who writes the card?", "acceptedAnswer": {"@type": "Answer", "text": "The agent's publisher."}}, {"@type": "Question", "name": "Can I trust any card?", "acceptedAnswer": {"@type": "Answer", "text": "No. Verify who published it."}}, {"@type": "Question", "name": "Is A2A widely used?", "acceptedAnswer": {"@type": "Answer", "text": "It's a Linux Foundation project. lowob hasn't measured adoption."}}]}</script><style>:is(html,#lw-t) .article-table-scroll table{table-layout:auto!important}:is(html,#lw-t) .article-table-scroll :is(th,td){overflow-wrap:normal!important;word-break:normal!important;hyphens:manual!important}</style><style>
+.lw-visual{margin:32px 0;padding:0;border:0}.lw-visual img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}.lw-visual figcaption{color:#a9aaa5;font-size:15px;line-height:1.45;margin-top:10px;font-style:normal}.lw-visual figcaption a{color:#a9aaa5;margin-left:6px}
+.figure-text{margin:10px 0 0;color:#c9cac5;font-size:15px}.figure-text summary{cursor:pointer;color:#8a8a86}.figure-text ol,.figure-text ul{margin:10px 0 0;padding-left:22px}.figure-text li{margin:4px 0}
+.skill-block{position:relative;margin:18px 0}
+.skill-block pre{margin:0;padding:18px 18px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;background:#0c0c0c;border:1px solid #262626;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#e6e7e1}
+.skill-block pre code{font-family:inherit;font-size:inherit;background:none;padding:0;white-space:pre-wrap}
+.skill-copy{position:absolute;top:8px;right:8px;z-index:2;font:600 13px Arial,Helvetica,sans-serif;color:#f3f3ef;background:#161616;border:1px solid #3a3a3a;border-radius:6px;padding:5px 12px;cursor:pointer}
+.skill-copy:hover{border-color:#39ff14}.skill-block pre{padding-top:44px}
+.research-article-body code,.research-article-body pre,.research-article-body kbd{font-family:Arial,Helvetica,sans-serif}
+.research-article-body p code,.research-article-body li code,.research-article-body td code{background:none;padding:0;font-weight:700;color:#f3f3ef}
+.research-article-body img{max-width:100%;height:auto}
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:18px 0 8px;padding:0;list-style:none}
+.hub-grid li{border:1px solid #262626;border-radius:10px;background:#0c0c0c}.hub-grid a{display:block;padding:16px 18px 16px;color:#f3f3ef;text-decoration:none;height:100%;box-sizing:border-box}
+.hub-grid a:hover{border-color:#39ff14}.hub-grid strong{display:block;font-size:17px;line-height:1.3;margin-bottom:6px}.hub-grid span{display:block;color:#a9aaa5;font-size:14.5px;line-height:1.45}
+.hub-list{list-style:none;margin:10px 0 0;padding:0}.hub-list li{padding:11px 0;border-top:1px solid #1d1d1d}.hub-list li:first-child{border-top:0}
+.hub-list a{color:#f3f3ef;font-weight:700;text-decoration:none}.hub-list a:hover{text-decoration:underline}.hub-list span{display:block;color:#a9aaa5;font-size:15px;margin-top:3px}
+.hub-az{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 22px;padding:0;list-style:none}.hub-az a{font-weight:700}
+.term-entry{padding:14px 0;border-top:1px solid #1d1d1d}.term-entry h4{margin:0 0 6px;font-size:19px}.term-entry p{margin:6px 0}
+.term-entry .more{font-weight:700}
+</style>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.skill-copy');if(!b)return;var pre=b.parentNode.querySelector('pre');var txt=pre?pre.innerText:'';function done(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){})}else{var t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(x){}document.body.removeChild(t)}});</script>
+</head><body class="research-live" data-refined="true"><main class="lowob-shell detail-page" style="--signal:#23d8ff"><header class="topbar"><a aria-label="lowob home" class="brand-lockup" href="/"><svg class="lowob-mark" viewbox="0 0 66 66" aria-hidden="true" fill="currentColor"><rect x="30" y="4" width="6" height="22" transform="rotate(0 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(45 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(90 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(135 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(180 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(225 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(270 33 33)"></rect><rect x="30" y="4" width="6" height="22" transform="rotate(315 33 33)"></rect></svg><strong>lowob</strong></a><div class="top-actions"><a class="top-conversation top-ai" href="/ai/?source=header">Ask&nbsp;<b>lowob</b>&nbsp;AI&nbsp;→</a><a class="top-conversation" href="/contact/?source=header">Start a conversation</a><button aria-controls="site-index" aria-expanded="false" class="index-trigger"><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></button></div></header><div aria-hidden="true" class="index-layer refined-index" id="site-index"><nav aria-label="Site menu"><a class="main-index-destination" href="/ai/" style="--signal:#3dff1f"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> AI</span></strong></a><a class="main-index-destination" href="/system/" style="--signal:#a879ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYSTEM</span></strong></a><a class="main-index-destination" href="/the-read/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> READ</span></strong></a><a class="main-index-destination" href="/synapse/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> SYNAPSE</span></strong></a><a class="main-index-destination" href="/reach/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> REACH</span></strong></a><a class="main-index-destination" href="/voice/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> VOICE</span></strong></a><a class="main-index-destination" href="/cortex/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> CORTEX</span></strong></a><a class="main-index-destination" href="/research/" style="--signal:#23d8ff"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a><a class="main-index-destination" href="/research/ground-control/" style="--signal:#ff42d0"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></strong></a><a class="main-index-destination" href="/news/" style="--signal:#ff6b35"><i class="nav-cue" aria-hidden="true"></i><strong><span class="lk"><b>lowob</b> NEWSDESK</span></strong></a><a class="main-index-destination" href="/about/" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>About</strong></a><a class="main-index-destination" href="/contact/?source=research-what-is-an-agent-card" style="--signal:#39ff14"><i class="nav-cue" aria-hidden="true"></i><strong>Contact</strong></a></nav><aside><div aria-hidden="true" class="index-radar"><span class="index-ring index-ring-one"></span><span class="index-ring index-ring-two"></span><span class="index-sweep"></span><i style="--signal:#a879ff;left:50%;top:15%"></i><i style="--signal:#23d8ff;left:77%;top:25%"></i><i style="--signal:#ff42d0;left:88%;top:49%"></i><i style="--signal:#ff6b35;left:73%;top:74%"></i><i style="--signal:#39FF14;left:45%;top:88%"></i><i style="--signal:#39FF14;left:19%;top:65%"></i><i style="--signal:#39FF14;left:21%;top:28%"></i><div class="index-core"><div aria-hidden="true" class="lowob-mark mark-large"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div></div></div><div><span><strong>lowob</strong> / SITE MENU</span><p>Commercial systems, research, deadlines and the news that moves markets.</p><div class="signal-key"><a href="/ai/" style="--signal:#3dff1f"><i></i><span class="lk"><b>lowob</b> AI</span></a><a href="/system/" style="--signal:#a879ff"><i></i><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/" style="--signal:#39ff14"><i></i><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/research/" style="--signal:#23d8ff"><i></i><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/" style="--signal:#ff42d0"><i></i><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/" style="--signal:#ff6b35"><i></i><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/" style="--signal:#39ff14"><i></i>About</a><a href="/contact/?source=research-what-is-an-agent-card" style="--signal:#39ff14"><i></i>Contact</a></div></div></aside></div><div class="detail-workspace"><article class="research-article bo-article" data-handoff-article=""><header class="research-article-hero"><h1>What Is an Agent Card?</h1><div class="research-article-meta preview-article-meta"><p class="bo-series"><span>Explainer</span><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a></p><span class="byline-by">By <a href="/research/"><strong><span class="lk"><b>lowob</b> RESEARCH</span></strong></a></span><span class="byline-from">Published <time datetime="2026-12-20">Dec 20, 2026</time> · Updated <time datetime="2026-12-20">Dec 20, 2026</time> · <a href="#changelog">What changed</a> · 7-minute read · Strategy</span></div></header><div class="research-article-layout"><div class="research-article-body editorial-rewrite bo-article" data-original-slug="what-is-an-agent-card" id="article-body" style="overflow-wrap:break-word"><section class="kol-intro lowob-intro handoff-answer" id="answer">
+<p><strong>An Agent Card is a JSON document, defined by the Agent2Agent (A2A) protocol, in which an AI agent describes itself: its identity, the URL of its endpoint, what it can do, and how to authenticate to it.</strong> Other agents read the card to decide whether and how to call it. A2A suggests publishing it at /.well-known/agent-card.json on the agent's domain. An Agent Card is not an MCP server manifest and is not a security guarantee; a client must still check who issued it.</p>
+</section>
+<p class="handoff-in-short"><strong>IN SHORT:</strong> An Agent Card is an AI agent's business card: a file saying who it is, what it can do and where to call it. It's how one agent finds out whether another is worth sending work to. Anyone can publish one, so reading a card and trusting it are two separate steps.</p>
+<h2 id="key-facts">Key facts</h2><div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr id="fact-1">
+<td>Term</td>
+<td>Agent Card</td>
+</tr>
+<tr id="fact-2">
+<td>Also called</td>
+<td>A2A Agent Card, agent-card.json, agent manifest (loosely)</td>
+</tr>
+<tr id="fact-3">
+<td>Created by</td>
+<td>The A2A project. Announced by Google in April 2025 and later moved to the Linux Foundation, per <a href="/research/what-is-the-agent2agent-protocol/"><b>lowob</b>'s A2A page</a> (not re-verified against a primary announcement)</td>
+</tr>
+<tr id="fact-4">
+<td>First released</td>
+<td>A2A repository first commit March 25, 2025; v0.1.0 tagged May 19, 2025 (<a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A on GitHub</a>)</td>
+</tr>
+<tr id="fact-5">
+<td>Current version</td>
+<td>A2A v1.0.1 (May 28, 2026) is the latest stable tag <b>lowob</b> read; a v1.1.0 release candidate was tagged October 29, 2026 (<a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A on GitHub</a>)</td>
+</tr>
+<tr id="fact-6">
+<td>Standard body</td>
+<td>The A2A project (Linux Foundation). The well-known path follows <a href="https://www.rfc-editor.org/rfc/rfc8615" rel="noopener noreferrer" target="_blank">RFC 8615</a></td>
+</tr>
+<tr id="fact-7">
+<td>Default location</td>
+<td>/.well-known/agent-card.json, changed from agent.json on July 29, 2025 (<a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A git log</a>)</td>
+</tr>
+<tr id="fact-8">
+<td>Contents</td>
+<td>Identity, endpoint URL, capabilities (such as streaming), authentication, skills; an extended card for signed-in users (<a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A specification</a>)</td>
+</tr>
+<tr id="fact-9">
+<td>Related terms</td>
+<td>A2A, MCP, well-known URI, agent registry, skills, OAuth, JSON</td>
+</tr>
+<tr id="fact-10">
+<td>Checked</td>
+<td>December 20, 2026</td>
+</tr>
+</tbody>
+</table></div><h2 id="what-is-an-agent-card">What is an Agent Card?</h2><p>It's the file an agent publishes about itself. For one agent to hand work to another, it has to find out three things: what the other agent does, where it is, and how to sign in. The Agent Card is a standard answer to all three.</p>
+<p>A plain example: a travel-booking agent needs a visa check. It fetches a visa-service agent's card from its domain and sees a skill called "check entry requirements", an endpoint URL and a sign-in method. It signs in, sends the question and gets the answer back, without a developer wiring the two together by hand.</p>
+<p><figure class="lw-visual" id="figure-1"><picture><source media="(max-width: 600px)" srcset="/assets/research/visuals/what-is-an-agent-card-2-m.svg"/><img alt="Agent A fetches another agent&#x27;s card from the well-known URL, reads its skills and sign-in requirements, checks that the card is trusted, sends a task to the endpoint in the card, and gets results back, possibly streamed." decoding="async" height="386" loading="lazy" src="/assets/research/visuals/what-is-an-agent-card-2.svg" width="1200"/></picture><figcaption>One agent reads another&#x27;s card before it calls <a href="#figure-1">Link to this chart</a></figcaption><details class="figure-text"><summary>Text version of this visual</summary><ol><li>Agent: Agent A needs help: From another agent.</li><li>Tool call: It fetches the card: /.well-known/agent-card.json</li><li>Data: It reads skills and auth: What the agent does; how to sign in.</li><li>Person approves: It checks the card is trusted: Who published it.</li><li>Agent step: It sends a task: To the endpoint in the card.</li><li>Output: It gets results back: Possibly streamed.</li></ol></details></figure>
+The picture to notice: the trust check sits between reading the card and sending the task.</p><h2 id="what-is-in-it">What is in it?</h2><p>The A2A specification describes the card as a self-describing manifest with five kinds of content:</p>
+<ul>
+<li><strong>Identity.</strong> Who the agent is and who publishes it.</li>
+<li><strong>Endpoint.</strong> The URL where it takes tasks.</li>
+<li><strong>Capabilities.</strong> Optional features, such as streaming results.</li>
+<li><strong>Authentication.</strong> How a caller signs in.</li>
+<li><strong>Skills.</strong> What the agent can do, in terms other agents can read.</li>
+</ul>
+<p>There's also an extended card, shown only to signed-in users. <b>lowob</b> hasn't read how the card format changed between v0.3 and v1.0 beyond its file path, so if you're building against an older version, check that version's spec.</p><h2 id="where-does-it-live">Where does it live?</h2><p>The recommended place is /.well-known/agent-card.json on the agent's own domain. "Well-known" is a web convention (RFC 8615) that reserves a set of predictable paths, so a client always knows where to look.</p>
+<p>The file name has changed once. On July 29, 2025, the default moved from agent.json to agent-card.json, and v0.3.0 was tagged two days later. If you meet an old guide that says agent.json, that's why.</p><h2 id="how-did-it-come-about">How did it come about?</h2><p>The A2A project introduced the Agent Card. The repository's first commit is March 25, 2025. The project was launched in April 2025, with Google as the launcher and a later move to the Linux Foundation, according to <b>lowob</b>'s own A2A page. That hasn't been confirmed against a primary announcement.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Milestone</th>
+<th>Source (read December 20, 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mar 25, 2025</td>
+<td>First commit in the A2A repository</td>
+<td><a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A git log</a></td>
+</tr>
+<tr>
+<td>May 19, 2025</td>
+<td>A2A v0.1.0 tagged</td>
+<td><a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A tags</a></td>
+</tr>
+<tr>
+<td>Jul 29, 2025</td>
+<td>Default Agent Card path changes from agent.json to agent-card.json (v0.3.0 tagged July 31, 2025)</td>
+<td><a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A git log and tags</a></td>
+</tr>
+<tr>
+<td>Mar 12, 2026</td>
+<td>A2A v1.0.0 tagged</td>
+<td><a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A tags</a></td>
+</tr>
+<tr>
+<td>May 28, 2026</td>
+<td>A2A v1.0.1 tagged. The specification describes the Agent Card as a manifest with identity, endpoint, capabilities, authentication and skills</td>
+<td><a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A tag v1.0.1, docs/specification.md</a></td>
+</tr>
+<tr>
+<td>Oct 29, 2026</td>
+<td>A2A v1.1.0 release candidate tagged</td>
+<td><a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A tags</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Where it stands today: the Agent Card is a core part of A2A. A2A moves fast, so always name the version you're working with.</p><h2 id="agent-card-vs-mcp-server-vs-model-card">Agent Card vs MCP server vs model card</h2><p>These get mixed up because all three describe something AI-related. They describe different things.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>What it describes</th>
+<th>Where it fits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agent Card</td>
+<td>An agent other agents can call, in machine-readable form</td>
+<td>A2A. See <a href="/research/what-is-the-agent2agent-protocol/">what is the Agent2Agent protocol?</a></td>
+</tr>
+<tr>
+<td>MCP server</td>
+<td>Tools and data an AI app can use. There is no card: client and server exchange capabilities when they connect</td>
+<td>MCP. See <a href="/research/mcp-vs-a2a/">MCP vs A2A</a></td>
+</tr>
+<tr>
+<td>Model card</td>
+<td>How a model was built and tested</td>
+<td>Documentation for people</td>
+</tr>
+<tr>
+<td>System card</td>
+<td>A safety report on a model</td>
+<td>Documentation for people</td>
+</tr>
+<tr>
+<td>llms.txt</td>
+<td>A pointer that helps AI tools find a site's content</td>
+<td>See <a href="/research/what-is-llms-txt/">what is llms.txt?</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>"Agent Card" with capitals means the A2A document. Other agent protocols may use similar words, and this page covers A2A only.</p><h2 id="how-are-cards-trusted-and-signed-in-to">How are cards trusted and signed in to?</h2><p>A card tells you how to sign in. It doesn't prove the card is honest. Anyone can publish a card at a domain they control, so a client must check who issued it before it sends anything sensitive. The specification supports signing options. Check the version you use, because <b>lowob</b> didn't verify how signing works across versions.</p>
+<p>Copy this checklist into your notes before you let one agent call another:</p>
+<div class="skill-block"><pre><code>Agent Card review checklist
+1. Does the card sit on the domain you expect, over HTTPS?
+2. Do the skills match what you intend to let this agent do?
+3. Which sign-in method does it require, and who issues the credentials?
+4. Is there an extended card for signed-in users, and what does it add?
+5. Who is the named owner, and when was the card last updated?
+</code></pre></div>
+<p>For how sign-in works in the neighboring protocol, see <a href="/research/how-mcp-sign-in-works/">how MCP sign-in works</a>.</p><h2 id="how-do-agents-find-cards">How do agents find cards?</h2><p>If an agent already knows the domain, it fetches the well-known URL. For agents it doesn't know, curated registries can list cards. The A2A specification doesn't prescribe a registry API, so each registry works its own way. For the MCP side of the same idea, see <a href="/research/what-is-an-mcp-registry/">what is an MCP registry?</a>.</p><h2 id="what-wed-do">What we&#x27;d do</h2><ol>
+<li>Before any agent calls another, fetch its card and read it yourself.</li>
+<li>Write down the owner, the skills and the sign-in method.</li>
+<li>Allow only the skills you need, and nothing else.</li>
+<li>Put an approval step in front of anything that spends money or sends messages.</li>
+<li>Re-read the card when the A2A version changes. A v1.1.0 release candidate was tagged on October 29, 2026.</li>
+</ol>
+<p>To connect your tools with this in mind, book <a href="/contact/?offer=synapse"><span class="lk"><b>lowob</b> SYNAPSE</span></a>.</p><h2 id="common-questions">Common questions</h2><h3>What is an Agent Card?</h3><p>It's a JSON document, defined by the A2A protocol, in which an AI agent describes itself: identity, endpoint URL, capabilities, authentication and skills. Other agents read it to decide whether and how to call that agent.</p><h3>Where is an Agent Card published?</h3><p>A2A recommends the well-known path /.well-known/agent-card.json on the agent's domain, following the well-known URI convention of RFC 8615. The path was changed from agent.json to agent-card.json on July 29, 2025.</p><h3>What is the difference between an Agent Card and MCP?</h3><p>MCP connects an AI app to tools and data through servers. An Agent Card belongs to A2A and describes an agent that other agents can send tasks to. MCP has no card; clients and servers exchange capabilities when they connect.</p><h3>How do agents find Agent Cards?</h3><p>If they know the domain, they fetch the well-known URL. For unknown agents, curated registries can list cards. The A2A specification doesn't prescribe a registry API, so each registry works its own way.</p><h3>Is an Agent Card signed?</h3><p>The specification supports signing options. Check the version you use.</p><h3>Who writes the card?</h3><p>The agent's publisher.</p><h3>Can I trust any card?</h3><p>No. Verify who published it.</p><h3>Is A2A widely used?</h3><p>It's a Linux Foundation project. <b>lowob</b> hasn't measured adoption.</p><aside aria-label="In this series" class="r2-box r2-series" data-r2="series"><p class="r2-eyebrow">In this series · AI terms</p><ul><li class="r2-hub"><a href="/research/ai-terms/">AI terms: plain-English definitions for AI, APIs and models</a><span>Glossary hub</span></li></ul></aside><aside class="research-next-action v2-article-action" aria-label="Next move"><h2 id="next-move">Next move</h2><p>Pick one job from this piece that your tools could do without you retyping anything, and bring it to a call.</p><div class="v2-actions"><span class="offer-action"><a class="primary-action" href="/contact/?offer=synapse&amp;source=p5-what-is-an-agent-card"><span class="offer-label">Book <span class="lk"><b>lowob</b> SYNAPSE</span> →</span></a><small class="offer-consultation">Starts with a free one-hour consultation.</small></span></div></aside><section class="kol-sources archive-sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>
+<li><a href="https://github.com/a2aproject/A2A" rel="noopener noreferrer" target="_blank">A2A project repository (git log, tags v0.1.0 to v1.1.0-rc, docs/specification.md)</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc8615" rel="noopener noreferrer" target="_blank">RFC 8615: Well-Known URIs</a></li>
+<li><a href="/research/what-is-the-agent2agent-protocol/" rel="noopener noreferrer" target="_blank"><b>lowob</b>: What is the Agent2Agent (A2A) protocol?</a></li>
+<li><a href="/research/mcp-vs-a2a/" rel="noopener noreferrer" target="_blank"><b>lowob</b>: MCP vs A2A</a></li>
+</ul><p><em>Checked December 20, 2026. By the </em><em><b>lowob</b></em><em> RESEARCH.</em></p><section aria-labelledby="cite-this-heading" class="research-cite" id="cite-this">
+<h2 id="cite-this-heading">How to cite this</h2>
+<p>Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.</p>
+<p class="research-cite-plain"><strong>Cite as:</strong> <span class="lk"><b>lowob</b> RESEARCH</span> (2026). <cite>What Is an Agent Card?</cite>. <b>lowob</b>. Published December 20, 2026, updated December 20, 2026. <a href="/research/what-is-an-agent-card/">https://lowob.com/research/what-is-an-agent-card/</a></p>
+<p class="research-cite-note">Using a chart? Each chart has its own link. If you quote one, credit "Source: <span class="lk"><b>lowob</b> RESEARCH</span>" and link to this page.</p>
+</section><details id="changelog" class="v2-article-change"><summary>Changelog</summary><ul>
+<li>December 20, 2026: First published.</li></ul></details><nav class="research-related" aria-label="Related research"><h2>Related research</h2><ul>
+<li><a href="/research/what-is-the-agent2agent-protocol/">What Is the Agent2Agent (A2A) Protocol?</a></li>
+<li><a href="/research/mcp-vs-a2a/">MCP vs A2A: How the Two Agent Protocols Fit Together</a></li>
+<li><a href="/research/what-is-the-model-context-protocol/">What Is the Model Context Protocol (MCP)?</a></li>
+<li><a href="/research/what-is-llms-txt/">What Is llms.txt? A Plain Guide With a Working Example</a></li></ul></nav></section></div><aside class="research-article-aside preview-toc"><a class="toc-all-research" href="/research/#all"><span>All <b>lowob</b> RESEARCH</span></a><div aria-label="Scrollable content list" class="toc-scroll-region" role="region" tabindex="0"><h2>Content List</h2><ol><li><a href="#key-facts">Key facts</a></li><li><a href="#what-is-an-agent-card">What is an Agent Card?</a></li><li><a href="#what-is-in-it">What is in it?</a></li><li><a href="#where-does-it-live">Where does it live?</a></li><li><a href="#how-did-it-come-about">How did it come about?</a></li><li><a href="#agent-card-vs-mcp-server-vs-model-card">Agent Card vs MCP server vs model card</a></li><li><a href="#how-are-cards-trusted-and-signed-in-to">How are cards trusted and signed in to?</a></li><li><a href="#how-do-agents-find-cards">How do agents find cards?</a></li><li><a href="#what-wed-do">What we&#x27;d do</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#next-move">Next move</a></li><li><a href="#sources">Sources</a></li></ol></div></aside></div></article><a class="service-next research-article-next" href="/research/what-is-the-agent2agent-protocol/" style="--next-signal:#39FF14"><div><h2>What Is the Agent2Agent (A2A) Protocol?</h2><p>Read next</p></div></a><nav class="detail-system dec2-site-shell" aria-label="Commercial system"><a href="/system/" style="--item-signal:#a879ff"><span>01</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> SYSTEM</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/" style="--item-signal:#23d8ff"><span>02</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> RESEARCH</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/research/ground-control/" style="--item-signal:#ff42d0"><span>03</span><span class="preview-footer-label"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="/news/" style="--item-signal:#ff6b35"><span>04</span><span class="preview-footer-label"><span class="lk"><b>lowob</b> NEWSDESK</span></span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></nav><footer class="architecture-footer dec2-site-shell"><div class="footer-identity"><a class="footer-studio-lockup" href="/" aria-label="lowob home"><div class="lowob-mark" aria-hidden="true"><span style="transform:rotate(0deg)"></span><span style="transform:rotate(45deg)"></span><span style="transform:rotate(90deg)"></span><span style="transform:rotate(135deg)"></span><span style="transform:rotate(180deg)"></span><span style="transform:rotate(225deg)"></span><span style="transform:rotate(270deg)"></span><span style="transform:rotate(315deg)"></span></div><strong>lowob</strong></a></div><div class="footer-link-area"><div class="footer-links-grid"><nav aria-label="Footer navigation"><a href="/system/"><span class="lk"><b>lowob</b> SYSTEM</span></a><a href="/the-read/"><span class="lk"><b>lowob</b> READ</span></a><a href="/synapse/"><span class="lk"><b>lowob</b> SYNAPSE</span></a><a href="/reach/"><span class="lk"><b>lowob</b> REACH</span></a><a href="/voice/"><span class="lk"><b>lowob</b> VOICE</span></a><a href="/cortex/"><span class="lk"><b>lowob</b> CORTEX</span></a><a href="/ai/"><span class="lk"><b>lowob</b> AI</span></a><a href="/research/"><span class="lk"><b>lowob</b> RESEARCH</span></a><a href="/research/ground-control/"><span class="lk">groundcontrol by <b>lowob</b> <span class="gc-beta">BETA</span></span></a><a href="/news/"><span class="lk"><b>lowob</b> NEWSDESK</span></a><a href="/about/">About</a><a href="/contact/?source=research-what-is-an-agent-card">Contact</a></nav><div class="footer-contact"><a href="https://x.com/lowobco" target="_blank" rel="noreferrer">X</a><a href="https://www.linkedin.com/company/lowob" target="_blank" rel="noreferrer">LinkedIn</a><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="mailto:chris@lowob.com?subject=Story%20submission">Get featured</a><a href="mailto:chris@lowob.com?subject=Tool%20review">Suggest a tool</a></div></div><p class="footer-copyright">© <strong>lowob</strong> 2026</p></div></footer></div></main><script defer="" src="/assets/clone.js?v=dec2-company-brain"></script><script defer="" src="/assets/scroll-reveal.js?v=6"></script><script defer="" src="/assets/research-interactions.js?v=sidebar-scroll-only-20261112"></script><script defer="" src="/assets/handoff-article.js"></script><script defer="True" src="/assets/master-v2-article.js?v=master-v2-20261202"></script>
+</body></html>

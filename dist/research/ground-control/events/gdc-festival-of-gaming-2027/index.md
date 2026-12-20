@@ -6,7 +6,7 @@ end: "2027-03-04"
 city: "San Francisco, CA"
 venue: "Moscone Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://gdconf.com/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ GDC Festival of Gaming 2027 runs March 1 to 4, 2027 in San Francisco, CA, United
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Informa Festivals
 - **Format:** Conference and expo
-- **Ticket price:** USD 125 to USD 1,249 at the early rate, which ends December 18, 2026: Business Hall Only $125, Festival Hall Only $175, Indie or Start-Up $299, Academic $299, Festival $549, Game Changer $1,249 (Source: [gdconf.com](https://gdconf.com/passes-pricing/), checked December 14, 2026)
+- **Ticket price:** USD 125 to USD 1,249 at the early rate, which ended December 18, 2026: Business Hall Only $125, Festival Hall Only $175, Indie or Start-Up $299, Academic $299, Festival $549, Game Changer $1,249 (Source: [gdconf.com](https://gdconf.com/passes-pricing/), checked December 20, 2026)
 - **Market:** [Media](https://lowob.com/research/ground-control/events/sector/media/) (game development, publishing, game marketing)
 - **Official site:** [gdconf.com](https://gdconf.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://gdconf.com/), [ticket page](https://gdconf.com/passes-pricing/)
+Last checked December 20, 2026. Source: [organizer page](https://gdconf.com/), [ticket page](https://gdconf.com/passes-pricing/)
 
 ## Who goes
 
@@ -44,6 +44,7 @@ The dates and venue are confirmed on the organizer's own page.
 - December 18, 2026: early rate ends (the organizer says it saves up to $600)
 - March 1 to 4, 2027: conference at Moscone Center
 - Standard and onsite prices: Not published
+- Status as of December 20, 2026: the price that ended December 18, 2026 is no longer available; the organizer has not published the next tier.
 
 ## Sponsoring or exhibiting
 
@@ -53,7 +54,7 @@ Sponsorship is open. The 2027 Diamond partners listed include AWS, Epic Games, M
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: gdc-festival-of-gaming-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/gdc-festival-of-gaming-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: gdc-festival-of-gaming-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/gdc-festival-of-gaming-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

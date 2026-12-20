@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-shopify-custom-app-ip-allowlist@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Shopify: custom apps installed outside their organization need an IP allowlist
+URL:https://lowob.com/research/ground-control/regulation/#2026-12-31-shopify-custom-app-ip-allowlist
+DESCRIPTION:List every custom app on client stores and turn on an IP allowlist
+END:VEVENT
+END:VCALENDAR

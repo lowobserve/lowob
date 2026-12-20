@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Asia Pacific\, 2027
 BEGIN:VEVENT
 UID:consensus-hong-kong-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:Consensus Hong Kong 2027
-LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kong
-  SAR\, China
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://cons
- ensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/consensus-hong-kong-2027/
-URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-20
- 27/
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
+ g SAR\, China
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://con
+ sensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/ground-
+ control/events/consensus-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -219,16 +219,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hong-kong-crypto-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:Hong Kong Crypto Festival 2027
 LOCATION:Hong Kong\, Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://luma
- .com/1m4fxhgq\nDetails: https://lowob.com/research/ground-control/events/h
- ong-kong-crypto-festival-2027/
-URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-festi
- val-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://lum
+ a.com/1m4fxhgq\nDetails: https://lowob.com/research/ground-control/events/
+ hong-kong-crypto-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-fest
+ ival-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -248,13 +248,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adfest-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270321
 SUMMARY:ADFEST 2027
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- adfest.com/\nDetails: https://lowob.com/research/ground-control/events/adf
- est-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .adfest.com/\nDetails: https://lowob.com/research/ground-control/events/ad
+ fest-2027/
 URL:https://lowob.com/research/ground-control/events/adfest-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -447,16 +447,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:campaign360-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
 SUMMARY:Campaign360 2027
 LOCATION:Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- campaignasia.com/events\nDetails: https://lowob.com/research/ground-contro
- l/events/campaign360-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .campaignasia.com/events\nDetails: https://lowob.com/research/ground-contr
+ ol/events/campaign360-2027/
 URL:https://lowob.com/research/ground-control/events/campaign360-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -714,46 +714,46 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270814
-SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligence
- )
+SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligenc
+ e)
 LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ijcai.org/future_conferences\nDetails: https://lowob.com/research/ground-c
- ontrol/events/ijcai-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ijcai.org/future_conferences\nDetails: https://lowob.com/research/ground-
+ control/events/ijcai-2027/
 URL:https://lowob.com/research/ground-control/events/ijcai-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acl-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270823
-SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational 
- Linguistics)
+SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational
+  Linguistics)
 LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
- .aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/ac
- l-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://202
+ 7.aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/a
+ cl-2027/
 URL:https://lowob.com/research/ground-control/events/acl-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:coinfest-asia-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270821
 SUMMARY:Coinfest Asia 2027
 LOCATION:Bali\, Indonesia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://coin
- fest.asia/\nDetails: https://lowob.com/research/ground-control/events/coin
- fest-asia-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://coi
+ nfest.asia/\nDetails: https://lowob.com/research/ground-control/events/coi
+ nfest-asia-2027/
 URL:https://lowob.com/research/ground-control/events/coinfest-asia-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1129,16 +1129,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:singapore-fintech-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271113
 SUMMARY:Singapore FinTech Festival 2027
 LOCATION:Singapore EXPO\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/ev
- ents/singapore-fintech-festival-2027/
-URL:https://lowob.com/research/ground-control/events/singapore-fintech-fest
- ival-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .fintechfestival.sg/\nDetails: https://lowob.com/research/ground-control/e
+ vents/singapore-fintech-festival-2027/
+URL:https://lowob.com/research/ground-control/events/singapore-fintech-fes
+ tival-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

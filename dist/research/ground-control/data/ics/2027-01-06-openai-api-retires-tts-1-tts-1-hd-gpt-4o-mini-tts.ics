@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-06-openai-api-retires-tts-1-tts-1-hd-gpt-4o-mini-tts@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:OpenAI API retires tts-1, tts-1-hd and gpt-4o-mini-tts
+URL:https://lowob.com/research/ground-control/regulation/#2027-01-06-openai-api-retires-tts-1-tts-1-hd-gpt-4o-mini-tts
+DESCRIPTION:Find every call to these models and test the named replacement before the date
+END:VEVENT
+END:VCALENDAR

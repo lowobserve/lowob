@@ -6,7 +6,7 @@ end: "2027-05-05"
 city: "San Diego, CA"
 venue: "Gaylord Pacific Resort and Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://informaconnect.com/finovatespring/"
 confidence: "confirmed"
 sponsored: false
@@ -31,7 +31,7 @@ FinovateSpring 2027 runs May 3 to 5, 2027 in San Diego, CA, United States at Gay
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/) (fintech demos, banking, AI)
 - **Official site:** [informaconnect.com](https://informaconnect.com/finovatespring/)
 
-Last checked December 14, 2026. Source: [organizer page](https://informaconnect.com/finovatespring/). Also read: [fintechfutures.com](https://www.fintechfutures.com/fintech/finovatespring-2027-is-moving-to-the-new-gaylord-pacific-resort-and-convention-center-in-san-diego)
+Last checked December 20, 2026. Source: [organizer page](https://informaconnect.com/finovatespring/). Also read: [fintechfutures.com](https://www.fintechfutures.com/fintech/finovatespring-2027-is-moving-to-the-new-gaylord-pacific-resort-and-convention-center-in-san-diego)
 
 ## Who goes
 
@@ -74,7 +74,7 @@ FinovateSpring is a demo show: 60+ companies get seven minutes each on the main 
 
 All-Access (May 3 to 5, 2027) is $3,198 or $3,698; Demo Day (May 3 to 4, 2027) $2,599 or $2,999; Conference Day (May 5, 2027) $1,499 or $1,799. Booking by January 22, 2027 saves up to $500, so the lower figures read as early rates. Directors, heads, SVPs and C-level staff at banks, insurers and investment firms can attend free through the Leadership Program. A Startup Pass is open to companies founded on or after January 1, 2022 with under $7 million raised and under $2 million in annual revenue. The third and each later delegate in a group gets 50% off; government and regulatory staff get 50% off; press passes are limited and free.
 
-Checked December 14, 2026. Source: [pass page](https://informaconnect.com/finovatespring/purchase/select-package/)
+Checked December 20, 2026. Source: [pass page](https://informaconnect.com/finovatespring/purchase/select-package/)
 
 ### All-in budget for one person (estimate)
 
@@ -87,7 +87,7 @@ Checked December 14, 2026. Source: [pass page](https://informaconnect.com/finova
 
 The demo package is priced by category, set by the higher of total equity raised or annual revenue. Category A is $5,500 by January 15, 2027, $6,000 by February 12, 2027 and $6,500 after; category E runs from $13,000 to $15,000. It includes a seven-minute main-stage demo, exhibit space on demo day, two speaker passes, demo video, lead data and a pre-event attendee list. Other sponsorship is in a 2027 prospectus; the team is at sponsor@finovate.com.
 
-Checked December 14, 2026. Source: [demo package page](https://informaconnect.com/finovatespring/demo-package/), [sponsorship page](https://informaconnect.com/finovatespring/sponsorship-opportunities/)
+Checked December 20, 2026. Source: [demo package page](https://informaconnect.com/finovatespring/demo-package/), [sponsorship page](https://informaconnect.com/finovatespring/sponsorship-opportunities/)
 
 ### What a sponsor should ask for
 
@@ -135,7 +135,7 @@ For a fintech ready to demo to banks and credit unions, often yes: the organizer
 
 ### How much does FinovateSpring 2027 cost?
 
-All-Access is $3,198 by January 22, 2027 and $3,698 after, at the rate for banks, insurers and investors. Demo packages run $5,500 to $15,000. Checked December 14, 2026.
+All-Access is $3,198 by January 22, 2027 and $3,698 after, at the rate for banks, insurers and investors. Demo packages run $5,500 to $15,000. Checked December 20, 2026.
 
 ### When is FinovateSpring 2027?
 
@@ -147,7 +147,7 @@ Senior staff at banks, insurers and investment firms can apply for the free Lead
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: finovatespring-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/finovatespring-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: finovatespring-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/finovatespring-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

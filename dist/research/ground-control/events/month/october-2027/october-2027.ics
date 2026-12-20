@@ -228,17 +228,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eurofinance-international-treasury-management-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271009
 SUMMARY:EuroFinance International Treasury Management 2027
 LOCATION:Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- eurofinance.com/international/\nDetails: https://lowob.com/research/ground
- -control/events/eurofinance-international-treasury-management-2027/
-URL:https://lowob.com/research/ground-control/events/eurofinance-internatio
- nal-treasury-management-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .eurofinance.com/international/\nDetails: https://lowob.com/research/groun
+ d-control/events/eurofinance-international-treasury-management-2027/
+URL:https://lowob.com/research/ground-control/events/eurofinance-internati
+ onal-treasury-management-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -445,29 +445,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:open-banking-expo-uk-and-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271015
 SUMMARY:Open Banking Expo UK & Europe 2027
 LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/open-banking-expo-uk-and-europe-2027/
-URL:https://lowob.com/research/ground-control/events/open-banking-expo-uk-a
- nd-europe-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .openbankingexpo.com/\nDetails: https://lowob.com/research/ground-control/
+ events/open-banking-expo-uk-and-europe-2027/
+URL:https://lowob.com/research/ground-control/events/open-banking-expo-uk-
+ and-europe-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:venture-atlanta-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271015
 SUMMARY:Venture Atlanta 2027
 LOCATION:Atlanta\, GA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ventureatlanta.org/\nDetails: https://lowob.com/research/ground-control/ev
- ents/venture-atlanta-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ventureatlanta.org/\nDetails: https://lowob.com/research/ground-control/e
+ vents/venture-atlanta-2027/
 URL:https://lowob.com/research/ground-control/events/venture-atlanta-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -698,14 +698,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:prsa-icon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271027
 SUMMARY:PRSA ICON 2027
 LOCATION:Chicago Hilton\, Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/rese
- arch/ground-control/events/prsa-icon-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .prsa.org/conferences-and-awards/icon-2027\nDetails: https://lowob.com/res
+ earch/ground-control/events/prsa-icon-2027/
 URL:https://lowob.com/research/ground-control/events/prsa-icon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -866,17 +866,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:productized-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271029
 SUMMARY:Productized Conference 2027
 LOCATION:Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://prod
- uctized.co/\nDetails: https://lowob.com/research/ground-control/events/pro
- ductized-conference-2027/
-URL:https://lowob.com/research/ground-control/events/productized-conference
- -2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://pro
+ ductized.co/\nDetails: https://lowob.com/research/ground-control/events/pr
+ oductized-conference-2027/
+URL:https://lowob.com/research/ground-control/events/productized-conferenc
+ e-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -890,6 +890,20 @@ DESCRIPTION:Dates last checked December 15\, 2026.\nOrganizer: https://worl
  d.productledalliance.com/
 URL:https://world.productledalliance.com/
 STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-expo-africa-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:AI Expo Africa 2027
+LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://aie
+ xpoafrica.com/\nDetails: https://lowob.com/research/ground-control/events/
+ ai-expo-africa-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-africa-2027/
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -6,7 +6,7 @@ end: ""
 city: "Cartagena"
 venue: ""
 status: "dates not announced"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://andicom.co/"
 confidence: "expected"
 sponsored: false
@@ -25,11 +25,11 @@ ANDICOM 2027 is expected in September 2027 in Cartagena, Colombia; the organizer
 - **Region:** [Latin America](https://lowob.com/research/ground-control/events/region/latin-america/)
 - **Organizer:** CINTEL
 - **Format:** Congress and exhibition
-- **Ticket price:** Not published (Source: [andicom.co](https://andicom.co/), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [andicom.co](https://andicom.co/), checked December 20, 2026)
 - **Market:** [Business](https://lowob.com/research/ground-control/events/sector/business/) and [AI](https://lowob.com/research/ground-control/events/sector/ai/) (telecom, IT, digital government)
 - **Official site:** [andicom.co](https://andicom.co/)
 
-Last checked December 14, 2026. Source: [organizer page](https://andicom.co/).
+Last checked December 20, 2026. Source: [organizer page](https://andicom.co/).
 
 ## Who goes
 
@@ -52,7 +52,7 @@ Speaking, sponsoring or pitching press at ANDICOM 2027? [Book **lowob** VOICE â†
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: andicom-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/andicom-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: andicom-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/andicom-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

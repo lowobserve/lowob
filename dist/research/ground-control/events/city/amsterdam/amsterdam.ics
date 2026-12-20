@@ -61,16 +61,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dutch-blockchain-week-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270524
 SUMMARY:Dutch Blockchain Week 2027 (DBW27)
 LOCATION:Johan Cruijff ArenA (main summit)\, Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dutc
- hblockchainweek.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/dutch-blockchain-week-2027/
-URL:https://lowob.com/research/ground-control/events/dutch-blockchain-week-
- 2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dut
+ chblockchainweek.com/\nDetails: https://lowob.com/research/ground-control/
+ events/dutch-blockchain-week-2027/
+URL:https://lowob.com/research/ground-control/events/dutch-blockchain-week
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -118,16 +118,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:money20-20-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270611
 SUMMARY:Money20/20 Europe 2027
 LOCATION:RAI Amsterdam\, Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://euro
- pe.money2020.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/money20-20-europe-2027/
-URL:https://lowob.com/research/ground-control/events/money20-20-europe-2027
- /
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://eur
+ ope.money2020.com/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/money20-20-europe-2027/
+URL:https://lowob.com/research/ground-control/events/money20-20-europe-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -186,17 +186,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eurofinance-international-treasury-management-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271009
 SUMMARY:EuroFinance International Treasury Management 2027
 LOCATION:Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- eurofinance.com/international/\nDetails: https://lowob.com/research/ground
- -control/events/eurofinance-international-treasury-management-2027/
-URL:https://lowob.com/research/ground-control/events/eurofinance-internatio
- nal-treasury-management-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .eurofinance.com/international/\nDetails: https://lowob.com/research/groun
+ d-control/events/eurofinance-international-treasury-management-2027/
+URL:https://lowob.com/research/ground-control/events/eurofinance-internati
+ onal-treasury-management-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

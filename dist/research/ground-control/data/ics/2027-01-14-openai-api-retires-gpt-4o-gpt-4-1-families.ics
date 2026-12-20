@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-14-openai-api-retires-gpt-4o-gpt-4-1-families@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:OpenAI API retires gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini
+URL:https://lowob.com/research/ground-control/regulation/#2027-01-14-openai-api-retires-gpt-4o-gpt-4-1-families
+DESCRIPTION:Find every call to these models and test the named replacement before the date
+END:VEVENT
+END:VCALENDAR

@@ -6,9 +6,9 @@ end: "2027-04-29"
 city: "Las Vegas, NV"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.eventmarketer.com/experiential-marketing-summit/"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/experiential-marketing-summit-2027/"
 ---
@@ -25,11 +25,11 @@ Experiential Marketing Summit 2027 runs April 27 to 29, 2027 in Las Vegas, NV, U
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Event Marketer
 - **Format:** Conference
-- **Ticket price:** Not published. Registration is open with an early rate, without amounts or an end date (Source: [eventmarketer.com](https://www.eventmarketer.com/experiential-marketing-summit/), checked December 14, 2026)
+- **Ticket price:** Not published. Registration is open with an early rate, without amounts or an end date (Source: [eventmarketer.com](https://www.eventmarketer.com/experiential-marketing-summit/), checked December 20, 2026)
 - **Market:** [Marketing](https://lowob.com/research/ground-control/events/sector/marketing/) (experiential marketing, events, brand activations)
 - **Official site:** [eventmarketer.com](https://www.eventmarketer.com/experiential-marketing-summit/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.eventmarketer.com/experiential-marketing-summit/)
+Last checked December 20, 2026. Source: [organizer page](https://www.eventmarketer.com/experiential-marketing-summit/)
 
 ## Who goes
 
@@ -39,7 +39,7 @@ Event Marketer runs it as its annual conference for brand-side event and experie
 
 ## Dates and deadlines
 
-The dates are announced on the organizer's own page; the venue is pending.
+The dates are confirmed on the organizer's own page; the venue is pending.
 
 - April 27 to 29, 2027: summit in Las Vegas
 - Venue, prices and early-rate deadline: Not published
@@ -52,7 +52,7 @@ Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: experiential-marketing-summit-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/experiential-marketing-summit-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: experiential-marketing-summit-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/experiential-marketing-summit-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -6,9 +6,9 @@ end: "2027-06-03"
 city: "Barcelona"
 venue: ""
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.sap.com/events.html"
-confidence: "announced"
+confidence: "confirmed"
 sponsored: false
 url: "https://lowob.com/research/ground-control/events/sap-sapphire-barcelona-2027/"
 ---
@@ -25,11 +25,11 @@ SAP Sapphire 2027 (Barcelona) runs June 1 to 3, 2027 in Barcelona, Spain; the ve
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Organizer:** SAP
 - **Format:** Conference
-- **Ticket price:** Not published (checked December 14, 2026)
+- **Ticket price:** Not published (checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (enterprise software, business AI, vendor conference)
 - **Official site:** [sap.com](https://www.sap.com/events.html)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.sap.com/events.html)
+Last checked December 20, 2026. Source: [organizer page](https://www.sap.com/events.html)
 
 ## Who goes
 
@@ -43,7 +43,7 @@ Early pricing, speaker and exhibitor deadlines: Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: sap-sapphire-barcelona-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/sap-sapphire-barcelona-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: sap-sapphire-barcelona-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/sap-sapphire-barcelona-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

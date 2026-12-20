@@ -6,7 +6,7 @@ end: "2027-03-18"
 city: "Las Vegas, NV"
 venue: "ARIA Resort & Casino, 3730 S. Las Vegas Blvd"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://merchantriskcouncil.org/events/2027/mrc-vegas-2027"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ MRC Vegas 2027 runs March 15 to 18, 2027 in Las Vegas, NV, United States, at ARI
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Merchant Risk Council (MRC)
 - **Format:** Conference
-- **Ticket price:** Not published (Source: [merchantriskcouncil.org](https://merchantriskcouncil.org/events/2027/mrc-vegas-2027), checked December 14, 2026)
+- **Ticket price:** Not published (Source: [merchantriskcouncil.org](https://merchantriskcouncil.org/events/2027/mrc-vegas-2027), checked December 20, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/), [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (payments, fraud prevention, ecommerce risk)
 - **Official site:** [merchantriskcouncil.org](https://merchantriskcouncil.org/events/2027/mrc-vegas-2027)
 
-Last checked December 14, 2026. Source: [organizer page](https://merchantriskcouncil.org/events/2027/mrc-vegas-2027).
+Last checked December 20, 2026. Source: [organizer page](https://merchantriskcouncil.org/events/2027/mrc-vegas-2027).
 
 ## Who goes
 
@@ -55,7 +55,7 @@ The organizer says 2027 sponsorship opportunities will be announced; IPQS is nam
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: mrc-vegas-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/mrc-vegas-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: mrc-vegas-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/mrc-vegas-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

@@ -81,7 +81,7 @@ AI answers are taking clicks from search.
 
 ## Tools
 
-- [All 978](https://lowob.com/research/ground-control/tools/)
+- [All 1,031](https://lowob.com/research/ground-control/tools/)
 - [Acast Audio and podcast advertising](https://lowob.com/reach/vendors/acast/)
 - [beehiiv Ad Network Newsletter advertising](https://lowob.com/reach/vendors/beehiiv-ad-network/)
 - [Paved Newsletter advertising](https://lowob.com/reach/vendors/paved/)
@@ -91,7 +91,7 @@ AI answers are taking clicks from search.
 
 ## Which tool fits the job?
 
-lowob MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
+**lowob** MATCH compares reviewed tools on price, limits and fit for your team, and shows why.
 
 - [Find more warm leads →](https://lowob.com/research/ground-control/match/#job=intent)
 - [Get found in AI answers (AEO, GEO) →](https://lowob.com/research/ground-control/match/#job=aeo)
@@ -133,9 +133,9 @@ lowob MATCH compares reviewed tools on price, limits and fit for your team, and 
 
 ## We just launched in beta. What did we get wrong?
 
-Tell us about a wrong date, a missing event or something you wish this did. What you send decides what we build next.
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
 
-## groundcontrol finds the date. lowob helps you act on it.
+## groundcontrol finds the date. **lowob** helps you act on it.
 
 The same team connects AI tools for companies and buys media, including around events.
 

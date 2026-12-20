@@ -75,17 +75,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:superreturn-north-america-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:SuperReturn North America 2027
-LOCATION:Signia by Hilton Diplomat Beach Resort\, Hollywood\, FL\, United S
- tates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://info
- rmaconnect.com/superreturn-north-america/\nDetails: https://lowob.com/rese
- arch/ground-control/events/superreturn-north-america-2027/
-URL:https://lowob.com/research/ground-control/events/superreturn-north-amer
- ica-2027/
+LOCATION:Signia by Hilton Diplomat Beach Resort\, Hollywood\, FL\, United 
+ States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/superreturn-north-america/\nDetails: https://lowob.com/res
+ earch/ground-control/events/superreturn-north-america-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-north-ame
+ rica-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -248,14 +248,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:techchill-riga-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:TechChill Riga 2027
 LOCATION:Hanzas Perons\, Riga\, Latvia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- techchill.co/\nDetails: https://lowob.com/research/ground-control/events/t
- echchill-riga-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .techchill.co/\nDetails: https://lowob.com/research/ground-control/events/
+ techchill-riga-2027/
 URL:https://lowob.com/research/ground-control/events/techchill-riga-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -435,17 +435,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:milken-institute-global-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270506
 SUMMARY:Milken Institute Global Conference 2027
 LOCATION:Los Angeles\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://milk
- eninstitute.org/events\nDetails: https://lowob.com/research/ground-control
- /events/milken-institute-global-conference-2027/
-URL:https://lowob.com/research/ground-control/events/milken-institute-globa
- l-conference-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mil
+ keninstitute.org/events\nDetails: https://lowob.com/research/ground-contro
+ l/events/milken-institute-global-conference-2027/
+URL:https://lowob.com/research/ground-control/events/milken-institute-glob
+ al-conference-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -536,17 +536,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:south-summit-madrid-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270605
 SUMMARY:South Summit Madrid 2027
 LOCATION:Madrid\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- southsummit.io/\nDetails: https://lowob.com/research/ground-control/events
- /south-summit-madrid-2027/
-URL:https://lowob.com/research/ground-control/events/south-summit-madrid-20
- 27/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .southsummit.io/\nDetails: https://lowob.com/research/ground-control/event
+ s/south-summit-madrid-2027/
+URL:https://lowob.com/research/ground-control/events/south-summit-madrid-2
+ 027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -778,14 +778,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:venture-atlanta-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271015
 SUMMARY:Venture Atlanta 2027
 LOCATION:Atlanta\, GA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ventureatlanta.org/\nDetails: https://lowob.com/research/ground-control/ev
- ents/venture-atlanta-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ventureatlanta.org/\nDetails: https://lowob.com/research/ground-control/e
+ vents/venture-atlanta-2027/
 URL:https://lowob.com/research/ground-control/events/venture-atlanta-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -857,6 +857,21 @@ DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://webs
  ummit.com\nDetails: https://lowob.com/research/ground-control/events/web-s
  ummit-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superreturn-africa-2027@lowob.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271203
+SUMMARY:SuperReturn Africa 2027
+LOCATION:The Westin Cape Town\, Cape Town\, South Africa
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
+ ormaconnect.com/superreturn-africa/\nDetails: https://lowob.com/research/g
+ round-control/events/superreturn-africa-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-africa-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

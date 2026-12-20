@@ -6,7 +6,7 @@ end: "2027-04-15"
 city: "Las Vegas, NV"
 venue: "Mandalay Bay Convention Center"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open"
 confidence: "confirmed"
 sponsored: false
@@ -31,7 +31,7 @@ Google Cloud Next '27 runs April 13 to 15, 2027 in Las Vegas, NV, United States,
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (cloud, agentic AI, developers)
 - **Official site:** [cloud.google.com](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open)
 
-Last checked December 14, 2026. Source: [organizer page](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open)
+Last checked December 20, 2026. Source: [organizer page](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open)
 
 ## Who goes
 
@@ -76,7 +76,7 @@ Next is Google Cloud's customer and partner conference, and in 2027 it is built 
 
 Google Cloud publishes one Full Conference pass for general attendees and partners, on a rising schedule: $1,099 Early Bird from December 1 to January 28, 2027 (shown as $600 off), $1,699 Standard from January 29 to March 11, 2027, and $2,299 Last Chance from March 12 to April 11, 2027. The pass includes the Expo floor, the Welcome Happy Hour and Next at Night on day two. The page lists no group, startup, academic or government discounts.
 
-Checked December 14, 2026. Source: [registration page](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home), [Google Cloud blog](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open)
+Checked December 20, 2026. Source: [registration page](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home), [Google Cloud blog](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open)
 
 ### All-in budget for one person (estimate)
 
@@ -89,7 +89,7 @@ Checked December 14, 2026. Source: [registration page](https://reg.googlecloudev
 
 Google Cloud does not publish sponsorship prices. The registration page lists its top-tier Luminary sponsors: Accenture, Capgemini, Cognizant, Deloitte, NVIDIA and Salesforce. Partners should start with their Google Cloud partner manager.
 
-Checked December 14, 2026. Source: [registration page](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home)
+Checked December 20, 2026. Source: [registration page](https://reg.googlecloudevents.com/flow/googlecloud/next27/vegas/page/home)
 
 ### What a sponsor should ask for
 
@@ -137,7 +137,7 @@ For teams building on Google Cloud and for Google partners, usually yes, especia
 
 ### How much does Google Cloud Next 2027 cost?
 
-The Full Conference pass is $1,099 through January 28, 2027, then $1,699 through March 11, 2027, then $2,299. Checked December 14, 2026. An all-in trip is estimated at about $2,449 at the early rate.
+The Full Conference pass is $1,099 through January 28, 2027, then $1,699 through March 11, 2027, then $2,299. Checked December 20, 2026. An all-in trip is estimated at about $2,449 at the early rate.
 
 ### When is Google Cloud Next 2027?
 
@@ -149,7 +149,7 @@ The registration page shows only the early-bird rate. No group, startup, academi
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: google-cloud-next-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/google-cloud-next-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: google-cloud-next-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/google-cloud-next-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

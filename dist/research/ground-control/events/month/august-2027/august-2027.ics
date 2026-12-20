@@ -61,32 +61,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-devcon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270805
 SUMMARY:fintech_devcon 2027
 LOCATION:Limelight Boulder\, Boulder\, CO\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fint
- echdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/f
- intech-devcon-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
+ techdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/
+ fintech-devcon-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-devcon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-cybersecurity-and-risk-management-summit-brazil-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270805
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)
 LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:/
- /lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-m
- anagement-summit-brazil-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
- and-risk-management-summit-brazil-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:
+ //lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-
+ management-summit-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity
+ -and-risk-management-summit-brazil-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -120,17 +120,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270814
-SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligence
- )
+SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligenc
+ e)
 LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- ijcai.org/future_conferences\nDetails: https://lowob.com/research/ground-c
- ontrol/events/ijcai-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .ijcai.org/future_conferences\nDetails: https://lowob.com/research/ground-
+ control/events/ijcai-2027/
 URL:https://lowob.com/research/ground-control/events/ijcai-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -204,31 +204,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acl-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270823
-SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational 
- Linguistics)
+SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational
+  Linguistics)
 LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
- .aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/ac
- l-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://202
+ 7.aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/a
+ cl-2027/
 URL:https://lowob.com/research/ground-control/events/acl-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:coinfest-asia-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270821
 SUMMARY:Coinfest Asia 2027
 LOCATION:Bali\, Indonesia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://coin
- fest.asia/\nDetails: https://lowob.com/research/ground-control/events/coin
- fest-asia-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://coi
+ nfest.asia/\nDetails: https://lowob.com/research/ground-control/events/coi
+ nfest-asia-2027/
 URL:https://lowob.com/research/ground-control/events/coinfest-asia-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -260,15 +260,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:recsys-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:ACM RecSys 2027
-LOCATION:Hilton Hawaiian Village Waikiki Beach Resort\, Honolulu\, HI\, Uni
- ted States
-DESCRIPTION:Dates last checked October 26\, 2026.\nOrganizer: https://recsy
- s.acm.org/recsys27/\nDetails: https://lowob.com/research/ground-control/ev
- ents/recsys-2027/
+LOCATION:Hilton Hawaiian Village Waikiki Beach Resort\, Honolulu\, HI\, Un
+ ited States
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://rec
+ sys.acm.org/recsys27/\nDetails: https://lowob.com/research/ground-control/
+ events/recsys-2027/
 URL:https://lowob.com/research/ground-control/events/recsys-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

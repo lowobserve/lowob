@@ -3,21 +3,21 @@ VERSION:2.0
 PRODID:-//lowob//groundcontrol events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ACL 2027 (65th Annual Meeting of the Association for Computati
- onal Linguistics)
+X-WR-CALNAME:ACL 2027 (65th Annual Meeting of the Association for Computat
+ ional Linguistics)
 BEGIN:VEVENT
 UID:acl-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270823
-SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational 
- Linguistics)
+SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational
+  Linguistics)
 LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
- .aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/ac
- l-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://202
+ 7.aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/a
+ cl-2027/
 URL:https://lowob.com/research/ground-control/events/acl-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

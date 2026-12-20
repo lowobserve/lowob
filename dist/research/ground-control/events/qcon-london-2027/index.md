@@ -6,7 +6,7 @@ end: "2027-04-15"
 city: "London"
 venue: "The Queen Elizabeth II Conference Centre, Broad Sanctuary, Westminster, London SW1P 3EE"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://qconlondon.com/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ QCon London 2027 runs April 13 to 15, 2027 in London, United Kingdom, at the Que
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Organizer:** Not published
 - **Format:** Conference
-- **Ticket price:** GBP 2,590 for the three-day conference pass until January 12, 2027. The price after that date: Not published (Source: [qconlondon.com](https://qconlondon.com/), checked December 14, 2026)
+- **Ticket price:** GBP 2,590 for the three-day conference pass until January 12, 2027. The price after that date: Not published (Source: [qconlondon.com](https://qconlondon.com/), checked December 20, 2026)
 - **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (software architecture, engineering leadership, AI engineering)
 - **Official site:** [qconlondon.com](https://qconlondon.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://qconlondon.com/)
+Last checked December 20, 2026. Source: [organizer page](https://qconlondon.com/)
 
 ## Who goes
 
@@ -50,7 +50,7 @@ Sponsorship is sold directly (sales@qconlondon.com) with a media kit on the site
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: qcon-london-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/qcon-london-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: qcon-london-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/qcon-london-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

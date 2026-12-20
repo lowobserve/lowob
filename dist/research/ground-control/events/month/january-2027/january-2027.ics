@@ -65,30 +65,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nrf-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270113
 SUMMARY:NRF 2027: Retail's Big Show
 LOCATION:Jacob K. Javits Convention Center\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nrfb
- igshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/events
- /nrf-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://nrf
+ bigshow.nrf.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/nrf-2027/
 URL:https://lowob.com/research/ground-control/events/nrf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icr-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:ICR Conference 2027
 LOCATION:Orlando\, FL\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://icrc
- onference.com/\nDetails: https://lowob.com/research/ground-control/events/
- icr-conference-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://icr
+ conference.com/\nDetails: https://lowob.com/research/ground-control/events
+ /icr-conference-2027/
 URL:https://lowob.com/research/ground-control/events/icr-conference-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -191,31 +191,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pocket-gamer-connects-london-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270120
 SUMMARY:Pocket Gamer Connects London 2027
 LOCATION:The Brewery and Barbican Centre\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- pgconnects.com/london/\nDetails: https://lowob.com/research/ground-control
- /events/pocket-gamer-connects-london-2027/
-URL:https://lowob.com/research/ground-control/events/pocket-gamer-connects-
- london-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .pgconnects.com/london/\nDetails: https://lowob.com/research/ground-contro
+ l/events/pocket-gamer-connects-london-2027/
+URL:https://lowob.com/research/ground-control/events/pocket-gamer-connects
+ -london-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-hub-davos-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270122
 SUMMARY:The Hub Davos 2027
 LOCATION:Davos\, Switzerland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://hubd
- avos.com/\nDetails: https://lowob.com/research/ground-control/events/the-h
- ub-davos-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://hub
+ davos.com/\nDetails: https://lowob.com/research/ground-control/events/the-
+ hub-davos-2027/
 URL:https://lowob.com/research/ground-control/events/the-hub-davos-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -333,16 +333,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cybertech-global-tel-aviv-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
 SUMMARY:Cybertech Global Tel Aviv 2027
 LOCATION:EXPO Tel Aviv\, Tel Aviv\, Israel
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- cybertechisrael.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/cybertech-global-tel-aviv-2027/
-URL:https://lowob.com/research/ground-control/events/cybertech-global-tel-a
- viv-2027/
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .cybertechisrael.com/\nDetails: https://lowob.com/research/ground-control/
+ events/cybertech-global-tel-aviv-2027/
+URL:https://lowob.com/research/ground-control/events/cybertech-global-tel-
+ aviv-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -391,15 +391,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blockdown-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
 SUMMARY:BlockDown Dubai 2027
-LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://dmcc
- .ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-d
- ubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/bl
- ockdown-dubai-2027/
+LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirate
+ s
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dmc
+ c.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-
+ dubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/b
+ lockdown-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/blockdown-dubai-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -447,17 +448,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:creator-economy-live-west-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270129
 SUMMARY:Creator Economy Live West 2027
 LOCATION:Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/creator-economy-live-west-2027/
-URL:https://lowob.com/research/ground-control/events/creator-economy-live-w
- est-2027/
-STATUS:TENTATIVE
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
+ .creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/creator-economy-live-west-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-
+ west-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

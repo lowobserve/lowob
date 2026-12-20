@@ -6,7 +6,7 @@ end: "2027-01-27"
 city: "Dubai"
 venue: "The Plaza, Uptown Dubai (open air)"
 status: "scheduled"
-checked: "2026-12-13"
+checked: "2026-12-20"
 source_url: "https://dmcc.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-dubai-in-2027"
 confidence: "announced"
 sponsored: false
@@ -30,7 +30,7 @@ BlockDown Dubai 2027 runs January 26 to 27, 2027 in Dubai, United Arab Emirates,
 - **Market:** [Crypto and Web3](https://lowob.com/research/ground-control/events/sector/web3/) (digital assets, builders, institutional)
 - **Official site:** [dmcc.ae](https://dmcc.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-dubai-in-2027)
 
-Last checked December 13, 2026. Source: [organizer announcement](https://dmcc.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-dubai-in-2027)
+Last checked December 20, 2026. Source: [organizer announcement](https://dmcc.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-dubai-in-2027)
 
 ## Who goes
 
@@ -44,7 +44,7 @@ Early pricing, speaker and exhibitor deadlines: Not published.
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: blockdown-dubai-2027. Last checked December 13, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-13" with the link https://lowob.com/research/ground-control/events/blockdown-dubai-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: blockdown-dubai-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/blockdown-dubai-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

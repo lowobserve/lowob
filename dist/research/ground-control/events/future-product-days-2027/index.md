@@ -6,7 +6,7 @@ end: "2027-09-24"
 city: "Berlin"
 venue: "CityCube Berlin"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://www.futureproductdays.com/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ Future Product Days 2027 runs September 22 to 24, 2027 in Berlin, Germany, at Ci
 - **Region:** [Europe](https://lowob.com/research/ground-control/events/region/europe/)
 - **Organizer:** westwerk
 - **Format:** Conference
-- **Ticket price:** From EUR 430 excluding VAT until December 31, 2026; the price rises on January 1, 2027. Later prices: Not published (Source: [futureproductdays.com](https://www.futureproductdays.com/), checked December 14, 2026)
+- **Ticket price:** From EUR 430 excluding VAT until December 31, 2026; the price rises on January 1, 2027. Later prices: Not published (Source: [futureproductdays.com](https://www.futureproductdays.com/), checked December 20, 2026)
 - **Market:** [SaaS](https://lowob.com/research/ground-control/events/sector/saas/) (digital product design, UX, product leadership)
 - **Official site:** [futureproductdays.com](https://www.futureproductdays.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.futureproductdays.com/).
+Last checked December 20, 2026. Source: [organizer page](https://www.futureproductdays.com/).
 
 ## Who goes
 
@@ -51,7 +51,7 @@ The event names brand partners but publishes no sponsorship packages. Prices: No
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: future-product-days-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/future-product-days-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: future-product-days-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/future-product-days-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

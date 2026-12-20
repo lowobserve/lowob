@@ -6,7 +6,7 @@ end: "2027-05-06"
 city: "San Francisco, CA"
 venue: "Moscone North & South"
 status: "scheduled"
-checked: "2026-12-14"
+checked: "2026-12-20"
 source_url: "https://stripesessions.com/"
 confidence: "confirmed"
 sponsored: false
@@ -25,11 +25,11 @@ Stripe Sessions 2027 runs May 4 to 6, 2027 in San Francisco, CA, United States, 
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** Stripe
 - **Format:** Conference
-- **Ticket price:** USD 599 early bird until January 27, 2027; USD 999 regular. Groups of 3 or more pay USD 399 each at early bird. Pre-conference training USD 199 to USD 399. (Source: [stripesessions.com](https://stripesessions.com/), checked December 14, 2026)
+- **Ticket price:** USD 599 early bird until January 27, 2027; USD 999 regular. Groups of 3 or more pay USD 399 each at early bird. Pre-conference training USD 199 to USD 399. (Source: [stripesessions.com](https://stripesessions.com/), checked December 20, 2026)
 - **Market:** [Fintech](https://lowob.com/research/ground-control/events/sector/fintech/), [Commerce](https://lowob.com/research/ground-control/events/sector/commerce/) (payments, commerce infrastructure, AI)
 - **Official site:** [stripesessions.com](https://stripesessions.com/)
 
-Last checked December 14, 2026. Source: [organizer page](https://stripesessions.com/).
+Last checked December 20, 2026. Source: [organizer page](https://stripesessions.com/).
 
 ## Who goes
 
@@ -53,7 +53,7 @@ Stripe sells sponsorships to partners. Prices are not published. [Details at str
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: stripe-sessions-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/stripe-sessions-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: stripe-sessions-2027. Last checked December 20, 2026. Cite as: "Source: groundcontrol by **lowob**, checked 2026-12-20" with the link https://lowob.com/research/ground-control/events/stripe-sessions-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

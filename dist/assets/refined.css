@@ -465,7 +465,7 @@ a.service-next:is(:hover,:focus,:focus-visible,:active) :is(h2,p,span,svg) {
   background: var(--lime, #39FF14);
 }
 /* Round 2 boxes: series, calendar, directory. Append to the main site stylesheet (no extra request). */
-.r2-box{margin:2.5rem 0;padding:1.25rem 1.25rem 1rem;border:1px solid var(--line,#2c2c2c);border-left:2px solid var(--lime,#39FF14);border-radius:8px;background:var(--panel,#101010)}
+.r2-box{margin:2.75rem 0;padding:1.25rem 1.25rem 1rem;border:1px solid var(--line,#2c2c2c);border-radius:8px;background:var(--panel,#101010)}
 .r2-eyebrow{margin:0 0 .75rem;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#858585)}
 .r2-eyebrow b{color:var(--white,#f3f3ef);text-transform:none;letter-spacing:0}
 .r2-box ul{list-style:none;margin:0;padding:0}
