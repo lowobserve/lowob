@@ -56,7 +56,7 @@ def main():
     if not write and "--check" not in sys.argv:
         sys.exit(__doc__)
     pol = load()
-    keep = set(pol["keep_indexed"])
+    keep = set(pol["keep_indexed"]) | set(pol.get("keep_indexed_full_guides", []))
     hide, kept, problems, changed = [], [], [], 0
     for path in sorted(page_paths()):
         if not matches(path, pol["noindex_by_default"]):
