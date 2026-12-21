@@ -443,7 +443,7 @@
     o.suggested_must = []; o.market.forEach(function (k) { (REGULATED[k] || []).forEach(function (x) { if (o.must.indexOf(x) < 0 && o.suggested_must.indexOf(x) < 0) o.suggested_must.push(x); }); });
     if (/\b(no (developer|engineer|dev)s?|non.?technical|no.?code|not technical|(nobody|no one|none of us)( here| on (the|our) team)? (is|are) (an? )?(engineers?|developers?|technical)|without (any )?(code|coding))\b/.test(s)) o.skill = 'none'; else if (/\b(developers?|engineers?|engineering team|platform team|dev team|devs)\b/.test(s)) o.skill = 'engineer';
     // job: each word scores by how rare it is across jobs (so "track" counts less than "notetaker"); phrases add 3
-    var s2 = s.replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ');
+    var s2 = s.replace(/\bsingle sign.?on\b|\bsso\b/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ');
     var toks = s2.split(' ').filter(function (x) { return x.length > 1 && STOP.indexOf(x) < 0; });
     var B = bags(jobs, tools), sc = [];
     var FILL = 'month year under over budget person persons people team teams must need needs want wants cheap cheapest small large company startup growing free price prices cost costs using used work works working find found help with without someone something anything everything sure able also into able about around'.split(' ');

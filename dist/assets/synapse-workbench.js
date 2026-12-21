@@ -586,7 +586,7 @@ function add(v){if(rows.some(r=>r.id===v.id))return;rows.push({id:v.id,name:v.na
 function headline(t,d){return '<h2 class="h1">'+t+'</h2><p class="lead">'+d+'</p>'}
 function go(n){
  if(n===4&&location.hash==="#map")guide=sector
- if(ONLY.length&&!ONLY.includes(slugs[n])){location.href='/synapse/workbench/#'+slugs[n];return}
+ if(ONLY.length&&!ONLY.includes(slugs[n])){try{sessionStorage.setItem('lowob-stack-carry',JSON.stringify({rows,flow,policy,goal,sector,team,budget,serial,setup}))}catch(e){}location.href='/synapse/workbench/#'+slugs[n];return}
  const hash='#'+slugs[n]
  if(booted&&!ONLY.length&&location.hash!==hash)history.pushState(null,'',hash)
  const nav=root.querySelector('#tabs')
@@ -657,10 +657,11 @@ function totals(){
 }
 function optimizer(){
  view.innerHTML=headline('What stays in your stack?','Enter your actual USD bills. Switch a tool to Proposed for a new purchase. Pause it to model removal.')+
- '<div id="numbers" aria-live="polite"></div><details class="panel"><summary>Add a subscription by name</summary><div class="grid"><label>Tool name<input id="own" maxlength="70"></label><label>Category<select id="kind">'+options(categories,'crm')+'</select></label></div><button id="custom">Add current subscription</button><p id="note"></p></details>'+
+ '<div id="numbers" aria-live="polite"></div><details class="panel"><summary>Add a subscription by name</summary><div class="grid"><label>Tool name<input id="own" maxlength="70"></label><label>Category<select id="kind"><option value="">Choose a category</option>'+options(categories,'')+'</select></label></div><button id="custom">Add current subscription</button><p id="note"></p></details>'+
  '<div class="line space"><h2>Inventory</h2><button id="more">Browse the directory</button></div><div id="inventory"></div><label>One-time switching costs ($)<input id="setup" type="number" min="0" max="1000000000" step=".01" value="'+(setup??'')+'"></label><div id="findings" class="space"></div><h2>Stack by layer</h2><p class="muted">Grouped by the original catalog. Connections need a separate test.</p><div id="map" class="map"></div><div class="line"><button id="wf">Design a workflow</button><button class="primary" id="roadmap">Get my implementation plan →</button></div>'
  $('#more').onclick=()=>{filter=category=search='';page=0;go(1)}
  $('#custom').onclick=()=>{const name=$('#own').value.trim();if(!name||rows.some(r=>r.name.toLowerCase()===name.toLowerCase())){$('#note').textContent='Enter a unique tool name.';return}
+ if(!$('#kind').value){$('#note').textContent='Choose a category for '+name+'.';return}
  add({id:'user-'+ ++serial,name,category:$('#kind').value});$('#own').value='';$('#note').textContent='Added '+name;list()}
  function list(){
  $('#inventory').innerHTML=rows.map((r,i)=>`<div class="row ${r.paused?'paused':''}"><div><b>${esc(r.name)}</b><p class="muted">${esc(cat(r.category))}</p><select data-row="${i}" aria-label="Status ${i+1}" data-key="candidate"><option value="0">Current</option><option value="1" ${r.candidate?'selected':''}>Proposed</option></select></div><div><label>Monthly rate ($)<input type="number" min="0" max="100000000" step=".01" value="${r.bill??''}" placeholder="Unpriced" data-row="${i}" data-key="bill"></label><select data-row="${i}" aria-label="Rate basis ${i+1}" data-key="seat"><option value="0">Total per month</option><option value="1" ${r.seat?'selected':''}>Per seat × ${team}</option></select></div><div><button data-pause="${i}" aria-pressed="${r.paused}">${r.paused?'Restore':'Pause'}</button> <button data-del="${i}" aria-label="Remove ${esc(r.name)}">Remove</button></div></div>`).join('')||'<p>No tools yet. Enter a subscription or browse the directory.</p>'
@@ -698,6 +699,7 @@ function plan(){
 }
 const idx=h=>{const k=slugs.indexOf(h);return k>=0&&(!ONLY.length||ONLY.includes(h))?k:-1}
 window.addEventListener('popstate',()=>{const h=location.hash.slice(1),k=idx(h);if(k>=0)go(k);else if(!h&&!ONLY.length)go(Math.max(0,slugs.indexOf(host.dataset.start||'build')))})
+try{const c=JSON.parse(sessionStorage.getItem('lowob-stack-carry')||'null');if(c&&!ONLY.length){({rows,flow,policy,goal,sector,team,budget,serial,setup}=c);sessionStorage.removeItem('lowob-stack-carry')}}catch(e){}
 const k0=idx(location.hash.slice(1));go(k0>=0?k0:Math.max(0,slugs.indexOf(host.dataset.start||'build')));booted=true
 if(k0>=0&&!ONLY.length)host.scrollIntoView()
 

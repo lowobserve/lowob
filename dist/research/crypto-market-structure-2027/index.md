@@ -4,7 +4,7 @@ Source: https://lowob.com/research/crypto-market-structure-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: The CLARITY Act failed in the Senate, so US crypto rules in 2027 come from the SEC and CFTC instead. What that means for token projects, exchanges and builders.
@@ -86,7 +86,7 @@ While the US argues, Europe and the UK have fixed timelines.
 
 **UK: go-live on October 25, 2027.** The FCA published final rules on June 30, 2026 for the new cryptoasset regime, which applies from October 25, 2027 ([FCA](https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/printable/print)). The FCA will decide applications made between September 30, 2026 and February 28, 2027 before the regime starts, giving firms that apply in that window certainty about their position at go-live ([Linklaters](https://financialregulation.linklaters.com/post/102n7ho/crypto-countdown-begins-fca-releases-final-rules-for-uk-cryptoasset-regime)). The final package includes separate policy statements for admissions and market abuse, stablecoin issuance, and regulated cryptoasset activities ([Mondaq](https://www.mondaq.com/uk/financial-services/1812612/final-rules-for-new-uk-crypto-regime)).
 
-**What it means:** for a global crypto business, Europe and the UK now offer more certainty than the US. A MiCA license gives access to 27 countries; a UK application by February 28, 2027 secures a position for October. Many firms will treat these as their regulatory anchors in 2027.
+**What it means:** for a global crypto business, Europe and the UK now offer more certainty than the US. A MiCA license gives access to 27 countries; a UK application by February 28, 2027 should get a decision before the new regime starts in October. Many firms will treat these as their regulatory anchors in 2027.
 
 ![Bar chart of MiCA crypto-asset service provider authorizations by country in late June 2026: Germany 55, Netherlands 26, France 19, Malta 15, Ireland 12, Cyprus 12, Austria 9, Czech Republic 7, Luxembourg 7, Spain 7.](https://lowob.com/assets/research/2027/crypto-market-structure-2027-2.svg)
 

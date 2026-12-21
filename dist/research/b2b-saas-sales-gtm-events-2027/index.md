@@ -4,7 +4,7 @@ Source: https://lowob.com/research/b2b-saas-sales-gtm-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob VOICE
 Published: 2026-12-08
-Updated: 2026-12-20
+Updated: 2026-12-21
 Function: Distribution
 
 > Summary: SaaStr, UNBOUND, Forrester, MicroConf and more: 2027 B2B SaaS conferences sorted by ticket price, with the date each price rises. Read Dec 2026.
@@ -15,7 +15,7 @@ Function: Distribution
 
 </section>
 
-**IN SHORT:** The price you can see is usually one of two events, and one of those has a price step in three days. If you want a number for the rest, you'll have to ask the organizer. **lowob** sorted the ones with a printed price from low to high and flagged the date each one rises.
+**IN SHORT:** The price you can see is usually one of two events, and Forrester's early rate ends December 22, 2026. If you want a number for the rest, you'll have to ask the organizer. **lowob** sorted the ones with a printed price from low to high and flagged the date each one rises.
 
 ## Key facts
 
@@ -76,7 +76,7 @@ UNBOUND's General Admission price carries a strike-through from $1,699, and its 
 | Unknown | UNBOUND's early bird: the page says "Register for Early Bird" with no end date |
 | Unknown | SaaSiest ("Prices go up" countdown with no date), SaaS Summit Benelux ("prices go up at every stage") |
 
-Forrester's early bird ends in two days. If you're reading this after December 22, use the standard prices.
+Forrester's early bird ends December 22, 2026. After that, use the standard prices.
 
 ## Which conferences hide their price?
 

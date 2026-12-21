@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-gross-margin-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-12-21
 Function: Revenue
 
 > Summary: AI gross margin is revenue minus inference, compute and review costs, over revenue. ICONIQ put it at 45% in 2025, far below SaaS. Why, and how to raise it.
@@ -77,7 +77,7 @@ The example excludes cache-write charges, hosting, support and review. In a real
 
 ## Should human review count in AI gross margin?
 
-Yes, when the product cannot be delivered without it. SaaS Capital includes "other direct employee costs required to deliver the ongoing service" in cost of revenue. If staff check AI outputs before customers receive them, that time is a delivery cost. Leaving it out flatters the margin and hides the largest line: in the pillar's support example, review cost about five times the model.
+Yes, when the product cannot be delivered without it. SaaS Capital includes "other direct employee costs required to deliver the ongoing service" in cost of revenue. If staff check AI outputs before customers receive them, that time is a delivery cost. Leaving it out flatters the margin and hides the largest line: in the support example, review cost about five times the model.
 
 ## How do you raise AI gross margin?
 

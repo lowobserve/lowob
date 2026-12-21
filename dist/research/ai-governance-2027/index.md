@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-governance-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: AI governance platform spend hits $492M in 2026 and passes $1B by 2030. The 2027 dates, laws and buyer checks that turn AI policy into evidence you must show.
@@ -24,7 +24,7 @@ Function: Strategy
 | Fact | As of | Source |
 |---|---|---|
 | EU AI Act transparency duties (Article 50) and general-purpose AI rules applied from August 2, 2026 | Aug 2026 | [EU AI Act analysis](https://www.euai-act.com/articles/eu-ai-act-digital-omnibus-2026) |
-| Generative AI systems on the EU market before August 2, 2026 have until December 2, 2026 to machine-mark their output | Jul 2026 | [Orrick](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) |
+| Generative AI systems on the EU market before August 2, 2026 had until December 2, 2026 to machine-mark their output | Jul 2026 | [Orrick](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) |
 | EU obligations for stand-alone high-risk AI (hiring, credit, education) now start December 2, 2027; AI in regulated products starts August 2, 2028 | Jul 2026 | [Orrick](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) |
 | Colorado SB 189 was signed May 14, 2026 and takes effect January 1, 2027, replacing the 2024 Colorado AI Act | May 2026 | [Holland & Knight](https://www.hklaw.com/en/insights/publications/2026/05/colorado-governor-signs-sb-189) |
 | SR 26-2, issued April 17, 2026, superseded the Federal Reserve's 2011 model risk guidance SR 11-7 | Apr 2026 | [Federal Reserve](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm) |
@@ -51,7 +51,7 @@ Function: Strategy
 
 The EU's Digital Omnibus on AI, Regulation (EU) 2026/1744 ([EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)), entered into force on July 27, 2026 ([NeuralTrust, citing EUR-Lex](https://neuraltrust.ai/blog/ai-governance-2027)). It moved the start of obligations for stand-alone high-risk AI (the Annex III list: hiring, credit scoring, education and similar) from August 2, 2026 to December 2, 2027, and for AI built into regulated products to August 2, 2028 ([Orrick](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes)). Public-authority systems have until August 2, 2030.
 
-What didn't move: Article 50 transparency. Since August 2, 2026, chatbots must disclose that they are AI, deepfakes must be labeled and generative AI output must be machine-readably marked ([EU AI Act analysis](https://www.euai-act.com/articles/eu-ai-act-digital-omnibus-2026)). The only relief is a short grace period: generative systems already on the market before August 2, 2026 have until December 2, 2026 to meet the marking duty. Systems launched after August 2 had to comply from day one.
+What didn't move: Article 50 transparency. Since August 2, 2026, chatbots must disclose that they are AI, deepfakes must be labeled and generative AI output must be machine-readably marked ([EU AI Act analysis](https://www.euai-act.com/articles/eu-ai-act-digital-omnibus-2026)). The only relief is a short grace period: generative systems already on the market before August 2, 2026 had until December 2, 2026 to meet the marking duty. Systems launched after August 2 had to comply from day one.
 
 Enforcement also began on August 2, 2026. Fines are capped at €35 million or 7% of worldwide turnover for banned practices, and €15 million or 3% for other obligations, including Article 50 ([EU AI Act analysis](https://www.euai-act.com/articles/eu-ai-act-digital-omnibus-2026)). New bans on non-consensual intimate imagery, "nudifier" apps and child sexual abuse material apply from December 2, 2026 ([Orrick](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes)).
 
@@ -219,7 +219,7 @@ Proof is still likely to matter in 2027, for a reason that doesn't depend on reg
 ## What **lowob** would do
 
 1. **Build an AI inventory this month.** List every AI system and agent, its owner, its data and what it can do.
-2. **Check your EU marking status before December 2, 2026** if you ship generative AI to EU users.
+2. **Confirm your EU marking status now (the grace period ended December 2, 2026)** if you ship generative AI to EU users.
 3. **Map Colorado decisions.** If any AI influences jobs, credit, housing or insurance for Colorado residents, draft the notice and explanation templates now.
 4. **Write one governance pack** for buyers: policy, inventory, controls, logs, incident contact.
 5. **Scope ISO 42001.** Run a gap assessment and decide whether to certify in 2027.
@@ -230,7 +230,7 @@ Build a CycloneDX 1.6 file for your own system with the free [AI BOM generator](
 
 **When do EU AI Act high-risk rules apply?** For stand-alone high-risk systems such as hiring, credit and education, from December 2, 2027. For AI built into regulated products, from August 2, 2028. The 2026 Digital Omnibus moved both dates.
 
-**Are EU AI Act transparency rules delayed?** No. Article 50 applied from August 2, 2026. Generative AI systems already on the market before then have until December 2, 2026 to meet the content-marking duty.
+**Are EU AI Act transparency rules delayed?** No. Article 50 applied from August 2, 2026. Generative AI systems already on the market before then had until December 2, 2026 to meet the content-marking duty.
 
 **What does Colorado SB 189 require?** From January 1, 2027, deployers must notify consumers before automated decision tools materially influence consequential decisions, explain adverse outcomes in plain language and offer human review. Developers must give deployers documentation. It dropped the 2024 law's impact assessments.
 

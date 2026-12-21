@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-price-change-tracker-q1-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-20
+Updated: 2026-12-21
 Function: Revenue
 
 > Summary: Dated calendar of AI and SaaS price changes in 2027, with old and new prices, effective dates and the last day to lock a renewal.
@@ -76,7 +76,7 @@ List every AI and SaaS tool with its renewal date, price and seat count. Sort by
 
 ## How do we keep this calendar current?
 
-**lowob** rechecks monthly, and the next review is January 31, 2027. Each row carries a link to the vendor's page and a read date. Earlier tracker rows for Kit, Messari, Profound, Rocket Money, Dify, Wix, Hightouch and Apple Intelligence aren't on this page because **lowob** hasn't re-read them for this update. Live prices are in [Ground Control](https://lowob.com/research/ground-control/prices/). Older tracker entries live on the [Q1 tracker](https://lowob.com/research/ai-price-change-tracker-q1-2027/).
+**lowob** rechecks monthly, and the next review is January 31, 2027. Each row carries a link to the vendor's page and a read date. Earlier tracker rows for Kit, Messari, Profound, Rocket Money, Dify, Wix, Hightouch and Apple Intelligence aren't on this page because **lowob** hasn't re-read them for this update. Live prices are in [groundcontrol](https://lowob.com/research/ground-control/prices/). Older tracker entries live on the [Q1 tracker](https://lowob.com/research/ai-price-change-tracker-q1-2027/).
 
 ## What we'd do
 
@@ -132,7 +132,7 @@ A vendor changes how many credits an action uses, or what a credit costs, instea
 
 ### Where do I see changes as they happen?
 
-Check [Ground Control](https://lowob.com/research/ground-control/prices/) and the [AI tool price index](https://lowob.com/research/ai-tool-price-index-2027/). Zapier's tool page is at [lowob.com/synapse/tools/zapier/](https://lowob.com/synapse/tools/zapier/).
+Check [groundcontrol](https://lowob.com/research/ground-control/prices/) and the [AI tool price index](https://lowob.com/research/ai-tool-price-index-2027/). Zapier's tool page is at [lowob.com/synapse/tools/zapier/](https://lowob.com/synapse/tools/zapier/).
 
 ## Sources
 

@@ -1,4 +1,5 @@
-/* lowob free tools: shared helpers, v4 (13 Dec 2026). Answers are saved in this browser only.
+/* lowob free tools: shared helpers, v5 (21 Dec 2026). Answers are saved in this browser only.
+   v5: the example button works on first visit; results, copy, CSV and send wait for valid answers.
    v4: Start over clears the form (no reload, no example); example rows never mix with your rows;
    number fields refuse values below their minimum; one currency formatter; results are announced;
    one label for the enquiry button; phone tables become cards; reduced motion is respected. */
@@ -251,17 +252,22 @@
       if (status && !root.hasAttribute("data-example-loaded")) status.textContent = ok ? "Saved in this browser" : "";
     }
     function empty() { return opts.isEmpty ? opts.isEmpty() : isBlank(root); }
-    function paintEmpty(on) {
+    function paintEmpty(on, why) {
       var r = results(); if (!r) return;
       var p = r.querySelector(".tool-empty");
       if (!p) { p = document.createElement("p"); p.className = "tool-empty"; p.setAttribute("role", "status"); var h = r.querySelector("h2"); if (h) h.insertAdjacentElement("afterend", p); else r.prepend(p); }
-      p.textContent = typeof emptyText === "function" ? emptyText() : emptyText;
+      p.textContent = why || (typeof emptyText === "function" ? emptyText() : emptyText);
       r.classList.toggle("is-empty", !!on);
     }
+    /* A reason not to show results: a refused value, or an answer the sums can't do without (opts.need) */
+    function hold() {
+      if (anyInvalid(root)) return "Fix the highlighted answer to see your results.";
+      if (empty()) return typeof emptyText === "function" ? emptyText() : emptyText;
+      return opts.need ? opts.need() || "" : "";
+    }
     function show() {
-      var r = results();
-      if (anyInvalid(root)) return; // keep the last valid result
-      if (empty()) { paintEmpty(true); if (r) r.hidden = false; sync(); return; }
+      var r = results(), why = hold();
+      if (why) { paintEmpty(true, why); if (r) r.hidden = false; sync(); return; }
       paintEmpty(false);
       try { opts.compute(); if (r) r.hidden = false; sync(); } catch (e) {}
     }
@@ -287,6 +293,7 @@
         try {
           var href = send.getAttribute("data-base") || send.getAttribute("href") || "/contact/";
           if (!send.getAttribute("data-base")) send.setAttribute("data-base", href);
+          if (hold()) { send.setAttribute("href", href); return; }
           send.setAttribute("href", href + (href.indexOf("?") < 0 ? "?" : "&") + "brief=" + encodeURIComponent(brief()));
         } catch (e) {}
       }
@@ -354,15 +361,16 @@
     if (run) run.addEventListener("click", function () { save(); show(); scrollTo(results()); });
     var reset = root.querySelector("[data-reset]");
     if (reset) reset.addEventListener("click", clearAll);
-    var ex = root.querySelector("[data-example]");
+    var ex = root.querySelector("button[data-example], a[data-example]");
     if (ex && opts.example) ex.addEventListener("click", function () {
       if (opts.clear) opts.clear();
+      root.querySelectorAll('[aria-invalid="true"]').forEach(function (e) { e.removeAttribute("aria-invalid"); var b = errFor(e); if (b) { b.textContent = ""; b.hidden = true; } });
       opts.example(); tagExample(); store.set(key, { __example: 1 }); bannerExample(); if (opts.live) opts.live(); show();
     });
     var cp = root.querySelector("[data-copy]");
-    if (cp) cp.addEventListener("click", function () { copy(opts.summary(), cp); });
+    if (cp) cp.addEventListener("click", function () { var why = hold(); if (why) { show(); setStatus(why); return; } copy(opts.summary(), cp); });
     var dl = root.querySelector("[data-csv]");
-    if (dl && opts.csv) dl.addEventListener("click", function () { download(opts.csvName || "lowob-tool.csv", csv(opts.csv()), "text/csv"); });
+    if (dl && opts.csv) dl.addEventListener("click", function () { var why = hold(); if (why) { show(); setStatus(why); return; } download(opts.csvName || "lowob-tool.csv", csv(opts.csv()), "text/csv"); });
     var send = root.querySelector("[data-send]");
     if (send) {
       send.innerHTML = "Send these results to <b>lowob</b> →";

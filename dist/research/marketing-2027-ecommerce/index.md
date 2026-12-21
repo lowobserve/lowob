@@ -4,14 +4,14 @@ Source: https://lowob.com/research/marketing-2027-ecommerce/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-21
 Function: Growth
 
 > Summary: Budgets are flat, reach costs more and discovery is moving into AI answers. Where 2027 ecommerce money should go, an acquisition ceiling, a 30-day plan.
 
 <section id="answer">
 
-**IN SHORT:** Marketing budgets have been flat at about 7.8% of revenue for four years, while the cost of reaching people keeps rising and more discovery happens inside AI answers. In 2027 there's little new money. The teams that grow will move spend toward what they can prove: one product, one customer, a written acquisition ceiling and a test that shows what the next dollar does.
+**IN SHORT:** Marketing budgets are about 7.8% of revenue, 18% lower than four years ago, while the cost of reaching people keeps rising and more discovery happens inside AI answers. In 2027 there's little new money. The teams that grow will move spend toward what they can prove: one product, one customer, a written acquisition ceiling and a test that shows what the next dollar does.
 
 </section>
 

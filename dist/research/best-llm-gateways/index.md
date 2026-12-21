@@ -4,7 +4,7 @@ Source: https://lowob.com/research/best-llm-gateways/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-12-21
 Function: Revenue
 
 > Summary: Eight LLM gateways compared for 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone, with fees, owners and ZDR controls.
@@ -42,7 +42,7 @@ Microsoft turned its gateway into a paid standalone product, and the independent
 
 - **March 3.** Mintlify acquired Helicone, which stayed live "in maintenance mode", with security updates, new models and bug fixes still shipping ([Helicone](https://helicone.ai/blog/joining-mintlify)).
 - **March 24.** LiteLLM v1.82.7 and v1.82.8 on PyPI carried a credential stealer for about 40 minutes. LiteLLM says users of its official proxy Docker image were not affected ([LiteLLM](https://docs.litellm.ai/blog/security-update-march-2026)).
-- **May 29.** Palo Alto Networks closed its acquisition of Portkey and made it the core AI gateway for Prisma AIRS ([Palo Alto Networks](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)). The page's meta description says April 30, which conflicts with the dateline.
+- **May 29.** Palo Alto Networks closed its acquisition of Portkey and made it the core AI gateway for Prisma AIRS ([Palo Alto Networks](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents)).
 - **June 24.** TrueFoundry acquired Seldon, the Kubernetes model deployment company behind Seldon Core; terms undisclosed ([TrueFoundry](https://www.truefoundry.com/press-room/truefoundry-acquires-seldon-ai-to-accelerate-agentic-ai-capabilities-for-enterprise-customers)).
 - **August 19.** Stripe agreed to buy OpenRouter and says it stays a neutral layer across its models ([Stripe](https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter)). Completion was reported November 10 by FourWeekMBA, not confirmed by Stripe.
 - **September 24.** Cloudflare AI Gateway accounts that create their first gateway on or after this date store logs in Workers Logs, priced separately ([Cloudflare](https://developers.cloudflare.com/ai-gateway/reference/pricing/)).

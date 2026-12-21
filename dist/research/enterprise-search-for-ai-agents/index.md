@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-search-for-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: Glean vs Microsoft 365 Copilot, Gemini Enterprise, Amazon Quick, Atlassian Rovo, Coveo and Onyx: connectors, permissions, agent APIs and pricing, Nov 2026.
@@ -71,7 +71,7 @@ Microsoft's Retrieval API enforces existing Microsoft 365 access controls, and G
 
 **Seat prices cover people; agents are billed on top.** Glean says seat coverage is for normal human-scale use and machine-scale API volume costs extra. Every vendor checked for this page meters agent work separately:
 
-- **Glean:** reasoning modes, Deep Research and the Chat and Agents APIs draw on a Model Hub commit, charged at listed model rates (for example, $2.00 input and $10.00 output per million tokens for Claude Sonnet 5.5 on the Nov 24 table). Some Gemini 4 model rates double on December 1, 2026.
+- **Glean:** reasoning modes, Deep Research and the Chat and Agents APIs draw on a Model Hub commit, charged at listed model rates (for example, $2.00 input and $10.00 output per million tokens for Claude Sonnet 5.5 on the Nov 24 table). Some Gemini 4 model rates doubled on December 1, 2026.
 - **Amazon Quick:** agent hours, with 8 per user on Professional and 18 on Enterprise, then $3 an hour, metered per second.
 - **Atlassian Rovo:** credits pooled across the org. A Premium customer with 100 users on Jira and Confluence gets 14,000 credits a month, per Atlassian's own example, and a typical MCP prompt uses 10 to 25 credits.
 - **Microsoft:** the Retrieval API is free with a Copilot license; for users without one, pay-as-you-go is in preview and only covers tenant-level sources.

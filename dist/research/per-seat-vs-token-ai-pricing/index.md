@@ -4,7 +4,7 @@ Source: https://lowob.com/research/per-seat-vs-token-ai-pricing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-21
 Function: Revenue
 
 > Summary: Seat or token pricing for AI? A dated break-even formula, vendor prices and a decision rule for teams of 25, 250 and 1,000 people.
@@ -101,7 +101,7 @@ When access is broad and heavy use is narrow. Claude Enterprise works this way: 
 - **Choose tokens or API** if usage is concentrated in fewer than 20% of people.
 - **Choose a hybrid** in between.
 
-Check the numbers against your own logs before you rely on them. For help, try the [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) and the [Ground Control prices](https://lowob.com/research/ground-control/prices/).
+Check the numbers against your own logs before you rely on them. For help, try the [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/) and the [groundcontrol prices](https://lowob.com/research/ground-control/prices/).
 
 ## What we'd do
 

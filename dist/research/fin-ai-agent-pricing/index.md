@@ -10,7 +10,7 @@ Published: 2026-12-09 · Updated: 2026-12-09
 
 **IN SHORT:** For most teams the outcome line is nearly the whole bill: 3,000 outcomes a month on a team of 8 comes to $3,354 with seats and Copilot included. At the same workload Fin lists well below Zendesk and Agentforce. The risk sits in what counts as an outcome and in what Salesforce, which now owns Fin, does with the price.
 
-**What this means for 2027:** Fin is the cheapest published per-resolution price going into 2027, but it now belongs to Salesforce, which sells Agentforce at $2 per conversation. Price Fin on a one-year term and ask in writing what happens to the $0.99 rate at renewal.
+**What this means for 2027:** Fin is one of the lower published per-resolution prices going into 2027 (HubSpot lists $0.50 and Help Scout $0.75), but it now belongs to Salesforce, which sells Agentforce at $2 per conversation. Price Fin on a one-year term and ask in writing what happens to the $0.99 rate at renewal.
 
 ## Key facts
 

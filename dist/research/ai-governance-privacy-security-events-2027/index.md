@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-governance-privacy-security-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-08
-Updated: 2026-12-13
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: Ten AI governance, privacy and security events for 2027: dates, cities, claimed size, published prices and who each suits. Nine of ten dated as of Dec 13, 2026.
@@ -63,7 +63,7 @@ Dates are 2027. Size is what the organizer claims, as worded on its page. "Not p
 
 ## How the ten were picked
 
-Each event is judged on how many compliance, legal, risk and security decision makers attend, whether business gets done there through meetings, buying and hiring, and what it costs to send a two or three person team. The rank numbers are kept from the December 8 version; this rebuild adds the facts, the categories and the tests. No ranking changed.
+Each event is judged on how many compliance, legal, risk and security decision makers attend, whether business gets done there through meetings, buying and hiring, and what it costs to send a two or three person team.
 
 ## Privacy and AI governance: the four IAPP events
 

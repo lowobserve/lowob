@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-compute-power-memory-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: Chips get the headlines, but electricity and memory decide how fast AI capacity grows in 2027. The forecasts, the shortages, and what they mean for your costs.
@@ -189,7 +189,7 @@ About $725 billion in 2026 for the four largest, per Financial Times compilation
 
 ### Will electricity bills rise because of data centers?
 
-In some regions, yes. Capacity costs in PJM have hit record highs three auctions in a row, and consumer advocates are pushing for data centers to bring their own capacity.
+In some regions, yes. Capacity costs in PJM hit record highs before easing 2.5% in the latest auction, and consumer advocates are pushing for data centers to bring their own capacity.
 
 ### When will the memory shortage end?
 

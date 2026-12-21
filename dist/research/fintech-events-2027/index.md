@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fintech-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-08
-Updated: 2026-12-14
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: Ten fintech conferences for 2027 in three kinds: Money20/20 shows, meetings and demo events, and regulator weeks, with dates checked December 13, 2026.
@@ -183,7 +183,7 @@ Each event is ranked on who attends, especially bank, payments and regulator dec
 ## Also on the 2027 calendar
 
 - **Fintech Americas Miami:** March 16 to 18, Miami Beach Convention Center, for Latin American banking ([groundcontrol](https://lowob.com/research/ground-control/events/fintech-americas-miami-2027/)).
-- **Smarter Faster Payments (Nacha):** April 11 to 14, Gaylord National Harbor; early rates advertised until December 17 ([groundcontrol](https://lowob.com/research/ground-control/events/smarter-faster-payments-2027/)).
+- **Smarter Faster Payments (Nacha):** April 11 to 14, Gaylord National Harbor; advertised early rates ended December 17 ([groundcontrol](https://lowob.com/research/ground-control/events/smarter-faster-payments-2027/)).
 - **Point Zero Forum:** June 28 to 30, Zurich; 2,000+ at the 2026 edition ([groundcontrol](https://lowob.com/research/ground-control/events/point-zero-forum-2027/)).
 - **Fintech Meetup Europe:** July 5 to 7, Paris; venue not yet named ([groundcontrol](https://lowob.com/research/ground-control/events/fintech-meetup-europe-2027/)).
 - **ITC Vegas:** September 21 to 23, Mandalay Bay, for insurers and insurtech ([groundcontrol](https://lowob.com/research/ground-control/events/itc-vegas-2027/)).

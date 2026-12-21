@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-credit-cost-benchmarks-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-12
-Updated: 2026-12-13
+Updated: 2026-12-21
 Function: Revenue
 
 > Summary: AI Credit Cost Index, Q1 2027: one business-app AI credit lists at $0.005 to $0.010 and a resolved support chat at $0.50 to $2.00. Fixed method, free CSV.
@@ -16,6 +16,8 @@ Function: Revenue
 </section>
 
 **IN SHORT:** The **lowob** AI Credit Cost Index prices the same basket of AI meters every quarter with the same rules: list prices only, read on the vendor's own page, one row per vendor, unit and action. This Q1 2027 edition covers 53 meters from 12 vendors. Credit prices sit in a narrow band. The cost of a finished task does not, because burn rates (how many credits one action uses) turn sub-cent credits into actions that cost from under a cent to $10. The full dataset is a free CSV.
+
+**Correction, December 21, 2026:** The Figma prices on this page and in its chart and CSV are out of date. On August 25, 2026 [Figma raised the credits in each pack at the same cost](https://help.figma.com/hc/en-us/articles/42614902212887) and no longer publishes the price. The Figma rows will be removed in the next edition.
 
 ## Key facts
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-outcome-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-18
-Updated: 2026-12-13
+Updated: 2026-12-21
 Function: Revenue
 
 > Summary: Fin charges $0.99 per outcome and HubSpot $0.50 per resolved chat. How outcome-based AI pricing works, what counts as an outcome, and what to check first.
@@ -75,7 +75,7 @@ Value-based pricing is a pricing philosophy rather than a billing unit: the pric
 
 ## Which AI companies charge per outcome, and what do they cost?
 
-This page covers four customer-service vendors. Two publish a price.
+This page covers four customer-service vendors. Three publish a price: Fin, HubSpot and Zendesk.
 
 ![A Fin qualification costs $9.99, about ten times a resolution. Published price per outcome, Dec 13, 2026: Fin qualification $9.99, Fin Voice $1.99, HubSpot lead $1.00, Fin resolution $0.99, HubSpot resolution $0.50; Zendesk automated resolution $2.00 pay-as-you-go ($1.50 committed); Sierra not published.](https://lowob.com/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-1.svg)
 
@@ -187,7 +187,7 @@ The **lowob** view: start with usage or a platform fee, measure outcomes in your
 
 ## What changed in 2026?
 
-Both vendors that publish outcome prices changed their terms this year, and Fin changed owner.
+Vendors that publish outcome prices changed their terms this year, and Fin changed owner.
 
 ![Six of the nine outcome-pricing events shown came in 2026. Timeline from Aug 28, 2024 (Zendesk announces outcome pricing) to Sep 10, 2026 (Salesforce completes Fin deal), with Fin, HubSpot and Zendesk changes between March and May 2026.](https://lowob.com/assets/research/batch-c/what-is-outcome-based-pricing-for-ai-3.svg)
 
