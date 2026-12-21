@@ -1,0 +1,33 @@
+{
+  "_about": "Which page families stay out of search engines by default. Run: python3 tools/index_policy.py --write (apply) or --check (verify). Added Dec 20, 2026 after the Google ranking drop.",
+  "_how_to_restore": "To let one page back into search, add its path to keep_indexed and run --write. It gets its index tag back; add it to sitemap.xml by hand.",
+  "noindex_by_default": [
+    "/research/ground-control/events/*/",
+    "/research/ground-control/events/city/*/",
+    "/research/ground-control/events/month/*/",
+    "/research/ground-control/events/sector/*/",
+    "/research/ground-control/events/region/*/",
+    "/research/ground-control/events/series/*/",
+    "/reach/guides/*/"
+  ],
+  "_keep_rule": "Kept because Search Console showed at least 1 click or 20 impressions, Oct 20 to Dec 19, 2026.",
+  "keep_indexed": [
+    "/research/ground-control/events/zendesk-relate-2027/",
+    "/research/ground-control/events/hpe-discover-2027/",
+    "/research/ground-control/events/munich-cyber-security-conference-2027/",
+    "/research/ground-control/events/stripe-sessions-2027/",
+    "/research/ground-control/events/bengaluru-tech-summit-2027/",
+    "/research/ground-control/events/fia-boca-2027/",
+    "/research/ground-control/events/european-film-market-2027/",
+    "/research/ground-control/events/mau-vegas-2027/",
+    "/research/ground-control/events/fii-priority-miami-2027/",
+    "/research/ground-control/events/mma-impact-brasil-2027/",
+    "/research/ground-control/events/mrc-london-2027/",
+    "/research/ground-control/events/mrc-vegas-2027/",
+    "/research/ground-control/events/itc-vegas-2027/",
+    "/research/ground-control/events/customer-contact-week-orlando-2027/",
+    "/research/ground-control/events/city/london/",
+    "/research/ground-control/events/city/orlando/",
+    "/research/ground-control/events/series/money20-20/"
+  ]
+}
