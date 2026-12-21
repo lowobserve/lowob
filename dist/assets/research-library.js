@@ -24,7 +24,11 @@
   }
 
   function render() {
-    const search = query?.value.trim().toLowerCase() || "";
+    // Every word has to appear, in any order; small words and endings are ignored.
+    const small = new Set(["a", "an", "and", "are", "for", "how", "in", "is", "of", "on", "or", "the", "to", "what", "with"]);
+    const typed = (query?.value.toLowerCase().match(/[a-z0-9]+/g) || []);
+    const kept = typed.filter((word) => !small.has(word));
+    const search = (kept.length ? kept : typed).map((word) => word.length > 4 ? word.replace(/(ings?|ies|es|s|e)$/, "") : word.replace(/s$/, "") || word);
     const selectedTopic = topic?.value;
     let matches = 0;
     for (const panel of panels) {
@@ -36,7 +40,7 @@
         const accepted = (!commercialFunction || tags.includes(commercialFunction)) &&
           (!market || tags.includes(market)) &&
           (!selectedTopic || tags.includes(selectedTopic)) &&
-          (!search || content.includes(search));
+          search.every((word) => content.includes(word));
         if (accepted) matches++;
         card.hidden = !accepted || matches > limit;
       }

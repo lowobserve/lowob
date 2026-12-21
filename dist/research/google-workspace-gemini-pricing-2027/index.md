@@ -6,7 +6,7 @@ Published: 2026-12-09 · Updated: 2026-12-14
 
 > Summary: Gemini comes bundled in every Google Workspace Business plan, but Starter ($7) gets it in Gmail only and Standard ($14) across the apps. Add-on limits inside.
 
-**Gemini is included in the seat price of every Google Workspace Business plan, but only Business Standard ($14 a user a month) and above put it in Docs, Sheets, Slides, Drive and Meet; Business Starter ($7) gets Gemini in Gmail and the Gemini app only.** Heavier users can add AI Expanded Access, which raises usage limits up to five times; Google doesn't publish its price.
+**Gemini is included in the seat price of every Google Workspace Business plan, but only Business Standard ($14 a user a month) and above put it in Docs, Sheets, Slides, Drive and Meet; Business Starter ($7) gets Gemini in Gmail and the Gemini app only.** Heavier users can add AI Expanded Access, which raises usage limits, by up to ten times for some image tools; Google doesn't publish its price.
 
 **IN SHORT:** Google sells AI the old way: inside the seat. That makes Workspace one of the few suites with no AI meter on the bill, and the plan choice is the AI choice. The gap between Starter and Standard is $7 a user a month at list, and it buys Gemini in the apps, Google's most capable models and 2 TB of storage. The add-on for heavy users has a published list of limits and no published price.
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-much-does-native-advertising-cost/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-12-21
 Function: Distribution
 
 > Summary: Outbrain's native ad minimum is $600 a month, MGID's deposit is $100 and Taboola suggests $50 a day. Cited CPC ranges, a $3,000 test and FTC label rules.
@@ -141,7 +141,7 @@ A **learning phase** is the period when a network's bidding system is still work
 
 *Chart: **lowob** RESEARCH. Source: **lowob** worked example, illustrative. CPC and conversion rates are assumptions.* [Link to this chart](#figure-2)
 
-On those assumptions the test pays: $30 spent for $150 of expected value. The break-even line shows how much room there is. At a 4% landing page conversion and $150 per sign-up, you could pay up to $6.00 a click before losing money. If the landing page converts at 1% instead, the break-even CPC drops to $1.50 ($150 × 1%), and the same $1.20 click barely clears it.
+On those assumptions the test pays: $30 spent for $150 of expected value. The break-even line shows how much room there is. At a 4% landing page conversion and $150 per sign-up, you could pay up to $6.00 a click before the revenue stops covering the ads. That is revenue, not profit: at a 50% margin, the limit is $3.00. If the landing page converts at 1% instead, the break-even CPC drops to $1.50 ($150 × 1%), and the same $1.20 click barely clears it.
 
 That's the reason to fix the landing page before you touch the bid. Native readers are browsing, so a page that asks for a demo straight away tends to lose them. The free [ad budget planner](https://lowob.com/reach/planner/) runs this break-even math on your own numbers.
 

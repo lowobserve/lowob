@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-organizational-memory/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: Organizational memory is what a company keeps from its past to use in today's decisions. Where it lives, examples, and what AI changes.
@@ -112,9 +112,9 @@ The view here: an enterprise brain should be a record. The case is made in [the 
 
 Stored information from a company's history that can be brought to bear on present decisions, in Walsh and Ungson's 1991 definition. It's spread across people, culture, procedures, roles, the workplace and outside archives, so no single system holds all of it.
 
-### Is organizational memory the same as organizational memory?
+### Is organisational memory the same as organizational memory?
 
-Yes. Organizational memory is the UK and Commonwealth spelling, organizational memory the US spelling. The concept, the research and the retention bins are the same either way.
+Yes. Organisational memory is the UK and Commonwealth spelling, organizational memory the US spelling. The concept, the research and the retention bins are the same either way.
 
 ### What are the retention bins of organizational memory?
 

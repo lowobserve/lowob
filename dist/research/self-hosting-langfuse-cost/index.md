@@ -56,7 +56,7 @@ We don't price the infrastructure here, because cloud rates depend on your provi
 * **ClickHouse memory and disk.** It holds every trace, observation and score, and it scales by adding memory. At scale volume that is 72 million rows a month before retention.
 * **Blob storage growth.** Every incoming event is persisted, so storage grows with volume and with how long you keep data.
 * **Worker scaling.** Langfuse treats load above 50% on a 2-CPU worker as saturated and recommends adding containers.
-* **People.** Upgrades, backups, on-call and security patching for five stateful or stateless services. This is usually the largest line.
+* **People.** Upgrades, backups, on-call and security patching for six services. This is usually the largest line.
 * **Enterprise features.** Data retention policies and audit logs are in the Enterprise self-hosted edition, priced on request and "additive to your ClickHouse commercial plan."
 
 ## When does self-hosting pay?

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-model-drift/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-15
-Updated: 2026-12-14
+Updated: 2026-12-21
 Function: Systems
 
 > Summary: Model drift is a live model's results changing after launch. Learn the six types, how to detect drift, what PSI value means drift, and which tools watch for it.
@@ -112,7 +112,7 @@ Evidently's defaults switch by sample size, as its [documentation](https://docs.
 
 **lowob** recommends 50 real cases, each with a written description of a good answer, re-run monthly and before every model, prompt or document change. Two earlier **lowob** pages said 30 to 50 and 50 to 200; this replaces both.
 
-The reason is arithmetic. With 50 cases, each one is worth 2 points of pass rate (100 ÷ 50 = 2), so the 5-point rollback threshold in the actions table below means three cases changing result, a 6-point move. With 30 cases, each is worth about 3.3 points and two cases flipping already crosses 5, which is noise as often as signal. Going to 200 halves each case again to half a point, but someone has to build and grade 200 expected answers, and in **lowob**'s view a set that size tends to stop being maintained. Fifty can come from one week of real work. If the pass rate swings without a change in the log, the set is too small for that system and it's time to add cases.
+The reason is arithmetic. With 50 cases, each one is worth 2 points of pass rate (100 ÷ 50 = 2), so the 5-point rollback threshold in the actions table below means three cases changing result, a 6-point move. With 30 cases, each is worth about 3.3 points and two cases flipping already crosses 5, which is noise as often as signal. Going to 200 cuts each case to half a point, but someone has to build and grade 200 expected answers, and in **lowob**'s view a set that size tends to stop being maintained. Fifty can come from one week of real work. If the pass rate swings without a change in the log, the set is too small for that system and it's time to add cases.
 
 Keep the set fixed for at least a quarter. If you rewrite cases every month, you're measuring your edits.
 

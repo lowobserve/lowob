@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-context-layer-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: AI agents fail on missing context more than weak models. Why the context layer becomes a budget line in 2027, what Gartner predicts, and how to start one.
@@ -23,7 +23,7 @@ Go deeper: [Stage 1 to Stage 2: When to Move Your Company Brain to a Bigger Setu
 
 Ask two teams what "active customer" means and you'll often get two answers. A human analyst knows which one the CFO uses. An AI agent doesn't, unless someone wrote it down in a place the agent can read.
 
-That gap is now the main reason AI projects stall. Gartner predicts that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk)). In a 2026 survey cited by Gartner, 63% of organizations said they either don't have, or aren't sure they have, the right data management practices for AI ([Neo4j, citing Gartner](https://neo4j.com/?p=405183)).
+That gap is now the main reason AI projects stall. Gartner predicts that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk)). In a survey Gartner cited in February 2025, 63% of organizations said they either don't have, or aren't sure they have, the right data management practices for AI ([Neo4j, citing Gartner](https://neo4j.com/?p=405183)).
 
 If you already know this: the 60% figure is a prediction scoped to projects lacking AI-ready data. It doesn't measure all AI projects. Treat it as direction.
 

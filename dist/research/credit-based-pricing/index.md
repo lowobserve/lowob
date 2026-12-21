@@ -18,6 +18,8 @@ Function: Revenue
 
 This page is for the seller: a founder, product lead or finance owner building a credit system. If you're the buyer trying to read someone else's, start with [AI credits explained](https://lowob.com/research/ai-credits-explained/), the hub for this series, and the per-action numbers in [AI credit cost benchmarks](https://lowob.com/research/ai-credit-cost-benchmarks-2027/).
 
+**Correction, December 21, 2026:** The Figma credit prices on this page and in its chart are out of date. On August 25, 2026 [Figma raised the credits in each pack at the same cost](https://help.figma.com/hc/en-us/articles/42614902212887) and no longer publishes the price.
+
 ## Key facts
 
 | Fact | Detail |

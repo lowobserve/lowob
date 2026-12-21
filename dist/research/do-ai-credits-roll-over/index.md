@@ -6,7 +6,7 @@ Published: 2026-12-09 · Updated: 2026-12-09
 
 > Summary: Most included AI credits expire monthly: HubSpot, Notion, Salesforce, Regie.ai. Devin, Lovable and Replit Pro let some carry over. Vendor rules, dated.
 
-**Usually not: of 12 AI vendors whose pages we read, only Devin, Lovable, Replit (Pro) and Clay let unused credit carry over, and only Devin says purchased credits never expire.** HubSpot, Notion, Salesforce, Regie.ai and Zendesk reset each period, and ChatGPT and GitHub Copilot don't say.
+**Usually not: of 12 AI vendors whose pages we read, only Devin, Lovable, Replit (Pro) and Clay let unused credit carry over, and only Devin says purchased credits never expire.** HubSpot, Notion, Salesforce, GitHub Copilot, Regie.ai and Zendesk reset each period, and ChatGPT doesn't say.
 
 **IN SHORT:** There's a clear pattern. Credits that come with a plan tend to reset monthly. Credits you buy separately tend to last longer: Lovable top-ups for 12 months, Replit top-ups for six, Devin's for good. So the cheapest-looking way to buy (a bigger plan) can waste the most, and the most expensive (top-ups) may waste the least.
 
@@ -18,8 +18,8 @@ Published: 2026-12-09 · Updated: 2026-12-09
 | --- | --- | --- |
 | Vendors checked | 12, on their own pricing pages or docs | 9 to 10 Dec 2026 |
 | Some carry-over allowed | 4: Devin, Lovable, Replit (Pro), Clay | 9 to 10 Dec 2026 |
-| Reset or expire each period | 5: HubSpot, Notion, Salesforce, Regie.ai, Zendesk | 16 Nov to 10 Dec 2026 |
-| Don't say | 3: ChatGPT, GitHub Copilot, AiSDR (depends on contract) | 9 Dec 2026 |
+| Reset or expire each period | 6: HubSpot, Notion, Salesforce, GitHub Copilot, Regie.ai, Zendesk | 16 Nov to 10 Dec 2026 |
+| Don't say | 2: ChatGPT, AiSDR (depends on contract) | 9 Dec 2026 |
 | Longest stated life | Devin purchased credits: never expire | 10 Dec 2026 |
 | Longest stated top-up life | Lovable: 12 months from purchase | 10 Dec 2026 |
 
@@ -44,7 +44,7 @@ Each row comes from the vendor's own page, linked. Zendesk carries the date of o
 
 ## Why do bought credits last longer?
 
-Because the vendor has the cash already. Included credits are part of a subscription priced on the assumption that most users won't use all of them, so a monthly reset is how the margin works. A top-up is paid for up front, and an expiry date there would read as confiscation.
+Because the vendor has the cash already. Included credits are part of a subscription priced on the assumption that most users won't use all of them, so a monthly reset is how the margin works. A top-up is paid for up front, so buyers expect it to last longer, though many still expire.
 
 Two cases deserve a closer read. Notion lists annual Notion credits at $13 per 1,000 against $10 for monthly ones, and the annual credits expire at renewal even if bought mid-year. Clay's pricing table and FAQ disagree on its limits: the table says Launch and Growth can roll over 15% of annual credits, the FAQ says up to twice the monthly amount.
 
@@ -64,7 +64,7 @@ Want this worked for your own numbers? [Book **lowob** READ →](https://lowob.c
 
 ### Do AI credits roll over?
 
-Usually not. Of 12 AI vendors we checked in December 2026, only Devin, Lovable, Replit (on Pro) and Clay let unused credit carry over in some form. HubSpot, Notion, Salesforce, Regie.ai and Zendesk reset each period.
+Usually not. Of 12 AI vendors we checked in December 2026, only Devin, Lovable, Replit (on Pro) and Clay let unused credit carry over in some form. HubSpot, Notion, Salesforce, GitHub Copilot, Regie.ai and Zendesk reset each period.
 
 ### Do HubSpot Credits roll over?
 

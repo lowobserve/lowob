@@ -48,7 +48,7 @@ HubSpot's public credits page rounds the Content Agent to "1,000 credits / piece
 
 ## How many credits does each tier include?
 
-Starter plans get 500 a month. Professional gets 3,000 on Smart CRM, Marketing, Sales, Service, Content and Revenue Hub, and 5,000 on Data Hub or Customer Platform. Enterprise doubles that to 5,000 or 10,000. The allowances don't add up across hubs: a company with Sales Hub Professional and Service Hub Enterprise gets 5,000, the highest single allotment.
+Starter plans get 500 a month. Professional gets 3,000 on Smart CRM, Marketing, Sales, Service, Content and Revenue Hub, and 5,000 on Data Hub or Customer Platform. Enterprise raises that to 5,000 and 10,000. The allowances don't add up across hubs: a company with Sales Hub Professional and Service Hub Enterprise gets 5,000, the highest single allotment.
 
 That allowance is small against agent work. 3,000 credits covers 60 resolved Customer Agent conversations, or 30 prospecting leads. Customers on HubSpot's flexible seats-and-credits pricing have different allotments, set out in a separate supplement.
 

@@ -176,7 +176,7 @@ A seat plus a meter. In the Q1 2027 edition of the lowob AI Pricing Index, 11 of
 
 ### How many AI products publish their full pricing?
 
-12 of the 26 products in the index publish enough for a buyer to work out the full monthly bill. 7 more publish the plan price but not the meter rate, and 4 publish no price.
+12 of the 26 products in the index publish enough for a buyer to work out the full monthly bill. 10 more publish only part of it, and 4 publish no price.
 
 ### Do AI credits roll over?
 

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/langfuse-vs-langsmith/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-12
+Updated: 2026-12-21
 Function: Strategy
 
 > Summary: Pick Langfuse to self-host free or for teams of 2+ (flat $29 or $199). Pick LangSmith for LangChain and LangGraph agents ($39 per seat). Dec 12 prices.
@@ -69,11 +69,11 @@ Both examples are illustrative and use list prices. LangSmith overage uses the r
 
 **Example B: twelve-person team, production agent.** 100,000 runs a month. Each run is 1 trace, 15 observations and 2 scores: 18 units, 1.8M a month.
 
-- Langfuse Core: $29 + 17 x $8 = **about $165**, 90 days.
-- Langfuse Pro: $199 + 17 x $8 = **about $335**, 3 years.
+- Langfuse Core: $29 + 9 x $8 + 8 x $7 = **about $157**, 90 days.
+- Langfuse Pro: $199 + 9 x $8 + 8 x $7 = **about $327**, 3 years.
 - LangSmith Plus: 12 x $39 = $468, plus 90k extra traces x $5 per 1k = $450. **About $918**, 14 days.
 
-The gap narrows when runs get very deep, because LangSmith charges per trace and Langfuse per step. At 50 units per run, Example B's Langfuse Core bill would be about $421 (4.9M extra units at $8 per 100k, plus $29). LangSmith's stays the same. In Example B the two bills meet at about 112 units per run: 11.2M units cost $29 + 111 x $8 = $917 on Langfuse Core. Below that depth Langfuse lists lower. Above it LangSmith does, if the reported $5 rate holds.
+The gap narrows when runs get very deep, because LangSmith charges per trace and Langfuse per step. At 50 units per run, Example B's Langfuse Core bill would be about $381 ($29 + 9 x $8 + 40 x $7). LangSmith's stays the same. In Example B the two bills meet at about 129 units per run: 12.9M units cost about $919 on Langfuse Core, using its $8, $7 and $6.50 bands. Below that depth Langfuse lists lower. Above it LangSmith does, if the reported $5 rate holds.
 
 ## How do the features compare?
 
@@ -117,7 +117,7 @@ Self-hosted Langfuse is not the same product as Langfuse Cloud Pro. Project-leve
 ## What's the verdict?
 
 - **Pick Langfuse** if you need self-hosting, have more than one or two people who need access, or want 90 days to 3 years of history without add-ons.
-- **Pick LangSmith** if your stack is LangChain or LangGraph, you want to deploy agents on the same platform, or your runs are very deep (past about 100 steps each) and few people need seats.
+- **Pick LangSmith** if your stack is LangChain or LangGraph, you want to deploy agents on the same platform, or your runs are very deep (past about 125 steps each) and few people need seats.
 - **Either way,** instrument with OpenTelemetry so the choice is reversible. For deep agent tracing, see [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/).
 
 ## What **lowob** would do

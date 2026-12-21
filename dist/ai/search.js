@@ -16,7 +16,7 @@ const SYN = {
   web3: ['crypto'], crypto: ['web3'], vc: ['venture', 'investor'], vcs: ['venture', 'investor'], invest: ['investor'], pr: ['press', 'coverage'],
   ads: ['advertising', 'paid', 'media'], ad: ['advertising', 'paid'], meta: ['paid', 'social'], facebook: ['meta', 'paid', 'social'],
   raise: ['fundraising', 'investors', 'raising'], raising: ['fundraising', 'investors'], seed: ['fundraising'], investors: ['raise', 'fundraising'],
-  press: ['coverage', 'media'], cited: ['citations', 'citation'], chatgpt: ['answer', 'search'], crm: ['data', 'stack'],
+  press: ['coverage', 'media'], cited: ['citations', 'citation'], chatgpt: ['answer', 'search'], crms: ['crm'],
   assistant: ['personal'], grants: ['grant', 'funding'], measure: ['measurement', 'attribution', 'incrementality'],
 };
 const MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
@@ -51,7 +51,7 @@ export function search(kn, query, n = 8) {
         else if (re.test((it.text || '').toLowerCase())) s += 1;
         continue;
       }
-      if (t.includes(w)) s += 3;
+      if (w === 'crm' ? /\bcrms?\b/.test(t) : t.includes(w)) s += 3;
       if (kw.includes(w)) s += 1;
       if (it.pick && (it.tags || '').toLowerCase().includes(w)) s += 3; // a tool picked for exactly this job
     }

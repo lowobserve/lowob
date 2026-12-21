@@ -8,7 +8,7 @@ Published: 2026-12-09 · Updated: 2026-12-09
 
 **A judge call on Claude Sonnet 5.5 costs about $0.006** for a 2,000-token prompt and a 200-token verdict, so judging every one of 600,000 monthly agent runs adds about $3,600 a month before platform fees. Validating the judge against expert labels, for bias, and again after every change is on the OCC's list of what examiners may look for.
 
-**IN SHORT:** Judge cost is tokens per call times calls per month, and the model choice moves it 40 times. Sample 1 to 10% of traffic, filter toward risky runs, and keep a validation file: labeled set, agreement, bias tests, re-validation date.
+**IN SHORT:** Judge cost is tokens per call times calls per month, and the model choice moves it about 20 times on the prices below. Sample 1 to 10% of traffic, filter toward risky runs, and keep a validation file: labeled set, agreement, bias tests, re-validation date.
 
 **What this means for 2027:** A judge is a model like any other, and US bank examiners have said they may ask how you validated it. Keep a labeled set, an agreement figure and a re-validation date for every judge you rely on.
 
