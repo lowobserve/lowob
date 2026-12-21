@@ -4,7 +4,7 @@ Source: https://lowob.com/research/dora-and-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: DORA has applied since January 17, 2025 and reaches AI as ICT. What it requires for AI systems and AI vendors: inventory, logging, incidents, contracts, testing.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-computer-use-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-26
-Updated: 2026-12-08
+Updated: 2026-09-26
 Function: Strategy
 
 > Summary: A computer-use agent is AI that operates software through screenshots, clicks and keystrokes. Where it helps, how reliable it is, and the controls it needs.

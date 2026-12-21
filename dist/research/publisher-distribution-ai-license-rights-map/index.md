@@ -4,7 +4,7 @@ Source: https://lowob.com/research/publisher-distribution-ai-license-rights-map/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Separate syndication, discovery, retrieval and training rights in partner deals. How to scope each use and review existing agreements.

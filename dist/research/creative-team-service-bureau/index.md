@@ -4,7 +4,7 @@ Source: https://lowob.com/research/creative-team-service-bureau/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Growth
 
 > Summary: When an in-house creative team only fulfills requests, quality and morale fall. How intake rules, capacity splits and an agenda keep it valuable.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/raising-for-an-ai-company/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-22
-Updated: 2026-12-08
+Updated: 2026-04-22
 Function: Strategy
 
 > Summary: Investors now price AI application companies on workflow ownership, margin and retention, so raise on that evidence and put the model in the appendix.

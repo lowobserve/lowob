@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-media-and-publishing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-22
-Updated: 2026-12-08
+Updated: 2026-09-22
 Function: Revenue
 
 > Summary: How publishers should sequence an AI build: start with ad, sponsorship and subscription decisions, and keep sales context walled off from editorial.

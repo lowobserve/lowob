@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-system-prompt/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-26
-Updated: 2026-12-08
+Updated: 2026-10-26
 Function: Strategy
 
 > Summary: A system prompt is the standing instruction a developer gives an AI model before any user message: its role, rules and format. What goes in, what stays out.

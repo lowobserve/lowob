@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ad-network-vs-exchange-vs-dsp/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-09
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Distribution
 
 > Summary: Ad network vs ad exchange vs DSP: what each middleman does, how it gets paid, and a sourced fee table showing how much reaches publishers.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-ai-agents-can-do-task-directory/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-16
-Updated: 2026-12-08
+Updated: 2026-08-16
 Function: Revenue
 
 > Summary: Sixty sales, marketing, partner, customer and operations tasks, each rated for how far an AI agent can take it today, the main risk and the control needed.

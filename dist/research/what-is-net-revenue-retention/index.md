@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-net-revenue-retention/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-04
-Updated: 2026-12-08
+Updated: 2026-07-04
 Function: Revenue
 
 > Summary: Net revenue retention (NRR) is revenue kept from existing customers after a year, net of expansion, downgrades and churn, as a share of their starting revenue.

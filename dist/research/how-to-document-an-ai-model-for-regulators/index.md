@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-document-an-ai-model-for-regulators/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: A twelve-section template for documenting an AI model or agent for supervisors, mapped to SR 26-2, the OCC's 2026 framework, EU AI Act Annex IV and PRA SS1/23.

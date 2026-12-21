@@ -4,7 +4,7 @@ Source: https://lowob.com/research/forecasting-that-holds/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-09
-Updated: 2026-12-08
+Updated: 2026-10-09
 Function: Revenue
 
 > Summary: Most sales forecasts miss by more than 10%. Why, which methods fail in which ways, and how recording each call and scoring its error makes a forecast hold.

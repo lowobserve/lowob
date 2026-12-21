@@ -4,7 +4,7 @@ Source: https://lowob.com/research/distribution-diagnostic-independent-brand/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Trace one product from warehouse to buyer before spending more: offer, route, conversion and economics. How to compare channels fairly and fix friction first.

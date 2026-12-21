@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-financial-data-providers-your-agents-can-
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-20
-Updated: 2026-12-14
+Updated: 2026-11-28
 Function: Strategy
 
 > Summary: Financial data providers with MCP servers for AI agents: FactSet, LSEG and Bloomberg ranked, plus self-serve APIs such as Alpha Vantage with prices.

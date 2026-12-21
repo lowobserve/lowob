@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-data-enrichment/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-05
-Updated: 2026-12-08
+Updated: 2026-09-05
 Function: Revenue
 
 > Summary: Data enrichment adds missing details to CRM records, such as company size, industry or job title, from outside sources. How it works and what to protect.

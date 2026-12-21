@@ -4,7 +4,7 @@ Source: https://lowob.com/research/spacex-xai-cursor-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-13
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: SpaceX absorbed xAI in Feb 2026, then bought Cursor for $60B (closed Aug 14, 2026). Cursor plans now start at $8 with Grok-only models. What changed and why.

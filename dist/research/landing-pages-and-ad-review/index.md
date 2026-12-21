@@ -4,7 +4,7 @@ Source: https://lowob.com/research/landing-pages-and-ad-review/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-02
-Updated: 2026-12-08
+Updated: 2026-06-02
 Function: Growth
 
 > Summary: A landing page is reviewed by the ad platform before the visitor sees it. What it should contain, why restricted pages get rejected, how to pass and convert.

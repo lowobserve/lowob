@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-agent-memory/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-22
-Updated: 2026-12-08
+Updated: 2026-07-22
 Function: Strategy
 
 > Summary: Agent memory is what lets an AI agent carry facts, past interactions and rules from one task or session to the next. The four types, their limits and a test.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/high-roas-negative-contribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A 4x ROAS can hide a loss once refunds, product, shipping and returns come out. A worked $1,000 example and the revenue-to-contribution bridge to use instead.

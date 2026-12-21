@@ -4,7 +4,7 @@ Source: https://lowob.com/research/long-context-vs-rag/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-04
-Updated: 2026-12-08
+Updated: 2026-10-04
 Function: Strategy
 
 > Summary: Long context puts whole documents into the prompt; RAG retrieves only the relevant parts. Research finds trade-offs in accuracy, cost and control.

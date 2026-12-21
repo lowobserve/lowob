@@ -4,7 +4,7 @@ Source: https://lowob.com/research/creative-refresh-calendar-small-catalog/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A four-week creative calendar built from customer questions, plus how to tell creative fatigue from stock and page problems before you reshoot.

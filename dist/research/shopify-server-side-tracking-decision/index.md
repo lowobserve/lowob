@@ -4,7 +4,7 @@ Source: https://lowob.com/research/shopify-server-side-tracking-decision/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Fix duplicate tags and test orders first. Move to a scoped server-side pilot only if gaps remain against eligible orders. Symptoms, checks and decisions.

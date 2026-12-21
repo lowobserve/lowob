@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-handover-from-sales-to-delivery/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-23
-Updated: 2026-12-08
+Updated: 2026-10-23
 Function: Revenue
 
 > Summary: The sales-to-delivery handover is where promises, risks and reasons get lost. What a handover pack should hold, when it should happen and how to measure it.

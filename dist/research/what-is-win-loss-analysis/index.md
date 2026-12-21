@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-win-loss-analysis/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-09
-Updated: 2026-12-08
+Updated: 2026-06-09
 Function: Strategy
 
 > Summary: Win-loss analysis is the structured study of why deals are won or lost, using buyer interviews and deal data, so findings shape positioning and process.

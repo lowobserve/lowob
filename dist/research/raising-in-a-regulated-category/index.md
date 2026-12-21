@@ -4,7 +4,7 @@ Source: https://lowob.com/research/raising-in-a-regulated-category/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-11
-Updated: 2026-12-14
+Updated: 2026-06-11
 Function: Strategy
 
 > Summary: Fintech investors underwrite trust and durability as well as growth. Show the license as an asset, economics per funded account, and the losses in the model.

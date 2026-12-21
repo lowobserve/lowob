@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-commercial-operating-rhythm/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-26
-Updated: 2026-12-08
+Updated: 2026-07-26
 Function: Strategy
 
 > Summary: A commercial operating rhythm sets which decisions are made weekly, monthly and quarterly, on what numbers, by whom. Agendas, inputs and the record each leaves.

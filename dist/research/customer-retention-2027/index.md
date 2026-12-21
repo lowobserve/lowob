@@ -4,7 +4,7 @@ Source: https://lowob.com/research/customer-retention-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Revenue
 
 > Summary: Median NRR fell to 102% and seat-priced software sits at 98%. What AI seat cuts, build-vs-buy and AI in customer success mean for retention in 2027.

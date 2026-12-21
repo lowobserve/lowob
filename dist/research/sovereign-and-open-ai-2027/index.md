@@ -4,7 +4,7 @@ Source: https://lowob.com/research/sovereign-and-open-ai-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Chinese models carried about 55% of OpenRouter tokens in one November 2026 week. What sovereign AI and open weights mean for buyers in 2027.

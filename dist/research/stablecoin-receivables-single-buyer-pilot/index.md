@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Pilot stablecoin receivables with one buyer and one invoice pattern. Track three clocks: payment seen, invoice posted, cash usable. Steps and a test.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-governance-framework-template/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: An eleven-part AI governance framework template for mid-size financial firms: owners, inventory, risk tiers, approval gates, oversight, vendors and records.

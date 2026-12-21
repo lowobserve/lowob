@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-sales-compensation-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-28
-Updated: 2026-12-08
+Updated: 2026-10-28
 Function: Revenue
 
 > Summary: A sales compensation plan sets how sellers are paid: base and incentive mix, upside, measures, quota, payout curve and crediting rules. What each part does.

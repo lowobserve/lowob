@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-advisors-do-ai-companies/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-19
-Updated: 2026-12-08
+Updated: 2026-02-19
 Function: Strategy
 
 > Summary: AI startups collect advisors quickly and use them poorly. What a good advisor adds at each stage, how to structure it, and the requests that waste them.

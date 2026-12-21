@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-conversion-rate-optimization/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-05
-Updated: 2026-12-08
+Updated: 2026-06-05
 Function: Growth
 
 > Summary: Conversion rate optimization turns the same traffic into more customers. What it involves, what it needs to work, and when it is a distraction from traffic.

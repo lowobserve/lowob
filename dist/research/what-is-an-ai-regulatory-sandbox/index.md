@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-regulatory-sandbox/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: An AI regulatory sandbox lets you test an AI product under a regulator's supervision. EU, UK, US state and Singapore programs compared, and how to apply.

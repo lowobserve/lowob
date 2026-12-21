@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-companies-distribution-problem/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-15
-Updated: 2026-12-14
+Updated: 2026-06-15
 Function: Distribution
 
 > Summary: Strong AI demos still struggle to find buyers. Why distribution, more than the model, is the constraint for AI companies, and where first customers come from.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-write-an-icp/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-13
-Updated: 2026-12-08
+Updated: 2026-05-13
 Function: Strategy
 
 > Summary: An ideal customer profile describes who is most likely to buy, succeed, and stay. What an ICP contains, how it differs from a persona, and how to build one.

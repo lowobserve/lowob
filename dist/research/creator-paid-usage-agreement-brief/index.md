@@ -4,7 +4,7 @@ Source: https://lowob.com/research/creator-paid-usage-agreement-brief/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Before running a creator's video as an ad, record the asset, placements, edits, disclosures and expiry in one brief. A closeout drill to run before extending.

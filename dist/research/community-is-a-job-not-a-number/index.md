@@ -4,7 +4,7 @@ Source: https://lowob.com/research/community-is-a-job-not-a-number/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-25
-Updated: 2026-12-14
+Updated: 2026-02-25
 Function: Growth
 
 > Summary: A community earns its keep by doing work the company would otherwise pay for. Decide the job first, design around it and measure contribution, not size.

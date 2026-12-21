@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ai-red-teaming/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-20
-Updated: 2026-12-08
+Updated: 2026-09-20
 Function: Strategy
 
 > Summary: AI red teaming is structured adversarial testing that probes an AI system for flaws before attackers or customers find them. What it covers and how to start.

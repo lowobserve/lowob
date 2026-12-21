@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-professional-services-fir
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-09
-Updated: 2026-12-08
+Updated: 2026-09-09
 Function: Strategy
 
 > Summary: How law, accounting and consulting firms should sequence an AI build: start at the pitch, wall off client confidences, and record fee decisions first.

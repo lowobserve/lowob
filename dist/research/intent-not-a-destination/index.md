@@ -4,7 +4,7 @@ Source: https://lowob.com/research/intent-not-a-destination/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-21
-Updated: 2026-12-08
+Updated: 2026-08-21
 Function: Strategy
 
 > Summary: Every interaction a judgment system records should serve an explicit outcome. But naming the conclusion in advance bends the reasoning to reach it.

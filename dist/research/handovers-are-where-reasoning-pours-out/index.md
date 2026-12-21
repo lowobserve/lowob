@@ -4,7 +4,7 @@ Source: https://lowob.com/research/handovers-are-where-reasoning-pours-out/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-01
-Updated: 2026-12-08
+Updated: 2026-10-01
 Function: Strategy
 
 > Summary: Reasons leak from organizations all the time. At handovers they pour out, all at once, on a date everyone knows in advance.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-are-decision-traces/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: A decision trace records what was decided, by whom or what, on what evidence, and why. How traces differ from logs, and how to start capturing them.

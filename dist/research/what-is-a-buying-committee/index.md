@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-buying-committee/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-13
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Revenue
 
 > Summary: A buying committee is everyone who shapes a B2B purchase. The roles, how big it is in 2026 surveys, how AI research changes it, and how to map one.

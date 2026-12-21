@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ad-fraud/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-20
-Updated: 2026-12-08
+Updated: 2026-07-20
 Function: Distribution
 
 > Summary: Ad fraud is fake activity sold as performance. The main forms, how it is detected, and the practical controls that keep a budget from paying for nobody.

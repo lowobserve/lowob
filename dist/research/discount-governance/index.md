@@ -4,7 +4,7 @@ Source: https://lowob.com/research/discount-governance/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-29
-Updated: 2026-12-08
+Updated: 2026-09-29
 Function: Revenue
 
 > Summary: Small discounts carry outsized profit effects. How to set discount bands, approval rights and give-get rules, and how to learn from every exception granted.

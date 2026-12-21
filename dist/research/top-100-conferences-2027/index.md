@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-conferences-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Distribution
 
 > Summary: 100 AI, crypto, fintech, GTM and security conferences for 2027, grouped by category in date order, with clash weeks flagged and every date checked at source.

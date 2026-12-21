@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fintech-api-sandbox-to-paid-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Separate first test calls, repeatable integrations and sponsored pilots. Gates, sales actions and a worked reconciliation API pilot for fintech API companies.

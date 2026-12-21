@@ -4,7 +4,7 @@ Source: https://lowob.com/research/regulators-want-the-chain-not-the-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-18
-Updated: 2026-12-14
+Updated: 2026-09-18
 Function: Strategy
 
 > Summary: Financial regulators are not asking to inspect your model. They want an AI audit trail: what it did, step by step, and who checked, as FINRA and the FCA put it.

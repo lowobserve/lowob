@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-value-based-pricing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-10
-Updated: 2026-12-08
+Updated: 2026-10-10
 Function: Strategy
 
 > Summary: Value-based pricing sets price from the value an offer creates for a buyer against their next best option, ahead of cost or rivals' prices. How it works.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-31
-Updated: 2026-12-08
+Updated: 2026-03-31
 Function: Distribution
 
 > Summary: CPM, CPC, CPA, CPL and ROAS explained: what each measures, what each hides, and the one number a company should actually manage to.

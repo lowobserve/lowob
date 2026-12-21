@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-restricted-category/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-14
-Updated: 2026-12-14
+Updated: 2026-04-14
 Function: Distribution
 
 > Summary: A restricted category is a group of products an ad platform runs only with conditions. Why legitimate companies get caught and where to build instead.

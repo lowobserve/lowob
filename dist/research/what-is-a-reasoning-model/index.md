@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-reasoning-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-25
-Updated: 2026-12-08
+Updated: 2026-10-25
 Function: Strategy
 
 > Summary: A reasoning model is an AI model trained to work through steps before answering. How it works, what it costs, and why its reasoning is no audit trail.

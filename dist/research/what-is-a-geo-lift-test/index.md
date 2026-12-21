@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-geo-lift-test/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A geo-lift test runs ads in some regions and not in matched ones, then compares sales. How to design one, match markets, pick a tool and read the result.

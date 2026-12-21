@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketplace-seller-onboarding-build-vs-buy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Hosted vs embedded vs custom seller onboarding, compared on listed, can sell and can get paid. Failures to test and support hours to count.

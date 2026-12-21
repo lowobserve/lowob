@@ -4,7 +4,7 @@ Source: https://lowob.com/research/repeat-purchase-acquisition-budget/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Raise your acquisition ceiling for repeat orders only with matured, comparable cohorts and the cash to wait. A worked example from $24 to $27 to $29.

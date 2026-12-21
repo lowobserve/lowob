@@ -4,7 +4,7 @@ Source: https://lowob.com/research/llm-observability-vs-apm/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-21
-Updated: 2026-12-08
+Updated: 2026-10-21
 Function: Strategy
 
 > Summary: Application monitoring tells you whether a service is up and fast. LLM observability tells you whether its answers and actions were right, and what they cost.

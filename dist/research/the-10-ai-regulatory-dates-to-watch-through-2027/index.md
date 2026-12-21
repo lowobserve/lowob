@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-22
-Updated: 2026-12-14
+Updated: 2026-10-22
 Function: Strategy
 
 > Summary: Ten AI regulatory dates through 2027. The AI-specific rules keep slipping; the record-keeping, supervision and resilience rules that already apply do not.

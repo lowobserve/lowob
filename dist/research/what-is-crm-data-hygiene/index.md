@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-crm-data-hygiene/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-23
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Revenue
 
 > Summary: CRM data hygiene keeps records accurate, unique and current. Sourced 2026 decay rates, a monthly checklist, and rules that stop the mess returning.

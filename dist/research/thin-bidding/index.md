@@ -4,7 +4,7 @@ Source: https://lowob.com/research/thin-bidding/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-30
-Updated: 2026-12-08
+Updated: 2026-04-30
 Function: Distribution
 
 > Summary: The price of attention is set by how many companies bid for it. Why channels thin out, why restricted categories gain, and how to measure before you commit.

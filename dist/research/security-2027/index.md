@@ -4,7 +4,7 @@ Source: https://lowob.com/research/security-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Binance lost about $6.3B in October 2026, the largest crypto theft on record. What crypto and AI agent security look like in 2027 and what to fix now.

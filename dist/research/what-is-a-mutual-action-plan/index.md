@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-mutual-action-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-22
-Updated: 2026-12-08
+Updated: 2026-10-22
 Function: Revenue
 
 > Summary: A mutual action plan is a shared, dated list of steps buyer and seller must complete to reach a decision, each with an owner. What it holds and how to run it.

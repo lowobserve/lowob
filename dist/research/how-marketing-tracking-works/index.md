@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-marketing-tracking-works/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-03
-Updated: 2026-12-14
+Updated: 2026-04-03
 Function: Distribution
 
 > Summary: Pixels, cookies, first-party data, server-side tracking and consent, explained plainly, and what a company should own whoever runs its media.

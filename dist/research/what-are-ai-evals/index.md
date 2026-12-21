@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-are-ai-evals/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-27
-Updated: 2026-12-08
+Updated: 2026-09-27
 Function: Strategy
 
 > Summary: AI evals are structured tests that measure whether an AI system does a task well, using real examples and agreed scoring. How they work and how to build one.

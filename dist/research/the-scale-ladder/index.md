@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-scale-ladder/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-06
-Updated: 2026-12-08
+Updated: 2026-10-06
 Function: Strategy
 
 > Summary: There is no single right enterprise brain. There is a right one for two people, a different one for fifty, and a very different one for 10,000.

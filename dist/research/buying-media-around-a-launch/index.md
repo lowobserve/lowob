@@ -4,7 +4,7 @@ Source: https://lowob.com/research/buying-media-around-a-launch/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Split launch media into before, during and after, keep a pacing reserve, and release it only on evidence. A three-window plan and a worked $4,000 example.

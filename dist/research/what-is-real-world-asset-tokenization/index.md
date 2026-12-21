@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-real-world-asset-tokenization/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Real-world asset tokenization records ownership of a fund, bond, loan or building on a blockchain. What it is, what's tokenized, market size and who buys.

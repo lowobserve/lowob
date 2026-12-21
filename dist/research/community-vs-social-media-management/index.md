@@ -4,7 +4,7 @@ Source: https://lowob.com/research/community-vs-social-media-management/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-18
-Updated: 2026-12-08
+Updated: 2026-08-18
 Function: Growth
 
 > Summary: Community management and social media management are different disciplines. What each does, what each measures, and how to staff them without failure.

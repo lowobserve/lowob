@@ -4,7 +4,7 @@ Source: https://lowob.com/research/retrieval-is-not-the-bottleneck/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-28
-Updated: 2026-12-08
+Updated: 2026-08-28
 Function: Strategy
 
 > Summary: The right evidence is usually there. Memory systems fail at weighing and applying it, especially when it has changed. Better search will not fix that.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-marketing-mix-modeling/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-24
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Growth
 
 > Summary: Marketing mix modeling estimates what each channel caused from weekly totals. See a fitted example with ranges, the data it needs and a readiness test.

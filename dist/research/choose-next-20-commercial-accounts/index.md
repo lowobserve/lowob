@@ -4,7 +4,7 @@ Source: https://lowob.com/research/choose-next-20-commercial-accounts/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Build a 20-account list where each has a visible change, fit, urgency and an opening question. How to rank, expire triggers and learn from replies.

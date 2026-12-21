@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-intent-data/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-07
-Updated: 2026-12-08
+Updated: 2026-09-07
 Function: Growth
 
 > Summary: Intent data is behavioral evidence that a company is researching a topic, used to time outreach. How it is collected, where it misleads, and how to test it.

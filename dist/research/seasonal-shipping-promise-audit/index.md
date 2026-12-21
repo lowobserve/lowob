@@ -4,7 +4,7 @@ Source: https://lowob.com/research/seasonal-shipping-promise-audit/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Check every delivery promise in seasonal ads against handling time, carrier transit and cutoff by destination. A worked table and the switch-date rule.

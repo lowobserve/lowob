@@ -4,7 +4,7 @@ Source: https://lowob.com/research/one-truth-three-audiences/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-06
-Updated: 2026-12-14
+Updated: 2026-02-06
 Function: Strategy
 
 > Summary: Write one product truth, then one belief statement per audience, then a claims register of what you can prove. The deck and homepage derive from those.

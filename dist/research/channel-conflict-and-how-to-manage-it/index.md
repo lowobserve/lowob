@@ -4,7 +4,7 @@ Source: https://lowob.com/research/channel-conflict-and-how-to-manage-it/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-21
-Updated: 2026-12-08
+Updated: 2026-09-21
 Function: Distribution
 
 > Summary: Channel conflict is a rules problem before it is a people problem. Where it comes from, what the evidence says it costs, and the rules that keep it small.

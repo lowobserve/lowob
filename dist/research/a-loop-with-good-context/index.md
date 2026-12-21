@@ -4,7 +4,7 @@ Source: https://lowob.com/research/a-loop-with-good-context/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-18
-Updated: 2026-12-08
+Updated: 2026-08-18
 Function: Strategy
 
 > Summary: An agent is a loop, and the context it most needs is prior judgment on comparable cases. How to add a precedent slot, and how to test it blind.

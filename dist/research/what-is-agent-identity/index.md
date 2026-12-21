@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-agent-identity/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-15
-Updated: 2026-12-08
+Updated: 2026-06-15
 Function: Strategy
 
 > Summary: Agent identity gives each AI agent its own credentials, owner and permissions; an agent registry lists every agent a firm runs. Why both matter once agents act.

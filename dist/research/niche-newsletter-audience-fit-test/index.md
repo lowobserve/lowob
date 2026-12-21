@@ -4,7 +4,7 @@ Source: https://lowob.com/research/niche-newsletter-audience-fit-test/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Buy one newsletter issue with a useful asset, a tracked link and a clear goal. How to read 120 visits and two conversations, and what to change next.

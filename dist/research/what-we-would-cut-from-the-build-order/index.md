@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-we-would-cut-from-the-build-order/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-03
-Updated: 2026-12-08
+Updated: 2026-09-03
 Function: Strategy
 
 > Summary: An honest review of The Build Order: which steps are overbuilt for firms under 50 people, what to skip, and what the evidence says about over-engineering AI.

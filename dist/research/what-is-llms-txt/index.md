@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-llms-txt/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: llms.txt is a Markdown file telling AI tools what your site covers and where clean text lives. What goes in it, what the evidence says, and an example.

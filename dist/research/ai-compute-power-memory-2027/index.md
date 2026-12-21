@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-compute-power-memory-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Chips get the headlines, but electricity and memory decide how fast AI capacity grows in 2027. The forecasts, the shortages, and what they mean for your costs.

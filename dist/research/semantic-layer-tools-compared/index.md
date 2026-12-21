@@ -4,7 +4,7 @@ Source: https://lowob.com/research/semantic-layer-tools-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: dbt, Cube, AtScale, Snowflake, Databricks and Looker compared: where metric definitions live, how you query them, MCP access for agents, hosting and price.

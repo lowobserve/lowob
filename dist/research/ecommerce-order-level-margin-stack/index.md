@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ecommerce-order-level-margin-stack/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Turn campaign sales into contribution after media: product, fulfillment, fees, refunds, returns and spend. A worked 120-order example.

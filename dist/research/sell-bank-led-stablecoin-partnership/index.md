@@ -4,7 +4,7 @@ Source: https://lowob.com/research/sell-bank-led-stablecoin-partnership/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Fintechs pitching banks on stablecoin services need a segment, a responsibility map, economics and acceptance gates. What each committee member needs to see.

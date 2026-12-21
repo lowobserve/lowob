@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-context-layer-followed-through-one-accoun
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-06
-Updated: 2026-12-08
+Updated: 2026-07-06
 Function: Strategy
 
 > Summary: What a context layer is, what to connect first, what to wall off, and why it cannot retrieve a decision nobody recorded. Followed through one account.

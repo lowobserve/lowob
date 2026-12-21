@@ -4,7 +4,7 @@ Source: https://lowob.com/research/retail-pos-ecommerce-integration-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Test POS and ecommerce together on pickup, cross-location returns, offline mode and end of day before choosing a register. A test table and what to time.

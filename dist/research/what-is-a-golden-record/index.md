@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-golden-record/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-02
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Revenue
 
 > Summary: A golden record is one trusted version of a customer or account. How entity resolution matches records, how survivorship picks values, and what tools cost.

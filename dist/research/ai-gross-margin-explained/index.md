@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-gross-margin-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Revenue
 
 > Summary: AI gross margin is revenue minus inference, compute and review costs, over revenue. ICONIQ put it at 45% in 2025, far below SaaS. Why, and how to raise it.

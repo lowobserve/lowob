@@ -4,7 +4,7 @@ Source: https://lowob.com/research/one-thousand-people-governance-arrives/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-15
-Updated: 2026-12-08
+Updated: 2026-10-15
 Function: Strategy
 
 > Summary: At about 1,000 people, auditors and customers ask how decisions were made. The four things AI governance needs then: traces, review gates, agent owners, retention.

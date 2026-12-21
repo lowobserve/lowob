@@ -4,7 +4,7 @@ Source: https://lowob.com/research/claude-gtm-operating-system/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-01
-Updated: 2026-12-08
+Updated: 2026-07-01
 Function: Strategy
 
 > Summary: Use Claude as a GTM operating layer: a maintained context pack in a Project, named workflows as Skills, connectors with approvals, and people on every decision.

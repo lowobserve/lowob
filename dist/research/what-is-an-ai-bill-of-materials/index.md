@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-bill-of-materials/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-01
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Trust
 
 > Summary: An AI BOM is a structured inventory of an AI system's models, datasets and software. See who uses which name, both formats, the 50 elements and a sample file.

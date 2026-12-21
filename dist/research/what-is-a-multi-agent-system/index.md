@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-multi-agent-system/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-13
-Updated: 2026-12-08
+Updated: 2026-10-13
 Function: Strategy
 
 > Summary: A multi-agent system splits a task across several AI agents under a lead agent. Where it helps, what it costs, how it fails, and when one agent is better.

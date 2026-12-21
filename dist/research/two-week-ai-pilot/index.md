@@ -4,7 +4,7 @@ Source: https://lowob.com/research/two-week-ai-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: A two-week AI pilot should answer one question with numbers: does this save time or money on one workflow, safely? Day-by-day plan and scorecard.

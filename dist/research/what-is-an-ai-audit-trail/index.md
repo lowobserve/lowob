@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-audit-trail/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-20
-Updated: 2026-12-08
+Updated: 2026-06-20
 Function: Strategy
 
 > Summary: An AI audit trail is the record that lets a firm reconstruct what an AI system saw, did and who approved it. What financial regulators expect it to hold.

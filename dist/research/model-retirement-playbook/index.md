@@ -4,7 +4,7 @@ Source: https://lowob.com/research/model-retirement-playbook/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A two-week routine for moving off a retiring AI model: inventory, test set, side-by-side run, cost check, flagged switch. With a checklist you can copy.

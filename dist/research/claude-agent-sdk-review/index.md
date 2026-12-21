@@ -4,7 +4,7 @@ Source: https://lowob.com/research/claude-agent-sdk-review/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs, limits and the lowob verdict by use case. Based on Anthropic's docs.

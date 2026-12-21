@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-read-a-media-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-23
-Updated: 2026-12-08
+Updated: 2026-04-23
 Function: Distribution
 
 > Summary: A media plan says where a budget goes, when and why. What a good one contains, what the columns mean, and what to ask before signing off.

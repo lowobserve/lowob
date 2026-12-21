@@ -4,7 +4,7 @@ Source: https://lowob.com/research/sponsorships-events-newsletters-podcasts/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-12
-Updated: 2026-12-08
+Updated: 2026-08-12
 Function: Distribution
 
 > Summary: Sponsorships buy the trust of an audience someone else assembled. How event, newsletter, and podcast sponsorships work, how to value them, and what to avoid.

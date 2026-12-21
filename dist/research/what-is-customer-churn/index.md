@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-customer-churn/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-14
-Updated: 2026-12-08
+Updated: 2026-11-14
 Function: Revenue
 
 > Summary: Customer churn is the share of customers, or of their revenue, lost in a period. Logo churn and gross revenue churn formulas, a worked example and pitfalls.

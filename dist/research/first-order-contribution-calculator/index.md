@@ -4,7 +4,7 @@ Source: https://lowob.com/research/first-order-contribution-calculator/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Work out what you can pay for a first order: revenue after discounts minus product, shipping, payment, returns and margin. A worked $100 example.

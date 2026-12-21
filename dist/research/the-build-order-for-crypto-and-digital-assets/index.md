@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-crypto-and-digital-assets
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-30
-Updated: 2026-12-08
+Updated: 2026-09-30
 Function: Distribution
 
 > Summary: How crypto and digital-asset firms should sequence an AI build: start with distribution decisions, keep keys out of reach, and make Gateway 1 strict.

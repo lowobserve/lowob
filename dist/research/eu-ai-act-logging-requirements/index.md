@@ -4,7 +4,7 @@ Source: https://lowob.com/research/eu-ai-act-logging-requirements/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: High-risk AI systems must log events automatically and keep logs for at least six months. What Articles 12, 19 and 26 require, and what changes for banks.

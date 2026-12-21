@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-are-agent-payment-protocols/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Agent payment protocols let software pay software with a permission trail. x402, AP2, ACP, MPP and the card networks' versions compared side by side.

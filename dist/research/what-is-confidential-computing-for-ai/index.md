@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-confidential-computing-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Confidential computing keeps AI prompts encrypted while a model processes them, so the host can't read them. How it works, who offers it, when buyers ask.

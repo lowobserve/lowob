@@ -4,7 +4,7 @@ Source: https://lowob.com/research/semantic-layer-vs-knowledge-graph/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-11
-Updated: 2026-12-08
+Updated: 2026-11-11
 Function: Strategy
 
 > Summary: A semantic layer fixes how business numbers are calculated. A knowledge graph records how things connect. Where each helps AI and which to build first.

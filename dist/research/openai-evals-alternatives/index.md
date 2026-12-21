@@ -4,7 +4,7 @@ Source: https://lowob.com/research/openai-evals-alternatives/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Operations
 
 > Summary: OpenAI's hosted Evals shuts down Nov 30, 2026. Where to move test sets: Promptfoo, Langfuse, Braintrust, LangSmith and Arize compared, with an export checklist.

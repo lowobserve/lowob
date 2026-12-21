@@ -4,7 +4,7 @@ Source: https://lowob.com/research/custodian-onboarding-first-report/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Map which entity signs, holds and reports before onboarding a custodian. Four handoffs, a first-report reconciliation test and transfer-out terms.

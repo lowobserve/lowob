@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-modular-gtm-team/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-04
-Updated: 2026-12-08
+Updated: 2026-09-04
 Function: Strategy
 
 > Summary: A modular GTM team keeps a small senior core accountable for strategy and brings in specialists when the work needs them. When it fits, and what it requires.

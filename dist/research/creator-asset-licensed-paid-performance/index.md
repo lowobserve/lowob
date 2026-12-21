@@ -4,7 +4,7 @@ Source: https://lowob.com/research/creator-asset-licensed-paid-performance/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Split a creator deal into the audience buy and the asset buy. How to cost the license, compare the paid cut to your own creative and track usage rights.

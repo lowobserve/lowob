@@ -4,7 +4,7 @@ Source: https://lowob.com/research/emerging-tech-reversible-bets/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-02
-Updated: 2026-12-08
+Updated: 2026-08-02
 Function: Strategy
 
 > Summary: In emerging categories, sort decisions by whether they can be undone: move fast on reversible bets, slow down on the few that lock you in.

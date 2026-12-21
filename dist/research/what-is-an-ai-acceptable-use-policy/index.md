@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-acceptable-use-policy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-02
-Updated: 2026-12-08
+Updated: 2026-10-02
 Function: Strategy
 
 > Summary: An AI acceptable use policy tells staff which AI tools they may use, with what data, and what needs review. What to include and how to keep it short.

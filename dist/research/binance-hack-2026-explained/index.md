@@ -4,7 +4,7 @@ Source: https://lowob.com/research/binance-hack-2026-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Distribution
 
 > Summary: On Oct 29, 2026 about $6.3B left a Binance hot wallet, the largest crypto theft on record. The FBI blames North Korea. What happened, what to do.

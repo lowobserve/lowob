@@ -4,7 +4,7 @@ Source: https://lowob.com/research/choose-product-first-paid-campaign/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Pick the product for your first paid campaign on contribution, stock, a one-line reason to buy and a mobile page that proves it. A four-check scorecard.

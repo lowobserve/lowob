@@ -4,7 +4,7 @@ Source: https://lowob.com/research/calibration-is-the-honest-learning-signal/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-08
-Updated: 2026-12-08
+Updated: 2026-09-08
 Function: Strategy
 
 > Summary: A system cannot claim to learn by grading its own outputs. It can by comparing human predictions with outcomes it did not produce.

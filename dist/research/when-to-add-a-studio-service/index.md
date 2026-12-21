@@ -4,7 +4,7 @@ Source: https://lowob.com/research/when-to-add-a-studio-service/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Add a service when the same buyer keeps asking, a paid pilot gets used, delivery has an owner and the economics hold. Four gates and a worked example.

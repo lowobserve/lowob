@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-bant/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-27
-Updated: 2026-12-08
+Updated: 2026-08-27
 Function: Revenue
 
 > Summary: BANT is a sales qualification check: Budget, Authority, Need and Timeline. It still works as a fast early screen, but not for complex deals with buying groups.

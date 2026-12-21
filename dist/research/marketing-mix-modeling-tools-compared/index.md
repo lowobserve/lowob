@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-mix-modeling-tools-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Growth
 
 > Summary: Google Meridian, Meta Robyn and PyMC-Marketing are free. Recast, Haus and others charge. What each does, who it suits, and how to pick an MMM tool for 2027.

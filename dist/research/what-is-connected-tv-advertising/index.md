@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-connected-tv-advertising/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-30
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Distribution
 
 > Summary: What connected TV advertising is, whether it works for B2B, what it costs per thousand, how to measure it with lift tests and clean rooms, and when to skip it.

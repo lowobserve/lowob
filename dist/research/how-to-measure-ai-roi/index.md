@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-measure-ai-roi/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-22
-Updated: 2026-12-08
+Updated: 2026-08-22
 Function: Revenue
 
 > Summary: Measure AI ROI in sales and marketing by valuing the decisions AI informs, writing back outcomes against a comparison, and netting off tool and review time.

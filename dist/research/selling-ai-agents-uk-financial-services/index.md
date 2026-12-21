@@ -4,7 +4,7 @@ Source: https://lowob.com/research/selling-ai-agents-uk-financial-services/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: The FCA's Nov 24, 2026 agentic AI page says calling yourself a tech provider won't avoid authorization. Map what your agent does, then pick a route.

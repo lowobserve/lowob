@@ -4,7 +4,7 @@ Source: https://lowob.com/research/agency-vs-consultancy-vs-advisor/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-02
-Updated: 2026-12-08
+Updated: 2026-02-02
 Function: Strategy
 
 > Summary: What an agency, a consultancy, an advisor and a fractional executive each sell, how each is paid, and which problem each one fits.

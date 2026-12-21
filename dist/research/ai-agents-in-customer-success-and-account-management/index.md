@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agents-in-customer-success-and-account-man
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-08
-Updated: 2026-12-08
+Updated: 2026-10-08
 Function: Revenue
 
 > Summary: Nine customer success and account tasks rated for how far an AI agent can take them today, the main risk, the control, and where each plugs into the brain.

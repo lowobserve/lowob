@@ -4,7 +4,7 @@ Source: https://lowob.com/research/pricing-experiments-in-b2b/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-02
-Updated: 2026-12-08
+Updated: 2026-11-02
 Function: Revenue
 
 > Summary: B2B firms rarely have the volume for clean A/B price tests. Which pricing experiments work at 20 to 500 people, how to read them and where the legal limits sit.

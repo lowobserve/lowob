@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-model-routing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Model routing sends each AI request to the cheapest model that can handle it. How routers work, a cost example, and the evals that keep quality honest.

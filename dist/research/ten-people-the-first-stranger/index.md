@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ten-people-the-first-stranger/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-09
-Updated: 2026-12-14
+Updated: 2026-10-09
 Function: Strategy
 
 > Summary: Between the third and the tenth hire, the company gains people who were not there when anything was decided. What the founders ledger needs to add.

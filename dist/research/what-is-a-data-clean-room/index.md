@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-data-clean-room/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: A data clean room lets two companies match customer data and get aggregate answers without sharing raw data. How it works, vendors, uses, FTC warnings.

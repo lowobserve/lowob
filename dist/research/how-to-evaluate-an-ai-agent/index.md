@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-evaluate-an-ai-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: Evaluate an AI agent by running it repeatedly on 20 to 50 real tasks, grading outcomes with code, model and human graders, and tracking consistency.

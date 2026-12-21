@@ -4,7 +4,7 @@ Source: https://lowob.com/research/b2b-buying-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Buyers choose their favorite vendor before contacting sales 82% of the time, and AI chat is now where shortlists form. What that means for go-to-market in 2027.

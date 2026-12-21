@@ -4,7 +4,7 @@ Source: https://lowob.com/research/tokenization-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Tokenized assets hit $41.6B onchain (rwa.xyz, Nov 2026). What 2027 brings for tokenized stocks, Treasury funds and bank deposit tokens, with dates.

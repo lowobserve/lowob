@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-ai-adoption-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-14
+Updated: 2026-12-09
 Function: Revenue
 
 > Summary: The Census counts 19.8% of US firms using AI; big-company surveys say 57% to 94%. McKinsey finds 44% scaling and 6% profiting. Every stat dated.

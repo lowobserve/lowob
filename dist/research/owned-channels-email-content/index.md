@@ -4,7 +4,7 @@ Source: https://lowob.com/research/owned-channels-email-content/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-10
-Updated: 2026-12-08
+Updated: 2026-08-10
 Function: Distribution
 
 > Summary: Email, owned content and the search presence it earns are channels no platform can revoke. Why firms neglect them, what they cost, and why email comes first.

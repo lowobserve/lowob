@@ -4,7 +4,7 @@ Source: https://lowob.com/research/account-plan-template/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A one-page strategic account plan template you can copy as Markdown or CSV, a filled-in example, and the review rhythm that keeps it alive.

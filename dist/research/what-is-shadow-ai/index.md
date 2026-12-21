@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-shadow-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-05
-Updated: 2026-12-08
+Updated: 2026-10-05
 Function: Strategy
 
 > Summary: Shadow AI is staff using AI tools the company has not approved or cannot see. Why it happens, what it costs in breaches, and how to bring it into the open.

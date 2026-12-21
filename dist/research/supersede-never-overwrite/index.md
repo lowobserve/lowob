@@ -4,7 +4,7 @@ Source: https://lowob.com/research/supersede-never-overwrite/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-31
-Updated: 2026-12-14
+Updated: 2026-08-31
 Function: Strategy
 
 > Summary: Finance already stores what was true and when it was known. Apply the same discipline to beliefs: record what replaced what, and never edit in place.

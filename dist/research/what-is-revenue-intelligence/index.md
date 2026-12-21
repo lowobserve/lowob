@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-revenue-intelligence/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-21
-Updated: 2026-12-08
+Updated: 2026-10-21
 Function: Revenue
 
 > Summary: Revenue intelligence software joins CRM data to captured emails, meetings and calls to score deals, inspect pipeline and support forecasts. How to judge it.

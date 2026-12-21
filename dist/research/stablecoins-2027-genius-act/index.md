@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stablecoins-2027-genius-act/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: The GENIUS Act takes effect January 18, 2027. Who can issue, what the OCC finalized, what's still missing, and what stablecoin supply shows.

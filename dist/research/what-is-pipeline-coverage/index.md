@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-pipeline-coverage/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-03
-Updated: 2026-12-08
+Updated: 2026-08-03
 Function: Revenue
 
 > Summary: Pipeline coverage is open pipeline value divided by the revenue target for a period. The right ratio depends on your own win rate. A 3x rule of thumb misleads.

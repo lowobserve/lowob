@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-semantic-layer/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-21
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Intelligence
 
 > Summary: A semantic layer defines each metric once for every dashboard and AI agent. dbt and Cube examples, MCP access for agents, Apache Ossie, and where to start.

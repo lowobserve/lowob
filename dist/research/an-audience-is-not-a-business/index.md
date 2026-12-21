@@ -4,7 +4,7 @@ Source: https://lowob.com/research/an-audience-is-not-a-business/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-06
-Updated: 2026-12-08
+Updated: 2026-07-06
 Function: Strategy
 
 > Summary: An audience is an asset. A business needs more. A media business starts when you can say who the audience is, who pays for access to it, and which part you own.

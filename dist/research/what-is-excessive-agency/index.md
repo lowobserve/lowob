@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-excessive-agency/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-18
-Updated: 2026-12-08
+Updated: 2026-07-18
 Function: Distribution
 
 > Summary: Excessive agency means an AI system has more tools, permissions or autonomy than its task needs, so one error or manipulation does real damage. How to scope it.

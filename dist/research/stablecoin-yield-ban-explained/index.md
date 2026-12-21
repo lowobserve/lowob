@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stablecoin-yield-ban-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Revenue
 
 > Summary: Issuers can't pay stablecoin interest under the GENIUS Act, but exchange rewards (Coinbase pays up to 3.5% on USDC) survived the OCC's Oct 2026 final rule.

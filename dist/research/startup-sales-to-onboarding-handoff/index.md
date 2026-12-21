@@ -4,7 +4,7 @@ Source: https://lowob.com/research/startup-sales-to-onboarding-handoff/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A short handoff record from sales to delivery: goal, first visible result, scope and exclusions, input owners. Three checkpoints and when to add CS tooling.

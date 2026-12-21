@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-system-of-record/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-12
-Updated: 2026-12-08
+Updated: 2026-09-12
 Function: Strategy
 
 > Summary: A system of record is the one system a firm treats as authoritative for a type of data, such as the CRM for pipeline. Why each needs an owner and where AI fits.

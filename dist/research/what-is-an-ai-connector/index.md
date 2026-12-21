@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-connector/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-03
-Updated: 2026-12-08
+Updated: 2026-09-03
 Function: Strategy
 
 > Summary: An AI connector makes one business system readable or writable by an AI assistant or agent. Synced vs live designs, how permissions carry over, what to check.

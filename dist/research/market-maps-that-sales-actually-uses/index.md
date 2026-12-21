@@ -4,7 +4,7 @@ Source: https://lowob.com/research/market-maps-that-sales-actually-uses/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-20
-Updated: 2026-12-14
+Updated: 2026-07-20
 Function: Strategy
 
 > Summary: A market map sales uses is a list of named accounts in the CRM, tiered, with triggers, owners and status. How to build one and keep it current.

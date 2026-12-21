@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-01
-Updated: 2026-12-14
+Updated: 2026-09-01
 Function: Growth
 
 > Summary: Thirteen marketing tasks rated for how far an AI agent can take them today, the main risk, the control, where each fits in the brain and where to start.

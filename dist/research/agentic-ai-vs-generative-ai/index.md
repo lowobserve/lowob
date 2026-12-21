@@ -4,7 +4,7 @@ Source: https://lowob.com/research/agentic-ai-vs-generative-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-17
-Updated: 2026-12-08
+Updated: 2026-10-17
 Function: Strategy
 
 > Summary: Generative AI produces content for a person to use. Agentic AI pursues a goal and acts in your systems. What changes is risk, controls, cost and the record.

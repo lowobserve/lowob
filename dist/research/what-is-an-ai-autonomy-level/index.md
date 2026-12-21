@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-autonomy-level/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-20
-Updated: 2026-12-08
+Updated: 2026-10-20
 Function: Strategy
 
 > Summary: An AI autonomy level states how much an agent may do without a person. lowob's five-step dial, how it compares with other scales, and how to set one per task.

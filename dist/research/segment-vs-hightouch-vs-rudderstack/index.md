@@ -4,7 +4,7 @@ Source: https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Segment vs Hightouch vs RudderStack on architecture, pricing, warehouse support and AI features, with a verdict per use case and migration notes.

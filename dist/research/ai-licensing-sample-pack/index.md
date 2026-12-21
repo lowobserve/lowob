@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-licensing-sample-pack/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: What a publisher should send an AI buyer to evaluate: a representative 60-record sample, a rights schedule, change examples and an evaluation brief.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-deduplicate-crm-records/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Revenue
 
 > Summary: Duplicate accounts and contacts break reporting, routing and AI agents. A dedupe process: match rules, survivorship, safe merges, prevention.

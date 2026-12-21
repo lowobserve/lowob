@@ -4,7 +4,7 @@ Source: https://lowob.com/research/native-advertising-and-sponsored-content/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-06
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Distribution
 
 > Summary: Native ad placements explained: the main formats, real examples, sourced CPM and price ranges, and the FTC, EU and UK disclosure rules for sponsored content.

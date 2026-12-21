@@ -4,7 +4,7 @@ Source: https://lowob.com/research/aws-marketplace-first-private-offer/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Close a first AWS Marketplace private offer: confirm the buyer's account and approver, match quote to offer, and join CRM, finance and onboarding.

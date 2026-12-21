@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-b2b-saas/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-08
-Updated: 2026-12-08
+Updated: 2026-10-08
 Function: Revenue
 
 > Summary: How a B2B SaaS company should sequence its AI build: renewals and expansion first, product usage in the context layer, and customer content walled off.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-generative-engine-optimization/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Generative engine optimization (GEO) is shaping content so AI answers cite it. The evidence says relevant, recent, fact-dense pages win; most GEO tricks don't.

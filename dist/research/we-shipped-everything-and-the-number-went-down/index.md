@@ -4,7 +4,7 @@ Source: https://lowob.com/research/we-shipped-everything-and-the-number-went-dow
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-24
-Updated: 2026-12-08
+Updated: 2026-09-24
 Function: Growth
 
 > Summary: The product is proven and the number still fell, so the problem has moved to distribution; stop building, name one story, and work one channel.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-token-in-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-17
-Updated: 2026-12-08
+Updated: 2026-08-17
 Function: Revenue
 
 > Summary: A token is the unit of text an AI model reads and writes, roughly three-quarters of a word. Tokens set price and limits. How to estimate and control the cost.

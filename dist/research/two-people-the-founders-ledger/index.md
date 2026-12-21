@@ -4,7 +4,7 @@ Source: https://lowob.com/research/two-people-the-founders-ledger/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-07
-Updated: 2026-12-14
+Updated: 2026-10-07
 Function: Strategy
 
 > Summary: At two people, the enterprise brain is one document and a weekly habit: a line per decision, with the reason, what was rejected and the disagreement.

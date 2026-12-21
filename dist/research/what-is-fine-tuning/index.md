@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-fine-tuning/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-13
-Updated: 2026-12-08
+Updated: 2026-08-13
 Function: Strategy
 
 > Summary: Fine-tuning further trains an AI model on your examples to change how it behaves. When it beats prompting or RAG, what it costs and why evals must come first.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/distribute-through-whoever-already-holds-the-
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-17
-Updated: 2026-12-08
+Updated: 2026-06-17
 Function: Distribution
 
 > Summary: Fintech can't buy its way to customers. Trust moves through partners, practitioners, comparison sites and owned channels; measure cost per funded account.

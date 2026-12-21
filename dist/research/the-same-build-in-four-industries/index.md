@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-same-build-in-four-industries/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-06
-Updated: 2026-12-08
+Updated: 2026-08-06
 Function: Revenue
 
 > Summary: A lender, a publisher, a parts distributor and a jeweler run the same build order. It holds in three, bends in one, and each gets stuck at a different gateway.

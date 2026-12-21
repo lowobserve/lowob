@@ -4,7 +4,7 @@ Source: https://lowob.com/research/best-mcp-servers-for-gtm/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: The official MCP servers worth connecting first for sales and marketing: CRM, inbox, ads and notes, with scopes, auth, cost and Google's Feb 1, 2027 rule.

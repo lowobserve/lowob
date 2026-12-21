@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-bom-tools/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Seven ways to generate an AI bill of materials compared: CycloneDX and SPDX support, what each scans, model cards and price. With a sample ML-BOM.

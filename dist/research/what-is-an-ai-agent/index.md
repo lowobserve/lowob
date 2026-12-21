@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-05
-Updated: 2026-12-08
+Updated: 2026-06-05
 Function: Strategy
 
 > Summary: A working definition of an AI agent, what the evidence says agents can and cannot do in late 2026, and the five places they connect to a company's brain.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ecommerce-channel-reporting-stockout/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: When a promoted product sells out, split reporting into in-stock, out-of-stock and replacement windows. How to reconcile timestamps and report both views.

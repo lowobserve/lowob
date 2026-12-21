@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ai-watermarking/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: AI watermarking embeds a machine-readable signal that content was AI-made. The techniques, the EU Article 50 dates, and who must mark or label what.

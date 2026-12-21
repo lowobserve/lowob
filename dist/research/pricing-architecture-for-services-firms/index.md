@@ -4,7 +4,7 @@ Source: https://lowob.com/research/pricing-architecture-for-services-firms/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-14
-Updated: 2026-12-08
+Updated: 2026-07-14
 Function: Strategy
 
 > Summary: How services firms should structure pricing: the fee model, packages, discount rules and the pocket price, with worked numbers and a record of every exception.

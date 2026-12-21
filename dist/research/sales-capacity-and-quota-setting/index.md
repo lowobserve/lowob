@@ -4,7 +4,7 @@ Source: https://lowob.com/research/sales-capacity-and-quota-setting/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-19
-Updated: 2026-12-08
+Updated: 2026-10-19
 Function: Revenue
 
 > Summary: How to set a revenue plan the sales team can carry: model capacity from ramp and attainment, then set quotas from capacity ahead of the board target.

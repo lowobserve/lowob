@@ -4,7 +4,7 @@ Source: https://lowob.com/research/founder-led-product-ad/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Put the founder's judgment on camera, ahead of their origin story. A 20-second script structure, a gift-buyer variant, and how to keep claims verifiable.

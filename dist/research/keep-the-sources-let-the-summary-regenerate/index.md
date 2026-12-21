@@ -4,7 +4,7 @@ Source: https://lowob.com/research/keep-the-sources-let-the-summary-regenerate/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-03
-Updated: 2026-12-08
+Updated: 2026-09-03
 Function: Strategy
 
 > Summary: A generated summary must never be the only surviving copy of a decision. Every summary is a lossy compression made by one model on one day.

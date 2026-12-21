@@ -4,7 +4,7 @@ Source: https://lowob.com/research/40-000-members-and-nobody-does-anything/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-18
-Updated: 2026-12-14
+Updated: 2026-09-18
 Function: Growth
 
 > Summary: A large, silent community was recruited for a payout and never given a job. Pick one job, recruit thirty people by name and count who stays.

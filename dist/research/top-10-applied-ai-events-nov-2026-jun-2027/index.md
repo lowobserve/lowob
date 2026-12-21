@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-26
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Events
 
 > Summary: The 10 AI conferences worth the trip in 2027 for banks and insurers, with dates checked December 13, 2026, published pass prices and who each one suits.

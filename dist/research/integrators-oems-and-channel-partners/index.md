@@ -4,7 +4,7 @@ Source: https://lowob.com/research/integrators-oems-and-channel-partners/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-25
-Updated: 2026-12-08
+Updated: 2026-08-25
 Function: Distribution
 
 > Summary: In emerging tech the buyer already trusts someone else's hands; your job is to make those hands want to carry you, one partner at a time.

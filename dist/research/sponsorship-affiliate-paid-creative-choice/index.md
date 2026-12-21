@@ -4,7 +4,7 @@ Source: https://lowob.com/research/sponsorship-affiliate-paid-creative-choice/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Split partnership bundles into sponsorship, affiliate and paid creative, and judge each on its own. A worked $2,000 bundle example with commissions and returns.

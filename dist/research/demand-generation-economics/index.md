@@ -4,7 +4,7 @@ Source: https://lowob.com/research/demand-generation-economics/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-04
-Updated: 2026-12-08
+Updated: 2026-08-04
 Function: Growth
 
 > Summary: How to run B2B demand generation on unit economics: cost per qualified opportunity, CAC payback, the capture and creation split, and a budget ceiling.

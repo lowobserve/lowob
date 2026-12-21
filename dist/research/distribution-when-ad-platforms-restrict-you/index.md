@@ -4,7 +4,7 @@ Source: https://lowob.com/research/distribution-when-ad-platforms-restrict-you/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-21
-Updated: 2026-12-14
+Updated: 2026-04-21
 Function: Distribution
 
 > Summary: A rejected ad account is a decision about your category, not always your product. How to map open, restricted and closed channels and build distribution anyway.

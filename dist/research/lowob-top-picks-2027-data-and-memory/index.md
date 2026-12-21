@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-data-and-memory/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-01
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Strategy
 
 > Summary: The 2027 picks for the data under an AI agent: database, semantic layer, vector search, agent memory, parsing and enterprise search, priced December 13, 2026.

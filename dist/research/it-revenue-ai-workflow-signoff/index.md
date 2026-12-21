@@ -4,7 +4,7 @@ Source: https://lowob.com/research/it-revenue-ai-workflow-signoff/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A joint sign-off for AI workflows: revenue owns usefulness, scope and exceptions; IT owns access, logging and fallback. A one-page record and a worked example.

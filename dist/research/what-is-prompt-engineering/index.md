@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-prompt-engineering/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-21
-Updated: 2026-12-08
+Updated: 2026-09-21
 Function: Strategy
 
 > Summary: Prompt engineering is writing and testing the instructions, examples and format an AI model works from. What works, where it stops, and how to test a prompt.

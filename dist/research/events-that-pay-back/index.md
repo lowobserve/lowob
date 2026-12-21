@@ -4,7 +4,7 @@ Source: https://lowob.com/research/events-that-pay-back/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-13
-Updated: 2026-12-08
+Updated: 2026-09-13
 Function: Distribution
 
 > Summary: B2B events pay back when the business case is written before booking: target accounts, meetings set in advance, a follow-up rule and a fair comparison.

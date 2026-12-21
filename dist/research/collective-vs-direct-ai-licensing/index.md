@@ -4,7 +4,7 @@ Source: https://lowob.com/research/collective-vs-direct-ai-licensing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Decide AI licensing routes title by title and use by use. How collective schemes compare with direct deals on coverage, upside, control and operations.

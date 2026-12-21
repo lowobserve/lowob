@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-gtm-for-founders/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-09
-Updated: 2026-12-08
+Updated: 2026-04-09
 Function: Strategy
 
 > Summary: A plain definition of go-to-market for technical and first-time founders: what GTM is and isn't, the four decisions inside it, and how to tell if you have one.

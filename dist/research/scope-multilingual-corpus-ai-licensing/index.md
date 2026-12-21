@@ -4,7 +4,7 @@ Source: https://lowob.com/research/scope-multilingual-corpus-ai-licensing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Count original reporting and translations separately, test local questions by language and quote only the languages a buyer can use. Five review dimensions.

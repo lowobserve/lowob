@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agent-monitoring-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: What to monitor once an AI agent is live: traces and tool calls, cost, latency, loops, sampled quality scores, human approvals, security signals and retention.

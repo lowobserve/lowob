@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-first-ai-agent-should-be-boring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-20
-Updated: 2026-12-08
+Updated: 2026-07-20
 Function: Revenue
 
 > Summary: Your first sales AI agent should be frequent, checkable and low-risk. Why autonomous outbound is the wrong start, and how to run a pipeline clerk.

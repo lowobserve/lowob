@@ -4,7 +4,7 @@ Source: https://lowob.com/research/rag-vs-fine-tuning/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-06
-Updated: 2026-12-08
+Updated: 2026-10-06
 Function: Strategy
 
 > Summary: RAG gives a model your documents at answer time; fine-tuning retrains it to behave differently. Use RAG for knowledge, fine-tuning for consistent behavior.

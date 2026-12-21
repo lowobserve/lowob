@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-context-engineering/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-14
-Updated: 2026-12-08
+Updated: 2026-06-14
 Function: Strategy
 
 > Summary: Context engineering is choosing what an AI model sees at each step: instructions, data, tools and history. Why it beats prompt tweaking, and how to start.

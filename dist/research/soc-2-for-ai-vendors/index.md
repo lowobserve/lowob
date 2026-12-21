@@ -4,7 +4,7 @@ Source: https://lowob.com/research/soc-2-for-ai-vendors/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-01
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Strategy
 
 > Summary: What SOC 2 covers for AI vendors, the AI controls it misses, the proposed 2027 criteria, an ISO 42001 crosswalk and a checklist for reading a vendor's report.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-product-led-growth/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-09
-Updated: 2026-12-08
+Updated: 2026-11-09
 Function: Growth
 
 > Summary: Product-led growth is a go-to-market motion in which the product acquires, converts and expands customers, with sales joining later. When it fits.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/mcp-security-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Censys found 12,520 internet-exposed MCP services in April 2026. The real MCP risks, documented incidents, and 12 controls to put in place.

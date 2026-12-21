@@ -4,7 +4,7 @@ Source: https://lowob.com/research/co-selling-with-platforms/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-17
-Updated: 2026-12-08
+Updated: 2026-09-17
 Function: Distribution
 
 > Summary: Co-selling with a cloud platform works when your product grows the platform's own number. How the programs work, what they cost, and how to earn referrals.

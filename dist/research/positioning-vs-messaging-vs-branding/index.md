@@ -4,7 +4,7 @@ Source: https://lowob.com/research/positioning-vs-messaging-vs-branding/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-07
-Updated: 2026-12-08
+Updated: 2026-05-07
 Function: Strategy
 
 > Summary: Positioning, messaging, and branding mean different things. Plain definitions of each, the order to fix them in, and a quick test for which one is broken.

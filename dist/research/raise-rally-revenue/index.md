@@ -4,7 +4,7 @@ Source: https://lowob.com/research/raise-rally-revenue/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-07
-Updated: 2026-12-08
+Updated: 2026-10-07
 Function: Strategy
 
 > Summary: Fundraising, community and customers are one commercial system. The whole Raise, Rally, Revenue series on one page, in order, with an index of every part.

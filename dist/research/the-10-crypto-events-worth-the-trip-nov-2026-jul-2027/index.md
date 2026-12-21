@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-26
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Events
 
 > Summary: Crypto conferences 2027 by month, January to October: Consensus, ETHDenver, EthCC, TOKEN2049, Bitcoin 2027, Breakpoint and Devcon IX, with venues and prices.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-llm-observability/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-31
-Updated: 2026-12-08
+Updated: 2026-05-31
 Function: Strategy
 
 > Summary: LLM observability is recording what an AI application did on each run: prompts, outputs, tool calls, tokens, cost and quality scores, so teams can debug it.

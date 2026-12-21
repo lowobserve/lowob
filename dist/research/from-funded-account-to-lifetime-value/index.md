@@ -4,7 +4,7 @@ Source: https://lowob.com/research/from-funded-account-to-lifetime-value/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-30
-Updated: 2026-12-14
+Updated: 2026-06-30
 Function: Revenue
 
 > Summary: Fintech revenue is a chain from acquisition to lifetime value. The two leaks are accounts that never fund and accounts that fund once and go dormant.

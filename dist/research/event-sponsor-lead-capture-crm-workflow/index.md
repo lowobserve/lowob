@@ -4,7 +4,7 @@ Source: https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Agree fields, ownership and delivery for badge scans before the event, so sponsors follow up and both sides can report. Stages, owners and tests to run.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-healthcare-and-life-scien
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-29
-Updated: 2026-12-08
+Updated: 2026-10-29
 Function: Strategy
 
 > Summary: Why the AI build order bends in healthcare and life sciences: HIPAA, promotional review and patient data walls come before any commercial agent.

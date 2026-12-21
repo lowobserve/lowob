@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-2027-ecommerce/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Budgets are flat, reach costs more and discovery is moving into AI answers. Where 2027 ecommerce money should go, an acquisition ceiling, a 30-day plan.

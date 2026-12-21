@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-model-deprecation/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A deprecation is the notice; retirement is the day calls fail. What the terms mean, how much notice vendors are giving, and a routine to make the switch boring.

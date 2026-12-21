@@ -4,7 +4,7 @@ Source: https://lowob.com/research/thought-leadership-that-sales-can-use/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-18
-Updated: 2026-12-14
+Updated: 2026-08-18
 Function: Growth
 
 > Summary: Most B2B thought leadership never reaches a sales call. How to turn one position into discovery questions, a diagnostic, a business case and objection answers.

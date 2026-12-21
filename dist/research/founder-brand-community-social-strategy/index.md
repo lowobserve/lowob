@@ -4,7 +4,7 @@ Source: https://lowob.com/research/founder-brand-community-social-strategy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-07
-Updated: 2026-12-08
+Updated: 2026-08-07
 Function: Strategy
 
 > Summary: Founder, company and community accounts need different jobs: judgment, proof and participation. How to cascade one message and set roles before a crisis.

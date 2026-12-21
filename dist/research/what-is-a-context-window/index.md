@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-context-window/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-06
-Updated: 2026-12-08
+Updated: 2026-09-06
 Function: Strategy
 
 > Summary: A context window is the text an AI model can consider in one request, reply included. Why size matters, why long inputs degrade, how to fill it well.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/issuers-integrations-and-curators/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-22
-Updated: 2026-12-08
+Updated: 2026-05-22
 Function: Distribution
 
 > Summary: When paid channels are closed, crypto distribution comes from people who already want you to succeed: issuers, integrations, curators and ecosystems.

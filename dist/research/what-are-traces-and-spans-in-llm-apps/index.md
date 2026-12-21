@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: A trace is one request's full journey through your LLM app; spans are its steps. How it works, OpenTelemetry GenAI names, an example agent trace and tools.

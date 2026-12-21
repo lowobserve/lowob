@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-outcome-write-back/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-15
-Updated: 2026-12-08
+Updated: 2026-08-15
 Function: Strategy
 
 > Summary: Outcome write-back records what happened after a decision against that decision, so people and AI agents learn from results. How it works and where to start.

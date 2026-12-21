@@ -4,7 +4,7 @@ Source: https://lowob.com/research/influencer-creator-kol-ambassador/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-25
-Updated: 2026-12-08
+Updated: 2026-03-25
 Function: Growth
 
 > Summary: Influencers, creators, KOLs and ambassadors are not the same thing. What each one is, how each is paid, and how the deal structure should differ.

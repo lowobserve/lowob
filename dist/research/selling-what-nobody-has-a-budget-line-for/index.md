@@ -4,7 +4,7 @@ Source: https://lowob.com/research/selling-what-nobody-has-a-budget-line-for/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-06
-Updated: 2026-12-08
+Updated: 2026-08-06
 Function: Strategy
 
 > Summary: When no budget line exists, you sell against the cost of what the buyer does today, through a category they already recognize, to the person who owns the pain.

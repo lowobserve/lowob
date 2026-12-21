@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-sales-engagement-platform/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-01
-Updated: 2026-12-08
+Updated: 2026-10-01
 Function: Revenue
 
 > Summary: A sales engagement platform runs sellers' outreach as sequences of emails, calls and tasks from one console, synced to the CRM. What it does, how to choose one.

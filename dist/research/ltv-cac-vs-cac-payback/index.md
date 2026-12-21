@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ltv-cac-vs-cac-payback/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-05
-Updated: 2026-12-08
+Updated: 2026-11-05
 Function: Revenue
 
 > Summary: LTV:CAC compares lifetime profit with the cost to win a customer; CAC payback counts months to recover that cost. Formulas, an example and which to trust.

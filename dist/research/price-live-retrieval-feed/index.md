@@ -4,7 +4,7 @@ Source: https://lowob.com/research/price-live-retrieval-feed/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Price an AI retrieval feed as onboarding, a base license, usage tiers and separately quoted scope. Worked numbers and three scenarios for buyers.

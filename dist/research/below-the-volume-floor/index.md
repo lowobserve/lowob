@@ -4,7 +4,7 @@ Source: https://lowob.com/research/below-the-volume-floor/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-29
-Updated: 2026-12-08
+Updated: 2026-09-29
 Function: Strategy
 
 > Summary: At 150 decisions a year, all different, no model will learn your judgment, and pooling across companies does not rescue it.

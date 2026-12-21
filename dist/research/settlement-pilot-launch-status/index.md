@@ -4,7 +4,7 @@ Source: https://lowob.com/research/settlement-pilot-launch-status/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Use the right status word (demonstration, pilot, limited production, general availability) and keep a claim register so sales doesn't promise what isn't live.

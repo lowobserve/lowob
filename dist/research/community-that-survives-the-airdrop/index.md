@@ -4,7 +4,7 @@ Source: https://lowob.com/research/community-that-survives-the-airdrop/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-18
-Updated: 2026-12-08
+Updated: 2026-05-18
 Function: Growth
 
 > Summary: Incentives buy activity. Community takes more. Build for the people who stay when the payments stop, give them a job, and keep their record on channels you own.

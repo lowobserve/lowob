@@ -4,7 +4,7 @@ Source: https://lowob.com/research/bank-app-payment-acceptance-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: A bank should add payment acceptance for a segment that needs to get paid often. Measure activation, first receipt and repeat use on the same time window.

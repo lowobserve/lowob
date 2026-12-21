@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-inference-budget-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Token prices keep falling while inference spend keeps rising. A task-based 2027 budget model with scenarios, a model retirement buffer and GPU supply risk.

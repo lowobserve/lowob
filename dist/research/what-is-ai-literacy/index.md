@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ai-literacy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-13
-Updated: 2026-12-08
+Updated: 2026-11-13
 Function: Strategy
 
 > Summary: AI literacy is the knowledge staff need to use AI with judgment. What Article 4 of the EU AI Act requires after the 2026 amendment, and how to meet it.

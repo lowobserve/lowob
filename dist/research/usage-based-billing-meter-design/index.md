@@ -4,7 +4,7 @@ Source: https://lowob.com/research/usage-based-billing-meter-design/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Define the billable event before choosing billing software. Deduplicate retries, keep an event ledger and run a shadow invoice. A worked overage example.

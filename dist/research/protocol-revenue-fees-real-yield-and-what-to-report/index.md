@@ -4,7 +4,7 @@ Source: https://lowob.com/research/protocol-revenue-fees-real-yield-and-what-to-
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-29
-Updated: 2026-12-08
+Updated: 2026-05-29
 Function: Revenue
 
 > Summary: Report what the protocol keeps, with and without incentives, where it came from and what it cost to get. One page, monthly, same format every time.

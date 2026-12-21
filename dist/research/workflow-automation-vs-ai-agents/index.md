@@ -4,7 +4,7 @@ Source: https://lowob.com/research/workflow-automation-vs-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-30
-Updated: 2026-12-08
+Updated: 2026-08-30
 Function: Strategy
 
 > Summary: Workflow automation runs fixed steps a person designed. An AI agent chooses its own steps towards a goal. How to tell which a commercial process needs.

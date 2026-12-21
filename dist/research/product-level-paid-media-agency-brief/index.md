@@ -4,7 +4,7 @@ Source: https://lowob.com/research/product-level-paid-media-agency-brief/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A two-page agency brief: one row per product, economics, owners, measurement and the Friday decision. What to include and how to test a partner before signing.

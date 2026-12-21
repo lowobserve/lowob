@@ -4,7 +4,7 @@ Source: https://lowob.com/research/product-edit-cultural-moment/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Build moment-driven edits around a real customer need, confirmed rights and a version that works without the moment. A before/during/after table.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-knowledge-graph/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-12
-Updated: 2026-12-08
+Updated: 2026-07-12
 Function: Strategy
 
 > Summary: A knowledge graph stores facts as entities and their relationships, so AI can follow connections that text search misses. How it works and when it helps.

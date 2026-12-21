@@ -4,7 +4,7 @@ Source: https://lowob.com/research/roll-back-ai-workflow-keep-learning/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Contain, restore, learn and retest. How to pause a failing AI workflow, get manual work moving again and keep the evidence needed to decide what's next.

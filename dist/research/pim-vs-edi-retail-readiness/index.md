@@ -4,7 +4,7 @@ Source: https://lowob.com/research/pim-vs-edi-retail-readiness/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: PIM governs product data; EDI moves orders with trading partners. Which retail trigger calls for which, and three transactions that prove readiness.

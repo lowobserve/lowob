@@ -4,7 +4,7 @@ Source: https://lowob.com/research/verify-ecommerce-campaign-events/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Place a test order from the ad and follow it through store, analytics and ad platform. Five events to verify, duplicate checks and value definitions.

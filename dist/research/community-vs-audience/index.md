@@ -4,7 +4,7 @@ Source: https://lowob.com/research/community-vs-audience/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-18
-Updated: 2026-12-08
+Updated: 2026-05-18
 Function: Growth
 
 > Summary: A follower count or Discord server is not a community. The difference is whether members help and create value for each other, and how to test and measure it.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fria-vs-dpia/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: The EU AI Act asks some deployers for a fundamental rights impact assessment. How a FRIA differs from a GDPR DPIA, who needs one, and when.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/product-usage-signals-enterprise-sales/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Route accounts to sales on signals a person can read: team adoption, relied-on integrations, buying questions. Rules, stop conditions, a weekly start.

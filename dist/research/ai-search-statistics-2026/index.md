@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-search-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-09
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: 46 AI search statistics to plan 2027 on: AI Mode and ChatGPT usage, AI Overview click-through rates, citation effects and AI referral traffic, each dated.

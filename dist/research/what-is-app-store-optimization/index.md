@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-app-store-optimization/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-29
-Updated: 2026-12-08
+Updated: 2026-07-29
 Function: Distribution
 
 > Summary: App store optimization is search ranking, listing conversion, and store review. Why fintech and crypto apps that cannot buy installs freely depend on it most.

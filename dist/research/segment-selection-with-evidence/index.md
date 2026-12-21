@@ -4,7 +4,7 @@ Source: https://lowob.com/research/segment-selection-with-evidence/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-10
-Updated: 2026-12-14
+Updated: 2026-07-10
 Function: Strategy
 
 > Summary: Choose target segments from win rate, deal size, cycle length and retention. Market size misleads, and the better evidence is already in the CRM.

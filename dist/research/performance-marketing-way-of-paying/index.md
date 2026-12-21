@@ -4,7 +4,7 @@ Source: https://lowob.com/research/performance-marketing-way-of-paying/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-06
-Updated: 2026-12-08
+Updated: 2026-06-06
 Function: Distribution
 
 > Summary: Performance marketing is a way of paying for outcomes across any channel. The three conditions it needs, the four numbers to track and where it stops working.

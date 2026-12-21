@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-pricing-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Revenue
 
 > Summary: Hybrid pricing hit 37% of software companies in 2026 and only about 10% of AI meters are outcome-based. What AI pricing looks like in 2027 and what to do now.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-licensing-third-party-material-inventory/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Before exporting an archive to an AI buyer, inventory staff, syndicated, image and translated components, quarantine uncertain items and test the export.

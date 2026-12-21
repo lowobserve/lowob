@@ -4,7 +4,7 @@ Source: https://lowob.com/research/your-first-ten-customers-are-design-partners/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-10
-Updated: 2026-12-08
+Updated: 2026-03-10
 Function: Revenue
 
 > Summary: Pick early customers for fit and learning, ahead of logos. Agree a written success test, work closely for six to twelve weeks, then convert the ones that succeed.

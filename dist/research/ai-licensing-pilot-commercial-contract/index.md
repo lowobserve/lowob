@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-licensing-pilot-commercial-contract/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Move an AI content pilot to contract on four gates: product fit, rights, change handling and commercial readiness. Who signs off and when a test fails.

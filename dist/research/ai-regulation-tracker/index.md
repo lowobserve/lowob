@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-regulation-tracker/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: One table of AI rules by jurisdiction: EU, US federal, California, Colorado, New York, Texas, Korea and China, with status, effective date, scope and source.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/two-hundred-people-reasoning-that-travels-wit
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-14
-Updated: 2026-12-14
+Updated: 2026-10-14
 Function: Strategy
 
 > Summary: At a few hundred people, founders make a small fraction of the decisions. The enterprise brain now has to let good reasoning travel without its author.

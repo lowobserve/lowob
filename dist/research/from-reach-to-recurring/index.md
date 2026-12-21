@@ -4,7 +4,7 @@ Source: https://lowob.com/research/from-reach-to-recurring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-30
-Updated: 2026-12-08
+Updated: 2026-07-30
 Function: Revenue
 
 > Summary: Reach is rented; recurring is owned. How media businesses move from traffic-dependent revenue to products people pay for again and again.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/creator-partnerships-fintech-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-22
-Updated: 2026-12-08
+Updated: 2026-07-22
 Function: Growth
 
 > Summary: Web3 paid publicly to learn what creator partnerships can and cannot do. The lessons fintech and AI firms can use now, including what regulators require.

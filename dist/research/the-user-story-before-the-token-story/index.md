@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-user-story-before-the-token-story/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-05
-Updated: 2026-12-08
+Updated: 2026-05-05
 Function: Strategy
 
 > Summary: Say what the protocol does for a user in one sentence with no token in it. Then give each audience one belief, and keep a claims register.

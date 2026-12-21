@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-field-that-makes-a-record-a-judgment/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-07
-Updated: 2026-12-08
+Updated: 2026-09-07
 Function: Strategy
 
 > Summary: A decision record needs a falsifier: a measure, a threshold, a date and an observer that would prove the call wrong. How to write one, with examples.

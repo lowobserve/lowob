@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-organizational-memory/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Strategy
 
 > Summary: Organizational memory is what a company keeps from its past to use in today's decisions. Where it lives, examples, and what AI changes.

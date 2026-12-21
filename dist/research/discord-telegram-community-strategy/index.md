@@ -4,7 +4,7 @@ Source: https://lowob.com/research/discord-telegram-community-strategy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-05
-Updated: 2026-12-08
+Updated: 2026-09-05
 Function: Growth
 
 > Summary: Opening a Discord or Telegram is not a community strategy. Start from the jobs members need done, then build the smallest set of spaces that serves them.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/feed-diagnostics-media-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: When Shopping spend drops, check item eligibility, variants and destination before bids. A diagnostics table, an issue register and budget calls.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/revops-vs-sales-ops/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-03
-Updated: 2026-12-08
+Updated: 2026-11-03
 Function: Revenue
 
 > Summary: Sales ops supports one team: territories, quotas, CRM and forecasts. RevOps runs one model across marketing, sales and customer success. What changed and why.

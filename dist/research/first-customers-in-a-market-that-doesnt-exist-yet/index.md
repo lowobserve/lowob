@@ -4,7 +4,7 @@ Source: https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-19
-Updated: 2026-12-08
+Updated: 2026-08-19
 Function: Revenue
 
 > Summary: In a market that doesn't exist yet, first customers are design partners and references at once, and progress is measured by risk retired.

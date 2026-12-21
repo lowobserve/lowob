@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-round-has-stalled/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-11
-Updated: 2026-12-14
+Updated: 2026-09-11
 Function: Strategy
 
 > Summary: A stalled round is a process fault or an evidence gap, and the pass reasons tell you which. Read them, fix the gap or pause, then compress into two weeks.

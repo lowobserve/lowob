@@ -4,7 +4,7 @@ Source: https://lowob.com/research/buy-context-own-judgment-what-to-build-at-eac
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-20
-Updated: 2026-12-14
+Updated: 2026-10-20
 Function: Strategy
 
 > Summary: At every size the same rule holds: rent the context layer as it matures, and own the record of how you decide. Three tests before buying anything.

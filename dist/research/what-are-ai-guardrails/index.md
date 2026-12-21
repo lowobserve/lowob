@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-are-ai-guardrails/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-09
-Updated: 2026-12-08
+Updated: 2026-07-09
 Function: Strategy
 
 > Summary: AI guardrails are checks around a model that screen inputs, outputs and actions against rules. Main types, what they catch and miss, and where to start.

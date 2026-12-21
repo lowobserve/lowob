@@ -4,7 +4,7 @@ Source: https://lowob.com/research/developers-marketplaces-and-the-answer-engine
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-16
-Updated: 2026-12-14
+Updated: 2026-04-16
 Function: Distribution
 
 > Summary: AI distribution runs through the platforms you plug into, the assistants buyers ask and the people who build on you. Pick one lead motion; spend on paid last.

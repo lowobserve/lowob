@@ -4,7 +4,7 @@ Source: https://lowob.com/research/which-ai-assistant-which-seats/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-12
-Updated: 2026-12-14
+Updated: 2026-07-12
 Function: Strategy
 
 > Summary: How to choose between Copilot, ChatGPT, Claude and Gemini for business: suite fit, connectors, controls and logging matter more than benchmarks.

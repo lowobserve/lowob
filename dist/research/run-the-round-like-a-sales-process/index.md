@@ -4,7 +4,7 @@ Source: https://lowob.com/research/run-the-round-like-a-sales-process/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-19
-Updated: 2026-12-08
+Updated: 2026-02-19
 Function: Strategy
 
 > Summary: Treat investors as accounts: pick them for fit, research each partner, get in warm, run a tight window and track every firm through pipeline stages.
