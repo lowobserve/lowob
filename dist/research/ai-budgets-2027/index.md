@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-budgets-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Gartner forecasts about $4 trillion of AI spending in 2027, up 47.5%, with 59% on infrastructure. What it means for anyone budgeting for AI agents.

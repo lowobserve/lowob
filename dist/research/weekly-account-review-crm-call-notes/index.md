@@ -4,7 +4,7 @@ Source: https://lowob.com/research/weekly-account-review-crm-call-notes/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A weekly account brief that starts with what changed, shows each fact's source, separates fact from recommendation and keeps conflicts visible until resolved.

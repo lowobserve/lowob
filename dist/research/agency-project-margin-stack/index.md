@@ -4,7 +4,7 @@ Source: https://lowob.com/research/agency-project-margin-stack/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Track agency profit by project from proposal to invoice: planned vs actual labor, subcontractors and direct costs. A worked $40,000 example and what to review.

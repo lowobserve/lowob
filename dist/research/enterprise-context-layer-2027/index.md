@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-context-layer-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: AI agents fail on missing context more than weak models. Why the context layer becomes a budget line in 2027, what Gartner predicts, and how to start one.

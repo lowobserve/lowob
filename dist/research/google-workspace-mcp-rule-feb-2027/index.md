@@ -4,7 +4,7 @@ Source: https://lowob.com/research/google-workspace-mcp-rule-feb-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: From Feb 1, 2027, AI tools reading Gmail, Calendar or Drive must use Google's Workspace MCP servers or CLI. Billing starts Apr 1. A Q1 plan.

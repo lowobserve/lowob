@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-usage-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-12
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Revenue
 
 > Summary: What usage-based AI pricing is, how Salesforce, Microsoft, HubSpot, GitHub and Fin meter it, what happens when you go over, and how to budget for it.

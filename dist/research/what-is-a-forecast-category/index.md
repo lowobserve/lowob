@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-forecast-category/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-01
-Updated: 2026-12-08
+Updated: 2026-10-01
 Function: Revenue
 
 > Summary: A forecast category is a seller's judgment of whether a deal will close this period, such as Pipeline, Best Case or Commit, kept separate from the deal's stage.

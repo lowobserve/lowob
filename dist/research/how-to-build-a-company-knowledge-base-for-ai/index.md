@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-build-a-company-knowledge-base-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: Build a company knowledge base for AI in seven steps: pick the questions, gather one authoritative copy, structure it, fix permissions, link decisions and test.

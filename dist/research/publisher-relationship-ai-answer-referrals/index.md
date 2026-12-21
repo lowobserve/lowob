@@ -4,7 +4,7 @@ Source: https://lowob.com/research/publisher-relationship-ai-answer-referrals/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Before valuing an AI partner's link-back promise, test the credit, destination, measurement and follow-up on real screens. What to ask and how to price it.

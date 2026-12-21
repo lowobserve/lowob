@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-prompt-caching/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-18
-Updated: 2026-12-08
+Updated: 2026-09-18
 Function: Strategy
 
 > Summary: Prompt caching reuses the processed start of a prompt across AI requests, so repeated input costs less and runs faster. How it works, and how to design for it.

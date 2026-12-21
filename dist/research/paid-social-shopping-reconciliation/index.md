@@ -4,7 +4,7 @@ Source: https://lowob.com/research/paid-social-shopping-reconciliation/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Ad platforms each claim the same order. Use the store ledger as the count, reconcile by order ID and test increments. A worked 18 + 15 vs 25 example.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/attribution-vs-incrementality/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-04
-Updated: 2026-12-08
+Updated: 2026-07-04
 Function: Strategy
 
 > Summary: Attribution assigns credit for conversions; incrementality tests what the spend caused. Why they disagree, the evidence, and a measurement stack to run.

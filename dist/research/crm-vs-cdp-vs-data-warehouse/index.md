@@ -4,7 +4,7 @@ Source: https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-13
-Updated: 2026-12-08
+Updated: 2026-10-13
 Function: Revenue
 
 > Summary: A CRM runs relationships and pipeline, a CDP unifies customer profiles for marketing and a data warehouse holds history for analysis. Here is what goes where.

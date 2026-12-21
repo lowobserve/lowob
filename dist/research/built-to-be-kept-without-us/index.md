@@ -4,7 +4,7 @@ Source: https://lowob.com/research/built-to-be-kept-without-us/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-02
-Updated: 2026-12-14
+Updated: 2026-10-02
 Function: Strategy
 
 > Summary: The honest test of a judgment system, and of anyone who installs one, is whether it keeps working after they leave. What that requires in practice.

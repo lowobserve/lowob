@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-deal-registration/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-12
-Updated: 2026-12-08
+Updated: 2026-08-12
 Function: Distribution
 
 > Summary: Deal registration lets a partner claim a sales opportunity with a vendor, gaining protection or better pricing for a set period. How it works, what to define.

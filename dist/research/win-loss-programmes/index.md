@@ -4,7 +4,7 @@ Source: https://lowob.com/research/win-loss-programmes/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-16
-Updated: 2026-12-08
+Updated: 2026-10-16
 Function: Revenue
 
 > Summary: How a 20- to 500-person firm runs win-loss as a standing program: which deals to sample, who interviews, how to code answers and where findings are decided.

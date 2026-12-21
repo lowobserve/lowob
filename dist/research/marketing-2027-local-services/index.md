@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-2027-local-services/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Nearly half of consumers ask AI for local picks, Local Services Ads moved into Google Ads, and missed calls lose jobs. Planning local marketing in 2027.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Distribution
 
 > Summary: 74% of marketers say they can trace pipeline to events, yet nearly 70% are running fewer. What B2B events cost in 2027, what pays back and how to measure it.

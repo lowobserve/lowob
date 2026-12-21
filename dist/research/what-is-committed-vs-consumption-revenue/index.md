@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-committed-vs-consumption-revenue/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Committed revenue is contracted; consumption revenue depends on usage. How to define, report and forecast each, and why investors value them differently.

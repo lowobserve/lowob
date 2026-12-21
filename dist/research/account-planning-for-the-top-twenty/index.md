@@ -4,7 +4,7 @@ Source: https://lowob.com/research/account-planning-for-the-top-twenty/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-29
-Updated: 2026-12-08
+Updated: 2026-10-29
 Function: Revenue
 
 > Summary: How a mid-size firm picks its top twenty accounts by growth potential, keeps one-page plans current, and reviews them monthly so they shape real decisions.

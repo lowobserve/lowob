@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agent-statistics-2026/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-14
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: Sourced, dated AI agent statistics to plan 2027 on: how many firms run agents, what they spend, how reliable agents are and how many projects may fail.

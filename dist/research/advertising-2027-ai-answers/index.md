@@ -4,7 +4,7 @@ Source: https://lowob.com/research/advertising-2027-ai-answers/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Ad growth slows in 2027 while AI answers take clicks from search and ChatGPT ads pass $1B in run rate. Where budgets move in 2027 and what to test.

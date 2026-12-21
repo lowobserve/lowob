@@ -4,7 +4,7 @@ Source: https://lowob.com/research/community-owned-audience-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Organic reach is low, platform traffic is falling and AI answers cite community sites first. Why owned channels and real communities matter in 2027.

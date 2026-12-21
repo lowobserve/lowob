@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-vendor-security-questionnaire/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: The 50 questions buyers send AI vendors, with what a good answer looks like, mapped to CSA AICM, OWASP LLM Top 10 and NIST AI RMF. CSV download.

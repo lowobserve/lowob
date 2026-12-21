@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-large-language-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-31
-Updated: 2026-12-08
+Updated: 2026-08-31
 Function: Strategy
 
 > Summary: A large language model is AI trained on vast text to predict the next token, so it can write, summarize and answer. How it works, what it costs, where it fails.

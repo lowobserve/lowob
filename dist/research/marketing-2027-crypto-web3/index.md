@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-2027-crypto-web3/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Crypto ads now run on licenses, regulators are policing finfluencers, and KOL budgets face fraud. How crypto and web3 companies should plan 2027.

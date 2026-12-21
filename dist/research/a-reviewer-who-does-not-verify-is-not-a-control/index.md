@@ -4,7 +4,7 @@ Source: https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-contr
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-21
-Updated: 2026-12-08
+Updated: 2026-09-21
 Function: Strategy
 
 > Summary: Human-in-the-loop is a design pattern. On its own it's no defense. Courts, regulators and clients now look for evidence that the human actually checked.

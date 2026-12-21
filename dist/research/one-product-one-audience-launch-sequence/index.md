@@ -4,7 +4,7 @@ Source: https://lowob.com/research/one-product-one-audience-launch-sequence/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Launch to one audience with one offer and one route, capped at what you can serve. A four-stage sequence, a worked first week and when to add the next audience.

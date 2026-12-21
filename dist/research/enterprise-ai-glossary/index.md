@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-ai-glossary/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-10
-Updated: 2026-12-08
+Updated: 2026-07-10
 Function: Strategy
 
 > Summary: Plain-English definitions of enterprise AI and commercial terms: agents, context layers, MCP, decision records, autonomy levels, RevOps and more.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-sdr/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-30
-Updated: 2026-12-08
+Updated: 2026-10-30
 Function: Revenue
 
 > Summary: An AI SDR is an AI agent that does sales development work: finding prospects, writing and sending outreach, replying and booking meetings. How to evaluate one.

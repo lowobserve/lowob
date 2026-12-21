@@ -4,7 +4,7 @@ Source: https://lowob.com/research/token-or-no-token/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-12
-Updated: 2026-12-08
+Updated: 2026-05-12
 Function: Strategy
 
 > Summary: A token should reduce coordination cost or create ownership. If it does neither, don't issue one; if it does, the money you raise shapes your go-to-market.

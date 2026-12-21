@@ -4,7 +4,7 @@ Source: https://lowob.com/research/outbound-sales-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Growth
 
 > Summary: 67% of B2B buyers prefer a rep-free experience and cold email replies sit near 3.4%. What outbound sales looks like in 2027 and what to do now.

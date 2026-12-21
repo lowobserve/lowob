@@ -4,7 +4,7 @@ Source: https://lowob.com/research/agent-governance-mixed-vendor-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Test agent governance across a mixed stack: inventory, permissions, visibility and revocation in every system, with allowed and denied tests.

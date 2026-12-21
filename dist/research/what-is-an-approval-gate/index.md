@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-approval-gate/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-04
-Updated: 2026-12-08
+Updated: 2026-11-04
 Function: Distribution
 
 > Summary: An approval gate pauses an AI agent before a chosen action so a named person can approve, edit or reject it. How frameworks build one, and where to place it.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ten-thousand-people-density-and-the-case-for-
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-19
-Updated: 2026-12-08
+Updated: 2026-10-19
 Function: Strategy
 
 > Summary: At ten thousand people, there is finally enough volume in enough decision classes for a learning layer to earn its keep.

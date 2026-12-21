@@ -4,7 +4,7 @@ Source: https://lowob.com/research/package-media-execution-commercial-strategy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Scope ad management with a readiness phase first, so spend doesn't hit a broken page. Four phases, separate fee lines, and what an unready client gets.

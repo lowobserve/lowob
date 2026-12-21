@@ -4,7 +4,7 @@ Source: https://lowob.com/research/multi-location-inquiry-to-booking-crm/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Route calls and forms across locations so nobody asks the customer to start again. Events, first routes, closing conditions and a two-location pilot.

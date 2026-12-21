@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-assistant-pricing-compared-2026/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-09
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: AI assistant pricing for business: Copilot Business $21 a user a month, ChatGPT Business and Claude Team $20, Gemini in Workspace from $14.

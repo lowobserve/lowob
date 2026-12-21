@@ -4,7 +4,7 @@ Source: https://lowob.com/research/mcp-vs-a2a/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-11
-Updated: 2026-12-08
+Updated: 2026-10-11
 Function: Strategy
 
 > Summary: MCP connects an AI agent to tools and data. A2A lets one agent hand a task to another. How the two protocols fit together, and what to ask vendors about each.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-raise-for-an-emerging-tech-company/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-08
-Updated: 2026-12-08
+Updated: 2026-11-08
 Function: Strategy
 
 > Summary: How to raise for an AI, crypto, fintech or deep tech company in 2027: what investors fund now, evidence by stage, running the round and fixing a stalled one.

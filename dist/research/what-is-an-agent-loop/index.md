@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-agent-loop/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-28
-Updated: 2026-12-08
+Updated: 2026-09-28
 Function: Strategy
 
 > Summary: An agent loop is the cycle in which an AI model picks a step, calls a tool, reads the result and repeats until done. How it works, stops and is controlled.

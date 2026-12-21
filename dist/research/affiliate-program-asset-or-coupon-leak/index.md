@@ -4,7 +4,7 @@ Source: https://lowob.com/research/affiliate-program-asset-or-coupon-leak/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-25
-Updated: 2026-12-08
+Updated: 2026-05-25
 Function: Distribution
 
 > Summary: Badly designed affiliate terms pay coupon sites and browser extensions for sales you already had. How to write terms that pay for customers partners create.

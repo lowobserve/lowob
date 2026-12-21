@@ -4,7 +4,7 @@ Source: https://lowob.com/research/can-you-negotiate-ai-credits/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Revenue
 
 > Summary: Yes. Credit rates, included volume, rollover, overage caps and true-up timing are all negotiable in enterprise AI deals. The terms to ask for.

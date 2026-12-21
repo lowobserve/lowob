@@ -4,7 +4,7 @@ Source: https://lowob.com/research/choose-skus-shopping-test/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Pick Shopping test SKUs by acquisition ceiling, stock depth in the variants that sell, and the job of the test. A worked three-product table and stock rules.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agent-vs-chatbot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-22
-Updated: 2026-12-08
+Updated: 2026-10-22
 Function: Strategy
 
 > Summary: A chatbot answers in a conversation. An AI agent works toward a goal and acts in your systems. For a buyer, the difference is liability, controls and price.

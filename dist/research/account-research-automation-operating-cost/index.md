@@ -4,7 +4,7 @@ Source: https://lowob.com/research/account-research-automation-operating-cost/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Price AI account research by cost per accepted brief: review, repair, tools and upkeep vs the manual baseline. A worked $18.00 vs $10.40 example.

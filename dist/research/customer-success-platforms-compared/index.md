@@ -4,7 +4,7 @@ Source: https://lowob.com/research/customer-success-platforms-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Gainsight, Totango, Vitally and ChurnZero compared on health scores, playbooks, AI, CRM sync and price. Plus when a spreadsheet is enough.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/from-hype-to-revenue/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-27
-Updated: 2026-12-08
+Updated: 2026-08-27
 Function: Revenue
 
 > Summary: Most airdropped tokens fall within 15 days, and new SEC rules ask for real disclosure. Why operating discipline is web3's next competitive advantage.

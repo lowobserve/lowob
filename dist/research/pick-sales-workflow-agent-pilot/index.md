@@ -4,7 +4,7 @@ Source: https://lowob.com/research/pick-sales-workflow-agent-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Choose a first sales agent pilot that's frequent, quick to check and easy to revert. Why account prep beats CRM updates and outbound, and how to baseline it.

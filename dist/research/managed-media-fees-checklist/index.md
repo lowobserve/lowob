@@ -4,7 +4,7 @@ Source: https://lowob.com/research/managed-media-fees-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Compare media proposals on all-in cost at two spend levels. Fee basis, included work, hidden costs, ownership and a worked flat-fee vs percentage example.

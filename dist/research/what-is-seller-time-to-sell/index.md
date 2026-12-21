@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-seller-time-to-sell/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-17
-Updated: 2026-12-08
+Updated: 2026-05-17
 Function: Revenue
 
 > Summary: Selling time is the share of a seller's week spent with prospects and clients. Surveys put it at 30% to 40%. Here is where the rest goes and how to recover it.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/sr-26-2-vs-sr-11-7/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Strategy
 
 > Summary: SR 26-2 superseded SR 11-7 as the Fed's model risk management guidance on April 17, 2026. A 24-row comparison: what was kept, changed and removed.

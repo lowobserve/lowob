@@ -4,7 +4,7 @@ Source: https://lowob.com/research/building-a-community-that-lasts/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-19
-Updated: 2026-12-08
+Updated: 2026-10-19
 Function: Growth
 
 > Summary: How to build a community that lasts: tell it from an audience, give it a job, recruit the first hundred, use incentives with care and measure retention.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/physical-ai-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Physical AI startups raised $47.4B in H1 2026 and Waymo hit 500,000 paid rides a week. What robots, robotaxis and defense AI look like in 2027.

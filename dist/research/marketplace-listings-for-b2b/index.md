@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketplace-listings-for-b2b/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-07
-Updated: 2026-12-08
+Updated: 2026-09-07
 Function: Distribution
 
 > Summary: A cloud marketplace listing is a procurement route more than a discovery channel. When it pays, how private offers work, and the costs B2B sellers miss.

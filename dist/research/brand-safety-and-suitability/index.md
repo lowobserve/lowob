@@ -4,7 +4,7 @@ Source: https://lowob.com/research/brand-safety-and-suitability/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-15
-Updated: 2026-12-08
+Updated: 2026-07-15
 Function: Distribution
 
 > Summary: Brand safety avoids harm; brand suitability judges fit. How verification enforces both, what over-blocking costs, and how to set standards that protect reach.

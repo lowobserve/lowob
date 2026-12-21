@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-golden-dataset/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: A golden dataset is the set of real inputs with known-good answers you test every AI change against. How to build, size, label and version one.

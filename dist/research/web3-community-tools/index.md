@@ -4,7 +4,7 @@ Source: https://lowob.com/research/web3-community-tools/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Zealy, Collab.Land, Guild, Common Room, Human Passport and Discord AutoMod compared on what they measure, sybil controls and price, plus a stack by stage.

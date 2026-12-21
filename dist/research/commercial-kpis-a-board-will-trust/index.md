@@ -4,7 +4,7 @@ Source: https://lowob.com/research/commercial-kpis-a-board-will-trust/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-01
-Updated: 2026-12-08
+Updated: 2026-08-01
 Function: Strategy
 
 > Summary: A board trusts a commercial KPI when it is defined once, reconciled to finance, stable over time and owned. Eight measures that pass, and how to report them.

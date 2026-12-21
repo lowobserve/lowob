@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-trade-must-clear-on-the-spot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-20
-Updated: 2026-12-14
+Updated: 2026-08-20
 Function: Strategy
 
 > Summary: People share what they know when they get something back in the same moment. Four returns that clear on the spot, and a check for every capture prompt.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-model-retirement-calendar/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-13
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Announced retirement dates for OpenAI, Anthropic and other model APIs, with the named replacement and the source for each. Updated weekly.

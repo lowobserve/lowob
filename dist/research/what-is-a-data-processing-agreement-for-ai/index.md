@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-data-processing-agreement-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-12
-Updated: 2026-12-08
+Updated: 2026-11-12
 Function: Strategy
 
 > Summary: A data processing agreement sets how an AI vendor may handle personal data you send it. The GDPR Article 28 terms, and the AI clauses worth checking.

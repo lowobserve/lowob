@@ -4,7 +4,7 @@ Source: https://lowob.com/research/creator-recurring-distribution-renewal/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Renew a creator for a defined job. More content alone isn't a reason. Four renewal tests, a worked example of how thin margins flip, and how to scope a follow-up.

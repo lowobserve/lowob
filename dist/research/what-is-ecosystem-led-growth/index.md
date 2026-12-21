@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ecosystem-led-growth/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-30
-Updated: 2026-12-08
+Updated: 2026-09-30
 Function: Distribution
 
 > Summary: Ecosystem-led growth uses partners' customer overlap, introductions and co-selling to help a company win and keep deals. How it differs from partner-led sales.

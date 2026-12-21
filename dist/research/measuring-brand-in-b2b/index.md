@@ -4,7 +4,7 @@ Source: https://lowob.com/research/measuring-brand-in-b2b/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-25
-Updated: 2026-12-08
+Updated: 2026-08-25
 Function: Growth
 
 > Summary: Most B2B buyers rank vendors before they speak to one. How to measure brand where attribution cannot see: share of search, shortlist rate and entry points.

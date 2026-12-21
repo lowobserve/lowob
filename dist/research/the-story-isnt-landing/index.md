@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-story-isnt-landing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-07
-Updated: 2026-12-08
+Updated: 2026-09-07
 Function: Strategy
 
 > Summary: When the story isn't landing, the deck is usually aimed at the wrong audience, built on a category word instead of a buyer, or hiding its evidence too late.

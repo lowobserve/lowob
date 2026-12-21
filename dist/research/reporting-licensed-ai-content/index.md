@@ -4,7 +4,7 @@ Source: https://lowob.com/research/reporting-licensed-ai-content/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Separate delivered, retrieved, visible, referral and exception events in AI license reporting. Definitions, reconciliation, and tying billing to one event.

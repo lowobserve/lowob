@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-closed-lost-reason/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-15
-Updated: 2026-12-08
+Updated: 2026-07-15
 Function: Revenue
 
 > Summary: A closed-lost reason is the recorded cause of a lost deal. It is the field AI systems need most to learn from outcomes, and the one CRMs most often leave blank.

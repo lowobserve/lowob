@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-model-drift/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-15
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Systems
 
 > Summary: Model drift is a live model's results changing after launch. Learn the six types, how to detect drift, what PSI value means drift, and which tools watch for it.

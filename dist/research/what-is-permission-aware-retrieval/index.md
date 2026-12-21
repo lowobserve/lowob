@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-permission-aware-retrieval/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-19
-Updated: 2026-12-08
+Updated: 2026-08-19
 Function: Strategy
 
 > Summary: Permission-aware retrieval means AI search returns only what the asker could already open. How it works, why it inherits bad permissions, how to test it.

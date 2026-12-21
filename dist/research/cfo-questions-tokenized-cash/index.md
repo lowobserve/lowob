@@ -4,7 +4,7 @@ Source: https://lowob.com/research/cfo-questions-tokenized-cash/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Before treasury accepts a stablecoin or tokenized deposit: who owes it, when it's usable, how it's accounted for, and what happens on failure.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-iso-42001/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-27
-Updated: 2026-12-08
+Updated: 2026-07-27
 Function: Strategy
 
 > Summary: ISO/IEC 42001 is the certifiable international standard for an AI management system. What it requires, how certification works and who should pursue it.

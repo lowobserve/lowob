@@ -4,7 +4,7 @@ Source: https://lowob.com/research/weekly-growth-meeting-decision/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: A 30-minute growth meeting: state the decision, test explanations against evidence, pick one action and owner, record what would reverse it. Agenda and example.

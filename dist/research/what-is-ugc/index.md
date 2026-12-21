@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ugc/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-03
-Updated: 2026-12-08
+Updated: 2026-08-03
 Function: Growth
 
 > Summary: UGC now means genuine customer content and paid creator content styled to look organic. What each is, how it is used in ads, and the disclosure rules.

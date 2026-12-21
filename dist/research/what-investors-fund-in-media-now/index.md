@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-investors-fund-in-media-now/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-13
-Updated: 2026-12-08
+Updated: 2026-07-13
 Function: Strategy
 
 > Summary: Investors fund media businesses with owned audiences that pay, proprietary products those audiences need, and revenue that does not depend on a platform.

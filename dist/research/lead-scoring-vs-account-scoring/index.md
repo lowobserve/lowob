@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lead-scoring-vs-account-scoring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-07
-Updated: 2026-12-08
+Updated: 2026-11-07
 Function: Growth
 
 > Summary: Lead scoring ranks individual people; account scoring ranks companies by fit and buying-group engagement. How they differ, and how to combine the two.

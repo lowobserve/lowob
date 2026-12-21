@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-advisors-do-web3-companies/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-25
-Updated: 2026-12-08
+Updated: 2026-02-25
 Function: Strategy
 
 > Summary: What a useful advisor does for a Web3 company today: distribution, sequencing, regulatory posture, and saying no to a launch nobody is ready for.

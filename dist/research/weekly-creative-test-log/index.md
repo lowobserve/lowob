@@ -4,7 +4,7 @@ Source: https://lowob.com/research/weekly-creative-test-log/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A creative log that explains why an ad keeps running: question, delivery, shop outcome, commercial check and next decision. A worked coffee-kit example.

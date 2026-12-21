@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-community-web3-contribution-lessons/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Borrow Web3's best community mechanics for AI products: visible contributions, member help, a closed feedback loop and credit. What to measure instead of joins.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-eu-ai-act-for-commercial-teams/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-23
-Updated: 2026-12-08
+Updated: 2026-09-23
 Function: Strategy
 
 > Summary: Which EU AI Act duties reach sales, marketing and service teams: AI literacy, chatbot and deepfake disclosure, high-risk uses, and the dates after the Omnibus.

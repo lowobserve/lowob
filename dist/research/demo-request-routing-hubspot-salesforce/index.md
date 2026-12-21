@@ -4,7 +4,7 @@ Source: https://lowob.com/research/demo-request-routing-hubspot-salesforce/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Route demo requests by precedence (customer owner, deal owner, account rep, segment pool) with a watched fallback queue. Rules, timestamps and what to review.

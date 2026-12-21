@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-ai-companies-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Strategy
 
 > Summary: 100 AI companies to watch in 2027 in ten groups, from OpenAI and Anthropic to GPU clouds, evals and AI billing, with 2026 deals and status checks for each.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-conversation-intelligence/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-31
-Updated: 2026-12-08
+Updated: 2026-10-31
 Function: Revenue
 
 > Summary: Conversation intelligence software records, transcribes and analyzes sales calls to flag topics and next steps. What it does, its legal limits, how to choose.

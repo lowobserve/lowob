@@ -4,7 +4,7 @@ Source: https://lowob.com/research/decision-record-template/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: A copyable decision record template: every field to fill, a filled composite example, and the rules for status, the falsifier, the check date and supersession.

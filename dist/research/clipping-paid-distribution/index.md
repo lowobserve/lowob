@@ -4,7 +4,7 @@ Source: https://lowob.com/research/clipping-paid-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-20
-Updated: 2026-12-08
+Updated: 2026-08-20
 Function: Distribution
 
 > Summary: Clipping programs pay people per thousand views to repost cuts of your content. How to price, verify, disclose and measure clipping as paid media.

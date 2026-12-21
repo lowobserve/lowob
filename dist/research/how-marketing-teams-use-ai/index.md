@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-marketing-teams-use-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-11
-Updated: 2026-12-14
+Updated: 2026-06-11
 Function: Growth
 
 > Summary: Past the demos, AI tools have settled into specific jobs in marketing teams. What they are used for, where they create risk, and how a small team sets them up.

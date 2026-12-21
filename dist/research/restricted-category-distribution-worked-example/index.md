@@ -4,7 +4,7 @@ Source: https://lowob.com/research/restricted-category-distribution-worked-examp
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-01
-Updated: 2026-12-08
+Updated: 2026-09-01
 Function: Distribution
 
 > Summary: A worked 90-day example: a composite fintech with two rejected ad accounts maps its channels, runs a one-week test and builds distribution platforms allow.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/nothing-sends-without-a-person/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-24
-Updated: 2026-12-08
+Updated: 2026-07-24
 Function: Distribution
 
 > Summary: How to design human-in-the-loop approval for AI agents: who approves what, what to log, and how to stop review becoming a rubber stamp.

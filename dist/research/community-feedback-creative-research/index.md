@@ -4,7 +4,7 @@ Source: https://lowob.com/research/community-feedback-creative-research/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Treat repeated community questions as hypotheses, check them against support and sales evidence, and test one answer as creative. A worked fit-question example.

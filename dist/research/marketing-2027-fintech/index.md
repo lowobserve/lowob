@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-2027-fintech/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Financial ads now need authorization, regulators are pursuing finfluencers, and stablecoin rules arrive in January. How fintech should plan 2027 marketing.

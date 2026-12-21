@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-governance-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-12-02
 Function: Strategy
 
 > Summary: AI governance platform spend hits $492M in 2026 and passes $1B by 2030. The 2027 dates, laws and buyer checks that turn AI policy into evidence you must show.

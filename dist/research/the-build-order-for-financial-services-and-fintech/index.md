@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-financial-services-and-fi
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-17
-Updated: 2026-12-08
+Updated: 2026-09-17
 Function: Strategy
 
 > Summary: In financial services the AI build order bends: the decision record and audit trail come before the first agent. FINRA, SR 26-2, SS1/23 and the AI Act.

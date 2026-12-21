@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-customer-health-scoring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-18
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Revenue
 
 > Summary: A customer health score is a weighted average of 0 to 100 measures. See the formula, a real set of weights, a fully scored account and how to test your own.

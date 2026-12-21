@@ -4,7 +4,7 @@ Source: https://lowob.com/research/best-llm-gateways/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Revenue
 
 > Summary: Eight LLM gateways compared for 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone, with fees, owners and ZDR controls.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-prompt-injection/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-20
-Updated: 2026-12-08
+Updated: 2026-05-20
 Function: Distribution
 
 > Summary: Prompt injection hides instructions in text an AI model reads, so it obeys an attacker instead of its owner. How it works and how to limit the damage.

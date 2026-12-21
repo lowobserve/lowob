@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stripe-openrouter-model-routing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Stripe agreed to buy OpenRouter in Aug 2026 (about $7.5B reported). OpenRouter routed 790T tokens in Oct. Fees, risks and alternatives explained.

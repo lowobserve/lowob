@@ -4,7 +4,7 @@ Source: https://lowob.com/research/eu-ai-act-after-the-omnibus/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: The Digital Omnibus moved EU AI Act high-risk deadlines to Dec 2027 and Aug 2028 but kept transparency duties. The new dates and what to do by role.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-model-card/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-17
-Updated: 2026-12-08
+Updated: 2026-10-17
 Function: Strategy
 
 > Summary: A model card is a short document describing an AI model's intended use, performance, limits and training data. What it covers, and how a buyer should read one.

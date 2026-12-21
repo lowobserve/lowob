@@ -4,7 +4,7 @@ Source: https://lowob.com/research/referral-partners-without-leakage/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-01
-Updated: 2026-12-08
+Updated: 2026-09-01
 Function: Distribution
 
 > Summary: B2B referral programs leak value at six points between introduction and payment. How to register, protect, pay and disclose so partners keep referring.

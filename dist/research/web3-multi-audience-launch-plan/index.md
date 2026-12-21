@@ -4,7 +4,7 @@ Source: https://lowob.com/research/web3-multi-audience-launch-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-25
-Updated: 2026-12-08
+Updated: 2026-08-25
 Function: Strategy
 
 > Summary: A protocol needs users, developers, capital and partners at once, each waiting on another. How to map the groups and sequence a Web3 launch that works.

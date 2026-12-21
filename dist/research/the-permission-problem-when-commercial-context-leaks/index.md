@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-permission-problem-when-commercial-contex
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-18
-Updated: 2026-12-08
+Updated: 2026-08-18
 Function: Strategy
 
 > Summary: Permission-aware AI shows people everything they can already open. How pricing and client context leak, injection paths, and controls a mid-size firm can run.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/content-licensing-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Revenue
 
 > Summary: The largest disclosed AI licensing deals pay about $50M a year, while small publishers lost 60% of search referrals. Who pays for content in 2027.

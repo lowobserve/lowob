@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-first-two-fifths/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-17
-Updated: 2026-12-08
+Updated: 2026-08-17
 Function: Strategy
 
 > Summary: What enterprise brain products actually ship is the context layer. Memory is arriving as a feature and judgment is skipped. Why outcomes never get written back.

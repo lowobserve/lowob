@@ -4,7 +4,7 @@ Source: https://lowob.com/research/intent-data-vs-first-party-data/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-10
-Updated: 2026-12-08
+Updated: 2026-10-10
 Function: Growth
 
 > Summary: Intent data infers which companies are researching a topic; first-party data is what buyers do with you directly. How the two differ, and which to use first.

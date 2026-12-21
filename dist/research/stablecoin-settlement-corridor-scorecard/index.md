@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stablecoin-settlement-corridor-scorecard/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Score stablecoin settlement partners corridor by corridor: eligibility, net received, time to available funds and exception recovery. A worked $25,000 example.

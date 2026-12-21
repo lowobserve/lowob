@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-pilot-that-survives-security-review/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-09
-Updated: 2026-12-08
+Updated: 2026-04-09
 Function: Revenue
 
 > Summary: AI pilots die from security review, missing owners, demo-grade accuracy and pricing confusion. Design the pilot to pass all four before you sign it.

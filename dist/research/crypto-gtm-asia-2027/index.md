@@ -4,7 +4,7 @@ Source: https://lowob.com/research/crypto-gtm-asia-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Hong Kong, South Korea, Japan and Singapore in 2027: license status, timelines and what each means for selling crypto products. With an event calendar.

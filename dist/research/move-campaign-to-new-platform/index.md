@@ -4,7 +4,7 @@ Source: https://lowob.com/research/move-campaign-to-new-platform/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Before shifting budget to a new ad platform, name the job it takes over, run a staged comparison and agree a rollback. Questions, a $12,000 example and checks.

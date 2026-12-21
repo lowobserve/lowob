@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-commercial-operating-system/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-17
-Updated: 2026-12-08
+Updated: 2026-07-17
 Function: Strategy
 
 > Summary: A commercial operating system is the shared set of definitions, records, routines and tools a firm uses to win and keep revenue, so people and AI can trust it.

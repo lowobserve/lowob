@@ -4,7 +4,7 @@ Source: https://lowob.com/research/paid-earned-shared-owned-media/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-06
-Updated: 2026-12-08
+Updated: 2026-03-06
 Function: Growth
 
 > Summary: Paid, earned, shared and owned media explained plainly: what each costs, who controls it, and how the four fit together.

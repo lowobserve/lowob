@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-stablecoin/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A stablecoin is a token built to hold a fixed value, usually $1, backed by reserves. How they work, the main types, the rules by country, the economics.

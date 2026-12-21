@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-01
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Growth
 
 > Summary: The 2027 picks for SEO, AI search visibility, email, social, paid media and analytics, with prices checked December 13, 2026 and an exit test for each tool.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/tests-that-close-questions/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-13
-Updated: 2026-12-08
+Updated: 2026-05-13
 Function: Strategy
 
 > Summary: A test is defined by the decision it forces. Write the question and threshold first, test a few channels cheaply in parallel, then commit to one.

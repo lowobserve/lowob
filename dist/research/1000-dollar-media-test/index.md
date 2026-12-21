@@ -4,7 +4,7 @@ Source: https://lowob.com/research/1000-dollar-media-test/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: $1,000 buys a decision, short of proof. How to stage a small paid test, what it can measure at realistic costs, and the repeat, repair or stop rule to write first.

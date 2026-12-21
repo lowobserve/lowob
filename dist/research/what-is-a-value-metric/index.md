@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-value-metric/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: A value metric is the unit you charge by: seats, contacts, messages, resolutions. Real examples, five tests for a good one, and how AI products pick theirs.

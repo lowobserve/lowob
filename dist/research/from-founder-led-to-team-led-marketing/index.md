@@ -4,7 +4,7 @@ Source: https://lowob.com/research/from-founder-led-to-team-led-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-22
-Updated: 2026-12-08
+Updated: 2026-08-22
 Function: Growth
 
 > Summary: Moving marketing from founder to team: which decisions transfer and in what order, the six documents to hand over, the first hire, and what the founder keeps.

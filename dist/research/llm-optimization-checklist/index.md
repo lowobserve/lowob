@@ -4,7 +4,7 @@ Source: https://lowob.com/research/llm-optimization-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-11
-Updated: 2026-12-08
+Updated: 2026-03-11
 Function: Distribution
 
 > Summary: Practical steps to make a company more likely to be cited by AI assistants: page structure, claims, corroboration, third-party presence and measurement.

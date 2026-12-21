@@ -4,7 +4,7 @@ Source: https://lowob.com/research/you-dont-have-three-problems/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-02
-Updated: 2026-12-14
+Updated: 2026-02-02
 Function: Strategy
 
 > Summary: Fundraising, community and customer acquisition are three outputs of one commercial system. Run them apart and you pay for the same work three times.

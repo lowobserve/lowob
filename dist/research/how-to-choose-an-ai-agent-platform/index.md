@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-choose-an-ai-agent-platform/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: A buyer's checklist for choosing an AI agent platform: what it decides, connectors, permissions, approvals, replayable runs, measured reliability and run cost.

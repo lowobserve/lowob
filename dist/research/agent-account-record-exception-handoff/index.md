@@ -4,7 +4,7 @@ Source: https://lowob.com/research/agent-account-record-exception-handoff/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: When an agent finds a CRM field that contradicts a signed document, it should flag it for a person. The handoff fields, permissions and how to close the loop.

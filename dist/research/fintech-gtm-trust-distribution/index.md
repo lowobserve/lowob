@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fintech-gtm-trust-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-14
-Updated: 2026-12-14
+Updated: 2026-07-14
 Function: Revenue
 
 > Summary: In fintech, people must trust you with their money before they try you. Why trust is the product and distribution runs through whoever already holds it.

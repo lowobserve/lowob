@@ -4,7 +4,7 @@ Source: https://lowob.com/research/enterprise-brain-rfp-guide/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Most context-layer RFPs ask about features. Ask about permissions, provenance and conflicting sources instead. 30 questions and a scoring rubric.

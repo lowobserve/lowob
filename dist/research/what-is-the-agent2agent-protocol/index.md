@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-the-agent2agent-protocol/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-11
-Updated: 2026-12-08
+Updated: 2026-08-11
 Function: Strategy
 
 > Summary: A2A is an open protocol that lets AI agents from different vendors find each other, hand off tasks and report status. How it works and how it differs from MCP.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-lead-source-attribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-09
-Updated: 2026-12-08
+Updated: 2026-08-09
 Function: Growth
 
 > Summary: Lead source attribution records where each lead and deal came from, so a firm can see which channels produce revenue. How it works, and where it misleads.

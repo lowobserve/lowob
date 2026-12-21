@@ -4,7 +4,7 @@ Source: https://lowob.com/research/anthropic-ipo-what-we-know/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Anthropic priced its IPO at $83 on Nov 18, 2026 and raised about $93.5B gross. Lock-up schedule, governance, financials and what it means for buyers.

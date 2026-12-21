@@ -4,7 +4,7 @@ Source: https://lowob.com/research/nrr-vs-grr/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-24
-Updated: 2026-12-08
+Updated: 2026-10-24
 Function: Revenue
 
 > Summary: NRR counts expansion and can exceed 100%; GRR counts only what was kept and cannot. Formulas, a worked example, benchmarks, and why to report both together.

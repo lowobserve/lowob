@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fifty-people-when-words-start-to-mean-differe
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-12
-Updated: 2026-12-08
+Updated: 2026-10-12
 Function: Strategy
 
 > Summary: At around fifty people, teams form and vocabularies drift, and AI tools amplify the confusion. The job becomes shared meaning and clear decision rights.

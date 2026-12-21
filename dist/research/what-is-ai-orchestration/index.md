@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ai-orchestration/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-11
-Updated: 2026-12-08
+Updated: 2026-07-11
 Function: Strategy
 
 > Summary: AI orchestration coordinates models, tools, data and people into one working process. The main patterns, how it differs from agents and MCP, and where to start.

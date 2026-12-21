@@ -4,7 +4,7 @@ Source: https://lowob.com/research/founder-led-gtm-expiration-date/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-08
-Updated: 2026-12-08
+Updated: 2026-07-08
 Function: Growth
 
 > Summary: Founder-led GTM is a phase: what only the founder should own, what to hand off, a five-question dependency test, decision debriefs and the three stages out.

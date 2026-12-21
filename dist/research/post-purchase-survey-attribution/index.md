@@ -4,7 +4,7 @@ Source: https://lowob.com/research/post-purchase-survey-attribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Surveys capture what buyers remember; attribution shows which signal got credit. One question to ask, how to show denominators and how to turn gaps into tests.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-agentic-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-05
-Updated: 2026-12-08
+Updated: 2026-08-05
 Function: Strategy
 
 > Summary: Agentic AI is software that pursues a goal by planning steps, using tools and acting with limited supervision. What it is, what it is not, and where to start.

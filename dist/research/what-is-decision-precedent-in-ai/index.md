@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-decision-precedent-in-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-14
-Updated: 2026-12-08
+Updated: 2026-10-14
 Function: Strategy
 
 > Summary: Decision precedent in AI means giving a model comparable past decisions, with reason, owner and outcome, as context for a new one. How the precedent slot works.

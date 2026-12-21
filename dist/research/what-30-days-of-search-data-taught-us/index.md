@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-30-days-of-search-data-taught-us/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: lowob.com went from near zero to 500 search impressions a day in two weeks and still got only 14 clicks. What moved, what didn't, and what lowob is changing.

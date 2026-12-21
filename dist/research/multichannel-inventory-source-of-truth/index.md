@@ -4,7 +4,7 @@ Source: https://lowob.com/research/multichannel-inventory-source-of-truth/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Prevent overselling by giving one system authority over sellable stock. Stock events, owners, pools vs shared counts, bundles and the tests to run.

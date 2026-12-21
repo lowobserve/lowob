@@ -4,7 +4,7 @@ Source: https://lowob.com/research/recruit-five-customer-advisors/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Recruit five customers around one workflow you're changing: operators, buyers and someone who disagrees. Screening, the invitation and a 45-minute session.

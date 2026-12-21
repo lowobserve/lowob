@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-2027-commercial-systems/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Teams use about half the martech they pay for, agents need connected data, and measurement decides budgets. Planning the system behind 2027 marketing.

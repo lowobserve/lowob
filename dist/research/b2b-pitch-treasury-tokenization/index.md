@@ -4,7 +4,7 @@ Source: https://lowob.com/research/b2b-pitch-treasury-tokenization/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Pitch tokenization to treasurers by mapping one real cash movement and showing exactly which step changes. Four slides and how to avoid overstating speed.

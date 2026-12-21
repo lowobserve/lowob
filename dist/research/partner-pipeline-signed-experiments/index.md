@@ -4,7 +4,7 @@ Source: https://lowob.com/research/partner-pipeline-signed-experiments/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Move partner talks to signed, narrow experiments with a shared buyer, sponsors on both sides, one deliverable and a date. Four gates and an experiment card.

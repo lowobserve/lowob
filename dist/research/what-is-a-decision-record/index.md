@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-decision-record/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-13
-Updated: 2026-12-08
+Updated: 2026-06-13
 Function: Strategy
 
 > Summary: A decision record is a short, dated entry for one decision: what was decided, why, who owns it, its status and the outcome expected. How to write one well.

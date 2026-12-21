@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ecommerce-product-page-diagnostic/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A good product page answers five buyer questions near the price: right product, fit, what's included, delivery and returns. How to test it with three shoppers.

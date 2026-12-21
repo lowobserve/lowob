@@ -4,7 +4,7 @@ Source: https://lowob.com/research/referral-test-considered-purchase/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: For considered purchases, refer with service in place of discounts: a consultation, sample or delivery plan. How to test it and count staff time.

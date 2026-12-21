@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Agents read your site like a parser. Give every fact a stable place, a date and a source in HTML, Markdown and JSON, to be read and cited correctly.

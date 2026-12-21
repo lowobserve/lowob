@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-ai-voices-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: 100 applied AI voices for 2027 in 8 groups: lab leaders, researchers, builders, analysts, policy, investors, educators. Roles checked Nov 2026.

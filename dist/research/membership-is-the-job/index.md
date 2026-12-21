@@ -4,7 +4,7 @@ Source: https://lowob.com/research/membership-is-the-job/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-17
-Updated: 2026-12-08
+Updated: 2026-07-17
 Function: Growth
 
 > Summary: A media audience is a list until it is a membership; build the membership on sourcing, amplification and peer value, then measure it like a business line.

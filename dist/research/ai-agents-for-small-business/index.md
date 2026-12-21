@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agents-for-small-business/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: AI agents for small business in 2027: which tasks work now, which need a person approving, which to skip, what owners spend, and how to start safely.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/brand-vs-performance-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-29
-Updated: 2026-12-08
+Updated: 2026-04-29
 Function: Growth
 
 > Summary: Brand versus performance is mostly a misunderstanding. What each does, over what time, how they interact, and how a small company should split its budget.

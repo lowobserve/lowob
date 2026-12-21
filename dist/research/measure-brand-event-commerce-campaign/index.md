@@ -4,7 +4,7 @@ Source: https://lowob.com/research/measure-brand-event-commerce-campaign/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Measure a retail event in three windows: before, during and after. Registrations, fittings, orders and contribution, with a worked shoe-fitting example.

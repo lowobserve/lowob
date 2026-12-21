@@ -4,7 +4,7 @@ Source: https://lowob.com/research/crypto-market-structure-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: The CLARITY Act failed in the Senate, so US crypto rules in 2027 come from the SEC and CFTC instead. What that means for token projects, exchanges and builders.

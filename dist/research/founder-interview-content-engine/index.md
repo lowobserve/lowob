@@ -4,7 +4,7 @@ Source: https://lowob.com/research/founder-interview-content-engine/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-20
-Updated: 2026-12-08
+Updated: 2026-06-20
 Function: Growth
 
 > Summary: Turn one 45-minute founder interview into a month of content: the questions, AI-assisted extraction, the asset tree, a voice sheet and an approval ladder.

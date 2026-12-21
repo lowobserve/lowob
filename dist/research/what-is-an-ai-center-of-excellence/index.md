@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-center-of-excellence/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-14
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Strategy
 
 > Summary: An AI center of excellence (AI CoE) sets AI standards, runs intake and pilots, and builds skills. Who's in one, how it's organized, and how small it can be.

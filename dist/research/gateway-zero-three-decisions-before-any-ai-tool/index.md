@@ -4,7 +4,7 @@ Source: https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-to
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-22
-Updated: 2026-12-08
+Updated: 2026-06-22
 Function: Strategy
 
 > Summary: Most stalled AI builds were bought before three questions were answered: who owns it, which suite it lives in, and which CRM people will actually keep current.

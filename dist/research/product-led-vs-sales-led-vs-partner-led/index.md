@@ -4,7 +4,7 @@ Source: https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-22
-Updated: 2026-12-08
+Updated: 2026-05-22
 Function: Strategy
 
 > Summary: Product-led, sales-led, and partner-led are different operating models. What each requires, where each breaks, and how to choose a primary motion.

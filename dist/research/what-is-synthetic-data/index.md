@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-synthetic-data/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-01
-Updated: 2026-12-08
+Updated: 2026-11-01
 Function: Strategy
 
 > Summary: Synthetic data is artificial data generated to mirror the patterns of real data. Where it helps, where it can still expose people, where it misleads.

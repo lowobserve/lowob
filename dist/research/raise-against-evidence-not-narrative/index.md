@@ -4,7 +4,7 @@ Source: https://lowob.com/research/raise-against-evidence-not-narrative/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-12
-Updated: 2026-12-14
+Updated: 2026-02-12
 Function: Strategy
 
 > Summary: Investors price risk. Narrative asks them to imagine it away; evidence removes some of it. What counts as evidence at each stage and how to log it.

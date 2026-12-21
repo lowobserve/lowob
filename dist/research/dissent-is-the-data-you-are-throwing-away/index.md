@@ -4,7 +4,7 @@ Source: https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-10
-Updated: 2026-12-08
+Updated: 2026-09-10
 Function: Strategy
 
 > Summary: When a committee decides, the minority view is smoothed out of the record. Recorded dissent is often the most predictive signal you have, and it costs one line.

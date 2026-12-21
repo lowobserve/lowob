@@ -4,7 +4,7 @@ Source: https://lowob.com/research/gateway-two-a-dollar-figure-on-every-commerci
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-10
-Updated: 2026-12-08
+Updated: 2026-08-10
 Function: Revenue
 
 > Summary: Attach a value at stake to each recorded commercial decision, write the outcome back, and report the AI build in money that a finance director will accept.

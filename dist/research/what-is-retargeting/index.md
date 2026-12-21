@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-retargeting/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-25
-Updated: 2026-12-08
+Updated: 2026-06-25
 Function: Distribution
 
 > Summary: Retargeting shows ads to people who already visited. How it works, why its reported results are almost always inflated, and how to run it without paying twice.

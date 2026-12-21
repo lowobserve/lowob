@@ -4,7 +4,7 @@ Source: https://lowob.com/research/build-vs-buy-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-24
-Updated: 2026-12-08
+Updated: 2026-10-24
 Function: Strategy
 
 > Summary: Most firms now buy AI rather than build it. For a mid-size firm, buy the agent and the wiring, and own the record of decisions and outcomes it produces.

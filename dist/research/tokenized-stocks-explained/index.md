@@ -4,7 +4,7 @@ Source: https://lowob.com/research/tokenized-stocks-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Distribution
 
 > Summary: Tokenized stocks passed $4B onchain on Nov 11, 2026, about 5x since January. How they work, the SEC's Sep 2026 exemption, where you can trade and the risks.

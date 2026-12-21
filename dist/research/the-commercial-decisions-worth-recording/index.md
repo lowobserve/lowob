@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-commercial-decisions-worth-recording/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-01
-Updated: 2026-12-08
+Updated: 2026-08-01
 Function: Revenue
 
 > Summary: Ten sales and marketing decisions worth recording for AI, how often each happens, when outcomes show, and the six fields every record needs.

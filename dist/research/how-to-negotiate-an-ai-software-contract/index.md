@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-negotiate-an-ai-software-contract/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Revenue
 
 > Summary: How to negotiate an AI software contract: fix the billable unit, cap spend, win credit rollover or true-up, and get notice before metric or price changes.

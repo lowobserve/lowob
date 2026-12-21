@@ -4,7 +4,7 @@ Source: https://lowob.com/research/how-to-check-a-mica-license/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Distribution
 
 > Summary: About 412 crypto firms hold a MiCA license as of Nov 28, 2026. How to check any provider on ESMA's register in five steps, and what to do if yours isn't listed.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/prompt-engineering-vs-context-engineering/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-27
-Updated: 2026-12-08
+Updated: 2026-10-27
 Function: Strategy
 
 > Summary: Prompt engineering is writing instructions well. Context engineering is choosing everything a model sees at each step. What each fixes, and which you need.

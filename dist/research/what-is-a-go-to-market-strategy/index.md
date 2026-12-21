@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-go-to-market-strategy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-27
-Updated: 2026-12-08
+Updated: 2026-08-27
 Function: Strategy
 
 > Summary: A go-to-market strategy is the plan for which buyers a company pursues, what they must believe, how they buy and what evidence shows it is working.

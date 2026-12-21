@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ask-for-the-gap-not-the-summary/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-25
-Updated: 2026-12-08
+Updated: 2026-08-25
 Function: Strategy
 
 > Summary: A good judgment system doesn't ask people to tell it everything. It knows what the next decision needs, spots what's missing, and asks one specific question.

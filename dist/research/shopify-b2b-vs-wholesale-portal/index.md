@@ -4,7 +4,7 @@ Source: https://lowob.com/research/shopify-b2b-vs-wholesale-portal/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Choose between Shopify B2B, a dedicated wholesale portal or ERP-led ordering by testing your messiest real orders. Three routes, pilot cases and who owns what.

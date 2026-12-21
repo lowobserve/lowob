@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-sales-velocity/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-28
-Updated: 2026-12-08
+Updated: 2026-09-28
 Function: Revenue
 
 > Summary: Sales velocity is how much revenue a sales pipeline produces per day: opportunities times deal size times win rate, divided by the sales cycle length in days.

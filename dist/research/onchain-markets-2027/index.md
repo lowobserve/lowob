@@ -4,7 +4,7 @@ Source: https://lowob.com/research/onchain-markets-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: Hyperliquid earns $681M a year and prediction markets trade $4.1B a day. What 2027 holds for perps, stock perps, HYPE ETFs and event contracts.

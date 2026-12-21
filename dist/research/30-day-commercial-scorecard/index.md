@@ -4,7 +4,7 @@ Source: https://lowob.com/research/30-day-commercial-scorecard/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: A 30-day scorecard with one measure per stage, counts alongside rates, a change log and one decision at the end. A worked 25 to 15 to 6 to 1 example.

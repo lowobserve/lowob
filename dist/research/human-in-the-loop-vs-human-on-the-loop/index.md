@@ -4,7 +4,7 @@ Source: https://lowob.com/research/human-in-the-loop-vs-human-on-the-loop/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-18
-Updated: 2026-12-08
+Updated: 2026-10-18
 Function: Strategy
 
 > Summary: In the loop, a person approves before an AI action takes effect. On the loop, the system acts and a person monitors and can stop it. Which fits each task.

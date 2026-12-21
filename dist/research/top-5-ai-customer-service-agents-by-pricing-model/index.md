@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-m
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-22
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Revenue
 
 > Summary: Five AI customer service agents ranked by pricing model. Outcome pricing has taken hold here, so the definition of "resolved" is the key contract line.

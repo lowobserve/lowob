@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ecommerce-second-market-stack/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: Before selling abroad, order, deliver and return your own product there. Decide where assortment, price, delivery and returns are governed, and what to measure.

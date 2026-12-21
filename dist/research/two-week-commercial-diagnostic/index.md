@@ -4,7 +4,7 @@ Source: https://lowob.com/research/two-week-commercial-diagnostic/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: When growth stalls, diagnose one stuck decision in two weeks: baseline, evidence from real handoffs, one narrow test and a keep, repair or test-next call.

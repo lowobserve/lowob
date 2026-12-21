@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-human-in-the-loop-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-05
-Updated: 2026-12-08
+Updated: 2026-07-05
 Function: Distribution
 
 > Summary: Human-in-the-loop AI means a person approves an AI system's output before it takes effect. What regulators require, and how to keep that review meaningful.

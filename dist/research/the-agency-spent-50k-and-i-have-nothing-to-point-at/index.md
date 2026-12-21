@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-po
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-01
-Updated: 2026-12-08
+Updated: 2026-10-01
 Function: Growth
 
 > Summary: If the money's gone and nothing ties back to a customer, start here: get your accounts and data back, agree what counts as a result, then redirect the budget.

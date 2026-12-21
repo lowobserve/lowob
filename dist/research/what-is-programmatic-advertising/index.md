@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-programmatic-advertising/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-10
-Updated: 2026-12-08
+Updated: 2026-02-10
 Function: Distribution
 
 > Summary: Programmatic advertising is automated buying of ad space through real-time auctions. How it works, who takes a cut, and what the invoice terms mean.

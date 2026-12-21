@@ -4,7 +4,7 @@ Source: https://lowob.com/research/nvidia-hugging-face-acquisition/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: NVIDIA agreed to buy Hugging Face for $12.93B on Sep 3, 2026. Deal status, the DOJ questions, NVIDIA's openness pledges and what Hub users should do now.

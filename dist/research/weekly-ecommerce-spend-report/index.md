@@ -4,7 +4,7 @@ Source: https://lowob.com/research/weekly-ecommerce-spend-report/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Build the weekly report around the decision: which product gets more spend, what changes, what stops. A worked example where stock overrides a good CPA.

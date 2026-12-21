@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-infrastructure-developer-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-08
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Strategy
 
 > Summary: Ten AI infrastructure and developer events for 2027 by kind: AI engineering, platform, open source and research, with dates checked December 13, 2026.

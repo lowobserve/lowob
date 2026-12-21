@@ -4,7 +4,7 @@ Source: https://lowob.com/research/publisher-sponsorship-inventory-operations-st
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Give every sponsorship placement an ID, status, hold expiry and delivery proof so two reps can't sell the same slot. States, owners and when to buy tooling.

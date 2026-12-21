@@ -4,7 +4,7 @@ Source: https://lowob.com/research/tokenized-fund-distributor-pilot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: A tokenized fund distribution pilot should test the exit as well as the subscription. Four stages, who does which step, and how to price the servicing work.

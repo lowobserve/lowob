@@ -4,7 +4,7 @@ Source: https://lowob.com/research/build-it-to-run-without-you/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-27
-Updated: 2026-12-14
+Updated: 2026-03-27
 Function: Strategy
 
 > Summary: A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons. A ten-question self-score to check.

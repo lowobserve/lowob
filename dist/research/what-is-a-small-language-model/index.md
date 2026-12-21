@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-small-language-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-13
-Updated: 2026-12-08
+Updated: 2026-11-13
 Function: Strategy
 
 > Summary: A small language model is an AI model compact enough to run on a laptop, phone or single server. What it is good at, where it falls short, and when to use one.

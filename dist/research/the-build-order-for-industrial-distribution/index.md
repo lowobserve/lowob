@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-industrial-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-23
-Updated: 2026-12-08
+Updated: 2026-10-23
 Function: Revenue
 
 > Summary: How a distributor should sequence an AI build: quoting as the commercial line, the ERP as the store, and competitor prices and controlled data walled off.

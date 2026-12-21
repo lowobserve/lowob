@@ -4,7 +4,7 @@ Source: https://lowob.com/research/finra-ai-guidance-2026/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-09
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: FINRA applies its existing rules to AI. What the 2026 oversight report asks about agents, which rules govern records and supervision, and how long to keep them.

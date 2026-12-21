@@ -4,7 +4,7 @@ Source: https://lowob.com/research/distribution-when-the-platforms-are-closed/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-17
-Updated: 2026-12-08
+Updated: 2026-03-17
 Function: Distribution
 
 > Summary: Rank channels by the cost of earning a buyer's attention, and start where trust is borrowed: partners, referrals, creators and owned media. Paid comes last.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-are-pipeline-stage-definitions/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-08
-Updated: 2026-12-08
+Updated: 2026-07-08
 Function: Revenue
 
 > Summary: Pipeline stage definitions are written rules for what must be true before a deal enters each sales stage. They make forecasts comparable and CRM data usable.

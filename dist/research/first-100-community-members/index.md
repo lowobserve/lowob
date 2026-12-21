@@ -4,7 +4,7 @@ Source: https://lowob.com/research/first-100-community-members/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-12
-Updated: 2026-12-08
+Updated: 2026-06-12
 Function: Growth
 
 > Summary: How to run a first community of 100: define caring as behavior, write a member thesis, start one ritual, give real roles and review member health weekly.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lower-funnel-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-08
+Updated: 2026-11-30
 Function: Growth
 
 > Summary: Lower-funnel marketing targets people close to buying: retargeting, branded search, pricing pages, demos. What works, what to measure, the limits.

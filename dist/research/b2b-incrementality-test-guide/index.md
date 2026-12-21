@@ -4,7 +4,7 @@ Source: https://lowob.com/research/b2b-incrementality-test-guide/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Run a B2B incrementality test on about $10k: one channel, one region split, one outcome you can count. Step plan, worked example and how to read noisy results.

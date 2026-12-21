@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-people-who-vouch-for-you/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-24
-Updated: 2026-12-08
+Updated: 2026-06-24
 Function: Growth
 
 > Summary: In fintech, community is the practitioners who advise your segment and customers willing to be named. Give them a job, pay openly, and measure referrals.

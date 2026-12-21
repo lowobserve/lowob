@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-copilot-vs-ai-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-08
-Updated: 2026-12-08
+Updated: 2026-06-08
 Function: Strategy
 
 > Summary: An AI copilot assists a person who stays in control of each step. An AI agent works toward a goal, choosing its steps and acting through tools within limits.

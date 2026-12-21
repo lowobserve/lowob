@@ -4,7 +4,7 @@ Source: https://lowob.com/research/content-with-a-job/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-10
-Updated: 2026-12-08
+Updated: 2026-08-10
 Function: Growth
 
 > Summary: Give every B2B content piece a job: a named reader, the decision it serves, a stage, a next action and a retirement date. How to brief, measure and prune.

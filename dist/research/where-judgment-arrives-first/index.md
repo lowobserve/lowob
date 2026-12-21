@@ -4,7 +4,7 @@ Source: https://lowob.com/research/where-judgment-arrives-first/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-16
-Updated: 2026-12-08
+Updated: 2026-09-16
 Function: Strategy
 
 > Summary: Judgment layers will work first where decisions are frequent, similar and graded quickly, and where someone will later have to defend them.

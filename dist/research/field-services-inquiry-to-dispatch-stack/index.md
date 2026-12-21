@@ -4,7 +4,7 @@ Source: https://lowob.com/research/field-services-inquiry-to-dispatch-stack/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Choose field-service tools by your operating pattern: light CRM, dispatch-first platform or CRM plus field service. What each demo must prove and a pilot plan.

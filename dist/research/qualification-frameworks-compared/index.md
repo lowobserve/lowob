@@ -4,7 +4,7 @@ Source: https://lowob.com/research/qualification-frameworks-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-25
-Updated: 2026-12-14
+Updated: 2026-09-25
 Function: Revenue
 
 > Summary: BANT, CHAMP, MEDDICC and SPICED test different things. What each one checks, what the evidence says, and how to pick one that fits the deals you sell.

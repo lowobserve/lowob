@@ -4,7 +4,7 @@ Source: https://lowob.com/research/saas-services-quote-to-cash-stack/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Split mixed SaaS deals into software, implementation and support lines, each with its own trigger and owner. When to adopt CPQ, and a test to run first.

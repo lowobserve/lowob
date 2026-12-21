@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stop-reporting-reach/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-23
-Updated: 2026-12-14
+Updated: 2026-03-23
 Function: Revenue
 
 > Summary: Pick the few numbers that show attention turning into money that comes back: activation, retention, revenue, efficiency and source. Drop reach.

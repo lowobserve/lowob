@@ -4,7 +4,7 @@ Source: https://lowob.com/research/partner-ecosystem-platforms/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: PartnerStack, impact.com and Crossbeam compared on program types, payouts, tracking, account mapping and price, with a verdict by program and setup checklist.

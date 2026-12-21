@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-search-citations-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-14
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Most AEO and GEO advice isn't backed by evidence. What controlled studies show actually gets a page cited by AI answers, and what to stop spending on in 2027.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-sales-playbook/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-13
-Updated: 2026-12-08
+Updated: 2026-07-13
 Function: Revenue
 
 > Summary: A sales playbook is a written guide to how a team sells in set situations: who to target, what to ask, what to say and what to do next. How to make one work.

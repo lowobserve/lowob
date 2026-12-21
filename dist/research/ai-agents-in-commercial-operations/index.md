@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agents-in-commercial-operations/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-15
-Updated: 2026-12-08
+Updated: 2026-09-15
 Function: Revenue
 
 > Summary: Twelve RevOps tasks rated for how far an AI agent can take them today, the risk, the control, where each sits in the brain, and the first three to hand over.

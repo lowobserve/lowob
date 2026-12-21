@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-audit-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Strategy
 
 > Summary: A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist lowob uses, by area.

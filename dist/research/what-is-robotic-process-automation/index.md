@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-robotic-process-automation/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-28
-Updated: 2026-12-08
+Updated: 2026-07-28
 Function: Strategy
 
 > Summary: RPA is software that copies a person's clicks and keystrokes to run rule-based tasks across apps, often where no API exists. How it fits beside AI agents.

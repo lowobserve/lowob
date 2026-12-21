@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-account-based-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-27
-Updated: 2026-12-08
+Updated: 2026-05-27
 Function: Revenue
 
 > Summary: Account-based marketing concentrates effort on a named list of accounts. What it involves, when it is the right motion, and a version a small team can run.

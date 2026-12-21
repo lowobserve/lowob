@@ -4,7 +4,7 @@ Source: https://lowob.com/research/creator-kol-marketing-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Distribution
 
 > Summary: LinkedIn creator-led ad spend rose 63% and US influencer spend is forecast at $13.7B in 2027. What creator and KOL marketing looks like in 2027, and the rules.

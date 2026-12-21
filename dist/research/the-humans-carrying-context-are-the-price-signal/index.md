@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-humans-carrying-context-are-the-price-sig
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-24
-Updated: 2026-12-08
+Updated: 2026-09-24
 Function: Strategy
 
 > Summary: Enterprises pay forward-deployed engineers to carry the context their software cannot hold. That spend is the market price of a missing organizational record.

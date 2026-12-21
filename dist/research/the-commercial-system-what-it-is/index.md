@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-commercial-system-what-it-is/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-02
-Updated: 2026-12-08
+Updated: 2026-07-02
 Function: Strategy
 
 > Summary: A commercial system joins strategy, growth, distribution and revenue under shared definitions and records. Why most firms lack one, and how to build it.

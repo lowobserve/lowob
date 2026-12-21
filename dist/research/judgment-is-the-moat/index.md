@@ -4,7 +4,7 @@ Source: https://lowob.com/research/judgment-is-the-moat/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-31
-Updated: 2026-12-08
+Updated: 2026-08-31
 Function: Strategy
 
 > Summary: AI makes marketing output cheap. The advantage now is judgment: deciding what is worth publishing, for whom, and whether it worked.

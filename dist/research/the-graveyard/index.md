@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-graveyard/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-15
-Updated: 2026-12-08
+Updated: 2026-09-15
 Function: Strategy
 
 > Summary: The most valuable thing an organization knows is what it tried and abandoned, and why. It is also the first thing lost when people move.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-ai-share-of-voice/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: AI share of voice is how often AI assistants name you for your category's questions versus competitors. How to measure it, a prompt set and a report template.

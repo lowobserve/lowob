@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-customer-data-platform/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-10
-Updated: 2026-12-08
+Updated: 2026-10-10
 Function: Growth
 
 > Summary: A customer data platform (CDP) collects customer data from many sources, unifies it into persistent profiles and shares them with other tools. How to judge one.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/trust-is-the-product/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-04
-Updated: 2026-12-08
+Updated: 2026-06-04
 Function: Strategy
 
 > Summary: In fintech, trust is the product: borrowed from trusted institutions, proved in the order buyers check, with every money claim treated as compliance copy.

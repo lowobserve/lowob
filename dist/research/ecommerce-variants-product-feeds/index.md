@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ecommerce-variants-product-feeds/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Give every purchasable variant a stable ID, the right grouping and its own image and offer. A worked jacket example and the clean-browser check to run.

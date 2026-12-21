@@ -4,7 +4,7 @@ Source: https://lowob.com/research/claude-voice-of-customer-research/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-29
-Updated: 2026-12-08
+Updated: 2026-07-29
 Function: Strategy
 
 > Summary: A method for voice-of-customer research with Claude: extract before summarizing, quote every finding, cluster by buying situation, compare with your copy.

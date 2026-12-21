@@ -4,7 +4,7 @@ Source: https://lowob.com/research/client-knowledge-stack-before-ai-search/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Before connecting AI search in a services firm, test access with real roles: new hire, contractor, removed team member. Sources to check and what to record.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-deal-desk/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-16
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Revenue
 
 > Summary: A deal desk reviews and approves non-standard deals. The process flow, an approval matrix template you can copy, who sits on it, and how to set one up.

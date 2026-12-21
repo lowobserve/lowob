@@ -4,7 +4,7 @@ Source: https://lowob.com/research/web3-kol-campaign-measurement/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-16
-Updated: 2026-12-08
+Updated: 2026-08-16
 Function: Growth
 
 > Summary: Impression screenshots prove delivery. Understanding and use need other evidence. How to define the behavior you pay KOLs for and measure it from click to wallet.

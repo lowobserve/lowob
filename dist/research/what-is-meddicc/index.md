@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-meddicc/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-02
-Updated: 2026-12-14
+Updated: 2026-09-02
 Function: Revenue
 
 > Summary: MEDDICC is a B2B sales qualification framework: Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion and Competition.

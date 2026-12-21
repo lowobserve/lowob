@@ -4,7 +4,7 @@ Source: https://lowob.com/research/vector-database-vs-knowledge-graph/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-07
-Updated: 2026-12-08
+Updated: 2026-10-07
 Function: Strategy
 
 > Summary: A vector database finds text by similarity of meaning. A knowledge graph stores facts as entities and explicit links. When each fits, and when you need both.

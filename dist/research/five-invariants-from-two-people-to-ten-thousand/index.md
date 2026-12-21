@@ -4,7 +4,7 @@ Source: https://lowob.com/research/five-invariants-from-two-people-to-ten-thousa
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-23
-Updated: 2026-12-08
+Updated: 2026-10-23
 Function: Strategy
 
 > Summary: Almost everything about an enterprise brain changes with size: the tools, the owners, the governance, the automation, whether it can learn. Five things do not.

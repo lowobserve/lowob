@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-21
-Updated: 2026-12-14
+Updated: 2026-08-21
 Function: Revenue
 
 > Summary: Seventeen sales tasks rated for how far an AI agent can take them today, the main risk, the control, where each plugs into the brain and where to start.

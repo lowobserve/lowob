@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ecommerce-cross-market-test/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Test a second market with one product, verified local checkout and a pre-set repeat rule. Four gates, a funnel comparison and why landed cost matters.

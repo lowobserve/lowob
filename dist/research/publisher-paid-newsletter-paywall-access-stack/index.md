@@ -4,7 +4,7 @@ Source: https://lowob.com/research/publisher-paid-newsletter-paywall-access-stac
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Where publishing, billing and access should live: one tool for individuals or separate layers for team seats. Setups, tests and support cases.

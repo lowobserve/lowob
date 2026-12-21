@@ -4,7 +4,7 @@ Source: https://lowob.com/research/signal-based-outbound/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-05-28
-Updated: 2026-12-08
+Updated: 2026-05-28
 Function: Revenue
 
 > Summary: Cold outreach fails when only the greeting is personal. How to find real buying signals, score them, write from a hypothesis and keep AI off the send button.

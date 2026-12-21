@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-sales-research-correction-loop/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Stop fixing the same AI research errors every week. Log errors by root cause, fix at the source, and keep a small regression set to rerun after each change.

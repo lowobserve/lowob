@@ -4,7 +4,7 @@ Source: https://lowob.com/research/revenue-intelligence-platforms-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Gong, Clari (now Salesloft), Outreach, Salesforce, HubSpot and Avoma compared on call capture, forecasting, CRM write-back, AI agents and price.

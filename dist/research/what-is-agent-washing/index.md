@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-agent-washing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-21
-Updated: 2026-12-08
+Updated: 2026-06-21
 Function: Strategy
 
 > Summary: Agent washing is rebranding chatbots, assistants or RPA tools as AI agents. Gartner thinks only about 130 vendors are genuine.

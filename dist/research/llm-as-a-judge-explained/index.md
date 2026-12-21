@@ -4,7 +4,7 @@ Source: https://lowob.com/research/llm-as-a-judge-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: LLM-as-a-judge uses one model to score another's output against a rubric. It can match human raters but has position, length and self-preference biases.

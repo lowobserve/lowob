@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-crypto-points-program/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A crypto points program rewards activity now for an implied future token or perk. How points work, examples, points vs airdrops, sybil risk, legal notes.

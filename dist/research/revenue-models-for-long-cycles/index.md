@@ -4,7 +4,7 @@ Source: https://lowob.com/research/revenue-models-for-long-cycles/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-31
-Updated: 2026-12-08
+Updated: 2026-08-31
 Function: Revenue
 
 > Summary: Pick the revenue model by who carries the capital and the service tail, price pilots and production differently, and report only what survives due diligence.

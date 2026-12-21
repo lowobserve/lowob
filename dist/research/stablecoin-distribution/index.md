@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stablecoin-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Issuing a stablecoin is the easy part. A distribution map, partner economics from Circle's filings, and how Korea and Hong Kong route stablecoins through banks.

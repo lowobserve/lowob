@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-a-press-release/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-03-02
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Distribution
 
 > Summary: A press release is the official record of an announcement. Copy the template, see what a wire costs ($149 to $850 and up) and what journalists want in 2026.

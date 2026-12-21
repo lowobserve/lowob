@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-ai-agents-still-cannot-do/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-23
-Updated: 2026-12-14
+Updated: 2026-10-23
 Function: Strategy
 
 > Summary: The limits of AI agents across 60 rated commercial tasks: five failure patterns, what METR and benchmarks show, and a buyer test for spotting agent washing.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fundraising-2027-vc-family-offices/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Fewer rounds, bigger checks, and a narrow set of funds holding most of the money. What VCs and family offices want in 2027, with the Q3 2026 numbers behind it.

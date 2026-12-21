@@ -4,7 +4,7 @@ Source: https://lowob.com/research/single-channel-dependency/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-24
-Updated: 2026-12-08
+Updated: 2026-06-24
 Function: Distribution
 
 > Summary: Being visible on one channel someone else controls is the riskiest distribution position. How to measure the dependency and build a second channel in time.

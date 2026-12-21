@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-agent-framework/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-22
-Updated: 2026-12-13
+Updated: 2026-10-22
 Function: Strategy
 
 > Summary: An agent framework is software that runs AI agent loops, keeps state, pauses for approval and logs each step. What it does, the main options and what to check.

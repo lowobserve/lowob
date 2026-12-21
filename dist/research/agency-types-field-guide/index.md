@@ -4,7 +4,7 @@ Source: https://lowob.com/research/agency-types-field-guide/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-02-05
-Updated: 2026-12-08
+Updated: 2026-11-28
 Function: Distribution
 
 > Summary: The six main types of marketing agency compared on fee model, best fit and red flags, with US market size and three questions to ask in a pitch.

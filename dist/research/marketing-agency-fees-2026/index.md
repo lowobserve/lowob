@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-agency-fees-2026/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-09
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: What agencies charge going into 2027: percent of ad spend, monthly retainers, hourly and project rates by agency type, with sources, examples and red flags.

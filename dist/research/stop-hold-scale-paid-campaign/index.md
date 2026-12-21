@@ -4,7 +4,7 @@ Source: https://lowob.com/research/stop-hold-scale-paid-campaign/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Scale a campaign when kept contribution, stock and repeatable buying all support it. A worked example, a stop/hold/scale table and who has to sign off.

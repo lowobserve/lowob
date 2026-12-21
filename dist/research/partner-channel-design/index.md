@@ -4,7 +4,7 @@ Source: https://lowob.com/research/partner-channel-design/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-28
-Updated: 2026-12-08
+Updated: 2026-08-28
 Function: Distribution
 
 > Summary: Design the partner channel before recruiting: the role partners play in the sale, how each type is paid, what tiers reward, and the rules on joint accounts.

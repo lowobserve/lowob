@@ -4,7 +4,7 @@ Source: https://lowob.com/research/lowob-top-picks-2027-ai-governance/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-01
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Strategy
 
 > Summary: The 2027 picks for LLM gateways, evals, AI security, compliance and usage billing, each matched to a deeper review, with prices checked December 13, 2026.

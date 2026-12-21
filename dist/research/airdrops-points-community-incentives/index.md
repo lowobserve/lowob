@@ -4,7 +4,7 @@ Source: https://lowob.com/research/airdrops-points-community-incentives/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-19
-Updated: 2026-12-08
+Updated: 2026-07-19
 Function: Growth
 
 > Summary: Airdrops, points and referral rewards buy attention. Belief takes more. What on-chain evidence shows about incentive programs, and how to design ones that last.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/email-deliverability-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-06-16
-Updated: 2026-12-08
+Updated: 2026-06-16
 Function: Distribution
 
 > Summary: Email only works if it arrives. Deliverability explained: SPF, DKIM, DMARC, sender reputation, list hygiene, and the mistakes that send legitimate mail to spam.

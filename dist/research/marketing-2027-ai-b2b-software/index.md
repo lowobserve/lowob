@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-2027-ai-b2b-software/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: Acquisition got cheaper per dollar of new revenue in 2025, but buyers now pick vendors before they call. How AI and B2B software should plan 2027.

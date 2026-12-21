@@ -4,7 +4,7 @@ Source: https://lowob.com/research/building-the-commercial-system-at-every-size/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-08
-Updated: 2026-12-08
+Updated: 2026-11-08
 Function: Strategy
 
 > Summary: The capstone of The Commercial System: what strategy, growth, distribution and revenue should look like at 20, 50 and 200 people, and what to leave until later.

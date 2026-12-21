@@ -4,7 +4,7 @@ Source: https://lowob.com/research/top-100-gtm-voices-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Growth
 
 > Summary: 100 B2B go-to-market voices for 2027 across sales, marketing, pricing, growth and AI search. 15 roles verified; 39% of GTM leaders now call AI search core.

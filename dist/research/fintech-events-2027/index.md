@@ -4,7 +4,7 @@ Source: https://lowob.com/research/fintech-events-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-08
-Updated: 2026-12-14
+Updated: 2026-12-13
 Function: Strategy
 
 > Summary: Ten fintech conferences for 2027 in three kinds: Money20/20 shows, meetings and demo events, and regulator weeks, with dates checked December 13, 2026.

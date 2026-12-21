@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-cac-payback/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-16
-Updated: 2026-12-08
+Updated: 2026-07-16
 Function: Revenue
 
 > Summary: CAC payback is the number of months a new customer takes to repay what it cost to win them, measured on gross profit. It shows how long growth ties up cash.

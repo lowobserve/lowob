@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-reason-nobody-types/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-26
-Updated: 2026-12-14
+Updated: 2026-08-26
 Function: Strategy
 
 > Summary: The operative reason for many decisions is political, personal, embarrassing or legally sensitive. Records that hold only the sayable reason mislead.

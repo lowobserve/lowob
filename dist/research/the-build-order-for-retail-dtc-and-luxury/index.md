@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-15
-Updated: 2026-12-08
+Updated: 2026-10-15
 Function: Growth
 
 > Summary: How retail, DTC and luxury brands should sequence an AI build: clienteling first, consent deciding what connects, and agents that prompt human advisers.

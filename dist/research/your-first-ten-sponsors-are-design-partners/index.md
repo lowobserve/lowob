@@ -4,7 +4,7 @@ Source: https://lowob.com/research/your-first-ten-sponsors-are-design-partners/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-24
-Updated: 2026-12-08
+Updated: 2026-07-24
 Function: Revenue
 
 > Summary: Sponsorship, data and research are B2B sales. Treat the first ten buyers as design partners: agree the test and the report before money moves.

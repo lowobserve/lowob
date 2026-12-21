@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-coding-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Strategy
 
 > Summary: 32% of firms dropped a software purchase because AI could build it. Cursor, Claude Code, Lovable and what 2027 means for SaaS vendors and buyers.

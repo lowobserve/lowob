@@ -4,7 +4,7 @@ Source: https://lowob.com/research/positioning-for-complex-markets/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-07
-Updated: 2026-12-08
+Updated: 2026-07-07
 Function: Strategy
 
 > Summary: How to position a B2B offer when 13 people decide, buyers research alone and the main rival is no decision. Five components, a test, and how to record it.

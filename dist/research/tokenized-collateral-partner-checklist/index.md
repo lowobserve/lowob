@@ -4,7 +4,7 @@ Source: https://lowob.com/research/tokenized-collateral-partner-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Distribution
 
 > Summary: Before distributing tokenized collateral, confirm eligibility, valuation sources, asset handling and unwind ownership, and rehearse a disputed position.

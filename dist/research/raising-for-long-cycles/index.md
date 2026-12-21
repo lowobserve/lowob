@@ -4,7 +4,7 @@ Source: https://lowob.com/research/raising-for-long-cycles/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-12
-Updated: 2026-12-08
+Updated: 2026-08-12
 Function: Strategy
 
 > Summary: Long-cycle companies raise against milestones: a capital stack of dilutive, non-dilutive, strategic and project money, and one retired risk per round.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/mcp-vs-api-integrations/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-01
-Updated: 2026-12-08
+Updated: 2026-11-01
 Function: Strategy
 
 > Summary: An API integration is code a developer writes against one system. MCP lets an AI model discover and call tools at run time. What changes, and what does not.

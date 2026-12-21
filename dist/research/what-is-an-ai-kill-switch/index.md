@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-an-ai-kill-switch/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-11
-Updated: 2026-12-08
+Updated: 2026-09-11
 Function: Distribution
 
 > Summary: An AI kill switch lets a named person stop an AI agent or every agent at once. What the EU AI Act and NIST expect, the layers of stopping, and how to test it.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/what-is-lead-scoring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-09-24
-Updated: 2026-12-08
+Updated: 2026-09-24
 Function: Growth
 
 > Summary: Lead scoring ranks leads by how well they fit your ideal customer and how engaged they are, so sales works the best ones first. How it works and where it fails.

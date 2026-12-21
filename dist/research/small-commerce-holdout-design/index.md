@@ -4,7 +4,7 @@ Source: https://lowob.com/research/small-commerce-holdout-design/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Growth
 
 > Summary: A holdout tests whether a campaign sells anything you wouldn't have sold anyway. Choosing comparable groups, fixing rules in advance, reading small gaps.

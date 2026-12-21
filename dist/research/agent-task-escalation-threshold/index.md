@@ -4,7 +4,7 @@ Source: https://lowob.com/research/agent-task-escalation-threshold/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-11-29
 Function: Revenue
 
 > Summary: Set agent escalation rules by the decision the output supports. Confidence scores mislead. A labeled test set, false alarms vs misses, a worked example.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/the-model-is-not-the-product/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-03
-Updated: 2026-12-08
+Updated: 2026-04-03
 Function: Strategy
 
 > Summary: Buyers do not pay for a model. They pay for a finished job. Position on the job, prove every AI claim, and tell investors a different story from customers.

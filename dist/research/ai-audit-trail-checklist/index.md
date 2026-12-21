@@ -4,7 +4,7 @@ Source: https://lowob.com/research/ai-audit-trail-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-11-16
 Function: Strategy
 
 > Summary: A field-by-field checklist of what to log for every AI decision in a regulated firm, with the FINRA, SEC, EU AI Act, DORA and OCC text behind each field.

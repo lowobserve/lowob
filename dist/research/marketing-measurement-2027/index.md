@@ -4,7 +4,7 @@ Source: https://lowob.com/research/marketing-measurement-2027/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-30
-Updated: 2026-12-14
+Updated: 2026-11-30
 Function: Growth
 
 > Summary: 60% of marketers trust incrementality tests most and 40% trust MMM. How measurement changes in 2027 with AI answers, ChatGPT ads and privacy laws.

@@ -4,7 +4,7 @@ Source: https://lowob.com/research/campaign-testing-that-reaches-a-decision/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-14
-Updated: 2026-12-14
+Updated: 2026-08-14
 Function: Growth
 
 > Summary: Most B2B campaign tests are too small to decide anything. Sample sizes at B2B volumes, choosing the metric, holdouts, and writing the decision before the test.
