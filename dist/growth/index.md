@@ -164,9 +164,9 @@ Agree one source for each number and the rules to stop, hold or scale before mor
 
 By **lowob** SYSTEM.
 
-- [Content With a Job](https://lowob.com/research/content-with-a-job/): Growth, 9 min, August 10, 2026.
-- [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/): Growth, 9 min, August 14, 2026.
-- [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/): Growth, 9 min, August 4, 2026.
+- [Content With a Job](https://lowob.com/research/content-with-a-job/): Growth, 9 min, November 15, 2026.
+- [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/): Growth, 9 min, November 15, 2026.
+- [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/): Growth, 9 min, November 15, 2026.
 
 <a id="faq"></a>
 

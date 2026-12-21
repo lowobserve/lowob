@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/from-founder-led-to-team-led-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-22
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -156,7 +156,7 @@ Usually yes. A founder's personal audience becomes more valuable as search sends
 
 ## Changelog
 
-- Aug 22, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

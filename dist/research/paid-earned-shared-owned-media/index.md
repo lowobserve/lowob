@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/paid-earned-shared-owned-media/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-06
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -117,7 +117,7 @@ Usually affiliate, creator, clipping and programmatic paid media, plus earned an
 
 ## Changelog
 
-- Mar 6, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

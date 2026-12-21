@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-restricted-category/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-14
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Distribution
 
@@ -124,7 +124,7 @@ No. Disguised accounts, landing pages that show reviewers something different, a
 
 ## Changelog
 
-- Apr 14, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

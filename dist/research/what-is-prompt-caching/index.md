@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-prompt-caching/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-18
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -94,7 +94,7 @@ Anthropic and OpenAI both state that caches are isolated between organizations, 
 
 ## Changelog
 
-- Sep 18, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

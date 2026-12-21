@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/building-a-community-that-lasts/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-19
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -189,7 +189,7 @@ Contribution to the community's job, newcomers' first contributions, time to a u
 
 ## Changelog
 
-- Oct 19, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

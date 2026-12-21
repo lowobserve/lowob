@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/channel-conflict-and-how-to-manage-it/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-21
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -129,7 +129,7 @@ In most jurisdictions a supplier cannot fix the resale price an independent rese
 
 ## Changelog
 
-- Sep 21, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

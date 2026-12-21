@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-permission-problem-when-commercial-context-leaks/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-18
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -133,7 +133,7 @@ Scope each agent task to a single account, require an account field on every ind
 
 ## Changelog
 
-- Aug 18, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

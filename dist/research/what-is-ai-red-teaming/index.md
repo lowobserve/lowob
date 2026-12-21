@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-ai-red-teaming/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-20
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -102,7 +102,7 @@ Requirements vary by jurisdiction and use. NIST's profile is voluntary guidance;
 
 ## Changelog
 
-- Sep 20, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-marketing-funnel/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-18
+Published: 2026-10-26
 Updated: 2026-12-13
 Function: Growth
 
@@ -356,7 +356,7 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 
 - December 13, 2026: Rebuilt. Removed the Powered by Search and MarketJoy benchmark columns (no stated sample; untraceable). Corrected the Belkins lead to MQL cell and added the survey's sample and limits. Re-sourced the Gartner 17% figure to its 2020 press release, removed the "six buying jobs" passage, and replaced the buying-group figure with the 6sense 2026 number. Described the 95-5 rule as a rule of thumb. Added a band chart of the survey ranges, a worked funnel from 50,000 visitors, a sensitivity chart with its caveat, and sections on lower-funnel marketing and stage-by-stage optimization.
 - November 28, 2026: Added an answer block, key facts, a map from marketing stages to B2B pipeline stages, benchmark sets side by side, worked funnel math, a funnel-optimization section and funnel vs flywheel.
-- May 18, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

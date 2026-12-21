@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-29
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -154,7 +154,7 @@ Fierce Healthcare reported that the OMB website lists July 2027 for the final ru
 
 ## Changelog
 
-- Oct 29, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

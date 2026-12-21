@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-meddicc/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-02
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -94,7 +94,7 @@ For complex deals with buying groups, MEDDICC asks for more of the evidence that
 
 ## Changelog
 
-- Sep 2, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

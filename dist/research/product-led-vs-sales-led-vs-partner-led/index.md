@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-22
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -109,7 +109,7 @@ Benchmarks vary by model. An illustrative funnel from OpenView's 2023 study put 
 
 ## Changelog
 
-- May 22, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

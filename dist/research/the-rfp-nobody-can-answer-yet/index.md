@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-rfp-nobody-can-answer-yet/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-10
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Strategy
 
@@ -173,7 +173,7 @@ No. A CRM is the store, one layer of five. It becomes useful to the brain when i
 ## Changelog
 
 - December 13, 2026: Repointed links to merged pages: the marketing RFP guide now lives at /research/marketing-rfp-template/.
-- Jun 10, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

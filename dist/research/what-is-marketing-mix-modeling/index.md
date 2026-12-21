@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-marketing-mix-modeling/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-24
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Growth
 
@@ -341,7 +341,7 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - December 13, 2026: Rebuilt. Corrected the minimum data requirement (Robyn at least two years weekly; Meridian at least three years for national models). Replaced the invented five-channel table with a simulated example that was fitted for real and reports 90% intervals. Added three charts, a readiness test, a data-requirements table and current tool versions. Removed an unverified claim about Robyn's geo support, corrected how PyMC-Marketing uses experiments, and fixed the UK spelling in the FAQ. Title no longer limits the page to small companies.
 - November 28, 2026: Added a worked example, adstock and saturation explained, a three-tool comparison including PyMC-Marketing, a data checklist and eight common questions. Consolidated the duplicate URL. Sources re-checked.
 - November 17, 2026: Updated.
-- July 24, 2026: Published.
+- October 26, 2026: Published.
 
 ## Related research
 

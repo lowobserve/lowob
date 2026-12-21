@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-build-order-for-industrial-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-23
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -143,7 +143,7 @@ They can. The US Bureau of Industry and Security treats the release of controlle
 
 ## Changelog
 
-- Oct 23, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

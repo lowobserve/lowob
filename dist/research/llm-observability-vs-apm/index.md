@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/llm-observability-vs-apm/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-21
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -94,7 +94,7 @@ For quality review, usually yes, at least on a sample. OpenTelemetry makes conte
 
 ## Changelog
 
-- Oct 21, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

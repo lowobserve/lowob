@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-conversion-rate-optimization/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-05
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -118,7 +118,7 @@ When the visitors are the wrong audience, when traffic is too low to test and th
 
 ## Changelog
 
-- Jun 5, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

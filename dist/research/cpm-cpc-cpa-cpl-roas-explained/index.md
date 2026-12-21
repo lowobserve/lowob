@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/cpm-cpc-cpa-cpl-roas-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-31
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -118,7 +118,7 @@ Run the week on the pricing metric closest to an observable outcome, and the qua
 
 ## Changelog
 
-- Mar 31, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

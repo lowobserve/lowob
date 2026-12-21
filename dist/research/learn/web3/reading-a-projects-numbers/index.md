@@ -156,7 +156,7 @@ Which chain and contracts the product runs on, where its yield or rewards come f
 - [Decentralized finance (ethereum.org)](https://ethereum.org/defi/), accessed December 14, 2026
 - [Airdrops in the barren desert (Keyrock, September 25, 2024, updated July 8, 2025)](https://keyrock.com/airdrops-in-the-barren-desert/), accessed December 14, 2026
 - [DefiLlama review (**lowob** SYNAPSE, checked December 13, 2026)](https://lowob.com/synapse/tools/defillama/), accessed December 14, 2026
-- [Community is a job, not a number (**lowob** RESEARCH, February 25, 2026)](https://lowob.com/research/community-is-a-job-not-a-number/), accessed December 14, 2026
+- [Community is a job, not a number (**lowob** RESEARCH, October 26, 2026)](https://lowob.com/research/community-is-a-job-not-a-number/), accessed December 14, 2026
 
 ## Next move
 Course home: [Web3 Without the Pitch](https://lowob.com/research/learn/web3/) · Previous: [Module 4: Tokens, points and airdrops as growth mechanics](https://lowob.com/research/learn/web3/tokens-points-and-airdrops/) · Next: [Module 6: Where the audience is: KOLs, communities and choosing events](https://lowob.com/research/learn/web3/where-the-audience-is/)

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-context-engineering/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-14
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -90,7 +90,7 @@ Pick one recurring task, list the records and documents a skilled person uses fo
 
 ## Changelog
 
-- Jun 14, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

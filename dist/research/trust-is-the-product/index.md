@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/trust-is-the-product/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-04
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -144,7 +144,7 @@ Not directly. The FCA says funds held by payment and e-money firms are not direc
 
 ## Changelog
 
-- Jun 4, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

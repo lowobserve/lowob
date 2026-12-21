@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-scale-ladder/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-06
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -187,7 +187,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Oct 6, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

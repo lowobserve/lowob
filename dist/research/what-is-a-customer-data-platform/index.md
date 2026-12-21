@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-customer-data-platform/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-10
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -93,7 +93,7 @@ Some do, mainly those with high volumes of web or product data feeding many chan
 
 ## Changelog
 
-- Oct 10, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

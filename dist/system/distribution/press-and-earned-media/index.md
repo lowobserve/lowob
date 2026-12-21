@@ -139,7 +139,7 @@ The plan is priced after [**lowob** READ](https://lowob.com/the-read/), which st
 
 ## What should you read next?
 
-* [What Is a Press Release? Structure, Template and Cost](https://lowob.com/research/what-is-a-press-release/): Distribution, 13 min, March 2, 2026
+* [What Is a Press Release? Structure, Template and Cost](https://lowob.com/research/what-is-a-press-release/): Distribution, 13 min, October 26, 2026
 * [One Founder Interview Should Produce a Month of Content](https://lowob.com/research/founder-interview-content-engine/): Growth, 6 min, June 20, 2026
 * [The Top 100 Newsletters and Podcasts for B2B, AI and Crypto Operators in 2027](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/): Distribution, 31 min, November 30, 2026
 

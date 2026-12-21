@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/pricing-experiments-in-b2b/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-11-02
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -153,7 +153,7 @@ Generally yes, but some rules apply, such as the US Robinson-Patman Act for comp
 
 ## Changelog
 
-- Nov 2, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

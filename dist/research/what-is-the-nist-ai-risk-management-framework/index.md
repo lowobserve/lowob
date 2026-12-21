@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-13
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -339,7 +339,7 @@ List every AI tool and AI feature your company uses, with one owner next to each
 - December 13, 2026: Rebuilt around the SI RMF 2.0 initial public draft (NIST SP 2400-101 ipd, December 9, 2026), with the comment deadline (February 8, 2027), the December 15 webinar and the Executive Order 14434 rename. Replaced "revision in progress, no date given" throughout. Added the eighth trustworthiness characteristic in the draft, the draft's lifecycle and agentic-system passages, the per-category subcategory counts, and three charts. Noted that the draft doesn't mention AI 600-1. Removed the trade press line on a summer 2026 Cyber AI Profile release and 2027 finalization, and the unverified March 30, 2023 resource center date. Changed the ISO/IEC 42001 description to ISO's own term and added its edition, page count and price. Put the EU AI Act's December 2, 2026 items in the past tense, and added the August 2, 2028 date for products listed in Annex I. Recast the "who asks for it" claims as **lowob**'s experience. Retargeted the model drift link to the detection section of [what is model drift](https://lowob.com/research/what-is-model-drift/#how-do-you-detect-model-drift), which now holds the former detection guide. Corrected the NIST source date to December 9, 2026.
 - November 28, 2026: Added the size of each function, the seven trustworthy AI characteristics, the 12 generative AI risks, a timeline, a comparison with ISO 42001 and the EU AI Act, a 10-point checklist and four more common questions.
 - November 17, 2026: Updated.
-- August 13, 2026: Published.
+- November 15, 2026: Published.
 
 ## Related research
 

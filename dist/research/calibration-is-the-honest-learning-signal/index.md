@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/calibration-is-the-honest-learning-signal/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-08
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -114,7 +114,7 @@ A few dozen outcomes per probability band within a comparable decision class. In
 
 ## Changelog
 
-- Sep 8, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

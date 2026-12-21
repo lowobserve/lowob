@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/from-reach-to-recurring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-30
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Revenue
 
@@ -144,7 +144,7 @@ Habit. Northwestern's Medill research across three US newspapers found reading f
 
 ## Changelog
 
-- Jul 30, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

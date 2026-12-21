@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-model-card/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-17
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -99,7 +99,7 @@ Not by that name. Annex XII requires general-purpose AI model providers to give 
 
 ## Changelog
 
-- Oct 17, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

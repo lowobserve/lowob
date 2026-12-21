@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/demand-generation-economics/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-04
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -160,7 +160,7 @@ Work backwards from a payback target: maximum acquisition cost, minus sales cost
 
 ## Changelog
 
-- Aug 4, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/raising-for-long-cycles/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-12
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -124,7 +124,7 @@ One retired risk per round: technical de-risking in a real deployment, a paying 
 
 ## Changelog
 
-- Aug 12, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

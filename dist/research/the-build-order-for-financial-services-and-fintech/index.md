@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-build-order-for-financial-services-and-fintech/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-17
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -160,7 +160,7 @@ Yes. A trail added after the pilot leaves a gap in exactly the period a supervis
 
 ## Changelog
 
-- Sep 17, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

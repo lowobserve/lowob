@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/approval-rate-measures-fatigue-too/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-11
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -112,7 +112,7 @@ Alert fatigue is the habit of dismissing frequent prompts without reading them; 
 
 ## Changelog
 
-- Sep 11, 2026: First published.
+- Oct 26, 2026: First published.
 
 Dec 14, 2026: Added METR's February 2026 note that its early-2025 slowdown result is out of date.
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/issuers-integrations-and-curators/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-22
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -142,7 +142,7 @@ Yes, when done in the open: paid partnerships disclosed in the content every tim
 
 ## Changelog
 
-- May 22, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

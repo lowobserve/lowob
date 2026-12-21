@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/influencer-creator-kol-ambassador/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-25
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -122,7 +122,7 @@ Yes. Under FTC guidance "ambassador" on its own is too vague, so each post needs
 
 ## Changelog
 
-- Mar 25, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

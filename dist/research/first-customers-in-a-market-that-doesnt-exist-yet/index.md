@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-19
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Revenue
 
@@ -130,7 +130,7 @@ Yes, as distribution. They are slow, but buyers sit there while deciding what th
 
 ## Changelog
 
-- Aug 19, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

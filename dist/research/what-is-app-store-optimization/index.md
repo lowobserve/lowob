@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-app-store-optimization/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-29
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -119,7 +119,7 @@ Yes. Apple's product page optimization tests up to three treatments of icon, scr
 
 ## Changelog
 
-- Jul 29, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

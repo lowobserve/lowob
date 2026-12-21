@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-ai-audit-trail/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-20
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -92,7 +92,7 @@ It applies to models used to inform business decisions regardless of technology,
 
 ## Changelog
 
-- Jun 20, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

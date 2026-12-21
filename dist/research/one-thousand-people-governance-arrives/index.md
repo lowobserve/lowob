@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/one-thousand-people-governance-arrives/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-15
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -109,7 +109,7 @@ Run a reconstruction drill: pick a three-month-old AI-assisted decision, rebuild
 
 ## Changelog
 
-- Oct 15, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

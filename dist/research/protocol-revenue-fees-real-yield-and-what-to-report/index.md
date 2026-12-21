@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/protocol-revenue-fees-real-yield-and-what-to-report/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-29
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Revenue
 
@@ -133,7 +133,7 @@ Under the SEC's August 2026 proposal, which is not final, issuers using the larg
 
 ## Changelog
 
-- May 29, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

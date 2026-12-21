@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-permission-aware-retrieval/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-19
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -93,7 +93,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Aug 19, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

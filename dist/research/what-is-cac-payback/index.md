@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-cac-payback/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-16
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -100,7 +100,7 @@ Payback measures how long recovery takes. LTV to CAC compares lifetime profit wi
 
 ## Changelog
 
-- Jul 16, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

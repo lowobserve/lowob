@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-semantic-layer/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-21
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Intelligence
 
@@ -326,7 +326,7 @@ Write your five definitions this week and paste them into every assistant your t
 
 - December 13, 2026: Rebuilt. Replaced the outdated Cube example with the current one from Cube's docs. Added the Fivetran and dbt Labs merger (June 1, 2026), dbt v1.12+ support for Ossie documents, Cube MCP sign-in, role and tool details, and the note that Ossie's exact incubator entry date isn't published. Added sections on the parts of a semantic layer, how a query works, and Apache Ossie, a benchmark chart, an OSI to Ossie timeline, and links to semantic layer tools compared.
 - November 28, 2026: Previous update.
-- May 21, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

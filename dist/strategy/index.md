@@ -163,9 +163,9 @@ Map how the buyer approves, define what each stage needs, and prepare trade-offs
 
 By **lowob** SYSTEM.
 
-- [First Customers in a Market That Doesn’t Exist Yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/): Revenue, 7 min, August 19, 2026.
-- [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/): Strategy, 9 min, July 7, 2026.
-- [Your First Ten Customers Are Design Partners](https://lowob.com/research/your-first-ten-customers-are-design-partners/): Revenue, 8 min, March 10, 2026.
+- [First Customers in a Market That Doesn’t Exist Yet](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/): Revenue, 7 min, October 26, 2026.
+- [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/): Strategy, 9 min, November 15, 2026.
+- [Your First Ten Customers Are Design Partners](https://lowob.com/research/your-first-ten-customers-are-design-partners/): Revenue, 8 min, October 26, 2026.
 
 <a id="faq"></a>
 

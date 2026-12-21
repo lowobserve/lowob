@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ai-agents-in-partners-and-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-26
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -157,7 +157,7 @@ By matching deal registrations from different partners against the same account 
 
 ## Changelog
 
-- Sep 26, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

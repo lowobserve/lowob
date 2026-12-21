@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ten-people-the-first-stranger/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-09
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -116,7 +116,7 @@ The decision ledger and the "why we do it this way" pages. They are the fastest 
 
 ## Changelog
 
-- Oct 9, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/referral-partners-without-leakage/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-01
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -140,7 +140,7 @@ Only with care. UK ICO guidance says the receiving firm remains responsible for 
 
 ## Changelog
 
-- Sep 1, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

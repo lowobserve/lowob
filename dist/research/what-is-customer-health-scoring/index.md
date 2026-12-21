@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-customer-health-scoring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-18
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -357,7 +357,7 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - December 13, 2026: Rebuilt around the formula and a fully scored account. Retitled from "Build a Score That Predicts Churn" because no public evidence was found that health scores predict churn. Added Gainsight's documented formula and example, HubSpot's points design, GitLab's group weights, thresholds, override and staleness rules, a missing-data example, a 12-month account, an illustrative back-test with intervals, a scorecard section and three charts. Removed the Reichheld profit figure, which its source does not support with data. Added the sample size to the Gartner survey and replaced an unsourced retention claim with SaaS Capital's 2025 medians. Corrected the weights rule (each set totals at most 100%) and the grading-scheme description, and removed a table column that attributed wording to GitLab.
 - November 28, 2026: Added a worked weighted-score example, scales and bands with GitLab's published thresholds, the three ways to set a measure, a play for each color, common failure modes, a spreadsheet-versus-software comparison and four more common questions.
 - November 17, 2026: Updated.
-- September 18, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

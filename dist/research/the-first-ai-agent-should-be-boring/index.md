@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-first-ai-agent-should-be-boring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-20
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -139,7 +139,7 @@ Gartner cites escalating costs, unclear business value and inadequate risk contr
 
 ## Changelog
 
-- Jul 20, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

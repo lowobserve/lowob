@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/renewals-and-expansion/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-12
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Revenue
 
@@ -137,7 +137,7 @@ Since September 12, 2025, customers of data processing services, including SaaS,
 ## Changelog
 
 - December 13, 2026: Checked the retention benchmark against the KeyBanc and Sapphire Ventures release (October 23, 2024): it gives about 101% net and about 90% gross retention without calling them medians, so "median" was dropped.
-- Oct 12, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-commercial-operating-rhythm/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-26
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -162,7 +162,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Jul 26, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

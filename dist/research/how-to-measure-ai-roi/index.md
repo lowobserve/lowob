@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-to-measure-ai-roi/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-22
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -99,7 +99,7 @@ Expect two quarters of recorded decisions and outcomes before a credible figure.
 
 ## Changelog
 
-- Aug 22, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

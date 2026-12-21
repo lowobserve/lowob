@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-agentic-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-05
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -101,7 +101,7 @@ Set it per task. Answering and drafting are safe starting points; acting alone s
 
 ## Changelog
 
-- Aug 5, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

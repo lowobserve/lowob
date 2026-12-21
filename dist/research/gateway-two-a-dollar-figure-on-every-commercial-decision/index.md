@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/gateway-two-a-dollar-figure-on-every-commercial-decision/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-10
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -165,7 +165,7 @@ Yes. For systems that prepare or draft decisions, the time people spend reviewin
 
 ## Changelog
 
-- Aug 10, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

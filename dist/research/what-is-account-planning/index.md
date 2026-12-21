@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-account-planning/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-29
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Revenue
 
@@ -294,7 +294,7 @@ Ask the owner of your largest account to write the customer's top three prioriti
 - November 28, 2026: Edited and fact-checked before launch: corrected attribution of the 46% and 51% figures (they come from Gartner research; an earlier draft credited the 69-CSO survey) and of the 3x spend finding (Gartner's 2021 release); corrected the Salesforce template description (the messaging packet is an attachment to the template).
 - November 28, 2026: New title for "account planning." Added a full worked example plan, a seven-section table with common mistakes, an account selection method, links to the account plan template and the top-twenty essay, Gartner's 79% and 66% figures, and four new common questions.
 - November 17, 2026: Figures checked.
-- August 29, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

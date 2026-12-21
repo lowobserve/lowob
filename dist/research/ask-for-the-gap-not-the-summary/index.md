@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ask-for-the-gap-not-the-summary/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-25
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -114,7 +114,7 @@ They record what was discussed, which is mostly what everyone already knew, and 
 
 ## Changelog
 
-- Aug 25, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

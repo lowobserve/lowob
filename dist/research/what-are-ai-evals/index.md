@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-are-ai-evals/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-27
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -96,7 +96,7 @@ Enough to cover the real variety of inputs, including edge cases. Many teams sta
 
 ## Changelog
 
-- Sep 27, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

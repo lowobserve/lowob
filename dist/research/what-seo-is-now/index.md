@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-seo-is-now/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-19
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Distribution
 
@@ -136,7 +136,7 @@ A fast, crawlable site with accurate titles and descriptions, consistent busines
 
 ## Changelog
 
-- Jun 19, 2026: First published.
+- Oct 26, 2026: First published.
 
 Dec 14, 2026: Google quote updated to its December 2, 2026 guide.
 

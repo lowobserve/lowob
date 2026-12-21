@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-context-window/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-06
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -89,7 +89,7 @@ No. The window is cleared after each request. Memory across sessions needs a sep
 
 ## Changelog
 
-- Sep 6, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

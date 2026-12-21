@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/prompt-engineering-vs-context-engineering/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-27
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -112,7 +112,7 @@ Check the failures against a test set. Wrong format or tone points to the prompt
 
 ## Changelog
 
-- Oct 27, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-commercial-system-what-it-is/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-02
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -153,7 +153,7 @@ With definitions: agree what a qualified opportunity and a loss reason are, then
 
 ## Changelog
 
-- Jul 2, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

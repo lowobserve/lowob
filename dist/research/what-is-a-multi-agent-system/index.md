@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-multi-agent-system/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-13
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -84,7 +84,7 @@ Research on more than 1,600 traces found 14 failure modes in three groups: poor 
 
 ## Changelog
 
-- Oct 13, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

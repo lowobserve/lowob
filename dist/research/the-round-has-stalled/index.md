@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-round-has-stalled/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-11
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -128,7 +128,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Sep 11, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

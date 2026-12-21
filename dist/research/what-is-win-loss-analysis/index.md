@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-win-loss-analysis/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-09
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -96,7 +96,7 @@ Yes. Wins show what to repeat, and Gartner's guidance treats them as among the m
 
 ## Changelog
 
-- Jun 9, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

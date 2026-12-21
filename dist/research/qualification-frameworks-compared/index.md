@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/qualification-frameworks-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-25
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -142,7 +142,7 @@ Turn each element into a CRM field with an evidence note, make named elements a 
 
 ## Changelog
 
-- Sep 25, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

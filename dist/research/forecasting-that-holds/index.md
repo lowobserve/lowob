@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/forecasting-that-holds/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-09
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -128,7 +128,7 @@ Record each forecast call with its date and owner, then compare it with actual r
 
 ## Changelog
 
-- Oct 9, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

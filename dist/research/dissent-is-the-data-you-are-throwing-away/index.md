@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-10
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -113,7 +113,7 @@ An experimental setup in which the best option only becomes clear if members poo
 
 ## Changelog
 
-- Sep 10, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

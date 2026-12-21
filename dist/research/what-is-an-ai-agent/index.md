@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-ai-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-05
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -215,7 +215,7 @@ Gartner cites escalating costs, unclear business value and inadequate risk contr
 
 ## Changelog
 
-- Jun 5, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

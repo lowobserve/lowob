@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/gateway-zero-three-decisions-before-any-ai-tool/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-22
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -137,7 +137,7 @@ Choose by behavior: automatic capture of email and calendar activity, quick upda
 
 ## Changelog
 
-- Jun 22, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-sales-velocity/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-28
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -103,7 +103,7 @@ Coverage compares pipeline value with a target at a point in time. Velocity meas
 
 ## Changelog
 
-- Sep 28, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

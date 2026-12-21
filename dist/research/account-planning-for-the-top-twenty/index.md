@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/account-planning-for-the-top-twenty/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-29
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -162,7 +162,7 @@ The customer's goal in their words, where you help, a decision map, two to four 
 
 ## Changelog
 
-- Oct 29, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

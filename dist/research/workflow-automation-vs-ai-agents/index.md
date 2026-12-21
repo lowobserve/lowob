@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/workflow-automation-vs-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-30
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -94,7 +94,7 @@ Generally yes per run, because an agent calls a model several times and its path
 
 ## Changelog
 
-- Aug 30, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

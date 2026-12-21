@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/distribution-when-the-platforms-are-closed/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-17
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -133,7 +133,7 @@ Some can. Exchanges and software wallets may advertise in approved markets once 
 
 ## Changelog
 
-- Mar 17, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

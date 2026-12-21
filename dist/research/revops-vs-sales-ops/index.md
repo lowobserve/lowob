@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/revops-vs-sales-ops/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-11-03
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -112,7 +112,7 @@ When functions dispute each other's numbers, when renewals and expansion are a l
 
 ## Changelog
 
-- Nov 3, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

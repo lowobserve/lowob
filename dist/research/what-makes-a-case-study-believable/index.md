@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-makes-a-case-study-believable/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-21
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Revenue
 

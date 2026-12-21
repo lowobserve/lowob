@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-the-model-context-protocol/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-15
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Strategy
 
@@ -93,7 +93,7 @@ An API is specific to one system. MCP is a common layer on top, so any compatibl
 ## Changelog
 
 - December 13, 2026: Added a link to the function calling explainer.
-- May 15, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

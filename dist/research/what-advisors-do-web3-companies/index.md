@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-advisors-do-web3-companies/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-25
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -118,7 +118,7 @@ They ask about the customer before the token, what the product does for someone 
 
 ## Changelog
 
-- Feb 25, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

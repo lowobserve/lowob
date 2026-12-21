@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/integrators-oems-and-channel-partners/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-25
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -135,7 +135,7 @@ Price them as licenses or per-unit royalties, and protect your right to sell dir
 
 ## Changelog
 
-- Aug 25, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

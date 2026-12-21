@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/long-context-vs-rag/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-04
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -89,7 +89,7 @@ Often, on average, when well resourced, according to a 2024 EMNLP study. Accurac
 
 ## Changelog
 
-- Oct 4, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

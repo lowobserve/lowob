@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-people-who-vouch-for-you/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-24
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -141,7 +141,7 @@ The best evidence says yes. A study of about 10,000 customers at a German bank f
 
 ## Changelog
 
-- Jun 24, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

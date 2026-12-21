@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-lead-source-attribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-09
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -93,7 +93,7 @@ It is imperfect but useful. Buyers' answers capture channels like referrals and 
 
 ## Changelog
 
-- Aug 9, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

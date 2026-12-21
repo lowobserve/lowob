@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/40-000-members-and-nobody-does-anything/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-18
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Growth
 
@@ -126,7 +126,7 @@ No. A token is an incentive, and incentives recruit people who leave when they s
 
 ## Changelog
 
-- Sep 18, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

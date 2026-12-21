@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-marketing-teams-use-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-11
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Growth
 
@@ -111,7 +111,7 @@ Build a maintained source of approved facts and customer language, pick two or t
 
 ## Changelog
 
-- Jun 11, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

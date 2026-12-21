@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-17
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -131,7 +131,7 @@ Cost per funded account by channel, and whether accounts are still funded at 30,
 
 ## Changelog
 
-- Jun 17, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

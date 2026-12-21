@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-agent-identity/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-15
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -98,7 +98,7 @@ NIST's NCCoE is examining OAuth 2.0 and 2.1, OpenID Connect, SPIFFE/SPIRE and SC
 
 ## Changelog
 
-- Jun 15, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

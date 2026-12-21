@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/your-first-ten-customers-are-design-partners/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-10
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Revenue
 
@@ -126,7 +126,7 @@ Usually because the problem and success measure were never clear, or the model w
 
 ## Changelog
 
-- Mar 10, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

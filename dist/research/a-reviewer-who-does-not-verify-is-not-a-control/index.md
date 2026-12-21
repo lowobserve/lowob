@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-21
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -119,7 +119,7 @@ The tendency to rely on an automated aid's output, missing problems it did not f
 
 ## Changelog
 
-- Sep 21, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

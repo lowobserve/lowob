@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-token-in-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-17
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -89,7 +89,7 @@ Send only the relevant context, cache fixed instructions, batch non-urgent jobs,
 
 ## Changelog
 
-- Aug 17, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

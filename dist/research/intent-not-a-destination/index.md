@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/intent-not-a-destination/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-21
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -126,7 +126,7 @@ Make advocacy an explicit, separate step and run the case against in the same sc
 
 ## Changelog
 
-- Aug 21, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

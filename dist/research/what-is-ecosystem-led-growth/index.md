@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-ecosystem-led-growth/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-30
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -98,7 +98,7 @@ It can, with a few well-matched partners. Crossbeam's own data showed smaller li
 
 ## Changelog
 
-- Sep 30, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/nothing-sends-without-a-person/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-24
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -142,7 +142,7 @@ An OWASP risk category describing AI systems given more tools, permissions or au
 
 ## Changelog
 
-- Jul 24, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

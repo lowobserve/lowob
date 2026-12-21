@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/co-selling-with-platforms/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-17
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -155,7 +155,7 @@ A Microsoft mechanism that links a partner's ID to its user or service principal
 
 ## Changelog
 
-- Sep 17, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-model-drift/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-15
+Published: 2026-11-15
 Updated: 2026-12-21
 Function: Systems
 
@@ -297,7 +297,7 @@ Pick your most-used AI workflow and write down its first 50 eval cases this week
 - December 13, 2026: Rebuilt and merged with "How to detect model drift," which now redirects here. Claude Sonnet 4.5 moved to the past tense (retired November 30, 2026; still on Amazon Bedrock as deprecated). Added label drift, the inputs-and-results detection method, calibration and proxy signals, and the thresholds-and-actions table, now labeled as example thresholds with an owner column. Sourced the PSI bands to Yurdakul and Naranjo with their error-rate caveat, and added Evidently's 20 methods and dataset drift rule. Replaced two conflicting eval set sizes with one recommendation (50 cases) and the reasoning. Added NannyML's no-concept-drift assumption, the SR 26-2 scope limit, the OCC framework, the UK survey, Gartner's 2028 observability prediction and NIST's December 9 SI RMF 2.0 draft. Removed an 18%-to-60% Gartner figure the merged page cited through a vendor blog, because Gartner's own public material doesn't contain it. Corrected the Chen, Zaharia and Zou citation to v1 July 18, 2023. Labeled the claim that most commercial AI drift comes from provider, context and retirement changes as **lowob**'s view. Rebuilt all three charts.
 - November 28, 2026: Added a five-type drift table, a detection-methods table with documented default thresholds, two worked examples, a tools table, deprecation dates and an expanded FAQ.
 - November 17, 2026: Previous update.
-- September 15, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

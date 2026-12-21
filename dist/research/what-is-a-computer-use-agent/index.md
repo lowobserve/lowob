@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-computer-use-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-26
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -95,7 +95,7 @@ Only when no API or connector exists and the task cannot wait for one. Where an 
 
 ## Changelog
 
-- Sep 26, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

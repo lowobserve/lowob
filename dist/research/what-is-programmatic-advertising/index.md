@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-programmatic-advertising/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-10
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -118,7 +118,7 @@ No. ads.txt lets a publisher list who is authorized to sell its inventory, which
 
 ## Changelog
 
-- Feb 10, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

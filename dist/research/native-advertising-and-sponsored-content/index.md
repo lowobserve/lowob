@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/native-advertising-and-sponsored-content/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-06
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 

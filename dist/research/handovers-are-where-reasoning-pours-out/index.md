@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/handovers-are-where-reasoning-pours-out/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-01
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -122,7 +122,7 @@ Track time to first independent decision for the incoming person, the share of "
 
 ## Changelog
 
-- Oct 1, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

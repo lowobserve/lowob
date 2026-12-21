@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/which-ai-assistant-which-seats/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-12
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -115,7 +115,7 @@ Compare suite fit, connector depth and MCP support, administrative and data cont
 
 ## Changelog
 
-- Jul 12, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

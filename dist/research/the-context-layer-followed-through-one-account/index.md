@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-context-layer-followed-through-one-account/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-06
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -156,7 +156,7 @@ No. It is one part. A brain also needs a record of decisions and reasons, a reas
 
 ## Changelog
 
-- Jul 6, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

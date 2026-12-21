@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-go-to-market-strategy/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-27
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -96,7 +96,7 @@ Many prefer not to for much of the journey. Gartner found 61% of B2B buyers pref
 
 ## Changelog
 
-- Aug 27, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

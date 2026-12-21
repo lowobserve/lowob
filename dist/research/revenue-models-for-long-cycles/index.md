@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/revenue-models-for-long-cycles/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-31
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Revenue
 
@@ -132,7 +132,7 @@ Converted pilots as a count and rate, contracted annual value with term, gross m
 
 ## Changelog
 
-- Aug 31, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

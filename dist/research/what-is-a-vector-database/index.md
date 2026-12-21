@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-vector-database/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-18
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -88,7 +88,7 @@ Hierarchical Navigable Small World, a graph-based index for fast approximate nea
 
 ## Changelog
 
-- Jun 18, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

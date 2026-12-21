@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/events-that-pay-back/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-13
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -147,7 +147,7 @@ Small hosted events such as roundtables and dinners for target accounts often gi
 
 ## Changelog
 
-- Sep 13, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/soc-2-for-ai-vendors/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-01
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 

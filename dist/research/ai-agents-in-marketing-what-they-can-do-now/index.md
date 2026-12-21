@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ai-agents-in-marketing-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-01
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Growth
 
@@ -159,7 +159,7 @@ It can propose moves with the evidence. A budget holder should approve each one 
 
 ## Changelog
 
-- Sep 1, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

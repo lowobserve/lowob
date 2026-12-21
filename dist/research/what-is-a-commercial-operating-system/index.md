@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-commercial-operating-system/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-17
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -99,7 +99,7 @@ You need its core: shared definitions, clean records and a human approval step. 
 
 ## Changelog
 
-- Jul 17, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

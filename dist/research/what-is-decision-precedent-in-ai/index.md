@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-decision-precedent-in-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-14
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -95,7 +95,7 @@ From a decision record: a structured log of what was decided, why, by whom, its 
 
 ## Changelog
 
-- Oct 14, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/self-serve-vs-managed-media/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-16
+Published: 2026-10-26
 Updated: 2026-12-13
 Function: Distribution
 
@@ -112,7 +112,7 @@ Your company. Hold admin rights and give the partner standard access. If a partn
 ## Changelog
 
 - December 13, 2026: Repointed links to merged pages: the marketing RFP guide now lives at /research/marketing-rfp-template/.
-- Feb 16, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

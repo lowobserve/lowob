@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-pipeline-coverage/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-03
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -91,7 +91,7 @@ Coverage is a snapshot of how much pipeline exists against target. Sales velocit
 
 ## Changelog
 
-- Aug 3, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

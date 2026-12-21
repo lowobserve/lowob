@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/raising-in-a-regulated-category/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-11
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -130,7 +130,7 @@ Licenses and registrations, the compliance program, bank partner and BaaS agreem
 
 ## Changelog
 
-- Jun 11, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

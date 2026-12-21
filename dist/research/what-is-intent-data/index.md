@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-intent-data/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-07
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -101,7 +101,7 @@ Usually not. Most third-party intent is resolved to the company level, and Forre
 
 ## Changelog
 
-- Sep 7, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

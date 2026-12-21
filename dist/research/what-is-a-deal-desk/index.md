@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-deal-desk/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-16
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -199,4 +199,4 @@ Copy the approval matrix into a doc this week, fill in your own bands and names,
 ## Changelog
 
 - Nov 28, 2026: Added a seven-step process flow with diagram; expanded the approval matrix into a copyable template with escalation and logging columns; added a worked example, a sizing table and a tools table (HubSpot, Salesforce); added McKinsey 2026 and Simon-Kucher 2025 pricing data; expanded FAQ to eight questions.
-- Aug 16, 2026: First published.
+- Nov 15, 2026: First published.

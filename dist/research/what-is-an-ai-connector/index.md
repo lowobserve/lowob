@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-ai-connector/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-03
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -92,7 +92,7 @@ Enterprise connectors are designed to show users only what they can already open
 
 ## Changelog
 
-- Sep 3, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

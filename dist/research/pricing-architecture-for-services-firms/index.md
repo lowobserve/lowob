@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/pricing-architecture-for-services-firms/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-14
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -148,7 +148,7 @@ Not always. Hourly billing suits unclear or exploratory work, but it ties revenu
 
 ## Changelog
 
-- Jul 14, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

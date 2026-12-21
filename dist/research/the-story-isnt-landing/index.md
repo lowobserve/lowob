@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-story-isnt-landing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-07
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -131,7 +131,7 @@ Meeting questions shift from "help me understand what this is" to "how do you ge
 
 ## Changelog
 
-- Sep 7, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

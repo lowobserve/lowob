@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-sales-playbook/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-13
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -91,7 +91,7 @@ Common reasons are length, location outside the CRM and content that does not ma
 
 ## Changelog
 
-- Jul 13, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

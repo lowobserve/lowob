@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-conversation-intelligence/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-31
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -95,7 +95,7 @@ Some tools offer sentiment scoring. In the EU, AI systems that infer employees' 
 
 ## Changelog
 
-- Oct 31, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

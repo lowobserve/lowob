@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-ai-bill-of-materials/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-01
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Trust
 
@@ -416,7 +416,7 @@ All read on December 13, 2026.
 - December 13, 2026: Rebuilt around the term and a sample. Added the NIST finding, a table of which body uses which name, the full 50-element list from the CISA and G7 document, current versions (CycloneDX 1.7, SPDX 3.0.1), a field map with counts, three charts and a tools section. Moved the sample to CycloneDX 1.7, linked the model to its dataset with a `ref` in the shape the 1.7 schema accepts, and validated the file against the official CycloneDX 1.7 JSON schema on December 13, 2026 (JSON schema validation only). Replaced "voluntary" with CISA's own wording. Corrected the Security Properties elements and the CycloneDX sensitive-data field. Removed an unverified SPDX licensing line and a citation that was not reread.
 - November 28, 2026: Added a format comparison table, a sample CycloneDX 1.6 file, and sections on who asks for an AI BOM and how to create one.
 - November 17, 2026: Updated.
-- October 1, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

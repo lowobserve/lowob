@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/affiliate-vs-partner-vs-referral/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-20
+Published: 2026-10-26
 Updated: 2026-12-13
 Function: Distribution
 
@@ -362,7 +362,7 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - December 13, 2026: Rebuilt around the comparison and the payout data. Added Webflow, Kit, Notion, Google Workspace, Pipedrive and Wise terms, three charts and a UK disclosure section. Corrected the worked example: at 50% for 12 months an affiliate costs more per customer than a 20% partner share ($600 against $480). Relabeled "typical" rates as named examples. Completed the Amazon rate bands and the Shopify partner fine print ($100 million GMV cap, payouts at Shopify's discretion). Added the limits of the bank study. Noted the PMA's $13.62 billion and $13.63 billion inconsistency. Re-grounded the referral disclosure point in section 255.5. Removed the agreement, tracking and 30-day launch sections, which are covered on the linked pages. Noted that Webflow's page gives no end date for the extra share its Pro and Premium levels pay after month 12.
 - November 28, 2026: Added a sourced payout table, a worked example, when-to-use guidance and a US disclosure checklist; rechecked every payout.
 - November 17, 2026: Updated.
-- March 20, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

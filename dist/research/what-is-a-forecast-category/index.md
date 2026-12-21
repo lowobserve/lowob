@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-forecast-category/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-01
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -91,7 +91,7 @@ A deal excluded from all forecast totals, for example because it is on hold or b
 
 ## Changelog
 
-- Oct 1, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/two-hundred-people-reasoning-that-travels-without-its-author/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-14
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -118,7 +118,7 @@ Hold a three-field floor: decision, reason and what would change your mind. Draf
 
 ## Changelog
 
-- Oct 14, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

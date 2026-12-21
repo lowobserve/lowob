@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-to-write-an-icp/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-13
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -127,7 +127,7 @@ Review it each quarter against the accounts won, lost and churned since the last
 
 ## Changelog
 
-- May 13, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

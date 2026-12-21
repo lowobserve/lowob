@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ad-network-vs-exchange-vs-dsp/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-09
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 

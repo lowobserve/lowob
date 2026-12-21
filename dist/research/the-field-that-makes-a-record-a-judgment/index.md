@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-field-that-makes-a-record-a-judgment/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-07
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -123,7 +123,7 @@ Record it as triggered, then explicitly reverse the decision, hold it with a new
 
 ## Changelog
 
-- Sep 7, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

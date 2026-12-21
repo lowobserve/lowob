@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-we-would-cut-from-the-build-order/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-03
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -149,7 +149,7 @@ Recording why the firm makes its most frequent commercial decision, and what hap
 
 ## Changelog
 
-- Sep 3, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

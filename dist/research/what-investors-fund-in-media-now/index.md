@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-investors-fund-in-media-now/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-13
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -130,7 +130,7 @@ About 17% across the Reuters Institute's 20-country basket in 2026, against 18% 
 
 ## Changelog
 
-- Jul 13, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

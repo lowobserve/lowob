@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-trade-must-clear-on-the-spot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-20
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -111,7 +111,7 @@ Before launch, backfill ten to twenty past decisions in the target class through
 
 ## Changelog
 
-- Aug 20, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

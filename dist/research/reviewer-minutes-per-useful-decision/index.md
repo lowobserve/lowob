@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/reviewer-minutes-per-useful-decision/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-28
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -122,7 +122,7 @@ Treat the miss as a decision point: change the design, narrow the scope, or repr
 
 ## Changelog
 
-- Sep 28, 2026: First published.
+- Oct 26, 2026: First published.
 
 Dec 14, 2026: Added METR's February 2026 note that its early-2025 slowdown result is out of date.
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-iso-42001/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-27
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -109,7 +109,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Jul 27, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

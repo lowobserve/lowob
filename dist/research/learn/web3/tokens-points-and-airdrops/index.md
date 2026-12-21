@@ -131,7 +131,7 @@ The SEC said in a March 17, 2026 interpretation, joined by the CFTC, that airdro
 - [Airdrops in the barren desert (Keyrock, September 25, 2024, updated July 8, 2025)](https://keyrock.com/airdrops-in-the-barren-desert/), accessed December 14, 2026
 - [What is a token approval? (MetaMask Support)](https://support.metamask.com/stay-safe/safety-in-web3/what-is-a-token-approval/), accessed December 14, 2026
 - [What is a points program in crypto? (**lowob** RESEARCH, November 29, 2026)](https://lowob.com/research/what-is-a-crypto-points-program/), accessed December 14, 2026
-- [Token or no token (**lowob** RESEARCH, May 12, 2026)](https://lowob.com/research/token-or-no-token/), accessed December 14, 2026
+- [Token or no token (**lowob** RESEARCH, October 26, 2026)](https://lowob.com/research/token-or-no-token/), accessed December 14, 2026
 - [Airdrops, points and community incentives (**lowob** RESEARCH, July 19, 2026)](https://lowob.com/research/airdrops-points-community-incentives/), accessed December 14, 2026
 
 ## Next move

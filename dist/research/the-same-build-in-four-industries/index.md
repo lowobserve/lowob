@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-same-build-in-four-industries/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-06
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -146,7 +146,7 @@ Yes, if agents prompt client advisers rather than clients, and nothing reaches a
 
 ## Changelog
 
-- Aug 6, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

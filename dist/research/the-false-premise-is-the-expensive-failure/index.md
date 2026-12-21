@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-false-premise-is-the-expensive-failure/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-02
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -116,7 +116,7 @@ Rarely, on current evidence. In the 2026 MemTrace benchmark, Mem0 abstained corr
 
 ## Changelog
 
-- Sep 2, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/one-truth-three-audiences/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-06
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -130,7 +130,7 @@ Investors want named customers, usage curves and a path to the next milestone. C
 
 ## Changelog
 
-- Feb 6, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

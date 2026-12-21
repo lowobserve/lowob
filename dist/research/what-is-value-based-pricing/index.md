@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-value-based-pricing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-10
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -107,7 +107,7 @@ Yes, where the outcome can be described in the client's terms, such as cost avoi
 
 ## Changelog
 
-- Oct 10, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

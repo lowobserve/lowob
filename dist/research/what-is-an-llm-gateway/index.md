@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-llm-gateway/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-14
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -104,7 +104,7 @@ Yes. LiteLLM's proxy server is an open-source, self-hosted gateway offering one 
 
 ## Changelog
 
-- Oct 14, 2026: First published.
+- Nov 15, 2026: First published.
 
 Dec 14, 2026: Cloudflare AI Gateway details updated: spend limits and the OpenAI-compatible Unified API are now marked deprecated.
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-usage-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-12
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -235,4 +235,4 @@ Take one usage-billed AI tool, divide last month's bill by the tasks it complete
 - Dec 9, 2026: Refocused for 2027 planning. Figures are unchanged and keep their original dates. Added a note on what the numbers mean for 2027.
 - Nov 28, 2026: Added 2026 vendor examples (Salesforce, Microsoft, HubSpot, GitHub, Cursor, Fin, Claude API), an overage policy table and diagram, three worked examples, 2026 survey data, a billing platforms section and eight FAQs. Kept the original sources.
 - Nov 17, 2026: Previous update.
-- Aug 12, 2026: First published.
+- Nov 15, 2026: First published.

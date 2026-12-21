@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-15
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -148,7 +148,7 @@ Not by default. Clients shared those details with a person, often on a personal 
 
 ## Changelog
 
-- Oct 15, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

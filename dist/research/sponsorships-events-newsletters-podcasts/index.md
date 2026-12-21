@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/sponsorships-events-newsletters-podcasts/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-12
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -121,7 +121,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Aug 12, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

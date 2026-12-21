@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/agency-types-field-guide/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-05
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/supersede-never-overwrite/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-31
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -118,7 +118,7 @@ Better designs mark the old fact invalid from a date and link it to the new one,
 
 ## Changelog
 
-- Aug 31, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

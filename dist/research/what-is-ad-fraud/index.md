@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-ad-fraud/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-20
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -108,7 +108,7 @@ Buy through inclusion lists, require pre-bid verification and read the rejection
 
 ## Changelog
 
-- Jul 20, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

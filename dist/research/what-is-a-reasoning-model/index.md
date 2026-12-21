@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-reasoning-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-25
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -88,7 +88,7 @@ Not as a full explanation. Anthropic found models often omit what actually influ
 
 ## Changelog
 
-- Oct 25, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

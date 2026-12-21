@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-bant/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-27
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -98,7 +98,7 @@ BANT checks four basic conditions. MEDDICC adds metrics, decision criteria, deci
 
 ## Changelog
 
-- Aug 27, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

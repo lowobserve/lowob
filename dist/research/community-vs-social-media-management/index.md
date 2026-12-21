@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/community-vs-social-media-management/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-18
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -117,7 +117,7 @@ Against one stated objective: active users and case deflection for a support com
 
 ## Changelog
 
-- Aug 18, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/measuring-brand-in-b2b/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-25
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -154,7 +154,7 @@ Binet and Field's B2B analysis points to about 46% brand and 54% activation for 
 
 ## Changelog
 
-- Aug 25, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/partner-channel-design/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-28
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -151,7 +151,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Aug 28, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

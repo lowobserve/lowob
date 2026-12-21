@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-golden-record/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-02
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -317,7 +317,7 @@ Run the domain count on your accounts this week and write the number down. Then 
 ## Changelog
 
 - December 13, 2026: Rebuilt and merged with "What Is Entity Resolution?" (published October 28, 2026), which now redirects here. Added the scored worked example and its chart, the deterministic vs probabilistic table, the tool and price table, the cost example and chart, the testing method, the four MDM styles table and the AI agent section. Added TechTarget's own use of "golden record", Informatica's term "best version of the truth", the Salesforce Duplicate Management limits, HubSpot's API and sync-app exception (all installed third-party sync apps, corrected from "some"), Splink 5, the AWS note that ML matching has no automated incremental runs, the Fellegi-Sunter page range, and Senzing's 51-tier note (the smallest price shown is for 10 million records). Re-checked all prices on December 13, 2026. Offer changed to **lowob** SYNAPSE first.
-- October 2, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

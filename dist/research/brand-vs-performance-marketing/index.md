@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/brand-vs-performance-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-29
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -111,7 +111,7 @@ On branded search, direct traffic, share of search, recall where it can be surve
 
 ## Changelog
 
-- Apr 29, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

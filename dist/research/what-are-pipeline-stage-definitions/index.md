@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-are-pipeline-stage-definitions/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-08
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -96,7 +96,7 @@ Calculate the share of deals that reached each stage and went on to win, using t
 
 ## Changelog
 
-- Jul 8, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

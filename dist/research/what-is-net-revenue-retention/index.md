@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-net-revenue-retention/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-04
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -93,7 +93,7 @@ Yes. Net dollar retention (NDR) and net revenue retention are used interchangeab
 
 ## Changelog
 
-- Jul 4, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

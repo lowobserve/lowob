@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-agent-framework/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-22
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Strategy
 
@@ -97,7 +97,7 @@ Microsoft Agent Framework, announced in October 2025 and released as 1.0 in Apri
 
 ## Changelog
 
-- Oct 22, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ai-copilot-vs-ai-agent/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-08
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -90,7 +90,7 @@ Usually a copilot for the people in one workflow, followed by one supervised age
 
 ## Changelog
 
-- Jun 8, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

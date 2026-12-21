@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-sales-forecasting/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-03
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -196,4 +196,4 @@ Save this quarter's forecast at the next fixed point, by manager, and put a remi
 ## Changelog
 
 - Nov 28, 2026: Expanded the methods table (best for, data needed) with guidance on choosing; added sourced accuracy benchmarks from Xactly, Gartner and Clari Labs; added the accuracy and bias formulas with a snapshot diagram; added a stage calibration worked example; added an AI forecasting tools comparison (Salesforce, HubSpot, Gong, Clari) from vendor pages; expanded FAQ to eight questions.
-- Jul 3, 2026: First published.
+- Nov 15, 2026: First published.

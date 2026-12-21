@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-press-release/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-02
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Distribution
 
@@ -366,7 +366,7 @@ Take your last press release and rewrite only the headline and lead sentence wit
 - December 13, 2026: Rebuilt and merged *How to write a B2B press release* into this page (its URL now redirects here). Added the copyable template, the part-by-part notes, the fictional Northfield example and the common mistakes list from that page. Added PR Newswire and EIN Presswire published prices with a worked cost example and a chart, the full Cision 2026 rejection and engagement data, and a section on AI citations. Corrected the merged page's AI claims to match the arXiv study's abstract ("gatekeeper" removed; formatting effect stated as "little impact"; lab testbed noted) and dropped its Omniscient chart, which covered branded prompts. Sourced Regulation FD to the SEC adopting release and the rule text, and removed the Goodwin summary, which wasn't re-read. Replaced dead links to a separate template page with links to the template here. Offer changed to **lowob** VOICE.
 - November 28, 2026: One canonical URL with the trailing slash. Retitled for "press release"; added the parts-and-mistakes table, the "when not to issue one" section and decision table, the worked release-plus-pitch example and more Cision 2026 data. Fact-checked Cision figures and the Regulation FD effective date.
 - November 16, 2026: Updated.
-- March 2, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

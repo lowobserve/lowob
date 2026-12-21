@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/build-vs-buy-ai-agents/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-24
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -98,7 +98,7 @@ Which systems it can write to, which actions need approval, whether you can expo
 
 ## Changelog
 
-- Oct 24, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

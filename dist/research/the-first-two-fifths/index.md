@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-first-two-fifths/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-17
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -148,7 +148,7 @@ Classify every item into the five components. Nothing counts as judgment unless 
 
 ## Changelog
 
-- Aug 17, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

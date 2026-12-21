@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/retrieval-is-not-the-bottleneck/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-28
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -113,7 +113,7 @@ For different questions. Practitioner tests find vector search better for specif
 
 ## Changelog
 
-- Aug 28, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

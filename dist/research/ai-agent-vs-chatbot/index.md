@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ai-agent-vs-chatbot/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-22
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -94,7 +94,7 @@ Only for tasks where actions can be scoped, checked and approved. Keep the answe
 
 ## Changelog
 
-- Oct 22, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

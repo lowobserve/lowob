@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/soc-2-vs-iso-27001/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-11-06
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 

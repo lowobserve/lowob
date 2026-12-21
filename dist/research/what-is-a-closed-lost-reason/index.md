@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-closed-lost-reason/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-15
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -103,7 +103,7 @@ AI systems learn from outcomes. Without accurate reasons, they can only find cor
 
 ## Changelog
 
-- Jul 15, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

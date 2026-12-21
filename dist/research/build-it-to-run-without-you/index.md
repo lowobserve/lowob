@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/build-it-to-run-without-you/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-27
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -147,7 +147,7 @@ Put handover in the scope from the start: accounts opened in your name, reports 
 
 ## Changelog
 
-- Mar 27, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

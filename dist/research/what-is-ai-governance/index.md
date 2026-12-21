@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-ai-governance/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-30
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Strategy
 
@@ -99,7 +99,7 @@ Yes, in proportion. An inventory, a named owner per use, approval rules for clie
 ## Changelog
 
 - December 13, 2026: Added a link to the AI center of excellence explainer.
-- Jul 30, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

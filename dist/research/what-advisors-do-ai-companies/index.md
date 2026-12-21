@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-advisors-do-ai-companies/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-19
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -117,7 +117,7 @@ Run marketing, manage vendors, write the deck, close the deal or be on call. Eac
 
 ## Changelog
 
-- Feb 19, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

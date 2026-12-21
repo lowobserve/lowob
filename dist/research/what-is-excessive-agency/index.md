@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-excessive-agency/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-18
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -89,7 +89,7 @@ Remove unneeded tools, narrow each tool's functions, grant least-privilege acces
 
 ## Changelog
 
-- Jul 18, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

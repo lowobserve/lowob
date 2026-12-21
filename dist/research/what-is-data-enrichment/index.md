@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-data-enrichment/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-05
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -97,7 +97,7 @@ It can be, with a lawful basis and transparency. The UK ICO says buying and appe
 
 ## Changelog
 
-- Sep 5, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/marketplace-listings-for-b2b/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-07
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -142,7 +142,7 @@ Yes. On AWS, Channel Partner Private Offers let a vendor authorize a reseller to
 
 ## Changelog
 
-- Sep 7, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

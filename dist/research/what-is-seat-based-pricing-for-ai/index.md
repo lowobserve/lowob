@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-seat-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-18
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -345,7 +345,7 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - November 28, 2026: Edited and fact-checked. Rechecked Microsoft, Anthropic, OpenAI, Gartner and Deloitte figures; added the December 31, 2026 end of Microsoft's first-year offer; added a break-even chart.
 - November 28, 2026: Added dated list prices for Microsoft 365 Copilot and Claude Team and Enterprise, a seat vs usage vs hybrid worked example, a fit table and a migration path to hybrid.
 - November 17, 2026: Updated.
-- September 18, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

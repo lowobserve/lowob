@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-sales-compensation-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-28
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -111,7 +111,7 @@ Two or three is the norm: 71% of organizations in WorldatWork's 2022 survey used
 
 ## Changelog
 
-- Oct 28, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

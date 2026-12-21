@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/community-is-a-job-not-a-number/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-25
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Growth
 
@@ -121,7 +121,7 @@ It is Jakob Nielsen's observation that about 90% of members read without contrib
 
 ## Changelog
 
-- Feb 25, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

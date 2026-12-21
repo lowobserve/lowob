@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-marketing-services-are-priced/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-20
+Published: 2026-10-26
 Updated: 2026-12-13
 Function: Strategy
 
@@ -121,7 +121,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 ## Changelog
 
 - December 13, 2026: Repointed links to merged pages: the marketing RFP guide now lives at /research/marketing-rfp-template/.
-- Apr 20, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

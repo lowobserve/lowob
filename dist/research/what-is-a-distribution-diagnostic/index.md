@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-distribution-diagnostic/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-04
+Published: 2026-10-26
 Updated: 2026-12-13
 Function: Distribution
 
@@ -119,7 +119,7 @@ A free proposal is a sales document shaped by what the provider wants to sell, w
 ## Changelog
 
 - December 13, 2026: Repointed links to merged pages: the marketing RFP guide now lives at /research/marketing-rfp-template/.
-- May 4, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

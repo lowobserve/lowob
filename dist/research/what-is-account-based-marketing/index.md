@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-account-based-marketing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-27
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Revenue
 
@@ -122,7 +122,7 @@ By account progress: meetings with decision makers, buying roles engaged, dilige
 
 ## Changelog
 
-- May 27, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-humans-carrying-context-are-the-price-signal/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-24
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -108,7 +108,7 @@ Measure how much faster the second deployment in a similar client is than the fi
 
 ## Changelog
 
-- Sep 24, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

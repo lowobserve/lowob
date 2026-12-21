@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/market-maps-that-sales-actually-uses/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-20
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -166,7 +166,7 @@ Status weekly, triggers monthly, tiers quarterly and the segment choice annually
 
 ## Changelog
 
-- Jul 20, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

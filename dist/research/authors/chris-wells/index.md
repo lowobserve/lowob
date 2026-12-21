@@ -29,9 +29,9 @@ Research pieces on **lowob** carry his byline. The library covers AI pricing and
 - [AI Pricing Index, Q1 2027: How 26 AI Products Charge, and Where the Price Hides](https://lowob.com/research/ai-pricing-index/) (December 9, 2026)
 - [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/) (November 16, 2026, updated December 12, 2026)
 - [Quarterly Business Review (QBR): Meaning, Agenda, Report](https://lowob.com/research/what-is-a-quarterly-business-review/) (November 10, 2026)
-- [AI BOM (AI Bill of Materials): What It Is, With a Sample](https://lowob.com/research/what-is-an-ai-bill-of-materials/) (October 1, 2026)
-- [TAM, SAM and SOM: What They Mean and How to Size Them Bottom-Up](https://lowob.com/research/what-is-tam-sam-som/) (September 4, 2026)
-- [What Is the Model Context Protocol (MCP)?](https://lowob.com/research/what-is-the-model-context-protocol/) (May 15, 2026)
+- [AI BOM (AI Bill of Materials): What It Is, With a Sample](https://lowob.com/research/what-is-an-ai-bill-of-materials/) (November 15, 2026)
+- [TAM, SAM and SOM: What They Mean and How to Size Them Bottom-Up](https://lowob.com/research/what-is-tam-sam-som/) (November 15, 2026)
+- [What Is the Model Context Protocol (MCP)?](https://lowob.com/research/what-is-the-model-context-protocol/) (November 15, 2026)
 
 [All research by Chris Wells](https://lowob.com/research/?author=chris-wells)
 

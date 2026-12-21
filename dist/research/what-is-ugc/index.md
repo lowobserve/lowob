@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-ugc/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-03
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -109,7 +109,7 @@ In the US, the FTC's 2024 rule bans testimonials attributed to people who do not
 
 ## Changelog
 
-- Aug 3, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/content-with-a-job/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-10
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -155,7 +155,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Aug 10, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

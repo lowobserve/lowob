@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-prompt-injection/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-20
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -88,7 +88,7 @@ Give it the minimum permissions its task needs, enforce important rules outside 
 
 ## Changelog
 
-- May 20, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

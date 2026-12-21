@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/built-to-be-kept-without-us/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-02
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -123,7 +123,7 @@ No. An unmaintained record depreciates and starts to mislead. It needs a mainten
 
 ## Changelog
 
-- Oct 2, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

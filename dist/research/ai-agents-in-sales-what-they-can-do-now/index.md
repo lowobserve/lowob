@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-21
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -170,7 +170,7 @@ It should assemble the evidence: stage history, activity and slippage. The call 
 
 ## Changelog
 
-- Aug 21, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

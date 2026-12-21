@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/positioning-vs-messaging-vs-branding/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-07
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -114,7 +114,7 @@ Positioning first, messaging second, branding third or in parallel with messagin
 
 ## Changelog
 
-- May 7, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

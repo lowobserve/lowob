@@ -141,9 +141,9 @@ Map how the buyer approves, define what each stage needs, and prepare trade-offs
 
 By **lowob** SYSTEM.
 
-- [Qualification Frameworks Compared](https://lowob.com/research/qualification-frameworks-compared/): Revenue, 9 min, September 25, 2026.
-- [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/): Revenue, 9 min, October 12, 2026.
-- [Integrators, OEMs and Channel Partners](https://lowob.com/research/integrators-oems-and-channel-partners/): Distribution, 7 min, August 25, 2026.
+- [Qualification Frameworks Compared](https://lowob.com/research/qualification-frameworks-compared/): Revenue, 9 min, November 15, 2026.
+- [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/): Revenue, 9 min, November 15, 2026.
+- [Integrators, OEMs and Channel Partners](https://lowob.com/research/integrators-oems-and-channel-partners/): Distribution, 7 min, October 26, 2026.
 
 <a id="faq"></a>
 

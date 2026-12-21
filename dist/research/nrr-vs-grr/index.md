@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/nrr-vs-grr/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-24
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -122,7 +122,7 @@ Both. NRR shows whether the base grows; GRR shows how much is lost. The gap betw
 
 ## Changelog
 
-- Oct 24, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

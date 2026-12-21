@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-revenue-operations/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-16
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Revenue
 
@@ -290,7 +290,7 @@ This week, ask marketing, sales and finance separately for last quarter's new pi
 - December 13, 2026: Rebuilt around the query "revenue operations." Corrected Forrester's definition to the wording on its August 20, 2024 post and dropped the June 2023 source. Listed Clari and Salesloft as one company after their merger and moved the 2021 Clari study citation to Salesloft's newsroom. Cited Validity's own August 25, 2026 release as the primary source, labeled three MarTech-only figures and corrected MarTech's date to August 26. Rechecked HubSpot Sales Hub prices and added Starter. Added sections on the "revenue operating system" label, revenue management, coverage by win rate and when to hire or bring in help; three charts; two new worked examples; arithmetic for the reconciliation example. Removed the SYNAPSE offer so the page carries one offer.
 - November 28, 2026: Edited and fact-checked before launch. Added the org-by-stage table, tool stack table with dated HubSpot pricing, metrics table, coverage formula, reconciliation example and more Validity 2026 data; expanded the FAQ.
 - November 17, 2026: Updated.
-- May 16, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

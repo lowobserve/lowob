@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-ai-inference-cost/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-16
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Revenue
 
@@ -295,7 +295,7 @@ Take your highest-volume AI task, count its tokens, and price it on two models f
 
 - December 13, 2026: Rebuilt around the price table, now in the first screen. All prices re-checked December 13. OpenAI's top Standard model corrected from gpt-6.2-astra to gpt-6.3-astra. Added gpt-6.1-terra, gpt-6-luna, Gemini 4 Neon and Gemini 4 Hydrogen; gpt-6-luna now ties Claude Haiku 5.5 as cheapest. Gemini 4 Carbon shown at $4 and $20 without the earlier price. Gemini 3.8 Flash shows its current price until January 1, 2027. Added Gemini 4 cache pricing from January 12, 2027, Anthropic cache-read multipliers and write prices, Haiku 5.5's 406-token forced-tool overhead, OpenAI FedRAMP and Private Inference uplifts, the Gartner forecast, three charts, sections on output pricing, caching and batch, and tokenizers, and a Gemini 4 Carbon row in the long-document example.
 - November 28, 2026: Prices checked.
-- September 16, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

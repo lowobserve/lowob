@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-function-calling/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-05
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Systems
 
@@ -407,7 +407,7 @@ If you want your tools connected, scoped and logged without the trial and error,
 - December 13, 2026: Rebuilt around "function calling" and "tool calling." Added OpenAI's "tool calling" name; named GPT-6 Astra and GPT-6.1 Sol as requiring the Responses API; added OpenAI's behavior when `strict` is omitted, `allowed_tools`, and the parallel-call limits for GPT-5+ built-in tools and gpt-4.1-nano; extended the list of Claude models that reject forced tool choice to Fable 5.1 and 5.2 and Mythos 5.1 and 5.2; noted the Anthropic parallel flag sits inside tool_choice; added Anthropic's tool_search and advisor server tools, the `mcp-client-2026-09-15` header, the STDIO and ZDR/HIPAA limits and platform list; added the OpenAI MCP tunnel option, cost model and `connector_id` deprecation; noted the Interactions API endpoint is v1beta; added the full Anthropic token table, a worked token and dollar example at December 13 prices, three charts and new questions on tool_choice and parallel calls. Removed the past AWS re:Invent calendar item. Removed the Book **lowob** READ offer.
 - November 28, 2026: Edited and fact-checked before launch: token counts, the 20-tool guidance, strict mode, tool_choice limits, Gemini modes, the MCP spec version and both vendors' MCP connectors; added side-by-side code, a field-name comparison, a function calling vs MCP table, remote MCP options, a worked tool design and an expanded FAQ.
 - November 17, 2026: Previous update.
-- September 5, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

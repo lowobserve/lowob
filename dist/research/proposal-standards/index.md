@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/proposal-standards/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-03
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Revenue
 
@@ -130,7 +130,7 @@ Tag each proposal with its outcome, the buyer's stated reasons from a win-loss i
 ## Changelog
 
 - December 13, 2026: Repointed links to merged pages: the marketing RFP guide now lives at /research/marketing-rfp-template/.
-- Oct 3, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

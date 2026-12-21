@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-marketing-tracking-works/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-03
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Distribution
 
@@ -119,7 +119,7 @@ The analytics account, tag manager, server-side tracking configuration, consent 
 
 ## Changelog
 
-- Apr 3, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

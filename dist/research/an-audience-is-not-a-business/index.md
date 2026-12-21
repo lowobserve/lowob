@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/an-audience-is-not-a-business/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-06
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -148,7 +148,7 @@ In the US, the FTC's 2024 rule bans buying or selling fake indicators of social 
 
 ## Changelog
 
-- Jul 6, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

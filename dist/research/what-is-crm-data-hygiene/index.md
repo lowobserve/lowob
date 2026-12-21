@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-crm-data-hygiene/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-23
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 

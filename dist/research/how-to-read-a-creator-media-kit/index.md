@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-to-read-a-creator-media-kit/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-07
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -120,7 +120,7 @@ Audience overlap with other creators, share of audience in your geographies, evi
 
 ## Changelog
 
-- Aug 7, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

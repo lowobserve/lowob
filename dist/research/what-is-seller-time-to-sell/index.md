@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-seller-time-to-sell/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-17
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -104,7 +104,7 @@ They can remove drafting and logging work. The gain depends on clean CRM data an
 
 ## Changelog
 
-- May 17, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

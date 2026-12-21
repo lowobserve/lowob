@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-user-story-before-the-token-story/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-05
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -135,7 +135,7 @@ Yes. Article 7 requires marketing communications to be clearly identifiable, fai
 
 ## Changelog
 
-- May 5, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

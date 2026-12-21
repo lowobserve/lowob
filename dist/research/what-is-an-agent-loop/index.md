@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-agent-loop/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-28
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -84,7 +84,7 @@ It stops when the model returns a final answer with no further tool calls, or wh
 
 ## Changelog
 
-- Sep 28, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

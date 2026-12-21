@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/rag-vs-fine-tuning/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-06
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -103,7 +103,7 @@ Yes. OpenAI describes the two as stacking, and a 2024 agriculture study found ac
 
 ## Changelog
 
-- Oct 6, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

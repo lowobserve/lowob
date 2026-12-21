@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/mcp-vs-api-integrations/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-11-01
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -111,7 +111,7 @@ When the steps are fixed and should run identically every time, such as a nightl
 
 ## Changelog
 
-- Nov 1, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

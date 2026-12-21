@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/agency-vs-consultancy-vs-advisor/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-02
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -132,7 +132,7 @@ The Founder Institute's FAST template suggests 0.25% at seed for an advisor who 
 
 ## Changelog
 
-- Feb 2, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

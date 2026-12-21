@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/membership-is-the-job/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-17
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -118,7 +118,7 @@ No. A social platform group is fine for recruiting, but members should live on e
 
 ## Changelog
 
-- Jul 17, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

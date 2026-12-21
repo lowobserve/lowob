@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/where-judgment-arrives-first/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-16
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -112,7 +112,7 @@ A system will learn to optimize whatever proxy you give it, so choose the leadin
 
 ## Changelog
 
-- Sep 16, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

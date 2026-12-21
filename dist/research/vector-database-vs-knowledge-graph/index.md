@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/vector-database-vs-knowledge-graph/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-07
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -104,7 +104,7 @@ A Microsoft Research method that uses a language model to build a knowledge grap
 
 ## Changelog
 
-- Oct 7, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

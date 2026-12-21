@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-synthetic-data/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-11-01
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -100,7 +100,7 @@ Testing systems and agents, training models where real data is scarce or restric
 
 ## Changelog
 
-- Nov 1, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

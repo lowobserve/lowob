@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-ai-agents-still-cannot-do/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-23
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -175,7 +175,7 @@ Gartner expects over 40% to be canceled by the end of 2027 because of escalating
 
 ## Changelog
 
-- Oct 23, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-an-ai-time-horizon/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-07
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -89,7 +89,7 @@ The 80% horizon is the task length an agent completes four times in five. It is 
 
 ## Changelog
 
-- Jun 7, 2026: First published.
+- Nov 15, 2026: First published.
 
 Dec 14, 2026: Added METR's February 2026 note that its early-2025 slowdown result is out of date.
 

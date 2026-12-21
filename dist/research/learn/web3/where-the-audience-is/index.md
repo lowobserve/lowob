@@ -135,7 +135,7 @@ Choose after deciding what members need to do. Real-time chat suits support and 
 - [Web3 events, 2027 (groundcontrol by **lowob** BETA, dates read on organizer pages December 13, 2026)](https://lowob.com/research/ground-control/events/sector/web3/), accessed December 14, 2026
 - [Conference ROI calculator (groundcontrol by **lowob** BETA)](https://lowob.com/research/ground-control/conference-roi/), accessed December 14, 2026
 - [Discord and Telegram community strategy (**lowob** RESEARCH, September 5, 2026)](https://lowob.com/research/discord-telegram-community-strategy/), accessed December 14, 2026
-- [Community is a job, not a number (**lowob** RESEARCH, February 25, 2026)](https://lowob.com/research/community-is-a-job-not-a-number/), accessed December 14, 2026
+- [Community is a job, not a number (**lowob** RESEARCH, October 26, 2026)](https://lowob.com/research/community-is-a-job-not-a-number/), accessed December 14, 2026
 - [16 CFR Part 255: Guides concerning the use of endorsements and testimonials in advertising (eCFR)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255), accessed December 14, 2026
 
 ## Next move

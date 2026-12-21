@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-the-agent2agent-protocol/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-11
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -92,7 +92,7 @@ Rarely as something to build. It matters when choosing vendors, because it deter
 
 ## Changelog
 
-- Aug 11, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

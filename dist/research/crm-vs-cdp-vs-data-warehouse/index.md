@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/crm-vs-cdp-vs-data-warehouse/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-13
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -112,7 +112,7 @@ Usually not at first. A clean CRM and, once reporting spans several systems, a d
 
 ## Changelog
 
-- Oct 13, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

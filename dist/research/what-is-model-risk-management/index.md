@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-model-risk-management/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-02
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Revenue
 
@@ -233,4 +233,4 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - December 13, 2026: UK section: SS1/23 coverage now follows the SS1/23 text (2023 and April 2026 PDFs), which doesn't name AI or machine learning or say "regardless of technology"; noted the difference from the Bank of England summary page.
 - Nov 28, 2026: Added OCC Bulletin 2026-54 (AI supervisory framework) with risk tiers, a three lines of defense section and diagram, vendor obligations and contract points, the September 2026 third-party guidance proposal, OCC Bulletin 2026-13 rescissions, a worked tiering example and an expanded FAQ.
 - Nov 17, 2026: Updated for SR 26-2 and the PRA SS1/23 April 2026 version.
-- Aug 2, 2026: First published.
+- Nov 15, 2026: First published.

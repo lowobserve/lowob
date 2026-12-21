@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-reverse-etl/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-08
+Published: 2026-11-15
 Updated: 2026-12-20
 Function: Strategy
 

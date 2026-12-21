@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-build-order-for-b2b-saas/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-08
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -151,7 +151,7 @@ Yes. Its switching rules have applied since September 12, 2025 and cover SaaS, i
 
 ## Changelog
 
-- Oct 8, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

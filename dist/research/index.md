@@ -935,13 +935,13 @@ How to start a personal AI assistant in your first years at work: a firewall fro
 
 Growth · Commerce
 
-Build the weekly report around the decision: which product gets more spend, what changes, what stops. A worked example where stock overrides a good CPA.](https://lowob.com/research/weekly-ecommerce-spend-report/)[GuideBy **lowob** RESEARCH · 19 October 2026
+Build the weekly report around the decision: which product gets more spend, what changes, what stops. A worked example where stock overrides a good CPA.](https://lowob.com/research/weekly-ecommerce-spend-report/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Building a Community That Lasts: The Complete Guide
 
 Growth · Crypto · Emerging technology
 
-How to build a community that lasts: tell it from an audience, give it a job, recruit the first hundred, use incentives with care and measure retention.](https://lowob.com/research/building-a-community-that-lasts/)[PlaybookBy **lowob** RESEARCH · 11 September 2026
+How to build a community that lasts: tell it from an audience, give it a job, recruit the first hundred, use incentives with care and measure retention.](https://lowob.com/research/building-a-community-that-lasts/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## "The Round Has Stalled"
 
@@ -1031,13 +1031,13 @@ How founders and investors can use a personal AI assistant for travel, relations
 
 Growth · Media · Commerce
 
-A creative log that explains why an ad keeps running: question, delivery, shop outcome, commercial check and next decision. A worked coffee-kit example.](https://lowob.com/research/weekly-creative-test-log/)[AnalysisBy **lowob** RESEARCH · 18 September 2026
+A creative log that explains why an ad keeps running: question, delivery, shop outcome, commercial check and next decision. A worked coffee-kit example.](https://lowob.com/research/weekly-creative-test-log/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## "40,000 Members and Nobody Does Anything"
 
 Growth
 
-A large, silent community was recruited for a payout and never given a job.](https://lowob.com/research/40-000-members-and-nobody-does-anything/)[ExplainerBy **lowob** RESEARCH · 4 September 2026
+A large, silent community was recruited for a payout and never given a job.](https://lowob.com/research/40-000-members-and-nobody-does-anything/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## TAM, SAM and SOM: What They Mean and How to Size Them Bottom-Up
 
@@ -1133,7 +1133,7 @@ Place a test order from the ad destination and follow it through store, analytic
 
 Growth · Crypto
 
-Opening a Discord or Telegram is not a community strategy. Start from the jobs members need done, then build the smallest set of spaces that serves them.](https://lowob.com/research/discord-telegram-community-strategy/)[PlaybookBy **lowob** RESEARCH · 12 August 2026
+Opening a Discord or Telegram is not a community strategy. Start from the jobs members need done, then build the smallest set of spaces that serves them.](https://lowob.com/research/discord-telegram-community-strategy/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Raising for Long Cycles
 
@@ -1229,7 +1229,7 @@ Migrate subscriptions by cohort: active, paused or discounted, failed payment an
 
 Strategy · Crypto
 
-A protocol needs users, developers, capital and partners at once, each waiting on another. How to map the groups and sequence a Web3 launch that works.](https://lowob.com/research/web3-multi-audience-launch-plan/)[AnalysisBy **lowob** RESEARCH · 22 April 2026
+A protocol needs users, developers, capital and partners at once, each waiting on another. How to map the groups and sequence a Web3 launch that works.](https://lowob.com/research/web3-multi-audience-launch-plan/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Raising for an AI Company
 
@@ -1319,13 +1319,13 @@ Try a personal AI for one week with one routine and clear limits. Count real tim
 
 Growth · Media · Commerce
 
-Scale a campaign when kept contribution, stock and repeatable buying all support it. A worked example, a stop/hold/scale table and who has to sign off.](https://lowob.com/research/stop-hold-scale-paid-campaign/)[GuideBy **lowob** RESEARCH · 3 August 2026
+Scale a campaign when kept contribution, stock and repeatable buying all support it. A worked example, a stop/hold/scale table and who has to sign off.](https://lowob.com/research/stop-hold-scale-paid-campaign/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is UGC, and Why Brands Now Pay for It
 
 Growth
 
-UGC now means genuine customer content and paid creator content styled to look organic. What each is, how it is used in ads, and the disclosure rules.](https://lowob.com/research/what-is-ugc/)[AnalysisBy **lowob** RESEARCH · 12 February 2026
+UGC now means genuine customer content and paid creator content styled to look organic. What each is, how it is used in ads, and the disclosure rules.](https://lowob.com/research/what-is-ugc/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Raise on Evidence
 
@@ -1511,7 +1511,7 @@ Strategy · Emerging technology
 
 Growth · Commerce
 
-Fix duplicate tags and test orders first. Move to a scoped server-side pilot only if gaps remain against eligible orders. Symptoms, checks and decisions.](https://lowob.com/research/shopify-server-side-tracking-decision/)[PlaybookBy **lowob** RESEARCH · 17 July 2026
+Fix duplicate tags and test orders first. Move to a scoped server-side pilot only if gaps remain against eligible orders. Symptoms, checks and decisions.](https://lowob.com/research/shopify-server-side-tracking-decision/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Membership Is the Job
 
@@ -1571,7 +1571,7 @@ SR 11-7 was replaced by SR 26-2 on April 17, 2026. A side-by-side table of what 
 
 Distribution
 
-A $4 CPM can cost more than an $8 one. Price display buys on impressions that meet every condition at once, and track what nobody could measure.](https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/)[PlaybookBy **lowob** RESEARCH · 23 October 2026
+A $4 CPM can cost more than an $8 one. Price display buys on impressions that meet every condition at once, and track what nobody could measure.](https://lowob.com/research/why-the-cheapest-impressions-can-be-the-most-expensive/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for Industrial Distribution
 
@@ -1601,7 +1601,7 @@ Strategy · AI
 
 Distribution · Commerce
 
-Choose between Shopify B2B, a dedicated wholesale portal or ERP-led ordering by testing your messiest real orders. Three routes, pilot cases and who owns what.](https://lowob.com/research/shopify-b2b-vs-wholesale-portal/)[AnalysisBy **lowob** RESEARCH · 6 July 2026
+Choose between Shopify B2B, a dedicated wholesale portal or ERP-led ordering by testing your messiest real orders. Three routes, pilot cases and who owns what.](https://lowob.com/research/shopify-b2b-vs-wholesale-portal/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Turning an Audience Into a Media Business
 
@@ -1661,7 +1661,7 @@ A twelve-section template for documenting an AI model or agent for supervisors, 
 
 Growth
 
-Local ads should match the area your team can serve. Fix location settings, let the people who do the work draw the map and judge on completed jobs.](https://lowob.com/research/the-local-business-that-does-not-need-a-national-campaign/)[PlaybookBy **lowob** RESEARCH · 21 September 2026
+Local ads should match the area your team can serve. Fix location settings, let the people who do the work draw the map and judge on completed jobs.](https://lowob.com/research/the-local-business-that-does-not-need-a-national-campaign/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Channel Conflict, and How to Manage It
 
@@ -1745,7 +1745,7 @@ FINRA applies its existing rules to AI. What the 2026 oversight report asks abou
 
 Distribution
 
-A 5x retail media ROAS can lose money at your own margin. Rebuild results on added sales and line up stock and promotions before renewing.](https://lowob.com/research/the-shelf-is-now-an-advertising-platform/)[GuideBy **lowob** RESEARCH · 19 September 2026
+A 5x retail media ROAS can lose money at your own margin. Rebuild results on added sales and line up stock and promotions before renewing.](https://lowob.com/research/the-shelf-is-now-an-advertising-platform/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Partner Program?
 
@@ -1829,7 +1829,7 @@ High-risk AI systems must log events automatically and keep logs for at least si
 
 Distribution
 
-Price a sponsorship by the parts you can use and prove. Turn the media kit into deliverables, rights in writing and remedies for what's missed.](https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/)[GuideBy **lowob** RESEARCH · 17 September 2026
+Price a sponsorship by the parts you can use and prove. Turn the media kit into deliverables, rights in writing and remedies for what's missed.](https://lowob.com/research/the-sponsorship-that-looked-better-in-the-media-kit/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Co-Selling With Platforms
 
@@ -1859,7 +1859,7 @@ A practical field guide to building a personal AI assistant: the parts, a firewa
 
 Growth · Commerce
 
-Raise your acquisition ceiling for repeat orders only with matured, comparable cohorts and the cash to wait. A worked example from $24 to $27 to $29.](https://lowob.com/research/repeat-purchase-acquisition-budget/)[PlaybookBy **lowob** RESEARCH · 18 May 2026
+Raise your acquisition ceiling for repeat orders only with matured, comparable cohorts and the cash to wait. A worked example from $24 to $27 to $29.](https://lowob.com/research/repeat-purchase-acquisition-budget/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Community That Survives the Airdrop
 
@@ -1913,7 +1913,7 @@ DORA has applied since 17 January 2025 and reaches AI as ICT. What it requires f
 
 Distribution
 
-A small CTV budget can work in one market. Price the full flight, check reach and frequency and watch the ad on a TV before buying.](https://lowob.com/research/a-television-commercial-without-a-television-budget/)[GuideBy **lowob** RESEARCH · 7 September 2026
+A small CTV budget can work in one market. Price the full flight, check reach and frequency and watch the ad on a TV before buying.](https://lowob.com/research/a-television-commercial-without-a-television-budget/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Marketplace Listings for B2B Sellers
 
@@ -1943,7 +1943,7 @@ What a digital twin of yourself can and can't be in 2027: the three levels (voic
 
 Growth · Media · Commerce
 
-A two-page agency brief: one row per product, economics, owners, measurement and the Friday decision. What to include and how to test a partner before signing.](https://lowob.com/research/product-level-paid-media-agency-brief/)[GuideBy **lowob** RESEARCH · 25 March 2026
+A two-page agency brief: one row per product, economics, owners, measurement and the Friday decision. What to include and how to test a partner before signing.](https://lowob.com/research/product-level-paid-media-agency-brief/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Influencer vs Creator vs KOL vs Ambassador: Definitions
 
@@ -1997,7 +1997,7 @@ An eleven-part AI governance framework template for mid-size financial firms: ow
 
 Distribution
 
-Give a podcast host one claim they can explain in their own words. Check how downloads are counted and treat promo codes as a floor.](https://lowob.com/research/the-podcast-ad-with-something-to-say/)[PlaybookBy **lowob** RESEARCH · 1 September 2026
+Give a podcast host one claim they can explain in their own words. Check how downloads are counted and treat promo codes as a floor.](https://lowob.com/research/the-podcast-ad-with-something-to-say/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Referral Partners Without Leakage
 
@@ -2027,7 +2027,7 @@ How to keep a personal OS honest and affordable: the 15-minute weekly review, mo
 
 Distribution · Commerce
 
-Build moment-driven edits around a real customer need, confirmed rights and a version that works without the moment. A before/during/after table.](https://lowob.com/research/product-edit-cultural-moment/)[PlaybookBy **lowob** RESEARCH · 4 March 2026
+Build moment-driven edits around a real customer need, confirmed rights and a version that works without the moment. A before/during/after table.](https://lowob.com/research/product-edit-cultural-moment/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## The First Hundred
 
@@ -2111,7 +2111,7 @@ The guardrails for a personal OS: the permission table, the never-list, password
 
 Growth · Commerce
 
-Surveys capture what buyers remember; attribution shows which signal got credit. One question to ask, how to show denominators and how to turn gaps into tests.](https://lowob.com/research/post-purchase-survey-attribution/)[AnalysisBy **lowob** RESEARCH · 25 February 2026
+Surveys capture what buyers remember; attribution shows which signal got credit. One question to ask, how to show denominators and how to turn gaps into tests.](https://lowob.com/research/post-purchase-survey-attribution/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Give Your Community a Job
 
@@ -2165,7 +2165,7 @@ An AI center of excellence is a small team that sets AI standards, runs intake a
 
 Strategy
 
-Compare an in-house media buyer and an agency on the same scope, full cost and ownership. Picture a bad week before choosing.](https://lowob.com/research/should-you-hire-a-media-buyer-or-bring-in-an-agency/)[PlaybookBy **lowob** RESEARCH · 28 August 2026
+Compare an in-house media buyer and an agency on the same scope, full cost and ownership. Picture a bad week before choosing.](https://lowob.com/research/should-you-hire-a-media-buyer-or-bring-in-an-agency/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Partner Channel Design
 
@@ -2249,7 +2249,7 @@ AI literacy is the knowledge staff need to use AI with judgment. What Article 4 
 
 Growth
 
-Run the weekly ad meeting from committed spend. The dashboard comes second. Judge mature results and leave with one decision, an updated limit and a date.](https://lowob.com/research/the-monday-morning-ad-spend-meeting/)[PlaybookBy **lowob** RESEARCH · 25 August 2026
+Run the weekly ad meeting from committed spend. The dashboard comes second. Judge mature results and leave with one decision, an updated limit and a date.](https://lowob.com/research/the-monday-morning-ad-spend-meeting/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Integrators, OEMs and Channel Partners
 
@@ -2303,13 +2303,13 @@ AI answers that cite you need to get your claims right. Test 40 buyer questions,
 
 Strategy
 
-The 30 most valuable AI startups, led by OpenAI at $1.25T, trade at a median of about 37x revenue. Rankings, multiples by category and the bubble debate.](https://lowob.com/research/ai-startup-valuations-2026/)[GuideBy **lowob** RESEARCH · 6 November 2026
+The 30 most valuable AI startups, led by OpenAI at $1.25T, trade at a median of about 37x revenue. Rankings, multiples by category and the bubble debate.](https://lowob.com/research/ai-startup-valuations-2026/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Open-Weight vs Closed Models: What You Gain and What You Run
 
 Strategy · AI
 
-Open-weight models publish their weights; closed models are API-only. Compare control, cost, data and risk, with dated sources and current examples.](https://lowob.com/research/what-is-an-open-weight-model/)[AnalysisBy **lowob** RESEARCH · 2 October 2026
+Open-weight models publish their weights; closed models are API-only. Compare control, cost, data and risk, with dated sources and current examples.](https://lowob.com/research/what-is-an-open-weight-model/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Built to Be Kept Without Us
 
@@ -2369,7 +2369,7 @@ A data definitions glossary template for AI: the three-people test, a ten-term s
 
 Growth
 
-Start a B2B content brief with a real buyer objection, the proof that answers it and the next step. Judge it by whether sales uses it and deals move.](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)[GuideBy **lowob** RESEARCH · 4 November 2026
+Start a B2B content brief with a real buyer objection, the proof that answers it and the next step. Judge it by whether sales uses it and deals move.](https://lowob.com/research/the-b2b-content-brief-that-starts-with-a-sales-objection/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an Approval Gate for AI Agents?
 
@@ -2381,19 +2381,19 @@ An approval gate pauses an AI agent before a chosen action so a named person can
 
 Distribution
 
-AI Overviews cut position-1 click-through rate by about 58% (Ahrefs, Feb 2026). What Seer, Ahrefs and Pew found, and what being cited is worth.](https://lowob.com/research/ai-overviews-ctr-impact/)[GuideBy **lowob** RESEARCH · 1 November 2026
+AI Overviews cut position-1 click-through rate by about 58% (Ahrefs, Feb 2026). What Seer, Ahrefs and Pew found, and what being cited is worth.](https://lowob.com/research/ai-overviews-ctr-impact/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Synthetic Data?
 
 Strategy · AI
 
-Synthetic data is artificial data generated to mirror the patterns of real data. Where it helps, where it can still expose people, and where it misleads.](https://lowob.com/research/what-is-synthetic-data/)[GuideBy **lowob** RESEARCH · 30 September 2026
+Synthetic data is artificial data generated to mirror the patterns of real data. Where it helps, where it can still expose people, and where it misleads.](https://lowob.com/research/what-is-synthetic-data/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Ecosystem-Led Growth?
 
 Distribution · Emerging technology
 
-Ecosystem-led growth uses partners' customer overlap, introductions and co-selling to help a company win and keep deals. How it differs from partner-led sales.](https://lowob.com/research/what-is-ecosystem-led-growth/)[ComparisonBy **lowob** RESEARCH · 6 November 2026
+Ecosystem-led growth uses partners' customer overlap, introductions and co-selling to help a company win and keep deals. How it differs from partner-led sales.](https://lowob.com/research/what-is-ecosystem-led-growth/)[ComparisonBy **lowob** RESEARCH · 15 November 2026
 
 ## SOC 2 vs ISO 27001: Differences, Cost and Timeline (and Which One AI Vendors Need)
 
@@ -2447,7 +2447,7 @@ Build a single source of truth in your CRM: one dated, sourced record per custom
 
 Revenue · AI
 
-LTV:CAC compares lifetime profit with the cost to win a customer; CAC payback counts months to recover that cost. Formulas, an example and which to trust.](https://lowob.com/research/ltv-cac-vs-cac-payback/)[GuideBy **lowob** RESEARCH · 30 October 2026
+LTV:CAC compares lifetime profit with the cost to win a customer; CAC payback counts months to recover that cost. Formulas, an example and which to trust.](https://lowob.com/research/ltv-cac-vs-cac-payback/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI SDR?
 
@@ -2459,13 +2459,13 @@ An AI SDR is an AI agent that does sales development work: finding prospects, wr
 
 Strategy
 
-SpaceX paid $60B for Cursor and Anthropic raised $81.3B in its IPO. What 2026's AI deals mean for 2027 M&A, and how buyers should pick vendors.](https://lowob.com/research/ai-consolidation-2027/)[GuideBy **lowob** RESEARCH · 1 November 2026
+SpaceX paid $60B for Cursor and Anthropic raised $81.3B in its IPO. What 2026's AI deals mean for 2027 M&A, and how buyers should pick vendors.](https://lowob.com/research/ai-consolidation-2027/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## MCP vs API Integrations: What Changes and What Does Not
 
 Strategy · AI
 
-An API integration is code a developer writes against one system. MCP lets an AI model discover and call tools at run time. What changes, and what does not.](https://lowob.com/research/mcp-vs-api-integrations/)[PlaybookBy **lowob** RESEARCH · 24 September 2026
+An API integration is code a developer writes against one system. MCP lets an AI model discover and call tools at run time. What changes, and what does not.](https://lowob.com/research/mcp-vs-api-integrations/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## "We Shipped Everything and the Number Went Down"
 
@@ -2489,7 +2489,7 @@ A $20 lead can cost more than a $100 lead once you count qualified leads and cus
 
 Distribution · Media
 
-Being visible on one channel someone else controls is the riskiest distribution position. How to measure the dependency and build a second channel in time.](https://lowob.com/research/single-channel-dependency/)[PlaybookBy **lowob** RESEARCH · 30 September 2026
+Being visible on one channel someone else controls is the riskiest distribution position. How to measure the dependency and build a second channel in time.](https://lowob.com/research/single-channel-dependency/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for Crypto and Digital Assets
 
@@ -2525,7 +2525,7 @@ How to evaluate AI tools: score each one on ten yes-or-no questions covering own
 
 Strategy
 
-Price a pilot around the buying decision it settles. Agree acceptance tests, buyer commitments and what each result triggers before quoting a fee.](https://lowob.com/research/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept/)[GuideBy **lowob** RESEARCH · 24 October 2026
+Price a pilot around the buying decision it settles. Agree acceptance tests, buyer commitments and what each result triggers before quoting a fee.](https://lowob.com/research/pricing-a-pilot-when-the-customer-wants-a-proof-of-concept/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Build vs Buy AI Agents: A Decision Guide for Mid-Size Firms
 
@@ -2537,13 +2537,13 @@ Most firms now buy AI rather than build it. For a mid-size firm, buy the agent a
 
 Strategy
 
-32% of firms dropped a software purchase because AI could build it. Cursor, Claude Code, Lovable and what 2027 means for SaaS vendors and buyers.](https://lowob.com/research/ai-coding-2027/)[GuideBy **lowob** RESEARCH · 26 October 2026
+32% of firms dropped a software purchase because AI could build it. Cursor, Claude Code, Lovable and what 2027 means for SaaS vendors and buyers.](https://lowob.com/research/ai-coding-2027/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a System Prompt?
 
 Strategy · AI
 
-A system prompt is the standing instruction a developer gives an AI model before any user message: its role, rules and format. What belongs in it, and what not.](https://lowob.com/research/what-is-a-system-prompt/)[AnalysisBy **lowob** RESEARCH · 15 September 2026
+A system prompt is the standing instruction a developer gives an AI model before any user message: its role, rules and format. What belongs in it, and what not.](https://lowob.com/research/what-is-a-system-prompt/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## The Graveyard
 
@@ -2561,13 +2561,13 @@ Every vendor now calls this an "enterprise brain". What they actually sell is me
 
 Growth
 
-Before changing the campaign, try to book on your phone. Test one page change on comparable traffic and judge it on qualified leads.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)[PlaybookBy **lowob** RESEARCH · 17 June 2026
+Before changing the campaign, try to book on your phone. Test one page change on comparable traffic and judge it on qualified leads.](https://lowob.com/research/the-campaign-is-not-broken-the-landing-page-is/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Distribute Through Whoever Already Holds the Customer
 
 Distribution · Fintech
 
-Fintech can't buy its way to customers. Trust moves through partners, practitioners, comparison sites and owned channels; measure cost per funded account.](https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/)[PlaybookBy **lowob** RESEARCH · 17 September 2026
+Fintech can't buy its way to customers. Trust moves through partners, practitioners, comparison sites and owned channels; measure cost per funded account.](https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for Financial Services and Fintech
 
@@ -2603,7 +2603,7 @@ AI vendor lock-in in 2027: who owns the vendor now, can you export everything, w
 
 Revenue · AI
 
-Sales ops supports one team: territories, quotas, CRM and forecasts. RevOps runs one model across marketing, sales and customer success. What changed and why.](https://lowob.com/research/revops-vs-sales-ops/)[GuideBy **lowob** RESEARCH · 23 October 2026
+Sales ops supports one team: territories, quotas, CRM and forecasts. RevOps runs one model across marketing, sales and customer success. What changed and why.](https://lowob.com/research/revops-vs-sales-ops/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What AI Agents Still Cannot Do, and How to Tell Before You Buy
 
@@ -2615,13 +2615,13 @@ The limits of AI agents across 60 rated commercial tasks: five failure patterns,
 
 Strategy
 
-Measure AI time savings after review and corrections, then name where the time goes. Check that the work receiving it improves.](https://lowob.com/research/your-team-has-ai-does-it-have-more-time/)[GuideBy **lowob** RESEARCH · 25 October 2026
+Measure AI time savings after review and corrections, then name where the time goes. Check that the work receiving it improves.](https://lowob.com/research/your-team-has-ai-does-it-have-more-time/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Reasoning Model?
 
 Strategy · AI
 
-A reasoning model is an AI model trained to work through steps before answering. How it works, what it costs, and why its reasoning is no audit trail.](https://lowob.com/research/what-is-a-reasoning-model/)[AnalysisBy **lowob** RESEARCH · 7 September 2026
+A reasoning model is an AI model trained to work through steps before answering. How it works, what it costs, and why its reasoning is no audit trail.](https://lowob.com/research/what-is-a-reasoning-model/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## "The Story Isn't Landing"
 
@@ -2645,13 +2645,13 @@ Spend your first $10,000 on ads on one test. Know how much reaches the ads, agre
 
 Distribution · AI
 
-Strong AI demos still struggle to find buyers. Why distribution, not the model, is the constraint for AI companies, and where the first customers come from.](https://lowob.com/research/ai-companies-distribution-problem/)[AnalysisBy **lowob** RESEARCH · 20 August 2026
+Strong AI demos still struggle to find buyers. Why distribution, not the model, is the constraint for AI companies, and where the first customers come from.](https://lowob.com/research/ai-companies-distribution-problem/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## The Trade Must Clear on the Spot
 
 Strategy · AI
 
-People share what they know when they get something back in the same moment.](https://lowob.com/research/the-trade-must-clear-on-the-spot/)[PlaybookBy **lowob** RESEARCH · 2 November 2026
+People share what they know when they get something back in the same moment.](https://lowob.com/research/the-trade-must-clear-on-the-spot/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Pricing Experiments in B2B
 
@@ -2681,7 +2681,7 @@ A workflow audit you can run in two days: trace one handoff end to end, mark whe
 
 Revenue · AI
 
-Conversation intelligence software records, transcribes and analyzes sales calls to flag topics and next steps. What it does, its legal limits, how to choose.](https://lowob.com/research/what-is-conversation-intelligence/)[GuideBy **lowob** RESEARCH · 22 October 2026
+Conversation intelligence software records, transcribes and analyzes sales calls to flag topics and next steps. What it does, its legal limits, how to choose.](https://lowob.com/research/what-is-conversation-intelligence/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an Agent Framework?
 
@@ -2693,7 +2693,7 @@ An agent framework is software that runs AI agent loops, keeps state, pauses for
 
 Distribution
 
-Working media is the share of budget that buys ad space. Agree what the ratio includes, then judge it next to results. On its own it says little.](https://lowob.com/research/how-much-of-your-ad-budget-should-be-working/)[GuideBy **lowob** RESEARCH · 21 October 2026
+Working media is the share of budget that buys ad space. Agree what the ratio includes, then judge it next to results. On its own it says little.](https://lowob.com/research/how-much-of-your-ad-budget-should-be-working/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## LLM Observability vs Application Monitoring
 
@@ -2705,7 +2705,7 @@ Application monitoring tells you whether a service is up and fast. LLM observabi
 
 Strategy · AI, Crypto
 
-A modular GTM team keeps a small senior core accountable for strategy and brings in specialists when the work needs them. When it fits, and what it requires.](https://lowob.com/research/the-modular-gtm-team/)[GuideBy **lowob** RESEARCH · 18 October 2026
+A modular GTM team keeps a small senior core accountable for strategy and brings in specialists when the work needs them. When it fits, and what it requires.](https://lowob.com/research/the-modular-gtm-team/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## NIST AI RMF vs ISO/IEC 42001
 
@@ -2717,19 +2717,19 @@ The NIST AI RMF is free, voluntary guidance on AI risk. ISO/IEC 42001 is a certi
 
 Growth
 
-Ads can make money on every order and still squeeze cash, because suppliers and platforms get paid first. Map the cash calendar and set a floor.](https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/)[GuideBy **lowob** RESEARCH · 2 June 2026
+Ads can make money on every order and still squeeze cash, because suppliers and platforms get paid first. Map the cash calendar and set a floor.](https://lowob.com/research/the-ads-are-working-so-why-is-cash-getting-tighter/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Landing Pages and Ad Review: Why Yours Gets Rejected
 
 Growth
 
-A landing page is reviewed by the ad platform before the visitor sees it. What it should contain, why restricted pages get rejected, how to pass and convert.](https://lowob.com/research/landing-pages-and-ad-review/)[PlaybookBy **lowob** RESEARCH · 30 June 2026
+A landing page is reviewed by the ad platform before the visitor sees it. What it should contain, why restricted pages get rejected, how to pass and convert.](https://lowob.com/research/landing-pages-and-ad-review/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## From Funded Account to Lifetime Value
 
 Revenue · Fintech
 
-Fintech revenue is a chain from acquisition to lifetime value. The two leaks are accounts that never fund and accounts that fund once and go dormant.](https://lowob.com/research/from-funded-account-to-lifetime-value/)[GuideBy **lowob** RESEARCH · 10 October 2026
+Fintech revenue is a chain from acquisition to lifetime value. The two leaks are accounts that never fund and accounts that fund once and go dormant.](https://lowob.com/research/from-funded-account-to-lifetime-value/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Value-Based Pricing?
 
@@ -2759,7 +2759,7 @@ AI tool access control for small teams: name owners, map who can see what, close
 
 Revenue · Emerging technology
 
-How a mid-size firm picks its top twenty accounts by growth potential, keeps one-page plans current, and reviews them monthly so they shape real decisions.](https://lowob.com/research/account-planning-for-the-top-twenty/)[GuideBy **lowob** RESEARCH · 22 October 2026
+How a mid-size firm picks its top twenty accounts by growth potential, keeps one-page plans current, and reviews them monthly so they shape real decisions.](https://lowob.com/research/account-planning-for-the-top-twenty/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Agent vs Chatbot: The Difference That Matters to a Buyer
 
@@ -2777,13 +2777,13 @@ The vendor shows are where roadmaps are announced. The analyst and finance-speci
 
 Operations · AI
 
-Compare LLM and agent observability tools for a small team: tracing, cost per run, price as written and a replay test. Upgrades **lowob**'s observability guides.](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)[GuideBy **lowob** RESEARCH · 27 August 2026
+Compare LLM and agent observability tools for a small team: tracing, cost per run, price as written and a replay test. Upgrades **lowob**'s observability guides.](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Go-to-Market Strategy?
 
 Strategy · Emerging technology
 
-A go-to-market strategy is the plan for which buyers a company pursues, what they must believe, how they buy and what evidence shows it is working.](https://lowob.com/research/what-is-a-go-to-market-strategy/)[GuideBy **lowob** RESEARCH · 17 October 2026
+A go-to-market strategy is the plan for which buyers a company pursues, what they must believe, how they buy and what evidence shows it is working.](https://lowob.com/research/what-is-a-go-to-market-strategy/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Model Card?
 
@@ -2801,13 +2801,13 @@ In restricted categories, plan launches around channels approved today. Match ea
 
 Distribution · Media
 
-Badly designed affiliate terms pay coupon sites and browser extensions for sales you already had. How to write terms that pay for customers partners create.](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/)[AnalysisBy **lowob** RESEARCH · 4 June 2026
+Badly designed affiliate terms pay coupon sites and browser extensions for sales you already had. How to write terms that pay for customers partners create.](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Trust Is the Product
 
 Strategy · Fintech
 
-In fintech, trust is the product: borrowed from trusted institutions, proved in the order buyers check, with every money claim treated as compliance copy.](https://lowob.com/research/trust-is-the-product/)[AnalysisBy **lowob** RESEARCH · 24 September 2026
+In fintech, trust is the product: borrowed from trusted institutions, proved in the order buyers check, with every money claim treated as compliance copy.](https://lowob.com/research/trust-is-the-product/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## The Humans Carrying Context Are the Price Signal
 
@@ -2843,25 +2843,25 @@ A sales compensation plan sets how sellers are paid: base and incentive mix, ups
 
 Revenue · AI
 
-Customer service is the one place outcome pricing has taken hold, because a resolved ticket can be counted.](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/)[GuideBy **lowob** RESEARCH · 10 October 2026
+Customer service is the one place outcome pricing has taken hold, because a resolved ticket can be counted.](https://lowob.com/research/top-5-ai-customer-service-agents-by-pricing-model/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Intent Data vs First-Party Data
 
 Growth · AI
 
-Intent data infers which companies are researching a topic; first-party data is what buyers do with you directly. How the two differ, and which to use first.](https://lowob.com/research/intent-data-vs-first-party-data/)[GuideBy **lowob** RESEARCH · 15 October 2026
+Intent data infers which companies are researching a topic; first-party data is what buyers do with you directly. How the two differ, and which to use first.](https://lowob.com/research/intent-data-vs-first-party-data/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Structured Output in AI?
 
 Strategy · AI
 
-Structured output makes an AI answer follow a JSON schema so software can read it. Dated history from function calling in 2023 to MCP structured results.](https://lowob.com/research/what-is-structured-output/)[PlaybookBy **lowob** RESEARCH · 22 August 2026
+Structured output makes an AI answer follow a JSON schema so software can read it. Dated history from function calling in 2023 to MCP structured results.](https://lowob.com/research/what-is-structured-output/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## From Founder-Led to Team-Led Marketing
 
 Growth · Emerging technology
 
-Moving marketing from founder to team: which decisions transfer and in what order, the six documents to hand over, the first hire, and what the founder keeps.](https://lowob.com/research/from-founder-led-to-team-led-marketing/)[PlaybookBy **lowob** RESEARCH · 15 October 2026
+Moving marketing from founder to team: which decisions transfer and in what order, the six documents to hand over, the first hire, and what the founder keeps.](https://lowob.com/research/from-founder-led-to-team-led-marketing/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## One Thousand People: Governance Arrives
 
@@ -2873,19 +2873,19 @@ At around a thousand people, auditors, regulators and large customers ask how de
 
 Distribution
 
-Ask your agency who sold each placement, which intermediaries took fees and how it ties to the invoice. Move budget to paths that can explain themselves.](https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/)[AnalysisBy **lowob** RESEARCH · 22 May 2026
+Ask your agency who sold each placement, which intermediaries took fees and how it ties to the invoice. Move budget to paths that can explain themselves.](https://lowob.com/research/programmatic-supply-paths-what-the-agency-owes-the-buyer/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Issuers, Integrations and Curators
 
 Distribution · Crypto
 
-When paid channels are closed, crypto distribution comes from people who already want you to succeed: issuers, integrations, curators and ecosystems.](https://lowob.com/research/issuers-integrations-and-curators/)[GuideBy **lowob** RESEARCH · 25 February 2026
+When paid channels are closed, crypto distribution comes from people who already want you to succeed: issuers, integrations, curators and ecosystems.](https://lowob.com/research/issuers-integrations-and-curators/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What an Advisor Does for a Web3 Company
 
 Strategy · Crypto
 
-What a useful advisor does for a Web3 company today: distribution, sequencing, regulatory posture, and saying no to a launch nobody is ready for.](https://lowob.com/research/what-advisors-do-web3-companies/)[ExplainerBy **lowob** RESEARCH · 18 September 2026
+What a useful advisor does for a Web3 company today: distribution, sequencing, regulatory posture, and saying no to a launch nobody is ready for.](https://lowob.com/research/what-advisors-do-web3-companies/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## Seat-Based Pricing for AI: List Prices, Seat vs Usage Math, and the Path to Hybrid
 
@@ -2915,31 +2915,31 @@ When to scale AI infrastructure: start your company brain light, write testable 
 
 Revenue · AI
 
-NRR counts expansion and can exceed 100%; GRR counts only what was kept and cannot. Formulas, a worked example, benchmarks, and why to report both together.](https://lowob.com/research/nrr-vs-grr/)[GuideBy **lowob** RESEARCH · 20 October 2026
+NRR counts expansion and can exceed 100%; GRR counts only what was kept and cannot. Formulas, a worked example, benchmarks, and why to report both together.](https://lowob.com/research/nrr-vs-grr/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Autonomy Level?
 
 Strategy · AI
 
-An AI autonomy level states how much an agent may do without a person. **lowob**'s five-step dial, how it compares with other scales, and how to set one per task.](https://lowob.com/research/what-is-an-ai-autonomy-level/)[PlaybookBy **lowob** RESEARCH · 1 October 2026
+An AI autonomy level states how much an agent may do without a person. **lowob**'s five-step dial, how it compares with other scales, and how to set one per task.](https://lowob.com/research/what-is-an-ai-autonomy-level/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## The Agency You Hired Spent $50K. What Did You Actually Get?
 
 Growth
 
-If the money's gone and nothing ties back to a customer, start here: get your accounts and data back, agree what counts as a result, then redirect the budget.](https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/)[GuideBy **lowob** RESEARCH · 14 October 2026
+If the money's gone and nothing ties back to a customer, start here: get your accounts and data back, agree what counts as a result, then redirect the budget.](https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an LLM Gateway?
 
 Strategy · AI
 
-An LLM gateway sits between your apps and AI model providers, adding keys, budgets, rate limits, fallbacks and logs in one place. When a firm needs one.](https://lowob.com/research/what-is-an-llm-gateway/)[PlaybookBy **lowob** RESEARCH · 19 August 2026
+An LLM gateway sits between your apps and AI model providers, adding keys, budgets, rate limits, fallbacks and logs in one place. When a firm needs one.](https://lowob.com/research/what-is-an-llm-gateway/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## First Customers in a Market That Doesn't Exist Yet
 
 Revenue
 
-In a market that doesn't exist yet, first customers are design partners and references at once, and progress is measured by risk retired, not pipeline.](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)[GuideBy **lowob** RESEARCH · 5 October 2026
+In a market that doesn't exist yet, first customers are design partners and references at once, and progress is measured by risk retired, not pipeline.](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Shadow AI?
 
@@ -2951,7 +2951,7 @@ Shadow AI is staff using AI tools the company has not approved or cannot see. Wh
 
 Distribution
 
-Give each retail media placement a job and judge it on added sales at your own margin. A $24,000 sales report can be a break-even campaign.](https://lowob.com/research/when-retail-media-is-more-than-sponsored-search/)[GuideBy **lowob** RESEARCH · 4 May 2026
+Give each retail media placement a job and judge it on added sales at your own margin. A $24,000 sales report can be a break-even campaign.](https://lowob.com/research/when-retail-media-is-more-than-sponsored-search/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is a Distribution Diagnostic? One Week, Explained
 
@@ -2963,7 +2963,7 @@ A distribution diagnostic is a short, paid assessment of which channels can carr
 
 Distribution · AI · Crypto
 
-Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026.](https://lowob.com/research/onchain-data-apis-for-ai-agents/)[ExplainerBy **lowob** RESEARCH · 16 September 2026
+Which onchain data APIs have an MCP server, what they cover and what they cost: Dune, Allium, Nansen, CoinGecko and Alchemy, from vendor docs, Nov 2026.](https://lowob.com/research/onchain-data-apis-for-ai-agents/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Inference Cost: Price per 1M Tokens for 2027 Planning (Checked November 2026) and What a Task Really Costs
 
@@ -2999,13 +2999,13 @@ The sales-to-delivery handover is where promises, risks and reasons get lost. Wh
 
 Strategy · AI
 
-Going into 2027, framework choice is mostly a cloud and vendor decision, not a technical one. All the serious options speak the same tool protocol.](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/)[PlaybookBy **lowob** RESEARCH · 13 September 2026
+Going into 2027, framework choice is mostly a cloud and vendor decision, not a technical one. All the serious options speak the same tool protocol.](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Events That Pay Back
 
 Distribution · Emerging technology
 
-B2B events pay back when the business case is written before booking: target accounts, meetings set in advance, a follow-up rule and a fair comparison.](https://lowob.com/research/events-that-pay-back/)[GuideBy **lowob** RESEARCH · 13 October 2026
+B2B events pay back when the business case is written before booking: target accounts, meetings set in advance, a follow-up rule and a fair comparison.](https://lowob.com/research/events-that-pay-back/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## CRM vs CDP vs Data Warehouse: Which Holds What
 
@@ -3017,7 +3017,7 @@ A CRM runs relationships and pipeline, a CDP unifies customer profiles for marke
 
 Strategy · Emerging technology
 
-In emerging categories, sort decisions by whether they can be undone: move fast on reversible bets, slow down on the few that lock you in.](https://lowob.com/research/emerging-tech-reversible-bets/)[GuideBy **lowob** RESEARCH · 2 October 2026
+In emerging categories, sort decisions by whether they can be undone: move fast on reversible bets, slow down on the few that lock you in.](https://lowob.com/research/emerging-tech-reversible-bets/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Acceptable Use Policy?
 
@@ -3041,7 +3041,7 @@ A rejected ad account is a decision about your category, not your product. How t
 
 Distribution · Crypto · Fintech
 
-A tokenized fund distribution pilot should test the exit, not just the subscription. Four stages, who does which step, and how to price the servicing work.](https://lowob.com/research/tokenized-fund-distributor-pilot/)[GuideBy **lowob** RESEARCH · 22 August 2026
+A tokenized fund distribution pilot should test the exit, not just the subscription. Four stages, who does which step, and how to price the servicing work.](https://lowob.com/research/tokenized-fund-distributor-pilot/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## How to Measure AI ROI in a Commercial Team
 
@@ -3071,31 +3071,31 @@ Enterprise brain architecture in four layers: record, reasoning, connections and
 
 Revenue · AI
 
-A mutual action plan is a shared, dated list of steps buyer and seller must complete to reach a decision, each with an owner. What it holds and how to run it.](https://lowob.com/research/what-is-a-mutual-action-plan/)[GuideBy **lowob** RESEARCH · 18 October 2026
+A mutual action plan is a shared, dated list of steps buyer and seller must complete to reach a decision, each with an owner. What it holds and how to run it.](https://lowob.com/research/what-is-a-mutual-action-plan/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Human-in-the-Loop vs Human-on-the-Loop
 
 Strategy · AI
 
-In the loop, a person approves before an AI action takes effect. On the loop, the system acts and a person monitors and can stop it. Which fits each task.](https://lowob.com/research/human-in-the-loop-vs-human-on-the-loop/)[GuideBy **lowob** RESEARCH · 7 September 2026
+In the loop, a person approves before an AI action takes effect. On the loop, the system acts and a person monitors and can stop it. Which fits each task.](https://lowob.com/research/human-in-the-loop-vs-human-on-the-loop/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Intent Data, and How Reliable Is It?
 
 Growth · Emerging technology
 
-Intent data is behavioral evidence that a company is researching a topic, used to time outreach. How it is collected, where it misleads, and how to test it.](https://lowob.com/research/what-is-intent-data/)[GuideBy **lowob** RESEARCH · 11 October 2026
+Intent data is behavioral evidence that a company is researching a topic, used to time outreach. How it is collected, where it misleads, and how to test it.](https://lowob.com/research/what-is-intent-data/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## MCP vs A2A: How the Two Agent Protocols Fit Together
 
 Strategy · AI
 
-MCP connects an AI agent to tools and data. A2A lets one agent hand a task to another. How the two protocols fit together, and what to ask vendors about each.](https://lowob.com/research/mcp-vs-a2a/)[PlaybookBy **lowob** RESEARCH · 1 August 2026
+MCP connects an AI agent to tools and data. A2A lets one agent hand a task to another. How the two protocols fit together, and what to ask vendors about each.](https://lowob.com/research/mcp-vs-a2a/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Commercial KPIs a Board Will Trust
 
 Strategy · Emerging technology
 
-A board trusts a commercial KPI when it is defined once, reconciled to finance, stable over time and owned. Eight measures that pass, and how to report them.](https://lowob.com/research/commercial-kpis-a-board-will-trust/)[ExplainerBy **lowob** RESEARCH · 1 October 2026
+A board trusts a commercial KPI when it is defined once, reconciled to finance, stable over time and owned. Eight measures that pass, and how to report them.](https://lowob.com/research/commercial-kpis-a-board-will-trust/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI BOM (AIBOM)? CycloneDX vs SPDX, a Sample File, and Who Asks for One
 
@@ -3107,7 +3107,7 @@ An AI BOM (AIBOM) lists the models, datasets and dependencies inside an AI syste
 
 Growth
 
-High-traffic pages often produce few leads, and that can be fine. Give educational and buying pages different jobs and judge each on the right number.](https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/)[GuideBy **lowob** RESEARCH · 14 April 2026
+High-traffic pages often produce few leads, and that can be fine. Give educational and buying pages different jobs and judge each on the right number.](https://lowob.com/research/when-seo-traffic-is-the-wrong-growth-target/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is a Restricted Category in Advertising?
 
@@ -3119,7 +3119,7 @@ How ad platforms sort products into welcome, reviewed or refused categories, why
 
 Distribution · Crypto · Fintech
 
-Before distributing tokenized collateral, confirm eligibility, valuation sources, asset handling and unwind ownership, and rehearse a disputed position.](https://lowob.com/research/tokenized-collateral-partner-checklist/)[ExplainerBy **lowob** RESEARCH · 12 August 2026
+Before distributing tokenized collateral, confirm eligibility, valuation sources, asset handling and unwind ownership, and rehearse a disputed position.](https://lowob.com/research/tokenized-collateral-partner-checklist/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## Usage-Based Pricing for AI: How It Works, Real Examples and Overage Rules (2027 Guide)
 
@@ -3149,43 +3149,43 @@ A company brain is a governed record of what your company did and why, wired to 
 
 Revenue · AI
 
-Revenue intelligence software joins CRM data to captured emails, meetings and calls to score deals, inspect pipeline and support forecasts. How to judge it.](https://lowob.com/research/what-is-revenue-intelligence/)[GuideBy **lowob** RESEARCH · 17 October 2026
+Revenue intelligence software joins CRM data to captured emails, meetings and calls to score deals, inspect pipeline and support forecasts. How to judge it.](https://lowob.com/research/what-is-revenue-intelligence/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Agentic AI vs Generative AI: What Changes When the Model Can Act
 
 Strategy · AI
 
-Generative AI produces content for a person to use. Agentic AI pursues a goal and acts in your systems. What changes is risk, controls, cost and the record.](https://lowob.com/research/agentic-ai-vs-generative-ai/)[AnalysisBy **lowob** RESEARCH · 26 August 2026
+Generative AI produces content for a person to use. Agentic AI pursues a goal and acts in your systems. What changes is risk, controls, cost and the record.](https://lowob.com/research/agentic-ai-vs-generative-ai/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## The Reason Nobody Types
 
 Strategy · AI
 
-The operative reason for many decisions is political, personal, embarrassing or legally sensitive.](https://lowob.com/research/the-reason-nobody-types/)[GuideBy **lowob** RESEARCH · 10 October 2026
+The operative reason for many decisions is political, personal, embarrassing or legally sensitive.](https://lowob.com/research/the-reason-nobody-types/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Customer Data Platform?
 
 Growth · AI
 
-A customer data platform (CDP) collects customer data from many sources, unifies it into persistent profiles and shares them with other tools. How to judge one.](https://lowob.com/research/what-is-a-customer-data-platform/)[PlaybookBy **lowob** RESEARCH · 26 July 2026
+A customer data platform (CDP) collects customer data from many sources, unifies it into persistent profiles and shares them with other tools. How to judge one.](https://lowob.com/research/what-is-a-customer-data-platform/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Commercial Operating Rhythm: Weekly, Monthly, Quarterly
 
 Strategy · Emerging technology
 
-A commercial operating rhythm sets which decisions are made weekly, monthly and quarterly, on what numbers, by whom. Agendas, inputs and the record each leaves.](https://lowob.com/research/the-commercial-operating-rhythm/)[PlaybookBy **lowob** RESEARCH · 29 September 2026
+A commercial operating rhythm sets which decisions are made weekly, monthly and quarterly, on what numbers, by whom. Agendas, inputs and the record each leaves.](https://lowob.com/research/the-commercial-operating-rhythm/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Discount Governance
 
 Revenue · Emerging technology
 
-Small discounts carry outsized profit effects. How to set discount bands, approval rights and give-get rules, and how to learn from every exception granted.](https://lowob.com/research/discount-governance/)[PlaybookBy **lowob** RESEARCH · 22 September 2026
+Small discounts carry outsized profit effects. How to set discount bands, approval rights and give-get rules, and how to learn from every exception granted.](https://lowob.com/research/discount-governance/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for Media and Publishing
 
 Revenue · AI · Media
 
-How publishers should sequence an AI build: start with ad, sponsorship and subscription decisions, and keep sales context walled off from editorial.](https://lowob.com/research/the-build-order-for-media-and-publishing/)[PlaybookBy **lowob** RESEARCH · 17 March 2026
+How publishers should sequence an AI build: start with ad, sponsorship and subscription decisions, and keep sales context walled off from editorial.](https://lowob.com/research/the-build-order-for-media-and-publishing/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Distribution When the Platforms Are Closed
 
@@ -3197,7 +3197,7 @@ Rank channels by the cost of earning a buyer's attention, and start where trust 
 
 Distribution · Crypto · Fintech
 
-Score stablecoin settlement partners corridor by corridor: eligibility, net received, time to available funds and exception recovery. A worked $25,000 example.](https://lowob.com/research/stablecoin-settlement-corridor-scorecard/)[PlaybookBy **lowob** RESEARCH · 6 August 2026
+Score stablecoin settlement partners corridor by corridor: eligibility, net received, time to available funds and exception recovery. A worked $25,000 example.](https://lowob.com/research/stablecoin-settlement-corridor-scorecard/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Selling What Nobody Has a Budget Line For
 
@@ -3227,31 +3227,31 @@ A 25-chapter guide to building a company brain: the four layers, the tool audit,
 
 Revenue · Emerging technology
 
-How to set a revenue plan the sales team can carry: model capacity from ramp and attainment, then set quotas from capacity, not from the board target.](https://lowob.com/research/sales-capacity-and-quota-setting/)[GuideBy **lowob** RESEARCH · 13 October 2026
+How to set a revenue plan the sales team can carry: model capacity from ramp and attainment, then set quotas from capacity, not from the board target.](https://lowob.com/research/sales-capacity-and-quota-setting/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Multi-Agent System?
 
 Strategy · AI
 
-A multi-agent system splits a task across several AI agents under a lead agent. Where it helps, what it costs, how it fails, and when one agent is better.](https://lowob.com/research/what-is-a-multi-agent-system/)[AnalysisBy **lowob** RESEARCH · 25 August 2026
+A multi-agent system splits a task across several AI agents under a lead agent. Where it helps, what it costs, how it fails, and when one agent is better.](https://lowob.com/research/what-is-a-multi-agent-system/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## Measuring Brand in B2B
 
 Growth · Emerging technology
 
-Most B2B buyers rank vendors before they speak to one. How to measure brand where attribution cannot see: share of search, shortlist rate and entry points.](https://lowob.com/research/measuring-brand-in-b2b/)[GuideBy **lowob** RESEARCH · 6 October 2026
+Most B2B buyers rank vendors before they speak to one. How to measure brand where attribution cannot see: share of search, shortlist rate and entry points.](https://lowob.com/research/measuring-brand-in-b2b/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## RAG vs Fine-Tuning: Which One Your Use Case Needs
 
 Strategy · AI
 
-RAG gives a model your documents at answer time; fine-tuning retrains it to behave differently. Use RAG for knowledge, fine-tuning for consistent behavior.](https://lowob.com/research/rag-vs-fine-tuning/)[PlaybookBy **lowob** RESEARCH · 24 July 2026
+RAG gives a model your documents at answer time; fine-tuning retrains it to behave differently. Use RAG for knowledge, fine-tuning for consistent behavior.](https://lowob.com/research/rag-vs-fine-tuning/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Your First Ten Sponsors Are Design Partners
 
 Revenue · Media
 
-Sponsorship, data and research are B2B sales. Treat the first ten buyers as design partners: agree the test and the report before money moves.](https://lowob.com/research/your-first-ten-sponsors-are-design-partners/)[GuideBy **lowob** RESEARCH · 23 September 2026
+Sponsorship, data and research are B2B sales. Treat the first ten buyers as design partners: agree the test and the report before money moves.](https://lowob.com/research/your-first-ten-sponsors-are-design-partners/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## The EU AI Act for Commercial Teams: What Applies and When
 
@@ -3275,7 +3275,7 @@ Split partnership bundles into sponsorship, affiliate and paid creative, and jud
 
 Distribution · Crypto · Fintech
 
-Pilot stablecoin receivables with one buyer and one invoice pattern. Track three clocks: payment seen, invoice posted and cash usable. Steps and an exception test.](https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/)[GuideBy **lowob** RESEARCH · 14 July 2026
+Pilot stablecoin receivables with one buyer and one invoice pattern. Track three clocks: payment seen, invoice posted and cash usable. Steps and an exception test.](https://lowob.com/research/stablecoin-receivables-single-buyer-pilot/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Pricing Architecture for Services Firms
 
@@ -3299,25 +3299,25 @@ Automate the returns that follow clear rules and route the ones that need judgme
 
 Strategy · Emerging technology
 
-**lowob**'s 2027 picks for the data and memory under an enterprise brain: warehouses, semantic layers, vector search, agent memory, parsing and enterprise search.](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/)[PlaybookBy **lowob** RESEARCH · 16 October 2026
+**lowob**'s 2027 picks for the data and memory under an enterprise brain: warehouses, semantic layers, vector search, agent memory, parsing and enterprise search.](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Running a Win-Loss Program
 
 Revenue · Emerging technology
 
-How a 20 to 500 person firm runs win-loss as a standing program: which deals to sample, who interviews, how to code answers and where each finding is decided.](https://lowob.com/research/win-loss-programmes/)[GuideBy **lowob** RESEARCH · 8 October 2026
+How a 20 to 500 person firm runs win-loss as a standing program: which deals to sample, who interviews, how to code answers and where each finding is decided.](https://lowob.com/research/win-loss-programmes/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Agents in Customer Success and Account Management
 
 Revenue · AI
 
-Nine customer success and account tasks rated for how far an AI agent can take them today, the main risk, the control, and where each plugs into the brain.](https://lowob.com/research/ai-agents-in-customer-success-and-account-management/)[AnalysisBy **lowob** RESEARCH · 21 August 2026
+Nine customer success and account tasks rated for how far an AI agent can take them today, the main risk, the control, and where each plugs into the brain.](https://lowob.com/research/ai-agents-in-customer-success-and-account-management/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Prompt for the Decision, Leave the Answer Open
 
 Strategy · AI
 
-Every interaction a judgment system records should serve an explicit outcome. But naming the conclusion in advance bends the reasoning to reach it.](https://lowob.com/research/intent-not-a-destination/)[GuideBy **lowob** RESEARCH · 27 September 2026
+Every interaction a judgment system records should serve an explicit outcome. But naming the conclusion in advance bends the reasoning to reach it.](https://lowob.com/research/intent-not-a-destination/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Are AI Evals?
 
@@ -3329,13 +3329,13 @@ AI evals are structured tests that measure whether an AI system does a task well
 
 Revenue · Fintech
 
-In fintech, people must trust you with their money before they try you. Why trust is the product and distribution runs through whoever already holds it.](https://lowob.com/research/fintech-gtm-trust-distribution/)[GuideBy **lowob** RESEARCH · 20 September 2026
+In fintech, people must trust you with their money before they try you. Why trust is the product and distribution runs through whoever already holds it.](https://lowob.com/research/fintech-gtm-trust-distribution/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is AI Red Teaming?
 
 Strategy · AI
 
-AI red teaming is structured adversarial testing that probes an AI system for flaws before attackers or customers find them. What it covers and how to start.](https://lowob.com/research/what-is-ai-red-teaming/)[GuideBy **lowob** RESEARCH · 18 August 2026
+AI red teaming is structured adversarial testing that probes an AI system for flaws before attackers or customers find them. What it covers and how to start.](https://lowob.com/research/what-is-ai-red-teaming/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Community Management vs Social Media Management
 
@@ -3353,7 +3353,7 @@ Count original reporting and translations separately, test local questions by la
 
 Distribution · Fintech
 
-Use the right status word (demonstration, pilot, limited production, general availability) and keep a claim register so sales doesn't promise what isn't live.](https://lowob.com/research/settlement-pilot-launch-status/)[AnalysisBy **lowob** RESEARCH · 12 July 2026
+Use the right status word (demonstration, pilot, limited production, general availability) and keep a claim register so sales doesn't promise what isn't live.](https://lowob.com/research/settlement-pilot-launch-status/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## Which AI Assistant, Which Seats
 
@@ -3377,43 +3377,43 @@ Automate consumer reorder reminders and keep trade accounts with reps. Ownership
 
 Distribution
 
-Hyperliquid held a record $16.8B in open interest at end Q3 2026. How the perp DEX works, what HIP-3 markets are, where revenue goes and the risks.](https://lowob.com/research/hyperliquid-explained/)[PlaybookBy **lowob** RESEARCH · 12 October 2026
+Hyperliquid held a record $16.8B in open interest at end Q3 2026. How the perp DEX works, what HIP-3 markets are, where revenue goes and the risks.](https://lowob.com/research/hyperliquid-explained/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Renewals and Expansion
 
 Revenue · Emerging technology
 
-The median private SaaS firm barely grows its existing base. How to run renewals on a calendar, choose an expansion motion and record what each renewal teaches.](https://lowob.com/research/renewals-and-expansion/)[GuideBy **lowob** RESEARCH · 28 September 2026
+The median private SaaS firm barely grows its existing base. How to run renewals on a calendar, choose an expansion motion and record what each renewal teaches.](https://lowob.com/research/renewals-and-expansion/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an Agent Loop?
 
 Strategy · AI
 
-An agent loop is the cycle in which an AI model picks a step, calls a tool, reads the result and repeats until done. How it works, stops and is controlled.](https://lowob.com/research/what-is-an-agent-loop/)[ExplainerBy **lowob** RESEARCH · 21 August 2026
+An agent loop is the cycle in which an AI model picks a step, calls a tool, reads the result and repeats until done. How it works, stops and is controlled.](https://lowob.com/research/what-is-an-agent-loop/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## How to Write a B2B Case Study People Believe: Checklist and Before/After Example
 
 Revenue · Emerging technology
 
-A believable B2B case study shows the baseline, dated numbers, the setbacks and the customer's voice. Checklist, template and a before/after example.](https://lowob.com/research/what-makes-a-case-study-believable/)[GuideBy **lowob** RESEARCH · 25 September 2026
+A believable B2B case study shows the baseline, dated numbers, the setbacks and the customer's voice. Checklist, template and a before/after example.](https://lowob.com/research/what-makes-a-case-study-believable/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Qualification Frameworks Compared
 
 Revenue · Emerging technology
 
-BANT, CHAMP, MEDDICC and SPICED test different things. What each one checks, what the evidence says, and how to pick one that fits the deals you sell.](https://lowob.com/research/qualification-frameworks-compared/)[PlaybookBy **lowob** RESEARCH · 10 July 2026
+BANT, CHAMP, MEDDICC and SPICED test different things. What each one checks, what the evidence says, and how to pick one that fits the deals you sell.](https://lowob.com/research/qualification-frameworks-compared/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Segment Selection With Evidence
 
 Strategy · Emerging technology
 
-Choose target segments from win rate, deal size, cycle length and retention, not market size. A scoring method, a bottom-up sizing check and how to record it.](https://lowob.com/research/segment-selection-with-evidence/)[AnalysisBy **lowob** RESEARCH · 18 September 2026
+Choose target segments from win rate, deal size, cycle length and retention, not market size. A scoring method, a bottom-up sizing check and how to record it.](https://lowob.com/research/segment-selection-with-evidence/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Regulators Want the Chain of Decisions
 
 Strategy · AI
 
-Financial supervisors are not asking to inspect your model. They are asking you to reconstruct what it did, step by step, and who checked.](https://lowob.com/research/regulators-want-the-chain-not-the-model/)[GuideBy **lowob** RESEARCH · 7 August 2026
+Financial supervisors are not asking to inspect your model. They are asking you to reconstruct what it did, step by step, and who checked.](https://lowob.com/research/regulators-want-the-chain-not-the-model/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## How to Read a Creator Media Kit
 
@@ -3431,7 +3431,7 @@ Separate delivered, retrieved, visible use, referral and exception events in AI 
 
 Distribution · Crypto · Fintech
 
-Fintechs pitching banks on stablecoin services need a segment, a responsibility map, economics and acceptance gates. What each committee member needs to see.](https://lowob.com/research/sell-bank-led-stablecoin-partnership/)[ExplainerBy **lowob** RESEARCH · 18 May 2026
+Fintechs pitching banks on stablecoin services need a segment, a responsibility map, economics and acceptance gates. What each committee member needs to see.](https://lowob.com/research/sell-bank-led-stablecoin-partnership/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Outcome-Based Pricing for AI? Examples, Prices and Contract Clauses
 
@@ -3455,13 +3455,13 @@ A good product page answers five buyer questions near the price: right product, 
 
 Revenue
 
-Duplicate accounts and contacts break reporting, routing and AI agents. A practical dedupe process: match rules, survivorship, merge safely, and stop new duplicates.](https://lowob.com/research/how-to-deduplicate-crm-records/)[PlaybookBy **lowob** RESEARCH · 9 October 2026
+Duplicate accounts and contacts break reporting, routing and AI agents. A practical dedupe process: match rules, survivorship, merge safely, and stop new duplicates.](https://lowob.com/research/how-to-deduplicate-crm-records/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Forecasting That Holds
 
 Revenue · Emerging technology
 
-Most sales forecasts miss by more than 10%. Why, which methods fail in which ways, and how recording each call and scoring its error makes a forecast hold.](https://lowob.com/research/forecasting-that-holds/)[GuideBy **lowob** RESEARCH · 26 September 2026
+Most sales forecasts miss by more than 10%. Why, which methods fail in which ways, and how recording each call and scoring its error makes a forecast hold.](https://lowob.com/research/forecasting-that-holds/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Computer-Use Agent?
 
@@ -3473,7 +3473,7 @@ A computer-use agent is AI that operates software through screenshots, clicks an
 
 Growth · Crypto
 
-Impression screenshots prove delivery, not understanding or use. How to define the behavior you pay KOLs for and measure it from click to wallet.](https://lowob.com/research/web3-kol-campaign-measurement/)[GuideBy **lowob** RESEARCH · 21 September 2026
+Impression screenshots prove delivery, not understanding or use. How to define the behavior you pay KOLs for and measure it from click to wallet.](https://lowob.com/research/web3-kol-campaign-measurement/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Prompt Engineering?
 
@@ -3485,13 +3485,13 @@ Prompt engineering is writing and testing the instructions, examples and format 
 
 Growth · Emerging technology
 
-Founder-led GTM is a phase: what only the founder should own, what to hand off, a five-question dependency test, decision debriefs and the three stages out.](https://lowob.com/research/founder-led-gtm-expiration-date/)[ExplainerBy **lowob** RESEARCH · 17 September 2026
+Founder-led GTM is a phase: what only the founder should own, what to hand off, a five-question dependency test, decision debriefs and the three stages out.](https://lowob.com/research/founder-led-gtm-expiration-date/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Impact Assessment? Template, EU FRIA, ISO 42005 and Colorado Compared
 
 Governance · AI
 
-An AI impact assessment documents how an AI system could help or harm people. A one-page template, and EU FRIA vs ISO 42005 vs Colorado's 2027 law.](https://lowob.com/research/what-is-an-ai-impact-assessment/)[PlaybookBy **lowob** RESEARCH · 30 July 2026
+An AI impact assessment documents how an AI system could help or harm people. A one-page template, and EU FRIA vs ISO 42005 vs Colorado's 2027 law.](https://lowob.com/research/what-is-an-ai-impact-assessment/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## From Reach to Recurring
 
@@ -3509,7 +3509,7 @@ For considered purchases, refer with service, not discounts: a consultation, sam
 
 Revenue · Fintech
 
-Platforms limit financial ads to authorized firms, regulators are pursuing finfluencers, and stablecoin rules arrive in January. How fintech companies should plan 2027 marketing.](https://lowob.com/research/marketing-2027-fintech/)[ExplainerBy **lowob** RESEARCH · 29 April 2026
+Platforms limit financial ads to authorized firms, regulators are pursuing finfluencers, and stablecoin rules arrive in January. How fintech companies should plan 2027 marketing.](https://lowob.com/research/marketing-2027-fintech/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## Seat vs Usage Pricing (and Outcomes): How to Choose for an AI Product
 
@@ -3533,43 +3533,43 @@ Turn campaign sales into contribution after media: product, fulfillment, fees, r
 
 Strategy
 
-A public signal justifies research. A CRM record comes later. It needs a buyer who fits, a reason to act now and an owner before it reaches sales.](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)[GuideBy **lowob** RESEARCH · 7 October 2026
+A public signal justifies research. A CRM record comes later. It needs a buyer who fits, a reason to act now and an owner before it reaches sales.](https://lowob.com/research/what-a-groundcontrol-signal-needs-before-it-enters-sales/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Raise, Rally, Revenue: The Whole Series on One Page
 
 Strategy
 
-Fundraising, community and customers are one commercial system. The whole Raise, Rally, Revenue series on one page, in order, with an index of every part.](https://lowob.com/research/raise-rally-revenue/)[GuideBy **lowob** RESEARCH · 26 September 2026
+Fundraising, community and customers are one commercial system. The whole Raise, Rally, Revenue series on one page, in order, with an index of every part.](https://lowob.com/research/raise-rally-revenue/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Agents in Partners and Distribution: What Works and What Leaks
 
 Distribution · AI · Emerging technology
 
-Nine partner and channel tasks rated for how far an AI agent can take them today, the main risk, the control, and where each plugs into the brain.](https://lowob.com/research/ai-agents-in-partners-and-distribution/)[GuideBy **lowob** RESEARCH · 12 August 2026
+Nine partner and channel tasks rated for how far an AI agent can take them today, the main risk, the control, and where each plugs into the brain.](https://lowob.com/research/ai-agents-in-partners-and-distribution/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Event, Newsletter, and Podcast Sponsorships Explained
 
 Distribution
 
-Sponsorships buy the trust of an audience someone else assembled. How event, newsletter, and podcast sponsorships work, how to value them, and what to avoid.](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)[GuideBy **lowob** RESEARCH · 18 September 2026
+Sponsorships buy the trust of an audience someone else assembled. How event, newsletter, and podcast sponsorships work, how to value them, and what to avoid.](https://lowob.com/research/sponsorships-events-newsletters-podcasts/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Prompt Caching?
 
 Strategy · AI
 
-Prompt caching reuses the processed start of a prompt across AI requests, so repeated input costs less and runs faster. How it works, and how to design for it.](https://lowob.com/research/what-is-prompt-caching/)[GuideBy **lowob** RESEARCH · 7 July 2026
+Prompt caching reuses the processed start of a prompt across AI requests, so repeated input costs less and runs faster. How it works, and how to design for it.](https://lowob.com/research/what-is-prompt-caching/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Positioning for Complex Markets
 
 Strategy · Emerging technology
 
-How to position a B2B offer when 13 people decide, buyers research alone and the main rival is no decision. Five components, a test, and how to record it.](https://lowob.com/research/positioning-for-complex-markets/)[GuideBy **lowob** RESEARCH · 10 September 2026
+How to position a B2B offer when 13 people decide, buyers research alone and the main rival is no decision. Five components, a test, and how to record it.](https://lowob.com/research/positioning-for-complex-markets/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Data Residency for AI Tools?
 
 Strategy · AI
 
-Data residency for AI is control over where prompts and files are stored and where the model runs. Storage vs inference, with Anthropic's settings.](https://lowob.com/research/what-is-data-residency-for-ai/)[GuideBy **lowob** RESEARCH · 20 July 2026
+Data residency for AI is control over where prompts and files are stored and where the model runs. Storage vs inference, with Anthropic's settings.](https://lowob.com/research/what-is-data-residency-for-ai/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is Ad Fraud? Bots, MFA Sites, and Controls
 
@@ -3587,7 +3587,7 @@ Recruit five customers around one workflow you're changing: operators, buyers an
 
 Distribution · web3
 
-Crypto ads now run on licenses, regulators are policing finfluencers, and KOL budgets face a fraud problem. How crypto and web3 companies should plan 2027 marketing.](https://lowob.com/research/marketing-2027-crypto-web3/)[GuideBy **lowob** RESEARCH · 20 April 2026
+Crypto ads now run on licenses, regulators are policing finfluencers, and KOL budgets face a fraud problem. How crypto and web3 companies should plan 2027 marketing.](https://lowob.com/research/marketing-2027-crypto-web3/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## How Marketing Services Are Priced: Five Fee Models
 
@@ -3611,43 +3611,43 @@ Test a second market with one product, verified local checkout and a pre-set rep
 
 Revenue
 
-AI sales agents amplify CRM mess. Resolve people, companies and relationships separately, protect opt-outs and keep uncertain matches out of outreach.](https://lowob.com/research/identity-resolution-before-you-add-sales-agents/)[PlaybookBy **lowob** RESEARCH · 3 October 2026
+AI sales agents amplify CRM mess. Resolve people, companies and relationships separately, protect opt-outs and keep uncertain matches out of outreach.](https://lowob.com/research/identity-resolution-before-you-add-sales-agents/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Proposal Standards That Win and Teach
 
 Revenue · Emerging technology
 
-A B2B proposal is read by people the seller never meets. What it must prove, the sections and review gates it needs, and how each one teaches the firm.](https://lowob.com/research/proposal-standards/)[GuideBy **lowob** RESEARCH · 15 September 2026
+A B2B proposal is read by people the seller never meets. What it must prove, the sections and review gates it needs, and how each one teaches the firm.](https://lowob.com/research/proposal-standards/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Agents in Commercial Operations: The RevOps Tasks Worth Handing Over
 
 Revenue · AI
 
-Twelve RevOps tasks rated for how far an AI agent can take them today, the risk, the control, where each sits in the brain, and the first three to hand over.](https://lowob.com/research/ai-agents-in-commercial-operations/)[PlaybookBy **lowob** RESEARCH · 10 August 2026
+Twelve RevOps tasks rated for how far an AI agent can take them today, the risk, the control, where each sits in the brain, and the first three to hand over.](https://lowob.com/research/ai-agents-in-commercial-operations/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Content With a Job
 
 Growth · Emerging technology
 
-Give every B2B content piece a job: a named reader, the decision it serves, a stage, a next action and a retirement date. How to brief, measure and prune.](https://lowob.com/research/content-with-a-job/)[ExplainerBy **lowob** RESEARCH · 15 September 2026
+Give every B2B content piece a job: a named reader, the decision it serves, a stage, a next action and a retirement date. How to brief, measure and prune.](https://lowob.com/research/content-with-a-job/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Model Drift? Types, Detection Methods and Tools
 
 Systems · AI
 
-Model drift is when a model's results get worse or change after launch. The five types, how to detect each (PSI, KS, evals), tools, and a monthly routine.](https://lowob.com/research/what-is-model-drift/)[AnalysisBy **lowob** RESEARCH · 2 July 2026
+Model drift is when a model's results get worse or change after launch. The five types, how to detect each (PSI, KS, evals), tools, and a monthly routine.](https://lowob.com/research/what-is-model-drift/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## The Commercial System: What It Is, and Why Most Firms Run Without One
 
 Strategy · Emerging technology
 
-A commercial system joins strategy, growth, distribution and revenue under shared definitions and records. Why most firms lack one, and how to build it.](https://lowob.com/research/the-commercial-system-what-it-is/)[GuideBy **lowob** RESEARCH · 19 August 2026
+A commercial system joins strategy, growth, distribution and revenue under shared definitions and records. Why most firms lack one, and how to build it.](https://lowob.com/research/the-commercial-system-what-it-is/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Permission-Aware Retrieval?
 
 Strategy · AI
 
-Permission-aware retrieval means AI search returns only what the asker could already open. How it works, why it inherits bad permissions, how to test it.](https://lowob.com/research/what-is-permission-aware-retrieval/)[AnalysisBy **lowob** RESEARCH · 13 July 2026
+Permission-aware retrieval means AI search returns only what the asker could already open. How it works, why it inherits bad permissions, how to test it.](https://lowob.com/research/what-is-permission-aware-retrieval/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## What Investors Fund in Media Now
 
@@ -3689,13 +3689,13 @@ When a promoted product sells out, split reporting into in-stock, out-of-stock a
 
 Strategy
 
-Open an incident log the moment a bad number appears. Record containment, reconciliation and restart, and fix decisions made from the bad data.](https://lowob.com/research/the-automation-incident-log-nobody-wants-until-something-breaks/)[GuideBy **lowob** RESEARCH · 1 October 2026
+Open an incident log the moment a bad number appears. Record containment, reconciliation and restart, and fix decisions made from the bad data.](https://lowob.com/research/the-automation-incident-log-nobody-wants-until-something-breaks/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Sales Engagement Platform?
 
 Revenue · AI
 
-A sales engagement platform runs sellers' outreach as sequences of emails, calls and tasks from one console, synced to the CRM. What it does, how to choose one.](https://lowob.com/research/what-is-a-sales-engagement-platform/)[GuideBy **lowob** RESEARCH · 11 September 2026
+A sales engagement platform runs sellers' outreach as sequences of emails, calls and tasks from one console, synced to the CRM. What it does, how to choose one.](https://lowob.com/research/what-is-a-sales-engagement-platform/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Kill Switch?
 
@@ -3707,7 +3707,7 @@ An AI kill switch lets a named person stop an AI agent or every agent at once. W
 
 Distribution · Media
 
-Email, owned content and the search presence it earns are channels no platform can revoke. Why firms neglect them, what they cost, and why email comes first.](https://lowob.com/research/owned-channels-email-content/)[ExplainerBy **lowob** RESEARCH · 14 September 2026
+Email, owned content and the search presence it earns are channels no platform can revoke. Why firms neglect them, what they cost, and why email comes first.](https://lowob.com/research/owned-channels-email-content/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Zero Data Retention (ZDR)?
 
@@ -3719,13 +3719,13 @@ Zero data retention means an AI provider processes your request and keeps nothin
 
 Strategy · AI
 
-Use Claude as a GTM operating layer: a maintained context pack in a Project, named workflows as Skills, connectors with approvals, and people on every decision.](https://lowob.com/research/claude-gtm-operating-system/)[AnalysisBy **lowob** RESEARCH · 18 August 2026
+Use Claude as a GTM operating layer: a maintained context pack in a Project, named workflows as Skills, connectors with approvals, and people on every decision.](https://lowob.com/research/claude-gtm-operating-system/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## The Permission Problem: When Commercial Context Leaks
 
 Strategy · AI
 
-Permission-aware AI shows people everything they can already open. How pricing and client context leak, injection paths, and controls a mid-size firm can run.](https://lowob.com/research/the-permission-problem-when-commercial-context-leaks/)[ExplainerBy **lowob** RESEARCH · 9 July 2026
+Permission-aware AI shows people everything they can already open. How pricing and client context leak, injection paths, and controls a mid-size firm can run.](https://lowob.com/research/the-permission-problem-when-commercial-context-leaks/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## Ad Network vs Ad Exchange vs DSP: Who Does What, and Who Takes What
 
@@ -3767,13 +3767,13 @@ Split a creator deal into the audience buy and the asset buy. How to cost the li
 
 Revenue
 
-Start an AI sales agent at draft-only. Sending, pricing and record changes each need their own approval, enforced in the tool that acts.](https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/)[GuideBy **lowob** RESEARCH · 1 October 2026
+Start an AI sales agent at draft-only. Sending, pricing and record changes each need their own approval, enforced in the tool that acts.](https://lowob.com/research/what-an-ai-sales-agent-must-never-be-allowed-to-do/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Forecast Category?
 
 Revenue · AI
 
-A forecast category is a seller's judgment of whether a deal will close this period, such as Pipeline, Best Case or Commit, kept separate from the deal's stage.](https://lowob.com/research/what-is-a-forecast-category/)[AnalysisBy **lowob** RESEARCH · 11 September 2026
+A forecast category is a seller's judgment of whether a deal will close this period, such as Pipeline, Best Case or Commit, kept separate from the deal's stage.](https://lowob.com/research/what-is-a-forecast-category/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Approval Rate Measures Fatigue Too
 
@@ -3785,7 +3785,7 @@ Strategy · AI
 
 Strategy · Media
 
-Founder, company and community accounts need different jobs: judgment, proof and participation. How to cascade one message and set roles before a crisis.](https://lowob.com/research/founder-brand-community-social-strategy/)[GuideBy **lowob** RESEARCH · 8 September 2026
+Founder, company and community accounts need different jobs: judgment, proof and participation. How to cascade one message and set roles before a crisis.](https://lowob.com/research/founder-brand-community-social-strategy/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## ETL vs Reverse ETL: What Each Does
 
@@ -3797,13 +3797,13 @@ ETL loads data into a warehouse; reverse ETL sends modeled data back to the tool
 
 Strategy · Emerging technology
 
-A test is defined by the decision it forces. Write the question and threshold first, test a few channels cheaply in parallel, then commit to one.](https://lowob.com/research/tests-that-close-questions/)[ExplainerBy **lowob** RESEARCH · 13 August 2026
+A test is defined by the decision it forces. Write the question and threshold first, test a few channels cheaply in parallel, then commit to one.](https://lowob.com/research/tests-that-close-questions/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is the NIST AI Risk Management Framework (AI RMF)? The Four Functions, With a Checklist
 
 Strategy · AI
 
-The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: Govern, Map, Measure, Manage. What each asks for, and a checklist to start.](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)[ExplainerBy **lowob** RESEARCH · 6 July 2026
+The NIST AI RMF is voluntary US guidance for managing AI risk through four functions: Govern, Map, Measure, Manage. What each asks for, and a checklist to start.](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## Native Ad Placements and Sponsored Content: Formats, Costs and FTC Disclosure Rules
 
@@ -3845,37 +3845,37 @@ A four-week creative calendar built from customer questions, plus how to tell cr
 
 Strategy · AI
 
-Organizational memory (organizational memory in UK spelling) is what a company keeps from its past to use in today's decisions. Where it lives, examples, and what AI changes.](https://lowob.com/research/what-is-organizational-memory/)[GuideBy **lowob** RESEARCH · 28 September 2026
+Organizational memory (organizational memory in UK spelling) is what a company keeps from its past to use in today's decisions. Where it lives, examples, and what AI changes.](https://lowob.com/research/what-is-organizational-memory/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Sales Velocity?
 
 Revenue · Emerging technology
 
-Sales velocity is how much revenue a sales pipeline produces per day: opportunities times deal size times win rate, divided by the sales cycle length in days.](https://lowob.com/research/what-is-sales-velocity/)[ExplainerBy **lowob** RESEARCH · 5 September 2026
+Sales velocity is how much revenue a sales pipeline produces per day: opportunities times deal size times win rate, divided by the sales cycle length in days.](https://lowob.com/research/what-is-sales-velocity/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Function Calling? Code for OpenAI, Claude and Gemini, and How It Differs From MCP
 
 Systems · AI
 
-Function calling lets an AI model ask your software to run a tool. How it works, side-by-side code for OpenAI, Claude and Gemini, and function calling vs MCP.](https://lowob.com/research/what-is-function-calling/)[AnalysisBy **lowob** RESEARCH · 4 August 2026
+Function calling lets an AI model ask your software to run a tool. How it works, side-by-side code for OpenAI, Claude and Gemini, and function calling vs MCP.](https://lowob.com/research/what-is-function-calling/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## Demand Generation Economics
 
 Growth · Emerging technology
 
-How to run B2B demand generation on unit economics: cost per qualified opportunity, CAC payback, the capture and creation split, and a budget ceiling.](https://lowob.com/research/demand-generation-economics/)[GuideBy **lowob** RESEARCH · 3 September 2026
+How to run B2B demand generation on unit economics: cost per qualified opportunity, CAC payback, the capture and creation split, and a budget ceiling.](https://lowob.com/research/demand-generation-economics/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Connector?
 
 Strategy · AI
 
-An AI connector makes one business system readable or writable by an AI assistant or agent. Synced vs live designs, how permissions carry over, what to check.](https://lowob.com/research/what-is-an-ai-connector/)[PlaybookBy **lowob** RESEARCH · 13 May 2026
+An AI connector makes one business system readable or writable by an AI assistant or agent. Synced vs live designs, how permissions carry over, what to check.](https://lowob.com/research/what-is-an-ai-connector/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## How to Write an Ideal Customer Profile Sales Will Use
 
 Strategy
 
-An ideal customer profile describes who is most likely to buy, succeed, and stay. What an ICP contains, how it differs from a persona, and how to build one.](https://lowob.com/research/how-to-write-an-icp/)[ExplainerBy **lowob** RESEARCH · 2 August 2026
+An ideal customer profile describes who is most likely to buy, succeed, and stay. What an ICP contains, how it differs from a persona, and how to build one.](https://lowob.com/research/how-to-write-an-icp/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Model Risk Management? SR 26-2, OCC 2026-54 and the Three Lines Explained
 
@@ -3923,13 +3923,13 @@ Pick Shopping test SKUs by acquisition ceiling, stock depth in the variants that
 
 Strategy · AI
 
-A context graph links decision traces (rules, exceptions, approvals, precedent) to the people and records involved. Diagram and knowledge graph comparison.](https://lowob.com/research/what-is-a-context-graph/)[GuideBy **lowob** RESEARCH · 24 September 2026
+A context graph links decision traces (rules, exceptions, approvals, precedent) to the people and records involved. Diagram and knowledge graph comparison.](https://lowob.com/research/what-is-a-context-graph/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Lead Scoring?
 
 Growth · Emerging technology
 
-Lead scoring ranks leads by how well they fit your ideal customer and how engaged they are, so sales works the best ones first. How it works and where it fails.](https://lowob.com/research/what-is-lead-scoring/)[GuideBy **lowob** RESEARCH · 1 September 2026
+Lead scoring ranks leads by how well they fit your ideal customer and how engaged they are, so sales works the best ones first. How it works and where it fails.](https://lowob.com/research/what-is-lead-scoring/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Agents in Marketing: What They Can Do Now, Task by Task
 
@@ -3941,25 +3941,25 @@ Thirteen marketing tasks rated for how far an AI agent can take them today, the 
 
 Strategy · AI
 
-A method for voice-of-customer research with Claude: extract before summarizing, quote every finding, cluster by buying situation, compare with your copy.](https://lowob.com/research/claude-voice-of-customer-research/)[GuideBy **lowob** RESEARCH · 31 August 2026
+A method for voice-of-customer research with Claude: extract before summarizing, quote every finding, cluster by buying situation, compare with your copy.](https://lowob.com/research/claude-voice-of-customer-research/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Large Language Model (LLM)?
 
 Strategy · AI
 
-A large language model is AI trained on vast text to predict the next token, so it can write, summarize and answer. How it works, what it costs, where it fails.](https://lowob.com/research/what-is-a-large-language-model/)[GuideBy **lowob** RESEARCH · 7 May 2026
+A large language model is AI trained on vast text to predict the next token, so it can write, summarize and answer. How it works, what it costs, where it fails.](https://lowob.com/research/what-is-a-large-language-model/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Positioning vs Messaging vs Branding: Which Is Broken?
 
 Strategy
 
-Positioning, messaging, and branding mean different things. Plain definitions of each, the order to fix them in, and a quick test for which one is broken.](https://lowob.com/research/positioning-vs-messaging-vs-branding/)[GuideBy **lowob** RESEARCH · 30 July 2026
+Positioning, messaging, and branding mean different things. Plain definitions of each, the order to fix them in, and a quick test for which one is broken.](https://lowob.com/research/positioning-vs-messaging-vs-branding/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is AI Governance?
 
 Strategy · AI
 
-AI governance is the roles, policies, records and controls that decide how a company uses AI and who answers for it. How NIST, ISO 42001 and the EU AI Act fit.](https://lowob.com/research/what-is-ai-governance/)[ExplainerBy **lowob** RESEARCH · 30 June 2026
+AI governance is the roles, policies, records and controls that decide how a company uses AI and who answers for it. How NIST, ISO 42001 and the EU AI Act fit.](https://lowob.com/research/what-is-ai-governance/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is Connected TV Advertising, and Is It Effective for B2B?
 
@@ -4001,25 +4001,25 @@ Pick the product for your first paid campaign on contribution, stock, a one-line
 
 Strategy · AI
 
-Build a company knowledge base for AI in seven steps: pick the questions, gather one authoritative copy, structure it, fix permissions, link decisions and test.](https://lowob.com/research/how-to-build-a-company-knowledge-base-for-ai/)[ExplainerBy **lowob** RESEARCH · 18 September 2026
+Build a company knowledge base for AI in seven steps: pick the questions, gather one authoritative copy, structure it, fix permissions, link decisions and test.](https://lowob.com/research/how-to-build-a-company-knowledge-base-for-ai/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Customer Health Scoring? How to Build a Health Score That Predicts Churn
 
 Revenue · Emerging technology
 
-A customer health score combines usage, support, relationship and payment signals into one number per account. How to build one, weight it, test it and act on it.](https://lowob.com/research/what-is-customer-health-scoring/)[GuideBy **lowob** RESEARCH · 30 August 2026
+A customer health score combines usage, support, relationship and payment signals into one number per account. How to build one, weight it, test it and act on it.](https://lowob.com/research/what-is-customer-health-scoring/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Workflow Automation vs AI Agents: Which Do You Need?
 
 Strategy · AI
 
-Workflow automation runs fixed steps a person designed. An AI agent chooses its own steps toward a goal. How to tell which a commercial process needs.](https://lowob.com/research/workflow-automation-vs-ai-agents/)[GuideBy **lowob** RESEARCH · 29 July 2026
+Workflow automation runs fixed steps a person designed. An AI agent chooses its own steps toward a goal. How to tell which a commercial process needs.](https://lowob.com/research/workflow-automation-vs-ai-agents/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is App Store Optimization? Fintech and Crypto Apps
 
 Distribution · Fintech
 
-App store optimization is search ranking, listing conversion, and store review. Why fintech and crypto apps that cannot buy installs freely depend on it most.](https://lowob.com/research/what-is-app-store-optimization/)[AnalysisBy **lowob** RESEARCH · 28 August 2026
+App store optimization is search ranking, listing conversion, and store review. Why fintech and crypto apps that cannot buy installs freely depend on it most.](https://lowob.com/research/what-is-app-store-optimization/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Why AI Memory Fails When the Data Is There
 
@@ -4031,13 +4031,13 @@ The right evidence is usually there. Memory systems fail at weighing and applyin
 
 Strategy · Emerging technology
 
-A GTM strategy makes four connected decisions: market, message, motion and measurement. A coherence test, seven questions, and why a list of tactics is not one.](https://lowob.com/research/gtm-strategy-vs-tactics/)[GuideBy **lowob** RESEARCH · 27 July 2026
+A GTM strategy makes four connected decisions: market, message, motion and measurement. A coherence test, seven questions, and why a list of tactics is not one.](https://lowob.com/research/gtm-strategy-vs-tactics/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is ISO/IEC 42001?
 
 Strategy · AI
 
-ISO/IEC 42001 is the certifiable international standard for an AI management system. What it requires, how certification works and who should pursue it.](https://lowob.com/research/what-is-iso-42001/)[GuideBy **lowob** RESEARCH · 25 June 2026
+ISO/IEC 42001 is the certifiable international standard for an AI management system. What it requires, how certification works and who should pursue it.](https://lowob.com/research/what-is-iso-42001/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is Retargeting, and Why It Overclaims Credit
 
@@ -4079,37 +4079,37 @@ Split launch media into before, during and after, keep a pacing reserve, and rel
 
 Strategy · AI
 
-A knowledge base stores documented answers. An enterprise brain is the loop of store, wiring, decision record, reasoning and learning that contains it.](https://lowob.com/research/enterprise-brain-vs-knowledge-base/)[GuideBy **lowob** RESEARCH · 5 September 2026
+A knowledge base stores documented answers. An enterprise brain is the loop of store, wiring, decision record, reasoning and learning that contains it.](https://lowob.com/research/enterprise-brain-vs-knowledge-base/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Data Enrichment?
 
 Revenue · Emerging technology
 
-Data enrichment adds missing details to CRM records, such as company size, industry or job title, from outside sources. How it works and what to protect.](https://lowob.com/research/what-is-data-enrichment/)[GuideBy **lowob** RESEARCH · 21 August 2026
+Data enrichment adds missing details to CRM records, such as company size, industry or job title, from outside sources. How it works and what to protect.](https://lowob.com/research/what-is-data-enrichment/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Agents in Sales: What They Can Do Now, Task by Task
 
 Revenue · AI
 
-Seventeen sales tasks rated for how far an AI agent can take them today, the main risk, the control, where each plugs into the brain and where to start.](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/)[ExplainerBy **lowob** RESEARCH · 24 July 2026
+Seventeen sales tasks rated for how far an AI agent can take them today, the main risk, the control, where each plugs into the brain and where to start.](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is Marketing Mix Modeling (MMM)? A Small-Company Guide With a Worked Example
 
 Growth · Emerging technology
 
-Marketing mix modeling estimates what each channel contributed to sales using weekly totals, not user tracking. How it works, what data it needs, Meridian vs Robyn, and a worked example.](https://lowob.com/research/what-is-marketing-mix-modeling/)[GuideBy **lowob** RESEARCH · 23 August 2026
+Marketing mix modeling estimates what each channel contributed to sales using weekly totals, not user tracking. How it works, what data it needs, Meridian vs Robyn, and a worked example.](https://lowob.com/research/what-is-marketing-mix-modeling/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Are Embeddings?
 
 Strategy · AI
 
-An embedding is a list of numbers that represents the meaning of text so that similar items sit close together. Dated history from word2vec to today.](https://lowob.com/research/what-are-embeddings/)[GuideBy **lowob** RESEARCH · 9 April 2026
+An embedding is a list of numbers that represents the meaning of text so that similar items sit close together. Dated history from word2vec to today.](https://lowob.com/research/what-are-embeddings/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Go-to-Market Means: A Plain Guide for Founders
 
 Strategy
 
-A plain definition of go-to-market for technical and first-time founders: what GTM is and isn't, the four decisions inside it, and how to tell if you have one.](https://lowob.com/research/what-is-gtm-for-founders/)[GuideBy **lowob** RESEARCH · 18 July 2026
+A plain definition of go-to-market for technical and first-time founders: what GTM is and isn't, the four decisions inside it, and how to tell if you have one.](https://lowob.com/research/what-is-gtm-for-founders/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Excessive Agency in AI?
 
@@ -4157,37 +4157,37 @@ $1,000 buys a decision, not proof. How to stage a small paid test, what it can m
 
 Strategy · AI
 
-A copyable decision record template: every field to fill, a filled composite example, and the rules for status, the falsifier, the check date and supersession.](https://lowob.com/research/decision-record-template/)[GuideBy **lowob** RESEARCH · 2 September 2026
+A copyable decision record template: every field to fill, a filled composite example, and the rules for status, the falsifier, the check date and supersession.](https://lowob.com/research/decision-record-template/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is MEDDICC?
 
 Revenue · Emerging technology
 
-MEDDICC is a B2B sales qualification framework: Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion and Competition.](https://lowob.com/research/what-is-meddicc/)[GuideBy **lowob** RESEARCH · 16 August 2026
+MEDDICC is a B2B sales qualification framework: Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion and Competition.](https://lowob.com/research/what-is-meddicc/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What AI Agents Can Do: A Task Directory for Commercial Teams
 
 Revenue · AI
 
-Sixty sales, marketing, partner, customer and operations tasks, each rated for how far an AI agent can take it today, the main risk and the control needed.](https://lowob.com/research/what-ai-agents-can-do-task-directory/)[GuideBy **lowob** RESEARCH · 15 July 2026
+Sixty sales, marketing, partner, customer and operations tasks, each rated for how far an AI agent can take it today, the main risk and the control needed.](https://lowob.com/research/what-ai-agents-can-do-task-directory/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Brand Safety vs Brand Suitability: What They Cost You
 
 Distribution
 
-Brand safety avoids harm; brand suitability judges fit. How verification enforces both, what over-blocking costs, and how to set standards that protect reach.](https://lowob.com/research/brand-safety-and-suitability/)[GuideBy **lowob** RESEARCH · 20 August 2026
+Brand safety avoids harm; brand suitability judges fit. How verification enforces both, what over-blocking costs, and how to set standards that protect reach.](https://lowob.com/research/brand-safety-and-suitability/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is AI Hallucination?
 
 Distribution · AI
 
-An AI hallucination is a fluent but false statement from a language model. Dated history from 2022, why it happens, and what reduces it.](https://lowob.com/research/what-is-ai-hallucination/)[PlaybookBy **lowob** RESEARCH · 27 March 2026
+An AI hallucination is a fluent but false statement from a language model. Dated history from 2022, why it happens, and what reduces it.](https://lowob.com/research/what-is-ai-hallucination/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Build It to Run Without You
 
 Strategy
 
-A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons.](https://lowob.com/research/build-it-to-run-without-you/)[GuideBy **lowob** RESEARCH · 9 July 2026
+A GTM system is only an asset if the company owns it: the accounts, the records, the routines and the reasons.](https://lowob.com/research/build-it-to-run-without-you/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Are AI Guardrails?
 
@@ -4229,13 +4229,13 @@ Set up a household AI one task at a time and let each person control what it rev
 
 Strategy · AI
 
-Architecture decision records capture software design choices. Business decision records reuse the format and add an owner, expected outcome and falsifier.](https://lowob.com/research/business-decision-records-vs-architecture-decision-records/)[PlaybookBy **lowob** RESEARCH · 31 August 2026
+Architecture decision records capture software design choices. Business decision records reuse the format and add an owner, expected outcome and falsifier.](https://lowob.com/research/business-decision-records-vs-architecture-decision-records/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Revenue Models for Long Cycles
 
 Revenue
 
-Pick the revenue model by who carries the capital and the service tail, price pilots and production differently, and report only what survives due diligence.](https://lowob.com/research/revenue-models-for-long-cycles/)[GuideBy **lowob** RESEARCH · 11 August 2026
+Pick the revenue model by who carries the capital and the service tail, price pilots and production differently, and report only what survives due diligence.](https://lowob.com/research/revenue-models-for-long-cycles/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is the Agent2Agent (A2A) Protocol?
 
@@ -4247,25 +4247,25 @@ A2A is an open protocol that lets AI agents from different vendors find each oth
 
 Growth · Media
 
-Turn one 45-minute founder interview into a month of content: the questions, AI-assisted extraction, the asset tree, a voice sheet and an approval ladder.](https://lowob.com/research/founder-interview-content-engine/)[GuideBy **lowob** RESEARCH · 17 August 2026
+Turn one 45-minute founder interview into a month of content: the questions, AI-assisted extraction, the asset tree, a voice sheet and an approval ladder.](https://lowob.com/research/founder-interview-content-engine/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Token in AI, and Why Does It Drive Cost?
 
 Revenue · AI
 
-A token is the unit of text an AI model reads and writes, roughly three-quarters of a word. Tokens set price and limits. How to estimate and control the cost.](https://lowob.com/research/what-is-a-token-in-ai/)[PlaybookBy **lowob** RESEARCH · 10 March 2026
+A token is the unit of text an AI model reads and writes, roughly three-quarters of a word. Tokens set price and limits. How to estimate and control the cost.](https://lowob.com/research/what-is-a-token-in-ai/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Your First Ten Customers Are Design Partners
 
 Revenue
 
-Pick early customers for fit and learning, not logos. Agree a written success test, work closely for six to twelve weeks, then convert the ones that succeed.](https://lowob.com/research/your-first-ten-customers-are-design-partners/)[ExplainerBy **lowob** RESEARCH · 1 July 2026
+Pick early customers for fit and learning, not logos. Agree a written success test, work closely for six to twelve weeks, then convert the ones that succeed.](https://lowob.com/research/your-first-ten-customers-are-design-partners/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## SOC 2 for AI Vendors: What It Covers, What It Misses, and an ISO 42001 Crosswalk
 
 Strategy · AI
 
-What SOC 2 covers for AI vendors, the AI controls it misses, the proposed 2027 criteria, an ISO 42001 crosswalk and a checklist for reading a vendor's report.](https://lowob.com/research/soc-2-for-ai-vendors/)[GuideBy **lowob** RESEARCH · 23 April 2026
+What SOC 2 covers for AI vendors, the AI controls it misses, the proposed 2027 criteria, an ISO 42001 crosswalk and a checklist for reading a vendor's report.](https://lowob.com/research/soc-2-for-ai-vendors/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## How to Read a Media Plan Before You Approve It
 
@@ -4301,43 +4301,43 @@ Keep the parts of your personal OS that are yours in your own accounts. Leave wo
 
 Strategy
 
-When leads vanish between systems, trace a lost record and a good one side by side. Fix the first step that dropped it and test before replaying.](https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/)[ExplainerBy **lowob** RESEARCH · 29 August 2026
+When leads vanish between systems, trace a lost record and a good one side by side. Fix the first step that dropped it and test before replaying.](https://lowob.com/research/the-integration-audit-that-finds-the-broken-handoff/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## Account Planning: What It Is, What Goes In a Plan, and a Worked Example
 
 Revenue · Emerging technology
 
-Account planning is a living plan to grow one existing customer. What goes in it, how to pick accounts, a worked example plan, and the Gartner data on why it fails.](https://lowob.com/research/what-is-account-planning/)[GuideBy **lowob** RESEARCH · 5 August 2026
+Account planning is a living plan to grow one existing customer. What goes in it, how to pick accounts, a worked example plan, and the Gartner data on why it fails.](https://lowob.com/research/what-is-account-planning/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Agentic AI?
 
 Strategy · AI
 
-Agentic AI is software that pursues a goal by planning steps, using tools and acting with limited supervision. What it is, what it is not, and where to start.](https://lowob.com/research/what-is-agentic-ai/)[GuideBy **lowob** RESEARCH · 19 June 2026
+Agentic AI is software that pursues a goal by planning steps, using tools and acting with limited supervision. What it is, what it is not, and where to start.](https://lowob.com/research/what-is-agentic-ai/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What SEO Is Now: How Search Ranking Works Today
 
 Distribution
 
-SEO has changed more in three years than in the previous ten. How ranking works today, what still matters, what stopped, and how AI answers change the job.](https://lowob.com/research/what-seo-is-now/)[GuideBy **lowob** RESEARCH · 13 August 2026
+SEO has changed more in three years than in the previous ten. How ranking works today, what still matters, what stopped, and how AI answers change the job.](https://lowob.com/research/what-seo-is-now/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Fine-Tuning, and When Is It Worth It?
 
 Strategy · AI
 
-Fine-tuning further trains an AI model on your examples to change how it behaves. When it beats prompting or RAG, what it costs and why evals must come first.](https://lowob.com/research/what-is-fine-tuning/)[GuideBy **lowob** RESEARCH · 19 February 2026
+Fine-tuning further trains an AI model on your examples to change how it behaves. When it beats prompting or RAG, what it costs and why evals must come first.](https://lowob.com/research/what-is-fine-tuning/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What an Advisor Does for an AI Company
 
 Strategy · AI
 
-AI startups collect advisors quickly and use them poorly. What a good advisor adds at each stage, how to structure it, and the requests that waste them.](https://lowob.com/research/what-advisors-do-ai-companies/)[GuideBy **lowob** RESEARCH · 20 June 2026
+AI startups collect advisors quickly and use them poorly. What a good advisor adds at each stage, how to structure it, and the requests that waste them.](https://lowob.com/research/what-advisors-do-ai-companies/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Audit Trail?
 
 Strategy · AI
 
-An AI audit trail is the record that lets a firm reconstruct what an AI system saw, did and who approved it. What financial regulators expect it to hold.](https://lowob.com/research/what-is-an-ai-audit-trail/)[GuideBy **lowob** RESEARCH · 31 March 2026
+An AI audit trail is the record that lets a firm reconstruct what an AI system saw, did and who approved it. What financial regulators expect it to hold.](https://lowob.com/research/what-is-an-ai-audit-trail/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## CPM, CPC, CPA, CPL, ROAS Explained: Which to Run On
 
@@ -4373,43 +4373,43 @@ A read-only AI money brief shows balances, bills and gaps without the power to m
 
 Strategy · AI
 
-A semantic layer fixes how business numbers are calculated. A knowledge graph records how things connect. Where each helps AI and which to build first.](https://lowob.com/research/semantic-layer-vs-knowledge-graph/)[GuideBy **lowob** RESEARCH · 27 August 2026
+A semantic layer fixes how business numbers are calculated. A knowledge graph records how things connect. Where each helps AI and which to build first.](https://lowob.com/research/semantic-layer-vs-knowledge-graph/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is BANT, and Is It Still Useful?
 
 Revenue · Emerging technology
 
-BANT is a sales qualification check: Budget, Authority, Need and Timeline. It still works as a fast early screen, but not for complex deals with buying groups.](https://lowob.com/research/what-is-bant/)[GuideBy **lowob** RESEARCH · 28 July 2026
+BANT is a sales qualification check: Budget, Authority, Need and Timeline. It still works as a fast early screen, but not for complex deals with buying groups.](https://lowob.com/research/what-is-bant/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Robotic Process Automation (RPA) in the Age of Agents?
 
 Strategy · AI
 
-RPA is software that copies a person's clicks and keystrokes to run rule-based tasks across apps, often where no API exists. How it fits beside AI agents.](https://lowob.com/research/what-is-robotic-process-automation/)[GuideBy **lowob** RESEARCH · 16 June 2026
+RPA is software that copies a person's clicks and keystrokes to run rule-based tasks across apps, often where no API exists. How it fits beside AI agents.](https://lowob.com/research/what-is-robotic-process-automation/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Email Deliverability Explained: SPF, DKIM, DMARC
 
 Distribution
 
-Email only works if it arrives. Deliverability explained: SPF, DKIM, DMARC, sender reputation, list hygiene, and the mistakes that send legitimate mail to spam.](https://lowob.com/research/email-deliverability-explained/)[GuideBy **lowob** RESEARCH · 3 August 2026
+Email only works if it arrives. Deliverability explained: SPF, DKIM, DMARC, sender reputation, list hygiene, and the mistakes that send legitimate mail to spam.](https://lowob.com/research/email-deliverability-explained/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Pipeline Coverage?
 
 Revenue · Emerging technology
 
-Pipeline coverage is open pipeline value divided by the revenue target for a period. The right ratio depends on your own win rate, not a 3x rule of thumb.](https://lowob.com/research/what-is-pipeline-coverage/)[PlaybookBy **lowob** RESEARCH · 6 February 2026
+Pipeline coverage is open pipeline value divided by the revenue target for a period. The right ratio depends on your own win rate, not a 3x rule of thumb.](https://lowob.com/research/what-is-pipeline-coverage/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## One Truth, Three Audiences
 
 Strategy
 
-Write one product truth, then one belief statement per audience, then a claims register that says what you can prove.](https://lowob.com/research/one-truth-three-audiences/)[AnalysisBy **lowob** RESEARCH · 11 June 2026
+Write one product truth, then one belief statement per audience, then a claims register that says what you can prove.](https://lowob.com/research/one-truth-three-audiences/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Raising in a Regulated Category
 
 Strategy · Fintech
 
-Fintech investors underwrite trust and durability, not growth alone. Show the license as an asset, economics per funded account, and the losses in the model.](https://lowob.com/research/raising-in-a-regulated-category/)[PlaybookBy **lowob** RESEARCH · 23 March 2026
+Fintech investors underwrite trust and durability, not growth alone. Show the license as an asset, economics per funded account, and the losses in the model.](https://lowob.com/research/raising-in-a-regulated-category/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Stop Reporting Reach
 
@@ -4433,43 +4433,43 @@ Zealy, Collab.Land, Guild, Common Room, Human Passport and Discord AutoMod compa
 
 Growth
 
-Turn expert interviews into proof buyers can check. Ask about real cases, verify the record and publish the exceptions alongside the wins.](https://lowob.com/research/how-to-turn-expert-interviews-into-buyer-proof/)[GuideBy **lowob** RESEARCH · 27 August 2026
+Turn expert interviews into proof buyers can check. Ask about real cases, verify the record and publish the exceptions alongside the wins.](https://lowob.com/research/how-to-turn-expert-interviews-into-buyer-proof/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Thought Leadership Actually Is
 
 Growth
 
-Thought leadership is a defensible position with evidence and consequence. Why most of it is neither, how it differs from content marketing, how to make it.](https://lowob.com/research/what-thought-leadership-actually-is/)[PlaybookBy **lowob** RESEARCH · 24 July 2026
+Thought leadership is a defensible position with evidence and consequence. Why most of it is neither, how it differs from content marketing, how to make it.](https://lowob.com/research/what-thought-leadership-actually-is/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Gateway 1: Nothing Sends Without a Person
 
 Distribution · AI
 
-How to design human-in-the-loop approval for AI agents: who approves what, what to log, and how to stop review becoming a rubber stamp.](https://lowob.com/research/nothing-sends-without-a-person/)[GuideBy **lowob** RESEARCH · 11 June 2026
+How to design human-in-the-loop approval for AI agents: who approves what, what to log, and how to stop review becoming a rubber stamp.](https://lowob.com/research/nothing-sends-without-a-person/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## How Marketing Teams Actually Use AI Tools
 
 Growth · AI
 
-Past the demos, AI tools have settled into specific jobs in marketing teams. What they are used for, where they create risk, and how a small team sets them up.](https://lowob.com/research/how-marketing-teams-use-ai/)[GuideBy **lowob** RESEARCH · 19 July 2026
+Past the demos, AI tools have settled into specific jobs in marketing teams. What they are used for, where they create risk, and how a small team sets them up.](https://lowob.com/research/how-marketing-teams-use-ai/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Retrieval-Augmented Generation (RAG)?
 
 Strategy · AI
 
-RAG retrieves relevant content and gives it to a model before it answers. Dated history from the 2020 Lewis et al. paper, and what RAG does not fix.](https://lowob.com/research/what-is-retrieval-augmented-generation/)[AnalysisBy **lowob** RESEARCH · 2 February 2026
+RAG retrieves relevant content and gives it to a model before it answers. Dated history from the 2020 Lewis et al. paper, and what RAG does not fix.](https://lowob.com/research/what-is-retrieval-augmented-generation/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## You Don't Have Three Problems
 
 Strategy
 
-Fundraising, community and customer acquisition are three outputs of one commercial system.](https://lowob.com/research/you-dont-have-three-problems/)[AnalysisBy **lowob** RESEARCH · 10 June 2026
+Fundraising, community and customer acquisition are three outputs of one commercial system.](https://lowob.com/research/you-dont-have-three-problems/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## The RFP Nobody Can Answer Yet
 
 Strategy · AI
 
-Enterprise AI RFPs ask for tooling, a context layer and a brain at once, and rarely say where to start. The order to build in, and the gateways between.](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)[ExplainerBy **lowob** RESEARCH · 20 March 2026
+Enterprise AI RFPs ask for tooling, a context layer and a brain at once, and rarely say where to start. The order to build in, and the gateways between.](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## Affiliate vs Referral vs Partner Programs: Differences, Payouts, Examples
 
@@ -4499,7 +4499,7 @@ A decision log records what changed, who approved it, what the team expected and
 
 Revenue · Crypto
 
-Web3 from **lowob** RESEARCH: From Hype to Revenue: Web3's Next Competitive Advantage Is Operating Discipline.](https://lowob.com/research/from-hype-to-revenue/)[GuideBy **lowob** RESEARCH · 22 July 2026
+Web3 from **lowob** RESEARCH: From Hype to Revenue: Web3's Next Competitive Advantage Is Operating Discipline.](https://lowob.com/research/from-hype-to-revenue/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Agent Memory?
 
@@ -4511,7 +4511,7 @@ Agent memory is what lets an AI agent carry facts, past interactions and rules f
 
 Distribution · Media
 
-Performance marketing is a way of paying for outcomes, not a channel. The three conditions it needs, the four numbers to track and where it stops working.](https://lowob.com/research/performance-marketing-way-of-paying/)[GuideBy **lowob** RESEARCH · 11 July 2026
+Performance marketing is a way of paying for outcomes, not a channel. The three conditions it needs, the four numbers to track and where it stops working.](https://lowob.com/research/performance-marketing-way-of-paying/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is AI Orchestration?
 
@@ -4523,13 +4523,13 @@ AI orchestration coordinates models, tools, data and people into one working pro
 
 Strategy · Professional services
 
-Add a service when the same buyer keeps asking, a paid pilot gets used, delivery has an owner and the economics hold. Four gates and a worked $3,000 brief example.](https://lowob.com/research/when-to-add-a-studio-service/)[GuideBy **lowob** RESEARCH · 20 May 2026
+Add a service when the same buyer keeps asking, a paid pilot gets used, delivery has an owner and the economics hold. Four gates and a worked $3,000 brief example.](https://lowob.com/research/when-to-add-a-studio-service/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Prompt Injection?
 
 Distribution · AI
 
-Prompt injection hides instructions in text an AI model reads, so it obeys an attacker instead of its owner. How it works and how to limit the damage.](https://lowob.com/research/what-is-prompt-injection/)[ExplainerBy **lowob** RESEARCH · 2 March 2026
+Prompt injection hides instructions in text an AI model reads, so it obeys an attacker instead of its owner. How it works and how to limit the damage.](https://lowob.com/research/what-is-prompt-injection/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is a Press Release? Structure, When to Issue One, and When Not To
 
@@ -4547,31 +4547,31 @@ Decide AI licensing routes title by title and use by use. How collective schemes
 
 Distribution · Crypto · Fintech
 
-Issuing a stablecoin is the easy part. A distribution map, partner economics from Circle's filings, and how Korea and Hong Kong route stablecoins through banks.](https://lowob.com/research/stablecoin-distribution/)[PlaybookBy **lowob** RESEARCH · 29 October 2026
+Issuing a stablecoin is the easy part. A distribution map, partner economics from Circle's filings, and how Korea and Hong Kong route stablecoins through banks.](https://lowob.com/research/stablecoin-distribution/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for Healthcare and Life Sciences
 
 Strategy · AI
 
-Why the AI build order bends in healthcare and life sciences: HIPAA, promotional review and patient data walls come before any commercial agent.](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/)[AnalysisBy **lowob** RESEARCH · 18 August 2026
+Why the AI build order bends in healthcare and life sciences: HIPAA, promotional review and patient data walls come before any commercial agent.](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## Thought Leadership That Sales Can Use
 
 Growth · Emerging technology
 
-Most B2B thought leadership never reaches a sales call. How to turn one position into discovery questions, a diagnostic, a business case and objection answers.](https://lowob.com/research/thought-leadership-that-sales-can-use/)[PlaybookBy **lowob** RESEARCH · 20 July 2026
+Most B2B thought leadership never reaches a sales call. How to turn one position into discovery questions, a diagnostic, a business case and objection answers.](https://lowob.com/research/thought-leadership-that-sales-can-use/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The First AI Agent Should Be Boring
 
 Revenue · AI
 
-Your first sales AI agent should be frequent, checkable and low-risk. Why autonomous outbound is the wrong start, and how to run a pipeline clerk.](https://lowob.com/research/the-first-ai-agent-should-be-boring/)[GuideBy **lowob** RESEARCH · 5 June 2026
+Your first sales AI agent should be frequent, checkable and low-risk. Why autonomous outbound is the wrong start, and how to run a pipeline clerk.](https://lowob.com/research/the-first-ai-agent-should-be-boring/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is Conversion Rate Optimization, and When to Do It
 
 Growth
 
-Conversion rate optimization turns the same traffic into more customers. What it involves, what it needs to work, and when it is a distraction from traffic.](https://lowob.com/research/what-is-conversion-rate-optimization/)[GuideBy **lowob** RESEARCH · 10 July 2026
+Conversion rate optimization turns the same traffic into more customers. What it involves, what it needs to work, and when it is a distraction from traffic.](https://lowob.com/research/what-is-conversion-rate-optimization/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## The Enterprise AI and Commercial System Glossary
 
@@ -4583,13 +4583,13 @@ Plain-English definitions of enterprise AI and commercial terms: agents, context
 
 Strategy
 
-A 30-minute growth meeting: state the decision, test explanations against evidence, pick one action and owner, record what would reverse it. Agenda and example.](https://lowob.com/research/weekly-growth-meeting-decision/)[PlaybookBy **lowob** RESEARCH · 9 April 2026
+A 30-minute growth meeting: state the decision, test explanations against evidence, pick one action and owner, record what would reverse it. Agenda and example.](https://lowob.com/research/weekly-growth-meeting-decision/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## The Pilot That Survives Security Review
 
 Revenue · AI
 
-AI pilots die from security review, missing owners, demo-grade accuracy and pricing confusion. Design the pilot to pass all four before you sign it.](https://lowob.com/research/the-pilot-that-survives-security-review/)[GuideBy **lowob** RESEARCH · 16 February 2026
+AI pilots die from security review, missing owners, demo-grade accuracy and pricing confusion. Design the pilot to pass all four before you sign it.](https://lowob.com/research/the-pilot-that-survives-security-review/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Self-Serve vs Managed Desk vs Agency: Who Runs Your Media?
 
@@ -4613,25 +4613,25 @@ Hong Kong, South Korea, Japan and Singapore in 2027: license status, timelines a
 
 Revenue · Emerging technology
 
-Entity resolution decides which records are the same company or person. Deterministic vs probabilistic matching, a scored worked example, and tools with prices.](https://lowob.com/research/what-is-entity-resolution/)[ExplainerBy **lowob** RESEARCH · 16 August 2026
+Entity resolution decides which records are the same company or person. Deterministic vs probabilistic matching, a scored worked example, and tools with prices.](https://lowob.com/research/what-is-entity-resolution/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Deal Desk? Process Flow, Approval Matrix Template and Setup Guide
 
 Revenue · Emerging technology
 
-A deal desk reviews and approves non-standard deals. The process flow, an approval matrix template you can copy, who sits on it, and how to set one up.](https://lowob.com/research/what-is-a-deal-desk/)[GuideBy **lowob** RESEARCH · 5 July 2026
+A deal desk reviews and approves non-standard deals. The process flow, an approval matrix template you can copy, who sits on it, and how to set one up.](https://lowob.com/research/what-is-a-deal-desk/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Human-in-the-Loop AI?
 
 Distribution · AI
 
-Human-in-the-loop AI means a person approves an AI system's output before it takes effect. What regulators require, and how to keep that review meaningful.](https://lowob.com/research/what-is-human-in-the-loop-ai/)[GuideBy **lowob** RESEARCH · 27 May 2026
+Human-in-the-loop AI means a person approves an AI system's output before it takes effect. What regulators require, and how to keep that review meaningful.](https://lowob.com/research/what-is-human-in-the-loop-ai/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is Account-Based Marketing? A Small-Team Version
 
 Revenue
 
-Account-based marketing concentrates effort on a named list of accounts. What it involves, when it is the right motion, and a version a small team can run.](https://lowob.com/research/what-is-account-based-marketing/)[GuideBy **lowob** RESEARCH · 18 June 2026
+Account-based marketing concentrates effort on a named list of accounts. What it involves, when it is the right motion, and a version a small team can run.](https://lowob.com/research/what-is-account-based-marketing/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Vector Database?
 
@@ -4649,7 +4649,7 @@ When growth stalls, diagnose one stuck decision in two weeks: baseline, evidence
 
 Strategy · AI
 
-Colorado's SB 26-189 replaced its 2024 AI Act with a notice-and-review law starting Jan 1, 2027. Old vs new, who's covered, what employers do, enforcement.](https://lowob.com/research/colorado-ai-act-2027/)[GuideBy **lowob** RESEARCH · 10 February 2026
+Colorado's SB 26-189 replaced its 2024 AI Act with a notice-and-review law starting Jan 1, 2027. Old vs new, who's covered, what employers do, enforcement.](https://lowob.com/research/colorado-ai-act-2027/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is Programmatic Advertising? A Plain-English Guide
 
@@ -4661,31 +4661,31 @@ Programmatic advertising is automated buying of ad space through real-time aucti
 
 Revenue · AI · Media
 
-What a publisher should send an AI buyer to evaluate: a representative 60-record sample, a rights schedule, change examples and an evaluation brief.](https://lowob.com/research/ai-licensing-sample-pack/)[GuideBy **lowob** RESEARCH · 27 October 2026
+What a publisher should send an AI buyer to evaluate: a representative 60-record sample, a rights schedule, change examples and an evaluation brief.](https://lowob.com/research/ai-licensing-sample-pack/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Prompt Engineering vs Context Engineering
 
 Strategy · AI
 
-Prompt engineering is writing instructions well. Context engineering is choosing everything a model sees at each step. What each fixes, and which you need.](https://lowob.com/research/prompt-engineering-vs-context-engineering/)[GuideBy **lowob** RESEARCH · 12 August 2026
+Prompt engineering is writing instructions well. Context engineering is choosing everything a model sees at each step. What each fixes, and which you need.](https://lowob.com/research/prompt-engineering-vs-context-engineering/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Deal Registration?
 
 Distribution · Emerging technology
 
-Deal registration lets a partner claim a sales opportunity with a vendor, gaining protection or better pricing for a set period. How it works, what to define.](https://lowob.com/research/what-is-deal-registration/)[GuideBy **lowob** RESEARCH · 21 June 2026
+Deal registration lets a partner claim a sales opportunity with a vendor, gaining protection or better pricing for a set period. How it works, what to define.](https://lowob.com/research/what-is-deal-registration/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Agent Washing?
 
 Strategy · AI
 
-Agent washing is rebranding chatbots, assistants or RPA tools as AI agents. Gartner thinks only about 130 vendors are genuine.](https://lowob.com/research/what-is-agent-washing/)[ExplainerBy **lowob** RESEARCH · 18 May 2026
+Agent washing is rebranding chatbots, assistants or RPA tools as AI agents. Gartner thinks only about 130 vendors are genuine.](https://lowob.com/research/what-is-agent-washing/)[ExplainerBy **lowob** RESEARCH · 26 October 2026
 
 ## What Is a Marketing Funnel? Stages, Metrics, B2B Benchmarks and How to Find the Leak
 
 Growth · Emerging technology
 
-A marketing funnel models the stages from stranger to customer. The stages, the metric that matters at each, B2B benchmarks, and how to find the one stage limiting revenue.](https://lowob.com/research/what-is-a-marketing-funnel/)[GuideBy **lowob** RESEARCH · 31 May 2026
+A marketing funnel models the stages from stranger to customer. The stages, the metric that matters at each, B2B benchmarks, and how to find the one stage limiting revenue.](https://lowob.com/research/what-is-a-marketing-funnel/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is LLM Observability?
 
@@ -4703,7 +4703,7 @@ Move partner talks to signed, narrow experiments with a shared buyer, sponsors o
 
 Strategy · AI
 
-Confidential computing keeps AI prompts encrypted while a model processes them, so the host can't read them. How it works, who offers it, when buyers ask.](https://lowob.com/research/what-is-confidential-computing-for-ai/)[Field guideBy **lowob** RESEARCH · 5 February 2026
+Confidential computing keeps AI prompts encrypted while a model processes them, so the host can't read them. How it works, who offers it, when buyers ask.](https://lowob.com/research/what-is-confidential-computing-for-ai/)[Field guideBy **lowob** RESEARCH · 26 October 2026
 
 ## Types of Agency Business: Fee Models, Best Fit and Red Flags Compared
 
@@ -4721,25 +4721,25 @@ Move an AI content pilot to contract on four gates: product fit, rights, change 
 
 Strategy · AI
 
-Almost everything about an enterprise brain changes with size: the tools, the owners, the governance, the automation, whether it can learn. Five things do not.](https://lowob.com/research/five-invariants-from-two-people-to-ten-thousand/)[GuideBy **lowob** RESEARCH · 9 August 2026
+Almost everything about an enterprise brain changes with size: the tools, the owners, the governance, the automation, whether it can learn. Five things do not.](https://lowob.com/research/five-invariants-from-two-people-to-ten-thousand/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Lead Source Attribution?
 
 Growth · Emerging technology
 
-Lead source attribution records where each lead and deal came from, so a firm can see which channels produce revenue. How it works, and where it misleads.](https://lowob.com/research/what-is-lead-source-attribution/)[GuideBy **lowob** RESEARCH · 15 June 2026
+Lead source attribution records where each lead and deal came from, so a firm can see which channels produce revenue. How it works, and where it misleads.](https://lowob.com/research/what-is-lead-source-attribution/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Agent Identity and an Agent Registry?
 
 Strategy · AI
 
-Agent identity gives each AI agent its own credentials, owner and permissions; an agent registry lists every agent a firm runs. Why both matter once agents act.](https://lowob.com/research/what-is-agent-identity/)[GuideBy **lowob** RESEARCH · 29 April 2026
+Agent identity gives each AI agent its own credentials, owner and permissions; an agent registry lists every agent a firm runs. Why both matter once agents act.](https://lowob.com/research/what-is-agent-identity/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Brand vs Performance Marketing: Different Time Horizons
 
 Growth
 
-Brand versus performance is mostly a misunderstanding. What each does, over what time, how they interact, and how a small company should split its budget.](https://lowob.com/research/brand-vs-performance-marketing/)[AnalysisBy **lowob** RESEARCH · 12 May 2026
+Brand versus performance is mostly a misunderstanding. What each does, over what time, how they interact, and how a small company should split its budget.](https://lowob.com/research/brand-vs-performance-marketing/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Token or No Token
 
@@ -4775,19 +4775,19 @@ Organizations lose their reasoning at transitions: the first hire, an acquisitio
 
 Strategy · Emerging technology
 
-A market map sales uses is a list of named accounts in the CRM, tiered, with triggers, owners and status. How to build one and keep it current.](https://lowob.com/research/market-maps-that-sales-actually-uses/)[GuideBy **lowob** RESEARCH · 8 June 2026
+A market map sales uses is a list of named accounts in the CRM, tiered, with triggers, owners and status. How to build one and keep it current.](https://lowob.com/research/market-maps-that-sales-actually-uses/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## AI Copilot vs AI Agent: What Is the Difference?
 
 Strategy · AI
 
-An AI copilot assists a person who stays in control of each step. An AI agent works toward a goal, choosing its steps and acting through tools within limits.](https://lowob.com/research/ai-copilot-vs-ai-agent/)[AnalysisBy **lowob** RESEARCH · 16 April 2026
+An AI copilot assists a person who stays in control of each step. An AI agent works toward a goal, choosing its steps and acting through tools within limits.](https://lowob.com/research/ai-copilot-vs-ai-agent/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Developers, Marketplaces and the Answer Engines
 
 Distribution · AI
 
-AI distribution runs through the platforms you plug into, the assistants buyers ask, and the people who build on you.](https://lowob.com/research/developers-marketplaces-and-the-answer-engines/)[PlaybookBy **lowob** RESEARCH · 5 May 2026
+AI distribution runs through the platforms you plug into, the assistants buyers ask, and the people who build on you.](https://lowob.com/research/developers-marketplaces-and-the-answer-engines/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## The User Story Before the Token Story
 
@@ -4817,19 +4817,19 @@ A data clean room lets two companies match customer data and get aggregate answe
 
 Strategy · AI
 
-None of these is truly append-only. Every one lets someone edit an old entry.](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/)[GuideBy **lowob** RESEARCH · 17 July 2026
+None of these is truly append-only. Every one lets someone edit an old entry.](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Commercial Operating System?
 
 Strategy · AI
 
-A commercial operating system is the shared set of definitions, records, routines and tools a firm uses to win and keep revenue, so people and AI can trust it.](https://lowob.com/research/what-is-a-commercial-operating-system/)[GuideBy **lowob** RESEARCH · 7 June 2026
+A commercial operating system is the shared set of definitions, records, routines and tools a firm uses to win and keep revenue, so people and AI can trust it.](https://lowob.com/research/what-is-a-commercial-operating-system/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Agent's Time Horizon?
 
 Strategy · AI
 
-An AI time horizon is the length of task, in human expert time, that a model completes at a given success rate. What METR's measure shows and where it stops.](https://lowob.com/research/what-is-an-ai-time-horizon/)[GuideBy **lowob** RESEARCH · 3 April 2026
+An AI time horizon is the length of task, in human expert time, that a model completes at a given success rate. What METR's measure shows and where it stops.](https://lowob.com/research/what-is-an-ai-time-horizon/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## How Marketing Tracking Works: Pixels to Server-Side
 
@@ -4865,25 +4865,25 @@ A co-marketing agreement sets who pays, who owns the leads and how credit is spl
 
 Strategy · AI
 
-Every notetaker transcribes well now. Five ranked on what matters for decisions: extracting what was decided and why, owning the record, and consent.](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/)[GuideBy **lowob** RESEARCH · 16 July 2026
+Every notetaker transcribes well now. Five ranked on what matters for decisions: extracting what was decided and why, owning the record, and consent.](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is CAC Payback?
 
 Revenue · Emerging technology
 
-CAC payback is the number of months a new customer takes to repay what it cost to win them, measured on gross profit. It shows how long growth ties up cash.](https://lowob.com/research/what-is-cac-payback/)[GuideBy **lowob** RESEARCH · 5 June 2026
+CAC payback is the number of months a new customer takes to repay what it cost to win them, measured on gross profit. It shows how long growth ties up cash.](https://lowob.com/research/what-is-cac-payback/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is an AI Agent, and Where Does It Fit in the Brain?
 
 Strategy · AI
 
-A working definition of an AI agent, an evidence-based account of what agents can and cannot do in late 2026, and the five places they connect to a company's.](https://lowob.com/research/what-is-an-ai-agent/)[GuideBy **lowob** RESEARCH · 6 March 2026
+A working definition of an AI agent, an evidence-based account of what agents can and cannot do in late 2026, and the five places they connect to a company's.](https://lowob.com/research/what-is-an-ai-agent/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Paid, Earned, Shared, Owned Media Explained
 
 Growth
 
-Paid, earned, shared and owned media explained plainly: what each costs, who controls it, and how the four fit together.](https://lowob.com/research/paid-earned-shared-owned-media/)[AnalysisBy **lowob** RESEARCH · 3 April 2026
+Paid, earned, shared and owned media explained plainly: what each costs, who controls it, and how the four fit together.](https://lowob.com/research/paid-earned-shared-owned-media/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Sell the Finished Job
 
@@ -4913,7 +4913,7 @@ Self-serve DSPs for B2B compared: minimum spend, fees, B2B targeting, CTV and tr
 
 Strategy · AI
 
-Which financial data providers your AI agents can call through MCP: five enterprise providers ranked on Q3 2026 evidence, plus self-serve APIs with prices and license limits.](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)[GuideBy **lowob** RESEARCH · 15 July 2026
+Which financial data providers your AI agents can call through MCP: five enterprise providers ranked on Q3 2026 evidence, plus self-serve APIs with prices and license limits.](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Closed-Lost Reason, and Why Does It Matter for AI?
 
@@ -4925,13 +4925,13 @@ A closed-lost reason is the recorded cause of a lost deal. It is the field AI sy
 
 Revenue · AI
 
-Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change.](https://lowob.com/research/what-is-agentic-commerce/)[GuideBy **lowob** RESEARCH · 2 February 2026
+Agentic commerce is when an AI agent finds, compares and pays for you. How payment flows work, the ACP, AP2 and UCP protocols, and what sellers change.](https://lowob.com/research/what-is-agentic-commerce/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Agency vs Consultancy vs Advisor vs Fractional: Explained
 
 Strategy
 
-What an agency, a consultancy, an advisor and a fractional executive each sell, how each is paid, and which problem each one fits.](https://lowob.com/research/agency-vs-consultancy-vs-advisor/)[GuideBy **lowob** RESEARCH · 17 March 2026
+What an agency, a consultancy, an advisor and a fractional executive each sell, how each is paid, and which problem each one fits.](https://lowob.com/research/agency-vs-consultancy-vs-advisor/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## How AI Answer Engines Choose Which Sources to Cite
 
@@ -4961,7 +4961,7 @@ PartnerStack, impact.com and Crossbeam compared on program types, payouts, track
 
 Strategy · AI
 
-At every size, the same rule holds: rent the context layer as it matures, and own the record of how you decide.](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/)[GuideBy **lowob** RESEARCH · 13 July 2026
+At every size, the same rule holds: rent the context layer as it matures, and own the record of how you decide.](https://lowob.com/research/buy-context-own-judgment-what-to-build-at-each-size/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Sales Playbook?
 
@@ -4979,7 +4979,7 @@ A weekly account brief that starts with what changed, shows each fact's source, 
 
 Growth · Marketing · Commerce
 
-Budgets are flat, reach costs more and discovery is moving into AI answers. Where 2027 marketing money should go, how to set an acquisition ceiling, and a 30-day plan.](https://lowob.com/research/marketing-2027-ecommerce/)[PlaybookBy **lowob** RESEARCH · 11 March 2026
+Budgets are flat, reach costs more and discovery is moving into AI answers. Where 2027 marketing money should go, how to set an acquisition ceiling, and a 30-day plan.](https://lowob.com/research/marketing-2027-ecommerce/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## LLM Optimization Checklist for Content and Marketing
 
@@ -5009,7 +5009,7 @@ A copyable marketing RFP template for agencies and vendors, with a weighted scor
 
 Strategy · AI
 
-Compare agent memory tools after a text file stops being enough. Prices as written and a test for recall, forgetting and refusing to store secrets.](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)[GuideBy **lowob** RESEARCH · 8 July 2026
+Compare agent memory tools after a text file stops being enough. Prices as written and a test for recall, forgetting and refusing to store secrets.](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Are Pipeline Stage Definitions?
 
@@ -5057,7 +5057,7 @@ What agencies charge going into 2027: percent of ad spend, monthly retainers, ho
 
 Strategy · AI
 
-At ten thousand people, there is finally enough volume in enough decision classes for a learning layer to earn its keep.](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/)[GuideBy **lowob** RESEARCH · 4 July 2026
+At ten thousand people, there is finally enough volume in enough decision classes for a learning layer to earn its keep.](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Net Revenue Retention (NRR)?
 
@@ -5093,13 +5093,13 @@ Before connecting AI search in a services firm, test access with real roles: new
 
 Strategy · AI
 
-The Digital Omnibus on AI moved high-risk deadlines to December 2027 and August 2028 but left transparency duties in place. The new dates and what to do by role.](https://lowob.com/research/eu-ai-act-after-the-omnibus/)[PlaybookBy **lowob** RESEARCH · 15 October 2026
+The Digital Omnibus on AI moved high-risk deadlines to December 2027 and August 2028 but left transparency duties in place. The new dates and what to do by role.](https://lowob.com/research/eu-ai-act-after-the-omnibus/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for Retail, DTC and Luxury
 
 Growth · AI · Commerce
 
-How retail, DTC and luxury brands should sequence an AI build: clienteling first, consent deciding what connects, and agents that prompt advisers, not clients.](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/)[ExplainerBy **lowob** RESEARCH · 3 July 2026
+How retail, DTC and luxury brands should sequence an AI build: clienteling first, consent deciding what connects, and agents that prompt advisers, not clients.](https://lowob.com/research/the-build-order-for-retail-dtc-and-luxury/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Sales Forecasting? Methods, Accuracy Benchmarks and AI Tools (2027)
 
@@ -5165,13 +5165,13 @@ A golden dataset is the set of real inputs with known-good answers you test ever
 
 Revenue · Professional services
 
-Track agency profit by project from proposal to invoice: planned vs actual labor, subcontractors and direct costs. A worked $40,000 example and what to review.](https://lowob.com/research/agency-project-margin-stack/)[GuideBy **lowob** RESEARCH · 14 October 2026
+Track agency profit by project from proposal to invoice: planned vs actual labor, subcontractors and direct costs. A worked $40,000 example and what to review.](https://lowob.com/research/agency-project-margin-stack/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Decision Precedent in AI?
 
 Strategy · AI
 
-Decision precedent in AI means giving a model comparable past decisions, with reason, owner and outcome, as context for a new one. How the precedent slot works.](https://lowob.com/research/what-is-decision-precedent-in-ai/)[PlaybookBy **lowob** RESEARCH · 29 May 2026
+Decision precedent in AI means giving a model comparable past decisions, with reason, owner and outcome, as context for a new one. How the precedent slot works.](https://lowob.com/research/what-is-decision-precedent-in-ai/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Protocol Revenue: What the Protocol Keeps and What to Report
 
@@ -5201,7 +5201,7 @@ A trace is one request's full journey through your LLM app; spans are its steps.
 
 Strategy
 
-A 30-day scorecard with one measure per stage, counts alongside rates, a change log and one decision at the end. A worked 25 to 15 to 6 to 1 example.](https://lowob.com/research/30-day-commercial-scorecard/)[PlaybookBy **lowob** RESEARCH · 14 October 2026
+A 30-day scorecard with one measure per stage, counts alongside rates, a change log and one decision at the end. A worked 25 to 15 to 6 to 1 example.](https://lowob.com/research/30-day-commercial-scorecard/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Two Hundred People: Reasoning That Travels Without Its Author
 
@@ -5231,13 +5231,13 @@ Measure AI search visibility with a fixed prompt set run monthly across engines,
 
 Operations · AI
 
-OpenAI's hosted Evals shuts down Nov 30, 2026. Where to move test sets: Promptfoo, Langfuse, Braintrust, LangSmith and Arize compared, with an export checklist.](https://lowob.com/research/openai-evals-alternatives/)[PlaybookBy **lowob** RESEARCH · 12 October 2026
+OpenAI's hosted Evals shuts down Nov 30, 2026. Where to move test sets: Promptfoo, Langfuse, Braintrust, LangSmith and Arize compared, with an export checklist.](https://lowob.com/research/openai-evals-alternatives/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Fifty People: When Words Start to Mean Different Things
 
 Strategy · AI
 
-At around fifty people, teams form and vocabularies drift, and AI tools amplify the confusion. The job becomes shared meaning and clear decision rights.](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/)[ExplainerBy **lowob** RESEARCH · 23 May 2026
+At around fifty people, teams form and vocabularies drift, and AI tools amplify the confusion. The job becomes shared meaning and clear decision rights.](https://lowob.com/research/fifty-people-when-words-start-to-mean-different-things/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## CRM Data Hygiene: What It Is, How Fast Data Decays, and a Monthly Checklist
 
@@ -5261,13 +5261,13 @@ Agencies execute, fractional CMOs run the team, advisors fix the plan. Costs, sc
 
 Revenue · AI
 
-OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway compared on hosting, routing, zero data retention, caching and price, plus how to pin providers.](https://lowob.com/research/best-llm-gateways/)[PlaybookBy **lowob** RESEARCH · 9 October 2026
+OpenRouter, Portkey, LiteLLM and Cloudflare AI Gateway compared on hosting, routing, zero data retention, caching and price, plus how to pin providers.](https://lowob.com/research/best-llm-gateways/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Ten People: The First Stranger
 
 Strategy · AI
 
-Somewhere between the third and the tenth hire, the company gains people who were not there when anything was decided.](https://lowob.com/research/ten-people-the-first-stranger/)[GuideBy **lowob** RESEARCH · 22 May 2026
+Somewhere between the third and the tenth hire, the company gains people who were not there when anything was decided.](https://lowob.com/research/ten-people-the-first-stranger/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## Product-Led vs Sales-Led vs Partner-Led Growth
 
@@ -5291,13 +5291,13 @@ Growth · Emerging technology
 
 Revenue · AI
 
-A deprecation is the notice; retirement is the day calls fail. What the terms mean, how much notice vendors are giving, and a routine to make the switch boring.](https://lowob.com/research/what-is-model-deprecation/)[PlaybookBy **lowob** RESEARCH · 8 October 2026
+A deprecation is the notice; retirement is the day calls fail. What the terms mean, how much notice vendors are giving, and a routine to make the switch boring.](https://lowob.com/research/what-is-model-deprecation/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for B2B SaaS
 
 Revenue · AI · Emerging technology
 
-How a B2B SaaS company should sequence its AI build: renewals and expansion first, product usage in the context layer, and customer content walled off.](https://lowob.com/research/the-build-order-for-b2b-saas/)[GuideBy **lowob** RESEARCH · 17 May 2026
+How a B2B SaaS company should sequence its AI build: renewals and expansion first, product usage in the context layer, and customer content walled off.](https://lowob.com/research/the-build-order-for-b2b-saas/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Selling Time, and Why Do Sellers Spend So Little of It Selling?
 
@@ -5321,13 +5321,13 @@ Run a B2B incrementality test on about $10k: one channel, one region split, one 
 
 Revenue · AI
 
-A two-week routine for moving off a retiring AI model: inventory, test set, side-by-side run, cost check, flagged switch. With a checklist you can copy.](https://lowob.com/research/model-retirement-playbook/)[GuideBy **lowob** RESEARCH · 7 October 2026
+A two-week routine for moving off a retiring AI model: inventory, test set, side-by-side run, cost check, flagged switch. With a checklist you can copy.](https://lowob.com/research/model-retirement-playbook/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Vector Database vs Knowledge Graph
 
 Strategy · AI
 
-A vector database finds text by similarity of meaning. A knowledge graph stores facts as entities and explicit links. When each fits, and when you need both.](https://lowob.com/research/vector-database-vs-knowledge-graph/)[ExplainerBy **lowob** RESEARCH · 16 May 2026
+A vector database finds text by similarity of meaning. A knowledge graph stores facts as entities and explicit links. When each fits, and when you need both.](https://lowob.com/research/vector-database-vs-knowledge-graph/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Revenue Operations (RevOps)? Org by Stage, Tool Stack and Metrics
 
@@ -5351,13 +5351,13 @@ Distribution · AI
 
 Revenue · AI
 
-Announced retirement dates for OpenAI, Anthropic and other model APIs, with the named replacement and the source for each. Updated weekly.](https://lowob.com/research/ai-model-retirement-calendar/)[PlaybookBy **lowob** RESEARCH · 7 October 2026
+Announced retirement dates for OpenAI, Anthropic and other model APIs, with the named replacement and the source for each. Updated weekly.](https://lowob.com/research/ai-model-retirement-calendar/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Two People: The Founders' Ledger
 
 Strategy · AI
 
-At two people, the enterprise brain is a single document and a weekly habit.](https://lowob.com/research/two-people-the-founders-ledger/)[PlaybookBy **lowob** RESEARCH · 19 February 2026
+At two people, the enterprise brain is a single document and a weekly habit.](https://lowob.com/research/two-people-the-founders-ledger/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Run the Round Like a Sales Process
 
@@ -5375,7 +5375,7 @@ Agent payment protocols let software pay software with a permission trail. x402,
 
 Distribution · Emerging technology
 
-llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and **lowob**'s own file as an example.](https://lowob.com/research/what-is-llms-txt/)[GuideBy **lowob** RESEARCH · 6 October 2026
+llms.txt is a Markdown file that tells AI tools what your site covers and where the clean text lives. How it works, what goes in it, what the evidence says it does, and **lowob**'s own file as an example.](https://lowob.com/research/what-is-llms-txt/)[GuideBy **lowob** RESEARCH · 26 October 2026
 
 ## The Scale Ladder
 
@@ -5399,7 +5399,7 @@ Five AI SDR tools ranked on approval gates, deliverability controls and pricing,
 
 Distribution · Emerging technology
 
-GEO is the work of getting your content cited in AI answers. Where the term came from, what the '+40%' figure really measured, what the evidence says works, and a checklist.](https://lowob.com/research/what-is-generative-engine-optimization/)[GuideBy **lowob** RESEARCH · 4 October 2026
+GEO is the work of getting your content cited in AI answers. Where the term came from, what the '+40%' figure really measured, what the evidence says works, and a checklist.](https://lowob.com/research/what-is-generative-engine-optimization/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## Long Context Windows vs RAG
 
@@ -5423,7 +5423,7 @@ What the Claude Agent SDK is, setup, three GTM workflows it fits, running costs,
 
 Distribution · Emerging technology
 
-lowob.com went from near zero to 500 search impressions a day in two weeks and still got only 14 clicks. What moved, what didn't, and what **lowob** is changing.](https://lowob.com/research/what-30-days-of-search-data-taught-us/)[GuideBy **lowob** RESEARCH · 2 October 2026
+lowob.com went from near zero to 500 search impressions a day in two weeks and still got only 14 clicks. What moved, what didn't, and what **lowob** is changing.](https://lowob.com/research/what-30-days-of-search-data-taught-us/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Golden Record?
 
@@ -5447,7 +5447,7 @@ The official MCP servers worth connecting first for sales and marketing: CRM, in
 
 Strategy · Emerging technology
 
-A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist **lowob** uses, by area.](https://lowob.com/research/marketing-audit-checklist/)[AnalysisBy **lowob** RESEARCH · 1 October 2026
+A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist **lowob** uses, by area.](https://lowob.com/research/marketing-audit-checklist/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Handovers Are Where Reasoning Pours Out
 
@@ -5471,7 +5471,7 @@ Pick an agent SDK by what keeps a small team in control: approval step, spend ca
 
 Distribution · AI
 
-Agents read your site like a parser. Give every fact a stable place, a date and a source, in HTML, Markdown and JSON. What helps you get read correctly, what helps you get cited, and the difference.](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/)[AnalysisBy **lowob** RESEARCH · 29 September 2026
+Agents read your site like a parser. Give every fact a stable place, a date and a source, in HTML, Markdown and JSON. What helps you get read correctly, what helps you get cited, and the difference.](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Below the Volume Floor
 
@@ -5489,7 +5489,7 @@ Compare hosted, embedded and custom seller onboarding on the states that matter:
 
 Strategy · AI
 
-From February 1, 2027, AI tools that read Gmail, Calendar or Drive must use Google's Workspace MCP servers or CLI. Billing starts April 1. What changes and a Q1 plan.](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/)[AnalysisBy **lowob** RESEARCH · 28 September 2026
+From February 1, 2027, AI tools that read Gmail, Calendar or Drive must use Google's Workspace MCP servers or CLI. Billing starts April 1. What changes and a Q1 plan.](https://lowob.com/research/google-workspace-mcp-rule-feb-2027/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Reviewer Minutes per Useful Decision
 
@@ -5513,7 +5513,7 @@ The layer that encodes how a business decides is the deepest lock-in in enterpri
 
 Distribution
 
-Close a first AWS Marketplace private offer by confirming the buyer's account and approver, matching quote to offer, and joining CRM, finance and onboarding records.](https://lowob.com/research/aws-marketplace-first-private-offer/)[AnalysisBy **lowob** RESEARCH · 21 September 2026
+Close a first AWS Marketplace private offer by confirming the buyer's account and approver, matching quote to offer, and joining CRM, finance and onboarding records.](https://lowob.com/research/aws-marketplace-first-private-offer/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## An Approval Without Checking Is Only a Signature
 
@@ -5525,7 +5525,7 @@ Human-in-the-loop is a design pattern, not a defense. Courts, regulators and cli
 
 Growth · Go-to-market
 
-Buyers choose their favorite vendor before contacting sales 82% of the time, and AI chat is now where shortlists form. What that means for go-to-market in 2027.](https://lowob.com/research/b2b-buying-2027/)[AnalysisBy **lowob** RESEARCH · 16 September 2026
+Buyers choose their favorite vendor before contacting sales 82% of the time, and AI chat is now where shortlists form. What that means for go-to-market in 2027.](https://lowob.com/research/b2b-buying-2027/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Where Judgment Arrives First
 
@@ -5537,7 +5537,7 @@ Judgment layers will work first where decisions are frequent, similar and graded
 
 Strategy · Emerging technology
 
-A customer advisory board is a small group of customers who shape your roadmap and story. How to set one up, a sample agenda, incentives and pitfalls.](https://lowob.com/research/what-is-a-customer-advisory-board/)[GuideBy **lowob** RESEARCH · 12 September 2026
+A customer advisory board is a small group of customers who shape your roadmap and story. How to set one up, a sample agenda, incentives and pitfalls.](https://lowob.com/research/what-is-a-customer-advisory-board/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a System of Record?
 
@@ -5549,7 +5549,7 @@ A system of record is the one system a firm treats as authoritative for a type o
 
 Revenue · Emerging technology
 
-QBR best practices: a 60-minute agenda, an 8-slide outline, the metrics that prove value, and what changes when you sell an AI product. Updated November 2026.](https://lowob.com/research/the-qbr-that-sells-the-renewal/)[AnalysisBy **lowob** RESEARCH · 10 September 2026
+QBR best practices: a 60-minute agenda, an 8-slide outline, the metrics that prove value, and what changes when you sell an AI product. Updated November 2026.](https://lowob.com/research/the-qbr-that-sells-the-renewal/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Dissent Is the Data You Are Throwing Away
 
@@ -5561,7 +5561,7 @@ When a committee decides, the minority view is smoothed out of the record. Recor
 
 Revenue · Emerging technology
 
-Gong, Clari (now Salesloft), Outreach, Salesforce, HubSpot and Avoma compared on call capture, forecasting, CRM write-back, AI agents and price.](https://lowob.com/research/revenue-intelligence-platforms-compared/)[PlaybookBy **lowob** RESEARCH · 9 September 2026
+Gong, Clari (now Salesloft), Outreach, Salesforce, HubSpot and Avoma compared on call capture, forecasting, CRM write-back, AI agents and price.](https://lowob.com/research/revenue-intelligence-platforms-compared/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Build Order for Professional Services Firms
 
@@ -5573,7 +5573,7 @@ How law, accounting and consulting firms should sequence an AI build: start at t
 
 Revenue · Emerging technology
 
-A free one-page QBR template: a 60-minute agenda, a 10-slide outline and a filled-in example. Copy it as a table, Markdown or CSV.](https://lowob.com/research/qbr-template/)[AnalysisBy **lowob** RESEARCH · 8 September 2026
+A free one-page QBR template: a 60-minute agenda, a 10-slide outline and a filled-in example. Copy it as a table, Markdown or CSV.](https://lowob.com/research/qbr-template/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## Calibration Is the Honest Learning Signal
 
@@ -5585,7 +5585,7 @@ A system cannot claim to learn by grading its own outputs. It can by comparing h
 
 Revenue · Emerging technology
 
-Gainsight, Totango (now Odie), Vitally and ChurnZero compared on how each builds a health score, playbooks, AI, CRM sync and price. Plus when a spreadsheet is enough.](https://lowob.com/research/customer-success-platforms-compared/)[PlaybookBy **lowob** RESEARCH · 7 September 2026
+Gainsight, Totango (now Odie), Vitally and ChurnZero compared on how each builds a health score, playbooks, AI, CRM sync and price. Plus when a spreadsheet is enough.](https://lowob.com/research/customer-success-platforms-compared/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## The Field That Makes a Record a Judgment
 
@@ -5597,7 +5597,7 @@ A decision record without a stated falsifier is a press release. The one field t
 
 Revenue · Emerging technology
 
-A starter customer health score with seven weighted signals, red, yellow and green thresholds, spreadsheet formulas, a worked example and a CSV to copy.](https://lowob.com/research/customer-health-score-template/)[GuideBy **lowob** RESEARCH · 6 September 2026
+A starter customer health score with seven weighted signals, red, yellow and green thresholds, spreadsheet formulas, a worked example and a CSV to copy.](https://lowob.com/research/customer-health-score-template/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Context Window?
 
@@ -5609,7 +5609,7 @@ A context window is the text an AI model can consider in one request, including 
 
 Revenue · Emerging technology
 
-Clay vs Apollo vs ZoomInfo: what each is, real pricing, cost per enriched contact, an accuracy test you can run, and compliance notes. Vendor docs, November 2026.](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/)[AnalysisBy **lowob** RESEARCH · 3 September 2026
+Clay vs Apollo vs ZoomInfo: what each is, real pricing, cost per enriched contact, an accuracy test you can run, and compliance notes. Vendor docs, November 2026.](https://lowob.com/research/clay-vs-apollo-vs-zoominfo/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## What We Would Cut From the Build Order
 
@@ -5621,7 +5621,7 @@ An honest review of The Build Order: which steps are overbuilt for firms under 5
 
 Revenue · AI
 
-Sourced B2B sales statistics to plan 2027 on: sales cycle length, win rates, buying group size, quota misses and how AI changes each. Every row dated and linked.](https://lowob.com/research/b2b-sales-statistics-2026/)[PlaybookBy **lowob** RESEARCH · 3 September 2026
+Sourced B2B sales statistics to plan 2027 on: sales cycle length, win rates, buying group size, quota misses and how AI changes each. Every row dated and linked.](https://lowob.com/research/b2b-sales-statistics-2026/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Keep the Sources; Let the Summary Regenerate
 
@@ -5633,13 +5633,13 @@ A generated summary must never be the only surviving copy of a decision. Every s
 
 Revenue · Emerging technology
 
-A one-page strategic account plan template you can copy as Markdown or CSV, a filled-in example, and the review rhythm that keeps it alive.](https://lowob.com/research/account-plan-template/)[AnalysisBy **lowob** RESEARCH · 2 September 2026
+A one-page strategic account plan template you can copy as Markdown or CSV, a filled-in example, and the review rhythm that keeps it alive.](https://lowob.com/research/account-plan-template/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## The False Premise Is the Expensive Failure
 
 Strategy · AI
 
-AI systems have become good at saying "I don't know". They remain bad at saying "that's not right any more".](https://lowob.com/research/the-false-premise-is-the-expensive-failure/)[PlaybookBy **lowob** RESEARCH · 31 August 2026
+AI systems have become good at saying "I don't know". They remain bad at saying "that's not right any more".](https://lowob.com/research/the-false-premise-is-the-expensive-failure/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## Supersede, Never Overwrite
 
@@ -5663,43 +5663,43 @@ Six tests for extending the commercial decision record to delivery, finance and 
 
 Strategy · AI
 
-A good judgment system doesn't ask people to tell it everything. It knows what the next decision needs, spots what's missing, and asks one specific question.](https://lowob.com/research/ask-for-the-gap-not-the-summary/)[PlaybookBy **lowob** RESEARCH · 18 August 2026
+A good judgment system doesn't ask people to tell it everything. It knows what the next decision needs, spots what's missing, and asks one specific question.](https://lowob.com/research/ask-for-the-gap-not-the-summary/)[PlaybookBy **lowob** RESEARCH · 26 October 2026
 
 ## A Loop With Good Context
 
 Strategy · AI
 
-An agent is a loop, and the context it most needs is prior judgment on comparable cases. How to add a precedent slot, and how to test it blind.](https://lowob.com/research/a-loop-with-good-context/)[AnalysisBy **lowob** RESEARCH · 17 August 2026
+An agent is a loop, and the context it most needs is prior judgment on comparable cases. How to add a precedent slot, and how to test it blind.](https://lowob.com/research/a-loop-with-good-context/)[AnalysisBy **lowob** RESEARCH · 26 October 2026
 
 ## The First Two-Fifths
 
 Strategy · AI
 
-What has shipped as an "enterprise brain" is the context layer. It is the easy two-fifths of the idea, and it is the part being paid for.](https://lowob.com/research/the-first-two-fifths/)[GuideBy **lowob** RESEARCH · 15 August 2026
+What has shipped as an "enterprise brain" is the context layer. It is the easy two-fifths of the idea, and it is the part being paid for.](https://lowob.com/research/the-first-two-fifths/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is Outcome Write-Back?
 
 Strategy · AI
 
-Outcome write-back records what happened after a decision against that decision, so people and AI agents learn from results. How it works and where to start.](https://lowob.com/research/what-is-outcome-write-back/)[PlaybookBy **lowob** RESEARCH · 14 August 2026
+Outcome write-back records what happened after a decision against that decision, so people and AI agents learn from results. How it works and where to start.](https://lowob.com/research/what-is-outcome-write-back/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Campaign Testing That Reaches a Decision
 
 Growth · Emerging technology
 
-Most B2B campaign tests are too small to decide anything. Sample sizes at B2B volumes, choosing the metric, holdouts, and writing the decision before the test.](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)[PlaybookBy **lowob** RESEARCH · 10 August 2026
+Most B2B campaign tests are too small to decide anything. Sample sizes at B2B volumes, choosing the metric, holdouts, and writing the decision before the test.](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Gateway 2: Put a Dollar Figure on Every Commercial Decision
 
 Revenue · AI
 
-Attach a value at stake to each recorded commercial decision, write the outcome back, and report the AI build in money that a finance director will accept.](https://lowob.com/research/gateway-two-a-dollar-figure-on-every-commercial-decision/)[AnalysisBy **lowob** RESEARCH · 6 August 2026
+Attach a value at stake to each recorded commercial decision, write the outcome back, and report the AI build in money that a finance director will accept.](https://lowob.com/research/gateway-two-a-dollar-figure-on-every-commercial-decision/)[AnalysisBy **lowob** RESEARCH · 15 November 2026
 
 ## The Same Build in Four Industries
 
 Revenue · AI · Fintech · Media · Commerce
 
-A lender, a publisher, a parts distributor and a jeweller run the same build order. It holds in three, bends in one, and each gets stuck at a different gateway.](https://lowob.com/research/the-same-build-in-four-industries/)[PlaybookBy **lowob** RESEARCH · 1 August 2026
+A lender, a publisher, a parts distributor and a jeweller run the same build order. It holds in three, bends in one, and each gets stuck at a different gateway.](https://lowob.com/research/the-same-build-in-four-industries/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## The Ten Commercial Decisions Worth Recording
 
@@ -5717,7 +5717,7 @@ An enterprise brain is the loop that lets people and AI agents act on what a com
 
 Strategy · AI
 
-A knowledge graph stores facts as entities and their relationships, so AI can follow connections that text search misses. How it works and when it helps.](https://lowob.com/research/what-is-a-knowledge-graph/)[GuideBy **lowob** RESEARCH · 6 July 2026
+A knowledge graph stores facts as entities and their relationships, so AI can follow connections that text search misses. How it works and when it helps.](https://lowob.com/research/what-is-a-knowledge-graph/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## The Context Layer, Followed Through One Account
 
@@ -5735,7 +5735,7 @@ A CRM stores what happened; it does not think. The fields AI needs, a one-week c
 
 Growth · Fintech
 
-In fintech, community is the practitioners who advise your segment and customers willing to be named. Give them a job, pay openly, and measure referrals.](https://lowob.com/research/the-people-who-vouch-for-you/)[PlaybookBy **lowob** RESEARCH · 22 June 2026
+In fintech, community is the practitioners who advise your segment and customers willing to be named. Give them a job, pay openly, and measure referrals.](https://lowob.com/research/the-people-who-vouch-for-you/)[PlaybookBy **lowob** RESEARCH · 15 November 2026
 
 ## Gateway 0: Three Decisions Before Any AI Tool
 
@@ -5753,19 +5753,19 @@ Start an enterprise AI build where you can count what changed within a quarter. 
 
 Strategy · AI
 
-Context engineering is choosing what an AI model sees at each step: instructions, data, tools and history. Why it beats prompt tweaking, and how to start.](https://lowob.com/research/what-is-context-engineering/)[GuideBy **lowob** RESEARCH · 13 June 2026
+Context engineering is choosing what an AI model sees at each step: instructions, data, tools and history. Why it beats prompt tweaking, and how to start.](https://lowob.com/research/what-is-context-engineering/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Decision Record?
 
 Strategy · AI
 
-A decision record is a short, dated entry for one decision: what was decided, why, who owns it, its status and the outcome expected. How to write one well.](https://lowob.com/research/what-is-a-decision-record/)[ExplainerBy **lowob** RESEARCH · 21 May 2026
+A decision record is a short, dated entry for one decision: what was decided, why, who owns it, its status and the outcome expected. How to write one well.](https://lowob.com/research/what-is-a-decision-record/)[ExplainerBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is a Semantic Layer? Definition, Diagram, dbt and Cube Examples, and AI Agents
 
 Intelligence · AI
 
-A semantic layer is one agreed set of business definitions and metrics every report and AI agent uses. Diagram, dbt and Cube examples, and MCP access.](https://lowob.com/research/what-is-a-semantic-layer/)[GuideBy **lowob** RESEARCH · 15 May 2026
+A semantic layer is one agreed set of business definitions and metrics every report and AI agent uses. Diagram, dbt and Cube examples, and MCP access.](https://lowob.com/research/what-is-a-semantic-layer/)[GuideBy **lowob** RESEARCH · 15 November 2026
 
 ## What Is the Model Context Protocol (MCP)?
 

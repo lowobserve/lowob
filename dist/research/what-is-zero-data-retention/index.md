@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-zero-data-retention/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-14
+Published: 2026-11-15
 Updated: 2026-12-20
 Function: Revenue
 
@@ -64,7 +64,7 @@ No one invented ZDR. It's a feature that each AI provider sets up separately, us
 | Date | Milestone | Source |
 |---|---|---|
 | Unknown | Start dates of vendor ZDR programs | Not established from a primary source |
-| Sep 14, 2026 | **lowob** RESEARCH first publishes its ZDR explainer | [This page's changelog](https://lowob.com/research/what-is-zero-data-retention/) |
+| Nov 15, 2026 | **lowob** RESEARCH first publishes its ZDR explainer | [This page's changelog](https://lowob.com/research/what-is-zero-data-retention/) |
 | Oct 27, 2026 | OpenRouter begins CSAM screening on all traffic, one of the exceptions to its ZDR claim | [OpenRouter docs](https://openrouter.ai/docs/guides/features/zdr), as read on **lowob**'s November 28 update |
 | Nov 1, 2026 | Microsoft says models released on or after this date will lose Modified Abuse Monitoring, with at least 30 days' notice before the date | [Microsoft Learn](https://learn.microsoft.com/en-us/azure/ai-foundry/responsible-ai/openai/data-privacy), as read on **lowob**'s November 28 update |
 | Nov 22, 2026 | OpenRouter reports some model hosts were compromised or not honoring data policies, and removes 125 endpoints from ZDR eligibility | [OpenRouter notice](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/) |
@@ -201,7 +201,7 @@ Often, sometimes within weeks. This page date-stamps each vendor row so you can 
 
 - **December 20, 2026:** Canonical definition moved to the first sentence; Last checked moved to the top; Key facts table, history and glossary added; OpenAI Agents SDK tracing note added. Vendor rows are unchanged from the November 28 reading and were not re-fetched.
 - **November 28, 2026:** Added the OpenRouter incident, the dated vendor table, the verification checklist and the worked example.
-- **September 14, 2026:** First published.
+- **November 15, 2026:** First published.
 
 ## Sources
 

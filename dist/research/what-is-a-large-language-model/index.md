@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-large-language-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-31
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -93,7 +93,7 @@ They generate likely text, and nothing verifies it. NIST calls this confabulatio
 
 ## Changelog
 
-- Aug 31, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

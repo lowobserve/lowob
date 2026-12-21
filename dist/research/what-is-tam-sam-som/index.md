@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-tam-sam-som/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-04
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Capital
 
@@ -283,7 +283,7 @@ Pick one segment, find a dated count of its accounts, and run it through the [TA
 
 - December 13, 2026: Rebuilt around the questions people search. Added HubSpot's formulas and its market-share method for SOM, Wing's three methods with its $480,000 bottom-up example and its $10 million to $300 million startup TAM benchmark, Gurley's $6 trillion car-ownership estimate and 2.5% to 12.5% capture range, and the SBA's 2026 FAQ totals with a note on the revised Census series. Dated Damodaran's post to June 9, 2014. Removed the "usually 12 to 36 months" SOM window, which neither cited source states, and a line attributing a statement about assumptions to Wing that could not be verified. Added three charts and moved the calculator link to the top of the page.
 - November 28, 2026: Updated.
-- September 4, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

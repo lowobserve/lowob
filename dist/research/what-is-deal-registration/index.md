@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-deal-registration/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-12
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Distribution
 
@@ -90,7 +90,7 @@ Most programs give the claim to the first valid registration, which is why a tim
 
 ## Changelog
 
-- Aug 12, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

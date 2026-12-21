@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/stop-reporting-reach/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-23
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Revenue
 
@@ -123,7 +123,7 @@ Fees are everything users pay to use a protocol. Revenue is the part the protoco
 
 ## Changelog
 
-- Mar 23, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-agency-spent-50k-and-i-have-nothing-to-point-at/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-01
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -117,7 +117,7 @@ Agree before the campaign which action counts as a result for the job the agency
 
 ## Changelog
 
-- Oct 1, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

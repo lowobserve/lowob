@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-reason-nobody-types/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-26
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -113,7 +113,7 @@ It can draft one, but it will produce the reason that reads best from the materi
 
 ## Changelog
 
-- Aug 26, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-llms-choose-sources/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-17
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Distribution
 
@@ -126,7 +126,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Mar 17, 2026: First published.
+- Oct 26, 2026: First published.
 
 Dec 14, 2026: Google quote updated to its December 2, 2026 guide, which replaced the page cited before.
 

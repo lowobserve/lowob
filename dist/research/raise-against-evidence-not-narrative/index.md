@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/raise-against-evidence-not-narrative/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-12
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -124,7 +124,7 @@ For most companies, yes. Venture totals are at records, but megadeals took 87.5%
 
 ## Changelog
 
-- Feb 12, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

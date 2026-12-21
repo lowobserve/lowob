@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/lead-scoring-vs-account-scoring/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-11-07
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Growth
 
@@ -109,7 +109,7 @@ It varies by tool. Salesforce recommends at least 200 accounts with won and 200 
 
 ## Changelog
 
-- Nov 7, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

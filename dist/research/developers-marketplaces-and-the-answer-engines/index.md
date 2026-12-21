@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/developers-marketplaces-and-the-answer-engines/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-16
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Distribution
 
@@ -132,7 +132,7 @@ Last, once you know your activation rate and payback period. Until then, paid in
 
 ## Changelog
 
-- Apr 16, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

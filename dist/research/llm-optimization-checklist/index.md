@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/llm-optimization-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-11
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -129,7 +129,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Mar 11, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

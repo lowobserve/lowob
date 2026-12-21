@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/a-loop-with-good-context/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-18
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -122,7 +122,7 @@ It can. Include outcomes and at least one comparable case that went badly, and h
 
 ## Changelog
 
-- Aug 18, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

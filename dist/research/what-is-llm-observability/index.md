@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-llm-observability/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-31
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -94,7 +94,7 @@ Yes. It has GenAI semantic conventions for model calls, tools and agents, though
 
 ## Changelog
 
-- May 31, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

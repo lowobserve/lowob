@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-ai-orchestration/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-11
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -98,7 +98,7 @@ Not to start. Anthropic suggests beginning with direct API calls. Frameworks hel
 
 ## Changelog
 
-- Jul 11, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-partner-program/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-19
+Published: 2026-11-15
 Updated: 2026-12-13
 Function: Distribution
 
@@ -350,7 +350,7 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 ## Changelog
 
 - December 13, 2026: Rebuilt. Added the five partner types with named programs, tier requirement tables for AWS, HubSpot and Shopify, Microsoft's program name and $4,875 designation fee, a referral partner program section, three charts and a starter plan for a company with no partner team. Completed the AWS requirements (foundational certifications, accredited headcount at Advanced and Premier, minimum MRR). Fixed a typo in the AWS fee ($2,500 a year). Narrowed the claim that large programs tier on skills and customer success to AWS and Microsoft. Restated the Canalys figure as a forecast.
-- September 19, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 

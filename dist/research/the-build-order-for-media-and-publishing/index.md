@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-build-order-for-media-and-publishing/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-22
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -163,7 +163,7 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 
 ## Changelog
 
-- Sep 22, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

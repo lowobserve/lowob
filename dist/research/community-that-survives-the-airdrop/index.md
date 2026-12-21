@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/community-that-survives-the-airdrop/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-18
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -122,7 +122,7 @@ Build it as a product feature before the snapshot, publish the rules in advance,
 
 ## Changelog
 
-- May 18, 2026: First published.
+- October 26, 2026: First published.
 
 ## Related research
 

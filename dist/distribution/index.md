@@ -280,9 +280,9 @@ By **lowob** SYSTEM.
 
 - [What Is Generative Engine Optimization (GEO)?](https://lowob.com/research/what-is-generative-engine-optimization/): Distribution, 5 min, November 29, 2026.
 - [Marketing in 2027 for AI and B2B Software](https://lowob.com/research/marketing-2027-ai-b2b-software/): Growth, 14 min, November 29, 2026.
-- [What Is a Press Release? Structure, Template and Cost](https://lowob.com/research/what-is-a-press-release/): Distribution, 13 min, March 2, 2026.
-- [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/): Growth, 9 min, August 14, 2026.
-- [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/): Growth, 9 min, August 4, 2026.
+- [What Is a Press Release? Structure, Template and Cost](https://lowob.com/research/what-is-a-press-release/): Distribution, 13 min, October 26, 2026.
+- [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/): Growth, 9 min, November 15, 2026.
+- [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/): Growth, 9 min, November 15, 2026.
 
 <a id="faq"></a>
 

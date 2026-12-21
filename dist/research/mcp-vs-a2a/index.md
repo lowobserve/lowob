@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/mcp-vs-a2a/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-11
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -105,7 +105,7 @@ Both are projects of the Agentic AI Foundation, a directed fund under the Linux 
 
 ## Changelog
 
-- Oct 11, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

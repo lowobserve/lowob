@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/sales-capacity-and-quota-setting/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-19
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -159,7 +159,7 @@ Both. Build capacity bottom-up from ramp, attainment and territory potential, co
 
 ## Changelog
 
-- Oct 19, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/positioning-for-complex-markets/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-07
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -156,7 +156,7 @@ Set a review date when the position is adopted, usually two to four quarters out
 
 ## Changelog
 
-- Jul 7, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

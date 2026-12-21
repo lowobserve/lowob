@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-mutual-action-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-22
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -92,7 +92,7 @@ Vendors say so, but the vendor material reviewed here gives no figures. The clea
 
 ## Changelog
 
-- Oct 22, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

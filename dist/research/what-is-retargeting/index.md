@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-retargeting/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-25
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -106,7 +106,7 @@ Yes, through first-party data such as email lists matched to platforms and logge
 
 ## Changelog
 
-- Jun 25, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

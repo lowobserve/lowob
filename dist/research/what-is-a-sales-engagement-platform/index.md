@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-a-sales-engagement-platform/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-01
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -92,7 +92,7 @@ No. A sales engagement platform runs sequences that people design. An AI SDR als
 
 ## Changelog
 
-- Oct 1, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

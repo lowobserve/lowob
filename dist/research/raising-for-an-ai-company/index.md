@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/raising-for-an-ai-company/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-22
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -126,7 +126,7 @@ AI companies took 82.7% of US venture deal value through September 2026, per Pit
 
 ## Changelog
 
-- Apr 22, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

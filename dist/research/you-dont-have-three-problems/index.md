@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/you-dont-have-three-problems/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-02
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -133,7 +133,7 @@ Because the token often makes the investor, the community member and the custome
 
 ## Changelog
 
-- Feb 2, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

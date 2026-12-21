@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-prompt-engineering/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-21
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -90,7 +90,7 @@ Most firms of 20 to 500 people do not need a dedicated role. They need a named o
 
 ## Changelog
 
-- Sep 21, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

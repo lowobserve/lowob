@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/email-deliverability-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-16
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -132,7 +132,7 @@ Start with small volumes to engaged recipients and increase over several weeks w
 
 ## Changelog
 
-- Jun 16, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

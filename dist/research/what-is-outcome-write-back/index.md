@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-outcome-write-back/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-15
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -87,7 +87,7 @@ Outcomes that arrive within a quarter: discount approvals graded at close, accou
 
 ## Changelog
 
-- Aug 15, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

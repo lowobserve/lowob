@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/run-the-round-like-a-sales-process/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-02-19
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Strategy
 
@@ -124,7 +124,7 @@ The deck, a one-page memo, the model, the cap table (and token allocation for we
 
 ## Changelog
 
-- Feb 19, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

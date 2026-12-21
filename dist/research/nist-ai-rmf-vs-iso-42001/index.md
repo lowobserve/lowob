@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/nist-ai-rmf-vs-iso-42001/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-18
+Published: 2026-11-15
 Updated: 2026-12-14
 Function: Strategy
 
@@ -102,7 +102,7 @@ Not on its own. It does not give presumption of conformity; harmonized standards
 ## Changelog
 
 - December 13, 2026: Added the SI RMF 2.0 draft (December 9, 2026; comments due February 8, 2027) and the Executive Order 14434 rename. Replaced "certifiable" wording with "a management system standard organizations can have audited", since ISO's page doesn't say certifiable. Added the Annex I date (August 2, 2028). NIST page date updated to December 9, 2026.
-- Oct 18, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

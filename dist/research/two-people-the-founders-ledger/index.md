@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/two-people-the-founders-ledger/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-07
+Published: 2026-10-26
 Updated: 2026-12-14
 Function: Strategy
 
@@ -118,7 +118,7 @@ A shared document both founders can edit and export is enough. The discipline of
 
 ## Changelog
 
-- Oct 7, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

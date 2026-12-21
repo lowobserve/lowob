@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-commercial-decisions-worth-recording/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-08-01
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -137,7 +137,7 @@ Agents can read comparable past decisions as precedent before acting, and outcom
 
 ## Changelog
 
-- Aug 1, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

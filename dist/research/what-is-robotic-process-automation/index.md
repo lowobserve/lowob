@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-robotic-process-automation/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-28
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Strategy
 
@@ -94,7 +94,7 @@ Attended robots are started by a user at their own machine. Unattended robots ru
 
 ## Changelog
 
-- Jul 28, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

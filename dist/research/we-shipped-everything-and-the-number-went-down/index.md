@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/we-shipped-everything-and-the-number-went-down/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-09-24
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -144,7 +144,7 @@ In Pendo's 2019 vendor analysis of 615 products, about 80% of features were rare
 
 ## Changelog
 
-- Sep 24, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

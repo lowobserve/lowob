@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/brand-safety-and-suitability/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-07-15
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -117,7 +117,7 @@ Publishers and platforms apply their own suitability rules to advertisers, so so
 
 ## Changelog
 
-- Jul 15, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/landing-pages-and-ad-review/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-06-02
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -125,7 +125,7 @@ A headline repeating the promise the visitor clicked on, a line on what changes 
 
 ## Changelog
 
-- Jun 2, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

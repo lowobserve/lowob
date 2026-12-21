@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-first-hundred/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-03-04
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Growth
 
@@ -126,7 +126,7 @@ People who actually use DeFi daily, beyond holders, because they will find the c
 
 ## Changelog
 
-- Mar 4, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

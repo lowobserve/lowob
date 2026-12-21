@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/the-handover-from-sales-to-delivery/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-23
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -151,7 +151,7 @@ Forrester's 2024 research found 81% of B2B buyers dissatisfied with the provider
 
 ## Changelog
 
-- Oct 23, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

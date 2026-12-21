@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/how-to-read-a-media-plan/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-23
+Published: 2026-10-26
 Updated: 2026-12-08
 Function: Distribution
 
@@ -128,7 +128,7 @@ IAB Tech Lab standards. ads.txt lists who a publisher authorizes to sell its inv
 
 ## Changelog
 
-- Apr 23, 2026: First published.
+- Oct 26, 2026: First published.
 
 ## Related research
 

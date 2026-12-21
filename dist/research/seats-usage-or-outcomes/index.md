@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/seats-usage-or-outcomes/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-04-29
+Published: 2026-10-26
 Updated: 2026-12-13
 Function: Revenue
 

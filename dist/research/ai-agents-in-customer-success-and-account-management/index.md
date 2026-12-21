@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/ai-agents-in-customer-success-and-account-management/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-10-08
+Published: 2026-11-15
 Updated: 2026-12-08
 Function: Revenue
 
@@ -143,7 +143,7 @@ Count resolutions, then grade a weekly random sample as correct, partial or wron
 
 ## Changelog
 
-- Oct 8, 2026: First published.
+- Nov 15, 2026: First published.
 
 ## Related research
 

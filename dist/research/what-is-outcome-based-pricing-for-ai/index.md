@@ -3,7 +3,7 @@
 Source: https://lowob.com/research/what-is-outcome-based-pricing-for-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-05-18
+Published: 2026-11-15
 Updated: 2026-12-21
 Function: Revenue
 
@@ -309,7 +309,7 @@ Pull last month's AI-resolved conversations and check 50 by hand. The share that
 
 - December 13, 2026: Rebuilt around the questions buyers and founders ask. Fin prices corrected from a flat $0.99 to $0.99, $9.99 and $1.99 by outcome type. HubSpot updated to $0.50 per resolved conversation since April 14, 2026 (was $1.00); the unconfirmed per-credit range removed. Zendesk updated to resolution tiers (May 18, 2026), with only verified resolutions billed; third-party Zendesk rates removed because no Zendesk page read publishes them. Salesforce's Fin acquisition updated from signed to completed (September 10, 2026). The unverified human cost range replaced with a labeled **lowob** assumption and Gartner's January 2026 cost-per-resolution prediction. Gartner and Deloitte statements reworded to match their text. The Fin seats claim removed. Added a value-based comparison, three charts, the effective-price arithmetic, the 2026 timeline and new questions.
 - November 28, 2026: Last checked; prices and sources reviewed.
-- May 18, 2026: First published.
+- November 15, 2026: First published.
 
 ## Related research
 
