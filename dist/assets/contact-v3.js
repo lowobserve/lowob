@@ -13,6 +13,14 @@
   const hint = document.getElementById("hint");
   const budget = document.getElementById("budgetWrap");
 
+  // Senders that auto-submit companies to directories (One-Click Launch, Dec 2026). Subdomains are covered too.
+  const blockedDomains = ["thereisnomoat.fyi"];
+  function isBlocked() {
+    const host = fields.namedItem("email").value.trim().toLowerCase().split("@").pop();
+    const trap = fields.namedItem("_gotcha"); // hidden from people, so only a script fills it
+    return Boolean(trap && trap.value) || blockedDomains.some(d => host === d || host.endsWith("." + d));
+  }
+
   // Which option a link selects: ?offer=, or ?topic= for fundraising
   const aliases = {read: "the-read", "the-read": "the-read", synapse: "synapse", cortex: "cortex", reach: "reach", voice: "voice",
     fundraising: "raise", raise: "raise"};
@@ -59,6 +67,10 @@
     event.preventDefault();
     if (!form.reportValidity()) return;
     status.classList.add("on");
+    if (isBlocked()) {
+      status.textContent = "This wasn't sent. lowob isn't a directory and doesn't take listing submissions. If you have a real brief, email " + form.dataset.replyEmail + ".";
+      return;
+    }
     if (form.hasAttribute("data-staging-preview") || !/^(www\.)?lowob\.com$/.test(location.hostname)) {
       status.textContent = "Preview only. The form was checked and nothing was sent."; return;
     }
