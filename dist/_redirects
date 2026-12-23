@@ -1753,5 +1753,4 @@
 /press/ /system/distribution/press-and-earned-media/ 301
 /seo /system/distribution/search-and-ai-answers/ 301
 /seo/ /system/distribution/search-and-ai-answers/ 301
-/services /system/ 301
-/services/ /system/ 301
+/services /services/ 301
