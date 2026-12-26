@@ -3,8 +3,8 @@
 Source: https://lowob.com/research/ai-cost-per-job/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
-Published: 2026-12-26
-Updated: 2026-12-26
+Published: 2026-12-25
+Updated: 2026-12-25
 Function: Revenue
 
 > Summary: The same 1,000 support chats cost about $90 to $2,000, depending on the vendor. List prices from 15 AI companies turned into one number per job, with a calculator.
@@ -164,4 +164,4 @@ All read December 22 and 23, 2026.
 
 Free to quote and link with credit to lowob RESEARCH. [Download the full dataset (CSV)](https://lowob.com/data/ai-cost-per-job.csv).
 
-**Cite as:** lowob RESEARCH (2026). What 1,000 AI Jobs Cost: Support Chats, Phone Calls and Sales Leads. lowob. Published December 26, 2026. <https://lowob.com/research/ai-cost-per-job/>
+**Cite as:** lowob RESEARCH (2026). What 1,000 AI Jobs Cost: Support Chats, Phone Calls and Sales Leads. lowob. Published December 25, 2026. <https://lowob.com/research/ai-cost-per-job/>
