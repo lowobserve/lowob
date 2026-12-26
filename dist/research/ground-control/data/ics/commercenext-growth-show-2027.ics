@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:CommerceNext Growth Show 2027
 BEGIN:VEVENT
 UID:commercenext-growth-show-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270610
 SUMMARY:CommerceNext Growth Show 2027
 LOCATION:Javits Center (North Javits)\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://gro
- wthshow.commercenext.com/\nDetails: https://lowob.com/research/ground-cont
- rol/events/commercenext-growth-show-2027/
-URL:https://lowob.com/research/ground-control/events/commercenext-growth-s
- how-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://grow
+ thshow.commercenext.com/\nDetails: https://lowob.com/research/ground-contr
+ ol/events/commercenext-growth-show-2027/
+URL:https://lowob.com/research/ground-control/events/commercenext-growth-sh
+ ow-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

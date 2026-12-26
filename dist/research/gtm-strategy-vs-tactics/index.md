@@ -4,69 +4,57 @@ Source: https://lowob.com/research/gtm-strategy-vs-tactics/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-04-25
-Updated: 2026-12-08
+Updated: 2026-12-14
 Function: Strategy
 
 > Summary: A GTM strategy makes four connected decisions: market, message, motion and measurement. A coherence test, seven questions, and why a list of tactics is not one.
 
 Four connected decisions on market, message, motion and measurement, with a coherence test you can run this week.
 
-<section id="answer">
-
-A go-to-market plan connects the right buyer, a useful promise, a credible channel and measurable customer behavior. Most startup plans are lists of tactics instead: launch the site, hire a seller, post, sponsor, build a Discord. A tactic answers what the team will do. A strategy answers why these actions should create an advantage for this company, with this customer, at this moment. The test is coherence: four decisions on market, message, motion and measurement that reinforce one another.
-
-</section>
+A go-to-market plan connects the right buyer, a useful promise, a credible channel and measurable customer behavior. Most startup plans are lists of tactics instead, the kind that say launch the site, hire a seller, post, sponsor, build a Discord. A tactic answers what the team will do, while a strategy answers why these actions should create an advantage for this company, with this customer, at this moment. You can test for it by checking coherence, which means four decisions on market, message, motion and measurement that reinforce one another.
 
 ![Steps: Choose the buyer and problem before picking channels.; Test for coherence. Write one sentence per decision and check the motion can carry the trust this buyer needs.; Give every campaign a job. Each tactic should trace to one of the four decisions and to a commercial outcome.; Stop funding activity that cannot show why it matters. Choosing what not to do is the strategy.](https://lowob.com/assets/research/visuals/gtm-strategy-vs-tactics-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
-Most startup go-to-market plans look reassuring in a slide deck.
-
-Launch the website. Hire a salesperson. Post on LinkedIn. Start a newsletter. Sponsor a conference. Build a Discord. Run paid media. Recruit creators. Announce partnerships.
-
-None of those decisions is necessarily wrong. Together, however, they still do not constitute a strategy.
-
-A tactic answers: **What are we going to do?**
-
-A strategy answers: **Why should these actions create an advantage for this particular company, with this particular customer, at this particular moment?**
+Most startup go-to-market plans look reassuring in a slide deck, because every line on the list is a reasonable thing to do. Put them all together, though, and you still don't have a strategy, since nothing on the list says why these things, for this buyer, right now.
 
 That distinction matters because activity is easy to manufacture. A small team can fill a calendar for months without learning whether anyone has a painful problem, whether the product solves it, or whether the company can reach the buyer economically. A busy launch can disguise a missing commercial thesis.
 
 ## Why a list is not a strategy
 
-The strategy literature has made this point for decades. Michael Porter's "What Is Strategy?" in *Harvard Business Review* (1996) separated operational effectiveness from strategy: "Improving operational effectiveness is a necessary part of management, but it is not strategy." He defined strategy as "creating fit among a company's activities" and wrote that "the essence of strategy is choosing what not to do." A tactic list fails both tests. It does not choose, and its items are not designed to fit.
+The strategy literature has been making this point for decades. In "What Is Strategy?", published in Harvard Business Review in 1996, Michael Porter separated operational effectiveness from strategy: "Improving operational effectiveness is a necessary part of management, but it is not strategy." He defined strategy as "creating fit among a company's activities" and wrote that "the essence of strategy is choosing what not to do." A tactic list fails both tests, since it doesn't choose and its items aren't designed to fit.
 
-Richard Rumelt made a similar argument in a 2007 *McKinsey Quarterly* interview: "Most corporate strategic plans have little to do with strategy." He described much of what executives called strategy as resource budgets and market-share projections, and coined "doorknob polishing" for initiatives with no clear position behind them. A startup's launch calendar is the small-company version of the same thing.
+Richard Rumelt made a similar argument in a 2007 McKinsey Quarterly interview: "Most corporate strategic plans have little to do with strategy." He described much of what executives called strategy as resource budgets and market-share projections. A startup's launch calendar is the small-company version of the same thing.
 
-The commercial cost shows up in the buyer. Forrester's State of Business Buying 2024 found an average of 13 people involved in a purchase decision, with 89% of purchases spanning two or more departments. Gartner's survey of 632 buyers, published in May 2025, found 74% of buyer teams showed unhealthy conflict during the decision, and groups that reached consensus were 2.5 times more likely to report a high-quality deal. Tactics aimed at one person in that group, with no view on the others, create meetings that do not become decisions.
+You can see what it costs on the buyer's side. Forrester's State of Business Buying 2024 found an average of 13 people involved in a purchase decision, with 89% of purchases spanning two or more departments. Gartner's survey of 632 buyers, published in May 2025, found 74% of buyer teams showed unhealthy conflict during the decision, and groups that reached consensus were 2.5 times more likely to report a high-quality deal. If your tactics are aimed at one person in that group, with no view on the others, you can end up with a lot of meetings that don't become decisions.
 
 ## The four decisions hiding underneath GTM
 
-A credible GTM strategy makes four connected decisions. They are the same four decisions set out in [What go-to-market means](https://lowob.com/research/what-is-gtm-for-founders/), stated here as strategic choices.
+A credible GTM strategy makes four connected decisions. They're the same four set out in [What go-to-market means](https://lowob.com/research/what-is-gtm-for-founders/), stated here as strategic choices.
 
 **Market:** Which narrowly defined group has the strongest combination of pain, urgency, authority, and ability to pay?
 
-"Fintech companies" is not a market. "U.S. consumer fintech companies preparing to launch an embedded stablecoin product in the next two quarters" might be. The second definition gives the team observable signals, relevant decision-makers, and a reason the conversation matters now.
+"Fintech companies" is not a market, but "U.S. consumer fintech companies preparing to launch an embedded stablecoin product in the next two quarters" might be. The second definition gives the team observable signals, relevant decision-makers, and a reason the conversation matters now.
 
 **Message:** What must the buyer believe before taking the next step?
 
-Early-stage teams tend to describe the product. Buyers evaluate a change. They want to know what improves, what risk disappears, why the timing matters, and why this team is credible. Good messaging translates technical capability into a change the buyer can recognize.
+Early-stage teams tend to describe the product, but buyers are weighing a change. They want to know what improves, what risk disappears, why the timing matters, and why this team is credible. Good messaging translates what the technology can do into a change the buyer can recognize.
 
 **Motion:** How will trust move from zero to a commercial decision?
 
-A self-serve product, an enterprise sale, an ecosystem partnership and a developer platform don't have the same buyers. The motion determines whether the primary engine should be product-led onboarding, founder-led sales, channel partnerships, community adoption, or a carefully sequenced combination. [Product-led vs sales-led vs partner-led growth](https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/) compares them.
+A self-serve product, an enterprise sale, an ecosystem partnership and a developer platform each win a buyer's trust in a different way, so the motion decides what your main engine should be. That could be product-led onboarding, founder-led sales, channel partnerships, community adoption, or a carefully sequenced combination. [Product-led vs sales-led vs partner-led growth](https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/) compares them.
 
 **Measurement:** What evidence will tell the team that the thesis is working?
 
-Impressions and followers can be useful leading indicators, but they are not automatically commercial evidence. A good measurement system connects attention to qualified conversations, product behavior, pipeline progression, retention, and revenue.
+Impressions and followers can be useful leading indicators, but they aren't automatically commercial evidence. A good measurement system connects attention to qualified conversations, product behavior, pipeline progression, retention, and revenue.
 
 ## The GTM coherence test
 
 Write one sentence for each of the four decisions. Then ask whether they reinforce one another.
 
 | If the market is... | ...and the motion or measure is... | The incoherence |
-|---|---|---|
+| --- | --- | --- |
 | Risk-conscious institutional buyers | Viral social content and an anonymous Discord | The channel cannot carry the trust the buyer needs |
 | A developer community | Executive sales meetings as the only measure | The evidence is being looked for in the wrong place |
 | Not urgent | Ever more refined messaging | No message creates a buying event that does not exist |
@@ -76,16 +64,16 @@ A coherent example sounds more like this, illustrative and unnamed:
 
 *We help regional financial institutions preparing stablecoin products reduce the time and operational uncertainty involved in evaluating infrastructure partners. We reach the executive sponsor through research-led account outreach and industry relationships, then support technical validation with a structured diligence process. We measure qualified evaluations, stakeholder expansion, technical milestones, and time to commercial decision.*
 
-That is not a slogan. It is a theory of how a market turns into revenue.
+You can read that as a theory of how a market turns into revenue.
 
 > A busy launch can disguise a missing commercial thesis.
 
 ## Build the strategy before filling the calendar
 
-Before approving another campaign, force the team to answer seven questions. Each maps to one of the four decisions and has a place to find the answer.
+Before you approve another campaign, have the team answer seven questions. Each one maps to one of the four decisions and has a place where you can find the answer.
 
 | Question | Decision | Where the evidence usually is |
-|---|---|---|
+| --- | --- | --- |
 | 1. Which customer has the most expensive version of the problem? | Market | Won deals, deal size and retention by segment |
 | 2. What event makes solving it urgent now? | Market | Discovery notes; the trigger behind the last five wins |
 | 3. Who feels the problem, who approves the change, and who can block it? | Motion | Contacts on won and lost deals |
@@ -94,19 +82,23 @@ Before approving another campaign, force the team to answer seven questions. Eac
 | 6. Which channel can transfer enough trust to earn the next step? | Motion | Source of each customer, and what it cost |
 | 7. What observable behavior would prove the thesis is working? | Measurement | The one weekly number the team agrees on |
 
-Only after those answers are clear should the team select channels, content, events, partners, and campaign tactics. Each tactic then gets a job written against one of the four decisions. The piece [The commercial system: what it is](https://lowob.com/research/the-commercial-system-what-it-is/) describes how those decisions are recorded so the team keeps them, and [Positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers questions 4 and 5 in depth.
+Once those answers are clear, and not before, the team should pick channels, content, events, partners, and campaign tactics, and each tactic gets a job written against one of the four decisions. [The commercial system: what it is](https://lowob.com/research/the-commercial-system-what-it-is/) describes how those decisions are recorded so the team keeps them, and [Positioning for complex markets](https://lowob.com/research/positioning-for-complex-markets/) covers questions 4 and 5 in depth.
 
 ## The uncomfortable conclusion
 
-Many companies do not have a marketing problem or a sales problem. They have a coherence problem. The priority customer, narrative, distribution model, and evidence system were designed separately, or never designed at all.
+What looks like a marketing or sales problem is often a coherence problem, where the priority customer, narrative, distribution model, and evidence system were designed separately, or never designed at all.
 
-**The solution is not another tactic. It is a commercial system in which every tactic has a specific job.**
+**The fix is a commercial system in which every tactic has a specific job.**
 
 Illustrative example: cutting the calendar to fit the thesis
 
-Illustrative: a composite of an early-stage infrastructure company, built from patterns across engagements.
+- **Decision:** Stop three planned tactics (a general conference sponsorship, a community launch and paid social) and fund research-led outreach to 40 named institutions plus a structured technical diligence pack.
+- **Reason and owner:** The coherence test showed the market was risk-conscious institutions, while two-thirds of the planned spend went to channels those buyers did not use to evaluate suppliers. Owned by the CEO, with the head of growth.
+- **What changed:** The team measured qualified evaluations and stakeholders engaged per account instead of impressions, and could say which activity produced each evaluation.
 
-## What **lowob** would do
+Illustrative: a made-up early-stage infrastructure company, written for this article and not a client case.
+
+## What lowob would do
 
 - **Choose the buyer and problem before picking channels.** Market is the first decision, and it constrains the other three.
 - **Test for coherence.** Write one sentence per decision and check the motion can carry the trust this buyer needs.
@@ -139,22 +131,33 @@ Which customer has the most expensive problem, what makes it urgent now, who app
 - [Gartner, Sales Survey Finds 74% of B2B Buyer Teams Demonstrate "Unhealthy Conflict"](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process), May 7, 2025. Survey of 632 B2B buyers, August to September 2024.
 - The coherence table, the seven-question table and the example are **lowob**'s framework and illustration.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). From a List of Tactics to a GTM Strategy. **lowob**. Published April 25, 2026, updated April 25, 2026. [https://lowob.com/research/gtm-strategy-vs-tactics/](https://lowob.com/research/gtm-strategy-vs-tactics/)
+
+BibTeX
+
+```
+@online{lowob2026gtmstrategyvstactics,
+  author  = {{lowob RESEARCH}},
+  title   = {From a List of Tactics to a GTM Strategy},
+  organization = {lowob},
+  date    = {2026-04-25},
+  urldate = {2026-04-25},
+  url     = {https://lowob.com/research/gtm-strategy-vs-tactics/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
-- Apr 25, 2026: First published.
-
-## Related research
-
-- [What Go-to-Market Means: A Plain Guide for Founders](https://lowob.com/research/what-is-gtm-for-founders/)
-- [What Is a Go-to-Market Strategy?](https://lowob.com/research/what-is-a-go-to-market-strategy/)
-- [The Commercial System: What It Is, and Why Most Firms Run Without One](https://lowob.com/research/the-commercial-system-what-it-is/)
-- [Positioning for Complex Markets](https://lowob.com/research/positioning-for-complex-markets/)
-- [Product-Led vs Sales-Led vs Partner-Led Growth](https://lowob.com/research/product-led-vs-sales-led-vs-partner-led/)
+Apr 25, 2026: First published.
 
 ## Next move
 
 Take your current GTM plan and label every tactic with the one decision it serves: market, message, motion or measurement. Pause any tactic that cannot be labeled, and write the seven answers before funding it again.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

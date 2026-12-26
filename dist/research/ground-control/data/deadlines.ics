@@ -51,11 +51,12 @@ URL:https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strat
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-gsma-innovation-fund-for-ai-enabled-financial-health-closes@lowob.com
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261224T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:GSMA Innovation Fund for AI-enabled financial health closes
-DESCRIPTION:Apply to the Innovation Fund for AI-enabled financial health.
+DESCRIPTION:Apply by December 17\, 2026 at 23:59 UTC. For-profit small and growing enterprises with AI-enabled products that improve financial health for underserved people in Africa\, South Asia and South-East Asia. Grant size: Not published on the fund page.
 URL:https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/
 END:VEVENT
 BEGIN:VEVENT
@@ -69,12 +70,12 @@ URL:https://www.cooperativeai.com/calls-for-proposals/cooperative-ai-phd-fellows
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-prezenti-grants-round-closes@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Prezenti grants round closes
-DESCRIPTION:Season 3 pools: Frontier for AI and agent infrastructure\, Anchor for products with 5\,000+ daily transactions\, Boost by referral. Frontier funds are running low.
+DESCRIPTION:Season 3 closes December 29\, 2026. Pools: Frontier for AI and agent infrastructure\, Anchor for products with 5\,000+ daily transactions\, Boost by referral. Prezenti said on November 28\, 2026 that most Frontier funds were already allocated.
 URL:https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714
 END:VEVENT
 BEGIN:VEVENT
@@ -97,6 +98,15 @@ DESCRIPTION:Next window Jan 5\, 2027 (then Apr 5\, 2027).
 URL:https://sbir.cancer.gov/funding/opportunities/omnibussolicitation
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-south-summit-brazil-2027-startup-competition-closes@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:South Summit Brazil 2027: startup competition closes
+DESCRIPTION:Free to enter and open to any country\, sector and stage. Applications close January 8\, 2027\, and 50 finalists are announced in February and pitch at the event in Porto Alegre.
+URL:https://lowob.com/research/ground-control/events/south-summit-brazil-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-10-entrepreneur-first-london-spring-2027@lowob.com
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -107,22 +117,22 @@ URL:https://apply.joinef.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-berkeley-skydeck-batch-24-applications-open@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Berkeley SkyDeck Batch 24\, applications open
-DESCRIPTION:$210k from the SkyDeck Fund\, roughly 20 startups every six months. Batch 23 closed Aug 21\, 2026\; Batch 24 window not yet published.
+DESCRIPTION:$210\,000 for 7.25% from the SkyDeck Fund. The program page still shows only Batch 23\, which closed August 21\, 2026. The Batch 24 window is not published.
 URL:https://skydeck.berkeley.edu/program
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-humanx-2027-pitch-competitions@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:HumanX 2027 pitch competitions
-DESCRIPTION:Live pitch at HumanX Las Vegas\, Mar 8 to 10\, 2027. Pre-seed to Series A\, founded 2021 or later\, under $10M raised. Semi-finalists must exhibit.
+DESCRIPTION:Applications opened November 4\, 2026 and close January 15\, 2027. Live pitch at HumanX Las Vegas\, March 8 to 10\, 2027. Founded 2021 or later\, under $10M raised\, fewer than 20 employees. Semi-finalists must exhibit.
 URL:https://www.humanx.co/us/pitch-competitions
 END:VEVENT
 BEGIN:VEVENT
@@ -136,21 +146,22 @@ URL:https://apply.joinef.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-eic-accelerator-first-2027-cut-off@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:EIC Accelerator\, first 2027 cut-off
-DESCRIPTION:2027 work program adopted Nov 5\, 2026. Full-proposal cut-offs Jan 20\, Mar 17\, Sep 1 and Nov 4\, 2027. Short proposals accepted any time.
+DESCRIPTION:Full-proposal cut-offs on January 20\, 2027\, March 17\, 2027\, September 1\, 2027 and November 4\, 2027\, each at 5pm Brussels time. Short proposals are accepted any time.
 URL:https://eic.ec.europa.eu/eic-accelerator_en
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-founder-institute-spring-2027-early-deadline@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261224T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Founder Institute Spring 2027\, early deadline
-DESCRIPTION:Global Silicon Valley Spring 2027 is fully virtual. Final deadline Mar 2\, program starts Mar 17\, 2027. Includes the Agentic Track\, an AI-personalized curriculum. Founders pledge 2.5% to the Equity Collective.
+DESCRIPTION:Global Silicon Valley Spring 2027 is fully virtual. Final deadline Mar 2\, 2027\, program starts Mar 17\, 2027. Includes the Agentic Track\, an AI-personalized curriculum. Founders pledge 2.5% to the Equity Collective.
 URL:https://fi.co/program
 END:VEVENT
 BEGIN:VEVENT
@@ -163,13 +174,22 @@ DESCRIPTION:Alliance invests $150\,000 per startup through a SAFE at a $2.5M pos
 URL:https://alliance.xyz/apply
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-31-techchill-riga-2027-founders-battle-applications-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:TechChill Riga 2027: Founders Battle applications close
+DESCRIPTION:TechChill's pitch competition puts startups on stage in front of international investors. Applications close January 31\, 2027. A Startup Pass is EUR 159.
+URL:https://lowob.com/research/ground-control/events/techchill-riga-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-01-south-park-commons-spring-2027-fellowship@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:South Park Commons Spring 2027 Fellowship
-DESCRIPTION:South Park Commons describes a $1M Founder Fellowship\, run twice a year. Spring 2027 is not open yet (checked December 13\, 2026).
+DESCRIPTION:South Park Commons describes funding of $1M to $10M and a six-month residency with no cost or equity. Its site lists no Spring 2027 Founder Fellowship cohort and no deadline.
 URL:https://www.southparkcommons.com/
 END:VEVENT
 BEGIN:VEVENT
@@ -183,39 +203,42 @@ URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-y-combinator-spring-2027-x27-application-deadline@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Y Combinator Spring 2027 (X27) application deadline
-DESCRIPTION:Applications due February 15\, 2027 at 8pm PT\; decisions March 5\, per Y Combinator's apply page.
+DESCRIPTION:Applications due February 15\, 2027 at 8pm PT\; decisions March 5\, 2027\, per Y Combinator's apply page.
 URL:https://www.ycombinator.com/apply
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26-eda-build-to-scale-2027-applications-close@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261224T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:EDA Build to Scale 2027 applications close
-DESCRIPTION:Up to $7 million per award\, about $145 million in total for 30 to 40 awards. Applicants are states\, tribes\, cities\, universities\, nonprofits and other organizations that support entrepreneurs\; individuals are not eligible. Due 4:59 pm ET.
+DESCRIPTION:Up to $7 million per award (Growth Path\; Emerging Path up to $1 million)\, about $145 million in total for 30 to 40 awards. Applicants are states\, tribes\, cities\, universities\, nonprofits and other organizations that support entrepreneurs\; individuals are not eligible. A 50% match is required. Due February 26\, 2027 at 4:59 pm ET.
 URL:https://simpler.grants.gov/opportunity/a4cfaa8f-89c1-4f3d-a218-7679759702d8
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-uk-fca-crypto-authorization-application-window-closes@lowob.com
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261224T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:UK FCA crypto authorization application window closes
-DESCRIPTION:Application window for crypto authorization under the new UK regime.
+DESCRIPTION:The FCA application period for authorization under the new UK cryptoasset regime runs September 30\, 2026 to February 28\, 2027. The regime starts October 25\, 2027.
 URL:https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-founder-institute-spring-2027-final-deadline@lowob.com
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261224T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Founder Institute Spring 2027\, final deadline
-DESCRIPTION:Applications close Mar 2\, 2027\; the fully virtual Global Silicon Valley program starts Mar 17. The early deadline is Jan 26.
+DESCRIPTION:Applications close Mar 2\, 2027\; the fully virtual Global Silicon Valley program starts Mar 17\, 2027. The early deadline is Jan 26\, 2027.
 URL:https://fi.co/program
 END:VEVENT
 BEGIN:VEVENT
@@ -240,22 +263,22 @@ URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19-consensus-miami-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Consensus Miami 2027
-DESCRIPTION:Event runs May 4 to 6\, 2027 in Miami. Speaker applications close Mar 19\, 2027.
+DESCRIPTION:Event runs May 4 to 6\, 2027 in Miami. Speaker applications close March 19\, 2027 and are reviewed on a rolling basis.
 URL:https://consensus.coindesk.com/speaker-application/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-ethereum-foundation-phd-fellowship-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ethereum Foundation PhD Fellowship 2027
-DESCRIPTION:$24\,000 over one year\; the 2026 round funded seven to eight fellowships. No 2027 round announced (checked December 13\, 2026).
+DESCRIPTION:$24\,000 over one year\; the 2026 round funded seven to eight fellowships. No 2027 round is announced.
 URL:https://esp.ethereum.foundation/
 END:VEVENT
 BEGIN:VEVENT
@@ -278,51 +301,52 @@ URL:https://sbir.cancer.gov/funding/opportunities/omnibussolicitation
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-12-ethcc-10@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:EthCC[10]
-DESCRIPTION:Tenth edition\, Apr 12 to 15\, 2027 at the Palais des Festivals. Speaker application form is on the site\; no deadline published.
+DESCRIPTION:Tenth edition\, April 12 to 15\, 2027 in Cannes. The speaker application form is open\; no deadline is published.
 URL:https://ethcc.io/forms/speakers
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22-survival-and-flourishing-fund-2027-main-round@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Survival and Flourishing Fund 2027 main round
-DESCRIPTION:For 2026\, SFF estimated $20MM to $40MM\; the finalized 2026 main round was $63.64MM. No 2027 round announced (checked December 13\, 2026). Speculation grants are rolling.
+DESCRIPTION:No 2027 round is announced. For 2026\, SFF estimated $20MM to $40MM across all rounds and tracks.
 URL:https://survivalandflourishing.fund/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-05-raise-the-stakes-2027@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:RAISE the STAKES 2027
-DESCRIPTION:RAISE 2027 runs Jul 6 to 8 in Paris. The competition page still shows the prior cycle\; 2027 deadline not yet posted.
+DESCRIPTION:RAISE Summit 2027 runs July 6 to 8\, 2027 in Paris. The site describes RAISE the Stakes as reshaped\, with a Demo Day for Series A startups on July 8\, 2027. No application deadline is published.
 URL:https://www.raisesummit.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-vivatech-2027-startup-challenges@lowob.com
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261224T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:VivaTech 2027 Startup Challenges
-DESCRIPTION:Corporate-sponsored startup challenges at VivaTech. The 2026 cycle ran February to April\; no 2027 challenges listed yet.
+DESCRIPTION:Corporate-sponsored startup challenges at VivaTech. The challenges page lists no 2027 challenges or deadlines\; the 2026 cycle ran February to April 2026.
 URL:https://challenges-awards.vivatech.com/challenges
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-22-darpa-ipto-office-wide-baa-abstracts-close@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:DARPA IPTO office-wide BAA\, abstracts close
-DESCRIPTION:Rolling abstracts to Jun 22\, 2027\; full proposals by invitation only. Needs SAM.gov registration before any award.
+DESCRIPTION:Open on grants.gov with a closing date of June 22\, 2027 (listing updated December 7\, 2026). Abstract and proposal steps are set out in the full announcement. Needs SAM.gov registration before any award.
 URL:https://simpler.grants.gov/opportunity/4ec76651-17d7-47fd-ac5e-377e8673b3a4
 END:VEVENT
 BEGIN:VEVENT
@@ -336,12 +360,12 @@ URL:https://nsf.gov/funding/opportunities/small-business-innovation-research-sma
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-15-slush-100-2027-applications-open@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:Slush 100 2027\, applications open
-DESCRIPTION:€500\,000 at 0% equity. The 2026 cycle opened Aug 12 and closed Sep 7.
+DESCRIPTION:Slush 2027 runs December 1 to 2\, 2027 in Helsinki. No Slush 100 2027 dates or prize are published. The 2026 cycle opened August 12\, 2026 and closed September 7\, 2026.
 URL:https://www.slush.org/
 END:VEVENT
 END:VCALENDAR

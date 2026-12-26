@@ -1,27 +1,24 @@
 # Amazon DSP Review (2027)
 
 Source: https://lowob.com/reach/vendors/amazon-dsp/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-14 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-14
+Updated: 2026-12-23
 
 > Summary: Amazon DSP review for 2027: now DVA+ inside Amazon Ads Agent, self-service or managed (typically from $50,000), the fees Amazon names and what to check.
 
-Amazon's programmatic buying, now DVA+ inside Amazon Ads Agent.
+Amazon DSP is Amazon's programmatic ad buying platform, now run through DVA+ inside Amazon Ads Agent. Managed service typically needs $50,000 (US), and Amazon doesn't publish a minimum for self-service or the percentages it charges in fees.
 
-Vendor review · **lowob** REACH
-By **lowob** REACH · Published Dec 14, 2026
+**Verdict on Amazon DSP:** It's the best DSP for Amazon shopping audiences and Prime Video, but Amazon doesn't publish its technology or managed-service fee percentages, and managed service typically needs $50,000 (US).
 
-**Verdict on Amazon DSP:** Best DSP for Amazon shopping audiences and Prime Video; fees are named but not priced, and managed service typically needs $50,000 (US).
+**What it is:** Amazon DSP buys display, video, audio and streaming TV on and off Amazon, using Amazon's shopping signals. Amazon now presents it as part of Amazon Ads Agent, with programmatic campaigns run through DVA+. **lowob** picks it when Amazon shopping data and Prime Video matter more to you than breadth.
 
-**What it is:** Amazon DSP buys display, video, audio and streaming TV on and off Amazon using Amazon's shopping signals. Amazon now presents it as part of Amazon Ads Agent, with programmatic campaigns run through DVA+. It is **lowob**'s pick when Amazon shopping data and Prime Video matter more than breadth.
-
-**lowob take:** Unique inventory (Prime Video, Twitch, Thursday Night Football, Fire TV) and you don't have to sell on Amazon. But every fee is a percentage Amazon won't publish, and managed service typically needs $50,000 (US), per Amazon's FAQ.
+**lowob take:** You get Amazon's own inventory (Prime Video, Twitch, Thursday Night Football, Fire TV), and you don't have to sell on Amazon to buy it. The catch is that the technology and managed-service fees are percentages Amazon won't publish, and managed service typically needs $50,000 (US), per Amazon's FAQ.
 
 ## Key facts
 
-| | |
-|---|---|
 | Category | DSP (self-service and managed) |
+| --- | --- |
 | **lowob** verdict | Best for Amazon audiences and Amazon-owned streaming inventory |
 | Best for | Brands that sell on Amazon, and brands that want Prime Video and Fire TV audiences |
 | Minimum spend | Not published for self-service; managed service typically $50,000 (US), audio $25,000 (US), per Amazon's FAQ. Checked Dec 14, 2026 |
@@ -37,7 +34,7 @@ By **lowob** REACH · Published Dec 14, 2026
 Amazon's DSP page, checked December 14, 2026, says Amazon DSP has moved into Amazon Ads Agent and that "your current pricing structure is carried forward." It publishes no rate card. Its pricing transparency guide names the fee types without giving the numbers:
 
 | Fee | How Amazon charges it | Published rate? |
-|---|---|---|
+| --- | --- | --- |
 | DVA technology fee | Percentage of media cost, set at the entity level, disclosed at campaign setup | No |
 | Managed services fee | Percent-based fee added to media cost, invoiced separately | No |
 | Amazon Ads audiences | Published CPM; where segments overlap, only the highest CPM is charged | Per segment |
@@ -51,11 +48,11 @@ Amazon's DSP page, checked December 14, 2026, says Amazon DSP has moved into Ama
 
 ## Who it's for
 
-Amazon DSP fits brands that sell on Amazon and want to reach its shoppers beyond search results, and brands that want Amazon's own streaming inventory. Amazon says the DSP was available to advertisers "who sell on Amazon and those who do not." It is weaker for B2B: **lowob** RESEARCH scored it 2 of 5 on documented firmographic targeting. Managed service typically starts at $50,000 (US), so smaller budgets run self-service, usually through an agency.
+Amazon DSP fits brands that sell on Amazon and want to reach its shoppers beyond search results, and brands that want Amazon's own streaming inventory. Amazon says the DSP was available to advertisers "who sell on Amazon and those who do not." It's weaker for B2B, where **lowob** RESEARCH scored it 2 of 5 on documented firmographic targeting. Managed service typically starts at $50,000 (US), so a smaller budget means self-service, run by your own team or an agency.
 
 ## Managed vs self-serve
 
-Amazon says self-service and managed-service options both continue within DVA+. Managed service runs through an Amazon Ads account executive and typically needs $50,000 (US). Self-service means your team, or an agency, runs DVA+ directly, with advanced settings for full control. The managed-services fee is a separate percentage of media, so compare it against the cost of your own operator using the crossover method in **lowob**'s [managed vs self-serve DSP](https://lowob.com/research/managed-vs-self-serve-dsp/) guide.
+Amazon says self-service and managed-service options both continue within DVA+. Managed service runs through an Amazon Ads account executive and typically needs $50,000 (US), while self-service means your team, or an agency, runs DVA+ directly, with advanced settings for full control. The managed-services fee is a separate percentage of media, so it's worth comparing against the cost of your own operator, using the crossover method in **lowob**'s [managed vs self-serve DSP](https://lowob.com/research/managed-vs-self-serve-dsp/) guide.
 
 ## Restricted categories: crypto, fintech, health and AI
 
@@ -63,18 +60,18 @@ Amazon applies its Creative Acceptance Policies (CAP) to display ads: section 6.
 
 ## Measurement and brand safety
 
-The DSP page mentions shared measurement and signals across Amazon Ads Agent but describes no specific brand-safety tools. The pricing guide shows third-party pre-bid targeting billed at the vendor's published CPM, which is where independent verification segments plug in. Amazon's Omnichannel Measurement is charged as a percentage of media. When reconciling retail orders, split click-through and view-through credit and check how each is counted.
+The DSP page mentions shared measurement and signals across Amazon Ads Agent, but it doesn't describe any specific brand-safety tools. The pricing guide shows third-party pre-bid targeting billed at the vendor's published CPM, which is where independent verification segments plug in. Amazon's Omnichannel Measurement is charged as a percentage of media. And when you're reconciling retail orders, split click-through and view-through credit and check how each one is counted.
 
 ## Watch-outs
 
-- **Unpriced fees.** Every fee is named and none is priced. Get the technology fee and any managed fee percentage in the order.
+- **Unpriced fees.** Amazon doesn't publish the percentage for its technology fee, its managed-services fee or Omnichannel Measurement, so get each one that applies written into the order. Audience and pre-bid targeting costs are published as CPMs, and they sit on top.
 - **Managed minimum.** Amazon's FAQ puts managed service at typically $50,000 (US). Confirm the figure and the period it covers with your account executive.
-- **Self-graded results.** Amazon measures Amazon. Run a holdout or a geo test before scaling.
-- **Name changes.** Amazon DSP, DVA, DVA+ and Amazon Ads Agent all appear in Amazon's materials. Make sure the contract names the product you're buying.
+- **Self-graded results.** It's Amazon measuring Amazon, so run a holdout or a geo test before you scale.
+- **Name changes.** Amazon's materials use Amazon DSP, DVA, DVA+ and Amazon Ads Agent, so make sure the contract names the product you're actually buying.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
-Amazon DSP appears in 20 **lowob** REACH guides and ranks No. 3 in [DSPs and programmatic buying options](https://lowob.com/reach/guides/dsps-and-programmatic-buying-options/), behind The Trade Desk and Google Display & Video 360. It's the pick for reaching decision-makers at home on streaming and for Amazon audiences.
+Amazon DSP appears in 20 **lowob** REACH guides and ranks No. 3 in [DSPs and programmatic buying options](https://lowob.com/reach/guides/dsps-and-programmatic-buying-options/), behind The Trade Desk and Google Display & Video 360. It's the pick for Amazon shopping audiences and Prime Video.
 
 ## Alternatives to Amazon DSP
 
@@ -84,7 +81,7 @@ Amazon DSP appears in 20 **lowob** REACH guides and ranks No. 3 in [DSPs and pro
 - **[AdRoll](https://lowob.com/reach/vendors/adroll/):** pay-as-you-go retargeting for online stores.
 - **[Criteo](https://lowob.com/reach/vendors/criteo/):** retargeting and retail media across many retailers. See the [retail media directory](https://lowob.com/reach/directory/retail-media/).
 
-## Where **lowob** RESEARCH covers Amazon DSP
+## Where lowob RESEARCH covers Amazon DSP
 
 - [Self-serve DSPs compared for B2B advertisers](https://lowob.com/research/self-serve-dsps-compared/)
 - [Managed vs self-serve DSP: which one fits your budget](https://lowob.com/research/managed-vs-self-serve-dsp/)
@@ -113,4 +110,10 @@ Amazon DSP appears in 20 **lowob** REACH guides and ranks No. 3 in [DSPs and pro
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. This page is not legal, financial or medical advice. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
-[Book **lowob** REACH →](https://lowob.com/reach/) Starting from $1,000 a month, set by scope on a free one-hour consultation. Ad spend is paid by the client, directly, on its own accounts.
+Want this planned and run for you?
+
+Start with a free one-hour consultation.
+
+**lowob** REACH is quoted after a **lowob** READ of your ads, and the first hour is free. Ad spend is paid by the client, directly, on its own accounts.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=reach-vendors-amazon-dsp) · [See pricing](https://lowob.com/reach/#pricing)

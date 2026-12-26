@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-22-rila-link-2027-free-ticket-deadline@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:RILA LINK 2027: The Retail Supply Chain Conference: free LINK Conne
+ ct tickets end
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-22-rila-li
+ nk-2027-free-ticket-deadline
+DESCRIPTION:January 22\, 2027 is the last day for the free LINK Connect tic
+ ket\, for buyers who qualify.
+END:VEVENT
+END:VCALENDAR

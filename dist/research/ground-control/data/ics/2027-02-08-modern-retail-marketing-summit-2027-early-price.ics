@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-08-modern-retail-marketing-summit-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Modern Retail Marketing Summit 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-08-modern-
+ retail-marketing-summit-2027-early-price
+DESCRIPTION:Connect Pass USD 2\,995 until February 8\, 2027\, then USD 3\,1
+ 45. Premium Connect Pass USD 4\,595\, then USD 4\,795. Brand and retail ma
+ rketing executives may qualify for a discounted or free pass.
+END:VEVENT
+END:VCALENDAR

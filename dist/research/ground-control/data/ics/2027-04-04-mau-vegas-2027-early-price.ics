@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-04-04-mau-vegas-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:MAU Vegas 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-04-04-mau-veg
+ as-2027-early-price
+DESCRIPTION:Until April 4\, 2027 agencies pay USD 995 and solution provider
+ s USD 1\,995\, then USD 1\,995 and USD 2\,595. Consultants and firms of up
+  to 4 get in free until the same day.
+END:VEVENT
+END:VCALENDAR

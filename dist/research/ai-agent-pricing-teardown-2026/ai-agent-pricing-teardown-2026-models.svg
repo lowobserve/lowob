@@ -29,7 +29,7 @@
 <rect x="48" y="308" width="16" height="16" fill="#a879ff" rx="2.5" class="lb-g" filter="url(#lbbd034esoft)" opacity=".6"/><rect x="48" y="308" width="16" height="16" fill="#a879ff" rx="2.5"/>
 <text x="76" y="322" fill="#f3f3ef" font-size="16"><tspan font-weight="600">1</tspan>  Pure outcome pricing (Fin)</text>
 <rect x="48" y="338" width="16" height="16" fill="none" stroke="#98a195" stroke-width="2" stroke-dasharray="3 3"/>
-<text x="76" y="352" fill="#f3f3ef" font-size="16"><tspan font-weight="600">1</tspan>  No published price</text>
+<text x="76" y="352" fill="#f3f3ef" font-size="16"><tspan font-weight="600">1</tspan>  No published model or price (Relevance AI)</text>
 <text x="48" y="392" fill="#a9b1a7" font-size="13">Source: vendor pricing pages. No hands-on testing.</text>
 <text x="912" y="392" fill="#f3f3ef" font-size="18" font-weight="600" text-anchor="end">lowob</text>
 </svg>

@@ -1,101 +1,33 @@
-# Directory: R
+# R
 
-- [Radical Ventures](https://lowob.com/research/investors/): AI-only firm that invests from day-zero incubation through growth and pre-IPO rounds.
-- [Ragan](https://lowob.com/research/ground-control/events/ragan-earned-conference-2027/)
-- [Ragan Communications](https://lowob.com/research/ground-control/events/ragan-earned-conference-2027/): Event or organizer
-- [Ragas](https://lowob.com/research/llm-evaluation-metrics/): Retrieval evaluation metrics.
-- [Railway](https://lowob.com/synapse/stack/hosting-and-deploy/): Deploy anything from a repo.
-- [Raindrop.io](https://lowob.com/cortex/stack/bookmarks/): Collects saved links, articles and other web resources.
-- [Raine Ventures](https://lowob.com/research/investors/): The venture and growth equity arm of Raine, a merchant bank.
-- [RAISE Summit](https://lowob.com/research/ground-control/events/raise-summit-2027/)
-- [Ramp](https://lowob.com/research/b2b-referral-program-examples/)
-- [RAND](https://lowob.com/research/what-we-would-cut-from-the-build-order/)
-- [Rank Math](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): WordPress SEO plugin.
-- [Rankscale](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/): Low-cost AI rank tracking.
-- [Rare Evo](https://lowob.com/research/ground-control/events/rare-evo-2027/): Event or organizer
-- [Raven](https://lowob.com/research/ground-control/funding/)
-- [RB2B](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Person-level US website visitor identification.
-- [RCR Wireless](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/)
-- [Reach Capital](https://lowob.com/research/investors/): Backs early-stage companies in learning, health and work, and its 2026 fund targets startups using AI in those areas.
-- [Read AI](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/): Meeting reports across tools.
-- [Readwise Reader](https://lowob.com/cortex/stack/reading/): Collects web articles, newsletters and RSS feeds for reading and annotation.
-- [Recast](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
-- [Reclaim.ai](https://lowob.com/cortex/tools/reclaim-ai/): Reclaim.ai is an AI calendar app from Dropbox that automatically schedules tasks, habits, meetings and focus time on Google Calendar and Outlook.
-- [Recraft](https://lowob.com/synapse/stack/image-and-design/): Vectors, icons and brand-consistent sets.
-- [Recurly](https://lowob.com/research/churn-reasons/): Subscription management.
-- [Red Hat](https://lowob.com/research/ground-control/events/red-hat-summit-2027/): Event or organizer
-- [Reddit Ads](https://lowob.com/reach/guides/cloud-infrastructure/): Community and conversation targeting.
-- [Redpoint Ventures](https://lowob.com/research/investors/): Invests from seed to growth through an early fund and an early-growth fund, with AI as the core focus across models, infrastructure and applications.
-- [RedTrack](https://lowob.com/reach/directory/): Ad tracking and attribution for performance marketers and affiliates, with server-side conversion tracking and cost data from ad platforms.
-- [Reducto](https://lowob.com/synapse/industries/contract-manufacturing/): Document parsing for enterprises.
-- [Refersion](https://lowob.com/reach/guides/affiliate-and-partnership-platforms/): Affiliate and ambassador tracking for e-commerce stores, with direct connections to the main store platforms.
-- [Regie.ai](https://lowob.com/synapse/tools/regie-ai/): Tool
-- [The Register](https://lowob.com/research/ai-transformation/03-the-record/)
-- [Regulation Tomorrow](https://lowob.com/news/eba-stablecoins-defi-report/)
-- [RelationalAI](https://lowob.com/research/what-is-a-context-graph/)
-- [Relevance AI](https://lowob.com/synapse/tools/relevance-ai/): Tool
-- [Relume](https://lowob.com/synapse/compare/webflow-alternatives/): Tool
-- [RemNote](https://lowob.com/cortex/stack/flashcards/): Combines notes, flashcards and spaced repetition.
-- [Renaissance Capital](https://lowob.com/research/ai-consolidation-2027/)
-- [Render](https://lowob.com/synapse/stack/hosting-and-deploy/): Simple app and database hosting.
-- [Replicate](https://lowob.com/synapse/stack/model-gateways-and-inference/): Run models by API.
-- [Replit](https://lowob.com/synapse/tools/replit/): Replit is an AI platform for building, publishing and hosting apps and sites from natural-language prompts, with an agent that writes the code.
-- [Reply.io](https://lowob.com/research/ai-sdr-pricing-compared/): Multichannel sequences and AI SDR.
-- [Reporters Committee](https://lowob.com/research/is-it-legal-to-record-meetings-with-an-ai-notetaker/)
-- [republica GmbH](https://lowob.com/research/ground-control/events/re-publica-2027/): Event or organizer
-- [Resend](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/): Resend is an email API that developers call from code.
-- [restic](https://lowob.com/cortex/stack/backup/): Backs up files to local or remote repositories.
-- [Restive](https://lowob.com/research/investors/top-10-venture-firms-2027/): Invests at the earliest stages in fintech, a market it describes as shaped by relationships, regulation and complex technology.
-- [ResultSense](https://lowob.com/research/ai-consolidation-2027/)
-- [Retail Industry Leaders Association](https://lowob.com/research/ground-control/events/rila-link-2027/)
-- [Retail TouchPoints](https://lowob.com/research/marketing-2027-ecommerce/)
-- [Retail Week](https://lowob.com/research/ground-control/events/retail-week-live-2027/): Event or organizer
-- [Retail Week LIVE](https://lowob.com/research/ground-control/events/retail-week-live-2027/)
-- [Retell](https://lowob.com/synapse/tools/retell-ai/)
-- [Retell AI](https://lowob.com/synapse/tools/retell-ai/): Low-latency phone agents with a published price for every part of the minute.
-- [Reuters](https://lowob.com/research/brand-safety-and-suitability/)
-- [Reuters Institute](https://lowob.com/research/what-investors-fund-in-media-now/)
-- [Revive Adserver](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/): A free, open-source ad server you host yourself.
-- [Revolut](https://lowob.com/research/top-100-fintech-companies-2027/)
-- [Revolution](https://lowob.com/research/investors/): Investor
-- [RevOps Co-op](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Rewardful](https://lowob.com/reach/guides/partner-referral-onboarding-stack/): Affiliate and referral tracking for subscription businesses that bill through Stripe or Paddle.
-- [Rework](https://lowob.com/research/renewal-season/05-ai-native-crm/)
-- [RFC Editor](https://lowob.com/research/email-deliverability-explained/): Standard or open project
-- [Ribbit Capital](https://lowob.com/research/investors/ribbit-capital/): Backs founders taking on incumbents in money movement, wealth, identity, commerce, AI and energy.
-- [Rio2C](https://lowob.com/research/ground-control/events/rio2c-2027/): Event or organizer
-- [Ripple](https://lowob.com/research/ground-control/events/ripple-swell-2027/)
-- [Rising Media](https://lowob.com/research/ground-control/events/smx-munich-2027/): Event or organizer
-- [Rival IQ](https://lowob.com/research/how-to-read-a-creator-media-kit/)
-- [Riverside](https://lowob.com/synapse/stack/voice-music-and-podcast/): Remote recording and AI editing.
-- [Roadtrippers](https://lowob.com/cortex/stack/trip-planning/): Plans driving itineraries and surfaces places to stop along the route.
-- [Roar B2B](https://lowob.com/research/ground-control/events/b2b-marketing-live-2027/): Event or organizer
-- [Robin Hood](https://lowob.com/research/ground-control/directory/)
-- [Roborhythms](https://lowob.com/research/grok-plans-explained/)
-- [Robylon](https://lowob.com/research/ai-customer-service-2027/)
-- [Rocker](https://lowob.com/research/ground-control/funding/)
-- [Rockerbox](https://lowob.com/synapse/stack/analytics-and-attribution/): Attribution and incrementality.
-- [Rocket Money](https://lowob.com/cortex/tools/rocket-money/): Rocket Money is a personal finance app from Rocket Companies that tracks subscriptions and spending and can cancel unwanted subscriptions.
-- [Rocketlane](https://lowob.com/research/startup-sales-to-onboarding-handoff/)
-- [RocketReach](https://lowob.com/synapse/stack/prospect-data-and-enrichment/): Contact lookup across roles.
-- [Roger Healthcare](https://lowob.com/research/ground-control/funding/)
-- [Rogo](https://lowob.com/research/ground-control/funding/)
-- [Roku](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/)
-- [Roku Advertising](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/): Ads on the Roku streaming platform: video in streaming channels, home screen placements and shoppable formats.
-- [RollWorks](https://lowob.com/research/self-serve-dsps-compared/)
-- [Rome2Rio](https://lowob.com/cortex/stack/trip-planning/): Shows options for getting between destinations by air, rail, bus, ferry or car.
-- [Ropes & Gray](https://lowob.com/research/what-is-an-ai-impact-assessment/)
-- [Route Fifty](https://lowob.com/research/personal-os/18-goals-and-tax-season/)
-- [Rox AI](https://lowob.com/research/ground-control/funding/)
-- [RSAC](https://lowob.com/research/ai-governance-privacy-security-events-2027/): Event or organizer
-- [RTTNews](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
-- [RudderStack](https://lowob.com/synapse/tools/rudderstack/): Event pipelines for the warehouse, with prices on the page.
-- [The Rundown AI](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Runway](https://lowob.com/synapse/tools/runway/): Gen-4.5 video with fine camera and motion control.
-- [Rust](https://lowob.com/synapse/compare/pinecone-vs-qdrant-vs-pgvector/): Standard or open project
-- [RX](https://lowob.com/research/ground-control/events/mip-talks-2027/): Event or organizer
-- [RX](https://lowob.com/research/ground-control/events/fame-week-africa-2027/): Event or organizer
-- [RX Africa](https://lowob.com/research/ground-control/events/fame-week-africa-2027/): Event or organizer
-- [RX Global](https://lowob.com/research/ground-control/events/online-retailer-2027/): Event or organizer
-- [RX Japan](https://lowob.com/research/ground-control/events/japan-it-week-spring-2027/): Event or organizer
-- [RX Japan GK](https://lowob.com/research/ground-control/events/e-commerce-and-store-week-spring-2027/): Event or organizer
+Source: https://lowob.com/research/ground-control/companies/r/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 98 names that start with R, including Replit, Retell AI, Rocket Money, Ribbit Capital and Retail Week LIVE, with a reason to open each.
+
+R lists 98 names, and 18 of them open an event page.
+
+[Replit](https://lowob.com/synapse/tools/replit/) is for someone who wants to describe an app, host it and still see the code, but the agent's work is metered past the included credits, so set a usage alert. [Retell AI](https://lowob.com/synapse/tools/retell-ai/) builds phone agents and publishes every part of its price per minute. At home, [Rocket Money](https://lowob.com/cortex/tools/rocket-money/) finds forgotten subscriptions on its free tier. [Ribbit Capital](https://lowob.com/research/investors/ribbit-capital/) is a fintech investor that also backs AI and crypto. UK retailers can get into [Retail Week LIVE](https://lowob.com/research/ground-control/events/retail-week-live-2027/) on March 18, 2027 for GBP 125 if they're among the first 100, but tickets aren't sold to the vendors who supply them with technology.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[Radical Ventures AI-only firm that invests from day-zero incubation through growth and pre-IPO rounds.](https://lowob.com/research/investors/) [Ragan](https://lowob.com/research/ground-control/events/ragan-earned-conference-2027/) [Ragan Communications Event or organizer](https://lowob.com/research/ground-control/events/ragan-earned-conference-2027/) [Ragas Retrieval evaluation metrics.](https://lowob.com/research/llm-evaluation-metrics/) [Railway Deploy anything from a repo.](https://lowob.com/synapse/stack/hosting-and-deploy/) [Raindrop.io Collects saved links, articles and other web resources.](https://lowob.com/cortex/stack/bookmarks/) [Raine Ventures The venture and growth equity arm of Raine, a merchant bank.](https://lowob.com/research/investors/) [RAISE Summit](https://lowob.com/research/ground-control/events/raise-summit-2027/) [Ramp](https://lowob.com/research/b2b-referral-program-examples/) [RAND](https://lowob.com/research/what-we-would-cut-from-the-build-order/) [Rank Math WordPress SEO plugin.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [Rankscale Low-cost AI rank tracking.](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/) [Rare Evo Event or organizer](https://lowob.com/research/ground-control/events/rare-evo-2027/) [Raven](https://lowob.com/research/ground-control/funding/) [RB2B Person-level US website visitor identification.](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [RCR Wireless](https://lowob.com/research/agent-evaluation-with-twenty-real-commercial-tasks/) [Reach Capital Backs early-stage companies in learning, health and work, and its 2026 fund targets startups using AI in those areas.](https://lowob.com/research/investors/) [Read AI Meeting reports across tools.](https://lowob.com/synapse/stack/meeting-capture-and-notetakers/) [Readwise Reader Collects web articles, newsletters and RSS feeds for reading and annotation.](https://lowob.com/cortex/stack/reading/) [Recast](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [Reclaim.ai Reclaim.ai is an AI calendar app from Dropbox that automatically schedules tasks, habits, meetings and focus time on Google Calendar and Outlook.](https://lowob.com/cortex/tools/reclaim-ai/) [Recraft Vectors, icons and brand-consistent sets.](https://lowob.com/synapse/stack/image-and-design/) [Recurly Subscription management.](https://lowob.com/research/churn-reasons/) [Red Hat Event or organizer](https://lowob.com/research/ground-control/events/red-hat-summit-2027/) [Reddit Ads Community and conversation targeting.](https://lowob.com/reach/guides/cloud-infrastructure/) [Redpoint Ventures Invests from seed to growth through an early fund and an early-growth fund, with AI as the core focus across models, infrastructure and applications.](https://lowob.com/research/investors/) [RedTrack Ad tracking and attribution for performance marketers and affiliates, with server-side conversion tracking and cost data from ad platforms.](https://lowob.com/reach/directory/) [Reducto Document parsing for enterprises.](https://lowob.com/synapse/industries/contract-manufacturing/) [Refersion Affiliate and ambassador tracking for e-commerce stores, with direct connections to the main store platforms.](https://lowob.com/reach/guides/affiliate-and-partnership-platforms/) [Regie.ai Tool](https://lowob.com/synapse/tools/regie-ai/) [The Register](https://lowob.com/research/ai-transformation/03-the-record/) [Regulation Tomorrow](https://lowob.com/news/eba-stablecoins-defi-report/) [RelationalAI](https://lowob.com/research/what-is-a-context-graph/) [Relevance AI Tool](https://lowob.com/synapse/tools/relevance-ai/) [Relume Tool](https://lowob.com/synapse/compare/webflow-alternatives/) [RemNote Combines notes, flashcards and spaced repetition.](https://lowob.com/cortex/stack/flashcards/) [Renaissance Capital](https://lowob.com/research/ai-consolidation-2027/) [Render Simple app and database hosting.](https://lowob.com/synapse/stack/hosting-and-deploy/) [Replicate Run models by API.](https://lowob.com/synapse/stack/model-gateways-and-inference/) [Replit Replit is an AI platform for building, publishing and hosting apps and sites from natural-language prompts, with an agent that writes the code.](https://lowob.com/synapse/tools/replit/) [Reply.io Multichannel sequences and AI SDR.](https://lowob.com/research/ai-sdr-pricing-compared/) [Reporters Committee](https://lowob.com/research/is-it-legal-to-record-meetings-with-an-ai-notetaker/) [republica GmbH Event or organizer](https://lowob.com/research/ground-control/events/re-publica-2027/) [Resend Resend is an email API that developers call from code.](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/) [restic Backs up files to local or remote repositories.](https://lowob.com/cortex/stack/backup/) [Restive Invests at the earliest stages in fintech, a market it describes as shaped by relationships, regulation and complex technology.](https://lowob.com/research/investors/top-10-venture-firms-2027/) [ResultSense](https://lowob.com/research/ai-consolidation-2027/) [Retail Industry Leaders Association](https://lowob.com/research/ground-control/events/rila-link-2027/) [Retail TouchPoints](https://lowob.com/research/marketing-2027-ecommerce/) [Retail Week Event or organizer](https://lowob.com/research/ground-control/events/retail-week-live-2027/) [Retail Week LIVE](https://lowob.com/research/ground-control/events/retail-week-live-2027/) [Retell](https://lowob.com/synapse/tools/retell-ai/) [Retell AI Low-latency phone agents with a published price for every part of the minute.](https://lowob.com/synapse/tools/retell-ai/) [Reuters](https://lowob.com/research/brand-safety-and-suitability/) [Reuters Institute](https://lowob.com/research/what-investors-fund-in-media-now/) [Revive Adserver A free, open-source ad server you host yourself.](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/) [Revolut](https://lowob.com/research/top-100-fintech-companies-2027/) [Revolution Investor](https://lowob.com/research/investors/) [RevOps Co-op](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Rewardful Affiliate and referral tracking for subscription businesses that bill through Stripe or Paddle.](https://lowob.com/reach/guides/partner-referral-onboarding-stack/) [Rework](https://lowob.com/research/renewal-season/05-ai-native-crm/) [RFC Editor Standard or open project](https://lowob.com/research/email-deliverability-explained/) [Ribbit Capital Backs founders taking on incumbents in money movement, wealth, identity, commerce, AI and energy.](https://lowob.com/research/investors/ribbit-capital/) [Rio2C Event or organizer](https://lowob.com/research/ground-control/events/rio2c-2027/) [Ripple](https://lowob.com/research/ground-control/events/ripple-swell-2027/) [Rising Media Event or organizer](https://lowob.com/research/ground-control/events/smx-munich-2027/) [Rival IQ](https://lowob.com/research/how-to-read-a-creator-media-kit/) [Riverside Remote recording and AI editing.](https://lowob.com/synapse/stack/voice-music-and-podcast/) [Roadtrippers Plans driving itineraries and surfaces places to stop along the route.](https://lowob.com/cortex/stack/trip-planning/) [Roar B2B Event or organizer](https://lowob.com/research/ground-control/events/b2b-marketing-live-2027/) [Robin Hood](https://lowob.com/research/ground-control/directory/) [Roborhythms](https://lowob.com/research/grok-plans-explained/) [Robylon](https://lowob.com/research/ai-customer-service-2027/) [Rocker](https://lowob.com/research/ground-control/funding/) [Rockerbox Attribution and incrementality.](https://lowob.com/synapse/stack/analytics-and-attribution/) [Rocket Money Rocket Money is a personal finance app from Rocket Companies that tracks subscriptions and spending and can cancel unwanted subscriptions.](https://lowob.com/cortex/tools/rocket-money/) [Rocketlane](https://lowob.com/research/startup-sales-to-onboarding-handoff/) [RocketReach Contact lookup across roles.](https://lowob.com/synapse/stack/prospect-data-and-enrichment/) [Roger Healthcare](https://lowob.com/research/ground-control/funding/) [Rogo](https://lowob.com/research/ground-control/funding/) [Roku](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/) [Roku Advertising Ads on the Roku streaming platform: video in streaming channels, home screen placements and shoppable formats.](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/) [RollWorks](https://lowob.com/research/self-serve-dsps-compared/) [Rome2Rio Shows options for getting between destinations by air, rail, bus, ferry or car.](https://lowob.com/cortex/stack/trip-planning/) [Ropes & Gray](https://lowob.com/research/what-is-an-ai-impact-assessment/) [Route Fifty](https://lowob.com/research/personal-os/18-goals-and-tax-season/) [Rox AI](https://lowob.com/research/ground-control/funding/) [RSAC Event or organizer](https://lowob.com/research/ai-governance-privacy-security-events-2027/) [RTTNews](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) [RudderStack Event pipelines for the warehouse, with prices on the page.](https://lowob.com/synapse/tools/rudderstack/) [The Rundown AI](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Runway Gen-4.5 video with fine camera and motion control.](https://lowob.com/synapse/tools/runway/) [Rust Standard or open project](https://lowob.com/synapse/compare/pinecone-vs-qdrant-vs-pgvector/) [RX Event or organizer](https://lowob.com/research/ground-control/events/mip-talks-2027/) [RX Africa Event or organizer](https://lowob.com/research/ground-control/events/fame-week-africa-2027/) [RX Global Event or organizer](https://lowob.com/research/ground-control/events/online-retailer-2027/) [RX Japan Event or organizer](https://lowob.com/research/ground-control/events/japan-it-week-spring-2027/) [RX Japan GK Event or organizer](https://lowob.com/research/ground-control/events/e-commerce-and-store-week-spring-2027/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

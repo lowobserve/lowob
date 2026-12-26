@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:POSSIBLE 2027 (Miami)
 BEGIN:VEVENT
 UID:possible-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270408
 SUMMARY:POSSIBLE 2027 (Miami)
-LOCATION:Fontainebleau Miami Beach and Eden Roc\, Miami Beach\, FL\, Unite
- d States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://pos
- sibleevent.com/\nDetails: https://lowob.com/research/ground-control/events
- /possible-2027/
+LOCATION:Fontainebleau Miami Beach and Eden Roc\, Miami Beach\, FL\, United
+  States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://poss
+ ibleevent.com/\nDetails: https://lowob.com/research/ground-control/events/
+ possible-2027/
 URL:https://lowob.com/research/ground-control/events/possible-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-european-identity-and-cloud-conference-2027-expert-membershi
+ p-discount@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:European Identity and Cloud Conference 2027: Expert Membership disc
+ ount ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-europea
+ n-identity-and-cloud-conference-2027-expert-membership-discount
+DESCRIPTION:The Expert Membership discount expires December 31\, 2026. Conf
+ erence tickets are EUR 1\,200 against a list price of EUR 2\,500\, with no
+  end date given for that price.
+END:VEVENT
+END:VCALENDAR

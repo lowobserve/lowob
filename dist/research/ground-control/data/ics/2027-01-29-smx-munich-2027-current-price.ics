@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-29-smx-munich-2027-current-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:SMX Munich 2027: current price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-29-smx-mun
+ ich-2027-current-price
+DESCRIPTION:One conference day is EUR 899\, two days EUR 1\,399 and Gold wi
+ th a workshop EUR 2\,399 until January 29\, 2027\, all plus 19% German VAT
+ . Later and on-site rates are higher.
+END:VEVENT
+END:VCALENDAR

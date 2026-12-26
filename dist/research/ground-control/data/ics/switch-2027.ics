@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:SWITCH 2027 (Singapore Week of Innovation and Technology)
 BEGIN:VEVENT
 UID:switch-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271105
 SUMMARY:SWITCH 2027 (Singapore Week of Innovation and Technology)
 LOCATION:Marina Bay Sands Expo & Convention Centre\, Halls A to C and Level
-  3 Ballrooms\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+  3 Ballrooms\, Singapore
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  switchsg.org/\nDetails: https://lowob.com/research/ground-control/events/s
  witch-2027/
 URL:https://lowob.com/research/ground-control/events/switch-2027/

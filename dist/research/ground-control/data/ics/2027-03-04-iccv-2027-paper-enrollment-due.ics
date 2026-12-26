@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-04-iccv-2027-paper-enrollment-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:ICCV 2027 (International Conference on Computer Vision): paper enro
+ llment due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-04-iccv-20
+ 27-paper-enrollment-due
+DESCRIPTION:Papers have to be enrolled by March 4\, 2027\, anywhere on Eart
+ h time\, before the March 11 submission deadline.
+END:VEVENT
+END:VCALENDAR

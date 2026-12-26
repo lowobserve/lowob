@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-01-itc-london-2027-general-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:ITC London 2027: general price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-01-itc-lon
+ don-2027-general-price
+DESCRIPTION:Passes start at GBP 499\, and the General rate ends January 1\,
+  2027. Attendance is by invitation or vetted application.
+END:VEVENT
+END:VCALENDAR

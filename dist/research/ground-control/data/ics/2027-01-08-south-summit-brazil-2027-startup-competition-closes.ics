@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-south-summit-brazil-2027-startup-competition-closes@lowob.co
+ m
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:South Summit Brazil 2027: startup competition closes
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-08-south-s
+ ummit-brazil-2027-startup-competition-closes
+DESCRIPTION:Free to enter and open to any country\, sector and stage. Appli
+ cations close January 8\, 2027\, and 50 finalists are announced in Februar
+ y and pitch at the event in Porto Alegre.
+END:VEVENT
+END:VCALENDAR

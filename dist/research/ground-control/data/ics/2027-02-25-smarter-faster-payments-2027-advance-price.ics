@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-25-smarter-faster-payments-2027-advance-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Smarter Faster Payments 2027: advance price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-25-smarter
+ -faster-payments-2027-advance-price
+DESCRIPTION:Advance rates until February 25\, 2027: Corporate/End User and 
+ Attorney USD 1\,595\, Nacha Accredited USD 1\,795\, Direct Member USD 1\,8
+ 55 and Member USD 1\,925. Standard rates then run USD 1\,895 to USD 2\,285
+ . Nonmembers pay USD 2\,495 throughout.
+END:VEVENT
+END:VCALENDAR

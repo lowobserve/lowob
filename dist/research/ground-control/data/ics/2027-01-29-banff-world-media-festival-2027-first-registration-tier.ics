@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-29-banff-world-media-festival-2027-first-registration-tier@lowo
+ b.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Banff World Media Festival 2027: first registration tier ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-29-banff-w
+ orld-media-festival-2027-first-registration-tier
+DESCRIPTION:Tier I registration ends January 29\, 2027\, and the full perks
+  go with it. Tier II runs to March 12. Prices are not published.
+END:VEVENT
+END:VCALENDAR

@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Strategy World 2027 (with Bitcoin for Corporations 2027)
 BEGIN:VEVENT
 UID:strategy-world-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270402
 SUMMARY:Strategy World 2027 (with Bitcoin for Corporations 2027)
-LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\
- , United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sof
- tware.strategy.com/world27\nDetails: https://lowob.com/research/ground-con
- trol/events/strategy-world-2027/
+LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\,
+  United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://soft
+ ware.strategy.com/world27\nDetails: https://lowob.com/research/ground-cont
+ rol/events/strategy-world-2027/
 URL:https://lowob.com/research/ground-control/events/strategy-world-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

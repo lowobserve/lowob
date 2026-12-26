@@ -123,11 +123,19 @@
     },
     {
       "jurisdiction": "US (Colorado)",
-      "rule": "Colorado Automated Decision-Making Technology in Consequential Decisions Act",
+      "rule": "Colorado Automated Decision-Making Technology in Consequential Decisions Act (Attorney General rules adopted November 19, 2026, effective January 14, 2027)",
       "status": "Scheduled",
       "date": "Jan 1, 2027",
       "scope": "Developers and deployers of automated decision tools in lending, insurance, hiring, housing and other covered areas",
       "source_url": "https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act"
+    },
+    {
+      "jurisdiction": "US (Colorado)",
+      "rule": "Colorado Chatbot Safety Act (HB 26-1263)",
+      "status": "Scheduled",
+      "date": "Jan 1, 2027",
+      "scope": "Chatbots that people in Colorado use",
+      "source_url": "https://coag.gov/ai/"
     },
     {
       "jurisdiction": "US (New York)",

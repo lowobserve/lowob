@@ -1,125 +1,33 @@
-# Directory: I
+# I
 
-- [iA Writer](https://lowob.com/cortex/stack/personal-writing/): Provides a focused Markdown editor for drafting text.
-- [IAB Tech Lab](https://lowob.com/research/what-is-a-data-clean-room/)
-- [IAEE](https://lowob.com/research/events-2027/)
-- [IANA Time Zone Database](https://lowob.com/research/a-deadline-database-that-does-not-invent-urgency/)
-- [Ibbaka](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [IBC](https://lowob.com/research/media-publishing-events-2027/): Event or organizer
-- [IBM](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [IBM watsonx Orchestrate](https://lowob.com/synapse/tools/ibm-watsonx-orchestrate/): Tool
-- [IBM watsonx.governance](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [IBTimes](https://lowob.com/research/top-100-fintech-companies-2027/)
-- [ICAEW](https://lowob.com/research/the-people-who-vouch-for-you/)
-- [ICLR](https://lowob.com/research/ground-control/events/iclr-2027/): Event or organizer
-- [ICO](https://lowob.com/research/email-marketing-first-90-days-small-business/): Public body
-- [ICONIQ Growth](https://lowob.com/research/how-to-price-an-ai-product/): The direct technology investing arm of ICONIQ, backing software and AI companies from product-market fit through IPO and after.
-- [iConnections](https://lowob.com/research/ground-control/events/iconnections-global-alts-miami-2027/): Event or organizer
-- [ICR](https://lowob.com/research/ground-control/events/icr-conference-2027/): Event or organizer
-- [ID5](https://lowob.com/reach/directory/audience-data/): A shared identifier for the open web.
-- [IDC](https://lowob.com/research/events-2027/)
-- [Idea Grove](https://lowob.com/research/marketing-agency-fees-2026/)
-- [Identiverse](https://lowob.com/research/ground-control/events/identiverse-2027/)
-- [Ideogram](https://lowob.com/synapse/stack/image-and-design/): Tool
-- [IEA](https://lowob.com/research/ai-compute-power-memory-2027/)
-- [IEC](https://lowob.com/research/nist-ai-rmf-vs-iso-42001/)
-- [IEEE](https://lowob.com/research/ground-control/events/ieee-symposium-on-security-and-privacy-2027/)
-- [IEEE Computer Society](https://lowob.com/research/ground-control/events/cvpr-2027/)
-- [IEEE Computer Society Technical Community on Security](https://lowob.com/research/ground-control/events/ieee-symposium-on-security-and-privacy-2027/)
-- [IETF](https://lowob.com/research/email-deliverability-explained/): Standard or open project
-- [IFRS Foundation](https://lowob.com/research/commercial-kpis-a-board-will-trust/)
-- [IGNIA](https://lowob.com/research/ground-control/funding/)
-- [iHeartMedia](https://lowob.com/reach/guides/airport-transfers/): The largest US radio group, with broadcast stations, streaming, podcasts and live events.
-- [The IIA](https://lowob.com/research/what-is-model-risk-management/)
-- [Illuminate Financial](https://lowob.com/research/investors/): Backs early-stage enterprise AI and fintech companies that build infrastructure for banks, asset managers and markets.
-- [ILMC](https://lowob.com/research/ground-control/events/ilmc-2027/): Event or organizer
-- [Imaginary Ventures](https://lowob.com/research/investors/): A New York firm, founded in 2018, that invests in consumer brands and in the retail and commerce technology that supports them.
-- [IMDA](https://lowob.com/research/ground-control/events/asia-tech-x-singapore-2027/): Event or organizer
-- [IMP Group](https://lowob.com/research/what-is-a-buying-committee/)
-- [Impact](https://lowob.com/research/partner-ecosystem-platforms/)
-- [impact.com](https://lowob.com/research/partner-ecosystem-platforms/): A partnership management platform for affiliates, creators and business referrals.
-- [INAB](https://lowob.com/research/soc-2-vs-iso-27001/)
-- [INBOUND](https://lowob.com/research/top-100-conferences-2027/)
-- [Incogni](https://lowob.com/cortex/tools/incogni/): Incogni is a subscription service that asks data brokers and people-search sites to remove a person's personal information.
-- [inD, a DWTC Informa company](https://lowob.com/research/ground-control/events/cabsat-2027/): Event or organizer
-- [Independent Community Bankers of America](https://lowob.com/research/ground-control/events/icba-live-2027/): Event or organizer
-- [Index Exchange](https://lowob.com/reach/guides/supply-partners-and-exchanges/): An independent ad exchange known for transparency and for streaming TV and video supply.
-- [Index Industries](https://lowob.com/research/ground-control/funding/)
-- [Index Ventures](https://lowob.com/research/ground-control/funding/): Backs founders from seed to IPO across offices in San Francisco, New York and London.
-- [India Blockchain Week](https://lowob.com/research/ground-control/events/india-blockchain-week-2027/): Event or organizer
-- [India Trade Promotion Organisation](https://lowob.com/research/ground-control/events/convergence-india-2027/): Event or organizer
-- [infiniFi](https://lowob.com/research/ground-control/funding/)
-- [InfoQ](https://lowob.com/research/agent-observability-2027/)
-- [Informa](https://lowob.com/research/top-5-intent-data-providers/): Event or organizer
-- [Informa branding)](https://lowob.com/research/ground-control/events/fintech-americas-miami-2027/): Event or organizer
-- [Informa Connect](https://lowob.com/research/ground-control/events/africa-tech-festival-2027/): Event or organizer
-- [Informa Festivals](https://lowob.com/research/ground-control/events/black-hat-asia-2027/): Event or organizer
-- [Informa Markets](https://lowob.com/research/ground-control/events/brand-licensing-europe-2027/): Event or organizer
-- [Informatica](https://lowob.com/research/what-is-a-golden-record/)
-- [Information Technology Industries Association](https://lowob.com/research/ground-control/events/ceatec-2027/)
-- [INFORMS](https://lowob.com/research/attribution-vs-incrementality/)
-- [Infosecurity Europe](https://lowob.com/research/ai-governance-privacy-security-events-2027/)
-- [Initialized Capital](https://lowob.com/research/investors/): A seed-stage firm that backs founders working on hard technical problems.
-- [Innovate Finance](https://lowob.com/research/ground-control/events/innovate-finance-global-summit-2027/): Event or organizer
-- [Innovative Payments Association](https://lowob.com/research/how-to-brief-a-marketing-agency/)
-- [Innovid](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/): An ad server and measurement platform built for connected TV and video.
-- [INSEAD](https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/): INSEAD is a private business school with campuses in Fontainebleau, Singapore and Abu Dhabi and a hub in San Francisco.
-- [Inside Privacy](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/)
-- [Inside Story](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/)
-- [Insight Partners](https://lowob.com/research/ground-control/funding/): Global software investor that backs high-growth software and internet companies, mostly from early growth to late stage.
-- [Insight Timer](https://lowob.com/cortex/stack/mindfulness/): Provides a library of meditation and sleep audio.
-- [InspiredMinds](https://lowob.com/research/ground-control/events/world-summit-ai-2027/): Event or organizer
-- [Instacart Ads](https://lowob.com/reach/vendors/instacart-ads/): Sponsored products and display ads inside Instacart's grocery marketplace and partner retailer sites.
-- [Instagram](https://lowob.com/news/instagram-facebook-unlabeled-ai-content-reach/)
-- [Instantly](https://lowob.com/synapse/tools/instantly/): Instantly is a cold email outreach platform with automated campaigns, deliverability tools, a business lead database and a CRM.
-- [Instapage](https://lowob.com/reach/guides/landing-pages-and-conversion-testing/): Landing pages at ad scale.
-- [Insurance Thought Leadership](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/)
-- [InsureTech Connect](https://lowob.com/research/ground-control/events/itc-london-2027/): Event or organizer
-- [Insurtech Insights](https://lowob.com/research/ground-control/events/insurtech-insights-usa-2027/): Event or organizer
-- [InsurTech NY](https://lowob.com/research/ground-control/events/insurtech-ny-spring-conference-2027/): Event or organizer
-- [INTA Daily News](https://lowob.com/research/how-much-does-native-advertising-cost/)
-- [IntechOpen](https://lowob.com/research/what-is-organizational-memory/)
-- [Integral Ad Science](https://lowob.com/reach/vendors/integral-ad-science/): Verification and optimization for digital media: viewability, invalid traffic, brand suitability and attention metrics, before and after the bid.
-- [Integrate](https://lowob.com/research/events-2027/)
-- [Intel](https://lowob.com/research/top-100-ai-companies-2027/)
-- [Intel Capital](https://lowob.com/research/investors/): Intel's venture arm leads early-stage rounds in AI and deep tech across cloud, devices, silicon and frontier technology.
-- [Interactive Advertising Bureau](https://lowob.com/research/marketing-advertising-events-2027/): Public body
-- [Intercom](https://lowob.com/synapse/compare/intercom-fin-alternatives/)
-- [Interconnects](https://lowob.com/research/top-100-ai-voices-2027/)
-- [International Association for Cryptologic Research](https://lowob.com/research/ground-control/events/real-world-crypto-2027/)
-- [International Association of Business Communicators](https://lowob.com/research/ground-control/events/iabc-world-conference-2027/)
-- [International Association of Privacy Professionals](https://lowob.com/research/ai-governance-privacy-security-events-2027/)
-- [International Conference on Machine Learning](https://lowob.com/research/ground-control/events/icml-2027/): Event or organizer
-- [International Financial Cryptography Association](https://lowob.com/research/ground-control/events/financial-cryptography-and-data-security-2027/)
-- [International Joint Conferences on Artificial Intelligence Organization](https://lowob.com/research/ground-control/events/ijcai-2027/): Event or organizer
-- [International Journalism Festival](https://lowob.com/research/ground-control/events/international-journalism-festival-2027/): Event or organizer
-- [International News Media Association](https://lowob.com/research/media-publishing-events-2027/)
-- [International Press Institute](https://lowob.com/research/ground-control/events/ipi-world-congress-and-media-innovation-festival-2027/)
-- [International Telecommunication Union](https://lowob.com/research/ground-control/events/ai-for-good-global-summit-2027/)
-- [International Trade Administration](https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/): Public body
-- [Intuit](https://lowob.com/research/b2b-referral-program-examples/)
-- [InventiveHQ](https://lowob.com/research/how-much-ai-usage-do-you-get/)
-- [Invest Europe](https://lowob.com/research/ground-control/events/invest-europe-investors-forum-2027/): Event or organizer
-- [InvestHK](https://lowob.com/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/): Event or organizer
-- [Investopia](https://lowob.com/research/ground-control/events/investopia-2027/): Event or organizer
-- [Invezz](https://lowob.com/synapse/tools/arkham/)
-- [invideo](https://lowob.com/reach/guides/ai-ad-creative-tools/): Generates a draft video from a text prompt or script using stock footage, voiceover and captions.
-- [InVideo AI](https://lowob.com/synapse/stack/editing-clipping-and-presentations/): Prompt-to-video editing.
-- [IOSG Ventures](https://lowob.com/research/investors/): Invests in the future of finance across fintech, Web3 and AI, with categories now including products built for AI agents.
-- [IPEM](https://lowob.com/research/ground-control/events/ipem-wealth-2027/): Event or organizer
-- [IPTC](https://lowob.com/research/publisher-correction-retraction-feed/): Standard or open project
-- [IQVIA](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/)
-- [The IRF](https://lowob.com/research/partner-incentive-programs/)
-- [IRS](https://lowob.com/research/personal-os/18-goals-and-tax-season/): Public body
-- [ISBA](https://lowob.com/research/ad-network-vs-exchange-vs-dsp/)
-- [ISC2](https://lowob.com/research/ground-control/events/isc2-security-congress-2027/): Event or organizer
-- [iScanner](https://lowob.com/cortex/stack/document-scanning/): Creates PDF scans on iPhone and Android.
-- [ISO](https://lowob.com/research/soc-2-vs-iso-27001/)
-- [Isomorphic Labs](https://lowob.com/research/ground-control/funding/)
-- [iSpot](https://lowob.com/research/what-is-connected-tv-advertising/): Tracks TV and streaming ad airings in near real time and ties exposure to outcomes such as site visits and sales.
-- [IT Brief](https://lowob.com/research/what-is-a-semantic-layer/)
-- [Itemtopia](https://lowob.com/cortex/stack/home-inventory/): Catalogs possessions with receipts, photos and warranty records.
-- [Iterable](https://lowob.com/reach/guides/b2b-software-trial-activation-stack/): Lifecycle messaging at scale.
-- [ITPro](https://lowob.com/research/sovereign-and-open-ai-2027/)
-- [IVP](https://lowob.com/research/investors/): A growth-stage firm that usually leads Series B and sometimes Series C rounds in companies with product-market fit and organic momentum.
-- [IXL Math](https://lowob.com/cortex/stack/math-learning/): Provides interactive math practice organized by skill.
+Source: https://lowob.com/research/ground-control/companies/i/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 122 names that start with I, and more than a quarter open an event. Look at ITC London, ICLR, Instacart Ads, Integral Ad Science and Instantly first.
+
+I leans toward events more than any other letter does, with more than a quarter of its 122 names opening one. A lot of them are associations listed under their full name, so look under "International" if an acronym doesn't turn up.
+
+[InsureTech Connect](https://lowob.com/research/ground-control/events/itc-london-2027/) is the one with a deadline. Its ITC London show is on January 25 to 26, 2027, attendance is by invitation or vetted application, and the General rate ends January 1. [ICLR](https://lowob.com/research/ground-control/events/iclr-2027/) brings machine learning research to San Francisco on April 26 to 30. If you sell groceries or household goods, [Instacart Ads](https://lowob.com/reach/vendors/instacart-ads/) explains the auction, including how a day's spend can reach twice your daily budget. [Integral Ad Science](https://lowob.com/reach/vendors/integral-ad-science/) is the main alternative to DoubleVerify for checking where ads ran. For cold email at volume, **lowob** rates [Instantly](https://lowob.com/synapse/tools/instantly/) its best value, because it charges for emails sent and leaves seats out of it.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[iA Writer Provides a focused Markdown editor for drafting text.](https://lowob.com/cortex/stack/personal-writing/) [IAB Tech Lab](https://lowob.com/research/what-is-a-data-clean-room/) [IAEE](https://lowob.com/research/events-2027/) [IANA Time Zone Database](https://lowob.com/research/a-deadline-database-that-does-not-invent-urgency/) [Ibbaka](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [IBC Event or organizer](https://lowob.com/research/media-publishing-events-2027/) [IBM](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/) [IBM watsonx Orchestrate Tool](https://lowob.com/synapse/tools/ibm-watsonx-orchestrate/) [IBM watsonx.governance](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/) [IBTimes](https://lowob.com/research/top-100-fintech-companies-2027/) [ICAEW](https://lowob.com/research/the-people-who-vouch-for-you/) [ICLR Event or organizer](https://lowob.com/research/ground-control/events/iclr-2027/) [ICO Public body](https://lowob.com/research/email-marketing-first-90-days-small-business/) [ICONIQ Growth The direct technology investing arm of ICONIQ, backing software and AI companies from product-market fit through IPO and after.](https://lowob.com/research/investors/) [iConnections Event or organizer](https://lowob.com/research/ground-control/events/iconnections-global-alts-miami-2027/) [ICR Event or organizer](https://lowob.com/research/ground-control/events/icr-conference-2027/) [ID5 A shared identifier for the open web.](https://lowob.com/reach/directory/audience-data/) [IDC](https://lowob.com/research/events-2027/) [Idea Grove](https://lowob.com/research/marketing-agency-fees-2026/) [Identiverse](https://lowob.com/research/ground-control/events/identiverse-2027/) [Ideogram Tool](https://lowob.com/synapse/stack/image-and-design/) [IEA](https://lowob.com/research/ai-compute-power-memory-2027/) [IEC](https://lowob.com/research/nist-ai-rmf-vs-iso-42001/) [IEEE](https://lowob.com/research/ground-control/events/ieee-symposium-on-security-and-privacy-2027/) [IEEE Computer Society](https://lowob.com/research/ground-control/events/cvpr-2027/) [IEEE Computer Society Technical Community on Security](https://lowob.com/research/ground-control/events/ieee-symposium-on-security-and-privacy-2027/) [IETF Standard or open project](https://lowob.com/research/email-deliverability-explained/) [IFRS Foundation](https://lowob.com/research/commercial-kpis-a-board-will-trust/) [IGNIA](https://lowob.com/research/ground-control/funding/) [iHeartMedia The largest US radio group, with broadcast stations, streaming, podcasts and live events.](https://lowob.com/reach/guides/airport-transfers/) [The IIA](https://lowob.com/research/what-is-model-risk-management/) [Illuminate Financial Backs early-stage enterprise AI and fintech companies that build infrastructure for banks, asset managers and markets.](https://lowob.com/research/investors/) [ILMC Event or organizer](https://lowob.com/research/ground-control/events/ilmc-2027/) [Imaginary Ventures A New York firm, founded in 2018, that invests in consumer brands and in the retail and commerce technology that supports them.](https://lowob.com/research/investors/) [IMDA Event or organizer](https://lowob.com/research/ground-control/events/asia-tech-x-singapore-2027/) [IMP Group](https://lowob.com/research/what-is-a-buying-committee/) [Impact](https://lowob.com/research/partner-ecosystem-platforms/) [impact.com A partnership management platform for affiliates, creators and business referrals.](https://lowob.com/research/partner-ecosystem-platforms/) [INAB](https://lowob.com/research/soc-2-vs-iso-27001/) [INBOUND](https://lowob.com/research/top-100-conferences-2027/) [Incogni Incogni is a subscription service that asks data brokers and people-search sites to remove a person's personal information.](https://lowob.com/cortex/tools/incogni/) [inD, a DWTC Informa company Event or organizer](https://lowob.com/research/ground-control/events/cabsat-2027/) [Independent Community Bankers of America Event or organizer](https://lowob.com/research/ground-control/events/icba-live-2027/) [Index Exchange An independent ad exchange known for transparency and for streaming TV and video supply.](https://lowob.com/reach/guides/supply-partners-and-exchanges/) [Index Industries](https://lowob.com/research/ground-control/funding/) [Index Ventures Backs founders from seed to IPO across offices in San Francisco, New York and London.](https://lowob.com/research/ground-control/funding/) [India Blockchain Week Event or organizer](https://lowob.com/research/ground-control/events/india-blockchain-week-2027/) [India Trade Promotion Organisation Event or organizer](https://lowob.com/research/ground-control/events/convergence-india-2027/) [infiniFi](https://lowob.com/research/ground-control/funding/) [InfoQ](https://lowob.com/research/agent-observability-2027/) [Informa Event or organizer](https://lowob.com/research/top-5-intent-data-providers/) [Informa Connect Event or organizer](https://lowob.com/research/ground-control/events/africa-tech-festival-2027/) [Informa Festivals Event or organizer](https://lowob.com/research/ground-control/events/black-hat-asia-2027/) [Informa Markets Event or organizer](https://lowob.com/research/ground-control/events/brand-licensing-europe-2027/) [Informatica](https://lowob.com/research/what-is-a-golden-record/) [Information Technology Industries Association](https://lowob.com/research/ground-control/events/ceatec-2027/) [INFORMS](https://lowob.com/research/attribution-vs-incrementality/) [Infosecurity Europe](https://lowob.com/research/ai-governance-privacy-security-events-2027/) [Initialized Capital A seed-stage firm that backs founders working on hard technical problems.](https://lowob.com/research/investors/) [Innovate Finance Event or organizer](https://lowob.com/research/ground-control/events/innovate-finance-global-summit-2027/) [Innovative Payments Association](https://lowob.com/research/ground-control/events/innovative-payments-conference-2027/) [Innovid An ad server and measurement platform built for connected TV and video.](https://lowob.com/reach/guides/ad-servers-and-publisher-infrastructure/) [INSEAD INSEAD is a private business school with campuses in Fontainebleau, Singapore and Abu Dhabi and a hub in San Francisco.](https://lowob.com/news/december-ai-funding-deadlines-canada-gsma-insead/) [Inside Privacy](https://lowob.com/research/what-is-an-ai-acceptable-use-policy/) [Inside Story](https://lowob.com/research/dissent-is-the-data-you-are-throwing-away/) [Insight Partners Global software investor that backs high-growth software and internet companies, mostly from early growth to late stage.](https://lowob.com/research/ground-control/funding/) [Insight Timer Provides a library of meditation and sleep audio.](https://lowob.com/cortex/stack/mindfulness/) [InspiredMinds Event or organizer](https://lowob.com/research/ground-control/events/world-summit-ai-2027/) [Instacart Ads Sponsored products and display ads inside Instacart's grocery marketplace and partner retailer sites.](https://lowob.com/reach/vendors/instacart-ads/) [Instagram](https://lowob.com/news/instagram-facebook-unlabeled-ai-content-reach/) [Instantly Instantly is a cold email outreach platform with automated campaigns, deliverability tools, a business lead database and a CRM.](https://lowob.com/synapse/tools/instantly/) [Instapage Landing pages at ad scale.](https://lowob.com/reach/guides/landing-pages-and-conversion-testing/) [Insurance Thought Leadership](https://lowob.com/research/ten-thousand-people-density-and-the-case-for-federation/) [InsureTech Connect Event or organizer](https://lowob.com/research/ground-control/events/itc-london-2027/) [Insurtech Insights Event or organizer](https://lowob.com/research/ground-control/events/insurtech-insights-usa-2027/) [InsurTech NY Event or organizer](https://lowob.com/research/ground-control/events/insurtech-ny-spring-conference-2027/) [INTA Daily News](https://lowob.com/research/how-much-does-native-advertising-cost/) [IntechOpen](https://lowob.com/research/what-is-organizational-memory/) [Integral Ad Science Verification and optimization for digital media: viewability, invalid traffic, brand suitability and attention metrics, before and after the bid.](https://lowob.com/reach/vendors/integral-ad-science/) [Integrate](https://lowob.com/research/events-2027/) [Intel](https://lowob.com/research/top-100-ai-companies-2027/) [Intel Capital Intel's venture arm leads early-stage rounds in AI and deep tech across cloud, devices, silicon and frontier technology.](https://lowob.com/research/investors/) [Interactive Advertising Bureau Trade association](https://lowob.com/research/marketing-advertising-events-2027/) [Intercom](https://lowob.com/synapse/compare/intercom-fin-alternatives/) [Interconnects](https://lowob.com/research/top-100-ai-voices-2027/) [International Association for Cryptologic Research](https://lowob.com/research/ground-control/events/real-world-crypto-2027/) [International Association of Business Communicators](https://lowob.com/research/ground-control/events/iabc-world-conference-2027/) [International Association of Privacy Professionals](https://lowob.com/research/ai-governance-privacy-security-events-2027/) [International Conference on Machine Learning Event or organizer](https://lowob.com/research/ground-control/events/icml-2027/) [International Financial Cryptography Association](https://lowob.com/research/ground-control/events/financial-cryptography-and-data-security-2027/) [International Joint Conferences on Artificial Intelligence Organization Event or organizer](https://lowob.com/research/ground-control/events/ijcai-2027/) [International Journalism Festival Event or organizer](https://lowob.com/research/ground-control/events/international-journalism-festival-2027/) [International News Media Association](https://lowob.com/research/media-publishing-events-2027/) [International Press Institute](https://lowob.com/research/ground-control/events/ipi-world-congress-and-media-innovation-festival-2027/) [International Telecommunication Union](https://lowob.com/research/ground-control/events/ai-for-good-global-summit-2027/) [International Trade Administration Public body](https://lowob.com/research/the-market-entry-memo-that-can-kill-a-launch/) [Intuit](https://lowob.com/research/b2b-referral-program-examples/) [InventiveHQ](https://lowob.com/research/how-much-ai-usage-do-you-get/) [Invest Europe Event or organizer](https://lowob.com/research/ground-control/events/invest-europe-investors-forum-2027/) [InvestHK Event or organizer](https://lowob.com/research/ground-control/events/hong-kong-fintech-week-x-startmeuphk-2027/) [Investopia Event or organizer](https://lowob.com/research/ground-control/events/investopia-2027/) [Invezz](https://lowob.com/synapse/tools/arkham/) [invideo Generates a draft video from a text prompt or script using stock footage, voiceover and captions.](https://lowob.com/reach/guides/ai-ad-creative-tools/) [InVideo AI Prompt-to-video editing.](https://lowob.com/synapse/stack/editing-clipping-and-presentations/) [IOSG Ventures Invests in the future of finance across fintech, Web3 and AI, with categories now including products built for AI agents.](https://lowob.com/research/investors/) [IPEM Event or organizer](https://lowob.com/research/ground-control/events/ipem-wealth-2027/) [IPTC Standard or open project](https://lowob.com/research/publisher-correction-retraction-feed/) [IQVIA](https://lowob.com/research/the-build-order-for-healthcare-and-life-sciences/) [The IRF](https://lowob.com/research/partner-incentive-programs/) [IRS Public body](https://lowob.com/research/personal-os/18-goals-and-tax-season/) [ISBA](https://lowob.com/research/ad-network-vs-exchange-vs-dsp/) [ISC2 Event or organizer](https://lowob.com/research/ground-control/events/isc2-security-congress-2027/) [iScanner Creates PDF scans on iPhone and Android.](https://lowob.com/cortex/stack/document-scanning/) [ISO](https://lowob.com/research/soc-2-vs-iso-27001/) [Isomorphic Labs](https://lowob.com/research/ground-control/funding/) [iSpot Tracks TV and streaming ad airings in near real time and ties exposure to outcomes such as site visits and sales.](https://lowob.com/research/what-is-connected-tv-advertising/) [IT Brief](https://lowob.com/research/what-is-a-semantic-layer/) [Itemtopia Catalogs possessions with receipts, photos and warranty records.](https://lowob.com/cortex/stack/home-inventory/) [Iterable Lifecycle messaging at scale.](https://lowob.com/reach/guides/b2b-software-trial-activation-stack/) [ITPro](https://lowob.com/research/sovereign-and-open-ai-2027/) [IVP A growth-stage firm that usually leads Series B and sometimes Series C rounds in companies with product-market fit and organic momentum.](https://lowob.com/research/investors/) [IXL Math Provides interactive math practice organized by skill.](https://lowob.com/cortex/stack/math-learning/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

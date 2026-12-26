@@ -1,20 +1,32 @@
 # Turn call notes into a CRM update
 
-groundcontrol by **lowob** BETA · Skills library · Sales and CRM · **lowob** original · Version 1.0 · Checked December 20, 2026
+Source: https://lowob.com/research/ground-control/skills/call-notes-to-crm-update/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: Turns sales call notes into CRM fields, with a quote behind each one and unknowns marked. A person approves before saving. Free AI skill.
 
 **What it does:** Reads sales call notes or a transcript and writes the CRM update: stage, next step with a date, people, budget, timeline, risks, as a list a person approves before it's saved.
 
-**Works in:** Claude apps (web, desktop); Claude Code; Claude API (Agent Skills); ChatGPT (Project or custom GPT instructions); Other agent builders (any tool that takes a system prompt).
+groundcontrol by **lowob** BETA · Skills library · Sales and CRM · **lowob** original · Version 1.0 · Checked December 20, 2026
 
-**A person approves:** A person reviews the proposed fields and approves them before anything is written to the CRM.
+**Works in:** Claude apps (web, desktop), Claude Code, Claude API (Agent Skills), ChatGPT (Project or custom GPT instructions), Other agent builders (any tool that takes a system prompt).
+
+**A person approves:** Someone reviews the proposed fields and approves them before anything is written to the CRM.
+
+## What makes the update accurate
+
+Give it the date of the call and your stage names, because without them it can't turn 'by Monday' into a date or tell a demo from a proposal. A transcript works better than typed notes, since every field comes with the line it was taken from and there's more to quote. It's most useful right after the call, while you can still spot a wrong name. Teams that want stricter rules can use the version in [call notes to CRM updates](https://lowob.com/research/agents/call-notes-to-crm-updates/), which adds four.
 
 ## Want this? Copy this skill
 
-Which block do I copy? Using Claude apps, Claude Code or the Claude API: copy the SKILL.md block. Using ChatGPT or another chatbot: use the paste-in version further down.
+**Which block do I copy?** Using Claude apps, Claude Code or the Claude API? Copy the SKILL.md block. Using ChatGPT or another chatbot? Use the paste-in version further down.
 
-Copy the whole block. It is a complete skill in the open Agent Skills format: a `SKILL.md` file with a name, a description and the instructions.
+Copy the whole block. It is a complete skill in the open Agent Skills format: a SKILL.md file with a name, a description and the instructions.
 
-```markdown
+SKILL.md
+
+```
 ---
 name: call-notes-to-crm-update
 description: "Converts sales or discovery call notes and transcripts into structured CRM fields: deal stage, next step and date, contacts and roles, pain, budget, decision process, timeline, competitors and risks, using a qualification frame like MEDDICC or BANT if asked. Quotes the notes for each field and marks unknowns. A person approves before anything is written to the CRM. Use after sales calls, demos and account check-ins."
@@ -52,7 +64,9 @@ If the user uses BANT, MEDDICC or similar, map the fields and show the gaps.
 
 No skills feature? Paste this at the start of a chat, or into a Project or custom GPT's instructions.
 
-```text
+Paste-in version
+
+```
 Use the instructions below for this whole chat. When I send you the material, follow them exactly. If something you need is missing, ask me before you start.
 
 # Turn call notes into a CRM update
@@ -81,9 +95,9 @@ If the user uses BANT, MEDDICC or similar, map the fields and show the gaps.
 
 ### Where to put it
 
-- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named `call-notes-to-crm-update`; Claude packages it for you to add. Or make a folder named `call-notes-to-crm-update`, save the text inside it as `SKILL.md`, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
-- **Claude Code:** make a folder `~/.claude/skills/call-notes-to-crm-update/` (for you) or `.claude/skills/call-notes-to-crm-update/` (for one project) and save the text as `SKILL.md` inside it. Claude picks it when the task fits, or type `/call-notes-to-crm-update` to call it.
-- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. Skills don't sync between Claude surfaces, so add it to each one you use.
+- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named call-notes-to-crm-update; Claude packages it for you to add. Or make a folder named call-notes-to-crm-update, save the text inside it as SKILL.md, zip the folder and upload it under Plugins (Add, then Upload plugin), or under Customize > Skills if your sidebar still shows that. Custom skills need code execution turned on, which is in Settings > Capabilities on a personal plan and in Organization settings on Team and Enterprise. Menu names move; Anthropic's help pages have the current steps.
+- **Claude Code:** make a folder ~/.claude/skills/call-notes-to-crm-update/ (for you) or .claude/skills/call-notes-to-crm-update/ (for one project) and save the text as SKILL.md inside it. Claude picks it when the task fits, or type /call-notes-to-crm-update to call it.
+- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. They don't carry over to or from your Claude account. Claude Code can now copy skills from your claude.ai account (version 2.1.273 or later), but Anthropic's developer docs still say to add a skill to each place you use it, so that's the safer plan.
 - **ChatGPT:** if your plan offers skills, ask ChatGPT to build one from the SKILL.md text. Otherwise paste the "any chatbot" version into a Project's instructions or a custom GPT's instructions.
 - **Other agent builders:** paste the "any chatbot" version as the system prompt or agent instructions (for example the n8n AI Agent node, Zapier agents, Copilot Studio or Dify). Tools that read the open Agent Skills format can take the SKILL.md as is.
 
@@ -93,7 +107,9 @@ If the user uses BANT, MEDDICC or similar, map the fields and show the gaps.
 2. Start a new chat and send the prompt below. It includes a short sample, so you can see the skill work before you use your own material.
 3. Compare what you get with the result under "What you should see." Then swap in your own material.
 
-```text
+Prompt to send
+
+```
 Turn these call notes into a CRM update. Our stages: Discovery, Demo, Proposal, Negotiation.
 
 Notes, call with Priya (Head of Ops) and Dan (IT), Dec 18:
@@ -107,17 +123,23 @@ Notes, call with Priya (Head of Ops) and Dan (IT), Dec 18:
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026. The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.*
+Tested by **lowob** on December 20, 2026.
 
-**Before (the sample input)**
+This is what the skill made of the call with Priya and Dan. The wording will change with your notes, but you should get the fields with quotes, a short deal note and three questions for next time.
 
-```text
+### Before: the sample input
+
+Sample input
+
+```
 Call Dec 18 with Priya (Head of Ops) and Dan (IT). "Losing about 30 hours a week to manual approvals." Looked at another tool last year, too expensive. Dan worried about SSO. Demo for the COO early January. Budget "should be fine if it's under what we pay for the old system" (amount not given). I send SSO docs by Monday.
 ```
 
-**After (the skill's output)**
+### After: the skill’s output
 
-```text
+Skill output
+
+```
 Proposed fields
 | Field | Value | From the notes |
 |---|---|---|
@@ -143,49 +165,48 @@ Ask next time
 Proposed only. A person approves before anything is saved to the CRM.
 ```
 
-**What changed and why:** December 18, 2026 is a Friday, so 'by Monday' became December 21; everything else that wasn't said stayed 'unknown'.
+**What changed and why:** December 18, 2026 is a Friday, so 'by Monday' became December 21, and the budget amount and the other tool's name stayed 'unknown'. Two fields need a second look. The COO is listed as the decision maker, but the notes only say Priya wants to show her boss a demo, and Step 1 says not to infer authority. The next step is also missing its owner, which the skill asks for.
 
 ## Make it yours
 
-- Add your stage names, required fields and qualification frame.
-- Paste transcripts from your notetaker (Granola, Fathom, Gong); the quotes column makes review fast.
-- Once you trust it, let an agent write the approved fields through a CRM connector, still after a person clicks approve.
+- Add your stage names, your required fields and the way you qualify deals, such as BANT or MEDDICC.
+- Paste in transcripts from your notetaker (Granola, Fathom or Gong). The quotes column makes them quick to review.
+- Once you trust it, let an agent write the approved fields through a CRM connector, but only after a person has clicked approve.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
-| It fills budget with a guess. | Step 1 forbids it. 'Unknown' is the right answer. |
-| Wrong date for 'next week'. | Give it the call date; it works relative dates out from that. |
-| Stage jumps too far. | Add your stage exit criteria so it only moves when they're met. |
+| --- | --- |
+| It fills budget with a guess. | Step 1 rules that out, so 'unknown' is the right answer until someone says a number. |
+| It gets the date wrong for 'next week'. | Give it the date of the call, because it works out relative dates from that. |
+| The stage jumps too far. | Add what has to be true to leave each stage, so it only moves a deal when that's been met. |
 
 ## Tools this skill uses
 
-- **HubSpot**: [groundcontrol entry](https://lowob.com/synapse/tools/hubspot/)
-- **Attio**: [groundcontrol entry](https://lowob.com/synapse/tools/attio/)
-- **Gong**: [groundcontrol entry](https://lowob.com/synapse/tools/gong/)
-- **Fathom**: [groundcontrol entry](https://lowob.com/synapse/tools/fathom/)
-- **Granola**: [groundcontrol entry](https://lowob.com/synapse/tools/granola/)
-- **Claude**: [groundcontrol entry](https://lowob.com/synapse/tools/claude/)
+- **HubSpot**: [groundcontrol review](https://lowob.com/synapse/tools/hubspot/); [vendor site](https://hubspot.com)
+- **Attio**: [groundcontrol review](https://lowob.com/synapse/tools/attio/); [vendor site](https://attio.com)
+- **Gong**: [groundcontrol review](https://lowob.com/synapse/tools/gong/); [vendor site](https://gong.io)
+- **Fathom**: [groundcontrol review](https://lowob.com/synapse/tools/fathom/); [vendor site](https://fathom.video)
+- **Granola**: [groundcontrol review](https://lowob.com/synapse/tools/granola/); [vendor site](https://granola.ai)
+- **Claude**: [groundcontrol review](https://lowob.com/synapse/tools/claude/); [vendor site](https://claude.ai)
 
 The skill works without any of these: paste exports or text into the chat instead. Connected tools just save the copy and paste.
 
 ## Safety
 
 - This skill has no scripts. It is plain instructions, so there is nothing to run or install beyond the text.
-- It involves CRM records. Before any of that happens, a person reviews the proposed fields and approves them before anything is written to the CRM.
+- It writes nothing to your CRM by itself. A person reviews the proposed fields and approves them before anything is saved there.
 
 ## Related skills
 
-- [Research a prospect](/research/ground-control/skills/research-a-prospect/): Builds a one-page account brief on a target company, with every fact dated and sourced, likely priorities, fit, and three honest opening angles.
-- [Clean CRM records](/research/ground-control/skills/clean-crm-records/): Finds duplicates, inconsistent fields and broken values in a CRM export and produces a change list for a person to approve. It never merges or deletes on its own.
-- [Write a cold email worth replying to](/research/ground-control/skills/cold-email-first-draft/): Writes a short, specific first-touch email from real research, in three variants, held as drafts until a person approves and sends.
+- [Research a prospect](https://lowob.com/research/ground-control/skills/research-a-prospect/): Builds a one-page account brief on a target company, with every fact dated and sourced, likely priorities, fit, and three honest opening angles.
+- [Clean CRM records](https://lowob.com/research/ground-control/skills/clean-crm-records/): Finds duplicates, inconsistent fields and broken values in a CRM export and produces a change list for a person to approve. It never merges or deletes on its own.
+- [Write a cold email worth replying to](https://lowob.com/research/ground-control/skills/cold-email-first-draft/): Writes a short, specific first-touch email from real research, in three variants, held as drafts until a person approves and sends.
 
 ## Record
 
-| Field | Value |
-|---|---|
 | id | lowob/call-notes-to-crm-update |
+| --- | --- |
 | job | sales-and-crm |
 | version | 1.0 |
 | source | **lowob** original |
@@ -195,6 +216,10 @@ The skill works without any of these: paste exports or text into the chat instea
 | tested_on | 2026-12-20, by **lowob** |
 | data | [skills.json](https://lowob.com/research/ground-control/data/skills.json), CC BY 4.0 |
 
-Free to copy, change and share under CC BY 4.0. Credit "groundcontrol by **lowob**" with a link to this page.
+Free to copy, change and share under CC BY 4.0. Credit “groundcontrol by **lowob**” with a link to this page. Every page here has a Markdown twin: [this page as Markdown](https://lowob.com/research/ground-control/skills/call-notes-to-crm-update/index.md).
 
-Want a team's skills built, connected and kept up to date? **Book **lowob** SYNAPSE.**
+## Want a team’s skills built, connected and kept up to date?
+
+**lowob** SYNAPSE builds the skills, the connectors, the approval steps and the agents that use them.
+
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?source=groundcontrol-skills)

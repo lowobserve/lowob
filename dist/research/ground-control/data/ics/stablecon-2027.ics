@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Stablecon 2027 (US)
 BEGIN:VEVENT
 UID:stablecon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271001
 SUMMARY:Stablecon 2027 (US)
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  stablecon.com\nDetails: https://lowob.com/research/ground-control/events/s
  tablecon-2027/
 URL:https://lowob.com/research/ground-control/events/stablecon-2027/

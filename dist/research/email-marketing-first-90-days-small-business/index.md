@@ -4,45 +4,49 @@ Source: https://lowob.com/research/email-marketing-first-90-days-small-business/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Growth
 
 > Summary: A week-by-week email plan for a small business's first 90 days, with tool prices checked December 2026 and the US, UK and EU consent basics, each sourced.
 
-A small business can go from no email program to a working one in 90 days by doing four things in order: choosing a tool and setting up the sending domain (weeks 1 and 2), collecting addresses with clear permission and writing a welcome email (weeks 3 and 4), sending one useful email a week (weeks 5 to 13), and reading the results at day 90. The tool costs between $0 and about $60 for those three months at 500 contacts or fewer.
+**A small business can go from no email program to a working one in 90 days by doing four things in order: choosing a tool and setting up the sending domain (weeks 1 and 2), collecting addresses with clear permission and writing a welcome email (weeks 3 and 4), sending one useful email a week (weeks 5 to 13), and reading the results at day 90. At 500 contacts or fewer, the tool costs $0 on the free plans from Kit or beehiiv, which leave out automations, and $39 to $60 for the three months on an entry plan from Mailchimp or Klaviyo.**
 
-**IN SHORT:** Email is the one channel the business owns, and the first 90 days decide whether it becomes a habit. The plan below is one task a week. The costs are from vendor pricing pages checked on December 13 and 14, 2026. The legal basics are the ones the FTC, the UK's ICO and the EU's ePrivacy Directive state: the US rule is about honest messages and working opt-outs, while the UK and EU rules start from consent.
+**IN SHORT:** An email list is an audience your business owns, and the first 90 days decide whether it becomes a habit. The plan below gives you one task a week. The costs are from vendor pricing pages checked on December 13 and 14, 2026. The legal basics are the ones the FTC, the UK's ICO and the EU's ePrivacy Directive state, where the US rule is about honest messages and working opt-outs, and the UK and EU rules start from consent.
 
 *The legal sections summarize regulator pages read on December 14, 2026. They are not legal advice.*
 
-## What it costs: six tools, checked this week
+## What it costs: six tools, checked December 13 and 14, 2026
 
 | Tool | Free plan | First paid price | What sets the bill | Best fit, in **lowob**'s view |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [Mailchimp](https://lowob.com/synapse/tools/mailchimp/) | 250 contacts, 500 sends a month | Essentials from $13 a month; Standard from $20, at 500 contacts | Contacts; seats capped by plan | A simple newsletter for a small business |
 | [Klaviyo](https://lowob.com/synapse/tools/klaviyo/) | 250 active profiles, 500 emails a month | Email from $20 a month at 500 profiles | Active profiles | An online store |
-| [Kit](https://lowob.com/synapse/tools/kit/) | Up to 10,000 subscribers, 1 user | Creator $39 a month at 1,000 subscribers | Subscribers | A creator or solo business |
-| [beehiiv](https://lowob.com/synapse/tools/beehiiv/) | Up to 2,500 subscribers | Lite $49 a month, billed yearly | Subscribers | A newsletter that is the product |
+| [Kit](https://lowob.com/synapse/tools/kit/) | Up to 10,000 subscribers, 1 user, no visual automations | Creator $39 a month at 1,000 subscribers | Subscribers | A creator or solo business |
+| [beehiiv](https://lowob.com/synapse/tools/beehiiv/) | Up to 2,500 subscribers, no automations | Lite $49 a month, billed yearly | Subscribers | A newsletter that is the product |
 | [HubSpot Marketing Hub](https://lowob.com/synapse/tools/hubspot-marketing-hub/) | Free tools, 2,000 sends a month | Starter $20 a seat a month at list price | Marketing contacts, then seats | A B2B team already on HubSpot |
-| [Customer.io](https://lowob.com/synapse/tools/customer-io/) | Flex is free to start | $0.55 per 1,000 emails | Emails sent and active profiles | A software product sending on user actions |
+| [Customer.io](https://lowob.com/synapse/tools/customer-io/) | Flex is free to start | $0.55 per 1,000 emails, plus $0.02 per active profile over 250 | Emails sent and active profiles | A software product sending on user actions |
 
-*Prices from each vendor's own pricing page as recorded in the **lowob** SYNAPSE reviews: beehiiv and HubSpot's free tools checked December 13, 2026, the rest December 14, 2026. Prices exclude tax. Reviews are editorial. Prices are checked on the vendor's own page and dated.*
+*Prices from each vendor's own pricing page as recorded in the **lowob** SYNAPSE reviews: beehiiv and HubSpot's free tools checked December 13, 2026, the rest December 14, 2026. Prices exclude tax. Reviews are editorial.*
 
-Two details change the bill later. Mailchimp counts unsubscribed contacts toward the contact limit, and its plan cards show a starting price for 12 months without stating the price after. Kit moves an account up a subscriber tier automatically. Both are in the reviews, and three of the tools are priced side by side in [Klaviyo vs Mailchimp vs Kit](https://lowob.com/synapse/compare/klaviyo-vs-mailchimp-vs-kit/).
+Two details can change your bill later. Mailchimp counts unsubscribed contacts toward the contact limit, and its plan cards show a starting price for 12 months without stating the price after. Kit moves your account up a subscriber tier automatically. Both points are in the reviews, and you can see three of the tools priced side by side in [Klaviyo vs Mailchimp vs Kit](https://lowob.com/synapse/compare/klaviyo-vs-mailchimp-vs-kit/).
 
 ### Worked example: 90 days at 400 contacts
 
-A shop with 400 customer email addresses plans three months.
+Say a shop has 400 customer email addresses and is planning three months.
 
 | Choice | Monthly price | Three months |
-|---|---|---|
+| --- | --- | --- |
 | Kit, Free | $0 | $0 |
 | beehiiv, Free | $0 | $0 |
 | Mailchimp, Essentials | $13 | 3 × $13 = $39 |
 | Mailchimp, Standard | $20 | 3 × $20 = $60 |
 | Klaviyo, Email | $20 | 3 × $20 = $60 |
 
-Mailchimp's and Klaviyo's free plans stop at 250 contacts, so 400 contacts sit on a paid tier there. Four hundred contacts at one email a week is about 1,700 sends a month, inside the 5,000 a month Klaviyo includes at this tier. The range for the tool is $0 to $60. The larger cost in the first 90 days is the owner's time: about an hour a week to write and send.
+Mailchimp's and Klaviyo's free plans stop at 250 contacts, so with 400 you'd be on a paid tier there. Four hundred contacts at one email a week is about 1,700 sends a month, which is inside the 5,000 a month [Klaviyo includes at this tier](https://lowob.com/synapse/tools/klaviyo/). So the tool runs $0 to $60. The bigger cost in the first 90 days is your own time, about an hour a week to write and send.
+
+There's a catch with the two free plans, because this plan uses an automatic welcome email in week 4 and a follow-up automation in week 10. beehiiv's free plan has no automations and [Kit's](https://lowob.com/synapse/tools/kit/) leaves out visual automations. You can send both by hand while sign-ups are few, or pay for them. On Kit, moving up to Creator for the third month adds $39, and all three months would be 3 × $39 = $117. beehiiv Lite is $49 a month but billed yearly, so that's $588 up front.
+
+If your list is under 250, Mailchimp's and Klaviyo's free plans look like the obvious choice, but the cap that matters is the 500 emails a month. At one email a week, some months have five sends, and 500 ÷ 5 is 100 contacts. Above about 100, plan on a paid tier there or start on Kit or beehiiv.
 
 ## The rules, by where the readers are
 
@@ -75,7 +79,7 @@ Separate from the law, Gmail's guidelines ask every sender to set up SPF or DKIM
 ## The 90-day plan, week by week
 
 | Week | Days | Task | Done when |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | 1 to 7 | Pick the tool from the table. Decide what the email is for: repeat orders, bookings or enquiries | An account exists and the goal is one sentence |
 | 2 | 8 to 14 | Authenticate the sending domain (SPF or DKIM; DMARC is a small extra step). Add the postal address and unsubscribe link to the template | A test email to a Gmail address arrives in the inbox and shows the address and link |
 | 3 | 15 to 21 | Build the list from what exists: customers and enquiries, sorted by country. Record how each address was collected | Each contact has a source and a country |
@@ -90,36 +94,49 @@ Separate from the law, Gmail's guidelines ask every sender to set up SPF or DKIM
 | 12 | 78 to 84 | Send email 8. Remove addresses that bounce; check the contact count against the plan tier | List cleaned |
 | 13 | 85 to 90 | Send email 9. Read the 90 days: list size, revenue or bookings traced to email, unsubscribes | A one-page note with the decision for the next quarter |
 
-Thirteen weeks, nine sends, one automation. The plan is also a file with a column for the date done: [email-first-90-days-plan.csv](https://lowob.com/assets/research/email-marketing-first-90-days-small-business/email-first-90-days-plan.csv).
+That's thirteen weeks, nine sends and one automation. The plan is also available as a file with a column for the date each task gets done: [email-first-90-days-plan.csv](https://lowob.com/assets/research/email-marketing-first-90-days-small-business/email-first-90-days-plan.csv).
 
-Three choices in the plan are deliberate. The list is sorted by country in week 3 because the consent rules above differ by where the reader is, and a UK or EU address collected without consent and outside the existing-customer exception is one for the owner's adviser to rule on before week 5. The first offer waits until the third email, after two that ask for nothing. And the day-90 note counts sales and bookings first, because in **lowob**'s view those are the results the owner can check against the till.
+Three choices in the plan are on purpose. The list gets sorted by country in week 3 because the consent rules above differ by where the reader is, and a UK or EU address collected without consent and outside the existing-customer exception is one for the owner's adviser to rule on before week 5. The first offer waits until the third email, after two that ask for nothing. And the day-90 note counts sales and bookings first, because in **lowob**'s view those are the results you can check against the till.
 
 ## What to read at day 90
 
-- **List size and where new addresses came from.** The form from week 4 is the engine. If it added nothing, the form's position is the thing to change, not the emails.
-- **Orders, bookings or enquiries traced to email.** Weeks 7 and 11 are the two clean tests.
-- **Unsubscribes and complaints per send.** A rise after an offer email is normal; a rise after every email means the list did not expect the mail.
-- **The bill.** The contact count against the next price tier, using the review for the tool in use.
-- **Time.** If an hour a week became three, the plan needs a simpler format.
+- **List size and where new addresses came from.** The form from week 4 is the engine. If it added nothing, move the form before you change the emails.
+- **Orders, bookings or enquiries traced to email.** Weeks 7 and 11 give you the two clean tests.
+- **Unsubscribes and complaints per send.** A rise after an offer email is normal, but if they rise after every email, the list didn't expect to get them.
+- **The bill.** Check your contact count against the next price tier, using the review for the tool you're on.
+- **Time.** If your hour a week has turned into three, the plan needs a simpler format.
 
-For planning figures, [Newsletter Benchmarks for 2027 Planning](https://lowob.com/research/newsletter-benchmarks-2026/) has dated open, click and conversion rates, and [the lifecycle email map](https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/) shows what a fuller sequence looks like once the weekly habit holds. Where email sits beside paid channels is covered in [How much should a small business spend on ads in 2027?](https://lowob.com/research/how-much-should-a-small-business-spend-on-ads/).
+For planning figures, [Newsletter Benchmarks for 2027 Planning](https://lowob.com/research/newsletter-benchmarks-2026/) has dated open, click and conversion rates, and [the lifecycle email map](https://lowob.com/research/the-lifecycle-email-map-for-a-high-consideration-purchase/) shows what a fuller sequence looks like once the weekly habit holds. If you're figuring out where email sits beside paid channels, [How much should a small business spend on ads in 2027?](https://lowob.com/research/how-much-should-a-small-business-spend-on-ads/) covers that.
 
 ## Common questions
 
 ### How much does email marketing cost a small business in the first 90 days?
-Between $0 and about $60 for the tool at 500 contacts or fewer. Kit is free to 10,000 subscribers and beehiiv to 2,500. Three months of Mailchimp Essentials at its $13 entry price is $39, and three months of Mailchimp Standard or Klaviyo Email at $20 is $60. Prices were checked on December 13 and 14, 2026.
+
+The tool costs between $0 and about $60 at 500 contacts or fewer, on a free plan or an entry plan from Mailchimp or Klaviyo. Kit is free to 10,000 subscribers and beehiiv to 2,500, though those free plans leave out automations. Three months of Mailchimp Essentials at its $13 entry price is $39, and three months of Mailchimp Standard or Klaviyo Email at $20 is $60. Prices were checked on December 13 and 14, 2026.
 
 ### Does US law require consent before sending marketing email?
+
 The FTC's CAN-SPAM guide lists what a commercial email carries and how opt-outs are handled, and it does not list prior consent among its main requirements. The UK and EU rules are different: both start from consent, with a narrow exception for existing customers.
 
 ### What is the soft opt-in in UK email marketing?
+
 The ICO describes it as an exception to consent for existing customers. It applies when the person bought, or discussed buying, a similar product or service from the sender, was given a clear chance to opt out when the details were collected, and is given that chance in every message.
 
 ### Can a UK small business email other businesses without consent?
+
 The ICO's guidance says the consent rule covers individuals, including sole traders and some partnerships. It says corporate bodies such as companies and limited liability partnerships can be emailed, and it recommends keeping a list of businesses that object.
 
 ### How often should a small business send in the first 90 days?
-This plan uses one email a week from week 5, which gives nine sends by day 90. That is enough to see which subjects earn replies and sales, and little enough to keep up. It is a working rule, not a benchmark.
+
+This plan uses one email a week from week 5, which gives you nine sends by day 90. That's enough to see which subjects earn replies and sales, and it's little enough to keep up. It's a working rule, so don't read it as a benchmark.
+
+## Next move
+
+Pick your tool this week and put the 13 tasks in a calendar. Once the weekly email is running, if you want to grow the list with paid sign-ups or newsletter placements, that's paid media, and the [**lowob** REACH directory of email marketing tools](https://lowob.com/reach/directory/email-marketing/) and [planner](https://lowob.com/reach/planner/) are the next stop.
+
+**lowob** REACH: quoted after a **lowob** READ of your ads. The first hour is free.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=research-email-marketing-first-90-days-small-business)
 
 ## Sources
 
@@ -131,10 +148,10 @@ This plan uses one email a week from week 5, which gives nine sends by day 90. T
 
 The weekly plan, the sending frequency and the day-90 measures are **lowob**'s working method, not a regulator's or a vendor's.
 
-## Next move
+## How to cite this
 
-Pick the tool this week and put the 13 tasks in a calendar. If the list is to be grown with paid sign-ups or newsletter placements once the weekly email is running, that is paid media, and the [**lowob** REACH directory of email marketing tools](https://lowob.com/reach/directory/email-marketing/) and [planner](https://lowob.com/reach/planner/) are the next stop.
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**lowob** REACH: starting from $1,000 a month, set by scope on a free one-hour consultation.
+**Cite as:** **lowob** RESEARCH (2026). Email Marketing for a Small Business: The First 90 Days. **lowob**. Published December 14, 2026, updated December 23, 2026. [https://lowob.com/research/email-marketing-first-90-days-small-business/](https://lowob.com/research/email-marketing-first-90-days-small-business/)
 
-**[Book lowob REACH →](https://lowob.com/contact/?offer=reach&source=research-email-marketing-first-90-days-small-business)**
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.

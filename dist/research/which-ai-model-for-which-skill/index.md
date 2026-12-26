@@ -4,23 +4,19 @@ Source: https://lowob.com/research/which-ai-model-for-which-skill/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-24
 Function: Strategy
 
-> Summary: For each of **lowob**'s 60 free AI skills, which model tier to start on and when to step up, with the evidence for each pick and what **lowob** has not tested yet.
+> Summary: For each of lowob's 60 free AI skills, which model tier to start on and when to step up, with the evidence for each pick and what lowob has not tested yet.
 
-<section id="answer">
+**For most of lowob's 60 skills, a budget or mid-tier model is the right place to start; premium models are worth their cost mainly for long research, coding and multi-step agent work.** Model-to-skill matching is choosing, for each repeatable AI task, the cheapest model tier that does it acceptably, and stepping up only when the task fails. On **lowob**'s map, 30 skills start on budget, 29 on mid and 1 on a private setup, and each one has a step-up tier, all based on dated public evidence. All 60 skills were tested on Claude on December 20, 2026, but no cross-model tests have been run yet, so take every pick below as a starting point and not a result.
 
-**For most of **lowob**'s 60 skills, a budget or mid-tier model is the right place to start; premium models are worth their cost mainly for long research, coding and multi-step agent work.** Model-to-skill matching is choosing, for each repeatable AI task, the cheapest model tier that does it acceptably, and stepping up only when the task fails. **lowob** maps each of its 60 skills to a starting tier (budget, mid, premium or private) and a step-up tier, based on dated public evidence. All 60 skills were tested on Claude on December 20, 2026. No cross-model tests have been run yet, so every pick below is a starting point, not a result.
-
-</section>
-
-**IN SHORT:** Start each task on the cheapest model that might work, and move up only if it doesn't. Use a private setup whenever the data is sensitive. Every pick on this page is **lowob**'s judgment from public evidence, and not yet tested across models.
+**IN SHORT:** Start each task on the cheapest model that might work, and only move up if it doesn't. If the data is sensitive, use a private setup. Every pick on this page is **lowob**'s judgment from public evidence, and it hasn't been tested across models yet.
 
 ## Key facts
 
 | Fact | Value | Source |
-|---|---|---|
+| --- | --- | --- |
 | Skills mapped | 60 across 14 jobs | [groundcontrol skills data](https://lowob.com/research/ground-control/data/skills.json), Dec 20, 2026 |
 | Skills needing a person's approval | 22 of 60 | same file, `approval_needed` field |
 | Cross-model tests | None yet; every skill was tested by **lowob** on December 20, 2026 | same file, `tested_on` field |
@@ -30,35 +26,47 @@ Function: Strategy
 
 ## What are the four tiers?
 
-A tier here means a model's price level, not a subscription plan. Models and prices below are current as of December 20, 2026, per 1M tokens (input / output), from the makers' pricing pages.
+When this page says tier, it means a model's price level and not a subscription plan. The models and prices below come from the makers' pricing pages, checked December 20, 2026, and are listed per 1M tokens (input / output). Claude Sonnet 5.6 and Opus 5.6 came out the next day, December 21, at the same prices as the 5.5 models they replaced.
 
 | Tier | Use for | Models to try first | Evidence |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Budget** | Short, checkable, high-volume work | Claude Haiku 5.5 ($0.10 / $0.50, prompts up to 100K), GPT-6 Luna ($0.10 / $0.50), Gemini 3.5 Flash-Lite ($0.30 / $2.50), DeepSeek Flash ($0.30 / $1.20 at peak), Mistral Small 4 ($0.15 / $0.60) | Price only. Not yet tested by **lowob** on skills |
-| **Mid** | Judgment, tone, longer drafts, tool use | Claude Sonnet 5.5 ($2 / $10), GPT-6.2 Sol ($2 / $10), Gemini 4 Hydrogen ($1.50 / $7.50), GPT-6.1 Terra ($1 / $5) | See the current ranking on Artificial Analysis. Not yet tested by **lowob** |
-| **Premium** | Hardest reasoning, big codebases, long agent runs | Claude Fable 5.2 or Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon or Carbon | See the current ranking on Artificial Analysis. Arena Agent index: Fable 5.2 #1, Astra #2, Neon #4. Not yet tested by **lowob** |
+| **Mid** | Judgment, tone, longer drafts, tool use | Claude Sonnet 5.6 ($2 / $10), GPT-6.2 Sol ($2 / $10), Gemini 4 Hydrogen ($1.50 / $7.50), GPT-6.1 Terra ($1 / $5) | See the current ranking on Artificial Analysis. Not yet tested by **lowob** |
+| **Premium** | Hardest reasoning, big codebases, long agent runs | Claude Fable 5.2 or Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon or Carbon | See the current ranking on Artificial Analysis. Arena Agent index on December 20, 2026: Fable 5.2 #1, Astra #2, Neon #4. Not yet tested by **lowob** |
 | **Private** | Contracts, client or personal data | A closed model in your own cloud account (Claude on AWS, Google Cloud or Microsoft Foundry; Gemini on Vertex AI) or a self-hosted open model (Qwen4-35B-A3B, gpt-oss) | See [the privacy guide](https://lowob.com/research/best-ai-models-for-privacy-and-self-hosting/) |
 
-Mistral Small 4's price is medium confidence, from the groundcontrol prices page. The names in this table go stale monthly, and the tiers don't. That's why **lowob** keeps tiers in the skills data and let this page map them to today's models.
+Mistral Small 4's price also matches [Mistral's own rate card](https://docs.mistral.ai/inference/pricing), read December 23, 2026. The model names in this table go stale monthly while the tiers don't, which is why this page gives each skill a tier first and then maps the tiers to today's models.
+
+![Which AI model to use for which skill. The five parts of an agent and which ones are used here.](https://lowob.com/assets/research/visuals/which-ai-model-for-which-skill-2.svg)
+
+Which AI model to use for which skill
+
+Text version of this visual
+
+1. Model, used. Tier from this page
+2. Instructions, used
+3. Skills, used. The **lowob** skill
+4. Tools, used
+5. Memory, not used
 
 ## What rules decide the tier?
 
-Five rules, in the order **lowob** applies them:
+**lowob** applies five rules, and the fourth one overrides the first three:
 
-1. **Checkable and high-volume goes to budget.** If a wrong answer is easy to spot (tags, categories, formulas you test), start cheap.
-2. **Voice, persuasion and judgment go to mid.** This is **lowob**'s judgment, not a test result. Writing that speaks for you gets read closely, so a model with a little more range is the better place to start.
+1. **Checkable and high-volume goes to budget.** If a wrong answer is easy to spot (tags, categories, a draft cut to length), start cheap.
+2. **Full pieces, analysis and judgment go to mid.** This is **lowob**'s judgment, not a test result. A newsletter, a case study or a metric explanation gets read closely, so a model with a little more range is the better place to start. Short copy you'll edit anyway, such as ad variants or a cold email, starts on budget.
 3. **Long sources, multi-step tools and code go to mid, then step up to premium.**
-4. **Sensitive data goes to private,** whatever the task.
+4. **Sensitive data goes to private,** no matter what the task is.
 5. **Never skip the person-approves step** the skill names. 22 of the 60 skills require one before anything is sent, published or changed.
 
-A plain example. The `categorize-business-expenses` skill starts on a budget model because each category is easy to check. The `research-brief-with-citations` skill starts on a mid model and steps up to premium for long, contested topics.
+Here's a plain example. The `categorize-business-expenses` skill starts on a budget model since each category is easy to check, while the `research-brief-with-citations` skill starts on a mid model and steps up to premium for long, contested topics.
 
 ## Which model for each of the 60 skills?
 
-Find your skill, start on the tier shown, and step up only if the skill's own checks fail. The skill pages are part of the groundcontrol skills library.
+Find your skill and start on the tier shown, then step up only if the skill's own checks fail. Each name links to its skill page. The tiers assume the data isn't sensitive, so check that first with skills like cleaning CRM records, triaging support tickets or triaging an inbox. If yours hold client files or personal data you can't take out, start on a private setup whatever the table says.
 
 | # | Skill | Job | Start on | Step up to | Person approves? |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 01 | [Humanize AI drafts](https://lowob.com/research/ground-control/skills/humanize-ai-drafts/) | Editing and voice | Budget | Mid | no (read and draft only) |
 | 02 | [Write in your brand voice](https://lowob.com/research/ground-control/skills/write-in-brand-voice/) | Editing and voice | Budget | Mid | no (read and draft only) |
 | 03 | [Fact-check a draft against sources](https://lowob.com/research/ground-control/skills/fact-check-against-sources/) | Editing and voice | Budget | Mid | no (read and draft only) |
@@ -122,13 +130,13 @@ Find your skill, start on the tier shown, and step up only if the skill's own ch
 
 ## What have we tested, and what haven't we?
 
-Tested by **lowob** on December 20, 2026. Your output will differ in wording. The skills file says the output was recorded by following each skill strictly on its sample input, and that no claims are made about other models.
+**lowob** tested the skills on December 20, 2026, and your output will differ in wording. According to the skills file, the output was recorded by following each skill strictly on its sample input. Those runs say nothing about how other models do.
 
-Nothing else is tested. Not ChatGPT, not Gemini, not any open model. The planned test is 10 skills on 8 models, three runs each. Results will add a `tested_models` list to each skill. Until then, treat the "Start on" column as a starting point.
+Nothing else has been tested, so there are no results yet for ChatGPT, Gemini or any open model. The planned test is 10 skills on 8 models with three runs each, and the results will add a `tested_models` list to each skill. Until then, treat the "Start on" column as a starting point.
 
-**lowob** sells no model, so there's no reason to push you up a tier. The proposed addition to the skills data keeps tiers, not model names:
+**lowob** sells no model, so there's no reason to push you up a tier. For now the tiers live in the table on this page, and they haven't been added to the skills data file.
 
-```json
+```
 "suggested_models": {
   "start_tier": "budget",
   "step_up_tier": "mid",
@@ -138,43 +146,53 @@ Nothing else is tested. Not ChatGPT, not Gemini, not any open model. The planned
 "tested_models": []
 ```
 
-## What we'd do
+## What lowob would do
 
 1. Pick one skill you'd use weekly. Find its tier in the table.
 2. Run it on a model of the start tier, three times.
-3. If two or more runs fail the skill's own checks, rerun on the step-up tier. Record the model, the date and the result.
-4. Write down which model you used. Next month's model may be cheaper.
+3. If two or more runs fail the skill's own checks, rerun it on the step-up tier and record the model, the date and the result.
+4. Write down which model you used, since next month's model may be cheaper.
 5. For anything with contracts, client files or personal data, go private first.
 
 **The step-up rule, to copy:** "Run the skill on the start tier 3 times. If 2 or more runs fail the skill's own checks, rerun on the step-up tier. Record the model, date and result."
 
-A skill is the instructions and the model follows them, so the same skill can run on many models. Model-to-skill matching also isn't model routing, which picks a model for each request automatically.
+A skill is a set of instructions and the model is what follows them, so you can run the same skill on many models. Model-to-skill matching also isn't the same thing as model routing, which picks a model for each request automatically.
 
 ## Common questions
 
 ### Which AI model should I use for my skill?
 
-Start on the tier in the table. Step up only if the skill's own checks fail.
+Start on the tier shown in the table, and only step up if the skill's own checks fail.
 
-### Do **lowob**'s skills work on ChatGPT and Gemini?
+### Do lowob's skills work on ChatGPT and Gemini?
 
-They're written to paste into any model. The skills data lists Claude, ChatGPT and other agent builders under "works in". They've only been tested by **lowob** so far.
+They're written so you can paste them into any model, and the skills data lists Claude, ChatGPT and other agent builders under "works in". **lowob** has only tested them on Claude, though.
 
 ### Why not always use the best model?
 
-For checkable tasks the cheapest tier is often good enough, and top tiers cost up to 80 times more per token.
+For tasks you can check, the cheapest tier is often good enough, and top tiers cost up to 80 times more per token.
 
 ### What's the best AI model for writing a newsletter?
 
-Start on a mid-tier model such as Claude Sonnet 5.5, GPT-6.2 Sol or Gemini 4 Hydrogen. Step up to a premium model if drafts need heavy edits. Not yet tested by **lowob** across models.
+Start on a mid-tier model such as Claude Sonnet 5.6, GPT-6.2 Sol or Gemini 4 Hydrogen. Step up to a premium model if drafts need heavy edits. Not yet tested by **lowob** across models.
 
 ### What's the best AI model for categorizing expenses?
 
-A budget model such as Claude Haiku 5.5 or GPT-6 Luna, because each category is easy to check. Keep a person reviewing the result.
+Try a budget model such as Claude Haiku 5.5 or GPT-6 Luna, because each category is easy to check, and keep a person reviewing the result.
 
 ### Which model for contract summaries?
 
-One that runs where your data is allowed to go: a closed model in your own cloud account or a self-hosted open model. This is general information, not legal advice.
+Use one that runs where your data is allowed to go, which means a closed model in your own cloud account or a self-hosted open model. This is general information, not legal advice.
+
+In this series · AI models
+
+- [AI terms: plain-English definitions for AI, APIs and models](https://lowob.com/research/ai-terms/) Glossary hub
+
+## Next move
+
+Try one skill you'd use every week on its starting tier, three times, and note how many runs fail its own checks. If two or more fail and the step-up tier doesn't fix it, bring the runs to a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-which-ai-model-for-which-skill) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -186,16 +204,18 @@ One that runs where your data is allowed to go: a closed model in your own cloud
 - [Artificial Analysis](https://artificialanalysis.ai/), read Dec 20, 2026
 - Related on **lowob**: [What AI agents can do, task directory](https://lowob.com/research/what-ai-agents-can-do-task-directory/), [What is model routing?](https://lowob.com/research/what-is-model-routing/), [How to compare two AI models on your own tasks](https://lowob.com/research/how-to-compare-two-ai-models-on-your-own-tasks/), [groundcontrol](https://lowob.com/research/ground-control/)
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). Which AI model to use for which skill. **lowob**. Published December 20, 2026, updated December 24, 2026. [https://lowob.com/research/which-ai-model-for-which-skill/](https://lowob.com/research/which-ai-model-for-which-skill/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 24, 2026: Clarified that the tiers assume data that isn't sensitive, and that client or personal data goes to a private setup first.
+- December 23, 2026: Corrected where the skill tiers are kept, matched the tier rules to the table, and noted that Sonnet 5.6 and Opus 5.6 came out on December 21 at the 5.5 prices.
 - December 20, 2026: First published.
-
-## Related research
-
-- [What AI Agents Can Do: A Task Directory for Commercial Teams](https://lowob.com/research/what-ai-agents-can-do-task-directory/)
-- [What Is Model Routing?](https://lowob.com/research/what-is-model-routing/)
-- [How to compare two AI models on your own tasks in an afternoon](https://lowob.com/research/how-to-compare-two-ai-models-on-your-own-tasks/)
-- [What we’re seeing on the frontier.](https://lowob.com/research/ground-control/)
-- [Best LLM Gateways 2027: OpenRouter, LiteLLM, Cloudflare, Vercel, Kong, Prisma AIRS, TrueFoundry and Helicone Compared](https://lowob.com/research/best-llm-gateways/)

@@ -1,23 +1,20 @@
 # OCC Bulletin 2026-54: The New AI Examiner Framework for Banks
 
 Source: https://lowob.com/news/occ-bulletin-2026-54/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-11-29
+Updated: 2026-12-23
 
 > Summary: OCC Bulletin 2026-54 gives bank examiners a framework for AI. What it says, what examiners look at, and what vendors should prepare.
 
-<section id="answer">
-
 **OCC Bulletin 2026-54, issued November 4, 2026, gives national bank examiners a framework for reviewing how banks use AI, which the OCC now calls Super Intelligence (SI).** It sets no new rules for banks. It tells examiners to scale scrutiny to what a use case can break, and it spells out what they'll ask about oversight, testing and vendors.
 
-</section>
-
-**IN SHORT:** The OCC published a roughly 20-page examiner framework built on six pillars and sixteen components. Risk is judged by consequence and autonomy. How advanced the model is doesn't set the level. If you sell AI into US banks, this is the checklist your buyer's examiner now holds.
+**IN SHORT:** The OCC published a roughly 20-page examiner framework built on six pillars and sixteen components. Risk is judged by consequence and autonomy, and how advanced the model is doesn't set the level. If you sell AI into US banks, this is the framework your buyer's examiner can now work from.
 
 ## Key facts
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | Issued | November 4, 2026 (Bulletin 2026-54, News Release 2026-97) |
 | Applies to | National banks, federal savings associations, federal branches and agencies; community banks, tailored |
 | Status | A resource for examiners, with no new supervisory expectations for banks |
@@ -28,7 +25,7 @@ Published: 2026-11-29 · Updated: 2026-12-08
 
 ![Key numbers: November 4, 2026 (Bulletin 2026-54, News Release 2026-97); National banks, federal savings associations, federal branches and agencies; community banks, tailored; A resource for examiners, with no new supervisory expectations for banks; 6 pillars: Purpose, Risk, Control, Oversight, Resilience, Assurance; 16 components](https://lowob.com/assets/news/visuals/occ-bulletin-2026-54-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the key facts in this piece.*
 
 ## What happened
 
@@ -44,10 +41,10 @@ This matters because April's revised model risk guidance, Bulletin 2026-13, put 
 
 ## What examiners will look at
 
-The framework doesn't publish a question list. It describes what examiners may assess, which amounts to the same thing:
+The framework doesn't publish a question list, but it does describe what examiners may assess, which is a good place to start preparing:
 
 | Area | What examiners may look for |
-|---|---|
+| --- | --- |
 | Defined purpose | Documented scope, users, data, permitted actions, escalation triggers, an inventory. Acting outside approved purpose is a control failure even if the output looks fine |
 | Human oversight | Whether reviewers are competent, independent and have authority; whether reviews are real or rubber-stamps; alert fatigue; how many agents one person can credibly watch |
 | Hallucinations | Limits on automated statements about fees, rates, account status or policy; human checks in higher-impact contexts |
@@ -66,13 +63,13 @@ Accountability stays with the bank even when a vendor builds or hosts the system
 3. Put liability for model errors and customer harm in the contract, including indemnities and caps.
 4. Require notice of new SI features or model changes, then retest.
 
-If your product can't show its tool calls, approvals and version history, expect a Critical (Tier 1) or High (Tier 2) use case to stall in procurement.
+If your product can't show its tool calls, approvals and version history, **lowob** would expect a Critical (Tier 1) or High (Tier 2) use case to have a hard time getting through a bank's procurement.
 
-## What **lowob** would do
+## What lowob would do
 
 1. List every AI use case and score it on consequence, reversibility, customer impact and autonomy, using the framework's factors.
 2. For anything High or Critical, write down who approves, who can stop it, and how you'd reconstruct one decision end to end.
-3. Vendors: draft a one-page "examiner pack" covering permissions, logs, change notice and incident terms before the bank asks.
+3. If you're a vendor, draft a one-page "examiner pack" covering permissions, logs, change notice and incident terms before the bank asks.
 4. Add model and prompt changes to your change-notice process now.
 
 ## Common questions
@@ -91,7 +88,7 @@ Executive Order 14434, signed September 29, 2026, tells federal agencies to use 
 
 ### How does the framework rank AI use cases?
 
-By consequence. Sophistication doesn't decide it. It scores each use case on factors such as reversibility, customer impact, autonomy and data sensitivity, and gives illustrative tiers from Low (internal productivity tools) to Critical (an autonomous payment agent).
+It ranks them by consequence, and sophistication doesn't decide it. Each use case is scored on factors such as reversibility, customer impact, autonomy and data sensitivity, with illustrative tiers from Low (internal productivity tools) to Critical (an autonomous payment agent).
 
 ### What does it mean for vendors selling AI to banks?
 
@@ -113,10 +110,6 @@ Purpose, Risk, Control, Oversight, Resilience and Assurance. Together they group
 
 Score your three highest-impact AI use cases against the four tiers this week. For the background, read [what model risk management is](https://lowob.com/research/what-is-model-risk-management/) and [how SR 26-2 compares with SR 11-7](https://lowob.com/research/sr-26-2-vs-sr-11-7/).
 
-## Changelog
-
-- 2026-11-28: Edited and fact-checked before launch: verified dates, scope, signer, pillars, tiers and vendor controls against the bulletin and framework PDF; corrected the tier examples and testing row to match the framework; fixed the model risk scope wording; clarified Tier 1 and Tier 2 labels; added two common questions; added visual direction.
-
 ## Go deeper
 
 - [OCC Bulletin 2026-54 Explained: Pillars and Tiers](https://lowob.com/research/occ-bulletin-2026-54-explained/)
@@ -132,17 +125,3 @@ Score your three highest-impact AI use cases against the four tiers this week. F
 - [Wiley: Executive Order 14434 rebrands AI as Super Intelligence](https://www.wiley.law/alert-Executive-Order-Rebrands-AI-as-Super-Intelligence-and-Signals-Potential-Federal-Legislative-Changes)
 
 *Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
-
-[All News](https://lowob.com/news/)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What happened](#what-happened)
-3. [What examiners will look at](#what-examiners-will-look-at)
-4. [Why it matters for vendors](#why-it-matters-for-vendors)
-5. [What **lowob** would do](#what-wed-do)
-6. [Common questions](#common-questions)
-7. [Next move](#next-move)
-8. [Changelog](#changelog)
-9. [Sources](#sources)

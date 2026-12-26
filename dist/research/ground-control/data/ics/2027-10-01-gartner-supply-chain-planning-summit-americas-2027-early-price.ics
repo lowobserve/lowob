@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-10-01-gartner-supply-chain-planning-summit-americas-2027-early-pri
+ ce@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Gartner Supply Chain Planning Summit 2027 (Americas): early price e
+ nds
+URL:https://lowob.com/research/ground-control/deadlines/#2027-10-01-gartner
+ -supply-chain-planning-summit-americas-2027-early-price
+DESCRIPTION:USD 3\,975 until October 1\, 2027\, then USD 4\,525. Public sec
+ tor USD 3\,550.
+END:VEVENT
+END:VCALENDAR

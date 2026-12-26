@@ -6,35 +6,37 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 > Summary: Home Assistant vs SmartThings for 2027: open local hub or Samsung's simple cloud app, what each costs a year, what an AI assistant can reach, and how to switch.
 
-> Verdict: Home Assistant for an open, local hub an assistant can reach safely; SmartThings for Samsung and Android homes that want broad device support with no hub software to run.
+*Checked December 14, 2026 · Next review: June 2027*
 
-By **lowob** CORTEX · Published Dec 14, 2026 · Checked December 14, 2026 · Next review: June 2027
+The short answer
 
-## The short answer
+Home Assistant is best for people who want an open, local smart-home hub their assistant can reach, and who will maintain it. Budget [$199 for a Home Assistant Green](https://www.home-assistant.io/green/), or $313 in year one with a Zigbee adapter and remote access. SmartThings is best for Samsung and Android households that want broad device support without running their own hub software. Its hub costs $0 extra with a Samsung TV from Q60 up released after 2022, or [$107.99 for the Aeotec model](https://www.samsung.com/us/smartthings/hub/aeotec-smart-home-hub-2-sku-207025/).
 
-Home Assistant is best for people who want an open, local smart-home hub their assistant can reach, and who will maintain it. SmartThings is best for Samsung and Android households that want broad device support without running their own hub software.
+If an AI assistant is the point, Home Assistant has an [MCP Server integration](https://www.home-assistant.io/integrations/mcp_server/) with a read-only option that is off by default. Turn it on, and keep locks, alarms, cameras and the garage out of reach. A cloud assistant usually needs Home Assistant Link to reach your home, at $65 a year.
 
 ## Home Assistant vs SmartThings: side by side
 
-| | Home Assistant | SmartThings |
-|---|---|---|
-| Category | Open, local smart-home hub | Simple smart-home hub |
-| **lowob** verdict | Top pick for open, local smart-home hub | Top pick for simple smart-home hub |
-| Best for | People who want an open, local smart-home hub their assistant can reach. | Samsung and Android households that want broad device support without running their own hub software. |
-| Pricing | Software is free. Home Assistant Link is optional: $6.50 a month or $65 a year, with a 31-day free trial and no card. Hardware is extra. Checked Dec 14, 2026. | No subscription or hub prices published on Samsung's SmartThings page. Samsung TVs from Q60 up, released after 2022, include a hub. Checked Dec 14, 2026. |
-| Watch out for | You maintain it: updates, backups and integrations. Never give an assistant locks, alarms or the garage. | Cloud-based, and some automations depend on a SmartThings hub. |
-| Notes | Free software, MCP | Free app, Matter |
-| Website | [home-assistant.io](https://www.home-assistant.io) | [samsung.com/us/smartthings](https://www.samsung.com/us/smartthings/) |
-| Last reviewed | Dec 14, 2026 | Dec 14, 2026 |
+|                   | Home Assistant                                                                                                                                                   | SmartThings                                                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Category          | Open, local smart-home hub                                                                                                                                       | Simple smart-home hub                                                                                                                                     |
+| **lowob** verdict | Top pick for open, local smart-home hub                                                                                                                          | Top pick for simple smart-home hub                                                                                                                        |
+| Best for          | People who want an open, local smart-home hub their assistant can reach.                                                                                         | Samsung and Android households that want broad device support without running their own hub software.                                                     |
+| Pricing           | Software is free. Home Assistant Link is optional: $6.50 a month or $65 a year, with a 31-day free trial and no card. Hardware is extra. Checked Dec 14, 2026. | No subscription or hub prices published on Samsung's SmartThings page. Samsung TVs from Q60 up, released after 2022, include a hub. Checked Dec 14, 2026. |
+| Watch out for     | You maintain it: updates, backups and integrations. Never give an assistant locks, alarms or the garage.                                                         | Cloud-based, and some automations depend on a SmartThings hub.                                                                                            |
+| Notes             | Free software, MCP                                                                                                                                               | Free app, Matter                                                                                                                                          |
+| Website           | [home-assistant.io](https://www.home-assistant.io)                                                                                                               | [samsung.com/us/smartthings](https://www.samsung.com/us/smartthings/)                                                                                     |
+| Last reviewed     | Dec 14, 2026                                                                                                                                                     | Dec 14, 2026                                                                                                                                              |
 
 ## Choose Home Assistant if / Choose SmartThings if
 
 **Choose Home Assistant if:**
+
 - You want the house to keep running, and its data to stay on your own network, if a vendor's cloud goes down.
 - You want an AI assistant to read device status and maintenance dates through MCP, with a read-only switch.
 - You're happy to spend an evening a month on updates, backups and the odd broken integration.
 
 **Choose SmartThings if:**
+
 - You already own a recent Samsung TV or appliances and want them in one app.
 - You want broad device support and Matter without installing or maintaining hub software.
 - You'd rather not run a small computer at home for the smart home.
@@ -47,15 +49,26 @@ Home Assistant is best for people who want an open, local smart-home hub their a
 
 ## What it costs over a year
 
-Prices from [Nabu Casa's pricing page](https://www.nabucasa.com/pricing/) and [Samsung's SmartThings page](https://www.samsung.com/us/smartthings/), checked December 14, 2026, in US dollars before tax. A smart-home hub serves the whole household, so the one-person and household figures are the same.
+Prices from [Nabu Casa's pricing page](https://www.nabucasa.com/pricing/) and [Samsung's SmartThings page](https://www.samsung.com/us/smartthings/), checked December 14, 2026, in US dollars before tax. Hardware prices link to their own pages. A smart-home hub serves the whole household, so the one-person and household figures are the same.
 
-| Setup | Home Assistant | SmartThings |
-|---|---|---|
-| Software only | $0 | $0 (Samsung's page lists no subscription) |
-| With remote access and backups | $65 a year on Home Assistant Link annual, or $6.50 x 12 = $78 on monthly | Not published as a separate plan |
-| Hardware | A small computer to run it; not priced here | A SmartThings hub, or $0 extra if a Samsung TV from Q60 up (after 2022) already has one built in |
+| Setup                          | Home Assistant                                                                                                             | SmartThings                                                                                                                                                                             |
+|--------------------------------|----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Software only                  | $0                                                                                                                        | $0 (Samsung's page lists no subscription)                                                                                                                                              |
+| With remote access and backups | $65 a year on Home Assistant Link annual, or $6.50 x 12 = $78 on monthly                                                | Not published as a separate plan                                                                                                                                                        |
+| Hardware                       | [Home Assistant Green: $199](https://www.home-assistant.io/green/) recommended price, or a small computer you already own | $0 extra with a Samsung TV from Q60 up (after 2022); otherwise the [Aeotec Smart Home Hub 2, $107.99](https://www.samsung.com/us/smartthings/hub/aeotec-smart-home-hub-2-sku-207025/) |
 
 The annual Home Assistant Link plan saves $13 a year against monthly ($78 − $65), which Nabu Casa describes as a year for the price of 10 months. The real cost difference is time: Home Assistant asks for maintenance, and SmartThings doesn't.
+
+### True first-year cost
+
+| Setup                                          | Home Assistant                            | SmartThings                                       |
+|------------------------------------------------|-------------------------------------------|---------------------------------------------------|
+| Wi-Fi brand devices (not Matter), used at home | $199                                     | $0, app only                                     |
+| Add Zigbee devices                             | $248 (Green plus adapter)                | $0 with a qualifying TV, or $107.99 for the hub |
+| Zigbee plus remote access                      | $313 (adds $65 for Link, billed yearly) | $0 or $107.99; no plan fee listed               |
+| Year two, same setup                           | $65                                      | $0                                               |
+
+The adapter is the [Home Assistant Connect ZBT-2, $49](https://www.home-assistant.io/connect/zbt-2). The Green has no Zigbee radio of its own, and one ZBT-2 runs Zigbee or Thread, not both, so both protocols take a second one ($362 with Link). The [Aeotec hub](https://www.samsung.com/us/smartthings/hub/aeotec-smart-home-hub-2-sku-207025/) lists Matter, Thread and Zigbee but no Z-Wave. Samsung has shown it as unavailable to order online, so check stock. In SmartThings, [Matter devices also need a hub](https://partners.smartthings.com/matter). Devices, electricity and tax are extra.
 
 ## Privacy and data
 
@@ -84,25 +97,21 @@ For either hub, keep locks, alarms, cameras and the garage out of any assistant'
 
 ## Common questions
 
-**Is Home Assistant free?**
-Yes, the software is free. Home Assistant Link (formerly Home Assistant Cloud), sold by Nabu Casa, is optional: $6.50 a month or $65 a year in US dollars before tax, with a 31-day free trial and no card needed. Checked December 14, 2026. Hardware to run it is extra.
+**Is Home Assistant free?** Yes, the software is free. Home Assistant Link (formerly Home Assistant Cloud), sold by Nabu Casa, is optional: $6.50 a month or $65 a year in US dollars before tax, with a 31-day free trial and no card needed. Checked December 14, 2026. Hardware to run it is extra; a Home Assistant Green has a recommended price of $199.
 
-**Does SmartThings need a hub?**
-Not always. Samsung says its TVs from Q60 up, released after 2022, have a SmartThings hub built in that supports Matter, Thread and Zigbee, so there is no need to buy a separate one. Some automations depend on a hub.
+**Does SmartThings need a hub?** Not always. Samsung says its TVs from Q60 up, released after 2022, have a SmartThings hub built in that supports Matter, Thread and Zigbee, so there is no need to buy a separate one. Some automations depend on a hub. Without such a TV, Samsung lists the Aeotec Smart Home Hub 2 at $107.99.
 
-**Can an AI assistant control my smart home?**
-Home Assistant's MCP Server integration lets apps such as Claude or ChatGPT read the state of the home and control exposed devices. It has a read-only option, off by default. **lowob**'s rule is to turn read-only on and keep locks, alarms, cameras and the garage out of any assistant's reach.
+**Can an AI assistant control my smart home?** Home Assistant's MCP Server integration lets apps such as Claude or ChatGPT read the state of the home and control exposed devices. It has a read-only option, off by default. **lowob**'s rule is to turn read-only on and keep locks, alarms, cameras and the garage out of any assistant's reach.
 
-**Can I move from SmartThings to Home Assistant without replacing devices?**
-Matter devices can usually be shared with a second hub, so the move can be gradual. Devices tied to a single brand's cloud may need a separate Home Assistant integration or a re-pair. Buy Matter devices from now on so the hub stays replaceable.
+**Can I move from SmartThings to Home Assistant without replacing devices?** Matter devices can usually be shared with a second hub, so the move can be gradual. Devices tied to a single brand's cloud may need a separate Home Assistant integration or a re-pair. Buy Matter devices from now on so the hub stays replaceable.
 
 ## Sources
 
 - [Home Assistant Link (Nabu Casa) pricing](https://www.nabucasa.com/pricing/), checked December 14, 2026
 - [Home Assistant: MCP Server integration](https://www.home-assistant.io/integrations/mcp_server/), checked December 14, 2026
 - [Samsung SmartThings](https://www.samsung.com/us/smartthings/), checked December 14, 2026
+- [Home Assistant Green](https://www.home-assistant.io/green/) and [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2) recommended prices
+- [Samsung: Aeotec Smart Home Hub 2](https://www.samsung.com/us/smartthings/hub/aeotec-smart-home-hub-2-sku-207025/)
 - [**lowob** CORTEX Home Assistant review](https://lowob.com/cortex/tools/home-assistant/) and [SmartThings review](https://lowob.com/cortex/tools/smartthings/)
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. List prices before tax, checked December 14, 2026. This page is not legal, financial or medical advice. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
-
-[Book **lowob** CORTEX →](https://lowob.com/cortex/) Starting from $500, set by scope on a free one-hour consultation.

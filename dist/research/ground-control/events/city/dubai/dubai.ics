@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Dubai\, 2027
 BEGIN:VEVENT
 UID:1-billion-followers-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270111
 SUMMARY:1 Billion Followers Summit 2027
 LOCATION:Jumeirah Emirates Towers\, Dubai International Financial Centre (D
  IFC) and Museum of the Future\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  1billionsummit.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/1-billion-followers-summit-2027/
 URL:https://lowob.com/research/ground-control/events/1-billion-followers-su
@@ -22,28 +22,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blockdown-dubai-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
 SUMMARY:BlockDown Dubai 2027
-LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirate
- s
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dmc
- c.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-
- dubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/b
- lockdown-dubai-2027/
+LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dmcc
+ .ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-d
+ ubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/bl
+ ockdown-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/blockdown-dubai-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:worldef-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270129
 SUMMARY:WORLDEF Dubai 2027
 LOCATION:Dubai CommerCity\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://worl
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://worl
  def.com/\nDetails: https://lowob.com/research/ground-control/events/worlde
  f-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/worldef-dubai-2027/
@@ -52,12 +51,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:world-governments-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:World Governments Summit 2027
 LOCATION:Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  worldgovernmentssummit.org/\nDetails: https://lowob.com/research/ground-co
  ntrol/events/world-governments-summit-2027/
 URL:https://lowob.com/research/ground-control/events/world-governments-summ
@@ -80,12 +79,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:step-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270205
 SUMMARY:Step Dubai 2027
-LOCATION:Dubai Internet City\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://step
+LOCATION:Dubai Internet City Amphitheatre\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://step
  conference.com/\nDetails: https://lowob.com/research/ground-control/events
  /step-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/step-dubai-2027/
@@ -94,16 +93,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-week-dubai-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Digital Assets Week Dubai 2027
 LOCATION:Dubai Exhibition Centre\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://daw
- eek.org/dubai\nDetails: https://lowob.com/research/ground-control/events/d
- igital-assets-week-dubai-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-week-d
- ubai-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dawe
+ ek.org/dubai\nDetails: https://lowob.com/research/ground-control/events/di
+ gital-assets-week-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-du
+ bai-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -122,13 +121,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-congress-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270415
 SUMMARY:AIM Congress 2027
 LOCATION:Dubai World Trade Centre (DWTC)\, Halls 1 to 4\, Dubai\, United Ar
  ab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  aimcongress.com/\nDetails: https://lowob.com/research/ground-control/event
  s/aim-congress-2027/
 URL:https://lowob.com/research/ground-control/events/aim-congress-2027/
@@ -163,12 +162,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:token-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270423
 SUMMARY:TOKEN2049 Dubai 2027
 LOCATION:Madinat Jumeirah\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://toke
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://toke
  n2049.com/dubai\nDetails: https://lowob.com/research/ground-control/events
  /token-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/token-dubai-2027/
@@ -177,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seamless-digital-commerce-middle-east-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270527
 SUMMARY:Seamless Digital Commerce Middle East 2027
 LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  terrapinn.com/exhibition/seamless-middle-east/index.stm\nDetails: https://
  lowob.com/research/ground-control/events/seamless-digital-commerce-middle-
  east-2027/
@@ -193,14 +192,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seamless-fintech-middle-east-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270527
 SUMMARY:Seamless Fintech Middle East 2027
 LOCATION:Dubai World Trade Centre\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- terrapinn.com/exhibition/seamless-asia/index.stm\nDetails: https://lowob.c
- om/research/ground-control/events/seamless-fintech-middle-east-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ terrapinn.com/exhibition/seamless-middle-east-fintech/\nDetails: https://l
+ owob.com/research/ground-control/events/seamless-fintech-middle-east-2027/
 URL:https://lowob.com/research/ground-control/events/seamless-fintech-middl
  e-east-2027/
 STATUS:CONFIRMED
@@ -208,12 +207,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cabsat-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:CABSAT 2027
 LOCATION:Expo City Dubai\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  cabsat.com/\nDetails: https://lowob.com/research/ground-control/events/cab
  sat-2027/
 URL:https://lowob.com/research/ground-control/events/cabsat-2027/
@@ -222,13 +221,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gisec-global-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270702
 SUMMARY:GISEC Global 2027
 LOCATION:Dubai Exhibition Centre (DEC)\, Expo City Dubai\, Dubai\, United A
  rab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  gisec.ae/about-the-show\nDetails: https://lowob.com/research/ground-contro
  l/events/gisec-global-2027/
 URL:https://lowob.com/research/ground-control/events/gisec-global-2027/
@@ -237,12 +236,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blockchain-life-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271022
 SUMMARY:Blockchain Life 2027
 LOCATION:Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bloc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://bloc
  kchain-life.com/\nDetails: https://lowob.com/research/ground-control/event
  s/blockchain-life-2027/
 URL:https://lowob.com/research/ground-control/events/blockchain-life-2027/
@@ -251,13 +250,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dubai-future-week-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271122
 SUMMARY:Dubai Future Week 2027
 LOCATION:Emirates Towers and the Museum of the Future\, Dubai\, United Arab
   Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  dubaifutureweek.com/en\nDetails: https://lowob.com/research/ground-control
  /events/dubai-future-week-2027/
 URL:https://lowob.com/research/ground-control/events/dubai-future-week-2027
@@ -267,12 +266,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gitex-global-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271210
 SUMMARY:GITEX GLOBAL 2027
-LOCATION:Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+LOCATION:Dubai World Trade Centre (summit) and Expo City Dubai (expo)\, Dub
+ ai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  gitex.com/\nDetails: https://lowob.com/research/ground-control/events/gite
  x-global-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-global-2027/

@@ -1,20 +1,32 @@
 # Make your brand facts match everywhere
 
-groundcontrol by **lowob** BETA · Skills library · AI search visibility · **lowob** original · Version 1.0 · Checked December 20, 2026
+Source: https://lowob.com/research/ground-control/skills/brand-facts-consistency/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: Compares how your site, profiles and listings describe you, finds the mismatches and writes one fact sheet. Free AI skill with a tested sample.
 
 **What it does:** Compares how your business is described on your site, profiles and directory listings, finds the mismatches that confuse search engines and AI assistants, and writes one canonical fact sheet.
 
-**Works in:** Claude apps (web, desktop); Claude Code; Claude API (Agent Skills); ChatGPT (Project or custom GPT instructions); Other agent builders (any tool that takes a system prompt).
+groundcontrol by **lowob** BETA · Skills library · AI search visibility · **lowob** original · Version 1.0 · Checked December 20, 2026
 
-**A person approves:** None: the skill only reads and drafts.
+**Works in:** Claude apps (web, desktop), Claude Code, Claude API (Agent Skills), ChatGPT (Project or custom GPT instructions), Other agent builders (any tool that takes a system prompt).
+
+**A person approves:** Nothing to approve while it runs, because it gives you a fact sheet and a fix list. You make the changes on each site yourself.
+
+## Collect your listings first
+
+The skill compares what you paste in and doesn't go looking, so set aside a few minutes to copy your about page, footer, LinkedIn, Google Business Profile and any directory that lists you. Old directory entries are worth hunting for, since those are the ones nobody has looked at since you moved or changed your name. It's a good first job after a rebrand, or when an AI assistant keeps getting your company wrong. Once the facts are settled, the [schema skill](https://lowob.com/research/ground-control/skills/write-schema-markup/) can put them on your site as structured data.
 
 ## Want this? Copy this skill
 
-Which block do I copy? Using Claude apps, Claude Code or the Claude API: copy the SKILL.md block. Using ChatGPT or another chatbot: use the paste-in version further down.
+**Which block do I copy?** Using Claude apps, Claude Code or the Claude API? Copy the SKILL.md block. Using ChatGPT or another chatbot? Use the paste-in version further down.
 
-Copy the whole block. It is a complete skill in the open Agent Skills format: a `SKILL.md` file with a name, a description and the instructions.
+Copy the whole block. It is a complete skill in the open Agent Skills format: a SKILL.md file with a name, a description and the instructions.
 
-```markdown
+SKILL.md
+
+```
 ---
 name: brand-facts-consistency
 description: "Audits entity consistency for a business or person across the website, social profiles, Google Business Profile, directories and press bios: name, category, one-line description, founding year, location, leaders, contact and links. Flags mismatches, writes a canonical fact sheet and boilerplate, and suggests Organization schema sameAs links. Use for AI search visibility, knowledge panel issues, rebrands and 'AI gets our company wrong' problems."
@@ -51,7 +63,9 @@ For each fact, propose the canonical value. Prefer the website if it's current. 
 
 No skills feature? Paste this at the start of a chat, or into a Project or custom GPT's instructions.
 
-```text
+Paste-in version
+
+```
 Use the instructions below for this whole chat. When I send you the material, follow them exactly. If something you need is missing, ask me before you start.
 
 # Make your brand facts match everywhere
@@ -79,9 +93,9 @@ For each fact, propose the canonical value. Prefer the website if it's current. 
 
 ### Where to put it
 
-- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named `brand-facts-consistency`; Claude packages it for you to add. Or make a folder named `brand-facts-consistency`, save the text inside it as `SKILL.md`, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
-- **Claude Code:** make a folder `~/.claude/skills/brand-facts-consistency/` (for you) or `.claude/skills/brand-facts-consistency/` (for one project) and save the text as `SKILL.md` inside it. Claude picks it when the task fits, or type `/brand-facts-consistency` to call it.
-- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. Skills don't sync between Claude surfaces, so add it to each one you use.
+- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named brand-facts-consistency; Claude packages it for you to add. Or make a folder named brand-facts-consistency, save the text inside it as SKILL.md, zip the folder and upload it under Plugins (Add, then Upload plugin), or under Customize > Skills if your sidebar still shows that. Custom skills need code execution turned on, which is in Settings > Capabilities on a personal plan and in Organization settings on Team and Enterprise. Menu names move; Anthropic's help pages have the current steps.
+- **Claude Code:** make a folder ~/.claude/skills/brand-facts-consistency/ (for you) or .claude/skills/brand-facts-consistency/ (for one project) and save the text as SKILL.md inside it. Claude picks it when the task fits, or type /brand-facts-consistency to call it.
+- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. They don't carry over to or from your Claude account. Claude Code can now copy skills from your claude.ai account (version 2.1.273 or later), but Anthropic's developer docs still say to add a skill to each place you use it, so that's the safer plan.
 - **ChatGPT:** if your plan offers skills, ask ChatGPT to build one from the SKILL.md text. Otherwise paste the "any chatbot" version into a Project's instructions or a custom GPT's instructions.
 - **Other agent builders:** paste the "any chatbot" version as the system prompt or agent instructions (for example the n8n AI Agent node, Zapier agents, Copilot Studio or Dify). Tools that read the open Agent Skills format can take the SKILL.md as is.
 
@@ -91,7 +105,9 @@ For each fact, propose the canonical value. Prefer the website if it's current. 
 2. Start a new chat and send the prompt below. It includes a short sample, so you can see the skill work before you use your own material.
 3. Compare what you get with the result under "What you should see." Then swap in your own material.
 
-```text
+Prompt to send
+
+```
 Check our brand facts across these sources.
 
 WEBSITE ABOUT: "Harbor & Pine is a design studio in Portland, Oregon, founded in 2019. We design websites and brand identities for outdoor brands."
@@ -102,20 +118,28 @@ DIRECTORY LISTING: "Harbor Pine Studio. Web design. Seattle, WA. (503) 555-0199.
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026. The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.*
+Tested by **lowob** on December 20, 2026.
 
-**Before (the sample input)**
+This is the result for the made-up design studio in the sample. Yours will be longer or shorter depending on how many sources you paste, but the mismatch table, fact sheet, three descriptions and fix list should all be there.
 
-```text
+The skill did well to stop and ask about the founding year and the phone number. The line to question is the legal name. It took "Harbor and Pine Creative LLC" from LinkedIn, which is the only source that uses it and has two other facts in dispute. Check a legal name against your registration papers before it goes on the sheet.
+
+### Before: the sample input
+
+Sample input
+
+```
 Website: Harbor & Pine, design studio, Portland OR, founded 2019, websites and brand identities for outdoor brands.
 LinkedIn: Harbor and Pine Creative LLC, marketing agency, founded 2018, Portland OR.
 Google Business Profile: Harbor & Pine, graphic designer, 412 SE Oak St Portland, (503) 555-0142.
 Directory: Harbor Pine Studio, web design, Seattle WA, (503) 555-0199.
 ```
 
-**After (the skill's output)**
+### After: the skill’s output
 
-```text
+Skill output
+
+```
 Mismatch table
 | Fact | Website | LinkedIn | Google | Directory | Match? |
 |---|---|---|---|---|---|
@@ -147,28 +171,28 @@ Fix list
 Then add the LinkedIn, Google and directory URLs as sameAs in Organization schema.
 ```
 
-**What changed and why:** The 50-word version doesn't reach 50 words because the missing founding year would have filled it; the skill asks rather than picking 2018 or 2019.
+**What changed and why:** The 50-word description stops short of 30 words because the sources don't say enough to fill it. The skill also leaves the founding year open and asks you, where a guess would mean picking 2018 or 2019.
 
 ## Make it yours
 
-- Add the sources that matter in your field (app stores, marketplaces, review sites, industry directories).
-- Store the canonical sheet in one place and point every team and agent at it.
-- Re-run after any move, rebrand or leadership change.
+- Add the sources that matter in your field, like app stores, marketplaces, review sites and industry directories.
+- Keep the final fact sheet in one place and point every team and agent at it.
+- Run it again after a move, a rebrand or a change of leadership.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
-| It picks a founding year on its own. | Step 3 says ask. Give it the answer and it will finish the sheet. |
-| It treats '&' vs 'and' as a crisis. | Tell it which variants are acceptable; it will flag only real conflicts. |
-| Directory data can't be changed by you. | The fix list says who controls each source; use the directory's own update process. |
+| --- | --- |
+| It picks a founding year on its own. | Step 3 tells it to ask. Give it the answer and it'll finish the sheet. |
+| It treats '&' and 'and' as a serious conflict. | Tell it which versions of the name are fine, so it only flags the real conflicts. |
+| You can't change a directory yourself. | The fix list says who controls each source. Use that directory's own update process. |
 
 ## Tools this skill uses
 
-- **Claude**: [groundcontrol entry](https://lowob.com/synapse/tools/claude/)
-- **ChatGPT**: [groundcontrol entry](https://lowob.com/cortex/tools/chatgpt/)
-- **Google Search Console**: [groundcontrol entry](https://lowob.com/synapse/tools/google-search-console/)
-- **Bing Webmaster Tools**: [groundcontrol entry](https://lowob.com/synapse/tools/bing-webmaster-tools/)
+- **Claude**: [groundcontrol review](https://lowob.com/synapse/tools/claude/); [vendor site](https://claude.ai)
+- **ChatGPT**: [groundcontrol review](https://lowob.com/cortex/tools/chatgpt/); [vendor site](https://chatgpt.com)
+- **Google Search Console**: [groundcontrol review](https://lowob.com/synapse/tools/google-search-console/); [vendor site](https://search.google.com/search-console)
+- **Bing Webmaster Tools**: [groundcontrol review](https://lowob.com/synapse/tools/bing-webmaster-tools/); [vendor site](https://www.bing.com/webmasters)
 
 The skill works without any of these: paste exports or text into the chat instead. Connected tools just save the copy and paste.
 
@@ -179,15 +203,14 @@ The skill works without any of these: paste exports or text into the chat instea
 
 ## Related skills
 
-- [Check which AI crawlers can read your site](/research/ground-control/skills/ai-crawler-access-check/): Reads your robots.txt and tells you, crawler by crawler, which AI search and training bots can reach your site, then helps you write the rules you actually want.
-- [Track AI answer citations](/research/ground-control/skills/track-ai-answer-citations/): Builds a fixed set of buyer questions, then logs whether AI assistants mention and cite you in their answers, so you can track it month to month.
-- [Make a page quotable for AI answers](/research/ground-control/skills/answer-first-rewrite/): Rewrites a section so it opens with a direct, self-contained answer that search engines and AI assistants can quote, followed by the detail.
+- [Check which AI crawlers can read your site](https://lowob.com/research/ground-control/skills/ai-crawler-access-check/): Reads your robots.txt and tells you, crawler by crawler, which AI search and training bots can reach your site, then helps you write the rules you actually want.
+- [Track AI answer citations](https://lowob.com/research/ground-control/skills/track-ai-answer-citations/): Builds a fixed set of buyer questions, then logs whether AI assistants mention and cite you in their answers, so you can track it month to month.
+- [Make a page quotable for AI answers](https://lowob.com/research/ground-control/skills/answer-first-rewrite/): Rewrites a section so it opens with a direct, self-contained answer that search engines and AI assistants can quote, followed by the detail.
 
 ## Record
 
-| Field | Value |
-|---|---|
 | id | lowob/brand-facts-consistency |
+| --- | --- |
 | job | ai-search-visibility |
 | version | 1.0 |
 | source | **lowob** original |
@@ -197,6 +220,10 @@ The skill works without any of these: paste exports or text into the chat instea
 | tested_on | 2026-12-20, by **lowob** |
 | data | [skills.json](https://lowob.com/research/ground-control/data/skills.json), CC BY 4.0 |
 
-Free to copy, change and share under CC BY 4.0. Credit "groundcontrol by **lowob**" with a link to this page.
+Free to copy, change and share under CC BY 4.0. Credit “groundcontrol by **lowob**” with a link to this page. Every page here has a Markdown twin: [this page as Markdown](https://lowob.com/research/ground-control/skills/brand-facts-consistency/index.md).
 
-Want a team's skills built, connected and kept up to date? **Book **lowob** SYNAPSE.**
+## Want a team’s skills built, connected and kept up to date?
+
+**lowob** SYNAPSE builds the skills, the connectors, the approval steps and the agents that use them.
+
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?source=groundcontrol-skills)

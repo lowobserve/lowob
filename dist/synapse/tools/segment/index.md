@@ -1,20 +1,21 @@
 # Segment Review (2027)
 
 Source: https://lowob.com/synapse/tools/segment/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-14 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-14
 
-> Summary: Collect events once, send them everywhere.
+> Summary: Twilio Segment review for 2027: Free to 1,000 MTUs, Team from $120 a month, the overage bands, the 10-seat limit and when to pick Hightouch or RudderStack.
 
-**Verdict:** Segment is worth a look for teams that want customer events flowing to their tools this week with no warehouse team. Skip it if the warehouse is already the master copy of the customer profile.
+Segment is free up to 1,000 monthly tracked users, and its Team plan starts at $120 a month with 10,000, checked December 14, 2026. Team stops at 10 seats, and anything bigger is a custom quote.
 
-**lowob take:** Segment bills people, not events: monthly tracked users. The entry price is clear, but the profile and audience features most buyers want sit on custom-priced Business plans, and Team stops at 10 seats.
+**Verdict:** Segment is worth a look if your team wants customer events flowing into its tools this week and you don't have anyone running a warehouse. If your warehouse is already the master copy of the customer profile, skip it.
+
+**lowob take:** Segment bills you for people instead of events, counted as monthly tracked users. The entry price is clear enough, but the features that build customer profiles and audiences sit on custom-priced Business plans, and Team stops at 10 seats.
 
 ## Key facts
 
-| | |
-|---|---|
 | Category | [Customer data platform](https://lowob.com/synapse/stack/warehouses-pipelines-and-cdps/) |
+| --- | --- |
 | **lowob** verdict | Also worth a look for collecting customer events and holding profiles when nobody owns a warehouse |
 | Best for | Teams that need customer data flowing to their tools fast, without a data team or a modeled warehouse |
 | Pricing | Free: $0, up to 1,000 MTUs, 2 sources, 10 seats; Team from $120 a month with 10,000 MTUs; Business custom. Checked Dec 14, 2026. |
@@ -26,49 +27,49 @@ Published: 2026-12-14 · Updated: 2026-12-14
 
 ## Segment pricing in 2027
 
-Prices below come from [Twilio Segment's Connections pricing page](https://www.twilio.com/en-us/products/connections/pricing) and its [customer data pricing page](https://www.twilio.com/en-us/pricing/customer-data), checked December 14, 2026. The Connections page says its pricing is current as of October 2026. Prices exclude tax unless noted.
+These prices come from [Twilio Segment's Connections pricing page](https://www.twilio.com/en-us/products/connections/pricing) and its [customer data pricing page](https://www.twilio.com/en-us/pricing/customer-data), checked December 14, 2026. The Connections page says its pricing is current as of October 2026, and tax isn't included unless noted.
 
 | Plan | Price | Billing | What it includes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Free | $0 per month | Monthly | Up to 1,000 MTUs, 2 sources, 1 warehouse synced once a day, 500,000 reverse ETL records a month, 10 seats |
 | Team | From $120 per month | Monthly, or annual to "save up to 20%" | 10,000 MTUs, unlimited sources, 1 warehouse synced twice a day, 1,000,000 reverse ETL records a month, 10 seats; 14-day free trial |
 | Business (Connections) | Pricing on request | Not published | Custom MTU volume, unlimited sources, warehouses and seats, custom sync schedule; Protocols and Unify as add-ons |
 | Customer Data Platform | Pricing on request | Invoice | Connections, Unify and Engage; AI predictions, recommendations and generative audiences included |
 
-**Free option:** Free covers up to 1,000 MTUs with 2 sources and one daily warehouse sync. Team has a 14-day trial.
+**Free option:** On Free you get up to 1,000 MTUs, 2 sources and a warehouse sync once a day. Team comes with a 14-day trial.
 
-**Worked cost (20 logins; 10,000 and 40,000 MTUs):** Pricing on request if all 20 need logins. Team includes 10 seats and the page shows no way to add more, so a 20-seat team needs Business. If 10 or fewer people log in, Team is $120 a month at 10,000 MTUs. At 40,000 MTUs it lists at $120 + (15 × $12) + (15 × $11) = $120 + $180 + $165 = $465 a month by the plan table.
+**Worked cost (20 logins; 10,000 and 40,000 MTUs):** If all 20 people need logins, it's pricing on request, since Team includes 10 seats and the page shows no way to add more, which puts a 20-seat team on Business. With 10 or fewer people logging in, Team is $120 a month at 10,000 MTUs. At 40,000 MTUs the plan table works out to $120 + (15 × $12) + (15 × $11) = $120 + $180 + $165 = $465 a month.
 
-**Minimum:** None on Free or Team. Business and CDP plans are custom.
+**Minimum:** Free and Team don't have one, and the Business and CDP plans are custom.
 
-**Costs to watch:** MTUs above 10,000 cost $12 per 1,000 (10,000 to 25,000), $11 (25,000 to 100,000) and $10 above that by the plan table, while the FAQ on the same page says Team "adds $10 per 1,000 visitors." Unify and Engage are add-ons above Team, and Protocols is a Business add-on.
+**Costs to watch:** By the plan table, MTUs above 10,000 cost $12 per 1,000 (10,000 to 25,000), then $11 (25,000 to 100,000) and $10 above that. The FAQ on the same page says Team "adds $10 per 1,000 visitors," though, which would make the 40,000 MTU example $420 and not $465. Unify and Engage are add-ons above Team, and Protocols is a Business add-on.
 
-**Who it fits:** fits teams that want events in their tools this week without a warehouse team; skip it if your warehouse is already the master copy of the customer profile.
+**Who it fits:** It fits if you want events in your tools this week and don't have a warehouse team. Skip it if your warehouse already holds the master copy of the customer profile.
 
-**Before signing, ask** for a renewal cap, the overage rate per 1,000 MTUs and the seat count, in writing.
+**Before signing, ask** them to confirm your seat count, the overage rate per 1,000 MTUs and a renewal cap in writing.
 
 ## What Segment is
 
-Segment is part of Twilio and sold as Twilio Segment. Connections, the core product, collects events once through its SDKs and sends them to destinations; Twilio's pricing page claims 550+ pre-built destinations in one place and 700+ integrations in another. Reverse ETL reads warehouse data back out to the same tools.
+Segment belongs to Twilio and is sold as Twilio Segment. The core product, Connections, collects your events once through its SDKs and sends them on to destinations, and Twilio's pricing page claims 550+ pre-built destinations in one place and 700+ integrations in another. Reverse ETL reads warehouse data back out to those same tools.
 
-Above that sit the profile products. Twilio's docs say Unify "is an add-on to Segment Connections Business Tier" and is also required for Engage, the audience and journey product. Profiles live in Segment, with Profiles Sync sending a copy to your warehouse. That is the packaged model: Segment holds the profile, rather than reading it from your warehouse.
+The profile products sit above that. Twilio's docs say Unify "is an add-on to Segment Connections Business Tier" and that you also need it for Engage, the audience and journey product. Your profiles live in Segment, and Profiles Sync sends a copy to your warehouse. That's the packaged model, where Segment holds the profile instead of reading it from your warehouse.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
-It is not a top pick. Supabase is the top pick and dbt the top pick for definitions in warehouses, pipelines and CDPs. Segment is the packaged default in [Segment vs Hightouch vs RudderStack](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/): the right start for a startup with no warehouse and under 10,000 users, and worth keeping for large companies already on Business.
+It isn't a top pick. In warehouses, pipelines and CDPs, the top pick is Supabase, and dbt is the top pick for definitions. [Segment vs Hightouch vs RudderStack](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/) treats Segment as the packaged default. It's the right place to start if you're a startup with no warehouse and under 10,000 users, and worth keeping if you're a large company already on Business.
 
 ## Alternatives to Segment
 
-- [Hightouch](https://lowob.com/synapse/tools/hightouch/): also worth a look for warehouse activation. Teams with a modeled warehouse that want to sync it into CRM, ad and email tools.
-- [RudderStack](https://lowob.com/synapse/tools/rudderstack/): also worth a look for engineer-owned event pipelines. Engineering-led teams that want events in the warehouse with public per-event prices.
-- [dbt](https://lowob.com/synapse/tools/dbt/): top pick for definitions. Not a CDP, but the layer that models warehouse data before Hightouch or Segment Reverse ETL sends it out.
-- [PostHog](https://lowob.com/synapse/tools/posthog/): top pick for product analytics, replay and experiments. Product teams whose main need for events is analytics rather than routing them to many tools.
-- mParticle: Best for enterprise mobile and app customer data.
-- Fivetran Activations: Best for Fivetran customers who want reverse ETL from the warehouse; it is bought through Fivetran.
+- [**Hightouch**](https://lowob.com/synapse/tools/hightouch/): Also worth a look for warehouse activation, if your team has a modeled warehouse and wants to sync it into CRM, ad and email tools.
+- [**RudderStack**](https://lowob.com/synapse/tools/rudderstack/): Also worth a look for engineer-owned event pipelines. It suits engineering-led teams that want events in the warehouse and public per-event prices.
+- [**dbt**](https://lowob.com/synapse/tools/dbt/): The top pick for definitions. It isn't a CDP, but it's the layer that models your warehouse data before Hightouch or Segment Reverse ETL sends it out.
+- [**PostHog**](https://lowob.com/synapse/tools/posthog/): The top pick for product analytics, replay and experiments, for product teams that mostly want their events for analytics and don't need to route them to lots of tools.
+- mParticle: Best for enterprise teams working with mobile and app customer data.
+- Fivetran Activations: Best if you're already a Fivetran customer and want reverse ETL from the warehouse, and you buy it through Fivetran.
 
 See every option in [warehouses, pipelines and CDPs](https://lowob.com/synapse/stack/warehouses-pipelines-and-cdps/).
 
-## Where **lowob** RESEARCH covers Segment
+## Where lowob RESEARCH covers Segment
 
 - [Segment vs Hightouch vs RudderStack: CDP and Reverse ETL Compared](https://lowob.com/research/segment-vs-hightouch-vs-rudderstack/)
 - [Hightouch vs Segment for 2027: Pricing, Billing Meters and Which to Pick](https://lowob.com/research/hightouch-vs-segment/)
@@ -76,17 +77,21 @@ See every option in [warehouses, pipelines and CDPs](https://lowob.com/synapse/s
 
 ## Common questions
 
-**How much does Segment cost?** Free covers up to 1,000 monthly tracked users (MTUs). Team starts at $120 a month with 10,000 MTUs, then adds $12, $11 or $10 per extra 1,000 MTUs depending on the band. Business and the Customer Data Platform plan are custom priced. Checked December 14, 2026.
+**How much does Segment cost?** Free covers up to 1,000 monthly tracked users (MTUs). Team starts at $120 a month with 10,000 MTUs, and each extra 1,000 MTUs adds $12, $11 or $10 depending on the band. The Business and Customer Data Platform plans are custom priced. Checked December 14, 2026.
 
-**What is an MTU in Segment?** Twilio defines monthly tracked users as the number of users you actively collect data on each month. One busy user counts once, however many events they fire.
+**What is an MTU in Segment?** Twilio defines monthly tracked users as the number of users you actively collect data on each month. A busy user still only counts once, however many events they fire.
 
-**How many seats does Segment Team include?** Ten, the same as Free. The pricing page lists unlimited seats only on Business and shows no per-seat price for adding more on Team.
+**How many seats does Segment Team include?** Ten, which is the same as Free. You only see unlimited seats on Business, and the pricing page shows no per-seat price for adding more on Team.
 
-**Which overage rate applies on Segment Team?** The plan table lists $12 per 1,000 MTUs from 10,000 to 25,000, $11 to 100,000 and $10 above. The FAQ on the same page says $10 per 1,000, so confirm the rate in your order form.
+**Which overage rate applies on Segment Team?** The plan table lists $12 per 1,000 MTUs from 10,000 to 25,000, $11 to 100,000 and $10 above that. The FAQ on the same page says $10 per 1,000, so get the rate confirmed on your order form.
 
-**Does Segment include identity resolution?** Not on Free or Team. Twilio's docs say Unify, its identity and profile product, is an add-on to the Business tier and is required for Engage.
+**Does Segment include identity resolution?** Not on Free or Team. According to Twilio's docs, its identity and profile product, Unify, is an add-on to the Business tier, and you need it for Engage.
 
 **Does Segment do reverse ETL?** Yes. Free includes 500,000 reverse ETL records a month and Team includes 1,000,000.
+
+Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Segment also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Segment). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+
+Want Segment connected to the rest of the stack? [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-segment) Starting from $1,000, set by scope on a free one-hour consultation.
 
 ## Sources
 
@@ -98,6 +103,10 @@ See every option in [warehouses, pipelines and CDPs](https://lowob.com/synapse/s
 
 Checked December 14, 2026.
 
-Reviews are editorial. Prices are checked on the vendor's own page and dated. [How **lowob** reviews tools](https://lowob.com/how-we-review/). Segment also has a card in the [groundcontrol by **lowob** BETA directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools). [Suggest a tool for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Segment). Renewing soon? Run it through the [renewal checker](https://lowob.com/synapse/renewal-checker/).
+**lowob** SYNAPSE · free tool
 
-[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=tool-segment) Starting from $1,000, set by scope on a free one-hour consultation.
+### Build your 2027 stack.
+
+Ten questions, a starting stack and a 30-day plan, with the tools **lowob** picks for each job. Free, and nothing you type leaves your browser unless you send it to **lowob**.
+
+[Build my stack →](https://lowob.com/synapse/stack/)

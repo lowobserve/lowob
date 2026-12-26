@@ -4,38 +4,34 @@ Source: https://lowob.com/research/agents/outline-from-search-data/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Growth
 
-> Summary: Copy a skill that turns your Search Console queries and top-result headings into an outline where every heading has data behind it. Tested on real queries.
-
-<section id="answer">
+> Summary: Copy a skill that turns Search Console queries into an article outline, shows the data behind each heading and marks any heading that has none. Free.
 
 **To outline an article from search data, pick the one main query, group the other queries by the question behind them, order the groups into H2s and label every heading with the data that backs it. The skill below does that from a Search Console export you paste in. It marks any heading with no data row behind it as a judgment call, so a person can cut it.**
 
-</section>
-
-**IN SHORT:** Search data tells you what people actually ask. The skill turns a list of queries into an outline where every heading points to its data, and it won't invent queries or competitor headings it wasn't given.
+**IN SHORT:** Search data tells you what people are asking, and the skill turns a list of those queries into an outline where every heading either points to its data or is marked as a judgment call. It won't invent queries or competitor headings you didn't give it.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | What a skill is | A folder holding a `SKILL.md` file, plus optional folders for scripts and references ([Agent Skills spec](https://agentskills.io/specification)) |
-| How to install this one | claude.ai: ZIP the folder and upload it under Customize > Skills ([Claude help](https://support.claude.com/en/articles/12512180)). Claude Code: `.claude/skills/<name>/SKILL.md` or `~/.claude/skills/<name>/SKILL.md` ([Claude Code docs](https://code.claude.com/docs/en/skills)). ChatGPT describes skills as reusable workflows ([OpenAI Academy](https://openai.com/academy/skills)); which plans include them is not confirmed as of December 20, 2026 |
+| How to install this one | claude.ai: ZIP the folder and upload it under Plugins, or under Customize > Skills on the older menu. Every Claude plan can add custom skills once code execution is on, unless a Team or Enterprise owner has turned them off ([Claude help](https://support.claude.com/en/articles/12512180)). Claude Code: `.claude/skills/<name>/SKILL.md` or `~/.claude/skills/<name>/SKILL.md` ([Claude Code docs](https://code.claude.com/docs/en/skills)). ChatGPT describes skills as reusable workflows ([OpenAI Academy](https://openai.com/academy/skills)); which plans include them is not confirmed as of December 20, 2026 |
 | What the report measures | Search Console defines click-through rate as clicks divided by impressions, and average position as the topmost result's average. The newest data is preliminary, and the report shows three months by default ([Google Search Console help](https://support.google.com/webmasters/answer/7576553)) |
 | Row limits | The API's rowLimit is 1 to 25,000, default 1,000, and it may return only the top rows rather than all of them ([Search Console API](https://developers.google.com/webmaster-tools/v1/searchanalytics/query)) |
 | How Google finds pages | Google primarily finds pages through links from other pages. Sitemaps help but aren't required. Headings help users ([Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)) |
 | Bulk export | Search Console can send a daily export of performance data to BigQuery. Cost and row limits were not on the page **lowob** read ([Google Search Console help](https://support.google.com/webmasters/answer/12918484)) |
 | Data retention | Google's own traffic-drop page uses a 16-month view, which suggests about 16 months of history. The Performance report page doesn't state retention, so this is inferred ([Google: debugging traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)) |
-| Prices (groundcontrol) | Google Search Console: free, no paid tier ([Search Console](https://lowob.com/synapse/tools/google-search-console/)). Claude: $20 a month, or $17 on annual billing ($200). ChatGPT: $8 a month ([Claude](https://lowob.com/synapse/tools/claude/), [ChatGPT](https://lowob.com/cortex/tools/chatgpt/)). Ahrefs: $29 a month ([Ahrefs](https://lowob.com/synapse/tools/ahrefs/)). Semrush: from $139 a month ([Semrush](https://lowob.com/synapse/tools/semrush/)). Frase: $69 a month. Surfer: $49 a month, billed yearly ([groundcontrol directory](https://lowob.com/research/ground-control/directory/)) |
-| Cost to run | A chat plan covers it, and the export is free |
+| Prices (groundcontrol) | Google Search Console: free, no paid tier ([Search Console](https://lowob.com/synapse/tools/google-search-console/)). Claude: $20 a month, or $17 on annual billing ($200). ChatGPT Go: $8 a month ([Claude](https://lowob.com/synapse/tools/claude/), [ChatGPT](https://lowob.com/cortex/tools/chatgpt/)). Ahrefs: $29 a month ([Ahrefs](https://lowob.com/synapse/tools/ahrefs/)). Semrush: from $139 a month ([Semrush](https://lowob.com/synapse/tools/semrush/)). Frase: $69 a month. Surfer: $49 a month, billed yearly ([groundcontrol tools](https://lowob.com/research/ground-control/tools/)) |
+| Cost to run | Claude's free plan can run it within its usage limits, any paid chat plan covers it, and the export is free |
 
 ## Want this? Copy this skill
 
-Want an outline built from what people actually search, not from a guess? Copy this skill. You paste your Search Console queries and, if you have them, the headings of the top results. It picks the main query, groups the questions, orders the H2s and marks each heading with the data row behind it. It's a new skill from **lowob**, and it passed the reference validator (agentskills validate) on December 20, 2026.
+If you want an outline built from what people search for instead of a guess, copy this skill. You paste in your Search Console queries and, if you have them, the headings of the top results, and it picks the main query, groups the questions, orders the H2s and marks each heading with the data row behind it. It's a new skill from **lowob**, and it passed the reference validator (agentskills validate) on December 20, 2026.
 
-````markdown
+```
 ---
 name: outline-from-search-data
 description: "Builds an article outline from search data you supply: Search Console queries for the topic plus the headings of the top-ranking pages. Groups the questions people ask, picks the one main query, sets the H2 order, and marks every heading with the data row that backs it. Use when planning an article, guide or refresh from queries and results-page headings, or when asked for an outline from search data."
@@ -74,21 +70,22 @@ List 1 to 3 things no supplied competitor heading covers but the queries ask abo
 3. Not for this page.
 4. Gaps.
 Do not write the article.
-````
+```
 
 ## Try it in 5 minutes
 
-- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then your input. To install it, save it as `SKILL.md` inside a folder named `outline-from-search-data`, ZIP the folder, and upload it at Customize > Skills > + > "Upload a skill". This needs code execution turned on. Menu names move, so check Claude's current help article.
+- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then add your input. To install it instead, save it as `SKILL.md` inside a folder named `outline-from-search-data`, ZIP the folder, and upload it under Plugins (Add, then Upload plugin), or under Customize > Skills if your sidebar still shows that. Custom skills are available on every Claude plan, including Free, once code execution is turned on, though a Team or Enterprise owner can switch them off ([Anthropic](https://support.claude.com/en/articles/12512180)).
 - **Claude Code:** save it to `.claude/skills/outline-from-search-data/SKILL.md` in a project, or `~/.claude/skills/outline-from-search-data/SKILL.md` for every project. Then type `/outline-from-search-data`.
 - **ChatGPT:** paste the block with your input, or ask "Build me a skill from this" and install it when offered. Which ChatGPT plans include skills is not confirmed as of December 20, 2026.
 - **First message:** Paste the sample queries below (or your own export), then: "Outline an article for a finance lead at a 12-person company."
 
 ## What you should see
 
-Tested by **lowob** on December 20, 2026, with the skill text followed exactly. The input is real: 8 queries from the site's own Search Console export (3 months to December 19, 2026). No competitor headings were supplied. Your output will differ in wording.
+**lowob** ran this on December 20, 2026, with the skill text followed exactly. The input is real, 8 queries from the site's own Search Console export (3 months to December 19, 2026), and no competitor headings were supplied. Your output will differ in wording.
 
 *Input:*
-```text
+
+```
 query | impressions | position
 what is ai credit overages | 85 | 9.0
 what are ai credit overages | 33 | 8.9
@@ -99,8 +96,10 @@ how much do ai credits cost | 23 | 6.9
 ai credit cost | 20 | 8.0
 apa itu ai credit overages | 6 | 10.0
 ```
+
 *Output:*
-```text
+
+```
 Main query: "what is ai credit overages" (85 impressions, position 9.0). The "what are..." and "...meaning" forms ask the same thing, so one page covers 139 impressions.
 
 | H2 | Data behind it | Must contain |
@@ -114,12 +113,16 @@ Not for this page: "apa itu ai credit overages" (Indonesian, 6 impr).
 Gaps: none claimed. No competitor headings were supplied.
 ```
 
-Worth noticing: the skill refused to claim a content gap because it had no competitor headings. That's the behavior you want.
+It's worth noticing that the skill wouldn't claim a content gap, since it had no competitor headings. That's the behavior you want.
 
-Visual: From a query list to an outline
+![A real before and after for this skill.](https://lowob.com/assets/agents/outline-from-search-data-3.svg)
+
+From a query list to an outline
+
+Text version of this visual
 
 1. Before (8 queries): A list of 8 raw queries with impressions.
-2. After (Outline (real run)): An outline of 4 H2s, each tied to its queries, and one query set aside as off-topic.
+2. After (Outline (real run)): An outline of 4 H2s (under the skill's 5, with only eight queries): three tied to queries, one a judgment call. One query was set aside.
 3. Change: Grouped 139 impressions into one page
 4. Change: Labeled one heading a judgment call
 5. Change: Set aside the off-language query
@@ -133,17 +136,21 @@ Visual: From a query list to an outline
 
 ## When it goes wrong
 
-The usual failure is invented competitor headings when you give it none. The skill's Input section says never to invent them. If it still does, add this line: "If no competitor headings are given, write 'no gap claimed'."
+A likely failure is that it makes up competitor headings when you give it none, even though the skill's Input section says never to invent them. If it does, add this line: "If no competitor headings are given, write 'no gap claimed'."
 
 ## What is search data, and where do you get it?
 
-Search data is the list of searches that showed your pages in Google, with how often (impressions) and where you ranked (position). You get it from the Performance report in Search Console: export the Queries tab. The interface shows up to 1,000 rows, and the API allows up to 25,000 rows a request. Two cautions. The newest data is preliminary, and average position is an average across many searches, not an exact rank.
+Search data is the list of searches that showed your pages in Google, with how often (impressions) and where you ranked (position). You get it from the Performance report in Search Console by exporting the Queries tab. The export **lowob** used [stopped at 1,000 rows](https://lowob.com/research/agents/analyze-search-console/), and the API allows up to 25,000 rows a request. There are two cautions. The newest data is preliminary, and average position is an average across many searches, so don't read it as an exact rank.
 
 ## How do you pick the main query?
 
-Pick the query that best describes the whole page, not just the one with the most impressions, and say why. In the sample, "what is ai credit overages" had 85 impressions at position 9.0, and two close variants asked the same thing. One page covers all 139 impressions, so one page it is.
+Pick the query that best describes the whole page, which may not be the one with the most impressions, and say why. In the sample, "what is ai credit overages" had 85 impressions at position 9.0, and three close variants asked the same thing with 33, 15 and 6. One page covers all 139 impressions, so one page it is.
 
-Visual: Every heading traces back to a query or a labeled judgment call
+![Every heading traces back to a query or a labeled judgment call](https://lowob.com/assets/agents/outline-from-search-data-1.svg)
+
+Every heading traces back to a query or a labeled judgment call
+
+Text version of this visual
 
 1. Input: Search Console queries (and top headings)
 2. Agent step: Pick the main query
@@ -154,10 +161,10 @@ Visual: Every heading traces back to a query or a labeled judgment call
 
 ## How do you group queries into headings?
 
-Group the rest by the question behind them and name each group as a question a reader would ask. The sample's eight queries became four H2s.
+Take the rest, group them by the question behind them, and name each group as a question a reader would ask. In the sample, seven of the eight queries became three H2s, the eighth was set aside, and the skill added a fourth H2 with no query behind it.
 
 | H2 | Data behind it |
-|---|---|
+| --- | --- |
 | What are AI credit overages? | Main query plus 3 variants, 139 impressions |
 | How much do AI credits cost once you go over? | "how much do ai credits cost" 23, "ai credit cost" 20 |
 | Can you negotiate credits as well as seat price? | 40 impressions, position 4.3 |
@@ -165,7 +172,7 @@ Group the rest by the question behind them and name each group as a question a r
 
 ## What if no data backs a heading?
 
-Label it a judgment call and let a person cut it. The fourth heading above has no query behind it, and the skill says so. **lowob** likes this rule because it makes the outline's weakest parts visible before anyone drafts them.
+Label it a judgment call and let a person cut it. The fourth heading above has no query behind it, and the skill says so. **lowob** likes this rule because you can see the weakest parts of the outline before anyone drafts them.
 
 ## How do you add the results page?
 
@@ -173,13 +180,17 @@ Paste the H1 and H2 headings of the top three to five pages that rank for the ma
 
 ## What do you do with queries that don't belong?
 
-Set them aside under "Not for this page". In the sample, an Indonesian-language query with 6 impressions went there. Dropping it is a decision a person can reverse.
+Set them aside under "Not for this page". In the sample, that's where an Indonesian-language query with 6 impressions went, and a person can reverse the decision to drop it.
 
 ## How do you hand the outline to a writer?
 
-Pass the table along with the brief: H2, the data behind it, and what the section must contain. At Quillmoor, **lowob**'s made-up 12-person company, the marketing lead exports its queries, picks one topic and gets an outline where each heading cites its query. The writer, or the drafting skill, then works from that. See [write a content brief](https://lowob.com/research/agents/write-a-content-brief/) for the step before this one, and [cluster queries into topics](https://lowob.com/research/agents/cluster-queries-into-topics/) for grouping many queries at once.
+Pass the table along with the brief, showing each H2, the data behind it and what the section has to contain. At Quillmoor, **lowob**'s made-up 12-person company, the marketing lead exports its queries, picks one topic and gets an outline where each heading cites its query. The writer, or the drafting skill, then works from that. See [write a content brief](https://lowob.com/research/agents/write-a-content-brief/) for the step before this one, and [cluster queries into topics](https://lowob.com/research/agents/cluster-queries-into-topics/) for grouping many queries at once.
 
-Visual: The five parts of this agent
+![The five parts of this agent and which ones it uses.](https://lowob.com/assets/agents/outline-from-search-data-2.svg)
+
+The five parts of this agent
+
+Text version of this visual
 
 1. Model, used. A chat model groups queries and writes the outline.
 2. Instructions, used. The audience line.
@@ -189,9 +200,13 @@ Visual: The five parts of this agent
 
 ## Where does a person step in?
 
-A person approves the outline before drafting. The skill writes no article, and it only reads the data you paste.
+A person approves the outline before any drafting starts. The skill doesn't write the article, and it only reads the data you paste.
 
-Visual: The skill outlines from data; a person approves the plan
+![What the agent does alone, what a person approves, and what it never does.](https://lowob.com/assets/agents/outline-from-search-data-4.svg)
+
+The skill outlines from data; a person approves the plan
+
+Text version of this visual
 
 1. Runs alone: Group the queries you paste: Reads only
 2. Runs alone: Draft the outline: Shows its data
@@ -199,13 +214,13 @@ Visual: The skill outlines from data; a person approves the plan
 4. Never: Invent queries or competitor headings: Not in the input
 5. Rule: Data in, outline out. A person approves.
 
-## What we'd do
+## What lowob would do
 
 1. Export the Queries tab from Search Console for the topic you care about.
 2. Paste 8 to 30 related queries with impressions and position, plus the top results' headings if you have them.
 3. Run the skill and read the "Not for this page" and "Judgment call" lines first.
 4. Cut or keep each judgment call, then approve the outline.
-5. Run it on five more topics before you trust it. **lowob** ran it once on a small sample.
+5. **lowob** has only run it once, on a small sample, so run it on five more topics before you trust it.
 
 If you'd like a content plan built from your own search data, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse). Engagements start from a fixed scope.
 
@@ -217,15 +232,36 @@ From the Performance report in Search Console: export the Queries tab.
 
 ### How many rows can I export?
 
-The interface shows up to 1,000 rows. The API allows up to 25,000 rows a request.
+The export **lowob** used stopped at 1,000 rows, and Google's help page for the report doesn't state a limit. The API allows up to 25,000 rows a request.
 
 ### Do I need the competitors' headings?
 
-Only to find gaps. Without them the skill claims no gap.
+Only if you want it to find gaps, since without them the skill claims none.
 
 ### Is average position exact?
 
-No. It is an average across many searches.
+No, it's an average across many searches.
+
+In this series · **lowob** AGENTS · Module 2: Content skills
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [How to humanize AI drafts without changing the facts](https://lowob.com/research/agents/humanize-ai-drafts/) Content skills
+- [How to make AI write in your brand voice (voice card + skill)](https://lowob.com/research/agents/write-in-your-brand-voice/) Content skills
+- [How to research with AI and get citations you can check](https://lowob.com/research/agents/research-with-citations/) Content skills
+- [How to write a content brief with AI (copy this skill)](https://lowob.com/research/agents/write-a-content-brief/) Content skills
+- [How to draft long-form content with AI, one section at a time](https://lowob.com/research/agents/draft-long-form-in-sections/) Content skills
+- [How to tighten a draft with AI (and keep every fact)](https://lowob.com/research/agents/edit-and-tighten-a-draft/) Content skills
+- [How to fact-check an AI draft against your sources](https://lowob.com/research/agents/fact-check-a-draft-against-sources/) Content skills
+- [How to turn one article into five social posts with AI](https://lowob.com/research/agents/repurpose-one-article-into-five-posts/) Content skills
+- [How to write a newsletter from your notes with AI](https://lowob.com/research/agents/write-the-newsletter/) Content skills
+- [How to write video and podcast scripts from your articles with AI](https://lowob.com/research/agents/write-video-and-podcast-scripts/) Content skills
+- [How to make charts from a draft with AI (without inventing data)](https://lowob.com/research/agents/make-charts-and-visuals-from-a-draft/) Content skills
+
+## Next move
+
+For one topic you care about, export the queries from Search Console, put them through the skill, and start with the headings it marked as judgment calls. If most of the outline turns out to be judgment calls, bring it to a call before anyone drafts from it.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-outline-from-search-data) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -238,26 +274,28 @@ No. It is an average across many searches.
 - [Google Search Console help: bulk export](https://support.google.com/webmasters/answer/12918484)
 - [Google: debugging traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)
 - [Google: SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
-- [lowob: Google Search Console](https://lowob.com/synapse/tools/google-search-console/)
-- [lowob: Claude](https://lowob.com/synapse/tools/claude/)
-- [lowob: ChatGPT](https://lowob.com/cortex/tools/chatgpt/)
-- [lowob: Ahrefs](https://lowob.com/synapse/tools/ahrefs/)
-- [lowob: Semrush](https://lowob.com/synapse/tools/semrush/)
-- [lowob: groundcontrol directory](https://lowob.com/research/ground-control/directory/)
-- [lowob: AI credits explained](https://lowob.com/research/ai-credits-explained/)
-- [lowob: SEO platforms and crawlers](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/)
-- [lowob: what SEO is now](https://lowob.com/research/what-seo-is-now/)
+- [**lowob**: Google Search Console](https://lowob.com/synapse/tools/google-search-console/)
+- [**lowob**: Claude](https://lowob.com/synapse/tools/claude/)
+- [**lowob**: ChatGPT](https://lowob.com/cortex/tools/chatgpt/)
+- [**lowob**: Ahrefs](https://lowob.com/synapse/tools/ahrefs/)
+- [**lowob**: Semrush](https://lowob.com/synapse/tools/semrush/)
+- [**lowob**: groundcontrol tools](https://lowob.com/research/ground-control/tools/)
+- [**lowob**: AI credits explained](https://lowob.com/research/ai-credits-explained/)
+- [**lowob**: SEO platforms and crawlers](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/)
+- [**lowob**: what SEO is now](https://lowob.com/research/what-seo-is-now/)
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+Checked December 20, 2026, with Anthropic's skills article rechecked December 23, 2026. By **lowob** SYNAPSE.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to outline an article from search data (copy this skill). **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/agents/outline-from-search-data/](https://lowob.com/research/agents/outline-from-search-data/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Corrected how the sample's eight queries map to its four headings.
+- December 23, 2026: Corrected the number of query variants in the sample to three, tied the 1,000-row export figure to lowob's own export, and updated the steps for adding the skill to Claude.
 - December 20, 2026: First published.
-
-## Related research
-
-- [Google Search Console Review (2027)](https://lowob.com/synapse/tools/google-search-console/)
-- [AI Credits Explained: What One Costs, How They Burn, and How to Budget](https://lowob.com/research/ai-credits-explained/)
-- [The Best SEO Tools for 2027](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/)
-- [What SEO Is Now: How Search Ranking Works Today](https://lowob.com/research/what-seo-is-now/)
-- [The Best AI Writing and Research Assistants for 2027](https://lowob.com/synapse/stack/writing-and-research-assistants/)

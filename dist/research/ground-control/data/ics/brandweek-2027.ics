@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:Brandweek 2027
 BEGIN:VEVENT
 UID:brandweek-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271111
 SUMMARY:Brandweek 2027
 LOCATION:Omni Frisco Hotel at The Star\, Dallas area (Frisco)\, TX\, United
   States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://even
  t.adweek.com/brandweek\nDetails: https://lowob.com/research/ground-control
  /events/brandweek-2027/
 URL:https://lowob.com/research/ground-control/events/brandweek-2027/

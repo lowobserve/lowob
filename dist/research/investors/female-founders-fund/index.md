@@ -4,12 +4,12 @@ Source: https://lowob.com/research/investors/female-founders-fund/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-15
-Updated: 2026-12-15
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Female Founders Fund backs female-founded seed companies in consumer, media and AI. Fourth fund: $29M (Dec 2025), with 10% to 20% set aside for AI.
 
-**IN SHORT:** Female Founders Fund backs female-founded companies at seed, and its latest fund is a $29 million fourth fund, announced in December 2025. Its portfolio spans consumer brands, media and vertical software. In October 2026 it said 10% to 20% of the fund goes to AI deals without its usual ownership target.
+**IN SHORT:** Female Founders Fund backs female-founded companies at seed, with a portfolio that spans consumer brands, media and vertical software. Its latest fund is a $29 million fourth fund, announced in December 2025, and in October 2026 Fortune reported that 10% to 20% of that fund is going to AI companies without the firm's usual ownership target.
 
 *This page reports what Female Founders Fund publishes about itself and its investments, checked on the dates shown. It is not investment advice and does not rate the firm.*
 
@@ -23,31 +23,33 @@ Function: Strategy
 | Stages it backs | Seed |
 | Check size | Not published (typical ownership target 8% to 10% at seed) |
 | Latest fund | $29 million, fourth fund, December 2025 ([source](https://fortune.com/2025/12/01/female-founders-fund-fourth-fund-emerging-managers-milestone/)) |
-| Markets in the lowob universe | AI and software · Fintech · Media, commerce and consumer |
+| Markets **lowob** covers | AI and software · Fintech · Media, commerce and consumer |
 | Portfolio page | [firm portfolio](https://www.femalefoundersfund.com/portfolio/) |
 | Checked | December 15, 2026 |
 
 ## The current read
 
-Female Founders Fund invests from its fourth fund, $29 million, announced in December 2025. In October 2026 it said 10% to 20% of that fund goes to AI companies without its usual ownership target. Its portfolio still leans to consumer brands, media and vertical software.
+Right now Female Founders Fund is investing from its fourth fund, the $29 million one announced in December 2025. In October 2026 Fortune reported that 10% to 20% of that money is going to AI companies without the usual ownership target, though the portfolio still leans to consumer brands, media and vertical software.
 
 ## History
 
-- 2014: Founded in New York to invest in female-founded companies, by Anu Duggal ([firm site](https://www.femalefoundersfund.com/)).
+- 2014: Founded by Anu Duggal to invest in female-founded companies ([firm site](https://www.femalefoundersfund.com/)).
 - 2018: Raised a new fund backed by prominent female founders as limited partners ([TechCrunch](https://techcrunch.com/2018/05/09/some-of-the-top-female-founders-in-the-u-s-are-backing-the-latest-female-founders-fund)).
 - 2021: Closed a $57 million third fund ([TechCrunch](https://techcrunch.com/2021/07/13/female-founder-fund-closes-third-fund-with-57m-for-female-bipoc-founders)).
 - 2025: Announced a $29 million fourth fund ([Fortune](https://fortune.com/2025/12/01/female-founders-fund-fourth-fund-emerging-managers-milestone/)).
-- 2026: Set aside 10% to 20% of the fourth fund for AI deals without its usual ownership target ([Fortune](https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/)).
+- 2026: Reported to be putting 10% to 20% of the fourth fund into AI companies without its usual ownership target ([Fortune](https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/)).
 
 ## Leadership
 
-Not published. The team page could not be read at the time of checking. The firm's founder is Anu Duggal, as named on the [firm site](https://www.femalefoundersfund.com/).
+The firm's founder is Anu Duggal, as named on the [firm site](https://www.femalefoundersfund.com/). The team page couldn't be read when this was checked, so other names and titles aren't listed here.
 
 ## What it invests in
 
-The firm invests only in female-founded companies, at seed. Its listed areas are digital healthcare, AI-first vertical software, beauty and personal care, and pet. They also include deep tech such as aerospace and robotics, ecommerce, media, platforms and advertising. It does not publish a check size.
+The firm only invests in female-founded companies, and it does that at seed. Its listed areas are digital healthcare, AI-first vertical software, beauty and personal care, and pet, plus deep tech such as aerospace and robotics, ecommerce, media, platforms and advertising. It doesn't publish a check size.
 
-The portfolio leans to consumer and media: Billie, 831 Stories, Arey Grey and BentoBox in the record checked, with Amini on the AI side. Since October 2026 the firm treats AI as an exception to its ownership rule, as reported by Fortune ([Fortune](https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/)).
+The portfolio leans to consumer and media names like Billie, 831 Stories, Arey Grey and BentoBox, with Amini on the AI side. AI is also where the firm now makes an exception to its ownership rule, because seed rounds there can be very large, and that usually puts its normal 8% to 10% out of reach ([Fortune](https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/)).
+
+It helps to put numbers on that. Between 10% and 20% of $29 million is $2.9 million to $5.8 million for all of its AI deals together, so an AI check from this fund is likely to be a small part of a large round, and you'd want someone else lined up to lead. Outside AI, the ownership target tells you roughly what a check could look like. At a $10 million post-money valuation, 8% to 10% is $800,000 to $1 million, and at $20 million it's $1.6 million to $2 million, which is already up to 7% of the whole fund. If your valuation is higher than that, ask early whether the target still applies.
 
 ## Recent investments
 
@@ -57,15 +59,17 @@ The portfolio leans to consumer and media: Billie, 831 Stories, Arey Grey and Be
 
 ## Who it has backed
 
-The firm's [portfolio page](https://www.femalefoundersfund.com/portfolio/) lists founders' names and gives no company descriptions.
+The firm's [portfolio page](https://www.femalefoundersfund.com/portfolio/) gives you founders' names but no company descriptions.
 
-**AI and software:** Amini. Listed on the firm's portfolio page.
+**AI and software:** Amini is listed on the firm's portfolio page. Fortune's October 2026 story also names three AI companies it has backed: Dollhouse (storytelling and video), Leela (compliance infrastructure) and Chronicle Bio (health and diagnostics). It gives no dates or amounts for them ([Fortune](https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/)).
 
-**Media, commerce and consumer:** Billie, 831 Stories, Arey Grey, BentoBox. Listed on the firm's portfolio page. Its deep tech list also includes Beyond Aero.
+**Media, commerce and consumer:** Billie, 831 Stories, Arey Grey. Listed on the firm's portfolio page.
+
+**Deep tech:** Beyond Aero, which is on the firm's deep tech list.
 
 ## How it says it works with founders
 
-The firm says it typically targets 8% to 10% ownership at seed. It runs a founder community with events, a summer camp called Camp FFF and a portfolio jobs board ([firm site](https://www.femalefoundersfund.com/)).
+Per Fortune, the firm usually aims to own 8% to 10% of a company at seed ([Fortune](https://fortune.com/2026/10/07/female-founders-fund-ai-complete-list-fidji-simo-mira-murati/)). Around the money, it runs a founder community with events, a summer camp called Camp FFF and a portfolio jobs board ([firm site](https://www.femalefoundersfund.com/)).
 
 ## What it publishes
 
@@ -75,7 +79,7 @@ The firm says it typically targets 8% to 10% ownership at seed. It runs a founde
 
 ## Where it overlaps the lowob universe
 
-Female Founders Fund overlaps the lowob universe in consumer brands, media and AI software at seed. The pages below cover beauty and body-care advertising, media businesses and early fundraising.
+If you're working on a consumer brand, a media company or AI software at seed, that's where Female Founders Fund and the **lowob** universe overlap. The pages below cover beauty and body-care advertising, media businesses and early fundraising.
 
 - [Marketing in 2027 for Ecommerce: What Deserves More Spend](https://lowob.com/research/marketing-2027-ecommerce/)
 - [Where to Advertise Bath and Body Products: 10 Channels, Ranked](https://lowob.com/reach/guides/bath-and-body-products/)
@@ -94,15 +98,15 @@ Female Founders Fund overlaps the lowob universe in consumer brands, media and A
 
 **Does Female Founders Fund invest at seed?**
 
-Yes. Seed is its only listed stage, and the firm typically targets 8% to 10% ownership.
+Yes, seed is the only stage it lists, and the firm typically targets 8% to 10% ownership.
 
 **What changed in October 2026?**
 
-The firm said 10% to 20% of its fourth fund can go to AI companies, and those deals skip its usual ownership target.
+Fortune reported that the firm is putting 10% to 20% of its fourth fund into AI companies, and that it skips its usual ownership target on those deals.
 
 **Is it limited to consumer?**
 
-No. Its areas also include vertical AI software, digital health and deep tech such as aerospace and robotics.
+No, its areas also take in vertical AI software, digital health and deep tech such as aerospace and robotics.
 
 ## Next move
 
@@ -120,3 +124,9 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [TechCrunch, 2018 fund](https://techcrunch.com/2018/05/09/some-of-the-top-female-founders-in-the-u-s-are-backing-the-latest-female-founders-fund)
 
 *Last checked December 15, 2026. Written by **lowob** RESEARCH.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Female Founders Fund: What It Invests In, Its Thesis and How It Works, 2027. **lowob**. Published December 15, 2026, updated December 23, 2026. [https://lowob.com/research/investors/female-founders-fund/](https://lowob.com/research/investors/female-founders-fund/)

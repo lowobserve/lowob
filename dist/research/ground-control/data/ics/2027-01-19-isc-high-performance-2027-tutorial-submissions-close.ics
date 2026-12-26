@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-19-isc-high-performance-2027-tutorial-submissions-close@lowob.c
+ om
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:ISC High Performance 2027: full tutorial submissions close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-19-isc-hig
+ h-performance-2027-tutorial-submissions-close
+DESCRIPTION:Full tutorial submissions close January 19\, 2027. The proposal
+  stage before it closed December 4\, 2026.
+END:VEVENT
+END:VCALENDAR

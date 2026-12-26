@@ -1,29 +1,32 @@
 # Events 2027
 
 Source: https://lowob.com/research/events/
-Publisher: lowob (https://lowob.com)
+Publisher: lowob (https://lowob.com/)
 
-> Summary: 17 2027 events from lowob RESEARCH. Ranked lists of the 2027 conferences worth the trip, by market, with dates checked on organizer sites.
-
-**lowob** / SITE MENU
-
-Commercial systems, research, deadlines and the news that moves markets.
-
-[**lowob** AI](https://lowob.com/ai/)[**lowob** SYSTEM](https://lowob.com/system/)[**lowob** READ](https://lowob.com/the-read/)[**lowob** SYNAPSE](https://lowob.com/synapse/)[**lowob** REACH](https://lowob.com/reach/)[**lowob** VOICE](https://lowob.com/voice/)[**lowob** CORTEX](https://lowob.com/cortex/)[**lowob** RESEARCH](https://lowob.com/research/)[groundcontrol by **lowob** BETA](https://lowob.com/research/ground-control/)[**lowob** NEWSDESK](https://lowob.com/news/)[About](https://lowob.com/about/)[Contact](https://lowob.com/contact/?source=research-events)
+> Summary: Ranked lists of the 2027 conferences worth the trip, by market: AI, crypto, fintech, marketing, media, SaaS, commerce and startups. Dates checked at source.
 
 **lowob** RESEARCH · 2027 events
 
-Ranked lists of the 2027 conferences worth the trip, by market, with dates checked on organizer sites.
+These are ranked lists of the 2027 conferences worth the trip, sorted by market, with dates checked on organizer sites. If you want every date in one place, use the [2027 conference calendar](https://lowob.com/research/ground-control/events/), and for crypto, start with [crypto events 2027](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/).
+
+## Plan and price
+
+- [Customer Experience Conferences 2027](https://lowob.com/research/customer-experience-conferences-2027/)
+- [Institutional Crypto Events in Europe 2027](https://lowob.com/research/institutional-crypto-and-digital-asset-events-europe-2027/)
+- [B2B SaaS Conferences 2027 by Ticket Price](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)
+- [Partner, Channel and Affiliate Conferences 2027](https://lowob.com/research/partnerships-channel-and-affiliate-conferences-2027/)
+- [Crypto Conference Side Events](https://lowob.com/research/crypto-conference-side-events/)
+- [How to Budget a Conference Trip in 2027](https://lowob.com/research/conference-trip-budget/)
 
 ## Other formats
 
-* [**189**Definitions](https://lowob.com/research/definitions/)
-* [**96**Comparisons](https://lowob.com/research/comparisons/)
-* [**79**How-to guides](https://lowob.com/research/how-to/)
-* [**27**Templates and checklists](https://lowob.com/research/templates/)
-* [**9**Statistics](https://lowob.com/research/statistics/)
-* [**62**2027 guides](https://lowob.com/research/2027/)
-* [**875**Everything](https://lowob.com/research/#all)
+- [**189** Definitions](https://lowob.com/research/definitions/)
+- [**100** Comparisons](https://lowob.com/research/comparisons/)
+- [**87** How-to guides](https://lowob.com/research/how-to/)
+- [**35** Templates and checklists](https://lowob.com/research/templates/)
+- [**9** Statistics](https://lowob.com/research/statistics/)
+- [**62** 2027 guides](https://lowob.com/research/2027/)
+- [**1,194** Everything](https://lowob.com/research/#all)
 
 17 pieces.
 
@@ -31,124 +34,46 @@ THE LIBRARY
 
 Filter by commercial function or market.
 
-Search lowob RESEARCH
+Search **lowob** RESEARCH
 
 Topic
 
 Showing 17 of 17 research articles.
 
-[Ranked listBy **lowob** RESEARCH · 8 December 2026
+[AI Governance, Privacy and Security Events 2027: The 10 Worth the Trip](https://lowob.com/research/ai-governance-privacy-security-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Strategy For AI governance, privacy and security, here are 10 events in 2027 with cities, who should go to each one and what to watch for. Nine have dates on the organizer's page, and Black Hat Europe doesn't yet.
 
-## AI Governance, Privacy and Security Events 2027: The 10 Worth the Trip
+[AI Infrastructure and Developer Events 2027: The 10 Worth the Trip](https://lowob.com/research/ai-infrastructure-developer-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Strategy AI infrastructure and developer people can start with these 10 events worth attending in 2027. Dates and venues are checked on organizer sites, and you also get who should go and what to watch for.
 
-Strategy
+[B2B SaaS, Sales and GTM Events 2027: The 10 Worth the Trip](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Revenue If you're in B2B SaaS, sales or go-to-market, these are the 10 events worth the trip in 2027. Dates are checked on organizer sites, and each comes with who should go and its caveats.
 
-The 10 AI governance, privacy and security events for 2027, with checked dates, cities and venues, plus who should go and what to watch for at each.](https://lowob.com/research/ai-governance-privacy-security-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
+[Creator Economy, Podcast and Community Events 2027: The 10 Worth the Trip](https://lowob.com/research/creator-podcast-community-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Distribution Creators, podcasters and community teams get 10 events for 2027 here, with dates, cities, who should attend and what to watch for before you book.
 
-## AI Infrastructure and Developer Events 2027: The 10 Worth the Trip
+[Digital Asset and Tokenization Events in Asia 2027: The 10 Worth the Trip](https://lowob.com/research/digital-asset-tokenization-events-asia-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Distribution The top tokenization and digital asset events in Asia in 2027 run across Hong Kong, Singapore, Tokyo, Seoul and Bali, and you get dates, venues and who should attend each one.
 
-Strategy
+[Ecommerce and Retail Events 2027: The 10 Worth the Trip](https://lowob.com/research/ecommerce-retail-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Growth For DTC brands, retailers and marketplace sellers, this lines up 10 ecommerce and retail events worth the trip in 2027, with dates and venues checked on organizer sites.
 
-The 10 AI infrastructure and developer events worth attending in 2027, with dates, venues, who should go and what to watch for, checked on organizer sites.](https://lowob.com/research/ai-infrastructure-developer-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
+[Fintech Events 2027: The 10 Worth the Trip](https://lowob.com/research/fintech-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Strategy Founders, banks, payments and stablecoin teams can use this to pick from 10 fintech conferences in 2027, with dates, cities, who should go and what to watch.
 
-## B2B SaaS, Sales and GTM Events 2027: The 10 Worth the Trip
+[Marketing and Advertising Events 2027: The 10 Worth the Trip](https://lowob.com/research/marketing-advertising-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Growth Brand, growth and media buying leaders get the 10 marketing and advertising events worth the trip in 2027. Nine have dates on the organizer's page, and Advertising Week New York doesn't yet.
 
-Revenue
+[Media and Publishing Events 2027: The 10 Worth the Trip](https://lowob.com/research/media-publishing-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Distribution Here are 10 media and publishing events worth attending in 2027, with confirmed dates, cities, who each one suits and the honest caveats before you book.
 
-The 10 B2B SaaS, sales and go-to-market events worth the trip in 2027, with dates checked on organizer sites, who should go and the caveats for each.](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
+[Startup and Investor Events 2027: The 10 Worth the Trip](https://lowob.com/research/startup-investor-events-2027/) Ranked list By lowob RESEARCH · December 8, 2026 Strategy If you're a founder raising money, these are the 10 startup and investor events worth the trip in 2027, with confirmed dates, cities, who should go and honest caveats.
 
-## Creator Economy, Podcast and Community Events 2027: The 10 Worth the Trip
+[Events in 2027: Which Conferences Pay Back](https://lowob.com/research/events-2027/) 2027 Outlook By lowob RESEARCH · November 30, 2026 Distribution 74% of marketers in Cvent's 2026 survey say they can trace pipeline to events, yet nearly 70% of organizations in Forrester's survey are cutting how many they run. This covers what B2B events cost in 2027, what pays back and how to measure it.
 
-Distribution
+[The Top 100 Conferences for AI, Crypto and Go-to-Market in 2027](https://lowob.com/research/top-100-conferences-2027/) Top 100 By lowob RESEARCH · November 30, 2026 Distribution 100 AI, crypto, fintech, GTM and security conferences for 2027, grouped by category in date order, with clash weeks flagged and every date checked at source.
 
-The 10 creator economy, podcast and community events worth the trip in 2027, with dates, cities, who should go and what to watch for before you book.](https://lowob.com/research/creator-podcast-community-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
+[Crypto Events 2027: The 10 Conferences Worth the Trip, With Dates and Venues](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/) Ranked list By lowob RESEARCH · October 26, 2026 Distribution · Crypto The 2027 crypto conferences worth the trip, in date order: Consensus, ETHDenver, DAS NYC, EthCC, TOKEN2049 and Bitcoin 2027, with cities and venues.
 
-## Digital Asset and Tokenization Events in Asia 2027: The 10 Worth the Trip
+[Top 10 AI Conferences for Banks and Insurers in 2027](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/) Guide By lowob RESEARCH · October 26, 2026 Distribution · AI The 10 AI conferences worth the trip in 2027 for banks, insurers and other regulated firms, with dates, venues, pass prices and what to watch for at each.
 
-Distribution
+[Events That Pay Back](https://lowob.com/research/events-that-pay-back/) Playbook By lowob RESEARCH · September 13, 2026 Distribution · Emerging technology B2B events pay back when the business case is written before booking: target accounts, meetings set in advance, a follow-up rule and a fair comparison.
 
-The 10 digital asset, tokenization and Web3 events in Asia worth the trip in 2027, with confirmed dates, venues, who should go and what to watch for.](https://lowob.com/research/digital-asset-tokenization-events-asia-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
+[The Conference Decision: Buy a Booth, Buy Media, or Just Show Up?](https://lowob.com/research/the-conference-decision-buy-a-booth-buy-media-or-just-show-up/) Research By lowob RESEARCH · December 7, 2026 Distribution Compare a booth, event media and meetings-only attendance by the buyers each one can reach and what each has to earn, and count the meetings you can book beforehand.
 
-## Ecommerce and Retail Events 2027: The 10 Worth the Trip
-
-Growth
-
-The 10 ecommerce and retail events worth the trip in 2027 for DTC brands, retailers and marketplace sellers, with dates checked on organizer sites.](https://lowob.com/research/ecommerce-retail-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
-
-## Fintech Events 2027: The 10 Worth the Trip
-
-Strategy
-
-The 10 fintech conferences worth attending in 2027 for founders, banks, payments and stablecoin teams, with dates, cities, who should go and what to watch.](https://lowob.com/research/fintech-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
-
-## Marketing and Advertising Events 2027: The 10 Worth the Trip
-
-Growth
-
-The 10 marketing and advertising events in 2027 worth the trip for brand, growth and media-buying leaders, with dates checked on organizer sites.](https://lowob.com/research/marketing-advertising-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
-
-## Media and Publishing Events 2027: The 10 Worth the Trip
-
-Distribution
-
-The 10 media and publishing events worth attending in 2027, with confirmed dates, cities, who each one suits and the honest caveats before you book.](https://lowob.com/research/media-publishing-events-2027/)[Ranked listBy **lowob** RESEARCH · 8 December 2026
-
-## Startup and Investor Events 2027: The 10 Worth the Trip
-
-Strategy
-
-The 10 startup and investor events of 2027 worth the trip for founders raising money, with confirmed dates, cities, who should go and honest caveats.](https://lowob.com/research/startup-investor-events-2027/)[2027 OutlookBy **lowob** RESEARCH · 30 November 2026
-
-## Events in 2027: Which Conferences Pay Back
-
-Distribution
-
-74% of marketers say they can trace pipeline to events, yet nearly 70% are running fewer. Which 2027 AI and crypto conferences pay back, with dates and costs.](https://lowob.com/research/events-2027/)[Top 100By **lowob** RESEARCH · 30 November 2026
-
-## The Top 100 Conferences for AI, Crypto and Go-to-Market in 2027
-
-Distribution
-
-100 AI, crypto, fintech, GTM and security conferences for 2027. 77 have dates confirmed on organizer sites; 23 are marked TBC. Checked Nov 2026.](https://lowob.com/research/top-100-conferences-2027/)[Ranked listBy **lowob** RESEARCH · 26 October 2026
-
-## Crypto Events 2027: The 10 Conferences Worth the Trip, With Dates and Venues
-
-Distribution · Crypto
-
-The 10 crypto conferences of 2027 worth the trip, with confirmed dates and venues: Consensus, ETHDenver, DAS NYC, EthCC, TOKEN2049, Signal Week and Bitcoin 2027.](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/)[GuideBy **lowob** RESEARCH · 26 October 2026
-
-## Top 10 applied-AI events, Nov 2026 to Jun 2027
-
-Distribution · AI
-
-The vendor shows are where roadmaps are announced. The analyst and finance-specific events are where regulated firms compare what actually works.](https://lowob.com/research/top-10-applied-ai-events-nov-2026-jun-2027/)[Ranked listBy **lowob** RESEARCH · 19 October 2026
-
-## Mem0 vs Zep (and Letta, Cognee, Supermemory): The 5 Agent Memory Layers Worth Testing, and How to Test Them
-
-Strategy · AI
-
-Mem0 vs Zep, plus Letta, Cognee and Supermemory: a head-to-head on how each handles changing facts, what the independent tests show, current prices, and a two-week test.](https://lowob.com/research/the-5-agent-memory-layers-worth-testing-and-how-to-test-them/)[PlaybookBy **lowob** RESEARCH · 13 September 2026
-
-## Events That Pay Back
-
-Distribution · Emerging technology
-
-B2B events pay back when the business case is written before booking: target accounts, meetings set in advance, a follow-up rule and a fair comparison.](https://lowob.com/research/events-that-pay-back/)[ResearchBy **lowob** RESEARCH
-
-## Campaign Tracking Checklist: Events to Verify Before You Spend
-
-Growth · Commerce
-
-Place a test order from the ad destination and follow it through store, analytics and ad platform. Five events to verify, duplicate checks and value definitions.](https://lowob.com/research/verify-ecommerce-campaign-events/)
+[The Conference Calendar as a Commercial Intelligence System](https://lowob.com/research/the-conference-calendar-as-a-commercial-intelligence-system/) Research By lowob RESEARCH · November 19, 2026 Strategy Pick conferences by the meetings you can confirm, and don't read much into attendance figures. Compare cost per meeting and decide before deposits become non-refundable.
 
 No articles match these filters.
 
-[## Operator experience. Studio flexibility.
-
-Senior thinking stays close to the work.](https://lowob.com/about/)
-
-[**lowob**](https://lowob.com/)
-
-[X](https://x.com/lowobco)[LinkedIn](https://www.linkedin.com/company/lowob)[Terms of use](https://lowob.com/terms/)[Privacy policy](https://lowob.com/privacy/)[Get featured](mailto:chris@lowob.com?subject=Story%20submission)[Suggest a tool](mailto:chris@lowob.com?subject=Tool%20review)
-
-© **lowob** 2026
+[Operator experience. Studio flexibility.](https://lowob.com/about/) Senior thinking stays close to the work.

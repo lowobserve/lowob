@@ -1,260 +1,33 @@
-# Directory: S
+# S
 
-- [S&P Global](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
-- [S4 Events](https://lowob.com/research/ground-control/events/s4x27-2027/): Event or organizer
-- [SaaS Capital](https://lowob.com/research/b2b-marketing-budget-benchmarks-2027/): SaaS Capital is a lender to SaaS firms, and medians vary by contract-value band.
-- [The SaaS CFO](https://lowob.com/research/ai-coding-2027/)
-- [SaaSiest](https://lowob.com/research/ground-control/events/saasiest-2027/): Event or organizer
-- [SaaStr](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/)
-- [SaaStr Annual](https://lowob.com/research/events-2027/)
-- [Sacra](https://lowob.com/research/spacex-xai-cursor-explained/)
-- [Safari](https://lowob.com/research/how-marketing-tracking-works/): Offers tracking prevention and private browsing on Apple devices.
-- [Salesforce](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
-- [Salesforce Agentforce](https://lowob.com/synapse/tools/salesforce-agentforce/): Agentforce is Salesforce's platform for building and running autonomous AI agents for customer service and employee tasks.
-- [Salesforce Ben](https://lowob.com/research/renewal-season/03-overlay-then-replace/)
-- [Salesforce CRM](https://lowob.com/reach/guides/enterprise-sales-nurture-stack/): The most widely used enterprise CRM, highly configurable and with a large library of add-ons.
-- [Salesforce Marketing Cloud](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/): Enterprise B2C messaging.
-- [Salesforce Revenue Cloud](https://lowob.com/synapse/tools/salesforce-revenue-cloud/): Salesforce Revenue Cloud is Salesforce's CPQ, orders, subscriptions and billing product, sold as an add-on to its CRM.
-- [Salesforce Sales Cloud](https://lowob.com/synapse/tools/salesforce-sales-cloud/): The deepest CRM on the list, now sold as Starter, Pro, Core, Advanced and Max.
-- [Salesforce Ventures](https://lowob.com/research/ground-control/funding/): Invests only in enterprise software, from seed through IPO, and has since 2009.
-- [Salesloft](https://lowob.com/synapse/tools/salesloft/): Cadences plus Clari forecasting, one vendor.
-- [Salience Labs](https://lowob.com/research/ground-control/funding/)
-- [SALT](https://lowob.com/research/ground-control/events/salt-london-2027/): Event or organizer
-- [Samba](https://lowob.com/reach/directory/audience-and-tv-measurement/)
-- [Samba TV](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/): Viewing data from opted-in smart TVs, used for audience targeting and for measuring reach and outcomes across linear and streaming.
-- [Samsung Ads](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/): Advertising on Samsung smart TVs, including its free streaming channels, using data from its TV sets.
-- [Samsung Next](https://lowob.com/research/investors/): Investor
-- [Sana](https://lowob.com/synapse/stack/enterprise-search-and-brain-products/): Knowledge agents.
-- [Sandler](https://lowob.com/research/ground-control/events/sandler-summit-2027/)
-- [SaneBox](https://lowob.com/cortex/tools/sanebox/): SaneBox is an email service that sorts incoming mail into folders by importance, with reminders, snoozing and a daily digest.
-- [Sanity](https://lowob.com/synapse/tools/sanity/): Sanity is a structured-content platform and headless CMS that stores content as data for websites, apps and AI agents.
-- [SAP](https://lowob.com/research/ground-control/events/sap-sapphire-barcelona-2027/): Event or organizer
-- [SAP Joule](https://lowob.com/synapse/stack/enterprise-agent-platforms/): Agents across SAP processes.
-- [Sapphire Ventures](https://lowob.com/research/ground-control/funding/): Investor
-- [SARAL](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/): An influencer outreach and relationship tool for finding creators, sending sequences and tracking a pipeline.
-- [Sarwa](https://lowob.com/research/investors/portage/)
-- [Sava](https://lowob.com/research/ground-control/funding/)
-- [SavvyCal](https://lowob.com/synapse/stack/scheduling-proposals-and-signatures/): Scheduling with overlaid calendars.
-- [Sayari](https://lowob.com/research/agent-observability-2027/)
-- [SBA Office of Advocacy](https://lowob.com/research/what-is-tam-sam-som/): Public body
-- [SBI Investment](https://lowob.com/research/investors/): The venture capital arm of SBI Holdings.
-- [Scale Venture Partners](https://lowob.com/research/investors/): Investor
-- [Scanner Pro](https://lowob.com/cortex/stack/document-scanning/): Scans documents on Apple devices and exports PDFs or images.
-- [Schellman](https://lowob.com/research/soc-2-for-ai-vendors/)
-- [Schema App](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Structured data at scale.
-- [Schema.org](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/): Standard or open project
-- [ScienceDaily](https://lowob.com/research/ai-made-average-marketing-cheaper/)
-- [SCIM](https://lowob.com/synapse/tools/otter/): Standard or open project
-- [Screaming Frog](https://lowob.com/synapse/compare/ahrefs-alternatives/): Screaming Frog is a crawler, while Ahrefs is a research suite with a cloud Site Audit.
-- [Scrivener](https://lowob.com/cortex/stack/personal-writing/): Organizes drafts and research for book-length projects.
-- [Scrunch](https://lowob.com/synapse/tools/scrunch/): AI search visibility tracking and agent-ready pages, now part of Sitecore.
-- [SCRYPT](https://lowob.com/research/ground-control/funding/)
-- [SD Times](https://lowob.com/research/what-is-the-agent2agent-protocol/)
-- [SE Ranking](https://lowob.com/synapse/tools/se-ranking/): SE Ranking is SEO software for keyword research, rank tracking, site audits, backlink checks and reporting, with an add-on for AI search visibility.
-- [Seamless.AI](https://lowob.com/synapse/stack/prospect-data-and-enrichment/): Real-time contact search.
-- [Search Console](https://lowob.com/synapse/tools/google-search-console/)
-- [Search Engine Journal](https://lowob.com/research/chatgpt-ads-guide/)
-- [Search Engine Land](https://lowob.com/research/google-ai-mode-ads/)
-- [SEC](https://lowob.com/research/crypto-market-structure-2027/): Public body
-- [Secureframe](https://lowob.com/research/soc-2-vs-iso-27001/)
-- [Security Network Munich](https://lowob.com/research/ground-control/events/munich-cyber-security-conference-2027/): Event or organizer
-- [SecurityBrief](https://lowob.com/research/agent-observability-2027/)
-- [Seedance](https://lowob.com/synapse/stack/video-generation-and-avatars/): ByteDance video with reference control.
-- [Seedblink](https://lowob.com/research/fundraising-2027-vc-family-offices/)
-- [Seedcamp](https://lowob.com/research/investors/): Writes first checks into European and, increasingly, US founders, with a stated lean toward software that meets science and the physical world.
-- [Seedtag](https://lowob.com/reach/directory/): Contextual advertising using its own AI to match ads to article content across premium publishers.
-- [Seer Interactive](https://lowob.com/research/ai-overviews-ctr-impact/)
-- [Segment](https://lowob.com/synapse/tools/segment/): Collect events once, send them everywhere.
-- [Seismic](https://lowob.com/research/ai-deal-log-2026/): Enablement content and coaching.
-- [Sellforte](https://lowob.com/research/marketing-mix-modeling-tools-compared/)
-- [Selva Ventures](https://lowob.com/research/investors/): A Los Angeles seed and Series A fund for health, wellness, beauty and personal care consumer brands.
-- [SemiAnalysis](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Semrush](https://lowob.com/synapse/tools/semrush/): Tool
-- [Semrush AI Visibility](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/): AI visibility in the Semrush suite.
-- [Senzing](https://lowob.com/research/what-is-a-golden-record/): Senzing is an annual license on loaded records that includes support.
-- [SEO PowerSuite](https://lowob.com/synapse/tools/seo-powersuite/): SEO PowerSuite is a desktop SEO suite of four apps from Link-Assistant.com: Rank Tracker, WebSite Auditor, SEO SpyGlass and LinkAssistant.
-- [Seobility](https://lowob.com/synapse/tools/seobility/): Seobility is a German all-in-one tool for site audits, rank tracking and AI search visibility, priced in euros.
-- [seoClarity](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Enterprise rank and content data.
-- [SEOFOMO](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [SEOptimer](https://lowob.com/synapse/tools/seoptimer/): SEOptimer is an SEO audit tool with white-label reports and an embeddable audit form that agencies use for lead generation.
-- [Sequoia Capital](https://lowob.com/research/investors/sequoia/): Partners with founders from the idea stage through IPO and holds positions for the long term.
-- [Series Mania](https://lowob.com/research/ground-control/events/series-mania-forum-2027/): Event or organizer
-- [ServiceNow](https://lowob.com/synapse/tools/servicenow-ai-agents/)
-- [ServiceNow AI Agents](https://lowob.com/synapse/tools/servicenow-ai-agents/): ServiceNow AI Agents run agents across IT, HR and customer service workflows on the ServiceNow platform.
-- [ServiceNow AI Control Tower](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [Session](https://lowob.com/cortex/stack/focus-timers/): Pairs focus intervals with distraction blocking and session analytics.
-- [Seyfarth](https://lowob.com/research/colorado-ai-act-2027/)
-- [Sheppard Mullin](https://lowob.com/research/what-is-a-stablecoin/)
-- [Sheraa](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/): Event or organizer
-- [Shopify](https://lowob.com/synapse/tools/shopify/)
-- [Shoptalk Europe](https://lowob.com/research/ground-control/events/shoptalk-europe-2027/)
-- [Shortwave](https://lowob.com/cortex/tools/shortwave/): Shortwave is an AI email app that organizes, searches, writes and schedules email, with apps for iOS, Android, Mac and Windows.
-- [Showpad](https://lowob.com/research/the-handover-from-sales-to-delivery/)
-- [ShutEye](https://lowob.com/cortex/stack/sleep-routines/): Tracks nightly sleep and displays sleep patterns.
-- [SICW](https://lowob.com/research/ground-control/events/singapore-international-cyber-week-2027/): Public body
-- [Sidley](https://lowob.com/research/what-is-real-world-asset-tokenization/)
-- [Sierra](https://lowob.com/research/per-resolution-pricing-benchmarks/): Sierra sells a conversational AI platform for building customer service agents, priced on outcomes.
-- [Sift AI](https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/)
-- [Sifted](https://lowob.com/research/fundraising-2027-vc-family-offices/)
-- [SIGGRAPH](https://lowob.com/research/ground-control/events/siggraph-2027/)
-- [SIGMA](https://lowob.com/research/onchain-markets-2027/)
-- [Signal](https://lowob.com/research/ground-control/events/signal-week-2027/): Provides messaging and calls.
-- [SignalFire](https://lowob.com/research/investors/): Backs pre-seed to Series B companies, mostly in applied AI, vertical software, health, developer tools, cybersecurity, fintech and consumer.
-- [Silas Capital](https://lowob.com/research/investors/): Investor
-- [SiliconANGLE](https://lowob.com/research/ai-deal-log-2026/)
-- [Similarweb](https://lowob.com/research/ai-search-citations-2027/): Traffic and market intelligence.
-- [Simon-Kucher](https://lowob.com/research/what-is-a-deal-desk/)
-- [SimpleMind](https://lowob.com/cortex/stack/mind-maps/): Allows free placement of topics in a mind map.
-- [Simply Auto](https://lowob.com/cortex/stack/vehicle-ownership/): Tracks vehicle mileage and maintenance.
-- [Singapore FinTech Festival](https://lowob.com/research/fintech-events-2027/)
-- [SiriusXM Media](https://lowob.com/reach/guides/podcast-and-audio-media-stack/): The ad sales arm for SiriusXM, Pandora, the SoundCloud and Audiomack streaming networks and the SiriusXM Podcast Network.
-- [Sitebulb](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Visual technical audits.
-- [Sitecore](https://lowob.com/synapse/tools/scrunch/): Enterprise digital experience platform.
-- [Skadden](https://lowob.com/research/marketing-2027-fintech/)
-- [Skool](https://lowob.com/synapse/tools/skool/): Community plus courses, with two plans and a transaction fee that does the deciding.
-- [SkyDeck](https://lowob.com/research/ground-control/deadlines/)
-- [Skylight Calendar](https://lowob.com/cortex/tools/skylight-calendar/): Skylight Calendar is a touchscreen display that shows a family's calendars on one screen.
-- [Slack](https://lowob.com/research/best-mcp-servers-for-gtm/)
-- [Slack Connect](https://lowob.com/synapse/stack/community/): Shared channels with customers and partners.
-- [Slack enterprise search](https://lowob.com/synapse/compare/glean-alternatives/): Search across Slack and connected apps.
-- [Slaughter and May](https://lowob.com/research/crypto-gtm-asia-2027/)
-- [Slauson & Co.](https://lowob.com/research/investors/): Investor
-- [Sleep as Android](https://lowob.com/cortex/stack/sleep-routines/): Combines Android sleep tracking with alarm sounds and wake-up timing.
-- [Sleep Cycle](https://lowob.com/cortex/stack/sleep-routines/): Pairs a sleep journal with a smart alarm.
-- [SleepScore](https://lowob.com/cortex/stack/sleep-routines/): Uses sonar technology to track sleep without a wearable.
-- [Slite](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/): Slite is an AI knowledge base for teams, with search across connected work tools and an agent that drafts updates to outdated documents.
-- [Slow Ventures](https://lowob.com/research/investors/slow-ventures/): A generalist early-stage firm investing since 2011 across fintech, crypto, SaaS, security, consumer and healthcare.
-- [Slush](https://lowob.com/research/ground-control/events/slush-2027/): Event or organizer
-- [Smartlead](https://lowob.com/synapse/stack/outreach-and-sequencing/): Cold email infrastructure for agencies.
-- [Smartly](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Social ad automation for large spenders.
-- [SmartThings](https://lowob.com/cortex/tools/smartthings/): SmartThings is Samsung's smart home platform for connecting, controlling and automating compatible devices from one app.
-- [Smash Balloon](https://lowob.com/research/community-owned-audience-2027/)
-- [Smiling Mind](https://lowob.com/cortex/stack/mindfulness/): Organizes mindfulness activities and meditations for adults and children.
-- [Smithery](https://lowob.com/research/ai-deal-log-2026/): Directory of MCP servers, now part of Arcade.
-- [smolagents](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): Minimal code agents from Hugging Face.
-- [Snopes](https://lowob.com/research/newsletter-sponsorship-rates/)
-- [Snowflake](https://lowob.com/research/ground-control/events/snowflake-summit-2027/)
-- [Snowplow](https://lowob.com/reach/guides/privacy-and-consent-operations/): Behavioral data collection you control.
-- [Snyk](https://lowob.com/research/ai-bom-tools/)
-- [Social Media Examiner](https://lowob.com/research/ground-control/events/social-media-marketing-world-2027/): Event or organizer
-- [Social Media Today](https://lowob.com/research/linkedin-algorithm-2026/)
-- [SocialPilot](https://lowob.com/research/community-owned-audience-2027/)
-- [SoftBank](https://lowob.com/research/ground-control/funding/)
-- [Softr](https://lowob.com/synapse/stack/ai-app-builders/): Apps and portals on your existing data.
-- [Solana](https://lowob.com/research/ground-control/events/solana-breakpoint-2027/)
-- [Solana Breakpoint](https://lowob.com/research/ground-control/events/solana-breakpoint-2027/)
-- [Solana Foundation](https://lowob.com/research/ground-control/deadlines/)
-- [Solink](https://lowob.com/research/ground-control/funding/)
-- [Solo Founders](https://lowob.com/research/ground-control/deadlines/)
-- [Solo Founders Program](https://lowob.com/research/ground-control/deadlines/)
-- [Sony](https://lowob.com/research/investors/)
-- [Sony Innovation Fund](https://lowob.com/research/investors/): Sony's corporate venture program.
-- [Sophos](https://lowob.com/research/partner-incentive-programs/)
-- [Sortly](https://lowob.com/cortex/stack/home-inventory/): Tracks possessions with photos in a mobile inventory.
-- [Sound Ventures](https://lowob.com/research/investors/): Invests in AI at the foundation model layer, enterprise and consumer technology, and entertainment.
-- [Sourcepoint](https://lowob.com/reach/guides/privacy-and-consent-operations/): Consent management built for publishers, with messaging for consent, ad-block recovery and paywall choices.
-- [South Park Commons](https://lowob.com/research/ground-control/funding/): South Park Commons is a community for technologists that offers a six-month residency and funding, including a Founder Fellowship.
-- [South Summit](https://lowob.com/research/ground-control/events/south-summit-brazil-2027/): Event or organizer
-- [South Summit / IE University](https://lowob.com/research/ground-control/events/south-summit-madrid-2027/)
-- [Southern African Venture Capital](https://lowob.com/research/ground-control/events/savca-private-capital-conference-2027/): Event or organizer
-- [Sovrn](https://lowob.com/reach/directory/): Publisher tools for advertising, commerce links and data, aimed at independent publishers.
-- [SpaceX](https://lowob.com/research/spacex-xai-cursor-explained/)
-- [SpaceXSI](https://lowob.com/research/grok-plans-explained/): Grok models and API, now offered by SpaceX's AI unit, formerly xAI.
-- [Spark Capital](https://lowob.com/research/investors/): A venture-only firm with an early-stage fund and a venture-growth fund, investing across consumer, enterprise, AI, frontier tech and fintech.
-- [SparkLoop](https://lowob.com/reach/vendors/sparkloop/): A newsletter growth platform.
-- [SparkToro](https://lowob.com/research/what-is-ai-share-of-voice/)
-- [Spartan Group](https://lowob.com/research/investors/): Takes a fundamental approach to crypto investing across DeFi, gaming and infrastructure.
-- [SPDX](https://lowob.com/research/what-is-an-ai-bill-of-materials/): Standard or open project
-- [Special Competitive Studies Project](https://lowob.com/research/ground-control/events/ai-expo-for-national-competitiveness-2027/): Event or organizer
-- [Speedinvest](https://lowob.com/research/investors/): Investor
-- [Spencer Stuart](https://lowob.com/research/gtm-teams-2027/)
-- [Spiko](https://lowob.com/research/ground-control/funding/)
-- [Spill Games](https://lowob.com/research/investors/)
-- [Spin Sucks](https://lowob.com/research/paid-earned-shared-owned-media/)
-- [Spindl](https://lowob.com/synapse/stack/quests-attention-and-onchain-marketing/): Onchain attribution.
-- [Splunk](https://lowob.com/research/agent-observability-2027/)
-- [Splunk Agent Observability](https://lowob.com/research/ai-deal-log-2026/): Tool
-- [SpotHero](https://lowob.com/cortex/stack/parking/): Finds parking spaces available to reserve ahead of time.
-- [Spotify Advertising](https://lowob.com/reach/vendors/spotify-advertising/): Audio, video and podcast ads on Spotify, targeted by listening context, interests and location.
-- [Spreaker](https://lowob.com/reach/directory/): Podcast hosting from iHeart with built-in programmatic monetization for creators.
-- [SpringLex](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/)
-- [Sprinklr](https://lowob.com/research/renewal-season/09-community-and-social-care/): Enterprise unified customer experience.
-- [Sprout Social](https://lowob.com/synapse/tools/sprout-social/): Publishing, analytics and social care, with an AI agent on every plan.
-- [SpyFu](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Competitor paid and organic history.
-- [SQL community conference organizers](https://lowob.com/research/ground-control/events/microsoft-fabric-community-conference-2027/): Event or organizer
-- [Squarespace](https://lowob.com/synapse/tools/squarespace/): Polished templates, built-in commerce, no free plan.
-- [Stablecoin Insider](https://lowob.com/research/stablecoin-statistics-2026/)
-- [Stablecon](https://lowob.com/research/ground-control/events/stablecon-2027/): Event or organizer
-- [Stack Overflow](https://lowob.com/research/ai-coding-2027/)
-- [StackAdapt](https://lowob.com/reach/vendors/stackadapt/): A self-serve DSP for native, display, video, connected TV, audio and digital out-of-home.
-- [StackAI](https://lowob.com/synapse/stack/no-code-agent-builders/): Enterprise no-code agents.
-- [Stadia Ventures](https://lowob.com/research/investors/): Investor
-- [Stage 2 Capital](https://lowob.com/research/renewal-season/05-ai-native-crm/)
-- [Stan Ventures](https://lowob.com/research/ai-search-citations-2027/)
-- [Standard](https://lowob.com/research/investors/): Backs companies that use advances in intelligence, automation and cryptography to change how people work, build and transact.
-- [Stanford](https://lowob.com/research/ai-governance-2027/)
-- [The Star](https://lowob.com/research/marketing-advertising-events-2027/)
-- [Starknet Foundation](https://lowob.com/research/ground-control/deadlines/)
-- [start.me](https://lowob.com/cortex/stack/bookmarks/): Combines bookmarks, tools and feeds on a personal start page.
-- [Startmate](https://lowob.com/research/ground-control/deadlines/)
-- [Startup Grind](https://lowob.com/research/ground-control/events/startup-grind-conference-2027/): Event or organizer
-- [Startup School](https://lowob.com/research/investors/y-combinator/)
-- [Startupfest](https://lowob.com/research/ground-control/events/startupfest-2027/): Event or organizer
-- [Startups Acquired](https://lowob.com/research/open-source-llm-observability-tools/)
-- [Statsig](https://lowob.com/reach/guides/b2b-software-trial-activation-stack/): Feature flags, experimentation and product analytics.
-- [Stealth Agents](https://lowob.com/research/marketing-2027-local-services/)
-- [StealthEX](https://lowob.com/research/binance-hack-2026-explained/)
-- [Steel](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/): Steel is an open-source headless browser API for agents, and cheaper than a fully managed browser cloud if you can run it yourself.
-- [Steel Media](https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/): Event or organizer
-- [Stellar Development Foundation](https://lowob.com/research/ground-control/deadlines/)
-- [Stephenson Harwood](https://lowob.com/research/ai-regulation-tracker/)
-- [Steptoe](https://lowob.com/research/what-is-an-ai-center-of-excellence/)
-- [The Stock Observer](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
-- [StockAnalysis](https://lowob.com/research/anthropic-ipo-what-we-know/)
-- [Stocktwits](https://lowob.com/research/top-100-ai-companies-2027/)
-- [Storyblok](https://lowob.com/synapse/stack/headless-cms/): Visual headless CMS.
-- [Strands Agents](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): AWS's model-driven agent SDK.
-- [Strapi](https://lowob.com/synapse/stack/headless-cms/): Open-source headless CMS.
-- [Stratechery](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Strategy](https://lowob.com/research/gtm-strategy-vs-tactics/)
-- [Strategyzer](https://lowob.com/research/30-day-commercial-scorecard/)
-- [Streaks](https://lowob.com/cortex/stack/habit-tracking/): Tracks recurring tasks and completion streaks on Apple devices.
-- [StreamTV Show](https://lowob.com/research/ground-control/events/streamtv-show-2027/)
-- [Stripe](https://lowob.com/synapse/tools/stripe/): Tool
-- [Strong](https://lowob.com/cortex/stack/exercise-logs/): Records individual workouts in a digital gym log.
-- [Stronglifts](https://lowob.com/cortex/stack/exercise-logs/): Plans workouts with weights, sets and repetitions.
-- [StudySmarter](https://lowob.com/cortex/stack/flashcards/): Offers subject-based study materials and multiple flashcard modes.
-- [Stytch](https://lowob.com/research/what-it-costs-to-run-an-mcp-server/)
-- [Submagic](https://lowob.com/synapse/stack/editing-clipping-and-presentations/): Captions and B-roll for short video.
-- [Subscription Insider](https://lowob.com/research/the-qbr-that-sells-the-renewal/)
-- [Subskribe](https://lowob.com/synapse/tools/subskribe/): Subskribe is a quote-to-revenue platform: CPQ, subscription billing and revenue recognition on one system.
-- [Substack](https://lowob.com/research/investors/forerunner/): Newsletters and paid subscriptions.
-- [SubSummit](https://lowob.com/research/ground-control/events/subsummit-2027/): Event or organizer
-- [Sui](https://lowob.com/research/crypto-etfs-2026/)
-- [Suno](https://lowob.com/research/top-100-ai-companies-2027/): Music generation.
-- [Sunsama](https://lowob.com/cortex/tools/sunsama/): Sunsama is a daily planner that pulls tasks from email, calendar and task apps and blocks time for them on the calendar.
-- [Supabase](https://lowob.com/synapse/tools/supabase/): Supabase is a hosted Postgres development platform with authentication, data APIs, edge functions, realtime, storage and vector embeddings.
-- [Suped](https://lowob.com/research/email-deliverability-explained/)
-- [SuperAI](https://lowob.com/research/ground-control/events/superai-2027/): Event or organizer
-- [Superhuman AI](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Superhuman Mail](https://lowob.com/cortex/tools/superhuman-mail/): Tool
-- [SuperMe](https://lowob.com/research/investors/forerunner/)
-- [Supermemory](https://lowob.com/synapse/tools/supermemory/): Memory and retrieval for agents in one API, with public prices.
-- [Supermetrics](https://lowob.com/reach/guides/marketing-data-and-reporting-pipelines/): Ad data into sheets and warehouses.
-- [SuperReturn](https://lowob.com/research/ground-control/events/superreturn-venture-2027/)
-- [Supertake](https://lowob.com/research/ground-control/funding/)
-- [Supreme Court](https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/): Public body
-- [Surfer](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Content optimization against the results page.
-- [Survival and Flourishing Fund](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/)
-- [Susa Ventures](https://lowob.com/research/investors/): Invests at pre-seed and seed, from pre-idea through early product-market fit, mainly in software with an emphasis on AI.
-- [SV Angel](https://lowob.com/research/ground-control/funding/)
-- [Svensk Handel](https://lowob.com/research/ground-control/events/d-congress-2027/): Event or organizer
-- [Sweepy](https://lowob.com/cortex/stack/household-chores/): Generates a cleaning list around available time.
-- [Swift](https://lowob.com/research/ground-control/events/sibos-2027/): Event or organizer
-- [Swiss Confederation](https://lowob.com/research/ground-control/events/geneva-ai-summit-2027/): Event or organizer
-- [SXSW](https://lowob.com/research/media-publishing-events-2027/): Event or organizer
-- [SXSW London](https://lowob.com/research/ground-control/events/sxsw-london-2027/): Event or organizer
-- [Sybill](https://lowob.com/synapse/compare/gong-alternatives/): AI deal summaries and follow-ups.
-- [Symbolab](https://lowob.com/cortex/stack/math-learning/): Offers calculators for derivatives, integrals and matrices.
-- [Synthesia](https://lowob.com/synapse/tools/synthesia/): Enterprise avatar video for training and internal communications.
-- [Synthflow](https://lowob.com/synapse/stack/voice-agents/): Voice agent platform for phone calls, aimed at contact centers and BPOs.
+Source: https://lowob.com/research/ground-control/companies/s/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 258 names that start with S, with more tool reviews than any other letter. Start with Stripe, Shopify, Semrush, Slush or Sequoia Capital.
+
+S comes second to C with 258 names. It has more tool and vendor reviews than any other letter, 35 in all, along with 35 names that open an event.
+
+[Stripe](https://lowob.com/synapse/tools/stripe/) is a good place to start if you charge for anything online, because Billing and Tax add to the card rate and a subscription business using both pays closer to 4.1% than 2.9%. [Shopify](https://lowob.com/synapse/tools/shopify/) is the default when your website is a store. If your customer data is in Salesforce, [Salesforce Agentforce](https://lowob.com/synapse/tools/salesforce-agentforce/) compares the ways to pay for its agents. [Semrush](https://lowob.com/synapse/tools/semrush/) has deep search data, though **lowob** says a small team should price SE Ranking first. Founders raising in Europe should look at [Slush](https://lowob.com/research/ground-control/events/slush-2027/), in Helsinki on December 1 to 2, 2027, and [Sequoia Capital](https://lowob.com/research/investors/sequoia/) announced about $10 billion in new funds in November 2026.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[S&P Global](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) [S4 Events Event or organizer](https://lowob.com/research/ground-control/events/s4x27-2027/) [SaaS Capital SaaS Capital is a lender to SaaS firms, and medians vary by contract-value band.](https://lowob.com/research/b2b-marketing-budget-benchmarks-2027/) [The SaaS CFO](https://lowob.com/research/ai-coding-2027/) [SaaSiest Event or organizer](https://lowob.com/research/ground-control/events/saasiest-2027/) [SaaStr](https://lowob.com/research/b2b-saas-sales-gtm-events-2027/) [SaaStr Annual](https://lowob.com/research/events-2027/) [Sacra](https://lowob.com/research/spacex-xai-cursor-explained/) [Safari Offers tracking prevention and private browsing on Apple devices.](https://lowob.com/research/how-marketing-tracking-works/) [Salesforce](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [Salesforce Agentforce Agentforce is Salesforce's platform for building and running autonomous AI agents for customer service and employee tasks.](https://lowob.com/synapse/tools/salesforce-agentforce/) [Salesforce Ben](https://lowob.com/research/renewal-season/03-overlay-then-replace/) [Salesforce CRM The most widely used enterprise CRM, highly configurable and with a large library of add-ons.](https://lowob.com/reach/guides/enterprise-sales-nurture-stack/) [Salesforce Marketing Cloud Enterprise B2C messaging.](https://lowob.com/synapse/stack/email-lifecycle-and-newsletters/) [Salesforce Revenue Cloud Salesforce Revenue Cloud is Salesforce's CPQ, orders, subscriptions and billing product, sold as an add-on to its CRM.](https://lowob.com/synapse/tools/salesforce-revenue-cloud/) [Salesforce Sales Cloud The deepest CRM on the list, now sold as Starter, Pro, Core, Advanced and Max.](https://lowob.com/synapse/tools/salesforce-sales-cloud/) [Salesforce Ventures Invests only in enterprise software, from seed through IPO, and has since 2009.](https://lowob.com/research/ground-control/funding/) [Salesloft Cadences plus Clari forecasting, one vendor.](https://lowob.com/synapse/tools/salesloft/) [Salience Labs](https://lowob.com/research/ground-control/funding/) [SALT Event or organizer](https://lowob.com/research/ground-control/events/salt-london-2027/) [Samba](https://lowob.com/reach/directory/audience-and-tv-measurement/) [Samba TV Viewing data from opted-in smart TVs, used for audience targeting and for measuring reach and outcomes across linear and streaming.](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/) [Samsung Ads Advertising on Samsung smart TVs, including its free streaming channels, using data from its TV sets.](https://lowob.com/reach/guides/ctv-and-streaming-measurement-stack/) [Samsung Next Investor](https://lowob.com/research/investors/) [Sana Knowledge agents.](https://lowob.com/synapse/stack/enterprise-search-and-brain-products/) [Sandler](https://lowob.com/research/ground-control/events/sandler-summit-2027/) [SaneBox SaneBox is an email service that sorts incoming mail into folders by importance, with reminders, snoozing and a daily digest.](https://lowob.com/cortex/tools/sanebox/) [Sanity Sanity is a structured-content platform and headless CMS that stores content as data for websites, apps and AI agents.](https://lowob.com/synapse/tools/sanity/) [SAP Event or organizer](https://lowob.com/research/ground-control/events/sap-sapphire-barcelona-2027/) [SAP Joule Agents across SAP processes.](https://lowob.com/synapse/stack/enterprise-agent-platforms/) [Sapphire Ventures Investor](https://lowob.com/research/ground-control/funding/) [SARAL An influencer outreach and relationship tool for finding creators, sending sequences and tracking a pipeline.](https://lowob.com/reach/guides/creator-sourcing-and-paid-partnerships/) [Sarwa](https://lowob.com/research/investors/portage/) [Sava](https://lowob.com/research/ground-control/funding/) [SavvyCal Scheduling with overlaid calendars.](https://lowob.com/synapse/stack/scheduling-proposals-and-signatures/) [Sayari](https://lowob.com/research/agent-observability-2027/) [SBA Office of Advocacy Public body](https://lowob.com/research/what-is-tam-sam-som/) [SBI Investment The venture capital arm of SBI Holdings.](https://lowob.com/research/investors/) [Scale Venture Partners Investor](https://lowob.com/research/investors/) [Scanner Pro Scans documents on Apple devices and exports PDFs or images.](https://lowob.com/cortex/stack/document-scanning/) [Schellman](https://lowob.com/research/soc-2-for-ai-vendors/) [Schema App Structured data at scale.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [Schema.org Standard or open project](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/) [ScienceDaily](https://lowob.com/research/ai-made-average-marketing-cheaper/) [SCIM Standard or open project](https://lowob.com/synapse/tools/otter/) [Screaming Frog Screaming Frog is a crawler, while Ahrefs is a research suite with a cloud Site Audit.](https://lowob.com/synapse/compare/ahrefs-alternatives/) [Scrivener Organizes drafts and research for book-length projects.](https://lowob.com/cortex/stack/personal-writing/) [Scrunch AI search visibility tracking and agent-ready pages, now part of Sitecore.](https://lowob.com/synapse/tools/scrunch/) [SCRYPT](https://lowob.com/research/ground-control/funding/) [SD Times](https://lowob.com/research/what-is-the-agent2agent-protocol/) [SE Ranking SE Ranking is SEO software for keyword research, rank tracking, site audits, backlink checks and reporting, with an add-on for AI search visibility.](https://lowob.com/synapse/tools/se-ranking/) [Seamless.AI Real-time contact search.](https://lowob.com/synapse/stack/prospect-data-and-enrichment/) [Search Console](https://lowob.com/synapse/tools/google-search-console/) [Search Engine Journal](https://lowob.com/research/chatgpt-ads-guide/) [Search Engine Land](https://lowob.com/research/google-ai-mode-ads/) [SEC Public body](https://lowob.com/research/crypto-market-structure-2027/) [Secureframe](https://lowob.com/research/soc-2-vs-iso-27001/) [Security Network Munich Event or organizer](https://lowob.com/research/ground-control/events/munich-cyber-security-conference-2027/) [SecurityBrief](https://lowob.com/research/agent-observability-2027/) [Seedance ByteDance video with reference control.](https://lowob.com/synapse/stack/video-generation-and-avatars/) [Seedblink](https://lowob.com/research/fundraising-2027-vc-family-offices/) [Seedcamp Writes first checks into European and, increasingly, US founders, with a stated lean toward software that meets science and the physical world.](https://lowob.com/research/investors/) [Seedtag Contextual advertising using its own AI to match ads to article content across premium publishers.](https://lowob.com/reach/directory/) [Seer Interactive](https://lowob.com/research/ai-overviews-ctr-impact/) [Segment Collect events once, send them everywhere.](https://lowob.com/synapse/tools/segment/) [Seismic Enablement content and coaching.](https://lowob.com/research/ai-deal-log-2026/) [Sellforte](https://lowob.com/research/marketing-mix-modeling-tools-compared/) [Selva Ventures A Los Angeles seed and Series A fund for health, wellness, beauty and personal care consumer brands.](https://lowob.com/research/investors/) [SemiAnalysis](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Semrush Tool](https://lowob.com/synapse/tools/semrush/) [Semrush AI Visibility AI visibility in the Semrush suite.](https://lowob.com/synapse/stack/ai-search-visibility-aeo-geo/) [Senzing Senzing is an annual license on loaded records that includes support.](https://lowob.com/research/what-is-a-golden-record/) [SEO PowerSuite SEO PowerSuite is a desktop SEO suite of four apps from Link-Assistant.com: Rank Tracker, WebSite Auditor, SEO SpyGlass and LinkAssistant.](https://lowob.com/synapse/tools/seo-powersuite/) [Seobility Seobility is a German all-in-one tool for site audits, rank tracking and AI search visibility, priced in euros.](https://lowob.com/synapse/tools/seobility/) [seoClarity Enterprise rank and content data.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [SEOFOMO](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [SEOptimer SEOptimer is an SEO audit tool with white-label reports and an embeddable audit form that agencies use for lead generation.](https://lowob.com/synapse/tools/seoptimer/) [Sequoia Capital Partners with founders from the idea stage through IPO and holds positions for the long term.](https://lowob.com/research/investors/sequoia/) [Series Mania Event or organizer](https://lowob.com/research/ground-control/events/series-mania-forum-2027/) [ServiceNow](https://lowob.com/synapse/tools/servicenow-ai-agents/) [ServiceNow AI Agents ServiceNow AI Agents run agents across IT, HR and customer service workflows on the ServiceNow platform.](https://lowob.com/synapse/tools/servicenow-ai-agents/) [ServiceNow AI Control Tower](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/) [Session Pairs focus intervals with distraction blocking and session analytics.](https://lowob.com/cortex/stack/focus-timers/) [Seyfarth](https://lowob.com/research/colorado-ai-act-2027/) [Sheppard Mullin](https://lowob.com/research/what-is-a-stablecoin/) [Sheraa Event or organizer](https://lowob.com/research/ground-control/events/sharjah-entrepreneurship-festival-2027/) [Shopify](https://lowob.com/synapse/tools/shopify/) [Shoptalk Europe](https://lowob.com/research/ground-control/events/shoptalk-europe-2027/) [Shortwave Shortwave is an AI email app that organizes, searches, writes and schedules email, with apps for iOS, Android, Mac and Windows.](https://lowob.com/cortex/tools/shortwave/) [Showpad](https://lowob.com/research/the-handover-from-sales-to-delivery/) [ShutEye Tracks nightly sleep and displays sleep patterns.](https://lowob.com/cortex/stack/sleep-routines/) [SICW Event or organizer](https://lowob.com/research/ground-control/events/singapore-international-cyber-week-2027/) [Sidley](https://lowob.com/research/what-is-real-world-asset-tokenization/) [Sierra Sierra sells a conversational AI platform for building customer service agents, priced on outcomes.](https://lowob.com/research/per-resolution-pricing-benchmarks/) [Sift AI(**lowob** client; disclosure on the Sift page)](https://lowob.com/research/what-sift-ai-shows-about-where-saas-is-heading/) [Sifted](https://lowob.com/research/fundraising-2027-vc-family-offices/) [SIGGRAPH](https://lowob.com/research/ground-control/events/siggraph-2027/) [SIGMA](https://lowob.com/research/onchain-markets-2027/) [Signal Provides messaging and calls.](https://lowob.com/research/ground-control/events/signal-week-2027/) [SignalFire Backs pre-seed to Series B companies, mostly in applied AI, vertical software, health, developer tools, cybersecurity, fintech and consumer.](https://lowob.com/research/investors/) [Silas Capital Investor](https://lowob.com/research/investors/) [SiliconANGLE](https://lowob.com/research/ai-deal-log-2026/) [Similarweb Traffic and market intelligence.](https://lowob.com/research/ai-search-citations-2027/) [Simon-Kucher](https://lowob.com/research/what-is-a-deal-desk/) [SimpleMind Allows free placement of topics in a mind map.](https://lowob.com/cortex/stack/mind-maps/) [Simply Auto Tracks vehicle mileage and maintenance.](https://lowob.com/cortex/stack/vehicle-ownership/) [Singapore FinTech Festival](https://lowob.com/research/fintech-events-2027/) [SiriusXM Media The ad sales arm for SiriusXM, Pandora, the SoundCloud and Audiomack streaming networks and the SiriusXM Podcast Network.](https://lowob.com/reach/guides/podcast-and-audio-media-stack/) [Sitebulb Visual technical audits.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [Sitecore Enterprise digital experience platform.](https://lowob.com/synapse/tools/scrunch/) [Skadden](https://lowob.com/research/marketing-2027-fintech/) [Skool Community plus courses, with two plans and a transaction fee that does the deciding.](https://lowob.com/synapse/tools/skool/) [SkyDeck](https://lowob.com/research/ground-control/deadlines/) [Skylight Calendar Skylight Calendar is a touchscreen display that shows a family's calendars on one screen.](https://lowob.com/cortex/tools/skylight-calendar/) [Slack](https://lowob.com/research/best-mcp-servers-for-gtm/) [Slack Connect Shared channels with customers and partners.](https://lowob.com/synapse/stack/community/) [Slack enterprise search Search across Slack and connected apps.](https://lowob.com/synapse/compare/glean-alternatives/) [Slaughter and May](https://lowob.com/research/crypto-gtm-asia-2027/) [Slauson & Co. Investor](https://lowob.com/research/investors/) [Sleep as Android Combines Android sleep tracking with alarm sounds and wake-up timing.](https://lowob.com/cortex/stack/sleep-routines/) [Sleep Cycle Pairs a sleep journal with a smart alarm.](https://lowob.com/cortex/stack/sleep-routines/) [SleepScore Uses sonar technology to track sleep without a wearable.](https://lowob.com/cortex/stack/sleep-routines/) [Slite Slite is an AI knowledge base for teams, with search across connected work tools and an agent that drafts updates to outdated documents.](https://lowob.com/research/top-5-tools-for-a-founders-decision-ledger/) [Slow Ventures A generalist early-stage firm investing since 2011 across fintech, crypto, SaaS, security, consumer and healthcare.](https://lowob.com/research/investors/slow-ventures/) [Slush Event or organizer](https://lowob.com/research/ground-control/events/slush-2027/) [Smartlead Cold email infrastructure for agencies.](https://lowob.com/synapse/stack/outreach-and-sequencing/) [Smartly Social ad automation for large spenders.](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [SmartThings SmartThings is Samsung's smart home platform for connecting, controlling and automating compatible devices from one app.](https://lowob.com/cortex/tools/smartthings/) [Smash Balloon](https://lowob.com/research/community-owned-audience-2027/) [Smiling Mind Organizes mindfulness activities and meditations for adults and children.](https://lowob.com/cortex/stack/mindfulness/) [Smithery Directory of MCP servers, now part of Arcade.](https://lowob.com/research/ai-deal-log-2026/) [smolagents Minimal code agents from Hugging Face.](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/) [Snopes](https://lowob.com/research/newsletter-sponsorship-rates/) [Snowflake](https://lowob.com/research/ground-control/events/snowflake-summit-2027/) [Snowplow Behavioral data collection you control.](https://lowob.com/reach/guides/privacy-and-consent-operations/) [Snyk](https://lowob.com/research/ai-bom-tools/) [Social Media Examiner Event or organizer](https://lowob.com/research/ground-control/events/social-media-marketing-world-2027/) [Social Media Today](https://lowob.com/research/linkedin-algorithm-2026/) [SocialPilot](https://lowob.com/research/community-owned-audience-2027/) [SoftBank](https://lowob.com/research/ground-control/funding/) [Softr Apps and portals on your existing data.](https://lowob.com/synapse/stack/ai-app-builders/) [Solana](https://lowob.com/research/ground-control/events/solana-breakpoint-2027/) [Solana Breakpoint](https://lowob.com/research/ground-control/events/solana-breakpoint-2027/) [Solana Foundation](https://lowob.com/research/ground-control/deadlines/) [Solink](https://lowob.com/research/ground-control/funding/) [Solo Founders](https://lowob.com/research/ground-control/deadlines/) [Solo Founders Program](https://lowob.com/research/ground-control/deadlines/) [Sony](https://lowob.com/research/investors/) [Sony Innovation Fund Sony's corporate venture program.](https://lowob.com/research/investors/) [Sophos](https://lowob.com/research/partner-incentive-programs/) [Sortly Tracks possessions with photos in a mobile inventory.](https://lowob.com/cortex/stack/home-inventory/) [Sound Ventures Invests in AI at the foundation model layer, enterprise and consumer technology, and entertainment.](https://lowob.com/research/investors/) [Sourcepoint Consent management built for publishers, with messaging for consent, ad-block recovery and paywall choices.](https://lowob.com/reach/guides/privacy-and-consent-operations/) [South Park Commons South Park Commons is a community for technologists that offers a six-month residency and funding, including a Founder Fellowship.](https://lowob.com/research/ground-control/funding/) [South Summit Event or organizer](https://lowob.com/research/ground-control/events/south-summit-brazil-2027/) [South Summit / IE University](https://lowob.com/research/ground-control/events/south-summit-madrid-2027/) [Southern African Venture Capital Event or organizer](https://lowob.com/research/ground-control/events/savca-private-capital-conference-2027/) [Sovrn Publisher tools for advertising, commerce links and data, aimed at independent publishers.](https://lowob.com/reach/directory/) [SpaceX](https://lowob.com/research/spacex-xai-cursor-explained/) [SpaceXSI Grok models and API, now offered by SpaceX's AI unit, formerly xAI.](https://lowob.com/research/grok-plans-explained/) [Spark Capital A venture-only firm with an early-stage fund and a venture-growth fund, investing across consumer, enterprise, AI, frontier tech and fintech.](https://lowob.com/research/investors/) [SparkLoop A newsletter growth platform.](https://lowob.com/reach/vendors/sparkloop/) [SparkToro](https://lowob.com/research/what-is-ai-share-of-voice/) [Spartan Group Takes a fundamental approach to crypto investing across DeFi, gaming and infrastructure.](https://lowob.com/research/investors/) [SPDX Standard or open project](https://lowob.com/research/what-is-an-ai-bill-of-materials/) [Special Competitive Studies Project Event or organizer](https://lowob.com/research/ground-control/events/ai-expo-for-national-competitiveness-2027/) [Speedinvest Investor](https://lowob.com/research/investors/) [Spencer Stuart](https://lowob.com/research/gtm-teams-2027/) [Spiko](https://lowob.com/research/ground-control/funding/) [Spill Games](https://lowob.com/research/investors/) [Spin Sucks](https://lowob.com/research/paid-earned-shared-owned-media/) [Spindl Onchain attribution.](https://lowob.com/synapse/stack/quests-attention-and-onchain-marketing/) [Splunk](https://lowob.com/research/agent-observability-2027/) [Splunk Agent Observability Tool](https://lowob.com/research/ai-deal-log-2026/) [SpotHero Finds parking spaces available to reserve ahead of time.](https://lowob.com/cortex/stack/parking/) [Spotify Advertising Audio, video and podcast ads on Spotify, targeted by listening context, interests and location.](https://lowob.com/reach/vendors/spotify-advertising/) [Spreaker Podcast hosting from iHeart with built-in programmatic monetization for creators.](https://lowob.com/reach/directory/) [SpringLex](https://lowob.com/research/a-reviewer-who-does-not-verify-is-not-a-control/) [Sprinklr Enterprise unified customer experience.](https://lowob.com/research/renewal-season/09-community-and-social-care/) [Sprout Social Publishing, analytics and social care, with an AI agent on every plan.](https://lowob.com/synapse/tools/sprout-social/) [SpyFu Competitor paid and organic history.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [SQL community conference organizers Event or organizer](https://lowob.com/research/ground-control/events/microsoft-fabric-community-conference-2027/) [Squarespace Polished templates, built-in commerce, no free plan.](https://lowob.com/synapse/tools/squarespace/) [Stablecoin Insider](https://lowob.com/research/stablecoin-statistics-2026/) [Stablecon Event or organizer](https://lowob.com/research/ground-control/events/stablecon-2027/) [Stack Overflow](https://lowob.com/research/ai-coding-2027/) [StackAdapt A self-serve DSP for native, display, video, connected TV, audio and digital out-of-home.](https://lowob.com/reach/vendors/stackadapt/) [StackAI Enterprise no-code agents.](https://lowob.com/synapse/stack/no-code-agent-builders/) [Stadia Ventures Investor](https://lowob.com/research/investors/) [Stage 2 Capital](https://lowob.com/research/renewal-season/05-ai-native-crm/) [Stan Ventures](https://lowob.com/research/ai-search-citations-2027/) [Standard Backs companies that use advances in intelligence, automation and cryptography to change how people work, build and transact.](https://lowob.com/research/investors/) [Stanford](https://lowob.com/research/ai-governance-2027/) [The Star](https://lowob.com/research/marketing-advertising-events-2027/) [Starknet Foundation](https://lowob.com/research/ground-control/deadlines/) [start.me Combines bookmarks, tools and feeds on a personal start page.](https://lowob.com/cortex/stack/bookmarks/) [Startmate](https://lowob.com/research/ground-control/deadlines/) [Startup Grind Event or organizer](https://lowob.com/research/ground-control/events/startup-grind-conference-2027/) [Startup School](https://lowob.com/research/investors/y-combinator/) [Startupfest Event or organizer](https://lowob.com/research/ground-control/events/startupfest-2027/) [Startups Acquired](https://lowob.com/research/open-source-llm-observability-tools/) [Statsig Feature flags, experimentation and product analytics.](https://lowob.com/reach/guides/b2b-software-trial-activation-stack/) [Stealth Agents](https://lowob.com/research/marketing-2027-local-services/) [StealthEX](https://lowob.com/research/binance-hack-2026-explained/) [Steel Steel is an open-source headless browser API for agents, and cheaper than a fully managed browser cloud if you can run it yourself.](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/) [Steel Media Event or organizer](https://lowob.com/research/ground-control/events/pocket-gamer-connects-london-2027/) [Stellar Development Foundation](https://lowob.com/research/ground-control/deadlines/) [Stephenson Harwood](https://lowob.com/research/ai-regulation-tracker/) [Steptoe](https://lowob.com/research/what-is-an-ai-center-of-excellence/) [The Stock Observer](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) [StockAnalysis](https://lowob.com/research/anthropic-ipo-what-we-know/) [Stocktwits](https://lowob.com/research/top-100-ai-companies-2027/) [Storyblok Visual headless CMS.](https://lowob.com/synapse/stack/headless-cms/) [Strands Agents AWS's model-driven agent SDK.](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/) [Strapi Open-source headless CMS.](https://lowob.com/synapse/stack/headless-cms/) [Stratechery](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Strategy](https://lowob.com/research/ground-control/events/strategy-world-2027/) [Strategyzer](https://lowob.com/research/30-day-commercial-scorecard/) [Streaks Tracks recurring tasks and completion streaks on Apple devices.](https://lowob.com/cortex/stack/habit-tracking/) [StreamTV Show](https://lowob.com/research/ground-control/events/streamtv-show-2027/) [Stripe Tool](https://lowob.com/synapse/tools/stripe/) [Strong Records individual workouts in a digital gym log.](https://lowob.com/cortex/stack/exercise-logs/) [Stronglifts Plans workouts with weights, sets and repetitions.](https://lowob.com/cortex/stack/exercise-logs/) [StudySmarter Offers subject-based study materials and multiple flashcard modes.](https://lowob.com/cortex/stack/flashcards/) [Stytch](https://lowob.com/research/what-it-costs-to-run-an-mcp-server/) [Submagic Captions and B-roll for short video.](https://lowob.com/synapse/stack/editing-clipping-and-presentations/) [Subscription Insider](https://lowob.com/research/the-qbr-that-sells-the-renewal/) [Subskribe Subskribe is a quote-to-revenue platform: CPQ, subscription billing and revenue recognition on one system.](https://lowob.com/synapse/tools/subskribe/) [Substack Newsletters and paid subscriptions.](https://lowob.com/research/investors/forerunner/) [SubSummit Event or organizer](https://lowob.com/research/ground-control/events/subsummit-2027/) [Sui](https://lowob.com/research/crypto-etfs-2026/) [Suno Music generation.](https://lowob.com/research/top-100-ai-companies-2027/) [Sunsama Sunsama is a daily planner that pulls tasks from email, calendar and task apps and blocks time for them on the calendar.](https://lowob.com/cortex/tools/sunsama/) [Supabase Supabase is a hosted Postgres development platform with authentication, data APIs, edge functions, realtime, storage and vector embeddings.](https://lowob.com/synapse/tools/supabase/) [Suped](https://lowob.com/research/email-deliverability-explained/) [SuperAI Event or organizer](https://lowob.com/research/ground-control/events/superai-2027/) [Superhuman AI](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Superhuman Mail Tool](https://lowob.com/cortex/tools/superhuman-mail/) [SuperMe](https://lowob.com/research/investors/forerunner/) [Supermemory Memory and retrieval for agents in one API, with public prices.](https://lowob.com/synapse/tools/supermemory/) [Supermetrics Ad data into sheets and warehouses.](https://lowob.com/reach/guides/marketing-data-and-reporting-pipelines/) [SuperReturn](https://lowob.com/research/ground-control/events/superreturn-venture-2027/) [Supertake](https://lowob.com/research/ground-control/funding/) [Supreme Court Public body](https://lowob.com/news/supreme-court-vppa-newsletter-subscribers/) [Surfer Content optimization against the results page.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [Survival and Flourishing Fund](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/) [Susa Ventures Invests at pre-seed and seed, from pre-idea through early product-market fit, mainly in software with an emphasis on AI.](https://lowob.com/research/investors/) [SV Angel](https://lowob.com/research/ground-control/funding/) [Svensk Handel Event or organizer](https://lowob.com/research/ground-control/events/d-congress-2027/) [Sweepy Generates a cleaning list around available time.](https://lowob.com/cortex/stack/household-chores/) [Swift Event or organizer](https://lowob.com/research/ground-control/events/sibos-2027/) [Swiss Confederation Event or organizer](https://lowob.com/research/ground-control/events/geneva-ai-summit-2027/) [SXSW Event or organizer](https://lowob.com/research/media-publishing-events-2027/) [SXSW London Event or organizer](https://lowob.com/research/ground-control/events/sxsw-london-2027/) [Sybill AI deal summaries and follow-ups.](https://lowob.com/synapse/compare/gong-alternatives/) [Symbolab Offers calculators for derivatives, integrals and matrices.](https://lowob.com/cortex/stack/math-learning/) [Synthesia Enterprise avatar video for training and internal communications.](https://lowob.com/synapse/tools/synthesia/) [Synthflow Voice agent platform for phone calls, aimed at contact centers and BPOs.](https://lowob.com/synapse/stack/voice-agents/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

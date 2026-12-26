@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-29-legalweek-2027-advance-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Legalweek 2027: advance price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-29-legalwe
+ ek-2027-advance-price
+DESCRIPTION:A Full Conference pass is USD 2\,295 until January 29\, 2027\, 
+ then USD 2\,495\, and USD 2\,595 onsite.
+END:VEVENT
+END:VCALENDAR

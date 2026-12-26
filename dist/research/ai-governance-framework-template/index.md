@@ -4,35 +4,29 @@ Source: https://lowob.com/research/ai-governance-framework-template/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-16
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: An eleven-part AI governance framework template for mid-size financial firms: owners, inventory, risk tiers, approval gates, oversight, vendors and records.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
+An AI governance framework for a mid-size financial firm is a short written system with eleven components, including named owners, an AI inventory, risk tiers, approval gates, oversight rules, vendor controls, monitoring and records, all mapped to the rules that bind the firm. It should fit on a few pages, and you should be able to prove it from records.
 
-<section id="answer">
+Mid-size financial firms are in an awkward spot on AI. They're too regulated to run it informally and usually too small for a dedicated AI risk function. The answer is a framework short enough that people will use it, built on the risk, compliance and vendor processes you already have. The **lowob** pillar guide [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/) explains why the records the framework produces matter most under examination.
 
-An AI governance framework for a mid-size financial firm is a short written system of named owners, an AI inventory, risk tiers, approval gates, oversight rules, vendor controls, monitoring and records, mapped to the rules that bind the firm. It should fit on a few pages and be provable from records. Slides prove nothing.
-
-</section>
-
-Mid-size financial firms sit in an awkward place on AI. They are too regulated to run AI informally and usually too small for a dedicated AI risk function. The answer is a framework short enough to be used, built on the risk, compliance and vendor processes the firm already has. The **lowob** pillar guide [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/) explains why the records the framework produces matter most under examination.
-
-This template draws on public supervisory texts and labeled readings. It is not legal advice; adapt it with your compliance function to the rules that apply to you.
+This template draws on public supervisory texts and labeled readings. It is not legal advice. Adapt it with your compliance function to the rules that apply to you.
 
 ## What is an AI governance framework?
 
-It is the written set of roles, rules and records through which a firm decides which AI uses are allowed, who answers for each, and how risk is found and controlled. The **lowob** explainer [What is AI governance?](https://lowob.com/research/what-is-ai-governance/) covers the concept; this page is the template.
+It is the written set of roles, rules and records through which a firm decides which AI uses are allowed, who answers for each, and how risk is found and controlled. The explainer [What is AI governance?](https://lowob.com/research/what-is-ai-governance/) covers the concept; this page is the template.
 
-Three public references shape most frameworks. NIST's AI RMF is voluntary and structured around Govern, Map, Measure and Manage; NIST says it "is being revised as part of the White House AI Action Plan." ISO/IEC 42001 is a certifiable management system standard, covered in the **lowob** explainer [What is ISO/IEC 42001?](https://lowob.com/research/what-is-iso-42001/). For banks, the OCC's November 2026 framework shows what examiners will look for, though the bulletin says it "does not establish supervisory expectations for banks."
+Three public references shape most frameworks. NIST's AI RMF is voluntary and structured around Govern, Map, Measure and Manage; NIST published a draft of version 2.0, renamed the SI Risk Management Framework, on December 9, 2026. ISO/IEC 42001 is a certifiable management system standard, covered in the **lowob** explainer [What is ISO/IEC 42001?](https://lowob.com/research/what-is-iso-42001/). For banks, the OCC's November 2026 framework shows what examiners will look for, though the bulletin says it "does not establish supervisory expectations for banks."
 
 ## What should an AI governance framework template include?
 
-Eleven components. The table is the template; fill the middle columns for your firm.
+There are eleven components, and the table is the template. Fill in the middle columns for your firm.
 
 | # | Component | What to write down | Typical owner | Evidence | Anchors |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | Scope and definitions | What counts as AI, including vendor features and agents; what is out of scope | Chief risk officer | Definition in policy | SR 26-2 model definition; OCC defined purpose |
 | 2 | Roles and accountability | Board role, one accountable senior manager, an owner per AI system, second-line review, internal audit | Board and CEO | Responsibilities map | FCA SMF mapping; DORA Art. 5(2)(a); NIST GOVERN 2.1 |
 | 3 | Inventory | Every AI system, agent and vendor AI feature, with owner, provider, permissions and status | AI governance lead | Live inventory | NIST GOVERN 1.6; FCA agent inventory; DORA Art. 8 |
@@ -45,51 +39,53 @@ Eleven components. The table is the template; fill the middle columns for your f
 | 10 | Incidents and shutdown | What counts as an AI incident, who can stop a system, how fast, who is told | Operations risk | Incident log, shutdown tests | DORA Art. 17 and 19; OCC kill switches; NIST GOVERN 4.3 |
 | 11 | Review and reporting | Annual framework review, board reporting, internal audit scope | Accountable senior manager | Review minutes, audit reports | DORA Art. 6(5); SR 26-2 internal audit role |
 
-Two principles keep it small. First, attach components to processes the firm already runs: new product approval, vendor onboarding, change management, incident management. The OCC tells examiners not to require "a separate SI risk appetite." Second, make every component produce a record, so the framework can be shown working rather than described.
+Two principles keep it small. First, attach components to processes you already run, such as new product approval, vendor onboarding, change management and incident management (the OCC tells examiners not to require "a separate SI risk appetite"). Second, make every component produce a record, so you can show the framework working instead of just describing it.
 
 ## Who should own AI governance in a mid-size firm?
 
 One named senior manager, with a board that receives regular reporting. The FCA's October 19, 2026 review describes good practice as firms that mapped AI responsibilities across senior management functions, with a senior person accountable for overall oversight, and "accountability assigned at the beginning."
 
-Under DORA Article 5(2)(a), the management body bears "the ultimate responsibility for managing the financial entity's ICT risk", which includes AI systems. SR 26-2 describes internal audit's role as evaluating "whether the model risk management practices are rigorous and effective", without duplicating them. Large firms often add an AI board or ethics committee, which the FCA also observed. For a mid-size firm, a standing agenda item at the existing risk committee usually does the same job.
+Under DORA Article 5(2)(a), the management body bears "the ultimate responsibility for managing the financial entity's ICT risk", which includes AI systems. SR 26-2 describes internal audit's role as evaluating "whether the model risk management practices are rigorous and effective", without duplicating them. Large firms often add an AI board or ethics committee, which the FCA also observed. If you're mid-size, a standing agenda item at your existing risk committee usually does the same job.
 
 ## How should a firm tier its AI uses?
 
-By consequence. Technical sophistication doesn't set the level. The OCC's framework scores each use case against seven common factors and maps the result to an illustrative four-tier scale. The factors are decision consequence, reversibility, customer or financial impact, autonomy level, data sensitivity, explainability and provenance. Arnold & Porter's November 11, 2026 reading notes that banks may choose their own number and type of categories.
+Tier each AI use by the consequence of the decision, and not by how sophisticated the technology is. The OCC's framework scores each use case against seven common factors and maps the result to an illustrative four-tier scale. The factors are decision consequence, reversibility, customer or financial impact, autonomy level, data sensitivity, explainability and provenance. Arnold & Porter's November 11, 2026 reading notes that banks may choose their own number and type of categories.
 
 The OCC gives the two ends of the scale: "a simple internal productivity tool with no customer or financial data exposure sits at Tier 4", whereas "a fully autonomous, customer-facing payment agent sits at Tier 1, regardless of how well it performs in testing."
 
 | OCC tier | OCC description (abridged) | **lowob** autonomy dial | Controls to require (illustrative) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 Critical | Direct action, low or no reversibility, high impact, autonomous or partly autonomous | 3 act and report, or 4 act alone | Independent validation, board-level approval, real-time monitoring, tested shutdown |
 | 2 High | Direct action or high-weight decision support, human-on-the-loop, moderate-to-high impact | 2 act with approval, or 3 | Independent validation, senior approval, full decision records |
 | 3 Moderate | Decision support with mandatory human-in-the-loop, limited data sensitivity, reversible | 1 draft, or 2 | Owner testing, second-line review, sampled decision records |
 | 4 Low | No customer or financial data, no direct action, fully human-controlled | 0 answer, or 1 | Inventory entry and owner; light monitoring |
 
-The dial is **lowob**'s five-step scale for how much a system may do without a person: 0 answer, 1 draft, 2 act with approval, 3 act and report, 4 act alone. The **lowob** explainer [What is human-in-the-loop AI?](https://lowob.com/research/what-is-human-in-the-loop-ai/) covers the oversight models behind it.
+The dial is **lowob**'s five-step scale for how much a system may do without a person: 0 answer, 1 draft, 2 act with approval, 3 act and report, 4 act alone. The explainer [What is human-in-the-loop AI?](https://lowob.com/research/what-is-human-in-the-loop-ai/) covers the oversight models behind it.
+
+Here's one system taken through the template, as an illustration. Say you buy a vendor tool that summarizes documents for credit memos, which is one of the OCC's own [Tier 3 examples](https://lowob.com/research/occ-ai-risk-tiers/). It drafts and a credit officer decides, so it sits at 1 on the dial. The inventory entry names the vendor, the owner and what the tool is allowed to read. The owner tests it, the second line reviews it, and you keep a sample of summaries alongside the officer's decisions.
+
+Now say someone wants the same tool to recommend approve or decline. That's closer to the OCC's underwriting example at Tier 2, so before the change goes live it needs independent validation, senior approval and full decision records. That's the reason component 5 has a gate for material change, because the vendor and the contract stayed the same while the risk went up a tier.
 
 ## Which rules should the framework map to?
 
-Only the ones that bind the firm, plus one voluntary reference. A mapping column that lists every framework in existence helps no one.
+Only the ones that bind your firm, plus one voluntary reference. A mapping column that lists every framework in existence doesn't help anyone.
 
 | Firm type | Binding or supervisory texts to map | Voluntary reference |
-|---|---|---|
+| --- | --- | --- |
 | US bank | SR 26-2 for traditional models; OCC framework for generative and agentic AI at national banks | NIST AI RMF |
-| US broker-dealer | FINRA Rules 3110, 2210 and 4511; SEA Rule 17a-4; FINRA 2026 report | NIST AI RMF |
-| UK bank or insurer | FCA Handbook, including SM&CR PRA SS1/23 where it applies; FCA October 2026 review | ISO/IEC 42001 or NIST AI RMF |
+| US broker-dealer | FINRA Rules 3110, 2210 and 4511; SEA Rule 17a-4; FINRA 2026 and 2027 oversight reports | NIST AI RMF |
+| UK bank or insurer | FCA Handbook, including SM&CR; PRA SS1/23 where it applies; FCA October 2026 review | ISO/IEC 42001 or NIST AI RMF |
 | EU financial entity | DORA; EU AI Act for high-risk uses from December 2, 2027 | ISO/IEC 42001 |
 
-The **lowob** comparison [NIST AI RMF vs ISO/IEC 42001](https://lowob.com/research/nist-ai-rmf-vs-iso-42001/) helps choose the voluntary reference.
+If you're deciding on the voluntary reference, the **lowob** comparison [NIST AI RMF vs ISO/IEC 42001](https://lowob.com/research/nist-ai-rmf-vs-iso-42001/) helps you choose.
 
 ## How can a mid-size firm put the framework in place?
 
-In three steps that each produce records. The sequence below is **lowob**'s suggestion. No regulation requires it.
+Work through three steps, each of which produces records. The order is **lowob**'s suggestion, and no regulation requires it.
 
 1. **Inventory and owners.** List every AI system, agent and vendor AI feature, with a named owner. The FCA's review praised firms that kept "clear inventories of AI use cases and the models they were built on."
 2. **Tiers and gates.** Tier each system, then route new uses and material changes through approval at the right level. The **lowob** [documentation template](https://lowob.com/research/how-to-document-an-ai-model-for-regulators/) sets out what each tier must record.
 3. **Records and a test.** Specify the decision-level record for tier 1 to 3 systems using the **lowob** [AI audit trail checklist](https://lowob.com/research/ai-audit-trail-checklist/), then rebuild one real decision from records alone.
-
-Gateway card
 
 ### Before the framework goes to the board
 
@@ -100,12 +96,12 @@ Gateway card
 - A tested way to stop each tier 1 and tier 2 system
 - One decision reconstructed end to end from records
 
-## What **lowob** would do
+## What lowob would do
 
-- **Extend existing risk management.** The OCC tells examiners not to treat AI as a separate risk category; build on current processes.
-- **Name one owner.** The FCA's good practice puts accountability with a senior manager from the design stage.
-- **Tier by consequence.** A simple agent that moves money can outrank a sophisticated model that drafts internal notes.
-- **Prove it with records.** Each component should leave evidence an examiner can read.
+- **Extend existing risk management.** Build on your current processes. The OCC tells examiners not to treat AI as a separate risk category.
+- **Name one owner.** The FCA's good practice puts accountability with a senior manager right from the design stage.
+- **Tier by consequence.** A simple agent that moves money can rank above a sophisticated model that drafts internal notes.
+- **Prove it with records.** Every component should leave evidence an examiner can read.
 
 ## Common questions
 
@@ -115,7 +111,7 @@ Eleven components cover most needs: scope and definitions, roles and accountabil
 
 ### Is there an official AI governance framework for banks?
 
-Not a binding one in the US. SR 26-2 covers traditional models and excludes generative and agentic AI. The OCC's November 2026 framework for generative and agentic AI is a resource for its examiners and sets no supervisory expectations for banks. NIST's AI RMF is voluntary. In the UK and EU, firms rely on existing FCA, PRA and DORA rules.
+Not a binding one in the US. SR 26-2 covers traditional models and excludes generative and agentic AI, and the OCC's November 2026 framework for generative and agentic AI is a resource for its examiners that sets no supervisory expectations for banks. NIST's AI RMF is voluntary. UK firms rely on existing FCA and PRA rules, and EU firms on DORA, with the EU AI Act's high-risk rules added from December 2, 2027.
 
 ### How should AI systems be risk-tiered?
 
@@ -141,26 +137,38 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Federal Reserve, SR 26-2 attached guidance](https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf), April 17, 2026. Primary; materiality and internal audit.
 - [Elvinger Hoss Prussen, DORA brochure](https://elvingerhoss.lu/sites/default/files/upload/media/document/2025-04/Brochure%20DORA.pdf), April 2025. Law-firm compilation of the DORA text.
 - [FINRA, 2026 Annual Regulatory Oversight Report: GenAI](https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/gen-ai), December 2025. Primary; considerations, without rule text.
+- [FINRA, 2027 Annual Regulatory Oversight Report: AI](https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai), December 7, 2026. Primary; adds practices for AI agents and sets no new requirements.
 - The eleven-component template, the tier-to-control mapping, the autonomy dial and the three-step sequence are **lowob**'s framework.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). AI Governance Framework Template for Mid-Size Financial Firms. **lowob**. Published November 16, 2026, updated December 23, 2026. [https://lowob.com/research/ai-governance-framework-template/](https://lowob.com/research/ai-governance-framework-template/)
+
+BibTeX
+
+```
+@online{lowob2026aigovernanceframeworktem,
+  author  = {{lowob RESEARCH}},
+  title   = {AI Governance Framework Template for Mid-Size Financial Firms},
+  organization = {lowob},
+  date    = {2026-11-16},
+  urldate = {2026-11-16},
+  url     = {https://lowob.com/research/ai-governance-framework-template/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added a worked example that takes one AI tool from Tier 3 to Tier 2, and noted the EU AI Act for EU firms in the answer on official frameworks.
+- December 23, 2026: Named FINRA's 2027 oversight report alongside the 2026 one and added it to the sources.
 - Nov 16, 2026: First published.
-
-## Related research
-
-- [Regulators Want the Chain of Decisions](https://lowob.com/research/regulators-want-the-chain-not-the-model/)
-- [How to Document an AI Model for Regulators: A Practical Template](https://lowob.com/research/how-to-document-an-ai-model-for-regulators/)
-- [What Is AI Governance?](https://lowob.com/research/what-is-ai-governance/)
-- [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [FINRA and AI Going Into 2027: What Broker-Dealers Must Record and Supervise](https://lowob.com/research/finra-ai-guidance-2026/)
-- [AI Incident Response Plan: Hallucination, Misfire, Drift and Manipulation, From First Alert to Customer Remediation](https://lowob.com/research/ai-incident-response-plan/)
-- [AI Vendor Due Diligence: The 24 Questions a Bank Will Send an AI Vendor, and Where Each Comes From](https://lowob.com/research/ai-vendor-due-diligence-questions-banks/)
 
 ## Next move
 
-Fill the "typical owner" column of the template with real names this week. Every blank is a component nobody runs yet.
+This week, fill in the "typical owner" column of the template with real names. Every blank is a component nobody runs yet.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

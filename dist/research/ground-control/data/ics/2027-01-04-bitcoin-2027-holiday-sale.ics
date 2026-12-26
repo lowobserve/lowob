@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-04-bitcoin-2027-holiday-sale@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Bitcoin 2027: holiday sale ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-04-bitcoin
+ -2027-holiday-sale
+DESCRIPTION:General admission USD 199\, Pro USD 989 and Whale USD 4\,499 un
+ til January 4\, 2027. Before the sale they were USD 424\, USD 1\,099 and U
+ SD 4\,999.
+END:VEVENT
+END:VCALENDAR

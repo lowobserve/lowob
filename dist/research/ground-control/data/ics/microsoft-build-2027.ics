@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Microsoft Build 2027
 BEGIN:VEVENT
 UID:microsoft-build-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270611
 SUMMARY:Microsoft Build 2027
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://bui
- ld.microsoft.com/\nDetails: https://lowob.com/research/ground-control/even
- ts/microsoft-build-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://buil
+ d.microsoft.com/\nDetails: https://lowob.com/research/ground-control/event
+ s/microsoft-build-2027/
 URL:https://lowob.com/research/ground-control/events/microsoft-build-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:PyTorch Conference 2027
 BEGIN:VEVENT
 UID:pytorch-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271008
 SUMMARY:PyTorch Conference 2027
 LOCATION:San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://even
- ts.linuxfoundation.org/pytorch-conference/\nDetails: https://lowob.com/res
- earch/ground-control/events/pytorch-conference-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://even
+ ts.linuxfoundation.org/pytorch-conference-2027/\nDetails: https://lowob.co
+ m/research/ground-control/events/pytorch-conference-2027/
 URL:https://lowob.com/research/ground-control/events/pytorch-conference-202
  7/
 STATUS:CONFIRMED

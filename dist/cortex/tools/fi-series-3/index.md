@@ -1,55 +1,57 @@
 # Fi Series 3+ review 2027: is it worth it?
 
 Source: https://lowob.com/cortex/tools/fi-series-3/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-08
+Updated: 2026-12-23
 
-> Summary: The Fi Series 3+ GPS dog collar needs a membership; Fi's page shows 2-, 3- and 6-year options and no prices. Tractive publishes prices from $108 a year.
+> Summary: Fi's terms put a one-year Series 3+ membership at $189 after a free month, and it renews automatically. Tractive's one-year plan is $108.
 
-The Fi Series 3+ is a GPS dog collar sold with a required membership in 2-, 3- and 6-year terms; the membership price is not published, checked December 14, 2026.
+The Fi Series 3+ is a GPS dog collar sold with a membership, and Fi's [terms of service](https://fitracking.com/tos) put a one-year membership at $189 after a free first month for new users. It then renews automatically at whatever Fi charges at the time, as of December 23, 2026.
 
-**Verdict:** Buy the Fi Series 3+ if you have a dog and battery life is what you care about most; skip it for cats, and choose Tractive if you want published plan prices from $108 a year.
+**Verdict:** Buy the Fi Series 3+ if you have a dog and battery life is what you care about most. Skip it for cats, and choose Tractive if you want the cheaper plan, which is $108 for one year with the tracker sold separately.
 
-**lowob take:** Battery life is the draw, and the vet-records feature is a useful extra. The membership is not optional for GPS, so price the collar as a subscription. Confirm the current figure on Fi's checkout page before buying.
+**lowob take:** Battery life is the draw, and the vet-records feature is a useful extra. Fi's terms say some features need a membership without listing them, so price the collar as a subscription and assume GPS depends on it. Put the renewal date in your calendar, because there's no prorated refund if you stop partway, and confirm the current figure on Fi's checkout page before buying.
 
 ## Fi Series 3+ with your AI assistant
 
-An assistant can read reminders and vet dates. Keep live location tracking in the app.
+An assistant can read reminders and vet dates, but keep live location tracking in the app.
 
-* [Fi Series 3+ vs Tractive](https://lowob.com/cortex/tools/tractive/): choose Tractive for most dog and cat owners who want reliable lost-pet alerts.
-* [Fi Series 3+ vs PetPace](https://lowob.com/cortex/tools/petpace/): choose PetPace for older pets or pets with chronic conditions, with your vet&#x27;s agreement on what to watch.
+- [Fi Series 3+ vs Tractive](https://lowob.com/cortex/tools/tractive/): choose Tractive if you have a cat, or if reliable lost-pet alerts matter more to you than battery life.
+- [Fi Series 3+ vs PetPace](https://lowob.com/cortex/tools/petpace/): choose PetPace if your pet is older or has a chronic condition, and your vet agrees on what to watch.
 
 Read next in the Personal OS guide: [Pet Care with AI: Records, Medication and Trackers](https://lowob.com/research/personal-os/20-pets/). Compare every pick in [this category](https://lowob.com/cortex/stack/pet-trackers/).
 
 ## Key facts
 
-|  |  |
-| --- | --- |
 | Category | GPS and behavior monitoring for dogs |
+| --- | --- |
 | **lowob** verdict | Top pick for dogs |
 | Best for | Dog owners who want a collar with long battery life and help organizing vet paperwork. |
-| Pricing | Not published; shown at checkout. Fi's page shows 2-, 3- and 6-year membership options and no prices. Checked Dec 14, 2026. |
-| Watch out for | Dogs only. Membership required after the first year. |
+| Pricing | One-year membership $189 after a one-month free trial for new users, per Fi's terms. Renews at Fi's price at the time. Checked Dec 23, 2026. |
+| Watch out for | Dogs only. Fi's terms say some features need a membership, and it renews automatically. |
 | Website | [fitracking.com](https://fitracking.com) |
 | Last reviewed | Dec 14, 2026 |
 
 ## Fi Series 3+ pricing in 2027
 
-[Fi's product page](https://tryfi.com) shows 2-, 3- and 6-year membership options and no prices in its page text, checked December 14, 2026. The membership price is not published.
+The one price **lowob** found is in [Fi's terms of service](https://fitracking.com/tos), last updated July 8, 2026 and checked December 23, 2026. New users in some countries get one month free, which turns into a paid one-year membership at $189 unless they cancel first. Fi's [home page](https://fitracking.com) showed no prices that day. On December 14, 2026 its product page showed 2-, 3- and 6-year options, also without prices.
 
 | Plan | Price | Billing | The limit that matters |
 | --- | --- | --- | --- |
-| Series 3+ with membership | Not published; shown at checkout | 2-, 3- or 6-year term | Collar plus membership; dogs only |
+| Series 3+ with membership | $189 for one year after the free month. Longer terms are priced at checkout | 1 year in Fi's terms. 2-, 3- or 6-year options were shown on December 14 | Collar plus membership, for dogs only |
 
-**Free option:** None. Membership is required for GPS features.
+**Free option:** One month free for new users in some countries. If you cancel during the trial you have 14 days to send the collar back and pay $9 for return shipping. If you don't, Fi charges your card $100 plus tax.
 
-**What a year costs:** Not published. Fi shows the price at checkout.
+**What a year costs:** $189 for the first paid year. Fi's terms say it renews for the same length at its then-current price, so don't assume year two costs the same.
+
+To compare it with Tractive, look at the whole first year. Fi's $189 includes the collar, while Tractive's $108 is only the plan and you buy the tracker separately. If that tracker costs more than $81, which is the difference between the two, Fi is the cheaper one in year one. After that it can go the other way, because Tractive publishes what a longer plan costs ($144 for two years of Basic) and Fi's terms only say it renews at whatever the price is then.
 
 ## Fi Series 3+ watch-outs
 
-* **Data use and training:** Not published.
-* **Export:** Not published. Keep your dog's vet records in your own files as well.
-* **Cancellation:** Not published. Membership is required for GPS features, so the collar loses its main function without it.
+- **Data use and training:** Fi's terms let it use what you upload and your pet's data to develop and train AI models. They say data used that way won't contain personal data. Source: [Fi terms of service](https://fitracking.com/tos). Checked December 23, 2026.
+- **Export:** Not published. Keep your dog's vet records in your own files as well.
+- **Cancellation:** Email support@fitracking.com before the term ends. You keep access until then, with no prorated refund, and the plan renews automatically if you don't cancel. Source: [Fi terms of service](https://fitracking.com/tos). Checked December 23, 2026.
 
 This section reports what each vendor's own pages say, as checked on the dates shown. It is not legal, financial or medical advice.
 
@@ -57,16 +59,16 @@ This section reports what each vendor's own pages say, as checked on the dates s
 
 Fi Series 3+ is a GPS dog collar with long battery life and AI behavior monitoring. Its app can analyze uploaded vet records, bills and insurance documents.
 
-In a personal OS it belongs with [pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/). Lost-pet alerts and trends to show your vet, with your own pet file as the record.
+In a personal OS it belongs with [pet trackers and collars](https://lowob.com/cortex/stack/pet-trackers/), which is about lost-pet alerts and trends to show your vet, with your own pet file as the record.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
-It's the top pick for dogs in [**lowob** top picks for 2027: pet tech and pet records](https://lowob.com/research/lowob-top-picks-2027-pets/). It earns the place because it has the longest battery life of the dog trackers reviewed. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+It's the top pick for dogs in [**lowob** top picks for 2027: pet tech and pet records](https://lowob.com/research/lowob-top-picks-2027-pets/). It earns the place for its battery life, which [Fi says](https://fitracking.com) is up to 3 months, along with an app that can read vet records. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 ## Alternatives to Fi Series 3+
 
-* [**Tractive**](https://lowob.com/cortex/tools/tractive/): top pick for GPS tracking for dogs and cats. Most dog and cat owners who want reliable lost-pet alerts.
-* [**PetPace**](https://lowob.com/cortex/tools/petpace/): top pick for health. Older pets or pets with chronic conditions, with your vet's agreement on what to watch.
+- [**Tractive**](https://lowob.com/cortex/tools/tractive/): the top pick for GPS tracking for dogs and cats, and the one that suits most owners who want reliable lost-pet alerts.
+- [**PetPace**](https://lowob.com/cortex/tools/petpace/): the top pick for health, for older pets or pets with chronic conditions, once your vet agrees on what to watch.
 
 Compare them all in [Best Pet GPS Trackers and Health Collars](https://lowob.com/cortex/stack/pet-trackers/).
 
@@ -76,9 +78,10 @@ Want this set up as part of a personal OS you own? **lowob** CORTEX is priced st
 
 ## Sources
 
-* [Fi Series 3+ official site](https://fitracking.com)
-* [**lowob** top picks for 2027: pet tech and pet records](https://lowob.com/research/lowob-top-picks-2027-pets/) (with its own sources)
-* [Fi product page](https://tryfi.com) (membership terms; checked December 14, 2026)
+- [Fi Series 3+ official site](https://fitracking.com)
+- [**lowob** top picks for 2027: pet tech and pet records](https://lowob.com/research/lowob-top-picks-2027-pets/) (with its own sources)
+- [Fi product page](https://tryfi.com) (membership terms; checked December 14, 2026)
+- [Fi terms of service](https://fitracking.com/tos) (price, trial, renewal and data use, checked December 23, 2026)
 
 **lowob** CORTEX · Personal OS builder
 
@@ -86,13 +89,10 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 
 [Build your personal OS →](https://lowob.com/cortex/builder/)
 
-[All CORTEX reviews](https://lowob.com/cortex/tools/)
+Rather not build it yourself?
 
-## Content List
+**lowob** builds your Personal OS with you, starting from $500.
 
-1. [Key facts](#key-facts)
-2. [Pricing](#pricing)
-3. [Watch-outs](#watch-outs)
-4. [What Fi Series 3+ is](#what-it-is)
-5. [Where it sits in **lowob**'s picks](#our-take)
-6. [Alternatives](#alternatives)
+Start with a free one-hour consultation. The build is priced by how many areas of your life it covers.
+
+[Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=cortex-tools-fi-series-3) · [See pricing](https://lowob.com/cortex/#price-h)

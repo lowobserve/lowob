@@ -4,23 +4,19 @@ Source: https://lowob.com/research/marketing-audit-checklist/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-11-29
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: A real audit checks positioning, channels, pipeline math and spend against outcomes, then ranks fixes by cost. The checklist lowob uses, by area.
 
-<section id="answer">
+**A marketing and commercial audit should check six areas: positioning, audience, channels, pipeline math, spend against outcomes, and the team and tools behind it.** When it's done, you should have a ranked list of fixes, each with its evidence, cost and expected effect.
 
-**A marketing and commercial audit should check six areas: positioning, audience, channels, pipeline math, spend against outcomes, and the team and tools behind it.** It should end with a ranked list of fixes, each with its evidence, cost and expected effect.
-
-</section>
-
-**IN SHORT:** Most audits list problems. A useful one ranks them by what they cost you and what fixing them is worth. Below are the 60 checks **lowob** works through, grouped so you can run the first pass yourself.
+**IN SHORT:** Most audits list problems, but a useful one ranks them by what they cost you and what fixing them is worth. The 60 checks **lowob** works through are below, grouped so you can run the first pass yourself.
 
 ## Key facts
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | Areas | 6 |
 | Checks | 60 |
 | Typical duration | 2 to 3 weeks |
@@ -29,7 +25,7 @@ Function: Strategy
 
 ![Key numbers: 6; 60; 2 to 3 weeks; Ranked fixes with evidence, cost and expected effect](https://lowob.com/assets/research/visuals/marketing-audit-checklist-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the key facts in this piece.*
 
 ## 1. Positioning (10 checks)
 
@@ -42,7 +38,7 @@ Function: Strategy
 - [ ] Pricing page matches the positioning
 - [ ] Founder, brand and community voices are distinct
 - [ ] Competitor claims mapped, with your answer to each
-- [ ] Positioning has changed in the last year for a stated reason
+- [ ] Any change to positioning in the last year made for a stated reason
 
 ## 2. Audience and demand (10 checks)
 
@@ -60,11 +56,11 @@ Function: Strategy
 ## 3. Channels and distribution (10 checks)
 
 - [ ] Share of pipeline by channel
-- [ ] Dependence on any single channel above 50%
+- [ ] No single channel above 50% of pipeline, or a plan if one is
 - [ ] Owned channels maintained
 - [ ] Partner and ecosystem channels mapped
 - [ ] Paid media fees and incentives understood
-- [ ] Platform restrictions and their workarounds
+- [ ] Platform restrictions known and planned for
 - [ ] Events judged on pipeline, with badge scans ignored
 - [ ] Creator and KOL spend measured on outcomes
 - [ ] Website technical health and indexing
@@ -111,40 +107,64 @@ Function: Strategy
 
 ## How to rank what you find
 
-Score each finding on cost of the problem today and cost to fix, then sort. Fix cheap, expensive problems first. Write the evidence next to every finding so nobody has to take it on trust.
+Score each finding on what the problem costs you today and what it costs to fix, then sort. Start with the expensive problems that are cheap to fix. Write the evidence next to every finding so nobody has to take it on trust.
+
+Here's an illustrative version for a company spending $20,000 a month. If a fifth of that can't be tied to an outcome, that's $4,000 a month in question, and if fixing the tracking costs $3,000 once and shows that half of it was wasted, the fix pays for itself in about six weeks ($3,000 ÷ $2,000 a month). Two tools doing the same job might cost only $500 a month, but canceling one is nearly free, so that goes near the top too. A $6,000 homepage rewrite with no evidence behind it goes to the bottom until someone can say what it should change.
+
+Related research: [How much does a marketing audit cost?](https://lowob.com/research/how-much-does-a-marketing-audit-cost/).
 
 ## Common questions
 
 ### How long does a proper audit take?
 
-Two to three weeks for most client companies: a week of access and interviews, a week of analysis, and time to write it up and walk through it.
+Plan on two to three weeks, with a week of access and interviews, a week of analysis, and time to write it up and walk through it. That's how long **lowob** scopes its own audit for, and two audits with published prices, one from $500 and one at $12,000, are both sold as two weeks ([audit prices](https://lowob.com/research/how-much-does-a-marketing-audit-cost/)).
 
 ### What should I get at the end?
 
-A ranked list of fixes with the expected effect and cost of each, the evidence behind every finding, and the three decisions you should make first.
+You should get a ranked list of fixes with the expected effect and cost of each, the evidence behind every finding, and the three decisions to make first.
 
 ### Who should run it?
 
-Someone without a stake in the answer. An agency auditing its own channels has a conflict; so does a team auditing its own plan.
+Someone who has no stake in the answer. An agency auditing its own channels has a conflict, and so does a team auditing its own plan.
 
 ### What's the most common finding?
 
-Spend that can't be tied to any outcome, usually because tracking and pipeline definitions don't agree.
+Expect to find spend that can't be tied to any outcome, often because the tracking and the pipeline definitions don't agree.
 
 ## Next move
 
-Run section 5 yourself this week. If more than a fifth of spend can't be tied to an outcome, a full audit will pay for itself. The full version is [**lowob** READ](https://lowob.com/the-read/).
+Run section 5 yourself this week. As a rule of thumb, if more than a fifth of spend can't be tied to an outcome, that's a good reason to get a full audit. The full version is [**lowob** READ](https://lowob.com/the-read/).
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 ## Sources
 
-- [lowob: **lowob** READ](https://lowob.com/the-read/)
+- [**lowob**: **lowob** READ](https://lowob.com/the-read/)
+- [**lowob**: How much does a marketing audit cost?](https://lowob.com/research/how-much-does-a-marketing-audit-cost/)
 
 *Last checked November 28, 2026. Written by **lowob** RESEARCH.*
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). What a Marketing and Commercial Audit Should Cover: A 60-Point Checklist. **lowob**. Published November 29, 2026, updated December 23, 2026. [https://lowob.com/research/marketing-audit-checklist/](https://lowob.com/research/marketing-audit-checklist/)
+
+BibTeX
+
+```
+@online{lowob2026marketingauditchecklist,
+  author  = {{lowob RESEARCH}},
+  title   = {What a Marketing and Commercial Audit Should Cover: A 60-Point Checklist},
+  organization = {lowob},
+  date    = {2026-11-29},
+  urldate = {2026-11-29},
+  url     = {https://lowob.com/research/marketing-audit-checklist/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
-- Nov 29, 2026: First published.
+Nov 29, 2026: First published.

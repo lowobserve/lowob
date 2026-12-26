@@ -1,10 +1,13 @@
 # The Best Notes Apps and Document Tools for 2027
 
 Source: https://lowob.com/cortex/stack/notes-and-documents/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-08 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-08
+Updated: 2026-12-23
 
-> Summary: 3 notes and document tools compared for 2027: Obsidian, Notion, Gemini Notebook and more. What each is best for, how it is priced and what to watch.
+> Summary: Obsidian for private notes (free), Notion for shared pages (free, then $10 a seat a month) and Gemini Notebook for long documents (free), compared.
+
+Obsidian is the pick for private notes, and the app is free. Notion is the pick for pages you share, free to start and then $10 a seat a month, and Gemini Notebook is the pick for asking questions of long documents. Keep your core in a format any assistant can read in ten years, and use shared tools only for what you share. Prices were checked on December 14, 2026.
 
 **lowob picks:** Obsidian (top pick for core personal files in plain Markdown); Notion (top pick for shared household spaces); Gemini Notebook (top pick for research over your own sources).
 
@@ -12,75 +15,51 @@ Published: 2026-12-08 · Updated: 2026-12-14
 
 | Tool | Verdict | Best for | Price |
 | --- | --- | --- | --- |
-| **[Obsidian](https://lowob.com/cortex/tools/obsidian/)** | Top pick for core personal files in plain Markdown | Your personal OS core: Profile, Rules, Voice, Decisions and the files you want to keep and read for years. | Free for personal use; Sync and Publish are paid add-ons. |
-| **[Notion](https://lowob.com/cortex/tools/notion/)** | Top pick for shared household spaces | Shared household spaces: family lists, trip plans, a home wiki, anything you edit with others. | Free plan; paid plans add AI and more features. |
-| **[Gemini Notebook](https://lowob.com/cortex/tools/notebooklm/)** | Top pick for research over your own sources | Anyone who needs to understand a long document before reading it twice. | Free; more with paid Google AI plans. |
+| **[Obsidian](https://lowob.com/cortex/tools/obsidian/)** | Top pick for core personal files in plain Markdown | Your personal OS core: Profile, Rules, Voice, Decisions and the files you want to keep and read for years. | App free. Sync $4 and Publish $8 a month, billed yearly. |
+| **[Notion](https://lowob.com/cortex/tools/notion/)** | Top pick for shared household spaces | Shared household spaces: family lists, trip plans, a home wiki, anything you edit with others. | Free plan. Plus $10 and Business $20 a seat a month, billed yearly. |
+| **[Gemini Notebook](https://lowob.com/cortex/tools/notebooklm/)** | Top pick for research over your own sources | Anyone who needs to understand a long document before reading it twice. | Free. Higher limits come with Google AI Plus at $4.99 a month. |
 
 ## The picks
 
-* Top pick for core personal files in plain Markdown
+- Top pick for core personal files in plain Markdown
 
-### [Obsidian](https://lowob.com/cortex/tools/obsidian/)
+  ### [Obsidian](https://lowob.com/cortex/tools/obsidian/)
 
-The **lowob** top pick for the core. Plain text files in a folder you own will still open in ten years, and every assistant can read them.
+  The **lowob** top pick for the core. Plain text files in a folder you own will still open in ten years, and every assistant can read them.
 
-Best for
+  - **Best for:** Your personal OS core: Profile, Rules, Voice, Decisions and the files you want to keep and read for years.
+  - **Price:** App free. Sync $4 and Publish $8 a month, billed yearly.
+  - **Watch:** Syncing between devices needs its paid sync or your own cloud drive. It's a set of files, so you organize them.
 
-Your personal OS core: Profile, Rules, Voice, Decisions and the files you want to keep and read for years.
+  [Read the Obsidian review](https://lowob.com/cortex/tools/obsidian/) [Compare: Notion vs Obsidian](https://lowob.com/cortex/compare/notion-vs-obsidian/) [obsidian.md](https://obsidian.md)
+- Top pick for shared household spaces
 
-Price
+  ### [Notion](https://lowob.com/cortex/tools/notion/)
 
-Free for personal use; Sync and Publish are paid add-ons.
+  The pick for things you share. Its strength is collaboration, so use it for the household and keep your own core in plain files.
 
-Watch
+  - **Best for:** Shared household spaces: family lists, trip plans, a home wiki, anything you edit with others.
+  - **Price:** Free plan. Plus $10 and Business $20 a seat a month, billed yearly.
+  - **Watch:** Cloud-first, so keep your private core elsewhere. Export to Markdown or CSV regularly.
 
-Syncing between devices needs its paid sync or your own cloud drive. It's a set of files, so you organize them.
+  [Read the Notion review](https://lowob.com/cortex/tools/notion/) [Compare: Notion vs Obsidian](https://lowob.com/cortex/compare/notion-vs-obsidian/) [notion.com](https://www.notion.com)
+- Top pick for research over your own sources
 
-[Read the Obsidian review](https://lowob.com/cortex/tools/obsidian/)[Compare: Notion vs Obsidian](https://lowob.com/cortex/compare/notion-vs-obsidian/)[obsidian.md](https://obsidian.md)
+  ### [Gemini Notebook](https://lowob.com/cortex/tools/notebooklm/)
 
-* Top pick for shared household spaces
+  The pick for asking questions of your own documents. Answers stay tied to what you gave it, which is the point.
 
-### [Notion](https://lowob.com/cortex/tools/notion/)
+  - **Best for:** Anyone who needs to understand a long document before reading it twice.
+  - **Price:** Free. Higher limits come with Google AI Plus at $4.99 a month.
+  - **Watch:** Keep the originals in your own store and treat Gemini Notebook as a reading tool for them.
 
-The pick for things you share. Its strength is collaboration, so use it for the household and keep your own core in plain files.
-
-Best for
-
-Shared household spaces: family lists, trip plans, a home wiki, anything you edit with others.
-
-Price
-
-Free plan; paid plans add AI and more features.
-
-Watch
-
-Cloud-first, so keep your private core elsewhere. Export to Markdown or CSV regularly.
-
-[Read the Notion review](https://lowob.com/cortex/tools/notion/)[Compare: Notion vs Obsidian](https://lowob.com/cortex/compare/notion-vs-obsidian/)[notion.com](https://www.notion.com)
-
-* Top pick for research over your own sources
-
-### [Gemini Notebook](https://lowob.com/cortex/tools/notebooklm/)
-
-The pick for asking questions of your own documents. Answers stay tied to what you gave it, which is the point.
-
-Best for
-
-Anyone who needs to understand a long document before reading it twice.
-
-Price
-
-Free; more with paid Google AI plans.
-
-Watch
-
-Keep the originals in your own store and treat Gemini Notebook as a reading tool for them.
-
-[Read the Gemini Notebook review](https://lowob.com/cortex/tools/notebooklm/)[notebooklm.google.com](https://notebook.google/)
+  [Read the Gemini Notebook review](https://lowob.com/cortex/tools/notebooklm/) [notebooklm.google.com](https://notebook.google/)
 
 ## How to choose
 
-Start from what you already use and the job that slips most. Then check the personal scorecard: can you see what it reads, export your data, keep it from training on your data, and does it act outward only with your approval? The full reasoning, setup steps and sources are in [**lowob** top picks for 2027: notes, documents and your store of record](https://lowob.com/research/lowob-top-picks-2027-personal-notes/).
+Begin with wherever your notes and documents live now, and the job that slips most. The personal scorecard is the next check, so look at whether you can see what a tool reads, export your data and keep it from training on your data, and whether it acts outward only with your approval. The full reasoning, setup steps and sources are in [**lowob** top picks for 2027: notes, documents and your store of record](https://lowob.com/research/lowob-top-picks-2027-personal-notes/).
+
+**When it makes sense to pay:** You can start with all three for nothing, so wait until something gets in your way. Obsidian Sync is $48 a year, and you can skip it if your cloud drive already keeps the folder on all your devices. Notion Plus is $240 a year for two people, which is worth thinking about once you run into a limit on the free plan, such as 5 MB a file. Google AI Plus is $59.88 a year and takes Gemini Notebook from 50 sources a notebook to 100. And if you don't want another app at all, a plain folder of documents in Google Drive, iCloud Drive or OneDrive works for your core files, as long as your assistant can read it.
 
 ## More of the personal OS stack
 
@@ -90,11 +69,11 @@ Every pick here also has a card in the [groundcontrol directory](https://lowob.c
 
 ## Head to head
 
-* [Notion vs Obsidian](https://lowob.com/cortex/compare/notion-vs-obsidian/)
+- [Notion vs Obsidian](https://lowob.com/cortex/compare/notion-vs-obsidian/)
 
 ## Common questions
 
-**How does lowob choose its picks?** Every pick passes the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick is checked against the personal scorecard: you can see what it reads, export your data, keep it from training on your data, and it acts outward (send, pay, cancel, share) only with your approval. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
 **How often are these picks updated?** Twice a year. The next review is June 2027, and each review page shows when it was last checked.
 
@@ -108,18 +87,8 @@ Ten questions, about two minutes. Get a plan for your own setup: which assistant
 
 Rather not build it yourself?
 
-**lowob** builds your Personal OS with you, from $500.
+**lowob** builds your Personal OS with you, starting from $500.
 
-Start with a one-hour consultation. The build is priced by how many areas of your life it covers.
+Start with a free one-hour consultation. The build is priced by how many areas of your life it covers.
 
-[Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=cortex-stack-notes-and-documents)[See pricing](https://lowob.com/cortex/#price-h)
-
-[Personal OS stack](https://lowob.com/cortex/stack/)
-
-## Content List
-
-1. [At a glance](#at-a-glance)
-2. [The picks](#the-picks)
-3. [How to choose](#how-to-choose)
-4. [More of the stack](#more)
-5. [Common questions](#common-questions)
+[Book **lowob** CORTEX →](https://lowob.com/contact/?offer=cortex&source=cortex-stack-notes-and-documents) · [See pricing](https://lowob.com/cortex/#price-h)

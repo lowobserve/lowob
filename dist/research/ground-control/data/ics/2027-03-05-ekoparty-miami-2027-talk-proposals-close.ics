@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-05-ekoparty-miami-2027-talk-proposals-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Ekoparty Miami 2027: talk proposals close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-05-ekopart
+ y-miami-2027-talk-proposals-close
+DESCRIPTION:Talk proposals close on Sessionize March 5\, 2027 at 11:59 pm E
+ astern.
+END:VEVENT
+END:VCALENDAR

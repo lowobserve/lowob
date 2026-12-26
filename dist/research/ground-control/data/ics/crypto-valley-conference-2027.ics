@@ -6,16 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Crypto Valley Conference 2027
 BEGIN:VEVENT
 UID:crypto-valley-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Crypto Valley Conference 2027
-LOCATION:Rotkreuz\, Zug\, Switzerland
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://cry
- ptovalleyconference.com\nDetails: https://lowob.com/research/ground-contro
- l/events/crypto-valley-conference-2027/
-URL:https://lowob.com/research/ground-control/events/crypto-valley-confere
- nce-2027/
+LOCATION:HSLU Informatik & Wirtschaft\, Suurstoffi 2\, Rotkreuz\, Rotkreuz\
+ , Zug\, Switzerland
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://cryp
+ tovalleyconference.com\nDetails: https://lowob.com/research/ground-control
+ /events/crypto-valley-conference-2027/
+URL:https://lowob.com/research/ground-control/events/crypto-valley-conferen
+ ce-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

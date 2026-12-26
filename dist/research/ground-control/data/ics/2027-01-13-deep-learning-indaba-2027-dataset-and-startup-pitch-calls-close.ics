@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-13-deep-learning-indaba-2027-dataset-and-startup-pitch-calls-cl
+ ose@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deep Learning Indaba 2027: dataset and startup pitch calls close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-13-deep-le
+ arning-indaba-2027-dataset-and-startup-pitch-calls-close
+DESCRIPTION:The calls for African datasets and for startup pitches both clo
+ se January 13\, 2027.
+END:VEVENT
+END:VCALENDAR

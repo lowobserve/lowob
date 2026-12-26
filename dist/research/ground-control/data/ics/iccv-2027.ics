@@ -6,14 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:ICCV 2027 (International Conference on Computer Vision)
 BEGIN:VEVENT
 UID:iccv-2027@lowob.com
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20271002
-DTEND;VALUE=DATE:20271009
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271008
 SUMMARY:ICCV 2027 (International Conference on Computer Vision)
-LOCATION:Hong Kong\, China (Hong Kong SAR)
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ic
- cv.thecvf.com/\nDetails: https://lowob.com/research/ground-control/event
- s/iccv-2027/
+LOCATION:Hong Kong Convention and Exhibition Centre (HKCEC)\, Hong Kong\, H
+ ong Kong SAR\, China
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://iccv
+ .thecvf.com/\nDetails: https://lowob.com/research/ground-control/events/ic
+ cv-2027/
 URL:https://lowob.com/research/ground-control/events/iccv-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -4,16 +4,14 @@ Source: https://lowob.com/research/enterprise-ai-glossary/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-10
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Plain-English definitions of enterprise AI and commercial terms: agents, context layers, MCP, decision records, autonomy levels, RevOps and more.
 
-<section id="answer">
+This glossary explains 112 terms in plain English, taken from The Build Order and the wider enterprise AI market. Each entry gives you a working definition and links to the research or explainer that goes deeper. Terms are grouped by layer of the brain, which means agents and reasoning, the wiring, the record, governance and risk, pricing, and the commercial system.
 
-This glossary defines the terms used across The Build Order and the wider enterprise AI market in plain English. Each entry gives a working definition, notes where vendors use the word differently, and links to the research or explainer that goes deeper. Terms are grouped by layer of the brain: agents and reasoning, the wiring, the record, governance and risk, pricing, and the commercial system.
-
-</section>
+If the vocabulary is new to you, the plain edition for beginners is [The AI Dictionary](https://lowob.com/research/dictionary/), 60 terms in one line each.
 
 No single layer is a brain. The brain is the loop: what is stored, wired, recorded, reasoned over and learned from.
 
@@ -33,7 +31,7 @@ Rebranding assistants, chatbots or automation as "agents" without real agentic c
 
 ### AI copilot
 
-An assistant embedded in a work tool that helps a person do a task; the person stays in control of each step. Compare with an agent, which chooses its own steps. See [AI Copilot vs AI Agent](https://lowob.com/research/ai-copilot-vs-ai-agent/).
+An assistant embedded in a work tool that helps a person do a task, with the person staying in control of each step. Compare with an agent, which chooses its own steps. See [AI Copilot vs AI Agent](https://lowob.com/research/ai-copilot-vs-ai-agent/).
 
 ### Autonomy level
 
@@ -41,19 +39,19 @@ How much an agent may do without a person, on **lowob**'s five-step scale: 0 ans
 
 ### Agent loop
 
-The repeated cycle of reason, act and observe that defines an agent. The loop is becoming a commodity; what differs is the context and limits around it. See [A loop with good context](https://lowob.com/research/a-loop-with-good-context/). See [What Is an Agent Loop?](https://lowob.com/research/what-is-an-agent-loop/).
+The repeated cycle of reason, act and observe that defines an agent. The loop is becoming a commodity, and what differs is the context and limits around it. See [What Is an Agent Loop?](https://lowob.com/research/what-is-an-agent-loop/) and [A loop with good context](https://lowob.com/research/a-loop-with-good-context/).
 
 ### Reasoning layer
 
-The layer of the brain where models and agents read across the wiring and the record and connect the dots. Rent the models; own the instructions and precedents. See [What Is a Reasoning Model?](https://lowob.com/research/what-is-a-reasoning-model/).
+The layer of the brain where models and agents read across the wiring and the record and connect the dots. You can rent the models, but you want to own the instructions and precedents. See [What Is a Reasoning Model?](https://lowob.com/research/what-is-a-reasoning-model/).
 
 ### Time horizon
 
-METR's measure of agent capability: the length of task, in human-expert time, an agent completes at a given success rate. Reported at 50% and 80% success; the gap between them matters. See [What Is an AI Agent's Time Horizon?](https://lowob.com/research/what-is-an-ai-time-horizon/).
+METR's measure of agent capability: the length of task, in human-expert time, an agent completes at a given success rate. It's reported at 50% and 80% success, and the gap between them matters. See [What Is an AI Agent's Time Horizon?](https://lowob.com/research/what-is-an-ai-time-horizon/).
 
 ### Agent framework
 
-Software that runs agent loops, manages state and pauses for approval. See [Top 5 agent frameworks for production](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/). See [What Is an Agent Framework?](https://lowob.com/research/what-is-an-agent-framework/).
+Software that runs agent loops, manages state and pauses for approval. See [What Is an Agent Framework?](https://lowob.com/research/what-is-an-agent-framework/) and [Top 5 agent frameworks for production](https://lowob.com/research/top-5-agent-frameworks-for-production-by-state-model-and-cloud/).
 
 ### Pipeline clerk
 
@@ -61,7 +59,7 @@ Software that runs agent loops, manages state and pauses for approval. See [Top 
 
 ### Large language model (LLM)
 
-A model trained on large amounts of text to predict and generate language; the engine inside assistants and agents. See [What Is a Large Language Model?](https://lowob.com/research/what-is-a-large-language-model/).
+A model trained on large amounts of text to predict and generate language, which makes it the engine inside assistants and agents. See [What Is a Large Language Model?](https://lowob.com/research/what-is-a-large-language-model/).
 
 ### Token
 
@@ -73,7 +71,7 @@ The amount of text a model can consider at once. Larger windows do not guarantee
 
 ### Embeddings
 
-Numerical representations of text that place similar meanings close together; the basis of vector search. See [What Are Embeddings?](https://lowob.com/research/what-are-embeddings/).
+Numerical representations of text that place similar meanings close together, and the basis of vector search. See [What Are Embeddings?](https://lowob.com/research/what-are-embeddings/).
 
 ### Fine-tuning
 
@@ -119,7 +117,7 @@ An open standard for connecting AI assistants and agents to tools and data, dona
 
 ### Agent2Agent protocol (A2A)
 
-An open protocol, originated by Google and hosted by the Linux Foundation, for agents built by different vendors to communicate. See [What Is the Agent2Agent Protocol?](https://lowob.com/research/what-is-the-agent2agent-protocol/).
+An open protocol for agents built by different vendors to communicate. Google started it, and since August 2026 it has been hosted by the Linux Foundation's Agentic AI Foundation, the same home as MCP. See [What Is the Agent2Agent Protocol?](https://lowob.com/research/what-is-the-agent2agent-protocol/).
 
 ### Connector
 
@@ -127,7 +125,7 @@ An integration that makes one system (email, CRM, drive) readable or writable by
 
 ### Permission-aware retrieval
 
-Search that returns only what the requesting person could already open. It inherits every bad permission in the underlying systems, so audit before connecting. See [What Is Permission-Aware Retrieval?](https://lowob.com/research/what-is-permission-aware-retrieval/).
+Search that returns only what the requesting person could already open. It inherits every bad permission in the underlying systems, so audit those before you connect anything. See [What Is Permission-Aware Retrieval?](https://lowob.com/research/what-is-permission-aware-retrieval/).
 
 ### Retrieval-augmented generation (RAG)
 
@@ -139,7 +137,7 @@ A database that stores numerical representations of text so that similar content
 
 ### Knowledge graph
 
-A structure that stores entities and their relationships explicitly. Stronger than vector search on aggregation and cross-document questions; costly to keep fresh. See [What Is a Knowledge Graph?](https://lowob.com/research/what-is-a-knowledge-graph/).
+A structure that stores entities and their relationships explicitly. It's stronger than vector search on aggregation and cross-document questions, but costly to keep fresh. See [What Is a Knowledge Graph?](https://lowob.com/research/what-is-a-knowledge-graph/).
 
 ### Semantic layer
 
@@ -149,19 +147,19 @@ Shared, written definitions of business terms so people and agents mean the same
 
 ### Enterprise brain
 
-In **lowob**'s usage, the loop that connects what a company stores, records what it decided and why, reasons across both, and learns when outcomes come back. No single product is the brain. See [What Is an Enterprise Brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/).
+In **lowob**'s usage, the loop that connects what a company stores, records what it decided and why, reasons across both, and learns when outcomes come back. No single product is the brain. See [What Is a Company Brain?](https://lowob.com/research/company-brain/01-what-a-company-brain-is/).
 
 ### Store
 
-The systems where data sits: CRM, drive, inbox, ERP. Necessary for the brain, never sufficient. See [Your CRM Is the Company's Memory](https://lowob.com/research/company-brain/12-clean-data/).
+The systems where data sits: CRM, drive, inbox, ERP. Necessary for the brain, never sufficient. See [How to Keep CRM Data Clean](https://lowob.com/research/company-brain/12-clean-data/).
 
 ### Decision record
 
-A structured entry for an important decision: what was decided, why, who owns it, its status, the expected outcome and check date, and later the actual outcome. See [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/).
+A structured entry for an important decision: what was decided, why, who owns it, its status, the expected outcome, the falsifier and check date, and later the actual outcome. See [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/).
 
 ### Precedent slot
 
-A reserved part of an agent's context holding three to five comparable past decisions, including at least one that went badly. See [A loop with good context](https://lowob.com/research/a-loop-with-good-context/). See [What Is Decision Precedent in AI?](https://lowob.com/research/what-is-decision-precedent-in-ai/).
+A reserved part of an agent's context holding three to five comparable past decisions, including at least one that went badly. See [What Is Decision Precedent in AI?](https://lowob.com/research/what-is-decision-precedent-in-ai/) and [A loop with good context](https://lowob.com/research/a-loop-with-good-context/).
 
 ### Outcome write-back
 
@@ -173,7 +171,7 @@ Marking an older decision or fact as replaced rather than deleting it, so histor
 
 ### Agent memory
 
-Mechanisms that let an agent retain information across sessions. Independent tests often reproduce vendor memory scores much lower than claimed. See [What Is Agent Memory?](https://lowob.com/research/what-is-agent-memory/).
+Mechanisms that let an agent retain information across sessions. Treat vendor memory scores as claims and test on your own data. See [What Is Agent Memory?](https://lowob.com/research/what-is-agent-memory/).
 
 ### System of record
 
@@ -219,11 +217,11 @@ A control that lets a named person stop every agent immediately. See [What Is an
 
 ### EU AI Act
 
-The EU's risk-based AI law. Several high-risk obligations were deferred in 2026; check current dates before relying on any timeline. See [The EU AI Act for Commercial Teams](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/).
+The EU's risk-based AI law. A 2026 amendment moved the start of its high-risk duties to December 2, 2027 for stand-alone systems such as hiring and credit, and to August 2, 2028 for AI built into regulated products, while its transparency rules have applied since August 2, 2026. See [The EU AI Act for Commercial Teams](https://lowob.com/research/the-eu-ai-act-for-commercial-teams/).
 
 ### NIST AI Risk Management Framework
 
-A voluntary US framework for managing AI risk, organized around govern, map, measure and manage. See [What Is the NIST AI RMF?](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/).
+A voluntary US framework for managing AI risk, organized around govern, map, measure and manage. Version 1.0 is the latest final version, and a draft successor, SI RMF 2.0, came out on December 9, 2026. See [What Is the NIST AI RMF?](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/).
 
 ### ISO/IEC 42001
 
@@ -249,7 +247,7 @@ An audit report on a service provider's security and related controls. Useful fo
 
 ### Seat-based pricing
 
-Charging per user per month, as most AI assistants do. See [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/). See [What Is Seat-Based Pricing for AI?](https://lowob.com/research/what-is-seat-based-pricing-for-ai/).
+Charging per user per month, as most AI assistants do. See [What Is Seat-Based Pricing for AI?](https://lowob.com/research/what-is-seat-based-pricing-for-ai/) and [Seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/).
 
 ### Usage-based pricing
 
@@ -263,7 +261,7 @@ Charging for a measured result, such as a resolved support case. Works where out
 
 ### Commercial line
 
-The sales, marketing and account-management work where a company wins and keeps revenue. The Build Order's starting point. See [Why the Brain Starts at the Commercial Line](https://lowob.com/research/company-brain/16-relationship-intelligence/).
+The sales, marketing and account-management work where a company wins and keeps revenue. The Build Order's starting point. See [Relationship Intelligence: When to Reach Out](https://lowob.com/research/company-brain/16-relationship-intelligence/).
 
 ### Commercial operating system
 
@@ -363,7 +361,7 @@ Competition between a company's own sellers and its partners, or between partner
 
 ### Deal registration
 
-A partner program rule that gives the partner who registers an opportunity first protection or better terms. See [Channel Conflict](https://lowob.com/research/channel-conflict-and-how-to-manage-it/). See [What Is Deal Registration?](https://lowob.com/research/what-is-deal-registration/).
+A partner program rule that gives the partner who registers an opportunity first protection or better terms. See [What Is Deal Registration?](https://lowob.com/research/what-is-deal-registration/) and [Channel Conflict](https://lowob.com/research/channel-conflict-and-how-to-manage-it/).
 
 ### Qualification framework
 
@@ -379,11 +377,11 @@ A consistent structure and approval process for proposals, so they win more and 
 
 ### Forecast category
 
-A seller's judgment of a deal's likelihood (for example commit, best case, pipeline), separate from its stage. See [Forecasting That Holds](https://lowob.com/research/forecasting-that-holds/). See [What Is a Forecast Category?](https://lowob.com/research/what-is-a-forecast-category/).
+A seller's judgment of a deal's likelihood (for example commit, best case, pipeline), separate from its stage. See [What Is a Forecast Category?](https://lowob.com/research/what-is-a-forecast-category/) and [Forecasting That Holds](https://lowob.com/research/forecasting-that-holds/).
 
 ### Renewal and expansion
 
-Keeping existing customers and growing what they buy; often the largest source of revenue growth. See [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/).
+Keeping existing customers and growing what they buy, which is often the largest source of revenue growth. See [Renewals and Expansion](https://lowob.com/research/renewals-and-expansion/).
 
 ### Win-loss program
 
@@ -407,7 +405,7 @@ A controlled change to price or packaging, run long enough to learn whether it c
 
 ### Agent task directory
 
-A reference rating sixty commercial tasks by the autonomy level an agent can safely be given today. See [What AI Agents Can Do](https://lowob.com/research/what-ai-agents-can-do-task-directory/). Walked function by function in [the Agents at Work series](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/).
+A reference rating sixty commercial tasks by the autonomy level an agent can safely be given today. See [What AI Agents Can Do](https://lowob.com/research/what-ai-agents-can-do-task-directory/), or [the Agents at Work series](https://lowob.com/research/ai-agents-in-sales-what-they-can-do-now/), which goes one function at a time.
 
 ### Gateway
 
@@ -497,29 +495,41 @@ A design where a named person approves an AI system's output before it takes eff
 
 ## Sources and notes
 
-- Definitions are **lowob**'s; external facts cited in each linked piece.
+- Definitions are **lowob**'s, and external facts are cited in each linked piece.
 - Gartner on agent washing, June 2025, as reported by [Cyprus Mail (Reuters)](https://cyprus-mail.com/2025/06/29/over-40-per-cent-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says).
 - [OWASP Top 10 for LLM Applications 2025](https://www.hackerone.com/blog/owasp-top-10-llms-2025-how-genai-risks-are-evolving), via HackerOne.
 - [IT Brief on MCP and the Agentic AI Foundation](https://itbrief.com.au/story/anthropic-donates-mcp-to-new-agentic-ai-foundation), January 2026.
 - [Salesforce, State of Sales 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/).
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). The Enterprise AI and Commercial System Glossary. **lowob**. Published July 10, 2026, updated December 23, 2026. [https://lowob.com/research/enterprise-ai-glossary/](https://lowob.com/research/enterprise-ai-glossary/)
+
+BibTeX
+
+```
+@online{lowob2026enterpriseaiglossary,
+  author  = {{lowob RESEARCH}},
+  title   = {The Enterprise AI and Commercial System Glossary},
+  organization = {lowob},
+  date    = {2026-07-10},
+  urldate = {2026-07-10},
+  url     = {https://lowob.com/research/enterprise-ai-glossary/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Updated who hosts the Agent2Agent protocol, which joined the Agentic AI Foundation in August 2026.
+- December 23, 2026: Added the current EU AI Act high-risk dates and the December 2026 draft of the NIST framework.
 - Jul 10, 2026: First published.
-
-## Related research
-
-- [What Is an AI Agent, and Where Does It Fit in the Brain?](https://lowob.com/research/what-is-an-ai-agent/)
-- [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
-- [The First Two-Fifths](https://lowob.com/research/the-first-two-fifths/)
-- [Agentic AI vs Generative AI: What Changes When the Model Can Act](https://lowob.com/research/agentic-ai-vs-generative-ai/)
-- [AI Agent vs Chatbot: The Difference That Matters to a Buyer](https://lowob.com/research/ai-agent-vs-chatbot/)
-- [What a Marketing and Commercial Audit Should Cover: A 60-Point Checklist](https://lowob.com/research/marketing-audit-checklist/)
 
 ## Next move
 
-Pick the three terms your team uses most loosely and write down what each means for you. Shared definitions are the cheapest part of the brain to build.
+Start by picking the three terms your team uses most loosely and writing down what each one means to you. Shared definitions are the cheapest part of the brain to build.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

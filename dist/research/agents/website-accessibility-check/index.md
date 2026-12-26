@@ -4,37 +4,33 @@ Source: https://lowob.com/research/agents/website-accessibility-check/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: A quick WCAG 2.2 AA check you can run with an AI: alt text, headings, labels, contrast and the new 2.2 rules. Free skill. Not a legal certificate.
 
-<section id="answer">
+**To check your site's accessibility with an agent, give it your page HTML and a WCAG 2.2 AA checklist, let it list the problems with fixes, and then test the page yourself with a keyboard and a screen reader, because automated checks find only part of the issues.** WCAG (the Web Content Accessibility Guidelines) is the standard most rules point to, and AA is the level most people aim for. The skill below is a quick check, which isn't the same as a full audit or a legal certificate.
 
-**To check your site's accessibility with an agent, give it your page HTML and a WCAG 2.2 AA checklist, let it list the problems with fixes, and then test the page yourself with a keyboard and a screen reader, because automated checks find only part of the issues.** WCAG (the Web Content Accessibility Guidelines) is the standard most rules point to, and AA is the level most people aim for. The skill below is a quick check. It isn't a full audit and it isn't a legal certificate.
-
-</section>
-
-**IN SHORT:** An agent can read code and catch the common problems: missing alt text, skipped headings, unlabeled form fields, weak contrast. It can't tell you whether a screen reader user can finish your checkout. So the agent covers the first half, and a person with a keyboard covers the second.
+**IN SHORT:** An agent can read code and catch the common problems, like missing alt text, skipped headings, unlabeled form fields and weak contrast, but it can't tell you whether a screen reader user can finish your checkout. So the agent covers the first half, and a person with a keyboard covers the second.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | WCAG 2.2 | A W3C Recommendation dated December 12, 2024. It adds 9 success criteria (including Focus Not Obscured, Dragging Movements, Target Size (Minimum), Consistent Help, Redundant Entry and Accessible Authentication) and removes 4.1.1 Parsing ([W3C](https://www.w3.org/TR/WCAG22/)) |
-| Target Size (Minimum) | 2.5.8 is listed as a Level AA criterion. The pixel size was not on the part of the page **lowob** read, so **lowob** isn't printing it ([W3C](https://www.w3.org/TR/WCAG22/)) |
+| Target Size (Minimum) | 2.5.8 is listed as a Level AA criterion. Targets must be at least 24 by 24 CSS pixels, with exceptions such as enough spacing ([W3C](https://www.w3.org/TR/WCAG22/)) |
 | What automation finds | axe-core is an open-source rules engine (MPL-2.0) covering WCAG 2.0, 2.1 and 2.2. Its README says it finds on average 57% of WCAG issues automatically. That's the vendor's claim, from a copy read November 6, 2026 ([axe-core](https://github.com/dequelabs/axe-core)) |
-| ADA Title II | ADA.gov's first-steps page, read December 20, 2026, gives April 26, 2027 for state and local governments with populations of 50,000 or more, and April 26, 2028 for smaller ones and special districts. The April 2026 interim final rule set those dates, one year later than before ([ADA.gov](https://www.ada.gov/resources/web-rule-first-steps/); [Federal Register, April 20, 2026](https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm)). It doesn't cover private sites |
-| European Accessibility Act | Its application dates and any microenterprise exemption are not confirmed as of December 20, 2026. The page **lowob** read lists e-commerce among covered services ([European Commission](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en)) |
+| ADA Title II | ADA.gov's first-steps page, read December 23, 2026, gives April 26, 2027 for state and local governments with populations of 50,000 or more, and April 26, 2028 for smaller ones and special districts. The April 2026 interim final rule set those dates, one year later than before ([ADA.gov](https://www.ada.gov/resources/web-rule-first-steps/); [Federal Register, April 20, 2026](https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm)). It doesn't cover private sites |
+| European Accessibility Act | Applies to covered products and services placed on the market after June 28, 2025, including online shops. Service businesses with fewer than 10 employees and under €2 million in turnover are exempt, per the EU's business site ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_en.htm), [European Commission](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en)) |
 | **lowob**'s pilot | All 11 saved groundcontrol pages have a `lang` attribute and exactly one H1; none has an `img` tag, so there were no alt-text issues to find (**lowob** count, December 20, 2026) |
 
-## The opening five
+## The quick check skill
 
 ### Want this? Copy this skill
 
 This skill reviews page HTML against the common WCAG 2.2 AA problems (alt text, headings, link names, form labels, contrast, language, keyboard) and returns fixes. It's a quick check, not a full audit and not a legal certificate. This is version 1.1 of the groundcontrol library's accessibility skill; the section "Added rules for this piece" covers what changed in WCAG 2.2.
 
-````markdown
+```
 ---
 name: accessibility-quick-check
 description: "Runs a quick accessibility review of page HTML against common WCAG 2.2 AA issues: image alt text, heading order, link and button text, form labels, color contrast (computed when colors are given), language attribute and keyboard traps. Outputs issues with the fixed code. Not a full audit or a legal compliance certificate. Use for pre-launch checks, template reviews and quick fixes."
@@ -62,10 +58,10 @@ Table: issue / where / why it matters / fix. Then the corrected code snippets. E
 
 ## Added rules for this piece (WCAG 2.2)
 - Say "WCAG 2.2 AA" at the top. 4.1.1 Parsing was removed in 2.2: do not report duplicate IDs or unclosed tags as WCAG failures (report them as code quality).
-- Also check the nine criteria new in 2.2 that you can see in code: focus not obscured by a sticky header or banner (2.4.11); dragging movements have a click or tap alternative (2.5.7); target size (2.5.8: say "target size minimum, check the standard for the pixel size" until confirmed); help in the same place on every page (3.2.6); do not ask for the same information twice in one process (3.3.7); no sign-in step that depends on solving a puzzle or remembering text (3.3.8).
+- Also check these six of the nine criteria new in 2.2: focus not obscured by a sticky header or banner (2.4.11); dragging movements have a click or tap alternative (2.5.7); target size (2.5.8: say "target size minimum, check the standard for the pixel size" until confirmed); help in the same place on every page (3.2.6); do not ask for the same information twice in one process (3.3.7); no sign-in step that depends on solving a puzzle or remembering text (3.3.8).
 - Say how much an automated check can find. Deque says its engine finds on average 57% of WCAG issues, so a clean result is not a pass.
 - Never claim legal compliance.
-````
+```
 
 ### Try it in 5 minutes
 
@@ -73,7 +69,7 @@ Table: issue / where / why it matters / fix. Then the corrected code snippets. E
 2. Send this prompt. It includes a short sample, so you can see the skill work before you use your own page.
 3. Compare what you get with the result under "What you should see", then swap in your own HTML.
 
-```text
+```
 Quick-check this HTML. Body text color is #777777 on #ffffff, 16px.
 
 <html>
@@ -86,7 +82,7 @@ Quick-check this HTML. Body text color is #777777 on #ffffff, 16px.
 </html>
 ```
 
-- **Claude (claude.ai or desktop):** save the block as `SKILL.md` inside a folder named `accessibility-quick-check`, ZIP the folder, and upload it at Customize > Skills > + > "Upload a skill" ([Claude help](https://support.claude.com/en/articles/12512180)). This needs code execution turned on.
+- **Claude (claude.ai or desktop):** save the block as `SKILL.md` inside a folder named `accessibility-quick-check`, ZIP the folder, and upload it under Plugins (Add, then "Upload plugin"), or at Customize > Skills > + > Create skill > "Upload a skill" if your sidebar still shows Customize ([Claude help](https://support.claude.com/en/articles/12512180)). This needs code execution turned on.
 - **Claude Code:** save it to `.claude/skills/accessibility-quick-check/SKILL.md`, then type `/accessibility-quick-check` ([Claude Code docs](https://code.claude.com/docs/en/skills)).
 - **ChatGPT:** paste the block with your input ([OpenAI Academy](https://openai.com/academy/skills)). Plan availability is not confirmed as of December 20, 2026.
 
@@ -94,7 +90,7 @@ Quick-check this HTML. Body text color is #777777 on #ffffff, 16px.
 
 Tested by **lowob** on December 20, 2026. The output below is what came back when the original library version (1.0) was followed strictly on this made-up sample. Version 1.1's added rules haven't been re-run on it yet, so expect the same shape plus the WCAG 2.2 checks. Your wording will differ.
 
-```text
+```
 | Issue | Where | Why it matters | Fix |
 |---|---|---|---|
 | No page language | <html> | Screen readers may use the wrong pronunciation | <html lang="en"> |
@@ -121,29 +117,33 @@ Quick check only. Test with a keyboard and a screen reader before calling it don
 
 The contrast ratios come from the WCAG formula, not a guess. #777777 misses 4.5:1 by a hair, and #767676 is the lightest gray that passes on white. The alt text is a placeholder because nobody told the skill what the image shows.
 
-
 ### Make it yours
 
 - Add your brand colors, so every check computes contrast for your real palette.
 - Run it on each template, not each page. Fixing the template fixes every page that uses it.
 - Add your platform's quirks, for example "our CMS adds empty headings in cards".
 - Add the pages that matter most: home, pricing, sign-up and contact.
-- If you serve US state or local government, the ADA Title II rule requires WCAG 2.1 AA from April 26, 2027 (populations of 50,000 or more). A 2.2 AA check covers it.
+- Give it the target size number. The skill text still says to check the standard for the pixel size, so tell it the WCAG 2.2 minimum is 24 by 24 CSS pixels, with exceptions such as enough spacing.
+- If you serve US state or local government, the ADA Title II rule requires WCAG 2.1 AA from April 26, 2027 (populations of 50,000 or more). This quick check covers only part of that standard, so it doesn't show you comply.
 
 ### When it goes wrong
 
 | What you see | What to do |
-|---|---|
+| --- | --- |
 | It writes alt text guessing what the image shows. | Give it a one-line description of each image, or keep the placeholder and fill it in. |
 | Contrast numbers look estimated. | Ask it to show the calculation, or check in a contrast checker. |
 | Someone treats this as legal sign-off. | It isn't. For compliance, commission a full audit. |
-| It says the site "is WCAG compliant". | Added rule 4 says never. Only people testing with a keyboard and a screen reader can say that. |
+| It says the site "is WCAG compliant". | Added rule 4 says never. That takes a full audit, with people testing by keyboard and screen reader. |
 
 ## What can an automated check find, and what can't it?
 
-It finds problems you can see in code, and it misses the rest. Deque, the maker of axe-core, says its engine finds on average 57% of WCAG issues automatically ([axe-core](https://github.com/dequelabs/axe-core)). That's a vendor claim, but the point stands: a clean result isn't a pass. The check can see a missing label. It can't tell whether your focus order makes sense or your error message helps.
+An automated check can find problems that show up in code, and it misses the rest. Deque, the maker of axe-core, says its engine finds on average 57% of WCAG issues automatically ([axe-core](https://github.com/dequelabs/axe-core)). That's a vendor claim, but either way a clean result isn't a pass. The check can see a missing label, but it can't tell whether your focus order makes sense or your error message helps.
 
-Visual: A quick check finds the code problems; a person tests the rest
+![A quick check finds the code problems; a person tests the rest. Steps: Page HTML; Check against WCAG 2.2 AA; List problems with fixes; A person reviews the fixes; Keyboard and screen-reader test; Fixed page.](https://lowob.com/assets/agents/website-accessibility-check-1.svg)
+
+Two halves: automated and human.
+
+Text version of this visual
 
 1. Input: Page HTML
 2. Agent step: Check against WCAG 2.2 AA
@@ -157,24 +157,26 @@ Visual: A quick check finds the code problems; a person tests the rest
 Nine success criteria were added and one was removed. The removed one is 4.1.1 Parsing, so duplicate IDs and unclosed tags are now code quality issues, not WCAG failures ([W3C](https://www.w3.org/TR/WCAG22/)). The skill checks the new criteria it can see in code. **lowob**'s read on each:
 
 | New in 2.2 | What to look for | Can an agent see it in code? |
-|---|---|---|
+| --- | --- | --- |
 | 2.4.11 Focus Not Obscured | A sticky header or banner covering the focused item | Partly: it can spot sticky elements, not test focus |
 | 2.5.7 Dragging Movements | A click or tap alternative to dragging | Partly |
-| 2.5.8 Target Size (Minimum) | Controls big enough to hit; pixel size not confirmed by **lowob** | Partly |
+| 2.5.8 Target Size (Minimum) | Targets at least 24 by **24 CSS pixels, with exceptions** | Partly |
 | 3.2.6 Consistent Help | Help in the same place on every page | Only across several pages |
 | 3.3.7 Redundant Entry | Asking for the same information twice in one process | Partly |
 | 3.3.8 Accessible Authentication | No sign-in step that depends on solving a puzzle or remembering text | Partly |
 
-The remaining three of the nine aren't covered by the skill, so a person checks them.
+The remaining three of the nine (2.4.12, 2.4.13 and 3.3.9) are Level AAA, the strictest level, so they sit outside an AA check and the skill doesn't cover them ([W3C](https://www.w3.org/TR/WCAG22/)).
 
 ## Who is legally covered?
 
-It depends on who you are and where, and **lowob** can't say if a rule reaches you. This is general information, not legal advice. In the US, the ADA Title II web rule applies to state and local governments and requires WCAG 2.1 AA from April 26, 2027 for populations of 50,000 or more, and from April 26, 2028 for smaller ones and special districts ([ADA.gov](https://www.ada.gov/resources/web-rule-first-steps/)). It doesn't cover private sites. That page, read December 20, 2026, shows the dates after the April 2026 interim final rule moved them back a year. Dates can move, so check the current page. For the European Accessibility Act, **lowob** hasn't confirmed the application dates or any exemptions, so ask a specialist.
+It depends on who you are and where, and **lowob** can't say if a rule reaches you. This is general information, not legal advice. In the US, the ADA Title II web rule applies to state and local governments and requires WCAG 2.1 AA from April 26, 2027 for populations of 50,000 or more, and from April 26, 2028 for smaller ones and special districts ([ADA.gov](https://www.ada.gov/resources/web-rule-first-steps/)). It doesn't cover private sites. That page, read December 23, 2026, shows the dates after the April 2026 interim final rule moved them back a year. Dates can move, so check the current page.
+
+In the EU, the European Accessibility Act covers products and services placed on the market after June 28, 2025. The EU's business site says service businesses with fewer than 10 employees and under €2 million in turnover are exempt ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_en.htm)). The exemption is for services and not for products, and the directive itself sets the exact test, so ask a specialist how it applies to you.
 
 | Rule | Who | Dates | Status |
-|---|---|---|---|
-| ADA Title II web rule | US state and local governments | April 26, 2027 (50,000+) and April 26, 2028 (smaller) | ADA.gov first-steps page, read December 20, 2026 |
-| European Accessibility Act | Not confirmed | Not confirmed | Not confirmed as of December 20, 2026 |
+| --- | --- | --- | --- |
+| ADA Title II web rule | US state and local governments | April 26, 2027 (50,000+) and April 26, 2028 (smaller) | ADA.gov first-steps page, read December 23, 2026 |
+| European Accessibility Act | Covered products and services, including e-commerce; small service firms exempt | Since June 28, 2025 | [Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_en.htm), from a copy dated October 30, 2026 |
 
 ## How do you run the quick check on one page?
 
@@ -186,9 +188,13 @@ Alt text, headings, labels, link text and contrast. Alt text describes what the 
 
 ## What must a person test?
 
-A person tests with a keyboard and a screen reader. Tab through the page: can you reach every control, see where you are and get out of every menu? Then listen to it. Quillmoor has a contractor do that once a year. The agent changes no page, a person approves each code fix, and a person signs off.
+A person tests with a keyboard and a screen reader. Tab through the page and check that you can reach every control, see where you are and get out of every menu, and then listen to it. Quillmoor has a contractor do that once a year. The agent doesn't change any page, and a person approves each code fix and signs off.
 
-Visual: The agent reviews code; a person tests and signs off
+![The agent reviews code; a person tests and signs off. What runs alone, what needs a person, and what is never done.](https://lowob.com/assets/agents/website-accessibility-check-4.svg)
+
+The skill ends with that line.
+
+Text version of this visual
 
 1. Runs alone: Read page HTML: Read only
 2. Runs alone: List issues and fixes: Text
@@ -197,9 +203,14 @@ Visual: The agent reviews code; a person tests and signs off
 5. Never: Claim legal compliance: Only a person can
 6. Never: Edit the live site: Out of scope
 7. Rule: Quick check only; people test.
+
 The five parts: Claude reads the HTML, the instructions are the library skill plus the WCAG 2.2 rules, the tools are the page HTML in and, optionally, an axe-core run, and there's no memory.
 
-Visual: The accessibility check is one skill and one file in
+![The accessibility check is one skill and one file in. The five parts of an agent and which ones are used here.](https://lowob.com/assets/agents/website-accessibility-check-2.svg)
+
+The accessibility check is one skill and one file in
+
+Text version of this visual
 
 1. Model, used. Claude reads the HTML.
 2. Instructions, used. Library skill plus WCAG 2.2 rules.
@@ -209,13 +220,13 @@ Visual: The accessibility check is one skill and one file in
 
 ## What does a monthly routine look like?
 
-Run the check on each template, apply the fixes through a change pack, and keep the dates. **lowob**'s own rule: every change is a change pack applied by a person. See [how to build a change pack with undo copies](https://lowob.com/research/agents/site-change-pack-with-undo/). The tools are free: axe-core is open source, and Lighthouse is free, plus tokens for the run. Neither is in groundcontrol yet, so **lowob** isn't printing prices for them. From groundcontrol by **lowob**, read December 20, 2026: Webflow is $15 a month billed yearly, Framer is $10 a month, WordPress.org is free and open source, Squarespace is from $19 a month billed annually ($25 monthly), Wix is from $17 a month billed yearly and Cloudflare is $5 a month minimum. See [Webflow](https://lowob.com/synapse/tools/webflow/), [Framer](https://lowob.com/synapse/tools/framer/), [SEO platforms and crawlers](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) and [making your site readable by AI agents](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/).
+A monthly routine means running the check on each template, applying the fixes through a change pack and keeping the dates. **lowob**'s own rule is that a person applies every change, and you can see [how to build a change pack with undo copies](https://lowob.com/research/agents/site-change-pack-with-undo/). It doesn't cost much, since axe-core and Lighthouse are free and what you pay for is the AI you run the skill in. How you edit a template depends on your platform, so see [Webflow](https://lowob.com/synapse/tools/webflow/), [Framer](https://lowob.com/synapse/tools/framer/), [SEO platforms and crawlers](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) and [making your site readable by AI agents](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/).
 
 ## What we'd do
 
 1. Pick your three most important templates: home, pricing and sign-up.
 2. Run the skill on each, with your brand colors.
-3. Fix the table's top five, through a change pack.
+3. Fix the common five (alt text, headings, labels, link text and contrast) through a change pack.
 4. Have someone do a keyboard-only pass and a screen-reader pass.
 5. Put it on the calendar for each month and before each launch.
 6. Want an accessibility review process for your site? **lowob** SYNAPSE engagements start from a fixed scope. [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse).
@@ -234,28 +245,50 @@ It requires US state and local governments to meet WCAG 2.1 AA, from April 26, 2
 
 Yes, in WCAG 2.2.
 
+In this series · **lowob** AGENTS · Module 4: Site management and web
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [How to build a website change pack from live, with undo copies](https://lowob.com/research/agents/site-change-pack-with-undo/) Site management and web
+- [How to deploy a website through GitHub and Cloudflare Pages with an agent](https://lowob.com/research/agents/deploy-github-cloudflare-pages/) Site management and web
+- [How to check links and watch for 404s with an agent](https://lowob.com/research/agents/link-checker-and-404-watch/) Site management and web
+- [How to recheck your data on a schedule: the groundcontrol recheck, step by step](https://lowob.com/research/agents/scheduled-data-rechecks/) Site management and web
+- [How to get a weekly analytics report written for you](https://lowob.com/research/agents/weekly-analytics-report-agent/) Site management and web
+- [How to route website form leads to the right person with an agent](https://lowob.com/research/agents/website-forms-and-lead-routing/) Site management and web
+- [How to check and fix page speed with an agent](https://lowob.com/research/agents/page-speed-check/) Site management and web
+- [How to tidy up your website images and assets with an agent](https://lowob.com/research/agents/image-and-asset-tidy-up/) Site management and web
+- [How to watch your website for downtime and unexpected changes](https://lowob.com/research/agents/website-uptime-and-change-alerts/) Site management and web
+
+## Next move
+
+Put your mouse away and try to get through your sign-up page with only the keyboard, because a clean automated check can't tell you whether that works. Note every place you got stuck and bring the list to a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-website-accessibility-check) Starts with a free one-hour consultation.
+
 ## Sources
 
 - [W3C: WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 - [ADA.gov: web rule first steps](https://www.ada.gov/resources/web-rule-first-steps/)
 - [European Commission: European Accessibility Act](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en)
+- [Your Europe: accessibility of products and services](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_en.htm)
 - [axe-core on GitHub](https://github.com/dequelabs/axe-core)
 - [Agent Skills specification](https://agentskills.io/specification)
 - [Claude help: skills](https://support.claude.com/en/articles/12512180) and [Claude Code: skills](https://code.claude.com/docs/en/skills)
 - [OpenAI Academy: skills](https://openai.com/academy/skills)
-- groundcontrol by **lowob**, tool entries read December 20, 2026
 - **lowob** pilot count on 11 saved groundcontrol pages, December 20, 2026
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to run an accessibility check on your website with an agent. **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/agents/website-accessibility-check/](https://lowob.com/research/agents/website-accessibility-check/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added the target size to give the skill, and removed website builder prices that had nothing to do with the routine.
+- December 23, 2026: Added the Create skill step to the older menu path for uploading a skill to Claude.
+- December 23, 2026: Confirmed the European Accessibility Act's start date and small-business exemption, rechecked the ADA dates, and explained which new WCAG 2.2 criteria fall outside an AA check.
 - December 20, 2026: First published.
-
-## Related research
-
-- [The Best SEO Tools for 2027](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/)
-- [How to Make Your Website Readable by AI Agents](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/)
-- [Microsoft Clarity Review (2027)](https://lowob.com/synapse/tools/microsoft-clarity/)
-- [Webflow Review (2027)](https://lowob.com/synapse/tools/webflow/)
-- [Framer Review (2027)](https://lowob.com/synapse/tools/framer/)

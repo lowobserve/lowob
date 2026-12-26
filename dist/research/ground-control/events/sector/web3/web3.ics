@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol Crypto and Web3 events 2027
 BEGIN:VEVENT
 UID:cfc-st-moritz-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270116
 SUMMARY:CfC St. Moritz 2027
 LOCATION:Suvretta House and other locations\, St. Moritz\, Switzerland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://cfc-
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://cfc-
  stmoritz.com/\nDetails: https://lowob.com/research/ground-control/events/c
  fc-st-moritz-2027/
 URL:https://lowob.com/research/ground-control/events/cfc-st-moritz-2027/
@@ -34,42 +34,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-hub-davos-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270122
 SUMMARY:The Hub Davos 2027
 LOCATION:Davos\, Switzerland
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://hub
- davos.com/\nDetails: https://lowob.com/research/ground-control/events/the-
- hub-davos-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://hubd
+ avos.com/\nDetails: https://lowob.com/research/ground-control/events/the-h
+ ub-davos-2027/
 URL:https://lowob.com/research/ground-control/events/the-hub-davos-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blockdown-dubai-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
 SUMMARY:BlockDown Dubai 2027
-LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirate
- s
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dmc
- c.ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-
- dubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/b
- lockdown-dubai-2027/
+LOCATION:The Plaza\, Uptown Dubai (open air)\, Dubai\, United Arab Emirates
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dmcc
+ .ae/latest-news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-d
+ ubai-in-2027\nDetails: https://lowob.com/research/ground-control/events/bl
+ ockdown-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/blockdown-dubai-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tok27-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:TOK27: Tokenisation\, Stablecoins and the Future of Global Markets
 LOCATION:Royal Garden Hotel\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  cityandfinancialglobal.com/tok27\nDetails: https://lowob.com/research/grou
  nd-control/events/tok27-2027/
 URL:https://lowob.com/research/ground-control/events/tok27-2027/
@@ -78,12 +77,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:plan-b-forum-el-salvador-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270131
 SUMMARY:Plan B Forum El Salvador 2027
 LOCATION:Museo Marte\, San Salvador\, El Salvador
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  tickettailor.com/events/planbelsalvador/2043475\nDetails: https://lowob.co
  m/research/ground-control/events/plan-b-forum-el-salvador-2027/
 URL:https://lowob.com/research/ground-control/events/plan-b-forum-el-salvad
@@ -93,31 +92,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:consensus-hong-kong-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:Consensus Hong Kong 2027
-LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kon
- g SAR\, China
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://con
- sensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/ground-
- control/events/consensus-hong-kong-2027/
-URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-2
- 027/
+LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kong
+  SAR\, China
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://cons
+ ensus-hongkong.coindesk.com/\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/consensus-hong-kong-2027/
+URL:https://lowob.com/research/ground-control/events/consensus-hong-kong-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-forum-london-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270203
 SUMMARY:Digital Assets Forum London 2027 (DAF4)
 LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- tickettailor.com/events/europeanblockchainconvention/2031272\nDetails: htt
- ps://lowob.com/research/ground-control/events/digital-assets-forum-london-
- 2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://digi
+ talassets-forum.com/london\nDetails: https://lowob.com/research/ground-con
+ trol/events/digital-assets-forum-london-2027/
 URL:https://lowob.com/research/ground-control/events/digital-assets-forum-l
  ondon-2027/
 STATUS:CONFIRMED
@@ -166,27 +164,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-week-dubai-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Digital Assets Week Dubai 2027
 LOCATION:Dubai Exhibition Centre\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://daw
- eek.org/dubai\nDetails: https://lowob.com/research/ground-control/events/d
- igital-assets-week-dubai-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-week-d
- ubai-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dawe
+ ek.org/dubai\nDetails: https://lowob.com/research/ground-control/events/di
+ gital-assets-week-dubai-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-week-du
+ bai-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:financial-cryptography-and-data-security-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
 SUMMARY:Financial Cryptography and Data Security 2027 (FC'27)
 LOCATION:Accra Beach Hotel & Spa\, Christ Church (Barbados)\, Barbados
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fc27
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fc27
  .ifca.ai/\nDetails: https://lowob.com/research/ground-control/events/finan
  cial-cryptography-and-data-security-2027/
 URL:https://lowob.com/research/ground-control/events/financial-cryptography
@@ -196,26 +194,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ondo-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Ondo Summit 2027
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sum
- mit.ondo.finance/\nDetails: https://lowob.com/research/ground-control/even
- ts/ondo-summit-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://summ
+ it.ondo.finance/\nDetails: https://lowob.com/research/ground-control/event
+ s/ondo-summit-2027/
 URL:https://lowob.com/research/ground-control/events/ondo-summit-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-x-bitcoin-investor-week-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
 SUMMARY:AI x Bitcoin Investor Week 2027
 LOCATION:Pier Sixty\, Chelsea Piers\, New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://aibi
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://aibi
  tcoinweek.com/\nDetails: https://lowob.com/research/ground-control/events/
  ai-x-bitcoin-investor-week-2027/
 URL:https://lowob.com/research/ground-control/events/ai-x-bitcoin-investor-
@@ -225,12 +223,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adopting-bitcoin-cape-town-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:Adopting Bitcoin Cape Town 2027
 LOCATION:Workshop17 Watershed\, V&A Waterfront\, Cape Town\, South Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://za27
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://za27
  .adoptingbitcoin.org/\nDetails: https://lowob.com/research/ground-control/
  events/adopting-bitcoin-cape-town-2027/
 URL:https://lowob.com/research/ground-control/events/adopting-bitcoin-cape-
@@ -240,12 +238,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-week-asia-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Digital Assets Week Asia 2027 (Hong Kong)
-LOCATION:Hong Kong\, Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dawe
+LOCATION:The GalaMuse\, Victoria Dockside\, Tsim Sha Tsui\, Hong Kong\, Hon
+ g Kong SAR\, China
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dawe
  ek.org/\nDetails: https://lowob.com/research/ground-control/events/digital
  -assets-week-asia-2027/
 URL:https://lowob.com/research/ground-control/events/digital-assets-week-as
@@ -255,31 +254,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merge-buenos-aires-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:MERGE Buenos Aires 2027
-LOCATION:Palacio Libertad\, Buenos Aires\, Argentina
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/mer
- ge-buenos-aires-2027/
-URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-20
- 27/
+LOCATION:Palacio Libertad (main event) and Palacio Paz (Institutional Summi
+ t)\, Buenos Aires\, Argentina
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/merg
+ e-buenos-aires-2027/
+URL:https://lowob.com/research/ground-control/events/merge-buenos-aires-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hong-kong-crypto-festival-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:Hong Kong Crypto Festival 2027
 LOCATION:Hong Kong\, Hong Kong SAR\, China
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://lum
- a.com/1m4fxhgq\nDetails: https://lowob.com/research/ground-control/events/
- hong-kong-crypto-festival-2027/
-URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-fest
- ival-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://luma
+ .com/1m4fxhgq\nDetails: https://lowob.com/research/ground-control/events/h
+ ong-kong-crypto-festival-2027/
+URL:https://lowob.com/research/ground-control/events/hong-kong-crypto-festi
+ val-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -298,12 +298,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mining-disrupt-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270325
 SUMMARY:Mining Disrupt 2027
 LOCATION:Irving Convention Center\, Irving\, TX\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://mini
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://mini
  ngdisrupt.com/\nDetails: https://lowob.com/research/ground-control/events/
  mining-disrupt-2027/
 URL:https://lowob.com/research/ground-control/events/mining-disrupt-2027/
@@ -325,12 +325,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethdenver-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270326
 SUMMARY:ETHDenver 2027
 LOCATION:Colorado Convention Center\, Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ethdenver.com/\nDetails: https://lowob.com/research/ground-control/events/
  ethdenver-2027/
 URL:https://lowob.com/research/ground-control/events/ethdenver-2027/
@@ -339,27 +339,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:strategy-world-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270402
 SUMMARY:Strategy World 2027 (with Bitcoin for Corporations 2027)
-LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\
- , United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sof
- tware.strategy.com/world27\nDetails: https://lowob.com/research/ground-con
- trol/events/strategy-world-2027/
+LOCATION:Signia by Hilton and Waldorf Astoria Bonnet Creek\, Orlando\, FL\,
+  United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://soft
+ ware.strategy.com/world27\nDetails: https://lowob.com/research/ground-cont
+ rol/events/strategy-world-2027/
 URL:https://lowob.com/research/ground-control/events/strategy-world-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-asset-summit-nyc-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270402
 SUMMARY:Digital Asset Summit (DAS) NYC 2027
 LOCATION:Javits North (Javits Center)\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bloc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://bloc
  kworks.com/event/digital-asset-summit-nyc-2027\nDetails: https://lowob.com
  /research/ground-control/events/digital-asset-summit-nyc-2027/
 URL:https://lowob.com/research/ground-control/events/digital-asset-summit-n
@@ -383,12 +383,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc-blockchain-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270408
 SUMMARY:DC Blockchain Summit 2027
-LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://dcbl
+LOCATION:Capital Turnaround\, 770 M St SE\, Washington\, DC 20003\, United 
+ States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dcbl
  ockchainsummit.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/dc-blockchain-summit-2027/
 URL:https://lowob.com/research/ground-control/events/dc-blockchain-summit-2
@@ -398,12 +399,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:teamz-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270408
 SUMMARY:TEAMZ Summit 2027
 LOCATION:Happo-en\, Tokyo\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  teamz.co.jp/en\nDetails: https://lowob.com/research/ground-control/events/
  teamz-summit-2027/
 URL:https://lowob.com/research/ground-control/events/teamz-summit-2027/
@@ -412,13 +413,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crypto-assets-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Crypto Assets Conference 2027 (CAC27)
 LOCATION:Frankfurt School of Finance & Management\, Frankfurt am Main\, Ger
  many
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  crypto-assets-conference.de/\nDetails: https://lowob.com/research/ground-c
  ontrol/events/crypto-assets-conference-2027/
 URL:https://lowob.com/research/ground-control/events/crypto-assets-conferen
@@ -441,14 +442,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethcc-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270416
 SUMMARY:EthCC[10] (Ethereum Community Conference 2027)
 LOCATION:Palais des Festivals et des Congrès\, Cannes\, France
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://eth
- cc.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc-20
- 27/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://ethc
+ c.io/\nDetails: https://lowob.com/research/ground-control/events/ethcc-202
+ 7/
 URL:https://lowob.com/research/ground-control/events/ethcc-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -468,15 +469,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stablecon-emea-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270416
 SUMMARY:Stablecon EMEA 2027
-LOCATION:FIL (Feira Internacional de Lisboa)\, Parque das Nações\, Lisbo
- n\, Portugal
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sta
- blecon.com/emea/\nDetails: https://lowob.com/research/ground-control/event
- s/stablecon-emea-2027/
+LOCATION:FIL (Feira Internacional de Lisboa)\, Parque das Nações\, Lisbon
+ \, Portugal
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://stab
+ lecon.com/emea/\nDetails: https://lowob.com/research/ground-control/events
+ /stablecon-emea-2027/
 URL:https://lowob.com/research/ground-control/events/stablecon-emea-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -509,13 +510,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hong-kong-web3-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270422
 SUMMARY:Hong Kong Web3 Festival 2027
 LOCATION:Hong Kong Convention and Exhibition Centre (HKCEC)\, Hong Kong\, H
  ong Kong SAR\, China
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  web3festival.org/\nDetails: https://lowob.com/research/ground-control/even
  ts/hong-kong-web3-festival-2027/
 URL:https://lowob.com/research/ground-control/events/hong-kong-web3-festiva
@@ -564,12 +565,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:token-dubai-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270423
 SUMMARY:TOKEN2049 Dubai 2027
 LOCATION:Madinat Jumeirah\, Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://toke
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://toke
  n2049.com/dubai\nDetails: https://lowob.com/research/ground-control/events
  /token-dubai-2027/
 URL:https://lowob.com/research/ground-control/events/token-dubai-2027/
@@ -578,14 +579,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:consensus-miami-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:Consensus Miami 2027
 LOCATION:Miami Beach Convention Center\, Miami Beach\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://con
- sensus.coindesk.com/\nDetails: https://lowob.com/research/ground-control/e
- vents/consensus-miami-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://cons
+ ensus.coindesk.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/consensus-miami-2027/
 URL:https://lowob.com/research/ground-control/events/consensus-miami-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -605,13 +606,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:btc-prague-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270509
 SUMMARY:BTC Prague 2027
 LOCATION:Industrial Palace (Průmyslový palác)\, Výstaviště Praha\, Pr
  ague\, Czechia
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://btcp
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://btcp
  rague.com/\nDetails: https://lowob.com/research/ground-control/events/btc-
  prague-2027/
 URL:https://lowob.com/research/ground-control/events/btc-prague-2027/
@@ -620,12 +621,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethcluj-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270514
 SUMMARY:ETHCluj 2027
 LOCATION:Cluj Arena\, Cluj-Napoca\, Romania
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ethcluj.org/\nDetails: https://lowob.com/research/ground-control/events/et
  hcluj-2027/
 URL:https://lowob.com/research/ground-control/events/ethcluj-2027/
@@ -634,27 +635,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dutch-blockchain-week-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270524
 SUMMARY:Dutch Blockchain Week 2027 (DBW27)
 LOCATION:Johan Cruijff ArenA (main summit)\, Amsterdam\, Netherlands
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dut
- chblockchainweek.com/\nDetails: https://lowob.com/research/ground-control/
- events/dutch-blockchain-week-2027/
-URL:https://lowob.com/research/ground-control/events/dutch-blockchain-week
- -2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://dutc
+ hblockchainweek.com/\nDetails: https://lowob.com/research/ground-control/e
+ vents/dutch-blockchain-week-2027/
+URL:https://lowob.com/research/ground-control/events/dutch-blockchain-week-
+ 2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:next-block-expo-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270520
 SUMMARY:Next Block Expo 2027 (NBX\, Finance Special Edition)
 LOCATION:Multikino Złote Tarasy\, Warsaw\, Poland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://next
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://next
  blockexpo.com/agenda\nDetails: https://lowob.com/research/ground-control/e
  vents/next-block-expo-2027/
 URL:https://lowob.com/research/ground-control/events/next-block-expo-2027/
@@ -690,12 +691,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nfc-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270530
 SUMMARY:NFC Summit 2027 (Non Fungible Conference)
 LOCATION:Unicorn Factory\, Beato\, Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  nfcsummit.com/\nDetails: https://lowob.com/research/ground-control/events/
  nfc-summit-2027/
 URL:https://lowob.com/research/ground-control/events/nfc-summit-2027/
@@ -704,14 +705,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethprague-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
 SUMMARY:ETHPrague 2027
 LOCATION:Prague\, Czechia
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://eth
- prague.com/\nDetails: https://lowob.com/research/ground-control/events/eth
- prague-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://ethp
+ rague.com/\nDetails: https://lowob.com/research/ground-control/events/ethp
+ rague-2027/
 URL:https://lowob.com/research/ground-control/events/ethprague-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -743,13 +744,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:crypto-valley-conference-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Crypto Valley Conference 2027
+LOCATION:HSLU Informatik & Wirtschaft\, Suurstoffi 2\, Rotkreuz\, Rotkreuz\
+ , Zug\, Switzerland
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://cryp
+ tovalleyconference.com\nDetails: https://lowob.com/research/ground-control
+ /events/crypto-valley-conference-2027/
+URL:https://lowob.com/research/ground-control/events/crypto-valley-conferen
+ ce-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:proof-of-talk-paris-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270604
 SUMMARY:Proof of Talk Paris 2027
 LOCATION:Musée des Arts Décoratifs\, Louvre Palace\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://proo
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://proo
  foftalk.io/paris/\nDetails: https://lowob.com/research/ground-control/even
  ts/proof-of-talk-paris-2027/
 URL:https://lowob.com/research/ground-control/events/proof-of-talk-paris-20
@@ -771,30 +788,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:crypto-valley-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-SUMMARY:Crypto Valley Conference 2027
-LOCATION:Rotkreuz\, Zug\, Switzerland
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://cry
- ptovalleyconference.com\nDetails: https://lowob.com/research/ground-contro
- l/events/crypto-valley-conference-2027/
-URL:https://lowob.com/research/ground-control/events/crypto-valley-confere
- nce-2027/
+UID:waib-summit-monaco-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:WAIB Summit Monaco 2027
+LOCATION:One Monte-Carlo\, Monte Carlo\, Monaco
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://waib
+ summit.com/\nDetails: https://lowob.com/research/ground-control/events/wai
+ b-summit-monaco-2027/
+URL:https://lowob.com/research/ground-control/events/waib-summit-monaco-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethconf-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270617
 SUMMARY:ETHConf 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://luma
- .com/ethconf2027\nDetails: https://lowob.com/research/ground-control/event
- s/ethconf-2027/
+DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://ethc
+ onf.com/\nDetails: https://lowob.com/research/ground-control/events/ethcon
+ f-2027/
 URL:https://lowob.com/research/ground-control/events/ethconf-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -814,12 +831,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:token-new-york-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:TOKEN2049 New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  token2049.com/\nDetails: https://lowob.com/research/ground-control/events/
  token-new-york-2027/
 URL:https://lowob.com/research/ground-control/events/token-new-york-2027/
@@ -841,14 +858,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:signal-week-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270708
 SUMMARY:Signal Week 2027 (formerly Paris Blockchain Week)
 LOCATION:Palais des Congrès de Paris\, Paris\, France
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sig
- nalweek.com\nDetails: https://lowob.com/research/ground-control/events/sig
- nal-week-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://sign
+ alweek.com\nDetails: https://lowob.com/research/ground-control/events/sign
+ al-week-2027/
 URL:https://lowob.com/research/ground-control/events/signal-week-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -868,12 +885,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitcoin-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270718
 SUMMARY:Bitcoin 2027
 LOCATION:Music City Center\, Nashville\, TN\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://conf
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://conf
  erence.b.tc/\nDetails: https://lowob.com/research/ground-control/events/bi
  tcoin-2027/
 URL:https://lowob.com/research/ground-control/events/bitcoin-2027/
@@ -882,14 +899,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:coinfest-asia-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270821
 SUMMARY:Coinfest Asia 2027
 LOCATION:Bali\, Indonesia
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://coi
- nfest.asia/\nDetails: https://lowob.com/research/ground-control/events/coi
- nfest-asia-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://coin
+ fest.asia/\nDetails: https://lowob.com/research/ground-control/events/coin
+ fest-asia-2027/
 URL:https://lowob.com/research/ground-control/events/coinfest-asia-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -922,13 +939,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:webx-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270827
 SUMMARY:WebX 2027
 LOCATION:Tokyo Big Sight (Tokyo International Exhibition Center)\, Tokyo\, 
  Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://2027
  .webx-asia.com/\nDetails: https://lowob.com/research/ground-control/events
  /webx-2027/
 URL:https://lowob.com/research/ground-control/events/webx-2027/
@@ -937,13 +954,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitcoin-hong-kong-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270828
 SUMMARY:Bitcoin Hong Kong 2027
 LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kong
   SAR\, China
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://asia
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://asia
  .b.tc/\nDetails: https://lowob.com/research/ground-control/events/bitcoin-
  hong-kong-2027/
 URL:https://lowob.com/research/ground-control/events/bitcoin-hong-kong-2027
@@ -953,12 +970,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:solana-breakpoint-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 SUMMARY:Solana Breakpoint 2027
 LOCATION:Pier 48\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://sola
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://sola
  na.com/breakpoint\nDetails: https://lowob.com/research/ground-control/even
  ts/solana-breakpoint-2027/
 URL:https://lowob.com/research/ground-control/events/solana-breakpoint-2027
@@ -981,12 +998,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ripple-swell-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20271001
 SUMMARY:Ripple Swell 2027
 LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://swel
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://swel
  l.ripple.com/\nDetails: https://lowob.com/research/ground-control/events/r
  ipple-swell-2027/
 URL:https://lowob.com/research/ground-control/events/ripple-swell-2027/
@@ -995,12 +1012,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stablecon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271001
 SUMMARY:Stablecon 2027 (US)
 LOCATION:Washington\, DC\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  stablecon.com\nDetails: https://lowob.com/research/ground-control/events/s
  tablecon-2027/
 URL:https://lowob.com/research/ground-control/events/stablecon-2027/
@@ -1022,12 +1039,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:token-singapore-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271008
 SUMMARY:TOKEN2049 Singapore 2027
-LOCATION:Marina Bay Sands\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://toke
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://toke
  n2049.com/singapore/faqs\nDetails: https://lowob.com/research/ground-contr
  ol/events/token-singapore-2027/
 URL:https://lowob.com/research/ground-control/events/token-singapore-2027/
@@ -1036,12 +1053,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:devcon-9-lisbon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271015
 SUMMARY:Devcon 9 (Devcon IX) Lisbon 2027
 LOCATION:CCL\, Lisbon Congress Centre\, Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://devc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://devc
  on.org/\nDetails: https://lowob.com/research/ground-control/events/devcon-
  9-lisbon-2027/
 URL:https://lowob.com/research/ground-control/events/devcon-9-lisbon-2027/
@@ -1076,12 +1093,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:blockchain-life-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271022
 SUMMARY:Blockchain Life 2027
 LOCATION:Dubai\, United Arab Emirates
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://bloc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://bloc
  kchain-life.com/\nDetails: https://lowob.com/research/ground-control/event
  s/blockchain-life-2027/
 URL:https://lowob.com/research/ground-control/events/blockchain-life-2027/
@@ -1090,12 +1107,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cv-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271027
 SUMMARY:CV Summit 2027
 LOCATION:Kongresshaus Zurich\, Zurich\, Switzerland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  cvsummit.ch/\nDetails: https://lowob.com/research/ground-control/events/cv
  -summit-2027/
 URL:https://lowob.com/research/ground-control/events/cv-summit-2027/
@@ -1104,12 +1121,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merge-madrid-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271029
 SUMMARY:MERGE Madrid 2027
 LOCATION:Madrid Stock Exchange and Palacio de Cibeles\, Madrid\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/merg
  e-madrid-2027/
 URL:https://lowob.com/research/ground-control/events/merge-madrid-2027/
@@ -1132,16 +1149,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:digital-assets-forum-new-york-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Digital Assets Forum New York 2027
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://dig
- italassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-
- control/events/digital-assets-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/digital-assets-forum-
- new-york-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://digi
+ talassets-forum.com/new-york\nDetails: https://lowob.com/research/ground-c
+ ontrol/events/digital-assets-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/digital-assets-forum-n
+ ew-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

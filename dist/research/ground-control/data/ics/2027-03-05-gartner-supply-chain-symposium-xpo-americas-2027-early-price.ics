@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-05-gartner-supply-chain-symposium-xpo-americas-2027-early-price
+ @lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (Americas): early price end
+ s
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-05-gartner
+ -supply-chain-symposium-xpo-americas-2027-early-price
+DESCRIPTION:USD 5\,600 until March 5\, 2027\, then USD 6\,325. Public secto
+ r USD 5\,025 with proof. One free registration for every four paid\, up to
+  four.
+END:VEVENT
+END:VCALENDAR

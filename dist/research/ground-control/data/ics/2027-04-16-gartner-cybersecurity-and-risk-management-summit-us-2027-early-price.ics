@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-04-16-gartner-cybersecurity-and-risk-management-summit-us-2027-ear
+ ly-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (US): early pri
+ ce ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-04-16-gartner
+ -cybersecurity-and-risk-management-summit-us-2027-early-price
+DESCRIPTION:USD 4\,650 through April 16\, 2027\, then USD 5\,125. Public se
+ ctor USD 4\,175 with proof.
+END:VEVENT
+END:VCALENDAR

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:NRF 2027: Retail's Big Show Asia Pacific
 BEGIN:VEVENT
 UID:nrf-asia-pacific-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270604
 SUMMARY:NRF 2027: Retail's Big Show Asia Pacific
-LOCATION:Marina Bay Sands\, Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://nrfb
+LOCATION:Marina Bay Sands\, Singapore
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://nrfb
  igshowapac.nrf.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/nrf-asia-pacific-2027/
 URL:https://lowob.com/research/ground-control/events/nrf-asia-pacific-2027/

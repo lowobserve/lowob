@@ -4,14 +4,14 @@
     {
       "term": "Context Graph",
       "slug": "what-is-a-context-graph",
-      "definition": "A context graph is a connected record of decision traces: the rules applied, exceptions granted, approvals given and precedents used, each linked to the people, accounts and documents involved. A system of record shows what's true now. A context graph shows how and why it got that way, so an AI agent can follow how your company actually decides.",
+      "definition": "A context graph is a connected record of decision traces: the policy applied, the exception granted, who approved it and which earlier case it leaned on, each linked to the people, accounts and documents involved. Foundation Capital popularized the term in a December 22, 2025 essay built on one example, a 20% renewal discount granted against a 10% cap. A system of record shows that the discount is 20%. A context graph shows how it got there, so an AI agent can follow how your company actually decides.",
       "url": "https://lowob.com/research/what-is-a-context-graph/",
       "checked": "2026-11-28"
     },
     {
       "term": "Semantic Layer",
       "slug": "what-is-a-semantic-layer",
-      "definition": "A semantic layer is one agreed set of business definitions and metric calculations that sits between your data and everything that asks questions of it: reports, dashboards and AI agents. Instead of each tool writing its own SQL for \"revenue,\" they all ask the layer for the metric by name, so the same question gets the same answer.",
+      "definition": "A semantic layer is one agreed set of business definitions and metric calculations that sits between your data and everything that asks it questions: dashboards, spreadsheets and AI agents. Each tool asks for \"revenue\" by name instead of writing its own SQL, so the same question gets the same answer. One piece of evidence for why this matters to AI is a benchmark submitted November 13, 2023, in which GPT-4 answered 16% of enterprise questions correctly against raw SQL tables and 54% when the same data carried its business meaning in a knowledge graph.",
       "url": "https://lowob.com/research/what-is-a-semantic-layer/",
       "checked": "2026-11-28"
     },
@@ -25,35 +25,35 @@
     {
       "term": "LLM trace",
       "slug": "what-are-traces-and-spans-in-llm-apps",
-      "definition": "LLM tracing records the full journey of one request through your AI application: the trace is that journey, and spans are its individual steps, such as a model call, a tool call or a retrieval. Each span carries timing, tokens and errors. Agents need tracing most, because one answer can involve many model and tool calls you didn't script.",
+      "definition": "LLM tracing records the full journey of one request through your AI application: the trace is that journey, and spans are its individual steps, such as a model call, a tool call or a retrieval. Each span carries timing, tokens and errors. Agents need tracing most, since one answer can involve many model and tool calls you didn't script.",
       "url": "https://lowob.com/research/what-are-traces-and-spans-in-llm-apps/",
       "checked": "2026-11-28"
     },
     {
       "term": "Co-Marketing Agreement",
       "slug": "what-is-a-co-marketing-agreement",
-      "definition": "A co-marketing agreement is a contract between two companies that market something together, such as a webinar, report or event, setting who pays, who owns the leads and how credit is split. It also covers brand use, approvals, data handling and how the partnership ends. Most fights between partners come from the parts nobody wrote down.",
+      "definition": "A co-marketing agreement is a contract between two companies that market something together, such as a webinar, report or event, setting who pays, who owns the leads and how credit is split. It also covers brand use, approvals, data handling and how the partnership ends. When partners fall out, it's often over something nobody wrote down.",
       "url": "https://lowob.com/research/what-is-a-co-marketing-agreement/",
       "checked": "2026-11-28"
     },
     {
       "term": "Customer advisory board",
       "slug": "what-is-a-customer-advisory-board",
-      "definition": "A customer advisory board is a small, invite-only group of customers, usually 12 to 15 senior people, who meet with your leadership a few times a year to shape your roadmap, strategy and story. Run well, it also becomes your strongest reference program, because members end up believing in what they helped build.",
+      "definition": "A customer advisory board is a small, invite-only group of customers, usually 12 to 15 senior people, who meet with your leadership a few times a year to shape your roadmap, strategy and story. If you run it well, it also becomes your strongest reference program, because members end up believing in what they helped build.",
       "url": "https://lowob.com/research/what-is-a-customer-advisory-board/",
       "checked": "2026-11-28"
     },
     {
       "term": "Golden Dataset for AI Evals",
       "slug": "what-is-a-golden-dataset",
-      "definition": "A golden dataset is a fixed set of real inputs, each paired with a known-good answer or clear pass criteria, that you run against every change to your AI system. It's how you tell whether a new model, prompt or tool actually made things better. Without one, every upgrade is a guess dressed up as a demo.",
+      "definition": "A golden dataset is a fixed set of real inputs, each paired with a known-good answer or clear pass criteria, that you run against every change to your AI system. It's how you tell whether a new model, prompt or tool actually made things better, and without one, every upgrade is a guess that you're judging from a demo.",
       "url": "https://lowob.com/research/what-is-a-golden-dataset/",
       "checked": "2026-11-28"
     },
     {
       "term": "Stablecoin",
       "slug": "what-is-a-stablecoin",
-      "definition": "A stablecoin is a digital token designed to hold a fixed value, usually one US dollar, by keeping reserves of cash and short-term government debt and promising to swap each token back at par. It moves on blockchains like other crypto but isn't meant to rise in value. Laws in the US, EU and Hong Kong, and a draft in Korea, now set who may issue one.",
+      "definition": "A stablecoin is a digital token designed to hold a fixed value, usually one US dollar. Most do it by keeping reserves of cash and short-term government debt and promising to swap each token back at par. It moves on blockchains like other crypto but isn't meant to rise in value. Laws in the US, EU and Hong Kong, and a draft in Korea, now set who may issue one.",
       "url": "https://lowob.com/research/what-is-a-stablecoin/",
       "checked": "2026-11-28"
     },
@@ -67,21 +67,21 @@
     {
       "term": "Confidential computing for AI",
       "slug": "what-is-confidential-computing-for-ai",
-      "definition": "Confidential computing for AI runs a model inside a hardware-protected area of the processor, so your prompts and outputs stay encrypted even while the model works on them, and the cloud host can't read them. The hardware proves what code it's running before you send data. Applied to AI serving, it's called confidential inference.",
+      "definition": "Confidential computing for AI runs a model inside a hardware-protected area of the processor, so your prompts and outputs are only readable inside it and the cloud host can't see them. The hardware proves what code it's running before you send data. Applied to AI serving, it's called confidential inference.",
       "url": "https://lowob.com/research/what-is-confidential-computing-for-ai/",
       "checked": "2026-11-28"
     },
     {
       "term": "Incrementality Testing",
       "slug": "what-is-incrementality-testing",
-      "definition": "Incrementality testing measures what your marketing actually caused by holding some people or places back and comparing them with those who saw it. The difference between the two groups is the incremental lift. It's the honest check on attribution, which only tells you which ads were near a sale, not whether they made it happen.",
+      "definition": "Incrementality testing measures what your marketing actually caused by holding some people or places back and comparing them with those who saw it. The difference between the two groups is the incremental lift. It's the honest check on attribution, which only tells you which ads were near a sale and leaves open whether they made it happen.",
       "url": "https://lowob.com/research/what-is-incrementality-testing/",
       "checked": "2026-11-28"
     },
     {
       "term": "Real-world asset tokenization",
       "slug": "what-is-real-world-asset-tokenization",
-      "definition": "Real-world asset tokenization means recording ownership of an off-chain asset, like a treasury fund share, a loan, gold or a building, as a token on a blockchain. The asset stays with a custodian; a legal structure ties the token to it. About $41.6 billion was tokenized this way in late November 2026, per rwa.xyz.",
+      "definition": "Real-world asset tokenization means recording ownership of an off-chain asset, like a treasury fund share, a loan, gold or a building, as a token on a blockchain. The asset stays with a custodian, and a legal structure ties the token to it. About $41 billion was tokenized this way in mid December 2026, per rwa.xyz.",
       "url": "https://lowob.com/research/what-is-real-world-asset-tokenization/",
       "checked": "2026-11-28"
     }

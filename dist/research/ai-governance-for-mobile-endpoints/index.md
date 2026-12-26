@@ -4,72 +4,76 @@ Source: https://lowob.com/research/ai-governance-for-mobile-endpoints/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Strategy
 
-> Summary: Lookout, Zimperium, Corrata, Jamf and NowSecure compared on mobile AI governance: shadow AI discovery, blocking, DLP and agents. No prices published.
+> Summary: Lookout, Zimperium and Corrata govern AI on phones, Intune blocks AI apps on company Android, and Jamf covers Macs only. What each can block, side by side.
 
-<section id="answer">
+**Lookout, Zimperium and Corrata offer AI governance for phones and tablets today as part of mobile threat defense (MTD), and Microsoft Intune can block AI apps on company-owned Android devices. NowSecure checks the AI inside mobile apps, and Jamf's AI Governance covers Macs only.** None of the five specialist vendors publish prices. They sit in different layers, so they don't replace each other. Check which layer you're missing before you compare features.
 
-**Vendors offering AI governance for mobile endpoints today include Lookout, Zimperium and Corrata (mobile threat defense), Jamf (Apple device management, Mac-first) and NowSecure (mobile app security), and none of them publish prices. They sit in different layers, so they don't replace each other. Check which layer you're missing before you compare features.**
-
-</section>
-
-**IN SHORT:** AI governance on a phone means finding which AI apps staff use, deciding which are allowed and stopping company data from leaking into the rest. The vendors below each cover part of that. Prices are demo-only.
+**IN SHORT:** AI governance on a phone means finding which AI apps your staff use, deciding which ones are allowed and keeping company data from leaking into the rest. Each vendor below covers part of that. The Intune guide **lowob** read is for Android only, so if your team is mostly on iPhones, start with that question.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | Lookout | Identifies and classifies AI apps on corporate and BYOD devices; allow, monitor, warn or block by risk category; maps to ISO/IEC 42001, EU AI Act and NIST AI RMF; pricing not published, demo only ([Lookout](https://security.lookout.com/platform/ai-visibility-governance)) |
-| Zimperium | MTD with mobile app vetting; identifies AI-using third-party apps; blocks unsanctioned AI tools on corporate and personal devices ([Zimperium white paper](https://www.zimperium.com/)) |
-| Corrata | One app on iOS and Android phones and tablets; shadow AI governance, AI Agent Shield (new), DLP; Corrata Essentials for fleets up to 250 devices; no prices ([Corrata](https://www.corrata.com/)) |
-| Jamf | AI Governance, part of Jamf for Mac: AI app and MCP server inventory, policy builder, enforcement via MDM Blueprints; Mac-focused; pricing not listed ([Jamf brochure](https://media.jamf.com/documents/products/documentation/Jamf_AI_governance_brochure.pdf)) |
+| Zimperium | MTD with mobile app vetting; finds AI apps and apps with AI built in; restricts or removes access for apps you mark non-compliant and filters AI web content, on corporate and employee-owned devices ([Zimperium white paper](https://zimperium.com/hubfs/MTD/WP/GEN/Mobile%20AI%20Governance%20Exposing%20and%20Controlling%20Shadow%20AI%20Risk%20in%20the%20Enterprise.pdf)) |
+| Corrata | One app on iOS and Android phones and tablets; blocks AI services you haven't approved and shows uploads to them; AI Agent Shield (new) for AI features inside everyday apps; data loss prevention (DLP); Corrata Essentials for fleets up to 250 devices; no prices ([Corrata](https://www.corrata.com/)) |
+| Jamf | AI Governance, part of Jamf for Mac: AI app and Model Context Protocol (MCP) server inventory, policy builder, enforcement via mobile device management (MDM) Blueprints; Mac-focused; pricing not listed ([Jamf brochure](https://media.jamf.com/documents/products/documentation/Jamf_AI_governance_brochure.pdf)) |
 | NowSecure | AI Governance for Mobile AppSec: detects AI in mobile apps and their risks; app security, not device management ([NowSecure](https://www.nowsecure.com/?p=31555)) |
-| Microsoft | Defender for Endpoint on mobile page doesn't mention generative AI or shadow AI controls; Intune and Purview not read ([Microsoft Learn](https://learn.microsoft.com/)) |
-| Iru (Kandji) | AI governance described only for managed computers, not mobile ([Iru](https://www.iru.com/)) |
+| Microsoft | Intune can block AI apps such as ChatGPT, Copilot, Perplexity and Claude on company-owned Android devices, and AI websites in Edge and Chrome on those and on BYOD ([Intune guide](https://learn.microsoft.com/en-us/intune/solutions/ai/manage-ai-android)). The Defender for Endpoint mobile page doesn't mention generative AI or shadow AI controls ([Microsoft Learn](https://learn.microsoft.com/en-us/defender-endpoint/mtd)). Purview not read |
+| Iru (Kandji) | AI Governance runs on managed Macs and PCs, with allow or block rules for AI apps, coding agents and MCP connectors, and the page doesn't mention phones or tablets ([Iru](https://www.iru.com/products/ai-governance)) |
 
 ## What does AI governance mean on a phone or tablet?
 
-It means three things: seeing which AI apps and AI features are on the device, setting rules on which are allowed and limiting what data can go into them. On a laptop, a browser extension or a network proxy can do much of this. On a phone, apps run in sandboxes and traffic is harder to see, so the tooling is different.
+It means seeing which AI apps and AI features are on the device, setting rules on which are allowed and limiting what data can go into them. A browser extension or a network proxy can do much of this on a laptop, but on a phone apps run in sandboxes and traffic is harder to see, so the tooling is different.
 
 For the general idea, see [what is shadow AI](https://lowob.com/research/what-is-shadow-ai/) and [what is AI governance](https://lowob.com/research/what-is-ai-governance/).
 
 ## Why is mobile the blind spot for shadow AI?
 
-Because mobile activity is often outside the tools security teams use. Lookout's own survey report, covered by Help Net Security on June 11, 2026, says more than half of mobile AI activity stays outside monitoring. It also says 63% of surveyed organizations investigated incidents where generative AI contributed to data leakage, and 97% of leaders call AI governance mission-critical. The sample size isn't stated, and it's a vendor-commissioned survey, so read it as Lookout's finding, not an industry fact ([Help Net Security](https://www.helpnetsecurity.com/2026/06/11/lookout-mobile-ai-governance-risks-report/)).
+Because a lot of what happens on mobile is outside the tools security teams use. Lookout's own survey report, covered by Help Net Security on June 11, 2026, says more than half of mobile AI activity stays outside monitoring. It also says 63% of surveyed organizations investigated incidents where generative AI contributed to data leakage, and 97% of leaders call AI governance mission-critical. The sample size isn't stated and a vendor commissioned the survey, so read it as Lookout's finding and not an industry fact ([Help Net Security](https://www.helpnetsecurity.com/2026/06/11/lookout-mobile-ai-governance-risks-report/)).
 
-Zimperium claims a "10x increase of AI usage in mobile apps" over nine months, from its own zLabs research. That's also a vendor claim.
+Zimperium claims a "10x increase of AI usage in mobile apps" over nine months, based on its own zLabs research, and that's a vendor claim too.
 
 ## Which vendors offer it, and what does each cover?
 
-Here is what each vendor's own pages said, read December 19 and 20, 2026. "Not stated" means the page **lowob** read didn't say.
+Here is what each vendor's own pages said, read December 19 and 20, 2026. The Zimperium white paper and the Corrata, Iru and Microsoft Intune pages were read again on December 23. "Not stated" means the page **lowob** read didn't say.
 
 | Vendor | Platforms | Discover AI apps | Block or allow | Data loss prevention | Agent or MCP visibility | Compliance mapping | Price |
-|---|---|---|---|---|---|---|---|
-| Lookout | Not stated | Yes, classifies by risk | Allow, monitor, warn, block | Says it prevents unauthorized exfiltration | Monitors "agentic" behavior on mobile | ISO/IEC 42001, EU AI Act, NIST AI RMF | Not published |
-| Zimperium | Not stated | Yes, AI-using third-party apps | Blocks unsanctioned AI tools; conditional access | Not stated | Not stated | Not stated | Not stated |
-| Corrata | iOS and Android phones and tablets | Yes, shadow AI | Controls unsanctioned AI services | Yes | AI Agent Shield (new) | Not stated | Not published |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lookout | Corporate and BYOD devices (OS not stated) | Yes, classifies by risk | Allow, monitor, warn, block | Says it prevents unauthorized exfiltration | Monitors "agentic" behavior on mobile | ISO/IEC 42001, EU AI Act, NIST AI RMF | Not published |
+| Zimperium | Corporate and employee-owned devices (OS not stated) | Yes, AI apps and apps with AI built in | Restricts or removes access for apps marked non-compliant; AI web filtering | Not stated | Discusses AI agents, no control stated | Not stated | Not stated |
+| Corrata | iOS and Android phones and tablets | Yes, shadow AI | Blocks unapproved AI services | Yes, including uploads to unapproved AI services | AI Agent Shield (new) | Not stated | Not published |
 | Jamf | macOS (Mac-first) | AI app inventory | Policies: Permissive, Balanced, Strict, enforced via MDM Blueprints | Not stated | MCP server inventory | EU AI Act crosswalk in a PDF report | Not listed |
-| NowSecure | Mobile apps (app security) | Detects AI in mobile apps | Not applicable | Not stated | MCP Server for Mobile App Security | Not stated | Not stated |
+| NowSecure | Mobile apps (app security) | Detects AI in mobile apps | Not applicable | Not stated | Not stated (offers its own MCP server) | Not stated | Not stated |
 
-
-A few notes. Jamf's AI Governance is Mac-focused, so it's about endpoints, not phones. NowSecure checks the apps themselves, which is a different buyer from device security. And Microsoft's mobile pages **lowob** read didn't mention generative AI controls, though **lowob** hasn't read the Intune or Purview pages.
+A few things to keep in mind. Jamf's AI Governance is Mac-focused, so it's about endpoints and not phones. NowSecure checks the apps themselves, which means a different buyer from device security. Microsoft isn't in the table because its controls come with device management, and Iru isn't because its AI Governance runs on Macs and PCs. On company-owned Android devices, Intune can block AI apps through Play Store assignments, but on BYOD the same guide only covers AI websites in Edge and Chrome, and it doesn't cover iPhones ([Microsoft](https://learn.microsoft.com/en-us/intune/solutions/ai/manage-ai-android)). **lowob** hasn't read the Purview pages.
 
 ## MDM, MTD or app security: which layer does what?
 
-Three layers, three jobs. This is **lowob**'s framing.
+This is how **lowob** splits it up, into three layers that each do a different job.
 
 1. **Device management (MDM), such as Jamf or Intune:** control and policy. It decides what's installed and what's allowed.
 2. **Mobile threat defense (MTD), such as Lookout, Zimperium or Corrata:** visibility on the device and its traffic.
 3. **App security, such as NowSecure:** what the apps you build or buy actually do, usually before release.
 
+If you already run Intune, start with the AI app blocking it has for company-owned Android, then figure out whether you need MTD to see what's happening on iPhones and personal devices. If you run Jamf, the question is the same, but its AI Governance won't help on phones. And if you already run Lookout, Zimperium or Corrata, check that you have device management too, since that's what decides which apps can be installed.
 
-If you already run Jamf or Intune, the open question is whether you need MTD for visibility. If you already run Lookout or Zimperium, ask what policy enforcement you're missing.
+The mix of phones you have decides most of this, so here's the same information by device:
+
+| Phones you have | What Microsoft's Intune guide says you can block | What to look for next |
+| --- | --- | --- |
+| Company-owned Android | AI apps, plus AI websites in Edge and Chrome | An MTD app, if you also want to see what other apps are doing |
+| BYOD Android | AI websites in Edge and Chrome only | An MTD app that covers personal devices, which Lookout, Zimperium and Corrata all say they do |
+| iPhones | Not covered in that guide | An MTD app that states iOS support. Corrata does, while the Lookout and Zimperium pages **lowob** read don't name the operating system |
+
+The iPhone row doesn't mean Intune can do nothing there, only that this guide doesn't say, so ask Microsoft before you pay for a second tool.
 
 ## How do these map to the EU AI Act, ISO 42001 and NIST AI RMF?
 
-Some vendors say they map. Lookout says its governance maps to ISO/IEC 42001, the EU AI Act and NIST AI RMF, and Jamf's report includes an EU AI Act crosswalk. A vendor's mapping is a report format, not a compliance guarantee. Ask what evidence it produces, and take legal advice on your own duties. This is general information, not legal advice. See [AI governance 2027](https://lowob.com/research/ai-governance-2027/).
+Some vendors say they do. Lookout says its governance maps to ISO/IEC 42001, the EU AI Act and NIST AI RMF, and Jamf's report includes an EU AI Act crosswalk. Keep in mind that a vendor's mapping is a report format and not a compliance guarantee. Ask what evidence it produces and take legal advice on your own duties. This is general information, not legal advice. See [AI governance 2027](https://lowob.com/research/ai-governance-2027/).
 
 ## What should you ask in a vendor demo?
 
@@ -82,13 +86,13 @@ Some vendors say they map. Lookout says its governance maps to ISO/IEC 42001, th
 
 ## What does it cost?
 
-Nobody publishes a price. Lookout is demo-only, Jamf says to contact a representative or start a trial, and Corrata is demo-led. Zimperium and NowSecure don't state one. To scope, count devices (including BYOD), decide which layer you're missing and ask for a quote per device with the minimum term in writing.
+**lowob** found no published price on the pages it read. Lookout is demo-only, Jamf says to contact a representative or start a trial, Corrata is demo-led, and Zimperium and NowSecure don't state one. To scope it, count your devices (including BYOD), figure out which layer you're missing and ask for a per-device quote with the minimum term in writing.
 
-## What would **lowob** choose by company size?
+## What would lowob choose by company size?
 
-**lowob** hasn't tested any of these, so no best is named. Here is where to start. A small team with a few dozen phones and no MDM needs device management first, because no visibility tool helps if you can't enforce a rule. A company already on an MDM should look at an MTD layer next. A company that builds mobile apps should look at app security. Corrata's Essentials plan is aimed at fleets up to 250 devices, but its price isn't listed.
+**lowob** hasn't tested any of these, so it doesn't name a best one, but here's where to start. If you're a small team with a few dozen phones and no MDM, you need device management first, since no visibility tool helps if you can't enforce a rule. A company that's already on an MDM should look at an MTD layer next, and one that builds mobile apps should look at app security. Corrata's Essentials plan is aimed at fleets up to 250 devices, but its price isn't listed.
 
-## What we'd do
+## What lowob would do
 
 1. Count the phones and tablets that touch company data, including BYOD.
 2. Write down which layer you already have: MDM, MTD or neither.
@@ -97,29 +101,35 @@ Nobody publishes a price. Lookout is demo-only, Jamf says to contact a represent
 5. Ask the demo questions above and get answers in writing.
 6. Re-check this page on March 1, 2027, since product names change quickly.
 
-To have **lowob** help you scope this, book **lowob** SYNAPSE at [lowob.com/contact/?offer=synapse](https://lowob.com/contact/?offer=synapse). Related: [top 5 AI governance and audit-trail tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/).
+If you'd like help scoping this, book **lowob** SYNAPSE at [lowob.com/contact/?offer=synapse](https://lowob.com/contact/?offer=synapse). Related: [top 5 AI governance and audit-trail tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/).
 
 ## Common questions
 
 ### Can I block ChatGPT on employee phones?
 
-Some vendors say they can block AI apps. Lookout says it can allow, monitor, warn or block by risk category, and Zimperium says it blocks unsanctioned AI tools. **lowob** hasn't tested either.
+Yes, on company-owned Android devices, where Microsoft's guide shows how to block ChatGPT and other AI apps through [Intune](https://learn.microsoft.com/en-us/intune/solutions/ai/manage-ai-android). It doesn't offer that for apps on BYOD, only for AI websites in Edge and Chrome. Among the specialists, Lookout says it can allow, monitor, warn or block by risk category, Zimperium says it restricts or removes access for apps you mark non-compliant, and Corrata says it blocks AI services you haven't approved. **lowob** hasn't tested any of them.
 
 ### Does MDM alone govern AI apps?
 
-Probably not. An MDM sets policy but doesn't see inside the apps. Jamf's AI Governance enforces through MDM, but it's Mac-focused. Phones usually need a visibility layer too, in **lowob**'s view.
+Probably not. An MDM can block an AI app on a device it fully manages, but it doesn't see inside the apps, and while Jamf's AI Governance enforces through MDM, it's Mac-focused. In **lowob**'s view, phones usually need a visibility layer too.
 
 ### Which vendor is cheapest?
 
-**lowob** can't say. None of them publish prices.
+**lowob** can't say. None of the five specialist vendors publish prices, and this page didn't check what Intune costs.
 
 ### Does this cover BYOD?
 
-Lookout says it covers corporate and BYOD devices, and Zimperium says it blocks unsanctioned AI tools on corporate and personal devices. Ask each vendor what's visible on a personal device.
+Lookout says it covers corporate and BYOD devices, Zimperium says corporate and employee-owned devices, and Corrata says company-owned or personal phones and tablets. Ask each vendor what's visible on a personal device.
 
 ### Do these tools see prompts?
 
-Not stated on the pages **lowob** read. Lookout says it prevents unauthorized exfiltration, and Corrata lists DLP. Ask in the demo exactly what is inspected.
+The pages **lowob** read don't say they show you the prompt itself. Lookout says it prevents unauthorized exfiltration, and Corrata says it shows when files are uploaded to AI tools you haven't approved. Ask in the demo exactly what gets inspected.
+
+## Next move
+
+Count the phones and tablets that touch company data, including personal ones, and split them into company-owned Android, iPhone and BYOD. That split tells you what you can already block and which demo to book first.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-ai-governance-for-mobile-endpoints) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -127,23 +137,23 @@ Not stated on the pages **lowob** read. Lookout says it prevents unauthorized ex
 - [Help Net Security: Lookout mobile AI governance report](https://www.helpnetsecurity.com/2026/06/11/lookout-mobile-ai-governance-risks-report/)
 - [Jamf: AI governance brochure](https://media.jamf.com/documents/products/documentation/Jamf_AI_governance_brochure.pdf)
 - [Corrata](https://www.corrata.com/)
-- [Zimperium: Mobile AI governance white paper](https://www.zimperium.com/)
+- [Zimperium: Mobile AI governance white paper](https://zimperium.com/hubfs/MTD/WP/GEN/Mobile%20AI%20Governance%20Exposing%20and%20Controlling%20Shadow%20AI%20Risk%20in%20the%20Enterprise.pdf)
 - [NowSecure: AI governance for mobile AppSec](https://www.nowsecure.com/?p=31555)
-- [Microsoft Learn: Defender for Endpoint on mobile](https://learn.microsoft.com/)
-- [Iru](https://www.iru.com/)
+- Microsoft Learn: [Control AI features on Android Enterprise devices](https://learn.microsoft.com/en-us/intune/solutions/ai/manage-ai-android) and [Defender for Endpoint, mobile threat defense](https://learn.microsoft.com/en-us/defender-endpoint/mtd)
+- [Iru: AI Governance](https://www.iru.com/products/ai-governance)
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). AI governance for mobile endpoints: which vendors offer it?. **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/ai-governance-for-mobile-endpoints/](https://lowob.com/research/ai-governance-for-mobile-endpoints/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added a table of what can be blocked on company-owned Android, personal Android and iPhones.
+- December 23, 2026: Added what Microsoft Intune can block on Android, made clear that Jamf's AI Governance is for Macs only, and corrected the Zimperium and Corrata details from their own pages.
 - December 20, 2026: First published.
-
-## Related research
-
-- [The Best AI Security and Governance Tools for 2027](https://lowob.com/synapse/stack/ai-security-identity-and-governance/)
-- [What Is Shadow AI?](https://lowob.com/research/what-is-shadow-ai/)
-- [What Is AI Governance?](https://lowob.com/research/what-is-ai-governance/)
-- [AI Governance in 2027: From Policy to Proof](https://lowob.com/research/ai-governance-2027/)
-- [Top 5 AI Governance and Audit-Trail Tools](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [AI Governance Framework Template for Mid-Size Financial Firms](https://lowob.com/research/ai-governance-framework-template/)
-- [Microsoft Expands Agent Governance at Ignite 2026. Test Revocation Before You Scale](https://lowob.com/news/microsoft-ignite-agent-governance-rollout/)

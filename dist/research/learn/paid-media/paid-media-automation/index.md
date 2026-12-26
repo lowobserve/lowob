@@ -1,12 +1,15 @@
 # Paid Media Automation: Pacing Alerts and Lead Recovery
 
 Source: https://lowob.com/research/learn/paid-media/paid-media-automation/
-Publisher: lowob (https://lowob.com)
+Publisher: lowob (https://lowob.com/)
 Published: 2026-12-01
+Updated: 2026-12-23
 
 > Summary: Automate the repeatable parts of ad management with a pacing alert lab and a lead recovery lab, and keep humans on the decisions.
 
-At 8 a.m. the maintenance firm wants to know whether yesterday's ad spend was on plan and whether anybody called the leads back. The buyer should be reading the exceptions by 8:05. Pulling four exports and copying them into a slide is a good place to start recovering that time.
+These two labs cover pacing alerts and lead recovery, so you can automate the repeatable parts of ad management while people keep making the decisions.
+
+At 8 a.m. the maintenance firm wants to know whether yesterday's ad spend was on plan and whether anybody called the leads back, and the buyer should be reading the exceptions by 8:05. The job to automate first is pulling four exports and copying them into a slide, because that's where the time goes.
 
 | Job | Tool and setup | What the operator does |
 | --- | --- | --- |
@@ -21,21 +24,23 @@ At 8 a.m. the maintenance firm wants to know whether yesterday's ad spend was on
 
 ## Lab A. Catch overspend before Monday
 
-Set case thresholds at 110% of planned cumulative spend and a minimum $100 difference. Import $1,650 actual against $1,375 planned. Both thresholds pass, so send one alert for the account and date. Include the $275 variance, cumulative period, freshness timestamp and review owner. Run it with a missing export next. The system should report stale data and leave delivery decisions with the buyer. Review false alarms for a week before adding any automated campaign action.
+In this case, set the thresholds at 110% of planned cumulative spend and a minimum $100 difference, then import $1,650 actual against $1,375 planned. It passes both, so send one alert for the account and date, with the $275 variance, the cumulative period, a freshness timestamp and the review owner. Next, run it with a missing export. The system should report stale data and leave delivery decisions with the buyer. Spend a week reviewing false alarms before you add any automated campaign action.
 
-*Chart:* *lowob* *RESEARCH. Source: illustrative worked example (not client data).*
+![Bar chart: planned spend $1,375, alert threshold about $1,513 and actual spend $1,650 through Friday.](https://lowob.com/assets/learning/growth-automation-pacing-alert.svg)
+
+*Chart:* ***lowob*** *RESEARCH. Source: illustrative worked example (not client data).*
 
 ## Lab B. Recover a lead that never arrived
 
-Use a test submission ID. Simulate the CRM saving the record but the connector timing out before receiving confirmation. Replay the job and check that the same record is updated, with no duplicate sales notification. If the CRM cannot enforce uniqueness, hold automatic replay until you've verified what already succeeded. Track delivery lag and reconcile totals daily. Keep sensitive fields out of the alert itself.
+Use a test submission ID, and simulate the CRM saving the record while the connector times out before it gets confirmation. Replay the job and check that the same record gets updated, without a second sales notification. If the CRM can't enforce uniqueness, hold automatic replay until you've verified what already succeeded. Track delivery lag, reconcile totals daily and keep sensitive fields out of the alert itself.
 
 ## Pick the tool after you can describe the job
 
-Start with native rules when one platform has all the required inputs. Reach for an integration service when the trigger and action live in different products. Use a scheduled query or warehouse when joins and history are repeated work. A script is worth maintaining when the workflow has an owner, test inputs and a manual fallback. Put an approver between ambiguous results and spend, targeting, public claims or publishing.
+If one platform has all the inputs you need, start with its native rules. Reach for an integration service when the trigger and the action live in different products, and use a scheduled query or warehouse when you keep repeating the same joins and history. A script is worth maintaining when the workflow has an owner, test inputs and a manual fallback. Where a result is ambiguous, put an approver between it and any spend, targeting, public claim or publishing.
 
 ## Build one workflow before you connect everything
 
-On Friday the CRM report says there were eleven requests. The form platform says thirteen. Before shopping for a connector, take the thirteen submission IDs and check what happened to each. One test request is correctly excluded. Another has no CRM record and no error alert. The job is to detect missing real inquiries, route them, and recover them once. It has an input, a destination and a way to tell whether it worked.
+Say it's Friday, the CRM report shows eleven requests and the form platform shows thirteen. Before you shop for a connector, take the thirteen submission IDs and check what happened to each one. One turns out to be a test request that was correctly excluded, and another has no CRM record and no error alert. So the job is to spot real inquiries that went missing, route them and recover each one once. That gives you an input, a destination and a way to tell whether it worked.
 
 | Design decision | First implementation | Evidence to check |
 | --- | --- | --- |
@@ -46,13 +51,13 @@ On Friday the CRM report says there were eleven requests. The form platform says
 | Recovery | Check CRM first and retry with the original ID | One record and one task someone can act on after replay |
 | Reconciliation | Compare form receipts with accepted CRM records daily, excluding marked tests | Each mismatch has a disposition |
 
-A native connector is often enough when it reliably preserves the fields and has visible failure history. A workflow service earns its keep when territory assignment or an alternate escalation route has to cross tools. A small custom integration may fit when the CRM requires strict duplicate handling or the team needs more control over failure recovery. Choose against the same acceptance test. Include recurring task charges, maintenance, staff access and the time to rebuild if the tool is replaced.
+A native connector is often enough if it reliably keeps the fields and shows you a history of failures. A workflow service is worth paying for when territory assignment or a backup escalation route has to cross tools, and a small custom integration may fit when the CRM needs strict duplicate handling or your team wants more control over failure recovery. Whichever you're looking at, run it against the same acceptance test, and count recurring task charges, maintenance, staff access and the time it'd take to rebuild if you replace the tool.
 
 ## A pacing alert is a request to look
 
-The maintenance firm's $5,500 media plan is spread unevenly around staffed days. The sheet expects $1,375 through Friday. The platform has spent $1,650. An alert should show that the account ran $275 ahead of plan and when the spend was retrieved. A manager can then see whether the team ran a promotion, a rule changed a budget, or a weekend export arrived late.
+The maintenance firm's $5,500 media plan is spread unevenly around the days it has staff. The sheet expects $1,375 through Friday, but the platform has spent $1,650. An alert should show that the account ran $275 ahead of plan, and when the spend was retrieved. A manager can then check whether the team ran a promotion, a rule changed a budget or a weekend export arrived late.
 
-Start with an alert and log what people do with it. If an alert fires each morning before numbers settle, move the review window or add a freshness check. If it catches a spend issue that repeats under a well-defined condition, document the action you'd permit and its limits. Preview a native rule before using it. Give the operator a way to disable it and explain which campaign changes need a second person.
+Start with an alert and keep a log of what people do with it. If it fires every morning before the numbers settle, move the review window or add a freshness check. If it keeps catching the same spend issue under a well-defined condition, write down the action you'd permit and its limits. Preview a native rule before you use it, give the operator a way to turn it off and explain which campaign changes need a second person.
 
 | Test input | Expected handling |
 | --- | --- |
@@ -64,62 +69,14 @@ Start with an alert and log what people do with it. If an alert fires each morni
 
 ## Feed the bidder a result somebody has checked
 
-An inquiry event arrives quickly and in volume. A qualified stage arrives later and depends on people doing the review. Before changing the bidding goal, stage a parallel quality check. Review how many CRM stages were eligible to send, how many arrived, duplicates, the lag from inquiry to qualification, and how often the sales team reverses the classification. Confirm who's allowed to send data and which data the configuration requires. Use the resulting delay and volume to decide how much you can put on that signal.
+Inquiry events come in quickly and in volume, but a qualified stage shows up later and depends on people doing the review. So before you change the bidding goal, stage a parallel quality check. Look at how many CRM stages were eligible to send, how many arrived, any duplicates, the lag from inquiry to qualification and how often the sales team reverses the classification. Confirm who's allowed to send data and which data the configuration requires. The delay and volume you find should tell you how much weight you can put on that signal. On Google Ads there's one more thing to check. Offline conversion uploads moved to its Data Manager API from June 15, 2026 and get blocked in the older Google Ads API, so find out which one your CRM connection uses ([Google Ads Help](https://support.google.com/google-ads/answer/15713840)).
 
-Test the intent of the automation as well as the connection. If a tool drafts the Monday note, give it approved totals and explicit definitions. Ask it to flag missing evidence and propose questions for the buyer. Keep a human responsible for explaining causes, budgets, public claims and what the report should recommend.
+Test what the automation is meant to do, as well as whether it's connected. If a tool drafts the Monday note, give it approved totals and explicit definitions, and ask it to flag missing evidence and suggest questions for the buyer. A person should still be responsible for explaining causes, budgets, public claims and what the report recommends.
 
-The commercial maintenance firm in this course is fictional. Figures are illustrative worked examples built for this course; none come from client data.
+The commercial maintenance firm in this course is fictional, and the figures are illustrative worked examples built for the course. None of them come from client data.
 
 ## Next move
 
 Want the budget, tracking and Monday meeting run for you? **lowob** REACH runs your ad platforms against goals you set together.
 
-[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=learn)Starts with a free one-hour consultation.[Or compare paid media tools in **lowob** SYNAPSE →](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/)
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Lab A. Catch overspend before Monday](#lab-a-catch-overspend-before-monday)
-2. [Lab B. Recover a lead that never arrived](#lab-b-recover-a-lead-that-never-arrived)
-3. [Pick the tool after you can describe the job](#pick-the-tool-after-you-can-describe-the-job)
-4. [Build one workflow before you connect everything](#build-one-workflow-before-you-connect-everything)
-5. [A pacing alert is a request to look](#a-pacing-alert-is-a-request-to-look)
-6. [Feed the bidder a result somebody has checked](#feed-the-bidder-a-result-somebody-has-checked)
-
-In this course
-
-* [Course home](https://lowob.com/research/learn/paid-media/)
-
-Modules
-
-* [Plan the first $10,000](https://lowob.com/research/learn/paid-media/module-1-plan-the-first-10000/)
-* [Follow one lead through the stack](https://lowob.com/research/learn/paid-media/module-2-follow-one-lead-through-the-stack/)
-* [Run the Monday spend meeting](https://lowob.com/research/learn/paid-media/module-3-run-the-monday-spend-meeting/)
-* [Find the problem after the click](https://lowob.com/research/learn/paid-media/module-4-find-the-problem-after-the-click/)
-* [Decide where the next dollar goes](https://lowob.com/research/learn/paid-media/module-5-decide-where-the-next-dollar-goes/)
-* [Add a tool when the work calls for it](https://lowob.com/research/learn/paid-media/module-6-add-a-tool-when-the-work-calls-for-it/)
-
-Funnel track
-
-* [Lessons 1 to 5](https://lowob.com/research/learn/paid-media/funnel-1-5-plan-the-funnel/)
-* [Lessons 6 to 10](https://lowob.com/research/learn/paid-media/funnel-6-10-make-the-content/)
-* [Lessons 11 to 15](https://lowob.com/research/learn/paid-media/funnel-11-15-ai-assisted-content-safely/)
-* [Lessons 16 to 20](https://lowob.com/research/learn/paid-media/funnel-16-20-from-page-to-sales/)
-* [Lessons 21 to 25](https://lowob.com/research/learn/paid-media/funnel-21-25-read-and-launch/)
-
-The Monday file
-
-* [Part 1](https://lowob.com/research/learn/paid-media/monday-file-1-what-happened-to-the-leads/)
-* [Part 2](https://lowob.com/research/learn/paid-media/monday-file-2-fix-the-path-from-article-to-inquiry/)
-* [Part 3](https://lowob.com/research/learn/paid-media/monday-file-3-automate-the-recovery/)
-* [Part 4](https://lowob.com/research/learn/paid-media/monday-file-4-make-the-budget-call/)
-* [Part 5](https://lowob.com/research/learn/paid-media/monday-file-5-hire-for-the-work-you-can-describe/)
-
-Tools and practice
-
-* [Paid Media Automation](https://lowob.com/research/learn/paid-media/paid-media-automation/)
-* [Who Should Run Paid Media](https://lowob.com/research/learn/paid-media/who-should-run-paid-media/)
-* [Field Kit for the First Organic Funnel](https://lowob.com/research/learn/paid-media/field-kit/)
-* [Paid Media Tool Map](https://lowob.com/research/learn/paid-media/tool-map/)
-* [Paid Media Course Workbook and Answer Key](https://lowob.com/research/learn/paid-media/workbook/)
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=learn) Starts with a free one-hour consultation. [Or compare paid media tools in **lowob** SYNAPSE →](https://lowob.com/synapse/stack/paid-media-and-creative-analytics/)

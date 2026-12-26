@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-maicon-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:MAICON 2027 (Marketing AI Conference): early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-maicon-
+ 2027-early-price
+DESCRIPTION:The Main Conference is USD 1\,399 through December 31\, 2026\, 
+ then USD 2\,299\, or USD 2\,399 on site. The AI for CMOs Experience is USD
+  2\,399\, then USD 3\,299.
+END:VEVENT
+END:VCALENDAR

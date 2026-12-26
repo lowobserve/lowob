@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:FOSDEM 2027
 BEGIN:VEVENT
 UID:fosdem-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:FOSDEM 2027
 LOCATION:ULB Solbosch Campus\, Av. F. D. Roosevelt 50\, 1050 Brussels\, Bru
  ssels\, Belgium
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fosd
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fosd
  em.org/2027/\nDetails: https://lowob.com/research/ground-control/events/fo
  sdem-2027/
 URL:https://lowob.com/research/ground-control/events/fosdem-2027/

@@ -19,12 +19,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ethdenver-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270326
 SUMMARY:ETHDenver 2027
 LOCATION:Colorado Convention Center\, Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  ethdenver.com/\nDetails: https://lowob.com/research/ground-control/events/
  ethdenver-2027/
 URL:https://lowob.com/research/ground-control/events/ethdenver-2027/
@@ -46,17 +46,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-marketing-symposium-xpo-americas-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:Gartner Marketing Symposium/Xpo 2027 (Americas)
-LOCATION:Denver\, CO\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .gartner.com/en/conferences/hub/marketing-conferences\nDetails: https://lo
- wob.com/research/ground-control/events/gartner-marketing-symposium-xpo-ame
- ricas-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-marketing-sym
- posium-xpo-americas-2027/
+LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
+ States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/na/marketing-symposium-us/register\nDetails: ht
+ tps://lowob.com/research/ground-control/events/gartner-marketing-symposium
+ -xpo-americas-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-marketing-symp
+ osium-xpo-americas-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -75,13 +76,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:streamtv-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270807
 SUMMARY:StreamTV Show 2027
 LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
  States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  streamtvshow.com/\nDetails: https://lowob.com/research/ground-control/even
  ts/streamtv-show-2027/
 URL:https://lowob.com/research/ground-control/events/streamtv-show-2027/
@@ -90,13 +91,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270814
 SUMMARY:USENIX Security '27 (36th USENIX Security Symposium)
 LOCATION:Hyatt Regency Denver at Colorado Convention Center\, Denver\, CO\,
   United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  usenix.org/conference/usenixsecurity27/call-for-papers\nDetails: https://l
  owob.com/research/ground-control/events/usenix-security-2027/
 URL:https://lowob.com/research/ground-control/events/usenix-security-2027/
@@ -105,13 +106,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-supply-chain-planning-summit-americas-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271202
 SUMMARY:Gartner Supply Chain Planning Summit 2027 (Americas)
 LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
  States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  gartner.com/en/conferences/na/supply-chain-planning-us\nDetails: https://l
  owob.com/research/ground-control/events/gartner-supply-chain-planning-summ
  it-americas-2027/

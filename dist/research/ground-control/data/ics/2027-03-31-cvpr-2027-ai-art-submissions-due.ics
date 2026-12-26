@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-31-cvpr-2027-ai-art-submissions-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recog
+ nition): AI Art submissions due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-cvpr-20
+ 27-ai-art-submissions-due
+DESCRIPTION:The AI Art program takes work until March 31\, 2027. Paper subm
+ ission closed November 16\, 2026. Event runs June 20 to 24\, 2027 in Seatt
+ le.
+END:VEVENT
+END:VCALENDAR

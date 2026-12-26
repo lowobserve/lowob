@@ -1,23 +1,20 @@
 # Zapier Survey: How 513 US Leaders Use AI Agents
 
 Source: https://lowob.com/news/zapier-ai-agents-survey-2026/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-11-29
+Updated: 2026-12-23
 
-> Summary: Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish most tasks alone. What it means for GTM.
+> Summary: Zapier's 2026 survey of 513 US enterprise leaders: 71% run AI agents in production, but only 30% say agents finish more than 60% of tasks alone.
 
-<section id="answer">
+**Zapier's 2026 survey of 513 US enterprise leaders found that 71% of their organizations run AI agents in production, up from 40% in 2025, and 88% use or test them.** But only 30% say agents complete more than 60% of tasks without a person stepping in, so most companies that have agents still have people doing a good share of the work.
 
-**Zapier's 2026 survey of 513 US enterprise leaders found that 71% of their organizations run AI agents in production, up from 40% in 2025, and 88% use or test them.** But only 30% say agents complete more than 60% of tasks without a person stepping in. Adoption is moving fast; autonomy isn't.
-
-</section>
-
-**IN SHORT:** Most large US companies now run at least one agent, and most still keep a human in the loop. The useful finding for GTM teams is the gap between agents wired into workflows and agents left on their own. Read the year-over-year numbers as directional, because the respondent pool changed.
+**IN SHORT:** Most large US companies already using AI now run at least one agent, and most still keep a human in the loop. The useful finding for GTM teams is the gap between agents wired into workflows and agents left on their own. Read the year-over-year numbers as directional, because the respondent pool changed.
 
 ## Key facts
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | Sample | 513 completed surveys, US managers and above |
 | Companies | At least 1,000 employees, already using AI at work |
 | Fieldwork | September 16 to 21, 2026, by Centiment for Zapier |
@@ -28,16 +25,16 @@ Published: 2026-11-29 · Updated: 2026-12-08
 | Plan to increase agent spend | 90% (2025: 84%) |
 | Published | November 9, 2026 |
 
-![Key numbers: 1,000 At least 1,000 employees, already using AI at work; 95% About ±4 points at 95% confidence; data unweighted; 71% 71% (2025: 40%); 88% 88% (2025: 72%)](https://lowob.com/assets/news/visuals/zapier-ai-agents-survey-2026-at-a-glance.svg)
+![Key numbers from Zapier's survey of 513 US leaders at companies with at least 1,000 employees that already use AI at work. 71% run AI agents in production (2025: 40%) and 88% use or test them (2025: 72%). The margin of error is about 4 points at 95% confidence, on unweighted data.](https://lowob.com/assets/news/visuals/zapier-ai-agents-survey-2026-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the key facts in this piece.*
 
 ## What happened
 
 Zapier published the second year of its enterprise AI agents survey on November 9, 2026, updating a report first released in December 2025. Testing fell from 32% to 17% as pilots moved into production.
 
 | Department | 2025 | 2026 | Change |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Operations | 47% | 59% | +12 pts |
 | Customer support | 49% | 57% | +8 pts |
 | DevOps / engineering | 35% | 44% | +9 pts |
@@ -50,17 +47,17 @@ Document analysis and summarization, plus data extraction and entry, were the mo
 
 ## Why it matters
 
-The number to remember is the autonomy split. Where more than half of a company's agents sit inside broader automated workflows, 77% of leaders say agents finish most tasks alone. Where half or fewer do, that drops to 8%. In plain terms: an agent with clear inputs, rules and handoffs gets work done; an agent dropped into a chat window mostly creates review work.
+The number to remember is the autonomy split. Where more than half of a company's agents sit inside broader automated workflows, 77% of leaders say agents finish more than 60% of tasks alone, but where half or fewer do, that drops to 8%. **lowob**'s reading is that an agent with clear inputs, rules and handoffs gets work done, while one left on its own in a chat window tends to create review work.
 
-For sales and marketing, adoption still trails operations and support by roughly 20 points. That's the opening, and the warning. The teams ahead got there with narrow, repetitive jobs (tickets, documents, data entry). Open-ended jobs lagged.
+Sales and marketing still trail operations and support on adoption by roughly 20 points, which is both an opening and a warning. The most common uses in the survey are narrow, repetitive jobs (summarizing documents, extracting and entering data), so that's where **lowob** would start. Zapier doesn't report how open-ended jobs did.
 
-**If you already know this:** the year-over-year deltas aren't like for like. Zapier's 2025 release described 525 respondents who were C-suite, presidents, owners or partners. The 2026 write-up cites 514 for 2025 and describes both years as managers and above. A broader pool can shift percentages on its own. The 2025 release also described its 40% as adopters with multiple agents in production, a narrower measure than the 2026 write-up's "in production." And Zapier sells workflow automation, so the workflow finding flatters its product. That doesn't make it wrong. It does make it worth testing on your own data.
+**If you already know this:** the year-over-year changes aren't a like-for-like comparison. Zapier's 2025 release described 525 respondents who were C-suite, presidents, owners or partners. The 2026 write-up cites 514 for 2025 and describes both years as managers and above, and a broader pool can shift percentages on its own. The 2025 release also described its 40% as adopters with multiple agents in production, which is a narrower measure than the 2026 write-up's "in production." Zapier also sells workflow automation, so the workflow finding flatters its product. That doesn't make it wrong, but it does make it worth testing on your own data.
 
-## What **lowob** would do
+## What lowob would do
 
 1. List every agent or AI step your GTM team runs today, and mark which ones sit inside a defined workflow with a trigger, rules and a human checkpoint.
 2. Pick one repetitive job (lead enrichment, call summaries, data entry into the CRM) and wire it end to end before adding anything new.
-3. Measure the share of runs that finish with no human edit. That's your own version of Zapier's 30% number.
+3. Measure the share of runs that finish with no human edit. It isn't the same as Zapier's 30%, which counts leaders who say agents finish more than 60% of tasks alone, but it tells you which side of that line you're on.
 4. Write down the security and data questions your legal team will ask, before they ask them. That's the top blocker in this survey.
 
 ## Common questions
@@ -87,11 +84,11 @@ Data privacy, security and regulatory compliance risk, named by 27% of leaders. 
 
 ### Should I trust a survey from a vendor?
 
-Use it, but read it with the seller in mind. Zapier sells workflow automation, and its headline finding is that agents work better inside automated workflows. The data may be right; the framing helps Zapier.
+Use it, but read it with the seller in mind. Zapier sells workflow automation, and its headline finding is that agents work better inside automated workflows. The data may be right, and the framing still helps Zapier.
 
 ### Why do some AI agents finish more tasks on their own?
 
-Workflow integration, by Zapier's reading. Where more than half of a company's agents sit inside broader automated workflows, 77% of leaders say agents finish most tasks alone; where half or fewer do, it's 8%. Zapier sells workflow automation, so test this on your own data.
+Workflow integration, by Zapier's reading. Where more than half of a company's agents sit inside broader automated workflows, 77% of leaders say agents finish more than 60% of tasks alone, and where half or fewer do, it's 8%. Zapier sells workflow automation, so test this on your own data.
 
 ### Do AI agents pay for themselves?
 
@@ -99,11 +96,7 @@ Some do, by leaders' own account. 46% of leaders whose organizations use agents 
 
 ## Next move
 
-Run step 3 above on one agent this week, then compare your number with the wider data in the [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/).
-
-## Changelog
-
-- 2026-11-28: Edited and fact-checked before launch: verified every figure against Zapier's write-up, the 2025 release and CFO Dive; flagged that the 2025 "40% in production" was described as multiple agents in production; added two FAQs; shortened the description; added visual direction.
+Measure the no-edit share on one agent this week, then compare your number with the wider data in the [AI Agent Statistics for 2027 Planning: Adoption, Spend, Reliability and Failure Rates](https://lowob.com/research/ai-agent-statistics-2026/).
 
 ## Go deeper
 
@@ -117,16 +110,3 @@ Run step 3 above on one agent this week, then compare your number with the wider
 - [CFO Dive: finance teams ramp agentic AI adoption (Nov 17, 2026)](https://www.cfodive.com/news/finance-teams-ramp-agentic-ai-adoption-zapier-survey/874855/)
 
 *Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
-
-[All News](https://lowob.com/news/)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What happened](#what-happened)
-3. [Why it matters](#why-it-matters)
-4. [What **lowob** would do](#what-wed-do)
-5. [Common questions](#common-questions)
-6. [Next move](#next-move)
-7. [Changelog](#changelog)
-8. [Sources](#sources)

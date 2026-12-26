@@ -6,44 +6,44 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol: IAPP 2027
 BEGIN:VEVENT
 UID:iapp-global-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270325
 SUMMARY:IAPP Global Summit 2027
-LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, United
-  States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://iap
- p.org/conference/iapp-global-summit\nDetails: https://lowob.com/research/g
- round-control/events/iapp-global-summit-2027/
-URL:https://lowob.com/research/ground-control/events/iapp-global-summit-20
- 27/
+LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, United 
+ States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-global-summit\nDetails: https://lowob.com/research/gr
+ ound-control/events/iapp-global-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-global-summit-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iapp-uk-intensive-ai-governance-global-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:IAPP UK Intensive + AI Governance Global 2027
 LOCATION:Hilton London Metropole\, London\, United Kingdom
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://iap
- p.org/conference/iapp-uk-intensive\nDetails: https://lowob.com/research/gr
- ound-control/events/iapp-uk-intensive-ai-governance-global-2027/
-URL:https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-
- governance-global-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-uk-intensive\nDetails: https://lowob.com/research/gro
+ und-control/events/iapp-uk-intensive-ai-governance-global-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-uk-intensive-ai-g
+ overnance-global-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iapp-privacy-security-risk-ai-governance-global-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270918
 SUMMARY:IAPP Privacy. Security. Risk. + AI Governance Global 2027: Vancouve
  r
 LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://iapp
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://iapp
  .org/conference/iapp-ai-governance-global-north-america\nDetails: https://
  lowob.com/research/ground-control/events/iapp-privacy-security-risk-ai-gov
  ernance-global-2027/

@@ -63,7 +63,7 @@
 <ul>
 <li><strong>The page now answers how AI is priced today.</strong> It opens with a recount of the index and two surveys before the how-to.</li>
 <li><strong>Salesforce raised its unmetered add-on.</strong> Agentforce add-ons are $150 per user a month, up from the $125 shown here on November 28. The bundle then listed as "Agentforce 1 Editions" is now a Max Edition from $550.</li>
-<li><strong>Three claims came out.</strong> A Microsoft monthly-billing price, a Google "$32 became $14" comparison and a vendor review of 50 pricing models were not on the vendors' pages on December 13, so they're gone. So are the reported price and signing date of the Fin acquisition.</li>
+<li><strong>Two claims came out.</strong> A Google "$32 became $14" comparison and a vendor review of 50 pricing models were not on the vendors' pages on December 13, so they're gone. So are the reported price and signing date of the Fin acquisition.</li>
 <li><strong>Two charts and a cost-per-task example were added</strong>, with the arithmetic shown.</li>
 </ul>
 <h2 id="how-are-ai-products-priced-in-2027">How are AI products priced in 2027?</h2>
@@ -415,13 +415,57 @@
 </tbody>
 </table></div>
 <figure class="bo-figure handoff-figure" id="figure-3"><img alt="A flat seat's margin hits zero at 100 memos a month. Illustrative line chart of margin per user from 10 to 200 memos: the seat falls from 90% to minus 100%, the hybrid dips to 37.5% at 50 memos then nears 50%, usage stays at 50%." decoding="async" height="533" loading="lazy" src="/assets/research/batch-b/how-to-price-an-ai-product-3.svg" width="880"/><figcaption><em>Chart: </em><em><b>lowob</b></em><em> RESEARCH. Source: </em><em><b>lowob</b></em><em> worked example; illustrative inputs from no real company</em> <a class="figure-link" href="#figure-3">Link to this chart</a></figcaption></figure>
-<p>The seat breaks even at 100 memos ($50 / $0.50) and loses money on every user past that. The hybrid's worst point is the edge of its allowance, 37.5% at 50 memos, and it climbs toward 50% as usage grows. Usage pricing holds 50% at any volume and gives up the 90% a seat earns on light users.</p>
+<p>The seat breaks even at 100 memos ($50 / $0.50) and loses money on every user past that. The hybrid's worst point is the edge of its allowance, 37.5% at 50 memos, and it climbs toward 50% as usage grows without reaching it. Usage pricing holds 50% at any volume and gives up the 90% a seat earns on light users.</p>
 <p>Now blend it. Suppose half your users are light (20 memos), 40% are typical (60) and 10% are heavy (200). Cost per user is 0.5 x $10 + 0.4 x $30 + 0.1 x $100 = $27. The seat earns $50, a 46% margin. The hybrid earns 0.5 x $40 + 0.4 x $50 + 0.1 x $190 = $59, a margin of (59 - 27) / 59 = 54.2%. The product and its costs are identical in both cases. The gap of about 8 points comes from packaging alone.</p>
+<p>The hybrid passes on average and still misses a 50% floor on every user above 40 memos a month, because the $40 fee covers only 40 memos at that margin ($40 × 50% ÷ $0.50) and the $1.00 overage earns exactly 50%. If the floor has to hold for heavy users too, change two numbers: include 40 memos and charge $1.25 for each extra one.</p>
+<div aria-label="Scrollable table" class="article-table-scroll" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Memos per user a month</th>
+<th scope="col">Cost</th>
+<th scope="col">Revenue at $40 with 40 included, then $1.25</th>
+<th scope="col">Margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20</td>
+<td>$10</td>
+<td>$40</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>40</td>
+<td>$20</td>
+<td>$40</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>60</td>
+<td>$30</td>
+<td>$40 + 20 x $1.25 = $65</td>
+<td>53.8%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>$50</td>
+<td>$40 + 60 x $1.25 = $115</td>
+<td>56.5%</td>
+</tr>
+<tr>
+<td>200</td>
+<td>$100</td>
+<td>$40 + 160 x $1.25 = $240</td>
+<td>58.3%</td>
+</tr>
+</tbody>
+</table></div>
+<p>With the same mix of users, revenue is 0.5 x $40 + 0.4 x $65 + 0.1 x $240 = $70 against the $27 cost, a 61.4% margin. The rule to copy: set the allowance at or below fee x (1 - floor) / cost per task, and price overage at or above cost / (1 - floor).</p>
 <p>Don't count on falling model prices to do this work for you. Two-thirds of ICONIQ's respondents report better per-query unit economics, which they credit to managing inference cost, better model routing and revenue growth. A task that takes 10 model calls still costs 10 times one call.</p>
 <h2 id="how-do-you-set-the-price-level">How do you set the price level?</h2>
 <p>Set it between your cost floor and what the buyer's next best alternative costs, nearer the alternative when you can prove the value.</p>
 <p><strong>Floor = cost per task / (1 - margin floor).</strong> At $0.50 a task and a 50% floor, that's $0.50 / 0.5 = $1.00.</p>
-<p>The ceiling is whatever the buyer would pay without you. In support, public prices give you a band to check against. One AI-resolved conversation lists at $0.50 at HubSpot (50 credits at $0.010), $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). A human-handled ticket costs about $9 in the worked example on <a href="/research/per-resolution-vs-per-seat-ai-support-pricing/">per-resolution vs per-seat support pricing</a>, which divides a $4,500 loaded monthly agent cost by 500 tickets. Those inputs are that page's assumptions, so swap in your own. Even so, the gap between $2 and $9 shows how far below the human alternative today's outcome prices sit.</p>
+<p>The ceiling is whatever the buyer would pay without you. In support, public prices give you a band to check against. One AI-resolved conversation lists at $0.50 at HubSpot (50 credits at $0.010), $0.99 at Fin and $1.50 to $2.00 at Zendesk, checked December 12, 2026 (Fin re-read December 13). A human-handled ticket costs about $9 in the worked example on <a href="/research/per-resolution-vs-per-seat-ai-support-pricing/">per-resolution vs per-seat support pricing</a>, which divides a $4,500 loaded monthly agent cost by 500 tickets. Those inputs are that page's assumptions, so swap in your own. The <a href="/research/what-is-outcome-based-pricing-for-ai/">outcome-based pricing page</a> assumes $12 for a human-handled conversation; neither figure is a benchmark. Even so, the gap between $2 and $9 shows how far below the human alternative today's outcome prices sit.</p>
 <p>Sellers lean on cost more than on value. In Poyar's poll, 54% of respondents rank internal costs and margins as the single most important factor in AI pricing decisions, and 36% rank market or competitor pricing first. He also found 70% say AI spend comes out of the customer's technology or software budget, so your price usually competes with other software lines before it competes with headcount.</p>
 <p>If the floor sits above the ceiling, pricing can't fix it. Lower the cost first by caching more, routing easy tasks to a cheaper model tier, or cutting review time. Anthropic's list terms, checked December 12, 2026, show how much room there is: batch processing is 50% off, and a cached read on Sonnet 5.5 costs $0.10 per million tokens against $2 for fresh input.</p>
 <h2 id="should-ai-be-priced-separately-or-included">Should AI be priced separately or included?</h2>
@@ -439,7 +483,7 @@
 <tr>
 <td>Microsoft</td>
 <td>Copilot Chat, at no additional cost with eligible Microsoft 365 plans</td>
-<td>Microsoft 365 Copilot at $30 per user a month (enterprise) or $21 list (Business add-on), paid yearly. Microsoft's page, read December 13, 2026, showed the Business add-on at $18 for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026; outside that window, and from year two, the list price is $21</td>
+<td>Microsoft 365 Copilot at $30 per user a month (enterprise) or $21 list (Business add-on), paid yearly; the Business add-on is $25.20 on monthly billing. Microsoft's page, read December 13, 2026, showed the Business add-on at $18 for the first year on an annual commitment, for sign-ups between July 1 and December 31, 2026; outside that window, and from year two, the list price is $21</td>
 <td>Dec 13; enterprise page as of Sep 23, 2026</td>
 </tr>
 <tr>
@@ -451,13 +495,13 @@
 <tr>
 <td>Notion</td>
 <td>AI inside the $20 Business seat, with 1,500 Standard and 500 Select credits per seat a month</td>
-<td>Extra credits, price not shown. The $10 Plus plan gets a trial only</td>
+<td>Extra credits at $10 per 1,000 on monthly billing (<a href="https://www.notion.com/help/what-are-notion-credits">Notion help page</a>). The $10 Plus plan gets a trial only</td>
 <td>Dec 13</td>
 </tr>
 <tr>
 <td>GitHub</td>
 <td>Seat prices unchanged; since June 1, 2026 each seat's included usage is a metered pool of AI Credits</td>
-<td>Business and Enterprise credits beyond the pool at $0.01 each (no rate published for individual plans)</td>
+<td>Credits beyond the pool at $0.01 each, on organization and <a href="https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing">individual plans</a>; unused included credits are forfeited monthly</td>
 <td>Dec 13</td>
 </tr>
 </tbody>

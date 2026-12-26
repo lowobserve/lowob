@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-point-zero-forum-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Point Zero Forum 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-point-z
+ ero-forum-2027-early-price
+DESCRIPTION:Until January 31\, 2027: Discovery EUR 800\, Discovery with Swi
+ ss FinTech Week EUR 980 and Industry EUR 1\,600. Free for policymakers\, r
+ egulators\, academics and accredited press.
+END:VEVENT
+END:VCALENDAR

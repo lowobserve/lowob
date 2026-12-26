@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-consensus-hong-kong-2027-sale-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Consensus Hong Kong 2027: sale price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-08-consens
+ us-hong-kong-2027-sale-price
+DESCRIPTION:Pro USD 799 (list USD 1\,299) and Pro+ USD 1\,499 (list USD 2\,
+ 199) until January 8\, 2027 at 11:00 am ET. The Startup Package (USD 799 f
+ or three Pro passes) and the USD 3\,999 Premier pass go up the same day.
+END:VEVENT
+END:VCALENDAR

@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:TechChill Riga 2027
 BEGIN:VEVENT
 UID:techchill-riga-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:TechChill Riga 2027
 LOCATION:Hanzas Perons\, Riga\, Latvia
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .techchill.co/\nDetails: https://lowob.com/research/ground-control/events/
- techchill-riga-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ techchill.co/\nDetails: https://lowob.com/research/ground-control/events/t
+ echchill-riga-2027/
 URL:https://lowob.com/research/ground-control/events/techchill-riga-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

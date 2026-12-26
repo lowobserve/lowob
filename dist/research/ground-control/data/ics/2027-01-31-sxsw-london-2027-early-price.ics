@@ -4,11 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-31-sxsw-london-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SXSW London 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-sxsw-london-2027-early-price
-DESCRIPTION:GBP 252 (Screen or Music pass\, early rate) to GBP 1\,500 (Platinum\, full rate)\, VAT included.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-sxsw-lo
+ ndon-2027-early-price
+DESCRIPTION:Until January 31\, 2027: GBP 252 (Screen or Music)\, GBP 510 (F
+ estival) and GBP 900 (Platinum). After that: GBP 420\, GBP 850 and GBP 1\,
+ 500. VAT included.
 END:VEVENT
 END:VCALENDAR

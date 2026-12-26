@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-31-startupfest-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Startupfest 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-31-startup
+ fest-2027-early-price
+DESCRIPTION:Until March 31\, 2027: Startup CAD 389.40\, Ecosystem CAD 569.4
+ 0 and Investor CAD 629.40\, before taxes and fees. Final prices are CAD 64
+ 9 to CAD 1\,049.
+END:VEVENT
+END:VCALENDAR

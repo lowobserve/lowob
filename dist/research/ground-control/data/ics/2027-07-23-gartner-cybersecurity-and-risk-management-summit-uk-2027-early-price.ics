@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-07-23-gartner-cybersecurity-and-risk-management-summit-uk-2027-ear
+ ly-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (UK): early pri
+ ce ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-07-23-gartner
+ -cybersecurity-and-risk-management-summit-uk-2027-early-price
+DESCRIPTION:EUR 3\,900 plus VAT until July 23\, 2027\, then EUR 4\,600 plus
+  VAT. Public sector EUR 3\,425 plus VAT with proof.
+END:VEVENT
+END:VCALENDAR

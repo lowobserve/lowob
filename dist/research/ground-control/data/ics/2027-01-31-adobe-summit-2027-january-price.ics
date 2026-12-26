@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-adobe-summit-2027-january-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Adobe Summit 2027: January price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-adobe-s
+ ummit-2027-january-price
+DESCRIPTION:A full in-person pass is USD 1\,995 in January 2027\, USD 2\,19
+ 5 in February and USD 2\,295 from March 1. Groups of three or more pay USD
+  1\,795 a pass in January and February.
+END:VEVENT
+END:VCALENDAR

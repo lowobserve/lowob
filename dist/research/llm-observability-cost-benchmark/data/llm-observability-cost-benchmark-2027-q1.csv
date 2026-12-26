@@ -1,7 +1,8 @@
 tool,billing_unit,retention,price_status,checked,source,pilot_usd_month,production_usd_month,scale_usd_month
+Langfuse Core,"Units: every trace, span and score (12 per run)",90 days,Published,2026-12-23,https://langfuse.com/pricing,50,535,4651
 Langfuse Pro,"Units: every trace, span and score (12 per run)",3 years,Published,2026-12-09,https://langfuse.com/pricing,220,705,4821
 Braintrust Pro,GB processed plus scores,30 days,Published,2026-12-09,https://www.braintrust.dev/pricing,249,1095,9519
 Datadog LLM Observability Pro,LLM spans only (3 per run),15 days,Published (checked 28 Nov),2026-11-28,https://www.datadoghq.com/pricing/?product=llm-observability,160,755,6425
 Pydantic Logfire Team,"Records: one per log, span or metric (10 per run); 5 seats included, $25 each after",30 days,Published,2026-12-09,https://pydantic.dev/pricing,174,174,274
 Arize AX Pro,Spans plus GB (10 spans per run),30 days,Overage in docs only,2026-12-09,https://arize.com/docs/ax/get-started/pricing-and-usage,250,4816,48340
-LangSmith Plus (reported rate),"Seats plus traces (10 seats, 1 trace per run)",14 days,"Trace rate not published; $5.00 per 1,000 is a third-party report",2026-12-09,https://www.langchain.com/pricing,490,3340,30340
+LangSmith Plus,"Seats plus traces (10 seats, 1 trace per run)",14 days,"Published; extra traces at $5.00 per 1,000 sit behind an info icon on the pricing page",2026-12-09; extra traces 2026-12-23,https://www.langchain.com/pricing,490,3340,30340

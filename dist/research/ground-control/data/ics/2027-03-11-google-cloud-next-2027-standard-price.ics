@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-11-google-cloud-next-2027-standard-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Google Cloud Next '27: standard price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-11-google-
+ cloud-next-2027-standard-price
+DESCRIPTION:The full conference pass is USD 1\,699 from January 29 to March
+  11\, 2027\, then USD 2\,299 until April 11.
+END:VEVENT
+END:VCALENDAR

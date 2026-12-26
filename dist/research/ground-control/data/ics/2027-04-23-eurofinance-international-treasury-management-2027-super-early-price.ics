@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-04-23-eurofinance-international-treasury-management-2027-super-ear
+ ly-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:EuroFinance International Treasury Management 2027: super early pri
+ ce ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-04-23-eurofin
+ ance-international-treasury-management-2027-super-early-price
+DESCRIPTION:EUR 1\,800 for corporate treasurers or EUR 4\,755 for vendors\,
+  banks and advisers through April 23\, 2027\, before 21% VAT. Full prices 
+ are listed as EUR 3\,500 and EUR 5\,855.
+END:VEVENT
+END:VCALENDAR

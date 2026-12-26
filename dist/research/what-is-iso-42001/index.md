@@ -4,25 +4,19 @@ Source: https://lowob.com/research/what-is-iso-42001/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-27
-Updated: 2026-12-08
+Updated: 2026-12-24
 Function: Strategy
 
 > Summary: ISO/IEC 42001 is the certifiable international standard for an AI management system. What it requires, how certification works and who should pursue it.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · Gateway 0*
-
-<section id="answer">
-
-ISO/IEC 42001 is the international standard that specifies requirements for an AI management system: the policies, roles, risk processes and records through which an organization governs the AI it builds or uses. Unlike the NIST AI RMF, it can be certified by an accredited third party. For a mid-size company it matters most when enterprise buyers start asking for proof that AI is governed, in the way they already ask for ISO 27001 or SOC 2.
-
-</section>
+ISO/IEC 42001 is the international standard that specifies requirements for an AI management system: the policies, roles, risk processes and records through which an organization governs the AI it builds or uses. Unlike the NIST AI RMF, it can be certified by an accredited third party. For a mid-size company it matters most when enterprise buyers start asking for proof that AI is governed, in the way they already ask for ISO 27001 or SOC 2. This page doesn't cover audit fees, so get a quote from an accredited certification body before you commit.
 
 ## What ISO/IEC 42001 means
 
-A management system standard does not tell an organization which AI to use or how to build it. It requires a working system for deciding, checking and improving: a defined scope, an AI policy, assigned responsibilities, a risk and impact assessment process, controls chosen in response, internal audit and management review. The certificate says that system exists and operates. It can't vouch for any individual AI output.
+A management system standard doesn't tell an organization which AI to use or how to build it. What it requires is a working system for deciding, checking and improving, with a defined scope, an AI policy, assigned responsibilities, a risk and impact assessment process, controls chosen in response, internal audit and management review. The certificate says that system exists and operates, but it can't vouch for any individual AI output.
 
 | ISO/IEC 42001 is | ISO/IEC 42001 is not |
-|---|---|
+| --- | --- |
 | Requirements for an AI management system | A technical test of model accuracy or safety |
 | Certifiable by an accredited body | A legal license to operate AI |
 | Applicable to AI users as well as builders | Only for companies that train models |
@@ -30,10 +24,10 @@ A management system standard does not tell an organization which AI to use or ho
 
 ## How the standard is structured
 
-The body follows the high-level structure shared by ISO management system standards, which makes it easier to run alongside ISO 27001 for information security.
+The body follows the same high-level structure that ISO management system standards share, which makes it easier to run alongside ISO 27001 for information security.
 
 | Clause | Topic | What an auditor looks for |
-|---|---|---|
+| --- | --- | --- |
 | 4 | Context of the organization | Scope of the AI management system, interested parties |
 | 5 | Leadership | AI policy, roles and authorities |
 | 6 | Planning | AI risk assessment, risk treatment, AI system impact assessment, objectives |
@@ -48,30 +42,30 @@ The AI system impact assessment is the clause that most distinguishes 42001 from
 
 ## How certification works
 
-Certification is carried out by a certification body accredited by a national accreditation body, such as UKAS in the UK. The infrastructure is still young: ISO/IEC 42006, which sets the extra competence and audit requirements for those bodies, was published in July 2025, and UKAS granted its first 42001 accreditation, to BSI, in January 2026. Buyers should check that a certificate comes from an accredited body. A firm that merely offers audits isn't enough.
+Certification is carried out by a certification body accredited by a national accreditation body, such as UKAS in the UK. The infrastructure is still young. ISO/IEC 42006, which sets the extra competence and audit requirements for those bodies, was published in July 2025, and UKAS granted its first 42001 accreditation, to BSI, in January 2026. If you're the buyer, check that a certificate comes from an accredited body, because a firm that merely offers audits isn't enough.
 
-ISO/IEC 42001 is also the base for the EU's first harmonized AI standard. EN 18286, a quality management system standard for providers of high-risk AI, was published by the Commission on October 14, 2026 and uses the same management system structure, designed to be layered on top of 42001. Orrick notes that conforming to ISO/IEC 42001 alone does not give the presumption of conformity under the EU AI Act; EN 18286 does, for the requirements it covers.
+ISO/IEC 42001 also lines up with the EU's first harmonized AI standard. EN 18286, a quality management system standard for providers of high-risk AI, was prepared by CEN and CENELEC, and the Commission published it under the AI Act on October 14, 2026. It uses the same management system structure and is designed to be layered on top of standards like 42001. Orrick notes that conforming to ISO/IEC 42001 alone does not give the presumption of conformity under the EU AI Act, while EN 18286 does, for the requirements it covers.
 
 | Stage | What happens | Typical duration (CSA guidance) |
-|---|---|---|
+| --- | --- | --- |
 | Stage 1 | Documentation and design review: scope, policies, risk and impact methods, statement of applicability | 1 to 2 days |
 | Gap | Fix findings before the main audit | Typically 4 to 12 weeks, no more than six months |
 | Stage 2 | Evidence that the system operates: risk management, governance, controls | 3 to 9 or more days |
-| Surveillance | Annual sampling audits to confirm continued conformity | About a third of initial audit time |
+| Surveillance | Annual sampling audits to confirm continued conformity | 2 to 5 or more days, or about a third of initial audit time |
 
-Durations depend on scope and size. A firm that uses a handful of vendor AI tools in one function can draw a narrow scope; a firm that sells an AI product will usually need a broader one.
+How long each stage takes depends on scope and size. A firm that uses a handful of vendor AI tools in one function can draw a narrow scope, but a firm that sells an AI product will usually need a broader one.
 
 ## Who should pursue it
 
-Certification is worth the cost when customers ask for it. That usually means selling AI-enabled services to enterprises or regulated buyers whose procurement teams have added AI questions to security reviews. For most 20- to 500-person firms the better first step is to build the parts of the system that any buyer will ask about: the inventory, the owner of each AI use, the risk and impact notes, and a record of decisions. These map to clauses 6 to 9 and become the evidence base if certification follows.
+Certification is worth the cost when customers ask for it, which usually means you're selling AI-enabled services to enterprises or regulated buyers whose procurement teams have added AI questions to security reviews. For most 20- to 500-person firms the better first step is to build the parts of the system that any buyer will ask about, meaning the inventory, the owner of each AI use, the risk and impact notes, and a record of decisions. These map to clauses 5 to 9 and become the evidence base if certification follows.
 
-This is the **lowob** position on governance generally. The standard describes a loop of deciding, checking and improving. The decision record is where that loop leaves evidence.
+That's how **lowob** looks at governance in general. The standard describes a loop of deciding, checking and improving, and the decision record is where you can see that it happened.
 
-## What **lowob** would do
+## What lowob would do
 
-- **It certifies the system.** A 42001 certificate shows AI governance operates. It can't show that outputs are right.
-- **The structure is familiar.** Clauses 4 to 10 mirror ISO 27001, so firms with security certification can extend existing processes.
-- **Check accreditation.** Certification bodies for 42001 are newly accredited; ask which accreditation body stands behind a certificate.
+- **Read the certificate for what it covers.** A 42001 certificate shows that AI governance operates, but it can't show that outputs are right, so check its scope and ask separately how the outputs are tested.
+- **Extend ISO 27001 if you already have it.** Clauses 4 to 10 share the same structure, so if your firm has security certification you can build on the processes you've got.
+- **Check accreditation.** Certification bodies for 42001 are newly accredited, so ask which accreditation body stands behind a certificate.
 - **Build the record first.** Inventory, owners, impact notes and decisions are the evidence an auditor will sample.
 
 ## Common questions
@@ -86,11 +80,11 @@ No. It is voluntary, but enterprise customers increasingly ask for it, and its p
 
 ### What is the difference between ISO 42001 and ISO 27001?
 
-ISO 27001 covers information security management. ISO 42001 covers AI management, adding AI risk and impact assessments and AI-specific controls. Both share the same clause structure.
+ISO 27001 covers information security management, while ISO 42001 covers AI management and adds AI risk and impact assessments and AI-specific controls. The two share the same clause structure.
 
 ### How long does ISO 42001 certification take?
 
-The audit itself runs in two stages over several weeks to months, after preparation. Certificates last three years with annual surveillance audits.
+Going by the Cloud Security Alliance's typical figures, the audit itself takes roughly 5 to 14 weeks once you've prepared. That's 1 to 2 days for stage 1, a gap of 4 to 12 weeks to fix findings, then 3 to 9 or more days for stage 2. If the gap runs past six months, you may have to repeat stage 1. Certificates last three years, with annual surveillance audits.
 
 ## In the news
 
@@ -107,22 +101,35 @@ Tracked on the [**lowob** NEWSDESK](https://lowob.com/news/).
 - [Advisera, ISO 42001 requirements: clauses and structure](https://advisera.com/?p=134573), accessed November 2026. Consultancy summary of clause and annex structure; vendor content.
 - [Orrick, First harmonised technical standard published under the EU AI Act](https://www.orrick.com/en/Insights/2026/10/First-Harmonised-Technical-Standard-Published-Under-the-EU-AI-Act), October 27, 2026. Law firm analysis of EN 18286 and Commission Implementing Decision (EU) 2026/2274; not legal advice.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). What Is ISO/IEC 42001?. **lowob**. Published July 27, 2026, updated December 24, 2026. [https://lowob.com/research/what-is-iso-42001/](https://lowob.com/research/what-is-iso-42001/)
+
+BibTeX
+
+```
+@online{lowob2026whatisiso42001,
+  author  = {{lowob RESEARCH}},
+  title   = {What Is ISO/IEC 42001?},
+  organization = {lowob},
+  date    = {2026-07-27},
+  urldate = {2026-07-27},
+  url     = {https://lowob.com/research/what-is-iso-42001/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 24, 2026: Corrected which clauses the first steps map to, 5 to 9 instead of 6 to 9.
+- December 23, 2026: Corrected how EN 18286 relates to ISO/IEC 42001 and added audit timings from the Cloud Security Alliance.
 - Jul 27, 2026: First published.
-
-## Related research
-
-- [What Is AI Governance?](https://lowob.com/research/what-is-ai-governance/)
-- [The RFP Nobody Can Answer Yet](https://lowob.com/research/the-rfp-nobody-can-answer-yet/)
-- [The Pilot That Survives Security Review](https://lowob.com/research/the-pilot-that-survives-security-review/)
-- [What Is a Decision Record?](https://lowob.com/research/what-is-a-decision-record/)
-- [What Is an AI BOM (AIBOM)?](https://lowob.com/research/what-is-an-ai-bill-of-materials/)
 
 ## Next move
 
-Check your last five enterprise security questionnaires for AI questions. If two or more ask about AI governance or ISO 42001, scope a gap assessment against clauses 6 to 9 this quarter.
+Check your last five enterprise security questionnaires for AI questions. If two or more ask about AI governance or ISO 42001, scope a gap assessment against clauses 5 to 9 this quarter.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

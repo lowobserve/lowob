@@ -4,23 +4,19 @@ Source: https://lowob.com/research/what-is-a-frontier-model/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-24
 Function: Strategy
 
 > Summary: A frontier model is among the most capable AI models at a given time. Compare the research, EU AI Act and market definitions, with dated sources.
 
-<section id="answer">
+**A frontier model is one of the most capable general-purpose AI models available at a given time, at or near the state of the art.** The term has no single legal or technical definition. Researchers use it for models whose capabilities could pose severe risks to public safety, the EU AI Act instead presumes systemic risk above a training-compute threshold, and buyers use it for a maker's top-priced tier. **lowob** uses the third meaning for buying decisions and names the other two when policy is involved.
 
-**A frontier model is one of the most capable general-purpose AI models available at a given time, at or near the state of the art.** The term has no single legal or technical definition. Researchers use it for models whose capabilities could pose severe risks to public safety; the EU AI Act instead presumes systemic risk above a training-compute threshold; buyers use it for a maker's top-priced tier. **lowob** uses the third meaning for buying decisions and names the other two when policy is involved.
-
-</section>
-
-**IN SHORT:** The frontier is the edge of what AI can do today. A frontier model is one of the few at that edge. Whenever someone says "frontier", ask which of the three meanings they intend.
+**IN SHORT:** The frontier is the edge of what AI can do today, and a frontier model is one of the few at that edge. Whenever someone says "frontier", ask which of the three meanings they intend.
 
 ## Key facts
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Term | Frontier model |
 | Also called | Frontier AI, frontier system, state-of-the-art model; the EU's "general-purpose AI model with systemic risk" is a related term, not an identical one |
 | Created by | The policy usage was popularized by Anderljung et al. in a paper first posted July 6, 2023; no single owner ([arXiv:2307.03718](https://arxiv.org/abs/2307.03718)) |
@@ -35,19 +31,23 @@ Function: Strategy
 
 ## How it came about
 
-The word moved from policy papers into sales pages in about three years. The milestones below are the ones **lowob** could source.
+In about three years the word has moved from policy papers into sales pages. These are the milestones **lowob** could source.
 
 | Date | Milestone | Source |
-|---|---|---|
+| --- | --- | --- |
 | Jul 6, 2023 | Anderljung et al. define frontier AI models as highly capable foundation models whose dangerous capabilities could pose severe risks to public safety. | [Anderljung et al., Frontier AI Regulation, arXiv:2307.03718](https://arxiv.org/abs/2307.03718) |
 | Sep 19, 2023 | Anthropic's Responsible Scaling Policy ties safeguards to capability levels, which it calls AI Safety Levels. | [Anthropic, Responsible Scaling Policy](https://www.anthropic.com/news/anthropics-responsible-scaling-policy) |
-| Dec 2026 | Two flagships share the top list price: Claude Fable 5.2 and GPT-6.3 Astra, both $8 / $40 per million tokens. | [Claude pricing](https://claude.com/pricing), [OpenAI pricing](https://developers.openai.com/api/docs/pricing) |
+| Dec 2026 | Two flagships share the same list price: Claude Fable 5.2 and GPT-6.3 Astra, both $8 / $40 per million tokens. | [Claude pricing](https://claude.com/pricing), [OpenAI pricing](https://developers.openai.com/api/docs/pricing) |
 
-Two other steps matter but aren't confirmed here: the 2023 launch of the Frontier Model Forum, whose date and members **lowob** didn't read, and the EU AI Act's creation of "general-purpose AI models with systemic risk". Article 51 and its threshold are verified; the dates it came into force are not covered on this page.
+One other step matters, which is the EU AI Act's creation of "general-purpose AI models with systemic risk". The Act's duties for general-purpose models [have applied since August 2, 2025](https://lowob.com/research/what-are-model-safeguards/), and models that were on the EU market before then [have until August 2, 2027](https://lowob.com/research/the-10-ai-regulatory-dates-to-watch-through-2027/).
 
-**Where it stands today (December 20, 2026):** The word is used three ways. Say which one you mean. For procurement, define it as the maker's flagship tier and check price and your own test results, not the label.
+**Where it stands today (December 20, 2026):** The word is used three ways, so say which one you mean. For procurement, name the models or tier you'd accept, and go by price and your own test results instead of the label.
 
-Visual: Frontier has three meanings: research risk, legal threshold and top price tier
+![Term map: frontier model in the center, linked to flagship tier, EU systemic-risk model, safeguards, model card, benchmark, open-weight model and model tier.](https://lowob.com/assets/research/visuals/what-is-a-frontier-model-1.svg)
+
+Frontier has three meanings: research risk, legal threshold and top price tier
+
+Text version of this visual
 
 - The term: Frontier model
 - Related: Flagship tier: the market sense of frontier
@@ -60,55 +60,61 @@ Visual: Frontier has three meanings: research risk, legal threshold and top pric
 
 ## What is a frontier model?
 
-It's one of the most capable general-purpose models available right now. "Frontier" is relative to a date, so the set of frontier models changes as new ones ship. It also isn't a product class. Most frontier models are large language models, but the label also covers image, audio and video models.
+It's one of the most capable general-purpose models available right now. "Frontier" is relative to a date, so the set of frontier models changes as new ones ship. It also isn't a product class. Most frontier models are large language models, but the label covers image, audio and video models too.
 
-The full picture needs three meanings, because three groups use the word for three different decisions.
+To get the full picture you need three meanings, because three groups use the word for three different decisions.
 
-Visual: One word, three definitions, three audiences
+![Researchers define a frontier model by its dangerous capabilities and buyers by its top price tier. The EU AI Act sets a threshold of over 10^25 FLOPs for a related term, a general-purpose AI model with systemic risk.](https://lowob.com/assets/research/visuals/what-is-a-frontier-model-2.svg)
+
+Three definitions for three audiences. The EU Act sets a threshold for a related term and doesn't use the word frontier
+
+Text version of this visual
 
 1. Who uses it: Safety researchers; EU regulators; Buyers
-2. Definition: Dangerous capabilities; Over 10^25 FLOPs; Top-priced tier
+2. Definition: Dangerous capabilities, top-priced tier, and for the EU a related term, general-purpose AI with systemic risk, over 10^25 FLOPs
 3. Link 1: Safety researchers to Dangerous capabilities, Anderljung et al., Jul 6, 2023
-4. Link 2: EU regulators to Over 10^25 FLOPs, EU AI Act Article 51
+4. Link 2: EU regulators to general-purpose AI with systemic risk, over 10^25 FLOPs, EU AI Act Article 51, which doesn't use the word frontier
 5. Link 3: Buyers to Top-priced tier, Maker price pages
 
 ## Who coined the term, and when?
 
-No one owns it. The policy meaning comes from Anderljung and colleagues, whose paper was first posted on July 6, 2023. They describe highly capable foundation models with dangerous capabilities sufficient to pose severe risks to public safety. Their purpose was regulation: if a few models carry unusual risk, rules can target those models and leave the rest alone.
+No one owns it. The policy meaning comes from Anderljung and colleagues, whose paper was first posted on July 6, 2023, and they describe highly capable foundation models with dangerous capabilities sufficient to pose severe risks to public safety. Their purpose was regulation, since if a few models carry unusual risk, rules can target those models and leave the rest alone.
 
-Anthropic's Responsible Scaling Policy, published September 19, 2023, uses a related idea. It sets safeguards that rise with capability, in levels it calls AI Safety Levels.
+Anthropic's Responsible Scaling Policy, published September 19, 2023, uses a related idea, where safeguards rise with capability in levels it calls AI Safety Levels.
 
 ## How does the EU AI Act define it?
 
 It doesn't use the word. Article 51 of the EU AI Act presumes that a general-purpose AI model has high-impact capabilities when the cumulative computation used to train it exceeds 10^25 floating point operations, or FLOPs (a count of arithmetic steps). The Act's term is a "general-purpose AI model with systemic risk".
 
-That's a compute test, not a capability test. **lowob** doesn't say here that any named model meets or fails it. No maker page read on December 20, 2026 gave a training-compute figure. This is general information, not legal advice.
+That's a test of compute, which isn't the same as testing what a model can do. **lowob** doesn't say here that any named model meets or fails it, and no maker page read on December 20, 2026 gave a training-compute figure. This is general information, not legal advice.
 
 ## What is the market meaning?
 
-In buying, "frontier" usually means a maker's top-priced tier. By that meaning, the two frontier models on December 20, 2026 are Claude Fable 5.2 and GPT-6.3 Astra. Each lists at $8 input and $40 output per million tokens. OpenAI calls Astra its flagship model for the hardest projects.
+When you're buying, "frontier" usually means a maker's top-priced tier. By that meaning, the two frontier models on December 20, 2026 are Claude Fable 5.2 and GPT-6.3 Astra, which each list at $8 input and $40 output per million tokens. OpenAI calls Astra its flagship model for the hardest projects. It also sells specialist models that cost more, such as gpt-6.2-cyber, but those are built for one field and aren't what buyers usually mean by the word.
 
-Price is a proxy, not proof. A high price says a maker thinks the model is its best, not that it leads on your task. If you want an outside view of which models lead public benchmarks, see the current ranking on [Artificial Analysis](https://artificialanalysis.ai/). **lowob** doesn't repeat its scores.
+Price is a proxy and doesn't prove anything. A high price says a maker thinks the model is its best, but that doesn't mean it leads on your task. If you want an outside view of which models lead public benchmarks, see the current ranking on [Artificial Analysis](https://artificialanalysis.ai/). **lowob** doesn't repeat its scores.
+
+Anthropic's own numbers are a good example. On FrontierCode 2.0, a coding test, its launch pages give [Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), released December 21, 2026, a score of 57.6% and [Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2) 49.1%, both at the same Xhigh effort setting. Opus 5.6 lists at $4 input and $20 output, so on that test the model that costs half as much scores higher. Those are the maker's own results on one kind of work, and Fable still ranks first on Arena's agent index, so neither one settles which is better for you. If a contract asks for "a frontier model", the price tier alone won't tell you whether you're getting the stronger one for your task.
 
 ## Which models are frontier models today?
 
-On the market meaning, the two above. On the research and EU meanings, **lowob** can't say from the pages it read. That's a limit, not a dodge: the research meaning needs evidence of dangerous capabilities, and the EU meaning needs a compute figure, and neither was published on the maker pages that were read.
+On the market meaning, it's the two above, which have the highest standard list prices of the general models **lowob** tracks. Claude Mythos 5.2 lists at the same price as Fable 5.2, but Anthropic limits it to vetted organizations. On the research and EU meanings, **lowob** can't say from the pages it read, since the research meaning needs evidence of dangerous capabilities and the EU meaning needs a compute figure, and neither was published on the maker pages that were read.
 
-Other makers' top tiers may sit close behind on capability. **lowob** hasn't tested that, so **lowob** doesn't list them as frontier.
+Price doesn't settle it, though. Google's top tier, [Gemini 4 Carbon](https://lowob.com/research/gemini-4-carbon/), lists at half that, $4 input and $20 output per million tokens, and it was first on Arena's creative writing board on December 17, 2026. So if you're drawing up a shortlist, include each maker's top tier and let your own test decide. **lowob** hasn't tested these models against each other.
 
 ## Is a frontier model the best choice for every task?
 
-No. Most business tasks don't need one. Classification, extraction and drafting often pass on a mid or small tier, which cost a fraction as much. Take a frontier model for the hardest minority of tasks, and prove the need with a test on your own work. **lowob**'s guide to [model families and tiers](https://lowob.com/research/model-families-and-tiers/) shows the price ladder and the test.
+No. Most business tasks don't need one, and classification, extraction and drafting often pass on a mid or small tier, which cost a fraction as much. Save the frontier model for the hardest minority of tasks, and prove you need it with a test on your own work. **lowob**'s guide to [model families and tiers](https://lowob.com/research/model-families-and-tiers/) shows the price ladder and the test.
 
 ## Do frontier models need extra safeguards?
 
-That's the research and policy view: the more capable the model, the stronger the controls. Anthropic's Responsible Scaling Policy is one published example. For the controls you add around a model you use, see [what are AI guardrails?](https://lowob.com/research/what-are-ai-guardrails/) and [what is model risk management?](https://lowob.com/research/what-is-model-risk-management/) Microsoft's proposal for frontier AI safety law is in **lowob**'s [news coverage](https://lowob.com/news/microsoft-frontier-ai-safety-law-proposal/).
+That's the research and policy view, that the more capable the model, the stronger the controls should be. Anthropic's Responsible Scaling Policy is one published example. For the controls you add around a model you use, see [what are AI guardrails?](https://lowob.com/research/what-are-ai-guardrails/) and [what is model risk management?](https://lowob.com/research/what-is-model-risk-management/) Microsoft's proposal for frontier AI safety law is in **lowob**'s [news coverage](https://lowob.com/news/microsoft-frontier-ai-safety-law-proposal/).
 
 ## How should a buyer use the term?
 
-Treat "frontier" as a question, not an answer. Here's the example. A procurement form at Quillmoor, **lowob**'s 12-person example company, asks whether a vendor uses "a frontier model". The vendor says yes because it uses its maker's top tier. A regulator would ask a different question: was the model trained with more than 10^25 FLOPs? Both can be true or false independently.
+When someone says "frontier", ask what they mean by it. Say a procurement form at Quillmoor, **lowob**'s 12-person example company, asks whether a vendor uses "a frontier model", and the vendor says yes because it uses its maker's top tier. A regulator would ask something different, which is whether the model was trained with more than 10^25 FLOPs. The answer to one can be yes while the answer to the other is no.
 
-```text
+```
 Questions to ask when a vendor says "frontier":
 - Which exact model ID and version?
 - Is that the maker's top tier, or a tier below it?
@@ -116,9 +122,9 @@ Questions to ask when a vendor says "frontier":
 - Where is its model card or system card?
 ```
 
-Three mix-ups to avoid. Frontier isn't the same as flagship: a flagship is one maker's top model, while frontier is the whole leading edge, and a flagship may or may not be at it. It isn't the same as "general-purpose AI model" either: the EU Act regulates the whole group, and "with systemic risk" is the frontier-like subset. And it isn't the same as large language model, as noted above.
+There are three mix-ups to avoid. Frontier isn't quite the same as flagship, since a flagship is one maker's top model and frontier is the leading edge across all of them, so a maker's flagship may not be at it. It isn't the same as "general-purpose AI model" either, because the EU Act regulates that whole group, and "with systemic risk" is the frontier-like subset. And as noted above, it isn't the same as large language model.
 
-## What we'd do
+## What lowob would do
 
 1. Ask the vendor for the exact model ID, not the word "frontier".
 2. Find the model card or system card (see [what is a model card?](https://lowob.com/research/what-is-a-model-card/)).
@@ -135,15 +141,25 @@ It's one of the most capable AI models in existence at the time. Today that usua
 
 ### Is GPT-6.3 Astra a frontier model?
 
-On the market meaning, yes: OpenAI calls it its flagship and lists it at $8 / $40 per million tokens. Whether it meets the EU's 10^25 FLOPs presumption depends on training compute that OpenAI would need to state.
+On the market meaning, yes, since OpenAI calls it its flagship and lists it at $8 / $40 per million tokens. Whether it meets the EU's 10^25 FLOPs presumption depends on training compute that OpenAI would need to state.
 
 ### Is a frontier model the same as AGI?
 
-No. Frontier describes relative capability today. AGI has no agreed definition and isn't required for a model to be frontier.
+No. Frontier describes how capable a model is relative to others today. AGI has no agreed definition, and a model doesn't need to be AGI to be frontier.
 
 ### Can an open-weight model be frontier?
 
-In principle, yes. Openness and capability are separate questions. See [open-weight vs closed models](https://lowob.com/research/what-is-an-open-weight-model/).
+In principle, yes, and openness and capability are separate questions. See [open-weight vs closed models](https://lowob.com/research/what-is-an-open-weight-model/).
+
+In this series · AI terms
+
+- [AI terms: plain-English definitions for AI, APIs and models](https://lowob.com/research/ai-terms/) Glossary hub
+
+## Next move
+
+Pick one task you use a top-tier model for, run it on a cheaper tier from the same maker, and bring both results to a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-what-is-a-frontier-model) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -155,19 +171,20 @@ In principle, yes. Openness and capability are separate questions. See [open-wei
 - [Artificial Analysis](https://artificialanalysis.ai/)
 - Related on **lowob**: [What is a large language model?](https://lowob.com/research/what-is-a-large-language-model/)
 
-Next move: book **lowob** SYNAPSE to choose the right tier for your tasks: [lowob.com/contact/?offer=synapse](/contact/?offer=synapse).
+Next move: book **lowob** SYNAPSE to choose the right tier for your tasks: [lowob.com/contact/?offer=synapse](https://lowob.com/contact/?offer=synapse).
 
-*Checked December 20, 2026. By the **lowob** RESEARCH.*
+*Checked December 20, 2026. By* ***lowob*** *RESEARCH.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). What Is a Frontier Model? Three Definitions Compared. **lowob**. Published December 20, 2026, updated December 24, 2026. [https://lowob.com/research/what-is-a-frontier-model/](https://lowob.com/research/what-is-a-frontier-model/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 24, 2026: Added Claude Mythos 5.2 and Gemini 4 Carbon to the answer on which models count as frontier today.
+- December 23, 2026: Added the dates the EU AI Act's general-purpose model duties apply and a test where Claude Opus 5.6 outscores the pricier Fable 5.2, and noted that OpenAI's specialist models can cost more than its flagship.
 - December 20, 2026: First published.
-
-## Related research
-
-- [What Is a Large Language Model (LLM)?](https://lowob.com/research/what-is-a-large-language-model/)
-- [What Is a Model Card?](https://lowob.com/research/what-is-a-model-card/)
-- [Microsoft Asks Congress for a Frontier AI Safety Law, Including Power to Halt Dangerous Releases](https://lowob.com/news/microsoft-frontier-ai-safety-law-proposal/)
-- [What Are AI Guardrails?](https://lowob.com/research/what-are-ai-guardrails/)
-- [What Is Model Risk Management? SR 26-2, OCC 2026-54 and the Three Lines Explained](https://lowob.com/research/what-is-model-risk-management/)
-- [AI prices](https://lowob.com/research/ground-control/prices/)

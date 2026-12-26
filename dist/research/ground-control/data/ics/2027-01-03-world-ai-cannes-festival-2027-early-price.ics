@@ -4,11 +4,15 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-03-world-ai-cannes-festival-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:World AI Cannes Festival (WAICF) 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-03-world-ai-cannes-festival-2027-early-price
-DESCRIPTION:EUR 0 to EUR 2\,795. Expo Pass free (list EUR 50)\; Start-up Delegate EUR 395\; Academic and Government passes EUR 495\; Delegate EUR 995 plus VAT (list EUR 1\,195)\; VIP All Access EUR 2\,495 (list EUR 2\,795). Early-bird prices end January 3\, 2027.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-03-world-a
+ i-cannes-festival-2027-early-price
+DESCRIPTION:EUR 0 to EUR 2\,795. Expo Pass free (list EUR 35)\; Start-up De
+ legate EUR 395\; Academic and Government passes EUR 495\; Delegate EUR 995
+  plus VAT (list EUR 1\,195)\; VIP All Access EUR 2\,495 (list EUR 2\,795).
+  Early-bird prices end January 3\, 2027.
 END:VEVENT
 END:VCALENDAR

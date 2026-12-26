@@ -4,12 +4,12 @@ Source: https://lowob.com/research/investors/nyca-partners/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-15
-Updated: 2026-12-15
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Nyca Partners backs seed to Series B fintech in payments, capital formation and risk, digital advice and infrastructure, investing from its fifth fund.
 
-**IN SHORT:** Nyca Partners is a fintech-only venture firm founded in 2014 that backs seed to Series B companies. Its four themes are payments, capital formation and risk, digital advice, and financial infrastructure. It says it is investing from its fifth fund, and publishes no fund size. In February 2026 it led a $14 million Series A for Loop AI.
+**IN SHORT:** Nyca Partners is a fintech-only venture firm, founded in 2014, that backs seed to Series B companies across four themes: payments, capital formation and risk, digital advice, and financial infrastructure. It says it's investing from its fifth fund but doesn't publish a fund size. In 2026 it led a $14 million Series A for Loop AI in February and a $4 million round for Bayesline in November.
 
 *This page reports what Nyca Partners publishes about itself and its investments, checked on the dates shown. It is not investment advice and does not rate the firm.*
 
@@ -23,20 +23,20 @@ Function: Strategy
 | Stages it backs | Seed, Series A, Series B |
 | Check size | Not published |
 | Latest fund | Not published (the firm says it invests from its fifth fund) |
-| Markets in the lowob universe | Fintech |
+| Markets **lowob** covers | Fintech |
 | Portfolio page | [firm portfolio](https://www.nyca.com/companies) |
 | Checked | December 15, 2026 |
 
 ## The current read
 
-Nyca says it is investing from its fifth fund and lists offices in New York and San Francisco. Its portfolio page lists companies such as Astra, Asseta and Bayesline. Loop AI is among its recent investments, with a Series A in February 2026.
+Where things stand, Nyca says it's investing from its fifth fund, and it lists offices in New York and San Francisco. Its portfolio page lists companies such as Astra, Asseta and Bayesline. Its latest dated deal is Bayesline's $4 million round, which it was reported to have led in November 2026 ([Traded](https://traded.co/vc/articles/bayesline-raises-4m-led-by-nyca-partners/)).
 
 ## History
 
-- 2014: Founded, per its team page.
-- 2017: Closed a $125 million second fund, per FinTech Global.
-- 2019: Raised $210 million for its third fund, per TechCrunch.
-- 2026: Says it is investing from its fifth fund, per its team page.
+- 2014: Founded, per its [team page](https://www.nyca.com/team).
+- 2017: Closed a $125 million second fund, per [FinTech Global](https://fintech.global/2017/01/27/nyca-partners-closes-second-fintech-fund-with-125m/).
+- 2019: Raised $210 million for its third fund, per [TechCrunch](https://techcrunch.com/2019/08/02/nyca-partners-raises-210m-to-invest-in-fintech-startups).
+- 2026: Says it is investing from its fifth fund, per its [team page](https://www.nyca.com/team).
 
 ## Leadership
 
@@ -52,15 +52,16 @@ Titles as listed on Nyca's [team page](https://www.nyca.com/team).
 
 ## What it invests in
 
-Nyca's site sorts its focus into four themes: payments and financial transactions, capital formation and risk, digital advice, and financial infrastructure. It backs seed, Series A and Series B companies. No check size is published.
+Nyca's site sorts its focus into four themes, which are payments and financial transactions, capital formation and risk, digital advice, and financial infrastructure. It backs companies at seed, Series A and Series B, and there's no published check size.
 
-The themes show up in what it funds. Its [portfolio page](https://www.nyca.com/companies) lists Astra, Asseta, Bayesline, Blaise and Grand Charter Building. Its latest dated deal is a lead of Loop AI's [$14 million Series A](https://loopai.com/blog/loop-ai-raises-14m-series-a) in February 2026.
+The themes show up in what it funds, with Astra, Asseta, Bayesline, Blaise and Grand Charter all on its [portfolio page](https://www.nyca.com/companies). Two deals have dates in 2026. It led Loop AI's [$14 million Series A](https://loopai.com/blog/loop-ai-raises-14m-series-a) in February, and one outlet reported that it led Bayesline's [$4 million round](https://traded.co/vc/articles/bayesline-raises-4m-led-by-nyca-partners/) in November, with Y Combinator joining. Those are the totals for each round, so ask Nyca what it puts in itself.
 
 ## Recent investments
 
 | Company | Round | When | Source |
 | --- | --- | --- | --- |
 | Loop AI | Series A, $14 million, led by Nyca | February 2026 | [Loop AI blog](https://loopai.com/blog/loop-ai-raises-14m-series-a) |
+| Bayesline | $4 million, led by Nyca (stage not stated, reported by one outlet) | November 2026 | [Traded](https://traded.co/vc/articles/bayesline-raises-4m-led-by-nyca-partners/) |
 
 ## Who it has backed
 
@@ -76,7 +77,7 @@ Descriptions are paraphrased from the firm's [companies page](https://www.nyca.c
 
 ## How it says it works with founders
 
-The firm says it pairs its checks with introductions from an advisor community of more than 100 people. It also cites a team of operators, investors and former regulators. The regulator background matters for companies selling into banks. The pages checked do not describe board approach or office hours.
+The firm says that along with the check you get introductions from an advisor community of more than 100 people, and it also points to a team of operators, investors and former regulators. That regulator background matters if your company sells into banks. The pages **lowob** checked don't describe how it handles board seats or office hours.
 
 ## What it publishes
 
@@ -84,7 +85,7 @@ The firm says it pairs its checks with introductions from an advisor community o
 
 ## Where it overlaps the lowob universe
 
-Nyca's payments and infrastructure themes overlap the fintech side of lowob research. That includes how startups sell through partners and how they earn trust.
+If you're building in payments or financial infrastructure, Nyca's themes overlap the fintech side of **lowob** research, including how startups sell through partners and how they earn trust.
 
 - [How to Raise Funding for a Fintech Startup](https://lowob.com/research/raising-in-a-regulated-category/)
 - [Fintech Customer Acquisition Through Partners](https://lowob.com/research/distribute-through-whoever-already-holds-the-customer/)
@@ -103,15 +104,15 @@ Nyca's payments and infrastructure themes overlap the fintech side of lowob rese
 
 **Does Nyca invest at seed?**
 
-Yes, by its own stage list. Nyca says it backs fintech companies from seed to Series B.
+Yes, going by its own stage list, and Nyca says it backs fintech companies from seed to Series B.
 
 **How large is Nyca's fund?**
 
-Not published. The firm says it invests from its fifth fund. Earlier funds were reported at $125 million in 2017 and $210 million in 2019.
+Nyca doesn't publish a size, though it says it's investing from its fifth fund. Earlier funds were reported at $125 million in 2017 and $210 million in 2019.
 
 **What are the four themes?**
 
-Payments and financial transactions, capital formation and risk, digital advice, and financial infrastructure. A fintech outside those four is outside its stated focus.
+They're payments and financial transactions, capital formation and risk, digital advice, and financial infrastructure, as listed on Nyca's site.
 
 ## Next move
 
@@ -128,3 +129,9 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ â
 - [Nyca Partners: team](https://www.nyca.com/team)
 
 *Last checked December 15, 2026. Written by **lowob** RESEARCH.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Nyca Partners: What It Invests In, Its Thesis and How It Works, 2027. **lowob**. Published December 15, 2026, updated December 23, 2026. [https://lowob.com/research/investors/nyca-partners/](https://lowob.com/research/investors/nyca-partners/)

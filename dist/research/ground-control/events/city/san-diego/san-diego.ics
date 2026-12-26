@@ -33,15 +33,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:finovatespring-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:FinovateSpring 2027
-LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, U
- nited States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
- ormaconnect.com/finovatespring/\nDetails: https://lowob.com/research/groun
- d-control/events/finovatespring-2027/
+LOCATION:Gaylord Pacific Resort and Convention Center\, San Diego\, CA\, Un
+ ited States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://info
+ rmaconnect.com/finovatespring/\nDetails: https://lowob.com/research/ground
+ -control/events/finovatespring-2027/
 URL:https://lowob.com/research/ground-control/events/finovatespring-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -61,29 +61,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ana-brand-masters-conference-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270520
 SUMMARY:ANA Brand Masters Conference 2027
 LOCATION:Manchester Grand Hyatt San Diego\, San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .ana.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research
- /ground-control/events/ana-brand-masters-conference-2027/
-URL:https://lowob.com/research/ground-control/events/ana-brand-masters-con
- ference-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ ana.net/conference/show/id/BIC-MAY27\nDetails: https://lowob.com/research/
+ ground-control/events/ana-brand-masters-conference-2027/
+URL:https://lowob.com/research/ground-control/events/ana-brand-masters-conf
+ erence-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:music-biz-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270521
 SUMMARY:Music Biz 2027
 LOCATION:Hilton Bayfront San Diego\, San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://musi
- cbiz.org/events/\nDetails: https://lowob.com/research/ground-control/event
- s/music-biz-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://even
+ ts.musicbiz.org/event/MusicBiz2027/summary\nDetails: https://lowob.com/res
+ earch/ground-control/events/music-biz-2027/
 URL:https://lowob.com/research/ground-control/events/music-biz-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -117,14 +117,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:brightonseo-san-diego-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270911
 SUMMARY:brightonSEO San Diego 2027
-LOCATION:San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://brig
- htonseo.com/\nDetails: https://lowob.com/research/ground-control/events/br
- ightonseo-san-diego-2027/
+LOCATION:San Diego Convention Center\, San Diego\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://brig
+ htonseo.com/events/san-diego-2027\nDetails: https://lowob.com/research/gro
+ und-control/events/brightonseo-san-diego-2027/
 URL:https://lowob.com/research/ground-control/events/brightonseo-san-diego-
  2027/
 STATUS:CONFIRMED
@@ -132,12 +132,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:twitchcon-san-diego-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:TwitchCon San Diego 2027
 LOCATION:San Diego Convention Center\, San Diego\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://twit
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://twit
  chcon.com/\nDetails: https://lowob.com/research/ground-control/events/twit
  chcon-san-diego-2027/
 URL:https://lowob.com/research/ground-control/events/twitchcon-san-diego-20

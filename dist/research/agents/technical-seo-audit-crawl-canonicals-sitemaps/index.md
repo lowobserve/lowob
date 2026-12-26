@@ -4,24 +4,20 @@ Source: https://lowob.com/research/agents/technical-seo-audit-crawl-canonicals-s
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Distribution
 
 > Summary: Copy a skill that checks your sitemap against a crawl: redirects, errors, noindex, wrong canonicals and duplicates. Gives exact fixes and a clean list.
 
-<section id="answer">
-
 **To check a sitemap, crawl your site, then compare each sitemap URL's status, canonical and indexability: it should list only live, indexable pages whose canonical is themselves. The skill below does that comparison from a crawl export and returns a problems table, a fix list and a clean list of URLs. A person approves and applies every change.**
-
-</section>
 
 **IN SHORT:** A sitemap is a list of the pages you want search engines to find. If it lists pages that redirect, error or are marked noindex, it's giving the wrong directions. Crawl the site, compare, and fix the list.
 
 ## Want this? Copy this skill
 
-Want to check that your sitemap lists only live pages with the right canonical? Give this skill a crawl export. It flags sitemap URLs that redirect, error or are noindexed, canonicals that point elsewhere, http/https and www mismatches, and duplicates, then gives a fix list and a clean sitemap list.
+This skill checks that your sitemap lists only live pages with the right canonical, and what you give it is a crawl export. It flags sitemap URLs that redirect, error or are noindexed, canonicals that point elsewhere, http/https and www mismatches, and duplicates, then gives a fix list and a clean sitemap list.
 
-```markdown
+```
 ---
 name: sitemap-and-canonical-check
 description: "Audits an XML sitemap against crawl data: status codes, canonical tags, noindex, protocol (http vs https), host (www vs non-www) and trailing-slash consistency. Flags sitemap URLs that redirect, 404 or are noindexed, canonicals pointing elsewhere, and duplicates, then lists exact fixes. A person approves changes. Use for indexing problems, 'page not indexed' reports and post-migration checks."
@@ -52,16 +48,16 @@ Problems table, fix list, clean list. Note: "Resubmit the sitemap in Search Cons
 
 ## Try it in 5 minutes
 
-- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then add your input. To install it instead, save it as `SKILL.md` inside a folder named `sitemap-and-canonical-check`, ZIP the folder, and upload it at Customize > Skills > + > "Upload a skill" ([Anthropic](https://support.claude.com/en/articles/12512180)). Custom skills need code execution turned on. Whether the free plan can upload one is not confirmed as of December 20, 2026, and menu names move.
+- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then add your input. To install it instead, save it as `SKILL.md` inside a folder named `sitemap-and-canonical-check`, ZIP the folder, and upload it under Plugins > Add > Upload plugin (if your sidebar still says Customize, it's Customize > Skills > + > Create skill > Upload a skill) ([Anthropic](https://support.claude.com/en/articles/12512180)). Custom skills need code execution turned on. The free plan can upload them too, and menu names move.
 - **Claude Code:** save it to `.claude/skills/sitemap-and-canonical-check/SKILL.md` in a project, or `~/.claude/skills/sitemap-and-canonical-check/SKILL.md` for every project. Then type `/sitemap-and-canonical-check` ([Claude Code docs](https://code.claude.com/docs/en/skills)).
 - **ChatGPT:** paste the block with your input, or ask "Build me a skill from this" and install it when offered ([OpenAI](https://openai.com/academy/skills)). Plan availability is not confirmed as of December 20, 2026.
 - **First message:** Attach a crawl export with URL, status, canonical and indexability, then write: "Check this sitemap against the crawl. Preferred form: https, no www, trailing slash."
 
 ## What you should see
 
-The skill was run on the invented sample below (a made-up domain), following its text exactly, on December 20, 2026. Tested by **lowob** on December 20, 2026. Your assistant's wording will differ, and it hasn't yet been rerun in every app.
+The sample below uses a made-up domain, and the skill was run on it on December 20, 2026, following its text exactly. Your assistant's wording will differ, and the skill hasn't yet been rerun in every app.
 
-```text
+```
 https://example.com/ 200 canonical self index
 https://example.com/pricing 301 to /pricing/
 http://example.com/about/ 301 to https
@@ -73,7 +69,7 @@ https://example.com/old-guide/ 404
 
 And the output:
 
-```text
+```
 | URL in sitemap | Issue | Fix |
 |---|---|---|
 | https://example.com/pricing | Redirects (no trailing slash) | List https://example.com/pricing/ instead |
@@ -96,8 +92,7 @@ Also check: www.example.com/contact/ returns 200 instead of redirecting. If www 
 Resubmit the sitemap in Search Console and Bing Webmaster Tools after a person approves and applies the fixes.
 ```
 
-
-The sample is small on purpose. Five of the seven URLs had a problem, and the clean list has five entries. **lowob** hasn't crawled lowob.com for this piece, so **lowob** doesn't quote a real count of bad sitemap URLs.
+The sample is small on purpose. Five of the seven URLs had a problem, and three of those only needed the right address, so the clean list has five entries: those three plus the two that were fine. **lowob** hasn't crawled lowob.com for this piece, so it isn't quoting a real count of bad sitemap URLs.
 
 ## Make it yours
 
@@ -115,7 +110,7 @@ The sample is small on purpose. Five of the seven URLs had a problem, and the cl
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | Sitemap limits | 50MB uncompressed or 50,000 URLs per file; Google ignores priority and changefreq, and uses lastmod only if it's consistently and verifiably accurate ([Google](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)) |
 | Canonical signals | Redirects are a strong signal, rel=canonical a strong signal (not a command), sitemap inclusion a weak signal; use absolute URLs ([Google](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)) |
 | robots.txt | Not a way to keep a page out of Google (use noindex); Google reads at most 500 KiB; the file sits at the top level of the site; path rules are case-sensitive ([Google](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt)) |
@@ -125,9 +120,13 @@ The sample is small on purpose. Five of the seven URLs had a problem, and the cl
 
 ## What should a sitemap contain?
 
-Only final, live, indexable URLs in your preferred form. Each should return a 200 status, carry no noindex, and name itself as its canonical. A sitemap isn't required, since Google mainly finds pages through links, but a clean one helps it find the pages you care about.
+A sitemap should contain only final, live, indexable URLs in your preferred form. Each should return a 200 status, carry no noindex, and name itself as its canonical. A sitemap isn't required, since Google mainly finds pages through links, but a clean one helps it find the pages you care about.
 
-Visual: A crawl export shows which sitemap URLs don't belong
+![A crawl export shows which sitemap URLs don't belong](https://lowob.com/assets/agents/technical-seo-audit-crawl-canonicals-sitemaps-1.svg)
+
+A crawl export shows which sitemap URLs don't belong
+
+Text version of this visual
 
 1. Input: Crawl export + preferred form
 2. Agent step: Flag sitemap problems
@@ -152,23 +151,23 @@ You need four columns per URL: status code, canonical URL, robots meta (index or
 
 ## What are the common mismatches?
 
-Five flags cover most of it.
+Five flags cover most of the mismatches you'll see.
 
 | Flag | What it means | Fix | Usual owner |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | In sitemap but not 200 | Redirect (3xx) or error (4xx, 5xx) | List the final URL, or remove it | Web owner |
 | Noindexed in sitemap | The page asks not to be indexed | Remove from sitemap, or remove the noindex, whichever you meant | Web owner |
 | Canonical points elsewhere | The sitemap lists a non-canonical version | List the canonical version | Web owner |
 | Form mismatch | http vs https, www vs non-www, slash vs no slash | List the preferred form | Web owner or host |
 | Duplicates | Two forms of one page both listed | Keep one | Web owner |
 
-**lowob**'s sample had one of each kind, and the skill also noticed that the www version of a page returned 200 instead of redirecting.
+**lowob**'s sample showed every kind but duplicates, and the skill also noticed that the www version of a page returned 200 instead of redirecting.
 
 ## How do you fix redirects and noindex?
 
 Swap redirecting URLs for their destinations in the sitemap, and keep the redirects themselves. Google advises permanent redirects (301 or 308) that point straight to the final URL and stay in place for generally at least a year. For a 404 with a replacement, add a redirect, and a redirect map skill can draft it for you.
 
-A noindexed thank-you page doesn't belong in a sitemap. A noindexed page you wanted found is a bigger problem than the sitemap entry. And robots.txt is the wrong tool for hiding a page, since it isn't a way to keep a page out of Google.
+A noindexed thank-you page doesn't belong in a sitemap. If the noindexed page is one you wanted found, that's a bigger problem than the sitemap entry. And robots.txt is the wrong tool for hiding a page, since it isn't a way to keep a page out of Google.
 
 ## How do you resubmit and monitor?
 
@@ -176,27 +175,39 @@ After a person approves and applies the fixes, resubmit the sitemap in [Google S
 
 ## Where does a person step in?
 
-A person approves and applies every sitemap, canonical and redirect change, then resubmits. The skill never edits the live site.
+Every sitemap, canonical and redirect change goes through a person, who approves it, applies it and then resubmits. The skill never edits the live site.
 
-Visual: The five parts of this agent
+![The five parts of this agent and which ones it uses.](https://lowob.com/assets/agents/technical-seo-audit-crawl-canonicals-sitemaps-2.svg)
+
+The five parts of this agent
+
+Text version of this visual
 
 1. Model, used. A chat model reads the export.
 2. Instructions, used. Preferred URL form.
 3. Skills, used. sitemap-and-canonical-check
 4. Tools, not used
 5. Memory, not used
-Visual: The skill checks; a person changes the site
+
+![What the agent does alone, what a person approves, and what it never does.](https://lowob.com/assets/agents/technical-seo-audit-crawl-canonicals-sitemaps-4.svg)
+
+The skill checks; a person changes the site
+
+Text version of this visual
 
 1. Runs alone: Read the export: Read only
 2. Needs a person: Change sitemap, canonicals, redirects: Site owner
 3. Needs a person: Resubmit the sitemap: Site owner
 4. Never: Edit the live site: Not its job
 5. Rule: Advice and lists only.
-A chat plan covers the check: Claude is $20 a month or $17 on annual billing ($200). Crawlers charge per user or plan (per groundcontrol by **lowob**, checked December 20, 2026): Screaming Frog is £199 a user a year, Sitebulb is $18 a user a month, and Lumar lists pricing on request. Search Console is free. **lowob** doesn't state any crawler's free-tier limits. For context on where this fits, see [what SEO is now](https://lowob.com/research/what-seo-is-now/).
 
-Quillmoor is a made-up 12-person company (2 founders, 3 in sales, 2 in marketing, 2 in client delivery, an ops lead, a finance person and a support person, on a WordPress site). Its web owner runs a crawl and finds 40 sitemap URLs that redirect to new addresses.
+A chat plan covers the check: Claude is $20 a month or $17 on annual billing ($200). Crawlers charge per user or plan (per groundcontrol by **lowob**, checked December 20, 2026): Screaming Frog is £199 a user a year, Sitebulb is $18 a user a month, and Lumar lists pricing on request. Search Console is free. **lowob** lists Screaming Frog's free version at up to 500 URLs, so a small site may not need a paid license. For context on where this fits, see [what SEO is now](https://lowob.com/research/what-seo-is-now/).
 
-## What we'd do
+Quillmoor is a made-up 12-person company (2 founders, 3 in sales, 2 in marketing, 2 in client delivery, an ops lead, a finance person and a support person, on a WordPress site). Its web owner runs a crawl and finds 40 sitemap URLs that redirect to new addresses. That sounds bad, but it's one of the milder problems, because each old address already sends people to the new one. The owner lists the 40 final addresses, leaves the redirects in place, and checks the setting that builds the sitemap so the old ones don't come back.
+
+Before you work through your own list, read the noindex rows. A noindex on a page you want found keeps it out of search however tidy the sitemap is, so that's the one to fix the same day. Canonicals that point at the wrong page come next in importance, since Google treats a canonical as a strong signal and a sitemap entry as a weak one. The steps below still start with the sitemap because it's usually one setting, but if a page that brings in business has the wrong canonical, don't leave it for last.
+
+## What lowob would do
 
 1. Crawl your site and export URL, status, canonical and indexability.
 2. State your preferred URL form, and run the skill.
@@ -221,6 +232,27 @@ No. It's a strong signal, and Google may choose another URL.
 
 No. Use noindex. Google says robots.txt isn't a way to keep a page out of search.
 
+In this series · **lowob** AGENTS · Module 3: SEO and AI search skills
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [How to analyze Search Console data with AI (copy this skill)](https://lowob.com/research/agents/analyze-search-console/) SEO and AI search skills
+- [How to cluster Search Console queries into topics with AI](https://lowob.com/research/agents/cluster-queries-into-topics/) SEO and AI search skills
+- [How to find content gaps against the results page with AI](https://lowob.com/research/agents/find-content-gaps-against-the-results-page/) SEO and AI search skills
+- [How to run an on-page SEO audit with AI (12 checks)](https://lowob.com/research/agents/on-page-seo-audit/) SEO and AI search skills
+- [How to write schema markup with AI (JSON-LD, tested)](https://lowob.com/research/agents/write-schema-markup/) SEO and AI search skills
+- [How to write meta titles and descriptions in bulk with AI](https://lowob.com/research/agents/write-meta-titles-and-descriptions/) SEO and AI search skills
+- [How to suggest internal links with AI (find orphans first)](https://lowob.com/research/agents/suggest-internal-links/) SEO and AI search skills
+- [How to track AI answer citations (ChatGPT, Perplexity, AI Overviews)](https://lowob.com/research/agents/track-ai-answer-citations/) SEO and AI search skills
+- [How to make your pages readable by AI agents (without the llms.txt hype)](https://lowob.com/research/agents/make-pages-readable-by-ai-agents/) SEO and AI search skills
+- [How to refresh decaying pages with AI (diagnose first)](https://lowob.com/research/agents/refresh-decaying-pages/) SEO and AI search skills
+- [How to watch competitors' content with AI (a weekly report)](https://lowob.com/research/agents/competitor-content-watch/) SEO and AI search skills
+
+## Next move
+
+Crawl your site this week, run the skill on the export and read the noindex rows first. If a page you want found is in there, fix that before you tidy up the rest of the sitemap.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-technical-seo-audit-crawl-canonicals-sit) Starts with a free one-hour consultation.
+
 ## Sources
 
 - [Google: Build a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
@@ -234,16 +266,18 @@ No. Use noindex. Google says robots.txt isn't a way to keep a page out of search
 - [OpenAI Academy: skills](https://openai.com/academy/skills)
 - groundcontrol by **lowob** tool data, read December 20, 2026
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+Checked December 20, 2026. By **lowob** SYNAPSE.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to check your sitemap and canonicals with AI (technical SEO). **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/agents/technical-seo-audit-crawl-canonicals-sitemaps/](https://lowob.com/research/agents/technical-seo-audit-crawl-canonicals-sitemaps/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added which sitemap problems matter most, and why.
+- December 23, 2026: Added Screaming Frog's free crawl limit and confirmed that Claude's free plan can upload skills.
 - December 20, 2026: First published.
-
-## Related research
-
-- [The Best SEO Tools for 2027](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/)
-- [The Best Web Scraping and Document Parsing Tools for AI in 2027](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/)
-- [Firecrawl Review (2027)](https://lowob.com/synapse/tools/firecrawl/)
-- [Google Search Console Review (2027)](https://lowob.com/synapse/tools/google-search-console/)
-- [What SEO Is Now: How Search Ranking Works Today](https://lowob.com/research/what-seo-is-now/)

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Snowflake Summit 27
 BEGIN:VEVENT
 UID:snowflake-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270611
 SUMMARY:Snowflake Summit 27
 LOCATION:Moscone Center\, San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  snowflake.com/en/summit/\nDetails: https://lowob.com/research/ground-contr
  ol/events/snowflake-summit-2027/
 URL:https://lowob.com/research/ground-control/events/snowflake-summit-2027/

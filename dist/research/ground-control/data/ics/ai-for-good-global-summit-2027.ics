@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:AI for Good Global Summit 2027
 BEGIN:VEVENT
 UID:ai-for-good-global-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270625
 SUMMARY:AI for Good Global Summit 2027
 LOCATION:Palexpo\, Geneva\, Switzerland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://aifo
- rgood.itu.int/\nDetails: https://lowob.com/research/ground-control/events/
- ai-for-good-global-summit-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://2027
+ summit.aiforgood.itu.int/\nDetails: https://lowob.com/research/ground-cont
+ rol/events/ai-for-good-global-summit-2027/
 URL:https://lowob.com/research/ground-control/events/ai-for-good-global-sum
  mit-2027/
 STATUS:CONFIRMED

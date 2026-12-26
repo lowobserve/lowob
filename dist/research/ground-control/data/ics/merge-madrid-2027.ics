@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:MERGE Madrid 2027
 BEGIN:VEVENT
 UID:merge-madrid-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271029
 SUMMARY:MERGE Madrid 2027
 LOCATION:Madrid Stock Exchange and Palacio de Cibeles\, Madrid\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  mmerge.io/\nDetails: https://lowob.com/research/ground-control/events/merg
  e-madrid-2027/
 URL:https://lowob.com/research/ground-control/events/merge-madrid-2027/

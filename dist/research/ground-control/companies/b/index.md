@@ -1,153 +1,33 @@
-# Directory: B
+# B
 
-- [B Capital](https://lowob.com/research/ground-control/funding/)
-- [B2B Institute](https://lowob.com/research/measuring-brand-in-b2b/)
-- [B2B Marketing](https://lowob.com/research/ground-control/events/b2b-marketing-live-2027/)
-- [B2B Marketing Exchange](https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/)
-- [Backlinko](https://lowob.com/research/renewal-season/09-community-and-social-care/)
-- [Backstory](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Automatic sales activity capture and revenue intelligence, formerly People.ai.
-- [BAFT](https://lowob.com/research/ground-control/events/baft-international-trade-and-payments-conference-2027/): Event or organizer
-- [Bain](https://lowob.com/research/ai-pricing-2027/)
-- [Bain Capital Crypto](https://lowob.com/research/investors/): Backs founders building open internet infrastructure, with in-house research on cryptography and privacy.
-- [Bain Capital Ventures](https://lowob.com/research/investors/): The venture arm of Bain Capital.
-- [Baker McKenzie](https://lowob.com/research/stablecoins-2027-genius-act/)
-- [Balance](https://lowob.com/cortex/stack/mindfulness/): Assembles guided meditations using answers to daily questions.
-- [Balderton Capital](https://lowob.com/research/ground-control/funding/): Backs only European-founded technology companies, at early and early growth stage.
-- [BambooHR](https://lowob.com/research/b2b-referral-program-examples/)
-- [Bank Director](https://lowob.com/research/ground-control/events/acquire-or-be-acquired-2027/): Event or organizer
-- [Bank of England](https://lowob.com/research/pra-ss1-23-ai-models/): Public body
-- [Bank of Korea](https://lowob.com/research/crypto-gtm-asia-2027/): Public body
-- [Banking Dive](https://lowob.com/research/ai-deal-log-2026/)
-- [Bankless](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Bannerflow](https://lowob.com/reach/directory/): A creative management platform for building, versioning and publishing display, social and video ads at scale.
-- [Bardeen](https://lowob.com/synapse/stack/workflow-automation/): Browser automation for go-to-market work.
-- [Base10 Partners](https://lowob.com/research/ground-control/funding/)
-- [Base44](https://lowob.com/synapse/stack/ai-app-builders/): All-in-one app builder.
-- [Baseten](https://lowob.com/research/investors/): Tool
-- [Basis](https://lowob.com/research/self-serve-dsps-compared/)
-- [Basis Set Ventures](https://lowob.com/research/investors/): Backs AI companies in three areas: physical AI such as robots and factories, molecular AI in biology and materials, and digital software and agents.
-- [Battery Ventures](https://lowob.com/research/investors/): Invests in technology from early stage through growth and buyouts, in the US, Europe and Israel.
-- [Bayesline](https://lowob.com/research/investors/nyca-partners/)
-- [Baymard Institute](https://lowob.com/research/what-is-conversion-rate-optimization/)
-- [BCG](https://lowob.com/research/ai-transformation/)
-- [Bear](https://lowob.com/cortex/stack/personal-writing/): Supports Markdown notes across Apple devices and the web.
-- [Beautiful.ai](https://lowob.com/synapse/stack/editing-clipping-and-presentations/): Auto-formatting slides.
-- [Bedrock Robotics](https://lowob.com/research/ground-control/funding/)
-- [beehiiv](https://lowob.com/synapse/tools/beehiiv/): beehiiv is a newsletter platform for creators, publishers and businesses, with websites, paid subscriptions, an ad network and growth tools.
-- [beehiiv Ad Network](https://lowob.com/reach/vendors/beehiiv-ad-network/): The ad network inside the beehiiv newsletter platform.
-- [BEENEXT](https://lowob.com/research/investors/): An industry-agnostic early-stage investor focused on India, Southeast Asia, Japan and the US.
-- [Behavioral Scientist](https://lowob.com/research/building-a-community-that-lasts/)
-- [Belkins](https://lowob.com/research/what-is-a-marketing-funnel/)
-- [Ben's Bites](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Benchling](https://lowob.com/research/investors/)
-- [Benchmark](https://lowob.com/research/b2b-marketing-budget-benchmarks-2027/): Investor
-- [Bengaluru Tech Summit](https://lowob.com/research/ground-control/events/bengaluru-tech-summit-2027/)
-- [Benzinga](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/)
-- [Berkeley SkyDeck](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/)
-- [Bernama](https://lowob.com/news/maybank-tokenized-bond-custody/)
-- [BERNEXPO AG](https://lowob.com/research/ground-control/events/swiss-cyber-security-days-2027/): Event or organizer
-- [Bessemer Venture Partners](https://lowob.com/research/ground-control/funding/): Backs founders in any sector from seed to growth through two practices, seed and early, and growth.
-- [Best Buy](https://lowob.com/reach/directory/retail-media/)
-- [Best Buy Ads](https://lowob.com/reach/guides/headphones-and-speakers/): Best Buy's retail media network: sponsored products, on-site display, in-store screens and off-site ads using its shopper data.
-- [Betaworks Ventures](https://lowob.com/research/investors/): A product-focused pre-seed and seed fund that now invests mainly in machine learning and AI.
-- [Better Tomorrow Ventures](https://lowob.com/research/investors/better-tomorrow-ventures/): Backs fintech and vertical AI companies at pre-seed and seed.
-- [Betterment](https://lowob.com/research/top-100-fintech-companies-2027/)
-- [BetterSleep](https://lowob.com/cortex/stack/sleep-routines/): Combines customizable sound mixes with bedtime stories and meditations.
-- [Bevan Brittan](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/)
-- [Bevy](https://lowob.com/synapse/stack/community/): Chapter and event programs.
-- [BEYOND Expo](https://lowob.com/research/ground-control/events/beyond-expo-2027/): Event or organizer
-- [BibGuru](https://lowob.com/cortex/stack/research-and-citations/): Creates formatted citations for bibliographies.
-- [Big Data LDN](https://lowob.com/research/ground-control/events/big-data-ldn-2027/): Event or organizer
-- [Big Technology](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [BigQuery](https://lowob.com/synapse/tools/google-analytics-4/): Google's serverless warehouse.
-- [BILL](https://lowob.com/research/b2b-referral-program-examples/)
-- [billups](https://lowob.com/reach/guides/outdoor-and-location-media-stack/): An out-of-home agency and technology company that plans, buys and measures campaigns across media owners.
-- [Binance](https://lowob.com/research/binance-hack-2026-explained/)
-- [Bing Webmaster Tools](https://lowob.com/synapse/tools/bing-webmaster-tools/): Tool
-- [Birch Hill](https://lowob.com/research/investors/multicoin/)
-- [BIT Knowledge Hub](https://lowob.com/research/crypto-market-structure-2027/)
-- [Bitcoin](https://lowob.com/research/ground-control/events/bitcoin-2027/): Standard or open project
-- [Bitcoin Amsterdam](https://lowob.com/research/ground-control/web3/)
-- [Bitcoin eKasi](https://lowob.com/research/ground-control/events/adopting-bitcoin-cape-town-2027/): Event or organizer
-- [Bitcoin Magazine](https://lowob.com/news/data-centers-crypto-miners-grid-cost-law/)
-- [Bitcoin.com](https://lowob.com/research/what-is-a-stablecoin/)
-- [Bitkraft Ventures](https://lowob.com/research/investors/bitkraft/): Backs seed to Series B companies in games, interactive media and adjacent consumer experiences such as learning and wellbeing.
-- [Bitmedia](https://lowob.com/research/crypto-ad-networks-compared/)
-- [Bitsight](https://lowob.com/research/mcp-security-checklist/)
-- [Bitwarden](https://lowob.com/cortex/tools/bitwarden/): Bitwarden is an open-source password manager for individuals, teams and enterprises that stores and shares passwords, passkeys and secrets.
-- [Bitwise](https://lowob.com/research/crypto-etfs-2026/)
-- [Bizcommunity](https://lowob.com/research/advertising-2027-ai-answers/)
-- [Black Hat](https://lowob.com/research/ground-control/events/series/black-hat/): Black Hat is a cybersecurity event series produced by Informa.
-- [Blackletter](https://lowob.com/research/ground-control/funding/)
-- [BlackRock](https://lowob.com/news/blackrock-hong-kong-tokenized-fund-distribution/)
-- [Bland](https://lowob.com/synapse/tools/bland/): Phone agents at volume, now with self-serve plans and one AI rate per minute.
-- [BleepingComputer](https://lowob.com/research/binance-hack-2026-explained/)
-- [Blip](https://lowob.com/reach/guides/fresh-bakery-retail/): A self-serve marketplace for digital billboards.
-- [The Block](https://lowob.com/research/crypto-etfs-2026/)
-- [Blockchain Capital](https://lowob.com/research/ground-control/funding/): Crypto-only investor since 2013, from seed to growth, across exchanges, custody, DeFi, infrastructure, identity and consumer apps.
-- [Blockchain Reporter](https://lowob.com/news/coinbase-staking-washington-ruling/)
-- [Blockhead](https://lowob.com/research/crypto-gtm-asia-2027/)
-- [Blockworks](https://lowob.com/synapse/tools/messari/): Blockworks is a media company with events and data products.
-- [Blockworks Intel](https://lowob.com/synapse/tools/messari/): Institutional crypto research, now a section of Blockworks Intel.
-- [Bloomberg](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/): Bloomberg is a financial data and news company whose Bloomberg Terminal provides real-time market data, news, research, analytics and trading tools.
-- [BLS](https://lowob.com/research/operator-advisor-vs-consultant/): Public body
-- [Blue Ridge Labs Catalyst](https://lowob.com/research/ground-control/deadlines/)
-- [Bluefish](https://lowob.com/research/top-100-ai-gtm-tools-2027/): AI brand visibility and safety for enterprises.
-- [Bluehost](https://lowob.com/research/affiliate-commission-rates/)
-- [Bluleadz](https://lowob.com/research/how-much-does-a-marketing-audit-cost/)
-- [BNB Chain](https://lowob.com/research/ground-control/deadlines/): BNB Chain is a blockchain network whose Most Valuable Builder (MVB) accelerator is a four-week program run with YZi Labs and CMC Labs.
-- [Boldstart Ventures](https://lowob.com/research/investors/): Writes the first check for technical founders building enterprise software, often before a product or company exists.
-- [Bologna Children's Book Fair](https://lowob.com/research/ground-control/events/bologna-childrens-book-fair-2027/)
-- [BolognaFiere](https://lowob.com/research/ground-control/events/bologna-childrens-book-fair-2027/): Event or organizer
-- [Bolt.new](https://lowob.com/synapse/stack/ai-app-builders/): Browser-based app builder from StackBlitz.
-- [Boltz](https://lowob.com/research/investors/)
-- [Bombora](https://lowob.com/research/top-5-intent-data-providers/): Bombora is a data source: a co-op of publisher sites that reports which companies are researching which topics more than usual.
-- [Bonfire Ventures](https://lowob.com/research/investors/): A Los Angeles seed firm that invests only in B2B software, now centered on AI-native business software.
-- [Bookmark OS](https://lowob.com/cortex/stack/bookmarks/): Combines bookmarks, tabs, notes and tasks in a desktop-style interface.
-- [Bookmarkify](https://lowob.com/cortex/stack/bookmarks/): Organizes interactive website previews on a visual canvas.
-- [Boost.ai](https://lowob.com/research/lowob-top-picks-2027-customer-support/): Tool
-- [Borderless Capital](https://lowob.com/research/investors/): Investor
-- [Botify](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Crawl and indexing for large sites.
-- [Box](https://lowob.com/research/best-mcp-servers-for-small-business/): An early-stage fund that invests at the earliest stage across technology, without a fixed sector or geography.
-- [Brainscape](https://lowob.com/cortex/stack/flashcards/): Offers both expert and community flashcards.
-- [Braintrust](https://lowob.com/synapse/tools/braintrust/): Tool
-- [Brand24](https://lowob.com/synapse/stack/social-publishing-and-listening/): Mention and sentiment monitoring.
-- [Brandwatch](https://lowob.com/synapse/stack/social-publishing-and-listening/): Consumer intelligence and listening.
-- [Brandweek](https://lowob.com/research/marketing-advertising-events-2027/)
-- [Bratby Law](https://lowob.com/research/selling-ai-agents-uk-financial-services/)
-- [Brave](https://lowob.com/research/crypto-ad-networks-compared/): Includes built-in ad blocking for web pages.
-- [Braze](https://lowob.com/reach/guides/streaming-subscriber-win-back-stack/): Cross-channel customer engagement.
-- [Breeze Intelligence](https://lowob.com/synapse/stack/prospect-data-and-enrichment/): Enrichment inside HubSpot (formerly Clearbit).
-- [Brevo](https://lowob.com/synapse/compare/hubspot-alternatives/): Email, SMS and CRM, EU-based.
-- [The Bridge](https://lowob.com/research/sales-capacity-and-quota-setting/)
-- [Bridge Group](https://lowob.com/research/outbound-sales-2027/)
-- [The Brief AI](https://lowob.com/reach/guides/ai-ad-creative-tools/): An ad creation platform, formerly Creatopy, that generates and adapts ad sets from a brand kit and publishes them to ad networks.
-- [Bright Data](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/): Web data and proxies.
-- [BrightEdge](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/): Enterprise SEO with AI Catalyst.
-- [BrightLocal](https://lowob.com/research/marketing-2027-local-services/)
-- [brightonSEO](https://lowob.com/research/ground-control/events/brightonseo-san-diego-2027/): Event or organizer
-- [Bristows](https://lowob.com/research/what-is-ai-literacy/)
-- [Broom Ventures](https://lowob.com/research/ground-control/funding/)
-- [The Browser](https://lowob.com/research/investors/)
-- [Browser Use](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/): Open-source browser agent.
-- [Browserbase](https://lowob.com/research/top-100-ai-agent-infrastructure-2027/): Tool
-- [Brunico Communications](https://lowob.com/research/ground-control/events/banff-world-media-festival-2027/): Event or organizer
-- [BSI](https://lowob.com/research/ai-governance-2027/): BSI is a certification vendor.
-- [BTC Inc](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/): Event or organizer
-- [BTC Prague](https://lowob.com/research/ground-control/events/btc-prague-2027/)
-- [Bubble](https://lowob.com/synapse/stack/ai-app-builders/): Visual full-stack app builder.
-- [Budget Bytes+](https://lowob.com/cortex/stack/meal-planning/): Offers weekly meal plans and a collection of recipes you can save.
-- [Buffer](https://lowob.com/synapse/tools/buffer/): Simple, low-cost scheduling across networks, priced per channel.
-- [Builder.io](https://lowob.com/synapse/stack/headless-cms/): Visual CMS and design-to-code.
-- [Built In](https://lowob.com/research/ai-customer-service-2027/)
-- [Bullhound Capital](https://lowob.com/research/ground-control/funding/)
-- [Bullish](https://lowob.com/research/investors/): Backs US consumer brands at pre-seed, seed and Series A.
-- [Business Show Media](https://lowob.com/research/ground-control/events/white-label-world-expo-new-york-2027/): Event or organizer
-- [Business Today](https://lowob.com/research/grok-plans-explained/)
-- [Business Wire](https://lowob.com/research/physical-ai-2027/)
-- [Busuu](https://lowob.com/cortex/stack/language-learning/): Combines language lessons with practice in a learner community.
-- [BuySellAds](https://lowob.com/reach/guides/data-engineering-platforms/): A marketplace and network for advertising on developer, design and technology sites, newsletters and podcasts.
-- [BuzzStream](https://lowob.com/research/marketing-agency-fees-2026/)
-- [Bybit](https://lowob.com/research/binance-hack-2026-explained/)
-- [byFounders](https://lowob.com/research/investors/): A generalist pre-seed and seed investor in the Nordics and Baltics, which it calls the New Nordics.
-- [ByteDance](https://lowob.com/synapse/stack/video-generation-and-avatars/)
+Source: https://lowob.com/research/ground-control/companies/b/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 151 names filed under B, from B Capital to ByteDance. See which ones are worth opening first, including Black Hat, beehiiv, Buffer and Bitwarden.
+
+B holds 151 names. The investor and funding pages take 29 of them and events take 17, and you'll find The Block, The Bridge and The Browser here too, because the directory skips the "The" when it sorts.
+
+[Black Hat](https://lowob.com/research/ground-control/events/series/black-hat/) is a good one to open if you sell security, since one page covers the whole 2027 series, including Singapore, Riyadh and Las Vegas. Look at [beehiiv](https://lowob.com/synapse/tools/beehiiv/) if the newsletter is your product, and at [Buffer](https://lowob.com/synapse/tools/buffer/) if you only need a cheap way for a team to schedule posts on a few channels. [Bitwarden](https://lowob.com/cortex/tools/bitwarden/) is the password manager to try before you pay for one, because the free version works on unlimited devices. If you hold crypto, read the [Binance](https://lowob.com/research/binance-hack-2026-explained/) page, which walks through the October 29, 2026 theft and what to do about it.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[B Capital](https://lowob.com/research/ground-control/funding/) [B2B Institute](https://lowob.com/research/measuring-brand-in-b2b/) [B2B Marketing](https://lowob.com/research/ground-control/events/b2b-marketing-live-2027/) [B2B Marketing Exchange](https://lowob.com/research/ground-control/events/b2b-marketing-exchange-west-2027/) [Backlinko](https://lowob.com/research/renewal-season/09-community-and-social-care/) [Backstory Automatic sales activity capture and revenue intelligence, formerly People.ai.](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [BAFT Event or organizer](https://lowob.com/research/ground-control/events/baft-international-trade-and-payments-conference-2027/) [Bain](https://lowob.com/research/ai-pricing-2027/) [Bain Capital Crypto Backs founders building open internet infrastructure, with in-house research on cryptography and privacy.](https://lowob.com/research/investors/) [Bain Capital Ventures The venture arm of Bain Capital.](https://lowob.com/research/investors/) [Baker McKenzie](https://lowob.com/research/stablecoins-2027-genius-act/) [Balance Assembles guided meditations using answers to daily questions.](https://lowob.com/cortex/stack/mindfulness/) [Balderton Capital Backs only European-founded technology companies, at early and early growth stage.](https://lowob.com/research/ground-control/funding/) [BambooHR](https://lowob.com/research/b2b-referral-program-examples/) [Bank Director Event or organizer](https://lowob.com/research/ground-control/events/acquire-or-be-acquired-2027/) [Bank of England Public body](https://lowob.com/research/pra-ss1-23-ai-models/) [Bank of Korea Public body](https://lowob.com/research/crypto-gtm-asia-2027/) [Banking Dive](https://lowob.com/research/ai-deal-log-2026/) [Bankless](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Bannerflow A creative management platform for building, versioning and publishing display, social and video ads at scale.](https://lowob.com/reach/directory/) [Bardeen Browser automation for go-to-market work.](https://lowob.com/synapse/stack/workflow-automation/) [Base10 Partners](https://lowob.com/research/ground-control/funding/) [Base44 All-in-one app builder.](https://lowob.com/synapse/stack/ai-app-builders/) [Baseten Tool](https://lowob.com/research/investors/) [Basis](https://lowob.com/research/self-serve-dsps-compared/) [Basis Set Ventures Backs AI companies in three areas: physical AI such as robots and factories, molecular AI in biology and materials, and digital software and agents.](https://lowob.com/research/investors/) [Battery Ventures Invests in technology from early stage through growth and buyouts, in the US, Europe and Israel.](https://lowob.com/research/investors/) [Bayesline](https://lowob.com/research/investors/nyca-partners/) [Baymard Institute](https://lowob.com/research/what-is-conversion-rate-optimization/) [BCG](https://lowob.com/research/ai-transformation/) [Bear Supports Markdown notes across Apple devices and the web.](https://lowob.com/cortex/stack/personal-writing/) [Beautiful.ai Auto-formatting slides.](https://lowob.com/synapse/stack/editing-clipping-and-presentations/) [Bedrock Robotics](https://lowob.com/research/ground-control/funding/) [beehiiv beehiiv is a newsletter platform for creators, publishers and businesses, with websites, paid subscriptions, an ad network and growth tools.](https://lowob.com/synapse/tools/beehiiv/) [beehiiv Ad Network The ad network inside the beehiiv newsletter platform.](https://lowob.com/reach/vendors/beehiiv-ad-network/) [BEENEXT An industry-agnostic early-stage investor focused on India, Southeast Asia, Japan and the US.](https://lowob.com/research/investors/) [Behavioral Scientist](https://lowob.com/research/building-a-community-that-lasts/) [Belkins](https://lowob.com/research/what-is-a-marketing-funnel/) [Ben's Bites](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Benchling](https://lowob.com/research/investors/) [Benchmark Investor](https://lowob.com/research/b2b-marketing-budget-benchmarks-2027/) [Bengaluru Tech Summit](https://lowob.com/research/ground-control/events/bengaluru-tech-summit-2027/) [Benzinga](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) [Berkeley SkyDeck](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/) [Bernama](https://lowob.com/news/maybank-tokenized-bond-custody/) [BERNEXPO AG Event or organizer](https://lowob.com/research/ground-control/events/swiss-cyber-security-days-2027/) [Bessemer Venture Partners Backs founders in any sector from seed to growth through two practices, seed and early, and growth.](https://lowob.com/research/ground-control/funding/) [Best Buy](https://lowob.com/reach/directory/retail-media/) [Best Buy Ads Best Buy's retail media network: sponsored products, on-site display, in-store screens and off-site ads using its shopper data.](https://lowob.com/reach/guides/headphones-and-speakers/) [Betaworks Ventures A product-focused pre-seed and seed fund that now invests mainly in machine learning and AI.](https://lowob.com/research/investors/) [Better Tomorrow Ventures Backs fintech and vertical AI companies at pre-seed and seed.](https://lowob.com/research/investors/better-tomorrow-ventures/) [Betterment](https://lowob.com/research/top-100-fintech-companies-2027/) [BetterSleep Combines customizable sound mixes with bedtime stories and meditations.](https://lowob.com/cortex/stack/sleep-routines/) [Bevan Brittan](https://lowob.com/research/first-customers-in-a-market-that-doesnt-exist-yet/) [Bevy Chapter and event programs.](https://lowob.com/synapse/stack/community/) [BEYOND Expo Event or organizer](https://lowob.com/research/ground-control/events/beyond-expo-2027/) [BibGuru Creates formatted citations for bibliographies.](https://lowob.com/cortex/stack/research-and-citations/) [Big Data LDN Event or organizer](https://lowob.com/research/ground-control/events/big-data-ldn-2027/) [Big Technology](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [BigQuery Google's serverless warehouse.](https://lowob.com/synapse/tools/google-analytics-4/) [BILL](https://lowob.com/research/b2b-referral-program-examples/) [billups An out-of-home agency and technology company that plans, buys and measures campaigns across media owners.](https://lowob.com/reach/guides/outdoor-and-location-media-stack/) [Binance](https://lowob.com/research/binance-hack-2026-explained/) [Bing Webmaster Tools Tool](https://lowob.com/synapse/tools/bing-webmaster-tools/) [Birch Hill](https://lowob.com/research/investors/multicoin/) [BIT Knowledge Hub](https://lowob.com/research/crypto-market-structure-2027/) [Bitcoin Standard or open project](https://lowob.com/research/ground-control/events/bitcoin-2027/) [Bitcoin Amsterdam](https://lowob.com/research/ground-control/web3/) [Bitcoin eKasi Event or organizer](https://lowob.com/research/ground-control/events/adopting-bitcoin-cape-town-2027/) [Bitcoin Magazine](https://lowob.com/news/data-centers-crypto-miners-grid-cost-law/) [Bitcoin.com](https://lowob.com/research/what-is-a-stablecoin/) [Bitkraft Ventures Backs seed to Series B companies in games, interactive media and adjacent consumer experiences such as learning and wellbeing.](https://lowob.com/research/investors/bitkraft/) [Bitmedia](https://lowob.com/research/crypto-ad-networks-compared/) [Bitsight](https://lowob.com/research/mcp-security-checklist/) [Bitwarden Bitwarden is an open-source password manager for individuals, teams and enterprises that stores and shares passwords, passkeys and secrets.](https://lowob.com/cortex/tools/bitwarden/) [Bitwise](https://lowob.com/research/crypto-etfs-2026/) [Bizcommunity](https://lowob.com/research/advertising-2027-ai-answers/) [Black Hat Black Hat is a cybersecurity event series produced by Informa.](https://lowob.com/research/ground-control/events/series/black-hat/) [Blackletter](https://lowob.com/research/ground-control/funding/) [BlackRock](https://lowob.com/news/blackrock-hong-kong-tokenized-fund-distribution/) [Bland Phone agents at volume, now with self-serve plans and one AI rate per minute.](https://lowob.com/synapse/tools/bland/) [BleepingComputer](https://lowob.com/research/binance-hack-2026-explained/) [Blip A self-serve marketplace for digital billboards.](https://lowob.com/reach/guides/fresh-bakery-retail/) [The Block](https://lowob.com/research/crypto-etfs-2026/) [Blockchain Capital Crypto-only investor since 2013, from seed to growth, across exchanges, custody, DeFi, infrastructure, identity and consumer apps.](https://lowob.com/research/ground-control/funding/) [Blockchain Reporter](https://lowob.com/news/coinbase-staking-washington-ruling/) [Blockhead](https://lowob.com/research/crypto-gtm-asia-2027/) [Blockworks Blockworks is a media company with events and data products.](https://lowob.com/synapse/tools/messari/) [Blockworks Intel Institutional crypto research, now a section of Blockworks Intel.](https://lowob.com/synapse/tools/messari/) [Bloomberg Bloomberg is a financial data and news company whose Bloomberg Terminal provides real-time market data, news, research, analytics and trading tools.](https://lowob.com/research/the-financial-data-providers-your-agents-can-call-today/) [BLS Public body](https://lowob.com/research/operator-advisor-vs-consultant/) [Blue Ridge Labs Catalyst](https://lowob.com/research/ground-control/deadlines/) [Bluefish AI brand visibility and safety for enterprises.](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [Bluehost](https://lowob.com/research/affiliate-commission-rates/) [Bluleadz](https://lowob.com/research/how-much-does-a-marketing-audit-cost/) [BNB Chain BNB Chain is a blockchain network whose Most Valuable Builder (MVB) accelerator is a four-week program run with YZi Labs and CMC Labs.](https://lowob.com/research/ground-control/deadlines/) [Boldstart Ventures Writes the first check for technical founders building enterprise software, often before a product or company exists.](https://lowob.com/research/investors/) [Bologna Children's Book Fair](https://lowob.com/research/ground-control/events/bologna-childrens-book-fair-2027/) [BolognaFiere Event or organizer](https://lowob.com/research/ground-control/events/bologna-childrens-book-fair-2027/) [Bolt.new Browser-based app builder from StackBlitz.](https://lowob.com/synapse/stack/ai-app-builders/) [Boltz](https://lowob.com/research/investors/) [Bombora Bombora is a data source: a co-op of publisher sites that reports which companies are researching which topics more than usual.](https://lowob.com/research/top-5-intent-data-providers/) [Bonfire Ventures A Los Angeles seed firm that invests only in B2B software, now centered on AI-native business software.](https://lowob.com/research/investors/) [Bookmark OS Combines bookmarks, tabs, notes and tasks in a desktop-style interface.](https://lowob.com/cortex/stack/bookmarks/) [Bookmarkify Organizes interactive website previews on a visual canvas.](https://lowob.com/cortex/stack/bookmarks/) [Boost.ai Tool](https://lowob.com/research/lowob-top-picks-2027-customer-support/) [Borderless Capital Investor](https://lowob.com/research/investors/) [Botify Crawl and indexing for large sites.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [Box File storage for companies, with its own MCP server for AI assistants.](https://lowob.com/research/best-mcp-servers-for-small-business/) [Brainscape Offers both expert and community flashcards.](https://lowob.com/cortex/stack/flashcards/) [Braintrust Tool](https://lowob.com/synapse/tools/braintrust/) [Brand24 Mention and sentiment monitoring.](https://lowob.com/synapse/stack/social-publishing-and-listening/) [Brandwatch Consumer intelligence and listening.](https://lowob.com/synapse/stack/social-publishing-and-listening/) [Brandweek](https://lowob.com/research/marketing-advertising-events-2027/) [Bratby Law](https://lowob.com/research/selling-ai-agents-uk-financial-services/) [Brave Includes built-in ad blocking for web pages.](https://lowob.com/research/crypto-ad-networks-compared/) [Braze Cross-channel customer engagement.](https://lowob.com/reach/guides/streaming-subscriber-win-back-stack/) [Breeze Intelligence Enrichment inside HubSpot (formerly Clearbit).](https://lowob.com/synapse/stack/prospect-data-and-enrichment/) [Brevo Email, SMS and CRM, EU-based.](https://lowob.com/synapse/compare/hubspot-alternatives/) [The Bridge](https://lowob.com/research/sales-capacity-and-quota-setting/) [Bridge Group](https://lowob.com/research/outbound-sales-2027/) [The Brief AI An ad creation platform, formerly Creatopy, that generates and adapts ad sets from a brand kit and publishes them to ad networks.](https://lowob.com/reach/guides/ai-ad-creative-tools/) [Bright Data Web data and proxies.](https://lowob.com/synapse/stack/parsing-crawling-and-web-data/) [BrightEdge Enterprise SEO with AI Catalyst.](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) [BrightLocal](https://lowob.com/research/marketing-2027-local-services/) [brightonSEO Event or organizer](https://lowob.com/research/ground-control/events/brightonseo-san-diego-2027/) [Bristows](https://lowob.com/research/what-is-ai-literacy/) [Broom Ventures](https://lowob.com/research/ground-control/funding/) [The Browser](https://lowob.com/research/investors/) [Browser Use Open-source browser agent.](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/) [Browserbase Tool](https://lowob.com/research/top-100-ai-agent-infrastructure-2027/) [Brunico Communications Event or organizer](https://lowob.com/research/ground-control/events/banff-world-media-festival-2027/) [BSI BSI is a certification vendor.](https://lowob.com/research/ai-governance-2027/) [BTC Inc Event or organizer](https://lowob.com/research/the-10-crypto-events-worth-the-trip-nov-2026-jul-2027/) [BTC Prague](https://lowob.com/research/ground-control/events/btc-prague-2027/) [Bubble Visual full-stack app builder.](https://lowob.com/synapse/stack/ai-app-builders/) [Budget Bytes+Offers weekly meal plans and a collection of recipes you can save.](https://lowob.com/cortex/stack/meal-planning/) [Buffer Simple, low-cost scheduling across networks, priced per channel.](https://lowob.com/synapse/tools/buffer/) [Builder.io Visual CMS and design-to-code.](https://lowob.com/synapse/stack/headless-cms/) [Built In](https://lowob.com/research/ai-customer-service-2027/) [Bullhound Capital](https://lowob.com/research/ground-control/funding/) [Bullish Backs US consumer brands at pre-seed, seed and Series A.](https://lowob.com/research/investors/) [Business Show Media Event or organizer](https://lowob.com/research/ground-control/events/white-label-world-expo-new-york-2027/) [Business Today](https://lowob.com/research/grok-plans-explained/) [Business Wire](https://lowob.com/research/physical-ai-2027/) [Busuu Combines language lessons with practice in a learner community.](https://lowob.com/cortex/stack/language-learning/) [BuySellAds A marketplace and network for advertising on developer, design and technology sites, newsletters and podcasts.](https://lowob.com/reach/guides/data-engineering-platforms/) [BuzzStream](https://lowob.com/research/marketing-agency-fees-2026/) [Bybit](https://lowob.com/research/binance-hack-2026-explained/) [byFounders A generalist pre-seed and seed investor in the Nordics and Baltics, which it calls the New Nordics.](https://lowob.com/research/investors/) [ByteDance](https://lowob.com/synapse/stack/video-generation-and-avatars/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

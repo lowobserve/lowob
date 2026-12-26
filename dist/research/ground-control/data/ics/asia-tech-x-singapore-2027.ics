@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:Asia Tech x Singapore (ATxSG) 2027
 BEGIN:VEVENT
 UID:asia-tech-x-singapore-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:Asia Tech x Singapore (ATxSG) 2027
 LOCATION:Singapore EXPO (ATxEnterprise) and Capella Singapore (ATxSummit)\,
-  Singapore\, Singapore
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://asia
+  Singapore
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://asia
  techxsg.com/\nDetails: https://lowob.com/research/ground-control/events/as
  ia-tech-x-singapore-2027/
 URL:https://lowob.com/research/ground-control/events/asia-tech-x-singapore-

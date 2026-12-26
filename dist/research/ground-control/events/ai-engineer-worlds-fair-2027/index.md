@@ -1,39 +1,36 @@
----
-id: "ai-engineer-worlds-fair-2027"
-name: "AI Engineer World's Fair 2027"
-start: "2027-06-29"
-end: "2027-07-01"
-city: "San Francisco, CA"
-venue: "Moscone West"
-status: "scheduled"
-checked: "2026-12-14"
-source_url: "https://www.ai.engineer/worldsfair/2027"
-confidence: "confirmed"
-sponsored: false
-url: "https://lowob.com/research/ground-control/events/ai-engineer-worlds-fair-2027/"
----
-
 # AI Engineer World's Fair 2027
 
-AI Engineer World's Fair 2027 runs June 29 to July 1, 2027 in San Francisco, CA, United States at Moscone West.
+Source: https://lowob.com/research/ground-control/events/ai-engineer-worlds-fair-2027/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: June 29 to July 1, 2027 at Moscone West, San Francisco. No ticket prices yet. Who should go, who should skip it and what to budget before the ticket.
+
+groundcontrol by **lowob** BETA
+
+June 29 to July 1, 2027 · San Francisco, CA, United States
+
+[Events](https://lowob.com/research/ground-control/events/) / [June 2027](https://lowob.com/research/ground-control/events/month/june-2027/) / AI Engineer World's Fair 2027
 
 ## The facts
 
-- **Dates:** June 29 to July 1, 2027 (3 days, Tuesday to Thursday)
+AI Engineer World's Fair 2027 runs June 29 to July 1, 2027 at Moscone West in San Francisco. The organizer hasn't published ticket prices yet and says details are coming soon.
+
+- **Dates:** June 29 to July 1, 2027 3 days, Tuesday to Thursday
 - **City:** [San Francisco, CA, United States](https://lowob.com/research/ground-control/events/city/san-francisco/)
 - **Venue:** Moscone West
 - **Region:** [North America](https://lowob.com/research/ground-control/events/region/north-america/)
 - **Organizer:** AI Engineer (Software 3.0 Inc.)
 - **Format:** Conference
-- **Attendance:** about 7,500 (2026); the organizer is targeting 10,000 for 2027 (Source: [ai.engineer](https://www.ai.engineer/worldsfair/2027))
-- **Ticket price:** Not published (read December 13, 2026)
-- **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) (AI engineering, agents, developer tools)
+- **Attendance:** about 7,500 (2026); the organizer is targeting 10,000 for 2027 Source: [ai.engineer](https://www.ai.engineer/worldsfair/2027)
+- **Ticket price:** Not published (checked December 23, 2026)
+- **Market:** [AI](https://lowob.com/research/ground-control/events/sector/ai/) AI engineering, agents, developer tools
 - **Edition:** Follows the 2024, 2025 and 2026 World's Fair editions the organizer lists
 - **Address:** 800 Howard St, San Francisco, CA 94103 (organizer)
 - **Audience mix:** AI engineers, founders and technical leaders, plus an AI tools expo
 - **Official site:** [ai.engineer](https://www.ai.engineer/worldsfair/2027)
 
-Last checked December 14, 2026. Source: [organizer page](https://www.ai.engineer/worldsfair/2027)
+Last checked December 23, 2026. Source: [organizer page](https://www.ai.engineer/worldsfair/2027)
 
 ## Who goes
 
@@ -57,7 +54,7 @@ Sponsorship or exhibiting is open.
 
 ## Is it worth going?
 
-The AI Engineer World's Fair is the biggest room of people who build with AI models every day. The organizer says it welcomed 7,500 attendees in 2026 and is targeting 10,000 in 2027. For engineers and developer-tool companies it is one of the best three days of the year. For teams selling to business buyers, the audience is too technical.
+The AI Engineer World's Fair is for people who build with AI models every day. The organizer says it welcomed 7,500 attendees in 2026 and is targeting 10,000 in 2027. If you're an engineer or you sell developer tools, it's one of the best three days of the year to be out of the office, but if you sell to business buyers, the audience is too technical.
 
 ### Go if
 
@@ -67,13 +64,13 @@ The AI Engineer World's Fair is the biggest room of people who build with AI mod
 
 ### Skip if
 
-- **Marketer** without a technical product; the talks assume you write code.
-- **Founder raising** who needs investors in the room; it is an engineering crowd.
-- You sell to revenue teams; SaaStr AI Annual fits better.
+- **Marketer** without a technical product, since the talks assume you write code.
+- **Founder raising** who needs investors in the room, because it's an engineering crowd.
+- You sell to revenue teams, in which case [SaaStr AI Annual](https://lowob.com/research/ground-control/events/saastr-ai-annual-2027/) fits better.
 
 ## What it costs
 
-2027 ticket prices are not published; the organizer says tickets are "announcing soon." Checked December 14, 2026.
+2027 ticket prices aren't published. The organizer says details are coming soon, and you can join a list for launch, speaker and early-bird updates. Checked December 23, 2026.
 
 ### All-in budget for one person (estimate, not a quote)
 
@@ -84,7 +81,7 @@ The AI Engineer World's Fair is the biggest room of people who build with AI mod
 
 ## Sponsorship
 
-No packages or prices are published. The organizer invites 2027 sponsors through its site and lists sponsorships@ai.engineer as the contact. Checked December 14, 2026.
+No packages or prices are published. The organizer invites 2027 sponsors through its site and lists sponsorships@ai.engineer as the contact. Checked December 23, 2026.
 
 ### What a sponsor should ask for
 
@@ -106,28 +103,28 @@ Planning a sponsorship? [Book **lowob** VOICE →](https://lowob.com/contact/?of
 
 ### During
 
-- Spend time at demos and hallway talks; that is where engineers open up.
+- Spend time at the demos and in the hallways, because that's where engineers open up.
 - Note each conversation the same day.
 
 ### After
 
-- Follow up within 48 hours and log each lead in the CRM with the event tag; the [event sponsor lead capture and CRM workflow](https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/) has the steps.
+- Follow up with each lead within 48 hours, and put it in the CRM with the event tag while you still remember the conversation. The [event sponsor lead capture and CRM workflow](https://lowob.com/research/event-sponsor-lead-capture-crm-workflow/) has the steps.
 
 **Worked example (illustrative inputs).** A developer-tools sponsor with an assumed $15,000 all-in cost (not a quote): 40 qualified conversations × 5% win rate × $20,000 gross profit per win = $40,000. Minus $15,000 = $25,000 expected contribution. Break-even is 15 conversations. Model your own in the [conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/).
 
 ## Side events and the week around it
 
-The organizer says the 2027 side-event calendar will follow. June is San Francisco's busiest AI month on the calendar: [Snowflake Summit](https://lowob.com/research/ground-control/events/snowflake-summit-2027/) (June 7 to 10, 2027), Microsoft Build (June 9 to 10, 2027) and [Data + AI Summit](https://lowob.com/research/ground-control/events/data-ai-summit-2027/) (June 21 to 24, 2027) come first, and RAISE Summit in Paris follows July 6 to 8, 2027.
+The organizer says the 2027 side-event calendar will follow. It's a busy June in San Francisco, with [Snowflake Summit](https://lowob.com/research/ground-control/events/snowflake-summit-2027/) (June 7 to 10, 2027), Microsoft Build (June 9 to 10, 2027) and [Data + AI Summit](https://lowob.com/research/ground-control/events/data-ai-summit-2027/) (June 21 to 24, 2027) all coming first, and then RAISE Summit is in Paris on July 6 to 8, 2027.
 
 ## Common questions
 
 ### Is the AI Engineer World's Fair 2027 worth it?
 
-For engineers, developer-tool companies and AI infrastructure investors, yes; the organizer is targeting 10,000 attendees. For non-technical sellers and marketers, less so.
+The AI Engineer World's Fair 2027 is worth it for engineers, developer-tool companies and AI infrastructure investors, and the organizer is targeting 10,000 attendees. If you're a seller or marketer without a technical product, probably not.
 
 ### How much does the AI Engineer World's Fair cost?
 
-2027 ticket prices are not published yet. Hotel and a domestic flight come to an estimated $1,440 before the ticket.
+AI Engineer World's Fair 2027 ticket prices weren't published as of December 23, 2026. Hotel and a domestic flight come to an estimated $1,440 before the ticket.
 
 ### When is the AI Engineer World's Fair 2027?
 
@@ -135,11 +132,166 @@ June 29 to July 1, 2027, at Moscone West, 800 Howard St, San Francisco.
 
 ### Is there a free or discounted ticket?
 
-The organizer had published no discount, student, volunteer or speaker ticket terms when checked on December 14, 2026.
+The AI Engineer World's Fair hadn't announced any 2027 tickets as of December 23, 2026, so there are no published terms for discount, student, volunteer or speaker passes yet.
+
+## Nearby on the calendar
+
+61 events fall within 14 days of these dates. Shown first: the same city, then the same market.
+
+- ### [CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recognition)](https://lowob.com/research/ground-control/events/cvpr-2027/)
+
+  June 20 to 24, 2027
+
+  Seattle, WA
+
+  Ends 5 days before · AI
+- ### [ACM FAccT 2027](https://lowob.com/research/ground-control/events/facct-2027/)
+
+  June 21 to 24, 2027
+
+  Vila Nova de Gaia
+
+  Ends 5 days before · AI
+- ### [AI for Good Global Summit 2027](https://lowob.com/research/ground-control/events/ai-for-good-global-summit-2027/)
+
+  June 21 to 24, 2027
+
+  Geneva
+
+  Ends 5 days before · AI
+- ### [Data + AI Summit 2027](https://lowob.com/research/ground-control/events/data-ai-summit-2027/)
+
+  June 21 to 24, 2027
+
+  San Francisco
+
+  Ends 5 days before · AI
+- ### [Geneva AI Summit 2027](https://lowob.com/research/ground-control/events/geneva-ai-summit-2027/)
+
+  June 21 to 22, 2027
+
+  Geneva
+
+  Ends 7 days before · AI
+- ### [HPE Discover Las Vegas 2027](https://lowob.com/research/ground-control/events/hpe-discover-2027/)
+
+  June 21 to 24, 2027
+
+  Las Vegas, NV
+
+  Ends 5 days before · AI
+- ### [RAISE Summit 2027](https://lowob.com/research/ground-control/events/raise-summit-2027/)
+
+  July 6 to 8, 2027
+
+  Paris
+
+  Starts 5 days after · AI
+- ### [Deep Learning Indaba 2027](https://lowob.com/research/ground-control/events/deep-learning-indaba-2027/)
+
+  July 11 to 16, 2027
+
+  Johannesburg
+
+  Starts 10 days after · AI
+
+[All events in June 2027](https://lowob.com/research/ground-control/events/month/june-2027/)
+
+### Also in San Francisco
+
+- ### [GDC Festival of Gaming 2027](https://lowob.com/research/ground-control/events/gdc-festival-of-gaming-2027/)
+
+  March 1 to 4, 2027
+
+  San Francisco, CA
+
+  Media
+- ### [BSidesSF 2027](https://lowob.com/research/ground-control/events/bsides-san-francisco-2027/)
+
+  April 3 to 4, 2027
+
+  San Francisco, CA
+
+  Cybersecurity
+- ### [RSAC 2027 Conference](https://lowob.com/research/ground-control/events/rsac-conference-2027/)
+
+  April 5 to 8, 2027
+
+  San Francisco, CA
+
+  Cybersecurity
+- ### [Atlassian Team '27](https://lowob.com/research/ground-control/events/atlassian-team-2027/)
+
+  April 20 to 22, 2027
+
+  San Francisco, CA
+
+  SaaS
+- ### [AGNTCon + MCPCon North America 2027](https://lowob.com/research/ground-control/events/agntcon-mcpcon-north-america-2027/)
+
+  April 28 to 29, 2027
+
+  San Francisco, CA
+
+  AI
+- ### [Stripe Sessions 2027](https://lowob.com/research/ground-control/events/stripe-sessions-2027/)
+
+  May 4 to 6, 2027
+
+  San Francisco, CA
+
+  Fintech
+- ### [Ragan EARNED Conference 2027](https://lowob.com/research/ground-control/events/ragan-earned-conference-2027/)
+
+  May 19 to 21, 2027
+
+  San Francisco, CA
+
+  Marketing
+- ### [NAACL 2027](https://lowob.com/research/ground-control/events/naacl-2027/)
+
+  June 1 to 5, 2027
+
+  San Francisco, CA
+
+  AI
+
+## Same sector
+
+- [CVPR 2027 (IEEE/CVF Conference on Computer Vision and Pattern Recognition)](https://lowob.com/research/ground-control/events/cvpr-2027/), Jun 20 to 24, 2027
+- [ACM FAccT 2027](https://lowob.com/research/ground-control/events/facct-2027/), Jun 21 to 24, 2027
+- [AI for Good Global Summit 2027](https://lowob.com/research/ground-control/events/ai-for-good-global-summit-2027/), Jun 21 to 24, 2027
+- [Data + AI Summit 2027](https://lowob.com/research/ground-control/events/data-ai-summit-2027/), Jun 21 to 24, 2027
+- [Geneva AI Summit 2027](https://lowob.com/research/ground-control/events/geneva-ai-summit-2027/), Jun 21 to 22, 2027
+- [HPE Discover Las Vegas 2027](https://lowob.com/research/ground-control/events/hpe-discover-2027/), Jun 21 to 24, 2027
+- [RAISE Summit 2027](https://lowob.com/research/ground-control/events/raise-summit-2027/), Jul 6 to 8, 2027
+- [Deep Learning Indaba 2027](https://lowob.com/research/ground-control/events/deep-learning-indaba-2027/), Jul 11 to 16, 2027
+
+The ranked list for this market: [AI Infrastructure and Developer Events 2027](https://lowob.com/research/ai-infrastructure-developer-events-2027/).
+
+[All 158 AI events on the calendar](https://lowob.com/research/ground-control/events/sector/ai/)
+
+[Add to calendar](https://lowob.com/research/ground-control/data/ics/ai-engineer-worlds-fair-2027.ics) · [Official site](https://www.ai.engineer/worldsfair/2027) · [Conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/) · [The 2027 conference calendar](https://lowob.com/research/ground-control/events/)
+
+The calendar file is an all-day entry for the dates above.
+
+## Plan the trip
+
+- [How to budget a conference trip in 2027](https://lowob.com/research/conference-trip-budget/): passes, hotel, meals, flights and staff time, line by line.
+- [Conference ROI calculator](https://lowob.com/research/ground-control/conference-roi/): two trips compared on cost and expected meetings.
+- [AI Infrastructure and Developer Events 2027](https://lowob.com/research/ai-infrastructure-developer-events-2027/): the ranked list for this market.
+
+**lowob** VOICE
+
+Sponsoring or speaking at AI Engineer World's Fair 2027, or getting press there?
+
+**lowob** VOICE earns press with pitching and deliverables agreed in writing, founder voice and the right rooms. Starting from $2,000 a month, with a free one-hour consultation.
+
+[Book **lowob** VOICE →](https://lowob.com/contact/?offer=voice&source=event-ai-engineer-worlds-fair-2027)
 
 ## Data and citation
 
-This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ai-engineer-worlds-fair-2027. Last checked December 14, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-14" with the link https://lowob.com/research/ground-control/events/ai-engineer-worlds-fair-2027/
+This page is one record in the groundcontrol by **lowob** BETA events data. Record id: ai-engineer-worlds-fair-2027. Last checked December 23, 2026. Cite as: "Source: groundcontrol by lowob, checked 2026-12-23" with the link https://lowob.com/research/ground-control/events/ai-engineer-worlds-fair-2027/
 
 - [All 2027 events as JSON](https://lowob.com/research/ground-control/data/events-2027.json)
 - [All 2027 events as a calendar file](https://lowob.com/research/ground-control/data/events-2027.ics)

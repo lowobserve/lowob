@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CMX Summit 2027
+BEGIN:VEVENT
+UID:cmx-summit-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270502
+SUMMARY:CMX Summit 2027
+LOCATION:Redwood City\, CA\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ cmxhub.com/summit\nDetails: https://lowob.com/research/ground-control/even
+ ts/cmx-summit-2027/
+URL:https://lowob.com/research/ground-control/events/cmx-summit-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Inter BEE 2027
 BEGIN:VEVENT
 UID:inter-bee-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271120
 SUMMARY:Inter BEE 2027
 LOCATION:Makuhari Messe\, Chiba\, Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  inter-bee.com/en/\nDetails: https://lowob.com/research/ground-control/even
  ts/inter-bee-2027/
 URL:https://lowob.com/research/ground-control/events/inter-bee-2027/

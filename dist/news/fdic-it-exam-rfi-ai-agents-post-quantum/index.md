@@ -1,16 +1,17 @@
 # The FDIC Asks How Its Bank IT Exams Should Handle AI Agents and Post-Quantum Risk
 
 Source: https://lowob.com/news/fdic-it-exam-rfi-ai-agents-post-quantum/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-04 · Updated: 2026-12-13
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-04
+Updated: 2026-12-23
 
-> Summary: The FDIC wants comments on how it examines banks' technology, including AI agents, frontier models and the move to post-quantum encryption. Comments are.
+> Summary: The FDIC wants comments on how bank IT exams should treat AI agents, frontier models and post-quantum risk. They're due by January 15, 2027.
 
 **IN SHORT:** The FDIC wants comments on how it examines banks' technology, including AI agents, frontier models and the move to post-quantum encryption. Comments must be received by January 15, 2027.
 
 ![Steps: Read the sections on AI agents and outside providers.; File a short comment describing how your product is controlled and tested in a bank.](https://lowob.com/assets/news/visuals/fdic-it-exam-rfi-ai-agents-post-quantum-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
 ## What happened
 
@@ -18,9 +19,22 @@ The FDIC (the US agency that insures bank deposits and examines many banks) has 
 
 ## Why it matters
 
-A request for information is the agency asking what a future rule should look at. If you sell AI or security tools to banks, your customers will get whatever questions come out of this, so a short, specific comment now is cheaper than answering vague exam findings later.
+A request for information is how an agency gathers views before it changes its approach. If you sell AI or security tools to banks, your customers will get whatever exam questions come out of this, so a short, specific comment now is likely to be cheaper than answering vague exam findings later.
 
-## What **lowob** would do
+You don't need to answer all of it. These are the questions that matter most to a vendor:
+
+| If you sell | Answer |
+| --- | --- |
+| AI agents to banks | Questions 8 and 9, on managing agent risk and outside threats from agents |
+| Any AI tool a bank would pilot | Questions 18 to 21, on telling a pilot from production and controlled experiments |
+| Technology services to many banks | Questions 16 and 17, on how providers are examined and why banks ask for different due diligence |
+| Security or encryption | Question 13 on ransomware, 15 on post-quantum |
+
+Question 17 is the one to spend time on, because it's directed at technology providers. If ten banks send you ten different questionnaires about the same product, say so, count the hours and suggest the one set of evidence that would cover them all. A specific example like that is more useful to an examiner than a page about innovation.
+
+Email works. Send it to comments@fdic.gov with RIN 3064-ZA56 in the subject line. The FDIC says it doesn't use Regulations.gov, so don't wait for the notice to show up there. Comments must be received, not just sent, by January 15, 2027.
+
+## What lowob would do
 
 1. Read the sections on AI agents and outside providers.
 2. File a short comment describing how your product is controlled and tested in a bank.
@@ -36,6 +50,7 @@ The RFI says "SI" (super intelligence) where you'd expect "AI", including "agent
 ## Go deeper
 
 - [Build your AI stack](https://lowob.com/synapse/builder/) with the **lowob** SYNAPSE stack builder
+- [Banks Are Putting AI Agent Risk on Their Customers. Here's What That Means for Agent Builders](https://lowob.com/news/banks-shift-ai-agent-liability-to-customers/)
 
 ## Sources
 
@@ -46,14 +61,3 @@ The RFI says "SI" (super intelligence) where you'd expect "AI", including "agent
 *Updated December 13, 2026: the comment deadline is now confirmed as January 15, 2027 from the Federal Register notice.*
 
 *Checked December 4, 2026. Written by **lowob** NEWSDESK.*
-
-[All News](https://lowob.com/news/)
-
-## Content List
-
-1. [What happened](#what-happened)
-2. [Why it matters](#why-it-matters)
-3. [What **lowob** would do](#what-wed-do)
-4. [If you already know this](#if-you-already-know-this)
-5. [Read next](#read-next)
-6. [Sources](#sources)

@@ -4,24 +4,24 @@ Source: https://lowob.com/research/how-much-does-a-marketing-audit-cost/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Marketing audit prices from published rates, from $500 freelancers to $12,000 agency audits, plus deliverables, timelines and how to spot a disguised pitch.
 
-A marketing audit costs about $500 to $12,000 or more in published prices: freelancers list two-week audits from $500, agencies publish fixed-price audits up to $12,000, and SEO-only audits run from a few hundred dollars to $20,000. A useful one takes two to three weeks and ends with ranked fixes, each with evidence and a cost. The label covers everything from a free tool score to a five-figure engagement, so the first job is telling an audit from a sales pitch wearing one's clothes.
+**A marketing audit costs about $500 to $12,000 or more in published prices: one freelancer lists a two-week audit from $500, agencies publish fixed-price audits up to $12,000, and SEO-only audits run from a few hundred dollars to $20,000. A useful one takes two to three weeks and ends with ranked fixes, each with evidence and a cost. The label covers everything from a free tool score to a five-figure engagement, so the first job is figuring out whether you're being offered a real audit or a sales pitch that calls itself one.**
 
-**IN SHORT:** Price follows hours and seniority, so ask how many hours and whose. The bigger question is who pays for the audit. If it's free, the work it leads to pays for it, and the findings will point there. A paid audit with a fixed scope, real account access and a priced plan is the one worth having.
+**IN SHORT:** Price follows hours and seniority, so ask how many hours there are and whose they are. The bigger question is who's paying for the audit, because a free one gets paid for by the work it leads to, and the findings will usually point you there. The one worth having is paid, has a fixed scope and real account access, and ends with a priced plan.
 
 ## Key facts
 
 | Figure | Value | Source and date |
-|---|---|---|
+| --- | --- | --- |
 | Freelancer marketing audit, marketplace listing | From $500, two weeks | Contra listing, accessed December 14, 2026 |
 | Agency fixed-price marketing audit | $12,000, two weeks | TREW Marketing, published price, accessed December 14, 2026 |
 | Agency GTM planning workshop | From $5,000 | Bluleadz, updated December 14, 2026 |
 | One agency's own SEO audit | From $8,600, up to 70 pages, about 45 days | WebFX, modified December 10, 2026 |
-| SEO audit price tiers | Basic $300 to $1,000; intermediate $2,000 to $5,000; advanced $5,000 to $10,000; enterprise $10,000 to $20,000 | AgencyAnalytics, August 14, 2025 (table unsourced) |
+| SEO audit price tiers | Basic $300 to $1,000; intermediate $2,000 to $5,000; advanced $5,000 to $10,000; enterprise $10,000 to $20,000 | AgencyAnalytics, August 14, 2025 (the publisher names no source, so treat as rough) |
 | Hours in an in-depth SEO audit | 20 to 200 | AgencyAnalytics, August 14, 2025 |
 | US strategy agency hourly rate | $100 to $149 | Clutch, updated September 21, 2026 |
 | Independent consultant hourly rate | Median $250 | Consulting Success, 2027 study, p. 6 |
@@ -29,61 +29,59 @@ A marketing audit costs about $500 to $12,000 or more in published prices: freel
 
 ## How much does a marketing audit cost?
 
-Published prices fall into four bands. Each source is one seller's list price or one publisher's survey: reference points, not a market average.
+Published prices fall into four bands. Most of the sources are one seller's list price, and the SEO tiers are one publisher's figures with no source named, so treat them all as reference points and not a market average.
 
 | Band | Published price | What it usually covers | Source |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Free | $0 | A tool score, a portal review or a call, followed by a proposal | Bluleadz free HubSpot audit, December 2026 |
-| Freelancer | From $500 | Website, ads or email reviewed; recommendations; one 30 to 45 minute session; a written action plan | Contra listing |
+| Freelancer (one listing) | From $500 | Website, ads or email reviewed; recommendations; one 30 to 45 minute session; a written action plan | Contra listing |
 | Specialist audit (one channel) | $300 to $20,000; one agency's own from $8,600 | SEO: technical, content, links, competitors | AgencyAnalytics; WebFX |
-| Agency or consultancy, fixed price | $5,000 to $12,000 | A multi-channel audit or GTM plan with recommendations | Bluleadz from $5,000; TREW Marketing $12,000 |
+| Agency or consultancy, fixed price | $2,000 to $12,000 | A multi-channel audit or GTM plan with recommendations | **lowob** READ from $2,000; Bluleadz from $5,000; TREW Marketing $12,000 |
 
-Above these bands, audits sold as a first phase of a consulting engagement are rarely priced in public. Clutch says typical digital strategy projects reviewed on its site cost $10,000 to $49,999. In Consulting Success's 2027 study, 48.5% of consultants' projects were under $25,000.
+Above these bands there are audits sold as the first phase of a consulting engagement, and those rarely get priced in public. Clutch says typical digital strategy projects reviewed on its site cost $10,000 to $49,999, and in Consulting Success's 2027 study, 48.5% of consultants' projects were under $25,000.
 
 ## Why do the prices vary so much?
 
-Because the hours and the seniority vary. AgencyAnalytics says an in-depth SEO audit alone takes 20 to 200 hours. Multiply by a rate and most of the range above is explained:
+It comes down to the hours and the seniority. AgencyAnalytics says an in-depth SEO audit alone takes 20 to 200 hours, and once you multiply that by a rate, most of the range above is explained:
 
 - Clutch puts US digital strategy agencies at $100 to $149 an hour.
 - Consulting Success found a median effective rate of $250 an hour among independent consultants.
 - Bluleadz publishes $350 an hour for implementation consulting and advisory.
 
-Four things move the hours most:
+Four things move the hours the most:
 
-1. **Scope.** One channel or the whole commercial system.
-2. **Access.** An audit with read-only access to analytics, ad accounts and the CRM takes longer and finds more than one built from the public website.
-3. **Interviews.** Talking to sales, customers and decision-makers is where positioning and pipeline problems show up. It also takes days.
-4. **Who writes it.** A senior person who has run the function, or a junior analyst filling a template.
+1. **Scope.** Whether it covers one channel or the whole commercial system.
+2. **Access.** An audit with read-only access to your analytics, ad accounts and CRM takes longer than one built from the public website, and it finds more.
+3. **Interviews.** Talking to sales, customers and decision-makers is where positioning and pipeline problems show up, and it takes days.
+4. **Who writes it.** It could be a senior person who has run the function, or a junior analyst filling in a template.
 
 ## Worked example: what an audit should be worth
 
-Illustrative numbers, built from the published rates above.
+These numbers are illustrative and built from the published rates above.
 
-**Pricing it from hours.** A two-to-three-week audit of a small company's marketing takes, say, 60 hours.
+**Pricing it from hours.** Say a two-to-three-week audit of a small company's marketing takes 60 hours.
 
 - At Clutch's US agency range: 60 × $100 = $6,000, up to 60 × $149 = $8,940.
 - At the Consulting Success median: 60 × $250 = $15,000.
 
-So a fixed quote between $6,000 and $15,000 for that scope is consistent with published rates. A $500 audit is buying a few hours; a free one is buying none of the auditor's time at your expense.
+So a fixed quote between $6,000 and $15,000 for that scope lines up with published rates. A lower quote usually means a narrower audit, so ask what's left out. The $2,000 starting price on a **lowob** READ, for example, is for one function such as distribution, and covering all four (strategy, growth, distribution and revenue) is priced by scope. A $500 audit only buys you a few hours at these rates, and with a free one, the auditor has to earn the time back later.
 
-**Testing it against what it could find.** The **lowob** [marketing audit checklist](https://lowob.com/research/marketing-audit-checklist/) says that if more than a fifth of spend can't be tied to an outcome, a full audit will pay for itself. Take a company spending $20,000 a month:
+**Testing it against what it could find.** The rule of thumb in the **lowob** [marketing audit checklist](https://lowob.com/research/marketing-audit-checklist/) is that if more than a fifth of spend can't be tied to an outcome, that's a good reason to get a full audit. Take a company spending $20,000 a month:
 
 - A fifth untraceable: $20,000 × 0.20 = $4,000 a month.
 - If the audit cuts or moves half of that: $2,000 a month.
 - A $6,000 audit pays back in $6,000 ÷ $2,000 = three months. A $12,000 audit in six.
 
-If a company spends $3,000 a month in total, the same arithmetic says a $12,000 audit is too big, and a $500 to $2,000 one, or the checklist run in-house, is the right size.
-
-![Horizontal range chart on an axis from $0 to $20,000. Free audit offers: $0 (Bluleadz HubSpot audit). Freelancer audit on Contra: from $500. SEO audit tiers: $300 to $20,000 (AgencyAnalytics), shown as a long bar. One agency’s own SEO audit: from $8,600 (WebFX). Agency GTM workshop: from $5,000 (Bluleadz). Fixed-price agency marketing audit: $12,000 (TREW Marketing). Hours-based estimate for a 60-hour audit: $6,000 to $15,000 (lowob worked example), shown hatched. List prices from individual sellers and one guide; not a market survey.](https://lowob.com/assets/research/how-much-does-a-marketing-audit-cost-1.svg)
+If a company only spends $3,000 a month in total, the same arithmetic frees up about $300 a month, so a $12,000 audit would take 40 months to pay back and a $2,000 one just under seven. The right size there is a $500 to $2,000 audit, or running the checklist in-house.
 
 *Chart: **lowob** RESEARCH. Source: Contra, TREW Marketing, Bluleadz, WebFX, AgencyAnalytics, Clutch, Consulting Success, **lowob**; accessed December 14, 2026.*
 
 ## What should a good marketing audit include?
 
-The 60 checks a full audit should cover are in the **lowob** [marketing audit checklist](https://lowob.com/research/marketing-audit-checklist/). This section is about what should be handed over at the end, which is where audits differ most.
+The 60 checks a full audit should cover are in the **lowob** [marketing audit checklist](https://lowob.com/research/marketing-audit-checklist/). Here the focus is what you should be handed at the end, which is where audits differ the most.
 
 | Deliverable | What good looks like |
-|---|---|
+| --- | --- |
 | The question | One question the audit answers, agreed in writing at the start |
 | Findings | Each one stated first, with the number and its source beside it |
 | Scores or ranking | Every area rated, so the weakest is obvious |
@@ -94,14 +92,14 @@ The 60 checks a full audit should cover are in the **lowob** [marketing audit ch
 | What wasn't seen | The accounts, data or people the auditor couldn't reach |
 | A walk-through | A call to go through it, with the people who will act on it |
 
-The [sample **lowob** READ](https://lowob.com/research/what-a-lowob-read-finds-sample-report/) shows each of these on an invented 25-person software company, labeled as an illustrative composite.
+If you want to see what each of these looks like, the [sample **lowob** READ](https://lowob.com/research/what-a-lowob-read-finds-sample-report/) shows them on an invented 25-person software company, labeled as an illustrative composite.
 
 ## How can you tell an audit from a sales pitch?
 
-Look at who pays for it and where it points. The European Association of Communications Agencies surveyed 412 agencies and found the average new-business pitch cost €43,804, with teams of five to eight people each giving more than 44 hours. That cost is recovered in the work that follows, which is why a free audit tends to recommend what its author sells.
+Look at who's paying for it and where it points. The European Association of Communications Agencies surveyed 412 agencies and found the average new-business pitch cost €43,804, with teams of five to eight people who each gave more than 44 hours. An agency has to earn that cost back in the work that follows, which gives a free audit every reason to recommend what its author sells.
 
 | A real audit | A pitch dressed as one |
-|---|---|
+| --- | --- |
 | Paid, with a fixed price and scope | Free, or "free with a call" |
 | Read-only access to your accounts and CRM | Built from your public website and a tool score |
 | Interviews with sales and customers | No conversations past the first call |
@@ -111,20 +109,20 @@ Look at who pays for it and where it points. The European Association of Communi
 | Next steps priced in the report | The price arrives after you agree |
 | Lists what it couldn't see | Sounds certain about everything |
 
-Free audits are not useless. Bluleadz, for example, offers a free HubSpot portal audit alongside paid work. Used as a first conversation with a vendor, a free audit can be fine, so long as it isn't mistaken for an independent diagnosis.
+That doesn't make free audits useless. Bluleadz, for example, offers a free HubSpot portal audit alongside its paid work. A free audit can be a fine first conversation with a vendor, as long as you don't mistake it for an independent diagnosis.
 
 ## How long does a marketing audit take?
 
-Two to three weeks for most full audits. TREW Marketing's fixed-price audit and the Contra freelancer listing both quote two weeks. A **lowob** READ takes two to three, starting when the first half of the fee is paid and access is in:
+Most full audits take two to three weeks. TREW Marketing's fixed-price audit and the Contra freelancer listing both quote two weeks. A **lowob** READ takes two to three, starting when the first half of the fee is paid and access is in:
 
 - **Week 0.** Agree scope and the one question. Set up access.
 - **Week 1.** Numbers, accounts and campaigns; interviews.
 - **Week 2.** Competitors, buyers, channels and AI answers; a midpoint check-in.
 - **Week 3.** The written report and priced plan, then a 60 to 90 minute walk-through.
 
-Single-channel audits can run longer on big sites. WebFX quotes 30 to 45 days for a professional SEO audit, and more than 45 days for sites over 100 pages.
+Single-channel audits can run longer on big sites. For a professional SEO audit, WebFX quotes 30 to 45 days, and more than 45 days for sites over 100 pages.
 
-An audit promised in a few days is usually built from public data. An audit with no end date is usually a retainer.
+If you're promised an audit in a few days, it's probably built from public data, and one with no end date is probably a retainer.
 
 ## What to ask before you sign
 
@@ -142,15 +140,27 @@ An audit promised in a few days is usually built from public data. An audit with
 ## Common questions
 
 ### How long does a marketing audit take?
+
 Two to three weeks for most full marketing audits. TREW Marketing and a Contra freelancer listing both quote two weeks, and a **lowob** READ takes two to three. SEO-only audits can run longer: WebFX quotes 30 to 45 days for a professional SEO audit.
 
 ### Is a free marketing audit worth it?
+
 As a starting conversation, sometimes. As a diagnosis, rarely. A free audit is paid for by the work it leads to: the European agency association found the average new-business pitch cost an agency about €43,804 in 2025. Expect a free audit to recommend what its author sells.
 
 ### Who should do a marketing audit?
-Someone without a stake in the answer. An agency auditing the channels it runs has a conflict, and so does a team auditing its own plan. If the auditor also sells the follow-on work, ask for that work to be priced in the report so it can be compared.
+
+It should be someone who doesn't have a stake in the answer. An agency auditing the channels it runs has a conflict, and so does a team auditing its own plan. **lowob** sells follow-on work too, so hold **lowob** to this: if the auditor also sells the follow-on work, ask for it to be priced in the report so you can compare.
+
+## Next move
+
+Run section 5 of the [marketing audit checklist](https://lowob.com/research/marketing-audit-checklist/) this week: total spend by line, and what each line produced. If more than a fifth can't be tied to an outcome, that's a good reason to get a paid audit. [A sample **lowob** READ report](https://lowob.com/research/what-a-lowob-read-finds-sample-report/) shows what one looks like. **lowob** READ: starting from $2,000, set by scope on a free one-hour consultation.
+
+[Book **lowob** READ →](https://lowob.com/the-read/)
+
+Starts with a free one-hour consultation.
 
 ## Sources
+
 - [Marketing sprint: strategy audit and quick wins](https://contra.com/s/WUPcsqc2-dollar500-marketing-sprint-strategy-audit-and-quick-wins), Contra listing, one seller's price, no date shown, accessed December 14, 2026
 - [Quick wins](https://trewmarketing.com/quick-wins), TREW Marketing, published fixed prices (page © 2026), accessed December 14, 2026
 - [Pricing and services](https://www.bluleadz.com/pricing-and-services), Bluleadz, updated December 14, 2026, accessed December 14, 2026
@@ -163,8 +173,10 @@ Someone without a stake in the answer. An agency auditing the channels it runs h
 - [Marketing audit checklist](https://lowob.com/research/marketing-audit-checklist/), **lowob** RESEARCH, November 29, 2026, accessed December 14, 2026
 - Worked example: **lowob** RESEARCH, illustrative, from the rates above.
 
-## Next move
+## How to cite this
 
-Run section 5 of the [marketing audit checklist](https://lowob.com/research/marketing-audit-checklist/) this week: total spend by line, and what each line produced. If more than a fifth can't be tied to an outcome, a paid audit is worth it. [A sample **lowob** READ report](https://lowob.com/research/what-a-lowob-read-finds-sample-report/) shows what one looks like. **lowob** READ: starting from $2,000, set by scope on a free one-hour consultation.
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**[Book lowob READ →](https://lowob.com/the-read/)** Starts with a free one-hour consultation.
+**Cite as:** **lowob** RESEARCH (2026). How much does a marketing audit cost, and what's included?. **lowob**. Published December 14, 2026, updated December 23, 2026. [https://lowob.com/research/how-much-does-a-marketing-audit-cost/](https://lowob.com/research/how-much-does-a-marketing-audit-cost/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.

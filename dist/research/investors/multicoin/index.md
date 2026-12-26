@@ -4,12 +4,12 @@ Source: https://lowob.com/research/investors/multicoin/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-15
-Updated: 2026-12-15
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: The Multicoin Capital venture fund writes $1M to $50M checks at seed and Series A in crypto, alongside a token fund. Fund III is $422M. Facts and sources.
 
-**IN SHORT:** Multicoin Capital is an Austin-based crypto firm, founded in 2017, whose venture fund backs seed and Series A companies with checks of $1 million to $50 million. The firm lists Multicoin Venture Fund III at $422 million, raised in January 2022. It runs a token-focused hedge fund alongside the venture fund. Its 2026 posts show a $5 million Proto investment in December and a $4 million Birch Hill seed round in October.
+**IN SHORT:** Multicoin Capital is a crypto firm in Austin, founded in 2017, whose venture fund backs seed and Series A companies with checks of $1 million to $50 million. The firm lists Multicoin Venture Fund III at $422 million, raised in January 2022, and runs a token-focused hedge fund alongside the venture fund. Late in 2026 it led two seed rounds, $4 million for Birch Hill in October and $5 million for Proto in December.
 
 *This page reports what Multicoin Capital publishes about itself and its investments, checked on the dates shown. It is not investment advice and does not rate the firm.*
 
@@ -23,13 +23,13 @@ Function: Strategy
 | Stages it backs | Seed and Series A |
 | Check size | $1M to $50M (venture fund) ([source](https://multicoin.capital/)) |
 | Latest fund | $422M, Multicoin Venture Fund III, January 2022 ([source](https://multicoin.capital/)) |
-| Markets in the lowob universe | Web3 and crypto · Fintech and payments |
+| Markets **lowob** covers | Web3 and crypto · Fintech and payments |
 | Portfolio page | [firm portfolio](https://multicoin.capital/portfolio/) |
 | Checked | December 15, 2026 |
 
 ## The current read
 
-Multicoin's latest published venture fund is Fund III, $422 million per the firm's homepage. Its 2026 posts describe a $5 million investment in Proto in December. In October it led a $4 million seed round in Birch Hill. The firm announced Mason Nystrom as Investment Partner in October, and the firm held its ninth annual summit in 2026.
+Multicoin's latest published venture fund is Fund III, which the firm's homepage puts at $422 million. Its 2026 posts cover two seed rounds it led, $4 million for Birch Hill in October and $5 million for Proto, announced in December. The firm also named Mason Nystrom an Investment Partner in October, and it held its ninth annual summit in New York in 2026. Co-founder Kyle Samani stepped down as managing partner in February.
 
 ## History
 
@@ -47,19 +47,21 @@ Multicoin's latest published venture fund is Fund III, $422 million per the firm
 | Spencer Applebaum | Investment Partner |
 | Shayon Sengupta | Investment Partner |
 
-Titles as listed on the firm's own [homepage](https://multicoin.capital/). It lists no title for its founder, so none is shown.
+Titles as listed on the firm's own [homepage](https://multicoin.capital/). Co-founder Kyle Samani stepped down as managing partner in February 2026, per [Cointelegraph](https://cointelegraph.com/news/multicoin-exec-kyle-samani-steps-down-explore-new-tech). Tushar Jain co-founded the firm with him.
 
 ## What it invests in
 
-Multicoin describes its approach as long-term, concentrated bets on crypto companies and protocols. Its core view is that value should be programmable and interoperable on shared ledgers, which it calls Open Finance. Stated areas include onchain credit, DePIN (physical networks built on crypto) and prediction markets.
+Multicoin describes its approach as long-term, concentrated bets on crypto companies and protocols. Its core view is that value should be programmable and interoperable on shared ledgers, which it calls Open Finance, and the areas it names include onchain credit, DePIN (physical networks built on crypto) and prediction markets.
 
-Recent posts show those areas. Birch Hill, a 2026 seed round the firm led, sits in onchain credit. Proto is a December 2026 investment, and Grass was written up in September under the headline about a read layer for machine intelligence. Helium, on the portfolio list, is a wireless network built on crypto.
+You can see those areas in its recent posts. Birch Hill, a 2026 seed round the firm led, sits in onchain credit. Proto, announced in December 2026, is a prediction market, and Grass was written up in September under a headline about a read layer for machine intelligence. Helium, which is on the portfolio list, is a wireless network built on crypto.
+
+The check range is wide, so don't plan around the top of it. A $50 million check would be about 12% of a $422 million fund, and the two rounds it led in late 2026 were $5 million and $4 million in total, with [Coinbase Ventures also in the Proto round](https://lowob.com/research/ground-control/funding/). For a seed, that puts you near the lower end. Fund III also dates from January 2022, which makes it almost five years old with no newer one published, so ask how much is left for new investments and whether there's enough held back for your next round.
 
 ## Recent investments
 
 | Company | Round | When | Source |
 | --- | --- | --- | --- |
-| Proto | $5M (led) | December 2026 | [Multicoin](https://multicoin.capital/2026/12/08/real-world-metrics/) |
+| Proto | Seed, $5M (led) | Announced December 2026 | [Multicoin](https://multicoin.capital/2026/12/08/real-world-metrics/), [The Block](https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576) |
 | Birch Hill | Seed ($4M, led) | October 2026 | [Multicoin](https://multicoin.capital/2026/10/28/rebundling-credit/) |
 | Grass | Not published | September 2026 | [Multicoin](https://multicoin.capital/2026/09/29/the-read-layer-for-machine-intelligence/) |
 
@@ -79,7 +81,7 @@ From the firm's own pages ([firm homepage posts](https://multicoin.capital/)):
 
 ## How it says it works with founders
 
-The firm says it runs a token-focused hedge fund next to a venture fund that writes $1 million to $50 million checks. It hosts an annual summit in New York for its limited partners and founders. The firm publishes no platform team or program description on its homepage.
+The firm says it runs a token-focused hedge fund next to a venture fund that writes $1 million to $50 million checks. It also hosts an annual summit, held in New York in 2026, for its limited partners, portfolio founders and other people in the industry ([firm homepage](https://multicoin.capital/)). Its homepage doesn't describe a platform team or a program.
 
 ## What it publishes
 
@@ -87,7 +89,7 @@ The firm says it runs a token-focused hedge fund next to a venture fund that wri
 
 ## Where it overlaps the lowob universe
 
-Multicoin's onchain credit, stablecoin-adjacent and DePIN themes overlap the **lowob** web3 and fintech research. Its token-focused side makes the token and points pages relevant.
+If you follow **lowob**'s web3 and fintech research, you'll see Multicoin's onchain credit, stablecoin-adjacent and DePIN themes there too. Its token-focused side makes the token and points pages relevant.
 
 - [Does Your Crypto Startup Need a Token?](https://lowob.com/research/token-or-no-token/): when a crypto startup needs a token, the question a token-focused fund will ask
 - [Stablecoin Distribution: Whoever Holds the Customer Wins](https://lowob.com/research/stablecoin-distribution/): how stablecoin payments reach customers
@@ -106,15 +108,15 @@ Multicoin's onchain credit, stablecoin-adjacent and DePIN themes overlap the **l
 
 **Does Multicoin invest at seed?**
 
-Yes. The firm lists seed and Series A for its venture fund. Its October 2026 Birch Hill round was a $4 million seed that it led.
+Yes. The firm lists seed and Series A for its venture fund, and its October 2026 Birch Hill round was a $4 million seed that it led.
 
 **Does Multicoin buy tokens as well as equity?**
 
-The firm says it runs a token-focused hedge fund alongside the venture fund. Which vehicle makes a given investment is not stated in its posts.
+Yes. The firm says its Master Fund, a hedge fund that runs alongside the venture fund, invests mainly in tokens. Its posts don't say which vehicle makes a given investment.
 
 **Which fund figure is current?**
 
-The firm's homepage lists Venture Fund III at $422 million, raised January 2022. TechCrunch reported $430 million in July 2022. No newer fund is published.
+The $422 million on the firm's homepage is the one this page uses, for Venture Fund III, raised January 2022. TechCrunch reported $430 million in July 2022, and no newer fund is published.
 
 ## Next move
 
@@ -129,5 +131,13 @@ Raising a round? Start with a free one-hour consultation. [Book **lowob** READ �
 - [Multicoin: The read layer for machine intelligence (Grass)](https://multicoin.capital/2026/09/29/the-read-layer-for-machine-intelligence/)
 - [TechCrunch: Multicoin launches venture fund (2022)](https://techcrunch.com/2022/07/12/crypto-focused-multicoin-capital-launches-430m-venture-fund)
 - [Fortune: Multicoin Capital, crypto ranking 2026](https://fortune.com/ranking/crypto/2026/multicoin-capital/)
+- [Cointelegraph: Kyle Samani steps down (February 2026)](https://cointelegraph.com/news/multicoin-exec-kyle-samani-steps-down-explore-new-tech)
+- [The Block: Proto raises $5 million (December 2026)](https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576)
 
 *Last checked December 15, 2026. Written by **lowob** RESEARCH.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Multicoin Capital: What It Invests In, Its Thesis and How It Works, 2027. **lowob**. Published December 15, 2026, updated December 23, 2026. [https://lowob.com/research/investors/multicoin/](https://lowob.com/research/investors/multicoin/)

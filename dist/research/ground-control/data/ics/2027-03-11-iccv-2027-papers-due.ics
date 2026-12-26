@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-11-iccv-2027-papers-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:ICCV 2027 (International Conference on Computer Vision): papers due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-11-iccv-20
+ 27-papers-due
+DESCRIPTION:Papers are due March 11\, 2027\, anywhere on Earth time\, and o
+ nly if they were enrolled by March 4. Final decisions are due June 9\, 202
+ 7.
+END:VEVENT
+END:VCALENDAR

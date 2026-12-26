@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-10-step-dubai-2027-first-startup-package-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Step Dubai 2027: first startup package price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-10-step-du
+ bai-2027-first-startup-package-price
+DESCRIPTION:Startup packages start at AED 2\,169 until January 10\, 2027\, 
+ with two Startup Passes\, a booth for a day\, investor meetings and mentor
+ ship. That package is AED 2\,894 from January 11.
+END:VEVENT
+END:VCALENDAR

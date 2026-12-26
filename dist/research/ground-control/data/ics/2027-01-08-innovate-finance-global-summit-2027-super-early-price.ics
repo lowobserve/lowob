@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-innovate-finance-global-summit-2027-super-early-price@lowob.
+ com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Innovate Finance Global Summit (IFGS) 2027: super early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-08-innovat
+ e-finance-global-summit-2027-super-early-price
+DESCRIPTION:GBP 495 plus VAT until January 8\, 2027. Free for Innovate Fina
+ nce members. The later price isn't published.
+END:VEVENT
+END:VCALENDAR

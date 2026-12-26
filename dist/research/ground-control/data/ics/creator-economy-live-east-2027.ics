@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Creator Economy Live East 2027
 BEGIN:VEVENT
 UID:creator-economy-live-east-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Creator Economy Live East 2027
-LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contr
- ol/events/creator-economy-live-east-2027/
-URL:https://lowob.com/research/ground-control/events/creator-economy-live-
- east-2027/
+LOCATION:New York Marriott Marquis\, New York\, NY\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ creatoreconomylive.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/creator-economy-live-east-2027/
+URL:https://lowob.com/research/ground-control/events/creator-economy-live-e
+ ast-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

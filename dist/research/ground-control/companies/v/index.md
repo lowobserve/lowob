@@ -1,64 +1,33 @@
-# Directory: V
+# V
 
-- [v0](https://lowob.com/synapse/stack/ai-app-builders/): Vercel's prompt-to-UI and app builder.
-- [Valar Ventures](https://lowob.com/research/investors/): Invests in high-margin, fast-growing technology companies worldwide, with financial services as the main focus.
-- [Validity](https://lowob.com/research/what-is-revenue-operations/)
-- [Validity Engage](https://lowob.com/reach/guides/publisher-inbox-health-stack/): Validity's email platform, launched in 2026, which brings together inbox placement testing, reputation monitoring, email previews and contact verification.
-- [ValidMind](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/)
-- [Valkai](https://lowob.com/research/investors/sequoia/)
-- [Valor Capital Group](https://lowob.com/research/investors/): A cross-border investor between the US and Latin America, backing consumer internet and enterprise software companies from start-up to scale-up.
-- [Value Add VC](https://lowob.com/research/renewal-season/10-ai-site-builders/)
-- [Value Added Resource](https://lowob.com/news/etsy-ai-training-terms-dec-16/)
-- [Vanguard](https://lowob.com/research/ai-compute-power-memory-2027/)
-- [Vanta](https://lowob.com/synapse/tools/vanta/): Vanta is compliance automation software that helps companies get and keep certifications such as SOC 2, ISO 27001, HIPAA and GDPR.
-- [Vapi](https://lowob.com/synapse/tools/vapi/): Vapi is a developer platform for building, testing and deploying voice AI agents, with telephony and integrations.
-- [Variant](https://lowob.com/research/investors/variant/): Invests in technology that gives users more control over their assets, identity and lives.
-- [Variational](https://lowob.com/research/ground-control/funding/)
-- [Varonis](https://lowob.com/research/the-permission-problem-when-commercial-context-leaks/)
-- [VDE](https://lowob.com/research/eu-ai-act-logging-requirements/)
-- [VDE Verlag](https://lowob.com/research/soc-2-for-ai-vendors/)
-- [VEED](https://lowob.com/reach/guides/ai-ad-creative-tools/): Browser video editor with AI.
-- [Velosio](https://lowob.com/research/company-brain/07-trace-one-handoff/)
-- [Venable](https://lowob.com/research/ai-explainability-adverse-action/)
-- [Vendr](https://lowob.com/research/top-100-ai-gtm-tools-2027/)
-- [Venture Atlanta](https://lowob.com/research/ground-control/events/venture-atlanta-2027/): Event or organizer
-- [VentureBeat](https://lowob.com/research/agent-observability-2027/)
-- [Ventureburn](https://lowob.com/research/marketing-2027-crypto-web3/)
-- [Ventures Platform](https://lowob.com/research/investors/): Backs African founders building products that serve people and businesses left out by existing options, or that fill infrastructure gaps.
-- [Veo](https://lowob.com/synapse/tools/veo-google-flow/): Photoreal video with native audio.
-- [Vercel](https://lowob.com/synapse/tools/vercel/): Vercel is a cloud platform for building, deploying and hosting web apps and AI agents.
-- [Vercel AI Gateway](https://lowob.com/synapse/tools/vercel-ai-gateway/): One endpoint to hundreds of models, at provider list price.
-- [Vercel AI SDK](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/): TypeScript toolkit for AI apps.
-- [Verdantix](https://lowob.com/research/what-is-a-context-graph/)
-- [The Verge](https://lowob.com/reach/directory/publisher-direct-buys/)
-- [Vertu Capital](https://lowob.com/research/ground-control/funding/)
-- [Vespa](https://lowob.com/synapse/stack/vector-and-search-databases/): Search and ranking engine.
-- [Viant](https://lowob.com/reach/guides/dsps-and-programmatic-buying-options/): A DSP with a household-based identity graph and a strong connected TV offering.
-- [Vibe](https://lowob.com/research/managed-vs-self-serve-dsp/)
-- [VidCon](https://lowob.com/research/ground-control/events/vidcon-2027/): Event or organizer
-- [VideoWeek](https://lowob.com/research/marketing-agency-fees-2026/)
-- [VidSummit](https://lowob.com/research/ground-control/events/vidsummit-2027/): Event or organizer
-- [Village Global](https://lowob.com/research/investors/): Invests at pre-seed and seed and builds a network of founders, operator angels and well-known limited partners around the portfolio.
-- [Virtualization Review](https://lowob.com/research/the-first-two-fifths/)
-- [Visa](https://lowob.com/research/partnerships-ecosystems-2027/)
-- [Visa Ventures](https://lowob.com/research/investors/): Visa's corporate investment arm, investing in payments and commerce companies since 2007.
-- [Vista](https://lowob.com/research/ground-control/events/aba-conference-for-community-bankers-2027/)
-- [Vista Social](https://lowob.com/synapse/compare/hootsuite-alternatives/): Scheduling with reviews and listening.
-- [Vistar Media](https://lowob.com/reach/guides/outdoor-and-location-media-stack/): Programmatic technology for digital out-of-home.
-- [Visual Studio Magazine](https://lowob.com/research/ai-coding-2027/)
-- [Vitally](https://lowob.com/research/customer-success-platforms-compared/)
-- [Vitruvian Partners](https://lowob.com/research/ground-control/funding/)
-- [Viva Technology](https://lowob.com/research/ground-control/events/vivatech-2027/): Event or organizer
-- [Vivaldi](https://lowob.com/cortex/stack/web-browsers/): Combines tab management, browser customization and tracker blocking.
-- [VivaTech](https://lowob.com/research/startup-investor-events-2027/)
-- [Vixio](https://lowob.com/research/marketing-2027-fintech/)
-- [Vizard](https://lowob.com/synapse/stack/editing-clipping-and-presentations/): Clipping and repurposing.
-- [VKTR](https://lowob.com/research/renewal-season/10-ai-site-builders/)
-- [VLDB Endowment](https://lowob.com/research/ground-control/events/vldb-2027/): Event or organizer
-- [VMG Partners](https://lowob.com/research/investors/): Investor
-- [VMware](https://lowob.com/research/ground-control/events/vmware-explore-2027/)
-- [Volt Capital](https://lowob.com/research/investors/): Investor
-- [Vox](https://lowob.com/reach/directory/publisher-direct-buys/)
-- [Vox Media](https://lowob.com/reach/guides/furniture-and-sofas/): Direct advertising across Vox Media's titles, including The Verge, Eater, Vox and New York Magazine, plus its podcast network.
-- [Voyage AI](https://lowob.com/synapse/stack/vector-and-search-databases/): Embeddings and rerankers.
-- [VTEX](https://lowob.com/research/ground-control/events/vtex-day-2027/)
+Source: https://lowob.com/research/ground-control/companies/v/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 62 names that start with V. Vercel, Vanta, Vapi and Veo are lowob top picks, and Variant and VivaTech are worth a look too.
+
+V has 62 names, and 12 of them lead to investor or funding pages. Only five have full tool reviews, but four of those are **lowob**'s top pick for what they do.
+
+Those four are [Vercel](https://lowob.com/synapse/tools/vercel/) for hosting sites your team builds in code, [Vanta](https://lowob.com/synapse/tools/vanta/) for getting SOC 2 or ISO 27001 evidence together, [Vapi](https://lowob.com/synapse/tools/vapi/) for voice agents that developers put together model by model, and [Veo](https://lowob.com/synapse/tools/veo-google-flow/) for short video clips. Each review says who should skip it as well, so read that part before you book a demo. [Variant](https://lowob.com/research/investors/variant/) is a New York crypto fund that raised $222 million in June 2026 and leads at the earliest stage. Startups looking for a corporate partner should consider [Viva Technology](https://lowob.com/research/ground-control/events/vivatech-2027/), which is in Paris on June 16 to 19, 2027.
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[v0 Vercel's prompt-to-UI and app builder.](https://lowob.com/synapse/stack/ai-app-builders/) [Valar Ventures Invests in high-margin, fast-growing technology companies worldwide, with financial services as the main focus.](https://lowob.com/research/investors/) [Validity](https://lowob.com/research/what-is-revenue-operations/) [Validity Engage Validity's email platform, launched in 2026, which brings together inbox placement testing, reputation monitoring, email previews and contact verification.](https://lowob.com/reach/guides/publisher-inbox-health-stack/) [ValidMind](https://lowob.com/research/top-5-ai-governance-and-audit-trail-tools/) [Valkai](https://lowob.com/research/investors/sequoia/) [Valor Capital Group A cross-border investor between the US and Latin America, backing consumer internet and enterprise software companies from start-up to scale-up.](https://lowob.com/research/investors/) [Value Add VC](https://lowob.com/research/renewal-season/10-ai-site-builders/) [Value Added Resource](https://lowob.com/news/etsy-ai-training-terms-dec-16/) [Vanguard](https://lowob.com/research/ai-compute-power-memory-2027/) [Vanta Vanta is compliance automation software that helps companies get and keep certifications such as SOC 2, ISO 27001, HIPAA and GDPR.](https://lowob.com/synapse/tools/vanta/) [Vapi Vapi is a developer platform for building, testing and deploying voice AI agents, with telephony and integrations.](https://lowob.com/synapse/tools/vapi/) [Variant Invests in technology that gives users more control over their assets, identity and lives.](https://lowob.com/research/investors/variant/) [Variational](https://lowob.com/research/ground-control/funding/) [Varonis](https://lowob.com/research/the-permission-problem-when-commercial-context-leaks/) [VDE](https://lowob.com/research/eu-ai-act-logging-requirements/) [VDE Verlag](https://lowob.com/research/soc-2-for-ai-vendors/) [VEED Browser video editor with AI.](https://lowob.com/reach/guides/ai-ad-creative-tools/) [Velosio](https://lowob.com/research/company-brain/07-trace-one-handoff/) [Venable](https://lowob.com/research/ai-explainability-adverse-action/) [Vendr](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [Venture Atlanta Event or organizer](https://lowob.com/research/ground-control/events/venture-atlanta-2027/) [VentureBeat](https://lowob.com/research/agent-observability-2027/) [Ventureburn](https://lowob.com/research/marketing-2027-crypto-web3/) [Ventures Platform Backs African founders building products that serve people and businesses left out by existing options, or that fill infrastructure gaps.](https://lowob.com/research/investors/) [Veo Photoreal video with native audio.](https://lowob.com/synapse/tools/veo-google-flow/) [Vercel Vercel is a cloud platform for building, deploying and hosting web apps and AI agents.](https://lowob.com/synapse/tools/vercel/) [Vercel AI Gateway One endpoint to hundreds of models, at provider list price.](https://lowob.com/synapse/tools/vercel-ai-gateway/) [Vercel AI SDK TypeScript toolkit for AI apps.](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/) [Verdantix](https://lowob.com/research/what-is-a-context-graph/) [The Verge](https://lowob.com/reach/directory/publisher-direct-buys/) [Vertu Capital](https://lowob.com/research/ground-control/funding/) [Vespa Search and ranking engine.](https://lowob.com/synapse/stack/vector-and-search-databases/) [Viant A DSP with a household-based identity graph and a strong connected TV offering.](https://lowob.com/reach/guides/dsps-and-programmatic-buying-options/) [Vibe](https://lowob.com/research/managed-vs-self-serve-dsp/) [VidCon Event or organizer](https://lowob.com/research/ground-control/events/vidcon-2027/) [VideoWeek](https://lowob.com/research/marketing-agency-fees-2026/) [VidSummit Event or organizer](https://lowob.com/research/ground-control/events/vidsummit-2027/) [Village Global Invests at pre-seed and seed and builds a network of founders, operator angels and well-known limited partners around the portfolio.](https://lowob.com/research/investors/) [Virtualization Review](https://lowob.com/research/the-first-two-fifths/) [Visa](https://lowob.com/research/partnerships-ecosystems-2027/) [Visa Ventures Visa's corporate investment arm, investing in payments and commerce companies since 2007.](https://lowob.com/research/investors/) [Vista](https://lowob.com/research/ground-control/events/aba-conference-for-community-bankers-2027/) [Vista Social Scheduling with reviews and listening.](https://lowob.com/synapse/compare/hootsuite-alternatives/) [Vistar Media Programmatic technology for digital out-of-home.](https://lowob.com/reach/guides/outdoor-and-location-media-stack/) [Visual Studio Magazine](https://lowob.com/research/ai-coding-2027/) [Vitally](https://lowob.com/research/customer-success-platforms-compared/) [Vitruvian Partners](https://lowob.com/research/ground-control/funding/) [Viva Technology Event or organizer](https://lowob.com/research/ground-control/events/vivatech-2027/) [Vivaldi Combines tab management, browser customization and tracker blocking.](https://lowob.com/cortex/stack/web-browsers/) [VivaTech](https://lowob.com/research/startup-investor-events-2027/) [Vixio](https://lowob.com/research/marketing-2027-fintech/) [Vizard Clipping and repurposing.](https://lowob.com/synapse/stack/editing-clipping-and-presentations/) [VKTR](https://lowob.com/research/renewal-season/10-ai-site-builders/) [VLDB Endowment Event or organizer](https://lowob.com/research/ground-control/events/vldb-2027/) [VMG Partners Investor](https://lowob.com/research/investors/) [VMware](https://lowob.com/research/ground-control/events/vmware-explore-2027/) [Volt Capital Investor](https://lowob.com/research/investors/) [Vox](https://lowob.com/reach/directory/publisher-direct-buys/) [Vox Media Direct advertising across Vox Media's titles, including The Verge, Eater, Vox and New York Magazine, plus its podcast network.](https://lowob.com/reach/guides/furniture-and-sofas/) [Voyage AI Embeddings and rerankers.](https://lowob.com/synapse/stack/vector-and-search-databases/) [VTEX](https://lowob.com/research/ground-control/events/vtex-day-2027/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

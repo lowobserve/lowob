@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-26-auscert-2027-call-for-presentations-closes@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:AusCERT2027 Cyber Security Conference: call for presentations close
+ s
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-26-auscert
+ -2027-call-for-presentations-closes
+DESCRIPTION:The call for presentations closes January 26\, 2027\, and the s
+ ite says there are no extensions.
+END:VEVENT
+END:VCALENDAR

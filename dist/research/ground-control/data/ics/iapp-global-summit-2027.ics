@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:IAPP Global Summit 2027
 BEGIN:VEVENT
 UID:iapp-global-summit-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270325
 SUMMARY:IAPP Global Summit 2027
-LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, United
-  States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://iap
- p.org/conference/iapp-global-summit\nDetails: https://lowob.com/research/g
- round-control/events/iapp-global-summit-2027/
-URL:https://lowob.com/research/ground-control/events/iapp-global-summit-20
- 27/
+LOCATION:Walter E. Washington Convention Center\, Washington\, DC\, United 
+ States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://iapp
+ .org/conference/iapp-global-summit\nDetails: https://lowob.com/research/gr
+ ound-control/events/iapp-global-summit-2027/
+URL:https://lowob.com/research/ground-control/events/iapp-global-summit-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

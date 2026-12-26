@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Shoptalk Europe 2027
 BEGIN:VEVENT
 UID:shoptalk-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270604
 SUMMARY:Shoptalk Europe 2027
 LOCATION:Fira Gran Via\, Barcelona\, Spain
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://euro
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://euro
  pe.shoptalk.com/\nDetails: https://lowob.com/research/ground-control/event
  s/shoptalk-europe-2027/
 URL:https://lowob.com/research/ground-control/events/shoptalk-europe-2027/

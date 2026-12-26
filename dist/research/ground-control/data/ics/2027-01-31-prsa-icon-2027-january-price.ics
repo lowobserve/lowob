@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-prsa-icon-2027-january-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:PRSA ICON 2027: January price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-prsa-ic
+ on-2027-january-price
+DESCRIPTION:Three-day registration is USD 1\,550 for members and USD 1\,950
+  for nonmembers in January 2027\, then USD 1\,750 and USD 2\,150 until Aug
+ ust 31\, 2027.
+END:VEVENT
+END:VCALENDAR

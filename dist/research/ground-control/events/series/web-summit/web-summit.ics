@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol: Web Summit 2027
 BEGIN:VEVENT
 UID:web-summit-qatar-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270204
 SUMMARY:Web Summit Qatar 2027
 LOCATION:Doha Exhibition and Convention Center (DECC)\, Doha\, Qatar
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://qata
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://qata
  r.websummit.com\nDetails: https://lowob.com/research/ground-control/events
  /web-summit-qatar-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-qatar-2027/
@@ -20,12 +20,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-vancouver-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270529
 SUMMARY:Web Summit Vancouver 2027
 LOCATION:Vancouver Convention Centre\, Vancouver\, BC\, Canada
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://vanc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://vanc
  ouver.websummit.com/web-summit-vancouver-2027/\nDetails: https://lowob.com
  /research/ground-control/events/web-summit-vancouver-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-vancouver-2
@@ -35,12 +35,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-rio-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270618
 SUMMARY:Web Summit Rio 2027
 LOCATION:Riocentro\, Rio de Janeiro\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://rio.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://rio.
  websummit.com/\nDetails: https://lowob.com/research/ground-control/events/
  web-summit-rio-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-rio-2027/
@@ -49,12 +49,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:Web Summit 2027
 LOCATION:MEO Arena\, Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://webs
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://webs
  ummit.com\nDetails: https://lowob.com/research/ground-control/events/web-s
  ummit-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-2027/

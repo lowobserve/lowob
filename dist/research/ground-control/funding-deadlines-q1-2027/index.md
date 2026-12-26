@@ -4,24 +4,21 @@ Source: https://lowob.com/research/ground-control/funding-deadlines-q1-2027/
 Publisher: lowob (https://lowob.com/)
 Author: groundcontrol by lowob
 Published: 2026-12-13
+Updated: 2026-12-23
 Function: groundcontrol by lowob BETA
 
-> Summary: 24 dated AI and crypto funding and application deadlines from December 2026 to August 2027, each re-checked on the funder's page on December 13, 2026.
+> Summary: 24 dated AI and crypto grant, accelerator and pitch deadlines from December 2026 to August 2027, read December 13, 2026, with terms and a source for each.
 
-<section id="answer">
+**This table holds 24 dated AI and crypto funding and application deadlines between December 17, 2026 and August 15, 2027, as they stood on December 13, 2026. 14 are confirmed on the funder's own page, 2 rest on a national contact point's listing, and 8 are estimates the funder has not yet published. Two closed on December 17 (Canada's statement of interest and the GSMA Innovation Fund), so 22 are still ahead as of December 23, 2026. Next up are Prezenti Season 3 on December 29, Canada's full application on January 4 and the NIH omnibus on January 5. Y Combinator's Spring 2027 on-time deadline is February 15, 2027.**
 
-**24 dated AI and crypto funding and application deadlines remain between December 17, 2026 and August 15, 2027, and 16 of them fall by March 31, 2027. Each was re-checked on the funder's own page on December 13, 2026: 14 are confirmed there, 2 rest on a national contact point's listing, and 8 are estimates the funder has not yet published. The nearest are Canada's AI Compute Access Fund and the GSMA Innovation Fund (both December 17, 2026). Y Combinator's Spring 2027 on-time deadline is February 15, 2027.**
+**IN SHORT:** This is the dated, citable version of the [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/) and its [CSV](https://lowob.com/research/ground-control/data/deadlines.csv), so use that page to see what's open today and this one when you need a fixed record. Deadlines before December 13, 2026 are removed. Every remaining row says whether the funder's page confirms it, changes it, or does not publish it yet, with the link that was read. The [CSV](https://lowob.com/research/ground-control/data/funding-deadlines-q1-2027.csv) is free to reuse with a link back.
 
-</section>
-
-**IN SHORT:** This table is the dated, citable version of the [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/) and its [CSV](https://lowob.com/research/ground-control/data/deadlines.csv). Deadlines before December 13, 2026 are removed. Every remaining row says whether the funder's page confirms it, changes it, or does not publish it yet, with the link that was read. The [CSV](https://lowob.com/research/ground-control/data/funding-deadlines-q1-2027.csv) is free to reuse with a link back.
-
-**Update, December 14, 2026.** Nine dated deadlines on the groundcontrol deadlines page are not in the table below; each was read on the funder's page on December 14, 2026: Entrepreneur First Bangalore AI Infra 2027 (December 14, 2026), Cooperative AI PhD Fellowship 2027 (December 20, 2026, 23:59 anywhere on earth), Entrepreneur First Bangalore Winter 2027 (January 4, 2027), Entrepreneur First London Spring 2027 (January 10, 2027), Founder Institute Spring 2027 (early deadline January 26, 2027; final deadline March 2, 2027), Alliance DAO (early admission January 27 and regular admission March 24; the apply page shows no year) and EDA Build to Scale 2027 (February 26, 2027, 4:59 pm ET). With them the deadlines page carries 32 dated gates ahead. Outlier Ventures Base Camp, listed under always-open programs below, shows applications closed, which leaves 20 always-open programs. Three of those were renamed by their funders and are shown under the current names.
+**Update, December 23, 2026.** Nine more dated deadlines are on the [deadlines page](https://lowob.com/research/ground-control/deadlines/) and not in the table below. Cooperative AI's PhD Fellowship 2027 closed December 20, 2026. Still ahead are Entrepreneur First Bangalore Winter 2027 (January 4, 2027), Entrepreneur First London Spring 2027 (January 10), Entrepreneur First Bangalore AI Infra 2027 (January 20, the final selection round), Founder Institute Spring 2027 (early deadline January 26, final deadline March 2), Alliance ALL20 (early admission January 27, regular admission March 24) and EDA Build to Scale 2027 (February 26, 4:59 pm ET). As of December 20, 2026 the deadlines page carried 30 dated funding deadlines ahead and 21 always-open programs. Outlier Ventures Base Camp came off the always-open list because its applications are closed, and the Solo Founders Program went on.
 
 ## Key numbers
 
 | Measure | Q1 2027 edition |
-|---|---|
+| --- | --- |
 | Dated deadlines kept (December 17, 2026 to August 15, 2027) | 24 (21 funding, 3 application gates) |
 | Of those, by March 31, 2027 | 16 |
 | Confirmed on the funder's page, December 13, 2026 | 14 (including 1 added in this edition) |
@@ -32,12 +29,22 @@ Function: groundcontrol by lowob BETA
 | Past deadlines removed | 33 |
 | Always-open programs listed, not re-checked | 21 |
 
+## Which deadlines to work on first
+
+If you have an AI company in the US and your work touches health, the NIH date on January 5 is the closest grant in the table, and the second date on April 5 makes more sense if you'd be starting from zero over the holidays. NSF is a longer road, because you need a Project Pitch invitation before you can apply for the March 4 window.
+
+In Europe, the EIC Accelerator takes full proposals on January 20 and again on March 17, September 1 and November 4. Short proposals go in at any time, so it's fine to send one now and wait for a later cut-off.
+
+The accelerators bunch up. Entrepreneur First London (January 10), the early dates for Founder Institute (January 26) and Alliance (January 27), and Y Combinator (February 15) all land within about five weeks, so write your core answers once and reuse them.
+
+Check the conditions on two others before you spend time on them. Canada's current compute call is limited to health and life sciences, and the full application on January 4 is by invitation, so it's closed to you if you didn't send a statement of interest by December 17. The [HumanX](https://lowob.com/research/ground-control/events/humanx-2027/) pitch competition closes January 15 and wants companies founded in 2021 or later with under $10M raised and fewer than 20 employees, and semi-finalists have to exhibit, so price the booth first.
+
 ## Funding deadlines, December 2026 to August 2027
 
 Grants, accelerators and pitch competitions, in date order. "Flag" is the date status; "Re-check" is what the funder's page showed on December 13, 2026, with the tag for how it was confirmed.
 
 | Deadline | Program | Funder | Type | Market | Terms | Flag | Re-check, Dec 13, 2026 | Source |
-|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dec 17, 2026 11:59 pm ET | AI Compute Access Fund: statement of interest | Government of Canada (ISED) | Grant | AI | Eligible compute costs of CAD 100,000 to 5 million per project; up to 80% of costs with a sovereign compute provider, up to 50% with a Canadian-based provider | Confirmed | Matches (CONFIRMED) | [ised-isde.canada.ca](https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund) |
 | Dec 17, 2026 23:59 UTC | GSMA Innovation Fund for AI-enabled financial health | GSMA | Grant | Fintech | Grants and venture-building support; amounts not on the call page | Confirmed | Matches (CONFIRMED) | [gsma.com](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/the-gsma-innovation-fund-for-ai-enabled-financial-health/) |
 | Dec 29, 2026 | Prezenti Season 3 grants | Celo Foundation / Prezenti | Grant | web3 | Frontier (AI and agent infrastructure), Anchor (5,000+ daily transactions; 20% at signing, 80% on milestones), Boost (referral only); no caps listed in the post | Confirmed | Date matches; amount differs (CONFIRMED) | [forum.celo.org](https://forum.celo.org/t/prezenti-season-3-is-open-frontier-anchor-and-boost-grants-for-celo/13714) |
@@ -58,16 +65,16 @@ Grants, accelerators and pitch competitions, in date order. "Flag" is the date s
 | Jun 16, 2027 | VivaTech 2027 Startup Challenges | VivaTech | Pitch competition | AI and web3 | Corporate-sponsored challenges | Estimated | Not published by funder (NOT PUBLISHED) | [challenges-awards.vivatech.com](https://challenges-awards.vivatech.com/challenges) |
 | Jun 22, 2027 | DARPA IPTO office-wide BAA (HR001126S0011) | DARPA | Grant | AI | Abstracts on a rolling basis; full proposals by invitation | Confirmed | Matches (CONFIRMED) | [simpler.grants.gov](https://simpler.grants.gov/opportunity/4ec76651-17d7-47fd-ac5e-377e8673b3a4) |
 | Jul 7, 2027 5:00 pm local | NSF SBIR/STTR Phase I (NSF 26-510), third FY27 deadline | U.S. National Science Foundation | Grant | AI | As above | Confirmed | Matches (CONFIRMED) | [nsf.gov](https://nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation) |
-| Aug 15, 2027 | Slush 100 2027 (applications expected to open) | Slush | Pitch competition | AI and web3 | EUR 500,000 at 0% equity to the winner | Estimated | Not published by funder; event date differs (NOT PUBLISHED) | [slush.org](https://www.slush.org/audience/startups/slush100) |
+| Aug 15, 2027 | Slush 100 2027 (applications expected to open) | Slush | Pitch competition | AI and web3 | EUR 500,000 at 0% equity to the winner in the 2026 cycle | Estimated | Not published by funder; event date differs (NOT PUBLISHED) | [slush.org](https://www.slush.org/audience/startups/slush100) |
 
-The first quarter is dense. Between January 4 and March 20, 2027 there are full applications for Canada's compute fund, two NIH receipt dates, HumanX's pitch competition, the first EIC Accelerator cut-off, YC Spring 2027, two Horizon Europe Cluster 4 deadlines and NSF's March window. The NSF deadline needs an accepted Project Pitch first, so a team that has not pitched by early 2027 is aiming at July 7.
+The first quarter is dense. Between January 4 and March 20, 2027 there are full applications for Canada's compute fund, an NIH receipt date, HumanX's pitch competition, the first EIC Accelerator cut-off, YC Spring 2027, two Horizon Europe Cluster 4 deadlines and NSF's March window. The NSF deadline needs an accepted Project Pitch first, so if your team hasn't pitched by early 2027, aim for July 7.
 
 ## Application gates on the deadlines page
 
 groundcontrol also lists dated gates that are not funding but decide who gets on stage or into a market.
 
 | Deadline | Gate | Organizer | Detail | Flag | Re-check, Dec 13, 2026 | Source |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Feb 28, 2027 | UK FCA cryptoasset authorization application window closes | Financial Conduct Authority | Window opened September 30, 2026; new regime starts October 25, 2027 | Confirmed | Matches (CONFIRMED) | [fca.org.uk](https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do) |
 | Mar 19, 2027 | Consensus Miami 2027 speaker applications close | CoinDesk | Event May 4 to 6, 2027, Miami | Confirmed | Matches (CONFIRMED) | [consensus.coindesk.com](https://consensus.coindesk.com/speaker-application/) |
 | Apr 12, 2027 | EthCC[10] speaker applications | Ethereum Community Conference | Track days April 12 to 15 | Date not published | Matches (no deadline published) (NOT PUBLISHED) | [ethcc.io](https://ethcc.io/forms/speakers) |
@@ -75,17 +82,17 @@ groundcontrol also lists dated gates that are not funding but decide who gets on
 ## Programs announced with no deadline yet
 
 | Program | Organizer | Detail | Re-check, Dec 13, 2026 | Source |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | ETHDenver 2027 applications | ETHDenver | Event March 24 to 25, 2027, Denver | Event date differs (NOT PUBLISHED) | [ethdenver.com](https://www.ethdenver.com/) |
 | TOKEN2049 Dubai NEXUS 2027 | TOKEN2049 | Event April 21 to 22, 2027, Madinat Jumeirah, Dubai | Matches (no deadline published) (NOT PUBLISHED) | [token2049.com](https://www.token2049.com/dubai) |
 | AI Engineer World's Fair 2027 call for papers | ai.engineer | Event June 29 to July 1, 2027, Moscone West, San Francisco | Matches (no deadline published) (NOT PUBLISHED) | [ai.engineer](https://ai.engineer/worldsfair/2027) |
 
 ## What changed after the re-check
 
-Each item below is where the groundcontrol deadlines page and the funder's page disagree on December 13, 2026. The table and CSV use the funder's value.
+These are the places where the groundcontrol deadlines page and the funder's page disagreed on December 13, 2026. The table and CSV use the funder's value.
 
 | Program | groundcontrol shows | Funder's page shows | Source |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Y Combinator Spring 2027 | February 8, 2027, estimated from a third-party blog | February 15, 2027, 8:00 pm PT; decisions by March 5 | [ycombinator.com/apply](https://www.ycombinator.com/apply) |
 | Slush 100 2027 | Slush in "Helsinki, Nov 2027" | Slush 2027 runs December 1 to 2 (groundcontrol's own Slush event page agrees) | [slush.org](https://www.slush.org/) |
 | ETHDenver 2027 applications | "Dates not announced. The 2026 event ran February 17 to 21." | Event March 24 to 25, 2027 (also on the groundcontrol ETHDenver event page) | [ethdenver.com](https://www.ethdenver.com/) |
@@ -107,7 +114,7 @@ Each item below is where the groundcontrol deadlines page and the funder's page 
 These programs were listed as always open on December 13, 2026. Outlier Ventures Base Camp has since been found closed (December 14, 2026), leaving 20. They are listed as groundcontrol records them and were not re-checked for this edition; confirm status on the funder's page before applying.
 
 | Program | Funder or track | Type | Market | Last checked by groundcontrol (CSV / JSON) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Ethereum Foundation ESP | Wishlist and RFP tracks | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | Solana Foundation Grants | Milestone and convertible | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
 | Starknet Seed and Growth Grants | Starknet Foundation | Grant | web3 | Sep 9, 2026 / Nov 16, 2026 |
@@ -148,9 +155,9 @@ These programs were listed as always open on December 13, 2026. Outlier Ventures
 6. **Times.** Given in the funder's own time zone where the page states one.
 7. **Next update: April 2027.** The April edition removes deadlines that have passed, re-checks estimates and adds the next cycle's dates.
 
-## What **lowob** would do with this table
+## What lowob would do with this table
 
-Pick the two or three programs where the company already meets every rule, then work back from the earliest deadline. For federal programs, registration steps (SAM.gov for DARPA, a Project Pitch for NSF) take longer than the application, so they set the real start date. For estimated rows, set a reminder for the week the funder published last cycle and check the page then. Raising alongside grants? [Raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) and [Fundraising in 2027](https://lowob.com/research/fundraising-2027-vc-family-offices/) cover the investor side.
+Pick the two or three programs where your company already meets every rule, then work back from the earliest deadline. For federal programs the registration steps (SAM.gov for DARPA, a Project Pitch for NSF) take longer than the application, so they set your real start date. For estimated rows, set a reminder for the week the funder published last cycle and check the page then. If you're raising alongside grants, [Raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/) and [Fundraising in 2027](https://lowob.com/research/fundraising-2027-vc-family-offices/) cover the investor side.
 
 ## Common questions
 
@@ -172,15 +179,19 @@ January 5 and April 5, 2027 are the standard receipt dates for the omnibus solic
 
 ### What crypto grants have deadlines in early 2027?
 
-Prezenti Season 3 on Celo closes December 29, 2026. The other web3 programs on the page either run on rolling review (Ethereum Foundation ESP, Solana Foundation, Starknet, Aptos and others) or have not published 2027 dates yet. The UK FCA cryptoasset authorization window, a regulatory step, closes February 28, 2027.
+Prezenti Season 3 on Celo closes December 29, 2026, though most of its Frontier funds were already allocated as of November 28. The other web3 programs on the page either run on rolling review (Ethereum Foundation ESP, Solana Foundation, Starknet, Aptos and others) or have not published 2027 dates yet. The UK FCA cryptoasset authorization window, a regulatory step, closes February 28, 2027.
 
 ### Is the Slush 100 2027 date confirmed?
 
-No. The Slush 100 page still shows the 2026 cycle. Slush 2027 itself runs December 1 to 2, 2027 in Helsinki, and the winner gets EUR 500,000 at 0% equity.
+No. The Slush 100 page still shows the 2026 cycle, where the winner gets EUR 500,000 at 0% equity, and no 2027 dates or prize are published. Slush 2027 itself runs December 1 to 2, 2027 in Helsinki.
 
 ### How current is this table?
 
-Every row was checked December 13, 2026. The next full update is due in April 2027.
+Every row was checked December 13, 2026, and two of the 24 deadlines have closed since. The next full update is due in April 2027, so use the [deadlines page](https://lowob.com/research/ground-control/deadlines/) for anything newer.
+
+### Which AI grants have deadlines in January 2027?
+
+The NIH SBIR/STTR omnibus on January 5 and the EIC Accelerator's first full-proposal cut-off on January 20, 2027 are the two confirmed AI grant dates in this table that are open to new applicants. Canada's AI Compute Access Fund also takes full applications on January 4, by invitation only.
 
 ### Can the table be reused?
 
@@ -234,16 +245,29 @@ All read December 13, 2026.
 - [ETHDenver](https://www.ethdenver.com/)
 - [groundcontrol deadlines page](https://lowob.com/research/ground-control/deadlines/), [CSV](https://lowob.com/research/ground-control/data/deadlines.csv) and [JSON](https://lowob.com/research/ground-control/data/deadlines.json)
 
-*Last checked December 13, 2026. Next update: April 2027. Written by groundcontrol by **lowob**.*
+*Last checked December 13, 2026. Next update: April 2027. Written by* *groundcontrol by **lowob.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** groundcontrol by **lowob** (2026). AI and crypto funding deadlines, Q1 2027. **lowob**. Published December 13, 2026, updated December 23, 2026. [https://lowob.com/research/ground-control/funding-deadlines-q1-2027/](https://lowob.com/research/ground-control/funding-deadlines-q1-2027/)
+
+BibTeX
+
+```
+@online{lowob2026fundingdeadlinesq12027,
+  author  = {{groundcontrol by lowob}},
+  title   = {AI and crypto funding deadlines, Q1 2027},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/ground-control/funding-deadlines-q1-2027/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added which deadlines to work on first, marked the two that closed on December 17, 2026, and corrected the NIH count for the first quarter and the Entrepreneur First Bangalore AI Infra date.
 - December 13, 2026: First edition (Q1 2027). Removed 33 past deadlines, re-checked 24 dated and 3 undated rows, added Canada's January 4, 2027 full-application deadline, moved Y Combinator to February 15, 2027.
-
-## Related research
-
-- [Fundraising in 2027: what VCs and family offices want](https://lowob.com/research/fundraising-2027-vc-family-offices/)
-- [Raising for an AI company](https://lowob.com/research/raising-for-an-ai-company/)
-- [Raising for agentic companies in 2027](https://lowob.com/research/raising-for-agentic-companies-2027/)
-- [Raising in a regulated category](https://lowob.com/research/raising-in-a-regulated-category/)
-- [Startup and investor events 2027](https://lowob.com/research/startup-investor-events-2027/)

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-29-icml-2027-workshop-applications-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ICML 2027 (International Conference on Machine Learning): workshop 
+ applications close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-29-icml-20
+ 27-workshop-applications-close
+DESCRIPTION:Workshop applications are open from January 4 to January 29\, 2
+ 027\, with decisions on February 26. Event runs July 31 to August 6\, 2027
+  in Rio de Janeiro.
+END:VEVENT
+END:VCALENDAR

@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:Gartner Cybersecurity & Risk Management Summit 2027 (UK)
 BEGIN:VEVENT
 UID:gartner-cybersecurity-and-risk-management-summit-uk-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (UK)
-LOCATION:London\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:/
- /lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-m
- anagement-summit-uk-2027/
+LOCATION:ExCeL London\, London\, United Kingdom
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/emea/security-risk-management-uk\nDetails: http
+ s://lowob.com/research/ground-control/events/gartner-cybersecurity-and-ris
+ k-management-summit-uk-2027/
 URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
  and-risk-management-summit-uk-2027/
 STATUS:CONFIRMED

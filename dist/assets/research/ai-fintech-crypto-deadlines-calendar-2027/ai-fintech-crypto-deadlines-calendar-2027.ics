@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:AI, fintech and crypto deadlines 2027 (lowob)
 BEGIN:VEVENT
 UID:1-january-2027-colorado-s-automated-decision-making-tec-0@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Colorado ADMT Act and Chatbot Safety Act take effect
@@ -14,10 +14,11 @@ DESCRIPTION:Colorado's Automated Decision-Making Technology in Consequentia
  Act. It sets notice before use\, an explanation within 30 days of an adver
  se outcome and meaningful human review on request. The Chatbot Safety Act 
  (HB 26-1263) takes effect the same day. The attorney general's office adop
- ted rules on November 19\, 2026\; they need a formal attorney general opin
- ion\, then become final 20 days after publication. Status: Upcoming\, conf
- irmed. Source: https://coag.gov/ai/. Not legal\, financial or tax advice. 
- Source: groundcontrol by lowob\, CC BY 4.0.
+ ted rules on November 19\, 2026\; they were filed December 9\, 2026 and ta
+ ke effect January 14\, 2027. The office says it won't bring ADMT enforceme
+ nt for the first three months after that. Status: Upcoming\, confirmed. So
+ urce: https://coag.gov/ai/. Not legal\, financial or tax advice. Source: g
+ roundcontrol by lowob\, CC BY 4.0.
 URL:https://coag.gov/ai/
 END:VEVENT
 BEGIN:VEVENT
@@ -35,17 +36,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-canada-ai-compute-access-fund-statement-of-interest-2@lowob.
  com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Canada AI Compute Access Fund full applications due
 DESCRIPTION:Full applications to Canada's AI Compute Access Fund\, by invit
- ation\, are due January 4\, 2027\; statements of interest are due December
-  17\, 2026 at 11:59 pm ET. The current call is limited to Health and Life 
- Sciences projects\, with compute costs of $100\,000 to $5 million. Status:
-  Open\, confirmed. Source: https://ised-isde.canada.ca/site/ised/en/canadi
- an-sovereign-ai-compute-strategy/ai-compute-access-fund. Not legal\, finan
- cial or tax advice. Source: groundcontrol by lowob\, CC BY 4.0.
+ ation\, are due January 4\, 2027. You needed to send a statement of intere
+ st by December 17\, 2026 at 11:59 pm ET\, so this date only matters if you
+  did. The current call is limited to Health and Life Sciences projects\, w
+ ith compute costs of $100\,000 to $5 million. Status: Invited applicants o
+ nly\, confirmed. Source: https://ised-isde.canada.ca/site/ised/en/canadian
+ -sovereign-ai-compute-strategy/ai-compute-access-fund. Not legal\, financi
+ al or tax advice. Source: groundcontrol by lowob\, CC BY 4.0.
 URL:https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-
  strategy/ai-compute-access-fund
 END:VEVENT
@@ -65,16 +67,17 @@ URL:https://sbir.cancer.gov/funding/opportunities/omnibussolicitation
 END:VEVENT
 BEGIN:VEVENT
 UID:None-4@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:OpenAI retires tts-1\, tts-1-hd and gpt-4o-mini-tts
 DESCRIPTION:OpenAI's deprecations page lists January 6\, 2027 as the shutdo
  wn date for tts-1\, tts-1-hd and gpt-4o-mini-tts (with its two dated versi
- ons). The replacement it names is gpt-realtime-2.1-mini\; the notice date 
- is October 1\, 2026. Status: Upcoming\, vendor-announced. Source: https://
- developers.openai.com/api/docs/deprecations. Not legal\, financial or tax 
- advice. Source: groundcontrol by lowob\, CC BY 4.0.
+ ons). The replacement it names is gpt-realtime-2.1-mini\, which runs on th
+ e Realtime API\, not /v1/audio/speech\; the notice date is October 1\, 202
+ 6. Status: Upcoming\, vendor-announced. Source: https://developers.openai.
+ com/api/docs/deprecations. Not legal\, financial or tax advice. Source: gr
+ oundcontrol by lowob\, CC BY 4.0.
 URL:https://developers.openai.com/api/docs/deprecations
 END:VEVENT
 BEGIN:VEVENT
@@ -136,17 +139,19 @@ URL:https://www.humanx.co/us/pitch-competitions
 END:VEVENT
 BEGIN:VEVENT
 UID:18-january-2027-fdic-genius-act-final-rule-takes-effect-9@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:GENIUS Act and OCC final rule take effect
 DESCRIPTION:The GENIUS Act takes effect on January 18\, 2027\, and the OCC'
  s final rule takes effect the same day. The OCC released the rule on Octob
  er 21\, 2026 (news release 2026-92)\; it sets requirements for permitted a
- nd foreign payment stablecoin issuers under OCC jurisdiction. Status: Upco
- ming\, confirmed. Source: https://occ.gov/news-issuances/news-releases/202
- 6/nr-occ-2026-92.html. Not legal\, financial or tax advice. Source: ground
- control by lowob\, CC BY 4.0.
+ nd foreign payment stablecoin issuers under OCC jurisdiction. The OCC can 
+ waive requirements for up to 12 months\, but only for applicants whose app
+ lications are pending on January 18\, 2027. Status: Upcoming\, confirmed. 
+ Source: https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.h
+ tml. Not legal\, financial or tax advice. Source: groundcontrol by lowob\,
+  CC BY 4.0.
 URL:https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html
 END:VEVENT
 BEGIN:VEVENT
@@ -195,15 +200,16 @@ URL:https://fi.co/program
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-alliance-dao-next-cohort-early-admission-13@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Alliance DAO early admission deadline
-DESCRIPTION:Alliance DAO lists early admission on January 27\, regular admi
- ssion on March 24 and a program start of May 10\, in person in New York. T
- he apply page names no cohort and no year. Status: Open\, announced. Sourc
- e: https://alliance.xyz/apply. Not legal\, financial or tax advice. Source
- : groundcontrol by lowob\, CC BY 4.0.
+DESCRIPTION:Early admission to Alliance DAO's ALL20 cohort closes January 2
+ 7\, regular admission closes March 24 and the program starts May 10\, 2027
+ \, in person in New York. The apply page shows no cohort or year\, but All
+ iance's home page names ALL20 and the May 10\, 2027 start. Status: Open\, 
+ confirmed. Source: https://alliance.xyz/apply. Not legal\, financial or ta
+ x advice. Source: groundcontrol by lowob\, CC BY 4.0.
 URL:https://alliance.xyz/apply
 END:VEVENT
 BEGIN:VEVENT
@@ -392,15 +398,16 @@ URL:https://consensus.coindesk.com/speaker-application/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24-alliance-dao-next-cohort-regular-admission-26@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Alliance DAO regular admission deadline
-DESCRIPTION:Alliance DAO's regular admission deadline is March 24\, 2027\, 
- per its apply page. Early admission is January 27 and the program starts M
- ay 10 in New York\; the page names no cohort and no year. Status: Open\, a
- nnounced. Source: https://alliance.xyz/apply. Not legal\, financial or tax
-  advice. Source: groundcontrol by lowob\, CC BY 4.0.
+DESCRIPTION:Regular admission to Alliance DAO's ALL20 cohort closes March 2
+ 4\, 2027. Early admission closes January 27 and the program starts May 10\
+ , 2027 in New York. The apply page shows no cohort or year\, but Alliance'
+ s home page names both. Status: Open\, confirmed. Source: https://alliance
+ .xyz/apply. Not legal\, financial or tax advice. Source: groundcontrol by 
+ lowob\, CC BY 4.0.
 URL:https://alliance.xyz/apply
 END:VEVENT
 BEGIN:VEVENT
@@ -493,17 +500,16 @@ URL:https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you
 END:VEVENT
 BEGIN:VEVENT
 UID:2-december-2027-eu-ai-act-high-risk-obligations-for-anne-33@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
 SUMMARY:EU AI Act high-risk obligations for Annex III systems apply
 DESCRIPTION:EU AI Act high-risk obligations for Annex III systems apply on 
  December 2\, 2027\, including creditworthiness and credit scoring of indiv
- iduals\, life and health insurance pricing\, and recruitment. They are in 
- force through Regulation (EU) 2026/1744. Status: Upcoming\, confirmed. Sou
- rce: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framewor
- k-ai. Not legal\, financial or tax advice. Source: groundcontrol by lowob\
- , CC BY 4.0.
+ iduals\, life and health insurance pricing\, and recruitment. Regulation (
+ EU) 2026/1744 set that date. Status: Upcoming\, confirmed. Source: https:/
+ /digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai. Not le
+ gal\, financial or tax advice. Source: groundcontrol by lowob\, CC BY 4.0.
 URL:https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-
  ai
 END:VEVENT

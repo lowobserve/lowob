@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:MRC Vegas 2027
 BEGIN:VEVENT
 UID:mrc-vegas-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:MRC Vegas 2027
-LOCATION:ARIA Resort & Casino\, 3730 S. Las Vegas Blvd\, Las Vegas\, NV\, 
- United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mer
- chantriskcouncil.org/events/2027/mrc-vegas-2027\nDetails: https://lowob.co
- m/research/ground-control/events/mrc-vegas-2027/
+LOCATION:ARIA Resort & Casino\, 3730 S. Las Vegas Blvd\, Las Vegas\, NV\, U
+ nited States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://merc
+ hantriskcouncil.org/events/2027/mrc-vegas-2027\nDetails: https://lowob.com
+ /research/ground-control/events/mrc-vegas-2027/
 URL:https://lowob.com/research/ground-control/events/mrc-vegas-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

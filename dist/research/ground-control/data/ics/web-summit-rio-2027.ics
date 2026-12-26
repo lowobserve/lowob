@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Web Summit Rio 2027
 BEGIN:VEVENT
 UID:web-summit-rio-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270618
 SUMMARY:Web Summit Rio 2027
 LOCATION:Riocentro\, Rio de Janeiro\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://rio.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://rio.
  websummit.com/\nDetails: https://lowob.com/research/ground-control/events/
  web-summit-rio-2027/
 URL:https://lowob.com/research/ground-control/events/web-summit-rio-2027/

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-22-streamtv-show-2027-speaker-submissions-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:StreamTV Show 2027: speaker submissions close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-22-streamt
+ v-show-2027-speaker-submissions-close
+DESCRIPTION:Speaker submissions are due January 22\, 2027\, and speakers he
+ ar back the week of February 1. Event runs August 3 to 6\, 2027 in Denver\
+ , CO.
+END:VEVENT
+END:VCALENDAR

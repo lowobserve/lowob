@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-25-series-mania-forum-2027-student-group-registration-closes@lo
+ wob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Series Mania Forum 2027: student group registration closes
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-25-series-
+ mania-forum-2027-student-group-registration-closes
+DESCRIPTION:Audiovisual master's students pay EUR 120 each in groups of fiv
+ e or more with a teacher\, until February 25\, 2027.
+END:VEVENT
+END:VCALENDAR

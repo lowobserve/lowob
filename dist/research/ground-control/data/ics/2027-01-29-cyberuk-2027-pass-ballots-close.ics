@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-29-cyberuk-2027-pass-ballots-close@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:CYBERUK 2027: pass ballots close
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-29-cyberuk
+ -2027-pass-ballots-close
+DESCRIPTION:Ballots for UK public sector\, overseas public sector and third
+  sector passes close January 29\, 2027. Private sector registration runs t
+ o April 23\, 2027\, or until it fills up.
+END:VEVENT
+END:VCALENDAR

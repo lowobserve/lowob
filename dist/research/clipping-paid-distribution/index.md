@@ -4,91 +4,83 @@ Source: https://lowob.com/research/clipping-paid-distribution/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-08-20
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Distribution
 
 > Summary: Clipping programs pay people per thousand views to repost cuts of your content. How to price, verify, disclose and measure clipping as paid media.
 
 How clip programs work, and how to price, verify, disclose and measure them as paid media.
 
-<section id="answer">
+A clipping program pays people, usually per thousand views, to cut long-form content into short-form video and post it on their own accounts. Digiday reported typical rates of $1 to $5 per thousand views in May 2025, with total payouts capped. It makes sense to treat it as paid distribution, bought at a rate per view and run by a lot of small publishers, because then it has a price, a yield and a set of controls like any other channel. Disclosure rules apply to every paid clip, whoever posts it.
 
-A clipping program pays people, usually per thousand views, to cut long-form content into short-form video and post it on their own accounts. Digiday reported typical rates of $1 to $5 per thousand views, capped per campaign. Treat it as a fad and it will look like one. Treat it as paid distribution bought at a rate per view and executed by hundreds of small publishers, and it becomes a channel with a price, a yield and a set of controls. Disclosure rules apply to every paid clip, whoever posts it.
+![The four steps for running clipping as paid media: price it as spend on verified views divided by confirmed outcomes, disclose every clip, verify before paying and write the edit rules.](https://lowob.com/assets/research/visuals/clipping-paid-distribution-at-a-glance.svg)
 
-</section>
+*Chart:* ***lowob*** *RESEARCH. Source: the steps in this piece.*
 
-![Steps: Price it as media. Rate per thousand verified views, divided by confirmed outcomes.; Disclose every clip. Paid clips are endorsements in the US and ads in the UK, whoever posts them.; Verify before paying. Delay payment long enough to remove bot and reposted views.; Write the edit rules. The best-performing clip is often the most misleading one without them.](https://lowob.com/assets/research/visuals/clipping-paid-distribution-at-a-glance.svg)
+You've probably got a clip on your phone somewhere of a founder saying something sharp, posted by an account you've never heard of, with several hundred thousand views.
 
-*Chart: **lowob** RESEARCH. Source: the steps in this piece.* [Link to this chart](#figure-1)
+That account often isn't a fan. It may well be part of a clipping program, where the brand supplies the raw material and the terms, and the clippers supply the editing, the accounts and the volume.
 
-Somewhere on your phone is a clip of a founder saying something sharp, posted by an account you have never heard of, with several hundred thousand views.
-
-The account is not a fan. It is a participant in a clipping program: a structure that pays people, usually per thousand views, to cut long-form content into short-form video and post it on their own accounts. The brand supplies the raw material and the terms. The clippers supply the editing, the accounts, and the volume.
-
-The market has formalized quickly. Clipping historically ran through private Discord servers; Digiday reported that the creator platform Whop launched a public clipping marketplace in March 2025, taking 10% of commission fees, and that users ranged from large creators and music and film rights holders to apps and investment services.
+The market has formalized quickly. Clipping used to run through private Discord servers, and Digiday reported that the creator platform Whop launched a public clipping marketplace in March 2025, taking 10% of commission fees, with users ranging from large creators and music and film rights holders to apps and investment services.
 
 ## Why it exists
 
-Short-form platforms reward volume, novelty, and native-looking content, and they distribute from small accounts as readily as from large ones. That makes a swarm of small accounts posting many variations of the same source material a more efficient way to reach a platform's audience than a single official account posting once.
+Short-form platforms reward volume, novelty and content that looks native, and they'll distribute from small accounts as readily as from large ones. So a swarm of small accounts posting many variations of the same source material can reach a platform's audience more efficiently than one official account posting once.
 
-For companies in reviewed categories, the channel has a second attraction: it does not require an ad account. The content is organic on the clipper's account. The company is paying for distribution. Placement isn't part of the deal. One agency executive told Digiday: "You get around a lot of the paid-sponsor ad type rules."
+If your company is in a reviewed category, the channel has a second attraction, which is that it doesn't require an ad account. The content is organic on the clipper's account, and the company pays for views without buying ad placements. One agency executive told Digiday: "You get around a lot of the paid-sponsor ad type rules."
 
-That is also the channel's central risk, and it needs to be said plainly. A clipping program that hides the commercial relationship, or that uses the channel to say things the company could not say in an ad, is not a distribution strategy. It is a compliance problem waiting for a screenshot. Disclosure rules apply to paid posts whoever posts them. The FTC's guidance treats any financial relationship as a material connection that must be disclosed in the video itself, in audio and on-screen text. A note in the description isn't enough. The UK's October 2026 influencer guide from the ASA, CAP and CMA says payment includes commission and that everyone in the chain, brand included, is responsible for the label. Digiday found many clippers do not disclose, and that Whop's terms require compliance without a way to enforce it. The brand carries that exposure. The piece [Meta Said No. Here's the Distribution Plan](https://lowob.com/research/distribution-when-ad-platforms-restrict-you/) sets clipping in the wider set of options for reviewed categories.
+That's also the channel's main risk. A clipping program that hides the commercial relationship, or says things the company couldn't say in an ad, is a compliance problem waiting for a screenshot. Disclosure rules apply to paid posts whoever posts them. [The FTC's guidance](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers) treats being paid as a material connection that has to be disclosed in the video itself and not only in the description, and it says viewers are more likely to notice a disclosure made in both the audio and the picture. [The UK's October 2026 influencer guide](https://www.asa.org.uk/static/17cf70a4-f904-4684-a68c8310ba7700e1/Influencers-guide-to-making-clear-that-ads-are-ads.pdf) from the ASA, CAP and CMA says payment includes commission and that everyone in the chain, brand included, is responsible for the label. [Digiday](https://digiday.com/media/wtf-is-clipping-the-low-lift-creator-strategy-grabbing-advertisers-attention) found many clippers don't disclose, and that Whop's terms require compliance without a way to enforce it. The brand carries that exposure along with the clipper. The piece [Meta Said No. Here's the Distribution Plan](https://lowob.com/research/distribution-when-ad-platforms-restrict-you/) sets clipping in the wider set of options for reviewed categories.
 
 ## What the money buys
 
-A program pays per thousand views, with a rate that varies by platform and by the quality of the source material, and usually a cap per clip and per clipper. The source material is the constraint: a founder who talks well on camera, a product demo that surprises, a recorded event, a podcast appearance. The piece on the [founder interview content engine](https://lowob.com/research/founder-interview-content-engine/) covers how to produce source material worth cutting.
+A program pays per thousand views, at a rate that varies by platform and by how good the source material is, usually with a cap per clip and per clipper. What limits you is the source material, such as a founder who talks well on camera, a product demo that surprises, a recorded event or a podcast appearance. The piece on the [founder interview content engine](https://lowob.com/research/founder-interview-content-engine/) covers how to produce source material worth cutting.
 
-The economics are simple to model. Views multiplied by rate, divided by the outcomes the company's tracking can confirm, gives a cost per outcome that can be compared with every other channel. If the company cannot connect views to outcomes, it is buying awareness and should price it as such.
+The math is simple to model. Multiply views by rate, divide by the outcomes your tracking can confirm, and you get a cost per outcome you can compare with every other channel. If you can't connect views to outcomes, you're buying awareness and should price it that way.
 
 | Input | Illustrative figure | Note |
-|---|---|---|
+| --- | --- | --- |
 | Rate | $2 per 1,000 verified views | Inside the $1 to $5 range Digiday reported |
 | Verified views in the month | 5,000,000 | After removing bot and reposted views |
 | Spend | $10,000 | Rate multiplied by verified views |
 | Tracked sign-ups | 200 | From clip links, codes and a direct-traffic baseline |
 | Cost per sign-up | $50 | Compare with paid social, creators and affiliate |
 
-The figures are illustrative. The method is the point: the comparison is to what the same outcome costs elsewhere, and the piece on [demand generation economics](https://lowob.com/research/demand-generation-economics/) sets out how to run that comparison across channels.
-
-> The question is not whether the clips are good. It is what a thousand verified views cost and what they produced.
+The figures are illustrative, but the method works with your own numbers, so compare the result with what the same sign-up costs you elsewhere. At $5 per thousand, the top of the range Digiday reported, the same month would cost $25,000, or $125 a sign-up, so work out the most you can pay for a sign-up before you agree a rate. The piece on [demand generation economics](https://lowob.com/research/demand-generation-economics/) sets out how to run that comparison across channels.
 
 ## Where programs go wrong
 
-**No source material worth clipping.** The channel amplifies; it does not create. A brand with nothing interesting to say gets many views of nothing.
+**No source material worth clipping.** The channel can amplify what you have, but it can't create it, so if the source material isn't interesting you'll be paying for views that don't lead anywhere.
 
-**Paying for views the platforms discount.** Bot views, view farms, and reposted clips inflate the count. The program needs a verification step and a payment delay long enough to remove them. The platforms themselves now discount unoriginal clips, which changes what a view is worth:
+**Paying for views the platforms discount.** Bot views, view farms and reposted clips inflate the count, so your program needs a verification step and a payment delay long enough to remove them. The platforms themselves now discount unoriginal clips, which changes what a view is worth:
 
 | Platform | Program rule | What it means for clipping |
-|---|---|---|
+| --- | --- | --- |
 | YouTube | Reused content without significant original commentary or modification is not monetizable; "repetitious" was renamed "inauthentic content" in July 2025 | Clips need added commentary or substantive editing to be treated as original |
-| X | Original Content Rewards excludes copied, minimally modified, aggregated and cross-platform reposted content; payouts count only qualified impressions from Premium users | Lightly edited clips earn nothing from X and may be ranked as unoriginal |
+| X | Original Content Rewards excludes copied, minimally modified, aggregated and cross-platform reposted content; payouts count only qualified impressions from Premium users | Lightly edited clips earn nothing from the X program |
 | TikTok | Creator Rewards favors original videos over one minute, with originality one of four core metrics | Short reposts are outside the rewards program |
 
-Clippers paid by a brand do not need platform payouts, but the rules signal how each platform values reposted material. Views counted on clips the platform treats as unoriginal are worth less than the same views on original work. In the US, paying for fake views also carries legal risk: the FTC's 2024 rule bans buying bot-generated "indicators of social media influence" to misrepresent influence commercially.
+If a brand is paying your clippers, they don't need platform payouts, but the rules show how each platform values reposted material, and a view on a clip it treats as unoriginal is probably worth less to you than a view on original work. In the US, paying for fake views also carries legal risk, since the FTC's 2024 rule bans buying "indicators of social media influence" that the buyer knew or should have known were fake, such as bot-generated views, to misrepresent influence commercially.
 
-**No brand control.** Clippers optimize for views. Without written rules on what may be cut, captioned, or implied, the best-performing clip is often the most misleading one.
+**No brand control.** Clippers optimize for views, so without written rules on what may be cut, captioned or implied, the best-performing clip is often the most misleading one.
 
-**Measuring as content.** A clipping program is media. The question is not whether the clips are good. It is what a thousand verified views cost and what they produced.
+**Measuring as content.** A clipping program is media, so don't judge it on whether the clips are good. Judge it on what a thousand verified views cost and what they produced.
 
 ## Run it as a channel
 
-Write the terms: rate, caps, platforms, verification, payment schedule, disclosure language, and prohibited edits. Produce a source library and refresh it monthly. Recruit clippers through a public program and pay reliably; the good ones have choices. Track with a link or code where possible, and with a brand-search or direct-traffic baseline where not. Review weekly, remove the accounts producing views without outcomes, and reallocate.
+Write down the terms, covering rate, caps, platforms, verification, payment schedule, disclosure language and prohibited edits, and build a source library you refresh monthly. Recruit clippers through a public program and pay them reliably, because the good ones have choices. Track with a link or code where you can, and with a brand-search or direct-traffic baseline where you can't. Then review weekly, remove the accounts that produce views without outcomes and move the money.
 
 On YouTube, a paid clip should also be declared through the platform's paid promotion setting; YouTube's branded content policy covers Shorts and says creators remain "ultimately responsible" for clear disclosure. Write that step into the terms.
 
-Run each change as a test with a decision attached. The playbook on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/) covers sizing the test so a weekly review can act on it.
+Run each change as a test with a decision attached. To size a test so your weekly review can act on it, see the playbook on [campaign testing that reaches a decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/).
 
-Clipping sits alongside creator programs and affiliate as one of the channels that carry a category when the platforms will not. It is never the whole plan, and it is never sold as one. Attached to a program that is already working, it is one of the cheapest sources of verified attention available.
+Clipping sits alongside creator programs and affiliate as one of the channels that can carry a category when the platforms won't. Don't make it your whole plan, though. It fits best next to a program that already works, where you can check whether the views it buys are cheaper than what you're getting elsewhere.
 
-## What **lowob** would do
+## What lowob would do
 
-- **Price it as media.** Rate per thousand verified views, divided by confirmed outcomes.
+- **Price it as media.** Spend on verified views, divided by confirmed outcomes.
 - **Disclose every clip.** Paid clips are endorsements in the US and ads in the UK, whoever posts them.
 - **Verify before paying.** Delay payment long enough to remove bot and reposted views.
 - **Write the edit rules.** The best-performing clip is often the most misleading one without them.
-
-Gateway card
 
 ### Before launching a clipping program
 
@@ -102,19 +94,19 @@ Gateway card
 
 ### What is a clipping campaign?
 
-A program that pays many small accounts, usually per thousand views, to cut a brand's or creator's long-form content into short clips and post them on their own accounts. It is paid distribution, so it can't count as organic reach.
+It's a program that pays many small accounts, usually per thousand views, to cut a brand's or creator's long-form content into short clips and post them on their own accounts. Since it's paid distribution, it can't count as organic reach.
 
 ### How much do clipping programs pay?
 
-Digiday reported typical rates of $1 to $5 per thousand views, with payouts capped per campaign. Rates vary by platform and by the quality of the source material.
+Digiday reported typical rates of $1 to $5 per thousand views in May 2025, with payouts capped at a set maximum. Rates vary by platform and by the quality of the source material.
 
 ### Do clippers have to disclose that they are paid?
 
-Yes. Under FTC guidance a paid clip is an endorsement that needs a clear disclosure in the video itself, and UK guidance treats commission as payment that requires an upfront "#Ad" label.
+Yes. Under FTC guidance a paid clip is an endorsement that needs a clear disclosure in the video itself. UK guidance treats commission as payment, so the clip counts as advertising, and it recommends a label such as "#Ad" at the very start.
 
 ### Can clipped videos earn platform payouts?
 
-Mostly not without real changes. YouTube, X and TikTok all limit monetization of reused or minimally edited content, so lightly edited clips are treated as unoriginal.
+Mostly not without real changes. YouTube, X and TikTok all limit monetization of reused or minimally edited content, so a lightly edited clip gets treated as unoriginal.
 
 ## Sources and notes
 
@@ -128,23 +120,34 @@ Mostly not without real changes. YouTube, X and TikTok all limit monetization of
 - [ASA, CAP and CMA, Influencers' guide to making clear that ads are ads](https://www.asa.org.uk/static/17cf70a4-f904-4684-a68c8310ba7700e1/Influencers-guide-to-making-clear-that-ads-are-ads.pdf), October 2026. UK regulator guidance.
 - The economics and platform tables are **lowob**'s framework; the figures in the economics table are illustrative.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Clipping Is Paid Distribution With a Human Face. **lowob**. Published August 20, 2026, updated December 23, 2026. [https://lowob.com/research/clipping-paid-distribution/](https://lowob.com/research/clipping-paid-distribution/)
+
+BibTeX
+
+```
+@online{lowob2026clippingpaiddistribution,
+  author  = {{lowob RESEARCH}},
+  title   = {Clipping Is Paid Distribution With a Human Face},
+  organization = {lowob},
+  date    = {2026-08-20},
+  urldate = {2026-08-20},
+  url     = {https://lowob.com/research/clipping-paid-distribution/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Corrected how the US and UK disclosure rules are described, what X's program excludes, and the formula for cost per outcome.
 - Aug 20, 2026: First published.
-
-## Related research
-
-- [Demand Generation Economics](https://lowob.com/research/demand-generation-economics/)
-- [Campaign Testing That Reaches a Decision](https://lowob.com/research/campaign-testing-that-reaches-a-decision/)
-- [One Founder Interview Should Produce a Month of Content. Here Is the System.](https://lowob.com/research/founder-interview-content-engine/)
-- [Meta Said No. Here's the Distribution Plan](https://lowob.com/research/distribution-when-ad-platforms-restrict-you/)
-- [Build an Affiliate Program Without Paying for Coupon Leaks](https://lowob.com/research/affiliate-program-asset-or-coupon-leak/)
-- [Creator Partnerships Outside Crypto Make the Same Mistakes With Fewer Excuses.](https://lowob.com/research/creator-partnerships-fintech-ai/)
 
 ## Next move
 
-Write the one-page terms for a clipping pilot this week: rate, cap, platforms, verification delay, disclosure wording and three prohibited edits. Run it for a month against one tracked outcome before scaling.
+This week, write the one-page terms for a clipping pilot with a rate, cap, platforms, verification delay, disclosure wording and three prohibited edits. Then run it for a month against one tracked outcome before you scale it.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

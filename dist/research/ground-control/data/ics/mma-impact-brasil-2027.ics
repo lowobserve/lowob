@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:MMA IMPACT Brasil 2027
 BEGIN:VEVENT
 UID:mma-impact-brasil-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270515
 SUMMARY:MMA IMPACT Brasil 2027
-LOCATION:Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://mma
- global.com/events\nDetails: https://lowob.com/research/ground-control/even
- ts/mma-impact-brasil-2027/
-URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-202
- 7/
+LOCATION:Transamérica Expo Center\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://mmag
+ lobal.com/impactbrasil2027\nDetails: https://lowob.com/research/ground-con
+ trol/events/mma-impact-brasil-2027/
+URL:https://lowob.com/research/ground-control/events/mma-impact-brasil-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

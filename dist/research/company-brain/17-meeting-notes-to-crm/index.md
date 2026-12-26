@@ -1,16 +1,19 @@
 # How do you get meeting notes into the CRM automatically?
 
 Source: https://lowob.com/research/company-brain/17-meeting-notes-to-crm/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
 > Summary: Meeting notes to CRM automation as a first AI pilot: match notes to deals, draft follow-ups for a person to send, and measure it in four weeks.
 
-*Updated 8 December 2026 · Next review: June 2027*
+Every client call lands on the right contact and deal, with a follow-up drafted for the owner to check and send.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-Meeting notes to CRM automation puts every client meeting's summary on the right contact and deal, with a drafted follow-up waiting for the owner to edit and send. It's our default first pilot because it's frequent and checkable, it crosses tools and people, and it fixes the leak almost every traced handoff shows: calls happen, follow-ups depend on memory, and the CRM is always out of date. Run it for two to four weeks with a baseline, a shadow week, clear rules (match before attaching, propose rather than overwrite, a person sends), and four measures: time to follow-up, follow-ups missed, CRM completeness and edit rate.
+To get meeting notes into your CRM automatically, connect one notetaker to your calendar and CRM, match each meeting to the right contact and deal, attach a summary, and have a follow-up drafted for the owner to edit and send. It's **lowob**'s default first pilot because it happens often and you can check it, it crosses tools and people, and it goes after a leak that's easy to spot when you trace a handoff, where calls happen, follow-ups depend on memory and the CRM falls out of date. Run it for two to four weeks with a baseline, a shadow week and clear rules (match before attaching, propose rather than overwrite, a person sends), and track four measures first: time to follow-up, follow-ups missed, CRM completeness and edit rate.
 
 **Do this first:** **Measure last month's follow-up times and misses.**
 
@@ -20,25 +23,27 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 
 | Fact | As of | Source |
 | --- | --- | --- |
-| Reps spend about 40% of their week selling and 60% on other work | 2026 | [Cirrus Insight, citing Salesforce State of Sales](https://www.cirrusinsight.com/blog/sales-productivity-statistics) |
-| 82% of sales and revenue leaders said their teams spend 21% or more of their time on non-selling work such as CRM updates, data entry, follow-ups and approvals | Oct 2026 | [Velosio](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/) |
+| Reps spend about 40% of their week selling and 60% on other work (4,050 sales professionals, surveyed August to September 2025) | 2026 report | [Cirrus Insight, citing Salesforce State of Sales](https://www.cirrusinsight.com/blog/sales-productivity-statistics) |
+| 82% of 151 US sales and revenue leaders (companies with $100M to $999M in revenue) said their teams spend 21% or more of their time on non-selling work such as CRM updates, data entry, follow-ups and approvals | Oct 2026 | [Velosio](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/) |
 | 46% of sales pros using AI agents said data quality issues were hurting sales | 2026 | [WalkMe, citing Salesforce State of Sales](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/) |
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+![A follow-up draft is ready within an hour of the meeting. The call is recorded, matched to a contact and deal, attached as a summary and drafted, and then the owner edits and sends it.](https://lowob.com/assets/research/company-brain/17-meeting-notes-to-crm-1.svg)
+
+Chart: **lowob** RESEARCH.
 
 ## Why is this the default first pilot?
 
-Pilots work when they're frequent enough to measure in weeks, checkable enough to know if they worked, and valuable enough that people care. Meeting notes to CRM has all three, plus two more:
+A good pilot happens often enough that you can measure it in weeks, it's easy to check whether it worked, and it matters enough that people care. Meeting notes to CRM does all three, and it has two more things going for it:
 
 | Quality | Why this pilot has it |
 | --- | --- |
-| **Frequent** | Most teams have several client or prospect meetings a day |
+| **Frequent** | If your team has client or prospect meetings most days, a few weeks gives you enough to measure |
 | **Checkable** | Did the notes land? Was the follow-up sent, and when? |
-| **Valuable** | Faster follow-ups win more; a complete CRM makes every other agent better |
+| **Valuable** | Follow-ups go out sooner; a complete CRM gives every other agent better data to work from |
 | **Low-risk** | A person reviews and sends every follow-up |
 | **Teaches the system** | Exercises the record, definitions, permissions and tests in one workflow |
 
-It also fixes the most common leak in traced handoffs ([Chapter 7](https://lowob.com/research/company-brain/07-trace-one-handoff/)): notes stay in the notetaker, the CRM gets a line or nothing, and follow-ups depend on someone remembering. Revenue leaders in a 2026 survey put CRM updates, data entry and follow-ups high on the list of non-selling work eating their teams' time.
+It also fixes a leak to look for in any traced handoff ([Chapter 7](https://lowob.com/research/company-brain/07-trace-one-handoff/)), where notes stay in the notetaker, the CRM gets a line or nothing, and follow-ups depend on someone remembering. In an October 2026 Velosio report, 82% of 151 US sales and revenue leaders said their teams spend 21% or more of their time on non-selling work, with CRM updates, data entry and follow-ups among the examples. If your work comes mostly through people you already know, [relationship intelligence](https://lowob.com/research/company-brain/16-relationship-intelligence/) is the other good place to start.
 
 ## The workflow, step by step
 
@@ -55,13 +60,13 @@ It also fixes the most common leak in traced handoffs ([Chapter 7](https://lowob
 | 9 | Decision recorded if one was made | Person, agent drafts | Five-field record ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)) |
 | 10 | Logged | System | Run, draft, edits, send time, accepted changes |
 
-Target: steps 2 to 7 complete within an hour of the meeting ending.
+The target is to have steps 2 to 7 done within an hour of the meeting ending.
 
 ## The rules that make it safe
 
 | Rule | Why |
 | --- | --- |
-| **Consent to record** | Tell attendees; follow your jurisdiction's rules; skip recording when asked |
+| **Consent to record** | Ask everyone before you record, and skip recording if someone says no; some places need every person's agreement ([notetaker recording rules](https://lowob.com/research/is-it-legal-to-record-meetings-with-an-ai-notetaker/)) |
 | **Match before attach** | Prevents notes landing on the wrong record or creating duplicates |
 | **Summaries in the CRM, transcripts in the notetaker** | Keeps the CRM readable and sensitive detail where access is tighter |
 | **Propose, don't write** | Stage changes and field updates need the owner's approval ([Chapter 12](https://lowob.com/research/company-brain/12-clean-data/)) |
@@ -71,18 +76,20 @@ Target: steps 2 to 7 complete within an hour of the meeting ending.
 
 ## How do you set it up?
 
-For most teams this is configuration, with no code needed:
+Most teams can set this up through configuration, without writing any code:
 
-1. **Choose one notetaker** that exports full transcripts and integrates with your CRM. Retire personal notetakers (see the scorecard, [Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)).
+1. **Choose one notetaker** that exports full transcripts and integrates with your CRM, and retire the personal ones (see the scorecard, [Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)).
 2. **Turn on calendar sync** so meetings carry attendees and link to contacts ([Chapter 10](https://lowob.com/research/company-brain/10-the-record-layer/)).
-3. **Connect notetaker to CRM** using the native integration, or one automation that attaches a summary and link to the matched contact and deal.
+3. **Connect notetaker to CRM** with the native integration, or with one automation that attaches a summary and link to the matched contact and deal.
 4. **Set up the drafting agent** with the glossary, the permission table, and five or six examples of each person's real follow-ups.
 5. **Write the one-page spec** ([Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)): job, owner, reads, writes, permissions, stop-and-ask triggers, logs, cost cap.
 6. **Write five scored tasks** from real past meetings with agreed good follow-ups ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)).
 
 ## What to measure
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![Six measures for the pilot with targets.](https://lowob.com/assets/research/company-brain/17-meeting-notes-to-crm-2.svg)
+
+Chart: **lowob** RESEARCH.
 
 | Measure | How | Baseline (before) | Target |
 | --- | --- | --- | --- |
@@ -93,11 +100,15 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
 | **Owner time per meeting** | Minutes spent on notes and follow-up | Ask, or time a few | Halved |
 | **Wrong matches** | Notes attached to the wrong record | n/a | Zero after week 2 |
 
-Measure the baseline before turning anything on. Without it, nobody can say whether the pilot worked.
+Measure the baseline before you turn anything on, or nobody will be able to say whether the pilot worked.
+
+With a small team, count the misses instead of watching the percentage. In a month with 20 client meetings, one missing summary leaves you at exactly 95%, which already falls short of the target of over 95%, while a team with 100 meetings can miss four and still pass. So at that size you're aiming for no misses at all, and there are few enough that you can trace each one back to the match rule that caused it.
 
 ## The four-week plan
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![The four-week pilot timeline from baseline to decision.](https://lowob.com/assets/research/company-brain/17-meeting-notes-to-crm-3.svg)
+
+Chart: **lowob** RESEARCH.
 
 | Week | What happens | Output |
 | --- | --- | --- |
@@ -107,11 +118,11 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
 | **3: tune** | Fix the worst match errors and voice issues; update examples | Edit rate falling |
 | **4: measure** | Run as normal; compare all measures to baseline | Go / adjust / stop decision |
 
-A short [two-week version](https://lowob.com/research/two-week-ai-pilot/) works for small teams: one week shadow, one week drafts.
+If you're a small team, a short [two-week version](https://lowob.com/research/two-week-ai-pilot/) works, with one week of shadow and one week of drafts.
 
 ## Deciding what's next
 
-At the end of week 4, decide with the numbers:
+At the end of week 4, let the numbers decide:
 
 | Result | Decision |
 | --- | --- |
@@ -119,7 +130,7 @@ At the end of week 4, decide with the numbers:
 | Better on some measures, edit rate still high | **Adjust.** Improve voice examples and definitions; run two more weeks |
 | No improvement, or wrong matches persist | **Stop.** Fix the record and matching first ([Chapters 10](https://lowob.com/research/company-brain/10-the-record-layer/) and [12](https://lowob.com/research/company-brain/12-clean-data/)) |
 
-Write the decision down, with the evidence and what would change it ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
+Write down what you decided, the evidence for it and what would change it ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
 
 ## Common problems and fixes
 
@@ -144,7 +155,7 @@ Write the decision down, with the evidence and what would change it ([Chapter 13
 
 ## Example: a good draft and what made it good
 
-**Notes (summary):** client wants phase one by March; asked about a smaller pilot; CFO joining next call; asked for two case studies.
+**Notes (summary):** client wants phase one by March; asked about a smaller pilot; CFO joining next call; asked for two case studies; the owner said the options and the case studies would come by Friday.
 
 **Draft:**
 
@@ -152,11 +163,11 @@ Write the decision down, with the evidence and what would change it ([Chapter 13
 >
 > Thanks for the time today. Good to hear phase one is aimed at March.
 >
-> As discussed, I'll come back by Friday with a smaller pilot option alongside the full phase one, and I'll send two examples of similar work before then.
+> As discussed, I'll come back by Friday with a smaller pilot option alongside the full phase one, plus two examples of similar work.
 >
 > For the next call with your CFO, would Tuesday or Wednesday afternoon work?
 
-**Why it passes:** recaps only what was agreed; promises a date the owner chose in the meeting (Friday) and none they didn't; doesn't name a price for the pilot; offers the next step; sounds like the owner. The matching scored task checks each of those ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)).
+**Why it passes:** it recaps only what was agreed, and the only date it promises is Friday, which the owner chose in the meeting. It doesn't name a price for the pilot, it offers the next step and it sounds like the owner. The matching scored task checks each of those ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)).
 
 ## After the pilot: rolling out to the whole team
 
@@ -170,7 +181,7 @@ Write the decision down, with the evidence and what would change it ([Chapter 13
 
 ## What does the meeting-notes pilot depend on, and what does it feed?
 
-The pilot proves the foundations work on real, frequent work.
+The pilot is where you prove the foundations work on real work that comes up often.
 
 | Direction | Chapter | Why |
 | --- | --- | --- |
@@ -183,29 +194,33 @@ The pilot proves the foundations work on real, frequent work.
 
 ## How will you tell if the meeting-notes pilot is paying off?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+These checkpoints follow the 90-day plan in [Chapter 25](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/), where the first 30 days go on the audit and foundations and the pilot starts in shadow in week 7. If you're only running this pilot and your record is already connected, the four-week plan above gets you to a decision about five weeks after you start preparing.
+
+![What good looks like for the meeting-notes pilot at 30, 60 and 90 days: Day 30: Baseline measured; Day 60: Drafts live; Day 90: Decision recorded.](https://lowob.com/assets/research/company-brain/17-meeting-notes-to-crm-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
-| 30 | Baseline measured; pilot through shadow week | No baseline: measure last month before going further |
+| 30 | Baseline measured; one notetaker chosen | No baseline: measure last month before going further |
 | 60 | Drafts live; follow-up time falling; wrong matches near zero | Owners ignore drafts: fix timing, then voice |
 | 90 | Decision recorded; pilot rolled out to the team or stopped with reasons | No decision: run the end-of-pilot review |
 
 ## What objections come up with the meeting-notes pilot?
 
-**"Our people won't want meetings recorded."** Record with consent, offer an off switch, and keep transcripts in the notetaker with tight access. Summaries go to the CRM.
+**"Our people won't want meetings recorded."** That's a fair concern, so record only with consent, offer an off switch and keep transcripts in the notetaker with tight access. Only the summaries go to the CRM.
 
-**"Drafts will sound robotic."** With five or six real examples per person, most drafts need light edits within a few weeks. Track the edit rate.
+**"Drafts will sound robotic."** They might at first. Give the agent five or six real examples per person, then watch the edit rate, since the aim is that most drafts only need light edits by the end of the pilot.
 
-**"We tried a notetaker integration before."** Usually without match rules or a draft. The pilot adds both, and a baseline to prove it.
+**"We tried a notetaker integration before."** Check whether it had match rules or drafted a follow-up. This pilot has both, plus a baseline so you can prove whether it worked.
 
-**"It'll put sensitive detail in the CRM."** Summaries only, and a rule to exclude internal meetings.
+**"It'll put sensitive detail in the CRM."** Only summaries go in, and a rule keeps internal meetings out.
 
-**"Four weeks is too long."** Use the two-week version: one week shadow, one week drafts.
+**"Four weeks is too long."** Then run the two-week version, with one week of shadow and one of drafts.
 
 ## How do you run the pilot's first two weeks?
 
-This covers the pilot's preparation and its shadow week.
+These ten days take you through the pilot's preparation and its shadow week.
 
 | Day | Do | Output |
 | --- | --- | --- |
@@ -222,7 +237,7 @@ This covers the pilot's preparation and its shadow week.
 
 ## A closer look: matching meetings to deals
 
-Wrong matches are the most common reason this pilot loses trust in the first week. The rules that fix most of them:
+Wrong matches are a quick way to lose people's trust in the first week, because the notes end up on someone else's deal. These rules cover the usual cases:
 
 | Situation | Rule |
 | --- | --- |
@@ -233,28 +248,28 @@ Wrong matches are the most common reason this pilot loses trust in the first wee
 | No external attendees | Treat as internal; don't attach |
 | A recurring meeting | Attach to whatever the first one was attached to, unless changed |
 
-Log every match with the rule that made it, so wrong matches can be traced and the rule fixed.
+Log every match along with the rule that made it, so when one's wrong you can trace it and fix the rule.
 
 ## Which approach fits your team?
 
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Meeting capture](https://lowob.com/synapse/stack/#dir-meet), [CRM](https://lowob.com/synapse/stack/#dir-crm) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-sales/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch17-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Meeting capture](https://lowob.com/synapse/stack/#dir-meet), [CRM](https://lowob.com/synapse/stack/#dir-crm) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-sales/) |
+| **Done with you** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch17-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+To figure out which tools you need first, try the [2027 stack builder](https://lowob.com/synapse/builder/), which asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [Top 5 AI notetakers for decision capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/)
-* [The pilot that survives security review](https://lowob.com/research/the-pilot-that-survives-security-review/)
+- [Top 5 AI notetakers for decision capture](https://lowob.com/research/top-5-ai-notetakers-for-decision-capture/)
+- [The pilot that survives security review](https://lowob.com/research/the-pilot-that-survives-security-review/)
 
 ## If you already know this:
 
-Measure the baseline before switching anything on, keep transcripts in the notetaker and summaries in the CRM, have the agent propose rather than write record changes, and forbid promises in drafts. The edit rate tells you more than any other measure: if it doesn't fall by week 3, fix voice examples and definitions before blaming the model.
+Measure the baseline before you switch anything on. Keep transcripts in the notetaker and summaries in the CRM, have the agent propose record changes rather than write them, and don't allow promises in drafts. The edit rate tells you more than any other measure, and if it isn't falling by week 3, fix the voice examples and definitions before you blame the model.
 
-## What we'd do
+## What lowob would do
 
 1. **Measure last month's follow-up times and misses.**
 2. **Pick one notetaker** and retire the rest.
@@ -276,40 +291,36 @@ Measure the baseline before switching anything on, keep transcripts in the notet
 
 ## Common questions
 
-**How do I get meeting notes into my CRM automatically?**
-Use one notetaker connected to your calendar and CRM, match each meeting to the right contact and deal by attendee email and account, and attach a summary and link. Keep full transcripts in the notetaker.
+**How do I get meeting notes into my CRM automatically?** Use one notetaker connected to your calendar and CRM, match each meeting to the right contact and deal by attendee email and account, and attach a summary and link. The full transcripts stay in the notetaker.
 
-**Should AI send follow-up emails after meetings?**
-It should draft them. The meeting owner edits and sends from their own inbox, and dates, prices and scope appear as proposals. Nothing is promised until the owner says so.
+**Should AI send follow-up emails after meetings?** It should draft them, and the meeting owner edits and sends from their own inbox. Dates, prices and scope show up as proposals, so nothing's promised until the owner says so.
 
-**What's a good first AI pilot?**
-Meeting notes to CRM with a drafted follow-up: frequent, checkable, valuable and low-risk, with clear measures in two to four weeks.
+**What's a good first AI pilot?** Meeting notes to CRM with a drafted follow-up is a good one, since it's frequent, checkable, valuable and low-risk, and it has clear measures within two to four weeks.
 
-**How long should an AI pilot run?**
-Two to four weeks: a baseline, a shadow week, then drafts with measurement.
+**How long should an AI pilot run?** Run it for two to four weeks, starting with a baseline and a shadow week and then measuring the drafts.
 
 **What should we measure?**
 Time to follow-up, follow-ups missed, CRM completeness, edit rate, owner time per meeting and wrong matches.
 
 ## Next move
 
-Pull last month's follow-up times today: that's your baseline. Then read [Chapter 18: the community and support queue](https://lowob.com/research/company-brain/18-community-queue/). To run the pilot with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch17)Starts with a free one-hour consultation.. Pilots are quoted after the audit and run two to four weeks.
+Pull last month's follow-up times today: that's your baseline. Then read [Chapter 18: the community and support queue](https://lowob.com/research/company-brain/18-community-queue/). For help running the pilot, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch17) and start with a free one-hour consultation. Pilots are quoted after the audit and run two to four weeks.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 16: Relationship intelligence](https://lowob.com/research/company-brain/16-relationship-intelligence/) · Next: [Chapter 18: The community and support queue](https://lowob.com/research/company-brain/18-community-queue/)
 
 ## Sources
 
-* [Cirrus Insight: Sales productivity statistics (citing Salesforce State of Sales 2026)](https://www.cirrusinsight.com/blog/sales-productivity-statistics)
-* [Velosio: CRM Modernization Report (Oct 2026)](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/)
-* [WalkMe: The real cost of low CRM adoption (citing Salesforce State of Sales)](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/)
+- [Cirrus Insight: Sales productivity statistics (citing Salesforce State of Sales 2026)](https://www.cirrusinsight.com/blog/sales-productivity-statistics)
+- [Velosio: CRM Modernization Report (Oct 2026)](https://www.velosio.com/research/crm-modernization-report-revenue-friction-to-revenue-flow/)
+- [WalkMe: The real cost of low CRM adoption (citing Salesforce State of Sales)](https://www.walkme.com/blog/crm-adoption-forecast-accuracy/)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). Your first AI pilot: meeting notes into the CRM. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/17-meeting-notes-to-crm/](https://lowob.com/research/company-brain/17-meeting-notes-to-crm/)
+**Cite as:** **lowob** SYNAPSE (2026). Your first AI pilot: meeting notes into the CRM. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/17-meeting-notes-to-crm/](https://lowob.com/research/company-brain/17-meeting-notes-to-crm/)
 
 BibTeX
 
@@ -326,37 +337,8 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/17-meeting-notes-to-crm/#figure-1](https://lowob.com/research/company-brain/17-meeting-notes-to-crm/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [Why is this the default first pilot?](#why-is-this-the-default-first-pilot)
-3. [The workflow, step by step](#the-workflow-step-by-step)
-4. [The rules that make it safe](#the-rules-that-make-it-safe)
-5. [How do you set it up?](#how-do-you-set-it-up)
-6. [What to measure](#what-to-measure)
-7. [The four-week plan](#the-four-week-plan)
-8. [Deciding what's next](#deciding-whats-next)
-9. [Common problems and fixes](#common-problems-and-fixes)
-10. [What changes for consultancies, software, communities and service firms?](#what-changes-for-consultancies-software-communities-and-service-firms)
-11. [Example: a good draft and what made it good](#example-a-good-draft-and-what-made-it-good)
-12. [After the pilot: rolling out to the whole team](#after-the-pilot-rolling-out-to-the-whole-team)
-13. [What does the meeting-notes pilot depend on, and what does it feed?](#what-does-the-meeting-notes-pilot-depend-on-and-what-does-it-feed)
-14. [How will you tell if the meeting-notes pilot is paying off?](#how-will-you-tell-if-the-meeting-notes-pilot-is-paying-off)
-15. [What objections come up with the meeting-notes pilot?](#what-objections-come-up-with-the-meeting-notes-pilot)
-16. [How do you run the pilot's first two weeks?](#how-do-you-run-the-pilots-first-two-weeks)
-17. [A closer look: matching meetings to deals](#a-closer-look-matching-meetings-to-deals)
-18. [Which approach fits your team?](#which-approach-fits-your-team)
-19. [More from lowob RESEARCH](#more-from-lowob-research)
-20. [If you already know this:](#if-you-already-know-this)
-21. [What we'd do](#what-wed-do)
-22. [Worksheet: pilot scorecard](#worksheet-pilot-scorecard)
-23. [Common questions](#common-questions)
-24. [Next move](#next-move)
-25. [Sources](#sources)
-26. [How to cite this](#cite-this-heading)
+- December 23, 2026: Corrected the sample follow-up so it only promises what the meeting notes agreed, and added how to read the CRM completeness target with a small team.
+- December 23, 2026: Added who was surveyed for the two sales-time figures, tightened the consent rule for recording meetings, and explained how the 30, 60 and 90 day checkpoints fit the four-week plan.
+- Dec 2, 2026: First published.

@@ -4,29 +4,23 @@ Source: https://lowob.com/research/agentic-ai-vs-generative-ai/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-10-17
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Generative AI produces content for a person to use. Agentic AI pursues a goal and acts in your systems. What changes is risk, controls, cost and the record.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · Agents*
-
-<section id="answer">
-
-Generative AI is a model that produces content, such as text, images or code, in response to a prompt, and hands it to a person. Agentic AI uses the same kind of model inside a loop that plans steps, calls tools and acts in other systems to reach a goal. The model is often identical; the permissions are not. Once a model can act, the question becomes what it may change and who approves it.
-
-</section>
+Generative AI is a model that produces content, such as text, images or code, in response to a prompt, and hands it to a person. Agentic AI uses the same kind of model inside a loop that plans steps, calls tools and acts in other systems to reach a goal. The model is often identical, but the permissions aren't, and once a model can act you have to figure out what it may change and who approves it.
 
 ## What the two terms mean
 
 Generative AI is a capability. NIST's Generative AI Profile, a companion to its AI Risk Management Framework, takes its definition from US Executive Order 14110: the class of models that emulate the structure and characteristics of input data in order to generate derived synthetic content. In practice that means a [large language model](https://lowob.com/research/what-is-a-large-language-model/) writing a draft for a person to read and use.
 
-Agentic AI is a way of using that capability. The **lowob** explainer on [agentic AI](https://lowob.com/research/what-is-agentic-ai/) covers the definition. In Anthropic's December 2024 guidance, the basic unit is a model "enhanced with augmentations such as retrieval, tools, and memory." In an agent, the model "dynamically" directs its own process and tool use. OpenAI's guide adds the test that matters most to a buyer. A system is an agent when the model manages the workflow and has tools that reach external systems. A chatbot that only replies does not qualify.
+Agentic AI is a way of using that capability, and the **lowob** explainer on [agentic AI](https://lowob.com/research/what-is-agentic-ai/) covers the definition. In Anthropic's December 2024 guidance, the basic unit is a model "enhanced with augmentations such as retrieval, tools, and memory." In an agent, the model "dynamically" directs its own process and tool use. OpenAI's guide adds the test that matters most if you're buying, which is that a system is an agent when the model manages the workflow and has tools that reach external systems. A chatbot that only replies doesn't qualify.
 
-So the terms are not rivals. Almost every agent has a generative model inside it; the difference is the loop around it and tools that write as well as read.
+So the two terms aren't rivals. Almost every agent has a generative model inside it, and the difference is the loop around it and tools that write as well as read.
 
-| | Generative AI | Agentic AI |
-|---|---|---|
+|  | Generative AI | Agentic AI |
+| --- | --- | --- |
 | Starts from | A prompt | A goal, from a person or a trigger |
 | Produces | Content: text, images, code | A completed task, or a task handed back |
 | Who acts on the output | A person | The agent, within set limits |
@@ -37,22 +31,22 @@ So the terms are not rivals. Almost every agent has a generative model inside it
 
 ## What changes when the model can act
 
-**The failure moves from words to actions.** NIST lists confabulation, its term for confidently stated false content, among twelve generative AI risks. With generative AI, a confabulated figure sits in a draft until someone reads it. With an agent, the same figure can be written into a CRM, a quote or an email. OWASP's entry on excessive agency defines the problem as a vulnerability that "enables damaging actions to be performed" in response to flawed model output, whatever caused the flaw.
+**The failure moves from words to actions.** NIST lists confabulation, its term for confidently stated false content, among twelve generative AI risks. With generative AI, a confabulated figure sits in a draft until someone reads it, but an agent can write the same figure into a CRM, a quote or an email. OWASP's entry on excessive agency defines the problem as a vulnerability that "enables damaging actions to be performed" in response to flawed model output, whatever caused the flaw.
 
-**Errors compound.** Anthropic warns that the autonomous nature of agents means "higher costs, and the potential for compounding errors." A wrong early step becomes the input to every later one. Anthropic recommends sandboxed testing and stopping conditions, such as a maximum number of iterations.
+**Errors compound.** Anthropic warns that the autonomous nature of agents means "higher costs, and the potential for compounding errors." A wrong early step becomes the input to every later one, and Anthropic recommends sandboxed testing and stopping conditions, such as a maximum number of iterations.
 
-**The controls change in kind.** Generative AI needs content controls, such as approved sources and review before use. Agents need action controls as well. OWASP's mitigations are concrete: limit the tools an agent can call to the minimum necessary, limit each tool's permissions, and "require a human to approve high-impact actions before they are taken." OpenAI's guide names two triggers for human intervention: exceeding failure thresholds, and high-risk actions such as canceling orders or authorizing large refunds.
+**The controls change in kind.** Generative AI needs content controls, such as approved sources and review before use, and agents need action controls as well. OWASP's mitigations are concrete ones, where you limit the tools an agent can call to the minimum necessary, limit each tool's permissions, and "require a human to approve high-impact actions before they are taken." OpenAI's guide names two triggers for human intervention, which are exceeding failure thresholds and high-risk actions such as canceling orders or authorizing large refunds.
 
-**Cost and speed change.** One prompt is one model call; an agent may make dozens. Anthropic notes that agentic systems "often trade latency and cost for better task performance."
+**Cost and speed change.** One prompt is one model call, while an agent may make dozens. Anthropic notes that agentic systems "often trade latency and cost for better task performance."
 
-**Adoption lags the talk.** McKinsey's self-reported survey, fielded in May and June 2026, found about two in ten respondents scaling agents across their organization. Most firms are still at the generative stage.
+**Adoption lags the talk.** In [McKinsey's survey](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai), which is self-reported and was fielded in May and June 2026, about two in ten respondents said their organization was scaling agents across the enterprise. Size matters a lot here. Among organizations with more than $1 billion in revenue, 40% were scaling agents in at least one function, up from 27% a year earlier, while smaller ones stayed flat at 22%.
 
 ## Which to choose
 
-The choice is per task. Start with generative AI, and add agentic steps where a task repeats, its steps vary and its actions can be checked. The [workflow automation vs AI agents](https://lowob.com/research/workflow-automation-vs-ai-agents/) comparison covers the third option: fixed steps with a model inside.
+You make the choice task by task. Start with generative AI, and add agentic steps where a task repeats, its steps vary and its actions can be checked. There's also a third option, fixed steps with a model inside, which the [workflow automation vs AI agents](https://lowob.com/research/workflow-automation-vs-ai-agents/) comparison covers.
 
 | Task | Start with | Why |
-|---|---|---|
+| --- | --- | --- |
 | Draft a proposal section from approved material | Generative AI | A person reads every word before it leaves |
 | Keep CRM fields current after each meeting | Agent at dial level 2 or 3 | Repetitive, internal and reversible |
 | Research an account across several sources and assemble a brief | Agent at dial level 1 | Steps vary by account; output is still a draft |
@@ -61,25 +55,25 @@ The choice is per task. Start with generative AI, and add agentic steps where a 
 
 Four questions settle most cases:
 
-- **Does the task change anything outside the conversation?** If not, it is a generative task, whatever the product is called.
-- **Do the steps vary from case to case?** If they are fixed, a workflow is cheaper and easier to test than an agent.
+- **Does the task change anything outside the conversation?** If it doesn't, it's a generative task, whatever the product is called.
+- **Do the steps vary from case to case?** If they're fixed, a workflow is cheaper and easier to test than an agent.
 - **Is each action reversible?** Irreversible actions stay behind an [approval gate](https://lowob.com/research/what-is-an-approval-gate/).
-- **Will each run leave a trace?** If not, keep a person approving every action.
+- **Will each run leave a trace?** If it won't, keep a person approving every action.
 
-## The **lowob** view
+## The lowob view
 
-**lowob**'s enterprise brain is a loop: store, wiring, record, reasoning, learning. Generative AI sits in reasoning. It drafts from what the wiring hands it and writes nothing back, so the record depends on the person who uses the draft.
+**lowob**'s enterprise brain is a loop: store (your data), wiring (the connections to it), record (what was decided), reasoning and learning. Generative AI sits in reasoning. It drafts from what the wiring hands it and writes nothing back, so the record depends on the person who uses the draft.
 
-An agent reaches every stage. It reads through the wiring, reasons, and acts. That makes the record compulsory rather than optional. Each consequential step should leave what was decided, on what evidence, by whom it was approved, and what outcome was expected.
+An agent reaches every stage, since it reads through the wiring, reasons, and acts. That makes the record compulsory rather than optional, and each consequential step should leave what was decided, on what evidence, by whom it was approved, and what outcome was expected.
 
-So the move from generative to agentic is a move along the [autonomy dial](https://lowob.com/research/what-is-an-ai-autonomy-level/), one task at a time. Level 0 answers and level 1 drafts; both are generative uses. Levels 2 and 3 are agentic, with approval or reporting. Level 4, acting alone, should be rare on the commercial line. Rent the models and the agent frameworks. Own the record of what they did.
+So going from generative to agentic is a move along the [autonomy dial](https://lowob.com/research/what-is-an-ai-autonomy-level/), one task at a time. Level 0 answers and level 1 drafts, which generative AI can do on its own, though an agent can work at level 1 too. Levels 2 and 3 are where the system acts, with approval or reporting, and level 4, acting alone, should be rare on the commercial line. You can rent the models and the agent frameworks, but own the record of what they did.
 
-## What **lowob** would do
+## What lowob would do
 
-- **Same model, different permissions.** Agentic AI is generative AI given a loop and tools that write.
-- **Risk moves from words to actions.** A confabulated fact in a draft becomes a wrong record once an agent can act.
-- **Agents need action controls.** Minimum tools, minimum permissions and approval before high-impact steps.
-- **Make the record part of the build.** An agent without a trace of its decisions cannot be audited or improved.
+- **Start with generative AI.** Have a person use every output, so a wrong fact gets caught while it's still in a draft.
+- **Add agentic steps one task at a time.** Pick work that repeats, where the steps vary and each action can be checked and reversed. CRM fields are a better first try than client email.
+- **Set the action controls before it goes live.** Give the agent the fewest tools and permissions it needs, and ask for approval before any high-impact step.
+- **Make the record part of the build.** If an agent leaves no trace of its decisions, you can't audit it or improve it.
 
 ## Common questions
 
@@ -97,7 +91,7 @@ It carries the same content risks plus action risks. OWASP calls the main one ex
 
 ### Should a company start with generative AI or agentic AI?
 
-Usually generative AI, with a person using every output. Add agentic steps for internal, reversible tasks first.
+Usually it's generative AI first, with a person using every output. Then add agentic steps for internal, reversible tasks.
 
 ## Sources and notes
 
@@ -108,23 +102,34 @@ Usually generative AI, with a person using every output. Add agentic steps for i
 - [McKinsey, The state of AI in 2026: On the road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai), August 25, 2026. Self-reported online survey of 1,719 respondents.
 - The decision table, four questions and brain-loop placement are **lowob**'s working method.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Agentic AI vs Generative AI: What Changes When the Model Can Act. **lowob**. Published October 17, 2026, updated December 23, 2026. [https://lowob.com/research/agentic-ai-vs-generative-ai/](https://lowob.com/research/agentic-ai-vs-generative-ai/)
+
+BibTeX
+
+```
+@online{lowob2026agenticaivsgenerativeai,
+  author  = {{lowob RESEARCH}},
+  title   = {Agentic AI vs Generative AI: What Changes When the Model Can Act},
+  organization = {lowob},
+  date    = {2026-10-17},
+  urldate = {2026-10-17},
+  url     = {https://lowob.com/research/agentic-ai-vs-generative-ai/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Replaced an unsupported line about most firms with McKinsey's figures on agent adoption by company size.
 - Oct 17, 2026: First published.
-
-## Related research
-
-- [What Is Agentic AI?](https://lowob.com/research/what-is-agentic-ai/)
-- [AI Agent vs Chatbot: The Difference That Matters to a Buyer](https://lowob.com/research/ai-agent-vs-chatbot/)
-- [The First AI Agent Should Be Boring](https://lowob.com/research/the-first-ai-agent-should-be-boring/)
-- [Gateway 1: Nothing Sends Without a Person](https://lowob.com/research/nothing-sends-without-a-person/)
-- [AI Agents for Small Business: What Works Now and What to Skip](https://lowob.com/research/ai-agents-for-small-business/)
-- [AI Model Risk at Banks Under $30 Billion: What SR 26-2 and the OCC Expect of Smaller Banks](https://lowob.com/research/ai-model-risk-small-banks/)
 
 ## Next move
 
-List the AI tools your commercial team uses and mark each one: does it only produce content, or can it change a system? For every tool that can change something, name the person who approves its actions.
+List the AI tools your commercial team uses and mark whether each one only produces content or can change a system. For every tool that can change something, name the person who approves its actions.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

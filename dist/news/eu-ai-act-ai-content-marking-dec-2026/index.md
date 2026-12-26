@@ -1,23 +1,20 @@
 # EU AI Act: AI-Generated Content Must Be Marked From December
 
 Source: https://lowob.com/news/eu-ai-act-ai-content-marking-dec-2026/
-Publisher: lowob (https://lowob.com)
-Published: 2026-11-29 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-11-29
+Updated: 2026-12-23
 
 > Summary: From December 2, 2026, generative AI systems already on the EU market must mark outputs as AI-made in a machine-readable way. Who it covers and how to comply.
 
-<section id="answer">
-
 **From December 2, 2026, providers of generative AI systems that were already on the EU market before August 2, 2026 must mark their outputs as AI-generated in a machine-readable, detectable way.** That's Article 50(2) of the AI Act. New systems have had to comply since August 2. Deployers have separate labeling duties for deepfakes.
 
-</section>
-
-**IN SHORT:** The transparency rules in Article 50 have applied since August 2, 2026. The December 2 date is the end of the grace period for generative systems that launched earlier. If you build or supply a model or app that generates images, audio, video or text used in the EU, your marking needs to be live by then.
+**IN SHORT:** The transparency rules in Article 50 have applied since August 2, 2026. December 2 was the end of the grace period for generative systems that launched earlier. If you build or supply a model or app that generates images, audio, video or text used in the EU, your marking should already be live.
 
 ## Key facts
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | Rule | AI Act Article 50(2): machine-readable marking of synthetic outputs |
 | Applies since | August 2, 2026, for systems placed on the market from that date |
 | Grace period ends | December 2, 2026, for systems on the market before August 2, 2026 |
@@ -27,22 +24,22 @@ Published: 2026-11-29 · Updated: 2026-12-08
 | Omnibus | Regulation (EU) 2026/1744, adopted July 8, in force July 27, 2026 |
 | Fines | Up to €15 million or 3% of worldwide turnover (as summarized by Goodwin) |
 
-![Key numbers: AI Act Article 50(2): machine-readable marking of synthetic outputs; August 2, 2026, for systems placed on the market from that date; December 2, 2026, for systems on the market before August 2, 2026; Providers of generative systems (audio, image, video, text), including general-purpose](https://lowob.com/assets/news/visuals/eu-ai-act-ai-content-marking-dec-2026-at-a-glance.svg)
+![Key facts on AI Act Article 50(2), which requires machine-readable marking of synthetic outputs. It applies since August 2, 2026 for systems placed on the market from that date, and the grace period for systems already on the market ended December 2, 2026. It covers providers of generative systems (audio, image, video, text), including general-purpose ones.](https://lowob.com/assets/news/visuals/eu-ai-act-ai-content-marking-dec-2026-at-a-glance.svg)
 
-*Chart: **lowob** RESEARCH. Source: the key facts in this piece.* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: the key facts in this piece.*
 
 ## What happened
 
-- **What changed:** The transitional period for Article 50(2) ends. The Commission's FAQ sets it at December 2, 2026 for systems placed on the market before August 2, 2026.
+- **What changed:** The transitional period for Article 50(2) has ended. The Commission's FAQ sets the end at December 2, 2026 for systems placed on the market before August 2, 2026.
 - **Who it affects:** Providers of systems that generate synthetic audio, images, video or text. Under Article 2 that includes providers based outside the EU if they sell into the EU or their output is used there.
-- **What to do:** Ship machine-readable marking and a way to detect it before December 2.
+- **What to do:** If you haven't shipped machine-readable marking and a way to detect it, do it now. The December 2 deadline has passed.
 
 The Digital Omnibus on AI pushed back several high-risk deadlines, but it didn't delay Article 50. Goodwin's August 3 note makes the point: the transparency rules became enforceable on August 2, 2026, and only the marking duty for generative systems already on the market got extra time.
 
 ## What exactly applies, and to whom
 
 | Duty | Who | What |
-|---|---|---|
+| --- | --- | --- |
 | Tell people they're talking to AI (50(1)) | Providers | Design chatbots so users know, unless it's obvious |
 | Mark synthetic outputs (50(2)) | Providers | Machine-readable, detectable marking |
 | Disclose deepfakes (50(4)) | Deployers | Say image, audio or video is artificial; lighter touch for clearly artistic or satirical work |
@@ -65,13 +62,13 @@ Faegre Drinker also reports that code signatories must have interoperable waterm
 
 ## Why it matters
 
-The duty splits by role, so the first job is knowing which role you're in. If you embed someone else's model in a product you sell under your own name, get legal advice on whether you count as the provider for that product; don't assume the model vendor's marking covers you. And if you publish AI-made marketing video, the deepfake disclosure under Article 50(4) sits with you as deployer.
+The duty splits by role, so the first job is knowing which role you're in. If you embed someone else's model in a product you sell under your own name, get legal advice on whether you count as the provider for that product, and don't assume the model vendor's marking covers you. If you publish AI-made marketing video that counts as a deepfake, the disclosure under Article 50(4) sits with you as deployer.
 
-## What **lowob** would do
+## What lowob would do
 
 1. List every product feature that generates media or text for EU users, and name the provider for each.
 2. Ask each model vendor in writing what marking they apply and how it can be detected.
-3. Decide on metadata plus watermark for images, audio and video; document why text is handled as it is.
+3. Decide on metadata plus watermark for images, audio and video, and document why text is handled as it is.
 4. Add a visible label policy for deepfakes in your marketing.
 5. Keep a dated record of all of this for the regulator.
 
@@ -79,7 +76,7 @@ The duty splits by role, so the first job is knowing which role you're in. If yo
 
 ### What happens under the EU AI Act in December 2026?
 
-On December 2, 2026, the transitional period ends for generative AI systems placed on the EU market before August 2, 2026. From then, their providers must mark outputs as AI-generated in a machine-readable, detectable way, as Article 50(2) requires.
+On December 2, 2026, the transitional period ended for generative AI systems placed on the EU market before August 2, 2026. Since then, their providers have had to mark outputs as AI-generated in a machine-readable, detectable way, as Article 50(2) requires.
 
 ### Who has to mark AI-generated content?
 
@@ -113,10 +110,6 @@ Not images, audio or video, according to Faegre Drinker's summary of the Commiss
 
 Email your model vendors this week asking how their outputs are marked and detected. Then read [what AI watermarking is](https://lowob.com/research/what-is-ai-watermarking/) and [the EU AI Act after the Omnibus](https://lowob.com/research/eu-ai-act-after-the-omnibus/).
 
-## Changelog
-
-- 2026-11-28: Edited and fact-checked before launch: confirmed the December 2, 2026 date, the code of practice dates, the Omnibus dates and the fine level against the Commission, EUR-Lex, Goodwin and Faegre Drinker; replaced "reportedly" with a named source for the February 2, 2027 detection deadline; added Article 2 as the source for non-EU reach; added two common questions (non-EU companies, older content); removed a stray template line.
-
 ## Go deeper
 
 - [AI Regulation Tracker 2027: Dates for Commercial Teams](https://lowob.com/research/ai-regulation-tracker/)
@@ -132,18 +125,3 @@ Email your model vendors this week asking how their outputs are marked and detec
 - [Faegre Drinker: Commission confirms transparency code adequate, final guidelines (Jul 2026)](https://www.faegredrinker.com/zh/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations)
 
 *Last checked November 28, 2026. Written by **lowob** NEWSDESK.*
-
-[All News](https://lowob.com/news/)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What happened](#what-happened)
-3. [What exactly applies, and to whom](#what-exactly-applies-and-to-whom)
-4. [How to comply](#how-to-comply)
-5. [Why it matters](#why-it-matters)
-6. [What **lowob** would do](#what-wed-do)
-7. [Common questions](#common-questions)
-8. [Next move](#next-move)
-9. [Changelog](#changelog)
-10. [Sources](#sources)

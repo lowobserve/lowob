@@ -6,14 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:The Hub Davos 2027
 BEGIN:VEVENT
 UID:the-hub-davos-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270122
 SUMMARY:The Hub Davos 2027
 LOCATION:Davos\, Switzerland
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://hub
- davos.com/\nDetails: https://lowob.com/research/ground-control/events/the-
- hub-davos-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://hubd
+ avos.com/\nDetails: https://lowob.com/research/ground-control/events/the-h
+ ub-davos-2027/
 URL:https://lowob.com/research/ground-control/events/the-hub-davos-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

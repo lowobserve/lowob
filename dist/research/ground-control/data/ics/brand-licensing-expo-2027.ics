@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Brand Licensing Expo 2027
 BEGIN:VEVENT
 UID:brand-licensing-expo-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270528
 SUMMARY:Brand Licensing Expo 2027
 LOCATION:Mandalay Bay\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .brandlicensingexpo.com/\nDetails: https://lowob.com/research/ground-contr
- ol/events/brand-licensing-expo-2027/
-URL:https://lowob.com/research/ground-control/events/brand-licensing-expo-
- 2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ brandlicensingexpo.com/\nDetails: https://lowob.com/research/ground-contro
+ l/events/brand-licensing-expo-2027/
+URL:https://lowob.com/research/ground-control/events/brand-licensing-expo-2
+ 027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,48 +1,33 @@
----
-title: "lowob READ: A Commercial and Marketing Audit | lowob"
-name: "lowob READ"
-url: https://lowob.com/the-read/
-published: ""
-updated: 2026-12-16
-author: lowob READ
-publisher: lowob
-summary: "A written, priced audit of how your company finds, wins and keeps customers. From $2,000, set by scope. Starts with a free one-hour consultation."
-answer: "lowob READ is a written, priced audit of how a company finds, wins and keeps customers. It takes 2 to 3 weeks and covers strategy, growth, distribution, revenue and the tools underneath."
-what_it_is: "A written, priced audit of how your company finds, wins and keeps customers"
-who_its_for: "Companies with a real problem where the next move isn’t clear"
-what_you_get: "The written READ, a 90-day plan, a budget view, a fix list and a walk-through call"
-how_long: "2 to 3 weeks"
-starts_from: "$2,000, set by scope"
-first_step: "A free one-hour consultation"
-first_step_url: https://lowob.com/contact/?offer=read&source=read-glance
-related: ["https://lowob.com/synapse/", "https://lowob.com/system/"]
-all_offers: https://lowob.com/offers.json
----
+# Where the business is getting stuck, written down and priced.
 
-# **lowob** READ
+Source: https://lowob.com/the-read/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-24
 
-Where the business is getting stuck, written down and priced.
+> Summary: A written, priced audit of how your company finds, wins and keeps customers. From $2,000, set by scope. Starts with a free one-hour consultation.
 
-A full audit of how your company finds, wins and keeps customers, across strategy, growth, distribution and revenue, and the tools underneath.
+**lowob** READ · a commercial and marketing audit
 
-<a id="facts"></a>
+An audit of how your company finds, wins and keeps customers. Start with one part, like growth or revenue, or have all four looked at along with the tools underneath. It takes 2 to 3 weeks and starts from $2,000, set by scope.
+
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=read-hero) · [See a sample READ](https://lowob.com/assets/the-read-sample.pdf) Starts with a free one-hour consultation.
+
+Example findings. READ is the first step to: [**lowob** SYSTEM](https://lowob.com/system/) [**lowob** SYNAPSE](https://lowob.com/synapse/) [**lowob** REACH](https://lowob.com/reach/) [**lowob** VOICE](https://lowob.com/voice/)
 
 ## At a glance
 
-**lowob** READ is a written, priced audit of how a company finds, wins and keeps customers. It takes 2 to 3 weeks and covers strategy, growth, distribution, revenue and the tools underneath.
+**lowob** READ is a written, priced audit of how a company finds, wins and keeps customers. It takes 2 to 3 weeks and covers one function or all four: strategy, growth, distribution and revenue. A full READ also covers the tools underneath.
 
-- What it is: A written, priced audit of how your company finds, wins and keeps customers
-- Who it’s for: Companies with a real problem where the next move isn’t clear
-- What you get: The written READ, a 90-day plan, a budget view, a fix list and a walk-through call
-- How long: 2 to 3 weeks
-- Starts from: $2,000, set by scope
-- First step: [A free one-hour consultation](https://lowob.com/contact/?offer=read&source=read-glance)
+- **What it is:** A written, priced audit of how your company finds, wins and keeps customers
+- **Who it’s for:** Media, AI, web3, fintech and ecommerce companies with a real problem and no clear next move
+- **What you get:** The written READ, a 90-day plan, a budget view, a fix list and a walk-through call
+- **How long:** 2 to 3 weeks
+- **Starts from:** $2,000, set by scope
+- **First step:** [A free one-hour consultation](https://lowob.com/contact/?offer=read&source=read-glance)
 
-<a id="sample"></a>
+## What does a lowob READ look like?
 
-## What does a **lowob** READ look like?
-
-See what a READ finds: [a sample **lowob** READ report](https://lowob.com/research/what-a-lowob-read-finds-sample-report/), and [how a **lowob** engagement works](https://lowob.com/research/how-a-lowob-engagement-works/).
+The scores below come from [a sample **lowob** READ report](https://lowob.com/research/what-a-lowob-read-finds-sample-report/) for an invented 25-person software company, and the PDF is a second sample, for a consumer payments app. You can also read [how a **lowob** engagement works](https://lowob.com/research/how-a-lowob-engagement-works/).
 
 [See a sample READ](https://lowob.com/assets/the-read-sample.pdf)
 
@@ -50,23 +35,21 @@ See what a READ finds: [a sample **lowob** READ report](https://lowob.com/resear
 
 Where the business is getting stuck
 
-Strategy 2/5
+Strategy*2/5*
 
-Growth 3/5
+Growth*3/5*
 
-Distribution 4/5
+Distribution*4/5*
 
-Revenue 1/5
+Revenue*1/5*
 
-1. Fix the pipeline definition before adding spend
+**1.**Fix the pipeline definition before adding spend
 
-2. Rebuild the pitch around one buyer
+**2.**Rebuild the pitch around one buyer
 
-3. Move budget from paid social to partners
+**3.**Move budget from paid social to partners
 
-Illustrative, not a client [Open the full sample READ (PDF)](https://lowob.com/assets/the-read-sample.pdf)
-
-<a id="familiar"></a>
+Illustrative, not a client [Open a full sample READ (PDF) →](https://lowob.com/assets/the-read-sample.pdf)
 
 ## When the problem is real, but the next move isn't clear.
 
@@ -85,56 +68,52 @@ You don't need to know which part is broken. That's what **lowob** READ is for.
 
 ### Not the right fit if
 
-- You already know the fix and need someone to run it. Start with [a **lowob** SYNAPSE build](https://lowob.com/synapse/) instead.
-- You want a free proposal. The diagnosis is the work.
+- You want a free proposal. With the READ, the diagnosis is the work.
+- You already know the fix and need someone to run it. For your tools and data that's [**lowob** SYNAPSE](https://lowob.com/synapse/), for ads it's [**lowob** REACH](https://lowob.com/reach/), and for press and events it's [**lowob** VOICE](https://lowob.com/voice/).
 - You need answers this week. The READ takes 2 to 3 weeks.
 
-### What **lowob** needs from you
+### What lowob needs from you
 
-- Access: Read-only access to analytics, ad accounts, CRM, email and your store or billing
-- People: Three to five conversations with the people who sell and decide
-- Material: Decks, pricing, past campaigns and what you've already tried
-- One owner: One person who can answer questions within a day or two
+- **Access:** Read-only access to analytics, ad accounts, CRM, email and your store or billing
+- **People:** Three to five conversations with the people who sell and decide
+- **Material:** Decks, pricing, past campaigns and what you've already tried
+- **One owner:** One person who can answer questions within a day or two
 
-<a id="included"></a>
+## What do you get from a lowob READ?
 
-## What do you get from a **lowob** READ?
-
-Defined problem. Defined output.
+You start with a defined problem and you get a defined output.
 
 ### The written READ.
 
-About 30 pages for a full READ, in five parts: Strategy, Growth, Distribution, Revenue, and Tools and data. Every page opens with its finding.
+A full READ runs about 30 pages in five parts, which are Strategy, Growth, Distribution, Revenue, and Tools and data, and every page opens with its finding. A READ of one function is shorter.
 
 ### The 90-day plan.
 
-Three priorities, each with an owner, a cost and a metric.
+You get three priorities, and each one has an owner, a cost and a metric.
 
 ### The budget view.
 
-Where the money should go, and what cutting frees up.
+This shows where the money should go and what cutting frees up.
 
 ### The fix list.
 
-The changes that make your numbers agree.
+These are the changes that will get your numbers to agree with each other.
 
 ### The walk-through.
 
-A 60 to 90 minute call to go through it together.
+Then you and **lowob** go through it together on a 60 to 90 minute call.
 
 ### The sources.
 
-Every number traceable to where it came from.
+Every number can be traced back to where it came from.
 
-Not included: running ads, building pages, producing content or managing vendors. Ad spend and tools stay yours.
+Running ads, building pages, producing content and managing vendors aren't included, and your ad spend and tools stay yours.
 
-<a id="capabilities"></a>
-
-## What can **lowob** look at?
+## What can lowob look at?
 
 Choose the scope. Four functions from the **lowob** SYSTEM. Pick one or all four. Open a function to see what it covers.
 
-### Strategy Understand the market. Market reality → Clear commercial direction 10
+Strategy Understand the market. Market reality → Clear commercial direction
 
 - [Commercial strategy](https://lowob.com/system/strategy/commercial-strategy/)
 - [Competitive analysis](https://lowob.com/system/strategy/competitive-analysis/)
@@ -147,7 +126,7 @@ Choose the scope. Four functions from the **lowob** SYSTEM. Pick one or all four
 - [Positioning and messaging](https://lowob.com/system/strategy/positioning-and-messaging/)
 - [Product-market definition](https://lowob.com/system/strategy/product-market-definition/)
 
-### Growth Create demand. Clear commercial direction → Visible demand 11
+Growth Create demand. Clear commercial direction → Visible demand
 
 - [Audience development and acquisition](https://lowob.com/system/growth/audience-development-and-acquisition/)
 - [Campaign development](https://lowob.com/system/growth/campaign-development/)
@@ -161,7 +140,7 @@ Choose the scope. Four functions from the **lowob** SYSTEM. Pick one or all four
 - [Newsletters and educational content](https://lowob.com/system/growth/newsletters-and-educational-content/)
 - [Social and community](https://lowob.com/system/growth/social-and-community/)
 
-### Distribution Reach the audience. Visible demand → Audience reach 8
+Distribution Reach the audience. Visible demand → Audience reach
 
 - [Audience targeting](https://lowob.com/system/distribution/audience-targeting/)
 - [Campaign optimization](https://lowob.com/system/distribution/campaign-optimization/)
@@ -169,10 +148,12 @@ Choose the scope. Four functions from the **lowob** SYSTEM. Pick one or all four
 - [Measurement and reporting](https://lowob.com/system/distribution/measurement-and-reporting/)
 - [Media strategy](https://lowob.com/system/distribution/media-strategy/)
 - [Platform and creator distribution](https://lowob.com/system/distribution/platform-and-creator-distribution/)
+- [Press and earned media](https://lowob.com/system/distribution/press-and-earned-media/)
 - [Programmatic advertising and media buying](https://lowob.com/system/distribution/programmatic-advertising-and-media-buying/)
 - [Publisher and media partnerships](https://lowob.com/system/distribution/publisher-and-media-partnerships/)
+- [Search and AI answers](https://lowob.com/system/distribution/search-and-ai-answers/)
 
-### Revenue Turn attention into business. Audience reach → Commercial traction 10
+Revenue Turn attention into business. Audience reach → Commercial traction
 
 - [Account strategy](https://lowob.com/system/revenue/account-strategy/)
 - [Business development](https://lowob.com/system/revenue/business-development/)
@@ -185,56 +166,49 @@ Choose the scope. Four functions from the **lowob** SYSTEM. Pick one or all four
 - [Sponsorship and commercial integrations](https://lowob.com/system/revenue/sponsorship-and-commercial-integrations/)
 - [Strategic and channel partnerships](https://lowob.com/system/revenue/strategic-and-channel-partnerships/)
 
-### **lowob** SYNAPSE: 2027 bonus
+### lowob SYNAPSE: 2027 bonus
 
-AI, tools and workflows under all four. A review is included free with READs booked by March 31, 2027 (normally from $1,000).
+AI, tools and workflows under all four. A review is included free with READs of all four functions booked by March 31, 2027 (normally from $1,000).
 
-- [Explore **lowob** SYNAPSE](https://lowob.com/synapse/)
+[Explore **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
-<a id="how"></a>
+## How long does a lowob READ take? 2 to 3 weeks, start to answer.
 
-## How long does a **lowob** READ take? 2 to 3 weeks, start to answer.
+It begins with a free one-hour consultation, where you and **lowob** agree the scope and the price. The clock starts when the first half is paid and access is in, and if something's missing, **lowob** says so that day.
 
-It begins with a free one-hour consultation, where you and **lowob** agree the scope and the price. The clock starts when the first half is paid and access is in. If something's missing, **lowob** says so that day.
+1. ### Kickoff
 
-### Kickoff
+   Week 0
 
-Week 0
+   Agree the scope and the one question that matters most. Set up access.
+2. ### What you have
 
-Agree the scope and the one question that matters most. Set up access.
+   Week 1
 
-### What you have
+   Your numbers, accounts, decks and campaigns. Interviews with the people who sell and decide.
+3. ### The market
 
-Week 1
+   Week 2
 
-Your numbers, accounts, decks and campaigns. Interviews with the people who sell and decide.
+   Competitors, buyers, channels and AI answers, checked against **lowob** research. A midpoint check-in.
+4. ### lowob READ
 
-### The market
+   Week 3
 
-Week 2
+   The written report and priced plan, then a 60 to 90 minute walk-through.
 
-Competitors, buyers, channels and AI answers, checked against **lowob** research. A midpoint check-in.
+## What does a lowob READ cost?
 
-### **lowob** READ
-
-Week 3
-
-The written report and priced plan, then a 60 to 90 minute walk-through.
-
-<a id="pricing"></a>
-
-## What does a **lowob** READ cost?
-
-From $2,000, set by scope. The final fee depends on what **lowob** looks at. Agreed before the work starts, and it doesn't change.
+It starts from $2,000 and is set by scope, so the final fee depends on what **lowob** looks at. You agree it before the work starts, and it doesn't change.
 
 ### What moves the price
 
-- How many functions: One function is where $2,000 starts. All four is the full READ.
-- Products, brands or markets: Each brings its own buyers, channels and numbers.
-- Channels and ad accounts: **lowob** reads the spend as well as the plan.
-- Speed: Need it in 1 to 2 weeks? Ask about timing.
+- **How many functions:** One function is where $2,000 starts. All four is the full READ.
+- **Products, brands or markets:** Each one brings its own buyers, channels and numbers.
+- **Channels and ad accounts:** **lowob** reads what you're spending as well as what you're planning.
+- **Speed:** Need it in 1 to 2 weeks? Ask about timing.
 
-### How **lowob** handles money
+### How lowob handles money
 
 - The first consultation is free: one hour, no obligation.
 - Fees are flat and agreed before the work starts.
@@ -242,99 +216,78 @@ From $2,000, set by scope. The final fee depends on what **lowob** looks at. Agr
 - If **lowob** recommends a partner it has a relationship with, it says so.
 - The clock starts when the first half is paid and access is in.
 
-### 2027 bonus: **lowob** SYNAPSE review included
+### 2027 bonus: lowob SYNAPSE review with a full READ
 
-READs booked by March 31, 2027 include **lowob** SYNAPSE as a bonus.
+If you book all four functions by March 31, 2027, **lowob** also reviews your tools, data and workflows at no extra cost.
 
-### After **lowob** READ: Book **lowob** READ. Go further only if it pays.
+### After lowob READ: go further only if it pays.
 
-### **lowob** READ
+### lowob READ
 
-Start here
-
-2 to 3 weeks
-
-From $2,000
+Start here 2 to 3 weeks From $2,000
 
 Where the business is getting stuck, written down and priced.
 
 ### Build
 
-Then, if you want
+Then, if you want 6 to 8 weeks Priced from what the READ finds
 
-6 to 8 weeks
-
-Priced from what the READ finds
-
-A campaign, media program, growth initiative, partner pipeline or commercial program, stood up and running.
+This is a campaign, media program, growth initiative, partner pipeline or commercial program that gets built out and running.
 
 ### Embedded
 
-Or ongoing
+Or ongoing Monthly Priced from what the READ finds
 
-Monthly
+Senior commercial support across strategy, growth, distribution, partnerships or revenue, working as an extension of your own team.
 
-Priced from what the READ finds
-
-Senior commercial support across strategy, growth, distribution, partnerships or revenue. An extension of the internal team.
-
-Everything after **lowob** READ is priced in the READ itself, from what **lowob** finds, and agreed before any work starts. Plenty of teams take the plan and run it themselves. You keep the READ either way.
-
-<a id="free-tools"></a>
+Everything after **lowob** READ is priced in the READ itself, from what **lowob** finds, and agreed before any work starts. You can also take the plan and run it yourself. You keep the READ either way.
 
 ## Free tools
 
-- [AI readiness scorecard](https://lowob.com/the-read/ai-readiness/): Ten questions, your weakest level and a 90-day plan.
-- [AI pricing calculator](https://lowob.com/research/ai-pricing-calculator/): Seat, usage, hybrid and outcome pricing from your cost per task.
-- [Ad budget planner](https://lowob.com/reach/planner/): The most you can pay per click, checked against five channels.
-- [All free tools](https://lowob.com/tools/): Calculators, checkers and builders, all in your browser.
-
-<a id="faq"></a>
+[**AI readiness scorecard** Ten questions, your weakest level and a 90-day plan.](https://lowob.com/the-read/ai-readiness/) [**AI pricing calculator** Seat, usage, hybrid and outcome pricing from your cost per task.](https://lowob.com/research/ai-pricing-calculator/) [**Ad budget planner** The most you can pay per click, checked against five channels.](https://lowob.com/reach/planner/) [**All free tools** Calculators, checkers and builders, all in your browser.](https://lowob.com/tools/)
 
 ## Before you book.
 
-### What happens on the free consultation?
+What happens on the free consultation?
 
-An hour on where the business is getting stuck and what you want looked at. You leave with a fixed quote for the READ, or a straight answer that you don't need one.
+It's an hour on where your business is getting stuck and what you want looked at. You leave with a fixed quote for the READ, or a straight answer that you don't need one.
 
-### Why does the price vary?
+Why does the price vary?
 
-Because the work does. One function for one product is a smaller job than all four across three markets. The quote is fixed before the work starts and it doesn't move.
+Because the work does. Looking at one function for one product is a smaller job than looking at all four across three markets, and your quote is fixed before the work starts and doesn't move.
 
-### Why isn't **lowob** READ free?
+Why isn't **lowob** READ free?
 
-The consultation is. The READ isn't, because the diagnosis is the work. A free version would be a sales pitch, and you'd be right to read it that way.
+The consultation is free. The READ isn't, because the diagnosis is the work, and a free version would be a sales pitch that you'd be right to treat as one.
 
-### Can it look at just one area?
+Can it look at just one area?
 
-Yes, and that's where the $2,000 starts. Say so on the first call. If the problem is narrow, **lowob** will say so and keep the READ focused on it.
+Yes, and that's where the $2,000 starts, so say so on the first call. If the problem is narrow, **lowob** will tell you and keep the READ focused on it.
 
-### Is **lowob** SYNAPSE included?
+Is **lowob** SYNAPSE included?
 
-READs booked by March 31, 2027 include **lowob** SYNAPSE as a bonus. **lowob** reviews your tools, data and workflows alongside everything else at no extra cost. On its own, a **lowob** SYNAPSE audit starts at $1,000.
+READs of all four functions booked by March 31, 2027 include **lowob** SYNAPSE as a bonus. **lowob** reviews your tools, data and workflows alongside everything else at no extra cost. READs of fewer functions don't include it. On its own, a **lowob** SYNAPSE audit starts at $1,000.
 
-### Who does the work?
+Who does the work?
 
-[Chris Wells](https://www.linkedin.com/in/cwcaus/) leads every READ, with a small team of specialists where a part needs one. The people who write the report are the people you talk to.
+[Chris Wells](https://www.linkedin.com/in/cwcaus/) leads every READ, and brings in a small team of specialists where a part needs one. The people who write your report are the people you talk to.
 
-### What if the problem isn't marketing?
+What if the problem isn't marketing?
 
-**lowob** will say so. Sometimes it's the product, the price or the team, and the READ is more useful if it tells you that.
+**lowob** will say so. Sometimes it's the product, the price or the team, and the READ is more useful to you if it tells you that.
 
-### Do you do the work afterwards?
+Do you do the work afterwards?
 
-If you want **lowob** to. The plan is written so your own team can run it, and many do.
+Only if you want **lowob** to. The plan is written so your own team can run it.
 
-### What if we can't share everything?
+What if we can't share everything?
 
-Share what you can. Access is read-only and ends when the READ is delivered. Anything **lowob** couldn't see is listed in the report, so you know what the findings rest on.
+Share what you can. Access is read-only and ends when the READ is delivered, and anything **lowob** couldn't see is listed in the report, which shows you what the findings rest on.
 
-Updated December 16, 2026 · By **lowob** READ
-
-<a id="book"></a>
+Updated December 24, 2026 · By **lowob** READ
 
 ## Bring us the commercial problem.
 
 Not sure which service you need? Tell **lowob** where the business is getting stuck. The first hour is free.
 
-[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=read-close) Starts with a free one-hour consultation. [Need your tools connected first? Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=read-close)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=read-close) Starts with a free one-hour consultation. [Need your tools connected first? Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=read-close)

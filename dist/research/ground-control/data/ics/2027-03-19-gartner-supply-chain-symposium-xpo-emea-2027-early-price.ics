@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-19-gartner-supply-chain-symposium-xpo-emea-2027-early-price@low
+ ob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (EMEA): early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-19-gartner
+ -supply-chain-symposium-xpo-emea-2027-early-price
+DESCRIPTION:EUR 3\,975 plus VAT until March 19\, 2027\, then EUR 4\,575. Pu
+ blic sector EUR 3\,525 plus VAT.
+END:VEVENT
+END:VCALENDAR

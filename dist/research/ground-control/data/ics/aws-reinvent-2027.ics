@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:AWS re:Invent 2027
 BEGIN:VEVENT
 UID:aws-reinvent-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271129
 DTEND;VALUE=DATE:20271204
 SUMMARY:AWS re:Invent 2027
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://aws
- .amazon.com/events/reinvent/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/aws-reinvent-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://aws.
+ amazon.com/events/reinvent/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/aws-reinvent-2027/
 URL:https://lowob.com/research/ground-control/events/aws-reinvent-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

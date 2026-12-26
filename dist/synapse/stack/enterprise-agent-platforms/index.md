@@ -6,51 +6,58 @@ Published: 2026-12-08 · Updated: 2026-12-14
 
 > Summary: Compare 16 enterprise AI agent platforms for 2027, including Claude Enterprise and Gemini Enterprise, and see which one fits where your records already live.
 
-**16 tools compared.** **lowob** picks: Claude Enterprise (top pick for knowledge work); Copilot Studio and Agent 365 (top pick on Microsoft 365); Gemini Enterprise (top pick on Google Workspace).
+**16 tools compared.** **lowob** picks: Claude Enterprise (top pick for knowledge work); Copilot Studio and Agent 365 (top pick on Microsoft 365); Gemini Enterprise (top pick on Google Workspace). Entry prices: Claude Enterprise $20 a seat a month plus usage, Copilot Studio $200 a month for 25,000 credits, Gemini Enterprise $30 a seat a month on annual billing.
 
-## lowob picks
+## **lowob** picks
 
-* [**Claude Enterprise**](https://lowob.com/synapse/tools/claude-enterprise/) (top pick for knowledge work). Claude, Claude Code and connectors with admin controls. [Read the review](https://lowob.com/synapse/tools/claude-enterprise/).
-* [**Copilot Studio and Agent 365**](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/) (top pick on Microsoft 365). Agents that work inside the Microsoft 365 files, mail and Teams you already have. [Read the review](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/).
-* [**Gemini Enterprise**](https://lowob.com/synapse/tools/gemini-enterprise/) (top pick on Google Workspace). The natural choice if your team runs on Gmail, Drive and Docs. [Read the review](https://lowob.com/synapse/tools/gemini-enterprise/).
+- [**Claude Enterprise**](https://lowob.com/synapse/tools/claude-enterprise/) (top pick for knowledge work). Claude, Claude Code and connectors with admin controls. [Read the review](https://lowob.com/synapse/tools/claude-enterprise/).
+- [**Copilot Studio and Agent 365**](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/) (top pick on Microsoft 365). Agents that work inside the Microsoft 365 files, mail and Teams you already have. [Read the review](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/).
+- [**Gemini Enterprise**](https://lowob.com/synapse/tools/gemini-enterprise/) (top pick on Google Workspace). The natural choice if your team runs on Gmail, Drive and Docs. [Read the review](https://lowob.com/synapse/tools/gemini-enterprise/).
 
 ## How to choose
 
-* Choose by where the records live. Microsoft 365 points to Copilot Studio and Agent 365, Google Workspace to Gemini Enterprise, Salesforce data to Agentforce, and the same logic holds for ServiceNow, Workday and SAP.
-* Separate assistants for staff from runtimes for engineers. Claude Enterprise and ChatGPT Enterprise roll out to employees, whereas Claude Managed Agents and Amazon Bedrock AgentCore are for developers building agents.
-* Model choice is a lock-in question. Claude Managed Agents runs Claude models only, Gemini Enterprise Agent Platform offers many models, and Bedrock AgentCore runs agents from any framework.
-* Nearly everything here is sold through a sales team, so get the metering in writing. HubSpot Agent Hub, the one free tier on the list, meters agent usage.
+- Choose by where the records live. Microsoft 365 points to Copilot Studio and Agent 365, Google Workspace to Gemini Enterprise, Salesforce data to Agentforce, and the same logic holds for ServiceNow, Workday and SAP.
+- Separate assistants for staff from runtimes for engineers. Claude Enterprise and ChatGPT Enterprise roll out to employees, whereas Claude Managed Agents and Amazon Bedrock AgentCore are for developers building agents.
+- Model choice is a lock-in question. Claude Managed Agents runs Claude models only, Gemini Enterprise Agent Platform offers many models, and Bedrock AgentCore runs agents from any framework.
+- Ten of the 16 publish at least one price, and most of those prices are meters. Get the unit, the included amount and the overage rate in writing. HubSpot Agent Hub comes with paid HubSpot editions, and many of its agents run on credits.
 
 **What to check:** During a pilot, confirm that an agent sees only what the signed-in employee is allowed to see and that every action lands in a log an admin can read.
 
-**Who can skip it:** A small team with nobody to govern agents does not need one of these yet, since most are sold by contract to large organizations.
+**Who can skip it:** A small team with nobody to govern agents does not need one of these yet, since licenses, metering and permissions all need an owner. Claude Enterprise alone starts at 20 seats.
+
+**Entry prices by job.** List prices before tax. Agentforce and HubSpot sit on top of the CRM subscription.
+
+| Job                          | Tool and entry price                                                                                                                                                                                                                     | Free option                                                                    | Skip it if                                 |
+|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------|
+| Documents and analysis       | [Claude Enterprise](https://claude.com/pricing): $20 a seat a month, billed annually, plus all usage at API rates                                                                                                                       | None; 20-seat minimum                                                          | You have under 20 people; Claude Team fits |
+| Agents in Microsoft 365      | [Copilot Studio](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio): $200 a month per 25,000 credits. [Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365) adds $15 a user a month, paid yearly | Trial of Copilot Studio                                                        | Your records are outside Microsoft 365     |
+| Agents in Google Workspace   | [Gemini Enterprise](https://gemini.google/ag/business/): $30 a seat a month billed annually, $35 monthly                                                                                                                               | [30-day trial](https://cloud.google.com/gemini-enterprise) of the Plus edition | Your records are outside Google            |
+| Agents on Salesforce records | [Agentforce](https://www.salesforce.com/agentforce/pricing/): $500 per 100,000 Flex Credits, or $2 a conversation                                                                                                                      | Salesforce Foundations, $0                                                    | Customer data is not in Salesforce         |
+| Support on HubSpot records   | [Customer Agent](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent): $0.50 per resolved conversation                                                                                                   | None; needs Starter or higher                                                  | You use another help desk                  |
+| Custom agents on AWS         | [Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/pricing/): from $0.1276 per vCPU-hour, no minimum                                                                                                                          | None specific to AgentCore                                                     | You have no engineers                      |
+| IT and HR workflows          | [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html): quote only                                                                                                                                                   | None listed                                                                    | You are not already on ServiceNow          |
+
+**One costed pilot: 1,000 requests in a month.** The 20 seats and three actions below are assumptions; swap in your own.
+
+- Copilot Studio: Microsoft's own example of an answer grounded in company files uses [12 credits](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management). That is 12,000 credits, inside one $200 pack. Agent 365 for 20 people adds $300.
+- Agentforce: 1,000 × $2 = $2,000 by conversation. On Flex Credits, three actions a request at 20 credits each is 60,000 credits, or $300.
+- HubSpot: $500 if the agent resolves all 1,000.
+- Claude Enterprise: 20 × $20 = $400 a month in seats, before usage.
+- Gemini Enterprise: 20 × $35 = $700 on monthly billing.
+
+The Agentforce gap is the one to settle first: by conversation, the same work costs almost seven times as much. Count actions per request in week one, then choose the meter.
 
 ## All 16 enterprise agent platforms
 
-| Tool | What it is | Best for |
-| --- | --- | --- |
-| **OpenAI Frontier** Sales-led [openai.com](https://openai.com) | Deploy and manage agent "coworkers" (Feb 2026) | Enterprises deploying and governing fleets of agents across departments, including agents built elsewhere. Enterprise contracts. |
-| **ChatGPT Enterprise** Sales-led [chatgpt.com/business](https://chatgpt.com/business) | Shared Workspace Agents inside ChatGPT (Apr 2026) | Organizations rolling ChatGPT out company-wide, with shared Workspace Agents. Admin and data controls included. |
-| **[Claude Enterprise](https://lowob.com/synapse/tools/claude-enterprise/)** Sales-led [claude.com](https://claude.com) | Claude, Claude Code and agents with admin controls | Organizations that want Claude, Claude Code and agents with admin controls and connectors. Strong for knowledge work. |
-| **Claude Managed Agents** Sales-led [anthropic.com](https://anthropic.com) | Hosted agent runtime with sessions, tools and memory | Developers who want a hosted runtime for long-running Claude agents with tools and memory. Claude models only. |
-| **[Copilot Studio and Agent 365](https://lowob.com/synapse/tools/copilot-studio-and-agent-365/)** Sales-led [microsoft.com/microsoft-copilot/microsoft-copilot-studio](https://microsoft.com/microsoft-copilot/microsoft-copilot-studio) | Build agents; Agent 365 registers and governs them | Microsoft 365 organizations building agents and registering them under central governance. Microsoft-native. |
-| **[Gemini Enterprise](https://lowob.com/synapse/tools/gemini-enterprise/)** Sales-led [cloud.google.com/gemini-enterprise](https://cloud.google.com/gemini-enterprise) | Agents across Workspace and business data | Google Workspace organizations that want agents across Gmail, Drive and business systems. Google-native. |
-| **Gemini Enterprise Agent Platform** Sales-led [cloud.google.com/vertex-ai](https://cloud.google.com/vertex-ai) | Vertex AI, renamed at Cloud Next 2026 | Building, deploying and governing agents on Google Cloud with many models. Formerly Vertex AI. |
-| **[Amazon Bedrock AgentCore](https://lowob.com/synapse/tools/amazon-bedrock-agentcore/)** Sales-led [aws.amazon.com/bedrock/agentcore](https://aws.amazon.com/bedrock/agentcore) | Run any framework's agents on AWS | AWS teams running agents from any framework with identity, memory and observability. Engineering required. |
-| **[Salesforce Agentforce](https://lowob.com/synapse/tools/salesforce-agentforce/)** Sales-led [salesforce.com/agentforce](https://salesforce.com/agentforce) | Agents on CRM data and Data Cloud | Salesforce customers who want agents on CRM data across sales, service and marketing. Salesforce-native. |
-| **[ServiceNow AI Agents](https://lowob.com/synapse/tools/servicenow-ai-agents/)** Sales-led [servicenow.com](https://servicenow.com) | Agents across IT, HR and service; owns Moveworks | Enterprises automating IT, HR and service workflows on ServiceNow. Enterprise only. |
-| **Workday Agents** Sales-led [workday.com](https://workday.com) | HR and finance agents with an agent system of record | HR and finance teams on Workday. Workday-native. |
-| **SAP Joule** Sales-led [sap.com](https://sap.com) | Agents across SAP processes | SAP customers automating finance, supply chain and HR. SAP-native. |
-| **HubSpot Agent Hub (formerly HubSpot Breeze)** Free tier [hubspot.com/products/artificial-intelligence](https://hubspot.com/products/artificial-intelligence) | HubSpot's AI agents for marketing, sales and service, formerly Breeze agents; Breeze Assistant remains alongside | Teams already on HubSpot that want agents working on their CRM data. Agent usage is metered, so check how it is billed on your plan. |
-| **[IBM watsonx Orchestrate](https://lowob.com/synapse/tools/ibm-watsonx-orchestrate/)** Sales-led [ibm.com/products/watsonx-orchestrate](https://ibm.com/products/watsonx-orchestrate) | Agent orchestration with governance | Regulated enterprises that want governed agent orchestration. Enterprise focus. |
-| **UiPath** Sales-led [uipath.com](https://uipath.com) | Agentic automation on top of RPA | Enterprises extending RPA bots into agentic automation. Heavy, mature. |
-| **Automation Anywhere** Sales-led [automationanywhere.com](https://automationanywhere.com) | Agentic process automation platform; owns conversational AI vendor Boost.ai | Large enterprises automating back-office processes with agents. It is an enterprise platform and heavy for small teams. |
+-1?'':'none'})"\>
+
+[TABLE]
 
 ## More of the 2027 stack
 
 Also in agents and ai providers: [model providers](https://lowob.com/synapse/stack/model-providers/), [no-code agent builders](https://lowob.com/synapse/stack/no-code-agent-builders/), [agent frameworks, SDKs and standards](https://lowob.com/synapse/stack/agent-frameworks-sdks-and-standards/), [coding agents and AI IDEs](https://lowob.com/synapse/stack/coding-agents-and-ai-ides/), [workflow automation](https://lowob.com/synapse/stack/workflow-automation/), [agent tools, browsing and sandboxes](https://lowob.com/synapse/stack/agent-tools-browsing-and-sandboxes/). Or answer ten questions in the [stack builder](https://lowob.com/synapse/builder/).
 
-Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Enterprise%20AI%20Agent%20Platforms). Reviews are editorial. Prices are checked on the vendor's own page and dated.
+Every pick here also has a card in the [groundcontrol directory](https://lowob.com/research/ground-control/directory/#gc-synapse-tools), alongside every vendor, event and funding listing **lowob** tracks. Know a tool **lowob** should review? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review%3A%20Enterprise%20AI%20Agent%20Platforms). Reviews are editorial. Each price links to the vendor's own page; confirm it there before buying.
 
 To find your weakest level before you start, take the [AI readiness scorecard](https://lowob.com/the-read/ai-readiness/). [More free tools](https://lowob.com/tools/).
 
@@ -58,26 +65,8 @@ To find your weakest level before you start, take the [AI readiness scorecard](h
 
 **Where should I start with enterprise agent platforms?** Name one workflow with a clear owner and find the system that already holds its records, then pilot the agent platform attached to that system before looking further. If the work is mostly documents and analysis and belongs to no single system, Claude Enterprise is the pick for knowledge work.
 
-**Which enterprise agent platforms have a free tier?** HubSpot Agent Hub.
+**Which enterprise agent platforms have a free tier?** UiPath has a free Community plan, and Salesforce Foundations offers a $0 way to start with Agentforce. Gemini Enterprise and IBM watsonx Orchestrate have 30-day trials. HubSpot Agent Hub needs a paid HubSpot edition.
 
-**How does lowob choose its picks?** Every pick needs a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
+**How does lowob choose its picks?** Every pick needs a named owner, full export in an open format, respect for your permissions, a log of what it did, support for open standards such as MCP, and a cost you can cap. Confirm export, logs and spend limits in each vendor's own terms before buying. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
-Want help choosing and connecting these? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=stack-enterprise-agent-platforms). It starts with a free one-hour consultation.
-
-**lowob** SYNAPSE · free tool
-
-### Build your 2027 stack.
-
-Ten questions, a starting stack and a 30-day plan, with the tools **lowob** picks for each job. Free, and nothing you type leaves your browser.
-
-[Build my stack →](https://lowob.com/synapse/stack/)
-
-[The 2027 stack](https://lowob.com/synapse/stack/)
-
-## Content List
-
-1. [lowob picks](#our-picks)
-2. [How to choose](#how-to-choose)
-3. [All tools](#all-tools)
-4. [More of the stack](#related)
-5. [Common questions](#common-questions)
+Want help choosing and connecting these? [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=stack-enterprise-agent-platforms) . It starts with a free one-hour consultation.

@@ -4,22 +4,19 @@ Source: https://lowob.com/research/grok-plans-explained/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-13
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: The X Subscription replaced SuperGrok for new buyers on October 12, 2026: Plus $8, Premium $30, Super $100, Ultra $200. xAI publishes no old-to-new mapping.
 
-<section id="answer">
-
 **The X Subscription replaced SuperGrok for new customers on October 12, 2026. It has five tiers: Free, Plus at $8 a month, Premium at $30, Super at $100 and Ultra at $200. xAI publishes no table that maps an old plan to a new one. Its launch post says one thing on the subject: Premium bundles what SuperGrok, Cursor Pro and X Premium+ gave, "previously $90/month combined". If you already pay for SuperGrok, Cursor or X Premium, your plan, price and features continue until you switch or cancel. Prices and terms were checked December 13, 2026.**
 
-</section>
-
-**IN SHORT:** One subscription now covers three products that used to be sold apart: Grok (the chatbot), Grok Build (the coding agent the launch post still calls Cursor) and the paid benefits on X. Every paid tier gets one weekly usage pool that all of those draw on. The pool is stated only as a multiple of the Plus pool (4x on Premium, 15x on Super, 50x on Ultra), and the size of the Plus pool isn't published. Old plans don't convert on their own, so the first thing to check is which of the three routes you're already paying through.
+**IN SHORT:** One subscription now covers three products that used to be sold apart: Grok (the chatbot), Grok Build (the coding agent, called Cursor until November 30, 2026) and the paid benefits on X. Every paid tier gets one weekly usage pool that all of those draw on, and the pool is stated only as a multiple of the Plus pool (4x on Premium, 15x on Super, 50x on Ultra), with the size of the Plus pool left unpublished. Old plans don't convert on their own, so the first thing to check is which of the three routes you're already paying through.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | What replaced SuperGrok | The X Subscription, launched October 12, 2026 ([launch post](https://grok.com/news/x-subscription)) |
 | Individual tiers | Free $0, Plus $8, Premium $30, Super $100, Ultra $200 a month ([Grok pricing](https://grok.com/pricing)) |
 | Annual prices | $80, $300, $1,000 and $2,000 a year, printed in the docs only ([pricing docs](https://docs.grok.com/x-subscription/pricing)) |
@@ -39,26 +36,26 @@ The X Subscription did, on October 12, 2026, and existing SuperGrok plans keep r
 No current xAI page prints legacy SuperGrok prices, so the figures below are third-party. The site [Roborhythms](https://www.roborhythms.com/grok-pricing/) says it found them on Grok's US App Store listing on November 26, 2026.
 
 | Legacy plan | Price a month | Where the figure comes from | Nearest new tier by price |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | SuperGrok Lite | $10 | Roborhythms, App Store listing (third-party); [Business Today](https://www.businesstoday.in/technology/story/xai-makes-grok-affordable-with-new-supergrok-lite-plan-check-price-and-what-it-offers-522462-2026-03-26) reported $10 in March 2026 | Plus, $8 |
 | SuperGrok | $30 | Roborhythms (third-party); Business Today reported $30 | Premium, $30 |
 | SuperGrok Plus | $100 | Roborhythms (third-party); a tracker post relayed by [Enterprise DNA](https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-02-xai-added-a-100-month-supergrok-plus-tier) on August 2, 2026 | Super, $100 |
 | SuperGrok Heavy | $300 | Roborhythms (third-party) | Ultra, $200 |
 
-The right-hand column is **lowob**'s pairing, made on price alone. Only the $30 row has a vendor statement behind it. Pairing SuperGrok Heavy with Ultra is top tier to top tier and nothing more.
+The right-hand column is **lowob**'s own pairing, made on price alone, and only the $30 row has a vendor statement behind it. Putting SuperGrok Heavy next to Ultra matches top tier to top tier and nothing more.
 
 ![Slope chart pairing each legacy SuperGrok plan with the nearest X Subscription tier by monthly price: Lite $10 to Plus $8, SuperGrok $30 to Premium $30, SuperGrok Plus $100 to Super $100, Heavy $300 to Ultra $200.](https://lowob.com/assets/research/batch-b/grok-plans-explained-1.svg)
 
-*Chart: **lowob** RESEARCH. Source: [Grok pricing](https://grok.com/pricing) and [launch post](https://grok.com/news/x-subscription) (Dec 13, 2026); legacy prices from [Roborhythms](https://www.roborhythms.com/grok-pricing/) (third-party, App Store listing checked Nov 26, 2026). Pairs are the nearest new tier by price, chosen by **lowob**; xAI publishes no mapping* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: [Grok pricing](https://grok.com/pricing) and [launch post](https://grok.com/news/x-subscription) (Dec 13, 2026); legacy prices from [Roborhythms](https://www.roborhythms.com/grok-pricing/) (third-party, App Store listing checked Nov 26, 2026). Pairs are the nearest new tier by price, chosen by* ***lowob; xAI publishes no mapping*
 
-The vendor's $90 figure can be rebuilt from parts with different sources. SuperGrok at $30 (third-party), Cursor Pro at $20 before the change (reported by [The New Stack](https://thenewstack.io/x-subscription-cursor-pricing/)) and X Premium+ at $40 (on [X's help center](https://help.x.com/en/using-x/x-premium)) add up as $30 + $20 + $40 = $90. The sum matches the launch post. It doesn't follow that a SuperGrok subscriber "becomes" a Premium subscriber, because nothing converts automatically.
+You can rebuild the vendor's $90 figure from parts, though they come from different sources. SuperGrok at $30 (third-party), Cursor Pro at $20 before the change (reported by [The New Stack](https://thenewstack.io/x-subscription-cursor-pricing/)) and X Premium+ at $40 (on [X's help center](https://help.x.com/en/using-x/x-premium)) add up as $30 + $20 + $40 = $90, which matches the launch post. That still doesn't mean a SuperGrok subscriber "becomes" a Premium subscriber, because nothing converts automatically.
 
 ## What are the Grok plans in December 2026, and what does each cost?
 
 There are five individual tiers, a per-seat Teams plan and an Enterprise contract. Monthly prices are on [Grok's pricing page](https://grok.com/pricing); annual prices appear only in the [pricing docs](https://docs.grok.com/x-subscription/pricing).
 
 | Plan | Monthly | Annual | Usage as stated |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Free | $0 | $0 | "Limited" |
 | Plus | $8 | $80 a year (shown as $7 a month) | The base pool |
 | Premium, marked "Most popular" | $30 | $300 a year ($25 a month) | 4x Plus |
@@ -67,14 +64,14 @@ There are five individual tiers, a per-seat Teams plan and an Enterprise contrac
 | Teams | $30, $100 or $200 per seat | Not stated | The matching individual tier's pool, per seat |
 | Enterprise | Contact sales | Not stated | Pooled, per contract |
 
-*Table: **lowob** RESEARCH. Source: [Grok pricing](https://grok.com/pricing) and [pricing docs](https://docs.grok.com/x-subscription/pricing), checked Dec 13, 2026. US dollars, before tax.*
+*Table:* ***lowob*** *RESEARCH. Source: [Grok pricing](https://grok.com/pricing) and [pricing docs](https://docs.grok.com/x-subscription/pricing), checked Dec 13, 2026. US dollars, before tax.*
 
 Each annual price is ten months of the monthly one ($8 × 10 = $80, $30 × 10 = $300, and so on), so a year paid upfront saves two months: $16 on Plus, $60 on Premium, $200 on Super and $400 on Ultra. Prices exclude tax and fees such as VAT. The pricing page says to cancel at least 24 hours before renewal and that prices may change. No student or regional price for The X Subscription appears on the vendor pages read.
 
 What changes from tier to tier, from the plan cards and the visible part of the comparison table:
 
 | Feature | Free | Plus | Premium | Super | Ultra |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Grok chat | Limited | Included | Included | Included | Included |
 | Image generation | Limited | Included | Included | Included | Included |
 | Video generation | No | No | Included | Included | Included |
@@ -85,20 +82,20 @@ What changes from tier to tier, from the plan cards and the visible part of the 
 | Grok Bot | No | No | Yes | Yes | Yes |
 | Ads on X | Normal | Fewer timeline ads | Fewer on most surfaces | Reduced on most surfaces | Ad-free scrolling on most surfaces |
 
-*Table: **lowob** RESEARCH. Source: [Grok pricing](https://grok.com/pricing), checked Dec 13, 2026.*
+*Table:* ***lowob*** *RESEARCH. Source: [Grok pricing](https://grok.com/pricing), checked Dec 13, 2026.*
 
-The pricing page's full comparison has 38 rows and only eight were readable on December 13, so this is a partial view, and per-plan model names weren't among them. On December 12 the Premium card listed "latest Grok models" as a Premium-and-up feature without naming them.
+The pricing page's full comparison has 38 rows and only eight were readable on December 13, so the table above fills in from the plan cards and is still a partial view. Per-plan model names weren't readable either. On December 12 the Premium card listed "latest Grok models" as a Premium-and-up feature without naming them.
 
-The line that matters most sits between Plus and Premium. Plus buys the X benefits (the checkmark, creator tools, analytics), chat, image generation and Grok Build on the base pool. Video, Grok Bot (xAI's agent teammate), cloud agents, code hosting and AI code review all start at Premium, which also adds a preferred handle and a higher reply boost on X.
+The line that matters most sits between Plus and Premium. Plus gets you the X benefits (the checkmark, creator tools, analytics), chat, image generation and Grok Build on the base pool. Video, Grok Bot (xAI's agent teammate), cloud agents, code hosting and AI code review all start at Premium, which also adds a preferred handle and a higher reply boost on X.
 
 ## Do you get Grok with an X subscription?
 
-Yes, in both directions. Every paid tier of The X Subscription includes X Premium benefits on the connected X account, and the older X tiers carry some Grok access of their own. [X's help page](https://help.x.com/en/using-x/x-premium) says X Premium is now part of The X Subscription, one plan covering X, Grok and Cursor.
+Yes, and it works in both directions. Every paid tier of The X Subscription includes X Premium benefits on the connected X account, and the older X tiers carry some Grok access of their own. [X's help page](https://help.x.com/en/using-x/x-premium) says X Premium is now part of The X Subscription, one plan covering X, Grok and Cursor.
 
 There are three ways to pay for Grok.
 
 | Route | What it is | How it's billed |
-|---|---|---|
+| --- | --- | --- |
 | The X Subscription | Plus, Premium, Super, Ultra. Grok, Grok Build and X benefits on one plan | Flat monthly or annual fee with a weekly usage pool |
 | A legacy plan still running | SuperGrok, Grok Build / Cursor, or X Basic, Premium and Premium+ | Whatever you signed up at, until you change or cancel |
 | The API | Grok models called from your own code | Per token |
@@ -107,11 +104,11 @@ X's help page still lists the old X tiers with US web prices: Basic at $3 a mont
 
 ![Dot plot of US web prices per month: legacy X Basic $3, X Premium $8 and X Premium+ $40 from X's help center, against The X Subscription Plus $8, Premium $30, Super $100 and Ultra $200 from Grok's pricing page.](https://lowob.com/assets/research/batch-b/grok-plans-explained-3.svg)
 
-*Chart: **lowob** RESEARCH. Source: [X help center](https://help.x.com/en/using-x/x-premium) and [Grok pricing](https://grok.com/pricing) (Dec 13, 2026)* [Link to this chart](#figure-2)
+*Chart:* ***lowob*** *RESEARCH. Source: [X help center](https://help.x.com/en/using-x/x-premium) and [Grok pricing](https://grok.com/pricing) (Dec 13, 2026)*
 
-Three things stay unsettled on this route. X's help page lists Basic, Premium and Premium+ with prices, while xAI's docs say new customers start on The X Subscription, so whether the old X tiers can still be bought new is not resolved by the pages read. X prices also vary by country: the help page gives local prices for about 170 countries, for example EUR 3, 8 and 38 a month in the euro area and JPY 368, 980 and 6,080 in Japan for Basic, Premium and Premium+. Those are prices for the X tiers and say nothing about The X Subscription abroad. And Roborhythms reports higher app-store prices for the X tiers, $11 for Premium and $50 for Premium+ on iOS, which is a third-party figure.
+Three things stay unsettled on this route. X's help page lists Basic, Premium and Premium+ with prices, while xAI's docs say new customers start on The X Subscription, so the pages read don't settle whether you can still buy the old X tiers new. X prices also vary by country. The help page gives local prices for about 170 countries, for example EUR 3, 8 and 38 a month in the euro area and JPY 368, 980 and 6,080 in Japan for Basic, Premium and Premium+, but those are prices for the X tiers and say nothing about The X Subscription abroad. And Roborhythms reports higher app-store prices for the X tiers, $11 for Premium and $50 for Premium+ on iOS, which is a third-party figure.
 
-The pricing table lists "Grok API access" as included from Plus up, and the pages read don't say whether API calls draw on the weekly pool or bill separately, so check the usage view before building on it.
+The pricing table lists "Grok API access" as included from Plus up, but the pages read don't say whether API calls draw on the weekly pool or bill separately, so check the usage view before you build on it.
 
 ## How much usage does each Grok plan include?
 
@@ -119,7 +116,7 @@ Only multiples are published. Plus is the base pool, Premium is 4x, Super is 15x
 
 ![Horizontal bar chart of stated weekly usage as a multiple of the Plus pool: Plus 1x, Premium 4x, Super 15x, Ultra 50x. The size of the Plus pool is not published.](https://lowob.com/assets/research/batch-b/grok-plans-explained-2.svg)
 
-*Chart: **lowob** RESEARCH. Source: [Grok pricing](https://grok.com/pricing) and [pricing docs](https://docs.grok.com/x-subscription/pricing) (Dec 13, 2026); **lowob** arithmetic (illustrative)* [Link to this chart](#figure-3)
+*Chart:* ***lowob*** *RESEARCH. Source: [Grok pricing](https://grok.com/pricing) and [pricing docs](https://docs.grok.com/x-subscription/pricing) (Dec 13, 2026);* ***lowob*** *arithmetic (illustrative)*
 
 Illustrative arithmetic: price divided by multiple gives $8.00 per unit of pool on Plus ($8 ÷ 1), $7.50 on Premium ($30 ÷ 4), $6.67 on Super ($100 ÷ 15) and $4.00 on Ultra ($200 ÷ 50), a discount only for someone who would use 50 units.
 
@@ -130,20 +127,20 @@ A **shared pool** means several features drain the same allowance. There's one w
 - **The window.** Weekly. As read on December 12, paid plans have no five-hour or daily window. Your reset date is in Settings > Usage.
 - **What's outside it.** The pool covers first-party usage only. Claude and GPT models in the coding agent never draw on it, and Free chat and voice limits run on their own schedule.
 
-So a few video clips on Monday can leave less for code on Friday. How much less is unknown from vendor pages. User reports collected by the third-party site [Roborhythms](https://www.roborhythms.com/grok-weekly-usage-limits/) put one 10-second 720p video anywhere from about 2% to about 10% of a weekly pool, with the high figure on a legacy SuperGrok plan. Those reports conflict, and xAI publishes no per-tier 720p cap either.
+In practice, a few video clips on Monday can leave less for code on Friday, though vendor pages don't say how much less. User reports collected by the third-party site [Roborhythms](https://www.roborhythms.com/grok-weekly-usage-limits/) put one 10-second 720p video anywhere from about 2% to about 10% of a weekly pool, with the high figure on a legacy SuperGrok plan. Those reports conflict, and xAI publishes no per-tier 720p cap either.
 
 A second test puts a floor under each plan: divide the monthly fee by xAI's pay-as-you-go price for top-model output, grok-4.7 at $6 per million tokens on prompts under 200,000 tokens on the [API pricing page](https://docs.grok.com/developers/pricing.md) as read December 12, and count the result in 90,000-word books at 750 words per 1,000 tokens. The arithmetic is illustrative.
 
 | Plan | Fee | Fee ÷ $6 per million output tokens | In 90,000-word books |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Plus | $8 | 1.33M tokens | about 11 |
 | Premium | $30 | 5M tokens | about 42 |
 | Super | $100 | 16.7M tokens | about 139 |
 | Ultra | $200 | 33.3M tokens | about 278 |
 
-*Table: **lowob** RESEARCH. Source: xAI plan and API prices; **lowob** arithmetic (illustrative). Books = tokens × 0.75 words ÷ 90,000.*
+*Table:* ***lowob*** *RESEARCH. Source: xAI plan and API prices;* ***lowob*** *arithmetic (illustrative). Books = tokens × 0.75 words ÷ 90,000.*
 
-A plan that gives you less than its floor costs more than paying as you go, and because output is the most expensive kind of token, real work that mixes in cheaper input buys more. The floor measures cost only, and says nothing about the size of the pool; [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/) sets it beside outside measurements.
+If a plan gives you less than its floor, it's costing you more than paying as you go. Output is the most expensive kind of token, so real work that mixes in cheaper input gets more tokens for the same money. The floor only measures cost and says nothing about the size of the pool, and [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/) sets it beside outside measurements.
 
 ## What happens when the weekly pool runs out?
 
@@ -151,7 +148,7 @@ Paid features pause until the weekly reset, unless you have Extra Usage Credits,
 
 **Extra Usage Credits** are prepaid dollars you spend after the pool is empty. They're sold on the web only, with a $5 minimum, and expire one year after purchase unless stated otherwise. The FAQ says credits cost more per action than included usage. As read on December 12, they're billed at API list rates.
 
-Illustrative, on the minimum top-up: $5 ÷ $6 = about 833,000 grok-4.7 output tokens, about 625,000 words at 750 words per 1,000 tokens. That counts output only, and input is billed too, so real work buys less.
+Illustrative, on the minimum top-up: $5 ÷ $6 = about 833,000 grok-4.7 output tokens, about 625,000 words at 750 words per 1,000 tokens. That counts output only and assumes prompts under 200,000 tokens, because the [API rate](https://docs.grok.com/developers/pricing.md) doubles above that. Input is billed too, so real work buys less.
 
 **Auto Top-up** buys more credit for you: you choose an amount and a monthly cap. On December 12, xAI's docs showed Auto Top-up off by default and the monthly cap for additional usage unset by default, and noted that a cap can stop usage even when credit remains. Set both on purpose before a heavy week. For how prepaid credit systems work in general, see [AI credits explained](https://lowob.com/research/ai-credits-explained/).
 
@@ -159,24 +156,24 @@ Refunds depend on where you bought. Web and Google Play purchases go through a c
 
 ## What do the $100 and $200 plans add?
 
-More pool, mostly. Super is 15x the Plus pool and Ultra is 50x. The feature lists above Premium are short ([Grok pricing](https://grok.com/pricing)).
+Mostly they add more pool, with Super at 15x the Plus pool and Ultra at 50x. The feature lists above Premium are short ([Grok pricing](https://grok.com/pricing)).
 
 | Step | Price change | Usage change | Other additions |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Plus to Premium | $8 to $30, 3.75x | 1x to 4x, 4x | Video, Grok Bot, cloud agents, code hosting, AI code review, third-party models in Grok Build |
 | Premium to Super | $30 to $100, 3.33x | 4x to 15x, 3.75x | Higher limits, early access to new features, faster responses at peak, reduced X ads |
 | Super to Ultra | $100 to $200, 2x | 15x to 50x, 3.33x | Highest limits, earliest access, priority at peak, an expert multi-agent mode, ad-free scrolling on most X surfaces |
 
-*Table: **lowob** RESEARCH. Multiples from [Grok pricing](https://grok.com/pricing), checked Dec 13, 2026; ratios are **lowob** arithmetic ($30 ÷ $8, $100 ÷ $30, $200 ÷ $100; 4 ÷ 1, 15 ÷ 4, 50 ÷ 15).*
+*Table:* ***lowob*** *RESEARCH. Multiples from [Grok pricing](https://grok.com/pricing), checked Dec 13, 2026; ratios are* ***lowob*** *arithmetic ($30 ÷ $8, $100 ÷ $30, $200 ÷ $100; 4 ÷ 1, 15 ÷ 4, 50 ÷ 15).*
 
-Every step up buys a bit more usage than it costs, and the last step most of all: Ultra more than triples Super's pool for double the price. **lowob**'s view is that this matters only to someone whose meter already hits 100% before reset day, since the multiples describe an unpublished quantity.
+Every step up buys a bit more usage than it costs, and the last step most of all, since Ultra more than triples Super's pool for double the price. **lowob**'s view is that this only matters if your meter already hits 100% before reset day, because the multiples describe a quantity nobody has published.
 
 ## Are there Grok plans for teams and enterprises?
 
 Yes. Teams is sold by the seat, with seats named after the individual tiers, and Enterprise is a sales conversation ([team pricing](https://docs.grok.com/build/agents-window/account/teams/pricing), updated December 9, 2026).
 
 | Seat | Price per user per month | Weekly pool |
-|---|---|---|
+| --- | --- | --- |
 | Free seat | $0 | No team allowance |
 | Premium seat | $30 | The Premium pool |
 | Super seat | $100 | 3.75x the Premium pool |
@@ -184,7 +181,7 @@ Yes. Teams is sold by the seat, with seats named after the individual tiers, and
 
 Those two ratios are the same as the individual ones (15 ÷ 4 and 50 ÷ 4). Plus isn't available to teams, and seat tiers can be mixed inside one team. Illustrative example: a five-person team with three Premium seats, one Super and one Ultra pays 3 × $30 + $100 + $200 = $390 a month.
 
-How the pooling works is easy to get wrong. Each paid seat has its own weekly pool for first-party models, which the docs name as Grok 4.7, 4.6, 4.5 and Composer 2.5. Pools are not shared between seats. What the team does share is one prepaid balance for additional usage, with a team monthly limit and per-member limits that admins set. Third-party models are charged at list API price plus a token rate of $0.25 per million tokens on eligible requests.
+It's easy to get the pooling wrong. Each paid seat has its own weekly pool for first-party models, which the docs name as Grok 4.7, 4.6, 4.5 and Composer 2.5, and seats don't share pools. What the team does share is one prepaid balance for additional usage, with a team monthly limit and per-member limits that admins set. Third-party models are charged at list API price plus a token rate of $0.25 per million tokens on eligible requests.
 
 Billing is per active paid seat. A member added mid-cycle is prorated, upgrades apply at once with a prorated charge, downgrades take effect at period end, and the renewal date doesn't move. Teams includes central billing, an Admin API, usage analytics, team-wide privacy mode enforcement, custom chat retention and SAML/OIDC SSO (single sign-on). The launch post adds SOC 2. A minimum seat count and annual team billing aren't stated.
 
@@ -192,7 +189,7 @@ Enterprise adds pooled usage, SCIM (automated user provisioning), invoicing, pri
 
 ## How does Grok Build pricing relate to the consumer plans?
 
-It's the same plan. Grok Build, the coding agent, is inside every tier of The X Subscription and limited on Free ([Grok pricing](https://grok.com/pricing)). Three rules decide what coding costs you:
+It's the same plan. Grok Build, the coding agent, is inside every tier of The X Subscription and limited on Free ([Grok pricing](https://grok.com/pricing)), and three rules decide what coding costs you:
 
 1. **Grok-model coding draws on the same weekly pool as chat.** Heavy coding and heavy video compete for one allowance.
 2. **Third-party models never do.** Claude and GPT models are available in Grok Build from Premium up and bill from prepaid credit at API list price from the first request.
@@ -230,7 +227,7 @@ On X posts, the FAQ says pre-training used publicly available information, and X
 
 ## Which Grok plan fits which user, and who should not upgrade?
 
-Pick by the feature line first and the multiple second.
+Pick by the features you need first, and then look at the multiple.
 
 - **Free** fits trying Grok. Chat, image generation and Grok Build are all limited, and the limits have no published numbers.
 - **Plus ($8)** fits someone who mainly wants the X benefits and light Grok use, with image generation and the coding agent on the base pool. It has no video and no Grok Bot.
@@ -241,21 +238,21 @@ Pick by the feature line first and the multiple second.
 
 Who should not upgrade or switch:
 
-- **A legacy subscriber who is content.** There's no deadline, and a third party reports the switch can't be undone. Waiting costs nothing today.
+- **A legacy subscriber who is content.** There's no deadline, so waiting costs you nothing today, and a third party reports the switch can't be undone.
 - **Anyone who needs a known quantity.** No tier comes with a count of messages, tokens or videos. If your work needs a guaranteed volume, a percentage meter won't give you one.
 - **A developer who mostly wants Claude or GPT models in the coding agent.** Those are billed at API list price on every tier that offers them, so a bigger tier buys nothing for that workload.
 - **A Premium subscriber who has never hit the limit.** Super and Ultra mostly sell more pool.
 
 How Grok's ladder sits next to the other three vendors is in [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/).
 
-## What **lowob** would do
+## What lowob would do
 
 1. Find out which route you're on today. Check billing in Grok, in X, in the coding agent and in your app store account, since Apple purchases aren't canceled for you.
 2. If you're new, start on Premium only if you need video, Grok Bot or cloud agents. Otherwise start on Plus and watch the meter.
 3. Read the percentage in Settings > Usage on the same day each week for two weeks before changing tier.
 4. Before a heavy week, decide on purpose whether Auto Top-up is on and what the monthly cap is.
 5. If you're on a legacy plan, write down your current price and features before accepting any switch offer, because a third-party report says there's no way back.
-6. Buy annual only after a month on the tier. Two months free is poor value on a tier you outgrow or don't fill.
+6. Only buy annual after a month on the tier, since two months free is poor value on a tier you outgrow or don't fill.
 
 ## Common questions
 
@@ -301,13 +298,11 @@ Yes. Teams seats cost $30, $100 or $200 per user per month, can be mixed, and ea
 
 ## Next move
 
-Open Settings > Usage today and note the percentage and the reset date. Do it again next week. That one number tells you more about your tier than anything xAI publishes.
+Open Settings > Usage today, note the percentage and the reset date, and do it again next week. That one number will tell you more about your tier than anything xAI publishes.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-n03)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=batchb-bb-n03) · [Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n03)
 
-[Or book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n03)
-
-[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-n03) for a one-hour look at your AI spend and plan mix, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n03) to connect your tools. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
+[Book **lowob** READ](https://lowob.com/contact/?offer=read&source=batchb-bb-n03) for an audit that covers your AI spend and plan mix, or [Book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=batchb-bb-n03) to connect your tools. It starts with a free one-hour consultation. Mapping the rest of your stack? Try the free [stack builder](https://lowob.com/synapse/stack/).
 
 Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.com?subject=Tool%20review).
 
@@ -324,19 +319,29 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - [SpaceXSI: consumer FAQ (dated May 12, 2025)](https://spacexsi.com/legal/faq)
 - Press and third parties, attributed in the text: [The New Stack on The X Subscription (Oct 13, 2026)](https://thenewstack.io/x-subscription-cursor-pricing/), [Business Today on SuperGrok Lite (Mar 26, 2026)](https://www.businesstoday.in/technology/story/xai-makes-grok-affordable-with-new-supergrok-lite-plan-check-price-and-what-it-offers-522462-2026-03-26), [Roborhythms on Grok pricing (updated Nov 27, 2026)](https://www.roborhythms.com/grok-pricing/) and [on weekly usage limits](https://www.roborhythms.com/grok-weekly-usage-limits/), [Enterprise DNA on SuperGrok Plus (Aug 2, 2026)](https://enterprisedna.co/resources/ai-pulse/ai-pulse-2026-08-02-xai-added-a-100-month-supergrok-plus-tier)
 
-*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
+*Last checked December 13, 2026. Written by* ***lowob** RESEARCH**.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Grok Plans Explained: What Replaced SuperGrok (December 2026). **lowob**. Published December 13, 2026, updated December 23, 2026. [https://lowob.com/research/grok-plans-explained/](https://lowob.com/research/grok-plans-explained/)
+
+BibTeX
+
+```
+@online{lowob2026grokplansexplained,
+  author  = {{lowob RESEARCH}},
+  title   = {Grok Plans Explained: What Replaced SuperGrok (December 2026)},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/grok-plans-explained/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added that Grok 4.7's API rate doubles on prompts of 200,000 tokens or more, and explained which rows of the plan table came from the plan cards.
 - December 13, 2026: First published. Prices, multiples and terms checked on vendor pages December 13, 2026; API price, top-up defaults and the list of what draws on the pool carried over from the December 12 read.
-
-## Related research
-
-- [Claude vs ChatGPT vs Grok vs Muse: what each plan is and who it's for (December 2026)](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
-- [How much AI do you actually get for $20, $100 and $200 a month? (December 2026)](https://lowob.com/research/how-much-ai-usage-do-you-get/)
-- [Grok Build pricing: what Cursor users pay now](https://lowob.com/research/grok-build-pricing/)
-- [SpaceX, xAI and Cursor: the deals and what changed](https://lowob.com/research/spacex-xai-cursor-explained/)
-- [AI assistant pricing 2027](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
-- [Claude plans explained: Free, Pro, Max, Ultra, Team and Enterprise (December 2026)](https://lowob.com/research/claude-plans-explained/)
-- [ChatGPT plans explained: Free, Go, Plus and three Pros (December 2026)](https://lowob.com/research/chatgpt-plans-explained/)
-- [Muse vs Muse Code vs Meta One: which plan is which? (December 2026)](https://lowob.com/research/muse-vs-muse-code-vs-meta-one/)

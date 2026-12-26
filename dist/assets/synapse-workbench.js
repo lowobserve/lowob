@@ -684,8 +684,16 @@ function workflowView(){
  workflow($('#flow'),rows,flow,()=>{});$('#back').onclick=()=>go(2)
 }
 function brainView(){
- view.innerHTML=headline('What can the team access?','Set rules for company sources and test a request. Use roles and sample labels only. No documents are uploaded.')+'<div id="brain"></div><button id="back">Edit inventory</button>'
- brain($('#brain'),rows,policy,()=>{});$('#back').onclick=()=>go(2)
+ const solo=ONLY.length>0,draw=()=>brain($('#brain'),rows,policy,()=>{})
+ view.innerHTML=headline('What can the team access?','Set rules for company sources and test a request. Use roles and sample labels only. No documents are uploaded.')+(solo?'<section class="panel"><h2>Add a tool</h2><div class="grid"><label>Tool name<input id="own" maxlength="70"></label><label>Category<select id="kind">'+options([['','Choose a category'],...categories],'')+'</select></label></div><button id="custom" class="primary">Add tool</button><p id="note" role="status"></p></section>':'')+'<div id="brain"></div><button id="back">Edit inventory</button>'
+ if(solo){
+ $('#custom').onclick=()=>{const name=$('#own').value.trim(),v=vendors.find(v=>v.name.toLowerCase()===name.toLowerCase()),k=$('#kind').value
+ if(!name||rows.some(r=>r.name.toLowerCase()===name.toLowerCase())){$('#note').textContent='Enter a tool you have not added yet.';return}
+ if(!v&&!k){$('#note').textContent='Choose a category for '+name+'.';return}
+ add(v||{id:'user-'+ ++serial,name,category:k});$('#own').value='';$('#kind').value='';$('#note').textContent='Added '+(v?v.name:name)+'. Pick it under Source rules to set what is allowed.';draw()}
+ $('#own').onkeydown=e=>{if(e.key==='Enter')$('#custom').click()}
+ }
+ draw();$('#back').onclick=()=>go(2)
 }
 function plan(){
  const t=totals(),s=sectors[sector]

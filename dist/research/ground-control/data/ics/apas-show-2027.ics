@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:APAS Show 2027
 BEGIN:VEVENT
 UID:apas-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270521
 SUMMARY:APAS Show 2027
 LOCATION:Expo Center Norte\, Rua José Bernardo Pinto\, 333\, Vila Guilherm
  e\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://apas
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://apas
  show.com/\nDetails: https://lowob.com/research/ground-control/events/apas-
  show-2027/
 URL:https://lowob.com/research/ground-control/events/apas-show-2027/

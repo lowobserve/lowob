@@ -4,12 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-02-01-south-park-commons-spring-2027-fellowship@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:South Park Commons Spring 2027 Fellowship
-URL:https://lowob.com/research/ground-control/deadlines/#2027-02-01-south-park-commons-spring-2027-fellowship
-DESCRIPTION:South Park Commons describes a $1M Founder Fellowship\, run twice a year. Spring 2027 is not open yet (checked December 13\, 2026).
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-01-south-p
+ ark-commons-spring-2027-fellowship
+DESCRIPTION:South Park Commons describes funding of $1M to $10M and a six-m
+ onth residency with no cost or equity. Its site lists no Spring 2027 Found
+ er Fellowship cohort and no deadline.
 END:VEVENT
 END:VCALENDAR

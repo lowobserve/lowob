@@ -3,12 +3,16 @@ VERSION:2.0
 PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:2026-12-18-microsoft-fabric-community-conference-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+UID:2026-12-18-microsoft-fabric-community-conference-2027-early-price@lowob
+ .com
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:FabCon and SQLCon 2027 (Microsoft Fabric Community Conference): early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2026-12-18-microsoft-fabric-community-conference-2027-early-price
-DESCRIPTION:Event runs March 8 to 12\, 2027 in Atlanta\, GA.
+SUMMARY:FabCon and SQLCon 2027 (Microsoft Fabric Community Conference): sup
+ er early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-18-microso
+ ft-fabric-community-conference-2027-early-price
+DESCRIPTION:The super early bird ended December 18\, 2026\, and the early b
+ ird price runs to January 29\, 2027.
 END:VEVENT
 END:VCALENDAR

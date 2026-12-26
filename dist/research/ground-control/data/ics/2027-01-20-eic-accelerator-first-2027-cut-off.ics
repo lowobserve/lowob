@@ -4,12 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-20-eic-accelerator-first-2027-cut-off@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:EIC Accelerator\, first 2027 cut-off
-URL:https://lowob.com/research/ground-control/deadlines/#2027-01-20-eic-accelerator-first-2027-cut-off
-DESCRIPTION:2027 work program adopted Nov 5\, 2026. Full-proposal cut-offs Jan 20\, Mar 17\, Sep 1 and Nov 4\, 2027. Short proposals accepted any time.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-20-eic-acc
+ elerator-first-2027-cut-off
+DESCRIPTION:Full-proposal cut-offs on January 20\, 2027\, March 17\, 2027\,
+  September 1\, 2027 and November 4\, 2027\, each at 5pm Brussels time. Sho
+ rt proposals are accepted any time.
 END:VEVENT
 END:VCALENDAR

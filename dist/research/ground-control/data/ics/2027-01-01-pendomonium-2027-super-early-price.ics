@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-01-pendomonium-2027-super-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Pendomonium 2027: super early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-01-pendomo
+ nium-2027-super-early-price
+DESCRIPTION:Conference only is USD 999\, then USD 1\,399. With a workshop i
+ t's USD 1\,199\, then USD 1\,649. Pendo's ticket section says January 1\, 
+ 2027 and the page's metadata says February 1\, so go by the earlier date.
+END:VEVENT
+END:VCALENDAR

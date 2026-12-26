@@ -3,12 +3,16 @@ VERSION:2.0
 PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:2027-02-28-uk-fca-crypto-authorization-application-window-closes@lowob.com
-DTSTAMP:20261130T043550Z
+UID:2027-02-28-uk-fca-crypto-authorization-application-window-closes@lowob.
+ com
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:UK FCA crypto authorization application window closes
-URL:https://lowob.com/research/ground-control/deadlines/#2027-02-28-uk-fca-crypto-authorization-application-window-closes
-DESCRIPTION:Application window for crypto authorization under the new UK regime.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-28-uk-fca-
+ crypto-authorization-application-window-closes
+DESCRIPTION:The FCA application period for authorization under the new UK c
+ ryptoasset regime runs September 30\, 2026 to February 28\, 2027. The regi
+ me starts October 25\, 2027.
 END:VEVENT
 END:VCALENDAR

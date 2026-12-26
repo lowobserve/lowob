@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-28-siggraph-2027-technical-papers-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:SIGGRAPH 2027: technical papers due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-28-siggrap
+ h-2027-technical-papers-due
+DESCRIPTION:Technical papers are due January 28\, 2027\, once the form is i
+ n by January 21. Event runs August 8 to 12\, 2027 in Anaheim\, CA.
+END:VEVENT
+END:VCALENDAR

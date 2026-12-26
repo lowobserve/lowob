@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-22-affiliate-summit-west-2027-discounted-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Affiliate Summit West 2027: discounted price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-22-affilia
+ te-summit-west-2027-discounted-price
+DESCRIPTION:Networking USD 1\,099\, VIP USD 1\,399 and Partnership Week USD
+  1\,899 through January 22\, 2027\, then USD 1\,309\, USD 1\,609 and USD 2
+ \,209.
+END:VEVENT
+END:VCALENDAR

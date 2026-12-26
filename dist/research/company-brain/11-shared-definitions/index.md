@@ -1,16 +1,19 @@
 # How do you give every number one meaning?
 
 Source: https://lowob.com/research/company-brain/11-shared-definitions/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-08
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
 > Summary: A data definitions glossary template for AI: the three-people test, a ten-term starter glossary, and how to make every tool and agent use it.
 
-*Updated 8 December 2026 · Next review: June 2027*
+If three people give three figures for last quarter's sales, your definitions disagree. How to write one meaning that people and AI tools both use.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-A data definitions glossary gives every core term (customer, lead, deal, won, active) one written meaning that every tool and agent applies the same way. Ask three people how much new business you won last quarter: if you get three numbers, your definitions disagree, and every report, dashboard and agent that reads your systems inherits the disagreement. The fix is to give each term an owner, a rule a machine can apply, examples at the edges, and the system where it's enforced. Keep them in a short glossary as plain text that every tool and agent reads, and, once you have metrics that matter, in a semantic layer that calculates them the same way everywhere. Gartner names missing shared meaning as a leading cause of inaccurate agents and wasted spending. It's also one of the cheapest fixes in this series: a few hours of argument, written down once.
+To define your data for AI, give every core term (customer, lead, deal, won, active) one written meaning that every tool and agent applies the same way, and keep it in a short data definitions glossary. Try asking three people how much new business you won last quarter. If you get three numbers, your definitions disagree, and every report, dashboard and agent that reads your systems picks up the disagreement. The fix is to give each term an owner, a rule a machine can apply, examples at the edges and the system where it's enforced. Keep the glossary in plain text that every tool and agent reads, and once you have metrics that matter, put those in a semantic layer that calculates them the same way everywhere. Gartner says a lack of shared meaning causes inaccurate agents and wasted spending, and it's one of the cheaper fixes in this series, since it comes down to a few hours of argument written down once.
 
 **Do this first:** **Run the three-people test** this week.
 
@@ -21,30 +24,32 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 | Fact | As of | Source |
 | --- | --- | --- |
 | Gartner said a lack of semantics causes inaccurate AI agents and wasted spending, and advised a context layer as core infrastructure | May 2026 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending) |
-| Only 25% of enterprises run a governed semantic layer; 57% traced a confident, wrong agent answer in six months to missing or inconsistent business context | 2026 | [VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less) |
-| 68% of respondents in a 2026 Validity survey had a revenue, pipeline or performance number challenged or walked back because the underlying data was wrong | 2026 | [Diginomica, on Validity](https://diginomica.com/how-poor-crm-data-continues-plague-marketings-ai-initiatives-board-may-not-see-it) |
+| Only 25% of enterprises run a governed semantic layer; 57% traced a confident, wrong agent answer in six months to missing or inconsistent business context (self-selected survey) | Jun 2026 | [VentureBeat](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less) |
+| 68% of 500 marketers surveyed by Validity had a revenue, pipeline or performance number challenged or walked back because the underlying data was wrong | Sep 2026 | [Diginomica, on Validity](https://diginomica.com/how-poor-crm-data-continues-plague-marketings-ai-initiatives-board-may-not-see-it) |
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+![Table of one question, how many qualified leads last month, asked of three people at an illustrative software company. Marketing says 140, sales says 38 and the founder says 61, because each uses a different definition.](https://lowob.com/assets/research/company-brain/11-shared-definitions-1.svg)
+
+Chart: **lowob** RESEARCH.
 
 ## Why do definitions decide whether agents work?
 
-An agent doesn't know what your words mean. It knows what words usually mean, and what your systems contain. When the CRM has a stage called "Qualified" that sales uses for "had a first call" and marketing uses for "matched our ideal-client profile," an agent asked "how many qualified leads did we get?" will count something, confidently, and it'll be wrong for half the room.
+An agent doesn't know what your words mean, only what words usually mean and what your systems contain. Say your CRM has a stage called "Qualified" that sales uses for "had a first call" and marketing uses for "matched our ideal-client profile." Then an agent asked "how many qualified leads did we get?" will count something, confidently, and it'll be wrong for half the room.
 
-People cope with ambiguity by asking. Agents fill the gap. That's why Gartner put missing semantics at the center of inaccurate agents in 2026, and why only a quarter of enterprises ran a governed semantic layer while 57% had traced a confident, wrong agent answer to missing or inconsistent business context.
+People deal with ambiguity by asking, but an agent will often just fill the gap. Gartner put missing semantics behind inaccurate agents in May 2026. In a self-selected survey the month after, 57% of enterprises had traced a confident, wrong agent answer to missing or inconsistent business context, and only a quarter ran a governed semantic layer.
 
-It's not only an AI problem. In one 2026 survey, 68% of respondents had a revenue, pipeline or performance number challenged or walked back because the data underneath was wrong. Definitions that disagree are usually the reason.
+The problem is wider than AI. In a 2026 Validity survey of 500 marketers, 68% had a revenue, pipeline or performance number challenged or walked back because the data underneath was wrong. The survey doesn't say how much of that came from definitions that disagree, but the three-people test below will show you whether it's part of your problem.
 
 ## How do you know your definitions disagree?
 
-Before writing anything, measure the problem. Ask three people, separately, the same three questions:
+Before you write anything, measure the problem by asking three people, separately, the same three questions:
 
 1. How much new business did we win last quarter?
 2. How many active customers do we have?
 3. How many qualified leads came in last month?
 
-Write down each answer and, more important, how each person got it: which tool, which filter, which date range, what they included and left out. Disagreement is normal. Three different numbers for question 1 is the most common result we see.
+Write down each answer and, more important, how each person got it, including which tool, filter and date range they used and what they included or left out. Don't be surprised if question 1 gets three different numbers, since there are several fair ways to count new business.
 
-The differences fall into a few patterns:
+The differences usually fall into a few patterns:
 
 | Pattern | Example |
 | --- | --- |
@@ -54,11 +59,11 @@ The differences fall into a few patterns:
 | **Different thresholds** | "Active" means logged in this month, paid this quarter, or has an open project |
 | **Different stages** | "Qualified" set by marketing's form score or by sales after a call |
 
-Each pattern is a decision someone needs to make once, in writing.
+Someone needs to make each of those decisions once, in writing.
 
 ## Which terms should you define first?
 
-Start with the terms that appear in reports, in agent prompts and in arguments. For most companies that's ten to fifteen.
+Start with the terms that show up in reports, in agent prompts and in arguments. Ten to fifteen is a good number to aim for.
 
 | Group | Terms |
 | --- | --- |
@@ -69,62 +74,66 @@ Start with the terms that appear in reports, in agent prompts and in arguments. 
 | **Service** | Resolved, escalated, response time, incident |
 | **Your own** | The terms only your company uses: a program name, a tier, a "hot" signal |
 
-Don't try to define everything. A glossary of 300 terms nobody reads is worse than 15 that everyone uses.
+You don't need to define everything, and 15 terms everyone uses will do more for you than a glossary of 300 that nobody reads.
 
 ## What does a good definition contain?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![The six parts of a good definition, with the example of active customer.](https://lowob.com/assets/research/company-brain/11-shared-definitions-2.svg)
 
-Each definition needs six parts. A sentence isn't enough, because agents and tools need a rule they can apply, and people need the edge cases.
+Chart: **lowob** RESEARCH.
+
+Each definition needs six parts. A sentence isn't enough on its own, since agents and tools need a rule they can apply and people need the edge cases.
 
 | Part | Example: "Active customer" |
 | --- | --- |
 | **Term** | Active customer |
 | **Plain meaning** | An organization paying us now, or with work in progress |
 | **Rule a machine can apply** | Has an invoice issued in the last 90 days OR an open project in the project tool |
-| **Includes / excludes** | Includes paused retainers within notice period. Excludes free trials and past clients with no open work |
+| **Includes / excludes** | Includes paused retainers within notice period. Excludes free trials, and past clients with no open work and no invoice in the last 90 days |
 | **System of record** | Billing (invoices) and project tool (open projects); CRM field `customer_status` is calculated from these nightly |
 | **Owner** | Head of operations |
 
-Two more fields help once agents read the glossary:
+Once agents are reading the glossary, two more fields help:
 
-* **Examples at the edge:** "A client whose retainer ended 60 days ago but still has an open project: active." Edge cases are where agents go wrong.
-* **Changed on:** the date of the last change, with a line on what changed. When a number moves, you'll want to know whether the business moved or the definition did.
+- **Examples at the edge:** "A client last invoiced 120 days ago with a project still open: active." Edge cases are where agents tend to go wrong.
+- **Changed on:** the date of the last change, with a line on what changed, so when a number moves you can tell whether the business moved or the definition did.
 
 ## Where should definitions live?
 
-Definitions only work if every tool and agent reads the same ones. Three places, in order of effort:
+Definitions only work if every tool and agent reads the same ones. There are three places to put them, listed here in order of effort:
 
 ### 1. A glossary as plain text (everyone, from day one)
 
-A single Markdown or text file, in the same place as your other governance files ([Chapter 2](https://lowob.com/research/company-brain/02-the-four-layers/)). Every agent's instructions include it, or point to it. Every new person reads it in their first week. It exports with everything else, so it moves with you if you change tools ([Chapter 8](https://lowob.com/research/company-brain/08-ownership-and-exit/)).
+This is a single Markdown or text file that sits in the same place as your other governance files ([Chapter 2](https://lowob.com/research/company-brain/02-the-four-layers/)). Every agent's instructions include it or point to it, and every new person reads it in their first week. It exports with everything else too, so it moves with you if you change tools ([Chapter 8](https://lowob.com/research/company-brain/08-ownership-and-exit/)).
 
 ### 2. In the tools' own fields and stages
 
-Rename CRM stages, fields and picklists to match the glossary exactly. Remove stages nobody uses. Where a tool calculates something (a "customer" flag, a lead score), make it follow your rule or replace it with your own field. A documented mapping between a tool's fixed categories and your terms is a partial fix; an undocumented one is a future wrong answer.
+Rename your CRM stages, fields and picklists to match the glossary exactly, and remove the stages nobody uses. Where a tool calculates something, like a "customer" flag or a lead score, make it follow your rule or replace it with your own field. If a tool has fixed categories, writing down how they map to your terms is a partial fix, and without that you're likely to get a wrong answer later.
 
 ### 3. A semantic layer (once metrics matter)
 
-A semantic layer defines metrics once, in code, and serves them to every dashboard, spreadsheet and agent that asks. "New business last quarter" is calculated the same way whether the board deck, the CRM report or an agent asks for it. Our [explainer on semantic layers](https://lowob.com/research/what-is-a-semantic-layer/) covers the options. For most teams under 50 people the glossary plus aligned tool fields is enough; add a semantic layer when several people build reports from the same data and the numbers keep disagreeing.
+With a semantic layer you define each metric once, in code, and it gets served to every dashboard, spreadsheet and agent that asks. "New business last quarter" is calculated the same way whether it's the board deck, the CRM report or an agent asking. The [explainer on semantic layers](https://lowob.com/research/what-is-a-semantic-layer/) covers the options. For most teams under 50 people the glossary plus aligned tool fields is enough, and a semantic layer is worth adding when several people build reports from the same data and the numbers keep disagreeing.
 
 ## How to write them without a six-month project
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![Six steps to shared definitions in a week: test, draft, decide, align tools, feed agents, re-test.](https://lowob.com/assets/research/company-brain/11-shared-definitions-3.svg)
 
-The process we use, which takes two to three hours of meetings spread over a week:
+Chart: **lowob** RESEARCH.
+
+It takes two to three hours of meetings in the first week, and the definitions are decided by the end of it. Changing the tools and agents to match takes a second week:
 
 1. **Run the three-people test** and collect the answers and methods.
-2. **Draft definitions** for the 10 to 15 terms, using the six-part format. One person drafts; it's faster than writing in a meeting.
-3. **One meeting to decide.** The people who own the numbers (usually sales, marketing, finance and operations leads) settle each disagreement. Where they can't agree, the most senior person decides and the decision is recorded.
+2. **Draft definitions** for the 10 to 15 terms, using the six-part format. Have one person do the drafting, which is faster than writing in a meeting.
+3. **One meeting to decide.** The people who own the numbers (usually the sales, marketing, finance and operations leads) settle each disagreement. Where they can't agree, the most senior person decides and the decision gets recorded.
 4. **Change the tools** to match: rename stages and fields, fix calculated flags.
-5. **Re-run the three-people test** a month later. Three people, three questions, one answer each.
-6. **Put the glossary into every agent's instructions.**
+5. **Put the glossary into every agent's instructions.**
+6. **Re-run the three-people test** a month later, where three people get three questions and you're looking for one answer to each.
 
-The hard part is step 3, and it's hard because the disagreement is real. Sales and marketing often want different definitions of "qualified" because they're measured on different things. Write down the decision and the reason ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)), and change how people are measured if the old measures depended on the old definition.
+Step 3 is the hard one, because the disagreement is real. Sales and marketing often want different definitions of "qualified" since they're measured on different things. Write down what you decided and why ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)), and if the old measures depended on the old definition, change how people are measured.
 
 ## A worked example: "qualified lead"
 
-An illustrative 25-person B2B software company, drawn from patterns in our 2026 audits; the figures are illustrative.
+This is an illustrative 25-person B2B software company, and the figures are illustrative too. None of it comes from a client.
 
 **The three answers to "how many qualified leads last month?":** 140 (marketing, from form scores), 38 (sales, from CRM stage), 61 (founder, from a weekly spreadsheet).
 
@@ -136,21 +145,21 @@ An illustrative 25-person B2B software company, drawn from patterns in our 2026 
 | Sales | Had a first call and confirmed a need and a budget | CRM stage |
 | Founder | Any inbound from a company with more than 20 employees | Spreadsheet |
 
-**The decision:** two terms instead of one. "Marketing-qualified lead" means a form fill from a company matching the written ideal-client profile, and "sales-qualified lead" means a first call that confirmed need, timing and a budget owner. Each has a rule, a system of record and an owner. The founder's spreadsheet was retired. The lead score was rebuilt to match the ideal-client profile instead of the tool's default.
+**The decision:** use two terms instead of one. "Marketing-qualified lead" means a form fill from a company matching the written ideal-client profile, and "sales-qualified lead" means a first call that confirmed need, timing and a budget owner. Each one has a rule, a system of record and an owner. They retired the founder's spreadsheet and rebuilt the lead score to match the ideal-client profile instead of the tool's default.
 
-**A month later:** the three-people test returned one number for each term. The weekly report stopped starting with ten minutes of argument, and the agent that drafted the Monday pipeline summary used the glossary and stopped double-counting.
+**A month later:** the three-people test came back with one number for each term. The weekly report stopped opening with ten minutes of argument, and the agent that drafted the Monday pipeline summary used the glossary and stopped double-counting.
 
 ## Common definitional traps
 
 **Letting the tool define the term.** Default lead scores, lifecycle stages and "customer" flags are the vendor's opinion of your business. Override them or rename them.
 
-**One term, two meanings, no warning.** If you need two meanings, use two terms ("marketing-qualified," "sales-qualified"), never one term with an unspoken context.
+**One term, two meanings, no warning.** If you need two meanings, use two terms ("marketing-qualified," "sales-qualified") so nobody has to guess the context.
 
-**Definitions without systems of record.** "Active customer" is useless if nobody knows which tool decides it. Every rule names its source ([Chapter 10](https://lowob.com/research/company-brain/10-the-record-layer/)).
+**Definitions without systems of record.** "Active customer" doesn't help anyone if nobody knows which tool decides it. Every rule should name its source ([Chapter 10](https://lowob.com/research/company-brain/10-the-record-layer/)).
 
-**Changing definitions silently.** When a definition changes, last quarter's number changes too. Record the change, the date and the reason, and restate old numbers if they're used for comparison.
+**Changing definitions silently.** When a definition changes, last quarter's number changes too. Record the change, the date and the reason, and if you compare old numbers with new ones, restate the old ones.
 
-**Defining everything.** Start with the terms that drive money and arguments. Add more only when a disagreement appears.
+**Defining everything.** Start with the terms that drive money and arguments, and only add more when a disagreement shows up.
 
 ## How agents use the glossary
 
@@ -162,11 +171,11 @@ An illustrative 25-person B2B software company, drawn from patterns in our 2026 
 | **Knowing when to ask** | If an item sits on an edge case the glossary doesn't cover, the agent flags it instead of guessing ([Chapter 15](https://lowob.com/research/company-brain/15-the-actions-layer/)) |
 | **Being tested** | Scored tasks include definitional questions with agreed answers ([Chapter 21](https://lowob.com/research/company-brain/21-scored-tasks/)) |
 
-The fourth row is the one that prevents confident wrong answers. Give every agent an explicit instruction: when a term isn't in the glossary or a case falls between definitions, stop and ask.
+The fourth row is the one that guards against confident wrong answers. Tell every agent plainly that when a term isn't in the glossary, or a case falls between definitions, it should stop and ask.
 
 ## A starter glossary you can adapt
 
-Ten definitions most small B2B and services teams need, in short form. Change the rules to fit your business, and add the other parts (includes and excludes, edge examples, owner) as you adopt each one.
+Here are ten definitions, in short form, that most small B2B and services teams need. Change the rules to fit your business, and add the other parts (includes and excludes, edge examples, owner) as you adopt each one.
 
 | Term | Plain meaning | Machine rule (example) | System of record |
 | --- | --- | --- | --- |
@@ -181,6 +190,10 @@ Ten definitions most small B2B and services teams need, in short form. Change th
 | **Active customer** | Paying now or with work in progress | Invoice in last 90 days or open project | Billing and project tool |
 | **Churned** | A former active customer with no renewal | No invoice for 120 days after contract end | Billing |
 
+Before you adopt a set like this, check the rules against each other, because two sensible definitions can still leave a gap. With the examples above, a client with no open project stops being active 90 days after the last invoice, but isn't churned until 120 days after the contract ends. If that last invoice went out when the contract ended, there's a month where they're neither. That's fine if you want a window for winning people back, as long as the glossary gives it a name.
+
+**Won** and **new business** can land in different quarters too. Say a deal is signed on September 25 and first invoiced on October 20. It's won in the third quarter, but the revenue shows up as new business in the fourth. So when someone asks how much new business you won last quarter, decide which of the two you're counting before anyone pulls a number.
+
 ## What changes for consultancies, software, communities and service firms?
 
 | Business | Terms that cause the most arguments |
@@ -193,14 +206,14 @@ Ten definitions most small B2B and services teams need, in short form. Change th
 
 ## Keeping definitions alive
 
-* **Owner reviews quarterly** ([Chapter 24](https://lowob.com/research/company-brain/24-running-it/)).
-* **Any new report or agent** must use glossary terms, or the glossary gets a new term first.
-* **Disagreements go to the glossary owner,** who settles them in the glossary itself.
-* **Changes are dated and explained,** and old numbers restated where they're compared.
+- **Owner reviews quarterly** ([Chapter 24](https://lowob.com/research/company-brain/24-running-it/)).
+- **Any new report or agent** must use glossary terms, or the glossary gets a new term first.
+- **Disagreements go to the glossary owner,** who settles them in the glossary itself.
+- **Changes are dated and explained,** and old numbers restated where they're compared.
 
 ## What do shared definitions depend on, and what do they feed?
 
-Definitions are the cheapest fix with the widest effect.
+Shared definitions cost little to write, and six other chapters either build on them or feed them.
 
 | Direction | Chapter | Why |
 | --- | --- | --- |
@@ -213,7 +226,9 @@ Definitions are the cheapest fix with the widest effect.
 
 ## How will you know the definitions are holding?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for shared definitions at 30, 60 and 90 days: Day 30: Three-people test run; Day 60: Tools renamed to match; Day 90: Three-people test returns one answer per question.](https://lowob.com/assets/research/company-brain/11-shared-definitions-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -223,17 +238,17 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## What gets in the way of agreeing definitions?
 
-**"Definitions are obvious."** Run the three-people test. Three numbers says they aren't.
+**"Definitions are obvious."** Run the three-people test. If you get three numbers back, they aren't.
 
-**"Sales and marketing will never agree."** Then use two terms, record the decision, and align how each is measured.
+**"Sales and marketing will never agree."** They don't have to share one term. Use two, record the decision, and line up how each team is measured.
 
-**"We'll write a glossary later."** Every agent you run before it exists will guess.
+**"We'll write a glossary later."** Any agent you run before it exists is going to guess.
 
-**"A semantic layer is overkill."** For most small teams, yes. Start with the glossary and aligned tool fields.
+**"A semantic layer is overkill."** For most small teams that's true. Start with the glossary and aligned tool fields.
 
 ## How do you write the glossary this month?
 
-Writing the glossary takes about ten working days, most of it waiting on the definitions meeting.
+Plan on about ten working days. The definitions are decided by day 5, and the second week goes on changing the tools and agents to match.
 
 | Day | Do | Output |
 | --- | --- | --- |
@@ -253,23 +268,23 @@ Writing the glossary takes about ten working days, most of it waiting on the def
 | Approach | What you do | Best when | Start here |
 | --- | --- | --- | --- |
 | **On your own** | Follow this chapter's steps and fill in the matching table in the free workbook | You have an owner with a few hours a week and a team of under 20 | [The 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) |
-| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Semantic layer](https://lowob.com/synapse/stack/#dir-sem), [CRM](https://lowob.com/synapse/stack/#dir-crm) in the **lowob** SYNAPSE directory, and our [2027 picks](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/) |
-| **With us** | We run it with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch11-ways) |
+| **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Semantic layer](https://lowob.com/synapse/stack/#dir-sem), [CRM](https://lowob.com/synapse/stack/#dir-crm) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-data-and-memory/) |
+| **Done with you** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch11-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+If it's not clear yet which tools you need, the [2027 stack builder](https://lowob.com/synapse/builder/) asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [Enterprise AI glossary](https://lowob.com/research/enterprise-ai-glossary/)
-* [How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)
-* [What are pipeline stage definitions?](https://lowob.com/research/what-are-pipeline-stage-definitions/)
-* [What is a value metric?](https://lowob.com/research/what-is-a-value-metric/)
+- [Enterprise AI glossary](https://lowob.com/research/enterprise-ai-glossary/)
+- [How to write an ICP](https://lowob.com/research/how-to-write-an-icp/)
+- [What are pipeline stage definitions?](https://lowob.com/research/what-are-pipeline-stage-definitions/)
+- [What is a value metric?](https://lowob.com/research/what-is-a-value-metric/)
 
 ## If you already know this:
 
-The glossary is cheap; the meeting is the work. Run the three-people test first so the meeting argues about evidence. Use two terms rather than one term with two meanings. Put the glossary into every agent's instructions with a stop-and-ask rule for edge cases, and add a semantic layer only when several people build reports from the same data and still disagree.
+The glossary is cheap and the meeting is where the work is. Run the three-people test first and the meeting will be arguing about evidence. Where one term has two meanings, make it two terms. Then put the glossary into every agent's instructions with a stop-and-ask rule for edge cases, and only add a semantic layer when several people build reports from the same data and still disagree.
 
-## What we'd do
+## What lowob would do
 
 1. **Run the three-people test** this week.
 2. **Draft 10 to 15 definitions** in the six-part format.
@@ -286,40 +301,35 @@ The glossary is cheap; the meeting is the work. Run the three-people test first 
 
 ## Common questions
 
-**What is a business glossary?**
-A short list of your company's core terms, each with a plain meaning, a rule a machine can apply, what's included and excluded, the system that decides it, and an owner.
+**What is a business glossary?** A business glossary is a short list of your company's core terms, each with a plain meaning, a rule a machine can apply, what's included and excluded, the system that decides it, and an owner.
 
-**How many terms should we define?**
-Start with 10 to 15: the ones that appear in reports, agent instructions and arguments. Add more when a disagreement shows a gap.
+**How many terms should we define?** Start with 10 to 15, picking the ones that show up in reports, agent instructions and arguments, and add more when a disagreement shows there's a gap.
 
-**What's the difference between a glossary and a semantic layer?**
-A glossary defines terms in plain text for people and agents. A semantic layer defines metrics in code so every tool calculates them the same way. Most small teams need the glossary first.
+**What's the difference between a glossary and a semantic layer?** A glossary defines your terms in plain text for people and agents, and a semantic layer defines metrics in code so every tool calculates them the same way. Most small teams need the glossary first.
 
-**How do we stop sales and marketing arguing about "qualified"?**
-Use two terms with two rules, record the decision and reason, and make sure each team is measured on the term that matches its work.
+**How do we stop sales and marketing arguing about "qualified"?** Use two terms with two rules, record what you decided and why, and make sure each team is measured on the term that matches its work.
 
-**How do agents use definitions?**
-Include the glossary in their instructions, tell them to apply your rules rather than their own assumptions, and to stop and ask when a case falls between definitions.
+**How do agents use definitions?** Put the glossary in their instructions and tell them to apply your rules instead of their own assumptions, and to stop and ask when a case falls between definitions.
 
 ## Next move
 
-Run the three-people test today. Then read [Chapter 12: clean data](https://lowob.com/research/company-brain/12-clean-data/). To write it with us, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch11)Starts with a free one-hour consultation.. Shared definitions are part of every build we do.
+Run the three-people test today. Then read [Chapter 12: clean data](https://lowob.com/research/company-brain/12-clean-data/). For help writing it, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch11) and start with a free one-hour consultation. Shared definitions are part of every SYNAPSE build.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
 
 Previous: [Chapter 10: The record layer](https://lowob.com/research/company-brain/10-the-record-layer/) · Next: [Chapter 12: Clean data](https://lowob.com/research/company-brain/12-clean-data/)
 
 ## Sources
 
-* [Gartner: Lack of semantics causes inaccurate AI agents (May 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending)
-* [VentureBeat: enterprise agent survey (2026)](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)
-* [Diginomica: How poor CRM data continues to plague marketing's AI initiatives (Validity)](https://diginomica.com/how-poor-crm-data-continues-plague-marketings-ai-initiatives-board-may-not-see-it)
+- [Gartner: Lack of semantics causes inaccurate AI agents (May 2026)](https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-says-lack-of-semantics-causes-inaccurate-artificial-intelligence-agents-and-wasted-spending)
+- [VentureBeat: enterprise agent survey (2026)](https://venturebeat.com/orchestration/wall-street-is-debating-the-ai-buildout-enterprises-just-answered-86-say-their-gpus-run-at-half-capacity-or-less)
+- [Diginomica: How poor CRM data continues to plague marketing's AI initiatives (Validity)](https://diginomica.com/how-poor-crm-data-continues-plague-marketings-ai-initiatives-board-may-not-see-it)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). One meaning for every number: shared definitions. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/11-shared-definitions/](https://lowob.com/research/company-brain/11-shared-definitions/)
+**Cite as:** **lowob** SYNAPSE (2026). One meaning for every number: shared definitions. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/11-shared-definitions/](https://lowob.com/research/company-brain/11-shared-definitions/)
 
 BibTeX
 
@@ -336,37 +346,8 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/11-shared-definitions/#figure-1](https://lowob.com/research/company-brain/11-shared-definitions/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [Why do definitions decide whether agents work?](#why-do-definitions-decide-whether-agents-work)
-3. [How do you know your definitions disagree?](#how-do-you-know-your-definitions-disagree)
-4. [Which terms should you define first?](#which-terms-should-you-define-first)
-5. [What does a good definition contain?](#what-does-a-good-definition-contain)
-6. [Where should definitions live?](#where-should-definitions-live)
-7. [How to write them without a six-month project](#how-to-write-them-without-a-six-month-project)
-8. [A worked example: "qualified lead"](#a-worked-example-qualified-lead)
-9. [Common definitional traps](#common-definitional-traps)
-10. [How agents use the glossary](#how-agents-use-the-glossary)
-11. [A starter glossary you can adapt](#a-starter-glossary-you-can-adapt)
-12. [What changes for consultancies, software, communities and service firms?](#what-changes-for-consultancies-software-communities-and-service-firms)
-13. [Keeping definitions alive](#keeping-definitions-alive)
-14. [What do shared definitions depend on, and what do they feed?](#what-do-shared-definitions-depend-on-and-what-do-they-feed)
-15. [How will you know the definitions are holding?](#how-will-you-know-the-definitions-are-holding)
-16. [What gets in the way of agreeing definitions?](#what-gets-in-the-way-of-agreeing-definitions)
-17. [How do you write the glossary this month?](#how-do-you-write-the-glossary-this-month)
-18. [Which approach fits your team?](#which-approach-fits-your-team)
-19. [More from lowob RESEARCH](#more-from-lowob-research)
-20. [If you already know this:](#if-you-already-know-this)
-21. [What we'd do](#what-wed-do)
-22. [Worksheet: the glossary](#worksheet-the-glossary)
-23. [Common questions](#common-questions)
-24. [Next move](#next-move)
-25. [Sources](#sources)
-26. [How to cite this](#cite-this-heading)
+- December 23, 2026: Added a check for gaps between definitions, and corrected the active customer example so its exclusions match its rule.
+- December 23, 2026: Added who was surveyed and when for the wrong-answer and challenged-numbers figures, and matched the Gartner finding to its own wording.
+- Dec 2, 2026: First published.

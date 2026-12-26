@@ -1,5 +1,16 @@
 [
  {
+  "tool": "Langfuse Core",
+  "billing_unit": "Units: every trace, span and score (12 per run)",
+  "retention": "90 days",
+  "price_status": "Published",
+  "checked": "2026-12-23",
+  "source": "https://langfuse.com/pricing",
+  "pilot_usd_month": 50,
+  "production_usd_month": 535,
+  "scale_usd_month": 4651
+ },
+ {
   "tool": "Langfuse Pro",
   "billing_unit": "Units: every trace, span and score (12 per run)",
   "retention": "3 years",
@@ -55,11 +66,11 @@
   "scale_usd_month": 48340
  },
  {
-  "tool": "LangSmith Plus (reported rate)",
+  "tool": "LangSmith Plus",
   "billing_unit": "Seats plus traces (10 seats, 1 trace per run)",
   "retention": "14 days",
-  "price_status": "Trace rate not published; $5.00 per 1,000 is a third-party report",
-  "checked": "2026-12-09",
+  "price_status": "Published; extra traces at $5.00 per 1,000 sit behind an info icon on the pricing page",
+  "checked": "2026-12-09; extra traces 2026-12-23",
   "source": "https://www.langchain.com/pricing",
   "pilot_usd_month": 490,
   "production_usd_month": 3340,

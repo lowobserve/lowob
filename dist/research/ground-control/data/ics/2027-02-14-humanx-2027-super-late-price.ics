@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-14-humanx-2027-super-late-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:HumanX 2027: super late price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-14-humanx-
+ 2027-super-late-price
+DESCRIPTION:All-Access and investor passes are USD 3\,695 from January 23 t
+ o February 14\, 2027\, then USD 3\,995. VIP passes are on sale until Febru
+ ary 26\, 2027.
+END:VEVENT
+END:VCALENDAR

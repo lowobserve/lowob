@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-08-women-in-retail-leadership-summit-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Women in Retail Leadership Summit 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-08-women-i
+ n-retail-leadership-summit-2027-early-price
+DESCRIPTION:Retailers and brands pay USD 2\,700 (member) or USD 3\,500 (non
+ member) until January 8\, 2027\, then USD 3\,000 or USD 3\,800. Consultant
+ s pay USD 6\,250\, then USD 6\,500.
+END:VEVENT
+END:VCALENDAR

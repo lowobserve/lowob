@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:2027 IAB NewFronts
 BEGIN:VEVENT
 UID:iab-newfronts-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270326
 SUMMARY:2027 IAB NewFronts
 LOCATION:New York\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  iab.com/events/2027-iab-newfronts/\nDetails: https://lowob.com/research/gr
  ound-control/events/iab-newfronts-2027/
 URL:https://lowob.com/research/ground-control/events/iab-newfronts-2027/

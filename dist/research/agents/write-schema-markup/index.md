@@ -4,24 +4,20 @@ Source: https://lowob.com/research/agents/write-schema-markup/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Distribution
 
 > Summary: Copy a skill that writes JSON-LD from visible page facts, lists missing data and gives test steps. Google no longer shows FAQ or HowTo rich results.
 
-<section id="answer">
-
 **To write schema markup, pick the most specific schema.org type for the page, fill it only from facts visible on the page, output JSON-LD, then test it in the Rich Results Test before a person adds it. The skill below does the first three steps and lists any data it had to leave out. It never invents a rating, a price or an address.**
-
-</section>
 
 **IN SHORT:** Schema markup is a block of code that tells machines what a page is about, such as a business, an article or a product. JSON-LD (JavaScript Object Notation for Linked Data) is the format Google recommends. A chat assistant can draft it from your page text, and a person tests and approves it before it goes live.
 
 ## Want this? Copy this skill
 
-Want structured data for a page without guessing? This skill picks the right schema.org type, fills it only from facts visible on the page, lists missing data, and tells you how to test it. A person approves before it goes live.
+If you want structured data for a page and don't want to guess at it, copy this skill. It picks the right schema.org type, fills it only from facts visible on the page, lists what's missing and tells you how to test it, and a person approves before it goes live.
 
-```markdown
+```
 ---
 name: write-schema-markup
 description: "Generates schema.org JSON-LD structured data (Organization, LocalBusiness and subtypes, Article, Product, BreadcrumbList, Event, Person, plus FAQPage and HowTo for machine-readable description only) from page content, using only facts shown on the page. Picks the right type, fills required and recommended properties, flags missing data, and gives testing steps. Use when adding structured data, rich results markup or machine-readable facts for search engines and AI answers."
@@ -53,20 +49,20 @@ Read the page content. Choose the most specific schema.org type that fits (for e
 - Do not add the markup to a live site yourself. A person tests and approves it first.
 ```
 
-Google reduced HowTo rich results in 2023. **lowob** read [Google's search gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) on December 20, 2026 (page last updated October 16, 2026): it lists 25 features and neither FAQ nor HowTo is among them. Google's HowTo documentation page did not load when tried that day. So HowTo is treated as no longer earning a rich result in Google. Check Google's page for any type before you add it.
+HowTo markup stopped earning a rich result in 2023. Google [limited it to desktop in August](https://developers.google.com/search/blog/2023/08/howto-faq-changes) that year, and [dropped it there too on September 13](https://searchengineland.com/google-search-stops-showing-how-to-rich-results-desktop-431947), as Search Engine Land reported. **lowob** read [Google's search gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) on December 20, 2026 (page last updated October 16, 2026), and it lists 25 features with neither FAQ nor HowTo among them. Check Google's page for any type before you add it.
 
 ## Try it in 5 minutes
 
-- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then add your input. To install it instead, save it as `SKILL.md` inside a folder named `write-schema-markup`, ZIP the folder, and upload it at Customize > Skills > + > "Upload a skill" ([Anthropic](https://support.claude.com/en/articles/12512180)). Custom skills need code execution turned on. Whether the free plan can upload one is not confirmed as of December 20, 2026, and menu names move.
+- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then add your input. To install it instead, save it as `SKILL.md` inside a folder named `write-schema-markup`, ZIP the folder, and upload it under Plugins (Add, then "Upload plugin"), or at Customize > Skills > + > Create skill > "Upload a skill" if your sidebar still shows that ([Anthropic](https://support.claude.com/en/articles/12512180)). Custom skills need code execution turned on. Skills are on every Claude plan, Free included, as of December 23, 2026, and menu names move.
 - **Claude Code:** save it to `.claude/skills/write-schema-markup/SKILL.md` in a project, or `~/.claude/skills/write-schema-markup/SKILL.md` for every project. Then type `/write-schema-markup` ([Claude Code docs](https://code.claude.com/docs/en/skills)).
-- **ChatGPT:** paste the block with your input, or ask "Build me a skill from this" and install it when offered ([OpenAI](https://openai.com/academy/skills)). Plan availability is not confirmed as of December 20, 2026.
+- **ChatGPT:** paste the block with your input, or ask "Build me a skill from this" and install it when offered ([OpenAI](https://openai.com/academy/skills)). **lowob** hasn't confirmed which ChatGPT plans include skills as of December 20, 2026, so check OpenAI's [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) article.
 - **First message:** Paste the page's text and URL, then write: "Write schema markup for this page."
 
 ## What you should see
 
-The skill was run on the invented sample below, following its text exactly, on December 20, 2026. Tested by **lowob** on December 20, 2026. Your assistant's wording will differ, and it hasn't yet been rerun in every app.
+**lowob** ran the skill on December 20, 2026 against the made-up example below, following its text exactly. Expect your assistant to word things differently, and keep in mind that the skill hasn't been rerun in every app yet.
 
-```text
+```
 Page: https://example-plumbing.com/
 Business: Riverside Plumbing Co.
 Phone: (555) 201-3344
@@ -79,7 +75,7 @@ Services listed: leak repair, water heaters, drain cleaning
 
 And the output:
 
-```text
+```
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -135,8 +131,7 @@ Test it
 Paste the block into Google's Rich Results Test and the Schema Markup Validator. Fix errors, review warnings, then a person approves before it goes on the live page.
 ```
 
-
-Two things to notice. The page showed no reviews, so the skill added none and said so. And the missing-data list (geo coordinates, price range, official profile links) tells you what to gather, instead of letting the assistant guess.
+Two things are worth noticing here. The page showed no reviews, so the skill added none and said so, and the missing-data list (geo coordinates, price range, official profile links) tells you what to gather instead of letting the assistant guess.
 
 ## Make it yours
 
@@ -147,14 +142,14 @@ Two things to notice. The page showed no reviews, so the skill added none and sa
 
 ## When it goes wrong
 
-- **It adds reviews or star ratings you don't have.** Step 2 forbids it. Delete them. Markup the page doesn't show breaks Google's visible-content rule.
+- **It adds reviews or star ratings you don't have.** Step 2 forbids it, so delete them. Markup the page doesn't show breaks Google's visible-content rule.
 - **The validator says invalid JSON.** Usually a trailing comma, or curly quotes from a word processor. Paste the code through a plain-text editor.
 - **It picks a generic type.** Tell it the exact kind of business or page, so it can choose the more specific one.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | Preferred format | Google recommends JSON-LD for structured data if your site's setup allows it ([Google](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)) |
 | Must match the page | Markup must describe visible content ([Google](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)) |
 | Testing | Use the Rich Results Test and URL Inspection ([Google](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)) |
@@ -168,26 +163,30 @@ Two things to notice. The page showed no reviews, so the skill added none and sa
 
 It describes a page in a form machines can read without guessing: this is a business, here's its phone number, here are its hours. Search engines may use it for rich results (extras shown in search listings), but they decide what to show, and markup doesn't guarantee a result.
 
-That's why **lowob** treats it as clean labeling, not a ranking trick. A page with good markup is easier for a machine to read, and that's the only promise.
+That's why **lowob** treats it as clean labeling and not as a ranking trick. Good markup makes a page easier for a machine to read, and that's the only promise.
 
 ## Which format should you use?
 
-JSON-LD. Google recommends it if your site's setup allows it, and it sits in one `<script>` block instead of being threaded through your HTML. The skill outputs one block of valid JSON: double quotes, no trailing commas, no comments.
+Use JSON-LD. Google recommends it if your site's setup allows it, and it sits in one `<script>` block instead of being threaded through your HTML. The skill gives you one block of valid JSON, with double quotes, no trailing commas and no comments.
 
 ## How do you pick the type?
 
 Choose the most specific schema.org type that fits: Plumber rather than LocalBusiness, or BlogPosting rather than Article when it fits. If a page holds several things, such as an article with a FAQ, the skill may output a `@graph` with each.
 
-The table below is a chooser. Status comes from [Google's search gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery), which **lowob** read on December 20, 2026.
+You can use the table below to choose. The status column comes from [Google's search gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery), which **lowob** read on December 20, 2026.
 
 | Page kind | Likely type | Google rich result status |
-|---|---|---|
+| --- | --- | --- |
 | A local business | The business's own subtype (Plumber in the sample) | Listed in the gallery as Local business |
 | A blog post | BlogPosting or NewsArticle | Listed in the gallery as Article |
 | A page of questions and answers | FAQPage | Ended May 7, 2026. No rich result; still describes the Q&A content to other machines |
-| Step-by-step instructions | HowTo | Not listed in the gallery; reduced in 2023. No rich result in Google; still describes the steps to other machines |
+| Step-by-step instructions | HowTo | Ended September 13, 2023. No rich result; still describes the steps to other machines |
 
-Visual: Facts from the page become JSON-LD, tested before it goes live
+![Facts from the page become JSON-LD, tested before it goes live](https://lowob.com/assets/agents/write-schema-markup-1.svg)
+
+Facts from the page become JSON-LD, tested before it goes live
+
+Text version of this visual
 
 1. Input: Page text + URL
 2. Agent step: Pick the schema type
@@ -198,7 +197,7 @@ Visual: Facts from the page become JSON-LD, tested before it goes live
 
 ## What changed for FAQ markup?
 
-Google stopped showing the FAQ rich result on May 7, 2026, and removed the documentation on June 15, 2026. FAQPage markup no longer earns a rich result in Google, and HowTo no longer appears in Google's gallery either. It can still describe the page for other readers, but don't add it expecting a listing change. Be wary of any guide that still promises one.
+Google stopped showing the FAQ rich result on May 7, 2026, and removed the documentation on June 15, 2026. FAQPage markup no longer earns a rich result in Google, and neither does HowTo, which ended on September 13, 2023. The markup can still describe the page for other readers, but don't add it expecting your listing to change, and be wary of any guide that still promises that.
 
 ## How do you test it?
 
@@ -212,31 +211,41 @@ The same Google page says Google Search ignores [llms.txt](https://lowob.com/res
 
 ## What mistakes cause manual actions?
 
-Marking up things a visitor can't see, and inventing things that aren't there. Google says markup must describe visible content, and markup that doesn't can earn a manual action. The usual offenders are star ratings, review counts and prices the page never shows.
+The mistakes to watch for are marking up things a visitor can't see and inventing things that aren't there. Google says markup must describe visible content, and markup that doesn't can earn a manual action. Check star ratings, review counts and prices first, and take out any the page doesn't show.
 
 ## Where does a person step in?
 
 A person tests the markup and approves it before it's added. The skill never edits the live page.
 
-Visual: The five parts of this agent
+![The five parts of this agent and which ones it uses.](https://lowob.com/assets/agents/write-schema-markup-2.svg)
+
+The five parts of this agent
+
+Text version of this visual
 
 1. Model, used. A chat model writes JSON-LD.
 2. Instructions, used. Page text and URL.
 3. Skills, used. write-schema-markup
 4. Tools, not used
 5. Memory, not used
-Visual: The skill writes the markup; a person tests and adds it
+
+![What the agent does alone, what a person approves, and what it never does.](https://lowob.com/assets/agents/write-schema-markup-4.svg)
+
+The skill writes the markup; a person tests and adds it
+
+Text version of this visual
 
 1. Runs alone: Draft JSON-LD: Facts only
 2. Needs a person: Test and add to the site: Site owner
 3. Never: Add markup to the live site: Needs testing
 4. Never: Invent ratings or reviews: Manual action risk
 5. Rule: Test first. A person adds it.
-A chat plan covers the run, and the validators are free. Claude is $20 a month or $17 on annual billing ($200), ChatGPT is $8 a month. WordPress plugins can add markup too: Rank Math is $8.99 a month billed yearly and Yoast SEO is $9.90 a month billed yearly, and [Google Search Console](https://lowob.com/synapse/tools/google-search-console/) is free (all per groundcontrol by **lowob**, checked December 20, 2026). **lowob** hasn't tested the plugins' markup. See the [SEO platforms and crawlers stack](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) and [what SEO is now](https://lowob.com/research/what-seo-is-now/). The rule at **lowob** is simple: mark up only what a visitor can see.
+
+A chat plan covers the run, and the validators are free. Claude is $20 a month or $17 on annual billing ($200), ChatGPT Go is $8 a month. WordPress plugins can add markup too: Rank Math is $8.99 a month billed yearly and Yoast SEO is $9.90 a month billed yearly, and [Google Search Console](https://lowob.com/synapse/tools/google-search-console/) is free (all per groundcontrol by **lowob**, checked December 20, 2026). **lowob** hasn't tested the plugins' markup. See the [SEO platforms and crawlers stack](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/) and [what SEO is now](https://lowob.com/research/what-seo-is-now/). The rule at **lowob** is simple: mark up only what a visitor can see.
 
 Quillmoor is a made-up 12-person company (2 founders, 3 in sales, 2 in marketing, 2 in client delivery, an ops lead, a finance person and a support person, on a WordPress site). Its web owner adds Organization and Article markup to its main pages and tests each one.
 
-## What we'd do
+## What lowob would do
 
 1. Pick one page and paste its text and URL into the skill.
 2. Test the output in the Rich Results Test and the Schema Markup Validator.
@@ -251,7 +260,7 @@ JSON-LD, if your site's setup allows it.
 
 ### Do FAQ or HowTo rich results still appear?
 
-No. FAQ rich results ended May 7, 2026, and HowTo is not in Google's search gallery.
+No. HowTo rich results ended September 13, 2023, and FAQ ones on May 7, 2026, so don't expect one from either.
 
 ### Do I need schema for AI Overviews?
 
@@ -259,7 +268,28 @@ Google says structured data isn't required for its generative AI search, and no 
 
 ### How do I test it?
 
-Use the Rich Results Test and URL Inspection, and the Schema Markup Validator.
+Use the Rich Results Test, URL Inspection and the Schema Markup Validator.
+
+In this series · **lowob** AGENTS · Module 3: SEO and AI search skills
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [How to analyze Search Console data with AI (copy this skill)](https://lowob.com/research/agents/analyze-search-console/) SEO and AI search skills
+- [How to cluster Search Console queries into topics with AI](https://lowob.com/research/agents/cluster-queries-into-topics/) SEO and AI search skills
+- [How to find content gaps against the results page with AI](https://lowob.com/research/agents/find-content-gaps-against-the-results-page/) SEO and AI search skills
+- [How to run an on-page SEO audit with AI (12 checks)](https://lowob.com/research/agents/on-page-seo-audit/) SEO and AI search skills
+- [How to check your sitemap and canonicals with AI (technical SEO)](https://lowob.com/research/agents/technical-seo-audit-crawl-canonicals-sitemaps/) SEO and AI search skills
+- [How to write meta titles and descriptions in bulk with AI](https://lowob.com/research/agents/write-meta-titles-and-descriptions/) SEO and AI search skills
+- [How to suggest internal links with AI (find orphans first)](https://lowob.com/research/agents/suggest-internal-links/) SEO and AI search skills
+- [How to track AI answer citations (ChatGPT, Perplexity, AI Overviews)](https://lowob.com/research/agents/track-ai-answer-citations/) SEO and AI search skills
+- [How to make your pages readable by AI agents (without the llms.txt hype)](https://lowob.com/research/agents/make-pages-readable-by-ai-agents/) SEO and AI search skills
+- [How to refresh decaying pages with AI (diagnose first)](https://lowob.com/research/agents/refresh-decaying-pages/) SEO and AI search skills
+- [How to watch competitors' content with AI (a weekly report)](https://lowob.com/research/agents/competitor-content-watch/) SEO and AI search skills
+
+## Next move
+
+Paste the text of one important page into the skill and test what comes back in the Rich Results Test. If the page already has markup for ratings or prices a visitor can't see, take that out first, and bring anything you can't fix yourself to a call.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-write-schema-markup) Starts with a free one-hour consultation.
 
 ## Sources
 
@@ -273,16 +303,18 @@ Use the Rich Results Test and URL Inspection, and the Schema Markup Validator.
 - [OpenAI Academy: skills](https://openai.com/academy/skills)
 - groundcontrol by **lowob** tool data, read December 20, 2026
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to write schema markup with AI (JSON-LD, tested). **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/agents/write-schema-markup/](https://lowob.com/research/agents/write-schema-markup/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added the date HowTo rich results ended, September 13, 2023.
+- December 23, 2026: Updated where Claude's skill upload sits, and explained the evidence that HowTo rich results have ended.
 - December 20, 2026: First published.
-
-## Related research
-
-- [What Is llms.txt? A Plain Guide With a Working Example](https://lowob.com/research/what-is-llms-txt/)
-- [How to Make Your Website Readable by AI Agents](https://lowob.com/research/how-to-make-your-site-readable-by-ai-agents/)
-- [Google Search Console Review (2027)](https://lowob.com/synapse/tools/google-search-console/)
-- [The Best SEO Tools for 2027](https://lowob.com/synapse/stack/seo-platforms-and-crawlers/)
-- [What SEO Is Now: How Search Ranking Works Today](https://lowob.com/research/what-seo-is-now/)

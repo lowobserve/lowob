@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-23-siggraph-2027-talks-panels-courses-and-demos-due@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:SIGGRAPH 2027: talks\, panels\, courses and demos due
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-23-siggrap
+ h-2027-talks-panels-courses-and-demos-due
+DESCRIPTION:Talks\, panels\, courses\, production sessions\, real-time demo
+ s\, emerging technologies and games are all due February 23\, 2027.
+END:VEVENT
+END:VCALENDAR

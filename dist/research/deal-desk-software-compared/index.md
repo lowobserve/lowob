@@ -4,22 +4,19 @@ Source: https://lowob.com/research/deal-desk-software-compared/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-13
+Updated: 2026-12-23
 Function: Revenue
 
 > Summary: Deal desk software compared at December 13, 2026 list prices: PandaDoc from $19 a seat, Salesforce Revenue Cloud $150, Oracle CPQ $240 with a 25-user minimum.
 
-<section id="answer">
-
 **Deal desk software is mostly CPQ (configure, price, quote) software with approval workflows built in. Of the eight tools read on December 13, 2026, four publish a price: PandaDoc from $19 a seat a month, HubSpot Revenue Hub at a $57 or $98 bundle promotion, Salesforce Revenue Cloud at $150 or $200 a user, and Oracle CPQ at $240 a named user with a 25-user minimum. DealHub, Conga and Zuora ask you to call sales, and Subskribe shows only an estimate. Choose by CRM first, because most of these tools assume one.**
 
-</section>
-
-**IN SHORT:** You don't need software to run a deal desk. A written approval matrix, a request form and a log will carry a small team, as [What is a deal desk?](https://lowob.com/research/what-is-a-deal-desk/) sets out. Buy a tool when approvals get slow or untracked at volume. When you do, the seat price is the smallest question. The bigger ones are which CRM license the tool assumes, which plan carries the approval workflow you need, and what minimums and terms sit under the list price. Prices checked December 13, 2026.
+**IN SHORT:** You don't need software to run a deal desk, since a written approval matrix, a request form and a log will carry a small team, as [What is a deal desk?](https://lowob.com/research/what-is-a-deal-desk/) sets out. Buy a tool when approvals get slow or untracked at volume. When you do, look past the seat price to which CRM license the tool assumes, which plan carries the approval workflow you need, and what minimums and terms sit under the list price, because those matter more. Prices checked December 13, 2026.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | Salesforce Revenue Cloud | Growth $150, Advanced $200 per user per month, billed annually; requires a Sales Cloud, Service Cloud or CRM license ([Salesforce](https://www.salesforce.com/sales/revenue-lifecycle-management/pricing/)) |
 | Salesforce CPQ | "End of sale (not end of life)"; no end-of-life date, no forced migration; successor is Revenue Cloud Advanced ([Salesforce](https://www.salesforce.com/sales/cpq/end-of-life/)) |
 | HubSpot CPQ | Needs Revenue Hub Professional or Enterprise; advanced approvals on Enterprise only; promo $57 or $98 per seat per month with Sales Hub, new customers only ([HubSpot Knowledge Base](https://knowledge.hubspot.com/quotes/setting-up-and-using-hubspot-cpq), [HubSpot pricing](https://www.hubspot.com/pricing/sales)) |
@@ -35,7 +32,7 @@ Deal desk software is any tool that builds a quote, checks it against your prici
 
 Most of the products sold for this are **CPQ** tools. CPQ stands for configure, price, quote: the seller picks products and options (configure), the tool applies the price book and discount rules (price), and it produces a document the buyer can sign (quote). A **price book** is the list of products and prices a seller is allowed to quote from. An **approval workflow** is the rule that says which quotes need sign-off and from whom.
 
-You don't need any of it at low volume. The live [deal desk explainer](https://lowob.com/research/what-is-a-deal-desk/) shows a seven-step process and an approval matrix that run on a form and a spreadsheet. The [quote-to-cash piece](https://lowob.com/research/saas-services-quote-to-cash-stack/) puts the trigger well: CPQ makes sense when product combinations and amendments keep outrunning a clear catalog and quote process. If your sellers quote three products off one price list, a tool adds a license bill and a setup project and fixes nothing.
+You don't need any of it at low volume. The [deal desk explainer](https://lowob.com/research/what-is-a-deal-desk/) shows a seven-step process and an approval matrix that run on a form and a spreadsheet. The [quote-to-cash piece](https://lowob.com/research/saas-services-quote-to-cash-stack/) puts the trigger well: CPQ makes sense when product combinations and amendments keep outrunning a clear catalog and quote process. If your sellers quote three products off one price list, a tool adds a license bill and a setup project and fixes nothing.
 
 The signal to buy is volume plus inconsistency. Approvals happen in chat threads and nobody can find them later, discounts drift because the rules live in a manager's head, or quotes go out with the wrong terms. Those are software problems. A slow approver isn't, and no tool fixes a matrix that nobody signed.
 
@@ -43,18 +40,18 @@ The signal to buy is volume plus inconsistency. Approvals happen in chat threads
 
 Eight tools, read from each vendor's own pricing page or price list on December 13, 2026: Salesforce Revenue Cloud, HubSpot CPQ (sold as Revenue Hub), DealHub, PandaDoc, Oracle CPQ, Subskribe, Conga and Zuora. Each is compared on three things a buyer can check: the published price and its conditions, what the vendor says about approvals, and which CRM the tool assumes.
 
-Two more tools were on the list and are left out. Cacheflow and Nue have no facts on this page.
+Cacheflow and Nue aren't covered here.
 
 Some vendors sell a quote document tool, some sell CPQ, and some sell CPQ as one module of a billing or contract suite. PandaDoc is a document and e-signature tool with quoting. Subskribe bundles CPQ with subscription billing and revenue recognition, and Zuora describes CPQ as a channel that pulls price books, approvals and terms from its own catalog. Conga sells CPQ next to contract lifecycle management (CLM), the software that drafts and tracks contracts through renewal. Comparing them on seat price alone hides those differences, which is why the CRM and approval sections below matter more than the price table.
 
-Everything here is as published. Where a page is silent or contradicts itself, the page says so. Negotiated prices aren't covered, because none of these vendors publish them.
+Everything here is as published, and where a page is silent or contradicts itself, this one says so. Negotiated prices aren't covered, because none of these vendors publish them.
 
 ## What does each tool cost, as published?
 
 At list price, the published range runs from $19 to $240 per user per month, and almost every figure comes with a condition that changes the real bill.
 
 | Tool | Plan | List price | Conditions (as published) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | PandaDoc | Starter | $19 per seat per month, annual ($35 monthly) | Free plan up to 5 documents a month; 14-day trial |
 | PandaDoc | Business | $49 per seat per month, annual ($65 monthly) | Approval and CPQ placement inconsistent on the page |
 | PandaDoc | Enterprise | By quote, per seat or per document | Salesforce integration shown as a paid add-on |
@@ -69,9 +66,9 @@ At list price, the published range runs from $19 to $240 per user per month, and
 
 ![Oracle CPQ's $240 base is the highest published list price here. Bar chart of list price per user per month, December 13, 2026: PandaDoc $19 and $49, HubSpot promo $57 and $98, Salesforce $150 and $200, Oracle $240.](https://lowob.com/assets/research/batch-d/deal-desk-software-compared-1.svg)
 
-*Chart: **lowob** RESEARCH. Source: PandaDoc, HubSpot and Salesforce pricing pages (Dec 13, 2026); Oracle CPQ Global Price List (effective Nov 1, 2024)* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: PandaDoc, HubSpot and Salesforce pricing pages (Dec 13, 2026); Oracle CPQ Global Price List (effective Nov 1, 2024)*
 
-Read the bars as list prices only. HubSpot's two figures are a promotion that applies only when you buy Sales Hub as a new customer. HubSpot's sales pricing page doesn't publish a standalone Revenue Hub price, so there's no clean list figure to compare. Salesforce's figures are an add-on on top of a separate CRM license. Oracle's is a per-user price you can't buy fewer than 25 of.
+Read the bars as list prices only. HubSpot's two figures are a promotion that applies only when you buy Sales Hub as a new customer, and its sales pricing page doesn't publish a standalone Revenue Hub price, so there's no clean list figure to compare. Salesforce's figures are an add-on on top of a separate CRM license, and Oracle's is a per-user price you can't buy fewer than 25 of.
 
 The two Salesforce editions differ in scope. Growth covers quoting and a configurator, order capture and subscriptions. Advanced adds contracts and orders, consumption and invoicing, and AI and analytics.
 
@@ -85,10 +82,10 @@ Four of the eight publish a list price, one shows an estimate, and three publish
 
 ![Half of the eight tools read publish a list price. Bar chart counting pricing transparency on December 13, 2026: four publish a list price, three say contact sales only, one shows an estimate only.](https://lowob.com/assets/research/batch-d/deal-desk-software-compared-3.svg)
 
-*Chart: **lowob** RESEARCH. Source: vendor pricing pages and Oracle CPQ price list, read Dec 13, 2026* [Link to this chart](#figure-2)
+*Chart:* ***lowob*** *RESEARCH. Source: vendor pricing pages and Oracle CPQ price list, read Dec 13, 2026*
 
 | Pricing transparency | Tools |
-|---|---|
+| --- | --- |
 | List price published | Salesforce, PandaDoc, Oracle (price list PDF), HubSpot (promotion only) |
 | Estimate only | Subskribe |
 | Contact sales only | DealHub, Conga, Zuora |
@@ -101,20 +98,20 @@ Contact-sales pricing says nothing about product quality. What it does mean is t
 
 ## How do approval workflows differ between tools?
 
-They differ most in which plan carries the feature, and that's where buyers get caught. Here is what each vendor says, and what it doesn't.
+They differ most in which plan carries the feature, and that's where buyers get caught, so here's what each vendor says and what it doesn't.
 
 | Tool | Approval features as published | Plan that carries them |
-|---|---|---|
+| --- | --- | --- |
 | HubSpot CPQ | Standard approvals (any or all approvers); advanced approvals (ordered, logic-based); quote rules that warn or block publishing | Standard on Revenue Hub Professional or Enterprise; advanced on Enterprise only; Super Admin turns approvals on |
-| Salesforce Revenue Cloud | Not readable on the pricing page (edition check marks lost in extraction) | Unverified |
-| DealHub | Parallel approval workflows, customized approval templates, one-click approvals, approval-aware pricing, guided quote configuration | Unverified (tier mapping unreadable) |
+| Salesforce Revenue Cloud | The pages read don't say which edition has them | Not confirmed |
+| DealHub | Parallel approval workflows, customized approval templates, one-click approvals, approval-aware pricing, guided quote configuration | Not confirmed, because the page didn't show clearly which tier has what |
 | PandaDoc | Approval workflows | Business card says Business; comparison table says Enterprise only |
 | Oracle CPQ | No approval detail on the price list or marketing page | Not published |
 | Subskribe | Order approvals and multilevel discounting in CPQ; revenue approval workflows in Billing | CPQ and Billing products |
 | Conga | Not mentioned on the pricing page | Not published |
 | Zuora | CPQ pulls price books, approvals and terms from Zuora's catalog | Not published |
 
-The live [deal desk explainer](https://lowob.com/research/what-is-a-deal-desk/) already covers the two approval systems most teams meet first: HubSpot's standard and advanced quote approvals, and Salesforce Advanced Approvals with serial or parallel chains. **Serial** means approvers sign off one after another; **parallel** means they review at the same time. Parallel is faster when finance and legal both need to see a deal. Serial is safer when the second approver should only see deals the first one passed.
+The [deal desk explainer](https://lowob.com/research/what-is-a-deal-desk/) already covers the two approval systems most teams meet first, which are HubSpot's standard and advanced quote approvals and Salesforce Advanced Approvals with serial or parallel chains. **Serial** means approvers sign off one after another, and **parallel** means they review at the same time. Parallel is faster when finance and legal both need to see a deal, while serial is safer when the second approver should only see deals the first one passed.
 
 PandaDoc's page is inconsistent on where CPQ and approvals sit. Its Enterprise card lists CPQ while the comparison table marks CPQ unavailable on every plan, and its Business card lists approval workflows while the table shows them on Enterprise only. If approvals are the reason you're buying, get the plan that carries them confirmed in writing before you sign.
 
@@ -123,7 +120,7 @@ PandaDoc's page is inconsistent on where CPQ and approvals sit. Its Enterprise c
 Most of these tools assume a CRM, so the CRM you already run narrows the list faster than any feature does.
 
 | Tool | CRM fit as published |
-|---|---|
+| --- | --- |
 | Salesforce Revenue Cloud | Paid add-on; requires a Sales Cloud, Service Cloud or CRM license |
 | HubSpot CPQ | Built into HubSpot; a Revenue Hub seat is needed to create and edit quotes |
 | DealHub | Salesforce, HubSpot and Microsoft Dynamics listed as integrations, with "add on" markers in the CRM integration row |
@@ -149,10 +146,10 @@ If you're on Salesforce CPQ today, nothing on that page forces a decision this q
 
 ## What does a minimum commitment add up to?
 
-A minimum turns a per-user price into a floor on the whole contract. Here is the arithmetic for six plans from five tools at list price. This is an illustrative worked example: 10 seats where no minimum is published, list prices checked December 13, 2026, before discounts, taxes, implementation and add-ons.
+A minimum turns a per-user price into a floor on the whole contract. Here is the arithmetic for six plans from five tools at published prices. This is an illustrative worked example: 10 seats where no minimum is published, list prices checked December 13, 2026, before discounts, taxes, implementation and add-ons.
 
 | Tool | Assumption | Arithmetic | Year one | Over the term |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Oracle CPQ | 25-user minimum, 3-year term | 25 × $240 × 12 | $72,000 | $216,000 over 3 years |
 | Salesforce Revenue Cloud Advanced | 10 users | 10 × $200 × 12 | $24,000 | Annual contract |
 | Salesforce Revenue Cloud Growth | 10 users (no published minimum) | 10 × $150 × 12 | $18,000 | Plus CRM licenses, not included |
@@ -162,7 +159,7 @@ A minimum turns a per-user price into a floor on the whole contract. Here is the
 
 ![Oracle's 25-user minimum puts year one at $72,000 at list price. Illustrative bar chart of year-one list cost: Subskribe estimate $140,000, Oracle $72,000, Salesforce $24,000 and $18,000, HubSpot promo $11,760, PandaDoc $5,880.](https://lowob.com/assets/research/batch-d/deal-desk-software-compared-2.svg)
 
-*Chart: **lowob** RESEARCH. Source: **lowob** worked example from vendor pricing pages, Dec 13, 2026* [Link to this chart](#figure-3)
+*Chart:* ***lowob*** *RESEARCH. Source:* ***lowob*** *worked example from vendor pricing pages, Dec 13, 2026*
 
 The Oracle line shows why minimums matter more than the per-user price. A 10-person team on Oracle still pays for 25 users: 25 × $240 × 12 is $72,000 a year, and the three-year initial term makes it 3 × $72,000, or $216,000. Add one shared test environment at $995 a month and year one rises by 12 × $995, or $11,940.
 
@@ -176,7 +173,7 @@ A small team with simple quotes and no approval chain needs little more than a q
 
 A team already on HubSpot that needs approvals has a short path in HubSpot CPQ, with the caveat that ordered, logic-based approvals need Enterprise. A team on Salesforce has Revenue Cloud, and the CRM license is the cost that buyers forget.
 
-Oracle CPQ's 25-user minimum and three-year term point at large sales teams with a long planning horizon. It isn't for a 10-person team testing whether it needs CPQ at all. Subskribe's $140,000 starting estimate puts it in the same budget range, and it fits a buyer who wants quoting, billing and revenue recognition from one vendor.
+Oracle CPQ's 25-user minimum and three-year term point at large sales teams with a long planning horizon. It isn't for a 10-person team testing whether it needs CPQ at all. Subskribe's $140,000 starting estimate is nearly double Oracle's $72,000 minimum year, so it's for a large budget too, and it fits a buyer who wants quoting, billing and revenue recognition from one vendor.
 
 DealHub, Conga and Zuora don't publish enough to place. Get a quote in the same unit as the published tools before you shortlist them.
 
@@ -185,7 +182,7 @@ DealHub, Conga and Zuora don't publish enough to place. Get a quote in the same 
 Get the answers to these in writing, because each one changed the bill in the comparison above.
 
 | Check | Why it matters here |
-|---|---|
+| --- | --- |
 | Which plan carries the approval workflow you need | PandaDoc's page conflicts; HubSpot's advanced approvals are Enterprise only |
 | Which CRM license the tool requires | Salesforce Revenue Cloud requires a Salesforce CRM license |
 | Whether the CRM integration costs extra | DealHub marks it "add on"; PandaDoc Enterprise lists Salesforce as a paid add-on |
@@ -196,9 +193,9 @@ Get the answers to these in writing, because each one changed the bill in the co
 | How long migration takes | Salesforce estimates 3 to 6 months from CPQ to Revenue Cloud |
 | Which price list is current | Oracle's price list read here is effective November 1, 2024 |
 
-Run one real deal through each finalist before you sign: a multi-year ramp with a discount above your top band. Watch who it routes to and how long it sits, then check that the log shows the reason. If the tool can't run your approval matrix as written, the matrix wins and the tool goes. The [discount governance](https://lowob.com/research/discount-governance/) piece covers how to set the bands that matrix enforces. Partner deals that need registration approval follow a different process, covered in [what is deal registration](https://lowob.com/research/what-is-deal-registration/), and extra discounts paid to partners for registering are covered in [partner incentive programs](https://lowob.com/research/partner-incentive-programs/).
+Before you sign, run one real deal through each finalist, such as a multi-year ramp with a discount above your top band. Watch who it routes to and how long it sits, then check that the log shows the reason. If the tool can't run your approval matrix as written, keep the matrix and drop the tool. The [discount governance](https://lowob.com/research/discount-governance/) piece covers how to set the bands that matrix enforces. Partner deals that need registration approval follow a different process, covered in [what is deal registration](https://lowob.com/research/what-is-deal-registration/), and extra discounts paid to partners for registering are covered in [partner incentive programs](https://lowob.com/research/partner-incentive-programs/).
 
-## What **lowob** would do
+## What lowob would do
 
 1. Write the approval matrix first, from the [deal desk explainer](https://lowob.com/research/what-is-a-deal-desk/), and get it signed by finance and the sales leader.
 2. Shortlist by CRM. On HubSpot, start with HubSpot CPQ; on Salesforce, start with Revenue Cloud; add one independent tool such as DealHub or Subskribe for comparison.
@@ -251,7 +248,7 @@ A deal desk is the people and rules that approve non-standard deals. CPQ is the 
 
 ## Next move
 
-Write down your CRM, the approval rule you need most, and how many people create quotes. Those three answers cut this list to two tools. Then read [What is a deal desk?](https://lowob.com/research/what-is-a-deal-desk/) for the matrix the tool has to run.
+Write down your CRM, the approval rule you need most and how many people create quotes, because those three answers narrow this list quickly. Then read [What is a deal desk?](https://lowob.com/research/what-is-a-deal-desk/) for the matrix the tool has to run.
 
 [Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=batchd-bd-17)
 
@@ -272,17 +269,29 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - [Conga: Pricing](https://www.conga.com/pricing)
 - [Zuora: Pricing](https://www.zuora.com/pricing)
 
-*Last checked December 13, 2026. Written by **lowob** RESEARCH.*
+*Last checked December 13, 2026. Written by* ***lowob** RESEARCH**.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). Deal Desk Software Compared: CPQ, Approvals and Pricing. **lowob**. Published December 13, 2026, updated December 23, 2026. [https://lowob.com/research/deal-desk-software-compared/](https://lowob.com/research/deal-desk-software-compared/)
+
+BibTeX
+
+```
+@online{lowob2026dealdesksoftwarecompared,
+  author  = {{lowob RESEARCH}},
+  title   = {Deal Desk Software Compared: CPQ, Approvals and Pricing},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/deal-desk-software-compared/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Corrected how the Subskribe estimate compares with Oracle's minimum, and described the worked example as using published prices.
 - December 13, 2026: First published with eight tools, prices checked December 13, 2026.
-
-## Related research
-
-- [What is a deal desk? Process flow, approval matrix template and setup guide](https://lowob.com/research/what-is-a-deal-desk/)
-- [Discount governance](https://lowob.com/research/discount-governance/)
-- [How to quote and invoice software, implementation and support in one deal](https://lowob.com/research/saas-services-quote-to-cash-stack/)
-- [What is deal registration?](https://lowob.com/research/what-is-deal-registration/)
-- [Flat seat vs consumption pricing for AI tools: which is easier to budget?](https://lowob.com/research/seat-vs-consumption-pricing-budget-predictability/)
-- [Partner incentive programs: MDF, SPIFFs and rebates](https://lowob.com/research/partner-incentive-programs/)

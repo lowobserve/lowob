@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-07-24-agntcon-mcpcon-europe-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:AGNTCon + MCPCon Europe 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-07-24-agntcon
+ -mcpcon-europe-2027-early-price
+DESCRIPTION:Attendee tickets are GBP 299 until July 24\, 2027\, then GBP 45
+ 5. Academic GBP 140. 20% VAT is extra.
+END:VEVENT
+END:VCALENDAR

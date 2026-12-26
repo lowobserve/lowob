@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-15-pycon-us-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:PyCon US 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-15-pycon-u
+ s-2027-early-price
+DESCRIPTION:Student USD 129\, individual USD 439 and corporate USD 849 unti
+ l February 15\, 2027 or the first 500 tickets\, whichever comes first. The
+ n USD 159\, USD 489 and USD 899.
+END:VEVENT
+END:VCALENDAR

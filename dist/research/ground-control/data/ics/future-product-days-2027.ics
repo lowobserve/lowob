@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Future Product Days 2027
 BEGIN:VEVENT
 UID:future-product-days-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270925
 SUMMARY:Future Product Days 2027
 LOCATION:CityCube Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .futureproductdays.com/\nDetails: https://lowob.com/research/ground-contro
- l/events/future-product-days-2027/
-URL:https://lowob.com/research/ground-control/events/future-product-days-2
- 027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ futureproductdays.com/\nDetails: https://lowob.com/research/ground-control
+ /events/future-product-days-2027/
+URL:https://lowob.com/research/ground-control/events/future-product-days-20
+ 27/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

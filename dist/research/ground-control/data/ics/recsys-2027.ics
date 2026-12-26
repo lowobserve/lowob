@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:ACM RecSys 2027
 BEGIN:VEVENT
 UID:recsys-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:ACM RecSys 2027
-LOCATION:Hilton Hawaiian Village Waikiki Beach Resort\, Honolulu\, HI\, Un
- ited States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://rec
- sys.acm.org/recsys27/\nDetails: https://lowob.com/research/ground-control/
- events/recsys-2027/
+LOCATION:Hilton Hawaiian Village Waikiki Beach Resort\, Honolulu\, HI\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://recs
+ ys.acm.org/recsys27/\nDetails: https://lowob.com/research/ground-control/e
+ vents/recsys-2027/
 URL:https://lowob.com/research/ground-control/events/recsys-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

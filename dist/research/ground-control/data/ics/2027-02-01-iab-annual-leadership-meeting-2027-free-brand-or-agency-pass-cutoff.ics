@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-01-iab-annual-leadership-meeting-2027-free-brand-or-agency-pass
+ -cutoff@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:IAB Annual Leadership Meeting (ALM) 2027: free Brand or Agency Pass
+  cutoff
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-01-iab-ann
+ ual-leadership-meeting-2027-free-brand-or-agency-pass-cutoff
+DESCRIPTION:A free Brand or Agency Pass goes to the first 100 qualifying re
+ gistrations completed by February 1\, 2027\, the opening day. General pass
+ es are USD 3\,495 for members and USD 4\,495 for non-members.
+END:VEVENT
+END:VCALENDAR

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:IEEE Symposium on Security and Privacy 2027
 BEGIN:VEVENT
 UID:ieee-symposium-on-security-and-privacy-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270521
 SUMMARY:IEEE Symposium on Security and Privacy 2027
 LOCATION:Le Centre Sheraton Montreal Hotel\, Montreal\, Canada
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://sp20
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://sp20
  27.ieee-security.org/\nDetails: https://lowob.com/research/ground-control/
  events/ieee-symposium-on-security-and-privacy-2027/
 URL:https://lowob.com/research/ground-control/events/ieee-symposium-on-secu

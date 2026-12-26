@@ -1,18 +1,21 @@
 # What does a company brain cost? Your 90-day plan
 
 Source: https://lowob.com/research/company-brain/25-cost-and-90-day-plan/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-02 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-02
+Updated: 2026-12-23
 
-> Summary: What AI implementation costs a 5 to 50 person team, how to price your work once it saves hours, what to measure, and a 90-day plan for the first module.
+> Summary: A company brain costs a 15-person team about $23,400 in year one on a worked estimate. See each line, what to measure and a 90-day plan.
 
-*Updated 8 December 2026 · Next review: June 2027*
+About $23,400 in year one for a 15-person team on a worked estimate, and nearly two thirds of that is people's time. Here's how to price the build and the running costs, and what to do first.
+
+*Updated December 23, 2026 · Next review: June 2027*
 
 The 60-second version
 
-AI implementation cost for a small team is mostly owner time and configuration of tools you already pay for, plus capped model usage. The build is that configuration plus a thin layer you write: definitions, rules, prompts and tests. The run is owner time, model usage under caps, and outside support. Price the run before you start, measure two or three outcomes against a baseline, and if you bill by the hour, change how you price, because every hour the system saves is revenue you'd otherwise lose. Then follow a 90-day plan: audit in the first month, build and pilot one module in the second, measure and decide in the third. This chapter closes the series with the numbers and the plan.
+A company brain (one shared record of your work that your AI tools can read) costs a 15-person team about $23,400 in year one on the worked estimate below, or about $15,200 if you already pay for the AI seats, notetaker and automation tool. Most of that is people's time, and very little is AI usage. So price the monthly run before you start, and measure two or three results against a baseline. The 90-day plan is simple, with the audit in the first month, one module built and piloted in the second, and measuring and deciding in the third. If you bill by the hour, plan a pricing change too, because hours the system saves are hours you can't bill.
 
-**Do this first:** **Fill in the planning table** with your numbers.
+**Do this first: Fill in the budget worksheet** with your numbers.
 
 Short on time? Start with [how to build a company brain in 5 steps](https://lowob.com/research/build-your-company-brain/).
 
@@ -20,12 +23,14 @@ Short on time? Start with [how to build a company brain in 5 steps](https://lowo
 
 | Fact | As of | Source |
 | --- | --- | --- |
-| 46.9% of enterprises reported AI spend over budget in the second half of 2026 | 2026 | [Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/) |
-| Stanford's Digital Economy Lab expects hybrid retainer-plus-outcome contracts to win out over pure outcome pricing for AI-enabled services | Aug 2026 | [Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/app/uploads/2026/08/AI_Agents_and_Consulting_Service_Pricing.pdf) |
+| 46.9% of 1,636 technology decision makers said their organization's AI spend was over budget | Sep 2026 | [Futurum](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/) |
+| A Stanford Digital Economy Lab paper expects hybrid contracts to win out over pure outcome pricing for consulting work where the results are hard to pin on the consultant alone | Aug 2026 | [Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/app/uploads/2026/08/AI_Agents_and_Consulting_Service_Pricing.pdf) |
 | 19.8% of US businesses used AI in some business function | May 2026 | [US Census Bureau](https://census.gov/library/stories/2026/05/ai-use-businesses.html) |
 | Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs among the causes | Jun 2025 | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) |
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
+![The 90-day plan: audit, build and pilot, measure and decide.](https://lowob.com/assets/research/company-brain/25-cost-and-90-day-plan-1.svg)
+
+Chart: **lowob** RESEARCH.
 
 ## What are the costs?
 
@@ -36,27 +41,37 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-1)
 | **People** | Owner and backup time; the weekly and monthly rituals | The cost most plans forget ([Chapter 24](https://lowob.com/research/company-brain/24-running-it/)) |
 | **Setup and support** | The audit, definitions, first workflow, tests; outside help for fixes and upgrades | One-off plus ongoing |
 
-### A planning table
+### A worked estimate for a 15-person team
 
-Use this to build your own estimate. Fill in your numbers; the shape matters more than the totals.
+This is an illustrative estimate, not a quote and not client data. It assumes a team of 15 people, one module that turns meeting notes into CRM updates and follow-up drafts, and 200 drafts a month. Time is valued at $47.39 an hour, which was the average cost of private-sector work in September 2026, wages plus benefits ([BLS](https://www.bls.gov/news.release/ecec.nr0.htm)). Your people may cost more, so swap in your own rate.
 
-| Item | Build (one-off) | Run (per month) |
+| Line | The arithmetic | Cost |
 | --- | --- | --- |
-| Audit (seven passes) | Owner time, or outside help |  |
-| Definitions, permissions, scored tasks | Owner + leads, a few days |  |
-| First module or pilot | Configuration, 2 to 4 weeks |  |
-| Licenses | Any new tools | Net change after cuts |
-| Model usage |  | Capped |
-| Owner |  | About 2 hours a week |
-| Rituals |  | 15 minutes a week + 1 hour a month |
-| Outside support |  | Retainer or as needed |
-| Stage 2 (if triggered) | Migration, 2 to 4 weeks | Managed database, gateway, small app |
+| **Build, one-off** |  |  |
+| Owner, 12 weeks | 6 hours × 12 × $47.39 | $3,412 |
+| Four team leads: definitions, permissions, scored tasks | 4 × 6 hours × $47.39 | $1,137 |
+| Training | 15 people × 1 hour × $47.39 | $711 |
+| **Build total** |  | **$5,260** |
+| **Run, per month** |  |  |
+| AI assistant seats | 15 × $25 (Claude Team Standard) | $375 |
+| Notetaker | 15 × $14 (Granola Business) | $210 |
+| Automation | Zapier Team, 2,000 tasks | $103.50 |
+| Model usage | 200 drafts × about $0.08 | $15.68 |
+| Owner, backup and check-ins | 154 hours a year ÷ 12 × $47.39 | $608 |
+| People checking drafts | 200 × 3 minutes = 10 hours × $47.39 | $474 |
+| **Run total** |  | **$1,786 a month** |
 
-Two rules from 2026's overspends: set the run budget **before** go-live, and put a **cap with an 80% alert** on every usage-priced component. Nearly half of enterprises went over their AI budgets in late 2026, and in the builds **lowob** sees, the overrun is almost always in the run.
+**Year one comes to about $23,400.** That's made up of the $5,260 build, 12 months of tools and usage at $704, and nine months of running time at $1,082 once the 90 days are over. If you already pay for the first three tools, take out $688.50 a month and year one is about $15,200.
+
+There are three things to know about these numbers. The tool prices come from **lowob**'s [cost guide for a small team](https://lowob.com/research/what-it-costs-to-set-up-ai-for-a-small-team/), and the usage rate from its [AI agent cost example](https://lowob.com/research/how-much-does-an-ai-agent-cost/). The hours are **lowob** planning assumptions, at two a week for the owner plus short check-ins for others ([Chapter 24](https://lowob.com/research/company-brain/24-running-it/)). Outside help is extra, and a **lowob** SYNAPSE audit starts at $1,000.
+
+There are two rules to take from 2026's overspends, which are to set the run budget **before** go-live and to put a **cap with an 80% alert** on every usage-priced component. In a September 2026 [Futurum survey](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/), 46.9% of 1,636 technology decision makers said their AI spend was over budget. The build is a one-off you can quote, whereas the run keeps going and usage can grow, so that's the part to cap.
 
 ### What outside help costs
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-2)
+![The lowob SYNAPSE price ladder: free consultation, audit starting from $1,000, quoted pilot and build, and a run step scoped to fit.](https://lowob.com/assets/research/company-brain/25-cost-and-90-day-plan-2.svg)
+
+Chart: **lowob** RESEARCH.
 
 If you bring someone in, this is the pricing. **lowob** SYNAPSE is a ladder, so you can stop at any step:
 
@@ -66,13 +81,13 @@ If you bring someone in, this is the pricing. **lowob** SYNAPSE is a ladder, so 
 | **Stack audit and advice** | The seven passes, scorecard and recommendations | From $1,000, set by stack size |
 | **Pilot** | One workflow built and measured over 2 to 4 weeks | Quoted after the audit |
 | **Build** | The full layer on your own stack | An 8-week project, quoted |
-| **Run** | Owner-as-a-service: rituals, monitoring, changes | Scoped to fit |
+| **Run** | **lowob** runs it with you: weekly and monthly checks, monitoring, changes | Scoped to fit |
 
-Tools, seats and model usage are paid by you directly. Whoever you use, insist on fixed quotes, your accounts, and everything exportable as plain files.
+You pay for tools, seats and model usage directly. Whoever you use, insist on fixed quotes, your own accounts and everything exportable as plain files.
 
 ## What should you measure?
 
-Pick two or three outcomes tied to the module you build, and measure a baseline first.
+Pick two or three outcomes tied to the module you're building, and measure a baseline before anything else.
 
 | Module | Measures |
 | --- | --- |
@@ -83,17 +98,19 @@ Pick two or three outcomes tied to the module you build, and measure a baseline 
 
 ### Cost per useful output
 
-The single most useful efficiency number: total monthly cost (licenses, usage, a share of owner time) divided by the outputs people actually used (drafts sent, briefs read, signals acted on). If it rises month on month, something's wrong: costs creeping, or outputs going unused.
+The most useful efficiency number is total monthly cost (licenses, usage, a share of owner time) divided by the outputs people actually used (drafts sent, briefs read, signals acted on). In the estimate above, if people use 160 of the 200 drafts, that's $1,786 ÷ 160, or about $11 each. If the number goes up month after month, either costs are creeping up or outputs are going unused.
 
 ### Being honest about value
 
-Hours saved are real but easy to overstate. Count them conservatively (what people actually stopped doing, not what the agent could theoretically replace), and pair them with an outcome that matters: replies, meetings, response times, revenue retained. If you can't show an outcome after 90 days, Gartner's list of cancellation causes (cost, unclear value, weak controls) applies to you too, and it's better to stop or change course than to drift.
+Hours saved are real, but it's easy to overstate them. Count conservatively (what people actually stopped doing, not what the agent could theoretically replace), and pair the hours with an outcome that matters, like replies, meetings, response times or revenue retained. If you can't show an outcome after 90 days, Gartner's list of cancellation causes (cost, unclear value, weak controls) applies to you too, and it's better to stop or change course than to drift.
 
 ## How should your pricing change once the stack works?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-3)
+![Pricing models and what efficiency becomes under each.](https://lowob.com/assets/research/company-brain/25-cost-and-90-day-plan-3.svg)
 
-If you bill by the hour, every hour the system saves is revenue lost. A firm that answers faster, writes proposals in half the time and briefs partners in minutes will, under hourly billing, earn less for better work.
+Chart: **lowob** RESEARCH.
+
+If you bill by the hour, every hour the system saves is an hour you can't bill. A firm that answers faster, writes proposals in half the time and briefs partners in minutes will earn less for better work under hourly billing, unless it fills those hours with other paid work.
 
 | Model | How it handles efficiency | Fits |
 | --- | --- | --- |
@@ -103,11 +120,11 @@ If you bill by the hour, every hour the system saves is revenue lost. A firm tha
 | **Retainer plus outcome** | Shares upside on agreed results | Work with measurable outcomes |
 | **Productized offer** | A packaged result at a set price | Repeatable playbooks, once proven |
 
-Stanford's Digital Economy Lab expects hybrid retainer-plus-outcome contracts to win out over pure outcome pricing for AI-enabled services, partly because it's hard for both sides to agree on what caused a result. The piece on [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/) covers pricing models in more depth. The practical sequence for most service firms: move scoped work to fixed fees first, keep retainers for ongoing work, and productize only playbooks your decision log shows are working ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
+A [Stanford Digital Economy Lab paper](https://digitaleconomy.stanford.edu/app/uploads/2026/08/AI_Agents_and_Consulting_Service_Pricing.pdf) from August 2026 expects hybrid contracts, where only part of the pay depends on results, to win out over pure outcome pricing for work where it's hard to separate the consultant's part from everything else the client is doing. Better tracking doesn't fix that, because it tells you what happened and not who caused it. Where the cause is clear, such as how accurate a fraud detection agent is, more of the fee can ride on the outcome. The piece on [seats, usage or outcomes](https://lowob.com/research/seats-usage-or-outcomes/) goes into pricing models in more depth. For most service firms the practical order is to move scoped work to fixed fees first, keep retainers for ongoing work, and only productize the playbooks your decision log shows are working ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
 
 ## Your 90-day plan
 
-This pulls the whole series into one sequence.
+Here's the whole series pulled into one sequence.
 
 ### Days 1 to 30: audit and foundations
 
@@ -118,7 +135,7 @@ This pulls the whole series into one sequence.
 | 3 | Exit test and scorecard for every memory-holding tool. Keep, buy, configure or build | [8](https://lowob.com/research/company-brain/08-ownership-and-exit/), [9](https://lowob.com/research/company-brain/09-tool-scorecard/), [3](https://lowob.com/research/company-brain/03-keep-buy-configure-build/) |
 | 4 | Three-people test and glossary. Permission table. First 20 scored tasks. Stage triggers | [11](https://lowob.com/research/company-brain/11-shared-definitions/), [15](https://lowob.com/research/company-brain/15-the-actions-layer/), [21](https://lowob.com/research/company-brain/21-scored-tasks/), [4](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/) |
 
-**Output:** the audit tables, a glossary, a permission table, 20 scored tasks, triggers, and the choice of first module.
+**Output:** you come out with the audit tables, a glossary, a permission table, 20 scored tasks, triggers and your choice of first module.
 
 ### Days 31 to 60: record and first module
 
@@ -137,7 +154,7 @@ This pulls the whole series into one sequence.
 | --- | --- | --- |
 | 9 | Run scored tasks; tune voice examples and definitions | [21](https://lowob.com/research/company-brain/21-scored-tasks/) |
 | 10 | Risk register; test three safeguards; write the runbook | [23](https://lowob.com/research/company-brain/23-failure-modes/), [24](https://lowob.com/research/company-brain/24-running-it/) |
-| 11 | Caps, logs and (if needed) a gateway; review costs | [22](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/) |
+| 11 | Review costs, caps and logs, and add a gateway if you need one | [22](https://lowob.com/research/company-brain/22-model-gateway-and-mcp/) |
 | 12 | First monthly review against baseline; decide keep, adjust or stop; record the decision; pick the next module | [25](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/), [13](https://lowob.com/research/company-brain/13-capturing-reasoning/) |
 
 **By day 90 you'll have:** measured results, a decision, and the plan for the next 90 days: usually the next module (community queue or outside signals) or the move to stage 2.
@@ -162,17 +179,17 @@ This pulls the whole series into one sequence.
 | **Service business** | Missed-call capture and booking replies | Review replies and repeat-customer reminders |
 | **Ecommerce** | Order and returns questions | Review replies and creator relationships |
 
-The [connected stack for service businesses](https://lowob.com/research/connected-stack-for-service-businesses/) covers the service-business version in more detail.
+If you run a service business, the [connected stack for service businesses](https://lowob.com/research/connected-stack-for-service-businesses/) covers that version in more detail.
 
 ## Budget worksheet
 
 | Line | Build | Monthly run | Notes |
 | --- | --- | --- | --- |
-| Owner time |  |  | Hours × internal cost |
-| Backup time |  |  |  |
+| Owner time |  |  | Hours × internal cost. Start with 6 hours a week to build, 2 to run |
+| Backup and reviewer time |  |  | Include the minutes people spend checking drafts |
 | New licenses |  |  | Net of cancellations |
 | Model usage |  |  | Capped |
-| Gateway or database (stage 2) |  |  | Only if triggered |
+| Gateway or database (stage 2) |  |  | Only if you outgrow the light setup ([Chapter 4](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/)) |
 | Outside help |  |  | Audit, pilot, support |
 | **Total** |  |  |  |
 | Savings from canceled tools |  |  | From the inventory |
@@ -180,7 +197,7 @@ The [connected stack for service businesses](https://lowob.com/research/connecte
 
 ## Reporting to leadership or a board
 
-One page, monthly:
+Send one page a month:
 
 | Section | Contents |
 | --- | --- |
@@ -190,22 +207,13 @@ One page, monthly:
 | **Risk** | Risk register status; any incidents and what changed |
 | **Decisions needed** | Stage move, next module, budget changes |
 
-Keep the decision log as the record behind it ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
-
-## Which chapters does the 90-day plan draw on?
-
-The last chapter turns the series into a budget and a calendar.
-
-| Direction | Chapter | Why |
-| --- | --- | --- |
-| Needs | [Chapter 3: Keep, buy, configure or build](https://lowob.com/research/company-brain/03-keep-buy-configure-build/) | The box sort |
-| Needs | [Chapter 4: Stage 1 to stage 2](https://lowob.com/research/company-brain/04-stage-1-to-stage-2/) | Stage costs |
-| Needs | [Chapter 24: Running it](https://lowob.com/research/company-brain/24-running-it/) | Run costs |
-| Feeds | [Chapter 1: What a company brain is](https://lowob.com/research/company-brain/01-what-a-company-brain-is/) | Back to the start for the next module |
+Keep the decision log behind it as the record ([Chapter 13](https://lowob.com/research/company-brain/13-capturing-reasoning/)).
 
 ## What does good look like at 30, 60 and 90 days?
 
-Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
+![What good looks like for the 90-day plan at 30, 60 and 90 days: Day 30: Budget and caps set; Day 60: First module live; Day 90: Decision made with numbers and recorded.](https://lowob.com/assets/research/company-brain/25-cost-and-90-day-plan-4.svg)
+
+Chart: **lowob** RESEARCH.
 
 | By day | You should see | If you don't |
 | --- | --- | --- |
@@ -215,36 +223,36 @@ Chart: **lowob** RESEARCH. [Link to this chart](#figure-4)
 
 ## What objections come up with the 90-day plan?
 
-**"We can't measure value precisely."** You don't need precision. A baseline and two or three outcomes compared at day 90 is enough to decide.
+**"We can't measure value precisely."** You don't need precision, since a baseline and two or three outcomes compared at day 90 are enough to decide.
 
-**"We bill hourly and clients expect it."** Start with fixed fees for well-scoped work and keep hourly for open-ended work. Clients usually prefer knowing the price.
+**"We bill hourly and clients expect it."** Start with fixed fees for well-scoped work and keep hourly for the open-ended work. A fixed fee also tells the client what they'll pay before you start, which makes it an easier change to raise.
 
-**"90 days is too slow."** It's a plan for doing it once, properly. Teams that skip the audit usually spend longer undoing the first build.
+**"90 days is too slow."** It's a plan for doing it once and doing it properly. If you skip the audit, you can end up spending that time later, undoing a first build that sat on duplicate records or the wrong tool.
 
-**"Outside help is expensive."** Use it where it saves the most: the audit, the first pilot and the runbook. Keep the running in-house if you can staff it.
+**"Outside help is expensive."** Use it where it saves you the most, which is the audit, the first pilot and the runbook, and keep the running in-house if you can staff it.
 
-**"What if the first module fails?"** Then you've learned which foundation to fix, cheaply. Record why and pick a better first workflow.
+**"What if the first module fails?"** Then you've found out which foundation needs fixing, and found out cheaply. Record why and pick a better first workflow.
 
 ## What happens in the plan's first two weeks?
 
-Set up the budget and the measures before the 90 days start.
+You set up the budget and the measures as the 90 days start.
 
 | Day | Do | Output |
 | --- | --- | --- |
 | 1 | Name owner and backup | Owners |
-| 2 | Fill in the planning table | Draft budget |
+| 2 | Send the inventory question and start the budget worksheet | Tool list started, draft budget |
 | 3 | Pick two or three outcomes | Measures |
 | 4 | Measure baselines | Baselines |
 | 5 | Set caps on every usage-priced tool | Caps |
 | 6 | Agree the run budget with whoever approves spending | Approved budget |
 | 7 | Review pricing if you bill hourly | Pricing note |
 | 8 | Put the 90-day plan in calendars | Calendar |
-| 9 | Send the inventory question | Week 1 underway |
-| 10 | Hold the first Friday triage | Rhythm started |
+| 9 | Check who owns each tool and revoke stale connected apps | Access list |
+| 10 | Trace one handoff, and book the Friday triage from week 8 | First workflow idea, rhythm booked |
 
 ## A closer look: counting hours honestly
 
-When teams report time saved, three errors inflate the number:
+When teams report time saved, three mistakes tend to inflate the number:
 
 | Error | Fix |
 | --- | --- |
@@ -252,7 +260,7 @@ When teams report time saved, three errors inflate the number:
 | Ignoring review and editing time | Subtract the time spent on gates and edits |
 | Counting the best week | Use the median of four weeks |
 
-Report the conservative number alongside one outcome measure. It's more credible, and it's the one that survives a skeptical board.
+Report the conservative number alongside one outcome measure. It's more believable, and it's the number that will survive a skeptical board.
 
 ## Three ways to run the 90 days
 
@@ -262,22 +270,22 @@ Report the conservative number alongside one outcome measure. It's more credible
 | **With the right tools** | Use the tool categories that do this job well, and score each tool before you commit ([Chapter 9](https://lowob.com/research/company-brain/09-tool-scorecard/)) | You know the job and want the tooling right | [Billing](https://lowob.com/synapse/stack/#dir-bill), [Model gateways](https://lowob.com/synapse/stack/#dir-gate) in the **lowob** SYNAPSE directory, and the [2027 picks](https://lowob.com/research/lowob-top-picks-2027-ai-governance/) |
 | **Done with you** | Run with you as part of **lowob** SYNAPSE: audit, pilot, build or run | You'd rather move faster, or nobody has the time | [Book a free one-hour consultation](https://lowob.com/contact/?offer=synapse&source=brain-ch25-ways) |
 
-Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/stack/) asks seven questions and gives you a starting stack by layer.
+Not sure which tools you need at all? The [2027 stack builder](https://lowob.com/synapse/builder/) asks ten questions and gives you a starting stack by layer.
 
-## More from **lowob** RESEARCH
+## More from lowob RESEARCH
 
-* [How to measure AI ROI](https://lowob.com/research/how-to-measure-ai-roi/)
-* [How much does an AI agent cost?](https://lowob.com/research/how-much-does-an-ai-agent-cost/)
-* [What is outcome-based pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/)
-* [Per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)
+- [How to measure AI ROI](https://lowob.com/research/how-to-measure-ai-roi/)
+- [How much does an AI agent cost?](https://lowob.com/research/how-much-does-an-ai-agent-cost/)
+- [What is outcome-based pricing for AI?](https://lowob.com/research/what-is-outcome-based-pricing-for-ai/)
+- [Per-resolution vs per-outcome pricing](https://lowob.com/research/per-resolution-vs-per-outcome-pricing/)
 
 ## If you already know this:
 
-Price the run before the build, cap every usage-priced component, and measure cost per useful output monthly. Pick two or three outcomes with a baseline before you start, and decide at day 90 with the numbers. If you bill by the hour, move scoped work to fixed fees as the system starts saving time, or the efficiency shows up as lost revenue.
+Price the run before the build, cap every usage-priced component and check cost per useful output monthly. Pick two or three outcomes with a baseline before you start, then decide at day 90 with the numbers. If you bill by the hour, move scoped work to fixed fees as the system starts saving time, or the efficiency shows up as lost revenue.
 
-## What we'd do
+## What lowob would do
 
-1. **Fill in the planning table** with your numbers.
+1. **Fill in the budget worksheet** with your numbers.
 2. **Set the run budget and caps** before go-live.
 3. **Pick two or three outcome measures** and record the baseline.
 4. **Print the 90-day plan** and put week 1 in the calendar.
@@ -286,43 +294,41 @@ Price the run before the build, cap every usage-priced component, and measure co
 
 ## Common questions
 
-**How much does it cost to implement AI in a small business?**
-**How much does it cost to implement AI in a small business?** Mostly owner time and configuration of tools you already pay for, plus capped model usage and optional outside help. Price the monthly run as well as the build: owner hours, usage, support and any new licenses.
+**How much does it cost to implement AI in a small business?** About $23,400 in year one for a 15-person team, on this chapter's illustrative estimate, or about $15,200 if you already pay for the main tools. People's time is the largest part. AI usage is about $16 a month in the example. Outside help is extra.
 
 **How do you measure AI ROI?**
-**How do you measure AI ROI?** Pick two or three outcomes tied to the workflow (follow-up time, replies, response times), measure a baseline first, compare after 90 days, and track cost per useful output monthly.
+Pick two or three outcomes tied to the workflow (follow-up time, replies, response times), measure a baseline first, compare after 90 days, and track cost per useful output monthly.
 
-**Should we change our pricing because of AI?**
-**Should we change our pricing because of AI?** If you bill hourly, yes: efficiency otherwise becomes lost revenue. Fixed fees, retainers and retainer-plus-outcome models keep it as margin or capacity.
+**Should we change our pricing because of AI?** If you bill hourly, yes, since efficiency otherwise turns into lost revenue. With fixed fees and retainers you keep it as margin or capacity, and a retainer plus outcome shares the upside on agreed results.
 
 **What's a realistic AI implementation timeline?**
 About 90 days to audit, set foundations, pilot one module and decide, for a team of 10 to 50 people working part time on it.
 
-**What if it doesn't work?**
-**What if it doesn't work?** Stop, record why, fix the record and definitions or choose a better first workflow, and re-run. A clear stop at day 90 is better than drifting for a year.
+**What if it doesn't work?** Stop, record why, then fix the record and definitions or choose a better first workflow, and run it again. A clear stop at day 90 beats drifting for a year.
 
 ## Where to go from here
 
-That's the series. If you've read this far, you have everything you need to start on your own: the [free 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) has every table, and the [2027 stack builder](https://lowob.com/synapse/stack/) gives you a starting stack by layer. If you'd rather have help, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch25)Starts with a free one-hour consultation.. It starts with a free one-hour consultation. And if the bigger question is how you find, win and keep customers, start with [**lowob** READ](https://lowob.com/the-read/).
+That's the whole series, and it's enough to get started on your own. The [free 2027 Stack Audit workbook](https://lowob.com/downloads/lowob-2027-stack-audit.pdf) has every table, and the [2027 stack builder](https://lowob.com/synapse/builder/) gives you a starting stack by layer. If you'd rather have help, [book **lowob** SYNAPSE](https://lowob.com/contact/?offer=synapse&source=brain-ch25). It starts with a free one-hour consultation.
 
 Previous: [Chapter 24: Running it](https://lowob.com/research/company-brain/24-running-it/) · Back to: [The Company Brain series](https://lowob.com/research/company-brain/)
 
 ## Sources
 
-* [Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/)
-* [Stanford Digital Economy Lab: AI agents and consulting service pricing (Aug 2026)](https://digitaleconomy.stanford.edu/app/uploads/2026/08/AI_Agents_and_Consulting_Service_Pricing.pdf)
-* [US Census Bureau: AI use by businesses (May 2026)](https://census.gov/library/stories/2026/05/ai-use-businesses.html)
-* [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
+- [Futurum: 46.9% of enterprises report AI spend over budget in 2H 2026](https://futurumgroup.com/press-release/46-9-of-enterprises-report-ai-spend-over-budget-in-2h-2026/)
+- [Stanford Digital Economy Lab: Pricing Consulting Services in the Age of Agentic AI (Aug 2026)](https://digitaleconomy.stanford.edu/app/uploads/2026/08/AI_Agents_and_Consulting_Service_Pricing.pdf)
+- [US Census Bureau: AI use by businesses (May 2026)](https://census.gov/library/stories/2026/05/ai-use-businesses.html)
+- [Gartner: Over 40% of agentic AI projects will be canceled by end of 2027 (Jun 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)
+- [BLS: Employer Costs for Employee Compensation (September 2026)](https://www.bls.gov/news.release/ecec.nr0.htm)
 
 ## Next move
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)Starts with a free one-hour consultation.[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=article) Starts with a free one-hour consultation. [See how it works](https://lowob.com/synapse/)
 
 ## How to cite this
 
 Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
 
-**Cite as:** **lowob** SYNAPSE (2026). What a company brain costs, and your 90-day plan. **lowob** RESEARCH. Published 2 December 2026, updated 2 December 2026. [https://lowob.com/research/company-brain/25-cost-and-90-day-plan/](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/)
+**Cite as:** **lowob** SYNAPSE (2026). What a company brain costs, and your 90-day plan. **lowob**. Published December 2, 2026, updated December 23, 2026. [https://lowob.com/research/company-brain/25-cost-and-90-day-plan/](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/)
 
 BibTeX
 
@@ -339,34 +345,8 @@ BibTeX
 
 Using a chart? Each chart has its own link (for example [https://lowob.com/research/company-brain/25-cost-and-90-day-plan/#figure-1](https://lowob.com/research/company-brain/25-cost-and-90-day-plan/#figure-1)). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
-Changelog
+## Changelog
 
-* 2 Dec 2026: First published.
-
-[All Research](https://lowob.com/research/#all)
-
-## Content List
-
-1. [Key facts](#key-facts)
-2. [What are the costs?](#what-are-the-costs)
-3. [What should you measure?](#what-should-you-measure)
-4. [How should your pricing change once the stack works?](#how-should-your-pricing-change-once-the-stack-works)
-5. [Your 90-day plan](#your-90-day-plan)
-6. [What the next 90 days usually look like](#what-the-next-90-days-usually-look-like)
-7. [Does this look different in your kind of business?](#does-this-look-different-in-your-kind-of-business)
-8. [Budget worksheet](#budget-worksheet)
-9. [Reporting to leadership or a board](#reporting-to-leadership-or-a-board)
-10. [Which chapters does the 90-day plan draw on?](#which-chapters-does-the-90-day-plan-draw-on)
-11. [What does good look like at 30, 60 and 90 days?](#what-does-good-look-like-at-30-60-and-90-days)
-12. [What objections come up with the 90-day plan?](#what-objections-come-up-with-the-90-day-plan)
-13. [What happens in the plan's first two weeks?](#what-happens-in-the-plans-first-two-weeks)
-14. [A closer look: counting hours honestly](#a-closer-look-counting-hours-honestly)
-15. [Three ways to run the 90 days](#three-ways-to-run-the-90-days)
-16. [More from lowob RESEARCH](#more-from-lowob-research)
-17. [If you already know this:](#if-you-already-know-this)
-18. [What we'd do](#what-wed-do)
-19. [Common questions](#common-questions)
-20. [Where to go from here](#where-to-go-from-here)
-21. [Sources](#sources)
-22. [Next move](#next-move)
-23. [How to cite this](#cite-this-heading)
+- December 23, 2026: Read the Stanford pricing paper again and added the condition it puts on hybrid contracts.
+- December 23, 2026: Removed two claims about how builds usually go that had no evidence behind them, and said who was surveyed for the AI budget figure.
+- Dec 2, 2026: First published.

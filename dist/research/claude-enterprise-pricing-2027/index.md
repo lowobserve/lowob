@@ -1,4 +1,4 @@
-# Claude Enterprise pricing in 2027: what 20 seats really cost
+# What 20 Claude Enterprise seats really cost in 2027
 
 Source: https://lowob.com/research/claude-enterprise-pricing-2027/
 Publisher: lowob (https://lowob.com/)
@@ -9,26 +9,22 @@ Function: Revenue
 
 > Summary: Claude Enterprise is $20 a seat a month, billed annually, with a 20-seat minimum and usage billed at API rates. See what it adds up to.
 
-<section id="answer">
-
 **Claude Enterprise costs $20 per seat per month billed annually, with a 20-seat minimum, and all usage is billed on top at standard API rates. That makes the seat floor $4,800 a year for 20 seats before anyone sends a message. The seat fee buys access and admin controls, not tokens, so your real bill is the floor plus whatever your team uses.**
-
-</section>
 
 **IN SHORT:** You pay a small fixed fee per person, then pay for what they use at the same per-token rates developers pay. There is no token allowance in the seat. Budget for both parts.
 
 ## Key facts
 
-| Fact | Detail |
-|---|---|
-| Enterprise seat | $20 per seat per month plus tax, billed annually ([Claude pricing](https://claude.com/pricing)) |
-| Minimum seats | 20 on the pricing page; the help article says 20 for self-serve and 50 for sales-assisted ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan)) |
-| Usage | Billed separately at standard API rates; no included token allowance; covers Claude, Claude Code and Cowork ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan)) |
-| Spend controls | Admin limits at organization and user levels ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan)) |
-| Enterprise extras | Audit logs, SCIM, custom data retention, Compliance API, Analytics API, customer-managed keys, US-only inference ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan)) |
-| HIPAA | HIPAA-ready configuration with a BAA for eligible organizations ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan)) |
-| Sales-assisted extras | AWS Marketplace availability and committed-spend incentives ([Claude pricing](https://claude.com/pricing)) |
-| Team plan | 2 to 150 seats; Standard $20 annual or $25 monthly; Premium $100 or $125; pooled API credits up to $500 a month ([Claude pricing](https://claude.com/pricing)) |
+| Fact                                         | Detail                                                                                                                                                                                                                                                           |
+|----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Enterprise seat                              | $20 per seat per month plus tax, billed annually ([Claude pricing](https://claude.com/pricing))                                                                                                                                                                 |
+| Minimum seats                                | 20 on the pricing page; the help article says 20 for self-serve and 50 for sales-assisted ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan))                                                                         |
+| Usage                                        | Billed separately at standard API rates; no included token allowance; covers Claude, Claude Code and Cowork ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan))                                                       |
+| Spend controls                               | Admin limits at organization and user levels ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan))                                                                                                                      |
+| Enterprise extras                            | Audit logs, SCIM, custom data retention, Compliance API, Analytics API, customer-managed keys, US-only inference ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan))                                                  |
+| HIPAA                                        | HIPAA-ready configuration with a BAA for eligible organizations ([Anthropic help](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan))                                                                                                   |
+| Sales-assisted extras                        | AWS Marketplace availability and committed-spend incentives ([Claude pricing](https://claude.com/pricing))                                                                                                                                                       |
+| Team plan                                    | 2 to 150 seats; Standard $20 annual or $25 monthly; Premium $100 or $125; pooled API credits up to $500 a month ([Claude pricing](https://claude.com/pricing))                                                                                              |
 | API rates per million tokens, input / output | Opus 5.5 $4 / $20; Sonnet 5.5 $2 / $10; Haiku 5.5 $0.10 / $0.50 up to 100K-token prompts, $0.50 / $2.50 above; Fable 5.2 $8 / $40 ([Claude pricing](https://claude.com/pricing), [API docs](https://platform.claude.com/docs/en/about-claude/pricing)) |
 
 The pricing page copy was read from a stored version on December 20, 2026, and the help article's 20-versus-50 split is page-reported. Check both before you sign.
@@ -50,21 +46,21 @@ Worked example, on a Sonnet 5.5 workload: a team sends 100 million input tokens 
 ## What does 20, 50 and 100 seats cost per year before usage?
 
 | Seats | Per month | Per year |
-|---|---|---|
-| 20 | $400 | $4,800 |
-| 50 | $1,000 | $12,000 |
-| 100 | $2,000 | $24,000 |
+|-------|-----------|----------|
+| 20    | $400     | $4,800  |
+| 50    | $1,000   | $12,000 |
+| 100   | $2,000   | $24,000 |
 
 These are list prices before tax and before any usage.
 
 ## How does Enterprise differ from Team?
 
-| | Team | Enterprise |
-|---|---|---|
-| Seats | 2 to 150 | 20 minimum |
-| Seat price | Standard $20 annual, $25 monthly; Premium $100 / $125 | $20 annual |
-| Usage | Pooled API credits up to $500 a month | Billed separately at API rates |
-| SCIM, audit logs, role-based access | Not included | Audit logs and SCIM included |
+|                                     | Team                                                      | Enterprise                     |
+|-------------------------------------|-----------------------------------------------------------|--------------------------------|
+| Seats                               | 2 to 150                                                  | 20 minimum                     |
+| Seat price                          | Standard $20 annual, $25 monthly; Premium $100 / $125 | $20 annual                    |
+| Usage                               | Pooled API credits up to $500 a month                    | Billed separately at API rates |
+| SCIM, audit logs, role-based access | Not included                                              | Audit logs and SCIM included   |
 
 Team lacks SCIM, audit logs and role-based access per the pricing page. **lowob**'s rule: Team under 150 seats without SCIM or audit needs, Enterprise when you need SCIM, audit logs, customer-managed keys or more than 150 seats.
 
@@ -86,11 +82,11 @@ When you need audit logs, SCIM, customer-managed keys, custom retention or a BAA
 
 ## What we'd do
 
-1. Multiply seats by $240 for the floor.
-2. Estimate tokens per user per month, then price them at the model's rate.
-3. Turn on user-level spend limits before launch.
-4. Ask the sales team about the 20 versus 50 minimum in writing.
-5. Re-check in February 2027. Third parties report that Anthropic changed Enterprise billing in 2026, and **lowob** has not confirmed it.
+1.  Multiply seats by $240 for the floor.
+2.  Estimate tokens per user per month, then price them at the model's rate.
+3.  Turn on user-level spend limits before launch.
+4.  Ask the sales team about the 20 versus 50 minimum in writing.
+5.  Re-check in February 2027. Third parties report that Anthropic changed Enterprise billing in 2026, and **lowob** has not confirmed it.
 
 ## Common questions
 
@@ -113,25 +109,3 @@ The seat includes access to Claude Code and Cowork, with usage billed at API rat
 ### Enterprise vs Team?
 
 Team is 2 to 150 seats and lacks SCIM and audit logs. Enterprise adds them.
-
-## Sources
-
-- [Claude pricing](https://claude.com/pricing)
-- [What is the Enterprise plan?](https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan)
-- [API pricing docs](https://platform.claude.com/docs/en/about-claude/pricing)
-
-*Checked December 20, 2026. By the **lowob** SYNAPSE desk.*
-
-## Changelog
-
-- December 20, 2026: First published.
-
-## Related research
-
-- [Claude Enterprise Review (2027)](https://lowob.com/synapse/tools/claude-enterprise/)
-- [Claude Review (2027)](https://lowob.com/synapse/tools/claude/)
-- [ChatGPT Business vs Claude Team: seats, credits and limits for 2027](https://lowob.com/research/chatgpt-business-vs-claude-team/)
-- [AI Assistant Pricing Compared for 2027: Copilot, ChatGPT, Claude and Gemini for Business](https://lowob.com/research/ai-assistant-pricing-compared-2026/)
-- [AI Pricing in 2027: The Seat Survives, the Meter Takes Over](https://lowob.com/research/ai-pricing-2027/)
-- [The Best Enterprise AI Agent Platforms for 2027](https://lowob.com/synapse/stack/enterprise-agent-platforms/)
-- [Claude Code Review (2027)](https://lowob.com/synapse/tools/claude-code/)

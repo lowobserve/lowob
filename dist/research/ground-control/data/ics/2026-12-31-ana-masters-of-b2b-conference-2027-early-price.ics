@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2026-12-31-ana-masters-of-b2b-conference-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ANA Masters of B2B Conference 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-31-ana-mas
+ ters-of-b2b-conference-2027-early-price
+DESCRIPTION:Client-side members USD 0\, other members USD 1\,299 to USD 1\,
+ 599 and nonmembers USD 1\,999 until December 31\, 2026. Virtual runs USD 0
+  to USD 1\,799.
+END:VEVENT
+END:VCALENDAR

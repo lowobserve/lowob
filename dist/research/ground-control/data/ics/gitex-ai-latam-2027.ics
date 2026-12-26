@@ -6,15 +6,15 @@ METHOD:PUBLISH
 X-WR-CALNAME:GITEX AI LATAM 2027
 BEGIN:VEVENT
 UID:gitex-ai-latam-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:GITEX AI LATAM 2027
 LOCATION:Distrito Anhembi\, São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .gitex.com/media/gitex-expands-to-latin-america-propelling-us950-billion-d
- igital-future\nDetails: https://lowob.com/research/ground-control/events/g
- itex-ai-latam-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gitex.com/media/gitex-expands-to-latin-america-propelling-us950-billion-di
+ gital-future\nDetails: https://lowob.com/research/ground-control/events/gi
+ tex-ai-latam-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-ai-latam-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

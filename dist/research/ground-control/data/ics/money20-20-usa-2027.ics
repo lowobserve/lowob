@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:Money20/20 USA 2027
 BEGIN:VEVENT
 UID:money20-20-usa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271022
 SUMMARY:Money20/20 USA 2027
 LOCATION:Las Vegas Convention Center and Resorts World\, Las Vegas\, NV\, U
  nited States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://us.m
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://us.m
  oney2020.com/\nDetails: https://lowob.com/research/ground-control/events/m
  oney20-20-usa-2027/
 URL:https://lowob.com/research/ground-control/events/money20-20-usa-2027/

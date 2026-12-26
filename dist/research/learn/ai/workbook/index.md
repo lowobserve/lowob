@@ -1,55 +1,58 @@
 # AI Without the Pitch: the workbook
 
 Source: https://lowob.com/research/learn/ai/workbook/
-Publisher: lowob (https://lowob.com)
+Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-14
-Updated: 2026-12-14
+Updated: 2026-12-23
 
 > Summary: Five printable sheets for the free AI course: a hand over, check, keep list, a prompt rewrite sheet, a paste checklist, a week tracker and answers.
 
-Five sheets to use alongside the course: your hand over, check, keep list, one to fix weak prompts, one to decide what is safe to paste, one to track the first week, and an answer key for every practice exercise. Print them, or copy the tables into a notes app.
+The workbook has five sheets to use alongside the course: your hand over, check, keep list, one to fix weak prompts, one to decide what's safe to paste, one to track the first week, and an answer key for every practice exercise. You can print them or copy the tables into a notes app.
 
-**IN SHORT:** The workbook turns the course into habits. The hand over, check, keep list is the one page the whole course builds. The prompt rewrite sheet takes a weak prompt through five fixes: goal, context, audience, format and "done." The checklist answers "can I paste this?" in the same seven questions as Module 5. The week-one tracker logs time saved, honestly. The answer key shows what a good result looks like for every module's practice.
+**IN SHORT:** The workbook turns the course into habits, and the hand over, check, keep list is the one page the whole course builds. The prompt rewrite sheet takes a weak prompt through five fixes: goal, context, audience, format and "done." The checklist answers "can I paste this?" in the same seven questions as Module 5. The week-one tracker logs time saved, honestly, and the answer key shows what a good result looks like for every module's practice.
+
+## Download the workbook
+
+All five sheets come as one spreadsheet, ready to fill in.
 
 [Download the workbook (.xlsx)](https://lowob.com/assets/research/learn/ai/ai-without-the-pitch-workbook.xlsx)
 
 ## Sheet 1: What do I hand over, check and keep? Your list
 
-The one page the whole course builds. Start it in [Module 1](https://lowob.com/research/learn/ai/what-ai-is-good-and-bad-at/) with ten tasks from last week, then add a line or a note after each module.
+This is the one page the whole course builds. Start it in [Module 1](https://lowob.com/research/learn/ai/what-ai-is-good-and-bad-at/) with ten tasks from last week, then add a line or a note after each module.
 
 | Task | Hand over, check or keep | What I check, or why I keep it | Minutes: usual / with AI | Note from module |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | *Reply to supplier about a new delivery date* | *Hand over* | *Date and quantity against the order* | *10 / 4* | *2: saved as a template* |
 | *Monthly sales summary for my accountant* | *Check* | *Every total recalculated in the spreadsheet* | *40 / 20* | *3: numbers always checked* |
-| *Pricing for the new service* | *Keep* | *My call; AI lists objections only* | | *1* |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+| *Pricing for the new service* | *Keep* | *My call; AI lists objections only* |  | *1* |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
 **What each module adds:** 1, the first sort · 2, a saved prompt for one Hand over task · 3, "Check" on anything with a number or citation · 4, "one chat per task, handoff note" on long jobs · 5, "strip first" on anything with other people's data · 6, cost per run · 7, real minutes for five jobs · 8, one job that could move up a rung, with its approval step · 9, the task where pasting is slowest · 10, "how AI describes us, monthly" · closing page, a date three months out to redo the list.
 
 ## Sheet 2: How do I rewrite a weak prompt? The prompt rewrite sheet
 
-Every weak prompt is missing some of the same five things. The fixes come from [Module 2](https://lowob.com/research/learn/ai/good-prompts-vs-bad-prompts/).
+Every weak prompt is missing some of the same five things, and the fixes come from [Module 2](https://lowob.com/research/learn/ai/good-prompts-vs-bad-prompts/).
 
 | Fix | Ask yourself |
-|---|---|
+| --- | --- |
 | **1. Goal** | What is the one job, and what decision or action does it serve? |
 | **2. Context** | What does the AI not know that I know? |
 | **3. Audience** | Who will read or use the result? |
 | **4. Format and length** | What shape: email, table, bullets? How long? |
 | **5. Done, or "say so"** | How will I judge it, and what should it do if the information isn't there? |
 
-Fix 5 has two halves on purpose. Telling the model it may say it doesn't know reduces made-up answers. A "done looks like" line gives you, and the model, a test to check the result against.
+Fix 5 has two halves on purpose. If you tell the model it's fine to say it doesn't know, you'll get fewer made-up answers, and a "done looks like" line gives both of you a test to check the result against.
 
 ### Worked row 1: a document summary
 
-| | |
-|---|---|
 | **Bad prompt in** | "Summarize this contract." |
+| --- | --- |
 | **1. Goal** | Decide by Friday whether to renew a software subscription. |
 | **2. Context** | We pay monthly; it auto-renews on March 1; we use two of its five features. |
 | **3. Audience** | Me and my business partner, neither of us lawyers. |
@@ -59,9 +62,8 @@ Fix 5 has two halves on purpose. Telling the model it may say it doesn't know re
 
 ### Worked row 2: a social post
 
-| | |
-|---|---|
 | **Bad prompt in** | "Write a post about our new service." |
+| --- | --- |
 | **1. Goal** | Get three inquiries for a new office-cleaning service. |
 | **2. Context** | Five-person cleaning company, eight years in homes; offices now available evenings and weekends, from $180 a visit. |
 | **3. Audience** | Owners of small offices in our area who follow us on LinkedIn. |
@@ -71,9 +73,8 @@ Fix 5 has two halves on purpose. Telling the model it may say it doesn't know re
 
 ### Worked row 3: a difficult reply
 
-| | |
-|---|---|
 | **Bad prompt in** | "Reply to this angry customer." |
+| --- | --- |
 | **1. Goal** | Keep the customer and fix the problem without admitting fault we don't have. |
 | **2. Context** | Café catering order arrived 40 minutes late because a driver's van broke down; a regular corporate customer; we can offer a credit on the next order. |
 | **3. Audience** | The office manager who placed the order, writing after her meeting ran without lunch. |
@@ -84,10 +85,10 @@ Fix 5 has two halves on purpose. Telling the model it may say it doesn't know re
 ### Your rows
 
 | Bad prompt in | 1. Goal | 2. Context | 3. Audience | 4. Format and length | 5. Done, or "say so" | Better prompt out |
-|---|---|---|---|---|---|---|
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
 ## Sheet 3: Can I paste this? The checklist
 
@@ -100,12 +101,12 @@ Run through this before pasting anything into an AI tool. It pairs with [Module 
 - **Gemini:** Google's Gemini Apps Privacy Hub says: "Don't enter confidential information that you wouldn't want a reviewer to see." With History on, a subset of chats is read by human reviewers, and reviewed chats can be kept for up to three years even after you delete them. Turning History off is the private option.
 - **Microsoft Copilot:** Microsoft's privacy FAQ says consumer Copilot conversations are used for training unless you opt out in Copilot's privacy controls; that section describes the older app version, so check the current app's setting. Microsoft 365 Copilot for business does not use prompts or responses to train foundation models.
 
-Settings change; check your own plan's privacy page, and see [what zero data retention means](https://lowob.com/research/what-is-zero-data-retention/) for business plans. Settings reduce risk; they do not make every paste safe.
+Settings change, so check your own plan's privacy page, and for business plans see [what zero data retention means](https://lowob.com/research/what-is-zero-data-retention/). Settings reduce risk, but they don't make every paste safe.
 
-**Then run the seven checklist questions from Module 5 on the material itself.** Anything you did not write yourself gets all seven.
+**Then run the seven checklist questions from Module 5 on the material itself.** Anything you didn't write yourself gets all seven.
 
 | # | Question | What to do |
-|---|---|---|
+| --- | --- | --- |
 | 1 | **Could it unlock something?** A password, API key, login code or seed phrase. | **Stop.** No task needs it. If it was pasted already, change the password or revoke the key now. |
 | 2 | **Is it mine to share?** Client files, an HR record, a customer list. | If not, get permission or use your company's approved tool. |
 | 3 | **Did anyone sign anything about it?** An NDA or contract clause can forbid sharing with outside services, whatever the AI plan. | Ask the other party or legal first, or summarize without specifics. |
@@ -116,20 +117,20 @@ Settings change; check your own plan's privacy page, and see [what zero data ret
 
 **Green-light examples:** your own drafts, public web pages, generic questions, notes with names replaced by roles.
 
-**Using a work tool your company hasn't approved?** That is [shadow AI](https://lowob.com/research/what-is-shadow-ai/); ask first.
+**Using a work tool your company hasn't approved?** That's [shadow AI](https://lowob.com/research/what-is-shadow-ai/), so ask first.
 
 ## Sheet 4: Week-one tracker
 
-For [Module 7: Your first week with AI](https://lowob.com/research/learn/ai/your-first-week-with-ai/). Time the usual way first, or estimate it honestly, then time the AI version *including* checking. Feeling faster and being faster are different things.
+This one goes with [Module 7: Your first week with AI](https://lowob.com/research/learn/ai/your-first-week-with-ai/). Time the usual way first, or estimate it honestly, then time the AI version including checking, since feeling faster and being faster are different things.
 
 | Day | Job | Prompt saved? | Usual minutes | AI minutes, incl. checking | Errors caught | Keep, tweak or drop |
-|---|---|---|---|---|---|---|
-| Mon | Inbox triage and draft replies | ☐ | | | | |
-| Tue | Meeting prep brief | ☐ | | | | |
-| Wed | Document summary | ☐ | | | | |
-| Thu | Weekly plan | ☐ | | | | |
-| Fri | First draft of a piece of writing | ☐ | | | | |
-| **Total** | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mon | Inbox triage and draft replies | ☐ |  |  |  |  |
+| Tue | Meeting prep brief | ☐ |  |  |  |  |
+| Wed | Document summary | ☐ |  |  |  |  |
+| Thu | Weekly plan | ☐ |  |  |  |  |
+| Fri | First draft of a piece of writing | ☐ |  |  |  |  |
+| **Total** |  |  |  |  |  |  |
 
 **End of week, answer four questions:**
 
@@ -138,26 +139,26 @@ For [Module 7: Your first week with AI](https://lowob.com/research/learn/ai/your
 3. What error did the AI make most often, and which prompt line will prevent it? ______________________
 4. Is copying and pasting now the slowest part? If so, which one connector, read-only, comes next? ______________________
 
-Expect the habit to take weeks, not days. In a UCL study led by Phillippa Lally, a new daily behavior took 66 days on average to become automatic, and missing one day did not significantly affect the result.
+Expect the habit to take weeks and not days. In a UCL study led by Phillippa Lally, a new daily behavior took 66 days on average to become automatic, though it varied a lot, from 18 days for the fastest person to a projected 254 for the slowest ([UCL's habit research blog](https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/)). Missing one day didn't significantly affect the result, according to UCL's 2009 summary of the study.
 
 ## Sheet 5: Answer key for the practice exercises
 
-What a good result looks like for each module's practice. If yours differs in wording, fine; if it differs in kind, reread the section named.
+Here's what a good result looks like for each module's practice. It's fine if yours is worded differently, but if it differs in kind, reread the section named.
 
 ### Module 1: start your list, then ask twice
 
 **The exercise:** sort ten tasks into Hand over, Check or Keep, then ask one "Check" question in two fresh chats and compare. ([Module 1](https://lowob.com/research/learn/ai/what-ai-is-good-and-bad-at/))
 
 | Task | Column | Why |
-|---|---|---|
+| --- | --- | --- |
 | Draft a reply to a supplier asking for a new delivery date | Hand over | Language job, material supplied, quick to check. |
 | "What's the sales tax rate for my county?" | Check | A fact it may recall wrongly or out of date; turn on search and confirm on the state's own site. |
 | Total the third-quarter invoices | Keep | Arithmetic; use a spreadsheet. |
 | "Is my new pricing fair?" | Keep | Invites agreement; ask for the strongest case against instead. |
 
-**Comparing the two answers:** different wording is normal and harmless. Different facts, numbers or names mean that part needs checking at the source. Different conclusions mean the question shouldn't be left to AI alone.
+**Comparing the two answers:** it's normal and harmless for the wording to differ. If the facts, numbers or names differ, check that part at the source, and if the conclusions differ, don't leave the question to AI alone.
 
-**Done right if:** every task sits in one column, at least one difference between the two answers is written down, and there is a note of what will be checked and where.
+**Done right if:** every task sits in one column, you've written down at least one difference between the two answers, and you've noted what you'll check and where.
 
 ### Module 2: rewrite a weak prompt, then critique
 
@@ -165,31 +166,31 @@ What a good result looks like for each module's practice. If yours differs in wo
 
 **A model answer.** Weak prompt: "Write a follow-up email to the client." Rewritten: "Goal: a follow-up after yesterday's discovery call with Priya, operations lead at a 12-person design studio. Context: she wants monthly bookkeeping from January; I promised a proposal by Thursday. Audience: Priya, busy, prefers short emails. Format: under 100 words, plain text. Done looks like: thanks her, confirms Thursday, asks one question about their current software. If you're unsure of a detail, write [CHECK]."
 
-**What the better answer should show:** her name and the real date, the right length, one question, no invented details. If it adds a fact not in the prompt, the [CHECK] tag should flag it.
+**What the better answer should show:** her name and the real date, the right length, one question and no invented details. If it adds a fact that wasn't in the prompt, the [CHECK] tag should flag it.
 
-**What a good critique looks like:** a short list of specific failures against the criteria ("the second sentence is 31 words; the question is buried"), then a revision. If the model says the draft "meets all criteria" and changes nothing, that is the agreeable streak from Module 1. Follow up with "Name the weakest sentence and rewrite it."
+**What a good critique looks like:** a short list of specific failures against the criteria ("the second sentence is 31 words; the question is buried"), then a revision. If the model says the draft "meets all criteria" and changes nothing, that's the agreeable streak from Module 1, so follow up with "Name the weakest sentence and rewrite it."
 
 **Common slips:** brackets left unfilled, constraints written as "don'ts," and pasting everything instead of the relevant material.
 
 ### Module 3: three statistics, checked
 
-**Done right if:** you have a tally for search off and search on, such as "0 of 3 survived, then 2 of 3." A typical result with search off: one source that does not exist, one real source that says something narrower, one that holds. If all three survived with search off, check again that each link opens to the page named and that the number is on it. ([Module 3](https://lowob.com/research/learn/ai/why-ai-makes-things-up/))
+**Done right if:** you have a tally for search off and search on, such as "1 of 3 survived, then 2 of 3." With search off, you might find one source that doesn't exist, one real source that says something narrower, and one that holds. If all three survived with search off, check again that each link opens to the page named and that the number is on it. ([Module 3](https://lowob.com/research/learn/ai/why-ai-makes-things-up/))
 
 ### Module 4: the handoff note
 
-**Done right if:** the note is under 150 words and has three parts: decisions made, facts that must carry over (prices, names, dates), and open questions. Test it by reading only the note: could a colleague continue the work? If the model's list of "five most important decisions" missed one you remember, that is the drift the module describes. ([Module 4](https://lowob.com/research/learn/ai/tokens-and-context-windows/))
+**Done right if:** the note is under 150 words and has three parts, which are decisions made, facts that must carry over (prices, names, dates), and open questions. To test it, read only the note and ask whether a colleague could continue the work. If the model's list of "five most important decisions" missed one you remember, that's the drift the module describes. ([Module 4](https://lowob.com/research/learn/ai/tokens-and-context-windows/))
 
 ### Module 5: settings, set on purpose
 
-**Done right if:** you can say, for your main assistant, whether training is on or off, where the switch is, what the private mode is called, and which account is for work. There is no right setting for everyone; the wrong one is the setting you never looked at. ([Module 5](https://lowob.com/research/learn/ai/what-never-to-paste-into-ai/))
+**Done right if:** you can say, for your main assistant, whether training is on or off, where the switch is, what the private mode is called, and which account is for work. No setting is right for everyone, but the wrong one is the setting you never looked at. ([Module 5](https://lowob.com/research/learn/ai/what-never-to-paste-into-ai/))
 
 ### Module 6: price one task
 
-**A model answer.** A 1,500-word email thread summarized into 150 words: 1,500 words is about 2,000 tokens in, 150 words about 200 tokens out. At $2 and $10 per million tokens: 2,000 × $2 ÷ 1,000,000 = $0.004, plus 200 × $10 ÷ 1,000,000 = $0.002. Total: under one cent. A $20 plan over 22 working days is about 91 cents a day. **The point:** single tasks are cheap; long chats and heavy features are where an allowance goes. ([Module 6](https://lowob.com/research/learn/ai/credits-tokens-and-plans/))
+**A model answer.** A 1,500-word email thread summarized into 150 words: 1,500 words is about 2,000 tokens in, 150 words about 200 tokens out. At $2 and $10 per million tokens, Anthropic's price for Sonnet 5.6 in December 2026: 2,000 × $2 ÷ 1,000,000 = $0.004, plus 200 × $10 ÷ 1,000,000 = $0.002. Total: under one cent. Claude counts more tokens than this rule of thumb, so the real cost is a little higher, but still under a cent. A $20 plan over 22 working days is about 91 cents a day. **The point:** single tasks are cheap; long chats and heavy features are where an allowance goes. ([Module 6](https://lowob.com/research/learn/ai/credits-tokens-and-plans/))
 
 ### Module 7: Day 1, timed
 
-**Done right if:** two numbers are written down, usual minutes and AI minutes including the check, and the row count in the triage table matches the number of emails you pasted. If the AI version was slower, that is a valid result: note why (too many emails, drafts needed rewriting) and adjust the prompt before Day 2. ([Module 7](https://lowob.com/research/learn/ai/your-first-week-with-ai/))
+**Done right if:** you've written down two numbers, the usual minutes and the AI minutes including the check, and the triage table has as many rows as the number of emails you pasted. A slower AI version is still a valid result, so note why (too many emails, drafts needed rewriting) and adjust the prompt before Day 2. ([Module 7](https://lowob.com/research/learn/ai/your-first-week-with-ai/))
 
 ### Module 8: three tools on the ladder
 
@@ -211,27 +212,32 @@ What a good result looks like for each module's practice. If yours differs in wo
 
 **The disconnect:** look in the assistant's settings, in the section for connectors, apps or integrations. The calendar account itself also lists connected apps, and access can be removed there too.
 
-**If read-only wasn't offered:** note what the permission screen allowed, keep approvals on for any action, and switch the connector off between uses. Broad permissions widen the damage if anything goes wrong; the [MCP security checklist](https://lowob.com/research/mcp-security-checklist/) goes further.
+**If read-only wasn't offered:** note what the permission screen allowed, keep approvals on for any action, and switch the connector off between uses. If anything goes wrong, broad permissions widen the damage. The [MCP security checklist](https://lowob.com/research/mcp-security-checklist/) goes further.
 
 ### Module 10: three buyer questions, three days
 
-**Done right if:** you have a small grid: three questions, two assistants, three days, and for each cell whether you were named, linked or recommended and who appeared instead. Expect the names to change between days. One day's result is not a finding; a competitor who appears in most cells is. ([Module 10](https://lowob.com/research/learn/ai/how-ai-decides-what-to-cite/))
+**Done right if:** you have a small grid covering three questions, two assistants and three days, and each cell shows whether you were named, linked or recommended and who appeared instead. Expect the names to change between days. One day's result isn't a finding, but a competitor who appears in most cells is. ([Module 10](https://lowob.com/research/learn/ai/how-ai-decides-what-to-cite/))
 
 ## Common questions
 
 ### What is in the AI Without the Pitch workbook?
-Five tools: a hand over, check, keep list that the whole course builds, a prompt rewrite sheet that turns a weak prompt into a strong one in five fixes, a checklist for deciding what is safe to paste into an AI tool, a one-page tracker for the first week of using AI, and worked answers to the practice exercise in every module.
+
+You get five tools. There's a hand over, check, keep list that the whole course builds, a prompt rewrite sheet that turns a weak prompt into a strong one in five fixes, a checklist for deciding what's safe to paste into an AI tool, a one-page tracker for the first week of using AI, and worked answers to the practice exercise in every module.
 
 ### Do I need to finish the course before using the workbook?
-No. Each sheet stands alone. The prompt rewrite sheet pairs with Module 2, the checklist with Module 5 and the tracker with Module 7, so it helps to read the matching module first, but it isn't required.
+
+No, each sheet stands alone. The prompt rewrite sheet pairs with Module 2, the checklist with Module 5 and the tracker with Module 7, so it helps to read the matching module first, but you don't have to.
 
 ### Can I print the workbook?
-Yes. The list, the checklist and the tracker each print on a page; the rewrite sheet and the answer key run longer. The blank tables can also be copied into a notes app or spreadsheet.
+
+Yes. The list, the checklist and the tracker each print on a page, while the rewrite sheet and the answer key run longer. You can also copy the blank tables into a notes app or spreadsheet.
 
 ### Is it safe to paste client emails into ChatGPT or Claude?
-Only after removing passwords, account numbers, other people's sensitive details and anything under a confidentiality agreement, and after checking whether your plan uses chats for training. The can-I-paste-this checklist above walks through each question.
+
+Only after you've removed passwords, account numbers, other people's sensitive details and anything under a confidentiality agreement, and checked whether your plan uses chats for training. The can-I-paste-this checklist above walks through each question.
 
 ## Sources
+
 - [Prompting best practices (Claude Platform Docs)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), Anthropic, accessed December 14, 2026
 - [Reduce hallucinations (Claude Platform Docs)](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations), Anthropic, accessed December 14, 2026
 - [Prompt engineering (OpenAI API docs)](https://developers.openai.com/api/docs/guides/prompt-engineering), OpenAI, accessed December 14, 2026
@@ -250,11 +256,16 @@ Only after removing passwords, account numbers, other people's sensitive details
 - [MCP security best practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), modelcontextprotocol.io, accessed December 14, 2026
 - [How long does it take to form a habit?](https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit), UCL News, August 4, 2009, accessed December 14, 2026
 
-## Next move
 Course home: [AI Without the Pitch](https://lowob.com/research/learn/ai/) · Start the list: [Module 1: What AI is good at, bad at, and why](https://lowob.com/research/learn/ai/what-ai-is-good-and-bad-at/) · Rewrite a prompt: [Module 2: Good prompts vs bad prompts](https://lowob.com/research/learn/ai/good-prompts-vs-bad-prompts/) · Start the week: [Module 7: Your first week with AI](https://lowob.com/research/learn/ai/your-first-week-with-ai/)
 
 Free first step: the [two-minute AI assistant setup](https://lowob.com/cortex/setup/) writes a set of standing rules you can paste into any assistant.
 
-Want your own AI setup built around how you work? **lowob** CORTEX, starting from $500, set by scope on a free one-hour consultation. [Book **lowob** CORTEX →](https://lowob.com/cortex/)
+## Next move
 
-Rolling AI out across a team? **lowob** SYNAPSE audit, starting from $1,000, set by scope on a free one-hour consultation. [Book **lowob** SYNAPSE →](https://lowob.com/synapse/)
+Want your own AI setup built around how you work? **lowob** CORTEX, starting from $500, set by scope on a free one-hour consultation.
+
+[Book **lowob** CORTEX →](https://lowob.com/cortex/)
+
+Rolling AI out across a team? **lowob** SYNAPSE audit, starting from $1,000, set by scope on a free one-hour consultation.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/synapse/)

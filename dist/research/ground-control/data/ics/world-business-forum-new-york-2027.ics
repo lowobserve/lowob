@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:World Business Forum New York 2027
 BEGIN:VEVENT
 UID:world-business-forum-new-york-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271119
 SUMMARY:World Business Forum New York 2027
 LOCATION:Javits Center\, New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://wob
- i.us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/w
- orld-business-forum-new-york-2027/
-URL:https://lowob.com/research/ground-control/events/world-business-forum-
- new-york-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://wobi
+ .us/wbf-nyc/\nDetails: https://lowob.com/research/ground-control/events/wo
+ rld-business-forum-new-york-2027/
+URL:https://lowob.com/research/ground-control/events/world-business-forum-n
+ ew-york-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

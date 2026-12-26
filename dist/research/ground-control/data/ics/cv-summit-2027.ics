@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:CV Summit 2027
 BEGIN:VEVENT
 UID:cv-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271027
 SUMMARY:CV Summit 2027
 LOCATION:Kongresshaus Zurich\, Zurich\, Switzerland
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  cvsummit.ch/\nDetails: https://lowob.com/research/ground-control/events/cv
  -summit-2027/
 URL:https://lowob.com/research/ground-control/events/cv-summit-2027/

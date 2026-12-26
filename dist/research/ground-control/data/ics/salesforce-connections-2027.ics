@@ -6,16 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:Salesforce Connections 2027
 BEGIN:VEVENT
 UID:salesforce-connections-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Salesforce Connections 2027
 LOCATION:Chicago\, IL\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .salesforce.com/connections/\nDetails: https://lowob.com/research/ground-c
- ontrol/events/salesforce-connections-2027/
-URL:https://lowob.com/research/ground-control/events/salesforce-connection
- s-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ salesforce.com/connections/\nDetails: https://lowob.com/research/ground-co
+ ntrol/events/salesforce-connections-2027/
+URL:https://lowob.com/research/ground-control/events/salesforce-connections
+ -2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

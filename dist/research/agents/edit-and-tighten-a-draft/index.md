@@ -4,37 +4,33 @@ Source: https://lowob.com/research/agents/edit-and-tighten-a-draft/
 Publisher: lowob (https://lowob.com/)
 Author: lowob SYNAPSE
 Published: 2026-12-20
-Updated: 2026-12-20
+Updated: 2026-12-23
 Function: Growth
 
 > Summary: Copy a skill that cuts a draft to your word count in a fixed order, protects every number and name, and reports what was removed.
 
-<section id="answer">
+**To tighten a draft with AI, protect every number, name and claim first, then cut repeats, openers, filler and hedges in that order until you hit the word count. The skill below follows that order and is told to stop at your target, then it reports what it removed and checks each protected item against the shorter version.**
 
-**To tighten a draft with AI, protect every number, name and claim first, then cut repeats, openers, filler and hedges in that order until you hit the word count. The skill below follows that order, stops the moment it reaches your target, and reports what it removed. It also checks that every protected item survived.**
-
-</section>
-
-**IN SHORT:** Cutting is where drafts lose facts. This skill lists what must stay before it cuts anything, cuts in a fixed order, and shows you what went, so shorter never means wrong.
+**IN SHORT:** Drafts tend to lose facts when they get cut. So this skill lists what has to stay before it touches anything, cuts in a fixed order and shows you what went, so you can catch a lost fact before you use the text.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | What a skill is | A folder holding a `SKILL.md` file, plus optional folders for scripts and references ([Agent Skills spec](https://agentskills.io/specification)) |
-| How to install this one | claude.ai: ZIP the folder and upload it under Customize > Skills ([Claude help](https://support.claude.com/en/articles/12512180)). Claude Code: `.claude/skills/<name>/SKILL.md` or `~/.claude/skills/<name>/SKILL.md` ([Claude Code docs](https://code.claude.com/docs/en/skills)). ChatGPT describes skills as reusable workflows ([OpenAI Academy](https://openai.com/academy/skills)); which plans include them is not confirmed as of December 20, 2026 |
-| Plain language | The US government's plain-language guide defines it as content that is clear and easy to understand ([Digital.gov](https://digital.gov/guides/plain-language)). **lowob** didn't find a sentence-length rule on that page, so **lowob** doesn't state one |
-| Padding costs readers | Google's helpful-content questions warn against content that leaves readers needing to search again for better information ([Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)) |
+| How to install this one | claude.ai: ZIP the folder and upload it under Plugins, or under Customize > Skills if your sidebar still shows that ([Claude help](https://support.claude.com/en/articles/12512180)). Claude Code: `.claude/skills/<name>/SKILL.md` or `~/.claude/skills/<name>/SKILL.md` ([Claude Code docs](https://code.claude.com/docs/en/skills)). ChatGPT describes skills as reusable workflows ([OpenAI Academy](https://openai.com/academy/skills)); which plans include them is not confirmed as of December 20, 2026 |
+| Plain language | The US government's plain-language guide defines it as content that is clear and easy to understand ([Digital.gov](https://digital.gov/guides/plain-language)) |
+| Helpful content | Google's helpful-content questions warn against content that leaves readers needing to search again for better information ([Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)) |
 | Original content | The same page asks whether content provides original information, reporting, research or analysis, so cut filler, not findings ([Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)) |
 | AI-edited content | Google doesn't say AI-written content is penalized. Pages made at scale without added value may break its spam policy ([Google: AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)) |
-| Prices (groundcontrol) | Claude: $20 a month, or $17 on annual billing ($200). ChatGPT: $8 a month ([Claude](https://lowob.com/synapse/tools/claude/), [ChatGPT](https://lowob.com/cortex/tools/chatgpt/)). Hemingway Editor: $25 a user a month ([groundcontrol directory](https://lowob.com/research/ground-control/directory/)). Grammarly: a Pro price is listed but conflicts between groundcontrol sources, so **lowob** doesn't print it |
-| Cost to run | A chat plan covers it. The model reads the draft and writes it back, so expect about twice the draft's length in tokens |
+| Prices (groundcontrol) | Claude: $20 a month, or $17 on annual billing ($200). ChatGPT Go: $8 a month ([Claude](https://lowob.com/synapse/tools/claude/), [ChatGPT](https://lowob.com/cortex/tools/chatgpt/)). Hemingway Editor: $25 a user a month ([groundcontrol tools](https://lowob.com/research/ground-control/tools/)). Grammarly: free plan, or Pro at $30 a member billed monthly, or $144 a year ($12 a month) ([Grammarly support](https://support.grammarly.com/hc/en-us/articles/115000090011)) |
+| Cost to run | A chat plan covers it. The model reads the draft and writes a shorter one back, so at the default 30% cut expect about 1.7 times the draft's length in tokens, plus the skill text and the report |
 
 ## Want this? Copy this skill
 
-Need a draft 30% shorter without losing a single number or name? Copy this skill. It lists what must stay, cuts in a fixed order (repeats, openers, filler, hedges, weak examples), stops at your target and tells you what went. It's groundcontrol skill 04, with one addition: a final must-keep check.
+If you need a draft 30% shorter and want to keep every number and name, copy this skill. It lists what must stay, cuts in a fixed order (repeats, openers, filler, hedges, weak examples), stops at your target and tells you what went. It's groundcontrol skill 04 with one addition, which is a final must-keep check.
 
-````markdown
+```
 ---
 name: tighten-to-length
 description: "Edits a draft down to a target word count or percentage while keeping every key fact, name, number and the main argument. Cuts in a fixed order (repetition, filler, hedges, weak examples) and reports what went. Use when copy is too long for a slot, a word limit, an abstract, a bio, an ad or a social post."
@@ -66,23 +62,25 @@ Stop as soon as you hit the target. Do not cut must-keeps to get there; if you c
 2. Word count: before, after.
 3. What was cut, in one line per category.
 4. Must-keep check: confirm each must-keep is still present, or name what is missing.
-````
+```
 
 ## Try it in 5 minutes
 
-- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then your input. To install it, save it as `SKILL.md` inside a folder named `tighten-to-length`, ZIP the folder, and upload it at Customize > Skills > + > "Upload a skill". This needs code execution turned on. Menu names move, so check Claude's current help article.
+- **Claude (claude.ai or desktop):** the quickest way is to paste the whole block into a new chat, then your input. To install it, save it as `SKILL.md` inside a folder named `tighten-to-length`, ZIP the folder, and upload it under Plugins (Add, then Upload plugin), or under Customize > Skills if your sidebar still shows that. This needs code execution turned on. Menu names move, so check Claude's current help article.
 - **Claude Code:** save it to `.claude/skills/tighten-to-length/SKILL.md` in a project, or `~/.claude/skills/tighten-to-length/SKILL.md` for every project. Then type `/tighten-to-length`.
 - **ChatGPT:** paste the block with your input, or ask "Build me a skill from this" and install it when offered. Which ChatGPT plans include skills is not confirmed as of December 20, 2026.
 - **First message:** Paste the draft, then: "Cut this to 150 words. Keep every number and name." With no target, the skill cuts 30%.
 
 ## What you should see
 
-Tested by **lowob** on December 20, 2026, by following the skill text exactly on the sample below, a made-up bio. The word counts check out: 82 before, 48 after. Your output will differ in wording.
+Tested by **lowob** on December 20, 2026, by following the skill text exactly on the sample below, a made-up bio, with a target of 50 words or fewer. It went from 82 words to 48, which is a 41% cut. Your output will differ in wording.
 
 *Input / before:*
+
 > Jordan Reyes is a marketing leader who has spent over twelve years helping consumer brands grow. Throughout their career, Jordan has worked with a wide variety of companies, ranging from early-stage startups to well-established household names. Jordan is really passionate about building teams and is known for being very data-driven. Currently, Jordan leads growth at a home goods company, where they have grown revenue by 3x in two years. In their spare time, Jordan enjoys hiking and is also an avid reader.
 
 *Output / after:*
+
 > Jordan Reyes has spent more than twelve years helping consumer brands grow, from early-stage startups to household names. Jordan leads growth at a home goods company and tripled its revenue in two years. Known for building teams and using data, Jordan hikes and reads in their spare time.
 >
 > Word count: 82 before, 48 after.
@@ -93,15 +91,19 @@ Tested by **lowob** on December 20, 2026, by following the skill text exactly on
 > - Merged: the teams and data sentences into one phrase; the two hobbies into one clause.
 > - Kept: twelve years, startups to household names, 3x in two years, hiking, reading.
 
-The numbers survived: twelve years, startups to household names, 3x in two years. What went was repetition and filler.
+The facts it was told to protect all survived (twelve years, startups to household names, 3x in two years), and what went was repetition and filler. It did drop the job title "marketing leader", so if a detail like that matters to you, mark it with [keep].
 
-Visual: Shorter, with the same facts
+![A made-up bio cut from 82 words to 48 with the same numbers and name. Related sentences were merged, and repeats and filler were cut.](https://lowob.com/assets/agents/edit-and-tighten-a-draft-3.svg)
 
-1. Before (82 words): Before: 82 words, with a three-sentence opener, two repeats and a hedge.
-2. After (48 words): After: 48 words, same numbers and names.
-3. Change: Cut the opener
+Shorter, with the same facts
+
+Text version of this visual
+
+1. Before (82 words): Before: 82 words, with a repeated point, filler and details spread over extra sentences.
+2. After (48 words): After: 48 words, same numbers and name.
+3. Change: Merged related sentences
 4. Change: Cut repeats
-5. Change: Cut the hedge
+5. Change: Cut filler
 
 ## Make it yours
 
@@ -113,26 +115,30 @@ Visual: Shorter, with the same facts
 
 ## When it goes wrong
 
-The usual failure is that it cuts a number or a name to make the count. Step 2 protects these. Ask it to restore the must-keeps and report the closest count it can reach. A second failure is a choppy result. Ask for one smoothing pass: join sentences that share a subject, with no new content.
+What usually goes wrong is that it cuts a number or a name to make the count, even though Step 2 protects them. Ask it to restore the must-keeps and report the closest count it can reach. The other thing you might see is a choppy result, and for that you can ask for one smoothing pass that joins sentences sharing a subject, with no new content.
 
 ## What must stay?
 
-The must-keep list, written before any cutting starts: the main point, every number, name, date, link and quote, and any call to action. These stay unless you say otherwise. You can add your own by putting [keep] beside a detail that looks minor but matters to you. The list is the whole trick. Without it, a model trims whatever reads as least important, and a figure often reads that way.
+The skill writes a must-keep list before any cutting starts, covering the main point, every number, name, date, link and quote, and any call to action. These stay unless you say otherwise, and you can add your own by putting [keep] beside a detail that looks minor but matters to you. The list is the whole trick, because without it a model trims whatever reads as least important, and a figure often reads that way.
 
 ## In what order should you cut?
 
-Fixed order, stopping as soon as you hit the target.
+You cut in a fixed order and stop as soon as you hit the target.
 
-| Step | What goes | Example from the sample |
-|---|---|---|
+| Step | What goes | Example |
+| --- | --- | --- |
 | 1 | Sentences that repeat an earlier point | "marketing leader", already covered by "leads growth" |
 | 2 | Openers and closers that announce or summarize | "In this post", "To sum up" |
 | 3 | Filler words | really, very, currently, "throughout their career" |
 | 4 | Hedges that add nothing | "can potentially help to" |
-| 5 | The weaker of two examples | |
+| 5 | The weaker of two examples | Two customer stories that make the same point |
 | 6 | Merge sentences that share a subject | The teams and data sentences became one phrase |
 
-Visual: Protect the facts first, then cut in a fixed order
+![Protect the facts first, then cut in a fixed order](https://lowob.com/assets/agents/edit-and-tighten-a-draft-1.svg)
+
+Protect the facts first, then cut in a fixed order
+
+Text version of this visual
 
 1. Input: Draft + target length
 2. Agent step: List the must-keeps
@@ -143,25 +149,29 @@ Visual: Protect the facts first, then cut in a fixed order
 
 ## How do you hit a hard word count?
 
-Give the skill the number in words, characters or percent. It counts the original first, then cuts toward the target. Set a standing target per format, such as a LinkedIn post at 150 words or an ad's primary text at 125 characters, and put it in the skill. At Quillmoor, **lowob**'s made-up 12-person company, the support lead tightens a customer update from 400 to 250 words before it goes out.
+Give the skill the number in words, characters or percent, and it counts the original first and then cuts toward the target. It's worth putting a standing target for each format into the skill, such as a LinkedIn post at 150 words or an ad's primary text at 125 characters. At Quillmoor, **lowob**'s made-up 12-person company, the support lead tightens a customer update from 400 to 250 words before it goes out.
 
 ## How do you check nothing was lost?
 
-The skill ends with a must-keep check: it confirms each protected item is still present, or names what's missing. Read that line, then scan the "what was cut" report, one line per category. If you want a stricter check, run the fact-check skill on the shortened version against the original.
+The skill ends with a must-keep check, where it confirms each protected item is still there or names what's missing. Read that line, then scan the "what was cut" report, which has one line per category. If you want a stricter check, run the [fact-check skill](/research/agents/fact-check-a-draft-against-sources/) on the shortened version against the original.
 
 ## When should you refuse to cut?
 
-When the target can't be reached without losing a must-keep. The skill is built to say so and show the closest version it can make. Take that as the answer. Squeezing a 600-word incident report into 100 words may simply not be possible.
+Refuse when you can't reach the target without losing a must-keep. The skill is built to say so and show the closest version it can make, and you should take that as the answer. Squeezing a 600-word incident report into 100 words may simply not be possible.
 
 ## How is tightening different from humanizing?
 
-Humanizing changes voice. Tightening changes length. Run them in that order: humanize, then tighten, then fact-check. See [humanize AI drafts](https://lowob.com/research/agents/humanize-ai-drafts/) for the first step.
+Humanizing changes voice, while tightening changes length. Run humanize first, then tighten, then fact-check, and see [humanize AI drafts](https://lowob.com/research/agents/humanize-ai-drafts/) for the first step.
 
 ## Which tools help?
 
-A chat plan does the job. Hemingway Editor and Grammarly are the editing tools groundcontrol lists for this job. **lowob** hasn't tested either against this skill, so **lowob** doesn't rank them. See the table above for prices.
+A chat plan does the job. groundcontrol lists Hemingway Editor and Grammarly as the editing tools for it, but **lowob** hasn't tested either one against this skill, so it doesn't rank them. Prices are in the table above.
 
-Visual: The five parts of this agent
+![The five parts of this agent and which ones it uses.](https://lowob.com/assets/agents/edit-and-tighten-a-draft-2.svg)
+
+The five parts of this agent
+
+Text version of this visual
 
 1. Model, used. A chat model edits.
 2. Instructions, used. Target length and must-keeps.
@@ -171,16 +181,20 @@ Visual: The five parts of this agent
 
 ## Where does a person step in?
 
-A person reads the "what was cut" report and the must-keep check before using the text. Disclosure is a separate call: Google suggests telling readers how content was created where they might ask.
+A person reads the "what was cut" report and the must-keep check before using the text. Whether to disclose the AI help is a separate call, and Google suggests telling readers how content was created where they might ask.
 
-Visual: The skill cuts; a person confirms nothing important was lost
+![What the agent does alone, what a person approves, and what it never does.](https://lowob.com/assets/agents/edit-and-tighten-a-draft-4.svg)
+
+The skill cuts; a person confirms nothing important was lost
+
+Text version of this visual
 
 1. Runs alone: Cut repeats and filler: Reversible
 2. Needs a person: Use the shortened text: Author
 3. Never: Cut a number, name or quote on the must-keep list: Changes the meaning
 4. Rule: Must-keeps never go.
 
-## What we'd do
+## What lowob would do
 
 1. Pick one draft that's too long for its slot.
 2. Mark any detail you refuse to lose with [keep].
@@ -194,7 +208,7 @@ If you'd like a review step your whole team uses, [book **lowob** SYNAPSE](https
 
 ### Will it keep my numbers?
 
-Yes. They go on a must-keep list first, and a final check confirms them.
+It's built to. Numbers go on a must-keep list first, and a final check confirms each one or names what's missing. It can still drop one, so read that check before you use the text.
 
 ### What if it can't reach the target?
 
@@ -208,6 +222,27 @@ No. Humanizing changes voice. Tightening changes length.
 
 Google suggests explaining how content was created where readers might ask.
 
+In this series · **lowob** AGENTS · Module 2: Content skills
+
+- [**lowob** AGENTS: build AI agents one job at a time](https://lowob.com/research/agents/) Hub
+- [How to humanize AI drafts without changing the facts](https://lowob.com/research/agents/humanize-ai-drafts/) Content skills
+- [How to make AI write in your brand voice (voice card + skill)](https://lowob.com/research/agents/write-in-your-brand-voice/) Content skills
+- [How to research with AI and get citations you can check](https://lowob.com/research/agents/research-with-citations/) Content skills
+- [How to write a content brief with AI (copy this skill)](https://lowob.com/research/agents/write-a-content-brief/) Content skills
+- [How to outline an article from search data (copy this skill)](https://lowob.com/research/agents/outline-from-search-data/) Content skills
+- [How to draft long-form content with AI, one section at a time](https://lowob.com/research/agents/draft-long-form-in-sections/) Content skills
+- [How to fact-check an AI draft against your sources](https://lowob.com/research/agents/fact-check-a-draft-against-sources/) Content skills
+- [How to turn one article into five social posts with AI](https://lowob.com/research/agents/repurpose-one-article-into-five-posts/) Content skills
+- [How to write a newsletter from your notes with AI](https://lowob.com/research/agents/write-the-newsletter/) Content skills
+- [How to write video and podcast scripts from your articles with AI](https://lowob.com/research/agents/write-video-and-podcast-scripts/) Content skills
+- [How to make charts from a draft with AI (without inventing data)](https://lowob.com/research/agents/make-charts-and-visuals-from-a-draft/) Content skills
+
+## Next move
+
+Take the draft that's furthest over its word count, put [keep] next to the details you won't lose, and run it through the skill. If your whole team keeps running long, bring the before and after to a call along with the lengths you're aiming for.
+
+[Book **lowob** SYNAPSE →](https://lowob.com/contact/?offer=synapse&source=p5-edit-and-tighten-a-draft) Starts with a free one-hour consultation.
+
 ## Sources
 
 - [Agent Skills specification](https://agentskills.io/specification)
@@ -217,22 +252,25 @@ Google suggests explaining how content was created where readers might ask.
 - [Digital.gov: plain language](https://digital.gov/guides/plain-language)
 - [Google: creating helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - [Google: using generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)
-- [lowob: Claude](https://lowob.com/synapse/tools/claude/)
-- [lowob: ChatGPT](https://lowob.com/cortex/tools/chatgpt/)
-- [lowob: groundcontrol directory](https://lowob.com/research/ground-control/directory/)
-- [lowob: AI content editorial guardrails](https://lowob.com/research/ai-content-editorial-guardrails/)
-- [lowob: writing and research assistants](https://lowob.com/synapse/stack/writing-and-research-assistants/)
-- [lowob: personal writing stack](https://lowob.com/cortex/stack/personal-writing/)
+- [**lowob**: Claude](https://lowob.com/synapse/tools/claude/)
+- [**lowob**: ChatGPT](https://lowob.com/cortex/tools/chatgpt/)
+- [**lowob**: groundcontrol tools](https://lowob.com/research/ground-control/tools/)
+- [**lowob**: AI content editorial guardrails](https://lowob.com/research/ai-content-editorial-guardrails/)
+- [**lowob**: writing and research assistants](https://lowob.com/synapse/stack/writing-and-research-assistants/)
+- [**lowob**: personal writing stack](https://lowob.com/cortex/stack/personal-writing/)
 
-*Checked December 20, 2026. By the **lowob** SYNAPSE.*
+*Checked December 20, 2026. By* ***lowob*** *SYNAPSE.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** SYNAPSE (2026). How to tighten a draft with AI (and keep every fact). **lowob**. Published December 20, 2026, updated December 23, 2026. [https://lowob.com/research/agents/edit-and-tighten-a-draft/](https://lowob.com/research/agents/edit-and-tighten-a-draft/)
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** SYNAPSE" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added Grammarly's free plan and corrected the estimate of what a run uses.
+- December 23, 2026: Corrected the word target used in the test and what the skill can promise about keeping numbers.
 - December 20, 2026: First published.
-
-## Related research
-
-- [The Best AI Writing and Research Assistants for 2027](https://lowob.com/synapse/stack/writing-and-research-assistants/)
-- [Personal writing tools for a personal OS](https://lowob.com/cortex/stack/personal-writing/)
-- [How to use AI for content without losing the evidence or your voice](https://lowob.com/research/ai-content-editorial-guardrails/)
-- [Claude Review (2027)](https://lowob.com/synapse/tools/claude/)

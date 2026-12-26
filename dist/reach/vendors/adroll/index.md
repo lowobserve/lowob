@@ -1,27 +1,24 @@
 # AdRoll Review (2027)
 
 Source: https://lowob.com/reach/vendors/adroll/
-Publisher: lowob (https://lowob.com)
-Published: 2026-12-14 · Updated: 2026-12-14
+Publisher: lowob (https://lowob.com/)
+Published: 2026-12-14
+Updated: 2026-12-23
 
 > Summary: AdRoll review for 2027: pay-as-you-go self-service with no minimum spend, managed tiers, dynamic CPM pricing, crypto and health ad rules, and watch-outs.
 
-Self-serve retargeting and prospecting for smaller advertisers.
+AdRoll does self-serve retargeting and prospecting for smaller advertisers. You pay as you go on a dynamic CPM with no minimum spend, and it doesn't publish prices.
 
-Vendor review · **lowob** REACH
-By **lowob** REACH · Published Dec 14, 2026
+**Verdict on AdRoll:** It's the simplest first retargeting program, with no minimum spend and pay as you go, but managed help needs a qualifying spend that isn't stated.
 
-**Verdict on AdRoll:** The simplest first retargeting program: no minimum spend and pay as you go, but managed help needs unstated qualifying spend.
+**What it is:** AdRoll is a self-serve ad platform for retargeting and prospecting across display, native, video, connected TV, in-app and social, which you buy online and pay for as you go. It's **lowob**'s pick for a first retargeting program on a small budget.
 
-**What it is:** AdRoll is a self-serve ad platform for retargeting and prospecting across display, native, video, connected TV, in-app and social, bought online and paid as you go. It is **lowob**'s pick for a first retargeting program on a small budget.
-
-**lowob take:** No minimum spend, sign up online and pay on dynamic CPM. Managed help and the bigger package cost qualifying spend or a one-year commitment, and AdRoll publishes no prices.
+**lowob take:** There's no minimum spend, you sign up online and you pay on dynamic CPM. Managed help and the bigger package cost qualifying spend or a one-year commitment, and AdRoll publishes no prices.
 
 ## Key facts
 
-| | |
-|---|---|
 | Category | DSP and retargeting platform (self-service and managed) |
+| --- | --- |
 | **lowob** verdict | Best for a first retargeting program on a small budget |
 | Best for | Online stores and B2B teams retargeting site visitors |
 | Minimum spend | None: "AdRoll does not have a minimum spend amount." Checked Dec 14, 2026 |
@@ -34,55 +31,55 @@ By **lowob** REACH · Published Dec 14, 2026
 
 ## AdRoll pricing and minimums in 2027
 
-Packages below come from AdRoll's pricing page, checked December 14, 2026. AdRoll lists no dollar prices.
+The packages below come from AdRoll's pricing page, checked December 14, 2026, and it lists no dollar prices.
 
 | Package | How you buy | Terms |
-|---|---|---|
+| --- | --- | --- |
 | Self-Service Ads | Sign up online | Pay as you go; cross-channel attribution and social ads are add-ons |
 | Managed Services Ads | Contact sales | Pay as you go, managed "with qualifying ad spend" |
 | Managed Services Advanced Package | Contact sales | Full platform, free ad credits and guaranteed services when you commit for a year |
 | Account-Based Retargeting | Get started online | "No fee to get started and pay only for media" |
 | Account-based packages (three) | Request a demo | Not published |
 
-**Minimum:** None. The FAQ says "AdRoll does not have a minimum spend amount." The threshold for "qualifying ad spend" on managed service is not defined.
+**Minimum:** None, and the FAQ says "AdRoll does not have a minimum spend amount." What counts as "qualifying ad spend" on managed service isn't defined.
 
 **Pricing model:** "Dynamic pricing based on CPM (cost per thousand impressions)."
 
-**Channels:** Display, connected TV, video, native, in-app mobile and dynamic ads. Social ads are an add-on for Self-Service Ads, and AdRoll says "Social Ads is a self-service only feature" that its onboarding, account management and optimization teams don't support. Email is not an ad channel: Klaviyo, Mailchimp and ActiveCampaign appear as reporting integrations under the attribution add-on.
+**Channels:** Display, connected TV, video, native, in-app mobile and dynamic ads. Social ads are an add-on for Self-Service Ads, and AdRoll says "Social Ads is a self-service only feature" that its onboarding, account management and optimization teams don't support. Email isn't an ad channel here, and Klaviyo, Mailchimp and ActiveCampaign appear as reporting integrations under the attribution add-on.
 
-**Costs to watch:** The attribution and social add-ons, and the one-year lock-in on the Advanced Package.
+**Costs to watch:** Look at the attribution and social add-ons, and the one-year lock-in on the Advanced Package.
 
 ## Who it's for
 
-AdRoll fits online stores and B2B teams with steady site traffic that want to run a first retargeting program without a minimum or a contract. The real floor is traffic, not budget: retargeting needs enough site visitors to build an audience worth reaching. It suits teams without a programmatic trader. Larger prospecting budgets usually get more from StackAdapt or The Trade Desk.
+AdRoll fits online stores and B2B teams with steady site traffic that want to run a first retargeting program without a minimum or a contract. The real floor is traffic and not budget, because retargeting needs enough site visitors to build an audience worth reaching. It suits teams without a programmatic trader, and if you have a larger prospecting budget you'll usually get more from StackAdapt or The Trade Desk.
 
 ## Managed vs self-serve
 
-Self-Service Ads is the default: sign up, load creative and audiences, pay as you go. Managed Services Ads adds AdRoll's team on the same pay-as-you-go basis, but only "with qualifying ad spend," a level the page doesn't give. The Advanced Package adds free ad credits and guaranteed services in exchange for a one-year commitment. Ask for the qualifying spend figure in dollars before you plan around managed help.
+Self-Service Ads is the default, where you sign up, load creative and audiences, and pay as you go. Managed Services Ads adds AdRoll's team on the same pay-as-you-go basis, but only "with qualifying ad spend," and the page doesn't give that level. The Advanced Package adds free ad credits and guaranteed services in exchange for a one-year commitment. Before you plan around managed help, ask for the qualifying spend figure in dollars.
 
 ## Restricted categories: crypto, fintech, health and AI
 
-AdRoll's help center policies, issued under the NextRoll name and checked December 14, 2026, say they are global and can change at any time.
+These are AdRoll's help center policies, issued under the NextRoll name and checked December 14, 2026, and they say they're global and can change at any time.
 
 - **Crypto:** allowed only if the advertiser and the asset comply with the targeted location's laws. Proof may be required, such as SEC registration for an exchange targeting the US. Crypto campaigns can't run with all exchange partners, so reach is limited.
 - **Fintech and financial services:** ads must give a balanced view of benefits and risks; "risk free" and get-rich-quick claims are prohibited. Landing pages need legal disclosures, any required license or registration, a physical address and all fees. Payday, title and cash loans are prohibited; personal loans must show APR and a total-cost example. Forex, binary options and CFDs only from licensed platforms.
 - **Health:** online pharmacies and prescription medications "cannot be promoted." Basic vitamins are fine; supplements claiming to cure disease are not. Sensitive physical or mental health conditions, including sexual health, are restricted, and medical-device sites are eligible only if they serve businesses.
-- **AI:** no AI-specific rule appears in the policies reviewed.
+- **AI:** no AI-specific rule shows up in the policies reviewed.
 
 ## Measurement and brand safety
 
-AdRoll offers campaign reporting and a cross-channel attribution add-on that connects email and ecommerce tools. Its own attribution is not a test. Exclude recent buyers from retargeting and compare purchases against a holdout group before crediting the program. For independent fraud and viewability checks, see [DoubleVerify](https://lowob.com/reach/vendors/doubleverify/) or, for paid search and social junk traffic, [CHEQ](https://lowob.com/reach/vendors/cheq/).
+AdRoll offers campaign reporting and a cross-channel attribution add-on that connects email and ecommerce tools, but its own attribution isn't a test. Exclude recent buyers from retargeting and compare purchases against a holdout group before you give the program credit. For independent fraud and viewability checks, see [DoubleVerify](https://lowob.com/reach/vendors/doubleverify/) or, for paid search and social junk traffic, [CHEQ](https://lowob.com/reach/vendors/cheq/).
 
 ## Watch-outs
 
-- **Retargeting flatters itself.** Many retargeted buyers were already coming back. Use a holdout.
-- **Undefined thresholds.** "Qualifying ad spend" is not a number. Ask for it.
-- **Lock-in on the bigger package.** The Advanced Package is a one-year commitment.
+- **Retargeting flatters itself.** Many of the people you retarget were already coming back, so use a holdout. In one randomized test at an online retailer, retargeting [lifted purchases by about 11%](https://lowob.com/research/what-is-retargeting/). That means about 11 of every 111 purchases came from the ads, and a report that takes credit for all 111 overstates them roughly tenfold.
+- **Undefined thresholds.** "Qualifying ad spend" isn't a number, so ask for one.
+- **Lock-in on the bigger package.** The Advanced Package ties you in for a one-year commitment.
 - **Limited crypto inventory.** Crypto ads don't run on every exchange partner.
 
-## Where it sits in **lowob**'s picks
+## Where it sits in lowob's picks
 
-AdRoll appears in 19 **lowob** REACH guides and ranks No. 7 in [DSPs and programmatic buying options](https://lowob.com/reach/guides/dsps-and-programmatic-buying-options/). In **lowob** RESEARCH's [self-serve DSP scores](https://lowob.com/research/self-serve-dsps-compared/) it scores 2.8 of 5: easy to access, light on B2B targeting. It's the pick for retargeting site visitors on a small budget.
+You'll find AdRoll in 19 **lowob** REACH guides, and it ranks No. 7 in [DSPs and programmatic buying options](https://lowob.com/reach/guides/dsps-and-programmatic-buying-options/). In **lowob** RESEARCH's [self-serve DSP scores](https://lowob.com/research/self-serve-dsps-compared/) it gets 2.8 of 5, easy to access but light on B2B targeting. It's the pick for retargeting site visitors on a small budget.
 
 ## Alternatives to AdRoll
 
@@ -93,7 +90,7 @@ AdRoll appears in 19 **lowob** REACH guides and ranks No. 7 in [DSPs and program
 - **[Criteo](https://lowob.com/reach/vendors/criteo/):** commerce retargeting across the open web.
 - See every option in the [DSP directory](https://lowob.com/reach/directory/dsps/).
 
-## Where **lowob** RESEARCH covers AdRoll
+## Where lowob RESEARCH covers AdRoll
 
 - [Self-serve DSPs compared for B2B advertisers](https://lowob.com/research/self-serve-dsps-compared/)
 - [Managed vs self-serve DSP: which one fits your budget](https://lowob.com/research/managed-vs-self-serve-dsp/)
@@ -121,4 +118,10 @@ AdRoll appears in 19 **lowob** REACH guides and ranks No. 7 in [DSPs and program
 
 Reviews are editorial. Prices are checked on the vendor's own page and dated. This page is not legal, financial or medical advice. [How **lowob** reviews tools](https://lowob.com/how-we-review/).
 
-[Book **lowob** REACH →](https://lowob.com/reach/) Starting from $1,000 a month, set by scope on a free one-hour consultation. Ad spend is paid by the client, directly, on its own accounts.
+Want this planned and run for you?
+
+Start with a free one-hour consultation.
+
+**lowob** REACH is quoted after a **lowob** READ of your ads, and the first hour is free. Ad spend is paid by the client, directly, on its own accounts.
+
+[Book **lowob** REACH →](https://lowob.com/contact/?offer=reach&source=reach-vendors-adroll) · [See pricing](https://lowob.com/reach/#pricing)

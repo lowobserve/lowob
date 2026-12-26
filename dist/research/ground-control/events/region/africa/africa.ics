@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events in Africa\, 2027
 BEGIN:VEVENT
 UID:africa-tech-summit-nairobi-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270212
 SUMMARY:Africa Tech Summit Nairobi 2027
 LOCATION:Sarit Expo Centre\, Nairobi\, Kenya
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://afri
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://afri
  catechsummit.com/\nDetails: https://lowob.com/research/ground-control/even
  ts/africa-tech-summit-nairobi-2027/
 URL:https://lowob.com/research/ground-control/events/africa-tech-summit-nai
@@ -21,12 +21,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:adopting-bitcoin-cape-town-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270228
 SUMMARY:Adopting Bitcoin Cape Town 2027
 LOCATION:Workshop17 Watershed\, V&A Waterfront\, Cape Town\, South Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://za27
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://za27
  .adoptingbitcoin.org/\nDetails: https://lowob.com/research/ground-control/
  events/adopting-bitcoin-cape-town-2027/
 URL:https://lowob.com/research/ground-control/events/adopting-bitcoin-cape-
@@ -49,13 +49,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:savca-private-capital-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:SAVCA Private Capital Conference 2027
 LOCATION:CTICC 2\, Cape Town International Convention Centre\, Cape Town\, 
  South Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://savc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://savc
  a.co.za/\nDetails: https://lowob.com/research/ground-control/events/savca-
  private-capital-conference-2027/
 URL:https://lowob.com/research/ground-control/events/savca-private-capital-
@@ -104,12 +104,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:avca-conference-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270423
 SUMMARY:AVCA Annual Conference 2027
 LOCATION:Abidjan\, Côte d'Ivoire
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  avcaconference.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/avca-conference-2027/
 URL:https://lowob.com/research/ground-control/events/avca-conference-2027/
@@ -118,12 +118,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gitex-africa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270429
 SUMMARY:GITEX Africa 2027
 LOCATION:Marrakech\, Morocco
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://gite
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://gite
  xafrica.com/\nDetails: https://lowob.com/research/ground-control/events/gi
  tex-africa-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-africa-2027/
@@ -132,12 +132,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:africa-ceo-forum-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270505
 SUMMARY:Africa CEO Forum 2027
 LOCATION:Abidjan\, Côte d'Ivoire
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  theafricaceoforum.com/\nDetails: https://lowob.com/research/ground-control
  /events/africa-ceo-forum-2027/
 URL:https://lowob.com/research/ground-control/events/africa-ceo-forum-2027/
@@ -146,12 +146,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:deep-learning-indaba-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270717
 SUMMARY:Deep Learning Indaba 2027
 LOCATION:University of the Witwatersrand\, Johannesburg\, South Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://deep
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://deep
  learningindaba.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/deep-learning-indaba-2027/
 URL:https://lowob.com/research/ground-control/events/deep-learning-indaba-2
@@ -161,13 +161,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fame-week-africa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270917
 SUMMARY:FAME Week Africa 2027
 LOCATION:CTICC 2\, Cape Town International Convention Centre\, Cape Town\, 
  South Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  fameweekafrica.com/\nDetails: https://lowob.com/research/ground-control/ev
  ents/fame-week-africa-2027/
 URL:https://lowob.com/research/ground-control/events/fame-week-africa-2027/
@@ -176,12 +176,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gitex-nigeria-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:GITEX Nigeria 2027
 LOCATION:Landmark Centre\, Lagos (October 6 to 7\, 2027)\, Lagos\, Nigeria
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://gite
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://gite
  xnigeria.ng/\nDetails: https://lowob.com/research/ground-control/events/gi
  tex-nigeria-2027/
 URL:https://lowob.com/research/ground-control/events/gitex-nigeria-2027/
@@ -190,12 +190,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fipp-world-media-congress-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271022
 SUMMARY:FIPP World Media Congress 2027
-LOCATION:Cape Town\, South Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://fipp
+LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, So
+ uth Africa
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fipp
  congress.com/\nDetails: https://lowob.com/research/ground-control/events/f
  ipp-world-media-congress-2027/
 URL:https://lowob.com/research/ground-control/events/fipp-world-media-congr
@@ -205,12 +206,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seamless-africa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271027
 SUMMARY:Seamless Africa 2027
 LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  terrapinn.com/exhibition/seamless-africa/index.stm\nDetails: https://lowob
  .com/research/ground-control/events/seamless-africa-2027/
 URL:https://lowob.com/research/ground-control/events/seamless-africa-2027/
@@ -219,27 +220,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-expo-africa-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271029
 SUMMARY:AI Expo Africa 2027
 LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://aie
- xpoafrica.com/\nDetails: https://lowob.com/research/ground-control/events/
- ai-expo-africa-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://aiex
+ poafrica.com/\nDetails: https://lowob.com/research/ground-control/events/a
+ i-expo-africa-2027/
 URL:https://lowob.com/research/ground-control/events/ai-expo-africa-2027/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:africa-tech-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271119
 SUMMARY:Africa Tech Festival 2027
 LOCATION:Cape Town International Convention Centre (CTICC)\, Cape Town\, So
  uth Africa
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  africatechfestival.com/\nDetails: https://lowob.com/research/ground-contro
  l/events/africa-tech-festival-2027/
 URL:https://lowob.com/research/ground-control/events/africa-tech-festival-2
@@ -262,16 +263,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:superreturn-africa-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271203
 SUMMARY:SuperReturn Africa 2027
 LOCATION:The Westin Cape Town\, Cape Town\, South Africa
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://inf
- ormaconnect.com/superreturn-africa/\nDetails: https://lowob.com/research/g
- round-control/events/superreturn-africa-2027/
-URL:https://lowob.com/research/ground-control/events/superreturn-africa-20
- 27/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://info
+ rmaconnect.com/superreturn-africa/\nDetails: https://lowob.com/research/gr
+ ound-control/events/superreturn-africa-2027/
+URL:https://lowob.com/research/ground-control/events/superreturn-africa-202
+ 7/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

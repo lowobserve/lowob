@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:groundcontrol events\, August 2027
 BEGIN:VEVENT
 UID:black-hat-usa-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270806
 SUMMARY:Black Hat USA 2027
 LOCATION:Mandalay Bay Convention Center\, Las Vegas\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  blackhat.com/upcoming.html\nDetails: https://lowob.com/research/ground-con
  trol/events/black-hat-usa-2027/
 URL:https://lowob.com/research/ground-control/events/black-hat-usa-2027/
@@ -20,25 +20,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270807
 SUMMARY:ICML 2027 (International Conference on Machine Learning)
 LOCATION:Riocentro\, Rio de Janeiro\, Brazil
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://icml
- .cc/\nDetails: https://lowob.com/research/ground-control/events/icml-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://icml
+ .cc/Conferences/2027\nDetails: https://lowob.com/research/ground-control/e
+ vents/icml-2027/
 URL:https://lowob.com/research/ground-control/events/icml-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdd-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270806
 SUMMARY:KDD 2027
 LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://kdd2
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://kdd2
  027.kdd.org/\nDetails: https://lowob.com/research/ground-control/events/kd
  d-2027/
 URL:https://lowob.com/research/ground-control/events/kdd-2027/
@@ -47,12 +48,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai4-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270806
 SUMMARY:Ai4 2027
 LOCATION:The Venetian\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ai4.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://ai4.
  com/register/\nDetails: https://lowob.com/research/ground-control/events/a
  i4-2027/
 URL:https://lowob.com/research/ground-control/events/ai4-2027/
@@ -61,43 +62,43 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fintech-devcon-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270805
 SUMMARY:fintech_devcon 2027
 LOCATION:Limelight Boulder\, Boulder\, CO\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://fin
- techdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/
- fintech-devcon-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://fint
+ echdevcon.io/\nDetails: https://lowob.com/research/ground-control/events/f
+ intech-devcon-2027/
 URL:https://lowob.com/research/ground-control/events/fintech-devcon-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gartner-cybersecurity-and-risk-management-summit-brazil-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270805
 SUMMARY:Gartner Cybersecurity & Risk Management Summit 2027 (Brazil)
-LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .gartner.com/en/conferences/hub/cybersecurity-conferences\nDetails: https:
- //lowob.com/research/ground-control/events/gartner-cybersecurity-and-risk-
- management-summit-brazil-2027/
-URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity
- -and-risk-management-summit-brazil-2027/
+LOCATION:Sheraton São Paulo WTC Hotel\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ gartner.com/en/conferences/la/security-risk-management-brazil\nDetails: ht
+ tps://lowob.com/research/ground-control/events/gartner-cybersecurity-and-r
+ isk-management-summit-brazil-2027/
+URL:https://lowob.com/research/ground-control/events/gartner-cybersecurity-
+ and-risk-management-summit-brazil-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:streamtv-show-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270807
 SUMMARY:StreamTV Show 2027
 LOCATION:Gaylord Rockies Resort & Convention Center\, Denver\, CO\, United 
  States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  streamtvshow.com/\nDetails: https://lowob.com/research/ground-control/even
  ts/streamtv-show-2027/
 URL:https://lowob.com/research/ground-control/events/streamtv-show-2027/
@@ -106,12 +107,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:def-con-35-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270809
 SUMMARY:DEF CON 35
 LOCATION:Las Vegas Convention Center\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://defc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://defc
  on.org\nDetails: https://lowob.com/research/ground-control/events/def-con-
  35-2027/
 URL:https://lowob.com/research/ground-control/events/def-con-35-2027/
@@ -120,28 +121,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270814
-SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligenc
- e)
+SUMMARY:IJCAI-27 (International Joint Conference on Artificial Intelligence
+ )
 LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .ijcai.org/future_conferences\nDetails: https://lowob.com/research/ground-
- control/events/ijcai-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://2027
+ .ijcai.org/\nDetails: https://lowob.com/research/ground-control/events/ijc
+ ai-2027/
 URL:https://lowob.com/research/ground-control/events/ijcai-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:siggraph-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270813
 SUMMARY:SIGGRAPH 2027
 LOCATION:Anaheim Convention Center\, 800 West Katella Avenue\, Anaheim\, CA
   92802\, Anaheim\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://s202
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://s202
  7.siggraph.org/\nDetails: https://lowob.com/research/ground-control/events
  /siggraph-2027/
 URL:https://lowob.com/research/ground-control/events/siggraph-2027/
@@ -163,13 +164,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:usenix-security-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270814
 SUMMARY:USENIX Security '27 (36th USENIX Security Symposium)
 LOCATION:Hyatt Regency Denver at Colorado Convention Center\, Denver\, CO\,
   United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  usenix.org/conference/usenixsecurity27/call-for-papers\nDetails: https://l
  owob.com/research/ground-control/events/usenix-security-2027/
 URL:https://lowob.com/research/ground-control/events/usenix-security-2027/
@@ -204,29 +205,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acl-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270823
-SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational
-  Linguistics)
-LOCATION:Kyoto\, Japan
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://202
- 7.aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/a
- cl-2027/
+SUMMARY:ACL 2027 (65th Annual Meeting of the Association for Computational 
+ Linguistics)
+LOCATION:Kyoto International Conference Center\, Kyoto\, Japan
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://2027
+ .aclweb.org/\nDetails: https://lowob.com/research/ground-control/events/ac
+ l-2027/
 URL:https://lowob.com/research/ground-control/events/acl-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:coinfest-asia-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270821
 SUMMARY:Coinfest Asia 2027
 LOCATION:Bali\, Indonesia
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://coi
- nfest.asia/\nDetails: https://lowob.com/research/ground-control/events/coi
- nfest-asia-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://coin
+ fest.asia/\nDetails: https://lowob.com/research/ground-control/events/coin
+ fest-asia-2027/
 URL:https://lowob.com/research/ground-control/events/coinfest-asia-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -260,27 +261,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:recsys-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:ACM RecSys 2027
-LOCATION:Hilton Hawaiian Village Waikiki Beach Resort\, Honolulu\, HI\, Un
- ited States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://rec
- sys.acm.org/recsys27/\nDetails: https://lowob.com/research/ground-control/
- events/recsys-2027/
+LOCATION:Hilton Hawaiian Village Waikiki Beach Resort\, Honolulu\, HI\, Uni
+ ted States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://recs
+ ys.acm.org/recsys27/\nDetails: https://lowob.com/research/ground-control/e
+ vents/recsys-2027/
 URL:https://lowob.com/research/ground-control/events/recsys-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:vldb-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270828
 SUMMARY:VLDB 2027
 LOCATION:InterContinental Athenaeum Athens\, Athens\, Greece
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://vldb
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://vldb
  .org/2027/\nDetails: https://lowob.com/research/ground-control/events/vldb
  -2027/
 URL:https://lowob.com/research/ground-control/events/vldb-2027/
@@ -329,12 +330,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:febraban-tech-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270827
 SUMMARY:Febraban Tech 2027
-LOCATION:São Paulo\, Brazil
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://febr
+LOCATION:Distrito Anhembi\, São Paulo\, Brazil
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://febr
  abantech.febraban.org.br/\nDetails: https://lowob.com/research/ground-cont
  rol/events/febraban-tech-2027/
 URL:https://lowob.com/research/ground-control/events/febraban-tech-2027/
@@ -369,13 +370,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:techsauce-global-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270828
 SUMMARY:Techsauce Global Summit 2027
 LOCATION:Queen Sirikit National Convention Center (QSNCC)\, Bangkok\, Thail
  and
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://summ
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://summ
  it.techsauce.co/\nDetails: https://lowob.com/research/ground-control/event
  s/techsauce-global-summit-2027/
 URL:https://lowob.com/research/ground-control/events/techsauce-global-summi
@@ -385,13 +386,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:webx-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270827
 SUMMARY:WebX 2027
 LOCATION:Tokyo Big Sight (Tokyo International Exhibition Center)\, Tokyo\, 
  Japan
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://2027
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://2027
  .webx-asia.com/\nDetails: https://lowob.com/research/ground-control/events
  /webx-2027/
 URL:https://lowob.com/research/ground-control/events/webx-2027/
@@ -413,13 +414,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitcoin-hong-kong-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270828
 SUMMARY:Bitcoin Hong Kong 2027
 LOCATION:Hong Kong Convention and Exhibition Centre\, Hong Kong\, Hong Kong
   SAR\, China
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://asia
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://asia
  .b.tc/\nDetails: https://lowob.com/research/ground-control/events/bitcoin-
  hong-kong-2027/
 URL:https://lowob.com/research/ground-control/events/bitcoin-hong-kong-2027
@@ -442,12 +443,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-infra-summit-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270903
 SUMMARY:AI Infra Summit 2027
 LOCATION:San Jose McEnery Convention Center\, San Jose\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://ai-i
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://ai-i
  nfra-summit.com/\nDetails: https://lowob.com/research/ground-control/event
  s/ai-infra-summit-2027/
 URL:https://lowob.com/research/ground-control/events/ai-infra-summit-2027/
@@ -456,12 +457,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:genesys-xperience-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270902
 SUMMARY:Genesys Xperience 2027
 LOCATION:Wynn Las Vegas\, Las Vegas\, NV\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  genesys.com/xperience\nDetails: https://lowob.com/research/ground-control/
  events/genesys-xperience-2027/
 URL:https://lowob.com/research/ground-control/events/genesys-xperience-2027
@@ -471,12 +472,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:global-fintech-fest-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270904
 SUMMARY:Global Fintech Fest 2027
 LOCATION:Jio World Centre\, Mumbai\, India
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  globalfintechfest.com/\nDetails: https://lowob.com/research/ground-control
  /events/global-fintech-fest-2027/
 URL:https://lowob.com/research/ground-control/events/global-fintech-fest-20
@@ -486,12 +487,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:the-tv-festival-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270904
 SUMMARY:The TV Festival 2027 (formerly Edinburgh TV Festival)
 LOCATION:St. John's\, Manchester\, United Kingdom
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
  thetvfestival.com/\nDetails: https://lowob.com/research/ground-control/eve
  nts/the-tv-festival-2027/
 URL:https://lowob.com/research/ground-control/events/the-tv-festival-2027/

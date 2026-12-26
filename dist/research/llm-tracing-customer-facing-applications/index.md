@@ -4,22 +4,19 @@ Source: https://lowob.com/research/llm-tracing-customer-facing-applications/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-12-12
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: Langfuse, LangSmith and Datadog can all trace customer-facing apps. Log structure on every turn, mask content before export and set short retention.
 
-<section id="answer">
+**Langfuse, LangSmith and Datadog Agent Observability all work as LLM tracing platforms for customer-facing applications, since each documents a way to mask or drop content before it leaves your app. For every customer turn, log the structure, meaning model, tokens, finish reason, tool names, errors, latency and the user's feedback score, and keep prompt, reply and tool content off by default. When you do need that content, mask it in your app before it leaves, limit who can see it, and expire it on a short retention. Masking does the protecting, and retention only limits how long anything it missed stays around.**
 
-**Langfuse, LangSmith and Datadog Agent Observability all work as LLM tracing platforms for customer-facing applications: each documents masking before export, limits on who sees trace content, or both. Log the structure of every customer turn: model, tokens, finish reason, tool names, errors, latency and the user's feedback score. Keep prompt, reply and tool content off by default. When you need it, mask it in your app before it leaves, limit who can see it, and expire it on a short retention. Masking does the protecting, and retention only limits how long anything it missed stays around.**
-
-</section>
-
-**IN SHORT:** A customer-facing AI app puts your customers' words into every trace. Most debugging doesn't need those words. Structure, token counts and errors find the broken step. When content is worth keeping, the order of defense is: don't capture it, mask it before export, restrict who sees it, then delete it on schedule. Langfuse, LangSmith and Datadog each support some of this, and none does all of it by default.
+**IN SHORT:** A customer-facing AI app puts your customers' words into every trace, and most debugging doesn't need them, because structure, token counts and errors will find the broken step. When content is worth keeping, your first defense is not capturing it, then masking it before export, then restricting who sees it, and then deleting it on schedule. Langfuse, LangSmith and Datadog each support some of this, and none does all of it by default.
 
 ## Key facts
 
 | Fact | Detail |
-|---|---|
+| --- | --- |
 | OpenTelemetry default | NO_CONTENT: prompts, replies and tool data are not recorded; invalid values fall back to it ([GenAI spans](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md)) |
 | Langfuse client masking | Python mask_otel_spans hook masks any exported span attribute; legacy mask covers SDK data ([Langfuse](https://langfuse.com/docs/observability/features/masking)) |
 | Langfuse server masking | Self-hosted, Enterprise license, OTLP endpoint only; callback fails open by default ([Langfuse](https://langfuse.com/self-hosting/security/data-masking)) |
@@ -30,19 +27,19 @@ Function: Strategy
 
 ## Why is tracing a customer-facing app different?
 
-Because the inputs belong to someone else. An internal tool's prompts are your team's text. A support bot's prompts are names, order numbers, addresses and complaints. A trace copies that text into another system, often another vendor, with its own staff access, retention and backups.
+Because the inputs belong to someone else. With an internal tool the prompts are your team's own text, but a support bot's prompts are names, order numbers, addresses and complaints. A trace copies all of that into another system, often another vendor's, which has its own staff access, retention and backups.
 
-That's no reason to stop tracing. A customer-facing app needs it more, because failures reach customers. What works is separating the metadata you always need from the content you rarely need.
+That's no reason to stop tracing. A customer-facing app needs it even more, because its failures reach customers, and what works is keeping the metadata you always need separate from the content you rarely need.
 
 ## Where does customer data hide in a trace?
 
-In four places, all of them opt-in under the OpenTelemetry GenAI conventions: input messages, output messages, tool call arguments and tool call results. System instructions and tool definitions are also content attributes, but they usually hold your own text and nothing from the customer.
+It hides in four places, which are input messages, output messages, tool call arguments and tool call results, and all of them are opt-in under the OpenTelemetry GenAI conventions. System instructions and tool definitions are also content attributes, but they usually hold your own text and nothing from the customer.
 
 ![Four opt-in attributes carry customer content in a trace. Span tree of one customer support turn with the content attributes highlighted for redaction: input messages, output messages, tool call arguments and tool call results. Model, tokens, tool names, errors and feedback scores are marked safe to keep.](https://lowob.com/assets/research/batch-a/llm-tracing-customer-facing-applications-1.svg)
 
-*Chart: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai v0.1.0](https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs/gen-ai); **lowob** worked example* [Link to this chart](#figure-1)
+*Chart:* ***lowob*** *RESEARCH. Source: [OpenTelemetry semantic-conventions-genai v0.1.0](https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs/gen-ai);* ***lowob*** *worked example*
 
-Two more leak paths are easy to miss. Model replies can echo what the customer said, so masking inputs alone is not enough. And Langfuse warns against putting personal data in OpenTelemetry baggage (context values that propagate across services), since it travels with every downstream call, including calls to third-party APIs ([Langfuse](https://langfuse.com/integrations/native/opentelemetry)).
+There are two more leak paths that are easy to miss. Model replies can echo what the customer said, so masking only the inputs isn't enough. Langfuse also warns against putting personal data in OpenTelemetry baggage (context values that propagate across services), since it travels with every downstream call, including calls to third-party APIs ([Langfuse](https://langfuse.com/integrations/native/opentelemetry)).
 
 ## What should you log on every turn?
 
@@ -53,7 +50,7 @@ Log these on every customer turn, with content capture off:
 - **Tool calls:** gen_ai.tool.name, gen_ai.tool.call.id, error.type when a tool failed.
 - **Outcome:** whether a human took over, and the user's feedback score.
 
-That is enough to answer most support questions: which conversations failed, at which step, on which model, and at what cost. For the full per-step list in agent workflows, see [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/).
+That's enough to answer most support questions, like which conversations failed, at which step, on which model and at what cost. If you're running agent workflows, the full per-step list is in [LLM observability for multi-step agents](https://lowob.com/research/llm-observability-multi-step-agents/).
 
 ## What do the content capture levels mean?
 
@@ -62,36 +59,36 @@ The OpenTelemetry spec defines four values for OTEL_INSTRUMENTATION_GENAI_CAPTUR
 **OpenTelemetry GenAI content capture levels.** Default is NO_CONTENT.
 
 | Value | Where content goes | Use it for |
-|---|---|---|
+| --- | --- | --- |
 | NO_CONTENT (default) | Nowhere: metadata only | Production default |
 | SPAN_ONLY | Span attributes | Debug with masking on |
 | EVENT_ONLY | Log events, separate pipeline | Different retention for content |
 | SPAN_AND_EVENT | Both | Short-lived debugging only |
 | Invalid value | Falls back to NO_CONTENT | Test that it is really off |
 
-*Table: **lowob** RESEARCH. Source: [OpenTelemetry semantic-conventions-genai, gen-ai-spans.md](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md)*
+*Table:* ***lowob*** *RESEARCH. Source: [OpenTelemetry semantic-conventions-genai, gen-ai-spans.md](https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-spans.md)*
 
-EVENT_ONLY is the useful middle ground. Content goes to log events, which can flow through a separate pipeline with shorter retention and tighter access than your spans. The spec also allows upload hooks that store content elsewhere and leave only a reference on the span.
+EVENT_ONLY is the useful middle ground. It sends content to log events, which can flow through a separate pipeline with shorter retention and tighter access than your spans. The spec also allows upload hooks that store the content somewhere else and leave only a reference on the span.
 
-Packages don't always use the spec's variable name. The official Python OpenAI instrumentation reads OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT with lowercase values ([PyPI](https://pypi.org/project/opentelemetry-instrumentation-genai-openai/)). Its default is also no_content, but test that capture is really off before launch: send one request in staging and confirm the exported span has no message attributes.
+Packages don't always use the spec's variable name, and the official Python OpenAI instrumentation reads OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT with lowercase values ([PyPI](https://pypi.org/project/opentelemetry-instrumentation-genai-openai/)). Its default is also no_content, but test that capture is really off before launch by sending one request in staging and confirming the exported span has no message attributes.
 
-```bash
+```
 export OTEL_INSTRUMENTATION_GENAI_CAPTURE_MESSAGE_CONTENT=no_content
 ```
 
 ## How do you mask data before it leaves your app?
 
-Mask in the client, so raw customer data never reaches the tracing vendor. This is also how to redact PII from LLM traces: replace or delete the content attributes before export, and keep the metadata. What each platform documents:
+Mask in the client, so raw customer data never reaches the tracing vendor. That's also how you redact PII from LLM traces, by replacing or deleting the content attributes before export and keeping the metadata. Here's what each platform documents.
 
-**Langfuse.** The Python SDK's recommended hook, mask_otel_spans, runs at export time on raw span attributes, including those from third-party instrumentations. It returns patches that delete or replace attributes. The older mask function covers only data passed through Langfuse SDK calls. In JavaScript, the mask function sits on LangfuseSpanProcessor and applies to input, output and metadata. One limit: mask_otel_spans only changes spans sent by that Langfuse client. Other exporters still get the raw spans. It also cannot change span names, events or resource attributes, so keep customer data out of those.
+**Langfuse.** The Python SDK's recommended hook, mask_otel_spans, runs at export time on raw span attributes, including ones from third-party instrumentations, and returns patches that delete or replace them. The older mask function only covers data passed through Langfuse SDK calls, and in JavaScript the mask function sits on LangfuseSpanProcessor and applies to input, output and metadata. One limit is that mask_otel_spans only changes spans sent by that Langfuse client, and other exporters still get the raw spans. It also can't change span names, events or resource attributes, so keep customer data out of those.
 
-**Langfuse self-hosted, server side.** An Enterprise-licensed callback can mask OTLP data as it is ingested. Treat it as a safety net behind client-side masking. It covers only the OTLP endpoint (/api/public/otel); events sent to the legacy ingestion endpoint skip it. By default it fails open: if your callback fails or times out, events are processed unmasked. Set LANGFUSE_INGESTION_MASKING_CALLBACK_FAIL_CLOSED to true to drop those events instead.
+**Langfuse self-hosted, server side.** An Enterprise-licensed callback can mask OTLP data as it's ingested, and you should treat it as a safety net behind client-side masking. It only covers the OTLP endpoint (/api/public/otel), which means events sent to the legacy ingestion endpoint skip it. It also fails open by default: if your callback fails or times out, events are processed unmasked. Set LANGFUSE_INGESTION_MASKING_CALLBACK_FAIL_CLOSED to true to drop those events instead.
 
-**LangSmith.** Set LANGSMITH_HIDE_INPUTS=true and LANGSMITH_HIDE_OUTPUTS=true to send no inputs or outputs at all. For partial masking, create_anonymizer takes regex rules, such as one that replaces email addresses with a placeholder. By default it searches 10 nesting levels deep, so raise max_depth for deeply nested payloads. Per-function processing via process_inputs and process_outputs is also available, and it takes precedence over client-level rules.
+**LangSmith.** Set LANGSMITH_HIDE_INPUTS=true and LANGSMITH_HIDE_OUTPUTS=true to send no inputs or outputs at all. If you only want partial masking, create_anonymizer takes regex rules, such as one that replaces email addresses with a placeholder, and it searches 10 nesting levels deep by default, so raise max_depth for deeply nested payloads. You can also process per function with process_inputs and process_outputs, which take precedence over client-level rules.
 
 **Datadog Agent Observability.** It integrates with Datadog's Sensitive Data Scanner to find and redact sensitive data, and its SDK span processors can modify inputs and outputs or drop spans before they are sent.
 
-**Any OTel pipeline.** An OpenTelemetry Collector can mask with its attributes, redaction or transform processors. That happens after data leaves your app, so run the Collector inside your own trust boundary.
+**Any OTel pipeline.** An OpenTelemetry Collector can mask with its attributes, redaction or transform processors. That happens after the data has left your app, so run the Collector inside your own trust boundary.
 
 **Pick this when:**
 
@@ -99,46 +96,46 @@ Mask in the client, so raw customer data never reaches the tracing vendor. This 
 - **LangSmith:** you want to switch inputs and outputs off with two environment variables, or you are on Enterprise and need to limit who reads content.
 - **Datadog Agent Observability:** you already run Datadog and want its Sensitive Data Scanner applied to LLM spans.
 
-For plan prices, see [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/). For a wider shortlist, see [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
+For plan prices, see [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/). For a wider shortlist and a way to test it, see [agent observability tools compared for small teams](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/).
 
 ## Who should be able to see trace content?
 
-As few people as the job needs. Engineers debugging latency need the run tree and token counts and can work without the conversation. Support leads reviewing bad answers may need the text, for their own customers only.
+As few people as the job needs. An engineer debugging latency needs the run tree and token counts and can work without the conversation, while a support lead reviewing bad answers may need the text, but only for their own customers.
 
-LangSmith added this split on November 17, 2026: admins can limit who sees inputs and outputs while run trees, latency and cost stay visible, group users with per-workspace permissions, and write trace-level policies on metadata such as customer ID. These controls are on Enterprise plans. LangSmith stores the complete trace and restricts access to it; it doesn't redact the stored copy. Datadog scopes access to AI application data by its ml_app tag through Data Access Control.
+LangSmith added this split on November 17, 2026. Admins can now limit who sees inputs and outputs while run trees, latency and cost stay visible, group users with per-workspace permissions, and write trace-level policies on metadata such as customer ID. These controls are on Enterprise plans. LangSmith still stores the complete trace and restricts access to it, and it doesn't redact the stored copy. Datadog scopes access to AI application data by its ml_app tag through Data Access Control.
 
 ## How long should you keep traces?
 
-Only as long as you use them. LLM trace retention is the backstop for whatever masking missed. List-price options as of December 12, 2026:
+Only as long as you're using them. Think of LLM trace retention as the backstop for whatever masking missed. These are the list-price options as of December 12, 2026.
 
 **Trace retention options by platform.**
 
 | Platform | Default retention | Longer or shorter |
-|---|---|---|
+| --- | --- | --- |
 | Datadog | 15 days | 30/60/90 days: $6.50/$8/$9 per 10k spans/mo |
 | Langfuse Hobby / Core | 30 / 90 days access | Upgrade plan |
 | Langfuse Pro | 3 years access | Per-project setting, minimum 3 days |
-| LangSmith | 14 days (base traces) | Extended: 180 days, extra fee |
+| LangSmith | 14 days (base traces) | Extended: 180 days, $2.50 more per 1,000 traces (read December 23, 2026) |
 | Arize AX Free / Pro | 15 / 30 days | Enterprise: custom |
 | Braintrust Starter / Pro | 14 / 30 days | Pro: up to 180 days, $0.50/GB/mo |
 
-*Table: **lowob** RESEARCH. Source: [Datadog](https://www.datadoghq.com/pricing/?product=llm-observability), [Langfuse](https://langfuse.com/pricing), [LangChain](https://www.langchain.com/pricing), [Arize](https://arize.com/pricing/) and [Braintrust](https://www.braintrust.dev/pricing) pricing pages; [Langfuse data retention docs](https://langfuse.com/docs/administration/data-retention)*
+*Table:* ***lowob*** *RESEARCH. Source: [Datadog](https://www.datadoghq.com/pricing/?product=llm-observability), [Langfuse](https://langfuse.com/pricing), [LangChain](https://www.langchain.com/pricing), [Arize](https://arize.com/pricing/) and [Braintrust](https://www.braintrust.dev/pricing) pricing pages; [Langfuse data retention docs](https://langfuse.com/docs/administration/data-retention)*
 
-Set retention to the longest gap between a customer conversation and the moment someone would open its trace, such as your support reopen window or your eval review cycle. Then pick the plan that covers it. The defaults run from 14 days (LangSmith base traces, Braintrust Starter) to 3 years (Langfuse Pro).
+A good way to set retention is to find the longest gap between a customer conversation and the moment someone would open its trace, such as your support reopen window or your eval review cycle, and then pick the plan that covers it. The defaults run from 14 days (LangSmith base traces, Braintrust Starter) to 3 years (Langfuse Pro).
 
-On Langfuse, longer access on a plan is not the same as a retention policy. The per-project deletion setting is on Pro and Enterprise, with a 3-day minimum. It deletes traces, observations, scores and media, but not audit logs or datasets. Self-hosted Langfuse keeps data indefinitely unless you set a policy, which needs the Enterprise Edition. Copies saved into datasets for evaluation outlive trace retention, so mask before you save them.
+On Langfuse, getting longer access on a plan isn't the same as having a retention policy. The per-project deletion setting is on Pro and Enterprise with a 3-day minimum, and it deletes traces, observations, scores and media, but not audit logs or datasets. Self-hosted Langfuse keeps data indefinitely unless you set a policy, which needs the Enterprise Edition. Copies you've saved into datasets for evaluation outlive trace retention, so mask before you save them.
 
 ## How do you capture user feedback?
 
-Attach it to the trace the customer is rating, so you can filter bad answers and see the step behind them.
+Attach it to the trace the customer is rating, and then you can filter for bad answers and see the step behind each one.
 
 - **Langfuse:** feedback is a score on the trace. The browser SDK can send it with a key that has scores-only permissions, and the server SDK uses create_score with the trace ID.
 - **LangSmith:** create_feedback attaches a score to a run ([LangSmith](https://docs.langchain.com/langsmith/attach-user-feedback)).
 - **OpenTelemetry:** a gen_ai.evaluation.result event on the span being judged.
 
-A thumbs-down plus the trace structure usually tells you what broke without reading the conversation.
+With a thumbs-down and the trace structure, you can usually tell what broke without reading the conversation.
 
-## What **lowob** would do
+## What lowob would do
 
 1. Ship with content capture at no_content and test it in staging.
 2. Log conversation ID, a non-identifying user ID, model, tokens, tool names, errors and feedback on every turn.
@@ -150,11 +147,11 @@ A thumbs-down plus the trace structure usually tells you what broke without read
 
 ### Which LLM tracing platforms work for customer-facing applications?
 
-Langfuse, LangSmith and Datadog Agent Observability all document client-side masking or access controls. Pick based on where masking runs and who can see stored content.
+Langfuse, LangSmith and Datadog Agent Observability all do, because each one documents a way to mask or drop content in your own app before it's sent. LangSmith, on Enterprise plans, and Datadog can also limit who sees what's stored. Which one to pick depends on where you want the masking to run and who needs to read the content.
 
 ### How do you redact PII from LLM traces?
 
-Keep content capture off, or mask prompts, replies and tool data in your app before export. Langfuse uses a mask function, LangSmith uses hide variables and anonymizer rules, and Datadog uses SDK span processors plus its Sensitive Data Scanner.
+Keep content capture off, or mask prompts, replies and tool data in your app before export. Langfuse uses the mask_otel_spans hook in Python or a mask function in JavaScript, LangSmith uses hide variables and anonymizer rules, and Datadog uses SDK span processors plus its Sensitive Data Scanner.
 
 ### How does Langfuse masking work?
 
@@ -170,7 +167,7 @@ No. The default is NO_CONTENT. Packages may read a different variable, so test i
 
 ### Is masking or retention more important?
 
-Masking, because masked data was never there. Retention only limits how long a leak lasts.
+Masking is, because masked data was never there, while retention only limits how long a leak lasts.
 
 ### Can LangSmith hide inputs from some users?
 
@@ -178,7 +175,7 @@ Yes, on Enterprise plans since November 17, 2026. Run trees, latency and cost st
 
 ### Can Langfuse mask data on the server?
 
-Self-hosted, with an Enterprise license, through an ingestion callback. It fails open by default.
+Yes, if you self-host with an Enterprise license, through an ingestion callback. It fails open by default.
 
 ### How long should LLM traces be kept?
 
@@ -216,17 +213,29 @@ Building a tool that belongs here? [Suggest it for review](mailto:chris@lowob.co
 - [Arize: Pricing](https://arize.com/pricing/)
 - [Braintrust: Pricing](https://www.braintrust.dev/pricing)
 
-*Last checked December 12, 2026. Written by **lowob** RESEARCH.*
+*Last checked December 12, 2026. Written by* ***lowob** RESEARCH**.*
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). LLM tracing for customer-facing applications: what to log and what to redact. **lowob**. Published December 12, 2026, updated December 23, 2026. [https://lowob.com/research/llm-tracing-customer-facing-applications/](https://lowob.com/research/llm-tracing-customer-facing-applications/)
+
+BibTeX
+
+```
+@online{lowob2026llmtracingcustomerfacingapplications,
+  author  = {{lowob RESEARCH}},
+  title   = {LLM tracing for customer-facing applications: what to log and what to redact},
+  year    = {2026},
+  publisher = {lowob RESEARCH},
+  url     = {https://lowob.com/research/llm-tracing-customer-facing-applications/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
 
 ## Changelog
 
+- December 23, 2026: Added LangSmith's fee for keeping traces 180 days.
 - Dec 12, 2026: First published.
-
-## Related research
-
-- [LLM observability for multi-step agents: what to trace and why](https://lowob.com/research/llm-observability-multi-step-agents/)
-- [OpenTelemetry for AI agents: a setup guide](https://lowob.com/research/opentelemetry-for-ai-agents-setup-guide/)
-- [Langfuse vs LangSmith](https://lowob.com/research/langfuse-vs-langsmith/)
-- [LLM observability pricing compared](https://lowob.com/research/llm-observability-pricing-compared/)
-- [LLM observability tools: 10 platforms compared](https://lowob.com/research/top-5-llm-observability-and-evaluation-platforms/)
-- [AI support agents: renewal season](https://lowob.com/research/renewal-season/08-ai-support-agents/)

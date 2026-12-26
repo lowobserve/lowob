@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:TechCrunch Disrupt 2027
 BEGIN:VEVENT
 UID:techcrunch-disrupt-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271209
 SUMMARY:TechCrunch Disrupt 2027
 LOCATION:San Francisco\, CA\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://tech
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://tech
  crunch.com/events/techcrunch-disrupt/\nDetails: https://lowob.com/research
  /ground-control/events/techcrunch-disrupt-2027/
 URL:https://lowob.com/research/ground-control/events/techcrunch-disrupt-202

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-12-finovatespring-2027-early-demo-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:FinovateSpring 2027: early demo price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-12-finovat
+ espring-2027-early-demo-price
+DESCRIPTION:For companies that want to demo on stage. Category A is USD 6\,
+ 000 by February 12\, 2027 and USD 6\,500 after. Your category depends on e
+ quity raised or annual revenue\, whichever is higher.
+END:VEVENT
+END:VCALENDAR

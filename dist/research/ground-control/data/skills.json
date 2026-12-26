@@ -226,7 +226,7 @@
     "Add your house rules for numbers, for example 'always give the year and the base (n=) with a percent'.",
     "For regulated topics, add: 'Flag any claim about returns, health outcomes or legal effect even if Supported, for a human check.'",
     "If you allow web lookups, add a final section: 'Claims worth checking outside the sources' with search terms, kept apart from the table.",
-    "Use it with the humanize skill: fact-check first, then rewrite, then fact-check the rewrite."
+    "Use it with Humanize AI drafts: fact-check first, then rewrite, then fact-check the rewrite."
    ],
    "failure_and_fix": [
     {
@@ -239,11 +239,11 @@
     },
     {
      "problem": "Long sources get skimmed.",
-     "fix": "Split the job: one source per pass, then merge the tables."
+     "fix": "Split the job into one source per pass, then merge the tables."
     },
     {
      "problem": "A PDF source has page numbers you need.",
-     "fix": "Ask for page numbers in the quote column; paste the text with page markers if the tool loses them."
+     "fix": "Ask for page numbers in the quote column, and paste the text with page markers if the tool loses them."
     }
    ],
    "approval_needed": "none: the skill only reads and drafts",
@@ -1182,17 +1182,17 @@
    "sample_after": "Coverage grid (Y = covers it)\n| Subtopic | Ours | R1 | R2 | R3 |\n|---|---|---|---|---|\n| What composting is | Y | | | |\n| Benefits | Y | | | Y |\n| What you can compost | | Y | | Y |\n| What not to compost | | Y | Y | |\n| Greens and browns ratio | | | Y | Y |\n| Step-by-step setup | | Y | Y | |\n| Choosing a bin | | | Y | |\n| Troubleshooting smells | | Y | | |\n| How long it takes | | | | Y |\n\nTable stakes (2 of 3 results, missing from ours): what you can compost; what not to compost; greens and browns; step-by-step setup.\nDifferentiators: choosing a bin (R2); troubleshooting smells (R1); how long it takes (R3).\nYour edge: a definition section (only you), though it's thin on its own.\nOpen gap: none of the results cover composting with no yard (apartments, balconies) or what to do with finished compost.\nFormat gaps: results use step lists; none use a yes/no table for what goes in, which readers would scan.\n\nRanked changes\n1. Add \"Step-by-step setup\" as the main section, right after the intro (400 to 500 words, numbered).\n2. Add \"What can and can't go in\" as one yes/no table (combines two table-stakes topics).\n3. Add \"Greens and browns\" with a simple ratio explanation (150 words).\n4. Add \"Troubleshooting\" covering smells, pests and slow piles (200 words).\n5. Add \"No yard? Composting in an apartment\" as your angle (250 words).\n6. Add \"How long it takes\" and \"Using finished compost\" near the end (150 words each).\n7. Shorten \"Benefits\" to a short paragraph in the intro.\n\nDated: analysis from the headings supplied on December 20, 2026. Results pages change; re-check before a rewrite.",
    "make_it_yours": [
     "Connect a web tool (Firecrawl, Exa or the built-in web fetch) and the skill can pull headings itself. Keep the date line.",
-    "Add your reader: 'Our readers are renters' will change which gaps matter.",
-    "Hand the ranked changes to the content brief skill (06) to make a rewrite brief."
+    "Add your reader, because a line such as 'my readers are renters' will change which gaps matter.",
+    "Hand the ranked changes to Write a content brief to turn them into a rewrite brief."
    ],
    "failure_and_fix": [
     {
      "problem": "It suggests copying a competitor's section wholesale.",
-     "fix": "Step 4 says not to copy wording. Ask for your own angle on each section."
+     "fix": "Step 4 says not to copy wording, so ask for your own angle on each section."
     },
     {
      "problem": "It treats different wording as different topics.",
-     "fix": "Ask it to merge subtopics that mean the same thing before classifying."
+     "fix": "Step 2 should catch this. Ask it to merge subtopics that mean the same thing before it classifies them."
     },
     {
      "problem": "Fetched pages include menus and footers.",
@@ -1485,14 +1485,14 @@
    "sample_before": "/ -> /services/, /blog/\n/services/ -> /, /contact/\n/blog/ -> /blog/fix-a-leaky-tap/, /blog/water-heater-guide/\n/blog/fix-a-leaky-tap/ -> /services/\n/blog/water-heater-guide/ -> /blog/\n/blog/burst-pipe-what-to-do/ -> /contact/\n/contact/ -> /\n/about-us/ -> /servces/",
    "sample_after": "Inbound links\n| Page | Inbound | From |\n|---|---|---|\n| / | 2 | /services/, /contact/ |\n| /services/ | 2 | /, /blog/fix-a-leaky-tap/ |\n| /blog/ | 2 | /, /blog/water-heater-guide/ |\n| /contact/ | 2 | /services/, /blog/burst-pipe-what-to-do/ |\n| /blog/fix-a-leaky-tap/ | 1 | /blog/ |\n| /blog/water-heater-guide/ | 1 | /blog/ |\n| /blog/burst-pipe-what-to-do/ | 0 | none |\n| /about-us/ | 0 | none |\n\nProblems\n- Orphans: /blog/burst-pipe-what-to-do/, /about-us/.\n- Thin (1 inbound): /blog/fix-a-leaky-tap/, /blog/water-heater-guide/.\n- Broken: /about-us/ links to /servces/, likely meant /services/.\n- Vague anchor: \"click here\" on /blog/fix-a-leaky-tap/ to /services/.\n- Dead ends: none (every page links somewhere).\n\nSuggested links\n| Source | Target | Anchor text | Where |\n|---|---|---|---|\n| /blog/ | /blog/burst-pipe-what-to-do/ | what to do if a pipe bursts | in the post list |\n| /services/ | /blog/burst-pipe-what-to-do/ | burst pipe first steps | near emergency repairs |\n| / | /about-us/ | about our team | footer or intro |\n| /blog/fix-a-leaky-tap/ | /blog/water-heater-guide/ | water heater guide | in related reading |\n| /blog/water-heater-guide/ | /services/ | book a water heater repair | end of the post |\n| /blog/fix-a-leaky-tap/ | /services/ | plumbing repair services | replace \"click here\" |\n\nFix first: change /servces/ to /services/ on /about-us/. Make changes after a person approves them.",
    "make_it_yours": [
-    "Export 'All Inlinks' from Screaming Frog and paste source and destination columns; the skill handles the rest.",
-    "Add your priority pages ('money pages'): the skill will make sure each gets at least three inbound links.",
-    "Run it after every content batch so new posts never launch as orphans."
+    "Export 'All Inlinks' from Screaming Frog and paste the source and destination columns, plus the anchor text if you want vague anchors flagged.",
+    "Add your priority pages ('money pages') and ask for at least three inbound links to each. You have to ask, because on its own the skill only flags pages with one link or none.",
+    "Run it after every content batch, so new posts don't go out as orphans."
    ],
    "failure_and_fix": [
     {
      "problem": "Counts are off because of trailing slashes.",
-     "fix": "Step 1 normalizes; if your site mixes /page and /page/, tell it which is canonical."
+     "fix": "Step 1 normalizes them. If your site mixes /page and /page/, tell it which is canonical."
     },
     {
      "problem": "Suggested links are irrelevant.",
@@ -1500,7 +1500,7 @@
     },
     {
      "problem": "Large site.",
-     "fix": "Run in Claude Code or a spreadsheet so counting is done in code; use the skill for the suggestions."
+     "fix": "Run it in Claude Code or a spreadsheet so the counting is done in code, and use the skill for the suggestions."
     }
    ],
    "approval_needed": "a person reviews and approves each link change before it is made on the live site",
@@ -2385,16 +2385,16 @@
    "make_it_yours": [
     "Add your platform ('We're on Shopify') so owners and fixes match what you can actually change.",
     "Run it on your top five templates (home, category, product, article, landing), not just the homepage.",
-    "Pair with the site change pack skill (23) to make the fixes safely."
+    "Pair it with Build a site change pack from live, with undo copies to make the fixes safely."
    ],
    "failure_and_fix": [
     {
      "problem": "It adds up the savings into a promise.",
-     "fix": "The skill says estimates overlap. Ignore any total."
+     "fix": "Ignore any total, because the savings estimates in a report overlap."
     },
     {
      "problem": "Lab and field numbers disagree.",
-     "fix": "Field data counts for search; lab data is a single test. Fix toward field."
+     "fix": "Fix toward the field data, since that comes from real users and it's what search uses. Lab data is a single test."
     },
     {
      "problem": "Fixes assume developer access you don't have.",

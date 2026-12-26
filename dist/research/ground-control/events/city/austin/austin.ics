@@ -32,14 +32,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sxsw-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270322
 SUMMARY:SXSW 2027
 LOCATION:Austin\, TX\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://sxs
- w.com/\nDetails: https://lowob.com/research/ground-control/events/sxsw-202
- 7/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://sxsw
+ .com/\nDetails: https://lowob.com/research/ground-control/events/sxsw-2027
+ /
 URL:https://lowob.com/research/ground-control/events/sxsw-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -59,14 +59,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:microconf-us-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270421
 SUMMARY:MicroConf US 2027
 LOCATION:Hotel Van Zandt\, Austin\, TX\, United States
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://micr
- oconf.com/us
-URL:https://microconf.com/us
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://micr
+ oconf.com/us\nDetails: https://lowob.com/research/ground-control/events/mi
+ croconf-us-2027/
+URL:https://lowob.com/research/ground-control/events/microconf-us-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -85,14 +86,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ragan-future-of-communications-conference-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271120
 SUMMARY:Ragan Future of Communications Conference 2027
 LOCATION:Hyatt Regency Austin\, Austin\, TX\, United States
-DESCRIPTION:Dates last checked December 13\, 2026.\nOrganizer: https://www.
- ragan.com/store/future-of-communications-conference-2027/
-URL:https://www.ragan.com/store/future-of-communications-conference-2027/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ ragan.com/store/future-of-communications-conference-2027/\nDetails: https:
+ //lowob.com/research/ground-control/events/ragan-future-of-communications-
+ conference-2027/
+URL:https://lowob.com/research/ground-control/events/ragan-future-of-commun
+ ications-conference-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

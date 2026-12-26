@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-01-31-baft-international-trade-and-payments-conference-2027-regula
+ r-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:BAFT International Trade and Payments Conference 2027: regular pric
+ e ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-01-31-baft-in
+ ternational-trade-and-payments-conference-2027-regular-price
+DESCRIPTION:USD 1\,500 for members and USD 1\,850 for non-members through J
+ anuary 31\, 2027\, then USD 1\,700 and USD 2\,050. The team rate takes USD
+  150 off each pass and a workshop adds USD 100.
+END:VEVENT
+END:VCALENDAR

@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:TwitchCon Europe 2027 (Berlin)
 BEGIN:VEVENT
 UID:twitchcon-europe-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:TwitchCon Europe 2027 (Berlin)
 LOCATION:Messe Berlin\, Berlin\, Germany
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://twit
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://twit
  chcon.com/\nDetails: https://lowob.com/research/ground-control/events/twit
  chcon-europe-2027/
 URL:https://lowob.com/research/ground-control/events/twitchcon-europe-2027/

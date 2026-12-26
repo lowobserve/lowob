@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Proof of Talk Paris 2027
 BEGIN:VEVENT
 UID:proof-of-talk-paris-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270604
 SUMMARY:Proof of Talk Paris 2027
 LOCATION:Musée des Arts Décoratifs\, Louvre Palace\, Paris\, France
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://proo
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://proo
  foftalk.io/paris/\nDetails: https://lowob.com/research/ground-control/even
  ts/proof-of-talk-paris-2027/
 URL:https://lowob.com/research/ground-control/events/proof-of-talk-paris-20

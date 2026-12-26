@@ -4,34 +4,30 @@ Source: https://lowob.com/research/personal-os/
 Publisher: lowob (https://lowob.com/)
 Author: lowob CORTEX
 Published: 2026-12-03
-Updated: 2026-12-14
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: A 25-chapter guide to building a personal OS you own in 2027: every part of life AI can touch, how it plugs in, a firewall from work and the digital twin.
 
 A step-by-step guide to an AI assistant that knows your life, works for you and stays yours.
 
-*Updated December 8, 2026*
+Updated December 23, 2026
 
-*Destination: your digital twin. Nobody is there yet. This is how to build toward it.*
+The destination is your digital twin. Nobody's there yet, and this is how to build toward it.
 
-<section id="answer">
+**IN SHORT:** In 2027, personal AI assistants can reach far more of your life through official connectors, including money, health, home, family and more, and this series shows you how to build on that without handing your life to one vendor. A personal OS is a core you own (your profile, rules, reasoning, people, accounts and records), with assistants, models, apps and devices plugged in as parts you can replace. It goes far beyond email and calendars to money, kids, pets, health, home, the car, travel and the people who matter, and each one gets mapped, connected and given rules. It keeps a firewall between your life and your work. It's also built to get you closer, one measured step at a time, to a digital twin that handles the routine parts of your life the way you would. Start with [the flagship essay](https://lowob.com/research/your-life-is-a-fingerprint/) or Chapter 1.
 
-**IN SHORT:** 2027 is the year personal AI assistants can finally reach the whole of your life: money, health, home, family and more, through official connectors. This series shows how to build on that without handing your life to one vendor. A personal OS is a core you own (your profile, rules, reasoning, people, accounts and records) with assistants, models, apps and devices plugged in as replaceable parts. It covers far more than email and calendars: money, kids, pets, health, home, the car, travel and the people who matter, each mapped, connected and given rules. It keeps a firewall between your life and your work. And it's built to get you closer, one measured step at a time, to a digital twin that handles the routine parts of your life the way you would. Start with [the flagship essay](https://lowob.com/research/your-life-is-a-fingerprint/) or Chapter 1.
-
-</section>
-
-- [Short on time?](https://lowob.com/research/your-life-is-a-fingerprint/): **Read the preface** *10 minutes, plain English, the case in one story*
-- [Ready to build?](#the-25-chapters): **Read the full series** *25 chapters with the research behind them. Keep scrolling: Chapter 1 loads below*
+[Short on time? **Read the preface** *10 minutes, plain English, the case in one story*](https://lowob.com/research/your-life-is-a-fingerprint/)
+Ready to build? **Read the full series** *25 chapters with the research behind them. Keep scrolling: Chapter 1 loads below*
 
 ![The Personal OS stack: the core you own in the middle, connectors around it, rented parts on the outside.](https://lowob.com/assets/research/personal-os/00-hub-1.svg)
 
-*Chart: **lowob** RESEARCH.* [Link to this chart](#figure-1)
+*Chart: **lowob** RESEARCH.*
 
 ## Where to start
 
 | If you are | Read |
-|---|---|
+| --- | --- |
 | New to the idea | [The flagship](https://lowob.com/research/your-life-is-a-fingerprint/) → [1](https://lowob.com/research/personal-os/01-your-life-is-a-fingerprint/) → [3](https://lowob.com/research/personal-os/03-own-the-core/) |
 | Worried about privacy | [4](https://lowob.com/research/personal-os/04-the-firewall/) → [8](https://lowob.com/research/personal-os/08-permissions-and-scorecard/) → [23](https://lowob.com/research/personal-os/23-guardrails/) |
 | Running a family | [5](https://lowob.com/research/personal-os/05-the-life-audit/) → [19](https://lowob.com/research/personal-os/19-kids-and-family/) → [20](https://lowob.com/research/personal-os/20-pets/) |
@@ -40,7 +36,7 @@ A step-by-step guide to an AI assistant that knows your life, works for you and 
 
 ## Portraits: a personal OS for your life
 
-The same system looks different for a tax partner in March, an agency owner, a podcaster, a founder on the road, a parent of young kids, someone caring for a parent and someone in a first job. Each portrait shows what goes in, what stays out and the first jobs worth building.
+The same system looks different for a tax partner in March than it does for an agency owner, a podcaster, a founder on the road, a parent of young kids, someone caring for a parent or someone in a first job. Each portrait shows what goes in, what stays out and the first jobs worth building.
 
 - [A Personal OS for Agency and Service Business Owners](https://lowob.com/research/personal-os-for-agency-owners/)
 - [A Personal OS for Caring for an Aging Parent](https://lowob.com/research/personal-os-for-caring-for-an-aging-parent/)
@@ -97,15 +93,15 @@ The same system looks different for a tax partner in March, an agency owner, a p
 
 ## The free tool: Personal OS builder
 
-Answer eight questions and the [Personal OS builder](https://lowob.com/cortex/builder/) gives you a starting plan for 2027: the main assistant to start with, the best door into each part of your life, your firewall from work, a never-list, a 30-day build and starter Profile and Rules files to download.
+If you answer ten questions, the [Personal OS builder](https://lowob.com/cortex/builder/) gives you a starting plan for 2027, with the main assistant to start with, the best door into each part of your life, your firewall from work, a never-list, a 30-day build and starter Profile and Rules files to download.
 
 ## The quick version
 
-Short on time? [How to build your own AI personal assistant](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/) is the one-page field guide: the parts, the firewall, a first briefing, safety and cost.
+If you're short on time, [How to build your own AI personal assistant](https://lowob.com/research/how-to-build-your-own-ai-personal-assistant/) is the short field guide to the parts, the firewall, a first briefing, safety and cost.
 
-## The tools: **lowob** top picks for 2027
+## The tools: lowob top picks for 2027
 
-Ten companion pieces name the parts to rent for each layer, scored on the same ten questions as [Chapter 8](https://lowob.com/research/personal-os/08-permissions-and-scorecard/):
+Ten companion pieces name the parts to rent, and every pick is judged on the scorecard in [Chapter 8](https://lowob.com/research/personal-os/08-permissions-and-scorecard/):
 
 - [Personal AI assistants](https://lowob.com/research/lowob-top-picks-2027-personal-assistants/)
 - [Connectors and automation](https://lowob.com/research/lowob-top-picks-2027-personal-automation/)
@@ -120,8 +116,28 @@ Ten companion pieces name the parts to rent for each layer, scored on the same t
 
 ## The company side
 
-Running a team too? [Build Your Company Brain in 2027, in 25 Chapters](https://lowob.com/research/company-brain/) builds the same four layers for a business, and [**lowob** SYNAPSE](https://lowob.com/synapse/) builds one with you. The two never share data: that's [the firewall](https://lowob.com/research/personal-os/04-the-firewall/).
+If you're running a team too, [Build Your Company Brain in 2027, in 25 Chapters](https://lowob.com/research/company-brain/) builds the same four layers for a business, and [**lowob** SYNAPSE](https://lowob.com/synapse/) builds one with you. The two never share data, and that's [the firewall](https://lowob.com/research/personal-os/04-the-firewall/).
 
 ## Next move
 
 Read [the flagship](https://lowob.com/research/your-life-is-a-fingerprint/), then Chapter 1. To build yours with help, [book **lowob** CORTEX](https://lowob.com/contact/?offer=cortex&source=pos-hub). It starts with a free one-hour consultation.
+
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** CORTEX (2026). Build your personal OS in 2027, in 25 chapters. **lowob**. Published December 3, 2026, updated December 23, 2026. [https://lowob.com/research/personal-os/](https://lowob.com/research/personal-os/)
+
+BibTeX
+
+```
+@online{lowob2026buildyourpersonalosin202,
+  author = {{lowob CORTEX}},
+  title = {Build your personal OS in 2027, in 25 chapters},
+  organization = {lowob},
+  date = {2026-12-03},
+  url = {https://lowob.com/research/personal-os/}
+}
+```
+
+Using a chart? Each chart has its own link (for example https://lowob.com/research/personal-os/#figure-1). If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.

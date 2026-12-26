@@ -1,95 +1,33 @@
-# Directory: N
+# N
 
-- [n8n](https://lowob.com/cortex/tools/n8n/): n8n is a workflow automation platform with AI agent features, available as a cloud service or self-hosted.
-- [NAB Show](https://lowob.com/research/ground-control/events/nab-show-2027/)
-- [Nabu Casa](https://lowob.com/cortex/compare/home-assistant-vs-smartthings/)
-- [Nalpeiron](https://lowob.com/research/ai-pricing-statistics-2026/)
-- [Nano Banana](https://lowob.com/synapse/tools/nano-banana/): Tool
-- [Nansen](https://lowob.com/synapse/tools/nansen/): Wallet labels and smart-money flows.
-- [Napkin AI](https://lowob.com/synapse/stack/editing-clipping-and-presentations/): Text into diagrams and visuals.
-- [Nasdaq](https://lowob.com/research/tokenization-2027/)
-- [The National](https://lowob.com/research/sovereign-and-open-ai-2027/)
-- [National Association of Broadcasters](https://lowob.com/research/ground-control/events/nab-show-2027/)
-- [National Retail Federation](https://lowob.com/research/ground-control/events/nrf-2027/)
-- [Nations of the Americas Chapter of the Association for Computational Linguistics](https://lowob.com/research/ground-control/events/naacl-2027/)
-- [Navra](https://lowob.com/research/ground-control/funding/)
-- [NBC Bay Area](https://lowob.com/news/)
-- [NBC News](https://lowob.com/research/top-100-crypto-voices-2027/)
-- [NBCUniversal](https://lowob.com/research/ground-control/funding/)
-- [NBER](https://lowob.com/research/what-is-organizational-memory/)
-- [NBX Sp. z o.o.](https://lowob.com/research/ground-control/events/next-block-expo-2027/): Event or organizer
-- [NEA](https://lowob.com/research/ground-control/funding/)
-- [Nebius](https://lowob.com/research/top-100-ai-companies-2027/)
-- [NeMo Guardrails](https://lowob.com/research/llm-guardrails-tools/): Open-source guardrails from NVIDIA.
-- [Neo](https://lowob.com/research/investors/): Looks for technical founders early, often while still in college, and backs them before or as they incorporate.
-- [Neo4j](https://lowob.com/research/what-is-a-context-graph/)
-- [Neon](https://lowob.com/news/gemini-4-neon-pricing/): Serverless Postgres.
-- [NerdWallet](https://lowob.com/research/lowob-top-picks-2027-personal-money/)
-- [Net Interest](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Netcomm](https://lowob.com/research/ground-control/events/netcomm-forum-2027/): Event or organizer
-- [Netflix](https://lowob.com/research/what-is-connected-tv-advertising/)
-- [Netlify](https://lowob.com/synapse/stack/hosting-and-deploy/): Site hosting and functions.
-- [NeuralTrust](https://lowob.com/research/ai-governance-2027/)
-- [NeurIPS](https://lowob.com/research/ai-infrastructure-developer-events-2027/)
-- [The Neuron](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [The New Stack](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/)
-- [New York Magazine](https://lowob.com/reach/directory/publisher-direct-buys/)
-- [The New York Times](https://lowob.com/research/content-licensing-2027/)
-- [NewsBytes](https://lowob.com/research/ai-startup-valuations-2026/)
-- [The Next Web](https://lowob.com/research/top-100-ai-companies-2027/)
-- [Next.js](https://lowob.com/research/lowob-top-picks-2027-websites/): Standard or open project
-- [NexTech Week Tokyo](https://lowob.com/research/ground-control/events/nextech-week-tokyo-autumn-2027/)
-- [NextView Ventures](https://lowob.com/research/investors/): Investor
-- [NFC Summit](https://lowob.com/research/ground-control/events/nfc-summit-2027/): Event or organizer
-- [NFT.NYC New York](https://lowob.com/research/ground-control/web3/)
-- [NFX](https://lowob.com/research/investors/): Backs pre-seed through Series A companies built on network effects, with offices in San Francisco and Israel.
-- [NHI Mgmt Group](https://lowob.com/research/the-context-layer-followed-through-one-account/)
-- [NiCE](https://lowob.com/research/ground-control/events/nice-interactions-2027/): Event or organizer
-- [NIDILRR SBIR Phase I](https://lowob.com/research/ground-control/directory/)
-- [Nielsen](https://lowob.com/reach/vendors/doubleverify/): The long-standing TV currency in the United States, with products for cross-platform reach, audio and marketing mix.
-- [Nieman Lab](https://lowob.com/research/media-publishing-events-2027/)
-- [NIH](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/)
-- [Nikkei](https://lowob.com/news/japan-draft-ai-rules-harm-reporting/)
-- [Nineteen Group](https://lowob.com/research/ground-control/events/retail-technology-show-2027/): Event or organizer
-- [NIST](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/): Public body
-- [NIST AI RMF](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/): Standard or open project
-- [NIST SBIR](https://lowob.com/research/ground-control/directory/)
-- [Noahpinion](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Noeri](https://lowob.com/research/ground-control/funding/)
-- [Noma Security](https://lowob.com/synapse/stack/ai-security-identity-and-governance/): AI and agent security posture.
-- [Nooks](https://lowob.com/research/top-100-ai-gtm-tools-2027/): Tool
-- [Nordic Business Forum](https://lowob.com/research/ground-control/events/nordic-business-forum-2027/): Event or organizer
-- [Norrsken22](https://lowob.com/research/ground-control/funding/)
-- [North Island Ventures](https://lowob.com/research/investors/): Backs stablecoin and onchain capital markets, open and decentralized AI, new markets for applied AI, and new institutions.
-- [Northbeam](https://lowob.com/synapse/stack/analytics-and-attribution/): Multi-touch attribution and MMM.
-- [Northstar Security](https://lowob.com/research/ground-control/funding/)
-- [Northwestern](https://lowob.com/research/from-reach-to-recurring/)
-- [Northzone](https://lowob.com/research/investors/): A multi-stage firm across Europe and the US that backs companies from inception to IPO.
-- [Norton Rose Fulbright](https://lowob.com/research/ai-regulation-tracker/)
-- [Not Boring](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/)
-- [Not Diamond](https://lowob.com/synapse/stack/model-gateways-and-inference/): Routes each prompt to the best model.
-- [Notable Capital](https://lowob.com/research/investors/): The US successor to GGV Capital, investing from seed to growth in the US, Europe and Latin America.
-- [Notebloc Scanner](https://lowob.com/cortex/stack/document-scanning/): Offers batch scanning, text recognition and document markup.
-- [Notebookcheck](https://lowob.com/research/claude-plans-explained/)
-- [NotebookLM](https://lowob.com/cortex/tools/notebooklm/): Tool
-- [Notion](https://lowob.com/cortex/tools/notion/): Notion is a workspace app for documents, projects and databases, with AI agents and an MCP server for outside assistants.
-- [Notion AI](https://lowob.com/synapse/tools/notion-ai/): AI across your docs, wiki and databases.
-- [Novastar Ventures](https://lowob.com/research/ground-control/funding/)
-- [NPR](https://lowob.com/research/crypto-market-structure-2027/)
-- [NRDC](https://lowob.com/research/ai-compute-power-memory-2027/)
-- [NSA](https://lowob.com/news/nsa-post-quantum-guidance-crypto-selloff/): Public body
-- [Nscale](https://lowob.com/research/top-100-ai-companies-2027/)
-- [NSF](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/): Public body
-- [NSF America's Seed Fund](https://lowob.com/research/ground-control/deadlines/)
-- [NSF and partners](https://lowob.com/research/ground-control/deadlines/)
-- [NTIA](https://lowob.com/research/what-is-an-open-weight-model/): Public body
-- [Nubank](https://lowob.com/research/top-100-fintech-companies-2027/): Nubank is a digital bank in Latin America, and Remitly handles cross-border transfers.
-- [Nullcon](https://lowob.com/research/ground-control/events/nullcon-goa-2027/): Event or organizer
-- [Numeral](https://lowob.com/research/ground-control/funding/)
-- [Nutanix](https://lowob.com/research/ground-control/events/nutanix-next-2027/): Event or organizer
-- [NVCA](https://lowob.com/research/ai-funding-statistics-2026/)
-- [NVentures](https://lowob.com/research/ground-control/funding/): NVIDIA's venture arm invests in AI infrastructure, robotics, digital biology, applied AI and frontier compute.
-- [Nyca Partners](https://lowob.com/research/investors/nyca-partners/): Backs fintech companies from seed to Series B in four themes: payments, capital formation and risk, digital advice, and financial infrastructure.
-- [NYDIG](https://lowob.com/research/crypto-market-structure-2027/)
-- [Nyquis](https://lowob.com/research/ground-control/funding/)
-- [NürnbergMesse](https://lowob.com/research/ground-control/events/it-sa-expo-and-congress-2027/): Event or organizer
+Source: https://lowob.com/research/ground-control/companies/n/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: 93 names that start with N, including NRF, the NAB Show, n8n, Notion, NIST and Nyca Partners, with a reason to open each one.
+
+93 names are under N, and five of them, such as The New York Times and The Next Web, are here because "The" isn't counted. Events account for 14, including big trade shows in January and April.
+
+Retail teams should open the [National Retail Federation](https://lowob.com/research/ground-control/events/nrf-2027/) first, since its show is in New York on January 10 to 12, 2027 and calendars fill over the holidays. The [NAB Show](https://lowob.com/research/ground-control/events/nab-show-2027/) does the same job for broadcasters and streamers, in Las Vegas on April 3 to 7. [n8n](https://lowob.com/cortex/tools/n8n/) is free to host yourself if you're comfortable maintaining it, and [Notion](https://lowob.com/cortex/tools/notion/) works well for pages that several people edit. For AI risk, [NIST](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/) opens a plain guide to the framework and its successor draft, which takes comments until February 8, 2027. Fintech founders can add [Nyca Partners](https://lowob.com/research/investors/nyca-partners/).
+
+## Browse A to Z
+
+Looking for one name? Use the search at the top of the page.
+
+[n8n n8n is a workflow automation platform with AI agent features, available as a cloud service or self-hosted.](https://lowob.com/cortex/tools/n8n/) [NAB Show](https://lowob.com/research/ground-control/events/nab-show-2027/) [Nabu Casa](https://lowob.com/cortex/compare/home-assistant-vs-smartthings/) [Nalpeiron](https://lowob.com/research/ai-pricing-statistics-2026/) [Nano Banana Tool](https://lowob.com/synapse/tools/nano-banana/) [Nansen Wallet labels and smart-money flows.](https://lowob.com/synapse/tools/nansen/) [Napkin AI Text into diagrams and visuals.](https://lowob.com/synapse/stack/editing-clipping-and-presentations/) [Nasdaq](https://lowob.com/research/tokenization-2027/) [The National](https://lowob.com/research/sovereign-and-open-ai-2027/) [National Association of Broadcasters](https://lowob.com/research/ground-control/events/nab-show-2027/) [National Retail Federation](https://lowob.com/research/ground-control/events/nrf-2027/) [Nations of the Americas Chapter of the Association for Computational Linguistics](https://lowob.com/research/ground-control/events/naacl-2027/) [Navra](https://lowob.com/research/ground-control/funding/) [NBC Bay Area](https://lowob.com/news/) [NBC News](https://lowob.com/research/top-100-crypto-voices-2027/) [NBCUniversal](https://lowob.com/research/ground-control/funding/) [NBER](https://lowob.com/research/what-is-organizational-memory/) [NBX Sp. z o.o. Event or organizer](https://lowob.com/research/ground-control/events/next-block-expo-2027/) [NEA](https://lowob.com/research/ground-control/funding/) [Nebius](https://lowob.com/research/top-100-ai-companies-2027/) [NeMo Guardrails Open-source guardrails from NVIDIA.](https://lowob.com/research/llm-guardrails-tools/) [Neo Looks for technical founders early, often while still in college, and backs them before or as they incorporate.](https://lowob.com/research/investors/) [Neo4j](https://lowob.com/research/what-is-a-context-graph/) [Neon Serverless Postgres.](https://lowob.com/news/gemini-4-neon-pricing/) [NerdWallet](https://lowob.com/research/lowob-top-picks-2027-personal-money/) [Net Interest](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Netcomm Event or organizer](https://lowob.com/research/ground-control/events/netcomm-forum-2027/) [Netflix](https://lowob.com/research/what-is-connected-tv-advertising/) [Netlify Site hosting and functions.](https://lowob.com/synapse/stack/hosting-and-deploy/) [NeuralTrust](https://lowob.com/research/ai-governance-2027/) [NeurIPS](https://lowob.com/research/ai-infrastructure-developer-events-2027/) [The Neuron](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [The New Stack](https://lowob.com/research/claude-vs-chatgpt-vs-grok-vs-muse-plans/) [New York Magazine](https://lowob.com/reach/directory/publisher-direct-buys/) [The New York Times](https://lowob.com/research/content-licensing-2027/) [NewsBytes](https://lowob.com/research/ai-startup-valuations-2026/) [The Next Web](https://lowob.com/research/top-100-ai-companies-2027/) [Next.js Standard or open project](https://lowob.com/research/lowob-top-picks-2027-websites/) [NexTech Week Tokyo](https://lowob.com/research/ground-control/events/nextech-week-tokyo-autumn-2027/) [NextView Ventures Investor](https://lowob.com/research/investors/) [NFC Summit Event or organizer](https://lowob.com/research/ground-control/events/nfc-summit-2027/) [NFT.NYC New York](https://lowob.com/research/ground-control/web3/) [NFX Backs pre-seed through Series A companies built on network effects, with offices in San Francisco and Israel.](https://lowob.com/research/investors/) [NHI Mgmt Group](https://lowob.com/research/the-context-layer-followed-through-one-account/) [NiCE Event or organizer](https://lowob.com/research/ground-control/events/nice-interactions-2027/) [NIDILRR SBIR Phase I](https://lowob.com/research/ground-control/directory/) [Nielsen The long-standing TV currency in the United States, with products for cross-platform reach, audio and marketing mix.](https://lowob.com/reach/vendors/doubleverify/) [Nieman Lab](https://lowob.com/research/media-publishing-events-2027/) [NIH](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/) [Nikkei](https://lowob.com/news/japan-draft-ai-rules-harm-reporting/) [Nineteen Group Event or organizer](https://lowob.com/research/ground-control/events/retail-technology-show-2027/) [NIST Public body](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/) [NIST AI RMF Standard or open project](https://lowob.com/research/what-is-the-nist-ai-risk-management-framework/) [NIST SBIR](https://lowob.com/research/ground-control/directory/) [Noahpinion](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Noeri](https://lowob.com/research/ground-control/funding/) [Noma Security AI and agent security posture.](https://lowob.com/synapse/stack/ai-security-identity-and-governance/) [Nooks Tool](https://lowob.com/research/top-100-ai-gtm-tools-2027/) [Nordic Business Forum Event or organizer](https://lowob.com/research/ground-control/events/nordic-business-forum-2027/) [Norrsken22](https://lowob.com/research/ground-control/funding/) [North Island Ventures Backs stablecoin and onchain capital markets, open and decentralized AI, new markets for applied AI, and new institutions.](https://lowob.com/research/investors/) [Northbeam Multi-touch attribution and MMM.](https://lowob.com/synapse/stack/analytics-and-attribution/) [Northstar Security](https://lowob.com/research/ground-control/funding/) [Northwestern](https://lowob.com/research/from-reach-to-recurring/) [Northzone A multi-stage firm across Europe and the US that backs companies from inception to IPO.](https://lowob.com/research/investors/) [Norton Rose Fulbright](https://lowob.com/research/ai-regulation-tracker/) [Not Boring](https://lowob.com/research/top-100-b2b-newsletters-podcasts-2027/) [Not Diamond Routes each prompt to the best model.](https://lowob.com/synapse/stack/model-gateways-and-inference/) [Notable Capital The US successor to GGV Capital, investing from seed to growth in the US, Europe and Latin America.](https://lowob.com/research/investors/) [Notebloc Scanner Offers batch scanning, text recognition and document markup.](https://lowob.com/cortex/stack/document-scanning/) [Notebookcheck](https://lowob.com/research/claude-plans-explained/) [NotebookLM Tool](https://lowob.com/cortex/tools/notebooklm/) [Notion Notion is a workspace app for documents, projects and databases, with AI agents and an MCP server for outside assistants.](https://lowob.com/cortex/tools/notion/) [Notion AI AI across your docs, wiki and databases.](https://lowob.com/synapse/tools/notion-ai/) [Novastar Ventures](https://lowob.com/research/ground-control/funding/) [NPR](https://lowob.com/research/crypto-market-structure-2027/) [NRDC](https://lowob.com/research/ai-compute-power-memory-2027/) [NSA Public body](https://lowob.com/news/nsa-post-quantum-guidance-crypto-selloff/) [Nscale](https://lowob.com/research/top-100-ai-companies-2027/) [NSF Public body](https://lowob.com/research/ai-fintech-crypto-deadlines-calendar-2027/) [NSF America's Seed Fund](https://lowob.com/research/ground-control/deadlines/) [NSF and partners](https://lowob.com/research/ground-control/deadlines/) [NTIA Public body](https://lowob.com/research/what-is-an-open-weight-model/) [Nubank Nubank is a digital bank in Latin America, and Remitly handles cross-border transfers.](https://lowob.com/research/top-100-fintech-companies-2027/) [Nullcon Event or organizer](https://lowob.com/research/ground-control/events/nullcon-goa-2027/) [Numeral](https://lowob.com/research/ground-control/funding/) [Nutanix Event or organizer](https://lowob.com/research/ground-control/events/nutanix-next-2027/) [NVCA](https://lowob.com/research/ai-funding-statistics-2026/) [NVentures NVIDIA's venture arm invests in AI infrastructure, robotics, digital biology, applied AI and frontier compute.](https://lowob.com/research/ground-control/funding/) [Nyca Partners Backs fintech companies from seed to Series B in four themes: payments, capital formation and risk, digital advice, and financial infrastructure.](https://lowob.com/research/investors/nyca-partners/) [NYDIG](https://lowob.com/research/crypto-market-structure-2027/) [Nyquis](https://lowob.com/research/ground-control/funding/) [NürnbergMesse Event or organizer](https://lowob.com/research/ground-control/events/it-sa-expo-and-congress-2027/)
+
+## Is your company here?
+
+Claim the page to correct a fact or add one. If you’re missing, suggest your tool and **lowob** will check it.
+
+[Claim a page](https://lowob.com/contact/?topic=groundcontrol-claim&source=groundcontrol-claim) [Suggest a tool](https://lowob.com/contact/?topic=tool&source=groundcontrol-v2)
+
+## We just launched in beta. What did we get wrong?
+
+Tell **lowob** about a wrong date, a missing event or something you wish this did. What you send decides what gets built next.
+
+## groundcontrol finds the date. lowob helps you act on it.
+
+The same team connects AI tools for companies and buys media, including around events.
+
+[Start a conversation](https://lowob.com/contact/?source=groundcontrol-v2) [Get dates by email](https://lowob.com/#ground-control-beta)

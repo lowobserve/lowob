@@ -18,6 +18,34 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-expo-korea-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:AI EXPO KOREA 2027
+LOCATION:COEX Hall A\, Seoul\, South Korea
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: http://www.a
+ iexpo.co.kr/\nDetails: https://lowob.com/research/ground-control/events/ai
+ -expo-korea-2027/
+URL:https://lowob.com/research/ground-control/events/ai-expo-korea-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-it-show-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:World IT Show 2027
+LOCATION:COEX\, Seoul\, South Korea
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ worlditshow.co.kr/\nDetails: https://lowob.com/research/ground-control/eve
+ nts/world-it-show-2027/
+URL:https://lowob.com/research/ground-control/events/world-it-show-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-icra-2027@lowob.com
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270524
@@ -32,14 +60,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:smart-tech-korea-2027@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270605
 SUMMARY:Smart Tech Korea 2027
 LOCATION:COEX\, Seoul\, South Korea
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://www.
- smarttechkorea.com/
-URL:https://www.smarttechkorea.com/
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ smarttechkorea.com/\nDetails: https://lowob.com/research/ground-control/ev
+ ents/smart-tech-korea-2027/
+URL:https://lowob.com/research/ground-control/events/smart-tech-korea-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

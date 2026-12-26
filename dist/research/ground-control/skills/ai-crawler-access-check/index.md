@@ -1,20 +1,34 @@
 # Check which AI crawlers can read your site
 
-groundcontrol by **lowob** BETA · Skills library · AI search visibility · **lowob** original · Version 1.0 · Checked December 20, 2026
+Source: https://lowob.com/research/ground-control/skills/ai-crawler-access-check/
+Publisher: lowob (https://lowob.com/)
+Updated: 2026-12-23
+
+> Summary: Reads your robots.txt, says which AI search and training bots it allows or blocks, and drafts new rules for you to approve before they go live.
 
 **What it does:** Reads your robots.txt and tells you, crawler by crawler, which AI search and training bots can reach your site, then helps you write the rules you actually want.
 
-**Works in:** Claude apps (web, desktop); Claude Code; Claude API (Agent Skills); ChatGPT (Project or custom GPT instructions); Other agent builders (any tool that takes a system prompt).
+groundcontrol by **lowob** BETA · Skills library · AI search visibility · **lowob** original · Version 1.0 · Checked December 20, 2026
 
-**A person approves:** A person approves any robots.txt change before it is published to the live site.
+**Works in:** Claude apps (web, desktop), Claude Code, Claude API (Agent Skills), ChatGPT (Project or custom GPT instructions), Other agent builders (any tool that takes a system prompt).
+
+**A person approves:** You approve any robots.txt change before it's published to the live site.
+
+## Does blocking GPTBot take you out of ChatGPT search?
+
+No. GPTBot collects content that may be used for training, and OAI-SearchBot is the one that decides whether you show up in ChatGPT's search answers, so you can block the first and keep the second ([OpenAI](https://developers.openai.com/api/docs/bots)). That's option 2 in this skill, and it's a good place to start for most business sites, because you can still be found while saying no to training. OpenAI says a robots.txt change takes about 24 hours to reach its search results.
+
+There's a limit to what the check can tell you. The skill reports ChatGPT-User and Perplexity-User as allowed or blocked by your rules, but OpenAI says robots.txt may not apply when a person asks ChatGPT to open a page, and Perplexity-User generally ignores it. If a page has to stay private, put it behind a login. **lowob**'s guide to [pages AI agents can read](https://lowob.com/research/agents/make-pages-readable-by-ai-agents/) covers the rest.
 
 ## Want this? Copy this skill
 
-Which block do I copy? Using Claude apps, Claude Code or the Claude API: copy the SKILL.md block. Using ChatGPT or another chatbot: use the paste-in version further down.
+**Which block do I copy?** Using Claude apps, Claude Code or the Claude API? Copy the SKILL.md block. Using ChatGPT or another chatbot? Use the paste-in version further down.
 
-Copy the whole block. It is a complete skill in the open Agent Skills format: a `SKILL.md` file with a name, a description and the instructions.
+Copy the whole block. It is a complete skill in the open Agent Skills format: a SKILL.md file with a name, a description and the instructions.
 
-```markdown
+SKILL.md
+
+```
 ---
 name: ai-crawler-access-check
 description: "Audits robots.txt (and llms.txt if present) for AI crawler access: works out which AI search, user-fetch and training user agents (such as OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended, CCBot, Bingbot) are allowed or blocked, explains what each means for AI answers, and drafts revised rules. Use for AI search visibility, GEO audits and AI training opt-out decisions."
@@ -56,7 +70,9 @@ Do not publish changes. A person reviews and approves the file before it goes li
 
 No skills feature? Paste this at the start of a chat, or into a Project or custom GPT's instructions.
 
-```text
+Paste-in version
+
+```
 Use the instructions below for this whole chat. When I send you the material, follow them exactly. If something you need is missing, ask me before you start.
 
 # Check which AI crawlers can read your site
@@ -89,9 +105,9 @@ Do not publish changes. A person reviews and approves the file before it goes li
 
 ### Where to put it
 
-- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named `ai-crawler-access-check`; Claude packages it for you to add. Or make a folder named `ai-crawler-access-check`, save the text inside it as `SKILL.md`, zip the folder and upload it under Plugins (Add, then Upload). Custom skills need code execution turned on in Settings > Capabilities. Menu names move; Anthropic's help pages have the current steps.
-- **Claude Code:** make a folder `~/.claude/skills/ai-crawler-access-check/` (for you) or `.claude/skills/ai-crawler-access-check/` (for one project) and save the text as `SKILL.md` inside it. Claude picks it when the task fits, or type `/ai-crawler-access-check` to call it.
-- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to requests; skills in the API need the code execution tool. Skills don't sync between Claude surfaces, so add it to each one you use.
+- **Claude apps:** paste the SKILL.md text into a chat and ask Claude to turn it into a skill named ai-crawler-access-check, and Claude packages it for you to add. Or make a folder named ai-crawler-access-check, save the text inside it as SKILL.md, zip the folder and upload it under Plugins (Add, then Upload plugin). Keep the folder name the same as the skill name, or the upload can fail. Custom skills need code execution turned on in Settings > Capabilities. On Team and Enterprise plans that's in the organization settings instead. Menu names move, so if yours look different, Anthropic's help pages have the current steps.
+- **Claude Code:** make a folder ~/.claude/skills/ai-crawler-access-check/ (for you) or .claude/skills/ai-crawler-access-check/ (for one project) and save the text as SKILL.md inside it. Claude picks it when the task fits, or type /ai-crawler-access-check to call it. If you already added it in the Claude apps, Claude Code 2.1.273 or later can load it when you sign in with the same account.
+- **Claude API:** upload the skill folder through the Agent Skills endpoints and attach it to your requests, with the code execution tool included, because skills run in its container. A skill you've added in the Claude apps doesn't carry over to the API, so upload it there as well.
 - **ChatGPT:** if your plan offers skills, ask ChatGPT to build one from the SKILL.md text. Otherwise paste the "any chatbot" version into a Project's instructions or a custom GPT's instructions.
 - **Other agent builders:** paste the "any chatbot" version as the system prompt or agent instructions (for example the n8n AI Agent node, Zapier agents, Copilot Studio or Dify). Tools that read the open Agent Skills format can take the SKILL.md as is.
 
@@ -101,7 +117,9 @@ Do not publish changes. A person reviews and approves the file before it goes li
 2. Start a new chat and send the prompt below. It includes a short sample, so you can see the skill work before you use your own material.
 3. Compare what you get with the result under "What you should see." Then swap in your own material.
 
-```text
+Prompt to send
+
+```
 Check this robots.txt for AI crawler access. We want to show up in AI search but not be used for training.
 
 User-agent: *
@@ -118,11 +136,15 @@ Sitemap: https://example.com/sitemap.xml
 
 ## What you should see
 
-*Tested by **lowob** on December 20, 2026. The output below is what came back when the skill was followed strictly on this sample. Your wording will differ; the shape should not.*
+Tested by **lowob** on December 20, 2026.
 
-**Before (the sample input)**
+This is what came back when the skill was followed strictly on the sample robots.txt. Your table will depend on your own file, but it should list every crawler with its status and the group that applied, then draft the new rules.
 
-```text
+### Before: the sample input
+
+Sample input
+
+```
 User-agent: *
 Disallow: /admin/
 
@@ -135,9 +157,11 @@ Disallow: /
 Sitemap: https://example.com/sitemap.xml
 ```
 
-**After (the skill's output)**
+### After: the skill’s output
 
-```text
+Skill output
+
+```
 Per crawler (current file)
 | Crawler | Type | Status | Group applied |
 |---|---|---|---|
@@ -190,42 +214,41 @@ Notes
 ## Make it yours
 
 - Add any crawler your industry cares about (for example a vertical search engine) to the Step 2 list.
-- If your site is on Cloudflare, check its AI crawler settings as well; they can block bots before robots.txt is read.
-- Re-run quarterly: AI vendors add and rename crawlers.
+- If your site is on Cloudflare, check its AI crawler settings as well, because they can block bots before robots.txt is read.
+- Run it again every quarter, because AI vendors add and rename crawlers.
 
 ## When it goes wrong
 
 | What you see | What to do |
-|---|---|
-| It says GPTBot is blocked from /admin/ only. | Wrong precedence. A named group replaces the * group for that bot; re-check Step 1. |
-| It lists a crawler name you can't find documented. | Drop it or confirm it in the vendor's docs. Names change. |
-| You block everything and AI traffic drops. | Option 3 blocks search crawlers too. Use option 2 if you still want to be found. |
+| --- | --- |
+| It says GPTBot is blocked from /admin/ only. | It used the wrong group. A named group replaces the * group for that bot, so ask it to go back over Step 1. |
+| It lists a crawler name you can't find documented. | Names change, so confirm it in the vendor's docs or drop it. |
+| You block everything and AI traffic drops. | Option 3 blocks search crawlers too, so use option 2 if you still want to be found. |
 
 ## Tools this skill uses
 
-- **Cloudflare**: [groundcontrol entry](https://lowob.com/synapse/tools/cloudflare/)
-- **Bing Webmaster Tools**: [groundcontrol entry](https://lowob.com/synapse/tools/bing-webmaster-tools/)
-- **Google Search Console**: [groundcontrol entry](https://lowob.com/synapse/tools/google-search-console/)
-- **Claude**: [groundcontrol entry](https://lowob.com/synapse/tools/claude/)
+- **Cloudflare**: [groundcontrol review](https://lowob.com/synapse/tools/cloudflare/); [vendor site](https://cloudflare.com)
+- **Bing Webmaster Tools**: [groundcontrol review](https://lowob.com/synapse/tools/bing-webmaster-tools/); [vendor site](https://www.bing.com/webmasters)
+- **Google Search Console**: [groundcontrol review](https://lowob.com/synapse/tools/google-search-console/); [vendor site](https://search.google.com/search-console)
+- **Claude**: [groundcontrol review](https://lowob.com/synapse/tools/claude/); [vendor site](https://claude.ai)
 
 The skill works without any of these: paste exports or text into the chat instead. Connected tools just save the copy and paste.
 
 ## Safety
 
 - This skill has no scripts. It is plain instructions, so there is nothing to run or install beyond the text.
-- It involves site changes. Before any of that happens, a person approves any robots.txt change before it is published to the live site.
+- It drafts new robots.txt rules but doesn't publish them. A person approves any change before it goes on the live site.
 
 ## Related skills
 
-- [Make your brand facts match everywhere](/research/ground-control/skills/brand-facts-consistency/): Compares how your business is described on your site, profiles and directory listings, finds the mismatches that confuse search engines and AI assistants, and writes one canonical fact sheet.
-- [Track AI answer citations](/research/ground-control/skills/track-ai-answer-citations/): Builds a fixed set of buyer questions, then logs whether AI assistants mention and cite you in their answers, so you can track it month to month.
-- [Make a page quotable for AI answers](/research/ground-control/skills/answer-first-rewrite/): Rewrites a section so it opens with a direct, self-contained answer that search engines and AI assistants can quote, followed by the detail.
+- [Make your brand facts match everywhere](https://lowob.com/research/ground-control/skills/brand-facts-consistency/): Compares how your business is described on your site, profiles and directory listings, finds the mismatches that confuse search engines and AI assistants, and writes one canonical fact sheet.
+- [Track AI answer citations](https://lowob.com/research/ground-control/skills/track-ai-answer-citations/): Builds a fixed set of buyer questions, then logs whether AI assistants mention and cite you in their answers, so you can track it month to month.
+- [Make a page quotable for AI answers](https://lowob.com/research/ground-control/skills/answer-first-rewrite/): Rewrites a section so it opens with a direct, self-contained answer that search engines and AI assistants can quote, followed by the detail.
 
 ## Record
 
-| Field | Value |
-|---|---|
 | id | lowob/ai-crawler-access-check |
+| --- | --- |
 | job | ai-search-visibility |
 | version | 1.0 |
 | source | **lowob** original |
@@ -235,6 +258,10 @@ The skill works without any of these: paste exports or text into the chat instea
 | tested_on | 2026-12-20, by **lowob** |
 | data | [skills.json](https://lowob.com/research/ground-control/data/skills.json), CC BY 4.0 |
 
-Free to copy, change and share under CC BY 4.0. Credit "groundcontrol by **lowob**" with a link to this page.
+Free to copy, change and share under CC BY 4.0. Credit “groundcontrol by **lowob**” with a link to this page. Every page here has a Markdown twin: [this page as Markdown](https://lowob.com/research/ground-control/skills/ai-crawler-access-check/index.md).
 
-Want a team's skills built, connected and kept up to date? **Book **lowob** SYNAPSE.**
+## Want a team’s skills built, connected and kept up to date?
+
+**lowob** SYNAPSE builds the skills, the connectors, the approval steps and the agents that use them.
+
+[Book **lowob** SYNAPSE](https://lowob.com/contact/?source=groundcontrol-skills)

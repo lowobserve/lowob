@@ -4,18 +4,12 @@ Source: https://lowob.com/research/what-is-a-knowledge-graph/
 Publisher: lowob (https://lowob.com/)
 Author: lowob RESEARCH
 Published: 2026-07-12
-Updated: 2026-12-08
+Updated: 2026-12-23
 Function: Strategy
 
 > Summary: A knowledge graph stores facts as entities and their relationships, so AI can follow connections that text search misses. How it works and when it helps.
 
-*[The Build Order](https://lowob.com/research/#the-build-order) · The context layer*
-
-<section id="answer">
-
 A knowledge graph stores information as entities, such as companies, people, products and contracts, connected by named relationships, such as "works at", "signed" or "replaced". For AI, it gives a model a map of how facts connect, so it can answer questions that need several hops across sources. Text search finds similar passages; a graph follows links. Graphs help most where relationships matter and least where nobody maintains them.
-
-</section>
 
 ## What a knowledge graph means
 
@@ -24,7 +18,7 @@ A knowledge graph is a way of storing facts as a network. Each node is an entity
 The idea is older than the current AI wave. The W3C's Resource Description Framework (RDF) standardizes the basic unit; its 1.1 version, a 2014 W3C Recommendation, states that an RDF triple consists of a subject, a predicate and an object, and that a graph is a set of triples. Google's Knowledge Graph, launched in May 2012, made the idea familiar to search users. Its launch post described a graph of more than 500 million objects and over 3.5 billion facts and relationships, designed to understand "real-world entities and their relationships to one another: things, not strings."
 
 | Knowledge graph | Vector index | Relational database |
-|---|---|---|
+| --- | --- | --- |
 | Stores entities and named relationships | Stores embeddings of text chunks | Stores rows in fixed tables |
 | Answers "how is A connected to B" | Answers "what text is similar to this" | Answers "which rows match these values" |
 | Good for multi-step, relational questions | Good for finding relevant passages | Good for transactions and reporting |
@@ -40,10 +34,12 @@ Microsoft's post set out the weakness of standard RAG it was designed to address
 
 ## Why it matters for a commercial team, and when to use one
 
-Commercial questions are often relational: which open deals depend on a partner whose contract ends this quarter, or which proposal superseded which. Text search struggles because the answer is not written in any single document.
+Commercial questions are often about relationships, like which open deals depend on a partner whose contract ends this quarter, or which proposal superseded which. Text search struggles with these because the answer isn't written in any single document.
+
+Take the first of those questions. The assistant has to go from the open deal to the partner working on it, from that partner to its contract, and from the contract to its end date, so there are three links and every one has to be current. If all three are already fields in your CRM, a report will answer it and you don't need a graph. It starts to make sense when the links sit in different places, such as the deal in the CRM and the end date in a signed document, and you ask questions like that often enough to justify someone keeping the links up to date.
 
 | Use a knowledge graph when | Avoid one when |
-|---|---|
+| --- | --- |
 | Questions follow relationships across records | Questions are answered by finding one passage |
 | Entities are stable and well defined, such as accounts and contracts | Entities are vague or change meaning often |
 | Someone owns keeping relationships current | Nobody will maintain it after the build |
@@ -51,9 +47,9 @@ Commercial questions are often relational: which open deals depend on a partner 
 
 The common mistake is to treat a graph built once by a language model as a source of truth. Extraction makes errors, and a graph does not update itself when a contract is renewed or a contact changes role. A stale edge is worse than a missing one, because the model will follow it with confidence.
 
-In **lowob**'s model, the most valuable graph on the commercial line is a small one: decisions linked to the accounts, owners and outcomes they concern, with each decision able to supersede an earlier one rather than overwrite it. That is the record stage of the enterprise brain. Rent the extraction tools if useful; own the record of what was decided.
+In **lowob**'s model, the most valuable graph on the commercial line is a small one, where decisions are linked to the accounts, owners and outcomes they concern, and each decision can supersede an earlier one without overwriting it. That is the record stage of the enterprise brain. Rent the extraction tools if they're useful, but own the record of what was decided.
 
-## What **lowob** would do
+## What lowob would do
 
 - **Graphs store connections.** Entities and named relationships let AI follow links that text search misses.
 - **They complement vectors.** Use similarity search to find passages and a graph to answer how things relate.
@@ -68,7 +64,7 @@ A structured store of facts in which entities are connected by named relationshi
 
 ### What is the difference between a knowledge graph and a vector database?
 
-A vector database finds text similar in meaning to a query. A knowledge graph stores explicit relationships between entities, so it can answer how things are connected.
+A vector database finds text that's similar in meaning to a query, while a knowledge graph stores explicit relationships between entities, so it can answer how things are connected.
 
 ### What is GraphRAG?
 
@@ -76,7 +72,7 @@ A Microsoft Research method in which a language model builds a knowledge graph f
 
 ### Do small companies need a knowledge graph?
 
-Usually not a large one. A small graph linking decisions to accounts, owners and outcomes is often more useful than a broad graph of everything.
+Usually they don't need a large one. A small graph linking decisions to accounts, owners and outcomes is often more useful than a broad graph of everything.
 
 ## Sources and notes
 
@@ -86,22 +82,34 @@ Usually not a large one. A small graph linking decisions to accounts, owners and
 - [Edge et al., From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130v1), arXiv, April 2024. Microsoft-authored paper; results on the authors' own test sets.
 - The decision graph and usage guidance are **lowob**'s working method.
 
+## How to cite this
+
+Free to quote and link with credit. Please link to this page when you use a figure, chart or framework from it.
+
+**Cite as:** **lowob** RESEARCH (2026). What Is a Knowledge Graph (for AI)?. **lowob**. Published July 12, 2026, updated December 23, 2026. [https://lowob.com/research/what-is-a-knowledge-graph/](https://lowob.com/research/what-is-a-knowledge-graph/)
+
+BibTeX
+
+```
+@online{lowob2026whatisaknowledgegraph,
+  author  = {{lowob RESEARCH}},
+  title   = {What Is a Knowledge Graph (for AI)?},
+  organization = {lowob},
+  date    = {2026-07-12},
+  urldate = {2026-07-12},
+  url     = {https://lowob.com/research/what-is-a-knowledge-graph/}
+}
+```
+
+Using a chart? Each chart has its own link. If you quote one, credit "Source: **lowob** RESEARCH" and link to this page.
+
 ## Changelog
 
+- December 23, 2026: Added a worked example of a question that needs a knowledge graph, and when a CRM report is enough.
 - Jul 12, 2026: First published.
-
-## Related research
-
-- [Supersede, Never Overwrite](https://lowob.com/research/supersede-never-overwrite/)
-- [The Ten Commercial Decisions Worth Recording](https://lowob.com/research/the-commercial-decisions-worth-recording/)
-- [The Enterprise Brain Is a Record](https://lowob.com/research/company-brain/13-capturing-reasoning/)
-- [Why AI Memory Fails When the Data Is There](https://lowob.com/research/retrieval-is-not-the-bottleneck/)
-- [What Is a Semantic Layer?](https://lowob.com/research/what-is-a-semantic-layer/)
 
 ## Next move
 
 Write down five questions your team asks that need more than one record to answer, such as which deals depend on a single contact. If most of them involve relationships, sketch the entities and links a small graph would need.
 
-[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article)
-
-[Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)
+[Book **lowob** READ →](https://lowob.com/contact/?offer=read&source=article) Starts with a free one-hour consultation. [Or connect your tools with **lowob** SYNAPSE →](https://lowob.com/synapse/)

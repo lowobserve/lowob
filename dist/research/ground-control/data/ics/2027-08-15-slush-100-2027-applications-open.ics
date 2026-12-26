@@ -4,12 +4,14 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-08-15-slush-100-2027-applications-open@lowob.com
-DTSTAMP:20261213T000000Z
-SEQUENCE:1
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:Slush 100 2027\, applications open
-URL:https://lowob.com/research/ground-control/deadlines/#2027-08-15-slush-100-2027-applications-open
-DESCRIPTION:€500\,000 at 0% equity. The 2026 cycle opened Aug 12 and closed Sep 7.
+URL:https://lowob.com/research/ground-control/deadlines/#2027-08-15-slush-1
+ 00-2027-applications-open
+DESCRIPTION:Slush 2027 runs December 1 to 2\, 2027 in Helsinki. No Slush 10
+ 0 2027 dates or prize are published. The 2026 cycle opened August 12\, 202
+ 6 and closed September 7\, 2026.
 END:VEVENT
 END:VCALENDAR

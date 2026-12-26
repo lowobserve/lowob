@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:Devcon 9 (Devcon IX) Lisbon 2027
 BEGIN:VEVENT
 UID:devcon-9-lisbon-2027@lowob.com
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271015
 SUMMARY:Devcon 9 (Devcon IX) Lisbon 2027
 LOCATION:CCL\, Lisbon Congress Centre\, Lisbon\, Portugal
-DESCRIPTION:Dates last checked December 14\, 2026.\nOrganizer: https://devc
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://devc
  on.org/\nDetails: https://lowob.com/research/ground-control/events/devcon-
  9-lisbon-2027/
 URL:https://lowob.com/research/ground-control/events/devcon-9-lisbon-2027/

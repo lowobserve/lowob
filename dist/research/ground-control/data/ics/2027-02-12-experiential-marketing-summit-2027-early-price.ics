@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-12-experiential-marketing-summit-2027-early-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Experiential Marketing Summit 2027: early price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-12-experie
+ ntial-marketing-summit-2027-early-price
+DESCRIPTION:A three-day brand or agency pass is USD 1\,925 until February 1
+ 2\, 2027\, then USD 2\,075.
+END:VEVENT
+END:VCALENDAR

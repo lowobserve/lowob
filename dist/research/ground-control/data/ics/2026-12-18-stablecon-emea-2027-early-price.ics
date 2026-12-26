@@ -4,11 +4,15 @@ PRODID:-//lowob//Ground Control//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2026-12-18-stablecon-emea-2027-early-price@lowob.com
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Stablecon EMEA 2027: early price ends
-URL:https://lowob.com/research/ground-control/deadlines/#2026-12-18-stablecon-emea-2027-early-price
-DESCRIPTION:General Attendee €799 until December 18\, 2026 (then €1\,299)\; Startup €599\, Student €200\, Government and Non-Profit €400\, VIP €3\,499\; Press and Hosted Executive free on application.
+URL:https://lowob.com/research/ground-control/deadlines/#2026-12-18-stablec
+ on-emea-2027-early-price
+DESCRIPTION:General Attendee €799 until December 18\, 2026 (then €899 u
+ ntil February 5\, 2027\, €1\,099 until March 19\, 2027 and €1\,299 aft
+ er)\; Startup €599\, Student €200\, Government and Non-Profit €400\,
+  VIP €3\,499\; Press and Hosted Executive free on application.
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-03-04-marche-du-film-2027-first-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Marché du Film 2027: first price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-03-04-marche-
+ du-film-2027-first-price
+DESCRIPTION:Registration opens February 1\, 2027. The Marché du Film badge
+  is EUR 469 before VAT until March 4\, then EUR 539 and later EUR 639. The
+  online badge starts at EUR 199.
+END:VEVENT
+END:VCALENDAR

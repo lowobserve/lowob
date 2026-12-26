@@ -6,16 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Social Media Week 2027
 BEGIN:VEVENT
 UID:social-media-week-2027@lowob.com
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270514
 SUMMARY:Social Media Week 2027
-LOCATION:New York\, NY\, United States
-DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://www
- .adweek.com/events/\nDetails: https://lowob.com/research/ground-control/ev
- ents/social-media-week-2027/
-URL:https://lowob.com/research/ground-control/events/social-media-week-202
- 7/
+LOCATION:Metropolitan Pavilion\, 125 W 18th St\, New York\, NY\, United Sta
+ tes
+DESCRIPTION:Dates last checked December 20\, 2026.\nOrganizer: https://even
+ t.adweek.com/smw-2027\nDetails: https://lowob.com/research/ground-control/
+ events/social-media-week-2027/
+URL:https://lowob.com/research/ground-control/events/social-media-week-2027
+ /
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

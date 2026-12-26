@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//Ground Control//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-02-28-adobe-summit-2027-february-price@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Adobe Summit 2027: February price ends
+URL:https://lowob.com/research/ground-control/deadlines/#2027-02-28-adobe-s
+ ummit-2027-february-price
+DESCRIPTION:A full in-person pass is USD 2\,195 in February 2027 and USD 2\
+ ,295 from March 1. The group rate goes from USD 1\,795 to USD 1\,895 a pas
+ s the same day.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lowob//groundcontrol events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Content Marketing World 2027
+BEGIN:VEVENT
+UID:content-marketing-world-2027@lowob.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:Content Marketing World 2027
+LOCATION:Nashville\, TN\, United States
+DESCRIPTION:Dates last checked December 23\, 2026.\nOrganizer: https://www.
+ contentmarketingworld.com/\nDetails: https://lowob.com/research/ground-con
+ trol/events/content-marketing-world-2027/
+URL:https://lowob.com/research/ground-control/events/content-marketing-worl
+ d-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
